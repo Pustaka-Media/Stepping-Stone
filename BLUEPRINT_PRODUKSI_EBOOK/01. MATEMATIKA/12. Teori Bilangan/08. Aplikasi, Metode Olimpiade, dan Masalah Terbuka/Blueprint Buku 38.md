@@ -2,4412 +2,3060 @@
 
 <h2>Daftar Bab Buku 38</h2>
 
-<p><strong>Batas Cakupan:</strong> terkaan prima kembar, Goldbach, jarak prima, serta infinitude kelas prima terbuka; hasil terbukti tentang sebaran serta batas jumlah prima menjadi milik Buku 04, terkaan bilangan Mersenne lanjutannya menjadi milik Buku 39, Teorema Dasar Aritmatika menjadi milik Buku 02.</p>
+<p><strong>Batas Cakupan:</strong> terkaan prima kembar, konjektur de Polignac, Teorema Brun, k-tupel admissible Hardy-Littlewood, terkaan Goldbach biner dan terner (termasuk Teorema Chen serta bukti Helfgott), jarak prima maksimal dan model Cramér, terobosan Zhang–Maynard–Tao–Polymath8b, masalah Landau, serta Teorema Green-Tao. Hasil terbukti tentang sebaran asimtotik serta batas jumlah prima (PNT, Chebyshev, Bertrand) menjadi milik Buku 04; terkaan bilangan sempurna ganjil, bilangan Mersenne, prima Sophie Germain lanjut, serta Hipotesis Riemann menjadi milik Buku 39; Teorema Dasar Aritmatika dan bukti klasik Euclid menjadi milik Buku 02.</p>
+
+<p><strong>Daftar Rujukan Primer:</strong></p>
+<ul>
+  <li>Crandall, R., &amp; Pomerance, C. (2005). <em>Prime Numbers: A Computational Perspective</em> (2nd ed.). Springer. ISBN 0-387-25282-7.</li>
+  <li>Green, B., &amp; Tao, T. (2008). The primes contain arbitrarily long arithmetic progressions. <em>Annals of Mathematics</em>, 167(2), 481–547. DOI: 10.4007/annals.2008.167.481.</li>
+  <li>Guy, R. K. (2004). <em>Unsolved Problems in Number Theory</em> (3rd ed.). Springer New York. ISBN 978-0-387-20860-2.</li>
+  <li>Hardy, G. H., &amp; Wright, E. M. (2008). <em>An Introduction to the Theory of Numbers</em> (6th ed., D. R. Heath-Brown &amp; J. H. Silverman, eds.). Oxford University Press. ISBN 978-0-19-921986-5.</li>
+  <li>Helfgott, H. A. (2015). <em>The ternary Goldbach problem</em>. arXiv:1501.05438 [math.NT]. DOI: 10.48550/arXiv.1501.05438.</li>
+  <li>Maynard, J. (2015). Small gaps between primes. <em>Annals of Mathematics</em>, 181(1), 383–413. DOI: 10.4007/annals.2015.181.1.7.</li>
+  <li>Oliveira e Silva, T., Herzog, S., &amp; Pardi, S. (2014). Empirical verification of the even Goldbach conjecture and computation of prime gaps up to 4 × 10<sup>18</sup>. <em>Mathematics of Computation</em>, 83(288), 2033–2060. DOI: 10.1090/S0025-5718-2013-02787-1.</li>
+  <li>Polymath, D. H. J. (2014). Variants of the Selberg sieve, and bounded intervals containing many primes. <em>Research in the Mathematical Sciences</em>, 1, Article 12. DOI: 10.1186/s40687-014-0012-7.</li>
+  <li>Zhang, Y. (2014). Bounded gaps between primes. <em>Annals of Mathematics</em>, 179(3), 1121–1174. DOI: 10.4007/annals.2014.179.3.7.</li>
+</ul>
 
 <details>
-<summary><h2>Bab 1: Gagasan masalah terbuka</h2></summary>
+<summary><h2>Bab 1: Peta Masalah Terbuka tentang Bilangan Prima</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Masalah Terbuka Bilangan Prima: Kembar, Goldbach, dan Jarak Prima" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui pernyataan belum terbukti; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan masalah terbuka sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memetakan perbedaan antara teorema terbukti, terkaan terbuka, dan verifikasi komputasional hingga batas hingga pada teori bilangan prima.</p>
 
   <details>
-  <summary><h3>A. Pernyataan belum terbukti</h3></summary>
+  <summary><h3>A. Taksonomi pernyataan terbuka dan hasil parsial</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pernyataan belum terbukti secara tepat dalam rangkaian gagasan masalah terbuka. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pernyataan belum terbukti tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu membedakan terkaan terbuka, teorema bersyarat, dan hasil tanpa syarat pada kelas bilangan prima secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pernyataan belum terbukti dalam gagasan masalah terbuka</li>
-    <li>Kerangka: faktorisasi prima unik dan Euclid-Bezout substitusi mundur; dimensi hitung terkait: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Pernyataan terbuka adalah proposisi matematis yang belum memiliki bukti maupun contoh penyangkal. Hasil parsial membatasi ruang ketidaktahuan, misalnya menurunkan batas jarak prima dari tak hingga menjadi 246 (Polymath, 2014).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pernyataan belum terbukti sebagaimana dirumuskan pakem cabang Teori Bilangan: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Unsur istilah yang menyusunnya (pernyataan belum terbukti) diurai lebih dulu, sebab kekeliruan pada gagasan masalah terbuka umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Klasifikasi status: (1) terbukti tanpa syarat; (2) terbukti bersyarat di bawah hipotesis seperti Elliott-Halberstam; (3) terverifikasi numerik hingga batas X; (4) terbuka penuh.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pernyataan belum terbukti diringkas oleh pakem cabang berikut: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pernyataan belum terbukti pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Langkah operasional pada Taksonomi pernyataan terbuka dan hasil parsial: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pernyataan belum terbukti dari awal sampai akhir: rumusan soal, penerapan pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski pada pernyataan belum terbukti, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pernyataan belum terbukti yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pernyataan belum terbukti dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Terkaan Goldbach biner terverifikasi untuk seluruh genap 4 ≤ n ≤ 4 x 10^18 (Oliveira e Silva dkk., 2014), namun belum terbukti secara umum. Latihan: klasifikasikan Teorema Vinogradov, Teorema Helfgott, dan terkaan prima kembar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan masalah terbuka dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada definisi dan klasifikasi epistemik; bukti formal Teorema Bilangan Prima menjadi milik Buku 04.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, pernyataan belum terbukti meletakkan bekal bagi seluruh rangkaian gagasan masalah terbuka. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pernyataan belum terbukti sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian gagasan masalah terbuka. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam gagasan masalah terbuka</li>
-    <li>Kerangka: pseudoprima Carmichael 561 dan uji Fermat basis a; kerangka kerja terkait: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Teori Bilangan: resiprositas kuadratik lemma Gauss dan jacobi komposit. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada gagasan masalah terbuka umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan masalah terbuka yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan masalah terbuka. Ruang subbab sebelumnya ("Pernyataan belum terbukti") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pernyataan belum terbukti" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian gagasan masalah terbuka. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam gagasan masalah terbuka</li>
-    <li>Kerangka: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; dimensi hitung terkait: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Teori Bilangan: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan masalah terbuka. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan masalah terbuka dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
+  <p>Menjadi kerangka baca bagi Bab 2 hingga Bab 19 serta menghubungkan teori prima klasik pada Buku 02.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gagasan masalah terbuka. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menyamakan verifikasi numerik hingga 10^18 dengan bukti matematis untuk semua bilangan asli.</p>
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>B. Sejarah korespondensi Goldbach-Euler dan abad ke-18</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian gagasan masalah terbuka. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu menelusuri asal-usul formulasi biner dan terner dalam surat Christian Goldbach kepada Leonhard Euler tahun 1742 secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam gagasan masalah terbuka</li>
-    <li>Kerangka: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; kerangka kerja terkait: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Pada 7 Juni 1742 Goldbach mengusulkan versi yang kini dipadankan dengan bentuk terner, lalu Euler merumuskan ulang pernyataan biner bahwa setiap genap lebih besar dari 2 adalah jumlah dua prima (Guy, 2004).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Teori Bilangan — akar primitif, indeks log diskret, dan periode desimal = ordo 10. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada gagasan masalah terbuka umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Konvensi modern mengecualikan 1 dari himpunan prima sehingga Goldbach biner ditulis n = p + q untuk setiap genap n ≥ 4 dan terner ditulis n = p + q + r untuk setiap ganjil n ≥ 7.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Langkah operasional pada Sejarah korespondensi Goldbach-Euler dan abad ke-18: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan masalah terbuka diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem pseudoprima Carmichael 561 dan uji Fermat basis a sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Uji n = 14: 14 = 3 + 11 = 7 + 7 (2 pasangan). Uji n = 15: 15 = 2 + 2 + 11 = 3 + 5 + 7 = 5 + 5 + 5 (3 tripel tak-terurut). Latihan: daftar semua partisi terner untuk n = 19.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan masalah terbuka. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan memeriksa pasangan prima") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Membahas perumusan historis abad ke-18 tanpa masuk ke bukti analitik Helfgott pada Bab 11.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memeriksa pasangan prima", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan gagasan masalah terbuka dengan pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mendahului Bab 8 tentang terkaan Goldbach biner dan Bab 10 tentang bentuk lemah terner.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan 1 sebagai bilangan prima saat merekonstruksi formulasi Goldbach asli.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan memeriksa pasangan prima</h3></summary>
+  <summary><h3>C. Kriteria keterterimaan (admissibility) awal</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memeriksa pasangan prima secara tepat dalam rangkaian gagasan masalah terbuka. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan memeriksa pasangan prima tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu menguji apakah suatu himpunan residu berhingga tidak menutup seluruh kelas kongruensi modulo suatu prima secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memeriksa pasangan prima dalam gagasan masalah terbuka</li>
-    <li>Kerangka: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); dimensi hitung terkait: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Himpunan bulat berbeda H = {h_1, ..., h_k} disebut admissible jika untuk setiap prima p, banyaknya kelas sisa berbeda nu_p(H) memenuhi nu_p(H) kurang dari p (Zhang, 2014; Maynard, 2015).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan memeriksa pasangan prima, dibaca persis dalam pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Istilah penyusunnya — latihan memeriksa pasangan prima — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan masalah terbuka. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Prosedur uji: cukup periksa prima p ≤ k karena untuk p melebihi k otomatis berlaku nu_p(H) ≤ k kurang dari p.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan memeriksa pasangan prima.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan memeriksa pasangan prima, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Langkah operasional pada Kriteria keterterimaan (admissibility) awal: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan masalah terbuka yang memuat latihan memeriksa pasangan prima: diketahui dan ditanyakan ditulis lebih dulu, pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10 diterapkan pada latihan memeriksa pasangan prima baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan memeriksa pasangan prima diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan memeriksa pasangan prima, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>H = {0, 2, 4} tidak admissible sebab modulo 3 menghasilkan {0, 2, 1} sehingga nu_3(H) = 3. Sebaliknya {0, 2, 6} admissible (nu_2 = 1, nu_3 = 2). Latihan: uji {0, 4, 6, 10, 12}.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan masalah terbuka. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa jarak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Terbatas pada uji kombinatorial modulo p; perhitungan diameter minimum H(k) dibahas di Bab 15.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan memeriksa pasangan prima kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jarak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi syarat perlu bagi Bab 3 (prima kembar), Bab 5 (k-tupel), dan Bab 16 (Maynard-Tao).</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan bahwa pengujian hanya wajib dilakukan untuk prima p tidak melebihi kardinalitas k.</p>
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa jarak</h3></summary>
+  <summary><h3>D. Model heuristik Cramér dan analogi probabilistik</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jarak secara tepat dalam rangkaian gagasan masalah terbuka. Pada akhir subbab, pembaca sanggup membedakan memeriksa jarak dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan masalah terbuka.</p>
+  <p>Pembaca mampu memakai heuristik bahwa bilangan besar n bersifat prima dengan peluang sekitar 1 / ln n untuk memprediksi frekuensi pasangan prima secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa jarak dalam gagasan masalah terbuka</li>
-    <li>Kerangka: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; kerangka kerja terkait: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Model acak Cramér memodelkan indikator prima di sekitar x sebagai variabel Bernoulli independen dengan peluang p_x = 1 / ln x (Crandall &amp; Pomerance, 2005).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa jarak dipahami mengikuti pakem cabang Teori Bilangan — pseudoprima Carmichael 561 dan uji Fermat basis a. Pembaca dikenalkan pada kosakata pokoknya — memeriksa jarak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan masalah terbuka, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Heuristik naif memberi ekspektasi banyaknya pasangan (p, p+2) ≤ x sebesar x / (ln x)^2; koreksi korelasi lokal modulo prima kecil menambahkan faktor 2 C_2.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa jarak bertumpu pada pakem cabang ini: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa jarak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Langkah operasional pada Model heuristik Cramér dan analogi probabilistik: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan masalah terbuka diambil kasus yang memuat memeriksa jarak, lalu memeriksa jarak dikerjakan mengikuti pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa jarak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa jarak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Untuk x = 1000, ln(1000) ~ 6,9078 sehingga x / (ln x)^2 ~ 20,96 sedangkan cacah aktual pi_2(1000) = 35; setelah dikali 2 C_2 ~ 1,3203 diperoleh taksiran ~ 27,7.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan masalah terbuka. Ruang subbab sebelumnya ("Latihan memeriksa pasangan prima") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Heuristik hanya memberi prediksi urutan besar, bukan jaminan ketiadaan contoh penyangkal ekstrem.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memeriksa pasangan prima" sebagai bekal masuk; tanpa bekal itu, memeriksa jarak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gagasan masalah terbuka untuk dipakai pada bab berikutnya, "Prima kembar". Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan gagasan masalah terbuka dengan pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyambung langsung ke konstanta prima kembar C_2 pada Bab 4 dan rasio Cramér pada Bab 13.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap kejadian n prima dan n + 2 prima benar-benar bebas secara statistik.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Mengapa bukti elementer Euclid tidak mudah diperluas</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menganalisis batas metode produk prima ditambah satu ketika diterapkan pada prima kembar atau progresi umum secara akurat dan terukur.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Argumen Euclid menjamin faktor prima baru q membagi P + 1 namun tidak mengendalikan jarak q - p maupun memastikan q berbentuk q = p + 2 (Hardy &amp; Wright, 2008).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk kelas kongruensi tertentu seperti 4k + 3 atau 6k + 5 metode Euclid tetap berjalan, namun untuk himpunan berpola aditif seperti (p, p+2) kendala divisibilitas silang menghalangi induksi sederhana.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah operasional pada Mengapa bukti elementer Euclid tidak mudah diperluas: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: P = 2 x 3 x 5 + 1 = 31 (prima), tetapi 31 - 2 = 29 kebetulan prima sedangkan untuk 2 x 3 x 5 x 7 x 11 x 13 + 1 = 30031 = 59 x 509 faktor-faktornya bukan kembar.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Bukti klasik infinitude prima tetap berada di Buku 02; subbab ini hanya membedah batas perluasannya.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memotivasi peralihan ke metode saringan Brun (Bab 4), lingkaran (Bab 11), dan saringan GPY (Bab 16).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan bahwa setiap variasi P + c pasti menghasilkan prima kembar baru.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Prima kembar</h2></summary>
+<summary><h2>Bab 2: Prima Kembar dan Konstellasi Pasangan Dekat</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Masalah Terbuka Bilangan Prima: Kembar, Goldbach, dan Jarak Prima" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui definisi dan contoh; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan prima kembar sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas pasangan prima berselisih 2, 4, dan 6 serta pola penyaringan lokal modulo 6 dan 30.</p>
 
   <details>
-  <summary><h3>A. Definisi dan contoh</h3></summary>
+  <summary><h3>A. Definisi prima kembar dan bentuk 6k plus minus 1</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan definisi dan contoh secara tepat dalam rangkaian prima kembar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok definisi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu menunjukkan bahwa setiap pasangan prima kembar selain (3, 5) selalu berbentuk (6k - 1, 6k + 1) secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok definisi dalam prima kembar</li>
-    <li>Pokok contoh pada subbab ini</li>
-    <li>Kerangka: akar primitif, indeks log diskret, dan periode desimal = ordo 10; dimensi hitung terkait: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Pasangan prima kembar (twin primes) adalah pasangan (p, p+2) yang keduanya bilangan prima. Nilai pi_2(x) menyatakan banyaknya pasangan tersebut dengan p ≤ x (Guy, 2004).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah definisi dan contoh, dibaca persis dalam pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Istilah penyusunnya — definisi; contoh — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam prima kembar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Setiap bilangan prima p lebih dari 3 kongruen dengan 1 atau 5 mod 6. Bila p = 6k + 1 maka p + 2 = 6k + 3 habis dibagi 3, sehingga p harus 6k - 1.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks definisi dan contoh.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada definisi dan contoh, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Langkah operasional pada Definisi prima kembar dan bentuk 6k plus minus 1: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang prima kembar yang memuat definisi: diketahui dan ditanyakan ditulis lebih dulu, pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) diterapkan pada definisi dan contoh baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada definisi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada definisi dan contoh, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Untuk x ≤ 100 terdapat 8 pasangan kembar: (3,5), (5,7), (11,13), (17,19), (29,31), (41,43), (59,61), (71,73). Latihan: temukan pasangan kembar antara 100 dan 200.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam prima kembar. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Membatasi pada sifat residu dasar; batas atas asimtotik pi_2(x) dikupas pada Bab 4.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, definisi dan contoh meletakkan bekal bagi seluruh rangkaian prima kembar. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem resiprositas kuadratik lemma Gauss dan jacobi komposit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menggunakan kongruensi linear Buku 12 cabang awal dan mempersiapkan konstanta Hardy-Littlewood.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada definisi dan contoh ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menulis (3, 5) sebagai bentuk 6k - 1, 6k + 1 padahal 3 habis dibagi 3.</p>
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
+  <summary><h3>B. Jumlah digit, rata-rata, dan divisibilitas kembar</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian prima kembar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu membuktikan sifat aritmetika dasar rata-rata 6k dan hasil kali p(p+2) + 1 berupa kuadrat sempurna secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam prima kembar</li>
-    <li>Kerangka: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); kerangka kerja terkait: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Jika (p, p+2) pasangan prima kembar dengan p ≥ 5, maka rata-rata aritmetikanya (p + (p+2))/2 = p + 1 selalu merupakan kelipatan 6 (Crandall &amp; Pomerance, 2005).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Teori Bilangan — faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada prima kembar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Identitas aljabar: p(p+2) + 1 = (p+1)^2 = 36k^2 sehingga hasil kali dua prima kembar selalu kongruen -1 mod 36.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Langkah operasional pada Jumlah digit, rata-rata, dan divisibilitas kembar: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi prima kembar diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pasangan (11, 13): 11 x 13 = 143 = 12^2 - 1 dan 143 + 1 = 144 = 4 x 36. Pasangan (29, 31): 29 x 31 = 899 = 30^2 - 1. Latihan: periksa sisa p(p+2) modulo 9 dan modulo 4.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam prima kembar. Ruang subbab sebelumnya ("Definisi dan contoh") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Sifat elementer ini perlu namun tidak cukup untuk memastikan primalisasi dua bilangan sekaligus.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Definisi dan contoh" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan prima kembar dengan pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian prima kembar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam prima kembar</li>
-    <li>Kerangka: resiprositas kuadratik lemma Gauss dan jacobi komposit; dimensi hitung terkait: akar primitif, indeks log diskret, dan periode desimal = ordo 10</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada prima kembar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang prima kembar yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10 diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam prima kembar. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem pseudoprima Carmichael 561 dan uji Fermat basis a dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memperkaya pemahaman struktur lokal sebelum memasuki saringan kombinasi Brun.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengira setiap bilangan 6k menghasilkan pasangan kembar (contoh penyangkal: k = 4 memberi 23 dan 25).</p>
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>C. Prima sepupu (cousin primes) berselisih 4</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian prima kembar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu membandingkan struktur residu dan frekuensi prima sepupu (p, p+4) terhadap prima kembar secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam prima kembar</li>
-    <li>Kerangka: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; kerangka kerja terkait: akar primitif, indeks log diskret, dan periode desimal = ordo 10</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Prima sepupu adalah pasangan prima berbentuk (p, p+4) (Guy, 2004). Kecuali (3, 7), p harus berbentuk 6k + 1 supaya p + 4 tidak habis dibagi 3.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di prima kembar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Untuk p lebih dari 3, p = 6k + 1 menghasilkan p + 4 = 6k + 5 yang koprima dengan 6. Faktor singularitas lokal sama dengan 2 C_2.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Langkah operasional pada Prima sepupu (cousin primes) berselisih 4: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang prima kembar yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem resiprositas kuadratik lemma Gauss dan jacobi komposit diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Di bawah 50 terdapat (3,7), (7,11), (13,17), (19,23), (37,41), (43,47) — total 6 pasangan. Latihan: daftar prima sepupu antara 50 dan 120.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini prima kembar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa jarak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas konstanta Brun B_4 secara rinci yang disinggung terpisah di Bab 4.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jarak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyandingkan pasangan selisih 2 dan selisih 4 dalam kerangka konjektur de Polignac Bab 3.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mencampuradukkan notasi B_4 untuk prima sepupu dengan B_4 untuk kuadruplet prima.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa jarak</h3></summary>
+  <summary><h3>D. Prima seksi (sexy primes) berselisih 6</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jarak secara tepat dalam rangkaian prima kembar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa jarak — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu menganalisis mengapa selisih 6 memiliki kepadatan heuristik dua kali lipat prima kembar secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa jarak dalam prima kembar</li>
-    <li>Kerangka: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; dimensi hitung terkait: akar primitif, indeks log diskret, dan periode desimal = ordo 10</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Pasangan (p, p+6) disebut prima seksi (berasal dari kata Latin sex). Karena 3 membagi 6, kondisi p mod 3 ≠ 0 otomatis menjamin p+6 mod 3 ≠ 0 (Crandall &amp; Pomerance, 2005).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa jarak, dibaca persis dalam pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Pembaca dikenalkan pada kosakata pokoknya — memeriksa jarak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di prima kembar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pada deret singularitas lokal, faktor untuk prima q = 3 menjadi (3-1)/(3-2) = 2 kali faktor prima kembar, sehingga pi_6(x) ~ 4 C_2 x / (ln x)^2.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa jarak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa jarak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Langkah operasional pada Prima seksi (sexy primes) berselisih 6: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang prima kembar yang memuat memeriksa jarak: diketahui dan ditanyakan ditulis lebih dulu, pakem pseudoprima Carmichael 561 dan uji Fermat basis a diterapkan pada memeriksa jarak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa jarak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa jarak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pasangan awal: (5,11), (7,13), (11,17), (13,19), (17,23), (23,29), (31,37). Latihan: hitung rasio cacah prima seksi terhadap prima kembar untuk p ≤ 100.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam prima kembar. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya mengupas pasangan selisih 6; tripel dan kuadruplet dibahas di Bab 5.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa jarak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal prima kembar untuk dipakai pada bab berikutnya, "Terkaan prima kembar". Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi contoh paling jelas peran faktor prima kecil dalam deret singularitas Bab 6.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Mengasumsikan semua selisih genap 2m memiliki konstanta heuristik identik.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Statistik empiris pasangan kembar hingga batas komputasi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membaca pertumbuhan pi_2(x) secara logaritmik dan mencatat rekor verifikasi prima kembar besar secara akurat dan terukur.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Secara numerik, pi_2(100) = 8, pi_2(1000) = 35, dan nilai konstanta kembar C_2 ~ 0,6601618 (Hardy &amp; Wright, 2008; Crandall &amp; Pomerance, 2005).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Perbandingan galat relatif dilakukan dengan menghitung rasio pi_2(x) / [2 C_2 Li_2(x)] dengan Li_2(x) = integral dt / (ln t)^2.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah operasional pada Statistik empiris pasangan kembar hingga batas komputasi: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada x = 1000, pi_2(1000) = 35 dibandingkan taksiran 2 C_2 x / (ln x)^2 ~ 27,7; rasio mendekati 1 seiring x membesar melewati 10^6.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Data rekor numerik hanya memaparkan kecenderungan empiris dan bukan bukti infinitude.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mendukung verifikasi numerik konstanta Brun pada Bab 4 dan analisis bias lokal Bab 6.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan aproksimasi x / (ln x)^2 tanpa integral logaritmik untuk x kecil.</p>
+  </details>
+
+  <details>
+  <summary><h3>F. Aplikasi pemetaan residu modulo 30 dalam pencacahan cepat</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mempercepat pencarian pasangan kembar dengan membatasi kandidat pada residu koprima terhadap primorial 30 secara akurat dan terukur.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Primorial 30 = 2 x 3 x 5 menyisakan 8 kelas sisa koprima, namun untuk pasangan (p, p+2) hanya 3 kelas sisa p yang bertahan: 11, 17, dan 29 mod 30 (Crandall &amp; Pomerance, 2005).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Prosedur roda-30 (wheel factorization): iterasi k ≥ 0 dan uji hanya (30k+11, 30k+13), (30k+17, 30k+19), serta (30k+29, 30k+31).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah operasional pada Aplikasi pemetaan residu modulo 30 dalam pencacahan cepat: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk k = 0 diperoleh (11,13), (17,19), (29,31); untuk k = 1 diperoleh (41,43), (47,49 gagal 7^2), (59,61). Efisiensi eliminasi mencapai 90% kandidat bulat.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Teknik optimasi saringan komputasi; implementasi algoritmik penuh menjadi domain ilmu komputer.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi pemahaman saringan lokal sebelum menginjak saringan Brun di Bab 4.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan pasangan awal (3, 5) dan (5, 7) saat menggunakan roda-30 untuk pencacahan total.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Terkaan prima kembar</h2></summary>
+<summary><h2>Bab 3: Terkaan de Polignac dan Pasangan Genap Umum</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Masalah Terbuka Bilangan Prima: Kembar, Goldbach, dan Jarak Prima" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan terkaan prima kembar sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memperluas terkaan prima kembar ke seluruh selisih genap 2m dan menelaah implikasi strukturalnya.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Pernyataan konjektur de Polignac tahun 1849</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian terkaan prima kembar. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam terkaan prima kembar.</p>
+  <p>Pembaca mampu merumuskan klaim bahwa setiap bilangan genap positif 2m muncul tak hingga kali sebagai selisih dua prima berurutan secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam terkaan prima kembar</li>
-    <li>Kerangka: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; dimensi hitung terkait: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Alphonse de Polignac pada 1849 menduga bahwa untuk setiap k ≥ 1 terdapat tak hingga banyak n sehingga p_{n+1} - p_n = 2k (Guy, 2004).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Teori Bilangan — faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada terkaan prima kembar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Kasus khusus k = 1 setara dengan terkaan prima kembar. Status modern: terbukti untuk sejumlah nilai k tak diketahui yang jumlahnya tak hingga (Zhang, 2014; Maynard, 2015).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Langkah operasional pada Pernyataan konjektur de Polignac tahun 1849: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi terkaan prima kembar diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem resiprositas kuadratik lemma Gauss dan jacobi komposit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Untuk k = 3 (selisih 6), selisih prima berurutan muncul pada (23, 29), (31, 37), (47, 53), (53, 59). Latihan: cari pasangan prima berurutan pertama berselisih 14.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini terkaan prima kembar dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada pernyataan dan status historis; batas H_1 ≤ 246 dibahas di Bab 17.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian terkaan prima kembar. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan terkaan prima kembar dengan pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mengintegrasikan kasus khusus Bab 2 ke dalam hipotesis jarak berurutan Bab 12–17.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh kasus, kekeliruan khas pembaca adalah tertukar antara contoh kasus dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira bukti Zhang untuk satu selisih ≤ 7 x 10^7 sudah menyelesaikan de Polignac.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Faktor prima pembagi selisih 2m pada deret singularitas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian terkaan prima kembar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu menghitung rasio koreksi kepadatan pasangan (p, p+2m) terhadap prima kembar secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam terkaan prima kembar</li>
-    <li>Kerangka: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; kerangka kerja terkait: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Fungsi koreksi untuk selisih 2m adalah S(2m) = 2 C_2 prod_{p | m, p lebih dari 2} (p - 1)/(p - 2) (Hardy &amp; Wright, 2008).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Teori Bilangan — faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam terkaan prima kembar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Setiap pembagi prima ganjil p dari m menaikkan faktor sebesar (p-1)/(p-2) lebih dari 1 karena syarat p tidak membagi n dan n+2m menyatu menjadi satu larangan residu.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Langkah operasional pada Faktor prima pembagi selisih 2m pada deret singularitas: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi terkaan prima kembar diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Untuk 2m = 6 (m = 3): faktor 3 memberi 2/1 = 2 sehingga S(6) = 4 C_2. Untuk 2m = 30 (m = 15): faktor 3 dan 5 memberi (2/1)(4/3) = 8/3 sehingga S(30) = (16/3) C_2.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam terkaan prima kembar. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Rumus ini berlaku sebagai prediksi asimtotik Hardy-Littlewood tanpa jaminan konvergensi kesalahan seragam.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan terkaan prima kembar dengan pakem resiprositas kuadratik lemma Gauss dan jacobi komposit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi dasar fenomena lompatan frekuensi pada selisih kelipatan 6 di Bab 6 dan Bab 13.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menyertakan faktor p = 2 dalam hasil kali pembagi ganjil m.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Fenomena jumping champions (juara lompatan jarak prima)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian terkaan prima kembar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu menjelaskan mengapa jarak prima tersering di bawah batas besar bergeser mengikuti urutan primorial 2, 6, 30, 210 secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam terkaan prima kembar</li>
-    <li>Kerangka: faktorisasi prima unik dan Euclid-Bezout substitusi mundur; dimensi hitung terkait: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Jumping champion untuk x adalah jarak g yang paling sering muncul di antara p_{n+1} - p_n untuk p_n ≤ x (Crandall &amp; Pomerance, 2005).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada terkaan prima kembar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Model heuristik Odlyzko-Rubinstein-Wolf memprediksi juara lompatan berupa 4 untuk rentang kecil lalu melompat ke primorial 6, 30, 210, 2310.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pseudoprima Carmichael 561 dan uji Fermat basis a. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Langkah operasional pada Fenomena jumping champions (juara lompatan jarak prima): susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang terkaan prima kembar yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Di antara prima ≤ 1000, selisih 6 muncul lebih sering daripada selisih 2 atau 4; transisi dari 6 ke 30 diperkirakan terjadi sekitar 1,7 x 10^35.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini terkaan prima kembar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kajian batas transisi hanya bersifat heuristik dan belum dibuktikan tanpa syarat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memperlihatkan konsekuensi langsung faktor (p-1)/(p-2) dari subbab B.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pseudoprima Carmichael 561 dan uji Fermat basis a); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menyimpulkan bahwa jarak 2 tetap menjadi jarak tersering karena nilainya paling kecil.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Perbedaan selisih dua prima vs selisih prima berurutan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian terkaan prima kembar. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam terkaan prima kembar.</p>
+  <p>Pembaca mampu membedakan pernyataan p' - p = 2m untuk prima sembarang dari p_{n+1} - p_n = 2m untuk prima konsekutif secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam terkaan prima kembar</li>
-    <li>Kerangka: pseudoprima Carmichael 561 dan uji Fermat basis a; kerangka kerja terkait: resiprositas kuadratik lemma Gauss dan jacobi komposit</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Dua prima berselisih 4 seperti (13, 17) bersifat berurutan, sedangkan (7, 11) berurutan namun (19, 23) juga berurutan; untuk selisih besar seperti 12 sering ada prima perantara (Hardy &amp; Wright, 2008).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam terkaan prima kembar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pasangan (p, p+2m) dengan p_{n+1} = p+2m menuntut p+2, p+4, ..., p+2m-2 semuanya komposit, yang menambah faktor peluruhan eksponensial sekitar exp(-2m / ln x).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pseudoprima Carmichael 561 dan uji Fermat basis a. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Langkah operasional pada Perbedaan selisih dua prima vs selisih prima berurutan: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang terkaan prima kembar yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pasangan (3, 11) berselisih 8 tetapi bukan berurutan karena 5 dan 7 berada di antaranya. Pasangan berurutan pertama berselisih 8 adalah (89, 97). Latihan: uji (101, 113).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam terkaan prima kembar. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan memeriksa pasangan prima") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Distingsi penting agar pembaca tidak mencampuradukkan klaim Goldbach-selisih dengan de Polignac.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memeriksa pasangan prima", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjembatani konjektur k-tupel Bab 5 dan batas jarak berurutan Bab 14–17.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pseudoprima Carmichael 561 dan uji Fermat basis a); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menggunakan data pencacahan (p, p+2m) bebas untuk mengklaim frekuensi jarak berurutan.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan memeriksa pasangan prima</h3></summary>
+  <summary><h3>E. Keterbatasan pernyataan eksistensial pada himpunan jarak</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memeriksa pasangan prima secara tepat dalam rangkaian terkaan prima kembar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan memeriksa pasangan prima — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu mengevaluasi mengapa bukti keberadaan satu nilai 2m tak terhingga kali tidak otomatis mengidentifikasi nilai tersebut secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memeriksa pasangan prima dalam terkaan prima kembar</li>
-    <li>Kerangka: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; dimensi hitung terkait: resiprositas kuadratik lemma Gauss dan jacobi komposit</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Teorema Zhang dan Maynard bersifat eksistensial pada himpunan k-tupel admissible: paling sedikit dua elemen prima, tanpa memastikan pasangan indeks mana yang selalu prima (Polymath, 2014).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan memeriksa pasangan prima sebagaimana dirumuskan pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Unsur istilah yang menyusunnya (latihan memeriksa pasangan prima) diurai lebih dulu, sebab kekeliruan pada terkaan prima kembar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Jika H memiliki k eleman, teorema hanya menjamin max_{i ≠ j} |h_i - h_j| ≥ jarak ≥ min |h_i - h_j|, sehingga himpunan selisih mungkin terbagi pada beberapa nilai genap.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan memeriksa pasangan prima diringkas oleh pakem cabang berikut: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan memeriksa pasangan prima pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Langkah operasional pada Keterbatasan pernyataan eksistensial pada himpunan jarak: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan memeriksa pasangan prima dari awal sampai akhir: rumusan soal, penerapan pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) pada latihan memeriksa pasangan prima, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan memeriksa pasangan prima yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan memeriksa pasangan prima dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Untuk k = 2 hanya ada satu jarak (prima kembar). Untuk k = 3 seperti {0, 2, 6}, dua prima di dalamnya menghasilkan selisih dalam {2, 4, 6} tanpa menunjuk satu nilai tunggal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini terkaan prima kembar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hambatan paritas saringan Selberg yang mencegah pemilihan indeks tunggal dibahas mendalam di Bab 17.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan memeriksa pasangan prima kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal terkaan prima kembar untuk dipakai pada bab berikutnya, "Hasil sebagian tentang jarak prima". Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem pseudoprima Carmichael 561 dan uji Fermat basis a; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan memeriksa pasangan prima sebagai bahan mentahnya.</p>
+  <p>Mengaitkan kegagalan identifikasi indeks tunggal ke keterbatasan metode saringan modern.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Mengira batas H_1 ≤ 246 berarti pasti ada tak hingga prima berjarak tepat 246.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Hasil sebagian tentang jarak prima</h2></summary>
+<summary><h2>Bab 4: Teorema Brun, Konstanta Brun, dan Batas Saringan</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Masalah Terbuka Bilangan Prima: Kembar, Goldbach, dan Jarak Prima" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan hasil sebagian tentang jarak prima sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas lompatan bersejarah Viggo Brun tahun 1919 yang membuktikan konvergensi jumlah kebalikan prima kembar.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Pernyataan dan makna Teorema Brun tahun 1919</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian hasil sebagian tentang jarak prima. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu memahami bahwa jumlah kebalikan seluruh prima kembar konvergen meskipun himpunannya mungkin tak hingga secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam hasil sebagian tentang jarak prima</li>
-    <li>Kerangka: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; dimensi hitung terkait: resiprositas kuadratik lemma Gauss dan jacobi komposit</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Teorema Brun menyatakan deret B_2 = sum_{(p,p+2) prima} (1/p + 1/(p+2)) bernilai hingga, berbeda dari deret kebalikan semua prima yang divergen (Hardy &amp; Wright, 2008).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Teori Bilangan — faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hasil sebagian tentang jarak prima, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Divergensi B_2 akan langsung membuktikan infinitude prima kembar, namun konvergensinya menyisakan dua kemungkinan: pasangan kembar berhingga atau tak hingga namun jarang.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Langkah operasional pada Pernyataan dan makna Teorema Brun tahun 1919: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hasil sebagian tentang jarak prima diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Jumlah parsial hingga p ≤ 100 adalah 1,330990; hingga p ≤ 1000 adalah 1,518032; hingga p ≤ 10000 adalah 1,616894.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini hasil sebagian tentang jarak prima dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada interpretasi teorema; pembuktian teknis saringan kombinasi lengkap berada pada kursus teori saringan lanjutan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian hasil sebagian tentang jarak prima. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan hasil sebagian tentang jarak prima dengan pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi jembatan dari fakta empiris Bab 2 menuju metode saringan GPY pada Bab 16.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh kasus, kekeliruan khas pembaca adalah tertukar antara contoh kasus dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menyimpulkan bahwa konvergensi deret B_2 membuktikan banyaknya prima kembar berhingga.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Ide saringan murni Brun (pure Brun sieve)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian hasil sebagian tentang jarak prima. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu menerapkan pemotongan inklusi-eksklusi berhingga pada genap/ganjilnya jumlah pembagi prima secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam hasil sebagian tentang jarak prima</li>
-    <li>Kerangka: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); kerangka kerja terkait: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Saringan Brun memotong rumus inklusi-eksklusi Eratosthenes pada kedalaman genap untuk batas atas dan kedalaman ganjil untuk batas bawah (Crandall &amp; Pomerance, 2005).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hasil sebagian tentang jarak prima, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Untuk himpunan A dan batas saring z, gunakan pertidaksamaan sum_{d|n, omega(d)≤2r+1} mu(d) ≤ 1_{(n,P(z))=1} ≤ sum_{d|n, omega(d)≤2r} mu(d).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Langkah operasional pada Ide saringan murni Brun (pure Brun sieve): susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10 pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Untuk n memiliki 3 faktor prima berbeda: jumlah binomial C(3,0)-C(3,1)+C(3,2) = 1-3+3 = 1 ≥ 0 (batas atas). Memotong di 1 memberi 1-3 = -2 ≤ 0 (batas bawah).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam hasil sebagian tentang jarak prima. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subbab ini memuat prinsip aljabar pemotongan; optimasi parameter r dan z dirangkum di subbab C.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem pseudoprima Carmichael 561 dan uji Fermat basis a; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian hasil sebagian tentang jarak prima. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam hasil sebagian tentang jarak prima</li>
-    <li>Kerangka: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; dimensi hitung terkait: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hasil sebagian tentang jarak prima. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hasil sebagian tentang jarak prima yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam hasil sebagian tentang jarak prima. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyiapkan intuisi bobot saringan sebelum beralih ke bobot kuadrat Selberg pada Bab 16.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Membalik arah pertidaksamaan antara jumlah pemotongan genap dan ganjil.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>C. Batas atas asimtotik densitas prima kembar</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian hasil sebagian tentang jarak prima. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu menurunkan orde besar pi_2(x) = O(x (ln ln x)^2 / (ln x)^2) sebagai konsekuensi langsung saringan Brun secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam hasil sebagian tentang jarak prima</li>
-    <li>Kerangka: akar primitif, indeks log diskret, dan periode desimal = ordo 10; kerangka kerja terkait: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Dari saringan Brun diperoleh pi_2(x) = O(x (ln ln x)^2 / (ln x)^2), lalu disempurnakan saringan modern menjadi pi_2(x) ≤ C x / (ln x)^2 (Guy, 2004).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada hasil sebagian tentang jarak prima umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Integrasi parsial (summation by parts) mengubah batas atas pi_2(t) ≪ t / (ln t)^2 menjadi konvergensi integral dt / (t (ln t)^2) = 1 / ln x_0 bernilai hingga.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Langkah operasional pada Batas atas asimtotik densitas prima kembar: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hasil sebagian tentang jarak prima yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Karena integral dari 2 ke infinity atas 1 / (t (ln t)^2) bernilai 1 / ln 2 ~ 1,4427, deret kebalikan prima kembar wajib konvergen.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam hasil sebagian tentang jarak prima. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan memeriksa pasangan prima") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Konstanta eksplisit terbaik oleh Jie Wu (C = 3,3996 x 2 C_2 kurang dari 4,5) dikutip sebagai hasil literatur mutakhir.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memeriksa pasangan prima", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjelaskan secara analitik mengapa pi_2(x) jauh lebih tipis dibandingkan pi(x) ~ x / ln x pada Buku 04.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menghilangkan faktor kuadrat (ln x)^2 yang justru menjadi penentu konvergensi integral.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan memeriksa pasangan prima</h3></summary>
+  <summary><h3>D. Estimasi numerik konstanta Brun B_2 dan bug Pentium FDIV</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memeriksa pasangan prima secara tepat dalam rangkaian hasil sebagian tentang jarak prima. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan memeriksa pasangan prima tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu mengevaluasi lambatnya laju konvergensi B_2 dan kisah penemuan galat perangkat keras tahun 1994 secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memeriksa pasangan prima dalam hasil sebagian tentang jarak prima</li>
-    <li>Kerangka: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); dimensi hitung terkait: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Ekstrapolasi Sebah dan Demichel (2002) dari seluruh prima kembar hingga 10^16 memberikan taksiran B_2 ~ 1,902160583104 (Crandall &amp; Pomerance, 2005).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan memeriksa pasangan prima dipahami mengikuti pakem cabang Teori Bilangan — faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Istilah penyusunnya — latihan memeriksa pasangan prima — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hasil sebagian tentang jarak prima. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Ekor deret meluruh kira-kira sebesar 4 C_2 / ln x sehingga untuk menambah satu digit ketelitian diperlukan peningkatan batas x secara eksponensial.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan memeriksa pasangan prima bertumpu pada pakem cabang ini: resiprositas kuadratik lemma Gauss dan jacobi komposit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan memeriksa pasangan prima dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Langkah operasional pada Estimasi numerik konstanta Brun B_2 dan bug Pentium FDIV: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hasil sebagian tentang jarak prima diambil kasus yang memuat latihan memeriksa pasangan prima, lalu latihan memeriksa pasangan prima dikerjakan mengikuti pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan memeriksa pasangan prima dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan memeriksa pasangan prima harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Dari x = 100 (1,331) ke x = 10000 (1,617), selisih terhadap 1,902 masih sekitar 0,285. Pada 1994 Thomas Nicely menemukan bug pembagian FDIV Intel Pentium saat menghitung B_2.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam hasil sebagian tentang jarak prima. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa jarak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Taksiran desimal akhir B_2 bergantung pada asumsi heuristik Hardy-Littlewood untuk ekor deret.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan memeriksa pasangan prima kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jarak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan hasil sebagian tentang jarak prima dengan pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghubungkan komputasi presisi tinggi ke pemodelan asimtotik pada Bab 6.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menyangka penjumlahan langsung hingga 10^10 sudah akurat hingga 8 angka desimal.</p>
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa jarak</h3></summary>
+  <summary><h3>E. Rasionalitas vs irasionalitas konstanta Brun</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jarak secara tepat dalam rangkaian hasil sebagian tentang jarak prima. Pada akhir subbab, pembaca sanggup membedakan memeriksa jarak dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam hasil sebagian tentang jarak prima.</p>
+  <p>Pembaca mampu menelaah kaitan logis antara irasionalitas B_2 dan infinitude prima kembar secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa jarak dalam hasil sebagian tentang jarak prima</li>
-    <li>Kerangka: resiprositas kuadratik lemma Gauss dan jacobi komposit; kerangka kerja terkait: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Jika jumlah prima kembar berhingga, maka B_2 adalah jumlah berhingga bilangan rasional sehingga pasti rasional; kontrapositifnya, jika B_2 irasional maka prima kembar tak hingga (Crandall &amp; Pomerance, 2005).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa jarak dipahami mengikuti pakem cabang Teori Bilangan — faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Pembaca dikenalkan pada kosakata pokoknya — memeriksa jarak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hasil sebagian tentang jarak prima, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Logika implikasi: (B_2 irasional) =lebih dari (infinitude prima kembar). Arah sebaliknya tidak otomatis tanpa analisis aproksimasi Diophantine.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa jarak bertumpu pada pakem cabang ini: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa jarak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Langkah operasional pada Rasionalitas vs irasionalitas konstanta Brun: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hasil sebagian tentang jarak prima diambil kasus yang memuat memeriksa jarak, lalu memeriksa jarak dikerjakan mengikuti pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa jarak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa jarak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pecahan parsial hingga (11,13) adalah 1/3 + 1/5 + 1/5 + 1/7 + 1/11 + 1/13 = 1054 / 1001 ~ 1,052947. Latihan: tambahkan suku (17,19) sebagai pecahan eksak.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam hasil sebagian tentang jarak prima. Ruang subbab sebelumnya ("Latihan memeriksa pasangan prima") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas kriteria irasionalitas Mahler atau Liouville tingkat lanjut.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memeriksa pasangan prima" sebagai bekal masuk; tanpa bekal itu, memeriksa jarak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal hasil sebagian tentang jarak prima untuk dipakai pada bab berikutnya, "Terkaan Goldbach". Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan hasil sebagian tentang jarak prima dengan pakem pseudoprima Carmichael 561 dan uji Fermat basis a; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memperlihatkan mengapa pertanyaan irasionalitas konstanta analitik sering setara tingkat kesulitannya dengan konjektur asal.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Mengasumsikan bahwa jika prima kembar tak hingga, B_2 otomatis sudah terbukti irasional.</p>
+  </details>
+
+  <details>
+  <summary><h3>F. Generalisasi jumlah kebalikan untuk kuadruplet B_4</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membandingkan konvergensi cepat jumlah kebalikan kuadruplet prima terhadap pasangan kembar secara akurat dan terukur.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Kuadruplet prima berbentuk (p, p+2, p+6, p+8) untuk p ≥ 5; jumlah kebalikannya B_4 ~ 0,8705883800 konvergen jauh lebih cepat daripada B_2 (Guy, 2004).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Laju konvergensi ekor B_4 mengikuti integral dt / (t (ln t)^4) = 1 / (3 (ln x)^3) yang meluruh jauh lebih tajam dibanding 1 / ln x.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah operasional pada Generalisasi jumlah kebalikan untuk kuadruplet B_4: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dua kuadruplet pertama adalah (5,7,11,13) dan (11,13,17,19). Sumbangan pertama 1/5+1/7+1/11+1/13 ~ 0,5107 sudah lebih dari separuh nilai B_4.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Jangan tertukar notasi B_4 kuadruplet dengan jumlah kebalikan prima sepupu.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Membuka jalan ke kajian k-tupel prima umum pada Bab 5.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggabungkan (5,7,11,13) lalu menghitung 1/11 dan 1/13 hanya sekali jika mengikuti definisi kuadruplet terpisah.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: Terkaan Goldbach</h2></summary>
+<summary><h2>Bab 5: Konjektur k-Tupel Prima Hardy-Littlewood</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Masalah Terbuka Bilangan Prima: Kembar, Goldbach, dan Jarak Prima" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan terkaan Goldbach sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menyatukan prima kembar, triplet, dan kuadruplet di bawah satu kerangka konjektur k-tupel admissible.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Definisi k-tupel prima admissible</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian terkaan Goldbach. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam terkaan Goldbach.</p>
+  <p>Pembaca mampu memverifikasi keterterimaan suatu tupel H dengan memeriksa kongruensi seluruh prima kecil secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam terkaan Goldbach</li>
-    <li>Kerangka: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; dimensi hitung terkait: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Tupel H = (h_1, ..., h_k) dengan h_1 sampai h_k terurut naik admissible apabila himpunan {h_1 mod p, ..., h_k mod p} tidak mencakup seluruh Z/pZ untuk prima mana pun (Hardy &amp; Wright, 2008).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Teori Bilangan: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam terkaan Goldbach. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Syarat ekuivalen: ada bilangan bulat x sehingga prod_{i=1}^k (x + h_i) tidak habis dibagi p, untuk setiap prima p ≤ k.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Langkah operasional pada Definisi k-tupel prima admissible: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem resiprositas kuadratik lemma Gauss dan jacobi komposit pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Tupel (0, 2, 6) admissible karena mod 2 sisa {0}, mod 3 sisa {0, 2}. Tupel (0, 2, 4) gagal di p = 3. Latihan: uji (0, 2, 6, 8, 12).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam terkaan Goldbach. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Definisi hanya mengurus syarat lokal tanpa menjamin ketiadaan hambatan global.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian terkaan Goldbach. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
+  <p>Menjadi jantung formulasi Zhang, Maynard, dan Polymath8b pada Bab 15–17.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kasus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam terkaan Goldbach. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengira syarat admissible cukup dilakukan untuk p = 2 saja.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Triplet prima (p, p+2, p+6) dan (p, p+4, p+6)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian terkaan Goldbach. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu menjelaskan mengapa triplet (p, p+2, p+4) berhenti di (3, 5, 7) sementara dua pola diameter 6 berlanjut secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam terkaan Goldbach</li>
-    <li>Kerangka: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; kerangka kerja terkait: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Di antara tiga bilangan bulat (n, n+2, n+4), tepat satu selalu habis dibagi 3 karena residunya membentuk sistem residu lengkap mod 3 (Guy, 2004).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Teori Bilangan: pseudoprima Carmichael 561 dan uji Fermat basis a. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada terkaan Goldbach umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Diameter minimum admissible untuk k = 3 adalah H(3) = 6, diwujudkan oleh tepat dua pola berbeda: (0, 2, 6) dan (0, 4, 6).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Langkah operasional pada Triplet prima (p, p+2, p+6) dan (p, p+4, p+6): susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Triplet awal (0, 2, 6): (5, 7, 11), (11, 13, 17), (17, 19, 23). Triplet awal (0, 4, 6): (7, 11, 13), (13, 17, 19), (37, 41, 43).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam terkaan Goldbach. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Membatasi pada k = 3; optimasi diameter untuk k ≥ 4 dipaparkan di Bab 15.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
+  <p>Menunjukkan secara konkret bagaimana satu kongruensi mod 3 membunuh seluruh pola tak-admissible.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Mencantumkan (3, 5, 7) sebagai bukti bahwa pola (0, 2, 4) dapat muncul berulang kali.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Kuadruplet prima dan konsep prime decade</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian terkaan Goldbach. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu menganalisis struktur (10k+1, 10k+3, 10k+7, 10k+9) dan keterbatasan mod 30 secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam terkaan Goldbach</li>
-    <li>Kerangka: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; dimensi hitung terkait: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Kuadruplet prima (0, 2, 6, 8) merupakan pola admissible berdiameter minimum H(4) = 8; untuk p lebih dari 5, seluruh empat elemen menempati satu dekade yang sama (Crandall &amp; Pomerance, 2005).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Teori Bilangan — akar primitif, indeks log diskret, dan periode desimal = ordo 10. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada terkaan Goldbach umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Karena mod 3 dan mod 5 menuntut p kongruen 11 mod 30, setiap kuadruplet setelah (5,7,11,13) berwujud (30m+11, 30m+13, 30m+17, 30m+19).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Langkah operasional pada Kuadruplet prima dan konsep prime decade: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi terkaan Goldbach diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Untuk m = 0 diperoleh (11,13,17,19); untuk m = 3 diperoleh (101,103,107,109); untuk m = 6 diperoleh (191,193,197,199).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam terkaan Goldbach. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Konstelasi dengan diameter lebih besar seperti (0, 2, 8, 12) bukan fokus utama subbab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan terkaan Goldbach dengan pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghubungkan konstanta Brun B_4 di Bab 4 dengan klasifikasi diameter minimum Bab 15.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mencari kuadruplet prima berawalan digit 3 atau 7 selain kasus kecil (5,7,11,13).</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Rumus konjektur pertama Hardy-Littlewood</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian terkaan Goldbach. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu menulis dan mengevaluasi ekspresi asimtotik cacah k-tupel prima pi_H(x) menggunakan deret singularitas secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam terkaan Goldbach</li>
-    <li>Kerangka: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; kerangka kerja terkait: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Konjektur pertama Hardy-Littlewood menyatakan pi_H(x) ~ S(H) * x / (ln x)^k dengan S(H) = prod_p (1 - nu_p(H)/p) / (1 - 1/p)^k (Hardy &amp; Wright, 2008).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Teori Bilangan: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam terkaan Goldbach. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Hasil kali tak hingga S(H) konvergen ke bilangan positif jika dan hanya jika nu_p(H) kurang dari p untuk setiap prima p, yakni H admissible.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Langkah operasional pada Rumus konjektur pertama Hardy-Littlewood: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10 pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Untuk H = (0, 2), p = 2 memberi (1/2)/(1/4) = 2; p lebih dari 2 memberi (1 - 2/p)/(1 - 1/p)^2 = 1 - 1/(p-1)^2 sehingga S(0,2) = 2 C_2 ~ 1,320324.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini terkaan Goldbach dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa jarak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Bukti konvergensi penuh produk Euler menggunakan ln(1 + t) ~ t dikerjakan dalam kuliah analisis kompleks.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jarak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
+  <p>Menjadi dasar kuantitatif Bab 6 (konstanta kembar) dan Bab 8 (singularitas Goldbach).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam terkaan Goldbach. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Melupakan bahwa faktor p = 2 menghasilkan pengali 2 pada deret singularitas k-tupel.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa jarak</h3></summary>
+  <summary><h3>E. Kaitan logis antara k-tupel dan hipotesis Schinzel</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jarak secara tepat dalam rangkaian terkaan Goldbach. Pada akhir subbab, pembaca sanggup membedakan memeriksa jarak dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam terkaan Goldbach.</p>
+  <p>Pembaca mampu memandang k-tupel prima sebagai kasus khusus himpunan polinomial linear monik pada Hipotesis H secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa jarak dalam terkaan Goldbach</li>
-    <li>Kerangka: faktorisasi prima unik dan Euclid-Bezout substitusi mundur; dimensi hitung terkait: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Hipotesis H Schinzel menggeneralisasi k-tupel ke keluarga polinomial tak-tereduksi f_1(n), ..., f_k(n) tanpa faktor prima tetap bersama (Guy, 2004).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa jarak, dibaca persis dalam pakem cabang Teori Bilangan: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Istilah penyusunnya — memeriksa jarak — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam terkaan Goldbach. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Untuk k-tupel linear f_i(n) = n + h_i, ketiadaan faktor prima tetap bersama tepat setara dengan definisi admissibility nu_p(H) kurang dari p.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pseudoprima Carmichael 561 dan uji Fermat basis a. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa jarak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa jarak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Langkah operasional pada Kaitan logis antara k-tupel dan hipotesis Schinzel: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang terkaan Goldbach yang memuat memeriksa jarak: diketahui dan ditanyakan ditulis lebih dulu, pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) diterapkan pada memeriksa jarak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa jarak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa jarak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Polinomial f_1(n) = n, f_2(n) = n + 2, f_3(n) = n + 4 memiliki faktor tetap 3 karena 3 selalu membagi hasil kalinya; dengan demikian gagal Hipotesis H.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini terkaan Goldbach dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Polinomial derajat ≥ 2 seperti n^2 + 1 dikupas terpisah pada Bab 18.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa jarak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal terkaan Goldbach untuk dipakai pada bab berikutnya, "Goldbach lemah dan hasil terkini". Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem resiprositas kuadratik lemma Gauss dan jacobi komposit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyatukan Bab 5 (linear) dan Bab 18 (kuadratik) di bawah satu payung teoritis.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa jarak ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pseudoprima Carmichael 561 dan uji Fermat basis a); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menyimpulkan bahwa syarat setiap f_i tak-tereduksi sudah cukup menjamin tak hingga nilai prima serentak.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Goldbach lemah dan hasil terkini</h2></summary>
+<summary><h2>Bab 6: Konstanta Prima Kembar dan Deret Singularitas</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Masalah Terbuka Bilangan Prima: Kembar, Goldbach, dan Jarak Prima" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan goldbach lemah dan hasil terkini sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengupas perhitungan numerik konstanta C_2 dan makna faktor lokal dalam prediksi Hardy-Littlewood.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Definisi analitik konstanta prima kembar C_2</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian goldbach lemah dan hasil terkini. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam goldbach lemah dan hasil terkini.</p>
+  <p>Pembaca mampu menghitung aproksimasi awal C_2 = prod_{p≥3} (1 - 1/(p-1)^2) dan memeriksa laju konvergensinya secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam goldbach lemah dan hasil terkini</li>
-    <li>Kerangka: pseudoprima Carmichael 561 dan uji Fermat basis a; dimensi hitung terkait: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Konstanta prima kembar didefinisikan sebagai C_2 = prod_{p≥3} (1 - 1/(p-1)^2) ~ 0,6601618158 (Crandall &amp; Pomerance, 2005).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Teori Bilangan: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam goldbach lemah dan hasil terkini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Faktor-faktor awal: p=3 → 3/4 = 0,75; p=5 → 15/16 = 0,9375; p=7 → 35/36 ~ 0,9722; p=11 → 99/100 = 0,99.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Langkah operasional pada Definisi analitik konstanta prima kembar C_2: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Produk hingga p=3..11 menghasilkan 0,67668; hingga p ≤ 10000 menghasilkan 0,660168 (galat sekitar 6 x 10^-6 terhadap nilai presisi tinggi).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini goldbach lemah dan hasil terkini dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Transformasi percepatan konvergensi melalui fungsi zeta Riemann dikupas di subbab C.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian goldbach lemah dan hasil terkini. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
+  <p>Muncul langsung pada taksiran pi_2(x) Bab 2, S(2m) Bab 3, dan singularitas Goldbach Bab 8.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kasus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam goldbach lemah dan hasil terkini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menghitung produk mulai dari p = 2 sehingga pembagi (p-1)^2 menjadi 1 dan menghasilkan nol.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Interpretasi faktor koreksi lokal (p - 2) / (p - 1)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian goldbach lemah dan hasil terkini. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam goldbach lemah dan hasil terkini.</p>
+  <p>Pembaca mampu memaknai peluang bersyarat bahwa n+2 tidak habis dibagi p bila diketahui n sudah koprima terhadap p secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam goldbach lemah dan hasil terkini</li>
-    <li>Kerangka: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; kerangka kerja terkait: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Dua bilangan bebas masing-masing menghindari kelipatan p dengan peluang (1 - 1/p)^2, sementara pasangan (n, n+2) menghindari kelipatan p dengan peluang (1 - 2/p) untuk p ganjil (Crandall &amp; Pomerance, 2005).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Teori Bilangan — parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada goldbach lemah dan hasil terkini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Rasio koreksi lokal R_p = (1 - 2/p) / (1 - 1/p)^2 = p(p-2)/(p-1)^2 = 1 - 1/(p-1)^2 kurang dari 1 menunjukkan efek tolak-menolak untuk prima ganjil.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Langkah operasional pada Interpretasi faktor koreksi lokal (p - 2) / (p - 1): susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi goldbach lemah dan hasil terkini diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Untuk p = 2, n ganjil otomatis menjamin n+2 ganjil sehingga peluang gabungan 1/2 dan rasio koreksi R_2 = (1/2) / (1/2)^2 = 2 lebih dari 1 (efek saling menarik).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini goldbach lemah dan hasil terkini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Model heuristik mengasumsikan independensi antar-prima berbeda via Teorema Sisa Cina.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan goldbach lemah dan hasil terkini dengan pakem resiprositas kuadratik lemma Gauss dan jacobi komposit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjelaskan secara intuitif mengapa 2 C_2 ~ 1,3203 lebih dari 1 meski semua faktor ganjil kurang dari 1.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira pasangan (n, n+2) cenderung saling menghindari modulo 2 seperti modulo prima ganjil.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Percepatan konvergensi produk Euler menggunakan zeta(s)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian goldbach lemah dan hasil terkini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu memakai teknik faktorisasi terhadap nilai zeta(2k) untuk menghitung C_2 hingga puluhan digit desimal secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam goldbach lemah dan hasil terkini</li>
-    <li>Kerangka: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; dimensi hitung terkait: faktorisasi prima unik dan Euclid-Bezout substitusi mundur</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Karena ln(1 - 1/(p-1)^2) meluruh seperti -1/p^2, produk langsung konvergen lambat (orde O(1 / (x ln x))) (Crandall &amp; Pomerance, 2005).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Teori Bilangan: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada goldbach lemah dan hasil terkini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Identitas Wrench menggunakan zeta(2) = pi^2/6, zeta(4) = pi^4/90, ... memisahkan suku utama -1/p^2 dan mempercepat konvergensi secara eksponensial terhadap jumlah suku.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: resiprositas kuadratik lemma Gauss dan jacobi komposit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Langkah operasional pada Percepatan konvergensi produk Euler menggunakan zeta(s): susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang goldbach lemah dan hasil terkini yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Suku koreksi awal membagi faktor oleh (1 - 1/p^2), lalu mengali dengan (1 - 1/p^2)^{-1} yang bernilai zeta(2) = pi^2/6.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam goldbach lemah dan hasil terkini. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penurunan ekspansi deret tak hingga Wrench lengkap berada pada literatur komputasi khusus.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian goldbach lemah dan hasil terkini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam goldbach lemah dan hasil terkini</li>
-    <li>Kerangka: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); kerangka kerja terkait: faktorisasi prima unik dan Euclid-Bezout substitusi mundur</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Teori Bilangan: resiprositas kuadratik lemma Gauss dan jacobi komposit. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada goldbach lemah dan hasil terkini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang goldbach lemah dan hasil terkini yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam goldbach lemah dan hasil terkini. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan memeriksa pasangan prima") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memeriksa pasangan prima", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Membandingkan efisiensi komputasi C_2 terhadap kelambatan ekstrem konstanta Brun B_2 di Bab 4.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menggunakan produk parsial naif hingga p = 10^6 untuk mengharapkan 15 digit akurat.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan memeriksa pasangan prima</h3></summary>
+  <summary><h3>D. Koreksi fungsi Li_2(x) vs x / (ln x)^2</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memeriksa pasangan prima secara tepat dalam rangkaian goldbach lemah dan hasil terkini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan memeriksa pasangan prima — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu memilih integral logaritmik orde dua sebagai pembanding akurat bagi cacah pasangan prima kembar secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memeriksa pasangan prima dalam goldbach lemah dan hasil terkini</li>
-    <li>Kerangka: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; dimensi hitung terkait: faktorisasi prima unik dan Euclid-Bezout substitusi mundur</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Integral Li_2(x) = integral_2^x dt / (ln t)^2 memberi aproksimasi jauh lebih rapat dibanding ekspresi asimtotik utama x / (ln x)^2 (Hardy &amp; Wright, 2008).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan memeriksa pasangan prima, dibaca persis dalam pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Istilah penyusunnya — latihan memeriksa pasangan prima — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam goldbach lemah dan hasil terkini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Integrasi parsial memberi Li_2(x) = x/(ln x)^2 + 2x/(ln x)^3 + 6x/(ln x)^4 + ... sehingga untuk x sedang suku koreksi kedua masih sangat signifikan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: resiprositas kuadratik lemma Gauss dan jacobi komposit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan memeriksa pasangan prima.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan memeriksa pasangan prima, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Langkah operasional pada Koreksi fungsi Li_2(x) vs x / (ln x)^2: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang goldbach lemah dan hasil terkini yang memuat latihan memeriksa pasangan prima: diketahui dan ditanyakan ditulis lebih dulu, pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) diterapkan pada latihan memeriksa pasangan prima baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan memeriksa pasangan prima diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan memeriksa pasangan prima, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada x = 10^6, ln x ~ 13,8155 sehingga suku kedua 2/(ln x) menambah sekitar 14,5% di atas suku utama x/(ln x)^2.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam goldbach lemah dan hasil terkini. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Untuk x kecil seperti x = 100, fluktuasi diskrit masih mendominasi perbedaan kedua rumus.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan memeriksa pasangan prima kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal goldbach lemah dan hasil terkini untuk dipakai pada bab berikutnya, "Jarak prima dan celah besar". Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memastikan pembaca mengevaluasi data empiris pi_2(x) tanpa bias suku urutan rendah.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menilai prediksi Hardy-Littlewood gagal pada x = 10^6 karena lupa suku 2 / ln x.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Variasi deret singularitas untuk konstelasi umum</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menghitung rasio konstanta untuk triplet (0, 2, 6) dan kuadruplet (0, 2, 6, 8) secara akurat dan terukur.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Untuk H = (0, 2, 6), nu_2 = 1, nu_3 = 2, dan nu_p = 3 untuk p ≥ 5; untuk kuadruplet (0, 2, 6, 8), nu_2 = 1, nu_3 = 2, dan nu_p = 4 untuk p ≥ 5 (Crandall &amp; Pomerance, 2005).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rumus umum: S(H) = prod_{p} (1 - nu_p(H)/p) / (1 - 1/p)^k, menghasilkan faktor rasional di depan produk asimtotik prima besar.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah operasional pada Variasi deret singularitas untuk konstelasi umum: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada k = 3, faktor p = 2 adalah (1/2)/(1/8) = 4, faktor p = 3 adalah (1/3)/(8/27) = 9/8, sehingga konstanta awal 4 x 9/8 = 4,5 sebelum dikalikan faktor p ≥ 5.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Nilai numerik presisi tinggi S(0,2,6) ~ 2,858248 dan S(0,2,6,8) ~ 4,151181 dikutip dari tabel standar.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyempurnakan Bab 5 dengan angka komputasi yang dapat diuji silang.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan nu_p(H) = k secara rata tanpa memeriksa tabrakan sisa untuk prima kecil p ≤ k.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 7: Jarak prima dan celah besar</h2></summary>
+<summary><h2>Bab 7: Prima Kembar Alternatif dan Keterkaitan Lintas Kelas</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Masalah Terbuka Bilangan Prima: Kembar, Goldbach, dan Jarak Prima" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan jarak prima dan celah besar sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas pola pasangan berbatas selain selisih tetap, termasuk prima Sophie Germain, rantai Cunningham, dan prima terisolasi.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Prima kembar vs prima Sophie Germain (p, 2p + 1)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian jarak prima dan celah besar. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam jarak prima dan celah besar.</p>
+  <p>Pembaca mampu membandingkan struktur multiplikatif (p, 2p+1) dengan struktur aditif (p, p+2) secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam jarak prima dan celah besar</li>
-    <li>Kerangka: akar primitif, indeks log diskret, dan periode desimal = ordo 10; dimensi hitung terkait: pseudoprima Carmichael 561 dan uji Fermat basis a</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Prima p disebut prima Sophie Germain jika 2p + 1 juga prima (disebut prima aman/safe prime) (Guy, 2004). Infinitude keduanya masih terbuka.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di jarak prima dan celah besar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Kecuali p = 2 dan p = 3, p harus kongruen 5 mod 6 karena bila p = 6k + 1 maka 2p + 1 = 12k + 3 habis dibagi 3.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: pseudoprima Carmichael 561 dan uji Fermat basis a. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Langkah operasional pada Prima kembar vs prima Sophie Germain (p, 2p + 1): susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pasangan awal: (2,5), (3,7), (5,11), (11,23), (23,47), (29,59), (41,83). Latihan: uji apakah 53 dan 89 merupakan prima Sophie Germain.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam jarak prima dan celah besar. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penggunaan lanjut prima Sophie Germain dan Mersenne dalam kriptografi serta uji Lucas-Lehmer menjadi milik Buku 39.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian jarak prima dan celah besar. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
+  <p>Menunjukkan kesamaan metode saringan linear a p + b dengan Bab 5.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kasus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam jarak prima dan celah besar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pseudoprima Carmichael 561 dan uji Fermat basis a, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengira setiap prima aman q = 2p + 1 pasti memiliki p kongruen 1 mod 6.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Rantai Cunningham jenis pertama dan kedua</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian jarak prima dan celah besar. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam jarak prima dan celah besar.</p>
+  <p>Pembaca mampu memeriksa batas panjang rantai bilangan prima yang dibangun iterasi p → 2p + 1 atau p → 2p - 1 secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam jarak prima dan celah besar</li>
-    <li>Kerangka: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); kerangka kerja terkait: pseudoprima Carmichael 561 dan uji Fermat basis a</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Rantai Cunningham jenis pertama memenuhi p_{i+1} = 2 p_i + 1, sedangkan jenis kedua memenuhi p_{i+1} = 2 p_i - 1 (Crandall &amp; Pomerance, 2005).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Teori Bilangan — faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam jarak prima dan celah besar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Untuk p_1 melebihi 5, pembagian oleh p_1 sendiri memaksa panjang rantai maksimum terbatas (misalnya bila rantai dimulai di p_1 ganjil maka suku ke-(p_1) habis dibagi p_1 oleh Fermat kecil).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Langkah operasional pada Rantai Cunningham jenis pertama dan kedua: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi jarak prima dan celah besar diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Rantai jenis pertama sepanjang 5 dari 2: (2, 5, 11, 23, 47). Rantai jenis kedua sepanjang 3 dari 19: (19, 37, 73). Latihan: temukan suku berikutnya dari (2, 5, 11, 23, 47) dan faktorkan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam jarak prima dan celah besar. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya menyajikan definisi dan contoh pendek; pencarian rekor panjang rantai melampaui 17 bukan tujuan bab ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan jarak prima dan celah besar dengan pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian jarak prima dan celah besar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam jarak prima dan celah besar</li>
-    <li>Kerangka: resiprositas kuadratik lemma Gauss dan jacobi komposit; dimensi hitung terkait: pseudoprima Carmichael 561 dan uji Fermat basis a</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Teori Bilangan — faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam jarak prima dan celah besar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi jarak prima dan celah besar diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam jarak prima dan celah besar. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan jarak prima dan celah besar dengan pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memperluas konsep Sophie Germain dari panjang 2 ke panjang k.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengabaikan uji prima pada 2 x 47 + 1 = 95 = 5 x 19 sehingga mengira rantai berlanjut tanpa henti.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>C. Prima terisolasi (isolated primes) dan jurang di kedua sisi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian jarak prima dan celah besar. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam jarak prima dan celah besar.</p>
+  <p>Pembaca mampu menganalisis prima yang tidak memiliki tetangga pada jarak 2 di sebelah kiri maupun kanan secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam jarak prima dan celah besar</li>
-    <li>Kerangka: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; kerangka kerja terkait: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Prima p disebut terisolasi bila p - 2 maupun p + 2 keduanya komposit (Guy, 2004). Karena prima makin jarang, hampir semua prima terisolasi secara asimtotik.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di jarak prima dan celah besar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Syarat ekuivalen: p bukan bagian dari pasangan prima kembar manapun. Menurut Teorema Brun, densitas prima yang tidak terisolasi menuju nol.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Langkah operasional pada Prima terisolasi (isolated primes) dan jurang di kedua sisi: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang jarak prima dan celah besar yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10 diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Prima 23 adalah prima terisolasi ganjil terkecil karena 21 = 3 x 7 dan 25 = 5^2 komposit. Berikutnya 37 (35, 39) dan 47 (45, 49). Latihan: cari prima terisolasi antara 50 dan 100.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam jarak prima dan celah besar. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan memeriksa pasangan prima") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Konsep ini kontras langsung terhadap konjektur jarak terbatas Bab 14–17.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memeriksa pasangan prima", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan memeriksa pasangan prima</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memeriksa pasangan prima secara tepat dalam rangkaian jarak prima dan celah besar. Pada akhir subbab, pembaca sanggup membedakan latihan memeriksa pasangan prima dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam jarak prima dan celah besar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memeriksa pasangan prima dalam jarak prima dan celah besar</li>
-    <li>Kerangka: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; dimensi hitung terkait: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan memeriksa pasangan prima, dibaca persis dalam pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Unsur istilah yang menyusunnya (latihan memeriksa pasangan prima) diurai lebih dulu, sebab kekeliruan pada jarak prima dan celah besar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan memeriksa pasangan prima.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan memeriksa pasangan prima, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang jarak prima dan celah besar yang memuat latihan memeriksa pasangan prima: diketahui dan ditanyakan ditulis lebih dulu, pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell diterapkan pada latihan memeriksa pasangan prima baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan memeriksa pasangan prima diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan memeriksa pasangan prima, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam jarak prima dan celah besar. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa jarak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan memeriksa pasangan prima kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jarak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mengaitkan konvergensi jumlah kebalikan Bab 4 dengan dominasi prima terisolasi.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan memeriksa pasangan prima ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengklaim 7 terisolasi padahal (5, 7) adalah pasangan prima kembar.</p>
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa jarak</h3></summary>
+  <summary><h3>D. Prima kembar pangkat dan pasangan dekat lainnya</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jarak secara tepat dalam rangkaian jarak prima dan celah besar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa jarak tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu menelaah pola prima kembar dengan syarat tambahan seperti digit atau bentuk kongruensi khusus secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa jarak dalam jarak prima dan celah besar</li>
-    <li>Kerangka: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; kerangka kerja terkait: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Beberapa masalah terbuka menuntut pasangan (p, p+2) sekaligus berada pada progresi aritmetika modulo q tertentu, misalnya p = 11 mod 30 (Guy, 2004).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa jarak sebagaimana dirumuskan pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Unsur istilah yang menyusunnya (memeriksa jarak) diurai lebih dulu, sebab kekeliruan pada jarak prima dan celah besar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Secara heuristik, apabila gcd(a, q) = 1 dan gcd(a+2, q) = 1, jumlah pasangan kembar dengan p = a mod q tetap sebanding dengan pi_2(x) / phi_2(q).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa jarak diringkas oleh pakem cabang berikut: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa jarak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Langkah operasional pada Prima kembar pangkat dan pasangan dekat lainnya: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa jarak dari awal sampai akhir: rumusan soal, penerapan pakem pseudoprima Carmichael 561 dan uji Fermat basis a pada memeriksa jarak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa jarak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa jarak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Pada mod 10, pasangan kembar p lebih dari 5 selalu berakhiran (1,3), (7,9), atau (9,1) — tidak pernah (3,5) atau (5,7) karena angka akhir 5 habis dibagi 5.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini jarak prima dan celah besar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan memeriksa pasangan prima") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mendalami varian rekreasional seperti prima palindrom kembar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memeriksa pasangan prima" sebagai bekal masuk; tanpa bekal itu, memeriksa jarak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal jarak prima dan celah besar untuk dipakai pada bab berikutnya, "Menyusun celah prima buatan". Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa jarak sebagai bahan mentahnya.</p>
+  <p>Meneruskan metode roda-30 dari Bab 2F untuk menapis subkelas prima kembar.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa jarak rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam jarak prima dan celah besar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menulis bahwa akhiran (3,5) valid untuk prima kembar lebih besar dari 5.</p>
+  </details>
 
+  <details>
+  <summary><h3>E. Kaitan prima kembar dengan bilangan Carmichael dan semuprima</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membandingkan struktur faktor prima pada bilangan pseudoprima Chernick dengan pola jarak tetap secara akurat dan terukur.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Konstruksi Chernick membentuk bilangan Carmichael U_3(k) = (6k+1)(12k+1)(18k+1) ketika ketiga faktor sekaligus prima (Crandall &amp; Pomerance, 2005).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ini merupakan versi non-monik dari konjektur k-tupel admissible: syarat agar ketiga faktor serentak prima diprediksi memenuhi laju x / (ln x)^3.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah operasional pada Kaitan prima kembar dengan bilangan Carmichael dan semuprima: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk k = 1 diperoleh 7 x 13 x 19 = 1729 (bilangan Carmichael terkecil sekaligus bilangan Hardy-Ramanujan).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan mendalam uji primalisasi dan bilangan Carmichael sendiri berada pada ranah komputasi teori bilangan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memperlihatkan kemiripan heuristik antara k-tupel aditif dan keluarga polinomial linear umum (Hipotesis H).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira setiap nilai k pada rumus Chernick selalu menghasilkan bilangan Carmichael.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Menyusun celah prima buatan</h2></summary>
+<summary><h2>Bab 8: Terkaan Goldbach Biner (Kuat)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Masalah Terbuka Bilangan Prima: Kembar, Goldbach, dan Jarak Prima" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menyusun celah prima buatan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menelaah masalah terbuka klasik bahwa setiap bilangan bulat genap ≥ 4 merupakan jumlah dua bilangan prima.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Pernyataan formal dan fungsi partisi Goldbach r_2(n)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian menyusun celah prima buatan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu mendefinisikan banyaknya representasi genap n sebagai jumlah dua prima tak-terurut dan mengamati perilaku awalnya secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam menyusun celah prima buatan</li>
-    <li>Kerangka: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; dimensi hitung terkait: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Konjektur Goldbach biner (kuat) menyatakan bahwa untuk setiap genap n ≥ 4 terdapat prima p, q dengan n = p + q. Fungsi r_2(n) menghitung pasangan tak-terurut (p ≤ q) (Guy, 2004).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada menyusun celah prima buatan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pencacahan r_2(n) = #{(p, q) : p ≤ q, p dan q prima, p + q = n}. Alternatifnya R_2(n) menghitung pasangan terurut.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Langkah operasional pada Pernyataan formal dan fungsi partisi Goldbach r_2(n): susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menyusun celah prima buatan yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10 diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Perhitungan eksak: r_2(28) = 2 dari (5,23) dan (11,17); r_2(48) = 5 dari (5,43), (7,41), (11,37), (17,31), (19,29); r_2(100) = 6 dari (3,97), (11,89), (17,83), (29,71), (41,59), (47,53).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menyusun celah prima buatan. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Membatasi pada formulasi biner; varian ganjil terner dikupas pada Bab 10–11.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian menyusun celah prima buatan. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Meneruskan pengantar historis Bab 1B ke analisis struktur partisi aditif.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh kasus ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mencampuradukkan pasangan terurut (5,23) dan (23,5) sehingga melaporkan r_2(28) = 4 padahal tak-terurut 2.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Komet Goldbach dan lonjakan pada kelipatan 6</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian menyusun celah prima buatan. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menyusun celah prima buatan.</p>
+  <p>Pembaca mampu menafsirkan pola pita-pita bertingkat pada plot r_2(n) sebagai akibat faktor singularitas pembagi prima n secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam menyusun celah prima buatan</li>
-    <li>Kerangka: faktorisasi prima unik dan Euclid-Bezout substitusi mundur; kerangka kerja terkait: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Plot r_2(n) membentuk pola visual menyerupai komet dengan pita atas jelas ditempati bilangan kelipatan 6 (dan 30, 210) (Oliveira e Silva dkk., 2014).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Teori Bilangan — faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menyusun celah prima buatan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Faktor pembagi prima ganjil p | n memberi pengali (p-1)/(p-2) pada deret singularitas: untuk n = 6m nilainya dua kali lipat n = 6m + 2.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Langkah operasional pada Komet Goldbach dan lonjakan pada kelipatan 6: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menyusun celah prima buatan diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Bandingkan n = 48 (kelipatan 6, r_2 = 5) dengan n = 46 (bukan kelipatan 3, r_2 = 4) atau n = 100 (r_2 = 6) dengan n = 96 (kelipatan 6, r_2 = 7: (7,89),(13,83),(17,79),(23,73),(29,67),(37,59),(43,53)).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menyusun celah prima buatan. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Visualisasi numerik menampilkan tren lokal, bukan bukti ketiadaan celah r_2(n) = 0.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan menyusun celah prima buatan dengan pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menyusun celah prima buatan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam menyusun celah prima buatan</li>
-    <li>Kerangka: pseudoprima Carmichael 561 dan uji Fermat basis a; dimensi hitung terkait: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada menyusun celah prima buatan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: resiprositas kuadratik lemma Gauss dan jacobi komposit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menyusun celah prima buatan. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian menyusun celah prima buatan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam menyusun celah prima buatan</li>
-    <li>Kerangka: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; kerangka kerja terkait: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menyusun celah prima buatan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menyusun celah prima buatan. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa jarak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jarak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
+  <p>Menunjukkan kesimetrian antara faktor selisih 2m (Bab 3B) dan faktor jumlah genap n.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menyusun celah prima buatan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengasumsikan r_2(n) naik secara monoton terhadap n.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa jarak</h3></summary>
+  <summary><h3>C. Deret singularitas Hardy-Littlewood untuk Goldbach biner</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jarak secara tepat dalam rangkaian menyusun celah prima buatan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa jarak tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu menghitung aproksimasi asimtotik r_2(n) ~ 2 C_2 prod_{p|n, plebih dari2} (p-1)/(p-2) * n / (ln n)^2 secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa jarak dalam menyusun celah prima buatan</li>
-    <li>Kerangka: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; dimensi hitung terkait: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Konjektur Hardy-Littlewood untuk pasangan terurut R_2(n) memberi faktor 2 C_2 kali hasil kali pembagi ganjil n; untuk pasangan tak-terurut r_2(n) dibagi 2 sehingga faktor depannya C_2 (Hardy &amp; Wright, 2008).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa jarak sebagaimana dirumuskan pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Unsur istilah yang menyusunnya (memeriksa jarak) diurai lebih dulu, sebab kekeliruan pada menyusun celah prima buatan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Rumus taksiran: r_2(n) ~ C_2 * [prod_{p|n, plebih dari2} (p-1)/(p-2)] * n / (ln n)^2.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa jarak diringkas oleh pakem cabang berikut: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa jarak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Langkah operasional pada Deret singularitas Hardy-Littlewood untuk Goldbach biner: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa jarak dari awal sampai akhir: rumusan soal, penerapan pakem pseudoprima Carmichael 561 dan uji Fermat basis a pada memeriksa jarak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa jarak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa jarak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Untuk n = 100 (pembagi ganjil hanya 5): faktor = (4/3), sehingga taksiran ~ 0,6602 * (4/3) * 100 / (4,6052)^2 ~ 4,15; nilai aktual r_2(100) = 6.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menyusun celah prima buatan. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Galat kecil pada n = 100 disebabkan rendahnya skala x; akurasi membaik tajam di atas 10^6.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa jarak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menyusun celah prima buatan untuk dipakai pada bab berikutnya, "Infinitude kelas prima". Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa jarak sebagai bahan mentahnya.</p>
+  <p>Menggunakan kembali konstanta C_2 dari Bab 6A secara langsung.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Lupa membagi 2 saat mengonversi rumus R_2(n) pasangan terurut ke r_2(n) pasangan tak-terurut.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Verifikasi komputasional Oliveira e Silva, Herzog, dan Pardi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memahami metode algoritmik dan hasil verifikasi empiris Goldbach biner hingga 4 x 10^18 secara akurat dan terukur.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Oliveira e Silva, Herzog, dan Pardi (2014) memverifikasi secara tuntas setiap genap 4 ≤ n ≤ 4 x 10^18 sebagai jumlah dua prima menggunakan komputasi terdistribusi dan pemeriksaan ganda independen (Oliveira e Silva dkk., 2014).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Verifikasi cepat meminimalkan p terkecil sehingga n - p prima (Goldbach minimal partition), sebab secara heuristik p biasanya sangat kecil.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah operasional pada Verifikasi komputasional Oliveira e Silva, Herzog, dan Pardi: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Hingga batas 4 x 10^18, nilai prima terkecil p yang diperlukan tidak pernah melebihi 9781; seluruh pencarian memverifikasi sekaligus data jarak prima maksimal.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Rincian teknis implementasi paralel GPU/CPU tidak diuraikan dalam buku teori bilangan ini.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyediakan batas bawah numerik bagi pembuktian terner Helfgott di Bab 11.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengutip rekor 4 x 10^18 sebagai hasil dari satu mesin tunggal tanpa verifikasi independen.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Himpunan pengecualian Goldbach dan Teorema Montgomery-Vaughan</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memaknai hasil bahwa hampir seluruh bilangan genap memenuhi Goldbach biner secara densitas asimtotik secara akurat dan terukur.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Biarpun Goldbach biner belum terbukti untuk semua n, jumlah bilangan genap ≤ x yang gagal direpresentasikan sebagai p + q memenuhi E(x) ≪ x^{1 - delta} untuk suatu delta positif (Hardy &amp; Wright, 2008).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Akibatnya lim_{x→infinity} E(x) / (x/2) = 0, sehingga probabilitas memilih bilangan genap pengecualian secara acak mendekati nol.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah operasional pada Himpunan pengecualian Goldbach dan Teorema Montgomery-Vaughan: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Secara analogi, bilangan genap pengecualian (bila ada) jauh lebih langka daripada bilangan kuadrat sempurna x^{1/2} jika delta melebihi 1/2.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Penurunan nilai eksplisit delta (sekitar 0,01–0,28 dalam berbagai makalah) melampaui cakupan buku pengantar.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menunjukkan kontras tajam antara hasil hampir-semua (almost all) dan hasil universal tanpa pengecualian.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan bahwa densitas pengecualian nol berarti tidak mungkin ada satu pun contoh penyangkal.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Infinitude kelas prima</h2></summary>
+<summary><h2>Bab 9: Teorema Chen dan Pendekatan Saringan ke Goldbach</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Masalah Terbuka Bilangan Prima: Kembar, Goldbach, dan Jarak Prima" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan infinitude kelas prima sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menelaah pencapaian terbaik tanpa syarat menuju Goldbach biner: Teorema Chen (1973) tentang p + P_2.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Pernyataan notasi {1, c} dan Teorema Chen {1, 2}</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian infinitude kelas prima. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu membaca arti p + P_2 dengan P_2 menyatakan bilangan prima atau hasil kali dua prima secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam infinitude kelas prima</li>
-    <li>Kerangka: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); dimensi hitung terkait: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Notasi {1, c} menyatakan bahwa setiap genap cukup besar n dapat ditulis sebagai n = p + m dengan p prima dan m memiliki paling banyak c faktor prima dihitung dengan multiplisitas (Omega(m) ≤ c) (Guy, 2004).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam infinitude kelas prima. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Chen Jingrun (1973) membuktikan {1, 2} tanpa syarat: untuk semua genap n ≥ N_0, terdapat prima p sehingga n - p adalah prima (P_1) atau semiprima (p_1 p_2).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Langkah operasional pada Pernyataan notasi {1, c} dan Teorema Chen {1, 2}: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh n = 36: 36 = 5 + 31 (p + p) atau 36 = 11 + 25 (p + 5 x 5, bentuk p + P_2). Latihan: temukan representasi p + P_2 untuk n = 22 dengan p = 7.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam infinitude kelas prima. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Bukti Chen menuntut batas N_0 sangat besar; untuk angka kecil verifikasi langsung lebih praktis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian infinitude kelas prima. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
+  <p>Menempatkan Teorema Chen sebagai puncak pencapaian saringan terhadap Goldbach biner Bab 8.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kasus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam infinitude kelas prima. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengartikan P_2 sebagai bilangan yang memiliki tepat dua faktor prima berbeda saja (mengabaikan p^2 dan prima tunggal).</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Evolusi historis dari Rényi {1, c} hingga Chen</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian infinitude kelas prima. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam infinitude kelas prima.</p>
+  <p>Pembaca mampu menelusuri penurunan bertahap nilai c dari konstanta besar ke 4, 3, dan akhirnya 2 secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam infinitude kelas prima</li>
-    <li>Kerangka: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; kerangka kerja terkait: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Sebelum Bombieri-Vinogradov, beberapa bukti awal seperti {1, 6} (Estermann) dan {1, 3} (Wang) bergantung pada Hipotesis Riemann Tergeneralisasi (GRH) (Guy, 2004).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada infinitude kelas prima umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Teorema Bombieri-Vinogradov (1965) menggantikan GRH secara rata-rata pada distribusi prima dalam progresi aritmetika dengan level distribusi theta = 1/2.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pseudoprima Carmichael 561 dan uji Fermat basis a. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Langkah operasional pada Evolusi historis dari Rényi {1, c} hingga Chen: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang infinitude kelas prima yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem resiprositas kuadratik lemma Gauss dan jacobi komposit diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Urutan historis utama tanpa syarat: Rényi (c besar) → Barban/Pan ({1, 5}, {1, 4}) → Buchstab ({1, 3}) → Chen (1973, {1, 2}).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam infinitude kelas prima. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya meringkas tonggak utama tanpa menurunkan ulang versi {1, 4} secara penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan Teorema Bombieri-Vinogradov yang sama pentingnya pada Zhang (Bab 14) dan Maynard (Bab 16).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pseudoprima Carmichael 561 dan uji Fermat basis a); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengira Teorema Chen membutuhkan asumsi Hipotesis Riemann Tergeneralisasi.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Prinsip pertukaran Chen (Chen's switching principle)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian infinitude kelas prima. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu memahami cara menukar peran p dan P_3 dalam penjumlahan agar saringan batas atas bekerja efektif secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam infinitude kelas prima</li>
-    <li>Kerangka: akar primitif, indeks log diskret, dan periode desimal = ordo 10; dimensi hitung terkait: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Untuk menyingkirkan kasus n - p = p_1 p_2 p_3 (semitripel), Chen menukar peran sehingga yang disaring adalah keprimaan n - p_1 p_2 p_3 saat p_1, p_2, p_3 bervariasi (Guy, 2004).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam infinitude kelas prima. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Strategi utama: batas bawah jumlah W(n) bagi Omega(n-p) ≤ 3 dikurangi setengah batas atas Omega untuk kasus tepat tiga faktor prima dalam rentang p_1 di atas n^{1/10} ≤ n^{1/3} kurang dari p_2 kurang dari p_3.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Langkah operasional pada Prinsip pertukaran Chen (Chen's switching principle): susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang infinitude kelas prima yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Sketsa angka: bila batas bawah W(n) ≥ 2,6408 S(n) n/(ln n)^2 dan batas atas kasus tiga faktor ≤ 3,9404 S(n) n/(ln n)^2, maka 2,6408 - 3,9404 / 2 = 0,6706 positif.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam infinitude kelas prima. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Koefisien numerik eksplisit mengacu pada pembuktian saringan terperbaiki di literatur analitik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi contoh mahakarya manipulasi penjumlahan ganda selain metode lingkaran Bab 11.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Lupa faktor 1/2 dari simetri sehingga memperoleh selisih negatif pada perhitungan batas bawah.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Teorema Chen versi prima kembar (p, p + 2)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian infinitude kelas prima. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu menerapkan metode yang sejajar untuk membuktikan tak hingga prima p sehingga p + 2 adalah P_2 secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam infinitude kelas prima</li>
-    <li>Kerangka: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); kerangka kerja terkait: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Metode yang sama membuktikan tak hingga banyaknya prima p sehingga p + 2 merupakan prima atau semiprima (p + 2 in P_2) (Guy, 2004).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Teori Bilangan — faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada infinitude kelas prima umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Struktur bukti hampir identik dengan mengganti himpunan {n - p} menjadi {p + 2} dengan batas saring yang disesuaikan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Langkah operasional pada Teorema Chen versi prima kembar (p, p + 2): susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi infinitude kelas prima diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem pseudoprima Carmichael 561 dan uji Fermat basis a sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh pasangan (p, p+2) dengan p+2 semiprima: (7, 9 = 3^2), (13, 15 = 3x5), (19, 21 = 3x7), (31, 33 = 3x11), (37, 39 = 3x13).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini infinitude kelas prima dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan memeriksa pasangan prima") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menyelesaikan konjektur prima kembar karena belum bisa menyingkirkan seluruh kasus semiprima.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memeriksa pasangan prima", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan infinitude kelas prima dengan pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyandingkan pendekatan terbaik ke prima kembar (Bab 2–4) dan Goldbach biner (Bab 8).</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap bahwa menyingkirkan faktor p_1 p_2 p_3 cukup dilanjutkan satu langkah lagi untuk membuktikan prima kembar.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan memeriksa pasangan prima</h3></summary>
+  <summary><h3>E. Mengapa hambatan paritas menghentikan Chen pada {1, 2}</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memeriksa pasangan prima secara tepat dalam rangkaian infinitude kelas prima. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan memeriksa pasangan prima dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu menjelaskan mengapa saringan linear murni tidak dapat membedakan bilangan dengan 1 faktor prima dari 2 faktor prima secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memeriksa pasangan prima dalam infinitude kelas prima</li>
-    <li>Kerangka: resiprositas kuadratik lemma Gauss dan jacobi komposit; dimensi hitung terkait: akar primitif, indeks log diskret, dan periode desimal = ordo 10</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Hambatan paritas (parity barrier) Selberg menunjukkan bahwa bobot saringan hanya sensitif terhadap jumlah pembagi kecil dan tidak membedakan paritas Omega(m) (Polymath, 2014).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan memeriksa pasangan prima dipahami mengikuti pakem cabang Teori Bilangan — faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Unsur istilah yang menyusunnya (latihan memeriksa pasangan prima) diurai lebih dulu, sebab kekeliruan pada infinitude kelas prima umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Akibatnya, saringan dapat menjamin Omega(m) ≤ 2 (genap atau ganjil) namun selalu bisa tercapai oleh m semiprima (Omega = 2) alih-alih m prima (Omega = 1).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan memeriksa pasangan prima bertumpu pada pakem cabang ini: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan memeriksa pasangan prima dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Langkah operasional pada Mengapa hambatan paritas menghentikan Chen pada {1, 2}: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi infinitude kelas prima diambil kasus yang memuat latihan memeriksa pasangan prima, lalu latihan memeriksa pasangan prima dikerjakan mengikuti pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan memeriksa pasangan prima dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan memeriksa pasangan prima harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Analogi diskrit: bila hanya diketahui suatu bilangan ≤ 100 tidak punya faktor prima ≤ 7, bilangan itu bisa prima (11, 13, ...) atau semiprima (11 x 11 = 121 lebih dari 100; atau pada skala 200: 11 x 13 = 143).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam infinitude kelas prima. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan varian paritas modern terhadap batas H_1 ≥ 6 dihadirkan di Bab 17.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan memeriksa pasangan prima kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal infinitude kelas prima untuk dipakai pada bab berikutnya, "Tafsiran hasil terbukti dan terkaan". Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan infinitude kelas prima dengan pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjelaskan batas fundamental metode saringan sekaligus memotivasi penggabungan metode lain.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menyangka perbaikan parameter saring sedikit lagi akan otomatis mengubah {1, 2} menjadi {1, 1}.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Tafsiran hasil terbukti dan terkaan</h2></summary>
+<summary><h2>Bab 10: Terkaan Goldbach Terner (Lemah)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Masalah Terbuka Bilangan Prima: Kembar, Goldbach, dan Jarak Prima" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tafsiran hasil terbukti dan terkaan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas versi tiga bilangan prima dari masalah Goldbach yang telah berhasil dibuktikan secara penuh.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Pernyataan Goldbach terner dan kaitan logis dengan biner</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian tafsiran hasil terbukti dan terkaan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu membuktikan bahwa kebenaran Goldbach biner langsung berimplikasi pada kebenaran Goldbach terner secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam tafsiran hasil terbukti dan terkaan</li>
-    <li>Kerangka: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; dimensi hitung terkait: akar primitif, indeks log diskret, dan periode desimal = ordo 10</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Goldbach terner menyatakan setiap bilangan bulat ganjil n ≥ 7 merupakan jumlah tiga bilangan prima: n = p + q + r (Helfgott, 2015).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Teori Bilangan: resiprositas kuadratik lemma Gauss dan jacobi komposit. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tafsiran hasil terbukti dan terkaan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Implikasi satu arah: jika Goldbach biner benar, ambil p = 3 maka n - 3 ≥ 4 genap sehingga n - 3 = q + r, menghasilkan n = 3 + q + r.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Langkah operasional pada Pernyataan Goldbach terner dan kaitan logis dengan biner: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Untuk n = 15: r_3(15) = 3 yakni (2,2,11), (3,5,7), (5,5,5). Untuk n = 27: r_3(27) = 7 termasuk (3,5,19), (3,7,17), (5,11,11), (7,7,13).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini tafsiran hasil terbukti dan terkaan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Arah kebalikan (terner =lebih dari biner) tidak berlaku secara logis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian tafsiran hasil terbukti dan terkaan. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
+  <p>Menghubungkan Bab 8 (biner) ke bukti penuh Helfgott di Bab 11.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kasus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tafsiran hasil terbukti dan terkaan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menuliskan batas n ≥ 5 padahal 5 = 2 + 2 + 1 tidak valid karena 1 bukan bilangan prima.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Jumlah representasi terner r_3(n) dan deret singularitas ganjil</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian tafsiran hasil terbukti dan terkaan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu menelaah mengapa laju pertumbuhan r_3(n) jauh lebih besar dibanding r_2(n) secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam tafsiran hasil terbukti dan terkaan</li>
-    <li>Kerangka: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; kerangka kerja terkait: akar primitif, indeks log diskret, dan periode desimal = ordo 10</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Untuk n ganjil, banyaknya representasi terurut mengikuti R_3(n) ~ S_3(n) * n^2 / (2 (ln n)^3), yang melampaui n^2 / (ln n)^3 sehingga error term lebih mudah didominasi (Helfgott, 2015).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Teori Bilangan: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tafsiran hasil terbukti dan terkaan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Deret singularitas terner: S_3(n) = prod_{p|n} (1 - 1/(p-1)^2) * prod_{p tidak membagi n} (1 + 1/(p-1)^3), selalu bernilai positif terbatas jauh dari nol.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: resiprositas kuadratik lemma Gauss dan jacobi komposit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Langkah operasional pada Jumlah representasi terner r_3(n) dan deret singularitas ganjil: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tafsiran hasil terbukti dan terkaan yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Untuk n ganjil besar, nilai minimum S_3(n) dicapai saat banyak prima kecil membagi n, namun tetap S_3(n) ≥ 2 C_2 ~ 1,3203.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini tafsiran hasil terbukti dan terkaan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penurunan ekspresi S_3(n) dari jumlah Ramanujan disajikan ringkas tanpa integral kompleks berat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian tafsiran hasil terbukti dan terkaan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam tafsiran hasil terbukti dan terkaan</li>
-    <li>Kerangka: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; dimensi hitung terkait: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Teori Bilangan: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tafsiran hasil terbukti dan terkaan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tafsiran hasil terbukti dan terkaan. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
+  <p>Membandingkan keuntungan orde n^2/(ln n)^3 melawan n/(ln n)^2 pada Bab 8.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tafsiran hasil terbukti dan terkaan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengira S_3(n) dapat mendekati nol pada bilangan primorial ganjil.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>C. Teorema Vinogradov (1937) untuk bilangan ganjil cukup besar</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian tafsiran hasil terbukti dan terkaan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu memahami capaian Ivan Vinogradov yang menyelesaikan masalah terner secara asimtotik tanpa GRH secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam tafsiran hasil terbukti dan terkaan</li>
-    <li>Kerangka: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; kerangka kerja terkait: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Vinogradov (1937) membuktikan ada konstanta N_0 sedemikian rupa sehingga setiap ganjil n ≥ N_0 merupakan jumlah tiga prima, tanpa memerlukan Hipotesis Riemann (Hardy &amp; Wright, 2008).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Teori Bilangan: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tafsiran hasil terbukti dan terkaan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Metode Vinogradov mengganti pendugaan Hardy-Littlewood bersyarat pada busur minor (minor arcs) dengan batas atas jumlah eksponensial prima tak-bersyarat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Langkah operasional pada Teorema Vinogradov (1937) untuk bilangan ganjil cukup besar: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Versi eksplisit awal memberi N_0 ~ 3^{3^{15}} (sekitar 10^{6,8 x 10^6}), lalu diturunkan Borozdkin (1956) ke ~ 10^{4,0 x 10^6} dan Chen-Wang (1989) ke ~ 10^{43000}.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tafsiran hasil terbukti dan terkaan. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan memeriksa pasangan prima") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kesenjangan besar antara 10^{43000} dan batas komputasi manusia menjadi masalah utama selama puluhan tahun.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memeriksa pasangan prima", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
+  <p>Menjadi landasan langsung terobosan kuantitatif Harald Helfgott di Bab 11.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tafsiran hasil terbukti dan terkaan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengutip Teorema Vinogradov sebagai bukti langsung untuk semua ganjil n ≥ 7.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan memeriksa pasangan prima</h3></summary>
+  <summary><h3>D. Pendekatan bersyarat GRH (Deshouillers, Effinger, te Riele, Zinoviev)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memeriksa pasangan prima secara tepat dalam rangkaian tafsiran hasil terbukti dan terkaan. Pada akhir subbab, pembaca sanggup membedakan latihan memeriksa pasangan prima dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tafsiran hasil terbukti dan terkaan.</p>
+  <p>Pembaca mampu mengetahui bagaimana asumsi GRH memungkinkan penyelesaian tuntas lebih awal pada tahun 1997 secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memeriksa pasangan prima dalam tafsiran hasil terbukti dan terkaan</li>
-    <li>Kerangka: faktorisasi prima unik dan Euclid-Bezout substitusi mundur; dimensi hitung terkait: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Pada 1997 Deshouillers, Effinger, te Riele, dan Zinoviev membuktikan bahwa di bawah Hipotesis Riemann Tergeneralisasi (GRH), setiap ganjil n ≥ 7 adalah jumlah tiga prima (Helfgott, 2015).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan memeriksa pasangan prima dipahami mengikuti pakem cabang Teori Bilangan — faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Pembaca dikenalkan pada kosakata pokoknya — latihan memeriksa pasangan prima — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tafsiran hasil terbukti dan terkaan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Bukti bersyarat menurunkan ambang analitik hingga n melebihi 10^{20}, lalu menuntaskan rentang 7 ≤ n ≤ 10^{20} dengan menggunakan batas verifikasi Goldbach biner.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan memeriksa pasangan prima bertumpu pada pakem cabang ini: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan memeriksa pasangan prima dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Langkah operasional pada Pendekatan bersyarat GRH (Deshouillers, Effinger, te Riele, Zinoviev): susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tafsiran hasil terbukti dan terkaan diambil kasus yang memuat latihan memeriksa pasangan prima, lalu latihan memeriksa pasangan prima dikerjakan mengikuti pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan memeriksa pasangan prima dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan memeriksa pasangan prima harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Cukup memverifikasi bahwa setiap celah antara dua prima berurutan di rentang komputasi tidak melebihi batas Goldbach genap yang sudah teruji.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini tafsiran hasil terbukti dan terkaan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa jarak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hasil ini bersifat bersyarat pada GRH dan baru menjadi tak-bersyarat oleh Helfgott (2013/2015).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan memeriksa pasangan prima kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jarak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan tafsiran hasil terbukti dan terkaan dengan pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa jarak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jarak secara tepat dalam rangkaian tafsiran hasil terbukti dan terkaan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa jarak dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa jarak dalam tafsiran hasil terbukti dan terkaan</li>
-    <li>Kerangka: pseudoprima Carmichael 561 dan uji Fermat basis a; kerangka kerja terkait: resiprositas kuadratik lemma Gauss dan jacobi komposit</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa jarak dipahami mengikuti pakem cabang Teori Bilangan — penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Unsur istilah yang menyusunnya (memeriksa jarak) diurai lebih dulu, sebab kekeliruan pada tafsiran hasil terbukti dan terkaan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa jarak bertumpu pada pakem cabang ini: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa jarak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tafsiran hasil terbukti dan terkaan diambil kasus yang memuat memeriksa jarak, lalu memeriksa jarak dikerjakan mengikuti pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa jarak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa jarak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tafsiran hasil terbukti dan terkaan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan memeriksa pasangan prima") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memeriksa pasangan prima" sebagai bekal masuk; tanpa bekal itu, memeriksa jarak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tafsiran hasil terbukti dan terkaan untuk dipakai pada bab berikutnya, "Tabel terkaan dan statusnya". Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan tafsiran hasil terbukti dan terkaan dengan pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menunjukkan pentingnya tangga verifikasi biner (Bab 8D) untuk menutup celah rentang bawah terner.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa jarak, kekeliruan khas pembaca adalah tertukar antara memeriksa jarak dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengira verifikasi 10^{20} dilakukan satu per satu untuk setiap bilangan ganjil.</p>
+  </details>
 
+  <details>
+  <summary><h3>E. Mengapa representasi tiga prima juga mencakup 2 + 2 + p</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membedakan representasi terner dengan semua prima ganjil dari yang memuat prima genap 2 secara akurat dan terukur.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Jika salah satu prima dalam p + q + r bernilai 2, maka supaya jumlahnya ganjil tepat satu prima lain juga harus bernilai 2, yakni n = 2 + 2 + (n - 4) (Helfgott, 2015).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dalam pernyataan formal modern, Goldbach terner mengizinkan prima yang sama berulang; bila dibatasi hanya prima ganjil berbeda, batas minimumnya naik.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah operasional pada Mengapa representasi tiga prima juga mencakup 2 + 2 + p: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk n = 15, (2, 2, 11) valid namun memuat angka 2. Jika dibatasi hanya prima ganjil (p, q, r ≥ 3), 7 tidak bisa ditulis (3+3+3=9 lebih dari 7), sehingga batas naik menjadi n ≥ 9.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Konvensi utama Helfgott mencakup 7 = 2 + 2 + 3 sehingga pernyataan berlaku untuk semua ganjil n ≥ 7.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjaga ketelitian batas bawah 7 vs 9 saat menelaah varian lemah.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap semua 3 prima dalam p + q + r harus berbeda satu sama lain.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Tabel terkaan dan statusnya</h2></summary>
+<summary><h2>Bab 11: Metode Lingkaran dan Bukti Helfgott (2013–2015)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Masalah Terbuka Bilangan Prima: Kembar, Goldbach, dan Jarak Prima" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui kolom terkaan; Kolom status; Contoh pengisian; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tabel terkaan dan statusnya sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan garis besar metode lingkaran Hardy-Littlewood-Vinogradov dan strategi pembuktian tuntas Harald Helfgott.</p>
 
   <details>
-  <summary><h3>A. Kolom terkaan</h3></summary>
+  <summary><h3>A. Ide Fourier pada lingkaran R/Z untuk masalah aditif</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom terkaan secara tepat dalam rangkaian tabel terkaan dan statusnya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kolom terkaan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu mengubah pencacahan n = p_1 + p_2 + p_3 menjadi integral koefisien Fourier pada [0, 1] secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom terkaan dalam tabel terkaan dan statusnya</li>
-    <li>Kerangka: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; dimensi hitung terkait: resiprositas kuadratik lemma Gauss dan jacobi komposit</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Metode lingkaran memanfaatkan ortogonalitas integral int_0^1 e(alpha m) d(alpha) = 1 jika m = 0 dan 0 selain itu, dengan e(t) = exp(2 pi i t) (Helfgott, 2015).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kolom terkaan, dibaca persis dalam pakem cabang Teori Bilangan: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Unsur istilah yang menyusunnya (kolom terkaan) diurai lebih dulu, sebab kekeliruan pada tabel terkaan dan statusnya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Definisikan S(alpha) = sum_{p ≤ x} (ln p) eta(p/x) e(alpha p). Maka integral int_0^1 S(alpha)^3 e(-alpha n) d(alpha) tepat menghitung jumlah berbobot dari p_1 + p_2 + p_3 = n.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kolom terkaan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kolom terkaan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Langkah operasional pada Ide Fourier pada lingkaran R/Z untuk masalah aditif: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel terkaan dan statusnya yang memuat kolom terkaan: diketahui dan ditanyakan ditulis lebih dulu, pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius diterapkan pada kolom terkaan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kolom terkaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kolom terkaan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Uji ortogonalitas diskrit sederhana untuk N = 3: (1/3) sum_{k=0}^2 exp(2 pi i k m / 3) bernilai 1 untuk m = 0, 3 dan 0 untuk m = 1, 2.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel terkaan dan statusnya. Ruang subbab berikutnya ("Kolom status") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penggunaan bobot penghalus (smoothing) eta(t) merupakan inovasi penting Helfgott untuk memperkecil error term.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kolom terkaan meletakkan bekal bagi seluruh rangkaian tabel terkaan dan statusnya. Ke depan, hasilnya diteruskan ke "Kolom status", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem pseudoprima Carmichael 561 dan uji Fermat basis a dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Meneruskan analisis terner Bab 10 ke mekanisme analitik utamanya.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Lupa tanda negatif pada faktor e(-alpha n) sehingga menghitung p_1 + p_2 + p_3 + n = 0.</p>
   </details>
 
   <details>
-  <summary><h3>B. Kolom status</h3></summary>
+  <summary><h3>B. Pembagian busur mayor (major arcs) dan busur minor (minor arcs)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom status secara tepat dalam rangkaian tabel terkaan dan statusnya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kolom status tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu memisahkan titik alpha yang dekat dengan pecahan berpenyebut kecil dari titik sisanya pada lingkaran satuan secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom status dalam tabel terkaan dan statusnya</li>
-    <li>Kerangka: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; kerangka kerja terkait: resiprositas kuadratik lemma Gauss dan jacobi komposit</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Busur mayor M adalah gabungan selang kecil di sekitar pecahan tereduksi a/q dengan penyebut q ≤ Q, sedangkan busur minor m = (R/Z) \ M (Helfgott, 2015).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kolom status sebagaimana dirumuskan pakem cabang Teori Bilangan: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Unsur istilah yang menyusunnya (kolom status) diurai lebih dulu, sebab kekeliruan pada tabel terkaan dan statusnya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Di busur mayor, S(alpha) didekati memakai distribusi prima dalam progresi aritmetika mod q (deret singularitas x integral singularitas). Di busur minor, |S(alpha)| dibatasi dari atas.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kolom status diringkas oleh pakem cabang berikut: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kolom status pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Langkah operasional pada Pembagian busur mayor (major arcs) dan busur minor (minor arcs): susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kolom status dari awal sampai akhir: rumusan soal, penerapan pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange pada kolom status, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kolom status yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kolom status dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Untuk membuktikan R_3(n) positif, cukup menunjukkan |int_m S(alpha)^3 e(-alpha n) d(alpha)| kurang dari int_M S(alpha)^3 e(-alpha n) d(alpha).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel terkaan dan statusnya. Ruang subbab sebelumnya ("Kolom terkaan") dan subbab berikutnya ("Contoh pengisian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ketidaksamaan Cauchy-Schwarz memudahkan batas integral L^2: int_0^1 |S(alpha)|^2 d(alpha) dihitung langsung oleh identitas Parseval.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom terkaan" sebagai bekal masuk; tanpa bekal itu, kolom status kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pengisian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem resiprositas kuadratik lemma Gauss dan jacobi komposit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kolom status sebagai bahan mentahnya.</p>
+  <p>Menunjukkan perbedaan fundamental: pada masalah biner integral S^2 hanya punya satu faktor bebas sehingga Cauchy-Schwarz gagal menekan minor arcs.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada kolom status rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tabel terkaan dan statusnya. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menyangka busur minor memiliki panjang total lebih kecil daripada busur mayor padahal sebaliknya (hampir seluruh lingkaran adalah busur minor).</p>
   </details>
 
   <details>
-  <summary><h3>C. Contoh pengisian</h3></summary>
+  <summary><h3>C. Ambang analitik n lebih dari 10^27 dalam bukti Helfgott</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pengisian secara tepat dalam rangkaian tabel terkaan dan statusnya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh pengisian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu memetakan strategi kombinasi batas analitik eksplisit dan tangga verifikasi numerik hingga 8,875 x 10^30 secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pengisian dalam tabel terkaan dan statusnya</li>
-    <li>Kerangka: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); dimensi hitung terkait: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Helfgott (2015) menurunkan ambang Vinogradov secara drastis dari 10^{43000} menjadi sekitar 10^{27} dengan menggabungkan estimasi eksplisit L-function hingga ketinggian terverifikasi dan metode saringan besar.</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh pengisian sebagaimana dirumuskan pakem cabang Teori Bilangan: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Istilah penyusunnya — contoh pengisian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel terkaan dan statusnya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Tiga komponen utama: (1) batas busur minor diperbaiki via identitas Vaughan; (2) batas busur mayor diperbaiki via verifikasi nol Dirichlet L-functions (Platt); (3) rentang 7 ≤ n ≤ 10^{27} ditutup tangga biner.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh pengisian diringkas oleh pakem cabang berikut: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pengisian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Langkah operasional pada Ambang analitik n melebihi 10^27 dalam bukti Helfgott: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh pengisian dari awal sampai akhir: rumusan soal, penerapan pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) pada contoh pengisian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh pengisian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh pengisian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Tangga komputasi (prime ladder): karena Goldbach biner sudah teruji hingga 4 x 10^{18} (Oliveira e Silva dkk., 2014), dengan jarak prima kecil maka setiap ganjil hingga 8,875 x 10^{30} dapat ditulis n = p + (genap ≤ 4 x 10^{18}).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel terkaan dan statusnya. Ruang subbab sebelumnya ("Kolom status") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Dokumen lengkap Helfgott setebal 317+ halaman menyajikan detail verifikasi numerik interval arithmetic yang terpisah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom status" sebagai bekal masuk; tanpa bekal itu, contoh pengisian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh pengisian sebagai bahan mentahnya.</p>
+  <p>Menyatukan verifikasi komputasi Bab 8D dan teori analitik Bab 10C.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh pengisian rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tabel terkaan dan statusnya. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengira Helfgott membuktikan Goldbach terner menggunakan komputer untuk memeriksa semua angka hingga 10^{27} satu per satu.</p>
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
+  <summary><h3>D. Mengapa metode lingkaran gagal pada Goldbach biner</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian tabel terkaan dan statusnya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu membandingkan struktur analitik int S(alpha)^2 e(-alpha n) melawan int S(alpha)^3 e(-alpha n) secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam tabel terkaan dan statusnya</li>
-    <li>Kerangka: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; kerangka kerja terkait: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Pada Goldbach biner, estimasi integral busur minor memerlukan batas atas atas int_m |S(alpha)|^2 d(alpha) yang secara orde besar sebanding dengan suku utama itu sendiri (Hardy &amp; Wright, 2008).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Teori Bilangan: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel terkaan dan statusnya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pada masalah terner, satu faktor tambahan |S(alpha)| dikeluarkan sebagai sup_{alpha in m} |S(alpha)| yang memberi penghematan faktor (ln x)^{-A} terhadap int |S|^2.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Langkah operasional pada Mengapa metode lingkaran gagal pada Goldbach biner: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Secara kasar: terner memberi saving factor O(x / (ln x)^A) dikali Parseval x ln x = O(x^2 / (ln x)^{A-1}), sedangkan biner tidak mempunyai faktor sup ekstra.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel terkaan dan statusnya. Ruang subbab sebelumnya ("Contoh pengisian") dan subbab berikutnya ("Memeriksa jarak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Metode lingkaran biner tetap sukses membuktikan bahwa hampir seluruh genap adalah p + q (Bab 8E).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pengisian" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jarak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem pseudoprima Carmichael 561 dan uji Fermat basis a; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
+  <p>Memberikan justifikasi teknis mengapa biner tetap terbuka meskipun terner sudah tuntas.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tabel terkaan dan statusnya. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menyimpulkan bahwa metode lingkaran sama sekali tidak berguna untuk masalah biner.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa jarak</h3></summary>
+  <summary><h3>E. Implikasi bukti terner terhadap variasi jumlah prima</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jarak secara tepat dalam rangkaian tabel terkaan dan statusnya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa jarak dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu menerapkan gagasan serupa untuk batas bawah jumlah k ≥ 3 prima pada bilangan bulat besar secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa jarak dalam tabel terkaan dan statusnya</li>
-    <li>Kerangka: akar primitif, indeks log diskret, dan periode desimal = ordo 10; dimensi hitung terkait: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Dengan adanya Goldbach terner, setiap bilangan bulat genap n ≥ 8 dapat langsung ditulis sebagai jumlah 4 bilangan prima (ambil 3 + (ganjil ≥ 7) atau 2 + 2 + genap) (Helfgott, 2015).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa jarak sebagaimana dirumuskan pakem cabang Teori Bilangan: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Pembaca dikenalkan pada kosakata pokoknya — memeriksa jarak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel terkaan dan statusnya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Lebih rapi: untuk genap n ≥ 10, n - 3 ≥ 7 ganjil sehingga n = 3 + p + q + r; untuk n = 8, 8 = 2 + 2 + 2 + 2.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa jarak diringkas oleh pakem cabang berikut: pseudoprima Carmichael 561 dan uji Fermat basis a. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa jarak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Langkah operasional pada Implikasi bukti terner terhadap variasi jumlah prima: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa jarak dari awal sampai akhir: rumusan soal, penerapan pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 pada memeriksa jarak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa jarak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa jarak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Cek n = 10: 10 - 3 = 7 = 2 + 2 + 3 sehingga 10 = 2 + 2 + 3 + 3. Induksi trivial membuktikan setiap n ≥ 2k dapat ditulis sebagai jumlah k prima untuk k ≥ 4.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel terkaan dan statusnya. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Klaim untuk tepat 2 prima tetap merupakan Goldbach biner yang belum terpecahkan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa jarak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tabel terkaan dan statusnya untuk dipakai pada bab berikutnya, "Kesalahan umum membaca terkaan". Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa jarak sebagai bahan mentahnya.</p>
+  <p>Menutup blok Goldbach (Bab 8–11) dengan hasil korolari paling elegan.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa jarak rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tabel terkaan dan statusnya. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pseudoprima Carmichael 561 dan uji Fermat basis a, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menulis 8 = 3 + 5 sebagai jumlah empat prima padahal hanya terdiri dari dua prima.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 12: Kesalahan umum membaca terkaan</h2></summary>
+<summary><h2>Bab 12: Jarak Antarprima dan Jarak Prima Maksimal</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Masalah Terbuka Bilangan Prima: Kembar, Goldbach, dan Jarak Prima" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui menyebut terkaan sebagai teorema; Menyimpulkan dari data terbatas; Mencampur hasil sebagian dengan klaim penuh; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum membaca terkaan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas definisi jarak prima g_n, keberadaan celah tak terbatas, dan katalog jarak rekor.</p>
 
   <details>
-  <summary><h3>A. Menyebut terkaan sebagai teorema</h3></summary>
+  <summary><h3>A. Definisi jarak prima g_n dan bukti celah sebarang besar</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyebut terkaan sebagai teorema secara tepat dalam rangkaian kesalahan umum membaca terkaan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyebut terkaan sebagai teorema dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu membuktikan bahwa terdapat barisan bilangan komposit berurutan sepanjang k untuk sembarang k ≥ 1 secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyebut terkaan sebagai teorema dalam kesalahan umum membaca terkaan</li>
-    <li>Kerangka: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); dimensi hitung terkait: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Jarak prima ke-n didefinisikan sebagai g_n = p_{n+1} - p_n. Nilai g_n = 1 hanya terjadi pada n = 1 (p_1=2, p_2=3), selanjutnya g_n selalu genap (Guy, 2004).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyebut terkaan sebagai teorema, dibaca persis dalam pakem cabang Teori Bilangan: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Pembaca dikenalkan pada kosakata pokoknya — menyebut terkaan sebagai teorema — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum membaca terkaan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Konstruksi faktorial klasik: untuk sembarang m ≥ 2, m - 1 bilangan berturut-turut m! + 2, m! + 3, ..., m! + m semuanya habis dibagi berturut-turut oleh 2, 3, ..., m.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyebut terkaan sebagai teorema.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyebut terkaan sebagai teorema, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Langkah operasional pada Definisi jarak prima g_n dan bukti celah sebarang besar: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum membaca terkaan yang memuat menyebut terkaan sebagai teorema: diketahui dan ditanyakan ditulis lebih dulu, pakem pseudoprima Carmichael 561 dan uji Fermat basis a diterapkan pada menyebut terkaan sebagai teorema baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyebut terkaan sebagai teorema diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyebut terkaan sebagai teorema, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Untuk m = 5: 5! = 120 memberi 122, 123, 124, 125 (4 bilangan komposit berturut-turut). Faktanya jarak pertama ≥ 6 muncul jauh lebih awal di (23, 29).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum membaca terkaan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menyimpulkan dari data terbatas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Konstruksi faktorial hanya menjamin lim sup g_n = infinity tanpa memberi batas ukuran p_n paling kecil.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menyebut terkaan sebagai teorema meletakkan bekal bagi seluruh rangkaian kesalahan umum membaca terkaan. Ke depan, hasilnya diteruskan ke "Menyimpulkan dari data terbatas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi pasangan kontras terhadap pertanyaan batas bawah lim inf g_n pada Bab 14–17.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyebut terkaan sebagai teorema ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengira celah sepanjang m - 1 yang pertama selalu dimulai di m! + 2.</p>
   </details>
 
   <details>
-  <summary><h3>B. Menyimpulkan dari data terbatas</h3></summary>
+  <summary><h3>B. Jarak prima maksimal (maximal prime gaps) dan merit</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan dari data terbatas secara tepat dalam rangkaian kesalahan umum membaca terkaan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan dari data terbatas — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu menghitung merit m = g_n / ln p_n untuk mengukur seberapa luar biasa suatu jarak dibanding rata-rata secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dari data terbatas dalam kesalahan umum membaca terkaan</li>
-    <li>Kerangka: resiprositas kuadratik lemma Gauss dan jacobi komposit; kerangka kerja terkait: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Jarak g_n disebut jarak maksimal bila g_n melebihi g_k untuk semua k kurang dari n. Karena rata-rata jarak sekitar p_n adalah ln p_n, nilai merit m = g_n / ln p_n mengukur lonjakan relatif (Crandall &amp; Pomerance, 2005).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dari data terbatas dipahami mengikuti pakem cabang Teori Bilangan — algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan dari data terbatas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum membaca terkaan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Hitung g_n = p_{n+1} - p_n dan bandingkan terhadap ln p_n. Nilai m lebih dari 1 berarti lebih lebar dari jarak rata-rata.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan dari data terbatas bertumpu pada pakem cabang ini: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dari data terbatas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Langkah operasional pada Jarak prima maksimal (maximal prime gaps) dan merit: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum membaca terkaan diambil kasus yang memuat menyimpulkan dari data terbatas, lalu menyimpulkan dari data terbatas dikerjakan mengikuti pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari data terbatas dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan dari data terbatas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Hingga p_n ≤ 2000 jarak maksimalnya adalah: (2,3; g=1), (3,5; g=2), (7,11; g=4), (23,29; g=6), (89,97; g=8), (113,127; g=14), (523,541; g=18), (887,907; g=20), (1129,1151; g=22), (1327,1361; g=34).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum membaca terkaan. Ruang subbab sebelumnya ("Menyebut terkaan sebagai teorema") dan subbab berikutnya ("Mencampur hasil sebagian dengan klaim penuh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Rekor merit terbesar yang diketahui saat ini sekitar 41,93878 pada jarak sangat besar dikutip sebagai data empiris.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyebut terkaan sebagai teorema" sebagai bekal masuk; tanpa bekal itu, menyimpulkan dari data terbatas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencampur hasil sebagian dengan klaim penuh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan kesalahan umum membaca terkaan dengan pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyiapkan metrik perbandingan rasio Cramér pada Bab 13.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan dari data terbatas, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dari data terbatas dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menukar p_{n+1} dan p_n atau memakai logaritma basis 10 alih-alih logaritma natural ln.</p>
   </details>
 
   <details>
-  <summary><h3>C. Mencampur hasil sebagian dengan klaim penuh</h3></summary>
+  <summary><h3>C. Postulat Bertrand dan keberadaan prima pada [n, 2n]</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencampur hasil sebagian dengan klaim penuh secara tepat dalam rangkaian kesalahan umum membaca terkaan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencampur hasil sebagian dengan klaim penuh dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu menempatkan Postulat Bertrand (teorema Chebyshev) sebagai batas atas jarak g_n kurang dari p_n yang telah terbukti secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencampur hasil sebagian dengan klaim penuh dalam kesalahan umum membaca terkaan</li>
-    <li>Kerangka: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; dimensi hitung terkait: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Teorema Chebyshev (1852) memastikan untuk setiap bulat n ≥ 2 selalu terdapat sedikitnya satu prima p dengan n kurang dari p di bawah 2n, sehingga g_n kurang dari p_n (Hardy &amp; Wright, 2008).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencampur hasil sebagian dengan klaim penuh dipahami mengikuti pakem cabang Teori Bilangan — residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Unsur istilah yang menyusunnya (mencampur hasil sebagian dengan klaim penuh) diurai lebih dulu, sebab kekeliruan pada kesalahan umum membaca terkaan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Versi modern yang lebih ketat: Nagura (1952) menjamin prima di (n, 6n/5) untuk n ≥ 25, dan Baker-Harman-Pintz (2001) menjamin g_n kurang dari p_n^{0,525} untuk n cukup besar.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencampur hasil sebagian dengan klaim penuh bertumpu pada pakem cabang ini: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencampur hasil sebagian dengan klaim penuh dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Langkah operasional pada Postulat Bertrand dan keberadaan prima pada [n, 2n]: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum membaca terkaan diambil kasus yang memuat mencampur hasil sebagian dengan klaim penuh, lalu mencampur hasil sebagian dengan klaim penuh dikerjakan mengikuti pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencampur hasil sebagian dengan klaim penuh dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencampur hasil sebagian dengan klaim penuh harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Uji n = 10: rentang (10, 20) memuat prima 11, 13, 17, 19. Uji n = 25: rentang (25, 30) memuat 29.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum membaca terkaan. Ruang subbab sebelumnya ("Menyimpulkan dari data terbatas") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Bukti lengkap Postulat Bertrand dan versi lanjutan Baker-Harman-Pintz menjadi domain Buku 04.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan dari data terbatas" sebagai bekal masuk; tanpa bekal itu, mencampur hasil sebagian dengan klaim penuh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan kesalahan umum membaca terkaan dengan pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Cara memperbaiki</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan umum membaca terkaan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cara memperbaiki — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan umum membaca terkaan</li>
-    <li>Kerangka: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; kerangka kerja terkait: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cara memperbaiki dipahami mengikuti pakem cabang Teori Bilangan — penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Istilah penyusunnya — cara memperbaiki — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum membaca terkaan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cara memperbaiki bertumpu pada pakem cabang ini: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cara memperbaiki dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum membaca terkaan diambil kasus yang memuat cara memperbaiki, lalu cara memperbaiki dikerjakan mengikuti pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cara memperbaiki dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cara memperbaiki harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum membaca terkaan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencampur hasil sebagian dengan klaim penuh") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencampur hasil sebagian dengan klaim penuh" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan kesalahan umum membaca terkaan dengan pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menunjukkan jurang antara batas terbukti eksponen 0,525 dan dugaan Cramér (ln p)^2.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada cara memperbaiki, kekeliruan khas pembaca adalah tertukar antara cara memperbaiki dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira batas 0,525 berarti jarak prima tidak pernah melebihi akar kuadrat p_n.</p>
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
+  <summary><h3>D. Konjektur Legendre tentang prima di antara n^2 dan (n+1)^2</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kesalahan umum membaca terkaan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu merumuskan masalah terbuka apakah setiap selang (n^2, (n+1)^2) selalu mengandung minimal satu prima secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam kesalahan umum membaca terkaan</li>
-    <li>Kerangka: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; dimensi hitung terkait: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Konjektur Legendre (sekitar 1798) menyatakan tidak pernah ada celah antara dua kuadrat berturut-turut yang bebas prima untuk semua n ≥ 1 (Guy, 2004).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Teori Bilangan: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum membaca terkaan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Jika Hipotesis Riemann benar, batas Cramér bersyarat memberi g_n = O(p_n^{1/2} ln p_n), yang masih belum cukup ketat untuk membuktikan Legendre tanpa menekan faktor ln p_n.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Langkah operasional pada Konjektur Legendre tentang prima di antara n^2 dan (n+1)^2: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem pseudoprima Carmichael 561 dan uji Fermat basis a pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Untuk n = 5 (25..36): prima 29, 31. Untuk n = 10 (100..121): prima 101, 103, 107, 109, 113. Latihan: daftar prima antara 144 dan 169.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum membaca terkaan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Varian terkait seperti konjektur Oppermann dan Brocard hanya dirangkum singkat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan umum membaca terkaan untuk dipakai pada bab berikutnya, "Latihan prima kembar". Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
+  <p>Menghubungkan batas atas jarak prima ke posisi geometris bilangan kuadrat.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan bahwa Hipotesis Riemann otomatis membuktikan konjektur Legendre.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Jarak prima besar dan rekor Rankin / Ford-Green-Konyagin-Maynard-Tao</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memahami pertumbuhan lim sup g_n / ln p_n melampaui konstanta tetap secara akurat dan terukur.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Rankin (1938) membuktikan bahwa lim sup g_n / [ln p_n ln ln p_n ln ln ln ln p_n / (ln ln ln p_n)^2] positif; pada 2014 dua tim independen termasuk Ford-Green-Konyagin-Maynard-Tao membuktikan faktor c dapat dibuat sebarang besar (Crandall &amp; Pomerance, 2005).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Mekanisme utamanya memanfaatkan varian saringan Jacobsthal untuk menutupi interval panjang dengan kelas kongruensi prima kecil tanpa tersisa satu elemen pun.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah operasional pada Jarak prima besar dan rekor Rankin / Ford-Green-Konyagin-Maynard-Tao: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk nilai kecil n = 23, g = 6 memberi merit ~ 1,91; untuk n = 1327, g = 34 memberi merit ~ 4,73. Faktor logaritma berulang tumbuh luar biasa lambat.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Teknik probabilistik dan saringan hipergraf Maynard-Tao berada di luar cakupan pengantar.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memaparkan batas bawah teoretis yang paling dekat dengan prediksi Cramér di Bab 13.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira nilai lim sup g_n / ln p_n terbukti terhingga.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Latihan prima kembar</h2></summary>
+<summary><h2>Bab 13: Konjektur Cramér dan Model Jarak Ekstrem</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Masalah Terbuka Bilangan Prima: Kembar, Goldbach, dan Jarak Prima" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui soal pencarian pasangan; Soal pemeriksaan jarak; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan prima kembar sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas dugaan Harald Cramér tahun 1936 tentang batas atas sejati jarak prima maksimal.</p>
 
   <details>
-  <summary><h3>A. Soal pencarian pasangan</h3></summary>
+  <summary><h3>A. Pernyataan konjektur Cramér tahun 1936</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal pencarian pasangan secara tepat dalam rangkaian latihan prima kembar. Pada akhir subbab, pembaca sanggup membedakan soal pencarian pasangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan prima kembar.</p>
+  <p>Pembaca mampu memahami prediksi asimtotik g_n = O((ln p_n)^2) dari model acak Bernoulli secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal pencarian pasangan dalam latihan prima kembar</li>
-    <li>Kerangka: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; dimensi hitung terkait: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Cramér menduga lim sup g_n / (ln p_n)^2 = 1 berdasarkan perilaku ekstrem barisan variabel acak independen berpeluang 1 / ln k (Crandall &amp; Pomerance, 2005).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal pencarian pasangan, dibaca persis dalam pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Unsur istilah yang menyusunnya (soal pencarian pasangan) diurai lebih dulu, sebab kekeliruan pada latihan prima kembar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Rasio Cramér didefinisikan sebagai c_n = g_n / (ln p_n)^2. Konjektur kuat menuntut lim sup c_n = 1; bentuk lemah menuntut c_n = O(1).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal pencarian pasangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal pencarian pasangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Langkah operasional pada Pernyataan konjektur Cramér tahun 1936: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan prima kembar yang memuat soal pencarian pasangan: diketahui dan ditanyakan ditulis lebih dulu, pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski diterapkan pada soal pencarian pasangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal pencarian pasangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal pencarian pasangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Pada jarak maksimal awal: p = 113 → g = 14 → c = 0,6264; p = 523 → g = 18 → c = 0,4594; p = 1327 → g = 34 → c = 0,6576.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan prima kembar dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Soal pemeriksaan jarak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Untuk n = 1 (p=2, g=1), c = 2,0814 terlalu kecil untuk mencerminkan perilaku asimtotik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal pencarian pasangan meletakkan bekal bagi seluruh rangkaian latihan prima kembar. Ke depan, hasilnya diteruskan ke "Soal pemeriksaan jarak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Soal pemeriksaan jarak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal pemeriksaan jarak secara tepat dalam rangkaian latihan prima kembar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal pemeriksaan jarak tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal pemeriksaan jarak dalam latihan prima kembar</li>
-    <li>Kerangka: faktorisasi prima unik dan Euclid-Bezout substitusi mundur; kerangka kerja terkait: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal pemeriksaan jarak sebagaimana dirumuskan pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Unsur istilah yang menyusunnya (soal pemeriksaan jarak) diurai lebih dulu, sebab kekeliruan pada latihan prima kembar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal pemeriksaan jarak diringkas oleh pakem cabang berikut: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal pemeriksaan jarak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal pemeriksaan jarak dari awal sampai akhir: rumusan soal, penerapan pakem resiprositas kuadratik lemma Gauss dan jacobi komposit pada soal pemeriksaan jarak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal pemeriksaan jarak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal pemeriksaan jarak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan prima kembar. Ruang subbab sebelumnya ("Soal pencarian pasangan") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal pencarian pasangan" sebagai bekal masuk; tanpa bekal itu, soal pemeriksaan jarak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal pemeriksaan jarak sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan prima kembar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal campuran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan prima kembar</li>
-    <li>Kerangka: pseudoprima Carmichael 561 dan uji Fermat basis a; dimensi hitung terkait: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal campuran, dibaca persis dalam pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Unsur istilah yang menyusunnya (soal campuran) diurai lebih dulu, sebab kekeliruan pada latihan prima kembar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: resiprositas kuadratik lemma Gauss dan jacobi komposit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal campuran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal campuran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan prima kembar yang memuat soal campuran: diketahui dan ditanyakan ditulis lebih dulu, pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) diterapkan pada soal campuran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal campuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal campuran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan prima kembar. Ruang subbab sebelumnya ("Soal pemeriksaan jarak") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal pemeriksaan jarak" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan prima kembar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pembahasan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan prima kembar</li>
-    <li>Kerangka: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; kerangka kerja terkait: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pembahasan dipahami mengikuti pakem cabang Teori Bilangan — faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Unsur istilah yang menyusunnya (pembahasan) diurai lebih dulu, sebab kekeliruan pada latihan prima kembar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pembahasan bertumpu pada pakem cabang ini: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pembahasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan prima kembar diambil kasus yang memuat pembahasan, lalu pembahasan dikerjakan mengikuti pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pembahasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pembahasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan prima kembar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Latihan memeriksa pasangan prima") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memeriksa pasangan prima", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan latihan prima kembar dengan pakem pseudoprima Carmichael 561 dan uji Fermat basis a; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan memeriksa pasangan prima</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memeriksa pasangan prima secara tepat dalam rangkaian latihan prima kembar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan memeriksa pasangan prima — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memeriksa pasangan prima dalam latihan prima kembar</li>
-    <li>Kerangka: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; dimensi hitung terkait: faktorisasi prima unik dan Euclid-Bezout substitusi mundur</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan memeriksa pasangan prima dipahami mengikuti pakem cabang Teori Bilangan — faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Pembaca dikenalkan pada kosakata pokoknya — latihan memeriksa pasangan prima — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan prima kembar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan memeriksa pasangan prima bertumpu pada pakem cabang ini: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan memeriksa pasangan prima dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan prima kembar diambil kasus yang memuat latihan memeriksa pasangan prima, lalu latihan memeriksa pasangan prima dikerjakan mengikuti pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan memeriksa pasangan prima dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan memeriksa pasangan prima harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan prima kembar. Ruang subbab sebelumnya ("Pembahasan") dan subbab berikutnya ("Memeriksa jarak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, latihan memeriksa pasangan prima kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jarak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan latihan prima kembar dengan pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa jarak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jarak secara tepat dalam rangkaian latihan prima kembar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa jarak tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa jarak dalam latihan prima kembar</li>
-    <li>Kerangka: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); kerangka kerja terkait: faktorisasi prima unik dan Euclid-Bezout substitusi mundur</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa jarak sebagaimana dirumuskan pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Pembaca dikenalkan pada kosakata pokoknya — memeriksa jarak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan prima kembar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa jarak diringkas oleh pakem cabang berikut: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa jarak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa jarak dari awal sampai akhir: rumusan soal, penerapan pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius pada memeriksa jarak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa jarak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa jarak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan prima kembar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan memeriksa pasangan prima") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memeriksa pasangan prima" sebagai bekal masuk; tanpa bekal itu, memeriksa jarak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan prima kembar untuk dipakai pada bab berikutnya, "Latihan Goldbach". Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa jarak sebagai bahan mentahnya.</p>
+  <p>Menyempurnakan analisis rasio jarak maksimal pada Bab 12B.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa jarak rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan prima kembar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengira lim sup = 1 berarti tidak pernah boleh ada nilai c_n melebihi 1 pada bilangan prima kecil.</p>
+  </details>
 
+  <details>
+  <summary><h3>B. Penyempurnaan Granville tahun 1995 (faktor 2 e^{-gamma})</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengetahui alasan divisibilitas lokal memaksa koreksi ke atas menjadi sekitar 1,1229 secara akurat dan terukur.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Andrew Granville (1995) menunjukkan bahwa model independen Cramér melanggar keterbagian prima kecil dan mengajukan lim sup c_n ≥ 2 e^{-gamma} ~ 1,1229 dengan gamma ~ 0,5772 adalah konstanta Euler-Mascheroni (Crandall &amp; Pomerance, 2005).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Nilai numerik: gamma ~ 0,57721566, e^{-gamma} ~ 0,56145948, sehingga 2 e^{-gamma} ~ 1,12291897.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah operasional pada Penyempurnaan Granville tahun 1995 (faktor 2 e^{-gamma}): susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Bandingkan batas bawah Granville ~ 1,1229 dengan prediksi naif Cramér = 1,0000; selisih sekitar 12,3% mencerminkan bias kongruensi lokal.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Apakah batas atas sejati tepat 2 e^{-gamma} atau lebih besar masih terbuka.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menggemakan koreksi korelasi lokal serupa pada Bab 1D dan Bab 6B.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai nilai konstanta Euler e sebagai pengganti konstanta Euler-Mascheroni gamma.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Batas bersyarat di bawah Hipotesis Riemann</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membandingkan kesenjangan antara hasil bersyarat RH g_n = O(sqrt(p_n) ln p_n) dan Cramér (ln p_n)^2 secara akurat dan terukur.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Cramér juga membuktikan bahwa apabila Hipotesis Riemann benar, maka g_n = O(p_n^{1/2} ln p_n) (Hardy &amp; Wright, 2008).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Perbandingan orde untuk x = 10^{18}: sqrt(x) ln x ~ 4,1 x 10^{10}, sedangkan (ln x)^2 ~ 1718 — jurang lebih dari 7 orde besaran.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah operasional pada Batas bersyarat di bawah Hipotesis Riemann: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Di sisi lain, batas tanpa syarat Baker-Harman-Pintz x^{0,525} untuk x = 10^{18} adalah 10^{9,45} ~ 2,82 x 10^9 (justru lebih kecil daripada faktor konstan sqrt(x) ln x ~ 4,14 x 10^{10} karena eksponen logaritma belum kalah oleh 0,025 pada skala 10^{18}).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Bukti analitik fungsi eksplisit von Mangoldt yang mendasari batas RH dibahas di jenjang lanjut (Buku 39).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mengaitkan RH pada Buku 39 dengan persoalan jarak prima maksimal.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengasumsikan sqrt(x) ln x selalu jauh lebih besar dari x^{0,525} tanpa memeriksa batas x.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Konjektur Firoozbakht dan hubungannya dengan Cramér</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengevaluasi pernyataan kuat bahwa barisan p_n^{1/n} selalu turun secara tegas secara akurat dan terukur.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Konjektur Firoozbakht (1982) menyatakan bahwa p_n^{1/n} lebih besar dari p_{n+1}^{1/(n+1)} untuk semua n ≥ 1, yang ternyata lebih kuat daripada konjektur Cramér (Guy, 2004).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Implikasi asimtotik Firoozbakht memaksa g_n kurang dari (ln p_n)^2 - ln p_n untuk n cukup besar, sehingga berpotensi bertentangan dengan prediksi Granville 2 e^{-gamma} (ln p_n)^2.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah operasional pada Konjektur Firoozbakht dan hubungannya dengan Cramér: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Uji n = 1: 2^1 = 2 lebih dari 3^{1/2} ~ 1,732. Uji n = 2: 3^{1/2} ~ 1,732 lebih dari 5^{1/3} ~ 1,710. Uji n = 3: 5^{1/3} ~ 1,710 lebih dari 7^{1/4} ~ 1,627.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Status saat ini: terverifikasi numerik sangat jauh namun diduga secara heuristik memiliki contoh penyangkal pada skala raksasa.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menunjukkan contoh menarik benturan dua konjektur populer dalam literatur modern.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap setiap konjektur yang lolos uji komputer hingga 10^{19} pasti kompatibel dengan model Granville.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Rata-rata kuadrat jarak dan hasil Selberg</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menelaah fakta bahwa pelanggaran terhadap Cramér (jika ada) harus luar biasa jarang secara akurat dan terukur.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Selberg membuktikan di bawah RH bahwa jumlah kuadrat jarak sum_{p_n ≤ x} g_n^2 = O(x (ln x)^3), yang mengimplikasikan g_n ≤ (ln p_n)^2 untuk hampir semua prima secara rata-rata (Crandall &amp; Pomerance, 2005).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Lebih presisi, frekuensi prima p_n ≤ x dengan g_n lebih dari f(x) sqrt(p_n) ln p_n menuju nol setiap kali f(x) → infinity.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah operasional pada Rata-rata kuadrat jarak dan hasil Selberg: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Secara intuitif, rata-rata g_n adalah ln p_n, sedangkan simpangan baku menurut model Poisson juga sekitar ln p_n.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Batas momen kedua jarak prima tanpa syarat jauh lebih lemah dan tidak diuraikan penuh.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyelaraskan kembali konsep hampir-semua dari Bab 8E ke konteks jarak prima.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan bahwa batas rata-rata kuadrat otomatis melarang jarak pencilan tunggal.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 14: Latihan Goldbach</h2></summary>
+<summary><h2>Bab 14: Terobosan Yitang Zhang (2013–2014)</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Masalah Terbuka Bilangan Prima: Kembar, Goldbach, dan Jarak Prima" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui soal bilangan kecil; Soal bilangan sedang; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan Goldbach sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas bukti historis Yitang Zhang bahwa lim inf (p_{n+1} - p_n) kurang dari 70 juta secara tanpa syarat.</p>
 
   <details>
-  <summary><h3>A. Soal bilangan kecil</h3></summary>
+  <summary><h3>A. Pernyataan Teorema Zhang dan angka 7 x 10^7</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal bilangan kecil secara tepat dalam rangkaian latihan Goldbach. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal bilangan kecil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembaca mampu memahami lompatan dari batas tak hingga menuju batas eksplisit berhingga pertama dalam sejarah secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal bilangan kecil dalam latihan Goldbach</li>
-    <li>Kerangka: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; dimensi hitung terkait: faktorisasi prima unik dan Euclid-Bezout substitusi mundur</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Yitang Zhang (2014) membuktikan bahwa lim inf_{n → infinity} (p_{n+1} - p_n) kurang dari 7 x 10^7, menuntaskan pertanyaan berabad-abad apakah jarak prima bisa terus berulang di bawah suatu batas konstan (Zhang, 2014).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal bilangan kecil dipahami mengikuti pakem cabang Teori Bilangan — Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Unsur istilah yang menyusunnya (soal bilangan kecil) diurai lebih dulu, sebab kekeliruan pada latihan Goldbach umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Teorema utama: untuk setiap himpunan admissible H dengan k_0 ≥ 3,5 x 10^6, terdapat tak hingga n sehingga {n + h_1, ..., n + h_{k_0}} memuat paling sedikit dua prima.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal bilangan kecil bertumpu pada pakem cabang ini: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal bilangan kecil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Langkah operasional pada Pernyataan Teorema Zhang dan angka 7 x 10^7: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan Goldbach diambil kasus yang memuat soal bilangan kecil, lalu soal bilangan kecil dikerjakan mengikuti pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal bilangan kecil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal bilangan kecil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Zhang membangun H dari 3,5 x 10^6 bilangan prima berbeda yang semuanya lebih dari 3,5 x 10^6. Karena pi(7 x 10^7) - pi(3,5 x 10^6) lebih dari 3,5 x 10^6, diameternya kurang dari 7 x 10^7.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan Goldbach. Ruang subbab berikutnya ("Soal bilangan sedang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menyajikan struktur argumen utama; estimasi jumlah Kloosterman teknis dibaca langsung dari makalah asli.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal bilangan kecil meletakkan bekal bagi seluruh rangkaian latihan Goldbach. Ke depan, hasilnya diteruskan ke "Soal bilangan sedang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan latihan Goldbach dengan pakem pseudoprima Carmichael 561 dan uji Fermat basis a; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Soal bilangan sedang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal bilangan sedang secara tepat dalam rangkaian latihan Goldbach. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal bilangan sedang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal bilangan sedang dalam latihan Goldbach</li>
-    <li>Kerangka: akar primitif, indeks log diskret, dan periode desimal = ordo 10; kerangka kerja terkait: pseudoprima Carmichael 561 dan uji Fermat basis a</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal bilangan sedang dipahami mengikuti pakem cabang Teori Bilangan — fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Istilah penyusunnya — soal bilangan sedang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan Goldbach. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal bilangan sedang bertumpu pada pakem cabang ini: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal bilangan sedang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan Goldbach diambil kasus yang memuat soal bilangan sedang, lalu soal bilangan sedang dikerjakan mengikuti pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal bilangan sedang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal bilangan sedang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan Goldbach dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal bilangan kecil") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal bilangan kecil" sebagai bekal masuk; tanpa bekal itu, soal bilangan sedang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan latihan Goldbach dengan pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Meneruskan konsep admissible Bab 1C dan Bab 5A ke terobosan utama abad ke-21.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada soal bilangan sedang, kekeliruan khas pembaca adalah tertukar antara soal bilangan sedang dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menyatakan Zhang membuktikan ada tepat satu jarak genap kurang dari 7 x 10^7 yang berulang tak hingga kali.</p>
   </details>
 
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
+  <summary><h3>B. Pondasi metode Goldston-Pintz-Yıldırım (GPY, 2005)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan Goldbach. Pada akhir subbab, pembaca sanggup membedakan soal campuran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan Goldbach.</p>
+  <p>Pembaca mampu memahami mengapa level distribusi theta = 1/2 dari Bombieri-Vinogradov berada di ambang keberhasilan secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan Goldbach</li>
-    <li>Kerangka: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); dimensi hitung terkait: pseudoprima Carmichael 561 dan uji Fermat basis a</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Metode GPY (2005) menggunakan bobot saringan berdimensi satu untuk membandingkan S_2 - (ln 3x) S_1; bila positif maka suatu k-tupel memuat minimal dua prima (Zhang, 2014).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal campuran dipahami mengikuti pakem cabang Teori Bilangan — akar primitif, indeks log diskret, dan periode desimal = ordo 10. Pembaca dikenalkan pada kosakata pokoknya — soal campuran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan Goldbach, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>GPY membuktikan bahwa jika prima memiliki level distribusi theta melebihi 1/2 (bahkan 1/2 + varepsilon sekecil apa pun), maka lim inf g_n bernilai hingga langsung berlaku.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal campuran bertumpu pada pakem cabang ini: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal campuran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Langkah operasional pada Pondasi metode Goldston-Pintz-Yıldırım (GPY, 2005): susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan Goldbach diambil kasus yang memuat soal campuran, lalu soal campuran dikerjakan mengikuti pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal campuran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal campuran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Karena Bombieri-Vinogradov memberi theta = 1/2 secara tanpa syarat, metode GPY sebelum Zhang hanya mencapai lim inf g_n / ln p_n = 0.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan Goldbach dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal bilangan sedang") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Formulasi integral beta GPY yang tepat dibahas berdampingan dengan modifikasi Maynard pada Bab 16.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal bilangan sedang" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan latihan Goldbach dengan pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan Goldbach. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pembahasan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan Goldbach</li>
-    <li>Kerangka: resiprositas kuadratik lemma Gauss dan jacobi komposit; kerangka kerja terkait: pseudoprima Carmichael 561 dan uji Fermat basis a</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pembahasan sebagaimana dirumuskan pakem cabang Teori Bilangan: resiprositas kuadratik lemma Gauss dan jacobi komposit. Istilah penyusunnya — pembahasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan Goldbach. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pembahasan diringkas oleh pakem cabang berikut: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pembahasan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pembahasan dari awal sampai akhir: rumusan soal, penerapan pakem pseudoprima Carmichael 561 dan uji Fermat basis a pada pembahasan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pembahasan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pembahasan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan Goldbach. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Memeriksa jarak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jarak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pembahasan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa jarak</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jarak secara tepat dalam rangkaian latihan Goldbach. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa jarak tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa jarak dalam latihan Goldbach</li>
-    <li>Kerangka: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; dimensi hitung terkait: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa jarak sebagaimana dirumuskan pakem cabang Teori Bilangan: resiprositas kuadratik lemma Gauss dan jacobi komposit. Pembaca dikenalkan pada kosakata pokoknya — memeriksa jarak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan Goldbach, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa jarak diringkas oleh pakem cabang berikut: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa jarak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa jarak dari awal sampai akhir: rumusan soal, penerapan pakem pseudoprima Carmichael 561 dan uji Fermat basis a pada memeriksa jarak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa jarak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa jarak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan Goldbach. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, memeriksa jarak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan Goldbach untuk dipakai pada bab berikutnya, "Soal cerita memeriksa klaim prima". Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa jarak sebagai bahan mentahnya.</p>
+  <p>Memaparkan sebab GPY sering disebut berada 'selebar sehelai rambut' dari bukti jarak terbatas.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa jarak rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan Goldbach. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengira Bombieri-Vinogradov sendiri sudah memberikan level distribusi theta = 1/2 + 0,001.</p>
+  </details>
 
+  <details>
+  <summary><h3>C. Inovasi kunci Zhang: modulus halus (smooth moduli)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan cara membatasi penjumlahan pada pembagi d | P yang bebas faktor prima besar untuk melampaui 1/2 secara akurat dan terukur.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Zhang mempersempit definisi Bombieri-Vinogradov agar hanya menjumlahkan modulus d yang x^{delta}-smooth (seluruh faktor primanya kecil), lalu memperoleh theta = 1/2 + 1/1168 (Zhang, 2014).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pembagi mulus d memungkinkan faktorisasi d = d_1 d_2 dengan ukuran terkendali sesuai kebutuhan metode dispersi dan batas Weil untuk jumlah Kloosterman.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah operasional pada Inovasi kunci Zhang: modulus halus (smooth moduli): susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Angka 1/1168 memang sangat kecil, tetapi syarat GPY hanya menuntut delta positif apa saja; nilai k_0 = 3,5 x 10^6 muncul akibat kecilnya 1/1168.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pembuktian rinci Tipe I, Tipe II, dan Tipe III memakai teorema Deligne berada di luar level buku ini.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menunjukkan kontras besar dengan pendekatan Maynard-Tao yang kembali memakai theta = 1/2 biasa.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira Zhang membuktikan konjektur Elliott-Halberstam penuh (theta = 1).</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Mengapa himpunan prima lebih dari k_0 selalu admissible</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuktikan kriteria cepat bahwa k bilangan prima berbeda yang semuanya lebih besar dari k pasti admissible secara akurat dan terukur.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Ambil himpunan H berisi k prima yang masing-masing lebih dari k. Untuk p ≤ k, jika p ≤ k, karena semua h_i prima dan lebih dari k ≥ p, tidak ada h_i yang habis dibagi p (Zhang, 2014).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dengan tidak adanya sisa 0 modulo p, hanya tersisa paling banyak p - 1 kelas sisa {1, 2, ..., p-1}, sehingga nu_p(H) ≤ p - 1 kurang dari p pasti terpenuhi.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah operasional pada Mengapa himpunan prima melebihi k_0 selalu admissible: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk k = 3: H = {5, 7, 11}. Mod 2 → {1} (1 kurang dari 2); mod 3 → {1, 2} (2 kurang dari 3). Dijamin admissible tanpa menghitung modulo satu per satu.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Metode ini memberi himpunan admissible cepat tetapi diameternya jauh dari optimum.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyederhanakan konstruksi Zhang sebelum menginjak optimasi diameter H(k) pada Bab 15.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasukkan prima p = k ke dalam H sehingga syarat p tidak membagi elemen H bisa gagal.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Dampak segera proyek Polymath8a (70 juta → 4680)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu melacak penurunan cepat batas jarak dari 7 x 10^7 ke 4680 dalam waktu beberapa bulan pada tahun 2013 secara akurat dan terukur.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Proyek kolaboratif Polymath8a yang dipimpin Terence Tao memperhalus level distribusi modulus halus dan memperkecil ukuran admissible k-tupel hingga memangkas batas menjadi 4680 (Polymath, 2014).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Langkah pengurangan memotong dua sumber pemborosan: menaikkan delta dari 1/1168 serta mengganti k-tupel prima kasar dengan k-tupel optimum hasil optimasi.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah operasional pada Dampak segera proyek Polymath8a (70 juta → 4680): susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Tonggak penurunan drastis: Mei 2013 (70.000.000) → Juni 2013 (~12.000.000) → Juli 2013 (~5.414) → Oktober 2013 (4.680).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Detail perhitungan teknis Polymath8a kemudian terlampaui oleh terobosan Maynard pada November 2013.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi penghubung kronologis langsung menuju Bab 15 dan Bab 16.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencampuradukkan hasil Polymath8a (4680, berbasis Zhang) dengan Polymath8b (246, berbasis Maynard-Tao).</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Soal cerita memeriksa klaim prima</h2></summary>
+<summary><h2>Bab 15: K-Tupel Admissible dan Diameter Minimum H(k)</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Masalah Terbuka Bilangan Prima: Kembar, Goldbach, dan Jarak Prima" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui membaca klaim; Menguji contoh; Menyimpulkan; Memeriksa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita memeriksa klaim prima sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas optimasi kombinatorial untuk menemukan himpunan admissible tersempit berdiameter H(k).</p>
 
   <details>
-  <summary><h3>A. Membaca klaim</h3></summary>
+  <summary><h3>A. Definisi diameter H(k) dan masalah penyempitan</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca klaim secara tepat dalam rangkaian soal cerita memeriksa klaim prima. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membaca klaim tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu merumuskan H(k) = min {h_k - h_1 : H = (h_1, ..., h_k) admissible} secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca klaim dalam soal cerita memeriksa klaim prima</li>
-    <li>Kerangka: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; dimensi hitung terkait: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Diameter himpunan H = {h_1 sampai h_k terurut naik} adalah diam(H) = h_k - h_1. Nilai minimum H(k) atas seluruh k-tupel admissible menentukan batas jarak prima terbaik di bawah metode GPY/Maynard (Polymath, 2014).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membaca klaim dipahami mengikuti pakem cabang Teori Bilangan — faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Istilah penyusunnya — membaca klaim — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita memeriksa klaim prima. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Untuk membuktikan batas atas H(k) ≤ D, cukup pamerkan satu himpunan admissible berdiameter D; untuk batas bawah diperlukan pencarian menyeluruh atau saringan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membaca klaim bertumpu pada pakem cabang ini: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membaca klaim dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Langkah operasional pada Definisi diameter H(k) dan masalah penyempitan: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita memeriksa klaim prima diambil kasus yang memuat membaca klaim, lalu membaca klaim dikerjakan mengikuti pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membaca klaim dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membaca klaim harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Nilai eksak awal: H(2) = 2 via (0,2); H(3) = 6 via (0,2,6) atau (0,4,6); H(4) = 8 via (0,2,6,8); H(5) = 12 via (0,2,6,8,12) atau (0,4,6,10,12).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita memeriksa klaim prima. Ruang subbab berikutnya ("Menguji contoh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Nilai eksak H(k) saat ini terverifikasi hingga k sedang; untuk k = 50 diperoleh H(50) = 246.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca klaim meletakkan bekal bagi seluruh rangkaian soal cerita memeriksa klaim prima. Ke depan, hasilnya diteruskan ke "Menguji contoh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan soal cerita memeriksa klaim prima dengan pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mentransformasi teori abstrak Bab 5 ke target numerik Bab 17.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Mengira himpunan H berupa k prima berurutan terkecil selalu menghasilkan diameter optimum.</p>
   </details>
 
   <details>
-  <summary><h3>B. Menguji contoh</h3></summary>
+  <summary><h3>B. Saringan Engelsma dan algoritma greedy untuk k-tupel</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menguji contoh secara tepat dalam rangkaian soal cerita memeriksa klaim prima. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menguji contoh — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu membangun k-tupel admissible pendek dengan mengeliminasi kelas residu terpadat secara sistematis secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menguji contoh dalam soal cerita memeriksa klaim prima</li>
-    <li>Kerangka: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; kerangka kerja terkait: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Algoritma greedy memilih untuk setiap prima kecil satu kelas sisa a_p untuk dihilangkan dari interval [0, D], menyisakan elemen yang lolos sebagai himpunan admissible (Polymath, 2014).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menguji contoh, dibaca persis dalam pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Unsur istilah yang menyusunnya (menguji contoh) diurai lebih dulu, sebab kekeliruan pada soal cerita memeriksa klaim prima umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Optimasi lanjutan memodifikasi satu atau dua kelas residu pada prima p ≤ 17 (saringan Schinzel / Engelsma) untuk memaksimalkan cacah elemen tersisa di [0, D].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: resiprositas kuadratik lemma Gauss dan jacobi komposit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menguji contoh.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menguji contoh, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Langkah operasional pada Saringan Engelsma dan algoritma greedy untuk k-tupel: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita memeriksa klaim prima yang memuat menguji contoh: diketahui dan ditanyakan ditulis lebih dulu, pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) diterapkan pada menguji contoh baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menguji contoh diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menguji contoh, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Menghilangkan 0 mod 2 menyisakan ganjil; menghilangkan 0 mod 3 dari [1, 13] menyisakan {1, 5, 7, 11, 13} berdiameter 12 (k = 5, persis H(5) = 12!).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita memeriksa klaim prima dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membaca klaim") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penjelasan di atas adalah heuristik awal; basis data rekor H(k) disusun memakai komputasi SAT/backtracking.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca klaim" sebagai bekal masuk; tanpa bekal itu, menguji contoh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan pemikiran eliminasi lokal Bab 2F dengan optimasi kombinatorial modern.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menguji contoh ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (resiprositas kuadratik lemma Gauss dan jacobi komposit); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menyimpulkan algoritma greedy selalu menemukan nilai eksak H(k) untuk semua k.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Nilai H(k) untuk k = 2, 3, 4, 5, 6, dan k = 50</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian soal cerita memeriksa klaim prima. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu memeriksa contoh konkret k-tupel optimal dan keterkaitannya dengan batas 12, 246, dan 600 secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam soal cerita memeriksa klaim prima</li>
-    <li>Kerangka: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; dimensi hitung terkait: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Pada makalah Maynard (2015), k = 105 memberi diameter 600 tanpa syarat, sementara k = 5 memberi H(5) = 12 di bawah Elliott-Halberstam (Maynard, 2015).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Teori Bilangan — faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita memeriksa klaim prima. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pada Polymath8b (2014), perluasan ruang fungsi saringan menekan dimensi k dari 105 ke k = 50 sehingga batas tanpa syarat turun menjadi H(50) = 246, serta k = 3 memberi H(3) = 6 di bawah GEH (Polymath, 2014).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Langkah operasional pada Nilai H(k) untuk k = 2, 3, 4, 5, 6, dan k = 50: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita memeriksa klaim prima diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Tupel H(5) = 12: {0, 2, 6, 8, 12}. Cek: mod 2 → {0}; mod 3 → {0, 2}; mod 5 → {0, 2, 1, 3} (4 kurang dari 5). Semua lolos!</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita memeriksa klaim prima. Ruang subbab sebelumnya ("Menguji contoh") dan subbab berikutnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Himpunan eksplisit 50 elemen berdiameter 246 disimpan sebagai referensi katalog pada makalah Polymath8b.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menguji contoh" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan soal cerita memeriksa klaim prima dengan pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memetakan angka-angka ikonik (6, 12, 246, 600) langsung ke nilai fungsi H(k).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira k = 50 berarti terdapat 50 prima berjarak 246 padahal hanya menjamin 2 prima dalam rentang 246.</p>
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa</h3></summary>
+  <summary><h3>D. Konflik antara konjektur k-tupel dan fungsi pi(x)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa secara tepat dalam rangkaian soal cerita memeriksa klaim prima. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu memahami paradoks kedua Hardy-Littlewood bahwa pi(x + y) ≤ pi(x) + pi(y) bertabrakan dengan H(k) secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa dalam soal cerita memeriksa klaim prima</li>
-    <li>Kerangka: faktorisasi prima unik dan Euclid-Bezout substitusi mundur; kerangka kerja terkait: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Hensley dan Richards (1974) membuktikan bahwa konjektur pertama Hardy-Littlewood (k-tupel) dan konjektur kedua (subaditivitas pi(x + y) ≤ pi(x) + pi(y)) saling bertentangan (Guy, 2004).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa sebagaimana dirumuskan pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Pembaca dikenalkan pada kosakata pokoknya — memeriksa — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita memeriksa klaim prima, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Untuk y cukup besar, terdapat k-tupel admissible H di [0, y] dengan ukuran k melebihi pi(y). Jika k-tupel tersebut terjadi tak hingga kali sebagai prima, maka pi(x + y) - pi(x) ≥ k melebihi pi(y).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa diringkas oleh pakem cabang berikut: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Langkah operasional pada Konflik antara konjektur k-tupel dan fungsi pi(x): susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa dari awal sampai akhir: rumusan soal, penerapan pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell pada memeriksa, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Di skala kecil (seperti y = 100), H_max ≤ pi(100) = 25 sehingga tampak tidak bertentangan; benturan pertama terjadi di kisaran y ~ 3000 ke atas.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita memeriksa klaim prima. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Bukti ketidaksesuaian kedua konjektur disajikan tanpa melanggar alur pembahasan jarak prima.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa sebagai bahan mentahnya.</p>
+  <p>Menunjukkan mengapa matematikawan hampir bulat memihak konjektur k-tupel dibanding subaditivitas pi.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita memeriksa klaim prima. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menganggap kedua konjektur Hardy-Littlewood pasti sama-sama benar.</p>
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
+  <summary><h3>E. Pertumbuhan asimtotik H(k) ~ k ln k</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian soal cerita memeriksa klaim prima. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu menaksir seberapa lebar k-tupel admissible tersempit ketika k menjadi sangat besar secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam soal cerita memeriksa klaim prima</li>
-    <li>Kerangka: pseudoprima Carmichael 561 dan uji Fermat basis a; dimensi hitung terkait: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Saringan Brun-Titchmarsh memberi batas atas H(k) ≤ (1 + o(1)) k ln k, sementara batas bawah diketahui lebih besar daripada k ln k + k ln ln k - c k (Polymath, 2014).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita memeriksa klaim prima, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Perbandingkan dengan teorema prima: rata-rata lebar rentang berisi k prima di sekitar x adalah k ln x, tetapi di awal garis bilangan jaraknya mendekati k ln k.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: pseudoprima Carmichael 561 dan uji Fermat basis a. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Langkah operasional pada Pertumbuhan asimtotik H(k) ~ k ln k: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Untuk k = 50: k ln k ~ 50 x 3,912 ~ 195,6 dibanding nilai eksak H(50) = 246 (rasio ~ 1,26).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita memeriksa klaim prima. Ruang subbab sebelumnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Taksiran ini menjadi fondasi perhitungan laju pertumbuhan H_m = lim inf (p_{n+m} - p_n) pada Bab 16.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita memeriksa klaim prima untuk dipakai pada bab berikutnya, "Menaksir banyak pasangan". Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
+  <p>Menyambung ke batas umum H_m Maynard-Tao untuk m ≥ 2.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita memeriksa klaim prima. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pseudoprima Carmichael 561 dan uji Fermat basis a, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menaksir pertumbuhan H(k) secara linear O(k) seperti barisan aritmetika biasa.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Menaksir banyak pasangan</h2></summary>
+<summary><h2>Bab 16: Metode Maynard-Tao dan Bobot Multidimensi</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Masalah Terbuka Bilangan Prima: Kembar, Goldbach, dan Jarak Prima" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui contoh pembanding; Memeriksa kewajaran; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menaksir banyak pasangan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengupas penyederhanaan elegan James Maynard dan Terence Tao yang mengungguli Zhang sekaligus membuktikan H_m bernilai hingga untuk semua m ≥ 1.</p>
 
   <details>
-  <summary><h3>A. Contoh pembanding</h3></summary>
+  <summary><h3>A. Ide inti saringan Selberg multidimensi</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pembanding secara tepat dalam rangkaian menaksir banyak pasangan. Pada akhir subbab, pembaca sanggup membedakan contoh pembanding dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir banyak pasangan.</p>
+  <p>Pembaca mampu membandingkan bobot satu variabel GPY dengan fungsi bobot F(t_1, ..., t_k) banyak variabel secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pembanding dalam menaksir banyak pasangan</li>
-    <li>Kerangka: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; dimensi hitung terkait: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>GPY hanya memakai satu parameter pembagi d | prod (n + h_i), sedangkan Maynard (2015) dan Tao secara independen mengganti bobot menjadi lambda_{d_1, ..., d_k} yang bergantung pada masing-masing faktor d_i | (n + h_i) secara terpisah (Maynard, 2015).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh pembanding dipahami mengikuti pakem cabang Teori Bilangan — kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Pembaca dikenalkan pada kosakata pokoknya — contoh pembanding — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir banyak pasangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pilihan bobot memakai fungsi kontinu simetris F(ln d_1 / ln R, ..., ln d_k / ln R) yang didukung pada simpleks t_1 + ... + t_k ≤ 1.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh pembanding bertumpu pada pakem cabang ini: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh pembanding dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Langkah operasional pada Ide inti saringan Selberg multidimensi: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir banyak pasangan diambil kasus yang memuat contoh pembanding, lalu contoh pembanding dikerjakan mengikuti pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh pembanding dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh pembanding harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Pada k = 2, simpleks berupa segitiga t_1 ≥ 0, t_2 ≥ 0, t_1 + t_2 ≤ 1; membolehkan F bernilai tidak seragam memberi fleksibilitas optimasi yang jauh melampaui polinomial GPY.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir banyak pasangan. Ruang subbab berikutnya ("Memeriksa kewajaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada perumusan konseptual; penyelesaian masalah variasional I_k / J_k dibahas ringkas di subbab B.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh pembanding meletakkan bekal bagi seluruh rangkaian menaksir banyak pasangan. Ke depan, hasilnya diteruskan ke "Memeriksa kewajaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan menaksir banyak pasangan dengan pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghubungkan batas GPY di Bab 14B ke hasil akhir 246 di Bab 17.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh pembanding, kekeliruan khas pembaca adalah tertukar antara contoh pembanding dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira bobot Maynard bergantung pada modulus mulus khusus seperti Zhang.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa kewajaran</h3></summary>
+  <summary><h3>B. Rasio variasional M_k = sup J_k(F) / I_k(F)</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kewajaran secara tepat dalam rangkaian menaksir banyak pasangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa kewajaran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu menafsirkan syarat (theta / 2) M_k lebih dari m untuk menjamin m + 1 prima dalam k-tupel secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kewajaran dalam menaksir banyak pasangan</li>
-    <li>Kerangka: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; kerangka kerja terkait: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Masalah pembuktian jarak terbatas tereduksi menjadi memaksimumkan rasio dua integral k-dimensi: M_k = sup_F [sum_{m=1}^k J_k^{(m)}(F)] / I_k(F) (Maynard, 2015).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa kewajaran dipahami mengikuti pakem cabang Teori Bilangan — fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Istilah penyusunnya — memeriksa kewajaran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir banyak pasangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Kriteria Maynard: jika terdapat integer m ≥ 1 sehingga (theta / 2) M_k lebih dari m, maka setiap k-tupel admissible memuat tak hingga kali paling sedikit m + 1 bilangan prima.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa kewajaran bertumpu pada pakem cabang ini: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa kewajaran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Langkah operasional pada Rasio variasional M_k = sup J_k(F) / I_k(F): susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir banyak pasangan diambil kasus yang memuat memeriksa kewajaran, lalu memeriksa kewajaran dikerjakan mengikuti pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa kewajaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa kewajaran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Karena Bombieri-Vinogradov memberi theta = 1/2, untuk m = 1 cukup dicari k dengan M_k melebihi 4. Maynard menunjukkan M_{105} melebihi 4 sehingga H_1 ≤ H(105) = 600.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir banyak pasangan. Ruang subbab sebelumnya ("Contoh pembanding") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Bukti asimtotik M_k ≥ ln k - 2 ln ln k - 2 memungkinkan m dibuat sebarang besar untuk k cukup besar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pembanding" sebagai bekal masuk; tanpa bekal itu, memeriksa kewajaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan menaksir banyak pasangan dengan pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menaksir banyak pasangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam menaksir banyak pasangan</li>
-    <li>Kerangka: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); dimensi hitung terkait: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Teori Bilangan: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada menaksir banyak pasangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir banyak pasangan yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem pseudoprima Carmichael 561 dan uji Fermat basis a diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir banyak pasangan. Ruang subbab sebelumnya ("Memeriksa kewajaran") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa kewajaran" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian menaksir banyak pasangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam menaksir banyak pasangan</li>
-    <li>Kerangka: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; kerangka kerja terkait: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Teori Bilangan: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada menaksir banyak pasangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir banyak pasangan yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir banyak pasangan. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan memeriksa pasangan prima") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memeriksa pasangan prima", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan memeriksa pasangan prima</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memeriksa pasangan prima secara tepat dalam rangkaian menaksir banyak pasangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan memeriksa pasangan prima dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memeriksa pasangan prima dalam menaksir banyak pasangan</li>
-    <li>Kerangka: akar primitif, indeks log diskret, dan periode desimal = ordo 10; dimensi hitung terkait: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan memeriksa pasangan prima, dibaca persis dalam pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Pembaca dikenalkan pada kosakata pokoknya — latihan memeriksa pasangan prima — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir banyak pasangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan memeriksa pasangan prima.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan memeriksa pasangan prima, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir banyak pasangan yang memuat latihan memeriksa pasangan prima: diketahui dan ditanyakan ditulis lebih dulu, pakem pseudoprima Carmichael 561 dan uji Fermat basis a diterapkan pada latihan memeriksa pasangan prima baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan memeriksa pasangan prima diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan memeriksa pasangan prima, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir banyak pasangan. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa jarak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan memeriksa pasangan prima kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jarak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjelaskan secara langsung mengapa batas 70 juta anjlok ke 600 dengan bukti jauh lebih pendek.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan memeriksa pasangan prima ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (akar primitif, indeks log diskret, dan periode desimal = ordo 10); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Melupakan faktor 1/2 di depan theta sehingga menulis kriteria theta M_k lebih dari m.</p>
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa jarak</h3></summary>
+  <summary><h3>C. Batas berhingga untuk m ≥ 2: banyak prima dalam selang terbatas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jarak secara tepat dalam rangkaian menaksir banyak pasangan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa jarak — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu memahami implikasi baru Maynard-Tao bahwa H_m = lim inf (p_{n+m} - p_n) kurang dari infinity untuk setiap m ≥ 1 secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa jarak dalam menaksir banyak pasangan</li>
-    <li>Kerangka: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); kerangka kerja terkait: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Untuk pertama kalinya dalam sejarah, Maynard dan Tao membuktikan bahwa untuk sembarang jumlah m (misalnya 100 prima berurutan), terdapat tak hingga selang berpanjang konstan yang memuat minimal m + 1 prima (Maynard, 2015).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa jarak dipahami mengikuti pakem cabang Teori Bilangan — fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Unsur istilah yang menyusunnya (memeriksa jarak) diurai lebih dulu, sebab kekeliruan pada menaksir banyak pasangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Dengan pertumbuhan M_k ≫ ln k, untuk sebarang m cukup dipilih k ~ exp(4m) agar (1/4) M_k lebih dari m.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa jarak bertumpu pada pakem cabang ini: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa jarak dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Langkah operasional pada Batas berhingga untuk m ≥ 2: banyak prima dalam selang terbatas: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir banyak pasangan diambil kasus yang memuat memeriksa jarak, lalu memeriksa jarak dikerjakan mengikuti pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa jarak dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa jarak harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Untuk m = 2 (3 prima dalam satu selang terbatas), Maynard mencatat batas eksplisit awal H_2 ≤ 398130 pada optimasi Polymath8b, serta H_2 ≤ 600 bila mengasumsikan Elliott-Halberstam.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir banyak pasangan. Ruang subbab sebelumnya ("Latihan memeriksa pasangan prima") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pertumbuhan eksponensial terhadap m masih sangat jauh dari dugaan Hardy-Littlewood H_m ~ m ln m.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memeriksa pasangan prima" sebagai bekal masuk; tanpa bekal itu, memeriksa jarak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menaksir banyak pasangan untuk dipakai pada bab berikutnya, "Terkaan dan kerja komputasi". Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan menaksir banyak pasangan dengan pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melampaui batas Zhang yang hanya menargetkan m = 1 (pasangan dua prima).</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Mengira teorema Zhang sebelumnya sudah membuktikan H_2 bernilai hingga.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Dampak Elliott-Halberstam (EH) pada Maynard: batas 12</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membandingkan perolehan M_k melebihi 2 di bawah asumsi level distribusi theta = 1 secara akurat dan terukur.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Konjektur Elliott-Halberstam menduga bahwa level distribusi prima dapat diperluas dari theta = 1/2 hingga theta = 1 - varepsilon (Maynard, 2015).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Di bawah EH, syarat (theta/2) M_k lebih dari 1 menjadi M_k melebihi 2, yang tercapai pada k = 5 sehingga langsung memberi H_1 ≤ H(5) = 12 dan H_2 ≤ H(105) = 600.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah operasional pada Dampak Elliott-Halberstam (EH) pada Maynard: batas 12: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Bandingkan efisiensi: theta = 1/2 menuntut M_k melebihi 4 (k = 105), sedangkan theta = 1 hanya menuntut M_k melebihi 2 (k = 5).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Status Elliott-Halberstam sendiri masih terbuka penuh dan bahkan lebih sulit dari GRH.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mempersiapkan perbandingan Polymath8b (GEH → 6) pada Bab 17.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyatakan batas 12 sudah terbukti tanpa syarat.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Mengapa bukti Maynard-Tao lebih ringkas dan fleksibel</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu merangkum perbedaan utama arsitektur bukti Zhang vs Maynard-Tao secara akurat dan terukur.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Maynard tidak perlu memperbaiki Bombieri-Vinogradov dan tidak memakai batas Weil untuk jumlah Kloosterman, sehingga panjang makalah utamanya hanya sekitar 25 halaman (Maynard, 2015).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Saringan multidimensi langsung menghasilkan sifat generalisasi yang juga berlaku pada prima dalam progresi aritmetika dan bidang bilangan aljabar.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah operasional pada Mengapa bukti Maynard-Tao lebih ringkas dan fleksibel: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Perbandingan cepat: Zhang (54 halaman, theta = 1/2 + 1/1168, k = 3,5 x 10^6, H_1 di bawah 7 x 10^7, hanya m = 1) vs Maynard (25 halaman, theta = 1/2, k = 105, H_1 ≤ 600, semua m ≥ 1).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Perbandingan hanya menyoroti arsitektur pendekatan analisis, bukan menilai keutamaan historis.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mengintegrasikan Bab 14 dan Bab 16 menjadi gambaran utuh perkembangan modern.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan bahwa metode Zhang tidak lagi relevan karena saringan halus tetap berguna saat digabung.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: Terkaan dan kerja komputasi</h2></summary>
+<summary><h2>Bab 17: Polymath8b, Batas 246, dan Hambatan Paritas 6</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Masalah Terbuka Bilangan Prima: Kembar, Goldbach, dan Jarak Prima" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan terkaan dan kerja komputasi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menelaah pencapaian kolektif Polymath8b (2014) dan bukti bahwa metode saringan murni berhenti di jarak 6.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Batas tanpa syarat H_1 ≤ 246 pada Polymath8b</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian terkaan dan kerja komputasi. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam terkaan dan kerja komputasi.</p>
+  <p>Pembaca mampu memetakan strategi perluasan pendukung fungsi F di luar simpleks standar untuk menekan k dari 105 ke 50 secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam terkaan dan kerja komputasi</li>
-    <li>Kerangka: resiprositas kuadratik lemma Gauss dan jacobi komposit; dimensi hitung terkait: akar primitif, indeks log diskret, dan periode desimal = ordo 10</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>D. H. J. Polymath (2014) memperluas dukungan (support) fungsi F dalam saringan Selberg multidimensi serta melakukan optimasi numerik berdimensi tinggi untuk memperoleh M_{50} melebihi 4 (Polymath, 2014).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Teori Bilangan — parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam terkaan dan kerja komputasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Dengan mengganti himpunan optimal k = 50 berdiameter H(50) = 246, diperoleh hasil tanpa syarat terbaik hingga kini: lim inf (p_{n+1} - p_n) ≤ 246.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: resiprositas kuadratik lemma Gauss dan jacobi komposit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Langkah operasional pada Batas tanpa syarat H_1 ≤ 246 pada Polymath8b: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi terkaan dan kerja komputasi diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Penurunan progresif H_1: 70.000.000 (Zhang) → 4.680 (Polymath8a) → 600 (Maynard) → 246 (Polymath8b, 2014).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam terkaan dan kerja komputasi. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Batas 246 masih menjadi rekor resmi tanpa syarat selama lebih dari satu dekade.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian terkaan dan kerja komputasi. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan terkaan dan kerja komputasi dengan pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian terkaan dan kerja komputasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam terkaan dan kerja komputasi</li>
-    <li>Kerangka: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; kerangka kerja terkait: akar primitif, indeks log diskret, dan periode desimal = ordo 10</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Teori Bilangan: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di terkaan dan kerja komputasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: resiprositas kuadratik lemma Gauss dan jacobi komposit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam terkaan dan kerja komputasi. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian terkaan dan kerja komputasi. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam terkaan dan kerja komputasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam terkaan dan kerja komputasi</li>
-    <li>Kerangka: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; dimensi hitung terkait: akar primitif, indeks log diskret, dan periode desimal = ordo 10</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Teori Bilangan: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di terkaan dan kerja komputasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: resiprositas kuadratik lemma Gauss dan jacobi komposit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang terkaan dan kerja komputasi yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini terkaan dan kerja komputasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian terkaan dan kerja komputasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam terkaan dan kerja komputasi</li>
-    <li>Kerangka: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; kerangka kerja terkait: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Teori Bilangan: resiprositas kuadratik lemma Gauss dan jacobi komposit. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di terkaan dan kerja komputasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini terkaan dan kerja komputasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa jarak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa jarak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
+  <p>Mengakhiri narasi penurunan batas jarak tanpa syarat sejak Bab 14.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam terkaan dan kerja komputasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengira angka 246 tercapai berkat penemuan level distribusi theta melebihi 1/2.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa jarak</h3></summary>
+  <summary><h3>B. Generalized Elliott-Halberstam (GEH) dan batas H_1 ≤ 6</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jarak secara tepat dalam rangkaian terkaan dan kerja komputasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa jarak tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Pembaca mampu menjelaskan mengapa penggabungan perluasan dukungan F dan GEH menekan k menjadi 3 secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa jarak dalam terkaan dan kerja komputasi</li>
-    <li>Kerangka: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; dimensi hitung terkait: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Di bawah Generalized Elliott-Halberstam (GEH) yang mencakup konvolusi dua deret bilangan, Polymath8b membuktikan M_3 melebihi 2 pada k = 3 sehingga H_1 ≤ H(3) = 6 (Polymath, 2014).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa jarak, dibaca persis dalam pakem cabang Teori Bilangan: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Pembaca dikenalkan pada kosakata pokoknya — memeriksa jarak — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di terkaan dan kerja komputasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Karena himpunan admissible ukuran 3 adalah (0, 2, 6) atau (0, 4, 6), hasil bersyarat menyatakan paling sedikit dua dari {n, n+2, n+6} prima tak hingga kali.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa jarak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa jarak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Langkah operasional pada Generalized Elliott-Halberstam (GEH) dan batas H_1 ≤ 6: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang terkaan dan kerja komputasi yang memuat memeriksa jarak: diketahui dan ditanyakan ditulis lebih dulu, pakem pseudoprima Carmichael 561 dan uji Fermat basis a diterapkan pada memeriksa jarak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa jarak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa jarak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Dengan kata lain, di bawah GEH salah satu dari prima kembar (selisih 2), prima sepupu (selisih 4), atau prima seksi (selisih 6) wajib terjadi tak hingga kali.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam terkaan dan kerja komputasi. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Menyoroti disjungsi menarik Polymath8b terkait Goldbach biner dengan galat aditif ≤ 2 di bawah GEH.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa jarak kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal terkaan dan kerja komputasi untuk dipakai pada bab berikutnya, "Kajian kasus peta terkaan prima". Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Membawa kembali trio selisih 2, 4, 6 dari Bab 2 ke puncak pembuktian bersyarat.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa jarak ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menulis bahwa GEH membuktikan jarak 2 (prima kembar) secara langsung.</p>
+  </details>
 
+  <details>
+  <summary><h3>C. Bukti batas paritas: mengapa saringan murni tak bisa menembus 6</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memahami argumen modifikasi paritas Selberg yang membuktikan H_1 ≤ 6 adalah batas akhir saringan secara akurat dan terukur.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Polymath (2014) memodifikasi argumen masalah paritas Selberg untuk menunjukkan bahwa metode saringan murni tidak mungkin membuktikan H_1 ≤ 4 atau H_1 = 2 (Polymath, 2014).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Secara prinsip, selalu ada fungsi bobot semu yang meniru distribusi prima hingga semua momen saringan namun hanya hidup pada bilangan dengan jumlah faktor prima genap/ganjil tertentu.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah operasional pada Bukti batas paritas: mengapa saringan murni tak bisa menembus 6: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Keterbatasan ini menunjukkan bahwa untuk turun dari k = 3 (diameter 6) ke k = 2 (diameter 2, prima kembar), matematika membutuhkan gagasan baru yang sepenuhnya di luar teori saringan klasik.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pembuktian formal konstruksi fungsi bobot penyangkal paritas dibaca di seksi akhir makalah Polymath8b.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan batas paritas Chen {1, 2} di Bab 9E dengan batas paritas Polymath8b H_1 ≤ 6.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira peningkatan daya komputer semata cukup untuk menurunkan batas bersyarat dari 6 ke 2.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Optimasi asimtotik H_m untuk m besar</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membandingkan laju pertumbuhan H_m ≪ m exp((4 - 28/157) m) terhadap prediksi heuristik m ln m secara akurat dan terukur.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Polymath8b juga memperbaiki batas asimtotik jarak untuk m besar menggunakan metode distribusi modulus halus sebelumnya bersama kerangka Maynard-Tao (Polymath, 2014).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penggabungan ini menekan koefisien eksponen dari 4m (Maynard) menjadi sekitar (4 - 28/157) m ~ 3,8217 m.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah operasional pada Optimasi asimtotik H_m untuk m besar: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Evaluasi numerik sederhana untuk m = 10: exp(40) ~ 2,35 x 10^{17} vs exp(38,217) ~ 3,96 x 10^{16} — penurunan hampir enam kali lipat.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Kesenjangan terhadap m ln m tetap bersifat eksponensial.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan keunggulan analitik Zhang (modulus halus) ke kerangka multidimensi Maynard.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengasumsikan konstanta 28/157 menghilangkan pertumbuhan eksponensial terhadap m.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Ringkasan posisi batas jarak prima masa kini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menyusun peta komparatif lengkap antara hasil tanpa syarat, hasil bersyarat, dan konjektur secara akurat dan terukur.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Tabel perbandingan status modern mengontraskan tiga lapis: tanpa syarat (H_1 ≤ 246), bersyarat EH/GEH (12 dan 6), serta konjektur penuh de Polignac / prima kembar (H_1 = 2) (Polymath, 2014).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk setiap baris dicantumkan metode utama, dimensi k-tupel admissible, serta apakah hasil terhalang masalah paritas.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah operasional pada Ringkasan posisi batas jarak prima masa kini: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Nilai: Zhang (7 x 10^7, k=3,5x10^6), Maynard (600, k=105), Polymath8b (246, k=50), Maynard+EH (12, k=5), Polymath8b+GEH (6, k=3), Twin Prime (2, k=2).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Menyiapkan ringkasan akhir topik jarak sebelum beralih ke polinomial prima Bab 18.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Merangkum seluruh rangkaian Bab 12 hingga Bab 17 secara kohesif.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggabungkan klaim bersyarat dan tanpa syarat dalam satu urutan pencapaian tanpa label asumsi.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Kajian kasus peta terkaan prima</h2></summary>
+<summary><h2>Bab 18: Infinitude Kelas Prima Terbuka dan Masalah Landau</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Masalah Terbuka Bilangan Prima: Kembar, Goldbach, dan Jarak Prima" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui membaca data; Menganalisis; Menyimpulkan; Menyusun laporan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus peta terkaan prima sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini mengulas empat masalah terbuka Edmund Landau (1912) serta terkaan infinitude prima berbentuk polinomial.</p>
 
   <details>
-  <summary><h3>A. Membaca data</h3></summary>
+  <summary><h3>A. Empat masalah Landau tahun 1912</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data secara tepat dalam rangkaian kajian kasus peta terkaan prima. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membaca data — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu memetakan hubungan keempat masalah klasik Landau dengan seluruh bab buku ini secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca data dalam kajian kasus peta terkaan prima</li>
-    <li>Kerangka: faktorisasi prima unik dan Euclid-Bezout substitusi mundur; dimensi hitung terkait: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Pada Kongres Matematika Internasional 1912, Edmund Landau mendaftarkan empat masalah dasar prima yang seluruhnya masih terbuka: Goldbach biner, prima kembar, Legendre, dan prima n^2 + 1 (Guy, 2004).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca data sebagaimana dirumuskan pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Pembaca dikenalkan pada kosakata pokoknya — membaca data — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus peta terkaan prima, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Keempatnya tampak elementer untuk dirumuskan namun membutuhkan teknik analitik yang belum tersedia: dua berkaitan aditif (Goldbach, kembar) dan dua berkaitan kepadatan/kuadratik (Legendre, n^2+1).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca data diringkas oleh pakem cabang berikut: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca data pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Langkah operasional pada Empat masalah Landau tahun 1912: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca data dari awal sampai akhir: rumusan soal, penerapan pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) pada membaca data, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca data yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca data dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Status saat ini: tiga pertama sudah dikupas pada Bab 2–17; masalah keempat n^2 + 1 menjadi fokus utama bab ini.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus peta terkaan prima dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menganalisis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Masalah terkait seperti prima Mersenne dan sempurna ganjil dibahas terpisah di Buku 39.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data meletakkan bekal bagi seluruh rangkaian kajian kasus peta terkaan prima. Ke depan, hasilnya diteruskan ke "Menganalisis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca data sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menganalisis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menganalisis secara tepat dalam rangkaian kajian kasus peta terkaan prima. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menganalisis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menganalisis dalam kajian kasus peta terkaan prima</li>
-    <li>Kerangka: pseudoprima Carmichael 561 dan uji Fermat basis a; kerangka kerja terkait: resiprositas kuadratik lemma Gauss dan jacobi komposit</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menganalisis dipahami mengikuti pakem cabang Teori Bilangan — faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Istilah penyusunnya — menganalisis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus peta terkaan prima. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menganalisis bertumpu pada pakem cabang ini: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menganalisis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus peta terkaan prima diambil kasus yang memuat menganalisis, lalu menganalisis dikerjakan mengikuti pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menganalisis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menganalisis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus peta terkaan prima. Ruang subbab sebelumnya ("Membaca data") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data" sebagai bekal masuk; tanpa bekal itu, menganalisis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan kajian kasus peta terkaan prima dengan pakem resiprositas kuadratik lemma Gauss dan jacobi komposit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kajian kasus peta terkaan prima. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam kajian kasus peta terkaan prima</li>
-    <li>Kerangka: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; dimensi hitung terkait: resiprositas kuadratik lemma Gauss dan jacobi komposit</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus peta terkaan prima, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus peta terkaan prima yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10 diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus peta terkaan prima dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menganalisis") dan subbab berikutnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menganalisis" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun laporan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyusun laporan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun laporan secara tepat dalam rangkaian kajian kasus peta terkaan prima. Pada akhir subbab, pembaca sanggup membedakan menyusun laporan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus peta terkaan prima.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun laporan dalam kajian kasus peta terkaan prima</li>
-    <li>Kerangka: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; kerangka kerja terkait: resiprositas kuadratik lemma Gauss dan jacobi komposit</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyusun laporan dipahami mengikuti pakem cabang Teori Bilangan — faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Istilah penyusunnya — menyusun laporan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus peta terkaan prima. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyusun laporan bertumpu pada pakem cabang ini: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyusun laporan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus peta terkaan prima diambil kasus yang memuat menyusun laporan, lalu menyusun laporan dikerjakan mengikuti pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyusun laporan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyusun laporan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus peta terkaan prima. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menyusun laporan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan kajian kasus peta terkaan prima dengan pakem pseudoprima Carmichael 561 dan uji Fermat basis a; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memberikan kerangka penutup yang menyatukan seluruh isi buku.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada menyusun laporan, kekeliruan khas pembaca adalah tertukar antara menyusun laporan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menganggap salah satu dari empat masalah Landau sudah terpecahkan oleh Zhang atau Helfgott.</p>
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
+  <summary><h3>B. Prima berbentuk n^2 + 1 dan syarat paritas</h3></summary>
 
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kajian kasus peta terkaan prima. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembaca mampu mengamati nilai prima n^2 + 1 dan membuktikan pembagi prima ganjilnya selalu kongruen 1 mod 4 secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam kajian kasus peta terkaan prima</li>
-    <li>Kerangka: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); dimensi hitung terkait: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Untuk n genap, n^2 + 1 selalu ganjil dan berpotensi prima. Setiap pembagi prima ganjil p dari n^2 + 1 memenuhi n^2 = -1 mod p sehingga (-1/p) = 1 atau p = 1 mod 4 (Hardy &amp; Wright, 2008).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus peta terkaan prima, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Akibatnya, nilai n^2 + 1 tidak pernah habis dibagi 3, 7, 11, 19, dan prima sejenis 4k + 3; hal ini menaikkan konstanta heuristiknya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Langkah operasional pada Prima berbentuk n^2 + 1 dan syarat paritas: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Untuk 1 ≤ n ≤ 20, nilai n^2 + 1 prima diperoleh di n = 1 (2), 2 (5), 4 (17), 6 (37), 10 (101), 14 (197), 16 (257), 20 (401) — total 8 buah.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus peta terkaan prima. Ruang subbab sebelumnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hasil terbaik tanpa syarat (Iwaniec, 1978): tak hingga banyak n dengan n^2 + 1 berupa prima atau semiprima (P_2).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun laporan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem pseudoprima Carmichael 561 dan uji Fermat basis a; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
+  <p>Mengaplikasikan residu kuadratik (Buku 19) pada klasifikasi pembagi polinomial kuadratik.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kajian kasus peta terkaan prima. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Memasukkan n ganjil lebih dari 1 sebagai kandidat prima n^2 + 1 padahal nilainya selalu genap lebih dari 2.</p>
+  </details>
 
+  <details>
+  <summary><h3>C. Terkaan Bunyakovsky untuk satu polinomial tak-tereduksi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memeriksa tiga syarat perlu agar polinomial f(n) menghasilkan tak hingga banyak nilai prima secara akurat dan terukur.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Konjektur Bunyakovsky (1857) menduga f(n) menghasilkan tak hingga prima bila: (1) koefisien utama positif, (2) f tak-tereduksi atas Z, dan (3) gcd semua nilai f(n) adalah 1 (Guy, 2004).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Periksa syarat (3) dengan mengevaluasi gcd(f(0), f(1), ..., f(d)) untuk polinomial berderajat d, atau memeriksa semua prima p ≤ d.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah operasional pada Terkaan Bunyakovsky untuk satu polinomial tak-tereduksi: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh gagal syarat (3): f(n) = n^2 + n + 2 selalu genap sebab n(n+1) genap sehingga tidak ada prima lebih dari 2. Contoh lolos: n^2 + 1 (f(0)=1, f(1)=2, gcd=1).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Teorema Dirichlet (1837) membuktikan penuh kasus khusus derajat satu f(n) = a n + b.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memperluas Hipotesis H Schinzel Bab 5E untuk kasus k = 1 derajat tinggi.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira syarat ketaktereduksian atas Z saja cukup (mengabaikan contoh n^2 + n + 2).</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Polinomial pembangkit prima Euler n^2 + n + 41</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memahami keistimewaan bilangan Heegner d = -163 di balik deret 40 prima berurutan secara akurat dan terukur.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Polinomial f(n) = n^2 + n + 41 menghasilkan bilangan prima untuk seluruh 40 bilangan bulat 0 ≤ n ≤ 39 (Crandall &amp; Pomerance, 2005).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tidak ada polinomial non-konstan yang selalu menghasilkan prima karena pada n = f(0) = c, f(c) selalu habis dibagi c.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah operasional pada Polinomial pembangkit prima Euler n^2 + n + 41: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada n = 40: 40^2 + 40 + 41 = 40(41) + 41 = 41^2 = 1681 (komposit). Pada n = 41: 41^2 + 41 + 41 = 41 x 43.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Kaitan penuh diskriminan -163 dengan bilangan kelas h(-d) = 1 berada pada teori bilangan aljabar lanjut.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menegaskan batas struktural polinomial kuadratik dalam masalah Bunyakovsky.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira rekor 40 prima berurutan berarti f(n) memiliki densitas prima asimtotik 1.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Hasil Friedlander-Iwaniec (x^2 + y^4) dan Heath-Brown (x^3 + 2y^3)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menelaah terobosan modern untuk polinomial dua variabel berdensity tipis secara akurat dan terukur.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Meski polinomial satu variabel n^2 + 1 masih terbuka (hanya ~ sqrt(X) nilai ≤ X), Friedlander dan Iwaniec (1998) membuktikan tak hingga prima berbentuk x^2 + y^4 (~ X^{3/4} nilai ≤ X) (Guy, 2004).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Serupa, Heath-Brown (2001) membuktikan tak hingga prima berbentuk x^3 + 2y^3 (~ X^{2/3} nilai ≤ X).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah operasional pada Hasil Friedlander-Iwaniec (x^2 + y^4) dan Heath-Brown (x^3 + 2y^3): susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh prima x^2 + y^4: 2 = 1^2 + 1^4, 5 = 2^2 + 1^4, 17 = 4^2 + 1^4 = 1^2 + 2^4, 37 = 6^2 + 1^4.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Penurunan metode saringan asimtotik dua variabel tidak diulas teknis pada bab pengantar ini.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menunjukkan batas teknologi pembuktian saat ini berdasarkan kerapatan barisan (sparsity).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan bukti x^2 + y^4 sudah membuktikan kasus khusus y = 1 (n^2 + 1).</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 19: Progresi Aritmetika Prima dan Sintesis Akhir</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengulas keberhasilan monumental Teorema Green-Tao (2008) tentang progresi aritmetika panjang sebarang dan sintesis lintas masalah terbuka.</p>
+
+  <details>
+  <summary><h3>A. Teorema Green-Tao (2008) tentang progresi aritmetika</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memahami pernyataan bahwa himpunan prima memuat progresi aritmetika sepanjang k untuk setiap k ≥ 1 secara akurat dan terukur.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Ben Green dan Terence Tao (2008) membuktikan bahwa bilangan prima mengandung progresi aritmetika (AP) berhingga sepanjang k untuk sembarang bilangan asli k (Green &amp; Tao, 2008).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bentuk umum k-AP prima adalah a, a + d, a + 2d, ..., a + (k - 1)d dengan d positif. Syarat perlu untuk k ≥ 3: d wajib habis dibagi semua prima q ≤ k (kecuali jika a = k).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah operasional pada Teorema Green-Tao (2008) tentang progresi aritmetika: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh terverifikasi: 4-AP (5,11,17,23) d=6; 5-AP (5,11,17,23,29) d=6; 6-AP (7,37,67,97,127,157) d=30 (habis dibagi 2, 3, 5).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Teorema hanya menjamin eksistensi k-AP berhingga panjang k, bukan AP tak hingga.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyajikan keberhasilan positif yang kontras terhadap k-tupel berjarak pendek Bab 5.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira Teorema Green-Tao membuktikan adanya progresi aritmetika prima tak hingga.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Mengapa beda d wajib kelipatan primorial P(k)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuktikan aturan divisibilitas bagi beda d pada progresi aritmetika prima panjang k secara akurat dan terukur.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Jika suatu prima q ≤ k tidak membagi d, maka himpunan {a, a+d, ..., a+(k-1)d} memuat seluruh kelas sisa modulo q sehingga salah satu suku habis dibagi q (Green &amp; Tao, 2008).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Agar suku tersebut tetap prima, suku itu harus sama dengan q sendiri; sehingga untuk seluruh k-AP dengan suku awal a melebihi k, setiap prima q ≤ k wajib membagi d.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah operasional pada Mengapa beda d wajib kelipatan primorial P(k): susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada 6-AP (7, 37, 67, 97, 127, 157): karena a = 7 lebih dari 6, maka d = 30 wajib kelipatan 2 x 3 x 5 = 30. Pada 5-AP (5, 11, 17, 23, 29): a = 5 sehingga 5 tidak harus membagi d = 6.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Prinsip ini sejajar dengan syarat keterterimaan (admissibility) pada Bab 1C dan Bab 5A.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan argumen residu dasar ke dalam kerangka kombinatorika aditif.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menuntut q | d pada kasus pengecualian di mana suku pertamanya tepat sama dengan q.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Prinsip transfer Green-Tao dan Teorema Szemerédi</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memahami ide menempatkan prima sebagai himpunan relatif padat di dalam himpunan almost-primes pseudorandom secara akurat dan terukur.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Teorema Szemerédi (1975) menjamin setiap subset bilangan bulat berkerapatan positif memuat k-AP. Prima berkerapatan 0 sehingga tidak memenuhi syarat langsung (Green &amp; Tao, 2008).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Green dan Tao membangun ukuran pseudorandom nu yang terpusat pada almost-primes (menggunakan ide Goldston-Yıldırım) sehingga prima memiliki kerapatan relatif positif di bawah nu, lalu mentransfer Teorema Szemerédi.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah operasional pada Prinsip transfer Green-Tao dan Teorema Szemerédi: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebagai perbandingan sederhana, kerapatan prima di [1, 10^6] sekitar 7,85% namun menuju 0; kerapatan relatif prima di dalam bilangan yang bebas faktor prima ≤ z tetap konstan positif.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pembuktian norma Gowers dan kondisi linear forms tidak masuk dalam buku pengantar.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menunjukkan keterhubungan mendalam antara teori bilangan analitik dan kombinatorika aditif.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira Teorema Green-Tao memberi rumus eksplisit konstruksi k-AP terpendek.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Perbedaan struktural: k-AP vs k-tupel berdiameter terbatas</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membandingkan mengapa panjang sebarang k-AP dapat dibuktikan sementara prima kembar belum secara akurat dan terukur.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Pada k-AP beda d diperbolehkan tumbuh bebas bersama a, sehingga saringan memiliki ruang bebas untuk menghindari kendala paritas; pada k-tupel, beda h_i tetap konstan (Green &amp; Tao, 2008).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dalam bahasa polinomial, k-AP merepresentasikan a + j d dengan dua derajat kebebasan (a, d), sedangkan prima kembar (n, n+2) hanya punya satu derajat kebebasan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah operasional pada Perbedaan struktural: k-AP vs k-tupel berdiameter terbatas: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk 5-AP prima kecil: d = 6 sudah cukup; untuk 26-AP rekor klasik diperlukan d berukuran triliunan (12 digit ke atas).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Rekor panjang k-AP komputasional terkini (27-AP) disebutkan sebagai konteks kemajuan numerik.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menggemakan perbedaan dimensi variabel yang juga menjelaskan keberhasilan x^2 + y^4 di Bab 18E.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan Green-Tao dapat langsung dipersempit ke d = 2 untuk membuktikan prima kembar.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Peta sintesis masalah terbuka vs hasil terbukti abad ke-21</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu merangkum posisi terkini seluruh topik utama dari prima kembar hingga progresi aritmetika secara akurat dan terukur.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Sintesis lintas bab membagi topik ke tiga kategori jelas: (1) tuntas penuh (Goldbach terner oleh Helfgott, k-AP prima oleh Green-Tao); (2) terobosan parsial (H_1 ≤ 246 oleh Polymath8b, p + P_2 oleh Chen, x^2 + y^4 oleh Friedlander-Iwaniec); (3) terbuka penuh (prima kembar, Goldbach biner, Legendre, n^2 + 1) (Green &amp; Tao, 2008).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Daftar periksa pembacaan riset: selalu bedakan klaim bersyarat (RH/GRH/EH/GEH), batas asimtotik 'cukup besar', verifikasi empiris hingga X, dan teorema tanpa syarat.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah operasional pada Peta sintesis masalah terbuka vs hasil terbukti abad ke-21: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pencapaian utama abad ke-21 dalam satu garis waktu: 2004/2008 Green-Tao → 2013 Zhang → 2013/2015 Helfgott → 2013 Maynard-Tao → 2014 Polymath8b → 2014 Oliveira e Silva dkk.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Rincian lanjutan tentang bilangan sempurna ganjil, Mersenne, dan Hipotesis Riemann diteruskan di Buku 39.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Buku 38 secara utuh dan mengantar estafet ke Buku 39.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyatakan seluruh masalah klasik bilangan prima abad ke-18 sudah terselesaikan sepenuhnya.</p>
   </details>
 
 </details>
