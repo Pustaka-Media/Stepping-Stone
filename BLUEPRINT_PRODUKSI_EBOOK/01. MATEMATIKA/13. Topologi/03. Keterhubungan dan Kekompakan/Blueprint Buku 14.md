@@ -3,7 +3,7 @@
 <h2>Daftar Bab Buku 14</h2>
 
 <p><strong>Bidang:</strong> 01. Matematika | <strong>Cabang:</strong> 13. Topologi | <strong>Rumpun:</strong> 03. Keterhubungan dan Kekompakan</p>
-<p><strong>Batas Cakupan:</strong> gagasan dan varian definisi kekompakan lokal (LCH vs. non-Hausdorff), hubungan kekompakan lokal dengan kompaktifikasi satu-titik Alexandroff dan ruang terbuka dalam ruang kompak Hausdorff, pewarisan serta stabilitas kekompakan lokal, kelokalan keterhubungan dan kekompakan lokal, ruang kompak lokal Hausdorff sebagai ruang Baire, ruang &sigma;-kompak dan hemikompak, sifat keterbilangan dan metrisabilitas pada ruang LCH, ruang k-kompak (compactly generated), topologi kompak-terbuka pada C(X, Y), fungsi berpenopang kompak dan lemma penyangga halus/Urysohn lokal, penyusutan penutup (shrinking lemma) dan kekompak-lokalan vs. parakompak, partisi kesatuan kontinu (termasuk konstruksi di bawah parakompak dan pada ruang LCH &sigma;-kompak), pemetaan tertutup dan pemetaan proper (dua definisi Bourbaki vs. invers himpunan kompak), karakterisasi dan sifat dasar pemetaan proper, pemetaan kuosien proper serta dekomposisi ruang, pengantar ruang metrik proper dan Teorema Hopf-Rinow topologis, serta studi kasus aplikasi lintas bidang (analisis fungsional/C_0(X), teori ukuran Radon, dan manifold topologis). Teorema Tychonoff serta kompaktifikasi Stone-&Ccaron;ech menjadi milik Buku 13; teori separasi dan metrisasi lanjutan (Nagata-Smirnov, parakompak umum) menjadi milik Buku 15; serta teori analisis manifold dan partisi kesatuan mulus (C^&infin;) dibahas pada Geometri Diferensial.</p>
+<p><strong>Batas Cakupan:</strong> gagasan dan varian definisi kekompakan lokal (LCH vs. non-Hausdorff), hubungan kekompakan lokal dengan kompaktifikasi satu-titik Alexandroff dan ruang terbuka dalam ruang kompak Hausdorff, pewarisan serta stabilitas kekompakan lokal, kelokalan keterhubungan dan kekompakan lokal, ruang kompak lokal Hausdorff sebagai ruang Baire, ruang &sigma;-kompak dan hemikompak, sifat keterbilangan dan metrisabilitas pada ruang LCH, ruang k-kompak (compactly generated), topologi kompak-terbuka pada C(X, Y), fungsi berpenopang kompak dan lemma penyangga halus/Urysohn lokal, penyusutan penutup (shrinking lemma) dan kekompak-lokalan vs. parakompak, partisi kesatuan kontinu (termasuk konstruksi di bawah parakompak dan pada ruang LCH &sigma;-kompak), pemetaan tertutup dan pemetaan proper (dua definisi Bourbaki vs. invers himpunan kompak), karakterisasi dan sifat dasar pemetaan proper, pemetaan kuosien proper serta dekomposisi ruang, pengantar ruang metrik proper dan Teorema Hopf-Rinow topologis, serta studi kasus aplikasi lintas bidang (analisis fungsional/C_0(X), teori ukuran Radon, dan manifold topologis). Teorema Tychonoff serta kompaktifikasi Stone-&Ccaron;ech menjadi milik Buku 13; teori separasi lanjutan menjadi milik Buku 15-16, sedangkan sifat parakompak umum dan metrisasi (Nagata-Smirnov) menjadi milik Buku 18; serta teori analisis manifold dan partisi kesatuan mulus (C^&infin;) dibahas pada Geometri Diferensial.</p>
 <p><strong>Rujukan Primer:</strong> Munkres, J. R. (2000). <em>Topology</em> (Edisi ke-2). Upper Saddle River, NJ: Prentice Hall (Bab 3 &sect;29, Bab 4 &sect;36, Bab 5 &sect;41, Bab 7 &sect;46-48); Willard, S. (1970). <em>General Topology</em>. Reading, MA: Addison-Wesley (&sect;18, &sect;20, &sect;25, &sect;43); Engelking, R. (1989). <em>General Topology</em> (Edisi revisi). Berlin: Heldermann Verlag (&sect;3.3-3.4, &sect;3.7-3.8, &sect;5.1); Bourbaki, N. (1966). <em>General Topology</em>, Part 1 (Bab I &sect;10); Folland, G. B. (1999). <em>Real Analysis: Modern Techniques and Their Applications</em> (Edisi ke-2). New York: John Wiley &amp; Sons (Bab 4 &sect;4.5-4.7, Bab 7 &sect;7.1); Steen, L. A., &amp; Seebach, J. A. (1978). <em>Counterexamples in Topology</em> (Edisi ke-2). New York: Springer-Verlag (cetak ulang Dover, 1995).</p>
 
 <details>
@@ -129,7 +129,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Pada ℝ^d, bola terbuka rasional B_r(q) dengan q ∈ ℚ^d dan r ∈ ℚ_{>0} membentuk basis terhitung relatif kompak. Latihan: konstruksi barisan U_n serupa untuk ruang terbuka U = ℝ^2 \ {(0,0)}.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas metrisasi Nagata-Smirnov atau sifat parakompak abstrak (Topologi Buku 15).</p>
+  <p>Tidak membahas metrisasi Nagata-Smirnov atau sifat parakompak abstrak (Topologi Buku 18).</p>
   <h4>Keterkaitan</h4>
   <p>Menghubungkan Bab 1 dengan pembahasan ke-σ-kompakan di Bab 2 serta konstruksi partisi kesatuan di Bab 6-7.</p>
   <h4>Kesalahan umum</h4>
@@ -525,7 +525,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Periksa mengapa kondisi (3) menjamin di sekitar tiap titik x hanya ada berhingga suku tak nol sehingga jumlah ∑ φ_α(x) berupa jumlah berhingga lokal dan pasti kontinu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada ℝ dengan penutup U_n = (n - 1, n + 1) (n ∈ ℤ), fungsi tenda φ_n(x) = max(0, 1 - |x - n|) membentuk partisi kesatuan bertumpuan kompak! Latihan: cek nilai ∑_{n∈ℤ} φ_n(x) pada x = 2,3.</p>
+  <p>Pada ℝ dengan penutup U_n = (n - 1.1, n + 1.1) (n ∈ ℤ), fungsi tenda φ_n(x) = max(0, 1 - |x - n|) memiliki supp(φ_n) = [n - 1, n + 1] ⊆ U_n dan membentuk partisi kesatuan bertumpuan kompak! Latihan: cek nilai ∑_{n∈ℤ} φ_n(x) pada x = 2,3.</p>
   <h4>Batas Cakupan</h4>
   <p>Partisi kesatuan licin (C^∞) hanya disinggung sebagai catatan jembatan di Bab 17.</p>
   <h4>Keterkaitan</h4>
@@ -610,9 +610,9 @@
   <h4>Poin bahasan</h4>
   <p>Himpunan kompak K ⊆ ⋃_{i=1}^n U_i di ruang LCH ⇒ terdapat φ_1, ..., φ_n ∈ C_c(X, [0, 1]) dengan supp(φ_i) ⊆ U_i, ∑ φ_i ≤ 1 di X, dan ∑ φ_i = 1 di K.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk K ⊆ ⋃_{i=1}^n U_i di X LCH, pilih ψ_i ∈ C_c(X, [0, 1]) dengan ∑ ψ_i > 0 di K, lalu bentuk φ_i = ψ_i / (∑ ψ_j + g) dengan g ∈ C_c(X) bernilai 0 di K dan > 0 di mana ∑ ψ_j = 0 (Folland, 1999, Teorema 4.33).</p>
+  <p>Untuk K ⊆ ⋃_{i=1}^n U_i di X LCH, tutup K oleh terbuka relatif kompak V_i dengan cl(V_i) ⊆ U_i dan pilih ψ_i ∈ C_c(X, [0, 1]) dengan ψ_i = 1 pada cl(V_i) dan supp(ψ_i) ⊆ U_i (Folland, 1999, Teorema 4.33).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Konstruksi g atau pakai versi kompak pada V tertutup kompak memuat K: buat ψ_0 dengan ψ_0 = 1 di K dan supp(ψ_0) ⊆ ⋃ U_i, lalu definisikan φ_i = (1 - (1 - ψ_0)) ... atau pakai metode Folland: φ_i = ψ_i (1 - ψ_1)...(1 - ψ_{i-1}).</p>
+  <p>Terapkan metode produk Folland: φ_1 = ψ_1 dan φ_i = ψ_i ∏_{j=1}^{i-1} (1 - ψ_j) untuk i ≥ 2. Karena setiap x ∈ K berada di minimal satu V_k sehingga ψ_k(x) = 1, berlaku ∏_{i=1}^n (1 - ψ_i(x)) = 0 pada K.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Verifikasi bahwa metode produk ψ_1 + ψ_2(1-ψ_1) + ... + ψ_n ∏_{j<n}(1-ψ_j) = 1 - ∏_{i=1}^n (1 - ψ_i) selalu bernilai 1 di K dan ≥ 0 di semua X dengan supp(φ_i) ⊆ supp(ψ_i) ⊆ U_i! Latihan: cek rumus ini untuk n = 2.</p>
   <h4>Batas Cakupan</h4>
@@ -671,11 +671,11 @@
   <h4>Tujuan</h4>
   <p>Menghitung secara eksplisit rumus fungsi tenda periodik pada ℝ dan memeriksa seluruh empat aksioma partisi kesatuan.</p>
   <h4>Poin bahasan</h4>
-  <p>Penutup terbuka U_n = (n - 1, n + 1) (n ∈ ℤ) dan keluarga fungsi φ_n(x) = max(0, 1 - |x - n|).</p>
+  <p>Penutup terbuka U_n = (n - 1.1, n + 1.1) (n ∈ ℤ) dan keluarga fungsi φ_n(x) = max(0, 1 - |x - n|).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk x ∈ [k, k+1], hanya φ_k(x) = k + 1 - x dan φ_{k+1}(x) = x - k yang tak nol; jumlahnya tepat 1 (Folland, 1999, §4.5).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Buktikan setiap aksioma satu per satu: rentang [0, 1], tumpuan [n-1, n+1] ⊆ U_n? (hati-hati! [n-1, n+1] tidak termuat di (n-1, n+1)! Perbaiki dengan U_n = (n - 1.1, n + 1.1)!).</p>
+  <p>Buktikan setiap aksioma satu per satu: rentang φ_n(x) ∈ [0, 1], inklusi tumpuan ketat supp(φ_n) = [n - 1, n + 1] ⊆ U_n = (n - 1.1, n + 1.1), sifat lokal berhingga, serta jumlah total 1.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Verifikasi pada x = 3.25: φ_3(3.25) = 0.75, φ_4(3.25) = 0.25, semua φ_n lain bernilai 0, jumlah = 1.00. Latihan: tuliskan himpunan terbuka W sekitar x = 3 yang hanya memotong berhingga tumpuan.</p>
   <h4>Batas Cakupan</h4>
@@ -698,9 +698,9 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Verifikasi bahwa setiap x memiliki lingkungan terbuka W yang hanya memotong berhingga V_β, sehingga penyebut ∑_β f_β(x) adalah jumlah berhingga fungsi kontinu yang bernilai positif tegas di x.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada ℝ dengan penutup terbuka U_n = (n-1, n+1) untuk n ∈ ℤ, konstruksi jarak memberikan fungsi segitiga tenda φ_n(x) = max(0, 1 - |x - n|). Latihan: verifikasi ∑_n φ_n(x) = 1 untuk seluruh x ∈ ℝ.</p>
+  <p>Pada ℝ dengan penutup terbuka U_n = (n - 1.5, n + 1.5) dan penyusutan V_n = (n - 1, n + 1) sehingga cl(V_n) ⊆ U_n, konstruksi jarak f_n(x) = d(x, ℝ \ V_n) menghasilkan fungsi tenda f_n(x) = max(0, 1 - |x - n|) dengan supp(φ_n) = [n - 1, n + 1] ⊆ U_n. Latihan: verifikasi ∑_n φ_n(x) = 1 untuk seluruh x ∈ ℝ.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas Teorema Stone secara umum maupun metrisasi penuh ruang parakompak (Topologi Buku 15).</p>
+  <p>Tidak membahas Teorema Stone secara umum maupun metrisasi penuh ruang parakompak (Topologi Buku 18).</p>
   <h4>Keterkaitan</h4>
   <p>Menjadi jembatan antara konstruksi partisi kesatuan di LCH σ-kompak (Bab 6-7) dan kasus ruang metrik non-kompak lokal.</p>
   <h4>Kesalahan umum</h4>
@@ -1206,7 +1206,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Verifikasi tiap panah satu per satu dan lampirkan tepat satu contoh tandingan bagi panah kebalikannya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh tandingan σ-kompak ⇏ LCH adalah ℚ; contoh tandingan LCH ⇏ σ-kompak adalah ℝ_diskret atau [0, ω_1). Latihan: berikan contoh tandingan LCH + σ-kompak ⇏ kedua-terhitung (coba ℕ* vs ℝ_diskret*?).</p>
+  <p>Contoh tandingan σ-kompak ⇏ LCH adalah ℚ; contoh tandingan LCH ⇏ σ-kompak adalah ℝ_diskret atau [0, ω_1). Latihan: verifikasi bahwa kompaktifikasi satu-titik (ℝ_diskret)* adalah contoh tandingan LCH + σ-kompak ⇏ kedua-terhitung karena kompak (sehingga LCH dan σ-kompak) tetapi memuat subruang diskret tak terhitung.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak memasukkan sifat parakompak (milik Buku 18).</p>
   <h4>Keterkaitan</h4>
@@ -1509,13 +1509,13 @@
   <h4>Tujuan</h4>
   <p>Menguji sifat aljabar komposisi g ∘ f untuk dua peta kontinu f: X → Y dan g: Y → Z antar ruang LCH.</p>
   <h4>Poin bahasan</h4>
-  <p>Tiga soal: (1) jika g ∘ f proper dan g injektif kontinu, apakah f proper? (2) jika g ∘ f proper dan f surjektif kontinu, apakah g proper? (3) berikan contoh g ∘ f proper tapi f dan g masing-masing tidak proper.</p>
+  <p>Tiga soal: (1) jika g ∘ f proper dan g injektif kontinu, apakah f proper? (2) jika g ∘ f proper dan f surjektif kontinu, apakah g proper? (3) berikan contoh g ∘ f proper dengan g tidak proper, serta jelaskan mengapa pada ruang Hausdorff peta f tidak mungkin gagal proper jika g ∘ f proper.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Analisis memakai identitas f^{-1}(K) ⊆ (g ∘ f)^{-1}(g(K)) dan g^{-1}(K) = f((g ∘ f)^{-1}(K)) (Engelking, 1989, §3.7).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk (1), perhatikan bahwa f^{-1}(K) adalah subhimpunan tertutup dari (g ∘ f)^{-1}(g(K)) yang kompak! Untuk (2), gunakan f((g ∘ f)^{-1}(K)) = g^{-1}(K) yang kompak.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh (3): f: ℝ → {0} (tidak proper karena serat ℝ) diikuti g: {0} → ℝ... bukan, coba f: {0} → ℝ (proper), atau f: ℝ → ℝ^2... gunakan f: ℝ → ℝ^2, f(x) = (x, 0) dan g: ℝ^2 → ℝ, g(x, y) = x (g tak proper!). Latihan: buktikan soal (1) dan (2) secara penuh.</p>
+  <p>Contoh (3): f: ℝ → ℝ^2 dengan f(x) = (x, 0) (proper, karena inklusi tertutup) dan g: ℝ^2 → ℝ dengan g(x, y) = x (tidak proper, karena g^{-1}({0}) = {0} × ℝ tak kompak), sedangkan g ∘ f = id_ℝ proper. Pada ruang Hausdorff, f^{-1}(K) tertutup di dalam himpunan kompak (g ∘ f)^{-1}(g(K)), sehingga f otomatis wajib proper. Latihan: buktikan soal (1) dan (2) secara penuh.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak memperluas ke kategori topologi lanjut.</p>
   <h4>Keterkaitan</h4>
@@ -1929,7 +1929,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Buktikan f(M) sekaligus terbuka (dari lokal homeomorfisme) dan tertutup (dari proper, Bab 9.C) di ruang terhubung N, sehingga f(M) = N.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Terapkan pada peta f(z) = z^n dari S^1 ke S^1: karena S^1 kompak Hausdorff, f otomatis proper, lokal homeomorfisme, dan berderajat n! Latihan: mengapa f(x) = e^x dari ℝ ke ℝ^+ bukan peta penutup? (ia homeomorfisme, jadi berderajat 1 - cek apakah proper!).</p>
+  <p>Terapkan pada peta f(z) = z^n dari S^1 ke S^1: karena S^1 kompak Hausdorff, f otomatis proper, lokal homeomorfisme, dan berderajat n! Latihan: bandingkan f_1: ℝ → ℝ^+ dengan f_1(x) = e^x (homeomorfisme, sehingga peta penutup berderajat 1 dan proper karena f_1^{-1}([a, b]) = [ln a, ln b] kompak) dengan f_2: ℝ → ℝ, f_2(x) = e^x (bukan surjektif, bukan peta penutup, dan tidak proper karena f_2^{-1}([0, 1]) = (-∞, 0] tak kompak).</p>
   <h4>Batas Cakupan</h4>
   <p>Teori derajat Brouwer/homologi dibahas pada Topologi Aljabar.</p>
   <h4>Keterkaitan</h4>
@@ -2018,7 +2018,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Latihan sintesis mandiri: tanpa membuka kembali catatan, jelaskan dalam satu paragraf bagaimana kekompakan lokal membantu membuktikan keberadaan partisi kesatuan dan bagaimana partisi kesatuan membantu membangun peta proper.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Tutup latihan dengan satu contoh ruang tunggal yang menyatukan semuanya: ℝ^2 \ {0} (LCH, kedua-terhitung, exhaustion kompak K_n = {1/n ≤ ||x|| ≤ n}, partisi kesatuan terhitung, dan peta proper z ↦ z + 1/z? Cek di z -> 0 dan z -> ∞!).</p>
+  <p>Tutup latihan dengan satu contoh ruang tunggal yang menyatukan semuanya: ℝ^2 \ {0} (LCH, kedua-terhitung, exhaustion kompak K_n = {1/n ≤ ||x|| ≤ n}, partisi kesatuan terhitung, dan peta proper z ↦ z + 1/z dari ℂ \ {0} ke ℂ, karena |z + 1/z| → ∞ baik saat z → 0 maupun saat |z| → ∞).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak memasukkan materi baru di luar Buku 14.</p>
   <h4>Keterkaitan</h4>
