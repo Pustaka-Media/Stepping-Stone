@@ -1,2013 +1,1109 @@
 <h1>Topologi Diskrit, Kolom, dan Topologi Urutan</h1>
 
-<h2>Daftar Bab Buku 07</h2>
+<p><strong>Identitas Buku:</strong> Bidang 01. Matematika — Cabang 13. Topologi — Kelompok 02. Ruang Topologi dan Konstruksi — Blueprint Buku 07 (18 bab, 91 subbab).</p>
 
-<p><strong>Batas Cakupan:</strong> tiga keluarga topologi baku — diskrit, kolom (particular-point beserta pembanding excluded-point dan kofinit), dan topologi pada ruang-urutan — beserta sifat keterbukaan, separasi, kekompakan, keterhubungan, dan konvergensinya; teori relasi serta urutan parsial menjadi milik cabang Logika Matematika Buku 26–28, definisi umum topologi/basis/subbasis menjadi milik Buku 06, dan konstruksi subruang, produk, serta kuosien menjadi milik Buku 08.</p>
+<p><strong>Batas Cakupan:</strong> tiga keluarga topologi baku — diskrit, kolom (titik tertentu / <em>particular point topology</em>), dan topologi urutan — beserta basis, sifat keterbukaan, pemisahan, keterhubungan, kekompakan, dan titik terisolasi; teori relasi serta urutan parsial menjadi milik cabang Logika Matematika Buku 26–28, dan konstruksi subruang, produk, serta kuotient menjadi milik Buku 08.</p>
 
-<p><strong>Daftar Pustaka Utama:</strong></p>
+<p><strong>Catatan Istilah:</strong> Dalam seri ini, <em>topologi kolom</em> merujuk pada <em>particular point topology</em> (topologi inklusi titik), yaitu τ<sub>p</sub> = {∅} ∪ {U ⊆ X : p ∈ U} untuk titik khusus p ∈ X.</p>
+
+<h2>Daftar Pustaka Utama</h2>
 <ul>
-<li>Munkres, J. R. (2000). <em>Topology</em> (2nd ed.). Prentice Hall / Pearson. ISBN 978-0-13-181629-9. https://eu.pearson.com/products/9781292036786</li>
-<li>Sutherland, W. A. (2009). <em>Introduction to Metric and Topological Spaces</em> (2nd ed.). Oxford University Press. ISBN 978-0-19-956308-1. https://global.oup.com/academic/product/introduction-to-metric-and-topological-spaces-9780199563081</li>
-<li>Willard, S. (2004). <em>General Topology</em> (reprint of 1970 ed.). Dover Publications. ISBN 978-0-486-43479-7. https://store.doverpublications.com/products/9780486434797</li>
+<li>Armstrong, M. A. (1983). <em>Basic Topology</em>. Springer.</li>
+<li>Munkres, J. R. (2000). <em>Topology</em> (Ed. 2). Prentice Hall.</li>
+<li>Steen, L. A., &amp; Seebach, J. A. (1995). <em>Counterexamples in Topology</em>. Dover Publications.</li>
+<li>Sutherland, W. A. (2009). <em>Introduction to Metric and Topological Spaces</em> (Ed. 2). Oxford University Press.</li>
+<li>Willard, S. (2004). <em>General Topology</em>. Dover Publications.</li>
 </ul>
+
+<h2>Daftar Bab Buku 07</h2>
 
 <details>
 <summary><h2>Bab 1: Gagasan topologi baku</h2></summary>
-<p><strong>Catatan:</strong> Memperkenalkan alasan mengapa tiga keluarga topologi baku — diskrit, indiskrit/kolom (particular-point & kofinit), dan topologi urutan — selalu menjadi alat ukur utama dalam teori topologi.</p>
-  <details>
-  <summary><h3>A. Contoh yang selalu dipakai sebagai pembanding</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas contoh yang selalu dipakai sebagai pembanding secara presisi dan operasional sesuai ruang lingkup Bab 1: Gagasan topologi baku.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menjelaskan peran topologi baku sebagai 'titik nol dan titik ekstrem' saat menguji klaim atau teorema baru.</p>
-  <h4>Poin bahasan</h4>
-  <p>Ruang ekstrem sebagai uji cepat; Tiga keluarga utama: diskrit, kolom/kofinit, urutan; Posisi pembanding terhadap R baku.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Setiap dugaan sifat topologis lazimnya diuji terlebih dahulu pada ruang diskrit, indiskrit, kofinit, particular-point, dan ruang terurut sebelum dibuktikan secara umum (Munkres, 2000, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Ambil satu pernyataan topologis (misal 'setiap barisan konvergen memiliki limit tunggal'). 2. Uji pada ekstrem paling halus (diskrit). 3. Uji pada ekstrem paling kasar (indiskrit) dan kolom/kofinit.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pernyataan 'setiap himpunan hingga bersifat tertutup' benar di R baku dan diskrit, tetapi gagal di indiskrit (di {a, b}, {a} tidak tertutup) maupun particular-point (di τ_p, {p} terbuka bukan tertutup!). Latihan: uji apakah {a} tertutup pada topologi kofinit di N.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Konsep ruang metrik dan aksioma umum topologi merujuk ke Buku 05 dan Buku 06.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan peta jalan Buku 06 menuju contoh baku khusus pada Buku 07 (Sutherland, 2009, Bab 7).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira contoh baku hanya hiasan akademik tanpa daya uji terhadap teorema.</p>
-  </details>
-  <details>
-  <summary><h3>B. Mengapa satu himpunan X bisa memikul banyak sifat bertentangan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas mengapa satu himpunan x bisa memikul banyak sifat bertentangan secara presisi dan operasional sesuai ruang lingkup Bab 1: Gagasan topologi baku.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menunjukkan bagaimana mengganti topologi pada himpunan X yang sama membalik kekompakan, keterhubungan, dan ketunggalan limit.</p>
-  <h4>Poin bahasan</h4>
-  <p>X tetap sama (misal R atau N); Sifat berubah drastis saat τ diganti; Peran contoh ekstrem.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Sifat topologis melekat pada pasangan (X, τ), bukan semata-mata pada himpunan dasar X (Willard, 2004, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tetapkan satu himpunan tak hingga X = R. 2. Bandingkan status kompak, terhubung, dan Hausdorff pada τ_ind, τ_cf, τ_p, τ_R, dan τ_disc.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Himpunan R bersifat kompak sekaligus terhubung pada τ_ind, tidak terhubung dan tidak kompak pada τ_disc, terhubung tetapi tidak Hausdorff pada τ_cf, dan terhubung-lintasan namun tidak Hausdorff pada τ_p. Latihan: sebutkan satu sifat yang tetap berlaku pada kelima topologi tersebut (petunjuk: kardinalitas X).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Teorema kekompakan dan keterhubungan penuh tidak dibuktikan ulang di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan perbandingan kehalusan Buku 06 Bab 4 ke studi perilaku Buku 07 (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menulis 'R itu terhubung' tanpa menyadari asumsi topologi baku yang tersembunyi.</p>
-  </details>
-  <details>
-  <summary><h3>C. Dua ekstrem kisi topologi: paling halus vs paling kasar</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas dua ekstrem kisi topologi: paling halus vs paling kasar secara presisi dan operasional sesuai ruang lingkup Bab 1: Gagasan topologi baku.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memposisikan τ_ind dan τ_disc sebagai batas bawah dan batas atas universal dari seluruh topologi pada X.</p>
-  <h4>Poin bahasan</h4>
-  <p>τ_ind = {∅, X} (paling kasar); τ_disc = P(X) (paling halus); Seluruh topologi lain berada di antara keduanya.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk sebarang topologi τ pada X berlaku τ_ind ⊆ τ ⊆ τ_disc (Munkres, 2000, Bab 2, §12).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Periksa inklusi kiri τ_ind ⊆ τ (langsung dari aksioma O1). 2. Periksa inklusi kanan τ ⊆ P(X) = τ_disc.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada R, posisi topologi kolom τ_p, kofinit τ_cf, dan urutan baku τ_R semuanya berada ketat di antara τ_ind dan τ_disc. Latihan: urutkan τ_ind, τ_cf, τ_R, dan τ_disc dari paling kasar ke paling halus.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Detail lengkap masing-masing ekstrem dibahas pada Bab 2 dan Bab 3.</p>
-  <h4>Keterkaitan</h4>
-  <p>Fondasi pembanding untuk Bab 10 dan Bab 11 (Willard, 2004, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira τ_p dan τ_cf berada di luar rentang [τ_ind, τ_disc].</p>
-  </details>
-  <details>
-  <summary><h3>D. Peran topologi kolom dalam literatur pembanding</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas peran topologi kolom dalam literatur pembanding secara presisi dan operasional sesuai ruang lingkup Bab 1: Gagasan topologi baku.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menjelaskan konvensi istilah 'topologi kolom' (particular point topology τ_p) yang disandingkan dengan topologi kofinit τ_cf dalam buku ini.</p>
-  <h4>Poin bahasan</h4>
-  <p>Particular point topology: τ_p = {∅} ∪ {U ⊆ X : p ∈ U}; Topologi titik dikecualikan (excluded point) sebagai dual; Perbandingan dengan kofinit τ_cf.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Topologi kolom (particular point topology) pada X dengan titik khusus p ∈ X didefinisikan sebagai τ_p = {∅} ∪ {U ⊆ X : p ∈ U} (Willard, 2004, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tetapkan satu titik istimewa p ∈ X. 2. Masukkan ∅ ke τ_p. 3. Masukkan seluruh subset U ⊆ X yang mengandung p. 4. Verifikasi ketiga aksioma topologi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada X = {1, 2, 3} dengan p = 1, diperoleh τ₁ = {∅, {1}, {1, 2}, {1, 3}, {1, 2, 3}} — tepat 5 anggota terbuka (1 + 2²). Latihan: tuliskan seluruh anggota τ_p pada X = {1, 2, 3} bila p = 3.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Dalam beberapa teks Bahasa Inggris juga dikenal 'included point topology'; keduanya merujuk struktur yang sama.</p>
-  <h4>Keterkaitan</h4>
-  <p>Diuraikan tuntas pada Bab 4 dan Bab 5 (Sutherland, 2009, Bab 7).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menukar syarat 'p ∈ U' dengan 'p ∉ U' (itu adalah excluded point topology, bukan particular point!).</p>
-  </details>
-  <details>
-  <summary><h3>E. Peta jalan 18 bab Buku 07</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas peta jalan 18 bab buku 07 secara presisi dan operasional sesuai ruang lingkup Bab 1: Gagasan topologi baku.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menyajikan urutan kerja dari diskrit/tak diskrit, kolom/kofinit, garis bilangan dan topologi urutan, hingga tabel sifat serta studi kasus hingga.</p>
-  <h4>Poin bahasan</h4>
-  <p>Bab 2–3: diskrit & tak diskrit; Bab 4–5: topologi kolom & sifatnya; Bab 6–9: garis bilangan & topologi urutan; Bab 10–18: sintesis, latihan, kasus.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Buku 07 menuntaskan seluruh contoh standar topologi sebelum Buku 08 beralih ke operasi pembentuk ruang baru (subruang, produk, kuosien) (Munkres, 2000, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Pelajari definisi dan sifat tiga keluarga utama (Bab 2–9). 2. Bandingkan secara berdampingan (Bab 10–11). 3. Uji pemahaman pada kesalahan umum, latihan, dan studi kasus (Bab 12–18).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada akhir buku, pembaca dapat langsung menjelaskan mengapa topologi urutan pada himpunan hingga n elemen selalu runtuh menjadi topologi diskrit! Latihan: tulis dugaan awal Anda sebelum membaca Bab 18.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Konstruksi subruang, produk, dan kuosien tetap milik Buku 08.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjaga kesinambungan bersih dari Buku 06 menuju Buku 08 (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Melewatkan perbandingan sifat khusus di Bab 10–11 dan langsung menghafal definisi terpisah.</p>
-  </details>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan tiga keluarga topologi baku — diskrit, tak diskrit/kolom, dan topologi urutan — sebagai ruang uji utama dalam topologi umum.</p>
+<h3>A. Contoh yang selalu dipakai sebagai pembanding</h3>
+<p><strong>Catatan:</strong> Unit 1.1 — A. Contoh yang selalu dipakai sebagai pembanding.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menempatkan topologi diskrit, tak diskrit, kolom (titik tertentu), dan urutan sebagai alat uji cepat bagi setiap definisi baru.</p>
+<h4>Poin bahasan</h4><p>Peran contoh ekstrem τ_d dan τ_i; peran topologi titik tertentu τ_p; peran topologi urutan ℝ.</p>
+<h4>Definisi &amp; notasi</h4><p>Keluarga ruang baku dipakai untuk menguji apakah suatu sifat topologi benar secara umum atau hanya kebetulan berlaku pada ℝ (Steen dan Seebach, 1995, Bagian I).</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk setiap definisi sifat baru P, uji berturut-turut pada (X, τ_i), (X, τ_d), (X, τ_p), dan (ℝ, τ_urutan) guna melihat batas keberlakuan P.</p>
+<h4>Contoh &amp; latihan</h4><p>Misalkan sifat P adalah &#x27;setiap singleton tertutup&#x27;: lulus di τ_d dan ℝ_urutan, gagal di τ_i (|X| ≥ 2) dan gagal di τ_p untuk titik p sendiri. Latihan: Uji sifat &#x27;setiap himpunan tak kosong memuat titik dalam tak kosong&#x27; pada keempat keluarga tersebut.</p>
+<h4>Batas Cakupan</h4><p>Hanya membahas tiga keluarga baku; teori relasi dan urutan parsial mendalam berada di Logika Matematika Buku 26–28.</p>
+<h4>Keterkaitan</h4><p>Melanjutkan konstruksi abstrak ruang topologi dari Buku 06.</p>
+<h4>Kesalahan umum</h4><p>Menguji klaim topologi hanya pada ℝ lalu menganggapnya berlaku di semua ruang topologi.</p>
+<h3>B. Mengenal istilah topologi kolom (titik tertentu)</h3>
+<p><strong>Catatan:</strong> Unit 1.2 — B. Mengenal istilah topologi kolom (titik tertentu).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyelaraskan istilah &#x27;topologi kolom&#x27; dalam seri ini dengan istilah baku particular point topology.</p>
+<h4>Poin bahasan</h4><p>Definisi τ_p = {∅} ∪ {U ⊆ X : p ∈ U}; kesamaan dengan inklusi titik; perbedaan terhadap topologi kofinit.</p>
+<h4>Definisi &amp; notasi</h4><p>Pada himpunan X dengan titik khusus p ∈ X, topologi titik tertentu didefinisikan sebagai τ_p = {∅} ∪ {U ⊆ X : p ∈ U} (Steen dan Seebach, 1995, Bagian II, Contoh 8–10).</p>
+<h4>Rumus &amp; prosedur</h4><p>Tetapkan satu titik pusat p ∈ X, masukkan ∅, lalu masukkan seluruh subhimpunan X yang memuat p sebagai anggota τ_p.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada X = {a, b, c} dengan p = a: τ_a = {∅, {a}, {a, b}, {a, c}, X}, sehingga |τ_a| = 5 = 1 + 2². Latihan: Tuliskan seluruh anggota τ_p untuk X = {1, 2, 3, 4} dengan p = 1 dan verifikasi |τ_p| = 9.</p>
+<h4>Batas Cakupan</h4><p>Fokus pada definisi dasar dan perbedaan istilah; belum membahas titik tertutup ekstrem di Bab 5.</p>
+<h4>Keterkaitan</h4><p>Menjadi rujukan definisi utama bagi Bab 4 dan Bab 5.</p>
+<h4>Kesalahan umum</h4><p>Mengira &#x27;topologi kolom&#x27; berarti kisi matriks atau himpunan terbatas pada kolom tabel.</p>
+<h3>C. Meninjau urutan linear sebagai sumber selang terbuka</h3>
+<p><strong>Catatan:</strong> Unit 1.3 — C. Meninjau urutan linear sebagai sumber selang terbuka.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghubungkan relasi urutan total (kurang dari) pada suatu himpunan dengan gagasan selang terbuka sebagai pembangkit topologi.</p>
+<h4>Poin bahasan</h4><p>Syarat urutan total (trikotomi, transitif, irrefleksif); selang terbuka (a, b); ekstensi garis bilangan ke himpunan terurut lain.</p>
+<h4>Definisi &amp; notasi</h4><p>Urutan total ketat pada X memungkinkan pendefinisian selang terbuka (a, b) = {x ∈ X : a lebih awal dari x lebih awal dari b} sebagai pembangun basis (Munkres, 2000, Bab 2, §14).</p>
+<h4>Rumus &amp; prosedur</h4><p>Verifikasi tiga syarat urutan total ketat pada pasangan elemen, lalu definisikan keluarga selang terbuka di antara pasangan a, b ∈ X.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada X = {1, 2, 3, 4} dengan urutan biasa, selang (1, 4) = {2, 3} dan (1, 2) = ∅. Latihan: Daftarkan seluruh selang terbuka tak kosong pada X = {1, 2, 3, 4, 5}.</p>
+<h4>Batas Cakupan</h4><p>Tidak membahas aksioma Zorn atau teori himpunan terurut baik (ada di Buku 26–28).</p>
+<h4>Keterkaitan</h4><p>Mengantar konstruksi basis urutan lengkap di Bab 7 dan Bab 8.</p>
+<h4>Kesalahan umum</h4><p>Mencoba membentuk topologi urutan dari urutan parsial yang tidak memenuhi hukum trikotomi.</p>
+<h3>D. Membandingkan ketajaman atau kehalusan antar topologi</h3>
+<p><strong>Catatan:</strong> Unit 1.4 — D. Membandingkan ketajaman atau kehalusan antar topologi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyusun urutan inklusi τ_i ⊆ τ_p ⊆ τ_d pada himpunan X yang sama untuk membaca seberapa banyak himpunan terbuka yang tersedia.</p>
+<h4>Poin bahasan</h4><p>Definisi lebih halus (finer) dan lebih kasar (coarser); ekstrem paling kasar τ_i dan paling halus τ_d.</p>
+<h4>Definisi &amp; notasi</h4><p>Topologi τ₂ disebut lebih halus dari τ₁ bila τ₁ ⊆ τ₂; untuk setiap himpunan X berlaku τ_i ⊆ τ ⊆ τ_d (Munkres, 2000, Bab 2, §12).</p>
+<h4>Rumus &amp; prosedur</h4><p>Uji inklusi dua arah τ₁ ⊆ τ₂ dan τ₂ ⊆ τ₁ dengan memeriksa apakah ada satu himpunan saksi U ∈ τ₁ \ τ₂ atau V ∈ τ₂ \ τ₁.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada X = {a, b, c}, τ_i = {∅, X} ⊂ τ_a = {∅, {a}, {a, b}, {a, c}, X} ⊂ τ_d = P(X), sedangkan τ_a dan τ_b tak dapat dibandingkan karena {a} ∉ τ_b dan {b} ∉ τ_a. Latihan: Cek keterbandingan antara τ_urutan dan τ_d pada ℝ.</p>
+<h4>Batas Cakupan</h4><p>Fokus pada inklusi himpunan terbuka; belum membahas kekompakan atau keterhubungan.</p>
+<h4>Keterkaitan</h4><p>Digunakan kembali dalam perbandingan tiga keluarga pada Bab 10.</p>
+<h4>Kesalahan umum</h4><p>Menyimpulkan semua pasangan topologi pada X pasti dapat dibandingkan satu sama lain.</p>
+<h3>E. Latihan mengenali keluarga dari satu contoh terbuka</h3>
+<p><strong>Catatan:</strong> Unit 1.5 — E. Latihan mengenali keluarga dari satu contoh terbuka.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengidentifikasi keluarga topologi yang mungkin atau mustahil berdasarkan informasi satu himpunan terbuka atau tertutup yang diberikan.</p>
+<h4>Poin bahasan</h4><p>Eliminasi kandidat memakai satu saksi terbuka; membaca konsekuensi keterbukaan singleton.</p>
+<h4>Definisi &amp; notasi</h4><p>Jika suatu singleton {x} tidak terbuka, maka ruang bukan topologi diskrit; jika ada U tak trivial terbuka, ruang bukan tak diskrit (Sutherland, 2009, Bab 3).</p>
+<h4>Rumus &amp; prosedur</h4><p>Cocokkan himpunan saksi U yang diketahui terhadap ciri wajib masing-masing keluarga: semua terbuka (diskrit), hanya ∅ dan X (tak diskrit), semua memuat p (kolom), atau selang (urutan).</p>
+<h4>Contoh &amp; latihan</h4><p>Diketahui {b} terbuka pada X = {a, b, c} dan {b} bukan titik khusus yang ditentukan: hal ini langsung menggugurkan τ_i serta τ_a (karena a ∉ {b}). Latihan: Tentukan keluarga mana dari {τ_d, τ_i, τ_a} yang masih mungkin jika {a, b} terbuka namun {a} tidak terbuka.</p>
+<h4>Batas Cakupan</h4><p>Latihan klasifikasi kualitatif tingkat pengantar.</p>
+<h4>Keterkaitan</h4><p>Menyiapkan latihan terstruktur di Bab 13 dan Bab 14.</p>
+<h4>Kesalahan umum</h4><p>Memastikan sebuah ruang adalah diskrit hanya karena satu singleton kebetulan terbuka.</p>
+<h3>F. Menyiapkan peta perbandingan ke Buku 08</h3>
+<p><strong>Catatan:</strong> Unit 1.6 — F. Menyiapkan peta perbandingan ke Buku 08.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengetahui batas peran Buku 07 sebelum beralih ke konstruksi subruang, produk, dan kuotient pada Buku 08.</p>
+<h4>Poin bahasan</h4><p>Tiga keluarga baku sebagai bahan mentah; jembatan ke topologi subruang; catatan cakupan.</p>
+<h4>Definisi &amp; notasi</h4><p>Topologi baku seperti ℝ dan diskrit menjadi blok pembangun utama saat membentuk ruang produk X × Y dan subruang A ⊆ X (Armstrong, 1983, Bab 3).</p>
+<h4>Rumus &amp; prosedur</h4><p>Catat pasangan (X, τ) yang akan diwariskan ke Buku 08 beserta satu ciri pembeda utamanya (keterbukaan titik, pemisahan, atau basis selang).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh jembatan: produk dua garis ℝ_urutan × ℝ_urutan menghasilkan bidang Euclidean ℝ²; sedangkan subruang {0} ∪ {1/n : n ≥ 1} memperlihatkan titik terisolasi. Latihan: Sebutkan apakah ruang τ_d × τ_d menghasilkan topologi diskrit pada X × Y.</p>
+<h4>Batas Cakupan</h4><p>Hanya memberi orientasi lintas buku; pembuktian ruang produk dan kuotient berada di Buku 08.</p>
+<h4>Keterkaitan</h4><p>Penutup Bab 1 yang menautkan alur Buku 06 → 07 → 08.</p>
+<h4>Kesalahan umum</h4><p>Mempelajari detail topologi produk dan kuotient secara penuh sebelum menuntaskan tiga keluarga dasar.</p>
 </details>
 
 <details>
 <summary><h2>Bab 2: Topologi diskrit</h2></summary>
-<p><strong>Catatan:</strong> Mengupas tuntas topologi diskrit τ_disc = P(X): basis titik tunggal, status metrizabel, kekontinuan fungsi, sifat separasi, dan kekompakan.</p>
-  <details>
-  <summary><h3>A. Definisi dan basis titik tunggal topologi diskrit</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas definisi dan basis titik tunggal topologi diskrit secara presisi dan operasional sesuai ruang lingkup Bab 2: Topologi diskrit.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membuktikan bahwa P(X) memenuhi aksioma topologi dan memiliki koleksi titik tunggal {{x} : x ∈ X} sebagai basis minimal unik.</p>
-  <h4>Poin bahasan</h4>
-  <p>τ_disc = P(X); Basis minimal B = {{x} : x ∈ X}; Setiap subset bersifat klopen.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada topologi diskrit (X, P(X)), setiap himpunan bagian A ⊆ X adalah terbuka sekaligus tertutup (klopen), dan untuk X hingga |τ_disc| = 2^|X| (Munkres, 2000, Bab 2, §12).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Verifikasi ∅, X ∈ P(X). 2. Gabungan dan irisan sebarang subset X tetap subset X. 3. Nyatakan setiap A ⊆ X sebagai ⋃_{x ∈ A} {x}.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada X = {a, b, c, d}, terdapat 2⁴ = 16 himpunan terbuka, seluruhnya klopen, dengan basis minimal {{a}, {b}, {c}, {d}}. Latihan: berapa banyak himpunan terbuka pada topologi diskrit di himpunan 10 elemen?</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembuktian metrik diskrit penuh merujuk ke Buku 01–05.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi tolok ukur atas bagi semua perbandingan kehalusan di Bab 10 (Sutherland, 2009, Bab 7).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira topologi diskrit hanya dapat didefinisikan pada himpunan hingga.</p>
-  </details>
-  <details>
-  <summary><h3>B. Asal metrik dan sifat metrizabilitas ruang diskrit</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas asal metrik dan sifat metrizabilitas ruang diskrit secara presisi dan operasional sesuai ruang lingkup Bab 2: Topologi diskrit.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menghubungkan τ_disc dengan metrik diskrit d(x, y) = 0 (x = y), 1 (x ≠ y) beserta perilaku bola terbuka berjari-jari ≤ 1.</p>
-  <h4>Poin bahasan</h4>
-  <p>Metrik diskrit d_disc(x, y); Bola terbuka B(x, 1/2) = {x}; Semua ruang diskrit bersifat metrizabel & Hausdorff.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Setiap ruang diskrit (X, P(X)) bersifat metrizabel dengan metrik d_disc(x, y) = 1 − δ_{xy}, sekaligus lengkap (complete) terhadap metrik tersebut (Sutherland, 2009, Bab 7).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Untuk setiap x ∈ X, ambil r = 1/2. 2. Periksa B_d(x, 1/2) = {x} ∈ τ(d). 3. Simpulkan P(X) = τ(d_disc).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada Z dengan d_disc, setiap barisan Cauchy wajib akhirnya konstan (karena untuk ε = 1/2, d(x_m, x_n) &lt; 1/2 memaksa x_m = x_n!). Maka Z diskrit selalu lengkap. Latihan: apakah bola terbuka B(x, 1) pada d_disc juga sama dengan {x}?</p>
-  <h4>Batas Cakupan</h4>
-  <p>Analisis ruang metrik lengkap umum tetap milik Buku 03–04.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjelaskan mengapa seluruh titik di ruang diskrit bersifat terisolasi (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira bola terbuka B(x, 2) pada d_disc sama dengan {x} (salah: B(x, 2) = X!).</p>
-  </details>
-  <details>
-  <summary><h3>C. Kekontinuan fungsi dari dan menuju ruang diskrit</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas kekontinuan fungsi dari dan menuju ruang diskrit secara presisi dan operasional sesuai ruang lingkup Bab 2: Topologi diskrit.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membuktikan asimetri tajam antara ruang diskrit sebagai domain versus sebagai kodomain.</p>
-  <h4>Poin bahasan</h4>
-  <p>f : X_disc → Y selalu kontinu; g : X → Y_disc kontinu ⇔ semua serat g⁻¹({y}) terbuka di X; Contoh g : R_baku → {0, 1}_disc.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Setiap fungsi f : (X, τ_disc) → (Y, τ_Y) kontinu tanpa syarat, sedangkan g : (X, τ_X) → (Y, τ_disc) kontinu tepat bila g konstan pada setiap komponen terhubung X (Munkres, 2000, Bab 2, §18).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Untuk domain diskrit: f⁻¹(V) ⊆ X ⇒ f⁻¹(V) ∈ P(X). 2. Untuk kodomain diskrit: uji apakah setiap prapeta titik tunggal g⁻¹({y}) terbuka di X.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Fungsi indikator g(x) = 1 (x ≥ 0), 0 (x &lt; 0) dari R baku ke {0, 1}_disc tidak kontinu karena g⁻¹({1}) = [0, ∞) tidak terbuka di R baku. Latihan: beri contoh fungsi g : R_baku → R_disc yang kontinu.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Jawab latihan: hanya fungsi konstan!</p>
-  <h4>Keterkaitan</h4>
-  <p>Diterapkan kembali pada latihan diskrit Bab 13 (Willard, 2004, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap fungsi dari R baku ke ruang diskrit bisa 'loncat' asalkan nilainya diskrit.</p>
-  </details>
-  <details>
-  <summary><h3>D. Barisan konvergen, kekompakan, dan keterhubungan ruang diskrit</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas barisan konvergen, kekompakan, dan keterhubungan ruang diskrit secara presisi dan operasional sesuai ruang lingkup Bab 2: Topologi diskrit.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menelaah perilaku analitik ruang diskrit pada X hingga vs X tak hingga.</p>
-  <h4>Poin bahasan</h4>
-  <p>Barisan konvergen ⇔ akhirnya konstan; Kompak ⇔ X hingga; Terhubung ⇔ |X| ≤ 1.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ruang diskrit (X, P(X)) kompak tepat bila X hingga, dan terhubung tepat bila |X| ≤ 1 (Munkres, 2000, Bab 3, §23–26).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Untuk kompak: liput X dengan {{x} : x ∈ X}; subliput hingga ada tepat bila X hingga. 2. Untuk terhubung: jika |X| ≥ 2, ambil partisi klopen {x} dan X \ {x}.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada N diskrit, liputan terbuka {{1}, {2}, {3}, ...} tidak punya subliput hingga, sehingga N diskrit tidak kompak. Latihan: buktikan barisan x_n = 1/n di R diskrit tidak konvergen ke 0.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Fokus pada syarat perlu dan cukup yang tajam.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi tolok ukur kontras bagi ruang indiskrit pada Bab 3 (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira himpunan berbatas pada R diskrit seperti [0, 1] tetap kompak.</p>
-  </details>
-  <details>
-  <summary><h3>E. Keterhitung-kedua dan titik terisolasi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas keterhitung-kedua dan titik terisolasi secara presisi dan operasional sesuai ruang lingkup Bab 2: Topologi diskrit.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menunjukkan kapan ruang diskrit bersifat second-countable dan menegaskan definisi titik terisolasi.</p>
-  <h4>Poin bahasan</h4>
-  <p>Titik terisolasi: {x} ∈ τ; Second-countable ⇔ X terhitung; Z diskrit vs R diskrit.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Setiap titik x dalam ruang diskrit adalah titik terisolasi, dan (X, P(X)) memiliki basis terhitung (second-countable) tepat bila X terhitung (|X| ≤ ℵ₀) (Willard, 2004, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Periksa bahwa setiap basis B bagi τ_disc wajib memuat semua titik tunggal {x}. 2. Maka |B| ≥ |X|. 3. Simpulkan basis terhitung ada tepat ketika |X| ≤ ℵ₀.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>N diskrit adalah second-countable (basis {{n} : n ∈ N}), sedangkan R diskrit TIDAK second-countable karena membutuhkan |R| = c elemen basis! Latihan: periksa apakah R diskrit tetap first-countable (ya, basis lokal di x cukup {{x}}!).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan taksiran titik terisolasi dilanjutkan pada Bab 16.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menunjukkan contoh paling bersih ruang first-countable namun bukan second-countable (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyamakan keberadaan basis lokal terhitung di tiap titik dengan basis global terhitung.</p>
-  </details>
+<p><strong>Catatan:</strong> Bab ini mengupas topologi diskrit τ_d = P(X) di mana setiap subhimpunan terbuka, basisnya adalah singleton, dan setiap fungsi keluar darinya selalu kontinu.</p>
+<h3>A. Semua himpunan terbuka</h3>
+<p><strong>Catatan:</strong> Unit 2.1 — A. Semua himpunan terbuka.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membuktikan bahwa himpunan kuasa P(X) selalu memenuhi ketiga aksioma topologi pada sembarang himpunan X.</p>
+<h4>Poin bahasan</h4><p>Definisi τ_d = P(X); verifikasi ∅, X, gabungan, irisan; setiap himpunan sekaligus terbuka dan tertutup (clopen).</p>
+<h4>Definisi &amp; notasi</h4><p>Topologi diskrit pada X adalah τ_d = P(X), yaitu seluruh subhimpunan X, sehingga komplemen setiap U ∈ P(X) juga berada di P(X) (Munkres, 2000, Bab 2, §12).</p>
+<h4>Rumus &amp; prosedur</h4><p>Tulis U ⊆ X sembarang; tunjukkan ∅, X ∈ P(X), gabungan koleksi subhimpunan tetap subhimpunan X, dan irisan berhingga subhimpunan tetap subhimpunan X.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada X = {1, 2, 3}, τ_d memiliki 2³ = 8 anggota, dan himpunan {1, 3} sekaligus terbuka dan tertutup karena komplemennya {2} ∈ τ_d. Latihan: Hitung |τ_d| untuk X ber-5 elemen dan tunjukkan mengapa {2, 4} bersifat clopen.</p>
+<h4>Batas Cakupan</h4><p>Tidak membahas cardinal tak terhitung lanjut (ranah Logika Matematika).</p>
+<h4>Keterkaitan</h4><p>Menjadi kutub paling halus pada seluruh perbandingan Bab 10 dan Bab 11.</p>
+<h4>Kesalahan umum</h4><p>Mengira topologi diskrit hanya bisa didefinisikan pada himpunan berhingga.</p>
+<h3>B. Basis singleton dan sifat lokalnya</h3>
+<p><strong>Catatan:</strong> Unit 2.2 — B. Basis singleton dan sifat lokalnya.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menunjukkan bahwa koleksi seluruh singleton ℬ = {{x} : x ∈ X} membentuk basis minimal tunggal untuk topologi diskrit.</p>
+<h4>Poin bahasan</h4><p>Verifikasi aksioma (B1) dan (B2); gabungan singleton membentuk semua U; sifat ketunggalan basis minimal.</p>
+<h4>Definisi &amp; notasi</h4><p>Pada ruang diskrit (X, τ_d), koleksi singleton {{x} : x ∈ X} merupakan basis terkecil yang menghasilkan P(X) (Sutherland, 2009, Bab 3).</p>
+<h4>Rumus &amp; prosedur</h4><p>Uji (B1): ⋃_{x∈X} {x} = X; uji (B2): untuk {x} ∩ {y}, jika x = y maka irisannya {x} ∈ ℬ, dan jika x ≠ y maka irisannya ∅ (vacuous); terakhir nyatakan setiap U = ⋃_{x∈U} {x}.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada X = {a, b, c}, ℬ = {{a}, {b}, {c}} membangkitkan {a, c} = {a} ∪ {c}. Menghapus {c} langsung merusak (B1) karena c tak tercakup. Latihan: Buktikan tidak ada basis untuk (ℕ, τ_d) yang lebih kecil secara inklusi daripada {{n} : n ∈ ℕ}.</p>
+<h4>Batas Cakupan</h4><p>Basis yang diuji khusus pada ruang diskrit; perbandingan umum basis berada di Buku 06.</p>
+<h4>Keterkaitan</h4><p>Digunakan dalam Bab 16 untuk menjelaskan titik terisolasi.</p>
+<h4>Kesalahan umum</h4><p>Menyertakan ∅ atau pasangan dua titik {a, b} ketika diminta menuliskan basis minimal diskrit.</p>
+<h3>C. Metrik diskrit sebagai pembangkit τ_d</h3>
+<p><strong>Catatan:</strong> Unit 2.3 — C. Metrik diskrit sebagai pembangkit τ_d.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghubungkan topologi diskrit kembali ke metrik diskrit d_d(x, y) dari Buku 05 guna memperlihatkan sifat metrisabelnya.</p>
+<h4>Poin bahasan</h4><p>Rumus metrik diskrit d_d; bola terbuka B(x, 1/2) = {x}; bukti τ(d_d) = P(X).</p>
+<h4>Definisi &amp; notasi</h4><p>Metrik diskrit d_d(x, y) = 0 jika x = y dan 1 jika x ≠ y selalu menginduksi topologi diskrit pada sembarang himpunan X (Willard, 2004, Bab 2, §3).</p>
+<h4>Rumus &amp; prosedur</h4><p>Ambil sembarang x ∈ X dan pilih jari-jari r = 1/2; periksa himpunan {y ∈ X : d_d(x, y) kurang dari 1/2} = {x}, lalu simpulkan setiap singleton terbuka.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada ℝ dengan metrik diskrit, bola terbuka B(3,14; 0,8) hanya berisi {3,14}, sedangkan B(3,14; 1,5) berisi seluruh ℝ. Latihan: Buktikan bahwa bola terbuka B(x, r) untuk 0 kurang dari r ≤ 1 selalu tepat sama dengan {x}.</p>
+<h4>Batas Cakupan</h4><p>Hanya memverifikasi penginduksian topologi; kesetaraan metrik telah dibahas di Buku 05.</p>
+<h4>Keterkaitan</h4><p>Menjembatani Buku 05 (metrik) dengan Buku 07 (topologi abstrak).</p>
+<h4>Kesalahan umum</h4><p>Memilih jari-jari r = 2 saat ingin mengisolasi titik tunggal {x} pada metrik diskrit.</p>
+<h3>D. Kontinuitas setiap fungsi dari ruang diskrit</h3>
+<p><strong>Catatan:</strong> Unit 2.4 — D. Kontinuitas setiap fungsi dari ruang diskrit.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membuktikan bahwa setiap fungsi f: (X, τ_d) → (Y, τ_Y) otomatis kontinu tanpa bergantung pada bentuk τ_Y.</p>
+<h4>Poin bahasan</h4><p>Definisi kontinuitas via prapeta; bukti f⁻¹(V) ∈ P(X); catatan arah sebaliknya tidak selalu kontinu.</p>
+<h4>Definisi &amp; notasi</h4><p>Suatu fungsi f: X → Y kontinu bila prapeta f⁻¹(V) terbuka di X untuk setiap V terbuka di Y; bila domainnya diskrit, syarat ini selalu terpenuhi (Munkres, 2000, Bab 2, §18).</p>
+<h4>Rumus &amp; prosedur</h4><p>Ambil sembarang V ∈ τ_Y, tulis prapeta f⁻¹(V) ⊆ X, lalu gunakan fakta P(X) = τ_d untuk menyimpulkan f⁻¹(V) terbuka.</p>
+<h4>Contoh &amp; latihan</h4><p>Fungsi tangga f: (ℝ, τ_d) → (ℝ, τ_baku) dengan f(x) = 0 untuk x ≤ 0 dan f(x) = 1 untuk x positif menjadi kontinu! Prapeta (−0,5; 0,5) adalah (−∞, 0] ∈ P(ℝ). Latihan: Berikan contoh fungsi g: (ℝ, τ_baku) → (ℝ, τ_d) yang tidak kontinu.</p>
+<h4>Batas Cakupan</h4><p>Fokus pada sifat fungsi keluar dari ruang diskrit; sifat kontinu lanjutan dipelajari setelah Buku 08.</p>
+<h4>Keterkaitan</h4><p>Dipakai pada tabel sifat topologi khusus Bab 11.</p>
+<h4>Kesalahan umum</h4><p>Mengira fungsi dari ruang diskrit ke ruang lain kontinu hanya bila rumusnya tidak meloncat.</p>
+<h3>E. Konvergensi barisan yang akhirnya konstan</h3>
+<p><strong>Catatan:</strong> Unit 2.5 — E. Konvergensi barisan yang akhirnya konstan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menjelaskan mengapa barisan pada ruang diskrit hanya konvergen jika suku-sukunya akhirnya tetap di titik limit.</p>
+<h4>Poin bahasan</h4><p>Lingkungan terbuka {L}; definisi konvergensi barisan; ketunggalan limit (Hausdorff).</p>
+<h4>Definisi &amp; notasi</h4><p>Di ruang diskrit (X, τ_d), barisan (x_n) konvergen ke L jika dan hanya jika ada N sehingga x_n = L untuk semua n ≥ N (Sutherland, 2009, Bab 3).</p>
+<h4>Rumus &amp; prosedur</h4><p>Pilih lingkungan terbuka paling sempit U = {L} sekitar titik limit L; terapkan definisi konvergensi untuk memperoleh N sedemikian sehingga x_n ∈ {L} bagi semua n ≥ N.</p>
+<h4>Contoh &amp; latihan</h4><p>Barisan x_n = 1/n pada (ℝ, τ_d) tidak konvergen ke 0 sebab untuk setiap n ≥ 1, x_n ≠ 0 sehingga x_n ∉ {0}. Latihan: Tentukan apakah barisan y_n = ⌊1/n⌋ konvergen ke 0 pada (ℝ, τ_d).</p>
+<h4>Batas Cakupan</h4><p>Hanya membahas barisan biasa; jaring (net) dan filter bukan cakupan Buku 07.</p>
+<h4>Keterkaitan</h4><p>Berlawanan tajam dengan konvergensi pada ruang tak diskrit di Bab 3.</p>
+<h4>Kesalahan umum</h4><p>Menganggap barisan 1/n tetap konvergen ke 0 di setiap topologi pada ℝ.</p>
 </details>
 
 <details>
 <summary><h2>Bab 3: Topologi tak diskrit</h2></summary>
-<p><strong>Catatan:</strong> Mengupas topologi paling kasar τ_ind = {∅, X} (trivial/indiskrit) sebagai kebalikan sempurna dari topologi diskrit.</p>
-  <details>
-  <summary><h3>A. Definisi dan ketiadaan pilihan terbuka sejati</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas definisi dan ketiadaan pilihan terbuka sejati secara presisi dan operasional sesuai ruang lingkup Bab 3: Topologi tak diskrit.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memverifikasi keabsahan τ_ind = {∅, X} serta akibat ekstrem berupa hanya adanya dua himpunan terbuka dan tertutup.</p>
-  <h4>Poin bahasan</h4>
-  <p>τ_ind = {∅, X}; Basis minimal B = {X}; Hanya ∅ dan X yang klopen.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada topologi tak diskrit (X, {∅, X}), satu-satunya lingkungan terbuka dari titik x ∈ X mana pun adalah seluruh ruang X (Sutherland, 2009, Bab 7).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Cek (O1): ∅, X ∈ τ_ind. 2. Gabungan dan irisan anggota {∅, X} selalu menghasilkan ∅ atau X. 3. Pastikan basis {X} cukup membangun seluruh τ_ind.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada X = {1, 2, 3, 4}, himpunan {1}, {1, 2}, dan {1, 2, 3} semuanya tidak terbuka dan tidak tertutup sekaligus! Latihan: tuliskan daftar himpunan tertutup τ_indᶜ pada X = {a, b}.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulang kasus |X| = 1 di mana diskrit dan indiskrit berimpit.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi kebalikan simetris dari Bab 2 (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira {X} bukan basis karena tidak memuat ∅ (ingat ∅ = gabungan kosong!).</p>
-  </details>
-  <details>
-  <summary><h3>B. Kekontinuan fungsi dari dan menuju ruang tak diskrit</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas kekontinuan fungsi dari dan menuju ruang tak diskrit secara presisi dan operasional sesuai ruang lingkup Bab 3: Topologi tak diskrit.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membuktikan dualitas kekontinuan sempurna terhadap ruang diskrit.</p>
-  <h4>Poin bahasan</h4>
-  <p>g : X → Y_ind selalu kontinu; f : X_ind → Y_T1 kontinu ⇔ f konstan; Kontras dengan X_disc.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Setiap fungsi g : (X, τ_X) → (Y, τ_ind) selalu kontinu; sebaliknya fungsi f : (X, τ_ind) → (Y, τ_Y) kontinu bila kodomain Y bersifat T₁ hanya jika f fungsi konstan (Willard, 2004, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Untuk kodomain indiskrit: prapeta dari ∅ adalah ∅, prapeta dari Y adalah X; keduanya selalu terbuka di X. 2. Untuk domain indiskrit: jika f(x₁) ≠ f(x₂) dan Y bersifat T₁, ada V terbuka memuat f(x₁) tanpa f(x₂), sehingga f⁻¹(V) ≠ ∅, X.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Fungsi liar f(x) = 1 (x rasional), 0 (x irasional) (fungsi Dirichlet) menjadi kontinu bila kodomainnya R indiskrit! Latihan: apakah fungsi f : R_ind → R_ind, f(x) = sin(x) kontinu?</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembuktian detail aksioma T₁ pada kodomain cukup diringkas.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi simetri dengan Bab 2C (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira hanya fungsi konstan yang kontinu menuju ruang indiskrit.</p>
-  </details>
-  <details>
-  <summary><h3>C. Konvergensi barisan non-tunggal pada ruang tak diskrit</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas konvergensi barisan non-tunggal pada ruang tak diskrit secara presisi dan operasional sesuai ruang lingkup Bab 3: Topologi tak diskrit.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menunjukkan bagaimana setiap barisan di (X, τ_ind) konvergen ke SEMUA titik di X sekaligus.</p>
-  <h4>Poin bahasan</h4>
-  <p>∀(x_n), ∀x ∈ X: x_n → x; Gagalnya sifat Hausdorff bila |X| ≥ 2; Hilangnya keunikan limit.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam ruang indiskrit (X, {∅, X}), untuk setiap barisan (x_n) dan setiap titik x ∈ X, satu-satunya lingkungan terbuka x adalah X yang memuat seluruh suku x_n, sehingga x_n → x (Sutherland, 2009, Bab 7).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Ambil barisan (x_n) sebarang di X. 2. Ambil titik limit calon y ∈ X. 3. Periksa semua U ∈ τ_ind dengan y ∈ U (hanya X). 4. Karena x_n ∈ X untuk semua n ≥ 1, simpulkan x_n → y.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada R indiskrit, barisan bolak-balik x_n = (−1)ⁿ konvergen ke 0, ke 1, ke −1, dan ke π sekaligus! Latihan: jelaskan mengapa hal ini otomatis membuktikan R indiskrit tidak mungkin metrizabel.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Catatan: untuk |X| ≤ 1, limit tetap tunggal karena hanya ada maksimal satu titik.</p>
-  <h4>Keterkaitan</h4>
-  <p>Contoh penyangkal paling cepat untuk gagasan 'limit selalu tunggal' (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan barisan bolak-balik x_n = (−1)ⁿ divergen pada semua topologi di R.</p>
-  </details>
-  <details>
-  <summary><h3>D. Kekompakan, keterhubungan, dan pseudometrik nol</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas kekompakan, keterhubungan, dan pseudometrik nol secara presisi dan operasional sesuai ruang lingkup Bab 3: Topologi tak diskrit.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menunjukkan bahwa setiap ruang indiskrit selalu kompak, terhubung, dan dapat diturunkan dari pseudometrik d(x, y) = 0.</p>
-  <h4>Poin bahasan</h4>
-  <p>Selalu kompak (subliput {X} berukuran 1!); Selalu terhubung (tak ada klopen non-trivial); Pseudometrik nol d(x, y) ≡ 0.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Setiap ruang indiskrit bersifat kompak (liputan terbuka apa pun harus memuat X), terhubung (tanpa klopen sejati), dan second-countable (basis {X} berukuran 1) (Munkres, 2000, Bab 3).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Untuk kompak: liputan {U_α} dari X pasti memiliki anggota U_{α₀} = X bila X ≠ ∅. 2. Untuk pseudometrik: d(x, y) = 0 memenuhi simetri dan ketaksamaan segitiga, tetapi gagal syarat 'd(x, y) = 0 ⇒ x = y'.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>R indiskrit merupakan ruang tak berbatas (menurut jarak biasa) namun tetap kompak secara topologis dengan subliput tunggal {R}. Latihan: cek apakah setiap titik pada R indiskrit merupakan titik limit dari {0}.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pseudometrik dibahas hanya sebagai catatan pembanding metrik.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menguatkan batas definisi ruang metrik (Buku 01–05) vs ruang topologi (Buku 06–07) (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira ruang kompak harus bersifat tertutup dan terbatas di Rⁿ (hanya berlaku di Rⁿ baku!).</p>
-  </details>
-  <details>
-  <summary><h3>E. Perbedaan sifat saat |X| = 1 vs |X| ≥ 2</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas perbedaan sifat saat |x| = 1 vs |x| ≥ 2 secara presisi dan operasional sesuai ruang lingkup Bab 3: Topologi tak diskrit.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Merangkum titik belok kardinalitas |X| = 1 di mana sifat Hausdorff dan T₀ mendadak berlaku.</p>
-  <h4>Poin bahasan</h4>
-  <p>|X| = 1: diskrit = indiskrit, T₀, T₁, T₂, metrizabel; |X| ≥ 2: gagal T₀, gagal T₁, gagal T₂, tidak metrizabel; Pentingnya syarat |X| ≥ 2 pada pernyataan penyangkal.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ruang indiskrit (X, {∅, X}) bersifat Hausdorff dan metrizabel tepat jika dan hanya jika |X| ≤ 1 (Willard, 2004, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Periksa kondisi vakum bila tidak ada dua titik berbeda x ≠ y. 2. Untuk |X| ≥ 2, ambil x ≠ y dan buktikan tidak ada dua lingkungan terbuka saling lepas.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada X = {0}, τ_ind = {∅, {0}} = τ_disc bersifat metrizabel dengan d(0, 0) = 0. Latihan: tuliskan kembali pernyataan 'ruang indiskrit tidak metrizabel' dengan hipotesis kardinalitas yang tepat.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Batas logika kuantifikator 'untuk semua x ≠ y'.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyiapkan disiplin ketepatan hipotesis sebelum Bab 4–5 (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Melupakan syarat |X| ≥ 2 saat menyatakan ruang indiskrit gagal Hausdorff.</p>
-  </details>
+<p><strong>Catatan:</strong> Bab ini membahas kutub paling kasar τ_i = {∅, X} (topologi trivial/indiskrit), di mana tidak ada dua titik berbeda yang dapat dipisahkan oleh himpunan terbuka.</p>
+<h3>A. Hanya kosong dan seluruh ruang</h3>
+<p><strong>Catatan:</strong> Unit 3.1 — A. Hanya kosong dan seluruh ruang.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memastikan keluarga dua anggota τ_i = {∅, X} selalu sah sebagai topologi terkecil pada sembarang himpunan X.</p>
+<h4>Poin bahasan</h4><p>Definisi τ_i = {∅, X}; bukti memenuhi 3 aksioma; batas |τ_i| = 1 jika |X| = 1 dan 2 jika |X| ≥ 1.</p>
+<h4>Definisi &amp; notasi</h4><p>Topologi tak diskrit (indiskrit/trivial) pada X adalah τ_i = {∅, X} dan merupakan subhimpunan dari setiap topologi lain pada X (Armstrong, 1983, Bab 2).</p>
+<h4>Rumus &amp; prosedur</h4><p>Tunjukkan ∅ ∈ τ_i dan X ∈ τ_i; lalu periksa bahwa hasil gabungan dan irisan dari anggota {∅, X} hanya dapat bernilai ∅ atau X.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada X = {a, b, c}, himpunan tertutupnya juga hanya ∅ dan X; subhimpunan {a, b} tidak terbuka maupun tertutup. Latihan: Tentukan berapa banyak anggota τ_i bila X = ∅ (hati-hati: ∅ = X).</p>
+<h4>Batas Cakupan</h4><p>Tidak membahas pemisahan Kolmogorov lanjut di luar dasar T₀/T₁/Hausdorff.</p>
+<h4>Keterkaitan</h4><p>Kutub pembanding langsung bagi topologi diskrit di Bab 2.</p>
+<h4>Kesalahan umum</h4><p>Menyebut {a, b} tertutup pada (X, τ_i) hanya karena tidak terbuka.</p>
+<h3>B. Basis tunggal dan sifat tak metrisabel</h3>
+<p><strong>Catatan:</strong> Unit 3.2 — B. Basis tunggal dan sifat tak metrisabel.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membuktikan basis minimal τ_i adalah {X} serta menunjukkan mengapa ruang tak diskrit dengan |X| ≥ 2 tak pernah berasal dari metrik.</p>
+<h4>Poin bahasan</h4><p>Basis tunggal ℬ = {X}; kegagalan sifat T₀ dan Hausdorff; akibat tak metrisabel.</p>
+<h4>Definisi &amp; notasi</h4><p>Setiap ruang metrik memisahkan titik berbeda dengan bola terbuka saling lepas, sehingga (X, τ_i) dengan |X| ≥ 2 tidak metrisabel (Sutherland, 2009, Bab 3).</p>
+<h4>Rumus &amp; prosedur</h4><p>Ambil dua titik berbeda x ≠ y di X; catat satu-satunya lingkungan terbuka yang memuat x adalah X, dan perhatikan y ∈ X sehingga pemisahan mustahil dilakukan.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada X = {1, 2} dengan τ_i = {∅, {1, 2}}, tidak ada metrik d dengan d(1, 2) positif yang dapat membuat bola B(1, r) terpisah dari {2} sekaligus terbuka. Latihan: Jelaskan apakah fungsi pseudo-metrik ρ(x, y) = 0 bisa menginduksi τ_i.</p>
+<h4>Batas Cakupan</h4><p>Hanya memberi bukti negatif metrisabilitas dasar; teorema Urysohn berada jauh di tingkat lanjut.</p>
+<h4>Keterkaitan</h4><p>Digunakan dalam Bab 12 untuk mematahkan miskonsepsi &#x27;setiap topologi punya metrik&#x27;.</p>
+<h4>Kesalahan umum</h4><p>Mengira topologi tak diskrit dapat diperoleh dari metrik dengan membuat jarak semua titik sangat kecil.</p>
+<h3>C. Kontinuitas setiap fungsi menuju ruang tak diskrit</h3>
+<p><strong>Catatan:</strong> Unit 3.3 — C. Kontinuitas setiap fungsi menuju ruang tak diskrit.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menunjukkan sifat dual terhadap Bab 2.D: setiap fungsi f: (X, τ_X) → (Y, τ_i) selalu kontinu ke mana pun asalnya.</p>
+<h4>Poin bahasan</h4><p>Prapeta hanya ∅ atau X; dualitas dengan ruang diskrit sebagai domain; contoh fungsi loncat.</p>
+<h4>Definisi &amp; notasi</h4><p>Jika kodomain ruang bertopologi tak diskrit τ_i, maka f⁻¹(∅) = ∅ dan f⁻¹(Y) = X keduanya pasti terbuka di domain mana pun (Munkres, 2000, Bab 2, §18).</p>
+<h4>Rumus &amp; prosedur</h4><p>Daftar seluruh V ∈ τ_i (yakni ∅ dan Y), hitung f⁻¹(∅) = ∅ dan f⁻¹(Y) = X, lalu simpulkan keduanya pasti termasuk di τ_X.</p>
+<h4>Contoh &amp; latihan</h4><p>Fungsi g: (ℝ, τ_baku) → (ℝ, τ_i) dengan g(x) = 1 untuk x rasional dan g(x) = 0 untuk x irasional (fungsi Dirichlet) menjadi kontinu! Latihan: Cek kontinuitas fungsi identitas id: (ℝ, τ_i) → (ℝ, τ_baku).</p>
+<h4>Batas Cakupan</h4><p>Fokus pada arah kodomain tak diskrit; homeomorfisma penuh bukan target utama bab ini.</p>
+<h4>Keterkaitan</h4><p>Dipasangkan secara simetris dengan Bab 2.D dalam tabel Bab 11.</p>
+<h4>Kesalahan umum</h4><p>Mencampuradukkan aturan &#x27;domain diskrit selalu kontinu&#x27; dengan &#x27;kodomain diskrit selalu kontinu&#x27;.</p>
+<h3>D. Konvergensi barisan menuju setiap titik ruang</h3>
+<p><strong>Catatan:</strong> Unit 3.4 — D. Konvergensi barisan menuju setiap titik ruang.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengamati fenomena ekstrem di mana setiap barisan pada (X, τ_i) konvergen ke seluruh titik di dalam X sekaligus.</p>
+<h4>Poin bahasan</h4><p>Satu-satunya lingkungan terbuka titik L adalah X; non-ketunggalan limit; kontras dengan Hausdorff.</p>
+<h4>Definisi &amp; notasi</h4><p>Di ruang tak diskrit (X, τ_i), untuk setiap barisan (x_n) dan setiap L ∈ X berlaku x_n ∈ X untuk semua n ≥ 1, sehingga limit tidak tunggal bila |X| ≥ 2 (Willard, 2004, Bab 4).</p>
+<h4>Rumus &amp; prosedur</h4><p>Pilih sembarang titik L ∈ X, ambil satu-satunya lingkungan terbuka U = X yang memuat L, lalu tunjukkan N = 1 sudah memenuhi x_n ∈ U untuk semua n ≥ 1.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada X = {merah, biru} dengan τ_i, barisan konstan x_n = merah konvergen ke merah sekaligus konvergen ke biru! Latihan: Berikan contoh barisan pada (ℕ, τ_i) dan daftar tiga titik limit berbeda baginya.</p>
+<h4>Batas Cakupan</h4><p>Menunjukkan pentingnya sifat Hausdorff bagi ketunggalan limit.</p>
+<h4>Keterkaitan</h4><p>Berkebalikan penuh dengan Bab 2.E.</p>
+<h4>Kesalahan umum</h4><p>Mengasumsikan limit barisan yang konvergen pasti selalu tunggal di semua ruang topologi.</p>
+<h3>E. Penutup himpunan dan keterhubungan trivial</h3>
+<p><strong>Catatan:</strong> Unit 3.5 — E. Penutup himpunan dan keterhubungan trivial.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung penutup (closure) himpunan tak kosong di τ_i sebagai seluruh X dan melihat sifat padatnya (dense).</p>
+<h4>Poin bahasan</h4><p>Penutup cl(A) = X untuk semua A ≠ ∅; himpunan interior int(A) = ∅ untuk semua A ≠ X; selalu terhubung.</p>
+<h4>Definisi &amp; notasi</h4><p>Dalam topologi tak diskrit, setiap subhimpunan tak kosong A ⊆ X padat karena satu-satunya himpunan tertutup yang memuat A adalah X (Steen dan Seebach, 1995, Bagian II, Contoh 4).</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk A ⊆ X tak kosong, kumpulkan semua himpunan tertutup F ⊇ A (hanya X) dan ambil irisannya untuk memperoleh cl(A) = X; untuk A ≠ X ambil gabungan semua U ⊆ A (hanya ∅) untuk memperoleh int(A) = ∅.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada X = {a, b, c} dengan τ_i, A = {a} memiliki int({a}) = ∅, cl({a}) = X, dan batas ∂({a}) = X. Latihan: Tentukan mengapa (X, τ_i) tidak mungkin dipecah menjadi dua himpunan terbuka tak kosong yang saling lepas.</p>
+<h4>Batas Cakupan</h4><p>Hanya membahas interior, penutup, dan batas dasar.</p>
+<h4>Keterkaitan</h4><p>Menjadi contoh penyangkal favorit di Bab 17.</p>
+<h4>Kesalahan umum</h4><p>Mengira titik a harus menjadi bagian dari interior {a} atau batas himpunan selalu &#x27;tipis&#x27;.</p>
 </details>
 
 <details>
 <summary><h2>Bab 4: Topologi kolom</h2></summary>
-<p><strong>Catatan:</strong> Mendefinisikan dan membedah topologi kolom (particular point topology τ_p = {∅} ∪ {U ⊆ X : p ∈ U}), basis minimalnya, dualitas dengan titik dikecualikan, serta hubungannya dengan topologi kofinit.</p>
-  <details>
-  <summary><h3>A. Definisi formal topologi kolom (particular point topology)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas definisi formal topologi kolom (particular point topology) secara presisi dan operasional sesuai ruang lingkup Bab 4: Topologi kolom.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Merumuskan τ_p pada himpunan X dengan titik khusus p ∈ X dan memverifikasi ketiga aksioma topologi.</p>
-  <h4>Poin bahasan</h4>
-  <p>Titik khusus tetap p ∈ X; τ_p = {∅} ∪ {U ⊆ X : p ∈ U}; Bukti (O1), (O2), dan (O3).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk X tak kosong dan titik p ∈ X, keluarga τ_p = {∅} ∪ {U ⊆ X : p ∈ U} adalah topologi sah: ∅, X ∈ τ_p; gabungan koleksi tak kosong memuat p; irisan hingga himpunan yang memuat p tetap memuat p (Willard, 2004, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Pilih satu titik tetap p ∈ X. 2. Masukkan ∅. 3. Masukkan semua U ⊆ X yang mengandung p. 4. Cek bahwa semua U tak kosong selalu beririsan minimal di {p}.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada N = {1, 2, 3, ...} dengan p = 1, himpunan {1}, {1, 5}, dan bilangan ganjil {1, 3, 5, ...} semuanya terbuka di τ₁; sedangkan bilangan genap {2, 4, 6, ...} tidak terbuka (tetapi TERTUTUP karena komplemennya memuat 1!). Latihan: sebutkan 3 himpunan terbuka dan 3 himpunan tertutup di (R, τ₀).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengasumsikan X harus hingga ataupun tak hingga.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi inti utama Bab 4–5 sebelum beralih ke topologi urutan Bab 6–9 (Sutherland, 2009, Bab 7).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira gabungan tak kosong dari himpunan yang memuat p bisa kehilangan elemen p.</p>
-  </details>
-  <details>
-  <summary><h3>B. Basis minimal dan ukuran topologi kolom</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas basis minimal dan ukuran topologi kolom secara presisi dan operasional sesuai ruang lingkup Bab 4: Topologi kolom.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menemukan basis minimal paling ringkas bagi τ_p melalui lingkungan terbuka terkecil U_x.</p>
-  <h4>Poin bahasan</h4>
-  <p>U_p = {p}; U_x = {p, x} untuk x ≠ p; Ukuran |τ_p| = 1 + 2^{|X| − 1} untuk X hingga.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada (X, τ_p), koleksi B_p = {{p, x} : x ∈ X} (di mana {p, p} = {p}) merupakan basis minimal unik bagi τ_p (Willard, 2004, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Untuk x = p, lingkungan terbuka terkecil adalah {p}. 2. Untuk x ≠ p, setiap himpunan terbuka yang memuat x wajib memuat p, jadi U_x = {p, x}. 3. Nyatakan setiap U ∈ τ_p sebagai ⋃_{x ∈ U} {p, x}.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada X = {1, 2, 3} dengan p = 1, basis minimalnya adalah {{1}, {1, 2}, {1, 3}} dan total anggotanya 1 + 2² = 5. Pada X = {1, 2, 3, 4}, total anggotanya 1 + 2³ = 9. Latihan: tuliskan basis minimal τ₀ pada R.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Menggunakan lemma lingkungan terkecil U_x yang berlaku juga pada X tak hingga untuk τ_p!</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan teori basis Buku 06 Bab 5 dengan topologi kolom (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan {p} saja sudah cukup menjadi basis bagi τ_p.</p>
-  </details>
-  <details>
-  <summary><h3>C. Himpunan tertutup dan penutup (closure) dalam τ_p</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas himpunan tertutup dan penutup (closure) dalam τ_p secara presisi dan operasional sesuai ruang lingkup Bab 4: Topologi kolom.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mengkarakterisasi seluruh himpunan tertutup τ_pᶜ dan menghitung penutup dari sebarang A ⊆ X.</p>
-  <h4>Poin bahasan</h4>
-  <p>F tertutup ⇔ F = X atau p ∉ F; Jika p ∈ A tak kosong: closure(A) = X!; Jika p ∉ A: closure(A) = A.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada (X, τ_p), himpunan tertutup adalah X sendiri dan seluruh subset yang TIDAK memuat p; akibatnya titik p padat (dense) di seluruh X karena cl({p}) = X (Willard, 2004, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Ambil komplemen dari definisi U ∈ τ_p: jika U = ∅ maka F = X; jika p ∈ U maka p ∉ F. 2. Cari himpunan tertutup terkecil yang memuat A.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada (R, τ₀): himpunan tertutup terkecil yang memuat {0} adalah R (karena tak ada F ≠ R yang memuat 0). Jadi {0} sekaligus terbuka DAN padat di R! Sebaliknya {1, 2, 3} tertutup dan tidak terbuka. Latihan: hitung interior dan penutup dari [1, 5] di (R, τ₀).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas operasi batas (boundary) secara menyeluruh.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dipakai langsung untuk menjelaskan sifat keterhubungan dan T₀ pada Bab 5 (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira himpunan tunggal {p} bersifat tertutup di τ_p.</p>
-  </details>
-  <details>
-  <summary><h3>D. Dualitas: topologi titik dikecualikan (excluded point topology)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas dualitas: topologi titik dikecualikan (excluded point topology) secara presisi dan operasional sesuai ruang lingkup Bab 4: Topologi kolom.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memperkenalkan pasangan dual τ^p = {X} ∪ {U ⊆ X : p ∉ U} di mana semua anggota tertutup kecuali ∅ justru wajib memuat p.</p>
-  <h4>Poin bahasan</h4>
-  <p>τ^p = {X} ∪ {U ⊆ X : p ∉ U}; Komplemen anggota τ_p adalah anggota τ^p!; Ukuran identik 1 + 2^{|X| − 1}.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Topologi titik dikecualikan τ^p pada X dengan titik p tepat merupakan keluarga himpunan tertutup dari topologi kolom τ_p: (τ_p)ᶜ = τ^p (Willard, 2004, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Verifikasi ∅, X ∈ τ^p. 2. Gabungan sembarang himpunan tanpa p tetap tanpa p. 3. Irisan hingga himpunan tanpa p tetap tanpa p. 4. Bandingkan daftar anggota dengan τ_pᶜ.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada X = {1, 2, 3} dengan p = 1: τ₁ = {∅, {1}, {1, 2}, {1, 3}, X} dan τ¹ = {∅, {2}, {3}, {2, 3}, X}. Keduanya berukuran 5 dan tidak saling homeomorfik! Latihan: cari lingkungan terbuka terkecil U₁, U₂, U₃ pada τ¹.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya sebagai cermin pembanding agar definisi τ_p tidak tertukar.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghindari miskonsepsi di Bab 12 (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyangka τ_p dan τ^p adalah ruang topologi yang homeomorfik pada |X| ≥ 3.</p>
-  </details>
-  <details>
-  <summary><h3>E. Pasangan pembanding: topologi kofinit (τ_cf)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas pasangan pembanding: topologi kofinit (τ_cf) secara presisi dan operasional sesuai ruang lingkup Bab 4: Topologi kolom.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menyajikan topologi kofinit τ_cf = {∅} ∪ {U ⊆ X : X \ U hingga} sebagai contoh klasik kedua yang bukan Hausdorff pada X tak hingga.</p>
-  <h4>Poin bahasan</h4>
-  <p>τ_cf = {∅} ∪ {U ⊆ X : X \ U hingga}; Himpunan tertutup: X dan seluruh himpunan hingga; Pada X hingga: τ_cf = τ_disc.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada himpunan tak hingga X, τ_cf adalah topologi T₁ yang bukan Hausdorff: setiap dua himpunan terbuka tak kosong U, V ∈ τ_cf selalu beririsan tak kosong karena X \ (U ∩ V) = (X \ U) ∪ (X \ V) hingga (Munkres, 2000, Bab 2, §13).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Uji (O1)–(O3) via hukum De Morgan pada komplemen hingga. 2. Bandingkan dengan τ_p: pada τ_cf tidak ada titik khusus p. 3. Cek bahwa setiap titik tunggal {x} tertutup tetapi tidak terbuka.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada (N, τ_cf), barisan x_n = n konvergen ke SEMUA titik di N sekaligus (setiap U ∈ τ_cf hanya membuang hingga suku dari N!). Latihan: buktikan bahwa pada himpunan hingga X, τ_cf sama persis dengan τ_disc.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Menjaga kedua konsep (kolom/particular-point dan kofinit) tetap jelas dan tidak tercampur.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mempersiapkan perbandingan lengkap sifat Bab 5 dan Bab 10 (Sutherland, 2009, Bab 7).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira ruang T₁ seperti (N, τ_cf) otomatis memiliki limit barisan yang tunggal.</p>
-  </details>
+<p><strong>Catatan:</strong> Bab ini membangun topologi kolom (particular point topology / inklusi titik) τ_p = {∅} ∪ {U ⊆ X : p ∈ U} dan menguji seluruh aksioma serta basis minimalnya.</p>
+<h3>A. Himpunan yang memuat titik tertentu</h3>
+<p><strong>Catatan:</strong> Unit 4.1 — A. Himpunan yang memuat titik tertentu.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membuktikan secara formal bahwa τ_p = {∅} ∪ {U ⊆ X : p ∈ U} memenuhi ketiga aksioma topologi pada sembarang himpunan X tak kosong.</p>
+<h4>Poin bahasan</h4><p>Titik khusus p ∈ X; bukti ∅, X ∈ τ_p; ketertutupan gabungan dan irisan berhingga melalui keanggotaan p.</p>
+<h4>Definisi &amp; notasi</h4><p>Topologi titik tertentu (particular point topology) pada X terhadap p ∈ X adalah τ_p = {∅} ∪ {U ⊆ X : p ∈ U} (Steen dan Seebach, 1995, Bagian II, Contoh 8–10).</p>
+<h4>Rumus &amp; prosedur</h4><p>Uji 3 langkah: (1) ∅ ∈ τ_p secara definisi dan X ∈ τ_p sebab p ∈ X; (2) jika ⋃U_α ≠ ∅ maka ada satu U_β ≠ ∅ sehingga p ∈ U_β ⊆ ⋃U_α; (3) jika U₁ ∩ U₂ ≠ ∅ maka keduanya memuat p sehingga p ∈ U₁ ∩ U₂.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada X = {p, q, r}, τ_p = {∅, {p}, {p, q}, {p, r}, X}. Cek {p, q} ∩ {p, r} = {p} ∈ τ_p dan {p, q} ∪ {p, r} = X ∈ τ_p. Latihan: Tunjukkan apakah keluarga {U ⊆ X : p ∉ U} ∪ {X} (excluded point topology) juga sah sebagai topologi.</p>
+<h4>Batas Cakupan</h4><p>Fokus pada particular point topology; topologi kofinit hanya disebut sebagai pembanding.</p>
+<h4>Keterkaitan</h4><p>Meneruskan pengenalan istilah dari Bab 1.B menuju analisis sifat Bab 5.</p>
+<h4>Kesalahan umum</h4><p>Lupa memasukkan himpunan kosong ∅ ketika menuliskan daftar anggota τ_p.</p>
+<h3>B. Basis pasangan dua titik {p, x}</h3>
+<p><strong>Catatan:</strong> Unit 4.2 — B. Basis pasangan dua titik {p, x}.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menentukan basis minimal tunggal bagi topologi kolom τ_p dengan memanfaatkan himpunan terbuka terkecil yang memuat setiap titik.</p>
+<h4>Poin bahasan</h4><p>U_p = {p} dan U_x = {p, x} untuk x ≠ p; bukti ℬ_p memenuhi (B1) dan (B2); jumlah anggota basis |X|.</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk setiap x ∈ X di (X, τ_p), himpunan terbuka terkecil yang memuat x adalah {p, x} sehingga ℬ_p = {{p, x} : x ∈ X} membentuk basis minimal (Sutherland, 2009, Bab 3).</p>
+<h4>Rumus &amp; prosedur</h4><p>Tulis U_p = {p} dan U_x = {p, x} untuk tiap x ≠ p; periksa irisan dua anggota berbeda selalu bernilai {p} ∈ ℬ_p, dan setiap U ∈ τ_p tak kosong sama dengan ⋃_{x∈U} {p, x}.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada X = {0, 1, 2, 3} dengan p = 0, basis minimalnya adalah {{0}, {0, 1}, {0, 2}, {0, 3}}. Himpunan {0, 1, 3} dibentuk dari {0, 1} ∪ {0, 3}. Latihan: Tuliskan basis minimal bagi τ_p pada X = ℝ dengan p = 0.</p>
+<h4>Batas Cakupan</h4><p>Hanya membahas basis pada τ_p; belum membahas basis produk.</p>
+<h4>Keterkaitan</h4><p>Menjelaskan keterbukaan dan keterisolasian titik pada Bab 5 dan Bab 16.</p>
+<h4>Kesalahan umum</h4><p>Memasukkan {x} (tanpa p) ke dalam basis topologi kolom τ_p.</p>
+<h3>C. Daftar himpunan tertutup (komplemen yang tak memuat p)</h3>
+<p><strong>Catatan:</strong> Unit 4.3 — C. Daftar himpunan tertutup (komplemen yang tak memuat p).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mencirikan seluruh himpunan tertutup di (X, τ_p) sebagai X itu sendiri bersama semua subhimpunan yang tidak memuat p.</p>
+<h4>Poin bahasan</h4><p>Dualisme F = X \ U; {x} tertutup untuk x ≠ p; sifat titik khusus p tidak tertutup bila |X| ≥ 2.</p>
+<h4>Definisi &amp; notasi</h4><p>Himpunan F ⊆ X tertutup dalam τ_p jika dan hanya jika F = X atau p ∉ F (Steen dan Seebach, 1995, Bagian II, Contoh 8).</p>
+<h4>Rumus &amp; prosedur</h4><p>Ambil komplemen dari setiap U ∈ τ_p: jika U = ∅ maka F = X; jika p ∈ U maka p ∉ X \ U.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada X = {p, q, r}, himpunan tertutupnya adalah {X, ∅, {q}, {r}, {q, r}}. Perhatikan {p} terbuka tapi tidak tertutup, sedangkan {q} tertutup tapi tidak terbuka! Latihan: Hitung penutup cl({p}) dan cl({q}) pada X = {p, q, r}.</p>
+<h4>Batas Cakupan</h4><p>Langsung digunakan untuk menghitung interior dan closure di Bab 5.</p>
+<h4>Keterkaitan</h4><p>Berbeda tajam dari ruang diskrit tempat setiap himpunan clopen.</p>
+<h4>Kesalahan umum</h4><p>Mengira setiap singleton {x} sama-sama terbuka atau sama-sama tertutup di τ_p.</p>
+<h3>D. Kasus khusus pada dua titik (ruang Sierpiński)</h3>
+<p><strong>Catatan:</strong> Unit 4.4 — D. Kasus khusus pada dua titik (ruang Sierpiński).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Melihat bahwa pada X = {a, b} dengan p = a, topologi kolom tepat sama dengan ruang Sierpiński dari Buku 06.</p>
+<h4>Poin bahasan</h4><p>τ_a = {∅, {a}, {a, b}}; hubungan dengan contoh minimal non-trivial; titik terbuka vs titik tertutup.</p>
+<h4>Definisi &amp; notasi</h4><p>Topologi titik tertentu pada himpunan dua elemen menghasilkan ruang Sierpiński, ruang topologi tak diskrit paling sederhana yang memenuhi aksioma T₀ (Munkres, 2000, Bab 2, §12).</p>
+<h4>Rumus &amp; prosedur</h4><p>Substitusi X = {a, b} dan p = a ke definisi τ_p, lalu daftarkan semua subhimpunan yang memuat a bersama ∅.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk X = {0, 1} dan p = 1, τ₁ = {∅, {1}, {0, 1}} isomorfik/homeomorfik dengan τ_a pada {a, b}. Latihan: Bandingkan jumlah anggota τ_p untuk |X| = 2, 3, 4 memakai rumus 1 + 2^{n−1}.</p>
+<h4>Batas Cakupan</h4><p>Menjadi contoh minimal yang dipakai berulang di Buku 06–07.</p>
+<h4>Keterkaitan</h4><p>Menjembatani Buku 06 Bab 1.A dengan kajian khusus Bab 4.</p>
+<h4>Kesalahan umum</h4><p>Mengira ruang Sierpiński berbeda dari topologi titik tertentu pada dua titik.</p>
+<h3>E. Latihan membangun dan menguji τ_p pada himpunan berhingga</h3>
+<p><strong>Catatan:</strong> Unit 4.5 — E. Latihan membangun dan menguji τ_p pada himpunan berhingga.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyusun daftar anggota τ_p, basis minimal, dan himpunan tertutup untuk titik khusus yang berbeda pada X yang sama.</p>
+<h4>Poin bahasan</h4><p>Efek mengganti p menjadi q; jumlah anggota |τ_p| = 1 + 2^{n−1}; ketidakbandingannya τ_p vs τ_q.</p>
+<h4>Definisi &amp; notasi</h4><p>Untuk p ≠ q pada X, τ_p dan τ_q homeomorfik melalui permutasi penukar p ↔ q, namun tidak dapat dibandingkan secara inklusi himpunan (Armstrong, 1983, Bab 2).</p>
+<h4>Rumus &amp; prosedur</h4><p>Bentuk τ_p dan τ_q pada X yang sama; cari saksi {p} ∈ τ_p \ τ_q dan {q} ∈ τ_q \ τ_p untuk menolak inklusi.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada X = {a, b, c}, |τ_a| = |τ_b| = 5; irisan τ_a ∩ τ_b = {∅, {a, b}, X} masih merupakan topologi sah! Latihan: Tentukan apakah gabungan τ_a ∪ τ_b merupakan topologi pada X = {a, b, c}.</p>
+<h4>Batas Cakupan</h4><p>Fokus pada himpunan berhingga kecil.</p>
+<h4>Keterkaitan</h4><p>Menyiapkan latihan perbandingan pada Bab 10 dan Bab 13.</p>
+<h4>Kesalahan umum</h4><p>Mengira gabungan dua topologi kolom τ_a ∪ τ_b otomatis membentuk topologi baru.</p>
 </details>
 
 <details>
 <summary><h2>Bab 5: Sifat topologi kolom</h2></summary>
-<p><strong>Catatan:</strong> Menganalisis seluruh sifat topologis utama dari (X, τ_p) dan membandingkannya berdampingan dengan (X, τ_cf): separasi, kekompakan, keterhubungan, kekontinuan, dan metrizabilitas.</p>
-  <details>
-  <summary><h3>A. Sifat separasi: T₀ tetapi gagal T₁ dan gagal Hausdorff</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas sifat separasi: t₀ tetapi gagal t₁ dan gagal hausdorff secara presisi dan operasional sesuai ruang lingkup Bab 5: Sifat topologi kolom.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membuktikan bahwa untuk |X| ≥ 2, τ_p selalu T₀ namun gagal T₁ (dan otomatis gagal Hausdorff serta tidak metrizabel).</p>
-  <h4>Poin bahasan</h4>
-  <p>T₀: untuk x ≠ y, {p, x} memisahkan; Gagal T₁: {p} tidak tertutup; Gagal Hausdorff: U ∩ V ⊇ {p} ≠ ∅.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk |X| ≥ 2, ruang kolom (X, τ_p) memenuhi T₀ (karena semua U_x berbeda), tetapi gagal T₁ karena cl({p}) = X ≠ {p} (Willard, 2004, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Untuk uji T₀: ambil x ≠ y; jika x = p pilih U = {p}, jika keduanya ≠ p pilih U = {p, x}. 2. Untuk menyangkal Hausdorff: tunjukkan setiap U, V ∈ τ_p tak kosong sama-sama memuat p.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada (R, τ₀), titik 0 dan 5 dapat dipisahkan secara T₀ oleh {0} (memuat 0, bukan 5), tetapi tidak ada dua himpunan terbuka saling lepas yang memuat 0 dan 5. Latihan: bandingkan dengan (R, τ_cf) yang bersifat T₁ namun tetap gagal Hausdorff!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Aksioma separasi lanjut (T₃, T₄) hanya dirujuk bila relevan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyajikan contoh paling bersih pemisahan antara T₀ dan T₁ (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira T₀ otomatis cukup untuk membuat barisan memiliki limit tunggal.</p>
-  </details>
-  <details>
-  <summary><h3>B. Kekompakan: kompak tepat bila X hingga</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas kekompakan: kompak tepat bila x hingga secara presisi dan operasional sesuai ruang lingkup Bab 5: Sifat topologi kolom.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membuktikan bahwa pada X tak hingga, liputan terbuka {{p, x} : x ∈ X} tidak memiliki subliput hingga.</p>
-  <h4>Poin bahasan</h4>
-  <p>X hingga ⇒ selalu kompak; X tak hingga ⇒ TIDAK kompak; Kontras tajam dengan τ_cf (selalu kompak!).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ruang kolom (X, τ_p) kompak jika dan hanya jika X hingga; sebaliknya ruang kofinit (X, τ_cf) SELALU kompak untuk himpunan X sebarang (Munkres, 2000, Bab 3, §26).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Untuk τ_p tak hingga: gunakan liputan terbuka C = {{p, x} : x ∈ X}; tiap anggota hanya menambah satu titik baru x, jadi tak mungkin ada subliput hingga. 2. Untuk τ_cf: ambil satu anggota U₀ ≠ ∅; sisanya X \ U₀ hingga sehingga cukup ditutupi hingga anggota lagi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada (N, τ₁), liputan {{1, 2}, {1, 3}, {1, 4}, ...} menutupi N tetapi subliput mana pun yang berhingga akan meninggalkan tak hingga bilangan asli! Latihan: ulangi argumen serupa untuk (R, τ_cf) guna membuktikan ia kompak.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Bukti langsung memakai definisi liputan terbuka.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi pembeda utama antara τ_p dan τ_cf pada tabel Bab 11 (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan semua ruang non-Hausdorff pasti kompak (dibantah oleh τ_p pada N!).</p>
-  </details>
-  <details>
-  <summary><h3>C. Keterhubungan dan keterhubungan lintasan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas keterhubungan dan keterhubungan lintasan secara presisi dan operasional sesuai ruang lingkup Bab 5: Sifat topologi kolom.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membuktikan bahwa (X, τ_p) selalu terhubung (bahkan terhubung lintasan!) karena tidak pernah memiliki himpunan klopen non-trivial.</p>
-  <h4>Poin bahasan</h4>
-  <p>Tak ada klopen selain ∅ dan X; Jika X = U ∪ V terbuka tak kosong, p ∈ U ∩ V; Terhubung lintasan lewat γ(t) = x (t < 1), p (t = 1).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Setiap ruang kolom (X, τ_p) selalu terhubung sekaligus terhubung lintasan (path-connected): lintasan γ : [0, 1] → (X, τ_p) dengan γ(t) = x untuk t ∈ [0, 1) dan γ(1) = p bersifat kontinu (Willard, 2004, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Untuk terhubung: andaikan X = U ∪ V saling lepas terbuka tak kosong; keduanya harus memuat p, kontradiksi! 2. Untuk lintasan kontinu: prapeta setiap U ∈ τ_p yang memuat p selalu memuat 1 dan bersifat terbuka di [0, 1] (yaitu {1} atau seluruh [0, 1] bila x ∈ U!).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sebagai catatan penting: memilih γ(t) = x untuk t ∈ [0, 1) dan γ(1) = p gagal karena γ⁻¹({p}) = {1} tidak terbuka di [0, 1]; lintasan yang benar adalah γ(t) = p untuk t ∈ (0, 1) dengan γ(0) = x dan γ(1) = y. Cek: prapeta U berisi p memuat (0, 1) ditambah {0} jika x ∈ U ditambah {1} jika y ∈ U, yang SEMUANYA terbuka di [0, 1]! Latihan: cek keterbukaan prapeta dari U = {p, x} di bawah lintasan γ yang benar tersebut.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Verifikasi prapeta lintasan dilakukan dengan teliti untuk menghindari kesalahan umum.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menunjukkan fenomena menakjubkan: ruang hingga pun bisa terhubung lintasan! (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira ruang hingga (selain |X| ≤ 1) tidak mungkin terhubung lintasan.</p>
-  </details>
-  <details>
-  <summary><h3>D. Barisan konvergen dan kekontinuan pada τ_p</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas barisan konvergen dan kekontinuan pada τ_p secara presisi dan operasional sesuai ruang lingkup Bab 5: Sifat topologi kolom.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menganalisis kapan barisan konvergen ke p versus ke titik x ≠ p, serta syarat kekontinuan f : (X, τ_p) → (Y, τ_q).</p>
-  <h4>Poin bahasan</h4>
-  <p>x_n → p ⇔ x_n = p untuk semua n besar; x_n → x (x ≠ p) ⇔ x_n ∈ {p, x} untuk semua n besar; f : (X, τ_p) → (Y, τ_q) kontinu bila f(p) = q.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada (X, τ_p), barisan konstan x_n = p konvergen ke SEMUA titik di X sekaligus, sedangkan barisan x_n = x (x ≠ p) hanya konvergen ke x (Sutherland, 2009, Bab 7).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Uji barisan terhadap basis minimal {{p}} di p dan {{p, x}} di x ≠ p. 2. Untuk kekontinuan f : (X, τ_p) → (Y, τ_q), cek prapeta {q}: ia harus memuat p (atau kosong).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika f : (R, τ₀) → (R, τ₀) adalah f(x) = x², maka f(0) = 0; prapeta setiap U yang memuat 0 selalu memuat 0 (sehingga terbuka di τ₀). Jadi f kontinu! Sebaliknya g(x) = x + 1 tidak kontinu karena g⁻¹({0}) = {−1} tidak memuat 0. Latihan: uji kekontinuan h(x) = sin(x) pada (R, τ₀).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas generalisasi ke jaring (net).</p>
-  <h4>Keterkaitan</h4>
-  <p>Memperkuat intuisi ruang non-Hausdorff sebelum masuk ke topologi urutan (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap translasi sederhana g(x) = x + 1 selalu kontinu pada setiap topologi di R.</p>
-  </details>
-  <details>
-  <summary><h3>E. Keterhitung-pertama dan keterhitung-kedua pada τ_p</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas keterhitung-pertama dan keterhitung-kedua pada τ_p secara presisi dan operasional sesuai ruang lingkup Bab 5: Sifat topologi kolom.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menunjukkan bahwa τ_p selalu first-countable untuk semua X, tetapi second-countable tepat bila X terhitung.</p>
-  <h4>Poin bahasan</h4>
-  <p>Basis lokal di p: {{p}}; Basis lokal di x ≠ p: {{p, x}}; Second-countable ⇔ |X| ≤ ℵ₀.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ruang kolom (X, τ_p) selalu first-countable (setiap titik memiliki basis lokal berukuran 1!), dan second-countable jika dan hanya jika X terhitung (Willard, 2004, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Catat basis lokal minimal tiap titik berukuran 1. 2. Untuk global, perhatikan setiap basis wajib memuat himpunan yang mengandung x tetapi bukan anggota lain selain p, sehingga |B| ≥ |X|.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada (R, τ₀), setiap titik memiliki tepat satu himpunan terbuka terkecil, namun tidak ada basis global terhitung karena |R| = c. Latihan: bandingkan sifat first-countable (R, τ₀) vs (R, τ_cf).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Catatan: (R, τ_cf) justru TIDAK first-countable!</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyiapkan perbandingan sifat pada Bab 11 (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira ukuran basis lokal 1 otomatis menjamin keberadaan basis global terhitung.</p>
-  </details>
+<p><strong>Catatan:</strong> Bab ini mengeksplorasi sifat pemisahan, interior, penutup, keterhubungan, dan konvergensi barisan yang cukup mengejutkan pada topologi kolom τ_p.</p>
+<h3>A. Contoh kasus interior dan penutup</h3>
+<p><strong>Catatan:</strong> Unit 5.1 — A. Contoh kasus interior dan penutup.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung interior dan penutup untuk subhimpunan yang memuat p dibandingkan dengan subhimpunan yang tidak memuat p.</p>
+<h4>Poin bahasan</h4><p>int(A) = A bila p ∈ A dan ∅ bila p ∉ A; cl(A) = X bila p ∈ A dan A bila p ∉ A.</p>
+<h4>Definisi &amp; notasi</h4><p>Dalam ruang titik tertentu (X, τ_p), penutup himpunan tak kosong A adalah X bila p ∈ A dan A sendiri bila p ∉ A (Steen dan Seebach, 1995, Bagian II, Contoh 8).</p>
+<h4>Rumus &amp; prosedur</h4><p>Cek satu syarat tunggal &#x27;apakah p ∈ A?&#x27;: jika ya, tulis int(A) = A dan cl(A) = X; jika tidak, tulis int(A) = ∅ dan cl(A) = A.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada X = {p, q, r}, A = {p, q} memiliki int(A) = {p, q} dan cl(A) = X, sehingga batas ∂(A) = cl(A) \ int(A) = {r}. Latihan: Hitung int(B), cl(B), dan ∂(B) untuk B = {q, r}.</p>
+<h4>Batas Cakupan</h4><p>Berlaku pada sembarang X berhingga maupun tak hingga.</p>
+<h4>Keterkaitan</h4><p>Mengantar pemahaman titik terisolasi di Bab 16.</p>
+<h4>Kesalahan umum</h4><p>Mencampuradukkan rumus int dan cl untuk kasus p ∈ A vs p ∉ A.</p>
+<h3>B. Sifat pemisahan: T₀ ya, T₁ dan Hausdorff tidak</h3>
+<p><strong>Catatan:</strong> Unit 5.2 — B. Sifat pemisahan: T₀ ya, T₁ dan Hausdorff tidak.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menguji pemisahan dua titik berbeda di (X, τ_p) untuk mengklasifikasikan ruang ini tepat di tingkat T₀.</p>
+<h4>Poin bahasan</h4><p>Bukti T₀ via {p} atau {p, x}; kegagalan T₁ sebab {p} tidak tertutup; kegagalan Hausdorff.</p>
+<h4>Definisi &amp; notasi</h4><p>Ruang (X, τ_p) selalu T₀ (Kolmogorov), namun gagal menjadi T₁ dan gagal Hausdorff untuk |X| ≥ 2 (Willard, 2004, Bab 5, §13).</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk T₀, jika x = p ambil U = {p} (tidak memuat y); jika x ≠ p dan y ≠ p ambil U = {p, x} (tidak memuat y). Untuk menggagalkan T₁, perlihatkan setiap U terbuka yang memuat y ≠ p pasti memuat p.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada X = {p, q, r}, pasangan (p, q) dipisahkan T₀ oleh {p} (memuat p, tanpa q), tetapi tak ada U ∈ τ_p yang memuat q tanpa memuat p, sehingga T₁ dan T₂ gagal. Latihan: Jelaskan apakah ada ruang metrik yang homeomorfik dengan (ℝ, τ₀).</p>
+<h4>Batas Cakupan</h4><p>Hanya membahas pemisahan dasar T₀, T₁, dan T₂ (Hausdorff).</p>
+<h4>Keterkaitan</h4><p>Menjadi contoh penyangkal penting di Bab 17.</p>
+<h4>Kesalahan umum</h4><p>Menganggap ruang yang memenuhi T₀ pasti memiliki setiap singleton tertutup.</p>
+<h3>C. Keterhubungan penuh (connected)</h3>
+<p><strong>Catatan:</strong> Unit 5.3 — C. Keterhubungan penuh (connected).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membuktikan bahwa topologi kolom selalu terhubung karena tidak mungkin ada dua himpunan terbuka tak kosong yang saling lepas.</p>
+<h4>Poin bahasan</h4><p>Sifat dua terbuka tak kosong selalu beririsan di p; akibat tak ada pemisahan clopen non-trivial; hyperconnected.</p>
+<h4>Definisi &amp; notasi</h4><p>Dua himpunan terbuka tak kosong U₁, U₂ ∈ τ_p pasti memuat p sehingga U₁ ∩ U₂ ≠ ∅; akibatnya (X, τ_p) selalu terhubung (Steen dan Seebach, 1995, Bagian II, Contoh 8).</p>
+<h4>Rumus &amp; prosedur</h4><p>Andaikan X = U₁ ∪ U₂ dengan U₁, U₂ ∈ τ_p tak kosong; maka p ∈ U₁ dan p ∈ U₂ sehingga p ∈ U₁ ∩ U₂, kontradiksi dengan syarat saling lepas.</p>
+<h4>Contoh &amp; latihan</h4><p>Meskipun (ℝ, τ₀) memiliki sangat banyak himpunan terbuka (tak terhitung), ia tetap tidak bisa dipecah menjadi dua potongan terbuka saling lepas! Latihan: Tunjukkan apakah (ℝ, τ₀) juga memiliki sifat bahwa setiap subhimpunan terbuka tak kosong bersifat padat.</p>
+<h4>Batas Cakupan</h4><p>Sifat terhubung diperkenalkan sebatas definisi pemisahan dua terbuka; keterhubungan lintasan lanjut di Buku 09–10.</p>
+<h4>Keterkaitan</h4><p>Membandingkan keterhubungan τ_p terhadap ruang diskrit di Bab 10.</p>
+<h4>Kesalahan umum</h4><p>Mengira semakin banyak himpunan terbuka pasti membuat sebuah ruang menjadi tidak terhubung.</p>
+<h3>D. Kekompakan bergantung pada ukuran X</h3>
+<p><strong>Catatan:</strong> Unit 5.4 — D. Kekompakan bergantung pada ukuran X.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyelidiki kapan ruang (X, τ_p) bersifat kompak dengan menguji liputan terbuka {{p, x} : x ∈ X}.</p>
+<h4>Poin bahasan</h4><p>Berhingga pasti kompak; tak hingga gagal kompak via liputan {p, x}; tidak bisa diambil subliputan berhingga.</p>
+<h4>Definisi &amp; notasi</h4><p>Ruang titik tertentu (X, τ_p) kompak jika dan hanya jika X berhingga (Steen dan Seebach, 1995, Bagian II, Contoh 10).</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk X tak hingga, bentuk liputan terbuka 𝒰 = {{p, x} : x ∈ X}; tunjukkan setiap subkeluarga berhingga hanya menutup berhingga banyak titik X \ {p}.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada (ℕ, τ₀), liputan {{0, n} : n ≥ 1} menutupi seluruh ℕ, tetapi gabungan berhingga dari {0, n_1}, ..., {0, n_k} selalu kehilangan semua bilangan asli di luar {0, n_1, ..., n_k}. Latihan: Cek apakah subhimpunan {0, 2, 4, 6} kompak di (ℕ, τ₀).</p>
+<h4>Batas Cakupan</h4><p>Menggunakan definisi liputan terbuka sederhana tanpa teorema Tychonoff.</p>
+<h4>Keterkaitan</h4><p>Melengkapi kolom sifat di tabel Bab 11.</p>
+<h4>Kesalahan umum</h4><p>Menganggap semua ruang yang terhubung atau padat otomatis kompak.</p>
+<h3>E. Konvergensi barisan di ruang kolom</h3>
+<p><strong>Catatan:</strong> Unit 5.5 — E. Konvergensi barisan di ruang kolom.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membedakan perilaku konvergensi barisan menuju titik p dibandingkan menuju titik x ≠ p.</p>
+<h4>Poin bahasan</h4><p>Barisan x_n = p hanya konvergen ke p? Cek ulang: x_n = p konvergen ke SEMUA titik! Barisan konstan x ≠ p hanya ke x.</p>
+<h4>Definisi &amp; notasi</h4><p>Di (X, τ_p), barisan (x_n) konvergen ke p bila x_n akhirnya bernilai p, sedangkan konvergen ke x ≠ p bila akhirnya x_n ∈ {p, x} (Sutherland, 2009, Bab 3).</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk limit L = p gunakan lingkungan terkecil {p}; untuk limit L = x ≠ p gunakan lingkungan terkecil {p, x} dan cek kapan x_n berada di dalamnya.</p>
+<h4>Contoh &amp; latihan</h4><p>Barisan konstan x_n = p pada (X, τ_p) selalu berada di {p, y} untuk setiap y ∈ X, sehingga konvergen ke seluruh titik X! Sebaliknya x_n = q (q ≠ p) hanya konvergen ke q dan gagal ke p. Latihan: Tentukan himpunan semua titik limit bagi barisan berselang-seling p, q, p, q, ...</p>
+<h4>Batas Cakupan</h4><p>Fokus pada barisan berindeks ℕ.</p>
+<h4>Keterkaitan</h4><p>Memperkaya perbandingan limit pada Bab 10.</p>
+<h4>Kesalahan umum</h4><p>Mengira barisan konstan x_n = p hanya dapat memiliki titik limit p.</p>
 </details>
 
 <details>
 <summary><h2>Bab 6: Topologi baku pada garis bilangan</h2></summary>
-<p><strong>Catatan:</strong> Meninjau ulang topologi baku τ_R pada R dari sudut pandang topologi murni (bukan metrik): sinar terbuka sebagai subbasis, selang terbuka sebagai basis, serta sifat keterbukaan.</p>
-  <details>
-  <summary><h3>A. Sinar terbuka sebagai subbasis alami garis bilangan R</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas sinar terbuka sebagai subbasis alami garis bilangan r secara presisi dan operasional sesuai ruang lingkup Bab 6: Topologi baku pada garis bilangan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membangun topologi baku R langsung dari relasi urutan < menggunakan sinar (−∞, b) dan (a, ∞) tanpa menyebut nilai mutlak |x − y|.</p>
-  <h4>Poin bahasan</h4>
-  <p>Sinar bawah (−∞, b) = {x ∈ R : x &lt; b}; Sinar atas (a, ∞) = {x ∈ R : x &gt; a}; Irisan menghasilkan selang terbuka (a, b).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbasis S_R = {(−∞, b) : b ∈ R} ∪ {(a, ∞) : a ∈ R} menghasilkan basis B_R = {(a, b) : a &lt; b} yang tepat membangun topologi baku τ_R (Munkres, 2000, Bab 2, §14).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tetapkan sinar kiri dan kanan. 2. Bentuk irisan dua sinar berlawanan (−∞, b) ∩ (a, ∞) = (a, b). 3. Pastikan tak ada nilai mutlak yang diperlukan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Selang (π, e+1) diperoleh sebagai irisan sinar (π, ∞) ∩ (−∞, e+1). Latihan: tunjukkan mengapa koleksi semua sinar atas saja {(a, ∞) : a ∈ R} tidak cukup membangun τ_R (melainkan membangun topologi urutan kanan).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Definisi via metrik Euclidean sudah tuntas di Buku 05 dan Buku 06.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi jembatan mulus menuju topologi urutan umum pada Bab 7 (Sutherland, 2009, Bab 7).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira sinar tertutup [a, ∞) membentuk subbasis yang sama dengan (a, ∞).</p>
-  </details>
-  <details>
-  <summary><h3>B. Struktur himpunan terbuka pada R baku</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas struktur himpunan terbuka pada r baku secara presisi dan operasional sesuai ruang lingkup Bab 6: Topologi baku pada garis bilangan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mengulas teorema struktur klasik: setiap himpunan terbuka tak kosong di R adalah gabungan terhitung dari selang terbuka saling lepas.</p>
-  <h4>Poin bahasan</h4>
-  <p>Komponen selang terbuka maksimal; Keterhitungan karena kepadatan Q; Tidak berlaku sama di R².</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Setiap himpunan terbuka U ⊆ R dapat dinyatakan secara unik sebagai gabungan paling banyak terhitung dari selang terbuka saling lepas (a_i, b_i) (Munkres, 2000, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Untuk tiap x ∈ U, definisikan I_x sebagai gabungan semua selang terbuka memuat x di dalam U. 2. Buktikan I_x selang terbuka. 3. Pilih satu bilangan rasional di tiap I_x yang berbeda untuk membuktikan jumlahnya terhitung.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Himpunan R \ {1/n : n ∈ N} \ {0} terbuka di R dan terurai menjadi (−∞, 0) ∪ (1, ∞) ∪ ⋃_{n=1}^∞ (1/(n+1), 1/n). Latihan: uraikan R \ Z menjadi gabungan selang terbuka saling lepas.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Bukti ini spesifik untuk dimensi satu (R).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjelaskan mengapa selang terbuka memegang peran istimewa pada Bab 8 (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira setiap himpunan terbuka di R merupakan gabungan HINGGA selang terbuka.</p>
-  </details>
-  <details>
-  <summary><h3>C. Peran kepadatan Q dan basis terhitung</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas peran kepadatan q dan basis terhitung secara presisi dan operasional sesuai ruang lingkup Bab 6: Topologi baku pada garis bilangan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menunjukkan mengapa basis selang berujung rasional {(p, q) : p, q ∈ Q, p &lt; q} membuktikan R second-countable sekaligus separable.</p>
-  <h4>Poin bahasan</h4>
-  <p>Kepadatan Q di R; Basis terhitung B_Q; Akibat: Lindelöf & separable.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Koleksi B_Q = {(p, q) : p, q ∈ Q, p &lt; q} adalah basis terhitung bagi topologi baku R (Willard, 2004, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Ambil sebarang selang (a, b) dan x ∈ (a, b). 2. Gunakan kepadatan Q untuk memilih p ∈ Q dengan a &lt; p &lt; x dan q ∈ Q dengan x &lt; q &lt; b. 3. Simpulkan x ∈ (p, q) ⊆ (a, b).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Selang (√2, √3) memuat (1.5, 1.7) dengan ujung rasional di sekitar x = 1.6. Latihan: tunjukkan apakah koleksi semua selang (p, q) dengan p, q ∈ Z (bilangan bulat) membentuk basis bagi R baku.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Perbedaan dengan R_l (Sorgenfrey) yang tidak second-countable sudah dibahas di Buku 06.</p>
-  <h4>Keterkaitan</h4>
-  <p>Membandingkan R baku dengan ruang terurut umum yang belum tentu separable pada Bab 7–8 (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira himpunan Q sendiri terbuka di R baku (padahal interior Q kosong!).</p>
-  </details>
-  <details>
-  <summary><h3>D. Sifat pemisahan, keterhubungan, dan kekompakan lokal pada R</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas sifat pemisahan, keterhubungan, dan kekompakan lokal pada r secara presisi dan operasional sesuai ruang lingkup Bab 6: Topologi baku pada garis bilangan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Merangkum profil lengkap R baku sebagai patokan utama pembanding pada tabel Bab 11.</p>
-  <h4>Poin bahasan</h4>
-  <p>Hausdorff, T₃, T₄, metrizabel; Terhubung dan terhubung lintasan; Tidak kompak, tetapi setiap [a, b] kompak (Heine–Borel).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ruang R baku bersifat Hausdorff, metrizabel, terhubung, tidak kompak, dan setiap selang tertutup berbatas [a, b] kompak (Munkres, 2000, Bab 3, §27).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Catat sifat global (tidak kompak, terhubung). 2. Catat sifat lokal (basis lokal terhitung, kompak lokal). 3. Jadikan baris acuan pada perbandingan Bab 10.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Himpunan [0, 1] kompak di R baku tetapi (0, 1) tidak kompak (liputan {(1/n, 1) : n ≥ 2} tidak punya subliput hingga). Latihan: berikan contoh liputan terbuka untuk [0, ∞) tanpa subliput hingga.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Bukti penuh Heine–Borel merujuk ke Analisis Riil.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi standar pembanding langsung bagi topologi urutan umum pada Bab 7–9 (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira selang setengah terbuka [0, 1) bersifat kompak karena berbatas.</p>
-  </details>
-  <details>
-  <summary><h3>E. Perbandingan R baku dengan R_l dan R_cf</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas perbandingan r baku dengan r_l dan r_cf secara presisi dan operasional sesuai ruang lingkup Bab 6: Topologi baku pada garis bilangan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Melihat posisi R baku secara jernih di tengah rantai inklusi τ_ind ⊂ τ_cf ⊂ τ_R ⊂ τ_l ⊂ τ_disc.</p>
-  <h4>Poin bahasan</h4>
-  <p>τ_cf ⊂ τ_R (ketat); τ_R ⊂ τ_l (ketat); Sifat yang berubah pada tiap langkah inklusi.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Di antara topologi utama pada R berlaku rantai inklusi ketat τ_ind ⊂ τ_cf ⊂ τ_R ⊂ τ_l ⊂ τ_disc (Sutherland, 2009, Bab 7).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Buktikan setiap langkah inklusi dengan menunjukkan basis kiri termuat di topologi kanan. 2. Berikan satu himpunan saksi untuk membuktikan setiap inklusi bersifat ketat.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Saksi inklusi ketat: {0} ∈ τ_disc \ τ_l; [0, 1) ∈ τ_l \ τ_R; (0, 1) ∈ τ_R \ τ_cf; R \ {0} ∈ τ_cf \ τ_ind. Latihan: di manakah posisi τ₀ (topologi kolom di 0) relatif terhadap rantai inklusi ini?</p>
-  <h4>Batas Cakupan</h4>
-  <p>Jawab latihan: τ₀ tidak sebanding dengan τ_cf, τ_R, maupun τ_l!</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyatukan Buku 06 Bab 4 & 11 dengan Buku 07 Bab 2–6 (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira τ_p selalu lebih kasar dari τ_R (salah, karena {0} ∈ τ₀ \ τ_R!).</p>
-  </details>
+<p><strong>Catatan:</strong> Bab ini memposisikan topologi baku ℝ sebagai jembatan konkret antara metrik Euclidean Buku 05 dengan topologi urutan umum pada Bab 7.</p>
+<h3>A. Contoh kasus selang terbuka (a, b)</h3>
+<p><strong>Catatan:</strong> Unit 6.1 — A. Contoh kasus selang terbuka (a, b).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memastikan koleksi selang terbuka ℬ = {(a, b) : a kurang dari b} membangkitkan topologi baku yang identik dengan topologi metrik d(x, y) = |x − y|.</p>
+<h4>Poin bahasan</h4><p>Selang (a, b) = B(c, r); c = (a+b)/2, r = (b−a)/2; identitas τ_baku = τ(|x−y|).</p>
+<h4>Definisi &amp; notasi</h4><p>Pada ℝ, setiap bola terbuka B(x, ε) tepat sama dengan selang terbuka (x − ε, x + ε), sehingga topologi metrik baku dan topologi urutan baku berimpit (Munkres, 2000, Bab 2, §13–§14).</p>
+<h4>Rumus &amp; prosedur</h4><p>Konversi dua arah: ubah (a, b) menjadi B((a+b)/2, (b−a)/2), dan ubah B(x, ε) menjadi (x − ε, x + ε).</p>
+<h4>Contoh &amp; latihan</h4><p>Selang (2, 8) tepat sama dengan bola terbuka B(5, 3); sebaliknya B(−1, 0,5) = (−1,5; −0,5). Latihan: Tuliskan titik pusat dan jari-jari untuk selang (−3, 11).</p>
+<h4>Batas Cakupan</h4><p>Terbatas pada garis real ℝ; ruang Euclidean ℝⁿ dibahas sebagai produk di Buku 08.</p>
+<h4>Keterkaitan</h4><p>Menghubungkan Buku 05 dengan konsep topologi urutan di Bab 7.</p>
+<h4>Kesalahan umum</h4><p>Menganggap titik pusat selang (a, b) adalah (b − a)/2 bukan (a + b)/2.</p>
+<h3>B. Memeriksa basis selang rasional yang terhitung</h3>
+<p><strong>Catatan:</strong> Unit 6.2 — B. Memeriksa basis selang rasional yang terhitung.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menunjukkan bahwa topologi baku ℝ dapat dibangkitkan oleh basis yang lebih ramping, yakni selang (p, q) dengan ujung rasional.</p>
+<h4>Poin bahasan</h4><p>Kepadatan ℚ di ℝ; sifat second-countable; ℬ_ℚ terhitung.</p>
+<h4>Definisi &amp; notasi</h4><p>Karena ℚ padat dalam ℝ, keluarga ℬ_ℚ = {(p, q) : p, q ∈ ℚ, p kurang dari q} merupakan basis terhitung bagi topologi baku ℝ (Armstrong, 1983, Bab 2).</p>
+<h4>Rumus &amp; prosedur</h4><p>Ambil sembarang selang (a, b) dan x ∈ (a, b); gunakan kepadatan ℚ untuk memilih p ∈ ℚ di antara (a, x) dan q ∈ ℚ di antara (x, b) sehingga x ∈ (p, q) ⊆ (a, b).</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk x = √2 ∈ (1, 2), kita dapat memilih p = 1,4 dan q = 1,5 (keduanya rasional) sehingga √2 ∈ (1,4; 1,5) ⊆ (1, 2). Latihan: Carilah selang berujung rasional yang memuat π dan termuat di (3,14; 3,15).</p>
+<h4>Batas Cakupan</h4><p>Tidak membahas pembuktian kardinalitas ℝ (di Logika Matematika).</p>
+<h4>Keterkaitan</h4><p>Menjadi pembanding terhadap ruang Sorgenfrey ℝ_l yang tidak punya basis terhitung.</p>
+<h4>Kesalahan umum</h4><p>Mengira basis untuk ℝ wajib memuat semua selang berujung bilangan real.</p>
+<h3>C. Keterbukaan sinar tak hingga (−∞, a) dan (b, ∞)</h3>
+<p><strong>Catatan:</strong> Unit 6.3 — C. Keterbukaan sinar tak hingga (−∞, a) dan (b, ∞).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membuktikan bahwa sinar terbuka merupakan gabungan selang terbuka dan dapat dipakai sebagai subbasis garis real.</p>
+<h4>Poin bahasan</h4><p>Representasi (b, ∞) = ⋃_{n≥1} (b, b+n); irisan dua sinar membentuk (a, b); subbasis 𝒮.</p>
+<h4>Definisi &amp; notasi</h4><p>Keluarga semua sinar terbuka {(−∞, b) : b ∈ ℝ} ∪ {(a, ∞) : a ∈ ℝ} merupakan subbasis baku bagi topologi urutan ℝ (Munkres, 2000, Bab 2, §14).</p>
+<h4>Rumus &amp; prosedur</h4><p>Tulis (a, b) = (a, ∞) ∩ (−∞, b) untuk menunjukkan irisan berhingga anggota subbasis membentuk basis selang terbuka.</p>
+<h4>Contoh &amp; latihan</h4><p>Selang (−2, 5) diperoleh sebagai irisan sinar (−2, ∞) dan (−∞, 5), sedangkan (−∞, 0) = ⋃_{n=1}^∞ (−n, 0). Latihan: Nyatakan himpunan ℝ \ {3} sebagai gabungan dua anggota subbasis sinar.</p>
+<h4>Batas Cakupan</h4><p>Persiapan langsung bagi definisi subbasis topologi urutan umum di Bab 7.</p>
+<h4>Keterkaitan</h4><p>Menghubungkan konsep subbasis Buku 06 ke topologi urutan Buku 07.</p>
+<h4>Kesalahan umum</h4><p>Mengira sinar tertutup [a, ∞) otomatis terbuka karena tak terbatas.</p>
+<h3>D. Menyimpulkan sifat T₂ dan ketunggalan limit pada ℝ</h3>
+<p><strong>Catatan:</strong> Unit 6.4 — D. Menyimpulkan sifat T₂ dan ketunggalan limit pada ℝ.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memastikan setiap dua titik real berbeda dapat dipisahkan oleh dua selang terbuka saling lepas.</p>
+<h4>Poin bahasan</h4><p>Pilihan r = |x − y|/2; bukti (x−r, x+r) ∩ (y−r, y+r) = ∅; akibat singleton tertutup.</p>
+<h4>Definisi &amp; notasi</h4><p>Garis real dengan topologi baku bersifat Hausdorff (T₂) sebab dua titik berbeda x ≠ y terpisah oleh bola berjari-jari |x − y|/2 (Sutherland, 2009, Bab 3).</p>
+<h4>Rumus &amp; prosedur</h4><p>Hitung r = |x − y|/2, bentuk selang U = (x − r, x + r) dan V = (y − r, y + r), lalu buktikan dengan ketaksamaan segitiga bahwa U ∩ V = ∅.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk x = 1 dan y = 1,04, r = 0,02 memberi U = (0,98; 1,02) dan V = (1,02; 1,06) yang saling lepas. Latihan: Tentukan sepasang selang terbuka saling lepas yang memisahkan √2 dan 1,41.</p>
+<h4>Batas Cakupan</h4><p>Hanya memverifikasi T₂; aksioma pemisahan normal/regular dibahas pada tingkat lanjutan.</p>
+<h4>Keterkaitan</h4><p>Menjadi acuan kontras terhadap ruang tak-Hausdorff τ_i dan τ_p.</p>
+<h4>Kesalahan umum</h4><p>Menggunakan jari-jari r = |x − y| penuh sehingga dua selang masih bersentuhan atau beririsan.</p>
+<h3>E. Latihan menguji himpunan terbuka vs tak terbuka di ℝ</h3>
+<p><strong>Catatan:</strong> Unit 6.5 — E. Latihan menguji himpunan terbuka vs tak terbuka di ℝ.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menilai apakah gabungan, irisan tak hingga, atau selang setengah terbuka tetap terbuka di topologi baku ℝ.</p>
+<h4>Poin bahasan</h4><p>Irisan tak hingga (−1/n, 1/n) = {0}; [0, 1) gagal memuat selang di sekitar 0; {1, 2} tertutup.</p>
+<h4>Definisi &amp; notasi</h4><p>Pada ℝ baku, selang setengah terbuka [a, b) dan irisan tak hingga ⋂_{n=1}^∞ (−1/n, 1/n) = {0} tidak terbuka (Willard, 2004, Bab 2, §3).</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa apakah setiap titik x ∈ A memiliki ε positif sedemikian sehingga (x − ε, x + ε) ⊆ A; jika ada satu titik gagal, nyatakan A tidak terbuka.</p>
+<h4>Contoh &amp; latihan</h4><p>Untuk A = [0, 1), titik x = 0 gagal sebab setiap (−ε, ε) memuat −ε/2 ∉ [0, 1). Untuk B = ⋂_{n≥1} (−1/n, 1 + 1/n) = [0, 1], titik 0 dan 1 gagal sehingga B tertutup bukan terbuka. Latihan: Uji keterbukaan C = ℝ \ ℤ dan D = ℚ di ℝ baku.</p>
+<h4>Batas Cakupan</h4><p>Fokus pada himpunan real standar.</p>
+<h4>Keterkaitan</h4><p>Melatih ketelitian sebelum masuk ke selang urutan abstrak Bab 8.</p>
+<h4>Kesalahan umum</h4><p>Mengira irisan tak hingga dari selang terbuka harus tetap berupa himpunan terbuka.</p>
 </details>
 
 <details>
 <summary><h2>Bab 7: Topologi urutan pada himpunan terurut</h2></summary>
-<p><strong>Catatan:</strong> Menggeneralisasi konstruksi sinar terbuka dari R ke sebarang himpunan terurut total (X, &lt;) sehingga mencakup Z, Q, bidang leksikografi R²_lex, dan ordinal kecil.</p>
-  <details>
-  <summary><h3>A. Definisi himpunan terurut total (linearly ordered set)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas definisi himpunan terurut total (linearly ordered set) secara presisi dan operasional sesuai ruang lingkup Bab 7: Topologi urutan pada himpunan terurut.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mengulas singkat empat sifat urutan total ketat (&lt;) yang diperlukan untuk membangun topologi urutan.</p>
-  <h4>Poin bahasan</h4>
-  <p>Irefleksif, transitif, trikotomi (x &lt; y, x = y, atau y &lt; x); Contoh: N, Z, Q, R, [0, 1], R² leksikografi; Tidak memakai urutan parsial.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Relasi urutan total &lt; pada X memicu definisi topologi urutan (order topology) tanpa memerlukan struktur aljabar maupun metrik (Munkres, 2000, Bab 2, §14).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Pastikan setiap dua elemen berbeda x, y ∈ X dapat dibandingkan (x &lt; y atau y &lt; x). 2. Periksa transitivitas. 3. Definisikan selang terbuka (a, b) = {x ∈ X : a &lt; x &lt; b}.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada R², urutan leksikografi (a, b) &lt;_lex (c, d) ⇔ a &lt; c, atau (a = c dan b &lt; d) adalah urutan total! Sebaliknya urutan titik-demi-titik (a ≤ c dan b ≤ d) hanya parsial sehingga bukan basis topologi urutan standar. Latihan: urutkan (1, 5), (2, −100), dan (1, 3) secara leksikografi.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Teori relasi dan urutan parsial lengkap adalah milik cabang Logika Matematika.</p>
-  <h4>Keterkaitan</h4>
-  <p>Landasan formal bagi selang basis Bab 8 dan titik ujung Bab 9 (Willard, 2004, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mencoba membentuk topologi urutan dari relasi urutan parsial tanpa menyatakan perbedaan.</p>
-  </details>
-  <details>
-  <summary><h3>B. Definisi formal topologi urutan melalui basis</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas definisi formal topologi urutan melalui basis secara presisi dan operasional sesuai ruang lingkup Bab 7: Topologi urutan pada himpunan terurut.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menyusun tiga jenis anggota basis B_ord untuk (X, &lt;) dengan |X| ≥ 2: selang terbuka, sinar atas dari minimum, dan sinar bawah dari maksimum.</p>
-  <h4>Poin bahasan</h4>
-  <p>(a, b) = {x : a &lt; x &lt; b}; [a₀, b) jika a₀ elemen terkecil X; (a, b₀] jika b₀ elemen terbesar X.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Topologi urutan τ_ord pada (X, &lt;) (|X| ≥ 2) adalah topologi yang dibangun oleh basis semua selang (a, b), semua [a₀, b) bila X punya minimum a₀, dan semua (a, b₀] bila X punya maksimum b₀ (Munkres, 2000, Bab 2, §14).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Cek apakah X memiliki minimum a₀ atau maksimum b₀. 2. Masukkan seluruh (a, b) tak kosong. 3. Masukkan [a₀, b) jika a₀ ada, dan (a, b₀] jika b₀ ada. 4. Verifikasi (B1) dan (B2).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada [0, 1] dengan urutan baku: minimum a₀ = 0 dan maksimum b₀ = 1 ada! Jadi [0, 0.5) dan (0.7, 1] termasuk anggota basis topologi urutan pada [0, 1]. Latihan: tuliskan ketiga jenis anggota basis pada [0, 1].</p>
-  <h4>Batas Cakupan</h4>
-  <p>Rincian penanganan titik ujung dibahas mendalam pada Bab 9.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi standar konstruksi untuk semua contoh Bab 7–9 dan Bab 18 (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa memasukkan [a₀, b) dan (a, b₀] sehingga titik ujung gagal tercakup oleh basis (gagal B1!).</p>
-  </details>
-  <details>
-  <summary><h3>C. Subbasis sinar terbuka pada topologi urutan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas subbasis sinar terbuka pada topologi urutan secara presisi dan operasional sesuai ruang lingkup Bab 7: Topologi urutan pada himpunan terurut.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menunjukkan kesetaraan antara basis tiga-tipe di atas dengan subbasis seragam S_ord = {(−∞, b), (a, ∞) : a, b ∈ X}.</p>
-  <h4>Poin bahasan</h4>
-  <p>Sinar bawah {x : x &lt; b}; Sinar atas {x : x &gt; a}; Irisan otomatis menghasilkan [a₀, b) dan (a, b₀]!.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbasis S_ord = {{x ∈ X : x &lt; b} : b ∈ X} ∪ {{x ∈ X : x &gt; a} : a ∈ X} selalu membangun tepat topologi urutan τ_ord pada setiap (X, &lt;) dengan |X| ≥ 2 (Sutherland, 2009, Bab 7).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Irisan sinar kiri {x &lt; b} dengan irisan kosong X otomatis menghasilkan [a₀, b) bila a₀ elemen terkecil! 2. Irisan {x &gt; a} dan {x &lt; b} menghasilkan (a, b). 3. Simpulkan τ(S_ord) = τ(B_ord).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada X = [0, 1], sinar {x ∈ [0, 1] : x &lt; 0.5} sudah persis sama dengan [0, 0.5) tanpa kasus khusus! Latihan: periksa apakah {x ∈ Z : x &gt; 0} ∩ {x ∈ Z : x &lt; 2} = {1} terbuka pada (Z, &lt;).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Menghasilkan rumus lebih bersih daripada daftar tiga kasus basis.</p>
-  <h4>Keterkaitan</h4>
-  <p>Memanfaatkan langsung konsep subbasis dari Buku 06 Bab 8–9 (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira sinar {x &lt; b} pada [0, 1] tidak memuat titik 0.</p>
-  </details>
-  <details>
-  <summary><h3>D. Topologi urutan pada N, Z, dan Q</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas topologi urutan pada n, z, dan q secara presisi dan operasional sesuai ruang lingkup Bab 7: Topologi urutan pada himpunan terurut.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menganalisis hasil mengejutkan bahwa τ_ord pada N dan Z adalah topologi diskrit, sedangkan pada Q sama dengan topologi subruang dari R.</p>
-  <h4>Poin bahasan</h4>
-  <p>Topologi urutan pada N bersifat diskrit; topologi urutan pada Z bersifat diskrit; topologi urutan pada Q sama dengan subruang R.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada (Z, &lt;), setiap titik tunggal {n} = (n − 1, n + 1) terbuka sehingga τ_ord(Z) = τ_disc; demikian pula {1} = [1, 2) terbuka pada N sehingga τ_ord(N) = τ_disc (Munkres, 2000, Bab 2, §14).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Untuk setiap n ∈ Z, bentuk selang terbuka (n − 1, n + 1). 2. Periksa elemen bulat di antaranya (hanya n!). 3. Simpulkan {n} terbuka.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada Q, antara dua bilangan rasional selalu ada bilangan rasional lain (kepadatan Q), sehingga tidak ada titik tunggal yang menjadi selang terbuka (a, b) — tidak diskrit! Latihan: buktikan bahwa pada X = [0, 1) ∪ {2} dengan urutan baku, titik {2} bersifat terisolasi (terbuka!).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan umum topologi subruang vs topologi urutan berada di Buku 08.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyiapkan intuisi untuk Bab 16 dan studi kasus himpunan hingga Bab 18 (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira semua himpunan terurut tak hingga menghasilkan topologi non-diskrit.</p>
-  </details>
-  <details>
-  <summary><h3>E. Bidang terurut leksikografi (R × R, &lt;_lex)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas bidang terurut leksikografi (r × r, &lt;_lex) secara presisi dan operasional sesuai ruang lingkup Bab 7: Topologi urutan pada himpunan terurut.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membangun salah satu contoh paling memukau dalam topologi: persegi/bidang dengan urutan kamus.</p>
-  <h4>Poin bahasan</h4>
-  <p>Urutan leksikografi: (x₁, y₁) &lt; (x₂, y₂); Bentuk selang terbuka: segmen vertikal!; Tidak separable / tidak second-countable.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada bidang leksikografi (R², &lt;_lex), selang terbuka ((a, b), (a, c)) dengan b &lt; c adalah segmen vertikal {a} × (b, c), sehingga topologi urutan ini jauh lebih halus dari R² baku (Munkres, 2000, Bab 2, §14).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tentukan dua titik berbeda. 2. Jika absis sama (x₁ = x₂), selang di antaranya hanya segmen garis vertikal {x₁} × (y₁, y₂). 3. Jika absis berbeda, selang memuat ujung vertikal atas/bawah plus seluruh garis vertikal di antara x₁ dan x₂.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Karena setiap garis vertikal {x} × (0, 1) adalah himpunan terbuka saling lepas (tak terhitung banyaknya!), bidang leksikografi R²_lex TIDAK memiliki himpunan padat terhitung (bukan separable) dan TIDAK second-countable! Latihan: gambarkan selang terbuka ((0, 0), (1, 2)) pada bidang leksikografi.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas bujur sangkar terurut [0, 1] × [0, 1] secara panjang (cukup disinggung sebagai pembanding kekompakan).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menunjukkan kekuatan bahasa topologi urutan dalam menciptakan ruang tak biasa (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membayangkan selang terbuka pada R²_lex berbentuk persegi panjang terbuka.</p>
-  </details>
+<p><strong>Catatan:</strong> Bab ini memperluas konstruksi garis bilangan ke sembarang himpunan terurut total (X, kurang dari) menggunakan basis selang terbuka serta sinar di titik ujung.</p>
+<h3>A. Contoh kasus definisi basis topologi urutan</h3>
+<p><strong>Catatan:</strong> Unit 7.1 — A. Contoh kasus definisi basis topologi urutan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menuliskan secara presisi tiga jenis anggota pembentuk basis topologi urutan pada sembarang himpunan terurut total X.</p>
+<h4>Poin bahasan</h4><p>Tiga tipe anggota basis: (a, b), [a₀, b) jika ada min a₀, (a, b₀] jika ada max b₀.</p>
+<h4>Definisi &amp; notasi</h4><p>Jika X himpunan terurut total dengan |X| ≥ 2, basis topologi urutan ℬ terdiri dari (a) semua (a, b), (b) semua [a₀, b) bila a₀ terkecil ada, dan (c) semua (a, b₀] bila b₀ terbesar ada (Munkres, 2000, Bab 2, §14).</p>
+<h4>Rumus &amp; prosedur</h4><p>Langkah 1: Cek apakah X punya elemen terkecil a₀ dan/atau terbesar b₀. Langkah 2: Bentuk semua selang (a, b). Langkah 3: Tambahkan sinar setengah tertutup yang berujung di a₀ atau b₀ bila ada.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada X = [0, 1] ⊂ ℝ, a₀ = 0 dan b₀ = 1 ada; sehingga [0; 0,3) dan (0,8; 1] termasuk anggota basis terbuka! Sebaliknya pada ℝ tak ada a₀ atau b₀ sehingga hanya tipe (a) yang muncul. Latihan: Tuliskan ketiga tipe anggota basis untuk X = ℕ = {1, 2, 3, ...}.</p>
+<h4>Batas Cakupan</h4><p>Teori aksioma urutan parsial tidak diulang (merujuk Logika Matematika Buku 26–28).</p>
+<h4>Keterkaitan</h4><p>Menjadi definisi induk bagi Bab 8, Bab 9, dan Bab 14.</p>
+<h4>Kesalahan umum</h4><p>Lupa menyertakan himpunan [a₀, b) dan (a, b₀] ketika X mempunyai elemen terkecil atau terbesar.</p>
+<h3>B. Mengapa setiap topologi urutan bersifat Hausdorff</h3>
+<p><strong>Catatan:</strong> Unit 7.2 — B. Mengapa setiap topologi urutan bersifat Hausdorff.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membuktikan secara umum bahwa sembarang ruang bertopologi urutan (X, kurang dari) selalu memisahkan dua titik berbeda.</p>
+<h4>Poin bahasan</h4><p>Dua kasus: ada titik perantara c antara x dan y, atau tak ada titik perantara (loncatan langsung).</p>
+<h4>Definisi &amp; notasi</h4><p>Setiap ruang dengan topologi urutan selalu Hausdorff (T₂) karena titik berbeda selalu terpisah oleh dua sinar atau dua selang terbuka (Munkres, 2000, Bab 2, §17).</p>
+<h4>Rumus &amp; prosedur</h4><p>Asumsikan x lebih awal dari y. Kasus 1: jika ada c dengan x lebih awal dari c lebih awal dari y, ambil (−∞, c) dan (c, ∞). Kasus 2: jika (x, y) = ∅, ambil (−∞, y) dan (x, ∞).</p>
+<h4>Contoh &amp; latihan</h4><p>Pada ℤ dengan urutan biasa, 2 dan 3 tidak punya titik perantara, sehingga (−∞, 3) dan (2, ∞) memisahkan keduanya! Pada ℝ, 2 dan 3 dipisahkan (−∞; 2,5) dan (2,5; ∞). Latihan: Pisahkan pasangan (0, 1) dan (0, 2) pada ℝ × ℝ berurutan leksikografis.</p>
+<h4>Batas Cakupan</h4><p>Hanya memverifikasi T₂; sifat order-normal dibahas di tingkat lanjut.</p>
+<h4>Keterkaitan</h4><p>Dipakai langsung pada tabel perbandingan Bab 10 dan Bab 11.</p>
+<h4>Kesalahan umum</h4><p>Mengasumsikan selalu ada titik tengah c di antara dua elemen x lebih awal dari y pada himpunan terurut umum.</p>
+<h3>C. Contoh urutan leksikografis pada bidang ℝ²</h3>
+<p><strong>Catatan:</strong> Unit 7.3 — C. Contoh urutan leksikografis pada bidang ℝ².</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menggambarkan bentuk selang terbuka dan basis pada persegi atau bidang dengan urutan kamus (dictionary order).</p>
+<h4>Poin bahasan</h4><p>Definisi (x₁, y₁) lebih awal dari (x₂, y₂); bentuk garis vertikal terbuka; persegi satuan I × I.</p>
+<h4>Definisi &amp; notasi</h4><p>Urutan leksikografis pada ℝ² membandingkan koordinat pertama lalu koordinat kedua; selang terbuka antara dua titik dengan x₁ = x₂ berupa segmen vertikal terbuka (Munkres, 2000, Bab 2, §14).</p>
+<h4>Rumus &amp; prosedur</h4><p>Bandingkan x₁ vs x₂ lebih dulu; jika sama barulah bandingkan y₁ vs y₂; lalu gambar himpunan titik di antara kedua ujung.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada ℝ² leksikografis, selang ((1, 0), (1, 5)) adalah segmen vertikal {1} × (0, 5), sedangkan ((1, 0), (2, 0)) meliputi {1} × (0, ∞), seluruh garis vertikal dengan 1 lebih awal dari x lebih awal dari 2, dan {2} × (−∞, 0). Latihan: Gambarkan selang ((0, 1), (0, 4)) pada [0, 1] × [0, 1] leksikografis.</p>
+<h4>Batas Cakupan</h4><p>Hanya mengenalkan bentuk selang dasar; tidak mengkaji sifat metrisabilitas ℝ² leksikografis.</p>
+<h4>Keterkaitan</h4><p>Menjadi contoh penyangkal klasik keterhubungan/separabilitas di Bab 17.</p>
+<h4>Kesalahan umum</h4><p>Mengira urutan leksikografis menghasilkan bola bundar seperti metrik Euclidean.</p>
+<h3>D. Membandingkan urutan biasa pada ℤ dan ℕ</h3>
+<p><strong>Catatan:</strong> Unit 7.4 — D. Membandingkan urutan biasa pada ℤ dan ℕ.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membuktikan hasil mengejutkan bahwa topologi urutan pada ℤ dan ℕ tepat menghasilkan topologi diskrit.</p>
+<h4>Poin bahasan</h4><p>Singleton {n} = (n−1, n+1); ujung {0} = [0, 1) pada ℕ₀; akibat diskrit.</p>
+<h4>Definisi &amp; notasi</h4><p>Setiap himpunan terurut total di mana setiap titik punya pendahulu dan penerus langsung (kecuali titik ujung) memiliki topologi urutan sama dengan topologi diskrit (Sutherland, 2009, Bab 3).</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk n interior, tulis {n} = (n − 1, n + 1) sebagai selang terbuka tunggal; untuk titik terkecil a₀ = 0 pada ℕ₀, tulis {0} = [0, 1).</p>
+<h4>Contoh &amp; latihan</h4><p>Pada ℕ = {1, 2, 3, ...}, {1} = [1, 2) terbuka dan {5} = (4, 6) terbuka; karena semua singleton terbuka, τ_urutan(ℕ) = P(ℕ). Latihan: Jelaskan mengapa pada {0} ∪ {1/n : n ≥ 1} dengan urutan biasa, {0} tidak terbuka meski 0 titik terkecil!</p>
+<h4>Batas Cakupan</h4><p>Contoh jembatan antara topologi urutan dan diskrit.</p>
+<h4>Keterkaitan</h4><p>Digunakan dalam Bab 10 dan Bab 12 untuk mematahkan mitos &#x27;topologi urutan tak pernah diskrit&#x27;.</p>
+<h4>Kesalahan umum</h4><p>Mengira himpunan dengan titik terkecil otomatis mengisolasi titik terkecil tersebut.</p>
+<h3>E. Latihan menguji himpunan terurut ℚ dan ℝ \ {0}</h3>
+<p><strong>Catatan:</strong> Unit 7.5 — E. Latihan menguji himpunan terurut ℚ dan ℝ \ {0}.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menganalisis selang terbuka pada himpunan terurut yang berlubang seperti bilangan rasional ℚ atau ℝ \ {0}.</p>
+<h4>Poin bahasan</h4><p>Lubang pada urutan; selang tanpa titik irasional; sifat subbasis sinar.</p>
+<h4>Definisi &amp; notasi</h4><p>Pada ℚ dengan urutan biasa, topologi urutannya berimpit dengan topologi subruang dari ℝ karena ℚ padat (Munkres, 2000, Bab 2, §16).</p>
+<h4>Rumus &amp; prosedur</h4><p>Bentuk selang (a, b)_ℚ = {q ∈ ℚ : a lebih awal dari q lebih awal dari b} dan periksa apakah setiap x ∈ (a, b)_ℚ termuat di suatu selang berujung rasional.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada X = ℝ \ {0}, selang (−1, 1)_X = (−1, 0) ∪ (0, 1) tidak memuat 0, sehingga (−∞, 0) dan (0, ∞) keduanya terbuka dan memisahkan X menjadi dua bagian terputus! Latihan: Tentukan apakah selang (√2, 2)_ℚ terbuka di topologi urutan ℚ.</p>
+<h4>Batas Cakupan</h4><p>Hanya membandingkan urutan intrinsik terhadap garis real.</p>
+<h4>Keterkaitan</h4><p>Menyiapkan latihan Bab 14 dan transisi ke subruang Buku 08.</p>
+<h4>Kesalahan umum</h4><p>Mengasumsikan selang terbuka (a, b) pada ruang berlubang pasti bersifat terhubung.</p>
 </details>
 
 <details>
 <summary><h2>Bab 8: Selang sebagai basis urutan</h2></summary>
-<p><strong>Catatan:</strong> Memverifikasi keabsahan (B1) dan (B2) untuk keluarga selang B_ord pada himpunan terurut total serta melihat peran elemen berurutan langsung (successor/predecessor).</p>
-  <details>
-  <summary><h3>A. Bukti lengkap bahwa B_ord memenuhi (B1) dan (B2)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas bukti lengkap bahwa b_ord memenuhi (b1) dan (b2) secara presisi dan operasional sesuai ruang lingkup Bab 8: Selang sebagai basis urutan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membuktikan bahwa keluarga tiga-tipe selang pada (X, &lt;) selalu merupakan basis sah.</p>
-  <h4>Poin bahasan</h4>
-  <p>Uji (B1) memakai syarat |X| ≥ 2; Uji (B2): irisan dua selang selalu berupa selang sejenis; Trik titik minimum/maksimum.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk sebarang dua selang terbuka I₁, I₂ ∈ B_ord pada himpunan terurut total (X, &lt;), irisan I₁ ∩ I₂ bila tak kosong kembali berbentuk selang (max ujung kiri, min ujung kanan) ∈ B_ord (Sutherland, 2009, Bab 7).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Untuk (B1): ambil x ∈ X; karena |X| ≥ 2, ada y ≠ x; jika x &lt; y dan x minimum maka x ∈ [x, y), dll. 2. Untuk (B2): periksa semua 4 kombinasi ujung kiri/kanan (termasuk [a₀, b) dan (a, b₀]).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada [0, 1], [0, 0.6) ∩ (0.2, 1] = (0.2, 0.6) ∈ B_ord; [0, 0.6) ∩ [0, 0.4) = [0, 0.4) ∈ B_ord. Latihan: tuliskan bukti (B1) untuk kasus di mana x bukan elemen minimum dan bukan elemen maksimum.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Berlaku umum untuk setiap himpunan terurut total (termasuk himpunan tak terhitung).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyempurnakan konstruksi Bab 7 dengan bukti penuh sesuai standar Matematika (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengabaikan syarat |X| ≥ 2 pada pembuktian (B1).</p>
-  </details>
-  <details>
-  <summary><h3>B. Topologi urutan selalu bersifat Hausdorff (T₂)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas topologi urutan selalu bersifat hausdorff (t₂) secara presisi dan operasional sesuai ruang lingkup Bab 8: Selang sebagai basis urutan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membuktikan teorema penting bahwa setiap ruang terurut (X, τ_ord) otomatis memenuhi aksioma Hausdorff!</p>
-  <h4>Poin bahasan</h4>
-  <p>Dua kasus: ada titik c di antara x &lt; y, atau tidak ada; Kasus padat: (−∞, c) dan (c, ∞); Kasus berurutan langsung: (−∞, y) dan (x, ∞).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Setiap topologi urutan (X, τ_ord) adalah ruang Hausdorff: jika x &lt; y dan terdapat c dengan x &lt; c &lt; y, maka {t : t &lt; c} dan {t : t &gt; c} memisahkan; jika tidak ada c di antara x dan y, maka {t : t &lt; y} dan {t : t &gt; x} saling lepas dan memisahkan x dari y (Munkres, 2000, Bab 2, §17).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tanpa mengurangi keumuman, asumsikan x &lt; y. 2. Cek apakah selang (x, y) tak kosong. 3. Jika tak kosong, pilih c ∈ (x, y). 4. Jika kosong, pakai sinar terbuka yang dibatasi x dan y sendiri.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada X = [0, 1] ∪ [2, 3], titik 1 dan 2 tidak memiliki titik di antaranya; namun {t : t &lt; 2} = [0, 1] dan {t : t &gt; 1} = [2, 3] keduanya terbuka dan saling lepas! Latihan: periksa pemisahan titik x = 1/3 dan y = 1/2 di (Q, &lt;).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Lebih jauh lagi setiap ruang terurut bersifat normal (T₄), namun pembuktiannya di luar cakupan buku ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjelaskan secara langsung mengapa topologi kolom (non-Hausdorff) tak mungkin berupa topologi urutan! (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Melupakan kasus 'tidak ada titik c di antara x dan y' sehingga bukti gagal pada Z dan N.</p>
-  </details>
-  <details>
-  <summary><h3>C. Kapan satu selang (a, b) menjadi titik tunggal atau kosong</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas kapan satu selang (a, b) menjadi titik tunggal atau kosong secara presisi dan operasional sesuai ruang lingkup Bab 8: Selang sebagai basis urutan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menganalisis efek keberadaan pasangan loncatan (gap/successor) terhadap keterbukaan titik tunggal.</p>
-  <h4>Poin bahasan</h4>
-  <p>Selang kosong: tak ada elemen di antara a dan b; Selang tunggal {x}: x punya predecessor langsung a dan successor langsung b; Akibat pada kekontinuan dan keterhubungan.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Titik x ∈ X adalah titik terisolasi dalam (X, τ_ord) tepat bila x memiliki elemen langsung sebelumnya dan sesudahnya (atau merupakan min dengan successor langsung, atau max dengan predecessor langsung) (Willard, 2004, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Periksa apakah selang (a, b) hanya memuat x. 2. Bila ya, {x} terbuka (titik terisolasi). 3. Bila tak ada pasangan demikian, x bukan titik terisolasi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada X = {0, 1} × [0, 1] dengan urutan baku di R, titik (0, 1) tidak punya successor langsung (karena ia batas kiri dari loncatan ke (1, 0)!), jadi (0, 1) bukan titik terisolasi. Latihan: cari semua titik terisolasi pada X = {1, 2, 3} ∪ (4, 5).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Analisis khusus titik ujung dilakukan lebih dalam pada Bab 9.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyiapkan dasar klasifikasi himpunan hingga di Bab 18 (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira selang (a, b) dengan a &lt; b selalu tak kosong.</p>
-  </details>
-  <details>
-  <summary><h3>D. Selang setengah terbuka [a, b) vs topologi urutan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas selang setengah terbuka [a, b) vs topologi urutan secara presisi dan operasional sesuai ruang lingkup Bab 8: Selang sebagai basis urutan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membedakan topologi batas bawah (Sorgenfrey R_l) dari topologi urutan τ_ord pada R maupun pada [0, 1].</p>
-  <h4>Poin bahasan</h4>
-  <p>R_l memakai SEMUA [a, b); τ_ord pada [0, 1] hanya memakai [0, b) di ujung kiri; R_l BUKAN topologi urutan pada urutan baku R.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada R, topologi Sorgenfrey R_l bukan topologi urutan dari (R, &lt;) karena {x : x &lt; 0} tidak klopen di R baku, sedangkan setiap [a, b) terbuka di R_l (Munkres, 2000, Bab 2, §14).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Bandingkan mana titik yang boleh menjadi ujung kiri tertutup [a, b). 2. Di τ_ord, hanya elemen minimum global a₀ yang boleh. 3. Di R_l, SEMUA titik a ∈ R boleh.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada (R, τ_ord), [0, 1) tidak terbuka. Pada (R, R_l), [0, 1) terbuka. Namun pada ([0, 1], τ_ord), [0, 1) terbuka karena 0 adalah elemen minimum global! Latihan: periksa apakah (0, 1] terbuka pada ([0, 1], τ_ord).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembedaan tegas mencegah kerancuan antara Buku 06 (Sorgenfrey) dan Buku 07 (Urutan).</p>
-  <h4>Keterkaitan</h4>
-  <p>Mengaitkan langsung dengan kesalahan umum Bab 12 (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan [a, b) selalu masuk basis topologi urutan hanya karena melihat [a₀, b).</p>
-  </details>
-  <details>
-  <summary><h3>E. Topologi sinar (sinar bawah atau sinar atas saja)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas topologi sinar (sinar bawah atau sinar atas saja) secara presisi dan operasional sesuai ruang lingkup Bab 8: Selang sebagai basis urutan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mengenal dua sub-keluarga sepihak: topologi sinar kanan {(a, ∞)} dan sinar kiri {(−∞, b)} sebagai versi kasar dari τ_ord.</p>
-  <h4>Poin bahasan</h4>
-  <p>Topologi sinar kanan: τ_+ = {∅, R} ∪ {(a, ∞) : a ∈ R}; Topologi sinar kiri: τ_− = {∅, R} ∪ {(−∞, b) : b ∈ R}; Supremum τ_+ ∨ τ_− = τ_ord.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada R, topologi sinar kanan τ_+ = {∅, R} ∪ {(a, ∞) : a ∈ R} memenuhi ketiga aksioma topologi (karena gabungan tak terbatas dapat menjadi R, sedangkan irisan hingga selalu sinar terbesar), bersifat T₀ tetapi gagal T₁ (Sutherland, 2009, Bab 7).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Verifikasi (O1)–(O3) pada τ_+. 2. Periksa bahwa setiap x ≠ y dipisahkan secara T₀ oleh salah satu sinar. 3. Bentuk supremum τ_+ ∨ τ_− untuk memperoleh kembali τ_R.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada (R, τ_+), himpunan tertutup terkecil yang memuat {0} adalah (−∞, 0]. Jadi {0} tidak tertutup (gagal T₁!). Barisan x_n = 100 konvergen ke 0, −1, dan 50 sekaligus! Latihan: buktikan τ_+ tidak sebanding dengan τ_−.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Berlaku pada sebarang himpunan terurut total.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menunjukkan bagaimana menggabungkan dua subbasis sederhana melahirkan ruang Hausdorff τ_ord (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira gabungan tak hingga ⋃_{n=1}^∞ (−n, ∞) menghasilkan sinar baru (padahal menghasilkan R!).</p>
-  </details>
+<p><strong>Catatan:</strong> Bab ini memverifikasi aksioma basis (B1) dan (B2) secara ketat bagi koleksi selang urutan, termasuk peran penting subbasis sinar terbuka.</p>
+<h3>A. Contoh kasus bukti aksioma basis (B1) dan (B2)</h3>
+<p><strong>Catatan:</strong> Unit 8.1 — A. Contoh kasus bukti aksioma basis (B1) dan (B2).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membuktikan dengan langkah aljabar urutan bahwa koleksi selang ℬ pada himpunan terurut total selalu memenuhi (B1) dan (B2).</p>
+<h4>Poin bahasan</h4><p>Liputan X oleh selang; irisan dua selang selalu berupa selang atau kosong; penanganan titik ujung.</p>
+<h4>Definisi &amp; notasi</h4><p>Irisan dua selang terbuka (a, b) ∩ (c, d) pada himpunan terurut total selalu bernilai (max(a, c), min(b, d)) atau ∅ (Munkres, 2000, Bab 2, §14).</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk (B1), pilih titik tetangga kiri/kanan (atau gunakan ujung a₀/b₀) bagi setiap x ∈ X. Untuk (B2), hitung L = max(ujung kiri) dan R = min(ujung kanan) lalu periksa x ∈ (L, R).</p>
+<h4>Contoh &amp; latihan</h4><p>Pada X = [0, 5], irisan [0, 3) ∩ (1, 5] tepat sama dengan (1, 3) ∈ ℬ! Jika diganti [0, 2) ∩ (2, 5], irisannya ∅. Latihan: Tentukan hasil irisan (−∞, 4) ∩ (1, 7) dan [0, 2) ∩ [0, 5) pada [0, 10].</p>
+<h4>Batas Cakupan</h4><p>Fokus pada bukti aksioma basis urutan; teori umum basis ada di Buku 06.</p>
+<h4>Keterkaitan</h4><p>Dipakai dalam pemeriksaan tabel Bab 11.</p>
+<h4>Kesalahan umum</h4><p>Mengasumsikan irisan dua selang terbuka di himpunan terurut bisa menghasilkan dua selang terpisah.</p>
+<h3>B. Peran subbasis sinar terbuka (a, ∞) dan (−∞, b)</h3>
+<p><strong>Catatan:</strong> Unit 8.2 — B. Peran subbasis sinar terbuka (a, ∞) dan (−∞, b).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menunjukkan bahwa topologi urutan dapat dibangkitkan secara ringkas hanya dari sinar-sinar terbuka.</p>
+<h4>Poin bahasan</h4><p>Sinar kiri dan kanan; pembangkitan (a, b) sebagai irisan; pembangkitan [a₀, b) sebagai sinar kiri.</p>
+<h4>Definisi &amp; notasi</h4><p>Subbasis 𝒮 = {{x : x lebih awal dari b} : b ∈ X} ∪ {{x : a lebih awal dari x} : a ∈ X} selalu membangkitkan topologi urutan pada X dengan |X| ≥ 2 (Willard, 2004, Bab 2, §3).</p>
+<h4>Rumus &amp; prosedur</h4><p>Bentuk irisan pasangan sinar kanan dan kiri: jika keduanya ada diperoleh (a, b); jika hanya sinar kiri dari b pada ruang berujung minimum a₀ diperoleh [a₀, b); jika hanya sinar kanan dari a pada ruang berujung maksimum b₀ diperoleh (a, b₀].</p>
+<h4>Contoh &amp; latihan</h4><p>Pada X = [1, 10], sinar kiri dari 4 tepat sama dengan [1, 4), dan irisan sinar kanan dari 2 dengan sinar kiri dari 7 tepat sama dengan (2, 7). Latihan: Daftarkan sinar-sinar yang membentuk selang (5, 10] pada [1, 10].</p>
+<h4>Batas Cakupan</h4><p>Tidak membahas perbandingan topologi sinar (lower limit topology) secara penuh.</p>
+<h4>Keterkaitan</h4><p>Memperluas ide subbasis Bab 6.C ke sembarang himpunan terurut.</p>
+<h4>Kesalahan umum</h4><p>Lupa bahwa pada ruang berujung minimum a₀, sinar {x : x kurang dari b} sudah memuat a₀ secara otomatis.</p>
+<h3>C. Memeriksa basis pada himpunan terurut berhingga</h3>
+<p><strong>Catatan:</strong> Unit 8.3 — C. Memeriksa basis pada himpunan terurut berhingga.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menganalisis bentuk basis urutan saat X = {1, 2, ..., n} dan memastikan hasilnya selalu berujung diskrit.</p>
+<h4>Poin bahasan</h4><p>Penulisan basis minimal singleton; selang kosong saat bersebelahan; ukuran basis n.</p>
+<h4>Definisi &amp; notasi</h4><p>Setiap himpunan terurut total berhingga dengan n elemen mempunyai topologi urutan yang tepat identik dengan topologi diskrit (Armstrong, 1983, Bab 2).</p>
+<h4>Rumus &amp; prosedur</h4><p>Tulis {1} = [1, 2), {n} = (n−1, n], dan {k} = (k−1, k+1) untuk 1 lebih awal dari k lebih awal dari n, lalu simpulkan seluruh singleton termasuk dalam basis.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada X = {a lebih awal dari b lebih awal dari c lebih awal dari d}, {a} = [a, b), {b} = (a, c), {c} = (b, d), dan {d} = (c, d]. Latihan: Cek mengapa untuk n = 1, definisi selang membutuhkan konvensi tersendiri agar τ = {∅, X}.</p>
+<h4>Batas Cakupan</h4><p>Fokus pada kasus berhingga.</p>
+<h4>Keterkaitan</h4><p>Menyiapkan kajian kasus akhir Bab 18.</p>
+<h4>Kesalahan umum</h4><p>Menyatakan {a, b, c} memiliki titik batas tak terisolasi pada urutan standar.</p>
+<h3>D. Perbandingan topologi urutan vs topologi sinar setengah terbuka</h3>
+<p><strong>Catatan:</strong> Unit 8.4 — D. Perbandingan topologi urutan vs topologi sinar setengah terbuka.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membedakan topologi urutan baku ℝ dengan garis Sorgenfrey ℝ_l yang berbasis [a, b).</p>
+<h4>Poin bahasan</h4><p>Basis [a, b) bukan dari urutan; perbandingan τ_urutan ⊂ τ_l; titik a terisolasi dari kiri.</p>
+<h4>Definisi &amp; notasi</h4><p>Topologi batas bawah (Sorgenfrey) ℝ_l berbasis {[a, b) : a kurang dari b} lebih halus dari topologi urutan ℝ dan bukan topologi urutan (Steen dan Seebach, 1995, Bagian II, Contoh 51).</p>
+<h4>Rumus &amp; prosedur</h4><p>Tunjukkan (a, b) = ⋃_{n≥1} [a + 1/n, b) ∈ τ_l untuk inklusi τ_urutan ⊆ τ_l, lalu tunjukkan [0, 1) tak memuat selang terbuka (−ε, ε) di sekitar 0 untuk menolak inklusi balik.</p>
+<h4>Contoh &amp; latihan</h4><p>Himpunan [0, 1) sekaligus terbuka dan tertutup (clopen) di ℝ_l sebab komplemennya (−∞, 0) ∪ [1, ∞) merupakan gabungan anggota basis [a, b)! Latihan: Periksa apakah (0, 1] terbuka di ℝ_l.</p>
+<h4>Batas Cakupan</h4><p>Sekadar pembanding tegas agar tidak tertukar dengan basis [a₀, b) di titik ujung.</p>
+<h4>Keterkaitan</h4><p>Mencegah salah kaprah pada Bab 12.</p>
+<h4>Kesalahan umum</h4><p>Mengira setiap basis berbentuk [a, b) merupakan topologi urutan biasa.</p>
+<h3>E. Latihan mereduksi basis urutan menjadi basis lebih kecil</h3>
+<p><strong>Catatan:</strong> Unit 8.5 — E. Latihan mereduksi basis urutan menjadi basis lebih kecil.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengecek apakah suatu subkeluarga selang masih cukup untuk membangkitkan topologi urutan yang sama.</p>
+<h4>Poin bahasan</h4><p>Kriteria kesetaraan basis; menguji titik x dan selang B; contoh selang panjang ≤ 1.</p>
+<h4>Definisi &amp; notasi</h4><p>Dua basis ℬ₁ dan ℬ₂ menghasilkan topologi sama jika setiap anggota ℬ₁ di sekitar x memuat anggota ℬ₂ di sekitar x, dan sebaliknya (Munkres, 2000, Bab 2, §13).</p>
+<h4>Rumus &amp; prosedur</h4><p>Ambil sembarang selang dasar (a, b) dan x ∈ (a, b), lalu perkecil jari-jari δ sehingga (x − δ, x + δ) memiliki panjang kurang dari 1 dan termuat di (a, b).</p>
+<h4>Contoh &amp; latihan</h4><p>Selang (a, b) pada ℝ dengan syarat b − a kurang dari 0,1 tetap membangkitkan topologi baku ℝ karena untuk setiap x ∈ (a, b) kita dapat mengambil δ = min(x−a, b−x, 0,04). Latihan: Apakah selang (a, b) dengan syarat b − a lebih besar dari 1 membangkitkan topologi baku ℝ?</p>
+<h4>Batas Cakupan</h4><p>Hanya menggunakan ℝ dan himpunan terurut sederhana.</p>
+<h4>Keterkaitan</h4><p>Menyiapkan latihan verifikasi Bab 14.</p>
+<h4>Kesalahan umum</h4><p>Mengira membuang selang besar merusak topologi, padahal membuang selang kecil yang merusaknya.</p>
 </details>
 
 <details>
 <summary><h2>Bab 9: Urutan dan titik ujung</h2></summary>
-<p><strong>Catatan:</strong> Membedah perilaku khusus elemen minimum a₀ dan elemen maksimum b₀ — termasuk batas atas terkecil (supremum) — terhadap keterbukaan dan kekompakan.</p>
-  <details>
-  <summary><h3>A. Peran elemen terkecil a₀ dan elemen terbesar b₀</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas peran elemen terkecil a₀ dan elemen terbesar b₀ secara presisi dan operasional sesuai ruang lingkup Bab 9: Urutan dan titik ujung.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menganalisis himpunan basis khusus [a₀, b) dan (a, b₀] serta apa yang terjadi bila salah satu atau keduanya tidak ada.</p>
-  <h4>Poin bahasan</h4>
-  <p>Tidak ada ujung: R dan (0, 1); Hanya ujung kiri: [0, ∞) dan N; Kedua ujung ada: [0, 1] dan {1, ..., n}.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Basis topologi urutan pada (X, &lt;) memuat anggota [a₀, b) tepat jika a₀ = min(X) ada, dan memuat (a, b₀] tepat jika b₀ = max(X) ada (Munkres, 2000, Bab 2, §14).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Cari apakah ada a₀ ∈ X dengan a₀ ≤ x ∀x ∈ X. 2. Cari apakah ada b₀ ∈ X dengan x ≤ b₀ ∀x ∈ X. 3. Tambahkan keluarga selang setengah terbuka yang sesuai ke basis.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada X = [0, 1), hanya ujung kiri 0 yang ada (sehingga [0, b) masuk basis, namun tak ada (a, 1]). Pada X = (0, 1], hanya ujung kanan 1 yang ada (sehingga (a, 1] masuk basis). Latihan: tentukan semua jenis anggota basis pada X = (0, 1) ∪ {2}.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengasumsikan X berbatas.</p>
-  <h4>Keterkaitan</h4>
-  <p>Prasyarat langsung untuk analisis topologi himpunan hingga Bab 18 (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira supremum himpunan yang tidak masuk X (seperti 1 pada [0, 1)) ikut membuat basis (a, 1].</p>
-  </details>
-  <details>
-  <summary><h3>B. Celah (gap) dan sifat urutan kontinu (linear continuum)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas celah (gap) dan sifat urutan kontinu (linear continuum) secara presisi dan operasional sesuai ruang lingkup Bab 9: Urutan dan titik ujung.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menjelaskan secara singkat syarat agar suatu himpunan terurut (X, τ_ord) menjadi terhubung: tidak boleh ada loncatan maupun celah.</p>
-  <h4>Poin bahasan</h4>
-  <p>Sifat batas atas terkecil (LUB); Sifat kepadatan urutan (∀x &lt; y, ∃z : x &lt; z &lt; y); Contoh terhubung: R, [0, 1], R²_lex? Cek!.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Suatu himpunan terurut total L (|L| ≥ 2) adalah linear continuum bila memiliki sifat LUB dan kepadatan urutan; setiap linear continuum selalu terhubung pada τ_ord (Munkres, 2000, Bab 3, §24).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Uji sifat kepadatan: ambil x &lt; y, cari z di antaranya. 2. Uji sifat LUB: setiap subset tak kosong berbatas atas punya supremum di L. 3. Bila keduanya terpenuhi, simpulkan L terhubung.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Himpunan Q padat tetapi gagal LUB (celah di √2), sehingga Q terputus. Himpunan Z memenuhi LUB tetapi gagal kepadatan (loncatan antar bulat), sehingga Z terputus. R memenuhi keduanya sehingga terhubung! Latihan: periksa apakah bujur sangkar leksikografi [0, 1] × [0, 1] merupakan linear continuum.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Bukti lengkap teorema keterhubungan linear continuum dirujuk ke Munkres §24.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjelaskan secara tajam perbedaan antara (Q, &lt;), (Z, &lt;), dan (R, &lt;) (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira sifat kepadatan urutan saja (seperti pada Q) sudah cukup menjamin ruang terhubung.</p>
-  </details>
-  <details>
-  <summary><h3>C. Selang tertutup berbatas [a, b] sebagai calon ruang kompak</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas selang tertutup berbatas [a, b] sebagai calon ruang kompak secara presisi dan operasional sesuai ruang lingkup Bab 9: Urutan dan titik ujung.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menganalisis hubungan antara sifat LUB dan kekompakan setiap selang tertutup [a, b] dalam (X, τ_ord).</p>
-  <h4>Poin bahasan</h4>
-  <p>Sifat LUB ⇒ [a, b] kompak; Celah di Q menyebabkan [0, 2] ∩ Q tidak kompak; Contoh loncatan pada N tetap kompak di [1, n].</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam ruang terurut (X, τ_ord), setiap selang tertutup berbatas [a, b] kompak jika dan hanya jika [a, b] memiliki sifat batas atas terkecil (LUB) (Munkres, 2000, Bab 3, §27).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Periksa apakah setiap himpunan bagian tak kosong dari [a, b] memiliki supremum di dalam [a, b]. 2. Jika ada celah (misal √2 di Q), bangun liputan terbuka yang 'membidik' celah tersebut.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada Q, selang [0, 2] ∩ Q tidak kompak karena liputan terbuka {(−∞, √2 − 1/n) : n ≥ 1} ∪ {(√2 + 1/n, ∞) : n ≥ 1} menutupi seluruh [0, 2] ∩ Q namun tidak memiliki subliput hingga! Latihan: periksa apakah [0, 1] × [0, 1] leksikografi kompak (petunjuk: ya, ia linear continuum dengan min dan max!).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Fokus pada syarat karakterisasi, bukan bukti penuh panjang.</p>
-  <h4>Keterkaitan</h4>
-  <p>Membedakan perilaku Q dan R secara tajam pada ruang terurut (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira [0, 2] ∩ Q kompak karena berada di dalam [0, 2] yang berbatas.</p>
-  </details>
-  <details>
-  <summary><h3>D. Konvergensi barisan monoton menuju supremum atau infimum</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas konvergensi barisan monoton menuju supremum atau infimum secara presisi dan operasional sesuai ruang lingkup Bab 9: Urutan dan titik ujung.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menunjukkan bagaimana barisan naik berbatas atas di (X, τ_ord) konvergen ke supremumnya.</p>
-  <h4>Poin bahasan</h4>
-  <p>x₁ ≤ x₂ ≤ ... ≤ M; sup {x_n} = s ada ⇒ x_n → s di τ_ord; Contoh ketika s bukan titik batas dari bawah.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Jika (x_n) adalah barisan naik lemah dalam (X, τ_ord) dan s = sup{x_n : n ∈ N} ada di X, maka x_n → s dalam topologi urutan (Sutherland, 2009, Bab 7).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Ambil lingkungan terbuka basis U memuat s. 2. Karena U memuat selang (a, s] atau (a, b) dengan a &lt; s, definisi supremum menjamin ada x_N &gt; a. 3. Karena (x_n) naik, semua x_n (n ≥ N) memenuhi a &lt; x_N ≤ x_n ≤ s, sehingga x_n ∈ U.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada (R, τ_ord), x_n = 1 − 1/n naik dan sup = 1, jadi x_n → 1. Pada [0, 1) ∪ {2}, x_n = 1 − 1/n naik dan berbatas atas oleh 2, tetapi TIDAK punya supremum di dalam ruang tersebut (sup = 2? Bukan, 1.5 juga batas atas; tidak ada batas atas terkecil di dalam ruang!). Latihan: buktikan barisan turun x_n = 1/n konvergen ke min = 0 pada [0, 1].</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas jaring monoton tak terhitung.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan materi kalkulus barisan monoton dengan bahasa topologi urutan (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira setiap barisan naik yang memiliki batas atas pasti memiliki supremum di ruang terurut sebarang.</p>
-  </details>
-  <details>
-  <summary><h3>E. Kasus titik ujung dalam topologi subruang vs topologi urutan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas kasus titik ujung dalam topologi subruang vs topologi urutan secara presisi dan operasional sesuai ruang lingkup Bab 9: Urutan dan titik ujung.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memberikan contoh peringatan terkenal bahwa topologi subruang pada A ⊆ X kadang berbeda dari topologi urutan pada (A, &lt;).</p>
-  <h4>Poin bahasan</h4>
-  <p>Contoh: A = [0, 1) ∪ {2} ⊆ R; Pada subruang R: {2} terbuka = (1.5, 2.5) ∩ A; Pada urutan A: {2} = (1.5, ∞)??? Cek: {2} = (0.5, 2] terbuka? Ya!.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada A = [0, 1) ∪ {2} ⊆ R, topologi subruang dari R dan topologi urutan dari (A, &lt;) berbeda secara tegas di titik 2 (Munkres, 2000, Bab 2, §16).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Ambil A = [0, 1) ∪ {2}; cek bahwa pada urutan A, untuk setiap a ∈ [0, 1), himpunan (a, 2] memuat (a, 1) ∪ {2} — titik 2 TIDAK terisolasi di urutan A! 2. Bandingkan dengan subruang R di mana {2} = (1.5, 2.5) ∩ A terbuka!</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Inilah contoh luar biasa pada A = [0, 1) ∪ {2} ⊆ R: di topologi SUBRUANG R, {2} terbuka (titik terisolasi). Di topologi URUTAN A sendiri, setiap lingkungan terbuka bagi 2 berbentuk (a, 2] untuk suatu a ∈ [0, 1), yang selalu memuat titik-titik dari (a, 1)! Jadi {2} TIDAK terbuka di urutan A! Latihan: periksa apakah {2} terbuka pada urutan A' = [0, 1] ∪ {2}.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Topologi subruang secara penuh tetap dibahas di Buku 08; ini hanya catatan batas penting.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mencegah kesalahan besar saat berpindah dari Buku 07 ke Buku 08 (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap topologi subruang dari himpunan terurut selalu identik dengan topologi urutannya sendiri.</p>
-  </details>
+<p><strong>Catatan:</strong> Bab ini membahas perilaku khusus titik terkecil, titik terbesar, titik loncatan (gap), dan keterbatasan topologi urutan pada ruang seperti [0, 1) dan {0} ∪ {1/n}.</p>
+<h3>A. Contoh kasus titik terkecil dan terbesar</h3>
+<p><strong>Catatan:</strong> Unit 9.1 — A. Contoh kasus titik terkecil dan terbesar.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengamati perbedaan perilaku keterbukaan lingkungan pada titik ujung a₀ dan b₀ dibandingkan titik interior.</p>
+<h4>Poin bahasan</h4><p>Lingkungan [a₀, b) dan (a, b₀]; perbandingan dengan selang [0, 1] vs (0, 1); sifat ujung tertutup.</p>
+<h4>Definisi &amp; notasi</h4><p>Bila a₀ adalah elemen terkecil X, maka sinar terbuka ke kiri yang memuat a₀ berbentuk [a₀, b) sehingga ikut terbuka dalam topologi urutan (Munkres, 2000, Bab 2, §14).</p>
+<h4>Rumus &amp; prosedur</h4><p>Tentukan apakah elemen terkecil a₀ dan terbesar b₀ ada di dalam X; jika ya, tuliskan basis lingkungan di sekitar mereka memakai tanda siku di sisi ujung.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada X = [0, 1], himpunan [0; 0,2) adalah himpunan terbuka di dalam X meskipun di ℝ tidak terbuka! Sebaliknya pada X = [0, 1), hanya 0 yang menjadi titik ujung. Latihan: Tentukan apakah himpunan (0,9; 1] terbuka pada X = [0, 1].</p>
+<h4>Batas Cakupan</h4><p>Berlaku pada himpunan terurut intrinsik; sifat subruang penuh dilanjutkan di Buku 08.</p>
+<h4>Keterkaitan</h4><p>Menyiapkan identifikasi titik terisolasi di Bab 16.</p>
+<h4>Kesalahan umum</h4><p>Menolak [0; 0,5) sebagai himpunan terbuka di dalam ruang X = [0, 1].</p>
+<h3>B. Ruang berurutan dengan titik limit di ujung</h3>
+<p><strong>Catatan:</strong> Unit 9.2 — B. Ruang berurutan dengan titik limit di ujung.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyelidiki ruang K₀ = {0} ∪ {1/n : n ∈ ℕ} dengan urutan biasa di mana 0 menjadi titik ujung sekaligus titik limit.</p>
+<h4>Poin bahasan</h4><p>Titik terkecil 0 tidak terisolasi; setiap 1/n terisolasi; selang [0, 1/k).</p>
+<h4>Definisi &amp; notasi</h4><p>Titik terkecil a₀ bersifat terisolasi jika dan hanya jika a₀ mempunyai penerus langsung (immediate successor) b sehingga {a₀} = [a₀, b) (Sutherland, 2009, Bab 3).</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa apakah selang (a₀, b) kosong untuk suatu b lebih awal dari tak hingga; jika untuk setiap b lebih awal dari x selalu ada c di antara a₀ dan b, maka a₀ bukan titik terisolasi.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada K₀ = {0} ∪ {1/n : n ≥ 1}, setiap 1/n (n ≥ 2) terbuka karena {1/n} = (1/(n+1), 1/(n−1)), namun setiap [0, b) memuat 1/n untuk n cukup besar sehingga {0} tidak terbuka! Latihan: Tunjukkan apakah titik 1 pada K₀ bersifat terbuka.</p>
+<h4>Batas Cakupan</h4><p>Contoh kunci untuk membedakan titik ujung terisolasi vs titik limit.</p>
+<h4>Keterkaitan</h4><p>Menjadi rujukan utama Bab 16.</p>
+<h4>Kesalahan umum</h4><p>Mengira titik terkecil suatu himpunan selalu terisolasi seperti pada ℕ.</p>
+<h3>C. Ruang dengan urutan padat vs urutan berloncatan</h3>
+<p><strong>Catatan:</strong> Unit 9.3 — C. Ruang dengan urutan padat vs urutan berloncatan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membandingkan ruang tanpa celah lokal (urutan padat seperti ℚ, ℝ) dengan ruang yang memiliki pasangan berurutan langsung.</p>
+<h4>Poin bahasan</h4><p>Definisi order-dense; contoh loncatan di ℤ; efek terhadap keterbukaan singleton.</p>
+<h4>Definisi &amp; notasi</h4><p>Suatu himpunan terurut total disebut padat urutan bila untuk setiap a lebih awal dari b selalu ada c dengan a lebih awal dari c lebih awal dari b (Willard, 2004, Bab 2).</p>
+<h4>Rumus &amp; prosedur</h4><p>Ambil sembarang pasangan a lebih awal dari b; cari rumus elemen tengah c ∈ X atau buktikan selang (a, b) = ∅.</p>
+<h4>Contoh &amp; latihan</h4><p>Himpunan ℚ padat urutan (ambil c = (a+b)/2), sehingga tak ada singleton di ℚ yang terbuka; sebaliknya ℤ memiliki banyak loncatan (n, n+1) = ∅ sehingga semua singleton terbuka. Latihan: Tunjukkan apakah himpunan [0, 1] ∪ [2, 3] dengan urutan biasa padat urutan.</p>
+<h4>Batas Cakupan</h4><p>Hanya membahas urutan padat (order-dense), bukan padat topologis (dense subset).</p>
+<h4>Keterkaitan</h4><p>Membantu memahami mengapa {1} dan {2} terbuka di [0, 1] ∪ [2, 3].</p>
+<h4>Kesalahan umum</h4><p>Mencampuradukkan istilah &#x27;urutan padat&#x27; dengan &#x27;subhimpunan padat di ℝ&#x27;.</p>
+<h3>D. Menyimpulkan keterbukaan titik ujung pada dua selang terpisah</h3>
+<p><strong>Catatan:</strong> Unit 9.4 — D. Menyimpulkan keterbukaan titik ujung pada dua selang terpisah.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menganalisis ruang X = [0, 1] ∪ [2, 3] dengan urutan biasa untuk melihat efek loncatan terhadap keterbukaan 1 dan 2.</p>
+<h4>Poin bahasan</h4><p>Selang terbuka (0,5; 2) = (0,5; 1] ⊂ X; [0, 1] dan [2, 3] keduanya clopen; kegagalan keterhubungan.</p>
+<h4>Definisi &amp; notasi</h4><p>Pada X = [0, 1] ∪ [2, 3] dengan urutan biasa, [0, 1] = [0, 2) dan [2, 3] = (1, 3] keduanya terbuka sekaligus tertutup sehingga X tak terhubung (Munkres, 2000, Bab 2, §16).</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan elemen 2 sebagai batas atas untuk menulis [0, 1] = [0, 2) dan elemen 1 sebagai batas bawah untuk menulis [2, 3] = (1, 3].</p>
+<h4>Contoh &amp; latihan</h4><p>Pada X = [0, 1] ∪ [2, 3], himpunan (0, 2) = (0, 1] terbuka, sehingga 1 memiliki lingkungan setengah terbuka yang tak melewati 2! Latihan: Tentukan apakah X = [0, 1) ∪ [2, 3] memiliki titik ujung 1 yang bermasalah (ingat 1 ∉ X).</p>
+<h4>Batas Cakupan</h4><p>Fokus pada topologi urutan intrinsik di X.</p>
+<h4>Keterkaitan</h4><p>Mengantar pemahaman keterhubungan pada Buku 09.</p>
+<h4>Kesalahan umum</h4><p>Mengira [0, 1] gagal terbuka pada [0, 1] ∪ [2, 3] karena ujung kanannya tertutup.</p>
+<h3>E. Latihan menganalisis [0, 1) × {0, 1} dan urutan leksikografis</h3>
+<p><strong>Catatan:</strong> Unit 9.5 — E. Latihan menganalisis [0, 1) × {0, 1} dan urutan leksikografis.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Melatih identifikasi titik ujung dan loncatan pada produk sederhana dengan urutan kamus.</p>
+<h4>Poin bahasan</h4><p>Titik terkecil (0, 0); titik loncatan ((x, 0), (x, 1)) = ∅; ketiadaan titik terbesar.</p>
+<h4>Definisi &amp; notasi</h4><p>Pada urutan leksikografis [0, 1] × {0, 1}, pasangan (x, 0) dan (x, 1) berurutan langsung karena tidak ada elemen di antara keduanya (Steen dan Seebach, 1995, Bagian II, Contoh 48).</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa selang ((x, 0), (x, 1)) = ∅ untuk tiap x ∈ [0, 1]; gunakan pasangan tetangga untuk mengecek apakah {(x, 0)} atau {(x, 1)} terbuka.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada X = [0, 1] × {0, 1} leksikografis, sinar kanan dari (0,5; 0) adalah ({0,5} × {1}) ∪ ((0,5; 1] × {0, 1}); titik terkecil (0, 0) terbuka karena [(0, 0), (0, 1)) = {(0, 0)}! Latihan: Cek apakah titik terbesar (1, 1) juga terbuka pada [0, 1] × {0, 1} leksikografis.</p>
+<h4>Batas Cakupan</h4><p>Hanya pengenalan singkat contoh titik ujung pada urutan leksikografis.</p>
+<h4>Keterkaitan</h4><p>Menjadi variasi soal menantang bagi Bab 14 dan Bab 17.</p>
+<h4>Kesalahan umum</h4><p>Menganggap setiap titik pada [0, 1] × {0, 1} leksikografis berperilaku sama seperti garis real.</p>
 </details>
 
 <details>
 <summary><h2>Bab 10: Membandingkan tiga keluarga topologi</h2></summary>
-<p><strong>Catatan:</strong> Sintesis komparatif langsung antara diskrit, kolom/kofinit, dan urutan berdasarkan aksioma separasi, kehalusan, kekompakan, dan kegunaan sebagai contoh penyangkal.</p>
-  <details>
-  <summary><h3>A. Perbandingan definisi dan struktur basis</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas perbandingan definisi dan struktur basis secara presisi dan operasional sesuai ruang lingkup Bab 10: Membandingkan tiga keluarga topologi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menjajarkan aturan keanggotaan dan basis minimal ketiga keluarga topologi pada himpunan X yang sama.</p>
-  <h4>Poin bahasan</h4>
-  <p>Diskrit: P(X), basis {{x}}; Kolom: p ∈ U, basis {{p, x}} (dan kofinit: X \ U hingga); Urutan: selang (a, b), [a₀, b), (a, b₀].</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ketiga keluarga menunjukkan spektrum kontrol atas himpunan terbuka: penuh pada diskrit, berpusat pada satu titik p pada kolom (atau komplemen hingga pada kofinit), dan berbasis relasi urutan total pada urutan (Willard, 2004, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Identifikasi generator paling ringkas tiap keluarga. 2. Bandingkan ukuran |τ| pada X hingga. 3. Amati kapan dua keluarga dapat berimpit (misal pada |X| = 1 atau urutan pada himpunan hingga).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada X = {1, 2, 3}: diskrit berukuran 8, kolom τ₁ berukuran 5, indiskrit berukuran 2, kofinit berukuran 8 (= diskrit), dan urutan 1 &lt; 2 &lt; 3 berukuran 8 (= diskrit)! Latihan: pada himpunan tak hingga N, manakah dari keluarga tersebut yang saling berbeda satu sama lain?</p>
-  <h4>Batas Cakupan</h4>
-  <p>Semua perbandingan dilakukan pada himpunan dasar X yang jelas.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyiapkan tabel referensi lengkap di Bab 11 (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira topologi kolom dan topologi urutan bisa identik pada |X| ≥ 3.</p>
-  </details>
-  <details>
-  <summary><h3>B. Perbandingan aksioma separasi dan metrizabilitas</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas perbandingan aksioma separasi dan metrizabilitas secara presisi dan operasional sesuai ruang lingkup Bab 10: Membandingkan tiga keluarga topologi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memetakan posisi ketiga keluarga pada tangga T₀ → T₁ → T₂ (Hausdorff) → metrizabel.</p>
-  <h4>Poin bahasan</h4>
-  <p>Diskrit: metrizabel (semua T); Urutan: selalu T₂ (Hausdorff), belum tentu metrizabel; Kolom: hanya T₀; Kofinit: hanya T₁ (bila X tak hingga).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Hierarki pemisahan memisahkan keempat contoh secara tegas: kolom (T₀, bukan T₁) &lt; kofinit tak hingga (T₁, bukan T₂) &lt; urutan (T₂) &lt; diskrit (metrizabel) (Sutherland, 2009, Bab 7).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Cek T₀ (membedakan titik). 2. Cek T₁ (titik tunggal tertutup). 3. Cek T₂ (lingkungan saling lepas). 4. Cek metrizabilitas.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada R: (R, τ₀) hanya T₀; (R, τ_cf) hanya T₁; (R², &lt;_lex) Hausdorff tetapi tidak metrizabel (karena setiap ruang metrik separable harus second-countable, namun cek kasus umum: R²_lex bahkan tidak metrizabel karena komponennya tak terhitung? — untuk kepastian gunakan argumen buku: R²_lex tidak second-countable); (R, τ_disc) metrizabel! Latihan: cari satu contoh ruang terurut yang tidak metrizabel.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas aksioma reguler/normal secara mendalam.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan secara langsung kebutuhan pembuktian dengan contoh pembanding tepat (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan semua ruang Hausdorff seperti R²_lex otomatis metrizabel.</p>
-  </details>
-  <details>
-  <summary><h3>C. Perbandingan kekompakan dan keterhubungan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas perbandingan kekompakan dan keterhubungan secara presisi dan operasional sesuai ruang lingkup Bab 10: Membandingkan tiga keluarga topologi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menelaah kontras tajam sifat global di antara keluarga-keluarga baku pada X tak hingga.</p>
-  <h4>Poin bahasan</h4>
-  <p>Diskrit: tak kompak, tak terhubung; Kolom: tak kompak, terhubung lintasan; Kofinit: kompak, terhubung; R baku: tak kompak, terhubung.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Tabel silang (kompak, terhubung) pada himpunan tak hingga X terisi lengkap oleh contoh baku: (ya, ya) kofinit/indiskrit; (tidak, ya) kolom/R baku; (tidak, tidak) diskrit (Munkres, 2000, Bab 3).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Pisahkan uji kekompakan (subliput hingga) dari uji keterhubungan (klopen non-trivial). 2. Verifikasi apakah tiap kuadran dapat diwujudkan oleh satu ruang baku.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk kuadran (ya, tidak) — kompak tetapi tidak terhubung — cukup ambil ruang hingga diskrit {0, 1}, atau ruang [0, 1] ∪ [2, 3] pada topologi urutan! Latihan: lengkapilah keempat kuadran (kompak, terhubung) dengan masing-masing satu contoh konkret.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Fokus pada keterisian keempat kombinasi sifat logis.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menunjukkan sifat kompak dan terhubung saling independen (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira keterhubungan memengaruhi kekompakan atau sebaliknya.</p>
-  </details>
-  <details>
-  <summary><h3>D. Perbandingan kehalusan (inklusi antar-topologi) pada R</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas perbandingan kehalusan (inklusi antar-topologi) pada r secara presisi dan operasional sesuai ruang lingkup Bab 10: Membandingkan tiga keluarga topologi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menempatkan seluruh contoh Buku 07 pada diagram Hasse kehalusan di himpunan R.</p>
-  <h4>Poin bahasan</h4>
-  <p>τ_ind ⊂ τ_cf ⊂ τ_R ⊂ τ_disc; τ_ind ⊂ τ₀ ⊂ τ_disc; τ₀ tidak sebanding dengan τ_cf dan τ_R.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada R, tidak ada hubungan inklusi antara topologi kolom τ₀ dengan τ_cf maupun τ_R: {0} ∈ τ₀ \ τ_R sedangkan (1, 2) ∈ τ_R \ τ₀ (Willard, 2004, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Pilih pasangan topologi pada R. 2. Gunakan saksi tunggal untuk membuktikan tidak inklusi. 3. Susun diagram Hasse dengan τ_ind di dasar dan τ_disc di puncak.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Periksa τ₀ vs τ_cf pada R: {0} ∈ τ₀ \ τ_cf (karena R \ {0} bukan hingga!), sedangkan R \ {0} ∈ τ_cf \ τ₀ (karena 0 ∉ R \ {0}!). Jadi τ₀ dan τ_cf tak sebanding! Latihan: periksa posisi τ_+ (sinar kanan) terhadap τ_R dan τ_cf.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Diagram hanya memuat topologi yang telah didefinisikan pada Buku 06–07.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menguatkan penguasaan relasi kisi Top(X) dari Buku 06 (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira τ₀ lebih halus dari τ_cf karena τ₀ memuat titik tunggal {0}.</p>
-  </details>
-  <details>
-  <summary><h3>E. Panduan memilih contoh penyangkal yang tepat</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas panduan memilih contoh penyangkal yang tepat secara presisi dan operasional sesuai ruang lingkup Bab 10: Membandingkan tiga keluarga topologi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menyediakan pohon keputusan cepat: 'ingin menyangkal pernyataan P? pilih ruang baku ini!'.</p>
-  <h4>Poin bahasan</h4>
-  <p>Menyangkal limit tunggal → indiskrit / kofinit / kolom; Menyangkal T₁⇒T₂ → kofinit tak hingga; Menyangkal T₀⇒T₁ → kolom / Sierpiński / sinar kanan.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Memilih contoh penyangkal terkecil memperpendek bukti dan menghindari kerumitan perhitungan ruang berdimensi tinggi (Sutherland, 2009, Bab 7).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Baca premis dan kesimpulan pernyataan yang ingin disangkal. 2. Cari ruang paling sederhana di Bab 2–9 yang memenuhi premis. 3. Pastikan ia melanggar kesimpulan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk menyangkal 'setiap ruang T₁ adalah Hausdorff', langsung pakai (N, τ_cf). Untuk menyangkal 'setiap ruang kompak mempunyai titik limit tunggal', pakai (N, τ_cf) atau {a, b}_ind. Latihan: pilih ruang penyangkal paling sederhana untuk pernyataan 'setiap ruang terhubung lintasan adalah Hausdorff'.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Jawab latihan: ruang kolom (X, τ_p) dengan |X| ≥ 2!</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi jembatan langsung ke Bab 17 (topologi khusus dan contoh penyangkal) (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mencoba menyangkal sifat T₁ ⇒ T₂ memakai ruang hingga (mustahil karena T₁ pada X hingga selalu diskrit!).</p>
-  </details>
+<p><strong>Catatan:</strong> Bab ini menyandingkan topologi diskrit, tak diskrit/kolom, dan topologi urutan dari sisi kehalusan, keterbukaan titik, pemisahan, keterhubungan, dan kekompakan.</p>
+<h3>A. Contoh pembanding pada himpunan sama</h3>
+<p><strong>Catatan:</strong> Unit 10.1 — A. Contoh pembanding pada himpunan sama.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Meletakkan τ_i, τ_p, τ_urutan, dan τ_d berdampingan pada himpunan yang sama seperti ℕ atau ℝ.</p>
+<h4>Poin bahasan</h4><p>Urutan inklusi τ_i ⊂ τ_p ⊂ τ_d; posisi τ_urutan di ℕ (= τ_d) vs di ℝ (antara τ_i dan τ_d).</p>
+<h4>Definisi &amp; notasi</h4><p>Pada ℝ, berlaku rantai inklusi tegas τ_i ⊂ τ_urutan ⊂ τ_d, sedangkan τ₀ (kolom) dan τ_urutan tidak dapat dibandingkan satu sama lain (Sutherland, 2009, Bab 3).</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk membandingkan dua topologi τ₁ dan τ₂ pada ℝ, cari satu himpunan saksi di masing-masing selisih τ₁ \ τ₂ dan τ₂ \ τ₁.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada ℝ: saksi τ₀ \ τ_urutan adalah {0} (terbuka di τ₀, tidak di τ_urutan); saksi τ_urutan \ τ₀ adalah (1, 2) (terbuka di τ_urutan, tidak memuat 0 sehingga tidak di τ₀). Latihan: Bandingkan τ_urutan dan τ₀ pada ℕ.</p>
+<h4>Batas Cakupan</h4><p>Hanya membandingkan keluarga yang dibahas dalam Buku 07.</p>
+<h4>Keterkaitan</h4><p>Menjadi pondasi langsung bagi tabel sifat Bab 11.</p>
+<h4>Kesalahan umum</h4><p>Mengira topologi urutan pada ℝ pasti lebih halus dari topologi kolom τ₀.</p>
+<h3>B. Perbandingan keterbukaan dan ketertutupan singleton</h3>
+<p><strong>Catatan:</strong> Unit 10.2 — B. Perbandingan keterbukaan dan ketertutupan singleton.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mencatat nasib himpunan satu titik {x} pada masing-masing keluarga topologi.</p>
+<h4>Poin bahasan</h4><p>Diskrit: semua clopen; tak diskrit: tak terbuka tak tertutup; kolom: {p} terbuka, lain tertutup; urutan: tergantung loncatan.</p>
+<h4>Definisi &amp; notasi</h4><p>Sifat ketertutupan seluruh singleton ekuivalen dengan aksioma pemisahan T₁; di antara keluarga non-diskrit pada |X| ≥ 2, τ_urutan selalu T₁ (Munkres, 2000, Bab 2, §17).</p>
+<h4>Rumus &amp; prosedur</h4><p>Uji dua pernyataan terpisah untuk tiap keluarga: (1) apakah {x} terbuka? (2) apakah X \ {x} terbuka?</p>
+<h4>Contoh &amp; latihan</h4><p>Pada ℝ: di τ_d, {0} clopen; di τ_i, {0} bukan keduanya; di τ₀, {0} terbuka saja dan {1} tertutup saja; di τ_urutan, {0} tertutup saja. Latihan: Cari titik pada ℕ_urutan yang singleton-nya tertutup tapi tidak terbuka (apakah ada?).</p>
+<h4>Batas Cakupan</h4><p>Membantu membedakan sifat lokal tiap titik.</p>
+<h4>Keterkaitan</h4><p>Menyiapkan latihan titik terisolasi di Bab 16.</p>
+<h4>Kesalahan umum</h4><p>Menyamakan status titik {p} dengan status titik lain {q} pada topologi kolom.</p>
+<h3>C. Perbandingan sifat pemisahan T₀, T₁, dan Hausdorff</h3>
+<p><strong>Catatan:</strong> Unit 10.3 — C. Perbandingan sifat pemisahan T₀, T₁, dan Hausdorff.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyusun jenjang pemisahan dari yang terlemah (gagal T₀) sampai terkuat (Hausdorff/metrisabel).</p>
+<h4>Poin bahasan</h4><p>τ_i gagal T₀; τ_p tepat T₀ (bukan T₁); τ_urutan dan τ_d selalu Hausdorff (T₂).</p>
+<h4>Definisi &amp; notasi</h4><p>Tiga keluarga topologi ini memisahkan tingkat-tingkat pemisahan dasar: tak diskrit tidak T₀, titik tertentu tepat T₀, sedangkan urutan dan diskrit selalu Hausdorff (Willard, 2004, Bab 5).</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan rantai implikasi T₂ ⇒ T₁ ⇒ T₀: uji mulai dari tingkat tertinggi (T₂) dan catat contoh titik gagal bila turun tingkat.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada X = {1, 2, 3}: τ_i gagal T₀ (tak ada U yang memuat 1 saja tanpa 2); τ₁ lulus T₀ tapi gagal T₁ (tak ada U memuat 2 tanpa 1); τ_urutan = τ_d lulus T₂. Latihan: Jelaskan mengapa pada |X| = 1 keempat keluarga sama-sama lulus T₂ secara vakuos.</p>
+<h4>Batas Cakupan</h4><p>Belum membahas regular (T₃) dan normal (T₄).</p>
+<h4>Keterkaitan</h4><p>Menghindari kesalahan umum Bab 12.</p>
+<h4>Kesalahan umum</h4><p>Mengira lulus T₀ otomatis cukup untuk menjamin ketunggalan limit barisan.</p>
+<h3>D. Perbandingan keterhubungan dan kekompakan</h3>
+<p><strong>Catatan:</strong> Unit 10.4 — D. Perbandingan keterhubungan dan kekompakan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mencatat kontras antara ruang yang selalu terhubung (τ_i, τ_p) dengan ruang yang bisa diskret total (τ_d).</p>
+<h4>Poin bahasan</h4><p>τ_i selalu terhubung dan kompak; τ_p selalu terhubung, kompak iff berhingga; τ_d tak terhubung jika |X| ≥ 2.</p>
+<h4>Definisi &amp; notasi</h4><p>Keterhubungan dan kekompakan keduanya bergantung pada seberapa sedikit himpunan terbuka yang ada: semakin kasar topologinya, semakin mudah ruang menjadi terhubung dan kompak (Armstrong, 1983, Bab 3).</p>
+<h4>Rumus &amp; prosedur</h4><p>Jika τ₁ ⊆ τ₂, sifat kompak dan terhubung turun dari τ₂ ke τ₁ (ruang lebih kasar mewarisi kekompakan dan keterhubungan dari yang lebih halus).</p>
+<h4>Contoh &amp; latihan</h4><p>Pada ℝ: (ℝ, τ_i) kompak dan terhubung; (ℝ, τ₀) tak kompak tapi terhubung; (ℝ, τ_urutan) tak kompak tapi terhubung; (ℝ, τ_d) tak kompak dan diskret total. Latihan: Tentukan pasangan (keterhubungan, kekompakan) untuk (ℤ, τ_urutan).</p>
+<h4>Batas Cakupan</h4><p>Keterhubungan dan kekompakan disajikan sebagai ringkasan sifat komparatif.</p>
+<h4>Keterkaitan</h4><p>Dirangkum lengkap pada tabel sifat Bab 11.</p>
+<h4>Kesalahan umum</h4><p>Mengira menambah himpunan terbuka membantu menjaga kekompakan sebuah ruang.</p>
+<h3>E. Latihan mencocokkan ciri dengan keluarga topologi</h3>
+<p><strong>Catatan:</strong> Unit 10.5 — E. Latihan mencocokkan ciri dengan keluarga topologi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengenali keluarga topologi yang cocok dari daftar dua atau tiga petunjuk sifat global.</p>
+<h4>Poin bahasan</h4><p>Daftar petunjuk sifat; eliminasi berurutan; kemungkinan lebih dari satu jawaban.</p>
+<h4>Definisi &amp; notasi</h4><p>Kombinasi sifat &#x27;T₂ dan tak ada singleton terbuka&#x27; menyingkirkan τ_i, τ_p, dan τ_d sekaligus, menyisakan ruang urutan padat seperti ℝ atau ℚ (Steen dan Seebach, 1995, Bagian I).</p>
+<h4>Rumus &amp; prosedur</h4><p>Eliminasi keluarga satu per satu memakai tiap petunjuk sifat sebagai filter, lalu cek apakah ada keluarga tersisa yang memenuhi semua syarat.</p>
+<h4>Contoh &amp; latihan</h4><p>Petunjuk: &#x27;Ruang tak hingga, terhubung, tetapi bukan Hausdorff, dan memiliki tepat satu titik terbuka&#x27;. Hanya topologi kolom τ_p yang cocok! Latihan: Tentukan keluarga yang cocok untuk &#x27;Hausdorff, setiap barisan konvergen akhirnya konstan, dan kompak pada himpunan berhingga&#x27;.</p>
+<h4>Batas Cakupan</h4><p>Latihan sintesis bab sebelum masuk tabel resmi Bab 11.</p>
+<h4>Keterkaitan</h4><p>Mengantar tabel rujukan cepat Bab 11.</p>
+<h4>Kesalahan umum</h4><p>Menjawab secara terburu-buru dari satu petunjuk pertama tanpa menguji petunjuk sisanya.</p>
 </details>
 
 <details>
 <summary><h2>Bab 11: Tabel sifat topologi khusus</h2></summary>
-<p><strong>Catatan:</strong> Merangkum seluruh sifat terverifikasi dari enam ruang baku (diskrit, indiskrit, kolom, excluded-point, kofinit, dan urutan R/Z/R²_lex) ke dalam matriks referensi terpadu.</p>
-  <details>
-  <summary><h3>A. Matriks sifat separasi dan keterhitungan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas matriks sifat separasi dan keterhitungan secara presisi dan operasional sesuai ruang lingkup Bab 11: Tabel sifat topologi khusus.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menyusun tabel kolom T₀, T₁, T₂ (Hausdorff), first-countable, second-countable, dan metrizabel.</p>
-  <h4>Poin bahasan</h4>
-  <p>6 ruang baku pada X tak hingga; Tanda Ya / Tidak terverifikasi; Catatan syarat kardinalitas.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada himpunan tak terhitung seperti R: hanya R baku dan R_disc yang metrizabel; R_cf tidak first-countable; R₀ dan R_disc first-countable tetapi tidak second-countable (Willard, 2004, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Baca baris sesuai ruang yang ditanya. 2. Pastikan asumsi kardinalitas X (hingga vs terhitung vs tak terhitung) sesuai. 3. Periksa kolom pembuktian di bab terkait bila ragu.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>R_cf (kofinit di R tak terhitung) gagal first-countable karena irisan terhitung himpunan kofinit selalu hanya membuang terhitung titik, sehingga tak mungkin menyempit ke satu himpunan kofinit kecil tertentu. Latihan: mengapa N_cf justru first-countable?</p>
-  <h4>Batas Cakupan</h4>
-  <p>Seluruh sel tabel mengacu pada definisi formal Buku 06–07.</p>
-  <h4>Keterkaitan</h4>
-  <p>Alat rujukan utama saat mengerjakan soal Bab 13–15 (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengabaikan beda N_cf (terhitung) vs R_cf (tak terhitung) saat membaca status first-countable.</p>
-  </details>
-  <details>
-  <summary><h3>B. Matriks sifat kekompakan dan keterhubungan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas matriks sifat kekompakan dan keterhubungan secara presisi dan operasional sesuai ruang lingkup Bab 11: Tabel sifat topologi khusus.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menyusun tabel kolom kompak, terhubung, terhubung lintasan, dan status himpunan klopen non-trivial.</p>
-  <h4>Poin bahasan</h4>
-  <p>Pembedaan hingga vs tak hingga; R baku vs Q vs Z; Peran τ_p dan τ_cf.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Di antara keenam ruang baku pada R: kompak = {τ_ind, τ_cf}; terhubung = {τ_ind, τ₀, τ^0, τ_cf, τ_R}; tidak terhubung = {τ_disc} (Munkres, 2000, Bab 3).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Periksa syarat 'setiap liputan terbuka' untuk kompak. 2. Periksa keberadaan klopen sejati untuk terhubung. 3. Catat kontras tajam τ_disc vs lima lainnya.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Ruang (R, τ_cf) kompak DAN terhubung sekaligus, meski sangat jauh dari sifat geometris R baku! Latihan: periksa apakah setiap himpunan bagian dari (R, τ_cf) juga kompak (ya: sifat superkompak!).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak memasukkan kompak lokal sebagai syarat tabel inti.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi matriks separasi Bab 11A (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan himpunan bagian dari ruang kompak selalu harus tertutup.</p>
-  </details>
-  <details>
-  <summary><h3>C. Matriks himpunan terbuka, tertutup, dan titik terisolasi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas matriks himpunan terbuka, tertutup, dan titik terisolasi secara presisi dan operasional sesuai ruang lingkup Bab 11: Tabel sifat topologi khusus.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Merangkum ciri khas elemen terbuka, elemen tertutup, dan keberadaan titik terisolasi untuk tiap ruang.</p>
-  <h4>Poin bahasan</h4>
-  <p>Titik tunggal {x} terbuka?; Titik tunggal {x} tertutup?; Berapa banyak titik terisolasi?.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada (R, τ₀): {0} terbuka (1 titik terisolasi), dan {x} tertutup untuk semua x ≠ 0. Pada (R, τ_cf): 0 titik terisolasi dan semua {x} tertutup (Willard, 2004, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Uji {x} ∈ τ untuk tiap x. 2. Uji X \ {x} ∈ τ untuk tiap x. 3. Hitung banyaknya x dengan {x} ∈ τ.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada (R, τ^0) (excluded point), titik 0 BUKAN titik terisolasi (satu-satunya lingkungan terbukanya R!), sedangkan SEMUA titik x ≠ 0 justru merupakan titik terisolasi! Latihan: hitung jumlah titik terisolasi pada X = {1, 2, 3} dengan τ = {∅, {1}, {1, 2}, {1, 3}, X}.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Jawab latihan: tepat 1 titik terisolasi (yaitu {1}).</p>
-  <h4>Keterkaitan</h4>
-  <p>Mendukung topik penaksiran titik terisolasi di Bab 16 (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira titik khusus p pada τ_p tertutup karena ia terisolasi.</p>
-  </details>
-  <details>
-  <summary><h3>D. Matriks perilaku barisan konvergen</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas matriks perilaku barisan konvergen secara presisi dan operasional sesuai ruang lingkup Bab 11: Tabel sifat topologi khusus.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membandingkan syarat tepat agar barisan (x_n) konvergen ke suatu titik x di tiap ruang baku.</p>
-  <h4>Poin bahasan</h4>
-  <p>Diskrit: akhirnya konstan; Indiskrit: semua barisan → semua titik; Kofinit: setiap nilai muncul hingga kali ⇒ → semua titik.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada ruang kofinit (X, τ_cf), barisan (x_n) yang setiap nilainya hanya muncul hingga kali (misal barisan semua elemen berbeda) selalu konvergen ke SEMUA titik di X sekaligus (Sutherland, 2009, Bab 7).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Ambil sembarang lingkungan terbuka x. 2. Cek apakah hampir semua suku x_n jatuh ke dalamnya. 3. Catat apakah limit tunggal atau tidak.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada (N, τ_cf), barisan 1, 2, 3, 4, ... konvergen ke 1, 2, 3, dan 1.000.000 sekaligus! Sebaliknya barisan 1, 2, 1, 2, ... tidak konvergen ke mana pun karena baik {1} maupun {2} tidak terbuang oleh komplemen hingga N \ {1} dan N \ {2}. Latihan: cek apakah 1, 1, 2, 1, 2, 1, 1, ... konvergen ke 1 di (N, τ_cf).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya barisan (bukan net/filter).</p>
-  <h4>Keterkaitan</h4>
-  <p>Memperlihatkan mengapa sifat Hausdorff sangat penting bagi kalkulus (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira pada τ_cf setiap barisan konvergen ke semua titik (salah: 1, 2, 1, 2, ... tidak konvergen!).</p>
-  </details>
-  <details>
-  <summary><h3>E. Matriks topologi khusus pada himpunan hingga n = 3</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas matriks topologi khusus pada himpunan hingga n = 3 secara presisi dan operasional sesuai ruang lingkup Bab 11: Tabel sifat topologi khusus.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Merekap bagaimana seluruh keluarga khusus mendarat ke salah satu dari 9 kelas homeomorfisme (Buku 06 Bab 18).</p>
-  <h4>Poin bahasan</h4>
-  <p>Diskrit = kelas |τ|=8; Indiskrit = kelas |τ|=2; Kolom & Excluded = kelas |τ|=5; Kofinit & Urutan = runtuh ke diskrit!.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada himpunan hingga dengan n ≥ 3 elemen, baik topologi kofinit τ_cf maupun topologi urutan τ_ord selalu runtuh tepat menjadi topologi diskrit τ_disc (Munkres, 2000, Bab 2; Willard, 2004, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Cocokkan masing-masing definisi pada X = {1, 2, 3}. 2. Hitung |τ| dan basis minimalnya. 3. Tandai kelas homeomorfisme yang sesuai.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada n = 3, τ_p dan τ^p adalah dua kelas BERBEDA yang sama-sama berukuran |τ| = 5! Latihan: periksa apakah ada himpunan hingga berukuran n ≥ 2 di mana τ_p = τ^p.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Jawab latihan: tidak ada untuk n ≥ 2 (pada n = 2, τ_p dan τ^p homeomorfik sebagai ruang Sierpiński, namun tetap berbeda sebagai subkoleksi berlabel!).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyambungkan penuh Buku 06 Bab 18 ke Buku 07 Bab 18 (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira τ_p dan τ^p sama pada n = 3 karena ukurannya sama-sama 5.</p>
-  </details>
+<p><strong>Catatan:</strong> Bab ini membangun satu tabel rujukan ringkas yang merangkum aksioma, basis, pemisahan, keterhubungan, kekompakan, dan metrisabilitas seluruh keluarga Buku 07.</p>
+<h3>A. Kolom topologi dan definisi basis baku</h3>
+<p><strong>Catatan:</strong> Unit 11.1 — A. Kolom topologi dan definisi basis baku.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menetapkan kerangka lima kolom tabel: Keluarga, Definisi τ/Basis, Pemisahan, Keterhubungan/Kompak, dan Metrisabilitas.</p>
+<h4>Poin bahasan</h4><p>Struktur 5 kolom; konsistensi label Ya/Tidak/Tergantung |X|; syarat menyertakan pembeda utama.</p>
+<h4>Definisi &amp; notasi</h4><p>Penyajian komparatif sifat topologi secara tabular memudahkan deteksi contoh penyangkal secara langsung (Steen dan Seebach, 1995, Bagian I).</p>
+<h4>Rumus &amp; prosedur</h4><p>Tulis lima judul kolom baku dan wajibkan setiap baris mengisi kondisi ukuran himpunan |X| bila nilai sifat berubah antara berhingga dan tak hingga.</p>
+<h4>Contoh &amp; latihan</h4><p>Baris contoh: Diskrit | τ = P(X), ℬ = {{x}} | T₂ | Terhubung hanya jika |X| ≤ 1; Kompak iff |X| berhingga | Ya (metrik diskrit). Latihan: Susun skema baris serupa untuk topologi kofinit sebagai pembanding tambahan.</p>
+<h4>Batas Cakupan</h4><p>Tabel dikhususkan pada empat struktur inti Buku 07.</p>
+<h4>Keterkaitan</h4><p>Berlanjut langsung ke pengisian seluruh baris pada 11.B–11.C.</p>
+<h4>Kesalahan umum</h4><p>Membiarkan sel sifat kosong atau menulis &#x27;Tergantung&#x27; tanpa menyebut syaratnya.</p>
+<h3>B. Mengisi baris diskrit, tak diskrit, dan kolom</h3>
+<p><strong>Catatan:</strong> Unit 11.2 — B. Mengisi baris diskrit, tak diskrit, dan kolom.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Melengkapi tiga baris utama dengan nilai kebenaran eksak serta syarat |X| ≥ 2 bila relevan.</p>
+<h4>Poin bahasan</h4><p>Pengisian baris τ_d, τ_i, τ_p; pengecualian kasus trivial |X| = 1; status metrisabilitas.</p>
+<h4>Definisi &amp; notasi</h4><p>Pada himpunan dengan |X| ≥ 2, τ_d metrisabel, sedangkan τ_i dan τ_p gagal T₂ sehingga tidak mungkin metrisabel (Munkres, 2000, Bab 2, §20).</p>
+<h4>Rumus &amp; prosedur</h4><p>Isi setiap sel memakai hasil bukti dari Bab 2–5 dan tuliskan catatan &#x27;(asumsi |X| ≥ 2)&#x27; di samping label Tidak pada sifat T₀/T₁/T₂.</p>
+<h4>Contoh &amp; latihan</h4><p>Baris τ_p (|X| ≥ 2): τ = {∅} ∪ {U : p ∈ U} | T₀ saja (bukan T₁/T₂) | Terhubung: Ya; Kompak: iff |X| berhingga | Tidak metrisabel. Latihan: Koreksi baris τ_i bila ukuran himpunan diperkecil menjadi |X| = 1.</p>
+<h4>Batas Cakupan</h4><p>Hanya tiga keluarga dasar tanpa urutan.</p>
+<h4>Keterkaitan</h4><p>Berpasangan dengan baris urutan pada 11.C.</p>
+<h4>Kesalahan umum</h4><p>Mencatat &#x27;τ_i tidak Hausdorff&#x27; tanpa mengecualikan kasus trivial satu titik.</p>
+<h3>C. Mengisi baris urutan (ℝ, ℚ, ℤ, dan leksikografis)</h3>
+<p><strong>Catatan:</strong> Unit 11.3 — C. Mengisi baris urutan (ℝ, ℚ, ℤ, dan leksikografis).</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membedakan perilaku sifat topologi urutan pada empat himpunan terurut standar yang sering diuji.</p>
+<h4>Poin bahasan</h4><p>ℝ terhubung lokal; ℚ tak terhubung total; ℤ diskrit; [0, 1]² leksikografis kompak tak terhubung lintasan.</p>
+<h4>Definisi &amp; notasi</h4><p>Topologi urutan pada ℤ menghasilkan ruang diskrit, pada ℝ terhubung dan tak kompak, sedangkan pada [0, 1]² leksikografis kompak tetapi gagal terhubung lintasan (Munkres, 2000, Bab 2, §24–§27).</p>
+<h4>Rumus &amp; prosedur</h4><p>Pisahkan baris urutan ke dalam empat kasus spesifik agar perbedaan keterhubungan dan kekompakan terlihat jelas tanpa menyamaratakan semua ruang urutan.</p>
+<h4>Contoh &amp; latihan</h4><p>Baris ℚ_urutan: T₂ = Ya, Terhubung = Tidak (terpotong titik irasional √2), Kompak = Tidak, Metrisabel = Ya. Latihan: Tambahkan baris ke-5 untuk [0, 1] dengan urutan biasa.</p>
+<h4>Batas Cakupan</h4><p>Status metrisabel ruang urutan umum tidak dibuktikan di sini; cukup kasus klasik.</p>
+<h4>Keterkaitan</h4><p>Menjadi rujukan cepat saat mengerjakan Bab 14 dan Bab 17.</p>
+<h4>Kesalahan umum</h4><p>Menulis satu baris umum &#x27;Topologi urutan → Terhubung&#x27; padahal ℤ dan ℚ tidak terhubung.</p>
+<h3>D. Verifikasi konsistensi baris dengan implikasi umum</h3>
+<p><strong>Catatan:</strong> Unit 11.4 — D. Verifikasi konsistensi baris dengan implikasi umum.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menguji setiap baris tabel agar tidak melanggar teorema dasar seperti T₂ ⇒ T₁ ⇒ T₀ dan Metrisabel ⇒ T₂.</p>
+<h4>Poin bahasan</h4><p>Daftar cek implikasi logis; mendeteksi sel kontradiktif; audit akhir tabel.</p>
+<h4>Definisi &amp; notasi</h4><p>Setiap baris valid wajib mematuhi rantai Metrisabel ⇒ T₂ ⇒ T₁ ⇒ T₀ serta Kompak (di ruang metrik) ⇒ Terbatas (Sutherland, 2009, Bab 3–5).</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa setiap baris dari kanan ke kiri: jika kolom Metrisabel = Ya, pastikan T₂, T₁, dan T₀ semuanya Ya; jika Terhubung = Tidak, pastikan bukan τ_i atau τ_p.</p>
+<h4>Contoh &amp; latihan</h4><p>Bila ada baris menulis &#x27;Metrisabel = Ya, T₁ = Tidak&#x27;, uji konsistensi langsung menandainya cacat karena setiap ruang metrik wajib T₁ dan T₂. Latihan: Rancang satu kombinasi label sifat mustahil lainnya menggunakan implikasi T₂ ⇒ limit tunggal.</p>
+<h4>Batas Cakupan</h4><p>Memverifikasi konsistensi logis tabel tanpa menambah pembuktian baru.</p>
+<h4>Keterkaitan</h4><p>Menjamin keandalan tabel rujukan Buku 07.</p>
+<h4>Kesalahan umum</h4><p>Menyalin label sifat antar kolom tanpa mengecek implikasi logis antar kolom.</p>
+<h3>E. Latihan membaca dan memakai tabel untuk menolak klaim</h3>
+<p><strong>Catatan:</strong> Unit 11.5 — E. Latihan membaca dan memakai tabel untuk menolak klaim.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menggunakan baris tabel Bab 11 sebagai sumber contoh penyangkal instan bagi pernyataan topologi umum.</p>
+<h4>Poin bahasan</h4><p>Ubah klaim menjadi pasangan (hipotesis, kesimpulan); cari baris tabel dengan hipotesis Ya dan kesimpulan Tidak.</p>
+<h4>Definisi &amp; notasi</h4><p>Metode pencarian contoh penyangkal paling efisien adalah memindai tabel sifat untuk baris yang memenuhi premis tetapi menggagalkan konklusi (Steen dan Seebach, 1995, Bagian I).</p>
+<h4>Rumus &amp; prosedur</h4><p>Tandaskan premis P dan konklusi Q dari klaim &#x27;jika P maka Q&#x27;, lalu pindai kolom P untuk nilai Ya yang berpasangan dengan kolom Q bernilai Tidak.</p>
+<h4>Contoh &amp; latihan</h4><p>Klaim: &#x27;Setiap ruang T₀ bersifat T₁&#x27;. Premis T₀ = Ya, konklusi T₁ = Tidak langsung tertangkap oleh baris τ_p (|X| ≥ 2)! Latihan: Gunakan tabel untuk menolak klaim &#x27;Setiap ruang Hausdorff terhubung&#x27; dan &#x27;Setiap ruang kompak bersifat metrisabel&#x27;.</p>
+<h4>Batas Cakupan</h4><p>Melatih pembaca menggunakan tabel sebagai alat kerja nyata.</p>
+<h4>Keterkaitan</h4><p>Jembatan langsung menuju Bab 12 dan Bab 17.</p>
+<h4>Kesalahan umum</h4><p>Mencoba membuktikan pernyataan salah berlama-lama alih-alih mencari satu baris penyangkal di tabel.</p>
 </details>
 
 <details>
 <summary><h2>Bab 12: Kesalahan umum topologi khusus</h2></summary>
-<p><strong>Catatan:</strong> Mengumpulkan lima kesalahan konseptual yang paling sering menjebak mahasiswa saat berurusan dengan topologi diskrit, kolom, kofinit, dan urutan.</p>
-  <details>
-  <summary><h3>A. Mengira ruang T₁ sudah menjamin limit barisan tunggal</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas mengira ruang t₁ sudah menjamin limit barisan tunggal secara presisi dan operasional sesuai ruang lingkup Bab 12: Kesalahan umum topologi khusus.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Meluruskan kekeliruan bahwa sifat 'setiap titik tunggal tertutup' cukup untuk menjamin ketunggalan limit.</p>
-  <h4>Poin bahasan</h4>
-  <p>Sifat T₁ hanya menutup titik tunggal; Ketunggalan limit menuntut Hausdorff (T₂); Contoh penyangkal: (N, τ_cf).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Di (N, τ_cf) setiap titik tunggal tertutup (T₁), tetapi barisan x_n = n konvergen ke semua titik N sekaligus (Munkres, 2000, Bab 2, §17).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Uji apakah T₁ cukup memisahkan dua titik dengan dua lingkungan saling lepas. 2. Gunakan saksi (N, τ_cf) setiap kali melihat klaim T₁ ⇒ limit tunggal.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika N diberi τ_cf, x_n = n → 1 DAN x_n → 2 sekaligus; namun jika N diberi τ_disc (Hausdorff), x_n = n divergen! Latihan: sebutkan syarat aksioma separasi minimum agar setiap barisan konvergen memiliki limit tunggal.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Jawab: Hausdorff (T₂) cukup (meski ada ruang lemah non-Hausdorff seperti KC/US yang juga menjamin limit tunggal barisan).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menegaskan kembali hasil Bab 4 dan Bab 10 (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mencoba membuktikan ketunggalan limit hanya memakai fakta {x} tertutup.</p>
-  </details>
-  <details>
-  <summary><h3>B. Mencampuradukkan particular point τ_p dengan excluded point τ^p</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas mencampuradukkan particular point τ_p dengan excluded point τ^p secara presisi dan operasional sesuai ruang lingkup Bab 12: Kesalahan umum topologi khusus.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membedakan dengan tegas aturan keanggotaan p ∈ U vs p ∉ U beserta perbedaan sifat keduanya.</p>
-  <h4>Poin bahasan</h4>
-  <p>τ_p: p ∈ U (titik p terbuka, bukan tertutup); τ^p: p ∉ U (titik p tertutup, bukan terbuka); Sifat tak simetris untuk |X| ≥ 3.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada X = {1, 2, 3}, τ₁ = {∅, {1}, {1, 2}, {1, 3}, X} memiliki tepat 1 titik terisolasi ({1}), sedangkan τ¹ = {∅, {2}, {3}, {2, 3}, X} memiliki 2 titik terisolasi ({2} dan {3}) (Willard, 2004, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Sebelum menjawab soal, cek apakah {p} terbuka atau tertutup. 2. Jika {p} terbuka → particular point. 3. Jika {p} tertutup → excluded point.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada (R, τ₀) tak ada himpunan tertutup tak kosong yang memuat 0 selain R. Sebaliknya pada (R, τ^0) tak ada himpunan terbuka sejati yang memuat 0 selain R! Latihan: bandingkan jumlah titik terisolasi keduanya pada himpunan 5 elemen.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembedaan sangat krusial untuk soal latihan Bab 13 dan Bab 16.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi dualitas yang diperkenalkan di Bab 4D (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap kedua ruang sama saja karena ukuran |τ| = 1 + 2^{n-1} identik.</p>
-  </details>
-  <details>
-  <summary><h3>C. Melupakan selang setengah terbuka [a₀, b) dan (a, b₀] di ujung</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas melupakan selang setengah terbuka [a₀, b) dan (a, b₀] di ujung secara presisi dan operasional sesuai ruang lingkup Bab 12: Kesalahan umum topologi khusus.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memperbaiki kesalahan klasik saat mendefinisikan basis topologi urutan pada himpunan ber-ujung.</p>
-  <h4>Poin bahasan</h4>
-  <p>Tanpa [a₀, b): titik a₀ tak tercakup!; Gagal aksioma basis (B1); Alternatif aman: subbasis sinar terbuka.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada [0, 1] dengan urutan baku, koleksi {(a, b) : 0 ≤ a &lt; b ≤ 1} bukan basis karena 0 dan 1 tidak termuat dalam selang terbuka (a, b) mana pun (Munkres, 2000, Bab 2, §14).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Selalu cek apakah himpunan terurut memiliki minimum atau maksimum. 2. Jika ragu, mulai dari subbasis sinar {x &lt; b} dan {x &gt; a} agar titik ujung otomatis tertangani.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada {1, 2, 3}, tanpa [1, b) dan (a, 3], kita hanya mendapatkan {2} sebagai selang terbuka (1, 3) sehingga 1 dan 3 hilang! Latihan: tuliskan semua anggota basis B_ord untuk X = {1, 2, 3, 4} lengkap dengan ujungnya.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Mencegah kegagalan fatal pada studi kasus Bab 18.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menekankan kembali materi Bab 7B dan Bab 9A (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menulis basis topologi urutan sebagai {(a, b) : a &lt; b} untuk semua himpunan terurut.</p>
-  </details>
-  <details>
-  <summary><h3>D. Mengira topologi urutan pada himpunan bagian = topologi subruang</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas mengira topologi urutan pada himpunan bagian = topologi subruang secara presisi dan operasional sesuai ruang lingkup Bab 12: Kesalahan umum topologi khusus.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mengingatkan kembali contoh penyangkal A = [0, 1) ∪ {2} ⊆ R dari Bab 9E.</p>
-  <h4>Poin bahasan</h4>
-  <p>Subruang: U ∩ A; Urutan sendiri: selang di dalam A; Uji titik di tepi loncatan.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk A = [0, 1) ∪ {2} ⊆ R, {2} terbuka di topologi subruang R tetapi TIDAK terbuka di topologi urutan (A, &lt;) (Munkres, 2000, Bab 2, §16).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Periksa apakah terdapat loncatan (a, b) yang kosong di dalam A di sekitar titik batas. 2. Bandingkan lingkungan terbuka terkecil di kedua topologi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika A = [0, 1] ∪ {2}, barulah {2} terbuka di keduanya karena {2} = (1, 2] pada urutan A (sebab 1 ∈ A!). Latihan: bandingkan topologi subruang vs urutan pada B = {0} ∪ (1, 2].</p>
-  <h4>Batas Cakupan</h4>
-  <p>Catatan singkat sebelum topik subruang formal di Buku 08.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menguatkan Bab 9E (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan tanpa bukti bahwa τ_subruang(A) selalu sama dengan τ_ord(A).</p>
-  </details>
-  <details>
-  <summary><h3>E. Salah menilai kekompakan dan metrizabilitas ruang diskrit</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas salah menilai kekompakan dan metrizabilitas ruang diskrit secara presisi dan operasional sesuai ruang lingkup Bab 12: Kesalahan umum topologi khusus.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Meluruskan anggapan bahwa ruang diskrit tak hingga tetap kompak atau bahwa setiap ruang diskrit tak second-countable.</p>
-  <h4>Poin bahasan</h4>
-  <p>Diskrit tak hingga: TIDAK kompak; Diskrit terhitung: second-countable; Diskrit tak terhitung: tidak second-countable tetapi tetap metrizabel!.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Topologi diskrit pada R bersifat metrizabel (oleh metrik d_disc) namun TIDAK second-countable dan TIDAK kompak (Sutherland, 2009, Bab 7).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Gunakan liputan titik tunggal {{x}} untuk membuktikan diskrit tak hingga tidak kompak. 2. Gunakan kardinalitas |X| untuk menentukan status second-countable.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada R diskrit, setiap basis wajib berukuran ≥ |R| = c, namun fungsi jarak d_disc(x, y) ∈ {0, 1} tetap valid memenuhi keempat aksioma metrik! Latihan: periksa apakah N diskrit metrizabel, second-countable, dan kompak.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Membantu membedakan sifat metrizabilitas dari keterhitung-kedua.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi pembahasan Bab 2 (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira semua ruang metrik harus separable / second-countable.</p>
-  </details>
+<p><strong>Catatan:</strong> Bab ini mengumpulkan miskonsepsi paling sering terjadi saat membandingkan topologi diskrit, tak diskrit, kolom, dan urutan beserta saksi penyangkal singkatnya.</p>
+<h3>A. Menganggap topologi kolom sama dengan urutan</h3>
+<p><strong>Catatan:</strong> Unit 12.1 — A. Menganggap topologi kolom sama dengan urutan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Meluruskan kekeliruan yang menyamakan topologi titik tertentu τ_p dengan topologi urutan pada himpunan yang sama.</p>
+<h4>Poin bahasan</h4><p>Perbedaan pemisahan T₀ vs T₂; ada titik terbuka khusus di τ_p; ketiadaan perbandingan inklusi di ℝ.</p>
+<h4>Definisi &amp; notasi</h4><p>Topologi titik tertentu τ_p gagal Hausdorff (|X| ≥ 2) sehingga mustahil berupa topologi urutan karena setiap topologi urutan selalu Hausdorff (Munkres, 2000, Bab 2, §17).</p>
+<h4>Rumus &amp; prosedur</h4><p>Uji satu sifat pembeda cepat: pada kandidat topologi urutan, periksa apakah dua titik berbeda mana pun terpisah oleh dua terbuka saling lepas; di τ_p hal ini selalu gagal.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada X = {1, 2, 3}, τ₁ = {∅, {1}, {1, 2}, {1, 3}, X} tidak bisa diperoleh dari urutan total mana pun karena setiap urutan total pada 3 titik selalu menghasilkan topologi diskrit ber-8 anggota! Latihan: Tunjukkan saksi himpunan terbuka yang membuktikan τ_p ≠ τ_urutan pada ℝ.</p>
+<h4>Batas Cakupan</h4><p>Mengklarifikasi miskonsepsi inti judul buku.</p>
+<h4>Keterkaitan</h4><p>Menguatkan Bab 4, Bab 7, dan Bab 10.</p>
+<h4>Kesalahan umum</h4><p>Mengira setiap topologi pada himpunan terurut berasal dari relasi urutan.</p>
+<h3>B. Mengira setiap ruang topologi pasti metrisabel</h3>
+<p><strong>Catatan:</strong> Unit 12.2 — B. Mengira setiap ruang topologi pasti metrisabel.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menggunakan τ_i dan τ_p untuk mematahkan kebiasaan berpikir berbasis jarak ε–δ dari Buku 05.</p>
+<h4>Poin bahasan</h4><p>Syarat perlu Hausdorff; contoh penyangkal dua titik Sierpiński; peran aksioma umum.</p>
+<h4>Definisi &amp; notasi</h4><p>Karena setiap ruang metrik memenuhi sifat Hausdorff, ruang dua titik Sierpiński dan ruang tak diskrit (|X| ≥ 2) membuktikan bahwa topologi lebih umum dari ruang metrik (Armstrong, 1983, Bab 2).</p>
+<h4>Rumus &amp; prosedur</h4><p>Tunjukkan mustahil ada metrik d dengan meninjau dua titik x ≠ y, mengambil ε = d(x, y)/2, dan memperlihatkan bola terbuka gagal muncul dalam koleksi τ.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada X = {a, b} dengan τ_i, seandainya ada metrik d maka d(a, b) = c positif dan bola B(a, c/2) = {a} harus terbuka — kontradiksi karena {a} ∉ τ_i. Latihan: Ulangi pembuktian kontradiksi ini untuk τ_a pada {a, b}.</p>
+<h4>Batas Cakupan</h4><p>Cukup syarat perlu T₂; tidak masuk teorema metrisasi Nagata-Smirnov.</p>
+<h4>Keterkaitan</h4><p>Mengingatkan kembali tujuan abstraksi Buku 06–07.</p>
+<h4>Kesalahan umum</h4><p>Mencoba selalu menggambar bola bundar untuk semua ruang topologi abstrak.</p>
+<h3>C. Mengira topologi urutan tidak pernah diskrit</h3>
+<p><strong>Catatan:</strong> Unit 12.3 — C. Mengira topologi urutan tidak pernah diskrit.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membongkar anggapan bahwa topologi urutan selalu &#x27;mulus&#x27; seperti ℝ padahal ℤ dan setiap himpunan berhingga menjadi diskrit.</p>
+<h4>Poin bahasan</h4><p>Contoh ℤ dan ℕ; loncatan (n, n+1) = ∅; titik ujung {a₀} = [a₀, b).</p>
+<h4>Definisi &amp; notasi</h4><p>Dalam topologi urutan pada ℤ, setiap singleton {n} = (n − 1, n + 1) terbuka sehingga topologinya persis diskrit (Sutherland, 2009, Bab 3).</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk menolak klaim &#x27;urutan tak pernah diskrit&#x27;, cukup tuliskan satu singleton sembarang {k} sebagai selang terbuka (k − 1, k + 1) pada ℤ.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada himpunan terurut X = {1, 2, 3, 4}, tak ada satu pun himpunan bagian yang gagal terbuka; jadi τ_urutan(X) = P(X) dengan 16 anggota. Latihan: Jelaskan mengapa pada {0} ∪ {1/n} topologi urutannya bukan diskrit.</p>
+<h4>Batas Cakupan</h4><p>Fokus pada kekeliruan umum tentang ruang urutan.</p>
+<h4>Keterkaitan</h4><p>Menegaskan hasil Bab 7.D dan Bab 8.C.</p>
+<h4>Kesalahan umum</h4><p>Menyamakan sifat semua ruang urutan dengan sifat garis real ℝ.</p>
+<h3>D. Menganggap &#x27;tidak terbuka&#x27; berarti &#x27;tertutup&#x27;</h3>
+<p><strong>Catatan:</strong> Unit 12.4 — D. Menganggap &#x27;tidak terbuka&#x27; berarti &#x27;tertutup&#x27;.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Meluruskan kesalahan logika biner dengan menunjukkan himpunan yang sekaligus clopen dan himpunan yang bukan keduanya.</p>
+<h4>Poin bahasan</h4><p>Empat kategori subhimpunan: terbuka saja, tertutup saja, clopen, bukan keduanya; contoh di ℝ, τ_d, τ_i.</p>
+<h4>Definisi &amp; notasi</h4><p>Di dalam sembarang ruang topologi, terbuka dan tertutup bukanlah negasi langsung; suatu himpunan bisa bersifat keduanya (clopen) atau bukan keduanya sama sekali (Munkres, 2000, Bab 2, §17).</p>
+<h4>Rumus &amp; prosedur</h4><p>Uji keterbukaan U dan keterbukaan komplemen X \ U secara terpisah sebelum memberi salah satu dari empat label.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada ℝ baku: [0, 1) tidak terbuka dan juga tidak tertutup (sebab komplemennya memuat ujung 1 tanpa selang terbuka). Pada τ_d: {1} terbuka sekaligus tertutup. Latihan: Berikan satu contoh himpunan &#x27;bukan keduanya&#x27; pada (X, τ_p) untuk |X| ≥ 3.</p>
+<h4>Batas Cakupan</h4><p>Menekankan ketepatan terminologi topologi dasar.</p>
+<h4>Keterkaitan</h4><p>Sering diuji kembali dalam latihan Bab 13 dan Bab 14.</p>
+<h4>Kesalahan umum</h4><p>Menulis &#x27;karena A tidak terbuka maka A tertutup&#x27; dalam pembuktian.</p>
+<h3>E. Mengira limit barisan yang ada pasti tunggal</h3>
+<p><strong>Catatan:</strong> Unit 12.5 — E. Mengira limit barisan yang ada pasti tunggal.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghapus asumsi kalkulus tentang ketunggalan limit dengan memakai contoh ruang tak diskrit dan ruang kolom.</p>
+<h4>Poin bahasan</h4><p>Saksi τ_i: x_n konvergen ke semua titik; saksi τ_p: x_n = p konvergen ke semua titik; peran Hausdorff.</p>
+<h4>Definisi &amp; notasi</h4><p>Ketunggalan limit barisan hanya dijamin pada ruang yang bersifat Hausdorff (T₂) (Willard, 2004, Bab 4, §10).</p>
+<h4>Rumus &amp; prosedur</h4><p>Tunjukkan suatu barisan memiliki dua titik limit berbeda L₁ ≠ L₂ dengan memperlihatkan setiap lingkungan terbuka L₁ maupun L₂ selalu memuat ekor barisan.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada X = {a, b} dengan τ_a = {∅, {a}, X}, barisan konstan x_n = a masuk ke semua lingkungan terbuka a (yaitu {a}, X) sekaligus semua lingkungan terbuka b (yaitu X); jadi limitnya adalah {a, b}. Latihan: Cek apakah barisan x_n = b pada ruang Sierpiński tersebut juga punya dua limit.</p>
+<h4>Batas Cakupan</h4><p>Fokus pada barisan berindeks bilangan asli.</p>
+<h4>Keterkaitan</h4><p>Melengkapi pemahaman Bab 2.E, 3.D, dan 5.E.</p>
+<h4>Kesalahan umum</h4><p>Menyimpulkan L₁ = L₂ begitu mengetahui x_n → L₁ dan x_n → L₂ tanpa memeriksa syarat T₂.</p>
 </details>
 
 <details>
 <summary><h2>Bab 13: Latihan diskrit dan tak diskrit</h2></summary>
-<p><strong>Catatan:</strong> Latihan terfokus menguji kekontinuan, keterbukaan, konvergensi, serta perbandingan dengan topologi kolom dan kofinit.</p>
-  <details>
-  <summary><h3>A. Latihan kekontinuan dengan domain atau kodomain ekstrem</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas latihan kekontinuan dengan domain atau kodomain ekstrem secara presisi dan operasional sesuai ruang lingkup Bab 13: Latihan diskrit dan tak diskrit.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Paket soal menentukan kekontinuan f : (X, τ_X) → (Y, τ_Y) dengan kombinasi diskrit, indiskrit, dan kolom.</p>
-  <h4>Poin bahasan</h4>
-  <p>Uji f⁻¹(V) ∈ τ_X; Kasus f konstan vs f identitas; Kasus kodomain diskrit.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Prinsip inti: f kontinu ⇔ ∀V ∈ τ_Y, f⁻¹(V) ∈ τ_X; ganti τ_X dan τ_Y sesuai definisi ekstrem masing-masing (Munkres, 2000, Bab 2, §18).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Identifikasi himpunan terbuka pada kodomain Y. 2. Hitung prapeta f⁻¹(V). 3. Cek apakah hasilnya ada di τ_X.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Uji f : (R, τ_R) → (R, τ_ind), g : (R, τ_disc) → (R, τ_R), dan h : (R, τ_ind) → (R, τ_disc) untuk f(x) = g(x) = h(x) = x. Hasil: f kontinu, g kontinu, h TIDAK kontinu (karena h⁻¹({0}) = {0} ∉ τ_ind)! Latihan: uji kekontinuan k(x) = |x| pada pasangan (R, τ₀) → (R, τ₀).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Gunakan argumen prapeta eksplisit, bukan intuisi grafik.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melatih langsung hasil Bab 2–4 (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira fungsi identitas id : X → X selalu kontinu pada semua pasangan topologi.</p>
-  </details>
-  <details>
-  <summary><h3>B. Latihan menghitung interior, penutup, dan batas</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas latihan menghitung interior, penutup, dan batas secara presisi dan operasional sesuai ruang lingkup Bab 13: Latihan diskrit dan tak diskrit.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membandingkan int(A), cl(A), dan ∂A = cl(A) \ int(A) pada diskrit, indiskrit, dan kolom untuk himpunan A yang sama.</p>
-  <h4>Poin bahasan</h4>
-  <p>Diskrit: int(A) = A, cl(A) = A, ∂A = ∅; Indiskrit (A ≠ ∅, X): int(A) = ∅, cl(A) = X, ∂A = X; Kolom τ_p: bergantung pada p ∈ A!.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada ruang diskrit setiap himpunan memiliki batas kosong (∂A = ∅), sedangkan pada ruang indiskrit setiap himpunan sejati tak kosong memiliki batas seluruh ruang (∂A = X) (Willard, 2004, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung int(A) = gabungan semua U terbuka di dalam A. 2. Hitung cl(A) = irisan semua F tertutup yang memuat A. 3. Hitung ∂A = cl(A) \ int(A).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada X = {1, 2, 3} dengan τ₁ (kolom di 1), ambil A = {1, 2}: karena A terbuka, int(A) = {1, 2}; karena 1 ∈ A, cl(A) = X; jadi ∂A = {3}! Latihan: hitung int(B), cl(B), dan ∂B untuk B = {2, 3} pada ruang yang sama.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Notasi baku: int(A), cl(A), ∂A.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menguatkan intuisi geometri abstrak ruang non-Hausdorff (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira batas dari himpunan terbuka selalu berada di luar himpunan itu.</p>
-  </details>
-  <details>
-  <summary><h3>C. Latihan kekompakan dan keterhubungan pada ruang diskrit/kolom/kofinit</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas latihan kekompakan dan keterhubungan pada ruang diskrit/kolom/kofinit secara presisi dan operasional sesuai ruang lingkup Bab 13: Latihan diskrit dan tak diskrit.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menentukan status kompak dan terhubung untuk himpunan bagian tertentu pada masing-masing ruang.</p>
-  <h4>Poin bahasan</h4>
-  <p>Subhimpunan hingga pada diskrit → kompak; Subhimpunan tak hingga pada kofinit → kompak; Subhimpunan memuat p pada kolom → terhubung.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Setiap subhimpunan tak hingga pada (X, τ_cf) tetap kompak, sedangkan pada (X, τ_p) hanya subhimpunan hingga yang kompak (Sutherland, 2009, Bab 7).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Ambil liputan terbuka dari subhimpunan A. 2. Periksa berapa banyak anggota liputan minimal yang diperlukan. 3. Untuk keterhubungan, cek partisi klopen pada A.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada (R, τ₀), himpunan A = {0, 1, 2, 3} kompak sekaligus terhubung; sedangkan B = {1, 2, 3} kompak namun TIDAK terhubung (karena tidak memuat 0, tiap titik {1}, {2}, {3} terbuka relatif terhadap B!). Latihan: buktikan bahwa pada (R, τ_cf), himpunan Z kompak dan terhubung.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Menggunakan definisi liputan relatif pada A.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan Bab 2–5 dengan latihan terukur (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira subhimpunan {1, 2, 3} pada (R, τ₀) tetap terhubung karena R terhubung.</p>
-  </details>
-  <details>
-  <summary><h3>D. Latihan menguji konvergensi barisan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas latihan menguji konvergensi barisan secara presisi dan operasional sesuai ruang lingkup Bab 13: Latihan diskrit dan tak diskrit.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menentukan himpunan SEMUA limit dari beberapa barisan konkret pada τ_disc, τ_ind, τ₀, dan τ_cf.</p>
-  <h4>Poin bahasan</h4>
-  <p>x_n = 0 (konstan); y_n = 1/n; z_n = (−1)ⁿ; w_n = n.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Himpunan limit L((x_n)) = {y ∈ X : x_n → y} dapat berukuran 0, 1, atau |X| bergantung pada topologi yang dipakai (Munkres, 2000, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Cek syarat lingkungan basis di titik calon y. 2. Tentukan apakah ada N sehingga semua n ≥ N berada di lingkungan tersebut. 3. Tuliskan himpunan lengkap semua y yang lolos.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk y_n = 1/n di R: pada τ_disc, L = ∅; pada τ_ind, L = R; pada τ_cf, L = R; pada τ₀, L = ∅ (karena {0} tidak memuat 1/n dan {0, y} tidak memuat 1/n untuk n besar!). Latihan: hitung himpunan limit L(x_n) untuk x_n = 0 pada keempat topologi tersebut.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Perhitungan presisi dengan definisi kuantor ∀U ∃N ∀n ≥ N.</p>
-  <h4>Keterkaitan</h4>
-  <p>Memantapkan pemahaman konvergensi sebelum latihan urutan Bab 14 (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menulis y_n = 1/n → 0 pada (R, τ₀) karena terbiasa dengan R baku.</p>
-  </details>
-  <details>
-  <summary><h3>E. Latihan membandingkan kehalusan topologi kolom berbeda</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas latihan membandingkan kehalusan topologi kolom berbeda secara presisi dan operasional sesuai ruang lingkup Bab 13: Latihan diskrit dan tak diskrit.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menyelidiki hubungan antara τ_p dan τ_q ketika p ≠ q pada himpunan X yang sama.</p>
-  <h4>Poin bahasan</h4>
-  <p>τ_p dan τ_q tak sebanding (p ≠ q); Irisan τ_p ∩ τ_q = {∅} ∪ {U : p, q ∈ U}; Supremum τ_p ∨ τ_q memuat {p} dan {q}.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk p ≠ q pada X, topologi kolom τ_p dan τ_q selalu tidak sebanding, dan irisannya adalah topologi 'dua titik khusus' τ_{p,q} = {∅} ∪ {U ⊆ X : {p, q} ⊆ U} (Willard, 2004, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Cari saksi {p} ∈ τ_p \ τ_q dan {q} ∈ τ_q \ τ_p. 2. Hitung τ_p ∩ τ_q langsung dari definisi. 3. Hitung basis {U ∩ V : U ∈ τ_p, V ∈ τ_q} untuk τ_p ∨ τ_q.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada X = {1, 2, 3}, τ₁ ∩ τ₂ = {∅, {1, 2}, {1, 2, 3}}; sedangkan τ₁ ∨ τ₂ memiliki basis memuat {1} ∩ {1, 2} = {1}, {2} ∩ {1, 2} = {2}, dan {1, 3} ∩ {2, 3} = {3}, sehingga τ₁ ∨ τ₂ = τ_disc! Latihan: hitung τ₁ ∩ τ₂ ∩ τ₃ pada X = {1, 2, 3}.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Memanfaatkan hasil Buku 06 Bab 4.</p>
-  <h4>Keterkaitan</h4>
-  <p>Jembatan latihan dari Bab 13 ke Bab 14 (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira τ₁ ∨ τ₂ hanya berisi gabungan anggota kedua topologi tanpa irisan {1, 3} ∩ {2, 3} = {3}.</p>
-  </details>
+<p><strong>Catatan:</strong> Bab ini menyediakan paket latihan bertingkat untuk memantapkan konstruksi, aksioma, basis, kontinuitas, dan konvergensi pada topologi diskrit, tak diskrit, dan kolom.</p>
+<h3>A. Soal himpunan kecil |X| = 2 dan |X| = 3</h3>
+<p><strong>Catatan:</strong> Unit 13.1 — A. Soal himpunan kecil |X| = 2 dan |X| = 3.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menguji keterampilan menuliskan seluruh anggota τ_d, τ_i, dan τ_p beserta basis minimal dan himpunan tertutupnya.</p>
+<h4>Poin bahasan</h4><p>Daftar lengkap anggota; hitung kardinalitas 2ⁿ vs 2 vs 1 + 2^{n−1}; klasifikasi 4 label clopen.</p>
+<h4>Definisi &amp; notasi</h4><p>Pada himpunan ber-n elemen, jumlah himpunan terbuka memenuhi |τ_d| = 2ⁿ, |τ_i| = 2 (untuk n ≥ 1), dan |τ_p| = 1 + 2^{n−1} (Steen dan Seebach, 1995, Bagian II, Contoh 8).</p>
+<h4>Rumus &amp; prosedur</h4><p>Mulai dengan menuliskan ∅ dan X, tambahkan subhimpunan wajib sesuai rumus keluarga, lalu hitung komplemen masing-masing untuk mendaftar himpunan tertutup.</p>
+<h4>Contoh &amp; latihan</h4><p>Soal: Pada X = {x, y, z}, daftarkan semua anggota τ_y, basis minimalnya, dan tentukan status clopen tiap singleton. Kunci ringkas: |τ_y| = 5, ℬ_y = {{y}, {x, y}, {y, z}}, {y} terbuka saja, {x} dan {z} tertutup saja. Latihan: Ulangi untuk X = {1, 2, 3, 4} dengan p = 4.</p>
+<h4>Batas Cakupan</h4><p>Fokus pada himpunan berhingga kecil agar bebas kesalahan hitung.</p>
+<h4>Keterkaitan</h4><p>Menguji pemahaman langsung Bab 2–4.</p>
+<h4>Kesalahan umum</h4><p>Salah menghitung rumus ukuran topologi kolom menjadi 2^{n−1} karena lupa menambah ∅.</p>
+<h3>B. Soal kontinuitas fungsi antar tiga keluarga</h3>
+<p><strong>Catatan:</strong> Unit 13.2 — B. Soal kontinuitas fungsi antar tiga keluarga.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menilai apakah fungsi f: X → Y kontinu untuk kombinasi domain dan kodomain dari {τ_d, τ_i, τ_p}.</p>
+<h4>Poin bahasan</h4><p>Prapeta himpunan terbuka; domain diskrit; kodomain tak diskrit; kasus antar dua topologi kolom.</p>
+<h4>Definisi &amp; notasi</h4><p>Fungsi f: (X, τ_p) → (Y, τ_q) kontinu jika dan hanya jika untuk setiap V ∈ τ_q, f⁻¹(V) = ∅ atau p ∈ f⁻¹(V), yaitu ekuivalen dengan f(p) = q atau f konstan (Munkres, 2000, Bab 2, §18).</p>
+<h4>Rumus &amp; prosedur</h4><p>Ambil V ∈ τ_Y minimal dari basis ℬ_Y, hitung f⁻¹(V), lalu periksa apakah hasilnya selalu berada dalam τ_X.</p>
+<h4>Contoh &amp; latihan</h4><p>Soal: Misal f: ({1, 2, 3}, τ₁) → ({a, b}, τ_a) dengan f(1) = b, f(2) = a, f(3) = b. Cek prapeta {a}: f⁻¹({a}) = {2} ∉ τ₁ (tidak memuat 1), jadi f TIDAK kontinu! Latihan: Tentukan semua fungsi kontinu f: ({1, 2}, τ₁) → ({a, b}, τ_a).</p>
+<h4>Batas Cakupan</h4><p>Hanya menguji fungsi eksplisit sederhana.</p>
+<h4>Keterkaitan</h4><p>Menggabungkan Bab 2.D, 3.C, dan 4.A dalam satu paket soal.</p>
+<h4>Kesalahan umum</h4><p>Mengecek f(U) terbuka di kodomain alih-alih mengecek prapeta f⁻¹(V) terbuka di domain.</p>
+<h3>C. Soal campuran konvergensi barisan</h3>
+<p><strong>Catatan:</strong> Unit 13.3 — C. Soal campuran konvergensi barisan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menentukan seluruh titik limit untuk barisan-barisan uji pada ruang diskrit, tak diskrit, dan kolom.</p>
+<h4>Poin bahasan</h4><p>Barisan konstan; barisan periodik; barisan tanpa pengulangan; himpunan semua limit.</p>
+<h4>Definisi &amp; notasi</h4><p>Himpunan titik limit barisan (x_n) bergantung penuh pada lingkungan terbuka terkecil tiap calon titik limit L (Sutherland, 2009, Bab 3).</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk tiap calon limit L ∈ X, ambil himpunan terbuka terkecil U_L yang memuat L, lalu periksa apakah ada N sedemikian sehingga x_n ∈ U_L untuk semua n ≥ N.</p>
+<h4>Contoh &amp; latihan</h4><p>Soal: Pada X = {p, q, r} dengan τ_p, tentukan semua limit dari barisan x_n = p (n genap), q (n ganjil). Untuk p: {p} gagal memuat suku ganjil; untuk q: {p, q} memuat seluruh suku! Jadi himpunan limitnya tepat {q}. Latihan: Tentukan himpunan limit barisan y_n = p (n kelipatan 3), q (lainnya) pada ruang yang sama.</p>
+<h4>Batas Cakupan</h4><p>Fokus pada barisan berindeks bilangan asli.</p>
+<h4>Keterkaitan</h4><p>Menguji ketepatan konsep non-ketunggalan limit Bab 5.E dan 12.E.</p>
+<h4>Kesalahan umum</h4><p>Mengasumsikan barisan yang memuat p dan q bergantian tidak bisa konvergen sama sekali di τ_p.</p>
+<h3>D. Pembahasan dan kunci verifikasi aksioma</h3>
+<p><strong>Catatan:</strong> Unit 13.4 — D. Pembahasan dan kunci verifikasi aksioma.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyediakan format pembuktian singkat dan tegas agar jawaban latihan tidak melewatkan saksi gagal atau syarat basis.</p>
+<h4>Poin bahasan</h4><p>Format 3 baris verifikasi; mencantumkan saksi konkret; cek kelengkapan himpunan terbuka.</p>
+<h4>Definisi &amp; notasi</h4><p>Setiap klaim kegagalan aksioma atau ketidakkontinuitasan cukup dibuktikan oleh satu contoh penyangkal konkret yang memenuhi premis dan melanggar definisi (Willard, 2004, Bab 2).</p>
+<h4>Rumus &amp; prosedur</h4><p>Susun kunci jawaban dalam tiga langkah: (1) tulis putusan Ya/Tidak; (2) bila Ya, rujuk aksioma/basis yang dipenuhi; (3) bila Tidak, tulis tepat satu saksi konkret seperti f⁻¹({a}) = {2} ∉ τ₁.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh kunci baik: &#x27;g: (ℝ, τ_i) → (ℝ, τ_d) dengan g(x) = x² tidak kontinu sebab {1} ∈ τ_d namun g⁻¹({1}) = {−1, 1} ∉ τ_i&#x27;. Latihan: Tuliskan kunci 3 baris serupa untuk menolak &#x27;id: (ℝ, τ_urutan) → (ℝ, τ_d) kontinu&#x27;.</p>
+<h4>Batas Cakupan</h4><p>Standar format jawaban mandiri bagi pembaca.</p>
+<h4>Keterkaitan</h4><p>Menjadi acuan verifikasi untuk Bab 14 juga.</p>
+<h4>Kesalahan umum</h4><p>Menjawab &#x27;tidak kontinu&#x27; tanpa menyebutkan himpunan terbuka mana yang prapetanya gagal.</p>
+<h3>E. Latihan melengkapi koleksi menjadi topologi terkecil</h3>
+<p><strong>Catatan:</strong> Unit 13.5 — E. Latihan melengkapi koleksi menjadi topologi terkecil.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menentukan topologi terkecil yang memuat satu koleksi kecil pada X = {a, b, c, d} lalu mengidentifikasi apakah hasilnya diskrit atau kolom.</p>
+<h4>Poin bahasan</h4><p>Penutupan terhadap irisan berhingga; penutupan terhadap gabungan; pengenalan struktur hasil.</p>
+<h4>Definisi &amp; notasi</h4><p>Topologi terkecil yang memuat keluarga 𝒞 diperoleh dengan mengambil semua gabungan dari irisan berhingga anggota 𝒞 beserta ∅ dan X (Munkres, 2000, Bab 2, §13).</p>
+<h4>Rumus &amp; prosedur</h4><p>Langkah 1: Tambahkan ∅ dan X. Langkah 2: Bentuk semua irisan pasangan (termasuk irisan kosong = X). Langkah 3: Bentuk semua gabungan yang mungkin hingga koleksi tak bertambah lagi.</p>
+<h4>Contoh &amp; latihan</h4><p>Soal: Lengkapi 𝒞 = {{1, 2}, {1, 3}, {1, 4}} pada X = {1, 2, 3, 4}. Irisannya menghasilkan {1}; gabungannya menghasilkan {1, 2, 3}, {1, 2, 4}, {1, 3, 4}, dan X. Hasilnya tepat sama dengan topologi kolom τ₁ (9 anggota)! Latihan: Lengkapi 𝒟 = {{1, 2}, {2, 3}, {3, 4}} pada X yang sama.</p>
+<h4>Batas Cakupan</h4><p>Fokus pada himpunan hingga kecil.</p>
+<h4>Keterkaitan</h4><p>Menghubungkan Buku 06 (subbasis) dengan identifikasi keluarga Buku 07.</p>
+<h4>Kesalahan umum</h4><p>Hanya menutup koleksi terhadap gabungan lalu lupa menutup terhadap irisan berhingga.</p>
 </details>
 
 <details>
 <summary><h2>Bab 14: Latihan topologi urutan</h2></summary>
-<p><strong>Catatan:</strong> Latihan menentukan basis, himpunan terbuka, titik terisolasi, kekompakan, dan sifat keterpisahan pada berbagai ruang terurut total.</p>
-  <details>
-  <summary><h3>A. Latihan menuliskan basis urutan B_ord lengkap</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas latihan menuliskan basis urutan b_ord lengkap secara presisi dan operasional sesuai ruang lingkup Bab 14: Latihan topologi urutan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Diberikan berbagai himpunan terurut (termasuk berujung dan berloncatan), tuliskan seluruh jenis anggota basis B_ord.</p>
-  <h4>Poin bahasan</h4>
-  <p>X = (0, 1]; X = {1, 2, 3} ∪ (4, 5); X = [0, 1] × {0, 1} leksikografi.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Penulisan B_ord lengkap wajib memeriksa keberadaan min(X) dan max(X) (Munkres, 2000, Bab 2, §14).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tentukan apakah min(X) dan max(X) ada. 2. Daftarkan selang (a, b). 3. Tambahkan [min, b) dan (a, max] bila ada. 4. Cek kesamaan/ketidaksamaan dengan subruang R.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk X = [0, 1] × {0, 1} (leksikografi), min = (0, 0) dan max = (1, 1); titik (0, 0) terbuka karena ada successor langsung (0, 1), yaitu {(0, 0)} = [(0, 0), (0, 1))! Latihan: apakah (x, 0) terbuka untuk setiap x ∈ [0, 1] pada ruang urutan tersebut?</p>
-  <h4>Batas Cakupan</h4>
-  <p>Jawab latihan: ya, setiap (x, 0) punya predecessor? Tidak, (x, 0) adalah titik batas kiri dari semua (y, 1) dengan y &lt; x!</p>
-  <h4>Keterkaitan</h4>
-  <p>Melatih kepekaan tajam terhadap urutan leksikografi (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira semua titik di [0, 1] × {0} pada urutan leksikografi bersifat terisolasi.</p>
-  </details>
-  <details>
-  <summary><h3>B. Latihan uji sifat Hausdorff pada topologi urutan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas latihan uji sifat hausdorff pada topologi urutan secara presisi dan operasional sesuai ruang lingkup Bab 14: Latihan topologi urutan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menentukan pasangan lingkungan terbuka saling lepas (a, b) dan (c, d) untuk memisahkan dua titik berbeda x &lt; y.</p>
-  <h4>Poin bahasan</h4>
-  <p>Kasus padat: pilih titik tengah; Kasus loncatan: pakai sinar terpotong di x dan y; Kasus bidang leksikografi.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada setiap ruang terurut (X, τ_ord), dua titik x &lt; y selalu dapat dipisahkan secara Hausdorff menggunakan bukti dua-kasus Bab 8B (Sutherland, 2009, Bab 7).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Periksa apakah selang (x, y) kosong atau tak kosong. 2. Tulis eksplisit dua selang terbuka basis yang memisahkan x dan y. 3. Pastikan irisannya kosong.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada bidang leksikografi R²_lex, pisahkan (0, 1) dan (0, 2) dengan memilih titik tengah (0, 1.5); pisahkan (0, 1) dan (1, −10) dengan memilih (0.5, 0) sehingga sinar kiri dan kanan saling lepas. Latihan: pisahkan (1, 0) dan (1, 1) pada Z × Z leksikografi.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Gunakan lingkungan terbuka yang sah dalam τ_ord.</p>
-  <h4>Keterkaitan</h4>
-  <p>Penerapan langsung teorema Hausdorff Bab 8B (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memilih titik tengah (0.5, 0) pada Z × Z leksikografi padahal (0.5, 0) bukan elemen Z × Z.</p>
-  </details>
-  <details>
-  <summary><h3>C. Latihan kekompakan dan keterhubungan pada ruang terurut</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas latihan kekompakan dan keterhubungan pada ruang terurut secara presisi dan operasional sesuai ruang lingkup Bab 14: Latihan topologi urutan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menilai apakah ruang terurut diberikan kompak, terhubung, atau keduanya.</p>
-  <h4>Poin bahasan</h4>
-  <p>Q (tak kompak, tak terhubung); [0, 1] (kompak, terhubung); R²_lex (tak kompak, terhubung!).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada bujur sangkar leksikografi [0, 1] × [0, 1], ruang tersebut kompak sekaligus terhubung (karena linear continuum dengan min dan max), meski tidak metrizabel (Munkres, 2000, Bab 3, §24 & §27).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Periksa adanya celah atau loncatan untuk uji keterhubungan. 2. Periksa adanya min, max, dan sifat LUB untuk uji kekompakan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Perhatikan bahwa R²_lex tidak kompak (karena tanpa min dan max), tetapi terhubung (karena setiap garis vertikal terhubung dan R²_lex memenuhi kepadatan dan LUB!). Latihan: apakah himpunan [0, 1) × [0, 1] leksikografi kompak?</p>
-  <h4>Batas Cakupan</h4>
-  <p>Jawab latihan: tidak, karena tidak punya elemen maksimum!</p>
-  <h4>Keterkaitan</h4>
-  <p>Menguatkan contoh penyangkal non-metrizabel pada Bab 17 (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira [0, 1] × [0, 1] leksikografi tidak terhubung karena terlihat seperti 'tumpukan garis vertikal'.</p>
-  </details>
-  <details>
-  <summary><h3>D. Latihan membandingkan topologi sinar kanan τ_+ dan τ_ord</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas latihan membandingkan topologi sinar kanan τ_+ dan τ_ord secara presisi dan operasional sesuai ruang lingkup Bab 14: Latihan topologi urutan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menguji kekontinuan fungsi monoton pada topologi sinar kanan τ_+ = {∅, R} ∪ {(a, ∞) : a ∈ R}.</p>
-  <h4>Poin bahasan</h4>
-  <p>f naik ketat ⇒ kontinu pada τ_+; f turun ketat ⇒ gagal kontinu pada τ_+!; Sifat T₀ tetapi bukan T₁.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada (R, τ_+), setiap fungsi naik kontinu (atau bahkan naik tanpa kontinu dalam arti biasa? Cek: f⁻¹((a, ∞)) = (c, ∞) atau [c, ∞)!): f(x) = 2x kontinu di τ_+, sedangkan f(x) = −x tidak kontinu di τ_+ (Sutherland, 2009, Bab 7).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Ambil anggota basis (a, ∞) di kodomain. 2. Hitung prapeta f⁻¹((a, ∞)). 3. Periksa apakah berbentuk (c, ∞) atau R (terbuka) atau bukan (seperti (−∞, c) atau [c, ∞)).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk f(x) = −x pada (R, τ_+): f⁻¹((0, ∞)) = (−∞, 0) ∉ τ_+! Untuk fungsi tangga g(x) = 0 (x ≤ 0), 1 (x &gt; 0): g⁻¹((0.5, ∞)) = (0, ∞) ∈ τ_+, sehingga g kontinu di τ_+! Latihan: periksa kekontinuan h(x) = x² pada (R, τ_+).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Jawab latihan: tidak kontinu, karena h⁻¹((1, ∞)) = (−∞, −1) ∪ (1, ∞) ∉ τ_+!</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan Bab 8E dengan uji kekontinuan (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira fungsi kontinu di R baku (seperti f(x) = x² dan −x) otomatis kontinu di τ_+.</p>
-  </details>
-  <details>
-  <summary><h3>E. Latihan topologi urutan pada himpunan hingga</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas latihan topologi urutan pada himpunan hingga secara presisi dan operasional sesuai ruang lingkup Bab 14: Latihan topologi urutan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memverifikasi langsung bahwa untuk sebarang urutan total pada X hingga, setiap titik terbuka (diskrit).</p>
-  <h4>Poin bahasan</h4>
-  <p>Uji untuk |X| = 2, 3, 4; Titik ujung: [a₁, a₂) dan (a_{n-1}, a_n]; Titik tengah: (a_{i-1}, a_{i+1}).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk setiap himpunan terurut total hingga X = {a₁ &lt; a₂ &lt; ... &lt; a_n} (n ≥ 2), diperoleh {a₁} = [a₁, a₂), {a_i} = (a_{i-1}, a_{i+1}), dan {a_n} = (a_{n-1}, a_n], sehingga τ_ord(X) = τ_disc(X) (Willard, 2004, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Urutkan seluruh elemen X sebagai a₁ &lt; a₂ &lt; ... &lt; a_n. 2. Tuliskan selang basis untuk tiap titik tunggal. 3. Simpulkan seluruh P(X) terbuka.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada X = {−5 &lt; 0 &lt; 10 &lt; 100}: {−5} = [−5, 0), {0} = (−5, 10), {10} = (0, 100), dan {100} = (10, 100]. Latihan: periksa mengapa jarak numerik antar elemen (seperti 100 − 10 = 90) tidak memengaruhi sifat topologisnya sama sekali.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pendahuluan langsung menuju studi kasus penuh Bab 18.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menguatkan Bab 7D dan Bab 11E (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa kasus {a₁} = [a₁, a₂) sehingga hanya membuktikan titik tengah yang terbuka.</p>
-  </details>
+<p><strong>Catatan:</strong> Bab ini memusatkan latihan pada himpunan terurut biasa, berlubang, berujung, dan urutan leksikografis beserta verifikasi basis dan sifat pemisahan.</p>
+<h3>A. Soal urutan biasa pada ℤ, ℚ, dan ℝ</h3>
+<p><strong>Catatan:</strong> Unit 14.1 — A. Soal urutan biasa pada ℤ, ℚ, dan ℝ.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menguji keterampilan membedakan sifat terbuka, tertutup, dan basis selang pada tiga himpunan angka terpenting.</p>
+<h4>Poin bahasan</h4><p>Keterbukaan {n} di ℤ; kegagalan {q} terbuka di ℚ; selang terbuka berujung irasional di ℚ.</p>
+<h4>Definisi &amp; notasi</h4><p>Dalam topologi urutan pada ℚ, selang (√2, √3)_ℚ = {q ∈ ℚ : √2 lebih awal dari q lebih awal dari √3} tetap terbuka meski √2, √3 ∉ ℚ karena merupakan gabungan selang (a, b)_ℚ berujung rasional (Munkres, 2000, Bab 2, §16).</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk menguji A terbuka di X, ambil sembarang x ∈ A lalu konstruksikan satu selang basis urutan di dalam X yang memuat x dan termuat penuh di dalam A.</p>
+<h4>Contoh &amp; latihan</h4><p>Soal: Pada ℚ, buktikan A = {q ∈ ℚ : q² lebih besar dari 2} terbuka. Ambil q ∈ A (misal q positif), maka q lebih besar dari √2; pilih r ∈ ℚ dengan √2 lebih awal dari r lebih awal dari q, lalu selang (r, q + 1)_ℚ termuat di A! Latihan: Buktikan bahwa {q ∈ ℚ : q² kurang dari 2} juga terbuka dan simpulkan ℚ tak terhubung.</p>
+<h4>Batas Cakupan</h4><p>Fokus pada sifat urutan intrinsik ℤ, ℚ, dan ℝ.</p>
+<h4>Keterkaitan</h4><p>Meneruskan materi Bab 6 dan Bab 7.</p>
+<h4>Kesalahan umum</h4><p>Menolak selang {q ∈ ℚ : q² kurang dari 2} sebagai terbuka hanya karena batasnya √2 tidak ada di ℚ.</p>
+<h3>B. Soal urutan pada himpunan berujung [0, 1] dan [0, 1) ∪ {2}</h3>
+<p><strong>Catatan:</strong> Unit 14.2 — B. Soal urutan pada himpunan berujung [0, 1] dan [0, 1) ∪ {2}.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Melatih penanganan basis sinar setengah tertutup di titik terkecil, terbesar, dan titik terisolasi.</p>
+<h4>Poin bahasan</h4><p>Lingkungan [0, ε) dan (1−ε, 1]; sifat clopen {2}; pemisahan ruang.</p>
+<h4>Definisi &amp; notasi</h4><p>Pada X = [0, 1) ∪ {2} dengan urutan biasa, titik {2} terbuka sebab {2} = (1/2, 2] merupakan anggota basis tipe ketiga (Munkres, 2000, Bab 2, §14).</p>
+<h4>Rumus &amp; prosedur</h4><p>Identifikasi titik ujung minimum dan maksimum, lalu uji keterbukaan titik terpisah memakai selang yang melewati celah antar komponen.</p>
+<h4>Contoh &amp; latihan</h4><p>Soal: Pada X = [0, 1) ∪ {2}, tunjukkan apakah [0, 1) terbuka sekaligus tertutup. Jawab: [0, 1) = [0, 2) terbuka, dan komplemennya {2} = (0, 2] terbuka, sehingga keduanya clopen! Latihan: Cek apakah (0, 1] terbuka pada X = [0, 1] ∪ [2, 3].</p>
+<h4>Batas Cakupan</h4><p>Fokus pada satu dimensi terurut.</p>
+<h4>Keterkaitan</h4><p>Memperkuat Bab 9.A–9.D.</p>
+<h4>Kesalahan umum</h4><p>Mencari selang terbuka dua sisi (2 − ε, 2 + ε) di dalam X yang sebenarnya tidak memuat titik di kiri 2.</p>
+<h3>C. Soal urutan leksikografis pada [0, 1] × [0, 1]</h3>
+<p><strong>Catatan:</strong> Unit 14.3 — C. Soal urutan leksikografis pada [0, 1] × [0, 1].</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengerjakan perhitungan selang terbuka dan pemisahan dua titik pada persegi satuan dengan urutan kamus.</p>
+<h4>Poin bahasan</h4><p>Dua titik pada garis vertikal sama; dua titik berbeda x; ketiadaan titik interior pada garis vertikal tanpa segmen.</p>
+<h4>Definisi &amp; notasi</h4><p>Dalam urutan leksikografis pada persegi satuan I², setiap himpunan {x} × (a, b) adalah himpunan terbuka, sedangkan segmen {x} × [0, 1] tidak terbuka karena ujung bawahnya tak memuat titik kiri dekat (Munkres, 2000, Bab 2, §14).</p>
+<h4>Rumus &amp; prosedur</h4><p>Cek dua titik ujung (x₁, y₁) dan (x₂, y₂): jika x₁ = x₂ gambar segmen vertikal di antaranya; jika x₁ lebih awal dari x₂ masukkan bagian atas x₁, seluruh x di antara, dan bagian bawah x₂.</p>
+<h4>Contoh &amp; latihan</h4><p>Soal: Pada I² leksikografis, tentukan apakah U = {0,5} × (0,2; 0,8) terbuka. Ya, karena tepat sama dengan selang terbuka ((0,5; 0,2), (0,5; 0,8)). Latihan: Jelaskan mengapa titik (0,5; 0) tidak berada di dalam interior himpunan {0,5} × [0, 1].</p>
+<h4>Batas Cakupan</h4><p>Hanya membahas keterbukaan selang dan titik dasar di I².</p>
+<h4>Keterkaitan</h4><p>Memperdalam Bab 7.C.</p>
+<h4>Kesalahan umum</h4><p>Menggambar U = {0,5} × (0,2; 0,8) sebagai himpunan tertutup bervolume nol seperti pada ℝ² Euclidean.</p>
+<h3>D. Verifikasi dua arah dan saksi pemisahan Hausdorff</h3>
+<p><strong>Catatan:</strong> Unit 14.4 — D. Verifikasi dua arah dan saksi pemisahan Hausdorff.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyusun bukti Hausdorff lengkap pada dua titik acak dari himpunan terurut berloncatan maupun rapat.</p>
+<h4>Poin bahasan</h4><p>Dua kasus (ada titik tengah vs selang kosong); penulisan eksplisit dua selang lepas; cek keanggotaan masing-masing.</p>
+<h4>Definisi &amp; notasi</h4><p>Bukti Hausdorff pada ruang urutan selalu terbagi atas apakah selang terbuka (x, y) tak kosong atau kosong (Sutherland, 2009, Bab 3).</p>
+<h4>Rumus &amp; prosedur</h4><p>Diberikan x lebih awal dari y: periksa apakah (x, y) memuat elemen c; bila ya pakai (−∞, c) dan (c, ∞); bila kosong pakai (−∞, y) dan (x, ∞).</p>
+<h4>Contoh &amp; latihan</h4><p>Soal: Pisahkan titik x = (0,5; 1) dan y = (0,6; 0) pada [0, 1] × {0, 1} leksikografis. Pilih titik antara c = (0,55; 0); maka U = [(0, 0), (0,55; 0)) memuat x, V = ((0,55; 0), (1, 1)] memuat y, dan U ∩ V = ∅. Latihan: Pisahkan (0,5; 0) dan (0,5; 1) pada ruang yang sama.</p>
+<h4>Batas Cakupan</h4><p>Menjaga disiplin bukti dua kasus.</p>
+<h4>Keterkaitan</h4><p>Menerapkan langsung Bab 7.B.</p>
+<h4>Kesalahan umum</h4><p>Mengabaikan kasus (x, y) = ∅ saat menulis bukti Hausdorff untuk ruang urutan.</p>
+<h3>E. Latihan membedakan ℝ_urutan vs ℝ_l vs ℝ_d</h3>
+<p><strong>Catatan:</strong> Unit 14.5 — E. Latihan membedakan ℝ_urutan vs ℝ_l vs ℝ_d.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menguji ketelitian dalam menempatkan selang setengah terbuka [a, b) dan singleton {a} pada tiga topologi garis real.</p>
+<h4>Poin bahasan</h4><p>Inklusi tegas τ_urutan ⊂ τ_l ⊂ τ_d; uji keterbukaan [0, 1), (0, 1), {0}, dan ℚ.</p>
+<h4>Definisi &amp; notasi</h4><p>Di garis real berlaku rantai inklusi tegas τ_urutan ⊂ τ_l ⊂ τ_d karena [0, 1) ∈ τ_l \ τ_urutan dan {0} ∈ τ_d \ τ_l (Steen dan Seebach, 1995, Bagian II, Contoh 51).</p>
+<h4>Rumus &amp; prosedur</h4><p>Buat tabel 4 baris ({0}, (0, 1), [0, 1), ℚ) × 3 kolom (τ_urutan, τ_l, τ_d) lalu isi Ya/Tidak memakai definisi basis masing-masing.</p>
+<h4>Contoh &amp; latihan</h4><p>Hasil kunci cepat: {0} hanya Ya di τ_d; (0, 1) Ya di ketiganya; [0, 1) Ya di τ_l dan τ_d; ℚ hanya Ya di τ_d. Latihan: Tambahkan baris ke-5 untuk himpunan (0, 1] dan baris ke-6 untuk [0, 1].</p>
+<h4>Batas Cakupan</h4><p>Hanya tiga topologi pada himpunan dasar ℝ.</p>
+<h4>Keterkaitan</h4><p>Menguatkan Bab 8.D dan Bab 10.A.</p>
+<h4>Kesalahan umum</h4><p>Mengira [0, 1) dan (0, 1] sama-sama terbuka di topologi batas bawah ℝ_l.</p>
 </details>
 
 <details>
 <summary><h2>Bab 15: Soal cerita peringkat dan keterbukaan</h2></summary>
-<p><strong>Catatan:</strong> Menerapkan konsep diskrit, kolom, dan urutan ke situasi konkret: sistem peringkat skor, akses pengguna utama (root), pemetaan kategori terpisah, dan batas ambang.</p>
-  <details>
-  <summary><h3>A. Sistem peringkat nilai dan ambang kelulusan sebagai topologi sinar</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas sistem peringkat nilai dan ambang kelulusan sebagai topologi sinar secara presisi dan operasional sesuai ruang lingkup Bab 15: Soal cerita peringkat dan keterbukaan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memodelkan aturan 'lulus bila nilai &gt; k' sebagai topologi sinar kanan τ_+ pada rentang nilai [0, 100].</p>
-  <h4>Poin bahasan</h4>
-  <p>Himpunan dasar nilai X = [0, 100]; Predikat 'di atas ambang a' = (a, 100]; Tidak bisa memisahkan nilai tepat di bawah ambang.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kumpulan himpunan bagian berupa 'skor ketat di atas ambang' membentuk topologi sinar kanan τ_+ = {∅, X} ∪ {(a, 100] : a ∈ [0, 100]} pada ruang nilai (Sutherland, 2009, Bab 7).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Nyatakan tiap aturan kelulusan 'nilai &gt; a' sebagai himpunan terbuka. 2. Periksa irisan dua aturan 'nilai &gt; a AND nilai &gt; b' = 'nilai &gt; max(a, b)'. 3. Periksa gabungan dua aturan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika aturan A = 'skor &gt; 60' dan aturan B = 'skor &gt; 75', maka gabungan keduanya adalah 'skor &gt; 60' dan irisannya 'skor &gt; 75'. Latihan: apakah himpunan siswa dengan nilai tepat 75 ({75}) terbuka atau tertutup atau bukan keduanya dalam sistem ini?</p>
-  <h4>Batas Cakupan</h4>
-  <p>Jawab latihan: tidak terbuka dan tidak tertutup!</p>
-  <h4>Keterkaitan</h4>
-  <p>Aplikasi nyata topologi sinar Bab 8E (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira gabungan dua aturan ambang bisa menghasilkan rentang tertutup.</p>
-  </details>
-  <details>
-  <summary><h3>B. Hak akses dengan akun super-pengguna (root) sebagai topologi kolom</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas hak akses dengan akun super-pengguna (root) sebagai topologi kolom secara presisi dan operasional sesuai ruang lingkup Bab 15: Soal cerita peringkat dan keterbukaan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memodelkan sistem izin di mana setiap grup pengguna yang sah wajib selalu menyertakan akun root p.</p>
-  <h4>Poin bahasan</h4>
-  <p>Akun p = root / superadmin; Setiap peran aktif memuat p; Analogi persis τ_p.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Jika sebuah sistem mengharuskan setiap grup akses tak kosong memuat administrator utama p, maka koleksi seluruh grup yang diizinkan tepat membentuk topologi kolom (X, τ_p) (Willard, 2004, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tetapkan himpunan pengguna X dan administrator p ∈ X. 2. Cek bahwa gabungan maupun irisan dua grup tak kosong selalu tetap memuat p. 3. Tafsirkan makna 'tidak Hausdorff' (p selalu ikut dalam setiap irisan akses!).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada tim {root, ani, budi, citra}, grup {root, ani} dan {root, budi} sah, sedangkan {ani, budi} tidak sah. Irisan dua grup sah selalu minimal {root}. Latihan: apa makna operasional dari fakta bahwa '{root} terbuka namun tidak tertutup'?</p>
-  <h4>Batas Cakupan</h4>
-  <p>Analogi struktural untuk melatih pemaknaan aksioma, bukan spesifikasi keamanan sistem.</p>
-  <h4>Keterkaitan</h4>
-  <p>Aplikasi konkret Bab 4–5 (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap grup {ani, budi} masih valid dalam model topologi kolom.</p>
-  </details>
-  <details>
-  <summary><h3>C. Daftar katalog kategori terpisah sebagai ruang diskrit</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas daftar katalog kategori terpisah sebagai ruang diskrit secara presisi dan operasional sesuai ruang lingkup Bab 15: Soal cerita peringkat dan keterbukaan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memodelkan himpunan label kategori independen (misal {fisika, sastra, musik, hukum}) di mana tiap kategori dapat dipilih secara tunggal tanpa tumpang tindih.</p>
-  <h4>Poin bahasan</h4>
-  <p>Tiap elemen terisolasi; Semua subset kombinasi filter valid; Model tepat τ_disc.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ketika sistem pencarian mengizinkan pemilihan sebarang subset kategori (termasuk satu kategori tunggal dan himpunan kosong), ruang filter membentuk topologi diskrit P(X) (Munkres, 2000, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Identifikasi label independen X. 2. Pastikan setiap kategori tunggal {x} dapat dipilih sebagai query valid. 3. Verifikasi bahwa jumlah query berbeda adalah 2^|X|.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada 5 kategori berita independen, terdapat 2⁵ = 32 kombinasi filter berbeda (termasuk ∅ dan seluruh 5 kategori). Latihan: bagaimana struktur topologi berubah jika kategori 'berita utama' wajib selalu muncul (menjadi τ_p)?</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup bobot relevansi atau skor pencarian.</p>
-  <h4>Keterkaitan</h4>
-  <p>Kontras langsung antara sistem diskrit dan sistem kolom Bab 15B (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa menghitung ∅ (tidak memilih filter) saat menghitung total 2^|X| kombinasi.</p>
-  </details>
-  <details>
-  <summary><h3>D. Antrean layanan berurutan dan jendela posisi (i, j)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas antrean layanan berurutan dan jendela posisi (i, j) secara presisi dan operasional sesuai ruang lingkup Bab 15: Soal cerita peringkat dan keterbukaan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memodelkan daftar antrean pelanggan yang terurut total dengan konsep selang terbuka (di antara pelanggan i dan j).</p>
-  <h4>Poin bahasan</h4>
-  <p>Daftar berurutan hingga; Posisi ujung awal [1, k) dan akhir (m, n]; Keterbukaan setiap nomor antrean.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada antrean hingga berjumlah n orang (a₁ &lt; a₂ &lt; ... &lt; a_n), topologi urutan selalu diskrit sehingga setiap pelanggan secara topologis dapat diisolasi oleh tetangga langsungnya (Willard, 2004, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tetapkan relasi urutan berdasarkan waktu tiba. 2. Nyatakan jendela pengamatan di antara dua nomor. 3. Periksa posisi pertama dan terakhir.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada antrean 10 orang, pelanggan nomor 5 diisolasi oleh selang terbuka (4, 6); pelanggan nomor 1 oleh [1, 2); pelanggan nomor 10 oleh (9, 10]. Latihan: apa yang berubah bila waktu tiba dianggap kontinu di [0, T] alih-alih nomor urut diskrit?</p>
-  <h4>Batas Cakupan</h4>
-  <p>Menjelaskan secara intuitif perbedaan model diskrit vs kontinu.</p>
-  <h4>Keterkaitan</h4>
-  <p>Aplikasi langsung Bab 7 dan Bab 14E (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengabaikan sifat ujung antrean nomor 1 dan nomor terakhir.</p>
-  </details>
-  <details>
-  <summary><h3>E. Memodelkan daftar pengecualian terbatas (blacklist) sebagai kofinit</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas memodelkan daftar pengecualian terbatas (blacklist) sebagai kofinit secara presisi dan operasional sesuai ruang lingkup Bab 15: Soal cerita peringkat dan keterbukaan.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memodelkan aturan akses 'izinkan semua kecuali paling banyak hingga item yang diblokir' sebagai topologi kofinit τ_cf.</p>
-  <h4>Poin bahasan</h4>
-  <p>Daftar blokir = himpunan hingga (tertutup!); Daftar izin = komplemennya (terbuka!); Irisan dua izin = gabungan dua daftar blokir.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada ruang alamat tak hingga X, koleksi himpunan izin berbentuk 'semua kecuali hingga alamat yang diblokir' tepat membentuk topologi kofinit τ_cf (Munkres, 2000, Bab 2, §13).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Nyatakan setiap aturan blokir sebagai himpunan hingga F_i. 2. Nyatakan wilayah yang diizinkan sebagai U_i = X \ F_i. 3. Pastikan irisan hingga U₁ ∩ U₂ = X \ (F₁ ∪ F₂) tetap sesuai aturan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika aturan 1 memblokir {a, b} dan aturan 2 memblokir {b, c}, menerapkan keduanya bersamaan menghasilkan himpunan izin X \ {a, b, c} yang tetap kofinit! Latihan: mengapa aturan 'gabungan tak hingga daftar blokir' tetap valid di dalam himpunan tertutup τ_cfᶜ?</p>
-  <h4>Batas Cakupan</h4>
-  <p>Jawab latihan: irisan sembarang himpunan hingga tetap hingga, sehingga gabungan tak hingga komplemennya tetap terbuka!</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup lima studi aplikasi nyata di Bab 15 (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menukar gabungan dengan irisan pada aturan blokir (komplemen).</p>
-  </details>
+<p><strong>Catatan:</strong> Bab ini menerjemahkan skenario nyata peringkat, akses sistem, dan toleransi urutan menjadi model topologi diskrit, kolom, atau urutan yang sesuai.</p>
+<h3>A. Membaca data aturan peringkat atau hierarki</h3>
+<p><strong>Catatan:</strong> Unit 15.1 — A. Membaca data aturan peringkat atau hierarki.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengidentifikasi elemen dasar X dan menentukan aturan himpunan terbuka yang paling alami dari teks soal cerita.</p>
+<h4>Poin bahasan</h4><p>Pemetaan aktor → X; aturan &#x27;minimal peringkat k&#x27; → sinar urutan; aturan &#x27;selalu sertakan admin&#x27; → topologi kolom.</p>
+<h4>Definisi &amp; notasi</h4><p>Pemodelan kualitatif menggunakan ruang topologi berhingga mengaitkan himpunan terbuka dengan keadaan yang dapat diamati atau diverifikasi secara lokal (Armstrong, 1983, Bab 2).</p>
+<h4>Rumus &amp; prosedur</h4><p>Baca teks soal lalu cari kata kunci: (1) &#x27;hanya kelompok yang memuat admin&#x27; → τ_admin; (2) &#x27;semua di atas skor k&#x27; → sinar urutan; (3) &#x27;setiap pilihan berdiri sendiri&#x27; → τ_d.</p>
+<h4>Contoh &amp; latihan</h4><p>Skenario: Pada tim {Admin, Staf1, Staf2}, setiap ruang rapat digital yang sah wajib memuat Admin (atau kosong). Model yang tepat adalah topologi kolom τ_Admin dengan 5 konfigurasi sah. Latihan: Tentukan model topologi untuk daftar kelas nilai {A, B, C, D} bila aturan akses selalu berbentuk &#x27;lebih tinggi dari batas x&#x27;.</p>
+<h4>Batas Cakupan</h4><p>Fokus pada interpretasi struktural tanpa statistik inferensial.</p>
+<h4>Keterkaitan</h4><p>Menghubungkan teori Buku 07 dengan pemikiran pemodelan.</p>
+<h4>Kesalahan umum</h4><p>Langsung memakai jarak angka Euclidean padahal data soal hanya berupa peringkat kualitatif.</p>
+<h3>B. Memodelkan papan peringkat dengan sistem seri</h3>
+<p><strong>Catatan:</strong> Unit 15.2 — B. Memodelkan papan peringkat dengan sistem seri.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Membandingkan model urutan ketat vs urutan yang memiliki nilai sama (seri) dan akibatnya terhadap basis terbuka.</p>
+<h4>Poin bahasan</h4><p>Aturan urutan total untuk pemecah seri; penggunaan urutan leksikografis (skor, waktu); selang terbuka.</p>
+<h4>Definisi &amp; notasi</h4><p>Ketika dua peserta memiliki skor sama, penambahan tie-breaker kedua membentuk urutan leksikografis total sehingga topologi urutan sah dibangun (Munkres, 2000, Bab 2, §14).</p>
+<h4>Rumus &amp; prosedur</h4><p>Tentukan pasangan (skor, negasi waktu_selesai), terapkan urutan kamus dari kiri ke kanan, lalu bentuk himpunan peserta dalam rentang terbuka antara dua peringkat.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada data {(80, −12), (80, −10), (90, −15)}, urutan menaik menempatkan (80, −12) lebih awal dari (80, −10) lebih awal dari (90, −15), sehingga semua tiga peserta terpisah secara Hausdorff. Latihan: Jelaskan apakah tanpa tie-breaker dua peserta berskor 80 masih dapat dipisahkan oleh topologi urutan.</p>
+<h4>Batas Cakupan</h4><p>Hanya membahas urutan leksikografis berdimensi dua.</p>
+<h4>Keterkaitan</h4><p>Aplikasi langsung Bab 7.C pada konteks pemeringkatan.</p>
+<h4>Kesalahan umum</h4><p>Mengira urutan parsial dengan nilai seri langsung memenuhi sifat Hausdorff.</p>
+<h3>C. Menafsirkan keterbukaan pada rentang ambang batas</h3>
+<p><strong>Catatan:</strong> Unit 15.3 — C. Menafsirkan keterbukaan pada rentang ambang batas.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengecek apakah keputusan &#x27;lolos bila skor di atas ambang s&#x27; atau &#x27;minimal s&#x27; menghasilkan himpunan terbuka pada ℝ.</p>
+<h4>Poin bahasan</h4><p>Perbedaan lebih dari vs ≥; ambang ketat (s, ∞) terbuka; ambang inklusif [s, ∞) tertutup bukan terbuka.</p>
+<h4>Definisi &amp; notasi</h4><p>Dalam topologi urutan baku ℝ, kondisi batas ketat x lebih besar dari s menghasilkan himpunan terbuka (s, ∞), sedangkan kondisi inklusif x ≥ s menghasilkan himpunan tertutup [s, ∞) (Sutherland, 2009, Bab 3).</p>
+<h4>Rumus &amp; prosedur</h4><p>Ubah kalimat syarat menjadi pertidaksamaan aljabar; periksa apakah tanda batas berupa ketat (terbuka) atau inklusif (tertutup).</p>
+<h4>Contoh &amp; latihan</h4><p>Aturan &#x27;lulus bila nilai ≥ 70&#x27; pada ℝ membentuk [70, ∞) yang tertutup namun tidak terbuka (titik batas 70 rentan terhadap gangguan negatif sekecil apa pun!). Sebaliknya aturan &#x27;skor diskrit {0, 1, ..., 100}&#x27; membuat [70, 100] tetap terbuka sebab ruangnya diskrit. Latihan: Tafsirkan mengapa aturan &#x27;70 kurang dari nilai kurang dari 90&#x27; terbuka di ℝ.</p>
+<h4>Batas Cakupan</h4><p>Menghubungkan stabilitas terhadap gangguan kecil dengan keterbukaan.</p>
+<h4>Keterkaitan</h4><p>Jembatan intuitif ke konsep kontinuitas dan ketahanan keputusan.</p>
+<h4>Kesalahan umum</h4><p>Menganggap syarat ≥ 70 pada data kontinu berperilaku sama dengan syarat ≥ 70 pada skor bilangan bulat.</p>
+<h3>D. Memeriksa kewajaran dengan kasus ekstrem kosong dan penuh</h3>
+<p><strong>Catatan:</strong> Unit 15.4 — D. Memeriksa kewajaran dengan kasus ekstrem kosong dan penuh.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menguji apakah aturan skenario tetap konsisten saat tidak ada peserta (∅) dan saat semua peserta masuk (X).</p>
+<h4>Poin bahasan</h4><p>Cek ∅ dan X; cek irisan dua aturan akses; cek gabungan banyak kelompok.</p>
+<h4>Definisi &amp; notasi</h4><p>Konsistensi model topologi mensyaratkan aturan gabungan dan irisan tetap menghasilkan konfigurasi yang diakui sebagai sah (Munkres, 2000, Bab 2, §12).</p>
+<h4>Rumus &amp; prosedur</h4><p>Uji 3 kasus batas: kondisi tak ada yang lolos (∅), kondisi semua lolos (X), dan kondisi memenuhi aturan A sekaligus aturan B (irisan A ∩ B).</p>
+<h4>Contoh &amp; latihan</h4><p>Bila aturan menyatakan &#x27;minimal 1 staf aktif&#x27;, maka irisan {Admin, Staf1} ∩ {Admin, Staf2} = {Admin} tetap sah, namun ∅ wajib tetap ditambahkan secara formal agar aksioma topologi lengkap. Latihan: Uji apakah aturan &#x27;minimal 2 anggota dalam rapat pada tim 3 orang&#x27; membentuk topologi jika ditambah ∅.</p>
+<h4>Batas Cakupan</h4><p>Verifikasi aksioma pada kasus cerita.</p>
+<h4>Keterkaitan</h4><p>Sejalan dengan disiplin pengujian di Bab 13.D.</p>
+<h4>Kesalahan umum</h4><p>Menghilangkan kasus kosong ∅ sehingga struktur gagal memenuhi aksioma pertama.</p>
+<h3>E. Mencatat keputusan pemilihan model dalam satu ringkasan</h3>
+<p><strong>Catatan:</strong> Unit 15.5 — E. Mencatat keputusan pemilihan model dalam satu ringkasan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Merangkum alasan mengapa suatu skenario memilih topologi diskrit, kolom, atau urutan beserta satu keterbatasannya.</p>
+<h4>Poin bahasan</h4><p>Format 4 baris: X, keluarga terpilih, alasan aksioma/sifat, dan keterbatasan model.</p>
+<h4>Definisi &amp; notasi</h4><p>Dokumentasi model ringkas menjaga keterlacakan antara asumsi urutan atau izin akses dengan sifat ruang seperti Hausdorff atau keterhubungan (Armstrong, 1983, Bab 2).</p>
+<h4>Rumus &amp; prosedur</h4><p>Susun ringkasan empat butir: (1) definisikan X; (2) sebut keluarga τ; (3) cantumkan satu sifat kunci yang relevan dengan cerita; (4) sebut satu asumsi yang bila diubah mengganti model.</p>
+<h4>Contoh &amp; latihan</h4><p>Ringkasan contoh: X = tim 3 orang | τ_Admin (kolom) | sifat: setiap rapat tak kosong terhubung via Admin | batasan: tak memenuhi Hausdorff sehingga staf tak bisa diisolasi tanpa Admin. Latihan: Susun ringkasan 4 butir serupa untuk peringkat nilai ujian berbasis bilangan bulat 0–100.</p>
+<h4>Batas Cakupan</h4><p>Melatih komunikasi matematis yang ringkas dan jelas.</p>
+<h4>Keterkaitan</h4><p>Penutup bagian pemodelan cerita sebelum masuk Bab 16.</p>
+<h4>Kesalahan umum</h4><p>Memilih model tanpa menyebutkan batasan asumsi seperti kontinu vs diskrit.</p>
 </details>
 
 <details>
 <summary><h2>Bab 16: Menaksir letak titik terisolasi</h2></summary>
-<p><strong>Catatan:</strong> Menganalisis kriteria dan teknik menaksir banyak serta letak titik terisolasi pada ruang diskrit, kolom, excluded-point, kofinit, dan ruang terurut.</p>
-  <details>
-  <summary><h3>A. Definisi dan cara cepat mendeteksi titik terisolasi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas definisi dan cara cepat mendeteksi titik terisolasi secara presisi dan operasional sesuai ruang lingkup Bab 16: Menaksir letak titik terisolasi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Merumuskan uji {x} ∈ τ (atau keberadaan lingkungan terbuka U dengan U ∩ X = {x}) untuk mendeteksi titik terisolasi.</p>
-  <h4>Poin bahasan</h4>
-  <p>{x} ∈ τ ⇔ x terisolasi; Hubungan dengan basis minimal U_x = {x}; Pada ruang metrik: ∃r &gt; 0 sehingga B(x, r) = {x}.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Titik x dalam ruang topologi (X, τ) adalah titik terisolasi jika dan hanya jika himpunan tunggal {x} bersifat terbuka ({x} ∈ τ) (Sutherland, 2009, Bab 7).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Cek apakah {x} ∈ τ secara langsung. 2. Pada ruang berbasis basis B, cek apakah ada B ∈ B dengan B = {x}. 3. Pada ruang hingga, cek apakah lingkungan terkecil U_x = {x}.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada himpunan X = {0} ∪ {1/n : n ∈ N} dengan topologi subruang R, setiap titik 1/n adalah titik terisolasi (karena bola di sekitarnya berukuran &lt; 1/(n(n+1)) hanya memuat 1/n), sedangkan 0 bukan titik terisolasi! Latihan: hitung banyak titik terisolasi pada {0} ∪ {1 − 1/n : n ∈ N}.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas titik kondensasi tak terhitung.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan tabel sifat Bab 11C dengan fokus pada penaksiran letak (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira titik 0 pada {0} ∪ {1/n} ikut terisolasi karena ia anggota terpisah dari barisan.</p>
-  </details>
-  <details>
-  <summary><h3>B. Letak titik terisolasi pada kolom, excluded-point, dan kofinit</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas letak titik terisolasi pada kolom, excluded-point, dan kofinit secara presisi dan operasional sesuai ruang lingkup Bab 16: Menaksir letak titik terisolasi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Merangkum pola pasti jumlah titik terisolasi: tepat 1 pada kolom, |X| − 1 pada excluded-point, dan 0 pada kofinit tak hingga.</p>
-  <h4>Poin bahasan</h4>
-  <p>τ_p: hanya p yang terisolasi (1 titik); τ^p: semua kecuali p (|X| − 1 titik); τ_cf tak hingga: 0 titik terisolasi.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada himpunan X dengan |X| ≥ 2: banyak titik terisolasi pada τ_p adalah 1, pada τ^p adalah |X| − 1, dan pada τ_disc adalah |X| (Willard, 2004, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Periksa anggota tunggal {x} ∈ τ. 2. Untuk τ_p, hanya {p} yang memuat p. 3. Untuk τ^p, semua {x} dengan x ≠ p memenuhi p ∉ {x}.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada X = {1, 2, ..., 100}: τ₁ memiliki 1 titik terisolasi; τ¹ memiliki 99 titik terisolasi; τ_disc memiliki 100 titik terisolasi; τ_ind memiliki 0 titik terisolasi. Latihan: berapa banyak titik terisolasi pada (N, τ_cf)?</p>
-  <h4>Batas Cakupan</h4>
-  <p>Jawab latihan: 0 titik terisolasi.</p>
-  <h4>Keterkaitan</h4>
-  <p>Alat pembeda cepat untuk soal klasifikasi ruang hingga (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan τ_p dan τ^p memiliki jumlah titik terisolasi yang sama.</p>
-  </details>
-  <details>
-  <summary><h3>C. Menaksir titik terisolasi pada ruang terurut</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas menaksir titik terisolasi pada ruang terurut secara presisi dan operasional sesuai ruang lingkup Bab 16: Menaksir letak titik terisolasi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menerapkan kriteria tetangga langsung (predecessor & successor) pada himpunan terurut total dengan loncatan dan celah.</p>
-  <h4>Poin bahasan</h4>
-  <p>Di tengah: ada predecessor dan successor langsung; Di ujung kiri: ada successor langsung; Di ujung kanan: ada predecessor langsung.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam ruang terurut total (X, τ_ord), titik x terisolasi tepat bila tidak ada barisan monoton ketat dari arah kiri maupun dari arah kanan yang menyatu ke x (Munkres, 2000, Bab 2, §14).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Cek apakah himpunan {t ∈ X : t &lt; x} memiliki maksimum (bila tak kosong). 2. Cek apakah {t ∈ X : t &gt; x} memiliki minimum (bila tak kosong). 3. Bila keduanya terpenuhi, x terisolasi!</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada X = [0, 1) ∪ {2} dengan topologi urutan sendiri, 2 tidak terisolasi karena {t : t &lt; 2} = [0, 1) tidak memiliki maksimum! Sebaliknya pada Y = [0, 1] ∪ {2} ∪ (3, 4), titik 2 terisolasi karena max{t &lt; 2} = 1 ada? Cek kanan: {t &gt; 2} = (3, 4) TIDAK memiliki minimum, jadi 2 tetap bukan titik terisolasi di Y! Agar 2 terisolasi, harus ada minimum di kanannya (misal [3, 4)). Latihan: periksa status titik 3 pada Y' = [0, 1] ∪ {2} ∪ [3, 4).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Contoh Y dan Y' sangat presisi untuk melatih ketelitian dua sisi (kiri & kanan).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan langsung dengan contoh Bab 9E (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Hanya memeriksa loncatan di satu sisi kiri lalu menyimpulkan titik terisolasi.</p>
-  </details>
-  <details>
-  <summary><h3>D. Titik terisolasi sebagai batas atas ukuran basis</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas titik terisolasi sebagai batas atas ukuran basis secara presisi dan operasional sesuai ruang lingkup Bab 16: Menaksir letak titik terisolasi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membuktikan fakta kuat: setiap titik terisolasi x wajib memiliki anggota basis tersendiri {x} dalam SETIAP basis B ruang tersebut.</p>
-  <h4>Poin bahasan</h4>
-  <p>{x} ∈ τ ⇒ {x} ∈ B untuk semua basis B; |B| ≥ jumlah titik terisolasi; Konsekuensi bagi sifat second-countable.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Jika I(X) adalah himpunan semua titik terisolasi pada (X, τ), maka untuk setiap basis B berlaku {{x} : x ∈ I(X)} ⊆ B, sehingga |B| ≥ |I(X)| (Willard, 2004, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Ambil x ∈ I(X) sehingga {x} ∈ τ. 2. Karena B basis, ada B ∈ B dengan x ∈ B ⊆ {x}. 3. Karena B tak kosong, otomatis B = {x} ∈ B!</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada (R, τ⁰) (excluded point), ada tak terhitung (c) titik terisolasi ({x} : x ≠ 0), sehingga setiap basisnya otomatis berukuran ≥ c (tidak second-countable!). Latihan: buktikan setiap himpunan titik terisolasi pada ruang second-countable wajib berjumlah terhitung!</p>
-  <h4>Batas Cakupan</h4>
-  <p>Teorema tajam yang sering muncul pada ujian topologi dasar.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan Bab 11A dengan teori titik terisolasi (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira suatu basis dapat membentuk titik terisolasi {x} sebagai gabungan himpunan yang lebih besar.</p>
-  </details>
-  <details>
-  <summary><h3>E. Hubungan titik terisolasi dengan himpunan turunan (derived set)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas hubungan titik terisolasi dengan himpunan turunan (derived set) secara presisi dan operasional sesuai ruang lingkup Bab 16: Menaksir letak titik terisolasi.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menunjukkan partisi bersih setiap ruang topologi menjadi titik terisolasi dan titik limit (himpunan turunan X').</p>
-  <h4>Poin bahasan</h4>
-  <p>X = I(X) ⊔ X' (saling lepas); x ∈ X' ⇔ setiap U memuat x juga memuat titik lain ≠ x; Ruang sempurna: I(X) = ∅.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam setiap ruang topologi (X, τ), himpunan X terpartisi tepat menjadi titik terisolasi I(X) dan titik limit ruang X': x ∈ X' ⇔ {x} ∉ τ (Munkres, 2000, Bab 2, §17).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tentukan apakah x ∈ I(X) (cek {x} ∈ τ). 2. Jika tidak, maka setiap lingkungan terbuka x wajib memuat minimal satu titik y ≠ x, sehingga x ∈ X'.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada (R, τ_R) dan (R, τ_cf), I(X) = ∅ dan X' = R (ruang sempurna!). Pada (R, τ₀), I(X) = {0} dan X' = R \ {0}. Pada (R, τ_disc), I(X) = R dan X' = ∅. Latihan: tentukan I(X) dan X' untuk ruang Sierpiński {∅, {a}, {a, b}}.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Jawab latihan: I(X) = {a}, X' = {b}.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup penaksiran kuantitatif sebelum sintesis contoh penyangkal Bab 17 (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira titik limit dari X harus berupa batas selang terbuka.</p>
-  </details>
+<p><strong>Catatan:</strong> Bab ini mengajarkan cara mengenali dan menaksir titik terisolasi pada ruang diskrit, kolom, dan urutan tanpa harus memvisualisasikan seluruh himpunan secara rinci.</p>
+<h3>A. Definisi formal titik terisolasi</h3>
+<p><strong>Catatan:</strong> Unit 16.1 — A. Definisi formal titik terisolasi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyatakan syarat tepat kapan sebuah titik x ∈ X disebut titik terisolasi di dalam ruang (X, τ).</p>
+<h4>Poin bahasan</h4><p>Syarat {x} ∈ τ; ekuivalen bukan titik limit X; perbandingan terhadap himpunan padat.</p>
+<h4>Definisi &amp; notasi</h4><p>Titik x ∈ X disebut titik terisolasi dari (X, τ) jika dan hanya jika singleton {x} merupakan himpunan terbuka di dalam τ (Munkres, 2000, Bab 2, §17).</p>
+<h4>Rumus &amp; prosedur</h4><p>Cek apakah terdapat minimal satu himpunan terbuka U ∈ τ sedemikian sehingga U = {x} (atau U ∩ X = {x} di dalam subruang).</p>
+<h4>Contoh &amp; latihan</h4><p>Pada X = [0, 1] ∪ {2} dengan urutan biasa, 2 terisolasi karena (1/2, 2] = {2} ∈ τ; sebaliknya 1 tidak terisolasi karena setiap selang (a, 1] memuat titik antara a dan 1. Latihan: Tentukan himpunan semua titik terisolasi pada X = (0, 1) ∪ {3, 5}.</p>
+<h4>Batas Cakupan</h4><p>Fokus pada definisi dasar titik terisolasi vs titik limit.</p>
+<h4>Keterkaitan</h4><p>Digunakan untuk membedakan ruang diskrit, kolom, dan urutan.</p>
+<h4>Kesalahan umum</h4><p>Mengira titik ujung terpisah seperti 1 pada [0, 1] otomatis menjadi titik terisolasi.</p>
+<h3>B. Memeriksa titik terisolasi di ruang diskrit, tak diskrit, dan kolom</h3>
+<p><strong>Catatan:</strong> Unit 16.2 — B. Memeriksa titik terisolasi di ruang diskrit, tak diskrit, dan kolom.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menghitung tepat himpunan titik terisolasi Iso(X) pada ketiga keluarga non-urutan Buku 07.</p>
+<h4>Poin bahasan</h4><p>Iso(X, τ_d) = X; Iso(X, τ_i) = ∅ (|X| ≥ 2); Iso(X, τ_p) = {p}.</p>
+<h4>Definisi &amp; notasi</h4><p>Dalam topologi titik tertentu (X, τ_p), hanya titik khusus p yang bersifat terisolasi sebab setiap U terbuka tak kosong wajib memuat p (Steen dan Seebach, 1995, Bagian II, Contoh 8).</p>
+<h4>Rumus &amp; prosedur</h4><p>Substitusi langsung definisi terbuka tiap keluarga: periksa untuk tiap x ∈ X apakah {x} memenuhi syarat keanggotaan τ.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada X = {1, 2, 3, 4}: di τ_d, Iso = {1, 2, 3, 4}; di τ_i, Iso = ∅; di τ₃, Iso = {3} saja! Latihan: Hitung Iso(X) untuk ruang Sierpiński X = {a, b}, τ = {∅, {a}, X}.</p>
+<h4>Batas Cakupan</h4><p>Hasil berlaku bagi sembarang ukuran X ≥ 2.</p>
+<h4>Keterkaitan</h4><p>Menyatukan hasil Bab 2, 3, dan 4.</p>
+<h4>Kesalahan umum</h4><p>Mengira titik q ≠ p pada topologi kolom ikut terisolasi karena {q} bersifat tertutup.</p>
+<h3>C. Menaksir titik terisolasi lewat celah pada ruang urutan</h3>
+<p><strong>Catatan:</strong> Unit 16.3 — C. Menaksir titik terisolasi lewat celah pada ruang urutan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mengenali titik terisolasi di ruang urutan melalui syarat keberadaan pendahulu dan penerus langsung.</p>
+<h4>Poin bahasan</h4><p>Titik interior: punya pendahulu dan penerus langsung; titik min/max: punya penerus/pendahulu langsung.</p>
+<h4>Definisi &amp; notasi</h4><p>Pada ruang urutan total X (|X| ≥ 2), titik interior x terisolasi bila ia memiliki pendahulu langsung a dan penerus langsung b sehingga {x} = (a, b) (Sutherland, 2009, Bab 3).</p>
+<h4>Rumus &amp; prosedur</h4><p>Periksa sisi kiri dan kanan x: (1) bila x ada di tengah, cek apakah selang kiri (a, x) = ∅ dan kanan (x, b) = ∅; (2) bila x elemen terkecil, cukup cek ada b dengan (x, b) = ∅.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada X = {0} ∪ {1/n : n ≥ 1}, titik 1/3 memiliki pendahulu 1/4 dan penerus 1/2 sehingga {1/3} = (1/4, 1/2) terbuka (terisolasi). Titik 0 tidak punya penerus langsung sehingga bukan titik terisolasi! Latihan: Tentukan apakah titik 1/2 terisolasi pada X = [0, 1/3] ∪ {1/2} ∪ [2/3, 1].</p>
+<h4>Batas Cakupan</h4><p>Hanya membahas ruang terurut total.</p>
+<h4>Keterkaitan</h4><p>Memperdalam Bab 9.B.</p>
+<h4>Kesalahan umum</h4><p>Lupa memeriksa sisi kiri atau sisi kanan saat menguji keterisolasian titik interior.</p>
+<h3>D. Perbedaan titik terisolasi dan titik batas</h3>
+<p><strong>Catatan:</strong> Unit 16.4 — D. Perbedaan titik terisolasi dan titik batas.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memastikan pembaca tidak mencampuradukkan titik terisolasi (selalu dalam A) dengan titik batas yang belum tentu terisolasi.</p>
+<h4>Poin bahasan</h4><p>Titik terisolasi x ∈ int({x}); titik 0 pada {0} ∪ {1/n} adalah titik limit bukan terisolasi.</p>
+<h4>Definisi &amp; notasi</h4><p>Titik terisolasi selalu merupakan titik interior dari singletonnya sendiri dan sekaligus bukan titik limit dari X \ {x} (Willard, 2004, Bab 2, §4).</p>
+<h4>Rumus &amp; prosedur</h4><p>Bandingkan dua uji: uji {x} ∈ τ (terisolasi) dan uji apakah setiap lingkungan terbuka U memuat titik lain selain x (titik limit).</p>
+<h4>Contoh &amp; latihan</h4><p>Pada K₀ = {0} ∪ {1/n}, titik 0 bukan terisolasi sebab setiap lingkungan [0, ε) selalu memuat tak hingga banyak suku 1/n; jadi 0 adalah titik limit dari {1/n}. Latihan: Tentukan semua titik limit dari ℕ di dalam ruang (ℕ, τ₀) (topologi kolom di 0).</p>
+<h4>Batas Cakupan</h4><p>Menekankan presisi istilah dasar.</p>
+<h4>Keterkaitan</h4><p>Menyiapkan jembatan ke kajian penyangkal Bab 17.</p>
+<h4>Kesalahan umum</h4><p>Mengira setiap titik terpisah yang tertulis sendirian di luar selang seperti {0} di {0} ∪ {1/n} pasti terisolasi.</p>
+<h3>E. Latihan membandingkan Iso(X) pada lima contoh campuran</h3>
+<p><strong>Catatan:</strong> Unit 16.5 — E. Latihan membandingkan Iso(X) pada lima contoh campuran.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menguji kecepatan dan ketepatan menentukan Iso(X) untuk lima ruang campuran dari seluruh bab sebelumnya.</p>
+<h4>Poin bahasan</h4><p>Lima contoh uji; klasifikasi tepat ∅, {p}, seluruh X, atau himpunan bagian sejati; verifikasi satu baris.</p>
+<h4>Definisi &amp; notasi</h4><p>Sebuah ruang disebut diskrit jika dan hanya jika Iso(X) = X (Munkres, 2000, Bab 2, §12).</p>
+<h4>Rumus &amp; prosedur</h4><p>Untuk masing-masing dari 5 ruang uji, tuliskan himpunan Iso(X) lalu tambahkan tepat satu saksi terbuka untuk tiap tipe titik terisolasi yang ditemukan.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh uji: (1) (ℝ, τ_urutan) → ∅; (2) (ℤ, τ_urutan) → ℤ; (3) (ℝ, τ₀) → {0}; (4) (ℝ, τ_i) → ∅; (5) [0, 1] × {0, 1} leksikografis → {(0, 0), (1, 1)}. Latihan: Hitung Iso(X) untuk X = {1/n : n ∈ ℕ} dengan urutan biasa dan bandingkan dengan K₀ = {0} ∪ {1/n : n ∈ ℕ}.</p>
+<h4>Batas Cakupan</h4><p>Latihan pengayaan terintegrasi sebelum Bab 17.</p>
+<h4>Keterkaitan</h4><p>Mempersiapkan analisis penyangkal di Bab 17.</p>
+<h4>Kesalahan umum</h4><p>Menulis Iso([0, 1] × {0, 1} leksikografis) = ∅ karena lupa mengecek titik ujung terkecil dan terbesar.</p>
 </details>
 
 <details>
 <summary><h2>Bab 17: Topologi khusus dan contoh penyangkal</h2></summary>
-<p><strong>Catatan:</strong> Menunjukkan fungsi strategis topologi diskrit, kolom, kofinit, dan urutan sebagai laboratorium contoh penyangkal (counterexample) terhadap dugaan keliru.</p>
-  <details>
-  <summary><h3>A. Lima dugaan keliru klasik dan ruang penyangkal tercepatnya</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas lima dugaan keliru klasik dan ruang penyangkal tercepatnya secara presisi dan operasional sesuai ruang lingkup Bab 17: Topologi khusus dan contoh penyangkal.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menyusun katalog mini lima pernyataan yang tampak benar di R baku namun runtuh pada topologi khusus.</p>
-  <h4>Poin bahasan</h4>
-  <p>Limit barisan selalu tunggal → τ_ind / τ_cf; T₁ ⇒ Hausdorff → τ_cf; T₀ ⇒ T₁ → τ_p; Metrizabel ⇒ second-countable → R_disc; Kompak ⇒ tertutup di ruang Hausdorff → subruang [0,1]?? Tidak: {0} di τ_ind!.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Setiap contoh penyangkal valid wajib memenuhi seluruh hipotesis pernyataan sekaligus melanggar kesimpulannya secara eksplisit (Sutherland, 2009, Bab 7).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Baca dugaan universal ∀(X, τ) : P(X) ⇒ Q(X). 2. Cari satu ruang dari Buku 07 yang memenuhi P tetapi gagal Q. 3. Buktikan P dan ¬Q.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Dugaan 'setiap himpunan kompak bersifat tertutup' benar di ruang Hausdorff (seperti R baku), namun gagal di (N, τ_cf): {1} berhingga sehingga kompak, tetapi tidak tertutup di... tunggu, {1} tertutup di τ_cf! Gunakan (R, τ₀): himpunan {0} berhingga (kompak), tetapi TIDAK tertutup di (R, τ₀) karena 0 ∉ R \ {0} tidak terbuka! Latihan: cari penyangkal untuk 'setiap ruang yang terhubung memiliki tak hingga titik'.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Jawab latihan: ruang Sierpiński (2 titik) atau indiskrit 2 titik!</p>
-  <h4>Keterkaitan</h4>
-  <p>Rangkuman tertinggi dari Bab 10–16 (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan himpunan {1} pada τ_cf untuk menyangkal 'kompak ⇒ tertutup' (gagal karena semua hingga tertutup di τ_cf!).</p>
-  </details>
-  <details>
-  <summary><h3>B. Pembanding ruang tak biasa: Sierpiński dan garis dua-asal</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas pembanding ruang tak biasa: sierpiński dan garis dua-asal secara presisi dan operasional sesuai ruang lingkup Bab 17: Topologi khusus dan contoh penyangkal.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menempatkan contoh Buku 07 dalam tradisi terkenal 'Counterexamples in Topology' (Steen & Seebach) secara ringkas.</p>
-  <h4>Poin bahasan</h4>
-  <p>Ruang Sierpiński = kolom pada 2 titik!; Kofinit & kokountabel; Peran ruang non-Hausdorff di geometri aljabar.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Topologi kolom pada dua titik ({a, b}, τ_a) tepat adalah ruang Sierpiński {∅, {a}, {a, b}}, yang menjadi prototipe ruang T₀ tidak T₁ paling kecil (Willard, 2004, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Identifikasi hubungan struktural antara ruang terkenal dan keluarga Buku 07. 2. Gunakan sifat yang sudah terbukti untuk menganalisisnya secara cepat.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada topologi Zariski di geometri aljabar (kasus kurva 1 dimensi A¹), seluruh himpunan tertutup sejati adalah himpunan hingga — artinya topologi Zariski di A¹ tepat adalah topologi kofinit τ_cf! Latihan: mengapa dua kurva/titik di A¹ dengan topologi Zariski tidak dapat dipisahkan secara Hausdorff?</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya menyebut keterkaitan konseptual ke geometri aljabar tanpa memperluas ke skema.</p>
-  <h4>Keterkaitan</h4>
-  <p>Memperlihatkan relevansi nyata topologi non-Hausdorff modern (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap topologi kolom dan kofinit hanya buatan buatan tanpa pemakaian di bidang lain.</p>
-  </details>
-  <details>
-  <summary><h3>C. Topologi kokountabel sebagai penguji sifat barisan vs jaring</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas topologi kokountabel sebagai penguji sifat barisan vs jaring secara presisi dan operasional sesuai ruang lingkup Bab 17: Topologi khusus dan contoh penyangkal.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membandingkan τ_cf (komplemen hingga) dengan τ_cc (komplemen terhitung) pada R untuk menunjukkan kegagalan barisan.</p>
-  <h4>Poin bahasan</h4>
-  <p>τ_cc = {∅} ∪ {U ⊆ R : R \ U terhitung}; Barisan konvergen ⇔ akhirnya konstan!; Namun bukan topologi diskrit!.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada himpunan tak terhitung R dengan topologi kokountabel τ_cc, sebuah barisan (x_n) konvergen ke x tepat bila akhirnya konstan (seperti di R_disc!), meskipun τ_cc ≠ τ_disc dan τ_cc bukan Hausdorff (Munkres, 2000, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Misalkan x_n → x; bentuk U = R \ {x_n : x_n ≠ x}. 2. Karena himpunan nilai barisan terhitung, U ∈ τ_cc dan x ∈ U. 3. Maka x_n ∈ U untuk n ≥ N memaksa x_n = x!</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Akibat dahsyatnya: peta identitas id : (R, τ_cc) → (R, τ_R) mengawetkan SEMUA barisan konvergen (karena barisan konstan pasti konvergen di R!), namun id TIDAK kontinu karena (0, 1) tidak kokountabel! Latihan: buktikan bahwa (R, τ_cc) tidak first-countable.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Menunjukkan batas mutlak kekuatan barisan di luar ruang metrik.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi puncak pengamatan perbandingan barisan Buku 07 (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira fungsi yang mengawetkan limit semua barisan selalu kontinu pada ruang topologi umum.</p>
-  </details>
-  <details>
-  <summary><h3>D. Uji mandiri: apakah sifat topologis bertahan di semua keluarga?</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas uji mandiri: apakah sifat topologis bertahan di semua keluarga? secara presisi dan operasional sesuai ruang lingkup Bab 17: Topologi khusus dan contoh penyangkal.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menyediakan matriks evaluasi cepat bagi pembaca untuk menilai klaim 'berlaku untuk semua ruang topologi'.</p>
-  <h4>Poin bahasan</h4>
-  <p>Gunakan checklist 5 ruang: Ind, Disc, Col, Cof, Ord; Bila lolos semua 5, coba buktikan umum; Bila gagal 1, selesai — klaim salah.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Checklist 5-keluarga (indiskrit, diskrit, kolom, kofinit, urutan) menangkap sebagian besar kegagalan intuitif pada teori topologi umum dasar (Sutherland, 2009, Bab 7).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Baca pernyataan uji. 2. Substitusi secara berurutan ke {indiskrit, diskrit, kolom τ_p, kofinit τ_cf, urutan R/R²_lex}. 3. Catat pertama kali pernyataan gagal.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Uji pernyataan 'setiap ruang T₁ yang terhubung bersifat tak terhitung': cek indiskrit (bukan T₁), diskrit (tak terhubung), kolom (bukan T₁), kofinit N_cf (T₁, terhubung, TERHITUNG!). Gagal di N_cf! Latihan: uji pernyataan 'setiap ruang Hausdorff yang terhitung bersifat diskrit' (petunjuk: coba Q!).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tentu checklist ini tidak menggantikan bukti formal, tetapi sangat efektif untuk saringan awal.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyiapkan mental analitis sebelum studi kasus akhir Bab 18 (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Berhenti pada 1 contoh benar lalu mengklaim pernyataan umum terbukti.</p>
-  </details>
-  <details>
-  <summary><h3>E. Transisi menuju konstruksi Buku 08</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas transisi menuju konstruksi buku 08 secara presisi dan operasional sesuai ruang lingkup Bab 17: Topologi khusus dan contoh penyangkal.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Merangkum bagaimana seluruh ruang baku Buku 07 akan menjadi bahan dasar untuk membuat subruang, produk, dan kuosien di Buku 08.</p>
-  <h4>Poin bahasan</h4>
-  <p>Subruang dari R dan R²_lex; Produk X × Y (misal Sorgenfrey²); Kuosien dan perekatan titik.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada Buku 08, ruang baku Buku 07 digabungkan melalui operasi subruang, produk, dan kuosien untuk menghasilkan ruang topologi berdimensi lebih tinggi (Munkres, 2000, Bab 2, §15–22).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Kuasai seluruh sifat ruang tunggal (Buku 07). 2. Lanjut ke konstruksi ruang baru (Buku 08). 3. Bandingkan sifat yang awet dan yang hilang setelah konstruksi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sebagai bocoran: Sorgenfrey R_l bersifat normal (T₄), namun produknya R_l × R_l ternyata tidak normal! Latihan: tulis dua perbedaan antara sifat ruang asal dan ruang hasil konstruksi.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mulai membahas teori produk/kuosien secara formal di buku ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Jembatan resmi dari Buku 07 menuju Buku 08 (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Melompat ke Buku 08 tanpa menguasai topologi urutan dan kofinit.</p>
-  </details>
+<p><strong>Catatan:</strong> Bab ini menunjukkan cara memilih tepat satu ruang dari Buku 07 untuk mematahkan berbagai dugaan umum tentang pemisahan, keterhubungan, kekompakan, dan limit.</p>
+<h3>A. Contoh kasus dugaan yang runtuh oleh ruang tak diskrit</h3>
+<p><strong>Catatan:</strong> Unit 17.1 — A. Contoh kasus dugaan yang runtuh oleh ruang tak diskrit.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mematahkan dugaan tentang ketunggalan limit dan keterpisahan titik memakai ruang tak diskrit dua titik.</p>
+<h4>Poin bahasan</h4><p>Dugaan &#x27;barisan konstan hanya punya 1 limit&#x27;; dugaan &#x27;setiap ruang topologi T₀&#x27;; kesederhanaan penyangkal.</p>
+<h4>Definisi &amp; notasi</h4><p>Ruang tak diskrit dua titik adalah contoh penyangkal minimal bagi sifat T₀, T₁, T₂, metrisabilitas, dan ketunggalan limit (Steen dan Seebach, 1995, Bagian II, Contoh 4).</p>
+<h4>Rumus &amp; prosedur</h4><p>Gunakan X = {0, 1} dengan τ_i = {∅, X}: perlihatkan premis terpenuhi tanpa pengecualian, lalu tunjukkan konklusi langsung runtuh pada pasangan titik 0 dan 1.</p>
+<h4>Contoh &amp; latihan</h4><p>Dugaan: &#x27;Setiap ruang kompak pasti Hausdorff&#x27;. Ruang ({0, 1}, τ_i) berhingga sehingga kompak, tetapi gagal Hausdorff sebab satu-satunya terbuka yang memuat 0 adalah X yang juga memuat 1! Latihan: Gunakan ruang sama untuk menolak dugaan &#x27;Setiap ruang terhubung tak memiliki lebih dari satu titik limit untuk barisan konstan&#x27;.</p>
+<h4>Batas Cakupan</h4><p>Hanya menggunakan contoh penyangkal dari Buku 07.</p>
+<h4>Keterkaitan</h4><p>Mengaplikasikan tabel Bab 11 secara strategis.</p>
+<h4>Kesalahan umum</h4><p>Memakai contoh penyangkal rumit berdimensi tinggi padahal ruang dua titik sudah cukup.</p>
+<h3>B. Dugaan yang runtuh oleh topologi kolom</h3>
+<p><strong>Catatan:</strong> Unit 17.2 — B. Dugaan yang runtuh oleh topologi kolom.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menggunakan (X, τ_p) untuk memisahkan tingkat T₀ dari T₁ serta keterhubungan dari Hausdorff.</p>
+<h4>Poin bahasan</h4><p>T₀ tak menjamin T₁; himpunan padat tak menjamin tak terhitungnya titik terisolasi; non-kompak terhubung.</p>
+<h4>Definisi &amp; notasi</h4><p>Ruang titik tertentu pada himpunan tak hingga bersifat T₀, terhubung, memiliki titik terisolasi p, tetapi gagal T₁ dan gagal kompak (Steen dan Seebach, 1995, Bagian II, Contoh 10).</p>
+<h4>Rumus &amp; prosedur</h4><p>Pilih (X, τ_p) sesuai kebutuhan: X = {a, b} (Sierpiński) untuk menolak T₀ ⇒ T₁, atau X = ℕ untuk menolak &#x27;T₀ dan terhubung ⇒ kompak&#x27;.</p>
+<h4>Contoh &amp; latihan</h4><p>Dugaan: &#x27;Ruang dengan sebuah titik terisolasi selalu tidak terhubung&#x27;. Pada ({0, 1}, τ₀), titik 0 terisolasi ({0} terbuka), tetapi ruang tetap terhubung karena komplemennya {1} tidak terbuka! Latihan: Patahkan dugaan &#x27;Setiap ruang berhingga yang terhubung harus tak diskrit&#x27;.</p>
+<h4>Batas Cakupan</h4><p>Berfokus pada particular point topology.</p>
+<h4>Keterkaitan</h4><p>Menjawab secara tegas mengapa τ_p penting dalam topologi umum.</p>
+<h4>Kesalahan umum</h4><p>Mengira titik terisolasi {0} otomatis memecah ruang menjadi dua terbuka saling lepas.</p>
+<h3>C. Dugaan yang runtuh oleh ruang diskrit dan urutan</h3>
+<p><strong>Catatan:</strong> Unit 17.3 — C. Dugaan yang runtuh oleh ruang diskrit dan urutan.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menolak dugaan bahwa setiap ruang Hausdorff pasti terhubung atau bahwa setiap ruang kompak berurutan adalah selang.</p>
+<h4>Poin bahasan</h4><p>Diskrit tak hingga: T₂ tak kompak; ℤ_urutan: urutan diskrit; K₀: kompak tak terhubung.</p>
+<h4>Definisi &amp; notasi</h4><p>Ruang K₀ = {0} ∪ {1/n} dengan urutan biasa bersifat kompak dan Hausdorff namun tidak terhubung serta memuat titik limit 0 (Sutherland, 2009, Bab 5).</p>
+<h4>Rumus &amp; prosedur</h4><p>Cocokkan dugaan dengan katalog tiga ruang: (ℕ, τ_d) untuk T₂ tak kompak, (ℤ, τ_urutan) untuk urutan diskrit, dan K₀ untuk kompak tak terhubung.</p>
+<h4>Contoh &amp; latihan</h4><p>Dugaan: &#x27;Setiap ruang terurut yang terpisah menjadi banyak singleton pasti tidak memiliki titik limit&#x27;. Patahkan di K₀ = {0} ∪ {1/n} (setiap 1/n terisolasi, tapi 0 titik limit!). Latihan: Gunakan (ℕ, τ_d) untuk menolak dugaan &#x27;Setiap ruang metrik lengkap bersifat kompak&#x27;.</p>
+<h4>Batas Cakupan</h4><p>Pengenalan awal menuju contoh penyangkal ruang kompak lanjut.</p>
+<h4>Keterkaitan</h4><p>Menguatkan Bab 10 dan Bab 14.</p>
+<h4>Kesalahan umum</h4><p>Mengira ruang yang bersifat Hausdorff tidak mungkin berupa himpunan terpisah-pisah.</p>
+<h3>D. Menyusun kartu contoh penyangkal pribadi</h3>
+<p><strong>Catatan:</strong> Unit 17.4 — D. Menyusun kartu contoh penyangkal pribadi.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Merangkum empat penyangkal favorit Buku 07 dalam satu format kartu 3 baris yang mudah diingat saat ujian atau riset.</p>
+<h4>Poin bahasan</h4><p>Nama ruang; sifat yang dipenuhi (Ya); sifat utama yang gagal (Tidak).</p>
+<h4>Definisi &amp; notasi</h4><p>Menguasai koleksi kecil 4–5 ruang penyangkal standar jauh lebih efektif daripada menghafal puluhan ruang khusus secara terpisah (Steen dan Seebach, 1995, Bagian I).</p>
+<h4>Rumus &amp; prosedur</h4><p>Buat kartu 3 baris untuk tiap ruang: baris 1 (Ruang &amp; definisi), baris 2 (Sifat kuat yang terpenuhi), baris 3 (Dugaan umum yang langsung runtuh).</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh kartu: [Sierpiński] X={a,b}, τ={∅,{a},X} | Ya: T₀, kompak, terhubung, punya titik terisolasi | Menolak: T₀⇒T₁, terisolasi⇒tak terhubung, limit tunggal. Latihan: Lengkapi kartu 3 baris serupa untuk (ℝ, τ₀) dan K₀ = {0} ∪ {1/n}.</p>
+<h4>Batas Cakupan</h4><p>Ringkasan kerja untuk pembaca.</p>
+<h4>Keterkaitan</h4><p>Persiapan langsung menuju kajian kasus Bab 18.</p>
+<h4>Kesalahan umum</h4><p>Hanya menghafal nama ruang tanpa mencatat sifat Ya/Tidak yang menjadi inti kegunaannya.</p>
+<h3>E. Menyiapkan kajian kasus himpunan hingga Bab 18</h3>
+<p><strong>Catatan:</strong> Unit 17.5 — E. Menyiapkan kajian kasus himpunan hingga Bab 18.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menetapkan ruang uji X = {1, 2, 3, 4} serta daftar pertanyaan audit yang akan dijawab tuntas pada bab penutup.</p>
+<h4>Poin bahasan</h4><p>Empat struktur pada X = {1, 2, 3, 4}: τ_d, τ_i, τ₁, dan τ_urutan; checklist 5 aspek perbandingan.</p>
+<h4>Definisi &amp; notasi</h4><p>Studi banding menyeluruh pada satu himpunan berhingga n = 4 memperlihatkan secara transparan bagaimana struktur τ saja mengubah seluruh sifat ruang (Munkres, 2000, Bab 2, §12–§14).</p>
+<h4>Rumus &amp; prosedur</h4><p>Tetapkan X = {1, 2, 3, 4} dengan urutan 1 lebih awal dari 2 lebih awal dari 3 lebih awal dari 4, lalu siapkan lima indikator uji: |τ|, basis minimal ℬ, Iso(X), pemisahan (T₀/T₁/T₂), dan keterhubungan.</p>
+<h4>Contoh &amp; latihan</h4><p>Uji awal cepat: pada X = {1, 2, 3, 4}, ukuran |τ| berbeda tajam: |τ_i| = 2, |τ₁| = 9, dan |τ_d| = |τ_urutan| = 16. Latihan: Prediksikan apakah pada X = {1, 2, 3, 4} terdapat topologi kolom yang bersifat Hausdorff.</p>
+<h4>Batas Cakupan</h4><p>Transisi langsung ke Bab 18.</p>
+<h4>Keterkaitan</h4><p>Menutup Bab 17 dengan agenda kerja terukur.</p>
+<h4>Kesalahan umum</h4><p>Mengubah-ubah himpunan X saat membandingkan metrik atau topologi di kajian kasus akhir.</p>
 </details>
 
 <details>
 <summary><h2>Bab 18: Kajian kasus topologi urutan pada himpunan hingga</h2></summary>
-<p><strong>Catatan:</strong> Studi kasus penutup yang membuktikan dan memverifikasi secara langsung runtuhnya topologi urutan pada himpunan hingga ke topologi diskrit, sekaligus membandingkannya dengan seluruh keluarga topologi lain pada n = 1, 2, 3, dan 4.</p>
-  <details>
-  <summary><h3>A. Pengaturan masalah pada himpunan terurut hingga X_n</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas pengaturan masalah pada himpunan terurut hingga x_n secara presisi dan operasional sesuai ruang lingkup Bab 18: Kajian kasus topologi urutan pada himpunan hingga.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menetapkan X_n = {a₁ &lt; a₂ &lt; ... &lt; a_n} dengan urutan total ketat untuk n = 1, 2, 3, 4.</p>
-  <h4>Poin bahasan</h4>
-  <p>Elemen terurut ketat a₁ &lt; a₂ &lt; ... &lt; a_n; Minimum a₁ dan maksimum a_n selalu ada; Tidak ada celah kepadatan.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada setiap himpunan hingga tak kosong dengan urutan total, setiap elemen bukan-terkecil memiliki predecessor langsung a_{i-1} dan setiap elemen bukan-terbesar memiliki successor langsung a_{i+1} (Willard, 2004, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Beri label elemen sesuai urutan naik a₁ &lt; a₂ &lt; ... &lt; a_n. 2. Identifikasi kasus n = 1 (diskrit trivial). 3. Analisis kasus n ≥ 2 menggunakan basis tiga-tipe.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk n = 4, X₄ = {a₁ &lt; a₂ &lt; a₃ &lt; a₄} memiliki total 2⁴ = 16 himpunan bagian dan 4! = 24 kemungkinan urutan total berbeda; semuanya menghasilkan topologi yang identik! Latihan: jelaskan mengapa urutan a₄ &lt; a₂ &lt; a₁ &lt; a₃ pada himpunan yang sama tetap menghasilkan topologi diskrit yang sama.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Kasus urutan parsial (poset) tidak dibahas sebagai topologi urutan baku.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup siklus penuh Buku 07 dengan kasus paling konkret (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira permutasi urutan pada himpunan hingga dapat mengubah topologi urutan yang dihasilkan.</p>
-  </details>
-  <details>
-  <summary><h3>B. Bukti konstruktif τ_ord(X_n) = τ_disc(X_n)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas bukti konstruktif τ_ord(x_n) = τ_disc(x_n) secara presisi dan operasional sesuai ruang lingkup Bab 18: Kajian kasus topologi urutan pada himpunan hingga.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menuliskan secara eksplisit anggota basis B_ord yang mengisolasi setiap titik tunggal a_i ∈ X_n.</p>
-  <h4>Poin bahasan</h4>
-  <p>{a₁} = [a₁, a₂); {a_i} = (a_{i-1}, a_{i+1}) untuk 1 &lt; i &lt; n; {a_n} = (a_{n-1}, a_n].</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk n ≥ 2, setiap titik tunggal {a_i} pada (X_n, &lt;) adalah anggota langsung basis B_ord; oleh karena itu P(X_n) ⊆ τ_ord(X_n) ⊆ P(X_n) (Munkres, 2000, Bab 2, §14).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tulis basis untuk ujung kiri a₁. 2. Tulis basis untuk semua titik tengah a_i. 3. Tulis basis untuk ujung kanan a_n. 4. Ambil gabungan sebarang titik tunggal untuk membangun seluruh A ⊆ X_n.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada n = 3 ({1 &lt; 2 &lt; 3}): [1, 2) = {1}, (1, 3) = {2}, dan (2, 3] = {3}. Gabungannya langsung menghasilkan semua 2³ = 8 anggota P({1, 2, 3})! Latihan: hitung seluruh 6 anggota basis non-kosong pada X₃ sebelum penggabungan (termasuk [1, 3) = {1, 2} dan (1, 3] = {2, 3}).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Untuk n = 1, definisi langsung menetapkan τ = {∅, {a₁}} = τ_disc.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyajikan bukti final tanpa celah bagi hasil Bab 7D dan Bab 14E (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Melupakan bahwa (1, 3] = {2, 3} dan [1, 3) = {1, 2} juga sah masuk basis (redundan tetapi tetap bagian dari B_ord).</p>
-  </details>
-  <details>
-  <summary><h3>C. Perbandingan subbasis sinar kanan dan kiri pada X_n</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas perbandingan subbasis sinar kanan dan kiri pada x_n secara presisi dan operasional sesuai ruang lingkup Bab 18: Kajian kasus topologi urutan pada himpunan hingga.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memeriksa topologi yang muncul bila kita HANYA memakai sinar atas {(a_i, ∞)} (bukan keduanya!) pada X_n.</p>
-  <h4>Poin bahasan</h4>
-  <p>τ_+ pada X_n = topologi rantai bersarang!; τ_− pada X_n = topologi rantai terbalik!; Supremum τ_+ ∨ τ_− = τ_disc!.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada X_n = {1 &lt; ... &lt; n}, topologi sinar atas τ_+ = {∅, {n}, {n−1, n}, ..., {1, ..., n}} adalah topologi rantai berukuran n + 1, bersifat T₀ tetapi gagal T₁ (Sutherland, 2009, Bab 7).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Daftarkan seluruh sinar atas {x : x &gt; a_i}. 2. Daftarkan seluruh sinar bawah {x : x &lt; a_i}. 3. Iris setiap pasang sinar berlawanan untuk melihat munculnya seluruh titik tunggal.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada X₃ = {1, 2, 3}: τ_+ = {∅, {3}, {2, 3}, {1, 2, 3}} (rantai ukuran 4!) dan τ_− = {∅, {1}, {1, 2}, {1, 2, 3}} (rantai ukuran 4!). Supremum keduanya τ_+ ∨ τ_− tepat menghasilkan seluruh τ_disc (ukuran 8)! Latihan: hitung τ_+ ∩ τ_− pada X₃.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Jawab latihan: τ_+ ∩ τ_− = {∅, {1, 2, 3}} = τ_ind!</p>
-  <h4>Keterkaitan</h4>
-  <p>Menunjukkan dengan dramatis bagaimana dua topologi rantai non-T₁ bergabung melahirkan ruang Hausdorff diskrit (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira irisan τ_+ ∩ τ_− masih memuat satu titik tunggal.</p>
-  </details>
-  <details>
-  <summary><h3>D. Perbandingan lengkap semua keluarga pada X₃ dan X₄</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas perbandingan lengkap semua keluarga pada x₃ dan x₄ secara presisi dan operasional sesuai ruang lingkup Bab 18: Kajian kasus topologi urutan pada himpunan hingga.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menempatkan seluruh keluarga Buku 07 (diskrit, indiskrit, kolom, excluded, kofinit, urutan, sinar) dalam satu tabel angka eksak untuk n = 3 dan n = 4.</p>
-  <h4>Poin bahasan</h4>
-  <p>Diskrit = Kofinit = Urutan: 8 (n=3), 16 (n=4); Kolom = Excluded: 5 (n=3), 9 (n=4); Sinar τ_+ dan τ_−: 4 (n=3), 5 (n=4); Indiskrit: 2 (n=3), 2 (n=4).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ukuran masing-masing topologi pada himpunan hingga n elemen (n ≥ 2): |τ_ind| = 2, |τ_+| = n + 1, |τ_p| = 1 + 2^{n−1}, dan |τ_disc| = 2^n (Willard, 2004, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Substitusi n = 3 dan n = 4 ke keempat rumus. 2. Bandingkan mana yang bersifat T₀, T₁, T₂, dan terhubung. 3. Pastikan semua nilai selaras dengan Buku 06 Bab 18.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada n = 4: |τ_ind| = 2, |τ_+| = 5, |τ_p| = 9, |τ_disc| = 16! Perhatikan bahwa dari T(4) = 355 topologi berlabel pada 4 titik, hanya 1 yang Hausdorff (diskrit/urutan/kofinit). Latihan: hitung keempat nilai ukuran tersebut untuk n = 5.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Angka 2, 6, 17, 32 untuk n = 5 dapat dicek langsung dari rumus.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan Buku 07 secara numerik tepat ke Buku 06 Bab 16 & 18 (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira |τ_p| selalu lebih kecil dari |τ_+| untuk n besar (sebenarnya 1 + 2^{n-1} meledak eksponensial jauh melampaui n + 1!).</p>
-  </details>
-  <details>
-  <summary><h3>E. Topologi urutan dari relasi preorder (rantai bertingkat) vs urutan total</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas topologi urutan dari relasi preorder (rantai bertingkat) vs urutan total secara presisi dan operasional sesuai ruang lingkup Bab 18: Kajian kasus topologi urutan pada himpunan hingga.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menunjukkan bagaimana melonggarkan urutan total menjadi preorder (membolehkan elemen imbang) memulihkan kembali topologi non-diskrit pada himpunan hingga!</p>
-  <h4>Poin bahasan</h4>
-  <p>Elemen setara a ~ b tidak terpisahkan; Contoh: skor sama pada X₃ = {1 ~ 2 &lt; 3}; Hasil: {∅, {1, 2}, {3}, {1, 2, 3}}.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada himpunan hingga dengan urutan lemah (total preorder) yang memiliki kelas ekivalensi beranggotakan ≥ 2, topologi sinar kiri dan kanan membangun topologi partisi yang tidak diskrit dan bukan T₀ (Willard, 2004, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Kelompokkan elemen imbang ke dalam kelas ekivalensi. 2. Bentuk selang terbuka berdasarkan urutan antar kelas. 3. Amati bahwa anggota dalam satu kelas memiliki lingkungan terbuka identik.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada peringkat X₃ = {ani = budi &lt; citra}, tidak ada selang yang dapat memisahkan ani dari budi; topologi yang terbentuk adalah {∅, {ani, budi}, {citra}, X₃} (non-T₀, terputus, dan tidak diskrit!). Latihan: cari topologi yang muncul pada peringkat 4 elemen dengan urutan {a = b &lt; c = d}.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Menyajikan jembatan alami ke cabang Logika Matematika (relasi ekivalensi & preorder).</p>
-  <h4>Keterkaitan</h4>
-  <p>Memperluas wawasan pembaca mengenai alasan syarat ketat urutan total di Bab 7A (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mencoba mengurutkan dua elemen imbang seolah keduanya berbeda dalam urutan total.</p>
-  </details>
-  <details>
-  <summary><h3>F. Daftar periksa penuntasan Buku 07</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini membahas daftar periksa penuntasan buku 07 secara presisi dan operasional sesuai ruang lingkup Bab 18: Kajian kasus topologi urutan pada himpunan hingga.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menutup Buku 07 dengan evaluasi penguasaan seluruh tiga keluarga baku dan verifikasi kesiapan menuju Buku 08.</p>
-  <h4>Poin bahasan</h4>
-  <p>Menguasai definisi & basis diskrit, indiskrit, kolom, kofinit, urutan; Mampu menyajikan bukti atau penyangkal cepat; Siap masuk Buku 08 (subruang, produk, kuosien).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kompetensi tuntas Buku 07 tercapai ketika pembaca dapat (a) menjelaskan sifat separasi/kompak/terhubung keenam ruang baku, (b) memilih penyangkal tepat bagi dugaan keliru, dan (c) membuktikan τ_ord(X_n) = τ_disc(X_n) untuk himpunan hingga (Munkres, 2000; Sutherland, 2009; Willard, 2004).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Rekonstruksi tabel sifat Bab 11 tanpa melihat buku. 2. Buktikan ulang satu teorema masing-masing dari Bab 4, 5, dan 8. 3. Lanjut ke Buku 08.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Tantangan penutup: buat satu himpunan beranggotakan tepat 4 elemen dan bangun dua topologi berbeda (satu T₀ non-T₁ dan satu non-T₀ terputus) menggunakan konstruksi Buku 07. Latihan: sebutkan nama resmi dan basis minimal masing-masing topologi buatan Anda.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Batas akhir Buku 07; seluruh topik subruang, produk, dan kuosien dilanjutkan pada Buku 08.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyelesaikan rangkaian Buku 07 secara utuh (Munkres, 2000, Bab 2).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lanjut ke topologi kuosien Buku 08 tanpa menguasai contoh non-Hausdorff.</p>
-  </details>
+<p><strong>Catatan:</strong> Bab penutup ini menyatukan seluruh teknik Buku 07 dalam satu kajian kasus menyeluruh pada X = {1, 2, 3, 4} yang membandingkan τ_i, τ₁, τ_urutan, dan τ_d.</p>
+<h3>A. Membaca data empat topologi pada X = {1, 2, 3, 4}</h3>
+<p><strong>Catatan:</strong> Unit 18.1 — A. Membaca data empat topologi pada X = {1, 2, 3, 4}.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Mendaftarkan definisi eksplisit, jumlah himpunan terbuka, dan basis minimal bagi keempat struktur pada himpunan 4 titik.</p>
+<h4>Poin bahasan</h4><p>|τ_i| = 2, |τ₁| = 9, |τ_urutan| = 16, |τ_d| = 16; basis minimal masing-masing.</p>
+<h4>Definisi &amp; notasi</h4><p>Pada himpunan terurut berhingga X = {1, 2, 3, 4}, topologi urutan dan topologi diskrit menghasilkan keluarga terbuka yang tepat sama besar (|τ| = 2⁴ = 16) (Munkres, 2000, Bab 2, §14).</p>
+<h4>Rumus &amp; prosedur</h4><p>Tuliskan basis minimal tiap keluarga secara eksplisit lalu verifikasi kardinalitas τ menggunakan rumus 2, 1 + 2³, dan 2⁴.</p>
+<h4>Contoh &amp; latihan</h4><p>Data terhitung: τ_i → ℬ = {X} (|τ| = 2); τ₁ → ℬ = {{1}, {1,2}, {1,3}, {1,4}} (|τ| = 9); τ_urutan → ℬ = {[1,2), (1,3), (2,4), (3,4]} = {{1}, {2}, {3}, {4}} (|τ| = 16). Latihan: Verifikasi anggota terbesar dan terkecil di luar ∅ dan X bagi τ₁.</p>
+<h4>Batas Cakupan</h4><p>Fokus penuh pada himpunan X = {1, 2, 3, 4}.</p>
+<h4>Keterkaitan</h4><p>Penerapan terpadu Bab 2, 3, 4, 7, dan 8.</p>
+<h4>Kesalahan umum</h4><p>Salah mengira τ_urutan pada {1, 2, 3, 4} hanya memuat selang tanpa menghasilkan semua singleton.</p>
+<h3>B. Membandingkan inklusi, Iso(X), dan keterbukaan titik</h3>
+<p><strong>Catatan:</strong> Unit 18.2 — B. Membandingkan inklusi, Iso(X), dan keterbukaan titik.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memeriksa rantai inklusi τ_i ⊂ τ₁ ⊂ τ_urutan = τ_d serta mencatat nasib setiap titik 1, 2, 3, 4.</p>
+<h4>Poin bahasan</h4><p>Inklusi tegas; Iso(τ_i)=∅, Iso(τ₁)={1}, Iso(τ_urutan)={1,2,3,4}; status clopen.</p>
+<h4>Definisi &amp; notasi</h4><p>Rantai inklusi τ_i ⊂ τ₁ ⊂ τ_urutan = τ_d memperlihatkan secara nyata bagaimana penambahan himpunan terbuka mengubah himpunan titik terisolasi dan status clopen (Sutherland, 2009, Bab 3).</p>
+<h4>Rumus &amp; prosedur</h4><p>Tunjukkan saksi di tiap loncatan inklusi ({1} ∈ τ₁ \ τ_i dan {2} ∈ τ_urutan \ τ₁), lalu daftarkan Iso(X) dan pasangan tertutupnya.</p>
+<h4>Contoh &amp; latihan</h4><p>Pada τ₁: {1} terbuka tak tertutup, sedangkan {2}, {3}, {4} tertutup tak terbuka. Pada τ_urutan = τ_d: keempat singleton terbuka sekaligus tertutup! Latihan: Hitung jumlah himpunan yang bersifat clopen pada τ₁ (hanya ∅ dan X = 2).</p>
+<h4>Batas Cakupan</h4><p>Berlaku khusus pada himpunan berhingga 4 elemen.</p>
+<h4>Keterkaitan</h4><p>Merangkum hasil perbandingan Bab 10 dan Bab 16.</p>
+<h4>Kesalahan umum</h4><p>Menyatakan {1, 2} terbuka di τ₁ namun lupa bahwa komplemennya {3, 4} bukan anggota τ₁.</p>
+<h3>C. Menilai pemisahan, keterhubungan, kekompakan, dan limit</h3>
+<p><strong>Catatan:</strong> Unit 18.3 — C. Menilai pemisahan, keterhubungan, kekompakan, dan limit.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyelesaikan uji empat sifat global untuk keempat struktur sekaligus pada X = {1, 2, 3, 4}.</p>
+<h4>Poin bahasan</h4><p>Kompak semua (berhingga); terhubung hanya τ_i dan τ₁; T₂ hanya τ_urutan = τ_d; uji barisan konstan 1,1,1,...</p>
+<h4>Definisi &amp; notasi</h4><p>Karena X berhingga, keempat ruang otomatis kompak, sehingga pembeda utamanya terletak pada tingkat pemisahan, keterhubungan, dan ketunggalan limit barisan (Willard, 2004, Bab 5).</p>
+<h4>Rumus &amp; prosedur</h4><p>Uji pemisahan pada pasangan (1, 2) dan (2, 3); uji pemisahan terbuka X = U ∪ V untuk keterhubungan; uji himpunan titik limit bagi barisan konstan x_n = 1.</p>
+<h4>Contoh &amp; latihan</h4><p>Hasil uji x_n = 1: di τ_i limit = {1, 2, 3, 4}; di τ₁ limit = {1, 2, 3, 4} (sebab tiap {1, k} memuat 1!); di τ_urutan = τ_d limit = {1} tunggal. Latihan: Tentukan himpunan limit bagi barisan konstan x_n = 2 pada keempat struktur.</p>
+<h4>Batas Cakupan</h4><p>Analisis tuntas satu himpunan berhingga.</p>
+<h4>Keterkaitan</h4><p>Menyatukan seluruh sifat Bab 11.</p>
+<h4>Kesalahan umum</h4><p>Mengira barisan x_n = 2 di τ₁ juga konvergen ke titik 1 (padahal {1} terbuka tak memuat 2!).</p>
+<h3>D. Menyusun laporan perbandingan akhir satu tabel</h3>
+<p><strong>Catatan:</strong> Unit 18.4 — D. Menyusun laporan perbandingan akhir satu tabel.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menyatukan seluruh hasil perhitungan 18.A–18.C menjadi satu tabel ringkas siap baca untuk seluruh Buku 07.</p>
+<h4>Poin bahasan</h4><p>Tabel 4 baris × 6 kolom (Keluarga, |τ|, ℬ minimal, Iso(X), Pemisahan, Terhubung/Limit x_n=1).</p>
+<h4>Definisi &amp; notasi</h4><p>Sintesis tabular menyatukan definisi abstrak, angka hitung konkret, dan sifat global dalam satu pandangan utuh (Steen dan Seebach, 1995, Bagian I).</p>
+<h4>Rumus &amp; prosedur</h4><p>Isi keenam kolom menggunakan angka pasti dari subbab 18.A–18.C lalu verifikasi kembali tiap sel terhadap implikasi T₂ ⇒ T₁ ⇒ T₀ dan Hausdorff ⇒ limit tunggal.</p>
+<h4>Contoh &amp; latihan</h4><p>Baris τ₁: |τ|=9 | ℬ={{1},{1,2},{1,3},{1,4}} | Iso={1} | T₀ saja | Terhubung=Ya; lim(1)=X. Baris τ_urutan=τ_d: |τ|=16 | ℬ={{1},{2},{3},{4}} | Iso=X | T₂ | Terhubung=Tidak; lim(1)={1}. Latihan: Tambahkan baris pembanding untuk τ₂ (titik khusus p=2) dan periksa perbedaannya dengan τ₁.</p>
+<h4>Batas Cakupan</h4><p>Laporan penutup satu halaman kajian kasus.</p>
+<h4>Keterkaitan</h4><p>Mengulangi disiplin tabel Bab 11 dalam versi terukur.</p>
+<h4>Kesalahan umum</h4><p>Mencampur hasil X = {1, 2, 3, 4} dengan hasil himpunan tak hingga ℝ tanpa memberi catatan.</p>
+<h3>E. Mencatat verifikasi akhir dan jembatan ke Buku 08</h3>
+<p><strong>Catatan:</strong> Unit 18.5 — E. Mencatat verifikasi akhir dan jembatan ke Buku 08.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Memastikan seluruh tujuan Buku 07 tercapai dan menyiapkan transisi konseptual ke konstruksi subruang, produk, dan kuotient pada Buku 08.</p>
+<h4>Poin bahasan</h4><p>Checklist 3 butir akhir; daftar tiga keluarga tuntas; pratinjau subruang, produk, kuotient.</p>
+<h4>Definisi &amp; notasi</h4><p>Penguasaan topologi diskrit, tak diskrit, titik tertentu, dan urutan merupakan prasyarat langsung untuk membangun ruang subruang, produk, dan kuotient (Munkres, 2000, Bab 2, §15–§22).</p>
+<h4>Rumus &amp; prosedur</h4><p>Jalankan daftar periksa penutup tiga butir: (1) definisi dan basis ketiga keluarga baku terverifikasi; (2) perbedaan istilah kolom/titik tertentu vs urutan jelas; (3) minimal tiga contoh penyangkal standar dikuasai.</p>
+<h4>Contoh &amp; latihan</h4><p>Contoh jembatan akhir: saat memasuki Buku 08, ruang produk X × Y dengan X = ℝ_urutan dan Y = ℝ_urutan menghasilkan bidang ℝ², sementara ruang kuotient [0, 1] / {0, 1} membentuk lingkaran S¹. Latihan: Prediksikan apakah ruang produk dari dua ruang diskrit berhingga selalu menghasilkan ruang diskrit.</p>
+<h4>Batas Cakupan</h4><p>Penutup resmi Buku 07.</p>
+<h4>Keterkaitan</h4><p>Menghubungkan Buku 07 langsung ke Buku 08 (Subruang, Produk, dan Kuotient).</p>
+<h4>Kesalahan umum</h4><p>Langsung mempelajari topologi kuotient tanpa menguasai perilaku basis serta titik ujung ruang urutan.</p>
 </details>
