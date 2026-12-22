@@ -435,7 +435,7 @@
   <h4>Poin bahasan</h4><p>Isolasi f(ax + b) terlebih dahulu; penanganan pembagian oleh A negatif; transformasi asimtot u = π/2 + kπ ke x = (π/2 - b + kπ)/a.</p>
   <h4>Definisi &amp; notasi</h4><p>Bentuk linear affine trigonometri adalah A f(ax + b) + D dibandingkan dengan C untuk A ≠ 0 dan a ≠ 0.</p>
   <h4>Rumus &amp; prosedur</h4><p>Jika A &lt; 0, maka A f(u) + D ≥ C setara dengan f(u) ≤ (C - D)/A.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: -2 cos(2x - π/3) + 1 ≥ 0 pada [0, π]. Isolasi: cos(2x - π/3) ≤ 1/2. Set u = 2x - π/3 ∈ [-π/3, 5π/3]. Solusi u: [π/3, 5π/3]. Balik ke x: [π/3, π]. Latihan: selesaikan tan(2x + π/4) &gt; 1 pada [0, π].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: -2 cos(2x - π/3) + 1 ≥ 0 pada [0, π]. Isolasi: cos(2x - π/3) ≤ 1/2. Set u = 2x - π/3 ∈ [-π/3, 5π/3]. Solusi u: {-π/3} ∪ [π/3, 5π/3] (titik ujung u = -π/3 ikut karena cos(-π/3) = 1/2 ≤ 1/2). Balik ke x: {0} ∪ [π/3, π]. Latihan: selesaikan tan(2x + π/4) &gt; 1 pada [0, π].</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas parameter tak tentu pada koefisien A atau a.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 6 dan menjadi modal utama bagi latihan terpadu Bab 12–13. Sumber: Lial dkk. (2021) §6.3; Stewart dkk. (2016) §7.5.</p>
   <h4>Kesalahan umum</h4><p>Membagi dengan -2 tanpa membalik tanda pertidaksamaan.</p>
