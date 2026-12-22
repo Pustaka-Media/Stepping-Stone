@@ -1446,7 +1446,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyelesaikan audit kualitas seluruh Buku 27 dan mengarahkan langkah lanjut ke Buku 28.</p>
   <h4>Poin bahasan</h4><p>Menyelesaikan audit kualitas seluruh Buku 27 dan mengarahkan langkah lanjut ke Buku 28; Jalankan tiga cek terakhir: (1) kuadrat 4 &amp; 9 terpisah, (2) semua palindrom valid, (3) ketujuh norma (±1) cocok; waspadai: Berhenti pada D = 10 dan mengira seluruh bilangan lain memiliki periode ≤ 4.</p>
-  <h4>Definisi &amp; notasi</h4><p>Dengan tabel D = 2..10 terverifikasi penuh, teori pecahan lanjut periodik siap dipakai untuk menyelesaikan persamaan Pell umum di Buku 28 (Rosen, 2011, Bab 11).</p>
+  <h4>Definisi &amp; notasi</h4><p>Dengan tabel D = 2..10 telah terverifikasi penuh, teori pecahan lanjut periodik siap dipakai untuk menyelesaikan persamaan Pell umum di Buku 28 (Rosen, 2011, Bab 11).</p>
   <h4>Rumus &amp; prosedur</h4><p>Jalankan tiga cek terakhir: (1) kuadrat 4 &amp; 9 terpisah, (2) semua palindrom valid, (3) ketujuh norma (±1) cocok.</p>
   <h4>Contoh &amp; latihan</h4><p>Ketiga cek lulus tanpa selisih. Buku 27 tuntas dan estafet berlanjut ke Buku 28 (Persamaan Pell dan Penyelesaian melalui Pecahan Lanjut). Latihan: Rangkum perbedaan peran konvergen p_(p−1)/q_(p−1) ketika p ganjil vs p genap.</p>
   <h4>Batas Cakupan</h4><p>Penutup Buku 27; solusi rekursi tak berhingga Pell dibahas di Buku 28.</p>
