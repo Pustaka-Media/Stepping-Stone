@@ -11,7 +11,7 @@
 
   <details>
   <summary><h3>A. Definisi tripel Pythagoras atas bilangan bulat positif</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 1.A ialah definisi tripel pythagoras atas bilangan bulat positif dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 1.A membahas topik &ldquo;Definisi tripel Pythagoras atas bilangan bulat positif&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merumuskan himpunan solusi bulat positif (a, b, c) dari persamaan a² + b² = c² serta konvensi penulisan urutan sisi siku-siku dan hipotenusa.</p>
   <h4>Poin bahasan</h4><p>Definisi tripel Pythagoras, sifat simetri (a, b, c) ↔ (b, a, c), dan skala kelipatan (ka, kb, kc).</p>
@@ -25,7 +25,7 @@
 
   <details>
   <summary><h3>B. Tripel primitif dan syarat saling koprima berpasangan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 1.B ialah tripel primitif dan syarat saling koprima berpasangan dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 1.B membahas topik &ldquo;Tripel primitif dan syarat saling koprima berpasangan&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membuktikan bahwa gcd(a, b, c) = 1 pada tripel Pythagoras ekuivalen dengan gcd(a, b) = gcd(a, c) = gcd(b, c) = 1.</p>
   <h4>Poin bahasan</h4><p>Jika suatu prima p membagi dua anggota tripel, maka p membagi kuadrat anggota ketiga sehingga membagi anggota ketiga pula.</p>
@@ -39,7 +39,7 @@
 
   <details>
   <summary><h3>C. Analisis paritas modulo 4 pada tripel primitif</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 1.C ialah analisis paritas modulo 4 pada tripel primitif dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 1.C membahas topik &ldquo;Analisis paritas modulo 4 pada tripel primitif&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan bahwa dalam setiap tripel primitif, tepat satu kaki bernilai genap, satu kaki ganjil, dan hipotenusa selalu ganjil.</p>
   <h4>Poin bahasan</h4><p>Kuadrat bilangan bulat modulo 4 hanya bernilai 0 atau 1, sehingga dua bilangan ganjil memberi a² + b² ≡ 2 (mod 4) yang mustahil berupa kuadrat.</p>
@@ -53,7 +53,7 @@
 
   <details>
   <summary><h3>D. Sifat keterbagian oleh 3, 4, 5, dan hasil kali abc mod 60</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 1.D ialah sifat keterbagian oleh 3, 4, 5, dan hasil kali abc mod 60 dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 1.D membahas topik &ldquo;Sifat keterbagian oleh 3, 4, 5, dan hasil kali abc mod 60&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membuktikan bahwa dalam setiap tripel Pythagoras (a, b, c), minimal satu anggota habis dibagi 3, minimal satu habis dibagi 4, dan minimal satu habis dibagi 5.</p>
   <h4>Poin bahasan</h4><p>Klasifikasi kuadrat mod 3 ∈ {0, 1}, mod 8 ∈ {0, 1, 4}, dan mod 5 ∈ {0, 1, 4}.</p>
@@ -61,13 +61,13 @@
   <h4>Rumus &amp; prosedur</h4><p>Periksa keterbagian abc oleh 60 pada tripel primitif (5, 12, 13) dan (8, 15, 17).</p>
   <h4>Contoh &amp; latihan</h4><p>5·12·13=780 (mod 60=0); 8·15·17=2040 (mod 60=0). Rujukan: Silverman (2012). A Friendly Introduction to Number Theory (edisi ke-4). Pearson.</p>
   <h4>Batas Cakupan</h4><p>Tidak memperluas ke sifat keterbagian umum hasil kali polinomial tinggi.</p>
-  <h4>Keterkaitan</h4><p>Digunakan untuk menyaring kandidat tripel pada latihan Bab 13 dan Bab 14.</p>
+  <h4>Keterkaitan</h4><p>Digunakan untuk menyaring kandidat tripel pada latihan Bab 12.E.</p>
   <h4>Kesalahan umum</h4><p>Mengira 5 harus membagi salah satu kaki saja dan lupa kemungkinan 5 | c seperti pada (3, 4, 5).</p>
   </details>
 
   <details>
   <summary><h3>E. Sisa modulo 4 hipotenusa primitif</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 1.E ialah sisa modulo 4 hipotenusa primitif dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 1.E membahas topik &ldquo;Sisa modulo 4 hipotenusa primitif&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membuktikan bahwa hipotenusa c dari setiap tripel Pythagoras primitif selalu memenuhi c ≡ 1 (mod 4).</p>
   <h4>Poin bahasan</h4><p>Karena a ganjil dan b genap, a² ≡ 1 (mod 4) dan b² ≡ 0 (mod 4) sehingga c² ≡ 1 (mod 4); akibat lanjut pada faktor prima c.</p>
@@ -75,7 +75,7 @@
   <h4>Rumus &amp; prosedur</h4><p>Uji nilai c mod 4 untuk lima tripel primitif pertama: c ∈ {5, 13, 17, 25, 29}.</p>
   <h4>Contoh &amp; latihan</h4><p>5≡1, 13≡1, 17≡1, 25≡1, 29≡1 (mod 4); tidak ada tripel primitif berhipotenusa 9, 15, atau 21. Rujukan: Burton (2010). Elementary Number Theory (edisi ke-7). McGraw-Hill.</p>
   <h4>Batas Cakupan</h4><p>Pembuktian umum tentang bilangan yang dapat ditulis sebagai jumlah dua kuadrat diserahkan ke Buku 22.</p>
-  <h4>Keterkaitan</h4><p>Menjembatani klasifikasi tripel dengan bilangan bulat Gauss di Bab 17.</p>
+  <h4>Keterkaitan</h4><p>Menjembatani klasifikasi tripel dengan bilangan bulat Gauss di Bab 16.</p>
   <h4>Kesalahan umum</h4><p>Menyimpulkan semua bilangan c ≡ 1 (mod 4) pasti menjadi hipotenusa tripel primitif (contoh tandingan: c = 9).</p>
   </details>
 
@@ -88,7 +88,7 @@
 
   <details>
   <summary><h3>A. Faktorisasi aljabar (c - a)(c + a) = b² dan gcd kedua faktor</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 2.A ialah faktorisasi aljabar (c - a)(c + a) = b² dan gcd kedua faktor dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 2.A membahas topik &ldquo;Faktorisasi aljabar (c - a)(c + a) = b² dan gcd kedua faktor&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung gcd((c - a)/2, (c + a)/2) pada tripel primitif dengan a ganjil, b genap, dan c ganjil.</p>
   <h4>Poin bahasan</h4><p>Misal d | (c - a)/2 dan d | (c + a)/2, maka d | c dan d | a sehingga d = 1.</p>
@@ -102,7 +102,7 @@
 
   <details>
   <summary><h3>B. Teorema klasifikasi penuh tripel Pythagoras primitif</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 2.B ialah teorema klasifikasi penuh tripel pythagoras primitif dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 2.B membahas topik &ldquo;Teorema klasifikasi penuh tripel Pythagoras primitif&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membuktikan korespondensi satu-satu antara tripel primitif (a, b, c) dengan a ganjil, b genap dan pasangan (m, n) dengan m &gt; n &gt; 0, gcd(m, n) = 1, m ≢ n (mod 2).</p>
   <h4>Poin bahasan</h4><p>Arah perlu memakai lemma hasil kali dua bilangan koprima berupa kuadrat sempurna; arah cukup memverifikasi sifat aljabar dan primitivitas.</p>
@@ -116,7 +116,7 @@
 
   <details>
   <summary><h3>C. Parametrisasi seluruh tripel Pythagoras (primitif dan non-primitif)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 2.C ialah parametrisasi seluruh tripel pythagoras (primitif dan non-primitif) dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 2.C membahas topik &ldquo;Parametrisasi seluruh tripel Pythagoras (primitif dan non-primitif)&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menuliskan rumus lengkap (a, b, c) = (k(m² - n²), 2kmn, k(m² + n²)) untuk semua k ∈ ℤ+ serta membuktikan tidak ada solusi yang terlewat.</p>
   <h4>Poin bahasan</h4><p>Faktor skala k = gcd(a, b, c) memisahkan setiap tripel ke kelas ekuivalensi tripel primitif tunggalnya.</p>
@@ -130,7 +130,7 @@
 
   <details>
   <summary><h3>D. Ketunggalan pasangan parameter (m, n) untuk tripel primitif</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 2.D ialah ketunggalan pasangan parameter (m, n) untuk tripel primitif dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 2.D membahas topik &ldquo;Ketunggalan pasangan parameter (m, n) untuk tripel primitif&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membuktikan bahwa jika (m₁, n₁) dan (m₂, n₂) menghasilkan tripel primitif identik dengan kaki ganjil sama, maka m₁ = m₂ dan n₁ = n₂.</p>
   <h4>Poin bahasan</h4><p>Penjumlahan c + a = 2m² dan pengurangan c - a = 2n² menentukan m dan n secara tunggal.</p>
@@ -144,7 +144,7 @@
 
   <details>
   <summary><h3>E. Metode kuno Plato, Pythagoras, dan Brahmagupta sebagai kasus khusus</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 2.E ialah metode kuno plato, pythagoras, dan brahmagupta sebagai kasus khusus dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 2.E membahas topik &ldquo;Metode kuno Plato, Pythagoras, dan Brahmagupta sebagai kasus khusus&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan bagaimana keluarga tripel klasik 1-parameter merupakan spesialisasi dari rumus Euclid (m, n).</p>
   <h4>Poin bahasan</h4><p>Keluarga Pythagoras: m = n + 1; keluarga Plato: n = 1; identitas komposisi Brahmagupta untuk dua jumlah kuadrat.</p>
@@ -165,7 +165,7 @@
 
   <details>
   <summary><h3>A. Tiga matriks transformasi Berggren A, B, dan C</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 3.A ialah tiga matriks transformasi berggren a, b, dan c dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 3.A membahas topik &ldquo;Tiga matriks transformasi Berggren A, B, dan C&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memperkenalkan matriks 3×3 Berggren (1934) yang kemudian ditemukan ulang secara independen oleh Barning (1963) dan Hall (1970).</p>
   <h4>Poin bahasan</h4><p>A = [[1,-2,2],[2,-1,2],[2,-2,3]], B = [[1,2,2],[2,1,2],[2,2,3]], C = [[-1,2,2],[-2,1,2],[-2,2,3]].</p>
@@ -179,7 +179,7 @@
 
   <details>
   <summary><h3>B. Pelestarian sifat Pythagoras oleh matriks ortogonal Lorentz O(2,1;ℤ)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 3.B ialah pelestarian sifat pythagoras oleh matriks ortogonal lorentz o(2,1;ℤ) dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 3.B membahas topik &ldquo;Pelestarian sifat Pythagoras oleh matriks ortogonal Lorentz O(2,1;ℤ)&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membuktikan bahwa ketiga matriks A, B, C mempertahankan bentuk kuadrat Q(a, b, c) = a² + b² - c².</p>
   <h4>Poin bahasan</h4><p>Syarat M^T J M = J dengan J = diag(1, 1, -1) menjamin (d, e, f) memenuhi d² + e² = f².</p>
@@ -193,7 +193,7 @@
 
   <details>
   <summary><h3>C. Pelestarian primitivitas dan ketunggalan jalur menuju akar</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 3.C ialah pelestarian primitivitas dan ketunggalan jalur menuju akar dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 3.C membahas topik &ldquo;Pelestarian primitivitas dan ketunggalan jalur menuju akar&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membuktikan bahwa invers A⁻¹, B⁻¹, C⁻¹ memetakan setiap tripel primitif non-akar ke tepat satu induk berhipotenusa lebih kecil.</p>
   <h4>Poin bahasan</h4><p>Pengurangan hipotenusa: untuk c &gt; 5, tepat satu dari A⁻¹v, B⁻¹v, C⁻¹v memiliki ketiga koordinat positif.</p>
@@ -207,7 +207,7 @@
 
   <details>
   <summary><h3>D. Tafsiran cabang pada ruang parameter Euclid (m, n)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 3.D ialah tafsiran cabang pada ruang parameter euclid (m, n) dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 3.D membahas topik &ldquo;Tafsiran cabang pada ruang parameter Euclid (m, n)&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghubungkan matriks 3×3 Berggren dengan tiga matriks 2×2 pada vektor parameter (m, n)^T.</p>
   <h4>Poin bahasan</h4><p>M₁ = [[2,-1],[1,0]], M₂ = [[2,1],[1,0]], M₃ = [[1,2],[0,1]] pada pasangan koprima m &gt; n &gt; 0.</p>
@@ -221,7 +221,7 @@
 
   <details>
   <summary><h3>E. Keluarga deret Pell dari iterasi cabang tengah B</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 3.E ialah keluarga deret pell dari iterasi cabang tengah b dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 3.E membahas topik &ldquo;Keluarga deret Pell dari iterasi cabang tengah B&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menganalisis tripel hampir sama kaki (|a - b| = 1) yang dihasilkan oleh penerapan berulang matriks tengah B.</p>
   <h4>Poin bahasan</h4><p>Setiap kali B diterapkan pada (a, b, c) dengan |a - b| = 1, selisih |a' - b'| = |a - b| = 1 tetap terjaga.</p>
@@ -235,7 +235,7 @@
 
   <details>
   <summary><h3>F. Pembangkitan terurut berdasarkan batas hipotenusa H</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 3.F ialah pembangkitan terurut berdasarkan batas hipotenusa h dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 3.F membahas topik &ldquo;Pembangkitan terurut berdasarkan batas hipotenusa H&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merancang algoritma DFS/BFS pada pohon Berggren untuk mencacah seluruh tripel primitif dengan c ≤ H tanpa duplikasi.</p>
   <h4>Poin bahasan</h4><p>Karena setiap anak memenuhi c' &gt; c (sifat monotonik ketat), pemangkasan cabang saat c' &gt; H bersifat eksak.</p>
@@ -256,7 +256,7 @@
 
   <details>
   <summary><h3>A. Alur sistematis membangkitkan tripel primitif terindeks m</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 4.A ialah alur sistematis membangkitkan tripel primitif terindeks m dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 4.A membahas topik &ldquo;Alur sistematis membangkitkan tripel primitif terindeks m&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun tabel kerja berdasarkan nilai m = 2, 3, 4, ... dengan menyaring n ∈ [1, m-1] yang koprima dan berlawanan paritas.</p>
   <h4>Poin bahasan</h4><p>Jika m genap maka n boleh ganjil (asal gcd(m, n) = 1); jika m ganjil maka n wajib genap.</p>
@@ -264,13 +264,13 @@
   <h4>Rumus &amp; prosedur</h4><p>Bangkitkan seluruh tripel primitif untuk m = 5 dan m = 6.</p>
   <h4>Contoh &amp; latihan</h4><p>m=5 (n=2,4): (21, 20, 29), (9, 40, 41); m=6 (n=1,5): (35, 12, 37), (11, 60, 61). Rujukan: Rosen (2011). Elementary Number Theory and Its Applications (edisi ke-6). Addison-Wesley.</p>
   <h4>Batas Cakupan</h4><p>Perhitungan fungsi totient Euler φ(m) dianggap telah dikuasai dari Rumpun 02.</p>
-  <h4>Keterkaitan</h4><p>Mempercepat pembuatan tabel acuan yang dipakai pada Bab 11.</p>
+  <h4>Keterkaitan</h4><p>Mempercepat pembuatan tabel acuan yang dipakai pada Bab 10.</p>
   <h4>Kesalahan umum</h4><p>Memasukkan pasangan (m, n) = (6, 3) yang gagal syarat koprima.</p>
   </details>
 
   <details>
   <summary><h3>B. Verifikasi tiga lapis: identitas, paritas, dan FPB</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 4.B ialah verifikasi tiga lapis: identitas, paritas, dan fpb dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 4.B membahas topik &ldquo;Verifikasi tiga lapis: identitas, paritas, dan FPB&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menetapkan daftar periksa validasi cepat sebelum menerima suatu pasangan (a, b, c) sebagai tripel Pythagoras primitif.</p>
   <h4>Poin bahasan</h4><p>Lapis 1: a² + b² = c²; Lapis 2: a ganjil, b genap, c ≡ 1 (mod 4); Lapis 3: gcd(a, b) = 1.</p>
@@ -278,13 +278,13 @@
   <h4>Rumus &amp; prosedur</h4><p>Uji kandidat (12, 35, 37), (10, 24, 26), dan (11, 60, 61) dengan verifikasi tiga lapis.</p>
   <h4>Contoh &amp; latihan</h4><p>12²+35²=1369=37² (primitif); (10,24,26) gagal lapis 2&amp;3 (gcd=2); 11²+60²=3721=61² (primitif). Rujukan: Burton (2010). Elementary Number Theory (edisi ke-7). McGraw-Hill.</p>
   <h4>Batas Cakupan</h4><p>Validasi memakai uji sisa modulo 60 berfungsi sebagai filter tambahan, bukan syarat cukup.</p>
-  <h4>Keterkaitan</h4><p>Menekan kesalahan aritmetika manusia dalam latihan Bab 13.</p>
+  <h4>Keterkaitan</h4><p>Menekan kesalahan aritmetika manusia dalam latihan Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Hanya mengecek a² + b² = c² tanpa memeriksa gcd(a, b) = 1 sehingga tripel non-primitif lolos.</p>
   </details>
 
   <details>
   <summary><h3>C. Mengontrol rentang ukuran kaki dan hipotenusa melalui m dan n</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 4.C ialah mengontrol rentang ukuran kaki dan hipotenusa melalui m dan n dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 4.C membahas topik &ldquo;Mengontrol rentang ukuran kaki dan hipotenusa melalui m dan n&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menganalisis hubungan monotonik antara parameter (m, n) dan ketiga sisi segitiga (a, b, c) untuk merancang tripel dengan spesifikasi tertentu.</p>
   <h4>Poin bahasan</h4><p>Untuk m tetap, kenaikan n memperbesar b = 2mn dan c = m² + n² sekaligus memperkecil a = m² - n².</p>
@@ -292,13 +292,13 @@
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan segitiga (m, n) = (6, 1) dan (6, 5) untuk melihat perubahan proporsi kaki.</p>
   <h4>Contoh &amp; latihan</h4><p>(6,1)→(35, 12, 37) (sangat runcing); (6,5)→(11, 60, 61) (hampir sama kaki). Rujukan: Silverman (2012). A Friendly Introduction to Number Theory (edisi ke-4). Pearson.</p>
   <h4>Batas Cakupan</h4><p>Kajian sudut irasional dan teorema Niven di luar lingkup buku ini.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan desain parameter dengan soal cerita Bab 15 dan tafsiran geometris Bab 10.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan desain parameter dengan soal cerita Bab 14 dan tafsiran geometris Bab 7.</p>
   <h4>Kesalahan umum</h4><p>Mengira memperbesar n selalu memperbesar kedua kaki a dan b secara bersamaan.</p>
   </details>
 
   <details>
   <summary><h3>D. Menentukan parameter (m, n) dari tripel non-primitif yang diberikan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 4.D ialah menentukan parameter (m, n) dari tripel non-primitif yang diberikan dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 4.D membahas topik &ldquo;Menentukan parameter (m, n) dari tripel non-primitif yang diberikan&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun prosedur mundur untuk menemukan tiga serangkai unik (k, m, n) dari sembarang tripel Pythagoras (a, b, c).</p>
   <h4>Poin bahasan</h4><p>Langkah: hitung k = gcd(a, b, c), bagi ketiga sisi dengan k, urutkan agar a' ganjil dan b' genap, lalu hitung m = √((c'+a')/2) dan n = √((c'-a')/2).</p>
@@ -312,7 +312,7 @@
 
   <details>
   <summary><h3>E. Skrip validasi Python untuk membangkitkan tripel primitif</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 4.E ialah skrip validasi python untuk membangkitkan tripel primitif dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 4.E membahas topik &ldquo;Skrip validasi Python untuk membangkitkan tripel primitif&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merumuskan fungsi pembangkit teruji dengan assert otomatis guna mencegah pasangan parameter tidak valid.</p>
   <h4>Poin bahasan</h4><p>Penggunaan math.gcd(m, n) == 1 dan (m - n) % 2 == 1 dalam kalang bersarang.</p>
@@ -333,13 +333,13 @@
 
   <details>
   <summary><h3>A. Mencari seluruh tripel primitif dengan kaki ganjil a tertentu</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 5.A ialah mencari seluruh tripel primitif dengan kaki ganjil a tertentu dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 5.A membahas topik &ldquo;Mencari seluruh tripel primitif dengan kaki ganjil a tertentu&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memanfaatkan faktorisasi a = m² - n² = (m - n)(m + n) untuk menentukan semua pasangan (m, n) yang memenuhi syarat.</p>
   <h4>Poin bahasan</h4><p>Untuk setiap pasangan faktor d₁ &lt; d₂ dengan d₁d₂ = a dan gcd(d₁, d₂) = 1, diperoleh m = (d₂+d₁)/2 dan n = (d₂-d₁)/2.</p>
   <h4>Definisi &amp; notasi</h4><p>Banyaknya tripel primitif berkaki ganjil a tepat sama dengan 2^{ω(a)-1}, dengan ω(a) banyaknya faktor prima berbeda dari a.</p>
   <h4>Rumus &amp; prosedur</h4><p>Tentukan seluruh tripel primitif dengan kaki ganjil a = 15 dan a = 105.</p>
-  <h4>Contoh &amp; latihan</h4><p>a=15=3·5 (ω=2→2 tripel): (15,8,17) dan (15,112,113). a=105=3·5·7 (ω=3→4 tripel). Rujukan: Burton (2010). Elementary Number Theory (edisi ke-7). McGraw-Hill.</p>
+  <h4>Contoh &amp; latihan</h4><p>a=15=3·5 (ω=2→2 tripel): (15,8,17) dan (15,112,113). a=105=3·5·7 (ω=3→4 tripel): (105,88,137), (105,208,233), (105,608,617), dan (105,5512,5513). Rujukan: Burton (2010). Elementary Number Theory (edisi ke-7). McGraw-Hill.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas solusi pecahan atau bilangan real.</p>
   <h4>Keterkaitan</h4><p>Mengaplikasikan teorema faktorisasi unik pada masalah invers tripel.</p>
   <h4>Kesalahan umum</h4><p>Memasukkan faktorisasi non-koprima seperti 15 = 3·5 vs 45 = 3·15 sehingga menghasilkan tripel non-primitif.</p>
@@ -347,7 +347,7 @@
 
   <details>
   <summary><h3>B. Mencari seluruh tripel primitif dengan kaki genap b tertentu</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 5.B ialah mencari seluruh tripel primitif dengan kaki genap b tertentu dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 5.B membahas topik &ldquo;Mencari seluruh tripel primitif dengan kaki genap b tertentu&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memanfaatkan persamaan b/2 = mn untuk menemukan semua tripel primitif berkaki genap b (syarat perlu: 4 | b).</p>
   <h4>Poin bahasan</h4><p>Faktorisasi b/2 = m·n dengan m &gt; n &gt; 0, gcd(m, n) = 1, dan m ≢ n (mod 2).</p>
@@ -361,21 +361,21 @@
 
   <details>
   <summary><h3>C. Mencari seluruh tripel primitif dengan hipotenusa c tertentu</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 5.C ialah mencari seluruh tripel primitif dengan hipotenusa c tertentu dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 5.C membahas topik &ldquo;Mencari seluruh tripel primitif dengan hipotenusa c tertentu&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan mengapa c harus hanya memiliki pembagi prima p ≡ 1 (mod 4) serta rumus jumlah tripel primitifnya.</p>
   <h4>Poin bahasan</h4><p>Jika c = p₁^{e₁} ··· p_r^{e_r} dengan seluruh p_i ≡ 1 (mod 4), banyak tripel primitif berhipotenusa c tepat 2^{r-1}.</p>
-  <h4>Definisi &amp; notasi</h4><p>Penguraian c = m² + n² menggunakan faktorisasi bilangan bulat Gauss yang dirinci di Bab 17.</p>
+  <h4>Definisi &amp; notasi</h4><p>Penguraian c = m² + n² menggunakan faktorisasi bilangan bulat Gauss yang dirinci di Bab 16.</p>
   <h4>Rumus &amp; prosedur</h4><p>Temukan kedua tripel primitif berhipotenusa c = 65 = 5·13.</p>
   <h4>Contoh &amp; latihan</h4><p>r=2→2¹=2 tripel: (m,n)=(8,1)→(63,16,65) dan (m,n)=(7,4)→(33,56,65). Rujukan: Niven, Zuckerman, &amp; Montgomery (1991). An Introduction to the Theory of Numbers (edisi ke-5). Wiley.</p>
   <h4>Batas Cakupan</h4><p>Bukti penuh teorema jumlah dua kuadrat Fermat berada di Buku 22.</p>
-  <h4>Keterkaitan</h4><p>Berhubungan langsung dengan keunikan parameter di Bab 2.D dan bilangan Gauss di Bab 17.</p>
+  <h4>Keterkaitan</h4><p>Berhubungan langsung dengan keunikan parameter di Bab 2.D dan bilangan Gauss di Bab 16.</p>
   <h4>Kesalahan umum</h4><p>Mengira hipotenusa c = 25 = 5² memiliki dua tripel primitif (faktanya r = 1 → hanya 1 tripel primitif: (7, 24, 25)).</p>
   </details>
 
   <details>
   <summary><h3>D. Menghitung total tripel umum dengan satu sisi s diketahui</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 5.D ialah menghitung total tripel umum dengan satu sisi s diketahui dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 5.D membahas topik &ldquo;Menghitung total tripel umum dengan satu sisi s diketahui&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menggabungkan kontribusi tripel primitif dari setiap pembagi d | s dengan faktor skala k = s/d.</p>
   <h4>Poin bahasan</h4><p>Jika s sebagai kaki, total tripel umum (termasuk non-primitif) diperoleh dari penjumlahan seluruh pembagi d ≥ 3 dari s.</p>
@@ -389,7 +389,7 @@
 
   <details>
   <summary><h3>E. Selisih dan jumlah sisi tetap: kasus |a - b| = 1 dan c - b = 1</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 5.E ialah selisih dan jumlah sisi tetap: kasus |a - b| = 1 dan c - b = 1 dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 5.E membahas topik &ldquo;Selisih dan jumlah sisi tetap: kasus |a - b| = 1 dan c - b = 1&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyelesaikan subkeluarga tripel dengan batasan linear antar dua sisi segitiga siku-siku.</p>
   <h4>Poin bahasan</h4><p>Untuk c - b = 1, (m - n)² = 1 ⇒ m = n + 1; untuk c - a = 2, n = 1.</p>
@@ -410,7 +410,7 @@
 
   <details>
   <summary><h3>A. Definisi fungsi pencacahan N_p(H) dan perhitungan eksak awal</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 6.A ialah definisi fungsi pencacahan n_p(h) dan perhitungan eksak awal dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 6.A membahas topik &ldquo;Definisi fungsi pencacahan N_p(H) dan perhitungan eksak awal&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merumuskan N_p(H) = #{(a, b, c) primitif : a &lt; b &lt; c ≤ H} dan menghitung nilainya untuk beberapa ambang H.</p>
   <h4>Poin bahasan</h4><p>Dihitung lewat pasangan (m, n) koprima berlawanan paritas dengan m² + n² ≤ H.</p>
@@ -418,13 +418,13 @@
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan nilai eksak N_p(H) dengan taksiran H/(2π) untuk H = 50, 100, dan 200.</p>
   <h4>Contoh &amp; latihan</h4><p>H=50: 7 (50/2π≈7,96); H=100: 16 (≈15,92); H=200: 32 (≈31,83). Rujukan: Lehmer (1900). Asymptotic evaluation of certain totient sums. American Journal of Mathematics, 22(4), 293–335.</p>
   <h4>Batas Cakupan</h4><p>Tidak menguraikan fluktuasi galat urutan O(√H log H) secara penuh.</p>
-  <h4>Keterkaitan</h4><p>Menyediakan acuan numerik langsung untuk taksiran cepat Bab 16.</p>
+  <h4>Keterkaitan</h4><p>Menyediakan acuan numerik langsung untuk taksiran cepat Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Mengira N_p(H) tumbuh sebanding dengan H² karena terdapat dua parameter bebas (m, n).</p>
   </details>
 
   <details>
   <summary><h3>B. Heuristik luas seperempat lingkaran dan densitas koprima</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 6.B ialah heuristik luas seperempat lingkaran dan densitas koprima dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 6.B membahas topik &ldquo;Heuristik luas seperempat lingkaran dan densitas koprima&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan secara intuitif asal konstanta 1/(2π) pada asimtotik N_p(H) ~ H/(2π).</p>
   <h4>Poin bahasan</h4><p>Luas daerah {(m, n) : m &gt; n &gt; 0, m² + n² ≤ H} adalah (πH)/8; peluang dua bilangan acak koprima adalah 6/π².</p>
@@ -438,7 +438,7 @@
 
   <details>
   <summary><h3>C. Teorema Lehmer (1900) dan kerangka bukti fungsi Möbius</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 6.C ialah teorema lehmer (1900) dan kerangka bukti fungsi möbius dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 6.C membahas topik &ldquo;Teorema Lehmer (1900) dan kerangka bukti fungsi Möbius&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyatakan teorema D. N. Lehmer (1900): lim_{H→∞} N_p(H)/H = 1/(2π), serta peran inversi Möbius.</p>
   <h4>Poin bahasan</h4><p>Inversi Möbius menyaring pasangan (m, n) dengan gcd(m, n) = 1 dari himpunan seluruh pasangan paritas berbeda.</p>
@@ -452,7 +452,7 @@
 
   <details>
   <summary><h3>D. Asimtotik pencacahan berdasarkan perimeter P ≤ X</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 6.D ialah asimtotik pencacahan berdasarkan perimeter p ≤ x dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 6.D membahas topik &ldquo;Asimtotik pencacahan berdasarkan perimeter P ≤ X&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan pencacahan tripel primitif berdasarkan perimeter a + b + c = 2m(m + n) ≤ X terhadap berdasarkan hipotenusa.</p>
   <h4>Poin bahasan</h4><p>Batas perimeter menghasilkan daerah hiperbolik m(m + n) ≤ X/2 dalam bidang (m, n).</p>
@@ -466,7 +466,7 @@
 
   <details>
   <summary><h3>E. Pertumbuhan tripel non-primitif dan perbandingan dengan N_p(H)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 6.E ialah pertumbuhan tripel non-primitif dan perbandingan dengan n_p(h) dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 6.E membahas topik &ldquo;Pertumbuhan tripel non-primitif dan perbandingan dengan N_p(H)&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menurunkan laju pertumbuhan total tripel Pythagoras N(H) = ∑_{k=1}^{H} N_p(H/k) terhadap N_p(H).</p>
   <h4>Poin bahasan</h4><p>Substitusi N_p(H/k) ≈ H/(2πk) memunculkan jumlah harmonik ∑ 1/k ≈ ln H.</p>
@@ -487,7 +487,7 @@
 
   <details>
   <summary><h3>A. Bijeksi tripel primitif dengan titik rasional kuadran I</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 7.A ialah bijeksi tripel primitif dengan titik rasional kuadran i dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 7.A membahas topik &ldquo;Bijeksi tripel primitif dengan titik rasional kuadran I&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membagi a² + b² = c² dengan c² untuk memperoleh titik rasional (x, y) = (a/c, b/c) pada lingkaran x² + y² = 1.</p>
   <h4>Poin bahasan</h4><p>Setiap titik rasional (p/r, q/r) dalam bentuk paling sederhana di kuadran I berkorespondensi tunggal dengan tripel primitif (p, q, r).</p>
@@ -501,7 +501,7 @@
 
   <details>
   <summary><h3>B. Proyeksi stereografis dari titik (-1, 0) dengan gradien rasional t</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 7.B ialah proyeksi stereografis dari titik (-1, 0) dengan gradien rasional t dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 7.B membahas topik &ldquo;Proyeksi stereografis dari titik (-1, 0) dengan gradien rasional t&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menurunkan parametrisasi rasional lingkaran satuan menggunakan perpotongan garis y = t(x + 1) untuk t ∈ ℚ.</p>
   <h4>Poin bahasan</h4><p>Substitusi ke x² + y² = 1 menghasilkan persamaan kuadrat dengan salah satu akar diketahui x = -1.</p>
@@ -515,7 +515,7 @@
 
   <details>
   <summary><h3>C. Kepadatan titik rasional pada lingkaran satuan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 7.C ialah kepadatan titik rasional pada lingkaran satuan dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 7.C membahas topik &ldquo;Kepadatan titik rasional pada lingkaran satuan&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membuktikan bahwa titik rasional (dan karenanya rasio sisi tripel Pythagoras primitif) padat di sepanjang lingkaran x² + y² = 1.</p>
   <h4>Poin bahasan</h4><p>Karena ℚ padat di ℝ dan pemetaan t ↦ ((1-t²)/(1+t²), 2t/(1+t²)) kontinu dan surjektif ke S¹ \ {(-1,0)}.</p>
@@ -529,7 +529,7 @@
 
   <details>
   <summary><h3>D. Lingkaran dalam (inradius) r dan segitiga Heron</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 7.D ialah lingkaran dalam (inradius) r dan segitiga heron dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 7.D membahas topik &ldquo;Lingkaran dalam (inradius) r dan segitiga Heron&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membuktikan bahwa jari-jari lingkaran dalam segitiga Pythagoras bulat selalu berupa bilangan bulat r = n(m - n).</p>
   <h4>Poin bahasan</h4><p>Rumus r = (a + b - c)/2 = (m² - n² + 2mn - m² - n²)/2 = n(m - n) ∈ ℤ+.</p>
@@ -543,7 +543,7 @@
 
   <details>
   <summary><h3>E. Masalah bilangan kongruen (pengantar singkat)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 7.E ialah masalah bilangan kongruen (pengantar singkat) dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 7.E membahas topik &ldquo;Masalah bilangan kongruen (pengantar singkat)&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan definisi bilangan bulat positif n yang menjadi luas suatu segitiga siku-siku bersisi rasional.</p>
   <h4>Poin bahasan</h4><p>Contoh klasik n = 5 (sisi 3/2, 20/3, 41/6) dan n = 6 (sisi 3, 4, 5).</p>
@@ -564,7 +564,7 @@
 
   <details>
   <summary><h3>A. Reduksi persamaan ax² + by² + cz² = 0 ke bentuk bebas kuadrat</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 8.A ialah reduksi persamaan ax² + by² + cz² = 0 ke bentuk bebas kuadrat dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 8.A membahas topik &ldquo;Reduksi persamaan ax² + by² + cz² = 0 ke bentuk bebas kuadrat&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menguraikan transformasi penskalaan proyeksi yang menghilangkan faktor kuadrat dan FPB berpasangan dari koefisien (a, b, c).</p>
   <h4>Poin bahasan</h4><p>Jika d² | a ganti x ← x/d; jika d | a dan d | b ganti z ← dz lalu bagi persamaan dengan d.</p>
@@ -578,7 +578,7 @@
 
   <details>
   <summary><h3>B. Syarat perlu: tanda koefisien dan residu kuadratik lokal</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 8.B ialah syarat perlu: tanda koefisien dan residu kuadratik lokal dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 8.B membahas topik &ldquo;Syarat perlu: tanda koefisien dan residu kuadratik lokal&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membuktikan bahwa jika ax² + by² + cz² = 0 (bentuk normal) memiliki solusi tak trivial di ℤ³, maka tanda tidak seragam serta -bc, -ac, -ab berupa kuadrat modulo |a|, |b|, |c|.</p>
   <h4>Poin bahasan</h4><p>Jika x, y, z koprima dan p | a, maka by² ≡ -cz² (mod p) dengan p ∤ y, z sehingga (-bc/p) = +1.</p>
@@ -592,7 +592,7 @@
 
   <details>
   <summary><h3>C. Pernyataan Teorema Legendre untuk persamaan ternari</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 8.C ialah pernyataan teorema legendre untuk persamaan ternari dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 8.C membahas topik &ldquo;Pernyataan Teorema Legendre untuk persamaan ternari&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyatakan syarat perlu dan cukup Legendre (1785): pada bentuk normal bebas kuadrat, kondisi lokal di ℝ, |a|, |b|, dan |c| menjamin solusi global di ℤ³.</p>
   <h4>Poin bahasan</h4><p>Tidak ada hambatan tambahan di p = 2 apabila ketiga syarat modulo ganjil dan syarat tanda telah dipenuhi (akibat hukum resiprositas Hilbert).</p>
@@ -606,13 +606,13 @@
 
   <details>
   <summary><h3>D. Alur pembuktian turun Lagrange untuk z² = ax² + by²</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 8.D ialah alur pembuktian turun lagrange untuk z² = ax² + by² dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 8.D membahas topik &ldquo;Alur pembuktian turun Lagrange untuk z² = ax² + by²&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan ide konstruktif penurunan besar maksimum max(|a|, |b|) hingga tercapai |a| = 1 atau |b| = 1.</p>
   <h4>Poin bahasan</h4><p>Bila -ab adalah kuadrat mod c (misal k² ≡ a mod |b|), substitusi membentuk b' = (k² - a)/|b| yang berukuran lebih kecil.</p>
   <h4>Definisi &amp; notasi</h4><p>Identitas Brahmagupta-Lagrange mengonversi solusi z² = ax² + b'y² kembali menjadi solusi z² = ax² + by².</p>
   <h4>Rumus &amp; prosedur</h4><p>Lakukan satu langkah penurunan pada z² = 2x² + 7y² (cek: 7 = 2·3 + 1).</p>
-  <h4>Contoh &amp; latihan</h4><p>Cari k mod 7 dengan k² ≡ 2 (mod 7): k = 3. Maka k² - 2 = 7 = 7·1 → b' = 1, sehingga solusi z² = 2x² + y² mudah: (1, 1, 0). Rujukan: Aitken (2006). Legendre's Theorem via Lagrange's Descent. California State University San Marcos Lecture Notes.</p>
+  <h4>Contoh &amp; latihan</h4><p>Cari k mod 7 dengan k² ≡ 2 (mod 7): k = 3. Maka k² - 2 = 7 = 7·1 → b' = 1, sehingga solusi z² = 2x² + y² mudah: (x, y, z) = (0, 1, 1) (cek 1² = 2·0² + 1²) dan solusi positif penuh (x, y, z) = (2, 1, 3) (cek 3² = 2·2² + 1²). Rujukan: Aitken (2006). Legendre's Theorem via Lagrange's Descent. California State University San Marcos Lecture Notes.</p>
   <h4>Batas Cakupan</h4><p>Bukti terperinci seluruh kasus batas |a|, |b| ≥ 2 dirujuk ke catatan Aitken (2006) dan Liu–McOsker (2022).</p>
   <h4>Keterkaitan</h4><p>Berbeda dari metode turun-tak-hingga negatif Fermat di Buku 23, di sini penurunan menghasilkan solusi nyata.</p>
   <h4>Kesalahan umum</h4><p>Salah memilih residu k di luar rentang [-|b|/2, |b|/2] sehingga |b'| gagal mengecil.</p>
@@ -620,7 +620,7 @@
 
   <details>
   <summary><h3>E. Persamaan khusus x² + 2y² = z² dan x² + 3y² = z²</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 8.E ialah persamaan khusus x² + 2y² = z² dan x² + 3y² = z² dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 8.E membahas topik &ldquo;Persamaan khusus x² + 2y² = z² dan x² + 3y² = z²&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menurunkan solusi parametrik bulat untuk keluarga ternari dengan koefisien kecil melalui proyeksi stereografis.</p>
   <h4>Poin bahasan</h4><p>Dari solusi dasar (1, 0, 1), garis y = t(x - 1) atau x = 1 + tu pada x² + dy² = z² menghasilkan parameterisasi penuh.</p>
@@ -634,13 +634,13 @@
 
   <details>
   <summary><h3>F. Prinsip lokal–global Hasse–Minkowski (tinjauan konseptual)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 8.F ialah prinsip lokal–global hasse–minkowski (tinjauan konseptual) dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 8.F membahas topik &ldquo;Prinsip lokal–global Hasse–Minkowski (tinjauan konseptual)&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menempatkan Teorema Legendre sebagai kasus dimensi-3 dari prinsip lokal–global Hasse–Minkowski pada bentuk kuadrat.</p>
   <h4>Poin bahasan</h4><p>Sebuah bentuk kuadrat memiliki solusi rasional tak trivial bila dan hanya bila memiliki solusi di ℝ dan di setiap lapangan p-adik ℚ_p.</p>
   <h4>Definisi &amp; notasi</h4><p>Syarat lokal di bilangan prima ganjil p | abc dan p = ∞ direpresentasikan melalui simbol Hilbert (a, b)_p.</p>
   <h4>Rumus &amp; prosedur</h4><p>Cocokkan simbol Hilbert (-ab, -ac)_3 pada x² + 2y² - 3z² = 0.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada p=3, a=-3, b=1, c=2: (-ab, -ac)_3 = (3, 6)_3 → karena (-2/3)=(1/3)=1, solusi lokal ada di ℚ_3. Rujukan: Liu &amp; McOsker (2022). A new proof of Legendre's theorem on the Diophantine equation ax² + by² + cz² = 0. arXiv:1912.11750.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada p=3 dengan rumus (p^α u, p^β v)_p = (-1)^(αβ(p-1)/2) (u/p)^β (v/p)^α untuk (3, 6)_3 (α=β=1, u=1, v=2): (3, 6)_3 = (-1)(1/3)(2/3) = (-1)(1)(-1) = +1, sehingga solusi lokal ada di ℚ_3. Rujukan: Liu &amp; McOsker (2022). A new proof of Legendre's theorem on the Diophantine equation ax² + by² + cz² = 0. arXiv:1912.11750.</p>
   <h4>Batas Cakupan</h4><p>Topologi lapangan p-adik ℚ_p dibahas secara konseptual tanpa teori ukuran Haar.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan Buku 21 dengan teori bilangan aljabar lanjut di Rumpun 07.</p>
   <h4>Kesalahan umum</h4><p>Mengira prinsip Hasse berlaku universal bagi semua persamaan Diophantine kubik atau kuartik.</p>
@@ -655,7 +655,7 @@
 
   <details>
   <summary><h3>A. Substitusi linier untuk menyelesaikan x² + y² = 2z²</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 9.A ialah substitusi linier untuk menyelesaikan x² + y² = 2z² dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 9.A membahas topik &ldquo;Substitusi linier untuk menyelesaikan x² + y² = 2z²&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengubah x² + y² = 2z² menjadi u² + v² = z² melalui transformasi ortogonal sederhana.</p>
   <h4>Poin bahasan</h4><p>Karena x² + y² genap, x dan y memiliki paritas sama sehingga u = (x + y)/2 dan v = (x - y)/2 keduanya bulat.</p>
@@ -669,7 +669,7 @@
 
   <details>
   <summary><h3>B. Faktorisasi langsung (z - x)(z + x) = dy²</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 9.B ialah faktorisasi langsung (z - x)(z + x) = dy² dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 9.B membahas topik &ldquo;Faktorisasi langsung (z - x)(z + x) = dy²&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menggeneralisasi metode faktorisasi Bab 2.A untuk menyelesaikan x² + dy² = z² dengan d bebas kuadrat positif.</p>
   <h4>Poin bahasan</h4><p>Faktor g = gcd(z - x, z + x) terbatas oleh pembagi 2x atau 2z, sehingga pasangan koprima (z - x)/g dan (z + x)/g membagi d dengan rasio kuadrat.</p>
@@ -683,7 +683,7 @@
 
   <details>
   <summary><h3>C. Faktorisasi pada cincin ℤ[√-2] untuk persamaan x² + 2y² = z³</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 9.C ialah faktorisasi pada cincin ℤ[√-2] untuk persamaan x² + 2y² = z³ dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 9.C membahas topik &ldquo;Faktorisasi pada cincin ℤ[√-2] untuk persamaan x² + 2y² = z³&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memperkenalkan contoh singkat kekuatan faktorisasi unik di ℤ[√-2] pada persamaan kuadrat-kubik ringan.</p>
   <h4>Poin bahasan</h4><p>Persamaan (x + y√-2)(x - y√-2) = z³ memanfaatkan sifat bahwa unit ℤ[√-2] hanya ±1.</p>
@@ -691,13 +691,13 @@
   <h4>Rumus &amp; prosedur</h4><p>Ekspansi (a + b√-2)³ untuk (a, b) = (1, 1) guna memperoleh satu solusi x² + 2y² = z³.</p>
   <h4>Contoh &amp; latihan</h4><p>(1+√-2)³ = (1-6) + (3-2)√-2 = -5 + √-2 → x=5, y=1, z=3 (25 + 2 = 27 = 3³). Rujukan: Ireland &amp; Rosen (1990). A Classical Introduction to Modern Number Theory (edisi ke-2). Springer-Verlag.</p>
   <h4>Batas Cakupan</h4><p>Fokus utama tetap pada persamaan ternari kuadratik; contoh kubik ini hanya selingan perbandingan metode.</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan intuisi faktorisasi di cincin bulat imajiner untuk Bab 17 (bilangan bulat Gauss).</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan intuisi faktorisasi di cincin bulat imajiner untuk Bab 16 (bilangan bulat Gauss).</p>
   <h4>Kesalahan umum</h4><p>Menyamakan himpunan unit ℤ[√-2] ({±1}) dengan unit ℤ[i] ({±1, ±i}).</p>
   </details>
 
   <details>
   <summary><h3>D. Metode substitusi rasional dari satu solusi awal</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 9.D ialah metode substitusi rasional dari satu solusi awal dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 9.D membahas topik &ldquo;Metode substitusi rasional dari satu solusi awal&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menggunakan satu solusi diketahui (x₀, y₀, z₀) dari ax² + by² = cz² untuk membangkitkan tak hingga solusi bulat.</p>
   <h4>Poin bahasan</h4><p>Proyeksi dari titik rasional (x₀/z₀, y₀/z₀) pada elips/hiperbola ax² + by² = c memakai garis bergradien rasional t.</p>
@@ -711,7 +711,7 @@
 
   <details>
   <summary><h3>E. Menyaring kegagalan metode faktorisasi akibat faktor persekutuan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 9.E ialah menyaring kegagalan metode faktorisasi akibat faktor persekutuan dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 9.E membahas topik &ldquo;Menyaring kegagalan metode faktorisasi akibat faktor persekutuan&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi kapan asumsi gcd(A, B) = 1 dalam A·B = k·y² gagal sehingga perlu memisahkan faktor d = gcd(A, B).</p>
   <h4>Poin bahasan</h4><p>Untuk x² + y² = z², g = gcd(z - x, z + x) = 2 saat z, x ganjil; untuk x² + 5y² = z², faktor d bisa bernilai 1, 2, 5, atau 10.</p>
@@ -732,7 +732,7 @@
 
   <details>
   <summary><h3>A. Daftar lengkap 16 tripel primitif dengan hipotenusa c ≤ 100</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 10.A ialah daftar lengkap 16 tripel primitif dengan hipotenusa c ≤ 100 dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 10.A membahas topik &ldquo;Daftar lengkap 16 tripel primitif dengan hipotenusa c ≤ 100&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun tabel acuan terverifikasi seluruh tripel primitif berhipotenusa ≤ 100 lengkap dengan pasangan pembangkit (m, n).</p>
   <h4>Poin bahasan</h4><p>Urutan berdasarkan nilai hipotenusa c dari 5 sampai 97.</p>
@@ -740,13 +740,13 @@
   <h4>Rumus &amp; prosedur</h4><p>Verifikasi jumlah tripel primitif dengan c ≤ 100 serta empat anggota terbesarnya.</p>
   <h4>Contoh &amp; latihan</h4><p>Total c ≤ 100: 16 tripel; empat terakhir: (65,72,97), (39,80,89), (13,84,85), (36,77,85) — semua memenuhi a²+b²=c². Rujukan: Burton (2010). Elementary Number Theory (edisi ke-7). McGraw-Hill.</p>
   <h4>Batas Cakupan</h4><p>Tabel penuh c &gt; 100 dihasilkan secara otomatis memakai fungsi Python di Bab 4.E.</p>
-  <h4>Keterkaitan</h4><p>Menjadi rujukan cepat bagi latihan Bab 13–15 dan verifikasi taksiran Bab 16.</p>
+  <h4>Keterkaitan</h4><p>Menjadi rujukan cepat bagi latihan Bab 12–13, soal cerita Bab 14, dan verifikasi taksiran Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Menggabungkan tripel non-primitif seperti (6, 8, 10) atau (18, 24, 30) ke dalam hitungan 16 tripel primitif.</p>
   </details>
 
   <details>
   <summary><h3>B. Analisis pasangan tripel primitif dengan hipotenusa kembar</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 10.B ialah analisis pasangan tripel primitif dengan hipotenusa kembar dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 10.B membahas topik &ldquo;Analisis pasangan tripel primitif dengan hipotenusa kembar&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi nilai c ≤ 100 yang dimiliki oleh dua tripel primitif berbeda dan mengaitkannya dengan faktorisasi prima c.</p>
   <h4>Poin bahasan</h4><p>Nilai c terkecil dengan dua tripel primitif ialah c = 65 = 5·13; nilai kedua ialah c = 85 = 5·17.</p>
@@ -760,7 +760,7 @@
 
   <details>
   <summary><h3>C. Prasasti Babilonia Plimpton 322 dan representasi seksagesimal</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 10.C ialah prasasti babilonia plimpton 322 dan representasi seksagesimal dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 10.C membahas topik &ldquo;Prasasti Babilonia Plimpton 322 dan representasi seksagesimal&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memperkenalkan tablet tanah liat Plimpton 322 (~1800 SM) yang memuat 15 baris tripel Pythagoras besar dalam basis 60.</p>
   <h4>Poin bahasan</h4><p>Baris pertama tablet memuat tripel (119, 120, 169) yang dibangun dari pasangan seksagesimal teratur (m, n) = (12, 5).</p>
@@ -774,7 +774,7 @@
 
   <details>
   <summary><h3>D. Pengurutan tabel berdasarkan luas L = ab/2 dan perimeter P</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 10.D ialah pengurutan tabel berdasarkan luas l = ab/2 dan perimeter p dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 10.D membahas topik &ldquo;Pengurutan tabel berdasarkan luas L = ab/2 dan perimeter P&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyajikan alternatif pengindeksan tabel tripel berdasarkan luas segitiga bulat dan keliling segitiga.</p>
   <h4>Poin bahasan</h4><p>Pada tripel primitif, L = mn(m² - n²) selalu habis dibagi 6 dan P = 2m(m + n) selalu genap.</p>
@@ -782,13 +782,13 @@
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan luas dan keliling untuk (3, 4, 5), (5, 12, 13), (8, 15, 17), dan (7, 24, 25).</p>
   <h4>Contoh &amp; latihan</h4><p>(3,4,5): L=6, P=12; (5,12,13): L=30, P=30; (8,15,17): L=60, P=40; (7,24,25): L=84, P=56. Rujukan: Silverman (2012). A Friendly Introduction to Number Theory (edisi ke-4). Pearson.</p>
   <h4>Batas Cakupan</h4><p>Masalah mencari tripel primitif berluas sama dikaitkan dengan kurva eliptik di luar cakupan buku ini.</p>
-  <h4>Keterkaitan</h4><p>Menyokong soal optimasi luas dan keliling pada Bab 15.</p>
+  <h4>Keterkaitan</h4><p>Menyokong soal optimasi luas dan keliling pada Bab 14.</p>
   <h4>Kesalahan umum</h4><p>Mengira urutan berdasarkan hipotenusa selalu identik dengan urutan berdasarkan keliling P.</p>
   </details>
 
   <details>
   <summary><h3>E. Pola digit satuan (mod 10) dan mod 12 pada tripel primitif</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 10.E ialah pola digit satuan (mod 10) dan mod 12 pada tripel primitif dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 10.E membahas topik &ldquo;Pola digit satuan (mod 10) dan mod 12 pada tripel primitif&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merekap distribusi sisa modulo 10 dan 12 dari ketiga sisi pada tabel tripel primitif kecil.</p>
   <h4>Poin bahasan</h4><p>Hipotenusa c selalu ganjil dan ≡ 1 (mod 4), sehingga digit satuannya hanya dapat bernilai 1, 3, 5, 7, atau 9.</p>
@@ -809,7 +809,7 @@
 
   <details>
   <summary><h3>A. Menggunakan parameter (m, n) berparitas sama atau tidak koprima</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 11.A ialah menggunakan parameter (m, n) berparitas sama atau tidak koprima dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 11.A membahas topik &ldquo;Menggunakan parameter (m, n) berparitas sama atau tidak koprima&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan dampak langsung pelanggaran gcd(m, n) = 1 atau m ≢ n (mod 2) pada hasil rumus Euclid.</p>
   <h4>Poin bahasan</h4><p>Jika keduanya ganjil, seluruh a, b, c menjadi genap (gcd ≥ 2); jika gcd(m, n) = d &gt; 1, seluruh a, b, c terbagi d².</p>
@@ -823,7 +823,7 @@
 
   <details>
   <summary><h3>B. Salah menganggap syarat perlu c ≡ 1 (mod 4) sebagai syarat cukup</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 11.B ialah salah menganggap syarat perlu c ≡ 1 (mod 4) sebagai syarat cukup dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 11.B membahas topik &ldquo;Salah menganggap syarat perlu c ≡ 1 (mod 4) sebagai syarat cukup&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan contoh tandingan eksplisit bahwa bilangan c ≡ 1 (mod 4) dapat gagal menjadi hipotenusa tripel primitif.</p>
   <h4>Poin bahasan</h4><p>Setiap bilangan yang memuat faktor prima q ≡ 3 (mod 4) tidak dapat menjadi hipotenusa primitif meskipun c ≡ 1 (mod 4).</p>
@@ -837,7 +837,7 @@
 
   <details>
   <summary><h3>C. Melupakan faktor skala k saat mencari semua tripel dengan sisi s</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 11.C ialah melupakan faktor skala k saat mencari semua tripel dengan sisi s dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 11.C membahas topik &ldquo;Melupakan faktor skala k saat mencari semua tripel dengan sisi s&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengilustrasikan mengapa metode faktorisasi m, n saja sering melewatkan tripel non-primitif yang mengandung sisi s.</p>
   <h4>Poin bahasan</h4><p>Tripel (a, b, c) dapat diperoleh sebagai k·(a', b', c') dengan s = k·a', s = k·b', atau s = k·c'.</p>
@@ -851,7 +851,7 @@
 
   <details>
   <summary><h3>D. Menghilangkan tanda minus pada uji Legendre (-bc mod |a|)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 11.D ialah menghilangkan tanda minus pada uji legendre (-bc mod |a|) dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 11.D membahas topik &ldquo;Menghilangkan tanda minus pada uji Legendre (-bc mod |a|)&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menekankan betapa seringnya tanda minus pada -bc, -ac, dan -ab terlupa saat menguji persamaan ax² + by² + cz² = 0.</p>
   <h4>Poin bahasan</h4><p>Pada by² + cz² ≡ 0 (mod p), diperoleh (y/z)² ≡ -c/b ≡ -bc/b² (mod p), bukan +bc.</p>
@@ -865,7 +865,7 @@
 
   <details>
   <summary><h3>E. Mengasumsikan persamaan kuadrat ternari lokal pasti mudah diselesaikan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 11.E ialah mengasumsikan persamaan kuadrat ternari lokal pasti mudah diselesaikan dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 11.E membahas topik &ldquo;Mengasumsikan persamaan kuadrat ternari lokal pasti mudah diselesaikan&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan bahwa mengetahui solusi ada dari Teorema Legendre tidak otomatis menghasilkan solusi kecil.</p>
   <h4>Poin bahasan</h4><p>Untuk koefisien besar a, b, c, solusi minimal (x, y, z) bisa berukuran besar menurut batas Holzer.</p>
@@ -886,7 +886,7 @@
 
   <details>
   <summary><h3>A. Latihan tingkat dasar: bangkitkan tripel dari pasangan (m, n)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 12.A ialah latihan tingkat dasar: bangkitkan tripel dari pasangan (m, n) dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 12.A membahas topik &ldquo;Latihan tingkat dasar: bangkitkan tripel dari pasangan (m, n)&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Melatih kelancaran menghitung (m² - n², 2mn, m² + n²) dan menguji apakah hasilnya primitif.</p>
   <h4>Poin bahasan</h4><p>Soal mencakup campuran pasangan valid dan pasangan jebakan (paritas sama atau tidak koprima).</p>
@@ -900,7 +900,7 @@
 
   <details>
   <summary><h3>B. Latihan pemulihan parameter (k, m, n) dari tripel acak</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 12.B ialah latihan pemulihan parameter (k, m, n) dari tripel acak dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 12.B membahas topik &ldquo;Latihan pemulihan parameter (k, m, n) dari tripel acak&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Melatih keterampilan mencari representasi unik setiap tripel baik primitif maupun non-primitif.</p>
   <h4>Poin bahasan</h4><p>Gunakan langkah gcd terlebih dahulu, lalu urutkan agar kaki pertama ganjil.</p>
@@ -914,7 +914,7 @@
 
   <details>
   <summary><h3>C. Latihan penelusuran jalur pohon Berggren ke atas dan ke bawah</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 12.C ialah latihan penelusuran jalur pohon berggren ke atas dan ke bawah dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 12.C membahas topik &ldquo;Latihan penelusuran jalur pohon Berggren ke atas dan ke bawah&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Melatih perkalian matriks A, B, C serta perhitungan mundur menuju akar (3, 4, 5).</p>
   <h4>Poin bahasan</h4><p>Gunakan matriks 3×3 Berggren dari Bab 3.A.</p>
@@ -928,7 +928,7 @@
 
   <details>
   <summary><h3>D. Latihan pengelompokan tripel berdasarkan kaki dan hipotenusa</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 12.D ialah latihan pengelompokan tripel berdasarkan kaki dan hipotenusa dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 12.D membahas topik &ldquo;Latihan pengelompokan tripel berdasarkan kaki dan hipotenusa&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Melatih pencarian seluruh tripel primitif yang memenuhi batasan satu sisi.</p>
   <h4>Poin bahasan</h4><p>Kombinasikan faktorisasi a = d₁d₂, b/2 = mn, dan syarat prima c ≡ 1 (mod 4).</p>
@@ -942,7 +942,7 @@
 
   <details>
   <summary><h3>E. Latihan penarikan kesimpulan dari uji kongruensi modulo 60</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 12.E ialah latihan penarikan kesimpulan dari uji kongruensi modulo 60 dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 12.E membahas topik &ldquo;Latihan penarikan kesimpulan dari uji kongruensi modulo 60&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Melatih deteksi cepat tripel mustahil tanpa perlu menghitung kuadrat penuh bilangan besar.</p>
   <h4>Poin bahasan</h4><p>Periksa apakah 60 | abc, paritas (ganjil, genap, ganjil), dan c ≡ 1 (mod 4).</p>
@@ -963,7 +963,7 @@
 
   <details>
   <summary><h3>A. Mencari sisi hilang dengan faktorisasi selisih kuadrat</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 13.A ialah mencari sisi hilang dengan faktorisasi selisih kuadrat dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 13.A membahas topik &ldquo;Mencari sisi hilang dengan faktorisasi selisih kuadrat&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memakai identitas c² - a² = (c - a)(c + a) untuk mencari kaki kedua atau hipotenusa secara efisien.</p>
   <h4>Poin bahasan</h4><p>Menghindari perhitungan kuadrat besar bila dua sisi berdekatan.</p>
@@ -977,7 +977,7 @@
 
   <details>
   <summary><h3>B. Mencari seluruh segitiga siku-siku bulat dengan sisi terkecil 9</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 13.B ialah mencari seluruh segitiga siku-siku bulat dengan sisi terkecil 9 dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 13.B membahas topik &ldquo;Mencari seluruh segitiga siku-siku bulat dengan sisi terkecil 9&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Melatih pembangkitan seluruh tripel (primitif maupun non-primitif) dengan satu sisi terkecil diketahui.</p>
   <h4>Poin bahasan</h4><p>Uji semua kemungkinan 9 sebagai kaki ganjil primitif maupun sebagai kelipatan 3·3.</p>
@@ -991,7 +991,7 @@
 
   <details>
   <summary><h3>C. Latihan uji eksistensi Legendre pada persamaan ternari</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 13.C ialah latihan uji eksistensi legendre pada persamaan ternari dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 13.C membahas topik &ldquo;Latihan uji eksistensi Legendre pada persamaan ternari&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Melatih prosedur normalisasi bebas kuadrat lalu pengujian syarat tanda dan residu kuadratik lokal.</p>
   <h4>Poin bahasan</h4><p>Gunakan format ax² + by² + cz² = 0 dengan a, b, c saling koprima berpasangan.</p>
@@ -1005,7 +1005,7 @@
 
   <details>
   <summary><h3>D. Latihan menemukan satu solusi awal untuk persamaan ternari yang lolos uji</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 13.D ialah latihan menemukan satu solusi awal untuk persamaan ternari yang lolos uji dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 13.D membahas topik &ldquo;Latihan menemukan satu solusi awal untuk persamaan ternari yang lolos uji&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Melatih pencarian solusi kecil di dalam batas Holzer setelah Teorema Legendre mengonfirmasi eksistensi.</p>
   <h4>Poin bahasan</h4><p>Uji kandidat |z| ≤ √|ab| secara berurutan dimulai dari z = 1.</p>
@@ -1019,7 +1019,7 @@
 
   <details>
   <summary><h3>E. Latihan penurunan satu langkah Lagrange pada bentuk z² = ax² + by²</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 13.E ialah latihan penurunan satu langkah lagrange pada bentuk z² = ax² + by² dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 13.E membahas topik &ldquo;Latihan penurunan satu langkah Lagrange pada bentuk z² = ax² + by²&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Melatih konstruksi reduksi parameter b' = (k² - a)/b untuk memperkecil persamaan ternari.</p>
   <h4>Poin bahasan</h4><p>Pilih k residu mutlak terkecil dengan k² ≡ a (mod |b|).</p>
@@ -1040,7 +1040,7 @@
 
   <details>
   <summary><h3>A. Masalah ukuran tangga, dinding, dan jarak kaki tangga bulat</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 14.A ialah masalah ukuran tangga, dinding, dan jarak kaki tangga bulat dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 14.A membahas topik &ldquo;Masalah ukuran tangga, dinding, dan jarak kaki tangga bulat&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memodelkan posisi tangga sepanjang c, tinggi dinding a, dan jarak kaki b sebagai tripel Pythagoras.</p>
   <h4>Poin bahasan</h4><p>Pergeseran kaki tangga mengubah (a, b) namun menjaga panjang tangga c tetap konstan — terkait langsung dengan hipotenusa kembar.</p>
@@ -1054,7 +1054,7 @@
 
   <details>
   <summary><h3>B. Pembuatan sudut siku-siku di lapangan dengan tali bersimpul</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 14.B ialah pembuatan sudut siku-siku di lapangan dengan tali bersimpul dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 14.B membahas topik &ldquo;Pembuatan sudut siku-siku di lapangan dengan tali bersimpul&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan metode tradisional pembentangan tali 12 simpul (3–4–5) dan alternatif lain berskala besar untuk lahan luas.</p>
   <h4>Poin bahasan</h4><p>Untuk toleransi lahan lebih besar, digunakan kelipatan seperti (9, 12, 15) atau tripel primitif (8, 15, 17).</p>
@@ -1068,7 +1068,7 @@
 
   <details>
   <summary><h3>C. Rotasi rasional pada kisi piksel dan grafik komputer</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 14.C ialah rotasi rasional pada kisi piksel dan grafik komputer dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 14.C membahas topik &ldquo;Rotasi rasional pada kisi piksel dan grafik komputer&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menggunakan pasangan (a/c, b/c) dari tripel Pythagoras untuk membangun matriks rotasi ortogonal 2D tanpa trigonometri floating-point.</p>
   <h4>Poin bahasan</h4><p>Matriks R = (1/c) [[a, -b], [b, a]] memiliki det(R) = (a² + b²)/c² = 1 dan menjaga jarak Euclidean.</p>
@@ -1082,7 +1082,7 @@
 
   <details>
   <summary><h3>D. Desain kuda-kuda atap dan balok penopang simetris</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 14.D ialah desain kuda-kuda atap dan balok penopang simetris dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 14.D membahas topik &ldquo;Desain kuda-kuda atap dan balok penopang simetris&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memodelkan segitiga sama kaki yang terbentuk dari dua segitiga siku-siku Pythagoras yang disatukan pada tingginya.</p>
   <h4>Poin bahasan</h4><p>Tinggi atap a, setengah bentang b, dan panjang kasau miring c membentuk tripel (a, b, c) dengan bentang penuh 2b.</p>
@@ -1096,7 +1096,7 @@
 
   <details>
   <summary><h3>E. Jarak kisi bulat pada masalah pengawasan drone dan pemetaan radar</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 14.E ialah jarak kisi bulat pada masalah pengawasan drone dan pemetaan radar dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 14.E membahas topik &ldquo;Jarak kisi bulat pada masalah pengawasan drone dan pemetaan radar&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan posisi titik kisi (x, y) di sekitar stasiun pusat (0, 0) yang berjarak bulat tepat R.</p>
   <h4>Poin bahasan</h4><p>Titik-titik kisi yang memenuhi x² + y² = R² muncul dari delapan simetri setiap tripel Pythagoras berhipotenusa R.</p>
@@ -1110,7 +1110,7 @@
 
   <details>
   <summary><h3>F. Perhitungan diagonal ruang balok Euler (pengantar brick)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 14.F ialah perhitungan diagonal ruang balok euler (pengantar brick) dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 14.F membahas topik &ldquo;Perhitungan diagonal ruang balok Euler (pengantar brick)&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memperkenalkan konsep balok Euler (a, b, c) di mana ketiga diagonal bidang merupakan bilangan bulat serentak.</p>
   <h4>Poin bahasan</h4><p>Syarat: a² + b² = d₁², a² + c² = d₂², dan b² + c² = d₃² membentuk sistem tiga tripel Pythagoras terkait.</p>
@@ -1131,7 +1131,7 @@
 
   <details>
   <summary><h3>A. Perbandingan nilai eksak N_p(H) dengan aproksimasi H/(2π)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 15.A ialah perbandingan nilai eksak n_p(h) dengan aproksimasi h/(2π) dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 15.A membahas topik &ldquo;Perbandingan nilai eksak N_p(H) dengan aproksimasi H/(2π)&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung galat absolut dan galat relatif antara jumlah tripel primitif eksak dengan rumus Lehmer pada batas H = 100 hingga H = 1000.</p>
   <h4>Poin bahasan</h4><p>Galat relatif = |N_p(H) - H/(2π)| / N_p(H).</p>
@@ -1145,7 +1145,7 @@
 
   <details>
   <summary><h3>B. Menaksir jumlah tripel primitif pada selang [H₁, H₂]</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 15.B ialah menaksir jumlah tripel primitif pada selang [h₁, h₂] dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 15.B membahas topik &ldquo;Menaksir jumlah tripel primitif pada selang [H₁, H₂]&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung selisih N_p(H₂) - N_p(H₁) ≈ (H₂ - H₁) / (2π) untuk memperkirakan kerapatan tripel di rentang besar.</p>
   <h4>Poin bahasan</h4><p>Sifat kepadatan asimtotik konstan ~0,159 tripel primitif per satuan panjang hipotenusa.</p>
@@ -1159,7 +1159,7 @@
 
   <details>
   <summary><h3>C. Menaksir total tripel umum N(H) melalui jumlah harmonik</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 15.C ialah menaksir total tripel umum n(h) melalui jumlah harmonik dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 15.C membahas topik &ldquo;Menaksir total tripel umum N(H) melalui jumlah harmonik&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerapkan N(H) = ∑_{k=1}^{⌊H/5⌋} N_p(H/k) untuk memperkirakan banyak seluruh tripel Pythagoras dengan c ≤ H.</p>
   <h4>Poin bahasan</h4><p>Untuk H = 100, taksiran analitik memberi N(100) ≈ (100/(2π)) · ln(100) ≈ 73, sedangkan hitungan manual eksak mencakup faktor k ≤ 20.</p>
@@ -1173,7 +1173,7 @@
 
   <details>
   <summary><h3>D. Menaksir jumlah tripel primitif berdasarkan keliling P ≤ X</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 15.D ialah menaksir jumlah tripel primitif berdasarkan keliling p ≤ x dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 15.D membahas topik &ldquo;Menaksir jumlah tripel primitif berdasarkan keliling P ≤ X&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memakai konstanta Lehmer keliling (ln 2 / π²) ≈ 0,07023 untuk menaksir tripel primitif berkeliling ≤ X.</p>
   <h4>Poin bahasan</h4><p>Setiap nilai keliling genap X menghasilkan sekitar 0,0702 · X tripel primitif.</p>
@@ -1187,7 +1187,7 @@
 
   <details>
   <summary><h3>E. Kapan estimasi asimtotik gagal diandalkan pada batas kecil</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 15.E ialah kapan estimasi asimtotik gagal diandalkan pada batas kecil dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 15.E membahas topik &ldquo;Kapan estimasi asimtotik gagal diandalkan pada batas kecil&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menganalisis kasus H kecil (&lt; 50) di mana efek batas diskret dan kelangkaan parameter menyebabkan selisih besar terhadap H/(2π).</p>
   <h4>Poin bahasan</h4><p>Pada H = 10, eksak N_p(10) = 1 sedangkan 10/(2π) ≈ 1,59 (galat relatif hampir 60%).</p>
@@ -1208,7 +1208,7 @@
 
   <details>
   <summary><h3>A. Norma pada ℤ[i] dan interpretasi a² + b² = c² sebagai (a + bi)(a - bi) = c²</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 16.A ialah norma pada ℤ[i] dan interpretasi a² + b² = c² sebagai (a + bi)(a - bi) = c² dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 16.A membahas topik &ldquo;Norma pada ℤ[i] dan interpretasi a² + b² = c² sebagai (a + bi)(a - bi) = c²&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghubungkan persamaan Pythagoras dengan fungsi norma multiplikatif N(m + ni) = m² + n² pada bidang kompleks diskret.</p>
   <h4>Poin bahasan</h4><p>Unit di ℤ[i] adalah {1, -1, i, -i}; dua bilangan bulat Gauss saling asosiasi jika berbeda faktor unit.</p>
@@ -1222,7 +1222,7 @@
 
   <details>
   <summary><h3>B. Faktorisasi koprima (a + bi) dan (a - bi) di ℤ[i]</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 16.B ialah faktorisasi koprima (a + bi) dan (a - bi) di ℤ[i] dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 16.B membahas topik &ldquo;Faktorisasi koprima (a + bi) dan (a - bi) di ℤ[i]&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membuktikan bahwa jika gcd(a, b) = 1 dan a ≢ b (mod 2), maka a + bi dan a - bi saling koprima dalam ℤ[i].</p>
   <h4>Poin bahasan</h4><p>Bila suatu prima Gauss π membagi keduanya, maka π | 2a dan π | 2b ⇒ π | 2; padahal a² + b² ganjil sehingga (1 + i) ∤ (a + bi).</p>
@@ -1236,7 +1236,7 @@
 
   <details>
   <summary><h3>C. Klasifikasi prima Gauss dan alasan hipotenusa hanya memuat p ≡ 1 (mod 4)</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 16.C ialah klasifikasi prima gauss dan alasan hipotenusa hanya memuat p ≡ 1 (mod 4) dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 16.C membahas topik &ldquo;Klasifikasi prima Gauss dan alasan hipotenusa hanya memuat p ≡ 1 (mod 4)&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan pemisahan prima rasional menjadi tiga kelas di ℤ[i]: bercabang (p = 2), terurai (p ≡ 1 mod 4), dan inert (p ≡ 3 mod 4).</p>
   <h4>Poin bahasan</h4><p>Prima p ≡ 3 (mod 4) tetap prima di ℤ[i]; jika p | c dan p | (a + bi)(a - bi), maka p | a dan p | b sehingga gagal primitif.</p>
@@ -1250,7 +1250,7 @@
 
   <details>
   <summary><h3>D. Komposisi Brahmagupta–Fibonacci dalam bahasa perkalian bilangan Gauss</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 16.D ialah komposisi brahmagupta–fibonacci dalam bahasa perkalian bilangan gauss dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 16.D membahas topik &ldquo;Komposisi Brahmagupta–Fibonacci dalam bahasa perkalian bilangan Gauss&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menunjukkan bagaimana identitas (a² + b²)(c² + d²) = (ac - bd)² + (ad + bc)² = (ac + bd)² + (ad - bc)² hanyalah sifat multiplikatif norma.</p>
   <h4>Poin bahasan</h4><p>Memungkinkan penggabungan dua tripel Pythagoras menjadi tripel baru dengan hipotenusa hasil kali c₁c₂.</p>
@@ -1264,7 +1264,7 @@
 
   <details>
   <summary><h3>E. Jembatan dari ℤ[i] menuju Buku 22 dan Buku 23</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 16.E ialah jembatan dari ℤ[i] menuju buku 22 dan buku 23 dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 16.E membahas topik &ldquo;Jembatan dari ℤ[i] menuju Buku 22 dan Buku 23&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memetakan materi yang sengaja dihentikan di Buku 21 dan diteruskan pada buku tetangga dalam rumpun 05.</p>
   <h4>Poin bahasan</h4><p>Buku 22 fokus pada keterwakilan bilangan bulat n sebagai jumlah 2, 3, dan 4 kuadrat; Buku 23 fokus pada metode turun-tak-hingga Fermat untuk x⁴ + y⁴ = z².</p>
@@ -1285,7 +1285,7 @@
 
   <details>
   <summary><h3>A. Implementasi fungsi pembangkit tripel Euclid tanpa duplikasi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 17.A ialah implementasi fungsi pembangkit tripel euclid tanpa duplikasi dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 17.A membahas topik &ldquo;Implementasi fungsi pembangkit tripel Euclid tanpa duplikasi&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merancang struktur data set kanonik (min(a, b), max(a, b), c) untuk memastikan tidak ada tripel tercetak ganda.</p>
   <h4>Poin bahasan</h4><p>Iterasi m dari 2 hingga ⌊√H⌋ dan n dengan paritas berlawanan serta gcd(m, n) = 1.</p>
@@ -1299,7 +1299,7 @@
 
   <details>
   <summary><h3>B. Uji silang pembangkitan Euclid terhadap pohon Berggren</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 17.B ialah uji silang pembangkitan euclid terhadap pohon berggren dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 17.B membahas topik &ldquo;Uji silang pembangkitan Euclid terhadap pohon Berggren&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memastikan himpunan tripel primitif berhipotenusa ≤ H dari metode Euclid persis sama dengan hasil DFS pohon Berggren.</p>
   <h4>Poin bahasan</h4><p>Dua metode yang secara konseptual berbeda diuji kesetaraannya (differential testing).</p>
@@ -1313,7 +1313,7 @@
 
   <details>
   <summary><h3>C. Pembuat filter normalisasi otomatis untuk ax² + by² + cz² = 0</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 17.C ialah pembuat filter normalisasi otomatis untuk ax² + by² + cz² = 0 dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 17.C membahas topik &ldquo;Pembuat filter normalisasi otomatis untuk ax² + by² + cz² = 0&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun algoritma Python untuk mengeluarkan faktor kuadrat dan FPB berpasangan dari koefisien (a, b, c).</p>
   <h4>Poin bahasan</h4><p>Fungsi remove_square_factors(k) dan perulangan pembagian d = gcd(a, b) hingga seluruh pasangan koprima.</p>
@@ -1327,7 +1327,7 @@
 
   <details>
   <summary><h3>D. Otomasi uji residu lokal Legendre modulo pembagi prima</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 17.D ialah otomasi uji residu lokal legendre modulo pembagi prima dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 17.D membahas topik &ldquo;Otomasi uji residu lokal Legendre modulo pembagi prima&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengonstruksi fungsi uji legendre_local_ok(a, b, c) yang memeriksa syarat tanda serta syarat simbol Legendre pada seluruh prima pembagi |a|, |b|, |c|.</p>
   <h4>Poin bahasan</h4><p>Gunakan pow(val, (p-1)//2, p) untuk setiap prima ganjil p | abc.</p>
@@ -1341,7 +1341,7 @@
 
   <details>
   <summary><h3>E. Pengujian regresi sifat kongruensi dan inradius</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 17.E ialah pengujian regresi sifat kongruensi dan inradius dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 17.E membahas topik &ldquo;Pengujian regresi sifat kongruensi dan inradius&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merancang satu suite assertion ringkas yang memeriksa seluruh sifat wajib pada 100 tripel primitif pertama.</p>
   <h4>Poin bahasan</h4><p>Assertion meliputi: a²+b²=c², gcd(a,b)=1, 60|abc, c≡1 (mod 4), dan inradius r=(a+b-c)/2 bilangan bulat.</p>
@@ -1362,7 +1362,7 @@
 
   <details>
   <summary><h3>A. Kajian kasus 1: Rekonstruksi penuh tripel dengan c ≤ 50 dari tiga metode</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 18.A ialah kajian kasus 1: rekonstruksi penuh tripel dengan c ≤ 50 dari tiga metode dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 18.A membahas topik &ldquo;Kajian kasus 1: Rekonstruksi penuh tripel dengan c ≤ 50 dari tiga metode&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan daftar tripel primitif c ≤ 50 yang dihasilkan lewat tabel (m, n), pohon Berggren, dan faktorisasi prima Gauss.</p>
   <h4>Poin bahasan</h4><p>Ketiga metode wajib menghasilkan himpunan identik tepat 7 tripel primitif.</p>
@@ -1370,13 +1370,13 @@
   <h4>Rumus &amp; prosedur</h4><p>Cocokkan setiap anggota himpunan dengan pasangan (m, n) pembangkit dan jalurnya dari akar Berggren.</p>
   <h4>Contoh &amp; latihan</h4><p>Total c ≤ 50 = 7 tripel; semua memenuhi gcd(a,b)=1, 60|abc, dan c ≡ 1 (mod 4). Rujukan: Burton (2010). Elementary Number Theory (edisi ke-7). McGraw-Hill.</p>
   <h4>Batas Cakupan</h4><p>Tidak mengulang pembuktian masing-masing metode.</p>
-  <h4>Keterkaitan</h4><p>Validasi silang antara Bab 2, Bab 3, dan Bab 17.</p>
+  <h4>Keterkaitan</h4><p>Validasi silang antara Bab 2, Bab 3, dan Bab 16.</p>
   <h4>Kesalahan umum</h4><p>Menghitung (9, 40, 41) dua kali atau melewatkan (7, 24, 25) karena c = 25 bukan prima.</p>
   </details>
 
   <details>
   <summary><h3>B. Kajian kasus 2: Analisis lengkap hipotenusa komposit c = 1105 = 5·13·17</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 18.B ialah kajian kasus 2: analisis lengkap hipotenusa komposit c = 1105 = 5·13·17 dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 18.B membahas topik &ldquo;Kajian kasus 2: Analisis lengkap hipotenusa komposit c = 1105 = 5·13·17&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerapkan rumus 2^{r-1} untuk r = 3 sehingga terdapat tepat 4 tripel primitif berbeda berhipotenusa 1105.</p>
   <h4>Poin bahasan</h4><p>Uraian prima Gauss: 5 = (2+i)(2-i), 13 = (3+2i)(3-2i), 17 = (4+i)(4-i).</p>
@@ -1384,13 +1384,13 @@
   <h4>Rumus &amp; prosedur</h4><p>Hitung keempat tripel primitif untuk c = 1105 menggunakan komposisi bilangan Gauss.</p>
   <h4>Contoh &amp; latihan</h4><p>Keempat tripel primitif berhipotenusa 1105 ialah (47, 1104, 1105), (264, 1073, 1105), (576, 943, 1105), (744, 817, 1105) (masing-masing memenuhi a²+b²=1.221.025=1105²). Rujukan: Ireland &amp; Rosen (1990). A Classical Introduction to Modern Number Theory (edisi ke-2). Springer-Verlag.</p>
   <h4>Batas Cakupan</h4><p>Tidak mendaftar tripel non-primitif berhipotenusa 1105 (seperti 5·13·(8,15,17)).</p>
-  <h4>Keterkaitan</h4><p>Puncak integrasi Bab 5.C dan Bab 17.C.</p>
+  <h4>Keterkaitan</h4><p>Puncak integrasi Bab 5.C dan Bab 16.C–16.D.</p>
   <h4>Kesalahan umum</h4><p>Mengubah tanda konjugat seluruh tiga faktor sekaligus sehingga hanya mendapat pasangan cermin yang sama.</p>
   </details>
 
   <details>
   <summary><h3>C. Kajian kasus 3: Audit komparatif lima persamaan kuadrat ternari</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 18.C ialah kajian kasus 3: audit komparatif lima persamaan kuadrat ternari dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 18.C membahas topik &ldquo;Kajian kasus 3: Audit komparatif lima persamaan kuadrat ternari&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menguji lima persamaan kuadrat ternari diagonal menggunakan protokol baku: normalisasi bebas kuadrat → uji tanda → uji Legendre lokal → batas Holzer.</p>
   <h4>Poin bahasan</h4><p>Mencakup kasus bersolusi, gagal syarat tanda, dan gagal syarat residu modulo p.</p>
@@ -1398,13 +1398,13 @@
   <h4>Rumus &amp; prosedur</h4><p>Audit kelima persamaan: x²+y²+z²=0; x²+2y²-3z²=0; 3x²+5y²-7z²=0; x²+5y²-6z²=0; x²+3y²-5z²=0.</p>
   <h4>Contoh &amp; latihan</h4><p>x²+y²+z²=0 (gagal tanda); x²+2y²-3z²=0 (lolos, (1,1,1)); 3x²+5y²-7z²=0 (gagal mod 3); x²+5y²-6z²=0 (lolos, (1,1,1)); x²+3y²-5z²=0 (gagal mod 3). Rujukan: Liu &amp; McOsker (2022). A new proof of Legendre's theorem on the Diophantine equation ax² + by² + cz² = 0. arXiv:1912.11750.</p>
   <h4>Batas Cakupan</h4><p>Persamaan ternari tak-diagonal (memuat suku xy, xz, yz) tidak diuraikan.</p>
-  <h4>Keterkaitan</h4><p>Integrasi penuh Bab 8 dan Bab 14.</p>
+  <h4>Keterkaitan</h4><p>Integrasi penuh Bab 8 dan Bab 13.C.</p>
   <h4>Kesalahan umum</h4><p>Langsung mencari solusi numerik tanpa menjalankan uji tanda atau uji residu lokal.</p>
   </details>
 
   <details>
   <summary><h3>D. Kajian kasus 4: Evaluasi akurasi asimtotik Lehmer pada H = 100, 500, 1000, 2000</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 18.D ialah kajian kasus 4: evaluasi akurasi asimtotik lehmer pada h = 100, 500, 1000, 2000 dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 18.D membahas topik &ldquo;Kajian kasus 4: Evaluasi akurasi asimtotik Lehmer pada H = 100, 500, 1000, 2000&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengevaluasi perkembangan galat relatif aproksimasi H/(2π) ketika batas H diperluas hingga 2000.</p>
   <h4>Poin bahasan</h4><p>Hitung nilai eksak dengan program Python pada Bab 4.E dan bandingkan dengan H/(2π).</p>
@@ -1412,13 +1412,13 @@
   <h4>Rumus &amp; prosedur</h4><p>Sajikan tabel nilai eksak dan aproksimasi untuk keempat nilai H.</p>
   <h4>Contoh &amp; latihan</h4><p>H=100: 16 vs 15.9; H=500: 80 vs 79.6; H=1000: 158 vs 159.2; H=2000: 319 vs 318.3. Rujukan: Lehmer (1900). Asymptotic evaluation of certain totient sums. American Journal of Mathematics, 22(4), 293–335.</p>
   <h4>Batas Cakupan</h4><p>Galat mutlak tidak selalu monotonik, namun galat relatif umumnya menyempit ke 0.</p>
-  <h4>Keterkaitan</h4><p>Verifikasi empiris Bab 6 dan Bab 16.</p>
+  <h4>Keterkaitan</h4><p>Verifikasi empiris Bab 6 dan Bab 15.</p>
   <h4>Kesalahan umum</h4><p>Mengira H/(2π) adalah batas atas atau batas bawah ketat untuk seluruh H.</p>
   </details>
 
   <details>
   <summary><h3>E. Kajian kasus 5: Daftar periksa kualitas akhir &amp; transisi ke Buku 22</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 18.E ialah kajian kasus 5: daftar periksa kualitas akhir &amp; transisi ke buku 22 dalam kerangka tripel Pythagoras dan persamaan kuadrat ternari.</p>
+  <p><strong>Catatan:</strong> Subbab 18.E membahas topik &ldquo;Kajian kasus 5: Daftar periksa kualitas akhir &amp; transisi ke Buku 22&rdquo; beserta contoh terhitung dan rujukan utama.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merangkum standar verifikasi mandiri sebelum naskah Buku 21 diproduksi serta memetakan konsep kunci yang diteruskan ke Buku 22.</p>
   <h4>Poin bahasan</h4><p>Seluruh perhitungan tripel, matriks Berggren, solusi ternari, dan taksiran N_p(H) wajib melewati uji assertion otomatis.</p>
