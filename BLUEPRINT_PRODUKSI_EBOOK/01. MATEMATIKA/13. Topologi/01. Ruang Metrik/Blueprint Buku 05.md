@@ -231,8 +231,8 @@
   </details>
 
   <details>
-  <summary><h3>E. Latihan membandingkan metrik sungai (post-office metric)</h3></summary>
-  <p><strong>Catatan:</strong> Unit 3.5 — Latihan membandingkan metrik sungai (post-office metric).</p>
+  <summary><h3>E. Latihan membandingkan metrik kantor pos (post-office metric)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 3.5 — Latihan membandingkan metrik kantor pos (post-office metric).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenal metrik non-standar pada ℝ² yang tidak ekuivalen dengan metrik Euclidean.</p>
   <h4>Poin bahasan</h4><p>Definisi metrik kantor pos; bola terbuka di luar pusat asal; pembuktian tak ekuivalen.</p>
@@ -1203,8 +1203,8 @@
   <p><strong>Catatan:</strong> Unit 15.5 — Mencatat keputusan pemilihan metrik dalam ringkasan singkat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merangkum model terpilih, koordinat, nilai ketiga jarak, dan alasan teknis dalam satu kalimat.</p>
-  <h4>Poin bahasan</h4><p>Catatan keputusan menyebut kendala gerak nyata dan rasio d₁/d₂ (Sutherland, 2009, Bab 2).</p>
-  <h4>Definisi &amp; notasi</h4><p>Format: &#x27;Metrik ... dipilih karena ... dengan jarak ... (pembanding ...).&#x27;</p>
+  <h4>Poin bahasan</h4><p>Catatan keputusan menyebut kendala gerak nyata dan rasio d₁/d₂.</p>
+  <h4>Definisi &amp; notasi</h4><p>Format: &#x27;Metrik ... dipilih karena ... dengan jarak ... (pembanding ...).&#x27; (Sutherland, 2009, Bab 2).</p>
   <h4>Rumus &amp; prosedur</h4><p>Susun ringkasan empat komponen: skenario pergerakan fisik → metrik yang dipilih → nilai jarak terhitung → perbandingan relatif terhadap metrik Euclidean d₂.</p>
   <h4>Contoh &amp; latihan</h4><p>Ringkasan: &#x27;Untuk pengiriman grid dari (2,1) ke (7,13), metrik d₁ memberi 17 blok (+30,8% dari d₂ = 13 unit).&#x27; Latihan: Tulis ringkasan serupa untuk lengan robot dua motor independen.</p>
   <h4>Batas Cakupan</h4><p>Menutup Bab 15 sebelum menaksir jarak hasil-batas Bab 16.</p>
@@ -1434,7 +1434,7 @@
   <h4>Poin bahasan</h4><p>Kolom laporan: Metrik | Rumus | Bola Satuan | d((0,0),(3,4)) | Konstanta vs d₂.</p>
   <h4>Definisi &amp; notasi</h4><p>Pastikan setiap angka di tabel terverifikasi konsisten (Armstrong, 1983, Bab 2).</p>
   <h4>Rumus &amp; prosedur</h4><p>Isi empat kolom tabel perbandingan akhir untuk d₁, d₂, dan d_∞: rumus eksplisit, geometri bola satuan, nilai uji pada (3, 4), dan interval konstanta pengapit terhadap d₂.</p>
-  <h4>Contoh &amp; latihan</h4><p>d_∞: max | persegi | 4 | [1, √2] · d₂; d₂: √(Δx²+Δy²) | cakram | 5 | 1; d₁: |Δx|+|Δy| | belah ketupat | 7 | [1, √2]. Latihan: Tambahkan kolom &#x27;Status Kelengkapan ℝ²&#x27; pada tabel tersebut.</p>
+  <h4>Contoh &amp; latihan</h4><p>d_∞: max | persegi | 4 | [1/√2, 1] · d₂; d₂: √(Δx²+Δy²) | cakram | 5 | 1; d₁: |Δx|+|Δy| | belah ketupat | 7 | [1, √2]. Latihan: Tambahkan kolom &#x27;Status Kelengkapan ℝ²&#x27; pada tabel tersebut.</p>
   <h4>Batas Cakupan</h4><p>Keluaran rujukan akhir buku.</p>
   <h4>Keterkaitan</h4><p>Menutup dokumentasi kajian kasus Buku 05.</p>
   <h4>Kesalahan umum</h4><p>Menulis konstanta d_∞ vs d₂ sebagai [1, 2] alih-alih batas tajam [1, √2].</p>
