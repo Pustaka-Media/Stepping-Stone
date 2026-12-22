@@ -94,7 +94,7 @@
   <h4>Poin bahasan</h4><p>Hipotesis H_0: median selisih theta = 0; ubah tiap selisih d_i menjadi tanda '+' (d_i lebih dari 0) atau '-' (d_i kurang dari 0); buang d_i = 0; uji S^+ ~ Binomial(n*, 0,5) (Hollander et al., 2014, Ch. 3.4).</p>
   <h4>Definisi &amp; notasi</h4><p>S^+ = jumlah tanda positif; n* = n - (jumlah d_i = 0); H_0: p = 0,5.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung d_i, hitung banyak '+' (S^+) dan '-' (S^-), lalu jumlahkan ekor peluang binomial untuk memperoleh p-value.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dari 10 peserta, 8 mengalami peningkatan (+), 2 menurun (-). p-value satu sisi = P(X ≥ 8) = (45+10+1)/1024 = 0,0547; dua sisi = 0,1094 ( lebih dari 0,05, gagal tolak H_0). Latihan: Hitung p-value dua sisi jika S^+ = 9 dari n* = 10. Kunci: 2*(10+1)/1024 = 0,0215 (tolak H_0).</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari 10 peserta, 8 mengalami peningkatan (+), 2 menurun (-). p-value satu sisi = P(X ≥ 8) = (45+10+1)/1024 = 0,0547; dua sisi = 0,1094 (lebih dari 0,05, gagal tolak H_0). Latihan: Hitung p-value dua sisi jika S^+ = 9 dari n* = 10. Kunci: 2*(10+1)/1024 = 0,0215 (tolak H_0).</p>
   <h4>Batas Cakupan</h4><p>Hanya memanfaatkan tanda (+ atau -), mengabaikan besarnya selisih.</p>
   <h4>Keterkaitan</h4><p>Prasyarat: Bab 1. Pembanding langsung bagi uji Wilcoxon di Bab 3.</p>
   <h4>Kesalahan umum</h4><p>Memasukkan selisih d_i = 0 ke dalam n* sehingga jumlah percobaan binomial membengkak.</p>
@@ -120,7 +120,7 @@
   <h4>Poin bahasan</h4><p>Simpulan hanya mengacu pada median populasi (theta) atau probabilitas P(X lebih dari Y) lebih dari 0,5, bukan perbedaan rata-rata (Hollander, Wolfe, & Chicken, 2014, Ch. 3.4).</p>
   <h4>Definisi &amp; notasi</h4><p>H_0: P(D lebih dari 0) = P(D kurang dari 0) = 0,5.</p>
   <h4>Rumus &amp; prosedur</h4><p>Sebutkan n*, S^+, S^-, nilai p eksak (atau Z_cc), dan keputusan terhadap median.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dengan n* = 10, S^+ = 8, p dua sisi = 0,1094 ( lebih dari 0,05), belum cukup bukti menyimpulkan median skor sesudah berbeda dari sebelum. Latihan: Mengapa uji tanda cocok untuk data dengan satu lonjakan ekstrem +500? Kunci: lonjakan +500 hanya dihitung satu tanda '+' sama seperti +1.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan n* = 10, S^+ = 8, p dua sisi = 0,1094 (lebih dari 0,05), belum cukup bukti menyimpulkan median skor sesudah berbeda dari sebelum. Latihan: Mengapa uji tanda cocok untuk data dengan satu lonjakan ekstrem +500? Kunci: lonjakan +500 hanya dihitung satu tanda '+' sama seperti +1.</p>
   <h4>Batas Cakupan</h4><p>Tidak memberikan estimasi besarnya efek median secara otomatis.</p>
   <h4>Keterkaitan</h4><p>Menjadi tolok ukur kesederhanaan sebelum melangkah ke Bab 3.</p>
   <h4>Kesalahan umum</h4><p>Menyimpulkan 'rata-rata naik signifikan' dari hasil uji tanda.</p>
@@ -314,7 +314,7 @@
   <h4>Poin bahasan</h4><p>Gabungkan seluruh N = sum n_i amatan, beri peringkat 1...N, hitung R_i tiap kelompok, lalu evaluasi rumus H yang mendekati chi^2_{k-1} (Hollander et al., 2014, Ch. 6.1).</p>
   <h4>Definisi &amp; notasi</h4><p>H = [12 / (N(N+1))] * sum(R_i^2 / n_i) - 3(N+1); df = k - 1.</p>
   <h4>Rumus &amp; prosedur</h4><p>Urutkan seluruh data N, tentukan R_i, hitung R_i^2/n_i, substitusikan ke H, dan bandingkan terhadap kritis chi^2_{k-1}.</p>
-  <h4>Contoh &amp; latihan</h4><p>A=[78,82,85,90] (R1=42), B=[65,70,72,74] (R2=19), C=[60,68,71,76] (R3=17); N=12. H = (12/156)*(42^2/4 + 19^2/4 + 17^2/4) - 39 = 7,42 ( lebih dari kritis chi^2_2 = 5,991, tolak H_0 pada alpha = 5%). Latihan: Cek jumlah R1+R2+R3. Kunci: 42+19+17 = 78 = 12*13/2 (cocok).</p>
+  <h4>Contoh &amp; latihan</h4><p>A=[78,82,85,90] (R1=42), B=[65,70,72,74] (R2=19), C=[60,68,71,76] (R3=17); N=12. H = (12/156)*(42^2/4 + 19^2/4 + 17^2/4) - 39 = 7,42 (lebih dari kritis chi^2_2 = 5,991, tolak H_0 pada alpha = 5%). Latihan: Cek jumlah R1+R2+R3. Kunci: 42+19+17 = 78 = 12*13/2 (cocok).</p>
   <h4>Batas Cakupan</h4><p>Uji global hanya menyatakan minimal ada satu pasang kelompok berbeda, bukan pasangan mana yang berbeda.</p>
   <h4>Keterkaitan</h4><p>Prasyarat: Bab 4 (k=2). Langsung digunakan dalam kajian kasus Bab 18.</p>
   <h4>Kesalahan umum</h4><p>Menjalankan ANOVA satu arah biasa tanpa memeriksa normalitas dan pencilan pada sampel kecil.</p>
@@ -383,7 +383,7 @@
   <h4>Poin bahasan</h4><p>H_0: proporsi kategori mengikuti vektor peluang p_0; ekspektasi E_i = n * p_{0i}; statistik X^2 = sum (O_i - E_i)^2 / E_i ~ chi^2_{k-1} (Agresti, 2013, Ch. 3.2).</p>
   <h4>Definisi &amp; notasi</h4><p>X^2 = sum_{i=1}^k (O_i - E_i)^2 / E_i; df = k - 1.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung E_i, selisih (O_i - E_i), kuadratkan, bagi dengan E_i, lalu jumlahkan seluruh kategori.</p>
-  <h4>Contoh &amp; latihan</h4><p>Skor 1-4 (n=80, hipotesis seragam E_i = 20): O = [10, 18, 28, 24]. X^2 = (100+4+64+16)/20 = 184/20 = 9,20 ( lebih dari kritis chi^2_3 = 7,815, tolak H_0 pada alpha=5%). Latihan: Hitung X^2 jika O = [16, 20, 22, 22]. Kunci: (16+0+4+4)/20 = 1,20 (gagal tolak H_0).</p>
+  <h4>Contoh &amp; latihan</h4><p>Skor 1-4 (n=80, hipotesis seragam E_i = 20): O = [10, 18, 28, 24]. X^2 = (100+4+64+16)/20 = 184/20 = 9,20 (lebih dari kritis chi^2_3 = 7,815, tolak H_0 pada alpha=5%). Latihan: Hitung X^2 jika O = [16, 20, 22, 22]. Kunci: (16+0+4+4)/20 = 1,20 (gagal tolak H_0).</p>
   <h4>Batas Cakupan</h4><p>Uji kesesuaian satu dimensi tidak memeriksa urutan monoton (untuk urutan gunakan tren linier atau Jonckheere-Terpstra).</p>
   <h4>Keterkaitan</h4><p>Menghubungkan konsep frekuensi harapan Buku 28 ke kategori peringkat.</p>
   <h4>Kesalahan umum</h4><p>Memakai jumlah sampel kecil dengan E_i kurang dari 5 pada banyak kategori peringkat.</p>
@@ -435,7 +435,7 @@
   <h4>Poin bahasan</h4><p>Penentuan batas kelas eksklusif, pencacahan O_i, dan pemeriksaan sum O_i = n (Agresti, 2013, Ch. 3.2).</p>
   <h4>Definisi &amp; notasi</h4><p>n = sum_{i=1}^k O_i.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pastikan setiap pengamatan masuk tepat ke satu kelas peringkat saja.</p>
-  <h4>Contoh &amp; latihan</h4><p>Skor 1-4 dari 20 responden dihitung masing-masing [2, 5, 8, 5]; total = 20. Ekspektasi seragam = 5 per kategori; X^2 = (9+0+9+0)/5 = 3,60 ( kurang dari 7,815, gagal tolak H_0). Latihan: Mengapa n=20 masih memenuhi syarat E_i ≥ 5? Kunci: 20/4 = 5 tepat pada batas minimum.</p>
+  <h4>Contoh &amp; latihan</h4><p>Skor 1-4 dari 20 responden dihitung masing-masing [2, 5, 8, 5]; total = 20. Ekspektasi seragam = 5 per kategori; X^2 = (9+0+9+0)/5 = 3,60 (kurang dari 7,815, gagal tolak H_0). Latihan: Mengapa n=20 masih memenuhi syarat E_i ≥ 5? Kunci: 20/4 = 5 tepat pada batas minimum.</p>
   <h4>Batas Cakupan</h4><p>Hanya untuk 1 variabel kategori peringkat.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 6 menuju Bab 7 (korelasi peringkat).</p>
   <h4>Kesalahan umum</h4><p>Memakai nilai E_i yang tidak berjumlah sama dengan n.</p>
@@ -672,7 +672,7 @@
   <h4>Poin bahasan</h4><p>Fokus pada median, IQR, dominansi stokastik CLES, dan p-value eksak (Hollander, Wolfe, & Chicken, 2014, Ch. 3–6).</p>
   <h4>Definisi &amp; notasi</h4><p>Parameter laporan: median, IQR, R_bar, U/H, p, CLES/eta^2_H.</p>
   <h4>Rumus &amp; prosedur</h4><p>Selalu sandingkan hasil uji signifikansi dengan ringkasan deskriptif tahan pencilan (median dan IQR).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh tepat: 'Skor layanan A (median 83,5; IQR 6,8) secara signifikan lebih tinggi dibanding B (median 71,0; IQR 5,5) dan C (median 69,5; IQR 9,8) (H = 7,42; df = 2; p ≈ 0,025).' Latihan: Perbaiki kalimat 'Rata-rata layanan A berbeda berdasarkan Kruskal-Wallis'. Kunci: ganti 'rata-rata' menjadi 'distribusi peringkat/median'.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh tepat: 'Skor layanan A (median 83,5; IQR 7,5) secara signifikan lebih tinggi dibanding B (median 71,0; IQR 6,0) dan C (median 69,5; IQR 9,5) (H = 7,42; df = 2; p ≈ 0,025).' Latihan: Perbaiki kalimat 'Rata-rata layanan A berbeda berdasarkan Kruskal-Wallis'. Kunci: ganti 'rata-rata' menjadi 'distribusi peringkat/median'.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup penulisan laporan jurnal lengkap.</p>
   <h4>Keterkaitan</h4><p>Menguatkan Bab 3C, 4C, dan 5C.</p>
   <h4>Kesalahan umum</h4><p>Mengutip nilai p tanpa menyertakan median dan ukuran efek.</p>
@@ -701,7 +701,7 @@
   <h4>Contoh &amp; latihan</h4><p>Gagal tolak pada n_1 = n_2 = 5 (p = 0,174) tidak membuktikan kedua obat sama efektif; sampel terlalu kecil untuk mendeteksi perbedaan sedang. Latihan: Apa informasi pelengkap terbaik pada kasus tersebut? Kunci: nilai CLES = 0,76 dan saran menambah ukuran sampel.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada etika inferensi.</p>
   <h4>Keterkaitan</h4><p>Menutup interpretasi Bab 10.</p>
-  <h4>Kesalahan umum</h4><p>Menyimpulkan dua obat setara hanya karena p = 0,174 ( lebih dari 0,05) pada sampel 5 vs 5.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan dua obat setara hanya karena p = 0,174 (lebih dari 0,05) pada sampel 5 vs 5.</p>
   </details>
   <details>
   <summary><h3>D. Mencatat hasil</h3></summary>
@@ -765,7 +765,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memilih uji yang paling tepat dan efisien dari tabel.</p>
   <h4>Poin bahasan</h4><p>1 sampel/berpasangan (selisih tak simetris): Uji Tanda; (selisih simetris): Wilcoxon; 2 independen: Mann-Whitney; k≥3 independen: Kruskal-Wallis; kesesuaian 1 variabel: X^2; asosiasi monoton: Spearman/Kendall (Hollander, Wolfe, & Chicken, 2014, Ch. 1.4).</p>
-  <h4>Definisi &amp; notasi</h4><p>Padanan: Wilcoxon kurang dari →t berpasangan; MW kurang dari →t bebas; KW kurang dari →ANOVA 1 arah; Spearman kurang dari →Pearson.</p>
+  <h4>Definisi &amp; notasi</h4><p>Padanan: Wilcoxon  ↔ t berpasangan; MW  ↔ t bebas; KW  ↔ ANOVA 1 arah; Spearman  ↔ Pearson.</p>
   <h4>Rumus &amp; prosedur</h4><p>Cocokkan baris keadaan data ke kolom uji terpilih tanpa melompati syarat simetri pada Wilcoxon.</p>
   <h4>Contoh &amp; latihan</h4><p>Data berpasangan dengan selisih sangat miring kanan → pilih Uji Tanda (bukan Wilcoxon) untuk menjaga validitas. Latihan: Padanan nonparametrik untuk korelasi Pearson? Kunci: Spearman rho atau Kendall tau.</p>
   <h4>Batas Cakupan</h4><p>Uji Friedman untuk blok acak lengkap dicatat sebagai rujukan lanjutan.</p>
@@ -974,7 +974,7 @@
   <h4>Poin bahasan</h4><p>Pemeringkatan N=9 dan substitusi ke rumus H Kruskal-Wallis (Hollander, Wolfe, & Chicken, 2014, Ch. 6.1 & 6.5).</p>
   <h4>Definisi &amp; notasi</h4><p>H = [12/(9*10)] * sum(R_i^2/3) - 30.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung sum R_i^2/n_i dengan teliti sebelum dikurangi 3(N+1).</p>
-  <h4>Contoh &amp; latihan</h4><p>G1=[10,12,14] (R1=6), G2=[15,17,19] (R2=15), G3=[20,22,25] (R3=24). sum R_i^2/3 = (36+225+576)/3 = 279. H = (12/90)*279 - 30 = 37,2 - 30 = 7,20 ( lebih dari kritis chi^2_2 = 5,991, tolak H_0). Latihan: Cek jumlah R1+R2+R3. Kunci: 6+15+24 = 45 = 9*10/2.</p>
+  <h4>Contoh &amp; latihan</h4><p>G1=[10,12,14] (R1=6), G2=[15,17,19] (R2=15), G3=[20,22,25] (R3=24). sum R_i^2/3 = (36+225+576)/3 = 279. H = (12/90)*279 - 30 = 37,2 - 30 = 7,20 (lebih dari kritis chi^2_2 = 5,991, tolak H_0). Latihan: Cek jumlah R1+R2+R3. Kunci: 6+15+24 = 45 = 9*10/2.</p>
   <h4>Batas Cakupan</h4><p>Pemisahan sempurna 3 kelompok.</p>
   <h4>Keterkaitan</h4><p>Menguatkan Bab 5A.</p>
   <h4>Kesalahan umum</h4><p>Lupa mengkuadratkan R_i sebelum dibagi n_i.</p>
@@ -987,7 +987,7 @@
   <h4>Poin bahasan</h4><p>Tukar dua pengamatan antar G1 dan G3 sehingga overlap muncul (Hollander, Wolfe, & Chicken, 2014, Ch. 6.1 & 6.5).</p>
   <h4>Definisi &amp; notasi</h4><p>H mengecil saat rata-rata peringkat mendekati (N+1)/2.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung ulang H setelah pertukaran dan bandingkan dengan 7,20.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jika G1=[10,12,20] (R1=10), G2=[15,17,19] (R2=15), G3=[14,22,25] (R3=20): sum R_i^2/3 = (100+225+400)/3 = 241,67 → H = 32,22 - 30 = 2,22 ( kurang dari 5,991, gagal tolak H_0). Latihan: Berapa selisih penurunan H? Kunci: turun 4,98 poin (dari 7,20 ke 2,22).</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika G1=[10,12,20] (R1=10), G2=[15,17,19] (R2=15), G3=[14,22,25] (R3=20): sum R_i^2/3 = (100+225+400)/3 = 241,67 → H = 32,22 - 30 = 2,22 (kurang dari 5,991, gagal tolak H_0). Latihan: Berapa selisih penurunan H? Kunci: turun 4,98 poin (dari 7,20 ke 2,22).</p>
   <h4>Batas Cakupan</h4><p>Ilustrasi kepekaan.</p>
   <h4>Keterkaitan</h4><p>Memperdalam intuisi Bab 5.</p>
   <h4>Kesalahan umum</h4><p>Menganggap sedikit tumpang tindih tidak memengaruhi p-value pada n kecil.</p>
@@ -1273,7 +1273,7 @@
   <p><strong>Catatan:</strong> Menjalankan Kruskal-Wallis H lengkap beserta pengecekan ukuran efek dan posisi rata-rata peringkat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung R_i, H, df, p-value, eta^2_H, dan selisih peringkat antar layanan.</p>
-  <h4>Poin bahasan</h4><p>R_A=42, R_B=19, R_C=17 (total 78 = 12*13/2). H = 7,42, df = 2, p ≈ 0,025 ( kurang dari 0,05, tolak H_0), eta^2_H = 0,60 (Hollander, Wolfe, & Chicken, 2014, Ch. 6.1 & 6.5).</p>
+  <h4>Poin bahasan</h4><p>R_A=42, R_B=19, R_C=17 (total 78 = 12*13/2). H = 7,42, df = 2, p ≈ 0,025 (kurang dari 0,05, tolak H_0), eta^2_H = 0,60 (Hollander, Wolfe, & Chicken, 2014, Ch. 6.1 & 6.5).</p>
   <h4>Definisi &amp; notasi</h4><p>Kritis chi^2_2 (alpha=0,05) = 5,991.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung H, cek terhadap 5,991, lalu bandingkan rata-rata peringkat tiap pasangan untuk melihat sumber perbedaan.</p>
   <h4>Contoh &amp; latihan</h4><p>Rata-rata peringkat: A = 10.5, B = 4.75, C = 4.25. Layanan A unggul paling jauh terhadap C (selisih 6.25) dan B (selisih 5.75); B dan C hampir sama. Latihan: Berapa H_max untuk N=12 seimbang 3 kelompok? Kunci: 9,85 (H=7,42 sudah sangat tinggi).</p>
