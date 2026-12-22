@@ -41,7 +41,7 @@
   <p><strong>Catatan:</strong> Unit 1.3 — Menaksir galat baku Monte Carlo.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengukur ketidakpastian hasil simulasi menggunakan simpangan baku antar-replikasi.</p>
-  <h4>Poin bahasan</h4><p>Mengukur ketidakpastian hasil simulasi menggunakan simpangan baku antar-replikasi; Untuk peluang empiris p̂, gunakan MCSE = √(p̂(1−p̂)/B); waspadai: Mengacaukan ukuran sampel data n dengan jumlah ulangan simulasi B di penyebut rumus MCSE.</p>
+  <h4>Poin bahasan</h4><p>Mengukur ketidakpastian hasil simulasi menggunakan simpangan baku antar-replikasi; Untuk peluang empiris p̂, gunakan MCSE = √(p̂(1−p̂)/B); untuk rata-rata sampel, pakai MCSE = s_B / √B; waspadai: Mengacaukan ukuran sampel data n dengan jumlah ulangan simulasi B di penyebut rumus MCSE.</p>
   <h4>Definisi &amp; notasi</h4><p>Galat baku Monte Carlo (MCSE) mengukur seberapa jauh taksiran simulasi dapat bergeser akibat keterbatasan jumlah ulangan B (Rizzo, 2019, Bab 6).</p>
   <h4>Rumus &amp; prosedur</h4><p>Untuk peluang empiris p̂, gunakan MCSE = √(p̂(1−p̂)/B); untuk rata-rata sampel, pakai MCSE = s_B / √B.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika p̂ = 0,20 dari B = 1.600 ulangan, MCSE = √(0,16/1600) = 0,010. Untuk B = 4.000 rata-rata di atas (s = 3.03), MCSE rata-rata = 0.048. Latihan: Hitung MCSE jika p̂ = 0,05 dan B = 1.000.</p>
@@ -131,7 +131,7 @@
   <p><strong>Catatan:</strong> Unit 2.3 — Menilai simetri dan ekor sebaran melalui kuantil.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengevaluasi apakah distribusi statistik sudah simetris lewat kuartil dan persentil ekstrem.</p>
-  <h4>Poin bahasan</h4><p>Mengevaluasi apakah distribusi statistik sudah simetris lewat kuartil dan persentil ekstrem; Bandingkan jarak (q_0,95 − q_0,50) terhadap (q_0,50 − q_0,05); waspadai: Hanya memeriksa rata-rata dan simpangan baku tanpa melirik kemiringan atau ekor ekstrem.</p>
+  <h4>Poin bahasan</h4><p>Mengevaluasi apakah distribusi statistik sudah simetris lewat kuartil dan persentil ekstrem; Bandingkan jarak (q_0,95 − q_0,50) terhadap (q_0,50 − q_0,05); kesetaraan jarak menandakan simetri; waspadai: Hanya memeriksa rata-rata dan simpangan baku tanpa melirik kemiringan atau ekor ekstrem.</p>
   <h4>Definisi &amp; notasi</h4><p>Persentil empiris q_p memetakan posisi ekor kiri dan ekor kanan sebaran sampel tanpa mengasumsikan kenormalan (Rizzo, 2019, Bab 7).</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan jarak (q_0,95 − q_0,50) terhadap (q_0,50 − q_0,05); kesetaraan jarak menandakan simetri.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada data miring kanan n = 5, jarak ekor kanan sering 1,4× sampai 1,8× lebih panjang dari ekor kiri, sedangkan pada n = 30 rasio tersebut turun mendekati 1,05–1,15. Latihan: Tentukan apakah distribusi dengan q_0,05 = 8, q_0,50 = 12, q_0,95 = 19 miring ke kiri atau ke kanan.</p>
@@ -753,7 +753,7 @@
   <p><strong>Catatan:</strong> Unit 10.2 — Memeriksa batas rentang nilai statistik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menangkap kekeliruan seketika lewat batas matematis wajib (peluang di [0,1], ragam ≥ 0, |r| ≤ 1).</p>
-  <h4>Poin bahasan</h4><p>Menangkap kekeliruan seketika lewat batas matematis wajib (peluang di [0,1], ragam ≥ 0, |r| ≤ 1); Cek daftar cepat: 0 ≤ p ≤ 1; waspadai: Mengabaikan tanda minus pada statistik yang seharusnya selalu tak negatif.</p>
+  <h4>Poin bahasan</h4><p>Menangkap kekeliruan seketika lewat batas matematis wajib (peluang di [0,1], ragam ≥ 0, |r| ≤ 1); Cek daftar cepat: 0 ≤ p ≤ 1; s ≥ 0; −1 ≤ r ≤ 1; q₁ ≤ median ≤ q₃; min ≤ mean ≤ max; waspadai: Mengabaikan tanda minus pada statistik yang seharusnya selalu tak negatif.</p>
   <h4>Definisi &amp; notasi</h4><p>Statistik baku memenuhi batasan domain mutlak sehingga pelanggaran kecil pun menandakan galat input atau salah rumus (Moore, McCabe, dan Craig, 2021, Bab 1).</p>
   <h4>Rumus &amp; prosedur</h4><p>Cek daftar cepat: 0 ≤ p ≤ 1; s ≥ 0; −1 ≤ r ≤ 1; q₁ ≤ median ≤ q₃; min ≤ mean ≤ max.</p>
   <h4>Contoh &amp; latihan</h4><p>Bila korelasi keluar r = 1,08 atau simpangan baku tercatat negatif, pasti ada kesalahan pengetikan rumus atau pembacaan kolom. Latihan: Temukan kejanggalan dari ringkasan n = 20, min = 12, mean = 9,5, max = 45.</p>
@@ -933,7 +933,7 @@
   <p><strong>Catatan:</strong> Unit 12.3 — Menganggap banyak ulangan simulasi menyembuhkan data buruk.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan peningkatan presisi simulasi (memperkecil MCSE) dari bias model atau data cacat.</p>
-  <h4>Poin bahasan</h4><p>Membedakan peningkatan presisi simulasi (memperkecil MCSE) dari bias model atau data cacat; Ingat prinsip: bias tetap = bias asumsi; waspadai: Menambah B hingga jutaan sambil membiarkan bug tanda minus di rumus pembangkit data.</p>
+  <h4>Poin bahasan</h4><p>Membedakan peningkatan presisi simulasi (memperkecil MCSE) dari bias model atau data cacat; Ingat prinsip: bias tetap = bias asumsi; MCSE = galat numerik akibat B terbatas; waspadai: Menambah B hingga jutaan sambil membiarkan bug tanda minus di rumus pembangkit data.</p>
   <h4>Definisi &amp; notasi</h4><p>Menaikkan B hanya memangkas galat Monte Carlo menuju nilai ekspektasi model yang disimulasikan, termasuk jika modelnya salah (Rizzo, 2019, Bab 6).</p>
   <h4>Rumus &amp; prosedur</h4><p>Ingat prinsip: bias tetap = bias asumsi; MCSE = galat numerik akibat B terbatas.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika rata-rata populasi sebenarnya bias +5 akibat salah rumus, menaikkan B dari 1.000 ke 1.000.000 tetap menghasilkan bias tepat +5 dengan sangat presisi. Latihan: Jelaskan beda fungsi B (ulangan simulasi) dan n (ukuran sampel).</p>
@@ -1009,7 +1009,7 @@
   <p><strong>Catatan:</strong> Unit 13.3 — Soal campuran: rata-rata vs median pada sebaran miring.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan efisiensi empiris rata-rata dan median dari populasi Eksponensial.</p>
-  <h4>Poin bahasan</h4><p>Membandingkan efisiensi empiris rata-rata dan median dari populasi Eksponensial; Ambil B = 1.000 sampel n = 25 dari Eksponensial(λ = 1); waspadai: Membandingkan rata-rata sampel dan median sampel tanpa menyesuaikan bahwa nilai ekspektasi Eksponensial berbeda (mean = 1, median = ln 2 ≈ 0,693).</p>
+  <h4>Poin bahasan</h4><p>Membandingkan efisiensi empiris rata-rata dan median dari populasi Eksponensial; Ambil B = 1.000 sampel n = 25 dari Eksponensial(λ = 1); hitung SD rata-rata dan SD median; waspadai: Membandingkan rata-rata sampel dan median sampel tanpa menyesuaikan bahwa nilai ekspektasi Eksponensial berbeda (mean = 1, median = ln 2 ≈ 0,693).</p>
   <h4>Definisi &amp; notasi</h4><p>Rasio ragam relatif (efisiensi) membandingkan SD² dua penaksir parameter pada sampel yang sama (Rizzo, 2019, Bab 7).</p>
   <h4>Rumus &amp; prosedur</h4><p>Ambil B = 1.000 sampel n = 25 dari Eksponensial(λ = 1); hitung SD rata-rata dan SD median.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada Eksponensial(1) n = 25, SD rata-rata mendekati 0,200 sedangkan SD median mendekati 0,200–0,215 (hampir seimbang). Latihan: Bandingkan pada distribusi Normal(0,1) di mana efisiensi median lebih rendah (SD median ≈ 1,253·SD rata-rata).</p>
