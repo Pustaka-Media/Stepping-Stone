@@ -905,7 +905,7 @@
   <p>(1) Ambil U terbuka di Y. (2) Bentuk f⁻¹(U) = {x ∈ X: f(x) ∈ U}. (3) Jika f kontinu, f⁻¹(U) terbuka di X.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk f: ℝ → ℝ dengan f(x) = 2x dan U = (1, 5), diperoleh f⁻¹(U) = (0, 2), yang terbuka di ℝ. Latihan: Tentukan f⁻¹((2, 8)) untuk f(x) = 3x + 1 pada ℝ.</p>
+  <p>Untuk f: ℝ → ℝ dengan f(x) = 2x dan U = (1, 5), diperoleh f⁻¹(U) = (1/2, 5/2), yang terbuka di ℝ. Latihan: Tentukan f⁻¹((2, 8)) untuk f(x) = 3x + 1 pada ℝ.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pembahasan ini tidak mengulang metrik dasar Buku 01 atau teori himpunan terbuka dan tertutup Buku 02, tidak mengembangkan kelengkapan Buku 04 maupun topologi umum Buku 09, dan tidak menggantikan kajian garis bilangan real pada Calculus Buku 39.</p>
@@ -1971,7 +1971,7 @@
   <p>(1) Ambil y,y'∈Y. (2) Tulis x=f⁻¹(y) dan x'=f⁻¹(y'). (3) Maka dX(f⁻¹(y),f⁻¹(y'))=dY(y,y').</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pemetaan f:R→R yang diberikan oleh f(x)=x+3 bersifat surjektif dan d(f(2),f(7))=|12−5|=7=|7−2|; inversnya f⁻¹(y)=y−3 juga mempertahankan jarak. Latihan: periksa apakah h:R→R, h(x)=−x+4, merupakan isometri surjektif dengan menghitung jarak citra 1 dan 6 serta menentukan inversnya.</p>
+  <p>Pemetaan f:R→R yang diberikan oleh f(x)=x+3 bersifat surjektif dan d(f(2), f(7)) = |10 − 5| = 5 = |7 − 2|; inversnya f⁻¹(y)=y−3 juga mempertahankan jarak. Latihan: periksa apakah h:R→R, h(x)=−x+4, merupakan isometri surjektif dengan menghitung jarak citra 1 dan 6 serta menentukan inversnya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Cakupan bab ini tidak menggantikan Buku 01 tentang metrik dasar, Buku 02 tentang himpunan terbuka dan tertutup, Buku 04 tentang kelengkapan, Buku 09 tentang topologi umum, atau Calculus Buku 39 tentang garis bilangan real.</p>
@@ -2337,7 +2337,7 @@
   <p>(1) Jika F tertutup dan y_n = f(x_n) berada di f(F) serta y_n → y, maka x_n di F dan |x_n| = √y_n ≤ √(sup_n y_n) ketika barisan y_n terbatas. (2) Dari barisan x_n yang terbatas, ambil subbarisan konvergen ke x; karena F tertutup, x berada di F, dan kontinuitas memberi f(x) = y. (3) Untuk U = (−1, 1), diperoleh f(U) = [0, 1), yang tidak terbuka di R.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Fungsi f(x) = x² kontinu. Untuk setiap F tertutup, bila barisan f(x_n) di f(F) konvergen ke y, maka y ≥ 0 dan, setelah memilih tanda bagi akar √y_n, barisan praprahnya dapat dipilih dalam F dan konvergen ke √y; akibatnya √y berada di F dan y berada di f(F), sehingga f(F) tertutup. Akan tetapi, f((−1, 1)) = [0, 1), jadi f bukan peta terbuka. Latihan: Hitung citra f((−2, 0)) dan tentukan apakah citra itu terbuka di R.</p>
+  <p>Fungsi f(x) = x² kontinu. Untuk setiap F tertutup, bila barisan f(x_n) di f(F) konvergen ke y, maka y ≥ 0 dan, setelah memilih tanda bagi akar √y_n, barisan prapetanya dapat dipilih dalam F dan konvergen ke √y; akibatnya √y berada di F dan y berada di f(F), sehingga f(F) tertutup. Akan tetapi, f((−1, 1)) = [0, 1), jadi f bukan peta terbuka. Latihan: Hitung citra f((−2, 0)) dan tentukan apakah citra itu terbuka di R.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pembahasan mengandalkan metrik dasar Buku 01 serta himpunan terbuka atau tertutup Buku 02, dan tidak mengembangkan kelengkapan Buku 04, topologi umum Buku 09, atau garis bilangan real pada Calculus Buku 39.</p>
@@ -2536,7 +2536,7 @@
   <p>(1) Bentuk e_n(x) = d_Y(f_n(x), f(x)); (2) tentukan E_n = sup_{x ∈ X} e_n(x); (3) periksa apakah E_n → 0.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>(1) Bentuk e_n(x) = d_Y(f_n(x), f(x)); (2) tentukan E_n = sup_{x ∈ X} e_n(x); (3) periksa apakah E_n → 0.</p>
+  <p>Untuk f_n(x) = x / (1 + nx) pada [0, 1] dengan limit titik demi titik f(x) = 0, fungsi e_n(x) = x / (1 + nx) naik monoton pada [0, 1] sehingga E_n = sup_{x ∈ [0,1]} e_n(x) = e_n(1) = 1 / (1 + n) → 0; maka f_n konvergen seragam ke 0. Latihan: hitung E_n = sup_{x ∈ [0,1]} |x^n (1 − x)| untuk n ≥ 1 dan tentukan apakah barisan tersebut konvergen seragam ke 0.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini memakai metrik dasar dari Buku 01, tidak mengembangkan teori himpunan terbuka atau tertutup dari Buku 02, kelengkapan dari Buku 04, topologi umum dari Buku 09, maupun teori garis bilangan real pada Calculus Buku 39.</p>
@@ -2941,7 +2941,7 @@
   <p>(1) Kontinuitas terpisah: f_b(x)=f(x,b) kontinu di a dan f_a(y)=f(a,y) kontinu di b. (2) Kontinuitas serentak: dX(x,a) kurang dari δ dan dY(y,b) kurang dari δ mengakibatkan dZ(f(x,y),f(a,b)) kurang dari ε. (3) Kontinuitas serentak mengakibatkan kontinuitas terpisah dengan menetapkan salah satu koordinat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk f(x,y)=xy pada R², di (1,2) berlaku |xy−2| ≤ 2|x−1|+|y−2| jika |x−1| kurang dari 1; maka pilihan δ=min(1, ε/3) membuktikan kontinuitas serentak. Latihan: Untuk f(x,y)=x+y di (2,3), tentukan δ sebagai fungsi ε dengan batasan |x−2| kurang dari δ dan |y−3| kurang dari δ.</p>
+  <p>Untuk f(x, y) = xy pada R², di (1, 2) ketika |x − 1| kurang dari 1 berlaku |x| kurang dari 2 sehingga |xy − 2| = |x(y − 2) + 2(x − 1)| ≤ |x||y − 2| + 2|x − 1| kurang dari 2|y − 2| + 2|x − 1|; maka pilihan δ = min(1, ε/4) memberi 2|y − 2| + 2|x − 1| kurang dari 4δ ≤ ε dan membuktikan kontinuitas di (1, 2). Latihan: Untuk f(x,y)=x+y di (2,3), tentukan δ sebagai fungsi ε dengan batasan |x−2| kurang dari δ dan |y−3| kurang dari δ.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pembahasan ini memakai Buku 01 untuk metrik dasar dan Buku 02 untuk himpunan terbuka serta tertutup, tanpa mengembangkan topologi umum pada Buku 09 atau kalkulus garis bilangan real pada Calculus Buku 39.</p>
