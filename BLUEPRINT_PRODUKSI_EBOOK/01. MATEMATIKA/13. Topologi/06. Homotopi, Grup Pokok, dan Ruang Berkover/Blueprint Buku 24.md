@@ -1,3116 +1,2236 @@
 <h1>Homotopi, Tipe Homotopi, dan Deformasi-Retraksi</h1>
 
+<p><strong>Identitas Buku:</strong> Bidang 01. MATEMATIKA | Cabang 13. Topologi | Rumpun 06. Homotopi, Grup Pokok, dan Ruang Berkover | Blueprint Buku 24</p>
+
 <h2>Daftar Bab Buku 24</h2>
 
-<p><strong>Batas Cakupan:</strong> homotopi antar-pemetaan, kesetaraan tipe homotopi, retraksi-runtuh, dan sifat perpanjangan homotopi; homotopi ordo tinggi beserta koherensinya menjadi milik jenjang lanjut, dan teori grup dasar yang dipakai menjadi milik cabang Aljabar Buku 12–16.</p>
+<p><strong>Batas Cakupan:</strong> Homotopi antar-pemetaan kontinu, homotopi relatif terhadap subruang dan titik ujung, relasi ekuivalensi homotopi, kesetaraan tipe homotopi, retraksi dan deformasi-retraksi, ruang kontraktif, sifat perpanjangan homotopi (HEP), dan invarian homotopi dasar. Homotopi ordo tinggi beserta koherensinya menjadi milik jenjang lanjut, dan teori grup dasar yang dipakai dalam grup pokok menjadi milik cabang Aljabar Buku 12–16.</p>
+
+<p><strong>Rujukan Utama:</strong></p>
+<ul>
+  <li><strong>[S1]</strong> Hatcher, A. (2002). <em>Algebraic Topology</em>. Cambridge University Press. ISBN 978-0-521-79540-1 (Chapter 0: Some Underlying Geometric Notions, hlm. 1–23).</li>
+  <li><strong>[S2]</strong> May, J. P. (1999). <em>A Concise Course in Algebraic Topology</em>. University of Chicago Press. ISBN 978-0-226-51183-2 (Bab 1 &amp; Bab 6).</li>
+  <li><strong>[S3]</strong> Munkres, J. R. (2000). <em>Topology</em> (Edisi ke-2). Prentice Hall. §51 Homotopy of Paths &amp; §58 Deformation Retracts.</li>
+  <li><strong>[S4]</strong> Steen, L. A., &amp; Seebach, J. A., Jr. (1995). <em>Counterexamples in Topology</em>. Dover Publications (cetak ulang ed. ke-2, 1978). ISBN 978-0-486-68735-3.</li>
+</ul>
 
 <details>
 <summary><h2>Bab 1: Gagasan homotopi</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini membahas Gagasan homotopi secara runtut melalui: Deformasi kontinu antar dua pemetaan, Homotopi garis lurus pada ruang konveks, Pemetaan nol-homotopik, Menangani kodomain berlubang, Tafsiran kurva sebagai irisan waktu. Seluruh definisi, contoh, dan batas teorema merujuk Hatcher (2002), Munkres (2000), dan May (1999).</p>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan deformasi kontinu antara dua pemetaan $f,g:X\to Y$ sebagai bahasa formal untuk menangkap kesamaan "bentuk" yang lebih lentur daripada homeomorfisma.</p>
 
   <details>
-  <summary><h3>A. Deformasi kontinu antar dua pemetaan</h3></summary>
-
-  <p><strong>Catatan:</strong> Definisi homotopi H: X x I -> Y dalam kerangka Gagasan homotopi.</p>
+  <summary><h3>A. Dua pemetaan yang dapat diubah secara kontinu</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan definisi formal homotopi pada ruang produk $X\times I$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan definisi homotopi H: X x I -> Y.</p>
-
+  <p>Pembaca mampu menuliskan definisi homotopi $H:X\times[0,1]\to Y$ dan memverifikasi ketiga syarat utamanya.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Dua peta kontinu $f,g:X\to Y$ homotopik ($f\simeq g$) bila ada peta kontinu $H:X\times[0,1]\to Y$ dengan.</li><li>Mekanisme kerja: Tulis $H(x,t)$, cek tiga hal wajib: $H(x,0)=f(x)$, $H(x,1)=g(x)$, dan $H$ kontinu serentak terhadap.</li><li>Lingkup kajian: Definisi homotopi bebas; homotopi relatif titik ujung di Bab 2.</li></ul>
-
+  <p>Menjelaskan peran parameter waktu $t\in I=[0,1]$ yang menginterpolasi pemetaan awal $f=H(\cdot,0)$ ke pemetaan akhir $g=H(\cdot,1)$. Konsep dasar deformasi kontinu merujuk pada [S1] Ch. 0 hlm. 3 dan [S3] §51.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Dua peta kontinu $f,g:X\to Y$ homotopik ($f\simeq g$) bila ada peta kontinu $H:X\times[0,1]\to Y$ dengan $H(x,0)=f(x)$ dan $H(x,1)=g(x)$.</p>
-
+  <p>Dua pemetaan kontinu $f,g:X\to Y$ disebut <em>homotopik</em> ($f\simeq g$) jika ada pemetaan kontinu $H:X\times I\to Y$ sedemikian sehingga $H(x,0)=f(x)$ dan $H(x,1)=g(x)$ untuk semua $x\in X$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis $H(x,t)$, cek tiga hal wajib: $H(x,0)=f(x)$, $H(x,1)=g(x)$, dan $H$ kontinu serentak terhadap $(x,t)$.</p>
-
+  <p>1) Definisikan rumus $H(x,t)$; 2) Periksa kekontinuan serentak terhadap pasangan $(x,t)$ di topologi produk $X\times I$; 3) Verifikasi syarat batas $H(x,0)=f(x)$ dan $H(x,1)=g(x)$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: di $\mathbb{R}^n$, homotopi garis lurus $H(x,t)=(1-t)f(x)+tg(x)$ selalu menghubungkan dua peta mana pun. Latihan: uji $f(x)=x$ dan $g(x)=x^2$ di $\mathbb{R}$.</p>
-
+  <p>Contoh: homotopi garis lurus $H(x,t)=(1-t)f(x)+tg(x)$ menghubungkan sebarang dua fungsi kontinu $f,g:X\to\mathbb{R}^n$; latihan: buktikan $f(x)=x^2$ dan $g(x)=\sin x$ homotopik sebagai pemetaan $\mathbb{R}\to\mathbb{R}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Definisi homotopi bebas; homotopi relatif titik ujung di Bab 2.</p>
-
+  <p>Hanya membahas homotopi kontinu ($C^0$), bukan isotopi atau homotopi diferensial.</p>
   <h4>Keterkaitan</h4>
-  <p>Subbab pembuka ini menyiapkan pijakan konseptual yang langsung dilanjutkan oleh pembahasan <em>Homotopi garis lurus pada ruang konveks</em>. <em>Sumber:</em> Hatcher, A. (2002), <em>Algebraic Topology</em>, Bab 0, Cambridge University Press (<a href="https://people.dm.unipi.it/benedett/HATCHER.pdf">dm.unipi.it</a>).</p>
-
+  <p>Melanjutkan studi pemetaan kontinu dari Topologi Umum (Buku 11–18) dan mengantar ke Bab 2–3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Hanya mengecek kekontinuan tiap irisan $t$ tetap tanpa kekontinuan bersama.</p>
-
+  <p>Hanya mengecek kekontinuan $H(x,t)$ terhadap $x$ saja untuk tiap $t$ tetap, dan lupa mengecek kekontinuan terhadap pasangan $(x,t)$.</p>
   </details>
 
   <details>
   <summary><h3>B. Homotopi garis lurus pada ruang konveks</h3></summary>
-
-  <p><strong>Catatan:</strong> Konstruksi standar pada himpunan konveks dan bintang dalam kerangka Gagasan homotopi.</p>
+  <p><strong>Catatan:</strong> Memanfaatkan geometri konveks sebagai sumber homotopi paling mudah.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan konstruksi standar pada himpunan konveks dan bintang lengkap dengan pemeriksaan seluruh domain dan kekontinuan bersama.</p>
-
+  <p>Pembaca mampu membuktikan bahwa setiap dua pemetaan kontinu ke himpunan konveks $C\subset\mathbb{R}^n$ selalu homotopik.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Jika $Y\subset\mathbb{R}^n$ konveks, maka $H(x,t)=(1-t)f(x)+tg(x)$ tetap berada di dalam $Y$ untuk.</li><li>Mekanisme kerja: Pastikan titik ujung $f(x),g(x)\in Y$ lalu cek keanggotaan kombinasi konveksnya di $Y$.</li><li>Lingkup kajian: Konstruksi utama di ruang konveks.</li></ul>
-
+  <p>Menelaah syarat konveksitas: $(1-t)y_1+ty_2\in C$ untuk semua $y_1,y_2\in C$ dan $t\in[0,1]$. Konsep dasar deformasi kontinu merujuk pada [S1] Ch. 0 hlm. 3 dan [S3] §51.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Jika $Y\subset\mathbb{R}^n$ konveks, maka $H(x,t)=(1-t)f(x)+tg(x)$ tetap berada di dalam $Y$ untuk seluruh $t\in[0,1]$.</p>
-
+  <p>Himpunan $C\subset\mathbb{R}^n$ disebut <em>konveks</em> bila ruas garis penghubung sebarang dua titiknya termuat utuh di $C$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pastikan titik ujung $f(x),g(x)\in Y$ lalu cek keanggotaan kombinasi konveksnya di $Y$.</p>
-
+  <p>1) Pastikan $f(X)\subset C$ dan $g(X)\subset C$; 2) Susun $H(x,t)=(1-t)f(x)+tg(x)$; 3) Gunakan konveksitas agar citra tetap di $C$ dan kekontinuan aljabar untuk memverifikasi $H$ kontinu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: semua dua peta ke cakram $D^n$ atau bola buka $B^n$ saling homotopik. Latihan: cek gagalnya homotopi garis lurus di $S^1$.</p>
-
+  <p>Contoh: setiap dua pemetaan ke cakram tertutup $D^2$ atau bola terbuka $B^n$ saling homotopik; latihan: jelaskan mengapa homotopi garis lurus gagal pada lingkaran $S^1$ untuk $f(x)=x$ dan $g(x)=-x$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Konstruksi utama di ruang konveks.</p>
-
+  <p>Memerlukan kodomain yang tertanam sebagai subhimpunan konveks di $\mathbb{R}^n$.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Deformasi kontinu antar dua pemetaan</em>, subbab ini membangun landasan langsung menuju <em>Pemetaan nol-homotopik</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;51 &amp; &sect;58, Prentice Hall.</p>
-
+  <p>Menjadi dasar pembuktian sifat kontraktif cakram dan selang di Bab 5 dan 8.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memakai $(1-t)f+tg$ saat kodomain berlubang (mis. $\mathbb{R}^2\setminus\{0\}$).</p>
-
+  <p>Menggunakan $H(x,t)=(1-t)f(x)+tg(x)$ pada ruang berlubang seperti $\mathbb{R}^2\setminus\{0\}$ tanpa mengecek titik asal.</p>
   </details>
 
   <details>
-  <summary><h3>C. Pemetaan nol-homotopik</h3></summary>
-
-  <p><strong>Catatan:</strong> Peta yang homotopik dengan fungsi konstan dalam kerangka Gagasan homotopi.</p>
+  <summary><h3>C. Homotopi geodetik pada bola $S^n$ untuk peta tak antipodal</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan cara menormalisasi homotopi garis lurus agar tetap berada di permukaan bola.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan peta yang homotopik dengan fungsi konstan.</p>
-
+  <p>Pembaca mampu mengonstruksi homotopi kontinu antara $f,g:X\to S^n$ bila $f(x)\ne -g(x)$ untuk semua $x\in X$.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Peta $f:X\to Y$ disebut nol-homotopik bila $f\simeq c_{y_0}$ untuk suatu fungsi konstan $c_{y_0}(x)=y_0$.</li><li>Mekanisme kerja: Bangun homotopi dari $f$ menuju satu titik tetap $y_0\in Y$.</li><li>Lingkup kajian: Definisi nol-homotopik dasar.</li></ul>
-
+  <p>Menjelaskan kapan penyebut $\|(1-t)f(x)+tg(x)\|$ tidak pernah bernilai nol. Konsep dasar deformasi kontinu merujuk pada [S1] Ch. 0 hlm. 3 dan [S3] §51.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Peta $f:X\to Y$ disebut nol-homotopik bila $f\simeq c_{y_0}$ untuk suatu fungsi konstan $c_{y_0}(x)=y_0$.</p>
-
+  <p>Dua vektor satuan $u,v\in S^n$ bersifat <em>antipodal</em> jika $u=-v$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bangun homotopi dari $f$ menuju satu titik tetap $y_0\in Y$.</p>
-
+  <p>1) Periksa bahwa $(1-t)f(x)+tg(x)=0$ hanya terjadi bila $t=1/2$ dan $f(x)=-g(x)$; 2) Karena tidak ada titik antipodal, norma selalu positif; 3) Definisikan $H(x,t)=\frac{(1-t)f(x)+tg(x)}{\|(1-t)f(x)+tg(x)\|}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: setiap peta $f:X\to\mathbb{R}^n$ nol-homotopik via $H(x,t)=(1-t)f(x)$. Latihan: buktikan $f:S^1\to S^1$ tak surjektif selalu nol-homotopik.</p>
-
+  <p>Contoh: jika $f:S^n\to S^n$ bukan pemetaan surjektif (melewatkan satu titik $p$), maka $f$ homotopik ke pemetaan konstan $-p$ karena $f(x)\ne -(-p)=p$ di mana-mana; latihan: buktikan setiap pemetaan kontinu $S^1\to S^2$ tak surjektif bersifat nulhomotopik.</p>
   <h4>Batas Cakupan</h4>
-  <p>Definisi nol-homotopik dasar.</p>
-
+  <p>Tidak berlaku bila terdapat titik $x$ dengan $f(x)=-g(x)$.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Homotopi garis lurus pada ruang konveks</em>, subbab ini membangun landasan langsung menuju <em>Menangani kodomain berlubang</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;51 &amp; &sect;58, Prentice Hall.</p>
-
+  <p>Memperluas teknik konveks Bab 1.B ke ruang lengkung $S^n$.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengira nol-homotopik berarti fungsi bernilai nol di semua titik.</p>
-
+  <p>Lupa mengecek kemungkinan vektor $(1-t)f(x)+tg(x)$ melewati titik asal sebelum membagi dengan normanya.</p>
   </details>
 
   <details>
-  <summary><h3>D. Menangani kodomain berlubang</h3></summary>
-
-  <p><strong>Catatan:</strong> Normalisasi radial di R^n\{0} dan S^{n-1} dalam kerangka Gagasan homotopi.</p>
+  <summary><h3>D. Pemetaan nulhomotopik dan ruang target sederhana</h3></summary>
+  <p><strong>Catatan:</strong> Mengenalkan istilah pemetaan yang dapat diciutkan menjadi satu titik konstan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan normalisasi radial di R^n\{0} dan S^{n-1} sehingga siap dipakai langsung sebagai landasan grup fundamental di Buku 25.</p>
-
+  <p>Pembaca mampu memverifikasi apakah suatu pemetaan kontinu $f:X\to Y$ homotopik ke pemetaan konstan $c_{y_0}(x)=y_0$.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Jika $(1-t)f(x)+tg(x)\neq 0$ untuk semua $(x,t)$, normalisasi.</li><li>Mekanisme kerja: Buktikan tidak ada pasangan antipodal $g(x)=-f(x)$ agar penyebut tak pernah nol.</li><li>Lingkup kajian: Konstruksi homotopi di bola $S^{n-1}$.</li></ul>
-
+  <p>Menjelaskan bahwa nulhomotopik memisahkan pemetaan "trivial secara topologis" dari pemetaan esensial (seperti $\text{id}_{S^1}$). Konsep dasar deformasi kontinu merujuk pada [S1] Ch. 0 hlm. 3 dan [S3] §51.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Jika $(1-t)f(x)+tg(x)\neq 0$ untuk semua $(x,t)$, normalisasi $H(x,t)=\frac{(1-t)f(x)+tg(x)}{\|(1-t)f(x)+tg(x)\|}$ sah di $S^{n-1}$.</p>
-
+  <p>Pemetaan $f:X\to Y$ disebut <em>nulhomotopik</em> bila $f\simeq c_{y_0}$ untuk suatu $y_0\in Y$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Buktikan tidak ada pasangan antipodal $g(x)=-f(x)$ agar penyebut tak pernah nol.</p>
-
+  <p>1) Pilih titik target $y_0\in Y$; 2) Bangun homotopi $H:X\times I\to Y$ dengan $H(x,0)=f(x)$ dan $H(x,1)=y_0$; 3) Uji keterhubungan lintasan bila $c_{y_0}\simeq c_{y_1}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dua peta ke $S^1$ yang tidak pernah antipodal selalu homotopik. Latihan: uji $f(z)=z$ vs $g(z)=iz$ pada $S^1$.</p>
-
+  <p>Contoh: pemetaan inklusi $i:S^1\hookrightarrow\mathbb{R}^2$ nulhomotopik lewat $H(z,t)=(1-t)z$; latihan: buktikan bahwa jika $Y$ terhubung lintasan, sifat nulhomotopik tidak bergantung pada pilihan $y_0$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Konstruksi homotopi di bola $S^{n-1}$.</p>
-
+  <p>Fakta bahwa $\text{id}_{S^1}$ tidak nulhomotopik dibuktikan pada cabang grup pokok (Buku 25).</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Pemetaan nol-homotopik</em>, subbab ini membangun landasan langsung menuju <em>Tafsiran kurva sebagai irisan waktu</em>. <em>Sumber:</em> Hatcher, A. (2002), <em>Algebraic Topology</em>, Bab 0, Cambridge University Press (<a href="https://people.dm.unipi.it/benedett/HATCHER.pdf">dm.unipi.it</a>).</p>
-
+  <p>Mengantar ke definisi ruang kontraktif di Bab 8.</p>
   <h4>Kesalahan umum</h4>
-  <p>Lupa mengecek penyebut $\|v\|\neq 0$ saat menormalisasi.</p>
-
+  <p>Mengira pemetaan konstan ke $y_0$ dan ke $y_1$ selalu homotopik bahkan saat $Y$ tidak terhubung lintasan.</p>
   </details>
 
   <details>
-  <summary><h3>E. Tafsiran kurva sebagai irisan waktu</h3></summary>
-
-  <p><strong>Catatan:</strong> Melihat H(x,t) sebagai keluarga kontinu peta f_t dalam kerangka Gagasan homotopi.</p>
+  <summary><h3>E. Latihan menyusun homotopi eksplisit pada lintasan dan bidang</h3></summary>
+  <p><strong>Catatan:</strong> Melatih penulisan rumus $H(x,t)$ bebas loncatan dan verifikasi syarat batas.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan melihat H(x,t) sebagai keluarga kontinu peta f_t dengan argumentasi topologi aljabar dasar yang presisi dan terukur.</p>
-
+  <p>Pembaca mampu menyusun rumus homotopi eksplisit antara dua lintasan berbeda yang memetakan $[0,1]\to\mathbb{R}^2\setminus\{0\}$.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Notasi $f_t(x)=H(x,t)$ memandang homotopi sebagai lintasan di ruang peta $Y^X$.</li><li>Mekanisme kerja: Gambarkan foto-foto $f_0, f_{0.5}, f_1$ untuk memvisualisasikan deformasi.</li><li>Lingkup kajian: Intuisi keluarga satu-parameter.</li></ul>
-
+  <p>Mencoba interpolasi sudut polar ketika lintasan berada di setengah bidang kanan $x\gt 0$. Konsep dasar deformasi kontinu merujuk pada [S1] Ch. 0 hlm. 3 dan [S3] §51.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Notasi $f_t(x)=H(x,t)$ memandang homotopi sebagai lintasan di ruang peta $Y^X$.</p>
-
+  <p>Pada $\mathbb{R}^2\setminus\{0\}$, lintasan dalam koordinat polar $(r(s),\theta(s))$ dapat dideformasi terpisah pada komponen jari-jari dan sudut.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gambarkan foto-foto $f_0, f_{0.5}, f_1$ untuk memvisualisasikan deformasi.</p>
-
+  <p>1) Tulis $f(s)=(r_1(s),\theta_1(s))$ dan $g(s)=(r_2(s),\theta_2(s))$; 2) Interpolasi linier $r(s,t)=(1-t)r_1(s)+tr_2(s)\gt 0$ dan $\theta(s,t)=(1-t)\theta_1(s)+t\theta_2(s)$; 3) Periksa kekontinuan pada $[0,1]\times[0,1]$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: menyusutkan lingkaran $f_t(\theta)=(1-t)(\cos\theta,\sin\theta)$ ke pusat $(0,0)$ di $\mathbb{R}^2$. Latihan: visualisasi $f_t(x)=e^{i\pi t}x$ di $\mathbb{C}$.</p>
-
+  <p>Contoh: busur lingkaran atas $f(s)=(\cos(\pi s),\sin(\pi s))$ dan segmen lurus di atas $y=1$? Cek $g(s)=(1-2s,1)$ untuk $s\in[0,1]$: keduanya di $y\ge 0$ (tidak memotong $(0,0)$ bila $s\in(0,1)$); latihan: buat homotopi antara $f(s)=(e^{i\pi s})$ dan $g(s)=(2e^{i\pi s})$ di $\mathbb{C}\setminus\{0\}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Intuisi keluarga satu-parameter.</p>
-
+  <p>Tidak membahas lilitan mengelilingi titik asal yang mengubah indeks lilitan.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Menangani kodomain berlubang</em>, subbab ini membangun landasan langsung menuju <em>Definisi homotopi rel A</em>. <em>Sumber:</em> May, J. P. (1999), <em>A Concise Course in Algebraic Topology</em>, University of Chicago Press (<a href="https://www.math.uchicago.edu/~may/CONCISE/ConciseRevised.pdf">math.uchicago.edu</a>).</p>
-
+  <p>Menjadi latihan pembuka bagi homotopi relatif titik ujung di Bab 2.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengira titik $x$ diam saat $t$ bergerak.</p>
+  <p>Menginterpolasi linier dua sudut $0$ dan $2\pi$ padahal kedua sudut merepresentasikan titik yang sama di $S^1$.</p>
+  </details>
 
+  <details>
+  <summary><h3>F. Memeriksa apakah deformasi menjaga seluruh titik tetap di kodomain</h3></summary>
+  <p><strong>Catatan:</strong> Mencegah kesalahan paling sering saat menulis rumus homotopi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mendeteksi kapan suatu rumus homotopi "keluar" dari ruang target $Y$.</p>
+  <h4>Poin bahasan</h4>
+  <p>Memeriksa titik-titik nol penyebut, batas kuadran, atau lubang yang dilarang pada $Y$. Konsep dasar deformasi kontinu merujuk pada [S1] Ch. 0 hlm. 3 dan [S3] §51.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Homotopi $H:X\times I\to Y$ sah hanya jika citra $H(X\times I)\subset Y$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1) Selesaikan persamaan titik terlarang (mis. $H(x,t)=0$ untuk $Y=\mathbb{R}^2\setminus\{0\}$); 2) Periksa apakah solusi $(x,t)$ jatuh di dalam $X\times[0,1]$; 3) Jika ya, rumus gagal dan wajib dimodifikasi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: $H(s,t)=(1-t)e^{i\pi s}+te^{-i\pi s}$ pada $S^1$ (atau $\mathbb{C}\setminus\{0\}$) gagal karena di $s=1/2, t=1/2$, $H=0$; latihan: periksa apakah $H(s,t)=(1-t)(1,0)+t(0,1)$ tetap di $\mathbb{R}^2\setminus\{0\}$ (ya!).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berlaku pada setiap kodomain dengan lubang atau kendala persamaan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 1 dan mencegah kesalahan umum di Bab 12.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya memeriksa $t=0$ dan $t=1$ tanpa menguji titik antara $0\lt t\lt 1$.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 2: Homotopi relatif titik ujung</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini membahas Homotopi relatif titik ujung secara runtut melalui: Definisi homotopi rel A, Homotopi lintasan di Y, Menempel dua homotopi dengan lema tempel, Peran titik dasar x_0 pada ruang berpangkalan, Mengubah peta bebas menjadi relatif lewat jalan kecil. Seluruh definisi, contoh, dan batas teorema merujuk Hatcher (2002), Munkres (2000), dan May (1999).</p>
+<p><strong>Catatan:</strong> Bab ini memperketat definisi homotopi dengan mengunci nilai pemetaan pada suatu subruang $A\subset X$—terutama kedua titik ujung lintasan $A=\{0,1\}$.</p>
 
   <details>
-  <summary><h3>A. Definisi homotopi rel A</h3></summary>
-
-  <p><strong>Catatan:</strong> Mempertahankan nilai peta pada subruang A dalam kerangka Homotopi relatif titik ujung.</p>
+  <summary><h3>A. Definisi homotopi relatif subruang $A$ ($\text{rel } A$)</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan sebagian titik domain tetap diam sepanjang proses deformasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan mempertahankan nilai peta pada subruang A.</p>
-
+  <p>Pembaca mampu menyatakan definisi $f\simeq g\;(\text{rel }A)$ dan membedakannya dari homotopi bebas.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: $H:X\times I\to Y$ adalah homotopi rel $A$ ($f\simeq g\text{ rel }A$) bila $H(a,t)=f(a)$ untuk semua.</li><li>Mekanisme kerja: Tambahkan syarat verifikasi $H(a,t)=f(a)$ sepanjang seluruh $t\in[0,1]$.</li><li>Lingkup kajian: Konsep homotopi relatif umum.</li></ul>
-
+  <p>Menambahkan syarat ketiga $H(a,t)=f(a)=g(a)$ untuk semua $a\in A$ dan semua $t\in[0,1]$. Homotopi relatif titik ujung mengikuti definisi path-homotopy pada [S3] §51 dan [S1] Ch. 0.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>$H:X\times I\to Y$ adalah homotopi rel $A$ ($f\simeq g\text{ rel }A$) bila $H(a,t)=f(a)$ untuk semua $a\in A$ dan $t\in I$.</p>
-
+  <p>Pemetaan $f,g:X\to Y$ yang sepakat pada $A\subset X$ disebut *homotopik relatif $A$* jika ada homotopi $H:X\times I\to Y$ dengan $H(a,t)=f(a)$ untuk seluruh $(a,t)\in A\times I$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tambahkan syarat verifikasi $H(a,t)=f(a)$ sepanjang seluruh $t\in[0,1]$.</p>
-
+  <p>1) Pastikan $f|_A=g|_A$ terlebih dahulu; 2) Tulis rumus $H(x,t)$; 3) Verifikasi syarat awal, akhir, serta kestabilan $H(a,t)=f(a)$ untuk seluruh $t\in I$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: deformasi $D^n$ ke pusat rel $\{0\}$ menahan titik asal tetap di $0$. Latihan: uji apakah $H(x,t)=x+t$ homotopi rel $\{0\}$.</p>
-
+  <p>Contoh: pada $X=[0,1]$ dan $A=\{0,1\}$, homotopi ini disebut <em>path-homotopy</em> ($f\simeq_p g$); latihan: tunjukkan setiap *homotopi rel $A$* juga merupakan homotopi bebas, tetapi tidak sebaliknya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Konsep homotopi relatif umum.</p>
-
+  <p>Subruang $A$ boleh berupa himpunan kosong (yang kembali ke homotopi bebas).</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Tafsiran kurva sebagai irisan waktu</em>, subbab ini membangun landasan langsung menuju <em>Homotopi lintasan di Y</em>. <em>Sumber:</em> Hatcher, A. (2002), <em>Algebraic Topology</em>, Bab 0, Cambridge University Press (<a href="https://people.dm.unipi.it/benedett/HATCHER.pdf">dm.unipi.it</a>).</p>
-
+  <p>Digunakan langsung untuk deformasi-retraksi di Bab 7 dan grup pokok di Buku 25.</p>
   <h4>Kesalahan umum</h4>
-  <p>Hanya mengecek $H(a,0)=H(a,1)$ tanpa $H(a,t)$ di tengah.</p>
-
+  <p>Mencoba menyusun homotopi rel $A$ ketika $f(a)\ne g(a)$ pada suatu $a\in A$.</p>
   </details>
 
   <details>
-  <summary><h3>B. Homotopi lintasan di Y</h3></summary>
-
-  <p><strong>Catatan:</strong> Kasus khusus X=[0,1] dan A={0,1} dalam kerangka Homotopi relatif titik ujung.</p>
+  <summary><h3>B. Reparametrisasi lintasan sebagai homotopi titik ujung</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan mengubah kecepatan tempuh lintasan tidak mengubah kelas homotopinya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan kasus khusus X=[0,1] dan A={0,1}.</p>
-
+  <p>Pembaca mampu membuktikan $f\circ\varphi\simeq_p f$ untuk sebarang pemetaan kontinu $\varphi:I\to I$ dengan $\varphi(0)=0, \varphi(1)=1$.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Dua lintasan $\alpha,\beta:I\to Y$ bertitik ujung sama homotopik rel $\{0,1\}$ bila ada $H:I\times I\to.</li><li>Mekanisme kerja: Pastikan keempat sisi persegi parameter $I\times I$ konsisten nilainya di sudut-sudut.</li><li>Lingkup kajian: Landasan langsung grup fundamental.</li></ul>
-
+  <p>Menggunakan sifat konveks $I=[0,1]$ untuk menginterpolasi $\varphi$ ke fungsi identitas $\text{id}_I$. Homotopi relatif titik ujung mengikuti definisi path-homotopy pada [S3] §51 dan [S1] Ch. 0.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Dua lintasan $\alpha,\beta:I\to Y$ bertitik ujung sama homotopik rel $\{0,1\}$ bila ada $H:I\times I\to Y$ menahan $H(0,t)=\alpha(0)$ dan $H(1,t)=\alpha(1)$.</p>
-
+  <p>Reparametrisasi lintasan adalah komposisi $f\circ\varphi$ dengan $\varphi(0)=0$ dan $\varphi(1)=1$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pastikan keempat sisi persegi parameter $I\times I$ konsisten nilainya di sudut-sudut.</p>
-
+  <p>1) Bentuk homotopi pada domain $G(s,t)=(1-t)s+t\varphi(s)$ di dalam $I$; 2) Verifikasi $G(0,t)=0$ dan $G(1,t)=1$; 3) Definisikan $H(s,t)=f(G(s,t))$ dan pastikan kontinu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dua busur berbeda di $\mathbb{R}^2$ dengan ujung $(0,0)$ dan $(1,0)$ homotopik via garis lurus. Latihan: cek sudut $I\times I$.</p>
-
+  <p>Contoh: melintasi garis lurus dengan kecepatan $s^2$ vs kecepatan konstan $s$ homotopik rel $\{0,1\}$ lewat $H(s,t)=(1-t)s+ts^2$; latihan: buktikan hal yang sama untuk $\varphi(s)=\sin(\frac{\pi}{2}s)$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Landasan langsung grup fundamental.</p>
-
+  <p>Tidak mengubah arah lintasan; pembalikan $\varphi(s)=1-s$ bukan reparametrisasi berujung tetap.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Definisi homotopi rel A</em>, subbab ini membangun landasan langsung menuju <em>Menempel dua homotopi dengan lema tempel</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;51 &amp; &sect;58, Prentice Hall.</p>
-
+  <p>Menjadi sifat dasar penyusunan hukum asosiatif dan identitas di grup pokok.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memakai homotopi bebas pada lintasan sehingga ujung ikut bergeser.</p>
-
+  <p>Mengira $f\circ\varphi$ harus memiliki kecepatan konstan atau monoton untuk bisa homotopik ke $f$.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menempel dua homotopi dengan lema tempel</h3></summary>
-
-  <p><strong>Catatan:</strong> Paste lemma untuk homotopi bersambung dalam kerangka Homotopi relatif titik ujung.</p>
+  <summary><h3>C. Mengunci simpul <em>loop</em> (<em>based homotopy</em>)</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan homotopi bebas dua lingkaran dari homotopi berdasar titik pangkal $x_0$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan paste lemma untuk homotopi bersambung lengkap dengan pemeriksaan seluruh domain dan kekontinuan bersama.</p>
-
+  <p>Pembaca mampu menjelaskan mengapa dua <em>loop</em> dapat homotopik bebas meski berbeda pada homotopi berdasar titik pangkal.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Jika $F(x,1)=G(x,0)$, maka $H(x,t)=F(x,2t)$ ($t\le 1/2$) dan $G(x,2t-1)$ ($t\ge 1/2$) kontinu.</li><li>Mekanisme kerja: Verifikasi dua domain tutup $X\times[0,1/2]$ dan $X\times[1/2,1]$ cocok di $t=1/2$.</li><li>Lingkup kajian: Alat penyambung homotopi terpenting.</li></ul>
-
+  <p>Menelaah syarat $H(0,t)=H(1,t)=x_0$ pada <em>loop</em> $\gamma:[0,1]\to Y$ dengan $\gamma(0)=\gamma(1)=x_0$. Homotopi relatif titik ujung mengikuti definisi path-homotopy pada [S3] §51 dan [S1] Ch. 0.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Jika $F(x,1)=G(x,0)$, maka $H(x,t)=F(x,2t)$ ($t\le 1/2$) dan $G(x,2t-1)$ ($t\ge 1/2$) kontinu.</p>
-
+  <p>Pada <em>based homotopy</em>, titik pangkal $x_0$ tidak boleh bergeser meninggalkan posisi awalnya selama waktu $t$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Verifikasi dua domain tutup $X\times[0,1/2]$ dan $X\times[1/2,1]$ cocok di $t=1/2$.</p>
-
+  <p>1) Identifikasi $A=\{0,1\}$ dan $x_0=\gamma(0)$; 2) Periksa apakah deformasi yang diusulkan menggeser titik $\gamma(0)$ sepanjang kurva $\beta(t)=H(0,t)$; 3) Jika $\beta$ tidak konstan, deformasi hanya bebas (bukan *rel $\{0,1\}$*).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: menggabungkan penyusutan ke tepi lalu sepanjang tepi ke sudut. Latihan: gabungkan $3$ homotopi berurutan.</p>
-
+  <p>Contoh: pada anulus, <em>loop</em> mengelilingi lubang secara searah dan versi tergeser $180^\circ$ adalah homotopik bebas, sementara pada buket dua lingkaran $S^1\vee S^1$, konjugasi $aba^{-1}$ homotopik bebas dengan $b$ tetapi tidak homotopik rel titik pangkal; latihan: periksa $H(s,t)=e^{2\pi i(s+t)}$ pada $S^1$ (homotopi bebas, bukan <em>rel</em>!).</p>
   <h4>Batas Cakupan</h4>
-  <p>Alat penyambung homotopi terpenting.</p>
-
+  <p>Perbedaan konjugasi kelas grup $\pi_1$ dibahas penuh di Buku 25.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Homotopi lintasan di Y</em>, subbab ini membangun landasan langsung menuju <em>Peran titik dasar x_0 pada ruang berpangkalan</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;51 &amp; &sect;58, Prentice Hall.</p>
-
+  <p>Mengantar langsung pada peringatan kesalahan umum Bab 12.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Lupa mengecek kecocokan nilai pada sambungan $t=1/2$.</p>
-
+  <p>Menggunakan rotasi penuh $e^{2\pi i(s+t)}$ untuk mengklaim dua <em>loop</em> sama di grup pokok $\pi_1$.</p>
   </details>
 
   <details>
-  <summary><h3>D. Peran titik dasar x_0 pada ruang berpangkalan</h3></summary>
-
-  <p><strong>Catatan:</strong> Homotopi bertitik dasar (based homotopy) dalam kerangka Homotopi relatif titik ujung.</p>
+  <summary><h3>D. Homotopi garis lurus yang mengunci titik ujung</h3></summary>
+  <p><strong>Catatan:</strong> Memverifikasi bahwa interpolasi konveks otomatis menjaga syarat $\text{rel }A$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan homotopi bertitik dasar (based homotopy).</p>
-
+  <p>Pembaca mampu memeriksa bahwa jika $f|_A=g|_A$ pada ruang konveks $C\subset\mathbb{R}^n$, maka homotopi garis lurus otomatis relatif $A$.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Pada $(X,x_0)\to(Y,y_0)$, homotopi bertitik dasar adalah homotopi rel $\{x_0\}$.</li><li>Mekanisme kerja: Catat selalu titik dasar agar komposisi loop menjadi terdefinisi baik.</li><li>Lingkup kajian: Persiapan grup fundamental $\pi_1(X,x_0)$.</li></ul>
-
+  <p>Menghitung $(1-t)f(a)+tg(a)=(1-t)f(a)+tf(a)=f(a)$. Homotopi relatif titik ujung mengikuti definisi path-homotopy pada [S3] §51 dan [S1] Ch. 0.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada $(X,x_0)\to(Y,y_0)$, homotopi bertitik dasar adalah homotopi rel $\{x_0\}$.</p>
-
+  <p>Homotopi garis lurus adalah <em>fixed-endpoint homotopy</em> setiap kali kedua fungsi sepakat di titik ujung.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Catat selalu titik dasar agar komposisi loop menjadi terdefinisi baik.</p>
-
+  <p>1) Ambil $a\in A$; 2) Substitusikan $g(a)=f(a)$ ke $(1-t)f(a)+tg(a)$; 3) Simpulkan nilainya tepat $f(a)$ tak bergantung $t$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dua loop di $S^1$ berbasis $(1,0)$ tak dapat diputar titik pangkalnya pada homotopi rel $\{(1,0)\}$. Latihan: bandingkan homotopi bebas vs bertitik dasar pada loop konstan.</p>
-
+  <p>Contoh: setiap dua lintasan di $\mathbb{R}^2$ dengan titik awal $(0,0)$ dan titik akhir $(1,1)$ selalu <em>path-homotopic</em>; latihan: verifikasi untuk $f(s)=(s,s)$ dan $g(s)=(s,s^3)$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Persiapan grup fundamental $\pi_1(X,x_0)$; nilai eksplisit grup pokok dikutip sebagai pratinjau Buku 25.</p>
-
+  <p>Hanya berlaku bila kodomain konveks atau berbentuk bintang tepat terhadap titik yang diperlukan.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Menempel dua homotopi dengan lema tempel</em>, subbab ini membangun landasan langsung menuju <em>Mengubah peta bebas menjadi relatif lewat jalan kecil</em>. <em>Sumber:</em> May, J. P. (1999), <em>A Concise Course in Algebraic Topology</em>, University of Chicago Press (<a href="https://www.math.uchicago.edu/~may/CONCISE/ConciseRevised.pdf">math.uchicago.edu</a>).</p>
-
+  <p>Menggabungkan Bab 1.B dan Bab 2.A.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mencampur kelas homotopi bebas dan kelas bertitik dasar.</p>
-
+  <p>Mengira syarat *rel $A$* tidak terpenuhi jika $A$ memuat lebih dari dua titik.</p>
   </details>
 
   <details>
-  <summary><h3>E. Mengubah peta bebas menjadi relatif lewat jalan kecil</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjaga lintasan tidak melompati lubang dalam kerangka Homotopi relatif titik ujung.</p>
+  <summary><h3>E. Latihan membedakan homotopi bebas dan relatif</h3></summary>
+  <p><strong>Catatan:</strong> Mengasah ketelitian membaca syarat $H(a,t)=f(a)$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan menjaga lintasan tidak melompati lubang sehingga siap dipakai langsung sebagai landasan grup fundamental di Buku 25.</p>
-
+  <p>Pembaca mampu memeriksa tiga rumus $H(x,t)$ dan memutuskan apakah ia homotopi bebas, homotopi relatif $A$, atau bukan homotopi.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Saat kodomain berlubang seperti $\mathbb{R}^2\setminus\{0\}$, homotopi dua lintasan se-ujung perlu diuji.</li><li>Mekanisme kerja: Gambarkan persegi $I\times I$ dan periksa citranya menghindari titik lubang.</li><li>Lingkup kajian: Intuisi halangan topologis homotopi lintasan.</li></ul>
-
+  <p>Menguji kasus $A=\{0,1\}$ pada lintasan di $\mathbb{R}^2$ dan $S^1$. Homotopi relatif titik ujung mengikuti definisi path-homotopy pada [S3] §51 dan [S1] Ch. 0.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Saat kodomain berlubang seperti $\mathbb{R}^2\setminus\{0\}$, homotopi dua lintasan se-ujung perlu diuji dengan sudut angkat (winding).</p>
-
+  <p>Kriteria tiga cek: (1) kontinu di $X\times I$, (2) batas $t=0,1$, (3) konstan di $A\times I$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gambarkan persegi $I\times I$ dan periksa citranya menghindari titik lubang.</p>
-
+  <p>1) Evaluasi $H(x,0)$ dan $H(x,1)$; 2) Evaluasi $H(a,t)$ untuk semua $a\in A$; 3) Tentukan kategori yang paling tepat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: setengah lingkaran atas dan bawah di $\mathbb{R}^2\setminus\{0\}$ tidak homotopik rel ujung. Latihan: bandingkan dengan $\mathbb{R}^3\setminus\{0\}$.</p>
-
+  <p>Contoh: $H(s,t)=(s, t\sin(\pi s))$ untuk $s\in[0,1]$ memberi $H(0,t)=(0,0)$ dan $H(1,t)=(1,0)$ (sah *rel $\{0,1\}$*!); sebaliknya $H(s,t)=(s+t,0)$ menggeser titik ujung (hanya homotopi bebas); latihan: uji $H(s,t)=(s, t(s-1/2))$ terhadap $A=\{0,1\}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Intuisi halangan topologis homotopi lintasan.</p>
-
+  <p>Tidak mengulas uji eksistensi homotopi jika rumus belum diberikan.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Peran titik dasar x_0 pada ruang berpangkalan</em>, subbab ini membangun landasan langsung menuju <em>Refleksivitas, simetri, dan transitivitas</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;51 &amp; &sect;58, Prentice Hall.</p>
-
+  <p>Menyiapkan verifikasi sifat ekuivalensi pada Bab 3.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menganggap semua dua lintasan se-ujung selalu homotopik.</p>
-
+  <p>Lupa mengecek apakah $H(a,t)$ bergantung pada $t$ di salah satu titik $a\in A$ saja.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 3: Sifat homotopi sebagai kesetaraan</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini membahas Sifat homotopi sebagai kesetaraan secara runtut melalui: Refleksivitas, simetri, dan transitivitas, Himpunan kelas homotopi [X, Y], Kompatibilitas terhadap komposisi fungsi, Sifat terhadap peta produk (f1, f2), Kategori homotopi hTop. Seluruh definisi, contoh, dan batas teorema merujuk Hatcher (2002), Munkres (2000), dan May (1999).</p>
+<p><strong>Catatan:</strong> Bab ini membuktikan bahwa relasi homotopi (baik bebas maupun relatif $A$) merupakan relasi ekuivalensi dan lestari terhadap komposisi pemetaan.</p>
 
   <details>
-  <summary><h3>A. Refleksivitas, simetri, dan transitivitas</h3></summary>
-
-  <p><strong>Catatan:</strong> Bukti relasi homotopi adalah relasi ekuivalensi dalam kerangka Sifat homotopi sebagai kesetaraan.</p>
+  <summary><h3>A. Pembuktian sifat refleksif dan simetris</h3></summary>
+  <p><strong>Catatan:</strong> Menjamin setiap pemetaan homotopik ke dirinya sendiri dan arah waktu dapat dibalik.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan bukti relasi homotopi adalah relasi ekuivalensi dengan argumentasi topologi aljabar dasar yang presisi dan terukur.</p>
-
+  <p>Pembaca mampu menulis homotopi identitas dan homotopi balik secara lengkap dan kontinu.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Refleksif: $H(x,t)=f(x)$.</li><li>Mekanisme kerja: Tulis ketiga rumus eksplisit dan cek kekontinuan masing-masing.</li><li>Lingkup kajian: Sifat aljabar relasi $\simeq$.</li></ul>
-
+  <p>Menyusun $H_{\text{ref}}(x,t)=f(x)$ dan $H_{\text{sym}}(x,t)=H(x,1-t)$ serta memeriksa syarat relatif $A$. Pembuktian refleksif, simetris, dan transitif serta sifat komposisi bersumber pada [S3] §51.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Refleksif: $H(x,t)=f(x)$. Simetris: $\overline{H}(x,t)=H(x,1-t)$. Transitif: tempelkan $H_1$ dan $H_2$ di $t=1/2$.</p>
-
+  <p>Relasi simetris memanfaatkan homeomorfisma pembalik waktu $\rho:I\to I$, $\rho(t)=1-t$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis ketiga rumus eksplisit dan cek kekontinuan masing-masing.</p>
-
+  <p>1) Refleksif: definisikan $H(x,t)=f(x)$ (komposisi proyeksi $X\times I\to X$ dengan $f$, kontinu); 2) Simetris: jika $H$ dari $f$ ke $g$, definisikan $\widetilde{H}(x,t)=H(x,1-t)$; 3) Verifikasi batas $t=0,1$ dan kestabilan $A$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kebalikan penyusutan $(1-t)x$ adalah pengembangan $tx$. Latihan: buktikan relasi homotopi rel $A$ juga ekuivalensi.</p>
-
+  <p>Contoh: jika $H(x,t)=(1-t)f(x)+tg(x)$ menghubungkan $f\to g$, maka $\widetilde{H}(x,t)=tf(x)+(1-t)g(x)$ menghubungkan $g\to f$; latihan: periksa apakah $\widetilde{H}$ tetap relatif $A$ bila $H$ relatif $A$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Sifat aljabar relasi $\simeq$.</p>
-
+  <p>Berlaku pada <em>seluruh</em> ruang topologi tanpa syarat metrik.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Mengubah peta bebas menjadi relatif lewat jalan kecil</em>, subbab ini membangun landasan langsung menuju <em>Himpunan kelas homotopi [X, Y]</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;51 &amp; &sect;58, Prentice Hall.</p>
-
+  <p>Digunakan bersama subbab B untuk mendefinisikan kelas homotopi $[X,Y]$.</p>
   <h4>Kesalahan umum</h4>
-  <p>Salah menuliskan invers waktu sebagai $-H(x,t)$ alih-alih $H(x,1-t)$.</p>
-
+  <p>Lupa menjelaskan mengapa $H_{\text{ref}}(x,t)=f(x)$ kontinu sebagai fungsi dua variabel $(x,t)$.</p>
   </details>
 
   <details>
-  <summary><h3>B. Himpunan kelas homotopi [X, Y]</h3></summary>
-
-  <p><strong>Catatan:</strong> Pengelompokan pemetaan berdasarkan kelas ekuivalensi dalam kerangka Sifat homotopi sebagai kesetaraan.</p>
+  <summary><h3>B. Pembuktian sifat transitif melalui lema perekatan</h3></summary>
+  <p><strong>Catatan:</strong> Menyambung dua homotopi berurutan dengan mempercepat laju waktu masing-masing dua kali.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan pengelompokan pemetaan berdasarkan kelas ekuivalensi.</p>
-
+  <p>Pembaca mampu membuktikan $f\simeq g$ dan $g\simeq h$ berimplikasi $f\simeq h$ memakai <em>Pasting Lemma</em>.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: $[X,Y]$ menyatakan himpunan seluruh kelas homotopi $[f]$ dari peta kontinu $X\to Y$.</li><li>Mekanisme kerja: Tentukan wakil paling sederhana dari tiap kelas (mis.</li><li>Lingkup kajian: Notasi kategori homotopi hTop.</li></ul>
-
+  <p>Membagi selang waktu $[0,1]$ menjadi dua potongan tertutup $[0,1/2]$ dan $[1/2,1]$. Pembuktian refleksif, simetris, dan transitif serta sifat komposisi bersumber pada [S3] §51.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>$[X,Y]$ menyatakan himpunan seluruh kelas homotopi $[f]$ dari peta kontinu $X\to Y$.</p>
-
+  <p>Homotopi gabungan: $K(x,t)=H_1(x,2t)$ untuk $t\in[0,1/2]$ dan $K(x,t)=H_2(x,2t-1)$ untuk $t\in[1/2,1]$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tentukan wakil paling sederhana dari tiap kelas (mis. peta konstan atau identitas).</p>
-
+  <p>1) Definisikan dua himpunan tertutup $C_1=X\times[0,1/2]$ dan $C_2=X\times[1/2,1]$; 2) Periksa kesepakatan pada irisan $X\times\{1/2\}$: $H_1(x,1)=g(x)=H_2(x,0)$; 3) Terapkan <em>Pasting Lemma</em> untuk menyimpulkan $K$ kontinu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk setiap $X$, $[X,\mathbb{R}^n]$ hanya punya $1$ elemen (kelas konstan). Latihan: hitung $|[X,D^n]|$ untuk sembarang $X$.</p>
-
+  <p>Contoh: menyambung homotopi $f(s)=s\to g(s)=s^2$ lalu $g\to h(s)=s^3$ menghasilkan fungsi sepotong-sepotong kontinu; latihan: buktikan sifat transitif tetap berlaku untuk homotopi *rel $A$*.</p>
   <h4>Batas Cakupan</h4>
-  <p>Notasi kategori homotopi hTop.</p>
-
+  <p>Membutuhkan syarat $C_1,C_2$ keduanya <em>tertutup</em> di $X\times I$.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Refleksivitas, simetri, dan transitivitas</em>, subbab ini membangun landasan langsung menuju <em>Kompatibilitas terhadap komposisi fungsi</em>. <em>Sumber:</em> May, J. P. (1999), <em>A Concise Course in Algebraic Topology</em>, University of Chicago Press (<a href="https://www.math.uchicago.edu/~may/CONCISE/ConciseRevised.pdf">math.uchicago.edu</a>).</p>
-
+  <p>Menyelesaikan bukti bahwa $\simeq$ dan $\simeq\text{rel }A$ adalah relasi ekuivalensi.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengira $[X,Y]$ adalah ruang fungsi bertopologi.</p>
-
+  <p>Mengabaikan verifikasi kesepakatan rumus pada $t=1/2$ saat memakai <em>Pasting Lemma</em>.</p>
   </details>
 
   <details>
-  <summary><h3>C. Kompatibilitas terhadap komposisi fungsi</h3></summary>
-
-  <p><strong>Catatan:</strong> $f\simeq f', g\simeq g' \implies g\circ f \simeq g'\circ f'$ dalam kerangka Sifat homotopi sebagai kesetaraan.</p>
+  <summary><h3>C. Himpunan kelas homotopi $[X,Y]$</h3></summary>
+  <p><strong>Catatan:</strong> Mengelompokkan pemetaan kontinu ke dalam kelas-kelas deformasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan $f\simeq f', g\simeq g' \implies g\circ f \simeq g'\circ f'$.</p>
-
+  <p>Pembaca mampu menjelaskan notasi $[f]$ dan $[X,Y]$ serta arti kardinalitas $[X,Y]=1$.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Bangun $g\circ f \simeq g\circ f'$ via $g(H_1(x,t))$, lalu $g\circ f' \simeq g'\circ f'$ via.</li><li>Mekanisme kerja: Terapkan transitivitas untuk menggabungkan kedua homotopi antara.</li><li>Lingkup kajian: Landasan kategori homotopi.</li></ul>
-
+  <p>Memperlihatkan bagaimana $[\{pt\}, Y]$ identik dengan himpunan komponen lintasan $\pi_0(Y)$. Pembuktian refleksif, simetris, dan transitif serta sifat komposisi bersumber pada [S3] §51.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Bangun $g\circ f \simeq g\circ f'$ via $g(H_1(x,t))$, lalu $g\circ f' \simeq g'\circ f'$ via $H_2(f'(x),t)$.</p>
-
+  <p>$[X,Y]=C(X,Y)/\simeq$ adalah himpunan seluruh kelas ekuivalensi homotopi dari pemetaan kontinu $X\to Y$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Terapkan transitivitas untuk menggabungkan kedua homotopi antara.</p>
-
+  <p>1) Ambil himpunan $C(X,Y)$; 2) Partisi berdasarkan relasi $\simeq$; 3) Tafsirkan setiap elemen $[f]$ sebagai "jenis deformasi" peta $X\to Y$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: komposisi sembarang peta dengan peta nol-homotopik tetap nol-homotopik. Latihan: buktikan $H(x,t)=H_2(H_1(x,t),t)$ juga sah.</p>
-
+  <p>Contoh: jika $Y$ konveks, maka $[X,Y]$ hanya memiliki satu elemen untuk sebarang $X$ tak kosong; untuk $X=\{pt\}$, $[\{pt\},Y]=\pi_0(Y)$; latihan: hitung $|[S^0, \mathbb{R}\setminus\{0\}]|$ ($2\times 2=4$ kelas!).</p>
   <h4>Batas Cakupan</h4>
-  <p>Landasan kategori homotopi.</p>
-
+  <p>Himpunan $[X,Y]$ umumnya bukan grup kecuali $X=S^n$ atau ada struktur tambahan.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Himpunan kelas homotopi [X, Y]</em>, subbab ini membangun landasan langsung menuju <em>Sifat terhadap peta produk (f1, f2)</em>. <em>Sumber:</em> Hatcher, A. (2002), <em>Algebraic Topology</em>, Bab 0, Cambridge University Press (<a href="https://people.dm.unipi.it/benedett/HATCHER.pdf">dm.unipi.it</a>).</p>
-
+  <p>Menjadi notasi baku untuk tipe homotopi (Bab 4) dan $\pi_1$ (Buku 25).</p>
   <h4>Kesalahan umum</h4>
-  <p>Menerapkan komposisi hanya pada salah satu sisi.</p>
-
+  <p>Mengira $[X,Y]$ selalu memiliki struktur grup alami.</p>
   </details>
 
   <details>
-  <summary><h3>D. Sifat terhadap peta produk (f1, f2)</h3></summary>
-
-  <p><strong>Catatan:</strong> Dua komponen homotopik memberi pasangan homotopik dalam kerangka Sifat homotopi sebagai kesetaraan.</p>
+  <summary><h3>D. Keserasian homotopi terhadap komposisi pemetaan</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan bahwa jika $f_0\simeq f_1$ dan $g_0\simeq g_1$, maka $g_0\circ f_0\simeq g_1\circ f_1$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan dua komponen homotopik memberi pasangan homotopik lengkap dengan pemeriksaan seluruh domain dan kekontinuan bersama.</p>
-
+  <p>Pembaca mampu membuktikan sifat <em>pre-composition</em> dan <em>post-composition</em> homotopi.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: $H(x,t)=(H_1(x,t), H_2(x,t))$ kontinu ke $Y_1\times Y_2$ tepat bila $H_1,H_2$ kontinu.</li><li>Mekanisme kerja: Uji homotopi pada tiap faktor proyeksi secara terpisah.</li><li>Lingkup kajian: Prinsip universal produk pada homotopi.</li></ul>
-
+  <p>Menyusun dua homotopi sederhana $H_1(x,t)=g_0(F(x,t))$ dan $H_2(x,t)=G(f_1(x),t)$, lalu menyambungnya dengan transitivitas. Pembuktian refleksif, simetris, dan transitif serta sifat komposisi bersumber pada [S3] §51.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>$H(x,t)=(H_1(x,t), H_2(x,t))$ kontinu ke $Y_1\times Y_2$ tepat bila $H_1,H_2$ kontinu.</p>
-
+  <p>Sifat komposisi ini memastikan kategori homotopi $\mathbf{hTop}$ terdefinisi dengan baik.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Uji homotopi pada tiap faktor proyeksi secara terpisah.</p>
-
+  <p>1) Buktikan $g_0\circ f_0\simeq g_0\circ f_1$ melalui $g_0\circ F$; 2) Buktikan $g_0\circ f_1\simeq g_1\circ f_1$ melalui $G\circ(f_1\times\text{id}_I)$; 3) Gabungkan dengan sifat transitif Bab 3.B.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dua peta ke torus $T^2=S^1\times S^1$ homotopik tepat bila proyeksi ke masing-masing $S^1$ homotopik. Latihan: versi produk $n$ faktor.</p>
-
+  <p>Contoh: bila $f\simeq g$ pemetaan $X\to Y$ dan $h:Y\to Z$ kontinu, maka $h\circ f\simeq h\circ g$ langsung melalui $h\circ H$; latihan: periksa apakah syarat $\text{rel }A$ bertahan di bawah komposisi kiri $g_0\circ f_0\simeq g_0\circ f_1\;(\text{rel }A)$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Prinsip universal produk pada homotopi.</p>
-
+  <p>Tidak membahas abstraksi teori kategori penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Kompatibilitas terhadap komposisi fungsi</em>, subbab ini membangun landasan langsung menuju <em>Kategori homotopi hTop</em>. <em>Sumber:</em> May, J. P. (1999), <em>A Concise Course in Algebraic Topology</em>, University of Chicago Press (<a href="https://www.math.uchicago.edu/~may/CONCISE/ConciseRevised.pdf">math.uchicago.edu</a>).</p>
-
+  <p>Menjadi tulang punggung pembuktian kesetaraan tipe homotopi di Bab 4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Lupa memeriksa bahwa titik awal/akhir cocok di kedua faktor sekaligus.</p>
-
+  <p>Mencoba mengklaim $g_0\circ f_0\simeq g_1\circ f_1$ dengan langsung menulis $G(F(x,t),t)$ tanpa memverifikasi itu adalah bukti valid (tunggu: $G(F(x,t),t)$ juga valid dan kontinu! Catat bahwa keduanya sah, metode dua tahap lebih bersih untuk kasus <em>rel</em>).</p>
   </details>
 
   <details>
-  <summary><h3>E. Kategori homotopi hTop</h3></summary>
-
-  <p><strong>Catatan:</strong> Objek ruang topologi, morfisma kelas [f] dalam kerangka Sifat homotopi sebagai kesetaraan.</p>
+  <summary><h3>E. Latihan menyusun bukti ekuivalensi untuk homotopi pasangan</h3></summary>
+  <p><strong>Catatan:</strong> Menguji penguasaan teknik <em>Pasting Lemma</em> dan komposisi pada struktur baru.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan objek ruang topologi, morfisma kelas [f].</p>
-
+  <p>Pembaca mampu membuktikan bahwa relasi homotopi pasangan $(X,A)\to(Y,B)$ merupakan relasi ekuivalensi.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Dalam $\mathbf{hTop}$, isomorfisma tepat adalah kesetaraan tipe homotopi (Bab 4).</li><li>Mekanisme kerja: Cek aksioma identitas $[\mathrm{id}_X]$ dan asosiatif $[h]([g][f])=([h][g])[f]$.</li><li>Lingkup kajian: Perspektif kategoris ringkas (May, 1999).</li></ul>
-
+  <p>Menuntut $H(a,t)\in B$ untuk seluruh $a\in A$ dan $t\in[0,1]$ sepanjang deformasi. Pembuktian refleksif, simetris, dan transitif serta sifat komposisi bersumber pada [S3] §51.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Dalam $\mathbf{hTop}$, isomorfisma tepat adalah kesetaraan tipe homotopi (Bab 4).</p>
-
+  <p>Homotopi pasangan $(X,A)\to(Y,B)$ adalah homotopi $H:X\times I\to Y$ dengan $H(A\times I)\subset B$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Cek aksioma identitas $[\mathrm{id}_X]$ dan asosiatif $[h]([g][f])=([h][g])[f]$.</p>
-
+  <p>1) Periksa refleksif $f(A)\subset B\implies H(A\times I)\subset B$; 2) Periksa simetris dengan $1-t$; 3) Periksa transitif memakai <em>Pasting Lemma</em> dan pastikan citra $A\times I$ tetap di dalam $B$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: $\mathbf{hTop}$ menyatukan $\mathbb{R}^n$ dan $\{0\}$ menjadi objek isomorfik. Latihan: cek sifat nol dari objek satu titik.</p>
-
+  <p>Contoh: homotopi pasangan pada $(D^2,S^1)\to(D^2,S^1)$ menjaga tepi tetap di tepi meski titik boleh bergeser di $S^1$; latihan: bedakan homotopi pasangan $(X,A)\to(Y,B)$ dari homotopi relatif $A$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Perspektif kategoris ringkas (May, 1999).</p>
-
+  <p>Berlaku pada sebarang pasangan ruang topologi.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Sifat terhadap peta produk (f1, f2)</em>, subbab ini membangun landasan langsung menuju <em>Definisi f: X -> Y dan invers homotopi g: Y -> X</em>. <em>Sumber:</em> May, J. P. (1999), <em>A Concise Course in Algebraic Topology</em>, University of Chicago Press (<a href="https://www.math.uchicago.edu/~may/CONCISE/ConciseRevised.pdf">math.uchicago.edu</a>).</p>
-
+  <p>Menyiapkan pembahasan sifat perpanjangan homotopi (HEP) di Bab 9.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengira isomorfisma di $\mathbf{hTop}$ sama dengan homeomorfisma.</p>
-
+  <p>Menyamakan homotopi pasangan (syarat $H(A\times I)\subset B$) dengan homotopi *rel $A$* (syarat $H(a,t)=f(a)$).</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 4: Kesetaraan tipe homotopi</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini membahas Kesetaraan tipe homotopi secara runtut melalui: Definisi f: X -> Y dan invers homotopi g: Y -> X, Mengapa homeomorfisma lebih kuat dari tipe homotopi, Tipe homotopi sebagai relasi ekuivalensi, Invers kiri dan invers kanan terpisah, Pelestarian tipe homotopi terhadap produk. Seluruh definisi, contoh, dan batas teorema merujuk Hatcher (2002), Munkres (2000), dan May (1999).</p>
+<p><strong>Catatan:</strong> Bab ini mengangkat relasi homotopi dari tingkat <em>pemetaan</em> ke tingkat <em>ruang</em>, mendefinisikan kapan dua ruang topologi dianggap "memiliki bentuk sama" secara homotopi ($X\simeq Y$).</p>
 
   <details>
-  <summary><h3>A. Definisi f: X -> Y dan invers homotopi g: Y -> X</h3></summary>
-
-  <p><strong>Catatan:</strong> Syarat g o f ~ id_X dan f o g ~ id_Y dalam kerangka Kesetaraan tipe homotopi.</p>
+  <summary><h3>A. Definisi ekuivalensi homotopi antar-ruang</h3></summary>
+  <p><strong>Catatan:</strong> Mengendurkan syarat $g\circ f=\text{id}_X$ dan $f\circ g=\text{id}_Y$ menjadi homotopi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan syarat g o f ~ id_X dan f o g ~ id_Y sehingga siap dipakai langsung sebagai landasan grup fundamental di Buku 25.</p>
-
+  <p>Pembaca mampu menyatakan definisi <em>homotopy equivalence</em> dan menulis kedua syarat komposisinya.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: $X\simeq Y$ bila ada peta kontinu $f:X\to Y$ dan $g:Y\to X$ sehingga $g\circ f\simeq\mathrm{id}_X$ dan.</li><li>Mekanisme kerja: Selalu tulis keempat elemen wajib: $f$, $g$, homotopi $g\circ f\simeq\mathrm{id}_X$, dan homotopi.</li><li>Lingkup kajian: Definisi kesetaraan tipe homotopi.</li></ul>
-
+  <p>Menekankan perbedaan antara kesamaan titik demi titik (homeomorfisma) dan kesamaan hingga deformasi kontinu. Kesetaraan tipe homotopi dan perbandingan terhadap homeomorfisma merujuk pada [S1] Ch. 0 hlm. 3–4.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>$X\simeq Y$ bila ada peta kontinu $f:X\to Y$ dan $g:Y\to X$ sehingga $g\circ f\simeq\mathrm{id}_X$ dan $f\circ g\simeq\mathrm{id}_Y$.</p>
-
+  <p>Dua ruang $X,Y$ <em>bertipe homotopi sama</em> ($X\simeq Y$) jika ada pemetaan kontinu $f:X\to Y$ dan $g:Y\to X$ sehingga $g\circ f\simeq\text{id}_X$ dan $f\circ g\simeq\text{id}_Y$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Selalu tulis keempat elemen wajib: $f$, $g$, homotopi $g\circ f\simeq\mathrm{id}_X$, dan homotopi $f\circ g\simeq\mathrm{id}_Y$.</p>
-
+  <p>1) Rancang pemetaan maju $f:X\to Y$ dan pemetaan balik $g:Y\to X$; 2) Hitung komposisi $g\circ f$ lalu bangun homotopi ke $\text{id}_X$; 3) Hitung $f\circ g$ lalu bangun homotopi ke $\text{id}_Y$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: $\mathbb{R}^n\simeq\{0\}$ lewat $f(x)=0$, $g(0)=0$, dan $H(x,t)=(1-t)x$. Latihan: cek $f(x)=x/\|x\|$ antara $\mathbb{R}^2\setminus\{0\}$ dan $S^1$.</p>
-
+  <p>Contoh: untuk $X=\mathbb{R}^2$ dan $Y=\{0\}$, ambil $f(x)=0$ dan $g(0)=0$; maka $f\circ g=\text{id}_Y$ dan $g\circ f=0\simeq\text{id}_X$ lewat $H(x,t)=tx$; latihan: buktikan setiap homeomorfisma adalah ekuivalensi homotopi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Definisi kesetaraan tipe homotopi.</p>
-
+  <p>Belum mengulas kriteria lemah Whitehead (<em>weak homotopy equivalence</em>).</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Kategori homotopi hTop</em>, subbab ini membangun landasan langsung menuju <em>Mengapa homeomorfisma lebih kuat dari tipe homotopi</em>. <em>Sumber:</em> Hatcher, A. (2002), <em>Algebraic Topology</em>, Bab 0, Cambridge University Press (<a href="https://people.dm.unipi.it/benedett/HATCHER.pdf">dm.unipi.it</a>).</p>
-
+  <p>Memperluas langsung sifat komposisi Bab 3.D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Hanya memeriksa salah satu dari $g\circ f$ atau $f\circ g$.</p>
-
+  <p>Hanya memeriksa satu komposisi ($g\circ f\simeq\text{id}_X$) dan melupakan komposisi kedua ($f\circ g\simeq\text{id}_Y$).</p>
   </details>
 
   <details>
-  <summary><h3>B. Mengapa homeomorfisma lebih kuat dari tipe homotopi</h3></summary>
-
-  <p><strong>Catatan:</strong> Setiap homeomorfisma adalah kesetaraan homotopi dalam kerangka Kesetaraan tipe homotopi.</p>
+  <summary><h3>B. Pembuktian tipe homotopi adalah relasi ekuivalensi</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan klasifikasi "bertipe sama" membagi semesta ruang topologi secara rapi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan setiap homeomorfisma adalah kesetaraan homotopi dengan argumentasi topologi aljabar dasar yang presisi dan terukur.</p>
-
+  <p>Pembaca mampu membuktikan sifat refleksif, simetris, dan transitif dari relasi $X\simeq Y$.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Pada homeomorfisma, $g\circ f = \mathrm{id}_X$ dan $f\circ g = \mathrm{id}_Y$ secara tepat (homotopi.</li><li>Mekanisme kerja: Berikan contoh pembanding: $\mathbb{R}\simeq\{0\}$ tetapi $\mathbb{R}\not\cong\{0\}$.</li><li>Lingkup kajian: Hierarki kekuatan kesetaraan ruang.</li></ul>
-
+  <p>Menerapkan kompatibilitas komposisi Bab 3.D untuk membuktikan transitivitas. Kesetaraan tipe homotopi dan perbandingan terhadap homeomorfisma merujuk pada [S1] Ch. 0 hlm. 3–4.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada homeomorfisma, $g\circ f = \mathrm{id}_X$ dan $f\circ g = \mathrm{id}_Y$ secara tepat (homotopi konstan).</p>
-
+  <p>Jika $X\simeq Y$ lewat $(f_1,g_1)$ dan $Y\simeq Z$ lewat $(f_2,g_2)$, maka pasangan kandidat untuk $X\simeq Z$ adalah $(f_2\circ f_1, g_1\circ g_2)$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Berikan contoh pembanding: $\mathbb{R}\simeq\{0\}$ tetapi $\mathbb{R}\not\cong\{0\}$.</p>
-
+  <p>1) Refleksif: pakai $\text{id}_X$; 2) Simetris: tukar peran $f$ dan $g$; 3) Transitif: hitung $(g_1\circ g_2)\circ(f_2\circ f_1)=g_1\circ(g_2\circ f_2)\circ f_1\simeq g_1\circ\text{id}_Y\circ f_1=g_1\circ f_1\simeq\text{id}_X$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pita Möbius $\simeq S^1$ namun tak homeomorfis (satu berbatas, satu tanpa batas). Latihan: bandingkan $S^1\times[0,1]$ dan $S^1$.</p>
-
+  <p>Contoh: karena silinder $\simeq S^1$ dan $S^1\simeq\mathbb{R}^2\setminus\{0\}$, maka silinder $\simeq\mathbb{R}^2\setminus\{0\}$; latihan: buktikan arah balik $(f_2\circ f_1)\circ(g_1\circ g_2)\simeq\text{id}_Z$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hierarki kekuatan kesetaraan ruang.</p>
-
+  <p>Hanya memakai sifat dasar kategori homotopi.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Definisi f: X -> Y dan invers homotopi g: Y -> X</em>, subbab ini membangun landasan langsung menuju <em>Tipe homotopi sebagai relasi ekuivalensi</em>. <em>Sumber:</em> Hatcher, A. (2002), <em>Algebraic Topology</em>, Bab 0, Cambridge University Press (<a href="https://people.dm.unipi.it/benedett/HATCHER.pdf">dm.unipi.it</a>).</p>
-
+  <p>Mendasari tabel pengelompokan ruang pada Bab 11.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan $X\simeq Y$ berarti $\dim(X)=\dim(Y)$ (salah!).</p>
-
+  <p>Salah menukar urutan invers komposisi menjadi $g_2\circ g_1$ alih-alih $g_1\circ g_2$.</p>
   </details>
 
   <details>
-  <summary><h3>C. Tipe homotopi sebagai relasi ekuivalensi</h3></summary>
-
-  <p><strong>Catatan:</strong> Refleksif, simetris, transitif antar ruang dalam kerangka Kesetaraan tipe homotopi.</p>
+  <summary><h3>C. Mengapa ekuivalensi homotopi lebih longgar dari homeomorfisma?</h3></summary>
+  <p><strong>Catatan:</strong> Memperlihatkan sifat topologis apa saja yang <em>gugur</em> di bawah tipe homotopi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan refleksif, simetris, transitif antar ruang.</p>
-
+  <p>Pembaca mampu memberi contoh dua ruang bertipe homotopi sama yang berbeda dimensi, kekompakan, dan sifat lokal-Euklides.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Jika $f:X\to Y$ (invers $f'$) dan $g:Y\to Z$ (invers $g'$), maka $f'\circ g'$ adalah invers homotopi.</li><li>Mekanisme kerja: Terapkan kompatibilitas komposisi Bab 3C pada $(f'g')(gf)=f'(g'g)f\simeq f'f\simeq\mathrm{id}_X$.</li><li>Lingkup kajian: Sifat ekuivalensi antar ruang.</li></ul>
-
+  <p>Membandingkan pasangan $([0,1], \{0\})$ dan $(S^1, \mathbb{R}^2\setminus\{0\})$. Kesetaraan tipe homotopi dan perbandingan terhadap homeomorfisma merujuk pada [S1] Ch. 0 hlm. 3–4.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Jika $f:X\to Y$ (invers $f'$) dan $g:Y\to Z$ (invers $g'$), maka $f'\circ g'$ adalah invers homotopi bagi $g\circ f$.</p>
-
+  <p>Sifat <em>kompak</em>, <em>dimensi topologis</em>, dan <em>lokal-Euklides</em> <strong>bukan</strong> invarian homotopi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Terapkan kompatibilitas komposisi Bab 3C pada $(f'g')(gf)=f'(g'g)f\simeq f'f\simeq\mathrm{id}_X$.</p>
-
+  <p>1) Pilih pasangan $X=[0,1], Y=\{0\}$; 2) Periksa bahwa $X\simeq Y$ walau $\dim(X)=1\ne 0=\dim(Y)$; 3) Bandingkan $S^1$ (kompak) dengan $\mathbb{R}^2\setminus\{0\}$ (tak kompak) namun $S^1\simeq\mathbb{R}^2\setminus\{0\}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: silinder $\simeq S^1\simeq\mathbb{R}^2\setminus\{0\}$, jadi silinder $\simeq\mathbb{R}^2\setminus\{0\}$. Latihan: buktikan $f$ homotopik ke kesetaraan juga kesetaraan.</p>
-
+  <p>Contoh: seluruh garis $\mathbb{R}$, bidang $\mathbb{R}^2$, dan cakram pejal $D^3$ semuanya bertipe homotopi sama (yakni satu titik $\{pt\}$); latihan: berikan contoh dua ruang bertipe sama di mana yang satu <em>bukan</em> manifold.</p>
   <h4>Batas Cakupan</h4>
-  <p>Sifat ekuivalensi antar ruang.</p>
-
+  <p>Membuka jalan bagi invarian yang <em>tahan</em> homotopi di Bab 10.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Mengapa homeomorfisma lebih kuat dari tipe homotopi</em>, subbab ini membangun landasan langsung menuju <em>Invers kiri dan invers kanan terpisah</em>. <em>Sumber:</em> Hatcher, A. (2002), <em>Algebraic Topology</em>, Bab 0, Cambridge University Press (<a href="https://people.dm.unipi.it/benedett/HATCHER.pdf">dm.unipi.it</a>).</p>
-
+  <p>Menjelaskan secara tepat perbedaan Buku 23 (dimensi/homeomorfisma) dan Buku 24 (homotopi).</p>
   <h4>Kesalahan umum</h4>
-  <p>Menulis invers komposisi dalam urutan salah $g'\circ f'$.</p>
-
+  <p>Mengira dua ruang bertipe homotopi sama pasti memiliki dimensi topologis sama.</p>
   </details>
 
   <details>
-  <summary><h3>D. Invers kiri dan invers kanan terpisah</h3></summary>
-
-  <p><strong>Catatan:</strong> Cukup f o g ~ id_Y dan h o f ~ id_X dalam kerangka Kesetaraan tipe homotopi.</p>
+  <summary><h3>D. Ekuivalensi homotopi dan produk Kartesius</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan jika $X_1\simeq Y_1$ dan $X_2\simeq Y_2$, maka $X_1\times X_2\simeq Y_1\times Y_2$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan cukup f o g ~ id_Y dan h o f ~ id_X.</p>
-
+  <p>Pembaca mampu membangun ekuivalensi homotopi produk $f_1\times f_2$ dan homotopi produknya.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Jika $f\circ g\simeq\mathrm{id}_Y$ dan $h\circ f\simeq\mathrm{id}_X$, maka $h\simeq h(fg)=(hf)g\simeq g$.</li><li>Mekanisme kerja: Gunakan asosiatifitas komposisi di $\mathbf{hTop}$ untuk menyamakan $h$ dan $g$.</li><li>Lingkup kajian: Teorema Hatcher Soal 0.11.</li></ul>
-
+  <p>Menjalankan dua homotopi secara bersamaan pada kedua koordinat produk. Kesetaraan tipe homotopi dan perbandingan terhadap homeomorfisma merujuk pada [S1] Ch. 0 hlm. 3–4.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Jika $f\circ g\simeq\mathrm{id}_Y$ dan $h\circ f\simeq\mathrm{id}_X$, maka $h\simeq h(fg)=(hf)g\simeq g$ sehingga keduanya menjadi invers dua sisi.</p>
-
+  <p>Jika $H_1:X_1\times I\to Y_1$ dan $H_2:X_2\times I\to Y_2$ homotopi, maka $H((x_1,x_2),t)=(H_1(x_1,t),H_2(x_2,t))$ kontinu.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan asosiatifitas komposisi di $\mathbf{hTop}$ untuk menyamakan $h$ dan $g$.</p>
-
+  <p>1) Tetapkan $f=f_1\times f_2$ dan $g=g_1\times g_2$; 2) Hitung $g\circ f=(g_1\circ f_1)\times(g_2\circ f_2)$; 3) Gunakan homotopi produk ke $\text{id}_{X_1}\times\text{id}_{X_2}=\text{id}_{X_1\times X_2}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: trik standar saat konstruksi invers kiri dan kanan berbeda bentuknya. Latihan: perluas jika $fg$ dan $hf$ hanya kesetaraan homotopi.</p>
-
+  <p>Contoh: silinder $S^1\times[0,1]\simeq S^1\times\{0\}\cong S^1$; torus pejal $S^1\times D^2\simeq S^1$; latihan: tentukan ruang sederhana yang bertipe homotopi sama dengan $S^1\times\mathbb{R}^3$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Teorema Hatcher Soal 0.11.</p>
-
+  <p>Berlaku pada produk berhingga (maupun tak hingga dengan topologi produk).</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Tipe homotopi sebagai relasi ekuivalensi</em>, subbab ini membangun landasan langsung menuju <em>Pelestarian tipe homotopi terhadap produk</em>. <em>Sumber:</em> Hatcher, A. (2002), <em>Algebraic Topology</em>, Bab 0, Cambridge University Press (<a href="https://people.dm.unipi.it/benedett/HATCHER.pdf">dm.unipi.it</a>).</p>
-
+  <p>Mengantar langsung pada contoh-contoh di Bab 5 dan studi kasus Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengira $h$ dan $g$ harus identik titik-demi-titik.</p>
-
+  <p>Mengira jika $X\times I\simeq Y\times I$ maka $X$ harus homeomorfik ke $Y$ (salah!).</p>
   </details>
 
   <details>
-  <summary><h3>E. Pelestarian tipe homotopi terhadap produk</h3></summary>
-
-  <p><strong>Catatan:</strong> $X\simeq X', Y\simeq Y' \implies X\times Y\simeq X'\times Y'$ dalam kerangka Kesetaraan tipe homotopi.</p>
+  <summary><h3>E. Latihan membuktikan ekuivalensi homotopi melalui konstruksi eksplisit</h3></summary>
+  <p><strong>Catatan:</strong> Melatih penulisan keempat komponen: $f$, $g$, $H_1$, dan $H_2$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan $X\simeq X', Y\simeq Y' \implies X\times Y\simeq X'\times Y'$ lengkap dengan pemeriksaan seluruh domain dan kekontinuan bersama.</p>
-
+  <p>Pembaca mampu membuktikan secara formal bahwa $\mathbb{R}^3\setminus\{(0,0,0)\}\simeq S^2$ dan $\mathbb{R}^2\setminus\{0\}\simeq S^1$.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Komposisi $(f\times g)\circ(f'\times g')=(ff')\times(gg')\simeq\mathrm{id}_{X'}\times\mathrm{id}_{Y'}$.</li><li>Mekanisme kerja: Bangun homotopi komponen demi komponen di masing-masing faktor.</li><li>Lingkup kajian: Sifat produk tipe homotopi.</li></ul>
-
+  <p>Memakai proyeksi radial $f(x)=x/\|x\|$ dan inklusi $g(u)=u$. Kesetaraan tipe homotopi dan perbandingan terhadap homeomorfisma merujuk pada [S1] Ch. 0 hlm. 3–4.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Komposisi $(f\times g)\circ(f'\times g')=(ff')\times(gg')\simeq\mathrm{id}_{X'}\times\mathrm{id}_{Y'}$.</p>
-
+  <p>Proyeksi radial $f:\mathbb{R}^n\setminus\{0\}\to S^{n-1}$ memenuhi $f\circ g=\text{id}_{S^{n-1}}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bangun homotopi komponen demi komponen di masing-masing faktor.</p>
-
+  <p>1) Tulis $f(x)=x/\|x\|$ dan inklusi $g(u)=u$; 2) Verifikasi $f(g(u))=u/\|u\|=u$ (identitas tepat!); 3) Bangun $H(x,t)=(1-t)x+t\frac{x}{\|x\|}$ dan cek penyebut $(1-t)+t/\|x\|\gt 0$ selalu positif.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: $T^2\times\mathbb{R}\simeq T^2$ dan $\mathbb{R}^2\times S^1\simeq S^1$. Latihan: tipe homotopi $D^3\times S^2$.</p>
-
+  <p>Contoh: pada $t\in[0,1]$ dan $\|x\|\gt 0$, faktor skalar $(1-t)+\frac{t}{\|x\|}$ adalah kombinasi konveks dua bilangan positif sehingga tak pernah nol; latihan: buktikan $\mathbb{R}^2\setminus\{(0,0)\}\simeq S^1$ dengan rumus yang sama.</p>
   <h4>Batas Cakupan</h4>
-  <p>Sifat produk tipe homotopi.</p>
-
+  <p>Menjadi contoh prototipe deformasi-retraksi di Bab 7.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Invers kiri dan invers kanan terpisah</em>, subbab ini membangun landasan langsung menuju <em>Huruf-huruf alfabet sebagai tipe homotopi</em>. <em>Sumber:</em> May, J. P. (1999), <em>A Concise Course in Algebraic Topology</em>, University of Chicago Press (<a href="https://www.math.uchicago.edu/~may/CONCISE/ConciseRevised.pdf">math.uchicago.edu</a>).</p>
-
+  <p>Menggabungkan metode normalisasi Bab 1.C dan definisi Bab 4.A.</p>
   <h4>Kesalahan umum</h4>
-  <p>Lupa produk tidak menghilangkan perbedaan orientabilitas bila salah satu bukan kontraksibel.</p>
+  <p>Mencoba mengklaim $(1-t)x+t(x/\|x\|)$ selalu berada di $\mathbb{R}^n\setminus\{0\}$ tanpa membuktikan koefisien skalarnya positif.</p>
+  </details>
 
+  <details>
+  <summary><h3>F. Memeriksa apakah pemetaan balik merupakan invers homotopi</h3></summary>
+  <p><strong>Catatan:</strong> Mengecek konsistensi kedua arah pada dugaan ekuivalensi homotopi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menolak kandidat $(f,g)$ yang hanya memenuhi <em>homotopy domination</em> (satu arah saja).</p>
+  <h4>Poin bahasan</h4>
+  <p>Membedakan $g\circ f\simeq\text{id}_X$ (*$Y$ mendominasi $X$*) dari kesetaraan penuh. Kesetaraan tipe homotopi dan perbandingan terhadap homeomorfisma merujuk pada [S1] Ch. 0 hlm. 3–4.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ruang $X$ adalah <em>retraksi homotopi</em> dari $Y$ jika hanya diketahui $g\circ f\simeq\text{id}_X$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1) Periksa $g\circ f\simeq\text{id}_X$; 2) Periksa terpisah $f\circ g\simeq\text{id}_Y$; 3) Jika hanya syarat pertama terpenuhi, nyatakan $Y$ mendominasi $X$, bukan setara.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: setiap ruang $Y$ tak kosong mendominasi titik $\{pt\}$ (ambil $f(pt)=y_0, g(y)=pt$), namun tidak setiap $Y$ setara dengan titik!; latihan: periksa apakah $S^1$ mendominasi $D^2$ (tidak!).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Perbedaan penting sebelum membahas retraksi di Bab 6.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mencegah kesalahan umum pada pembuktian kesetaraan ruang.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan $X\simeq Y$ hanya dari eksistensi retraksi $r:X\to A$.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 5: Contoh ruang bertipe sama</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini membahas Contoh ruang bertipe sama secara runtut melalui: Huruf-huruf alfabet sebagai tipe homotopi, Cakram berlubang dua dan angka delapan, Ruang R^n\{0} dan bola S^{n-1}, Torus berlubang satu dan baji dua lingkaran, Pita Mobius dan lingkaran inti S^1, Silinder pemetaan M_f dan kodomain Y. Seluruh definisi, contoh, dan batas teorema merujuk Hatcher (2002), Munkres (2000), dan May (1999).</p>
+<p><strong>Catatan:</strong> Bab ini melatih intuisi geometris melalui deretan contoh klasik ruang yang tampak berbeda secara ukuran atau dimensi namun identik dalam dunia homotopi.</p>
 
   <details>
-  <summary><h3>A. Huruf-huruf alfabet sebagai tipe homotopi</h3></summary>
-
-  <p><strong>Catatan:</strong> Klasifikasi huruf tebal sebagai graf tipis dalam kerangka Contoh ruang bertipe sama.</p>
+  <summary><h3>A. Selang, cakram, dan titik tunggal</h3></summary>
+  <p><strong>Catatan:</strong> Mengelompokkan seluruh himpunan konveks ke dalam kelas homotopi titik.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan klasifikasi huruf tebal sebagai graf tipis.</p>
-
+  <p>Pembaca mampu membuktikan bahwa $[0,1]$, $(0,1)$, $\mathbb{R}^n$, dan $D^n$ semuanya bertipe homotopi $\{pt\}$.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Huruf tebal A, D, O, P, Q, R bertipe $S^1$; huruf B bertipe angka 8 ($S^1\vee S^1$); huruf C, E, F, I.</li><li>Mekanisme kerja: Kempiskan ketebalan garis ke sumbu tengah lalu kerutkan semua cabang ujung bebas (tree).</li><li>Lingkup kajian: Intuisi visual Hatcher Bab 0.</li></ul>
-
+  <p>Menggunakan homotopi penyusutan linier ke titik pusat $x_0$. Contoh ruang bertipe homotopi sama disusun berdasarkan ilustrasi geometris [S1] Ch. 0.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Huruf tebal A, D, O, P, Q, R bertipe $S^1$; huruf B bertipe angka 8 ($S^1\vee S^1$); huruf C, E, F, I, T, X bertipe titik.</p>
-
+  <p>Ruang yang bertipe homotopi satu titik disebut <em>kontraktif</em> (dibahas formal di Bab 8).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kempiskan ketebalan garis ke sumbu tengah lalu kerutkan semua cabang ujung bebas (<em>tree</em>).</p>
-
+  <p>1) Pilih satu titik $x_0\in C$; 2) Definisikan $f(x)=x_0$ dan $g(x_0)=x_0$; 3) Susun $H(x,t)=(1-t)x+tx_0$ di dalam $C$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: <code>P</code> $\simeq$ lingkaran $S^1$ (ekor dikempiskan ke simpul). Latihan: klasifikasikan huruf <code>H</code>, <code>K</code>, dan <code>8</code>.</p>
-
+  <p>Contoh: meski $[0,1]$ kompak, $(0,1)$ tak kompak, dan $\mathbb{R}^{100}$ berdimensi 100, ketiganya identik secara homotopi; latihan: buktikan silinder tertutup berbatas $D^2\times[0,1]$ bertipe homotopi titik.</p>
   <h4>Batas Cakupan</h4>
-  <p>Intuisi visual Hatcher Bab 0.</p>
-
+  <p>Tidak berlaku bagi himpunan berlubang seperti anulus.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Pelestarian tipe homotopi terhadap produk</em>, subbab ini membangun landasan langsung menuju <em>Cakram berlubang dua dan angka delapan</em>. <em>Sumber:</em> Hatcher, A. (2002), <em>Algebraic Topology</em>, Bab 0, Cambridge University Press (<a href="https://people.dm.unipi.it/benedett/HATCHER.pdf">dm.unipi.it</a>).</p>
-
+  <p>Menerapkan langsung hasil Bab 4.A.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengira sudut tajam huruf <code>L</code> atau <code>V</code> berbeda tipe dari <code>I</code>.</p>
-
+  <p>Mengira batas titik ujung pada $[0,1]$ menghalanginya diruntuhkan menjadi satu titik.</p>
   </details>
 
   <details>
-  <summary><h3>B. Cakram berlubang dua dan angka delapan</h3></summary>
-
-  <p><strong>Catatan:</strong> D^2 \ {p, q} ~ S^1 v S^1 ~ huruf theta dalam kerangka Contoh ruang bertipe sama.</p>
+  <summary><h3>B. Huruf-huruf alfabet sebagai kelas homotopi graf</h3></summary>
+  <p><strong>Catatan:</strong> Mengenalkan contoh visual terkenal dari Hatcher [S1] Ch. 0.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan d^2 \ {p, q} ~ S^1 v S^1 ~ huruf theta sehingga siap dipakai langsung sebagai landasan grup fundamental di Buku 25.</p>
-
+  <p>Pembaca mampu mengelompokkan huruf kapital (tanpa ketebalan) seperti $A, B, C, D, E, O, P, T, X$ ke dalam kelas homotopi.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Cakram dengan dua lubang, huruf angka $8$, dan huruf $\Theta$ ketiganya memiliki tipe homotopi yang sama.</li><li>Mekanisme kerja: Uji kedua arah: $D^2\setminus\{p,q\}$ berdeformasi-retraksi ke angka $8$, dan huruf $\Theta$ menyusutkan.</li><li>Lingkup kajian: Contoh klasik kesetaraan tanpa deformasi-retraksi timbal balik.</li></ul>
-
+  <p>Mengempiskan cabang ujung bebas dan menebalkan/menipiskan garis hingga tersisa titik, $S^1$, atau buket dua lingkaran $S^1\vee S^1$. Contoh ruang bertipe homotopi sama disusun berdasarkan ilustrasi geometris [S1] Ch. 0.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Cakram dengan dua lubang, huruf angka $8$, dan huruf $\Theta$ ketiganya memiliki tipe homotopi yang sama persis!</p>
-
+  <p>Graf terhubung dengan $V$ simpul dan $E$ sisi bertipe homotopi buket sebanyak $E-V+1$ lingkaran.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Uji kedua arah: $D^2\setminus\{p,q\}$ berdeformasi-retraksi ke angka $8$, dan huruf $\Theta$ menyusutkan satu busur tengah menjadi angka $8$.</p>
-
+  <p>1) Potong/runtuhkan seluruh cabang pohon yang bebas; 2) Hitung jumlah lubang independen $k=E-V+1$; 3) Klasifikasikan sebagai titik ($k=0$), $S^1$ ($k=1$), atau $\bigvee_k S^1$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: perhatikan $\Theta$ punya $2$ simpul dan $3$ busur; menguncupkan satu busur memberi $1$ simpul dan $2$ loop ($S^1\vee S^1$). Latihan: tipe homotopi $S^2\setminus\{3\text{ titik}\}$.</p>
-
+  <p>Contoh: $C,E,F,G,H,I,J,K,L,M,N,S,T,U,V,W,X,Y,Z\simeq\{pt\}$; $A,D,O,P,Q,R\simeq S^1$; $B\simeq S^1\vee S^1$; latihan: tentukan tipe homotopi huruf-huruf tebal 2D seperti huruf <strong>O</strong> dan <strong>A</strong> bertinta tebal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Contoh klasik kesetaraan tanpa deformasi-retraksi timbal balik.</p>
-
+  <p>Hanya berlaku untuk model huruf standar satu garis (bukan font serif aneh).</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Huruf-huruf alfabet sebagai tipe homotopi</em>, subbab ini membangun landasan langsung menuju <em>Ruang R^n\{0} dan bola S^{n-1}</em>. <em>Sumber:</em> Hatcher, A. (2002), <em>Algebraic Topology</em>, Bab 0, Cambridge University Press (<a href="https://people.dm.unipi.it/benedett/HATCHER.pdf">dm.unipi.it</a>).</p>
-
+  <p>Memperkenalkan intuisi meruntuhkan bentuk sebelum Bab 6–7 dan Bab 15.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengira dua ruang bertipe sama harus salah satunya subruang dari lainnya.</p>
-
+  <p>Menganggap huruf <strong>A</strong> dan huruf <strong>O</strong> berbeda tipe homotopi karena <strong>A</strong> memiliki dua kaki.</p>
   </details>
 
   <details>
-  <summary><h3>C. Ruang R^n\{0} dan bola S^{n-1}</h3></summary>
-
-  <p><strong>Catatan:</strong> Deformasi radial x -> x/||x|| dalam kerangka Contoh ruang bertipe sama.</p>
+  <summary><h3>C. Silinder, pita Möbius, dan bidang tertusuk</h3></summary>
+  <p><strong>Catatan:</strong> Memperlihatkan tiga ruang 2D berbeda (satu tak orientabel!) yang seluruhnya setara dengan lingkaran $S^1$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan deformasi radial x -> x/||x|| dengan argumentasi topologi aljabar dasar yang presisi dan terukur.</p>
-
+  <p>Pembaca mampu menunjukkan bahwa silinder $S^1\times I$, pita Möbius $M$, dan $\mathbb{R}^2\setminus\{0\}$ semuanya bertipe homotopi $S^1$.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: $H(x,t)=(1-t)x+t\frac{x}{\|x\|}$ selalu berada di $\mathbb{R}^n\setminus\{0\}$ karena faktor skala.</li><li>Mekanisme kerja: Pastikan vektor $x\neq 0$ menjamin $\|x\|>0$ sepanjang $t\in[0,1]$.</li><li>Lingkup kajian: Keluarga kesetaraan paling penting.</li></ul>
-
+  <p>Menyusutkan serat linier menuju lingkaran tengah (<em>core circle</em>). Contoh ruang bertipe homotopi sama disusun berdasarkan ilustrasi geometris [S1] Ch. 0.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>$H(x,t)=(1-t)x+t\frac{x}{\|x\|}$ selalu berada di $\mathbb{R}^n\setminus\{0\}$ karena faktor skala positif.</p>
-
+  <p>Pita Möbius $M$ dan silinder keduanya merupakan bundel garis atas $S^1$ sehingga sama-sama runtuh ke $S^1$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pastikan vektor $x\neq 0$ menjamin $\|x\|>0$ sepanjang $t\in[0,1]$.</p>
-
+  <p>1) Pada silinder: $H((\theta,s),t)=(\theta,(1-t)s)$; 2) Pada pita Möbius kuotien $[0,1]\times[-1,1]/\sim$: pastikan $H((x,y),t)=(x,(1-t)y)$ menghormati $(0,y)\sim(1,-y)$!; 3) Pada $\mathbb{R}^2\setminus\{0\}$: normalisasi radial.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: $\mathbb{R}^2\setminus\{0\}\simeq S^1$ dan $\mathbb{R}^3\setminus\{0\}\simeq S^2$. Latihan: tipe homotopi $\mathbb{R}^3\setminus(\text{sumbu } z)$.</p>
-
+  <p>Contoh: periksa konsistensi di sambungan pita Möbius: $H((0,y),t)=(0,(1-t)y)\sim(1,-(1-t)y)=H((1,-y),t)$! Terbukti terdefinisi baik; latihan: buktikan torus tertusuk satu titik $T^2\setminus\{p\}$ bertipe homotopi angka-8 ($S^1\vee S^1$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Keluarga kesetaraan paling penting.</p>
-
+  <p>Bukti lengkap pita Möbius dan anulus diulas mendalam pada Bab 18.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Cakram berlubang dua dan angka delapan</em>, subbab ini membangun landasan langsung menuju <em>Torus berlubang satu dan baji dua lingkaran</em>. <em>Sumber:</em> Hatcher, A. (2002), <em>Algebraic Topology</em>, Bab 0, Cambridge University Press (<a href="https://people.dm.unipi.it/benedett/HATCHER.pdf">dm.unipi.it</a>).</p>
-
+  <p>Menunjukkan bahwa <em>orientabilitas</em> pun bukan invarian homotopi untuk ruang tak tertutup!</p>
   <h4>Kesalahan umum</h4>
-  <p>Menormalisasi dengan rumus tanpa memeriksa faktor $(1-t)+t/\|x\|>0$.</p>
-
+  <p>Mengira karena pita Möbius tidak homeomorfik ke silinder maka tipe homotopinya juga harus berbeda.</p>
   </details>
 
   <details>
-  <summary><h3>D. Torus berlubang satu dan baji dua lingkaran</h3></summary>
-
-  <p><strong>Catatan:</strong> T^2 \ {p} ~ S^1 v S^1 dalam kerangka Contoh ruang bertipe sama.</p>
+  <summary><h3>D. Ruang $\mathbb{R}^3$ dikurangi garis atau lingkaran</h3></summary>
+  <p><strong>Catatan:</strong> Mengasah imajinasi deformasi 3D untuk komplemen kurva di ruang.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan t^2 \ {p} ~ S^1 v S^1.</p>
-
+  <p>Pembaca mampu memprediksi tipe homotopi $\mathbb{R}^3\setminus L$ (satu garis) dan $\mathbb{R}^3\setminus S^1$ (satu lingkaran).</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Buang satu titik di tengah persegi kuotien torus $[0,1]^2/\sim$, lalu dorong keluar secara radial menuju.</li><li>Mekanisme kerja: Sisa bingkai batas setelah identifikasi tepi tepat berupa dua lingkaran bertumpu di satu titik ($S^1\vee.</li><li>Lingkup kajian: Contoh Hatcher Soal 0.1 / Munkres §58.</li></ul>
-
+  <p>Menunjukkan $\mathbb{R}^3\setminus L\simeq S^1$ (seperti $\mathbb{R}^2\setminus\{0\}\times\mathbb{R}$) dan $\mathbb{R}^3\setminus S^1\simeq S^1\vee S^2$. Contoh ruang bertipe homotopi sama disusun berdasarkan ilustrasi geometris [S1] Ch. 0.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Buang satu titik di tengah persegi kuotien torus $[0,1]^2/\sim$, lalu dorong keluar secara radial menuju bingkai batasnya!</p>
-
+  <p>Secara umum, $\mathbb{R}^3\setminus L\cong(\mathbb{R}^2\setminus\{0\})\times\mathbb{R}\simeq S^1$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Sisa bingkai batas setelah identifikasi tepi tepat berupa dua lingkaran bertumpu di satu titik ($S^1\vee S^1$).</p>
-
+  <p>1) Untuk garis $L$ sumbu-$z$: pakai hasil produk Bab 4.D pada $(\mathbb{R}^2\setminus\{0\})\times\mathbb{R}$; 2) Untuk lingkaran $S^1$: bungkus lingkaran dengan torus tipis dan perlihatkan dua bola terpisah meruntuh menjadi $S^1\vee S^2$ (ilustrasi [S1] Ch. 0).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: proyeksi radial dari pusat $(1/2,1/2)$ kontinu ke tepi persegi. Latihan: tipe homotopi botol Klein dikurangi satu titik.</p>
-
+  <p>Contoh: komplemen dua garis sejajar di $\mathbb{R}^3$ bertipe homotopi $(\mathbb{R}^2\setminus\{p,q\})\times\mathbb{R}\simeq S^1\vee S^1$; latihan: tentukan tipe homotopi $\mathbb{R}^3$ dikurangi satu titik.</p>
   <h4>Batas Cakupan</h4>
-  <p>Contoh Hatcher Soal 0.1 / Munkres §58.</p>
-
+  <p>Bukti ketat $\mathbb{R}^3\setminus S^1\simeq S^1\vee S^2$ bersifat geometris intuitif dalam [S1] Ch. 0.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Ruang R^n\{0} dan bola S^{n-1}</em>, subbab ini membangun landasan langsung menuju <em>Pita Mobius dan lingkaran inti S^1</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;51 &amp; &sect;58, Prentice Hall.</p>
-
+  <p>Menjadi latihan lanjutan menuju klasifikasi ruang berkover.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengira torus utuh $T^2$ bertipe $S^1\vee S^1$ (salah, sel-2 belum dibuang!).</p>
-
+  <p>Menyangka $\mathbb{R}^3\setminus L$ bertipe homotopi sama dengan $\mathbb{R}^3\setminus\{0\}\simeq S^2$.</p>
   </details>
 
   <details>
-  <summary><h3>E. Pita Mobius dan lingkaran inti S^1</h3></summary>
-
-  <p><strong>Catatan:</strong> Tipe homotopi tak membedakan orientabilitas dalam kerangka Contoh ruang bertipe sama.</p>
+  <summary><h3>E. Latihan membandingkan tipe homotopi dua ruang majemuk</h3></summary>
+  <p><strong>Catatan:</strong> Menguji ketepatan intuisi pada ruang hasil gabungan (<em>wedge</em>) dan silang.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan tipe homotopi tak membedakan orientabilitas.</p>
-
+  <p>Pembaca mampu menentukan apakah pasangan ruang berikut bertipe sama: (a) bola $S^2$ dan $\mathbb{R}^3\setminus\{0\}$; (b) $D^2\setminus\{0\}$ dan $S^1$; (c) $S^1\cup[-1,1]$ (lingkaran + diameter) dan $S^1\vee S^1$.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Pita Möbius $M$ menyusut ke lingkaran tengahnya $S^1$ lewat $H((x,s),t)=(x,(1-t)s)$ meski $M$ tak.</li><li>Mekanisme kerja: Cek kompatibilitas identifikasi tepi: $(0,s)\sim(1,-s)$ untuk semua $s\in[-1,1]$ konsisten karena.</li><li>Lingkup kajian: Bukti tajam keterbatasan tipe homotopi.</li></ul>
-
+  <p>Memeriksa apakah mengempiskan ruas garis diameter menghasilkan buket dua lingkaran. Contoh ruang bertipe homotopi sama disusun berdasarkan ilustrasi geometris [S1] Ch. 0.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pita Möbius $M$ menyusut ke lingkaran tengahnya $S^1$ lewat $H((x,s),t)=(x,(1-t)s)$ meski $M$ tak berorientasi!</p>
-
+  <p>Mengempiskan subkompleks kontraktif (seperti diameter $[-1,1]$) mempertahankan tipe homotopi ruang kompleks CW.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Cek kompatibilitas identifikasi tepi: $(0,s)\sim(1,-s)$ untuk semua $s\in[-1,1]$ konsisten karena $(1-t)(-s)=-(1-t)s$.</p>
-
+  <p>1) Pada (a): proyeksi radial; 2) Pada (b): deformasi ke tepi $S^1$; 3) Pada (c): ciutkan diameter ke satu titik pusat $\to$ dua lingkaran bertemu di satu titik ($S^1\vee S^1$).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: baik silinder $S^1\times[-1,1]$ maupun pita Möbius sama-sama bertipe $S^1$! Latihan: mengapa kedua ruang tidak homeomorfis.</p>
-
+  <p>Contoh: gambar huruf $\theta$ (lingkaran + diameter) bertipe homotopi sama dengan angka-8 ($S^1\vee S^1$); latihan: buktikan secara geometris bahwa <em>double torus</em> tertusuk bertipe homotopi buket 4 lingkaran.</p>
   <h4>Batas Cakupan</h4>
-  <p>Bukti tajam keterbatasan tipe homotopi.</p>
-
+  <p>Teorema umum menciutkan subkompleks kontraktif dibahas pada Bab 9.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Torus berlubang satu dan baji dua lingkaran</em>, subbab ini membangun landasan langsung menuju <em>Silinder pemetaan M_f dan kodomain Y</em>. <em>Sumber:</em> Hatcher, A. (2002), <em>Algebraic Topology</em>, Bab 0, Cambridge University Press (<a href="https://people.dm.unipi.it/benedett/HATCHER.pdf">dm.unipi.it</a>).</p>
-
+  <p>Menyambung ke topik retraksi di Bab 6.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengira dua ruang bertipe homotopi sama punya orientabilitas sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Silinder pemetaan M_f dan kodomain Y</h3></summary>
-
-  <p><strong>Catatan:</strong> Setiap peta kontinu f: X -> Y berubah menjadi inklusi dalam kerangka Contoh ruang bertipe sama.</p>
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan setiap peta kontinu f: X -> Y berubah menjadi inklusi lengkap dengan pemeriksaan seluruh domain dan kekontinuan bersama.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: $M_f=((X\times I)\sqcup Y)/\sim$ dengan $(x,1)\sim f(x)$ selalu berdeformasi-retraksi ke $Y$.</li><li>Mekanisme kerja: Geser tiap titik $(x,s)$ menuju $(x,1)=f(x)$ sepanjang ruas $I$.</li><li>Lingkup kajian: Konstruksi standar Hatcher Bab 0.</li></ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>$M_f=((X\times I)\sqcup Y)/\sim$ dengan $(x,1)\sim f(x)$ selalu berdeformasi-retraksi ke $Y$.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Geser tiap titik $(x,s)$ menuju $(x,1)=f(x)$ sepanjang ruas $I$.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jika $f:S^1\to S^1$, $M_f\simeq S^1$ tanpa bergantung derajat $f$. Latihan: tipe homotopi kerucut $CX=M_{X\to\{*\}}$.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Konstruksi standar Hatcher Bab 0.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Pita Mobius dan lingkaran inti S^1</em>, subbab ini membangun landasan langsung menuju <em>Definisi retraksi r: X -> A</em>. <em>Sumber:</em> Hatcher, A. (2002), <em>Algebraic Topology</em>, Bab 0, Cambridge University Press (<a href="https://people.dm.unipi.it/benedett/HATCHER.pdf">dm.unipi.it</a>).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengira $M_f\simeq X$ (yang selalu benar hanyalah $M_f\simeq Y$!).</p>
-
+  <p>Mengira membuang satu titik di tepi cakram ($D^2\setminus\{(1,0)\}$) juga bertipe homotopi $S^1$ (salah! itu masih kontraktif!).</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 6: Retraksi</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini membahas Retraksi secara runtut melalui: Definisi retraksi r: X -> A, Sifat aljabar: retrak memicu monomorfisma / epimorfisma, Retrak dari ruang Hausdorff selalu tertutup, Retrak mempertahankan keterhubungan dan kekompakan, Retrak dari ruang kontraksibel pasti kontraksibel. Seluruh definisi, contoh, dan batas teorema merujuk Hatcher (2002), Munkres (2000), dan May (1999).</p>
+<p><strong>Catatan:</strong> Bab ini mengkaji pemetaan $r:X\to A$ yang mengunci subruang $A\subset X$ pada tempatnya, sebagai prasyarat langsung menuju deformasi-retraksi di Bab 7.</p>
 
   <details>
-  <summary><h3>A. Definisi retraksi r: X -> A</h3></summary>
-
-  <p><strong>Catatan:</strong> Syarat r o i = id_A (r^2 = r) dalam kerangka Retraksi.</p>
+  <summary><h3>A. Definisi retraksi dan retrak</h3></summary>
+  <p><strong>Catatan:</strong> Merumuskan konsep "memproyeksikan ruang ke subruangnya tanpa menggerakkan subruang tersebut".</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan syarat r o i = id_A (r^2 = r).</p>
-
+  <p>Pembaca mampu menuliskan dua syarat definisi retraksi $r:X\to A$ melalui inklusi $i:A\hookrightarrow X$.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Subruang $A\subset X$ adalah retrak bila ada peta kontinu $r:X\to A$ dengan $r(a)=a$ untuk setiap $a\in.</li><li>Mekanisme kerja: Cek dua syarat: $r$ kontinu dan $r|_A = \mathrm{id}_A$.</li><li>Lingkup kajian: Definisi retraksi murni (belum tentu deformasi-retraksi).</li></ul>
-
+  <p>Menekankan syarat aljabar $r\circ i=\text{id}_A$ (equivalently $r(a)=a$ untuk semua $a\in A$). Definisi retraksi dan contoh penghalang retraksi cakram ke lingkaran merujuk pada [S3] §58.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subruang $A\subset X$ adalah <em>retrak</em> bila ada peta kontinu $r:X\to A$ dengan $r(a)=a$ untuk setiap $a\in A$.</p>
-
+  <p>Subruang $A\subset X$ disebut <em>retrak</em> dari $X$ jika ada pemetaan kontinu $r:X\to A$ sedemikian hingga $r(a)=a$ untuk setiap $a\in A$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Cek dua syarat: $r$ kontinu dan $r|_A = \mathrm{id}_A$.</p>
-
+  <p>1) Definisikan rumus $r(x)$ dengan citra di $A$; 2) Verifikasi kekontinuan $r$; 3) Verifikasi identitas $r(a)=a$ untuk seluruh $a\in A$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: setiap titik $x_0\in X$ adalah retrak lewat peta konstan $r(x)=x_0$. Latihan: cek $r(x,y)=x$ dari $\mathbb{R}^2$ ke sumbu-$x$.</p>
-
+  <p>Contoh: setiap titik tunggal $\{x_0\}\subset X$ selalu merupakan retrak via fungsi konstan $r(x)=x_0$; latihan: buktikan $\mathbb{R}\times\{0\}$ adalah retrak dari $\mathbb{R}^2$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Definisi retraksi murni (belum tentu deformasi-retraksi).</p>
-
+  <p>Retraksi tidak mewajibkan adanya homotopi $i\circ r\simeq\text{id}_X$.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Silinder pemetaan M_f dan kodomain Y</em>, subbab ini membangun landasan langsung menuju <em>Sifat aljabar: retrak memicu monomorfisma / epimorfisma</em>. <em>Sumber:</em> Hatcher, A. (2002), <em>Algebraic Topology</em>, Bab 0, Cambridge University Press (<a href="https://people.dm.unipi.it/benedett/HATCHER.pdf">dm.unipi.it</a>).</p>
-
+  <p>Menjadi jembatan penting ke deformasi-retraksi Bab 7.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengira setiap retrak otomatis bertipe homotopi sama dengan $X$.</p>
-
+  <p>Mengira retraksi selalu menghasilkan ekuivalensi homotopi antara $X$ dan $A$ (bantahan: $r:S^1\to\{1\}$).</p>
   </details>
 
   <details>
-  <summary><h3>B. Sifat aljabar: retrak memicu monomorfisma / epimorfisma</h3></summary>
-
-  <p><strong>Catatan:</strong> Faktorisasi r o i = id_A pada invarian dalam kerangka Retraksi.</p>
+  <summary><h3>B. Sifat pewarisan dari retrak</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan sifat topologis apa saja yang diwarisi subruang $A$ dari ruang induk $X$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan faktorisasi r o i = id_A pada invarian sehingga siap dipakai langsung sebagai landasan grup fundamental di Buku 25.</p>
-
+  <p>Pembaca mampu membuktikan jika $A$ retrak dari $X$, maka sifat keterhubungan, keterhubungan lintasan, kekompakan, dan <em>fixed-point property</em> diwariskan ke $A$.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Karena $r\circ i=\mathrm{id}_A$, tiap funktor kovarian $F$ memenuhi $F(r)\circ F(i)=\mathrm{id}_{F(A)}$.</li><li>Mekanisme kerja: Gunakan sifat ini sebagai alat penolak retraksi bila $F(A)$ lebih besar dari $F(X)$.</li><li>Lingkup kajian: Teorema penolak retraksi.</li></ul>
-
+  <p>Memakai fakta bahwa retraksi $r:X\to A$ adalah surjeksi kontinu. Definisi retraksi dan contoh penghalang retraksi cakram ke lingkaran merujuk pada [S3] §58.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Karena $r\circ i=\mathrm{id}_A$, tiap funktor kovarian $F$ memenuhi $F(r)\circ F(i)=\mathrm{id}_{F(A)}$ sehingga $F(i)$ injektif dan $F(r)$ surjektif.</p>
-
+  <p>Jika $X$ memiliki <em>fixed-point property</em> (setiap $f:X\to X$ kontinu punya titik tetap) dan $A$ retrak dari $X$, maka $A$ juga punya <em>fixed-point property</em>.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan sifat ini sebagai alat penolak retraksi bila $F(A)$ lebih besar dari $F(X)$.</p>
-
+  <p>1) Ambil sembarang peta kontinu $g:A\to A$; 2) Bentuk komposisi $f=i\circ g\circ r:X\to X$; 3) Dapatkan titik tetap $f(x_0)=x_0$; 4) Karena $x_0=f(x_0)\in A$, peroleh $g(x_0)=x_0$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: $S^1$ tidak bisa menjadi retrak dari $D^2$ karena $\pi_1(S^1)=\mathbb{Z}$ tak bisa masuk injektif ke $\pi_1(D^2)=0$. Latihan: perluas argumen ke $D^n\to S^{n-1}$.</p>
-
+  <p>Contoh: karena $[0,1]$ memiliki <em>fixed-point property</em> (teorema nilai antara), setiap retrak dari $[0,1]$ wajib berupa selang tertutup $[a,b]$; latihan: buktikan jika $X$ terhubung lintasan maka retrak $A$ juga terhubung lintasan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Teorema penolak retraksi.</p>
-
+  <p>Tidak mengulas pewarisan sifat grup pokok (injeksi $i_*:\pi_1(A)\hookrightarrow\pi_1(X)$ dibahas di Buku 25).</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Definisi retraksi r: X -> A</em>, subbab ini membangun landasan langsung menuju <em>Retrak dari ruang Hausdorff selalu tertutup</em>. <em>Sumber:</em> May, J. P. (1999), <em>A Concise Course in Algebraic Topology</em>, University of Chicago Press (<a href="https://www.math.uchicago.edu/~may/CONCISE/ConciseRevised.pdf">math.uchicago.edu</a>).</p>
-
+  <p>Digunakan langsung untuk membuktikan tidak adanya retraksi $D^2\to S^1$ di subbab C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menulis $i\circ r = \mathrm{id}_X$ (itu hanya terjadi bila $A=X$!).</p>
-
+  <p>Lupa bahwa retraksi $r$ tidak perlu injektif saat mencoba mewariskan sifat Hausdorff secara keliru (sifat Hausdorff sudah otomatis diwarisi subruang!).</p>
   </details>
 
   <details>
-  <summary><h3>C. Retrak dari ruang Hausdorff selalu tertutup</h3></summary>
-
-  <p><strong>Catatan:</strong> Bukti via himpunan titik tetap dalam kerangka Retraksi.</p>
+  <summary><h3>C. Ketidaksamaan retraksi dan masalah $D^2\to S^1$</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan hubungan antara <em>tidak adanya retraksi</em> $D^2\to S^1$ dan Teorema Titik Tetap Brouwer.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan bukti via himpunan titik tetap dengan argumentasi topologi aljabar dasar yang presisi dan terukur.</p>
-
+  <p>Pembaca mampu membuktikan ekuivalensi antara ketiadaan retraksi $r:D^2\to S^1$ dan eksistensi titik tetap pada $D^2$.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Jika $X$ Hausdorff dan $r:X\to X$ retraksi ke $A$, maka $A=\{x\in X: r(x)=x\}$ adalah penyama dua peta.</li><li>Mekanisme kerja: Gunakan sifat ruang Hausdorff bahwa diagonal $\Delta\subset X\times X$ tertutup.</li><li>Lingkup kajian: Syarat perlu topologis retrak.</li></ul>
-
+  <p>Memperlihatkan konstruksi geometris terkenal: bila $f:D^2\to D^2$ tanpa titik tetap, tarik sinar dari $f(x)$ melalui $x$ hingga memotong $S^1$. Definisi retraksi dan contoh penghalang retraksi cakram ke lingkaran merujuk pada [S3] §58.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Jika $X$ Hausdorff dan $r:X\to X$ retraksi ke $A$, maka $A=\{x\in X: r(x)=x\}$ adalah penyama dua peta kontinu sehingga tertutup!</p>
-
+  <p>Tidak ada retraksi kontinu dari cakram tertutup $D^2$ ke lingkaran batasnya $S^1$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan sifat ruang Hausdorff bahwa diagonal $\Delta\subset X\times X$ tertutup.</p>
-
+  <p>1) Andaikan ada $f:D^2\to D^2$ tanpa titik tetap ($f(x)\ne x$); 2) Definisikan $r(x)$ sebagai titik potong sinar $\vec{f(x)x}$ dengan $S^1$; 3) Verifikasi $r$ kontinu dan $r(a)=a$ untuk $a\in S^1$; 4) Kontradiksikan dengan ketiadaan retraksi $D^2\to S^1$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: interval buka $(0,1)$ tidak mungkin menjadi retrak dari $\mathbb{R}$ karena tidak tertutup. Latihan: cek $(0,1]$ sebagai retrak dari $\mathbb{R}$.</p>
-
+  <p>Contoh: sebaliknya, <em>ada</em> retraksi kontinu dari $D^2\setminus\{0\}$ ke $S^1$ yaitu $r(x)=x/\|x\|$!; latihan: tunjukkan mengapa syarat <em>non-empty</em> dan <em>closed</em> pada $D^2$ penting bagi teorema titik tetap.</p>
   <h4>Batas Cakupan</h4>
-  <p>Syarat perlu topologis retrak.</p>
-
+  <p>Bukti analitis bahwa tak ada retraksi $D^2\to S^1$ menggunakan grup pokok $\pi_1$ (Buku 25).</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Sifat aljabar: retrak memicu monomorfisma / epimorfisma</em>, subbab ini membangun landasan langsung menuju <em>Retrak mempertahankan keterhubungan dan kekompakan</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;51 &amp; &sect;58, Prentice Hall.</p>
-
+  <p>Menjadi aplikasi klasik terindah dari konsep retraksi.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mencoba membuat retraksi kontinu dari $[0,1]$ ke $(0,1)$.</p>
-
+  <p>Mencoba membangun retraksi $D^2\to S^1$ memakai $x/\|x\|$ sambil lupa titik $(0,0)$ membuat penyebut nol.</p>
   </details>
 
   <details>
-  <summary><h3>D. Retrak mempertahankan keterhubungan dan kekompakan</h3></summary>
-
-  <p><strong>Catatan:</strong> Citra kontinu dari ruang terhubung/kompak dalam kerangka Retraksi.</p>
+  <summary><h3>D. Retrak sebagai syarat perluasan pemetaan</h3></summary>
+  <p><strong>Catatan:</strong> Menerjemahkan definisi retraksi ke bahasa perluasan fungsi kontinu.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan citra kontinu dari ruang terhubung/kompak.</p>
-
+  <p>Pembaca mampu membuktikan $A$ retrak dari $X$ jika dan hanya jika setiap pemetaan kontinu $f:A\to Y$ dapat diperluas menjadi $\tilde{f}:X\to Y$.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Karena $r:X\twoheadrightarrow A$ kontinu surjektif, bila $X$ kompak/terhubung/terhubung lintasan, maka.</li><li>Mekanisme kerja: Gunakan uji cepat: $S^0=\{-1,1\}$ tak mungkin retrak dari $[0,1]$.</li><li>Lingkup kajian: Sifat pewarisan retrak.</li></ul>
-
+  <p>Memanfaatkan komposisi $\tilde{f}=f\circ r$ untuk arah maju, dan memilih $f=\text{id}_A$ untuk arah balik. Definisi retraksi dan contoh penghalang retraksi cakram ke lingkaran merujuk pada [S3] §58.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Karena $r:X\twoheadrightarrow A$ kontinu surjektif, bila $X$ kompak/terhubung/terhubung lintasan, maka retraknya $A$ wajib ikut memilikinya.</p>
-
+  <p>Masalah perluasan: diberi $f:A\to Y$, carilah $\tilde{f}:X\to Y$ kontinu dengan $\tilde{f}|_A=f$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan uji cepat: $S^0=\{-1,1\}$ tak mungkin retrak dari $[0,1]$.</p>
-
+  <p>1) ($\Rightarrow$) Bila $r:X\to A$ retraksi, definisikan $\tilde{f}=f\circ r$ sehingga $\tilde{f}(a)=f(r(a))=f(a)$; 2) ($\Leftarrow$) Pilih $Y=A$ dan $f=\text{id}_A$, maka perluasan $\tilde{f}:X\to A$ adalah retraksi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: $D^2$ terhubung dan kompak sehingga setiap retraknya terhubung dan kompak. Latihan: apakah $\mathbb{R}$ retrak dari $S^1$?</p>
-
+  <p>Contoh: karena $S^1$ bukan retrak dari $D^2$, ada fungsi $S^1\to S^1$ (yakni $\text{id}_{S^1}$) yang tidak bisa diperluas ke $D^2$; latihan: buktikan setiap fungsi kontinu $\{0,1\}\to Y$ pada ruang $Y$ terhubung lintasan selalu dapat diperluas ke $[0,1]$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Sifat pewarisan retrak.</p>
-
+  <p>Berlaku pada sebarang ruang topologi $X,Y$.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Retrak dari ruang Hausdorff selalu tertutup</em>, subbab ini membangun landasan langsung menuju <em>Retrak dari ruang kontraksibel pasti kontraksibel</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;51 &amp; &sect;58, Prentice Hall.</p>
-
+  <p>Menyiapkan pembahasan sifat perpanjangan homotopi (HEP) di Bab 9.</p>
   <h4>Kesalahan umum</h4>
-  <p>Melupakan arah implikasi (retrak terhubung tidak menjamin $X$ terhubung!).</p>
-
+  <p>Mengira karena $\mathbb{R}$ memiliki teorema perluasan Tietze, maka $S^1$ juga mewarisi perluasan serupa.</p>
   </details>
 
   <details>
-  <summary><h3>E. Retrak dari ruang kontraksibel pasti kontraksibel</h3></summary>
-
-  <p><strong>Catatan:</strong> Bukti satu baris memakai komposisi r o H dalam kerangka Retraksi.</p>
+  <summary><h3>E. Latihan mencari retraksi dan retrak tertutup</h3></summary>
+  <p><strong>Catatan:</strong> Melatih penulisan rumus eksplisit retraksi pada ruang hasil kali dan ruang berlubang.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan bukti satu baris memakai komposisi r o H.</p>
-
+  <p>Pembaca mampu mengonstruksi retraksi dari: (a) $\mathbb{R}^2\to [0,1]^2$, (b) $S^1\times[0,1]\to S^1\times\{0\}$, (c) $S^1\times[0,1]\to(\{1\}\times[0,1])$, dan (d) $D^2\setminus\{0\}\to S^1$.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Jika $H:X\times I\to X$ kontraksi ke $x_0\in A$, maka $K(a,t)=r(H(a,t))$ mengontraksikan $A$ ke $x_0$!.</li><li>Mekanisme kerja: Pastikan titik pusat kontraksi dipilih di dalam $A$ (bisa via lintasan di $X$).</li><li>Lingkup kajian: Teorema Munkres §58 Soal 9.</li></ul>
-
+  <p>Memakai fungsi jepit (<em>clamp</em>) $\text{clamp}(x,0,1)=\min(\max(x,0),1)$ pada proyeksi ke kotak tertutup. Definisi retraksi dan contoh penghalang retraksi cakram ke lingkaran merujuk pada [S3] §58.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Jika $H:X\times I\to X$ kontraksi ke $x_0\in A$, maka $K(a,t)=r(H(a,t))$ mengontraksikan $A$ ke $x_0$!</p>
-
+  <p>Setiap subruang retrak di dalam ruang Hausdorff selalu merupakan subruang <em>tertutup</em>.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pastikan titik pusat kontraksi dipilih di dalam $A$ (bisa via lintasan di $X$).</p>
-
+  <p>1) Verifikasi terlebih dahulu apakah $A$ tertutup di $X$ (jika $X$ Hausdorff dan $A$ tak tertutup, retraksi mustahil ada!); 2) Tulis rumus proyeksi kontinu; 3) Cek $r(a)=a$ pada seluruh $a\in A$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: karena $D^2$ kontraksibel, $S^1$ yang tak kontraksibel mustahil retrak dari $D^2$. Latihan: buktikan retrak dari $\mathbb{R}^n$ selalu terhubung lintasan.</p>
-
+  <p>Contoh: tidak ada retraksi dari $[0,1]$ ke $(0,1)$ karena $(0,1)$ tidak tertutup di $[0,1]$ Hausdorff; latihan: buktikan secara singkat fakta umum: <em>retrak dari ruang Hausdorff pasti tertutup</em> (gunakan equalizer $r(x)=x$!).</p>
   <h4>Batas Cakupan</h4>
-  <p>Teorema Munkres §58 Soal 9.</p>
-
+  <p>Hanya menguji retraksi sederhana tanpa sifat homotopi.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Retrak mempertahankan keterhubungan dan kekompakan</em>, subbab ini membangun landasan langsung menuju <em>Deformasi retraksi lemah vs kuat</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;51 &amp; &sect;58, Prentice Hall.</p>
-
+  <p>Menyiapkan langkah tambahan menuju deformasi-retraksi di Bab 7.</p>
   <h4>Kesalahan umum</h4>
-  <p>Lupa mengembalikan titik $H(a,t)$ ke dalam $A$ lewat $r$.</p>
-
+  <p>Mencoba mencari rumus retraksi ke subruang yang belum dicek ketertutupannya.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 7: Deformasi retraksi</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini membahas Deformasi retraksi secara runtut melalui: Deformasi retraksi lemah vs kuat, Setiap deformasi-retraksi menginduksi kesetaraan homotopi, Transitivitas deformasi-retraksi berurutan, Contoh klasik: C - {0}, annulus, dan silinder, Contoh ruang bertipe sama namun tanpa DR langsung. Seluruh definisi, contoh, dan batas teorema merujuk Hatcher (2002), Munkres (2000), dan May (1999).</p>
+<p><strong>Catatan:</strong> Bab ini memadukan konsep homotopi (Bab 1–2) dan retraksi (Bab 6) menjadi alat utama penyederhanaan ruang dalam topologi aljabar.</p>
 
   <details>
-  <summary><h3>A. Deformasi retraksi lemah vs kuat</h3></summary>
-
-  <p><strong>Catatan:</strong> Syarat H(a,t)=a sepanjang waktu t dalam kerangka Deformasi retraksi.</p>
+  <summary><h3>A. Definisi deformasi-retraksi kuat dan lemah</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan konvensi Hatcher [S1] dan Munkres [S3] mengenai kestabilan subruang $A$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan syarat H(a,t)=a sepanjang waktu t lengkap dengan pemeriksaan seluruh domain dan kekontinuan bersama.</p>
-
+  <p>Pembaca mampu menuliskan definisi <em>deformation retraction</em> dan menunjukkan implikasinya terhadap tipe homotopi $X\simeq A$.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Deformasi-retraksi (kuat, standar Hatcher/Munkres) menuntut $H(x,0)=x$, $H(x,1)\in A$, dan $H(a,t)=a$.</li><li>Mekanisme kerja: Bila $H(a,t)=a$ hanya dituntut di $t=0$ dan $t=1$, ia disebut deformasi-retraksi lemah.</li><li>Lingkup kajian: Pembeda definisi Hatcher & Munkres.</li></ul>
-
+  <p>Menjelaskan syarat $H(x,0)=x$, $H(x,1)\in A$, dan $H(a,t)=a$ untuk semua $a\in A$ (definisi kuat/standar [S1]). Deformasi-retraksi kuat dan lemah mengikuti kerangka [S1] Ch. 0 dan [S3] §58.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Deformasi-retraksi (kuat, standar Hatcher/Munkres) menuntut $H(x,0)=x$, $H(x,1)\in A$, dan $H(a,t)=a$ untuk semua $a\in A, t\in I$.</p>
-
+  <p>Pemetaan $H:X\times I\to X$ adalah <em>deformasi-retraksi</em> dari $X$ ke $A\subset X$ jika $H(x,0)=x$, $H(x,1)\in A$, dan $H(a,t)=a$ untuk semua $(a,t)\in A\times I$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bila $H(a,t)=a$ hanya dituntut di $t=0$ dan $t=1$, ia disebut deformasi-retraksi lemah.</p>
-
+  <p>1) Tentukan retraksi $r(x)=H(x,1)$; 2) Pastikan inklusi $i:A\hookrightarrow X$ memenuhi $r\circ i=\text{id}_A$; 3) Pastikan $i\circ r\simeq\text{id}_X$ (rel $A$) lewat $H$; 4) Simpulkan $X\simeq A$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada $D^2$ ke $\{0\}$, $H(x,t)=(1-t)x$ menahan $0$ tetap diam (kuat). Latihan: bandingkan kedua definisi pada ruang sisir.</p>
-
+  <p>Contoh: pada anulus $A=\{1\le\|x\|\le 2\}$, $H(x,t)=(1-t)x+t\frac{x}{\|x\|}$ adalah deformasi-retraksi kuat ke lingkaran satuan $S^1$; latihan: bedakan versi lemah (hanya $H(a,1)=a$ tanpa mengunci $H(a,t)$ selama $0\lt t\lt 1$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembeda definisi Hatcher & Munkres.</p>
-
+  <p>Ikuti konvensi [S1] Ch. 0 yang menyebut versi *rel $A$* sebagai deformasi-retraksi baku.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Retrak dari ruang kontraksibel pasti kontraksibel</em>, subbab ini membangun landasan langsung menuju <em>Setiap deformasi-retraksi menginduksi kesetaraan homotopi</em>. <em>Sumber:</em> Hatcher, A. (2002), <em>Algebraic Topology</em>, Bab 0, Cambridge University Press (<a href="https://people.dm.unipi.it/benedett/HATCHER.pdf">dm.unipi.it</a>).</p>
-
+  <p>Menyempurnakan retraksi Bab 6 menjadi ekuivalensi homotopi.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengira setiap deformasi ke $A$ otomatis menahan titik $A$ diam.</p>
-
+  <p>Mengira <em>deformasi-retraksi</em> hanya butuh $H(x,1)\in A$ tanpa mengunci $H(a,t)=a$ (atau tanpa $H(a,1)=a$).</p>
   </details>
 
   <details>
-  <summary><h3>B. Setiap deformasi-retraksi menginduksi kesetaraan homotopi</h3></summary>
-
-  <p><strong>Catatan:</strong> Bukti ri = id_A dan ir ~ id_X dalam kerangka Deformasi retraksi.</p>
+  <summary><h3>B. Contoh deformasi-retraksi pada ruang klasik</h3></summary>
+  <p><strong>Catatan:</strong> Mengumpulkan rumus eksplisit untuk anulus, cakram, dan ruang tertusuk.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan bukti ri = id_A dan ir ~ id_X.</p>
-
+  <p>Pembaca mampu membangun deformasi-retraksi dari $D^n\to\{0\}$, $\mathbb{R}^n\setminus\{0\}\to S^{n-1}$, dan $D^2\times[0,1]\to D^2\times\{0\}$.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Dengan $r(x)=H(x,1)$ dan inklusi $i:A\hookrightarrow X$, berlaku $r\circ i=\mathrm{id}_A$ dan $i\circ.</li><li>Mekanisme kerja: Verifikasi kedua arah secara eksplisit agar kesetaraan $A\simeq X$ tuntas.</li><li>Lingkup kajian: Kaitan inti retraksi-runtuh ke tipe homotopi.</li></ul>
-
+  <p>Memverifikasi keempat syarat ($H$ kontinu, $H(\cdot,0)=\text{id}$, $H(\cdot,1)\in A$, $H|_{A\times I}=\text{id}_A$). Deformasi-retraksi kuat dan lemah mengikuti kerangka [S1] Ch. 0 dan [S3] §58.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Dengan $r(x)=H(x,1)$ dan inklusi $i:A\hookrightarrow X$, berlaku $r\circ i=\mathrm{id}_A$ dan $i\circ r\simeq\mathrm{id}_X$ lewat $H$.</p>
-
+  <p>Jika $A$ adalah <em>deformation retract</em> dari $X$, maka $X$ dan $A$ selalu bertipe homotopi sama.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Verifikasi kedua arah secara eksplisit agar kesetaraan $A\simeq X$ tuntas.</p>
-
+  <p>1) Susun interpolasi linier menuju $r(x)$; 2) Evaluasi pada $t=0$ dan $t=1$; 3) Substitusi $x=a\in A$ untuk memastikan titik tidak bergeser sedikit pun.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: $S^1\hookrightarrow S^1\times\mathbb{R}$ adalah kesetaraan homotopi lewat $H((z,s),t)=(z,(1-t)s)$. Latihan: buktikan untuk $B^2\times S^1$ ke $S^1$.</p>
-
+  <p>Contoh: untuk $S^1\times[0,1]\to S^1\times\{0\}$, $H((u,s),t)=(u,(1-t)s)$ mengunci $s=0$ untuk semua $t$; latihan: buktikan sebuah cakram dengan dua lubang kecil ($D^2\setminus\{p,q\}$) dapat di-deformasi-retraksi ke angka-8 ($S^1\vee S^1$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Kaitan inti retraksi-runtuh ke tipe homotopi.</p>
-
+  <p>Hanya mencakup konstruksi geometris langsung.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Deformasi retraksi lemah vs kuat</em>, subbab ini membangun landasan langsung menuju <em>Transitivitas deformasi-retraksi berurutan</em>. <em>Sumber:</em> Hatcher, A. (2002), <em>Algebraic Topology</em>, Bab 0, Cambridge University Press (<a href="https://people.dm.unipi.it/benedett/HATCHER.pdf">dm.unipi.it</a>).</p>
-
+  <p>Menjadi contoh pokok pada studi kasus Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengira kebalikannya juga benar (lihat Bab 5B: angka 8 dan $\Theta$).</p>
-
+  <p>Lupa mengecek apakah interpolasi linier menuju batas melanggar lubang interior.</p>
   </details>
 
   <details>
-  <summary><h3>C. Transitivitas deformasi-retraksi berurutan</h3></summary>
-
-  <p><strong>Catatan:</strong> Bila A DR dari B dan B DR dari X maka A DR dari X dalam kerangka Deformasi retraksi.</p>
+  <summary><h3>C. Deformasi-retraksi bertahap (komposisi dua langkah)</h3></summary>
+  <p><strong>Catatan:</strong> Menyederhanakan ruang rumit dengan membuang bagian satu per satu secara berurutan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan bila A DR dari B dan B DR dari X maka A DR dari X sehingga siap dipakai langsung sebagai landasan grup fundamental di Buku 25.</p>
-
+  <p>Pembaca mampu membuktikan sifat transitif: jika $B$ deformasi-retrak dari $A$ dan $A$ deformasi-retrak dari $X$, maka $B$ deformasi-retrak dari $X$.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Susun homotopi $H_1$ (dari $X$ ke $B$) diikuti $H_2$ (dari $B$ ke $A$); karena $H_2$ menahan $A$, hasil.</li><li>Mekanisme kerja: Pakai lema tempel di $t=1/2$ dan pastikan $H_2(H_1(x,1),2t-1)$ kontinu.</li><li>Lingkup kajian: Komposisi deformasi bertahap.</li></ul>
-
+  <p>Menjalankan deformasi $H_1:X\to A$ pada $t\in[0,1/2]$, lalu $H_2:A\to B$ pada $t\in[1/2,1]$. Deformasi-retraksi kuat dan lemah mengikuti kerangka [S1] Ch. 0 dan [S3] §58.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Susun homotopi $H_1$ (dari $X$ ke $B$) diikuti $H_2$ (dari $B$ ke $A$); karena $H_2$ menahan $A$, hasil tempelnya menahan $A$!</p>
-
+  <p>Komposisi: $K(x,t)=H_1(x,2t)$ untuk $t\le 1/2$, dan $K(x,t)=H_2(H_1(x,1),2t-1)$ untuk $t\ge 1/2$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pakai lema tempel di $t=1/2$ dan pastikan $H_2(H_1(x,1),2t-1)$ kontinu.</p>
-
+  <p>1) Pastikan $H_1(x,1)\in A$ agar $H_2$ terdefinisi; 2) Periksa kesepakatan di $t=1/2$: $H_1(x,1)=H_2(H_1(x,1),0)$; 3) Periksa $b\in B\subset A$ tetap terkunci untuk seluruh $t\in[0,1]$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: $\mathbb{R}^3\setminus\{0\}\to S^2$ dan $\mathbb{R}^3\setminus(\text{tiga sinar})\to S^2\setminus\{3\text{ titik}\}\to S^1\vee S^1$. Latihan: terapkan pada $\mathbb{R}^3\setminus(\text{sumbu } z)$.</p>
-
+  <p>Contoh: menyusutkan silinder pejal $D^2\times[0,1]$ ke cakram alas $D^2\times\{0\}$ lalu ke titik pusat $(0,0,0)$; latihan: susun deformasi-retraksi bertahap dari torus tertusuk $T^2\setminus\{p\}$ ke kerangka tepi $S^1\vee S^1$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Komposisi deformasi bertahap.</p>
-
+  <p>Sangat berguna untuk membuktikan tipe homotopi ruang komposit tanpa satu rumus raksasa.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Setiap deformasi-retraksi menginduksi kesetaraan homotopi</em>, subbab ini membangun landasan langsung menuju <em>Contoh klasik: C - {0}, annulus, dan silinder</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;51 &amp; &sect;58, Prentice Hall.</p>
-
+  <p>Menerapkan kembali <em>Pasting Lemma</em> Bab 3.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Lupa bahwa $H_2$ hanya terdefinisi pada $B$, jadi $H_1(x,1)$ harus di $B$.</p>
-
+  <p>Menggunakan $H_2(x,2t-1)$ alih-alih $H_2(H_1(x,1),2t-1)$ sehingga gagal menyambung di $t=1/2$.</p>
   </details>
 
   <details>
-  <summary><h3>D. Contoh klasik: C - {0}, annulus, dan silinder</h3></summary>
-
-  <p><strong>Catatan:</strong> Menyusutkan ketebalan menjadi inti lingkaran dalam kerangka Deformasi retraksi.</p>
+  <summary><h3>D. Perbedaan deformasi-retraksi dan ekuivalensi homotopi</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan dua hubungan yang saling terkait namun tidak sama.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan menyusutkan ketebalan menjadi inti lingkaran dengan argumentasi topologi aljabar dasar yang presisi dan terukur.</p>
-
+  <p>Pembaca mampu menjelaskan bahwa <em>setiap deformasi-retraksi adalah ekuivalensi homotopi</em>, tetapi <em>ada</em> dua ruang bertipe homotopi sama di mana yang satu bukan deformasi-retrak dari yang lain.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Pada annulus $\{1\le \|x\|\le 2\}$, $H(x,t)=(1-t)x+t\frac{x}{\|x\|}$ berdeformasi-retraksi kuat ke $S^1$.</li><li>Mekanisme kerja: Verifikasi jari-jari $(1-t)r+t$ tetap berada di $[1,2]$ sepanjang $t\in[0,1]$.</li><li>Lingkup kajian: Pola deformasi radial.</li></ul>
-
+  <p>Menelaah bahwa untuk deformasi-retraksi, $A$ wajib berupa <em>subruang</em> dari $X$ yang terikat kuat. Deformasi-retraksi kuat dan lemah mengikuti kerangka [S1] Ch. 0 dan [S3] §58.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pada annulus $\{1\le \|x\|\le 2\}$, $H(x,t)=(1-t)x+t\frac{x}{\|x\|}$ berdeformasi-retraksi kuat ke $S^1$.</p>
-
+  <p>Dua ruang $X$ dan $Y$ bertipe homotopi sama jika dan hanya jika keduanya deformasi-retrak dari suatu ruang ketiga $Z$ (<em>mapping cylinder</em> — dibahas lanjut di [S1] Ch. 0).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Verifikasi jari-jari $(1-t)r+t$ tetap berada di $[1,2]$ sepanjang $t\in[0,1]$.</p>
-
+  <p>1) Cek apakah $A$ merupakan subruang $X$; 2) Bila ya dan ada $H$ rel $A$, ia deformasi-retrak; 3) Bila kedua ruang saling terpisah atau saling memuat lubang dengan posisi berbeda, gunakan ekuivalensi homotopi umum.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: di $t=0.5$, jari-jari $1.5$ tetap di $[1,2]$ dan $r=1$ tetap $1$. Latihan: versi $S^1\times[a,b]$ ke $S^1\times\{c\}$.</p>
-
+  <p>Contoh: dua titik berlainan $\{p\}$ dan $\{q\}$ pada $\mathbb{R}$ setara homotopi, namun tak satu pun memuat yang lain; latihan: sebutkan contoh <em>mapping cylinder</em> sederhana antara $S^1$ dan $S^1$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pola deformasi radial.</p>
-
+  <p>Teorema umum <em>mapping cylinder</em> dibahas sekilas tanpa pembuktian teknis panjang.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Transitivitas deformasi-retraksi berurutan</em>, subbab ini membangun landasan langsung menuju <em>Contoh ruang bertipe sama namun tanpa DR langsung</em>. <em>Sumber:</em> Hatcher, A. (2002), <em>Algebraic Topology</em>, Bab 0, Cambridge University Press (<a href="https://people.dm.unipi.it/benedett/HATCHER.pdf">dm.unipi.it</a>).</p>
-
+  <p>Mengikat kembali Bab 4 dan Bab 7.</p>
   <h4>Kesalahan umum</h4>
-  <p>Salah arah penyusutan sehingga titik keluar dari domain.</p>
-
+  <p>Mengira $X\simeq A$ selalu menjamin adanya deformasi-retraksi $X\to A$.</p>
   </details>
 
   <details>
-  <summary><h3>E. Contoh ruang bertipe sama namun tanpa DR langsung</h3></summary>
-
-  <p><strong>Catatan:</strong> Kasus dua huruf atau dua baji dalam kerangka Deformasi retraksi.</p>
+  <summary><h3>E. Latihan memeriksa syarat deformasi-retraksi pada graf</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan teknik <em>collapsing</em> tepi bebas pada pohon dan graf.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan kasus dua huruf atau dua baji.</p>
-
+  <p>Pembaca mampu membangun deformasi-retraksi dari graf beranting (pohon + lingkaran) ke lingkarannya.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Huruf X dan huruf I bertipe homotopi sama (titik), tetapi tidak ada deformasi-retraksi langsung X ke.</li><li>Mekanisme kerja: Bandingkan metode penyusutan ke subruang bersama (atau pakai kesetaraan homotopi langsung).</li><li>Lingkup kajian: Batas penggunaan deformasi-retraksi.</li></ul>
-
+  <p>Menyusutkan setiap sisi ujung bebas (derajat 1) ke simpul tetangganya satu per satu. Deformasi-retraksi kuat dan lemah mengikuti kerangka [S1] Ch. 0 dan [S3] §58.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Huruf <code>X</code> dan huruf <code>I</code> bertipe homotopi sama (titik), tetapi tidak ada deformasi-retraksi langsung <code>X</code> ke salinan <code>I</code> yang bukan cabang lurus tanpa penataan.</p>
-
+  <p>Jika $e=[u,v]$ adalah sisi dengan $v$ berderajat 1, maka mengempiskan $e$ ke $u$ adalah deformasi-retraksi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bandingkan metode penyusutan ke subruang bersama (atau pakai kesetaraan homotopi langsung).</p>
-
+  <p>1) Identifikasi simpul berderajat 1; 2) Definisikan $H$ yang menyusutkan sisi $e$ sepanjang parameter linier ke $u$ sambil mengunci sisa graf; 3) Ulangi hingga tidak ada lagi sisi bebas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: <code>D^2\\{p,q}</code> tidak mengandung $\Theta$ dan $\Theta$ tak mengandung angka 8 tanpa identifikasi. Latihan: cari dua subruang $S^1\vee S^1$ berbeda di $D^2\setminus\{p,q\}$.</p>
-
+  <p>Contoh: huruf <strong>P</strong> (lingkaran + satu tangkai) dapat di-deformasi-retraksi ke lingkarannya $O$; latihan: susun langkah <em>collapsing</em> bagi huruf <strong>A</strong> menjadi segitiga tertutup.</p>
   <h4>Batas Cakupan</h4>
-  <p>Batas penggunaan deformasi-retraksi.</p>
-
+  <p>Hanya berlaku bagi graf berhingga.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Contoh klasik: C - {0}, annulus, dan silinder</em>, subbab ini membangun landasan langsung menuju <em>Definisi ruang kontraksibel (X ~ {*})</em>. <em>Sumber:</em> Hatcher, A. (2002), <em>Algebraic Topology</em>, Bab 0, Cambridge University Press (<a href="https://people.dm.unipi.it/benedett/HATCHER.pdf">dm.unipi.it</a>).</p>
-
+  <p>Menguatkan contoh graf Bab 5.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengira $X\simeq Y$ menjamin adanya deformasi-retraksi $X\to Y$.</p>
+  <p>Mencoba mengempiskan sisi yang merupakan bagian dari siklus (merusak sifat *rel $A$* atau melubangi graf!).</p>
+  </details>
 
+  <details>
+  <summary><h3>F. Memeriksa apakah subruang bertipe <em>strong</em> vs <em>weak</em> deformasi-retrak</h3></summary>
+  <p><strong>Catatan:</strong> Mengenalkan contoh halus di mana ruang dapat diruntuhkan lemah ke satu titik namun tidak kuat.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menjelaskan gagasan <em>comb space</em> (sisir topologi) sebagai contoh tandingan klasik [S1] Ch. 0.</p>
+  <h4>Poin bahasan</h4>
+  <p>Menunjukkan bahwa sisir dapat ditarik turun ke alasnya lalu ke titik pangkal $(0,0)$, namun tidak dapat ditarik kuat ke titik gigi puncak $(0,1)$. Deformasi-retraksi kuat dan lemah mengikuti kerangka [S1] Ch. 0 dan [S3] §58.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p><em>Comb space</em> adalah $([0,1]\times\{0\})\cup(\{0\}\times[0,1])\cup\bigcup_{n=1}^\infty(\{1/n\}\times[0,1])$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1) Periksa bahwa sisir kontraktif (turunkan gigi ke alas $y=0$, lalu geser ke $(0,0)$); 2) Coba kunci titik $(0,1)$ selama deformasi; 3) Tunjukkan titik gigi tetangga $(1/n,1)$ terpaksa turun ke alas melewati loncatan jauh sehingga melanggar kekontinuan di $(0,1)$.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: setiap deformasi-retraksi kuat ke titik puncak $(0,1)$ mustahil ada, walaupun sisir bertipe homotopi $\{pt\}$; latihan: buktikan secara ringkas sisir adalah deformasi-retrak <em>kuat</em> ke $(0,0)$!</p>
+  <h4>Batas Cakupan</h4>
+  <p>Detail bukti kekontinuan di $(0,1)$ tersedia di [S1] Ch. 0.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengantar langsung ke ruang kontraktif di Bab 8 dan sifat HEP di Bab 9.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira jika suatu ruang kontraktif maka ia dapat di-deformasi-retraksi <em>kuat</em> ke <em>sembarang</em> titiknya.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 8: Ruang yang dapat runtuh</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini membahas Ruang yang dapat runtuh secara runtut melalui: Definisi ruang kontraksibel (X ~ {*}), Semua peta ke/dari ruang kontraksibel nol-homotopik, Kerucut CX selalu kontraksibel, Ruang sisir (comb space): kontraksibel tapi tak kuat di (0,1), Rumah dengan dua kamar (house with two rooms). Seluruh definisi, contoh, dan batas teorema merujuk Hatcher (2002), Munkres (2000), dan May (1999).</p>
+<p><strong>Catatan:</strong> Bab ini membedah secara khusus ruang kontraktif (<em>contractible spaces</em>): ruang yang bertipe homotopi satu titik, lengkap dengan kriteria karakterisasinya.</p>
 
   <details>
-  <summary><h3>A. Definisi ruang kontraksibel (X ~ {*})</h3></summary>
-
-  <p><strong>Catatan:</strong> Ekuivalensi id_X ~ c_{x_0} dalam kerangka Ruang yang dapat runtuh.</p>
+  <summary><h3>A. Definisi ruang kontraktif (<em>contractible</em>)</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan dua definisi ekuivalen yang paling sering dipakai.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan ekuivalensi id_X ~ c_{x_0}.</p>
-
+  <p>Pembaca mampu membuktikan bahwa $X$ kontraktif $\iff\text{id}_X$ nulhomotopik $\iff X\simeq\{pt\}$.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: $X$ kontraksibel bila bertipe homotopi sama dengan ruang satu titik $\{*\}$, ekuivalen dengan.</li><li>Mekanisme kerja: Tulis homotopi eksplisit $H(x,0)=x$ dan $H(x,1)=x_0$.</li><li>Lingkup kajian: Definisi ruang dapat runtuh (contractible).</li></ul>
-
+  <p>Menghubungkan definisi nulhomotopik (Bab 1.D) dan tipe homotopi (Bab 4.A). Karakterisasi ruang kontraktif dan contoh ruang berbentuk bintang mengacu pada [S1] Ch. 0.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>$X$ kontraksibel bila bertipe homotopi sama dengan ruang satu titik $\{*\}$, ekuivalen dengan $\mathrm{id}_X\simeq c_{x_0}$ untuk suatu $x_0\in X$.</p>
-
+  <p>Ruang $X$ disebut <em>kontraktif</em> jika pemetaan identitas $\text{id}_X:X\to X$ homotopik ke suatu pemetaan konstan $c_{x_0}:X\to X$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis homotopi eksplisit $H(x,0)=x$ dan $H(x,1)=x_0$.</p>
-
+  <p>1) ($\Rightarrow$) Jika ada $H:X\times I\to X$ dari $\text{id}_X$ ke $c_{x_0}$, ambil $f:X\to\{x_0\}$ dan inklusi $g:\{x_0\}\hookrightarrow X$; 2) Cek $f\circ g=\text{id}$ dan $g\circ f=c_{x_0}\simeq\text{id}_X$; 3) ($\Leftarrow$) Sebaliknya dari $g\circ f\simeq\text{id}_X$ langsung diperoleh $\text{id}_X\simeq c_{g(pt)}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: $\mathbb{R}^n$, $D^n$, dan setiap himpunan berbentuk bintang (<em>star-convex</em>) kontraksibel. Latihan: buktikan $\mathbb{R}^2\setminus(\mathbb{R}_{\ge 0}\times\{0\})$ kontraksibel.</p>
-
+  <p>Contoh: seluruh ruang konveks tak kosong (termasuk $\mathbb{R}^n$, $D^n$, $[a,b]$) bersifat kontraktif; latihan: buktikan ruang yang tidak terhubung lintasan mustahil kontraktif.</p>
   <h4>Batas Cakupan</h4>
-  <p>Definisi ruang dapat runtuh (contractible).</p>
-
+  <p>Tidak mewajibkan titik $x_0$ diam selama $t\in(0,1)$ (kecuali untuk <em>strong deformation retract</em>).</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Contoh ruang bertipe sama namun tanpa DR langsung</em>, subbab ini membangun landasan langsung menuju <em>Semua peta ke/dari ruang kontraksibel nol-homotopik</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;51 &amp; &sect;58, Prentice Hall.</p>
-
+  <p>Menyambung Bab 1.D, 4.A, dan 7.F.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengira kontraksibel berarti berdeformasi-retraksi kuat ke satu titik (lebih ketat!).</p>
-
+  <p>Mengira ruang kontraktif harus kompak atau berdimensi berhingga.</p>
   </details>
 
   <details>
-  <summary><h3>B. Semua peta ke/dari ruang kontraksibel nol-homotopik</h3></summary>
-
-  <p><strong>Catatan:</strong> Ciri kategoris [X, Y] singleton dalam kerangka Ruang yang dapat runtuh.</p>
+  <summary><h3>B. Ruang berbentuk bintang (<em>star-shaped</em>)</h3></summary>
+  <p><strong>Catatan:</strong> Memperluas sifat konveksitas menjadi kelas ruang kontraktif yang jauh lebih besar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan ciri kategoris [X, Y] singleton lengkap dengan pemeriksaan seluruh domain dan kekontinuan bersama.</p>
-
+  <p>Pembaca mampu membuktikan setiap himpunan <em>star-shaped</em> di $\mathbb{R}^n$ selalu kontraktif.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Jika $Y$ kontraksibel, tiap $f:X\to Y$ memenuhi $f=\mathrm{id}_Y\circ f\simeq c_{y_0}\circ f=c_{y_0}$.</li><li>Mekanisme kerja: Gunakan sifat ini untuk membuktikan $|[X,Y]|=1$ tanpa membangun homotopi baru.</li><li>Lingkup kajian: Karakterisasi kuat ruang kontraksibel.</li></ul>
-
+  <p>Menjelaskan syarat cukup: terdapat <em>satu</em> titik pusat $x_0\in S$ yang dapat "melihat" seluruh titik lain melalui ruas garis di dalam $S$. Karakterisasi ruang kontraktif dan contoh ruang berbentuk bintang mengacu pada [S1] Ch. 0.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Jika $Y$ kontraksibel, tiap $f:X\to Y$ memenuhi $f=\mathrm{id}_Y\circ f\simeq c_{y_0}\circ f=c_{y_0}$. Jika $X$ kontraksibel, tiap $g:X\to Y$ juga nol-homotopik.</p>
-
+  <p>Himpunan $S\subset\mathbb{R}^n$ <em>star-shaped</em> terhadap $x_0\in S$ jika $\forall x\in S,\;\forall t\in[0,1],\;(1-t)x+tx_0\in S$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan sifat ini untuk membuktikan $|[X,Y]|=1$ tanpa membangun homotopi baru.</p>
-
+  <p>1) Pilih pusat bintang $x_0\in S$; 2) Definisikan $H(x,t)=(1-t)x+tx_0$; 3) Pastikan citra tetap di $S$ dan periksa $H(x,0)=x$, $H(x,1)=x_0$, $H(x_0,t)=x_0$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: seluruh peta $S^n\to\mathbb{R}^k$ dan seluruh peta $\mathbb{R}^k\to S^n$ nol-homotopik. Latihan: apakah $\pi_1(X,x_0)=0$ untuk semua $X$ kontraksibel?</p>
-
+  <p>Contoh: bentuk bintang 5 sudut, huruf <strong>X</strong>, dan huruf <strong>T</strong> bersifat <em>star-shaped</em> walau tidak konveks; latihan: buktikan bidang $\mathbb{R}^2$ yang dipotong satu sinar negatif $\{x\le 0, y=0\}$ bersifat <em>star-shaped</em> terhadap $(1,0)$ (sehingga kontraktif!).</p>
   <h4>Batas Cakupan</h4>
-  <p>Karakterisasi kuat ruang kontraksibel; nilai eksplisit grup pokok dikutip sebagai pratinjau Buku 25.</p>
-
+  <p>Syarat <em>star-shaped</em> tidak perlu; misalnya kurva spiral tak konveks tetap bisa kontraktif.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Definisi ruang kontraksibel (X ~ {*})</em>, subbab ini membangun landasan langsung menuju <em>Kerucut CX selalu kontraksibel</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;51 &amp; &sect;58, Prentice Hall.</p>
-
+  <p>Memperluas Bab 1.B dengan rumus identik.</p>
   <h4>Kesalahan umum</h4>
-  <p>Hanya mengecek peta keluar dan lupa peta masuk.</p>
-
+  <p>Mengira sebuah ruang harus konveks agar dapat diruntuhkan dengan garis lurus ke satu titik.</p>
   </details>
 
   <details>
-  <summary><h3>C. Kerucut CX selalu kontraksibel</h3></summary>
-
-  <p><strong>Catatan:</strong> Konstruksi X x [0,1] / (X x {1}) dalam kerangka Ruang yang dapat runtuh.</p>
+  <summary><h3>C. Kerucut $CX$ atas sebarang ruang topologi</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan mesin universal untuk menghasilkan ruang kontraktif dari <em>apa pun</em>.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan konstruksi X x [0,1] / (X x {1}).</p>
-
+  <p>Pembaca mampu mengonstruksi kerucut $CX=(X\times[0,1])/(X\times\{1\})$ dan membuktikan $CX$ selalu kontraktif.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Untuk setiap ruang $X$ tak peduli seberapa rumitnya, kerucut $CX$ kontraksibel ke titik puncak.</li><li>Mekanisme kerja: Periksa bahwa $H$ terdefinisi baik saat $s=1$ karena $(1-t)(1)+t=1$ tetap di puncak $v$.</li><li>Lingkup kajian: Mesin penghasil ruang kontraksibel universal.</li></ul>
-
+  <p>Menjelaskan bagaimana puncak kerucut $v=[X\times\{1\}]$ menarik seluruh lapisan ke atas. Karakterisasi ruang kontraktif dan contoh ruang berbentuk bintang mengacu pada [S1] Ch. 0.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk setiap ruang $X$ tak peduli seberapa rumitnya, kerucut $CX$ kontraksibel ke titik puncak $v=[X\times\{1\}]$ lewat $H([x,s],t)=[x,(1-t)s+t]$.</p>
-
+  <p>Kerucut atas $X$ adalah ruang kuotien $CX=(X\times I)/(X\times\{1\})$ dengan titik puncak $v$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa bahwa $H$ terdefinisi baik saat $s=1$ karena $(1-t)(1)+t=1$ tetap di puncak $v$.</p>
-
+  <p>1) Definisikan $\widetilde{H}:(X\times I)\times I\to CX$ oleh $\widetilde{H}((x,s),t)=q(x,(1-t)s+t)$; 2) Pastikan pada $s=1$, nilai selalu $q(x,1)=v$ tak bergantung $x$ maupun $t$; 3) Turunkan ke $H:CX\times I\to CX$ menggunakan sifat universal topologi kuotien (karena $I$ kompak lokal).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: $CS^1\cong D^2$ dan bahkan kerucut atas himpunan Cantor $CC$ tetap kontraksibel! Latihan: cek $H([x,0],t)$ dan $H([x,s],1)$.</p>
-
+  <p>Contoh: kerucut atas lingkaran $CS^1$ homeomorfik ke cakram $D^2$ (kontraktif!); kerucut atas $D^2$ adalah bola pejal $B^3$; latihan: buktikan bahwa $X$ tertanam di dasar $CX$ dan setiap pemetaan $f:X\to Y$ nulhomotopik jika dan hanya jika dapat diperluas ke kerucut $CX\to Y$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Mesin penghasil ruang kontraksibel universal.</p>
-
+  <p>Penggunaan sifat kuotien memerlukan fakta bahwa $q\times\text{id}_I$ adalah pemetaan kuotien (karena $I$ kompak lokal Hausdorff).</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Semua peta ke/dari ruang kontraksibel nol-homotopik</em>, subbab ini membangun landasan langsung menuju <em>Ruang sisir (comb space): kontraksibel tapi tak kuat di (0,1)</em>. <em>Sumber:</em> Hatcher, A. (2002), <em>Algebraic Topology</em>, Bab 0, Cambridge University Press (<a href="https://people.dm.unipi.it/benedett/HATCHER.pdf">dm.unipi.it</a>).</p>
-
+  <p>Digunakan kembali pada latihan Bab 14.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Lupa menguji kekontinuan di titik puncak saat $X$ tidak kompak.</p>
-
+  <p>Lupa mengecek apakah $\widetilde{H}$ konsisten di puncak kerucut $s=1$.</p>
   </details>
 
   <details>
-  <summary><h3>D. Ruang sisir (comb space): kontraksibel tapi tak kuat di (0,1)</h3></summary>
-
-  <p><strong>Catatan:</strong> Contoh penyangkal terkenal Hatcher Bab 0 dalam kerangka Ruang yang dapat runtuh.</p>
+  <summary><h3>D. Kriteria pemetaan ke dan dari ruang kontraktif</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan sifat kategoris super berguna bagi pembuktian cepat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan contoh penyangkal terkenal Hatcher Bab 0 sehingga siap dipakai langsung sebagai landasan grup fundamental di Buku 25.</p>
-
+  <p>Pembaca mampu membuktikan: jika $X$ kontraktif maka setiap pemetaan $f:X\to Y$ nulhomotopik (bila $Y$ terhubung lintasan? Tidak perlu! Ia homotopik ke $f(x_0)$!); dan jika $Y$ kontraktif maka setiap $f:X\to Y$ nulhomotopik.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Ruang sisir dapat runtuh ke $(0,0)$ dalam dua tahap (turun ke alas lalu geser ke kiri), namun tidak.</li><li>Mekanisme kerja: Tunjukkan setiap lingkungan kecil di sekitar $(0,1)$ terputus sehingga tak bisa mempertahankan $(0,1)$.</li><li>Lingkup kajian: Contoh penyangkal klasik Hatcher.</li></ul>
-
+  <p>Menggabungkan sifat komposisi homotopi Bab 3.D dengan definisi kontraktif. Karakterisasi ruang kontraktif dan contoh ruang berbentuk bintang mengacu pada [S1] Ch. 0.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Ruang sisir dapat runtuh ke $(0,0)$ dalam dua tahap (turun ke alas lalu geser ke kiri), namun <em>tidak</em> berdeformasi-retraksi kuat ke titik $(0,1)$!</p>
-
+  <p>Jika $X$ atau $Y$ kontraktif, maka setiap dua pemetaan kontinu $f,g:X\to Y$ (dengan syarat komponen target sama bila $X$ kontraktif) homotopik.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tunjukkan setiap lingkungan kecil di sekitar $(0,1)$ terputus sehingga tak bisa mempertahankan $(0,1)$ tetap diam sepanjang homotopi.</p>
-
+  <p>1) Bila $Y$ kontraktif ($	ext{id}_Y\simeq c_{y_0}$), maka $f=\text{id}_Y\circ f\simeq c_{y_0}\circ f=c_{y_0}$; 2) Bila $X$ kontraktif ($	ext{id}_X\simeq c_{x_0}$), maka $f=f\circ\text{id}_X\simeq f\circ c_{x_0}=c_{f(x_0)}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ruang sisir memperlihatkan perbedaan tajam antara kontraksibel ($\simeq\{*\}$) dan deformasi-retraksi kuat ke tiap titik. Latihan: tulis dua tahap kontraksi ruang sisir ke $(0,0)$.</p>
-
+  <p>Contoh: setiap peta kontinu $S^1\to\mathbb{R}^2$ nulhomotopik karena $\mathbb{R}^2$ kontraktif; setiap peta kontinu $[0,1]\to S^1$ nulhomotopik karena $[0,1]$ kontraktif; latihan: jelaskan mengapa bila $X$ kontraktif, <em>semua</em> $f:X\to Y$ tetap homotopik hanya jika $Y$ terhubung lintasan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Contoh penyangkal klasik Hatcher.</p>
-
+  <p>Prinsip universal untuk memeriksa kekosongan $[X,Y]$.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Kerucut CX selalu kontraksibel</em>, subbab ini membangun landasan langsung menuju <em>Rumah dengan dua kamar (house with two rooms)</em>. <em>Sumber:</em> Hatcher, A. (2002), <em>Algebraic Topology</em>, Bab 0, Cambridge University Press (<a href="https://people.dm.unipi.it/benedett/HATCHER.pdf">dm.unipi.it</a>).</p>
-
+  <p>Menutup teori dasar kontraktif sebelum sifat HEP di Bab 9.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan kontraksibel = deformasi-retraksi kuat ke setiap titiknya.</p>
-
+  <p>Menyimpulkan $f\simeq g$ untuk sebarang $f,g:X\to Y$ saat $X$ kontraktif walau $Y$ memiliki dua komponen terpisah.</p>
   </details>
 
   <details>
-  <summary><h3>E. Rumah dengan dua kamar (house with two rooms)</h3></summary>
-
-  <p><strong>Catatan:</strong> Kontraksibel namun tidak dapat diciutkan secara kombinatoris dalam kerangka Ruang yang dapat runtuh.</p>
+  <summary><h3>E. Latihan membuktikan atau menyangkal sifat kontraktif</h3></summary>
+  <p><strong>Catatan:</strong> Mengasah ketelitian membedakan ruang kontraktif dari ruang tak kontraktif.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan kontraksibel namun tidak dapat diciutkan secara kombinatoris dengan argumentasi topologi aljabar dasar yang presisi dan terukur.</p>
-
+  <p>Pembaca mampu mengklasifikasikan: $D^n$, $S^n$, $D^2\setminus\{0\}$, $\mathbb{R}^2\setminus\text{sinar}$, dan kerucut atas huruf-8.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Hatcher menyajikan contoh kompleks-2 yang kontraksibel secara topologis tetapi tidak mempunyai tepi.</li><li>Mekanisme kerja: Bedakan konsep contractible (topologis kontinu) dari collapsible (runtuh kombinatoris/PL).</li><li>Lingkup kajian: Wawasan batas intuisi geometris (Hatcher Bab 0).</li></ul>
-
+  <p>Menerapkan alat: <em>star-shaped</em>, kerucut $CX$, keterhubungan lintasan, dan pengenalan lubang ($S^1$). Karakterisasi ruang kontraktif dan contoh ruang berbentuk bintang mengacu pada [S1] Ch. 0.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Hatcher menyajikan contoh kompleks-2 yang kontraksibel secara topologis tetapi tidak mempunyai tepi bebas untuk diciutkan satu per satu (<em>not collapsible</em>).</p>
-
+  <p>Kerucut atas ruang <em>apa pun</em> (bahkan atas $S^1\vee S^1$) selalu kontraktif.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bedakan konsep <em>contractible</em> (topologis kontinu) dari <em>collapsible</em> (runtuh kombinatoris/PL).</p>
-
+  <p>1) Uji apakah ruang <em>star-shaped</em> atau berupa kerucut $CX$; 2) Jika tidak, cek keterhubungan lintasan (bila gagal $\implies$ tak kontraktif); 3) Jika memuat lubang seperti $S^1$, gunakan fakta $\pi_1(S^1)=\mathbb{Z}\ne 0$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: mempertebal rumah dua kamar menjadi 3-bola padat membuktikan rumah dua kamar kontraksibel karena menjadi deformasi-retraksi dari $D^3$. Latihan: mengapa ia tak punya sisi bebas untuk mulai runtuh?</p>
-
+  <p>Contoh: $D^2\setminus\{(0,0)\}\simeq S^1$ (tak kontraktif), sedangkan $D^2\setminus\{(1,0)\}$ masih konveks sehingga kontraktif!; latihan: buktikan hasil kali dua ruang kontraktif selalu kontraktif.</p>
   <h4>Batas Cakupan</h4>
-  <p>Wawasan batas intuisi geometris (Hatcher Bab 0).</p>
-
+  <p>Pengujian lengkap non-kontraktivitas bola $S^n$ ($n\ge 2$) membutuhkan homologi atau $\pi_n$.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Ruang sisir (comb space): kontraksibel tapi tak kuat di (0,1)</em>, subbab ini membangun landasan langsung menuju <em>Definisi HEP untuk pasangan (X, A)</em>. <em>Sumber:</em> Hatcher, A. (2002), <em>Algebraic Topology</em>, Bab 0, Cambridge University Press (<a href="https://people.dm.unipi.it/benedett/HATCHER.pdf">dm.unipi.it</a>).</p>
-
+  <p>Mempersiapkan Bab 9–10.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengira setiap ruang kontraksibel pasti punya titik ujung bebas.</p>
-
+  <p>Mengira <em>terhubung sederhana</em> ($\pi_1=0$) otomatis berarti kontraktif (bantahan: bola $S^2$!).</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 9: Sifat perpanjangan homotopi</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini membahas Sifat perpanjangan homotopi secara runtut melalui: Definisi HEP untuk pasangan (X, A), Pasangan CW selalu memenuhi HEP, Akibat utama: jika (X,A) HEP dan A kontraksibel maka X ~ X/A, Contoh penyangkal kegagalan HEP, Dualitas kofibrasi dan fibrasi (gambaran singkat). Seluruh definisi, contoh, dan batas teorema merujuk Hatcher (2002), Munkres (2000), dan May (1999).</p>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan <em>Homotopy Extension Property</em> (HEP)—konsep sentral dalam teori homotopi yang menjelaskan kapan deformasi pada subruang $A\subset X$ dapat diperluas ke seluruh $X$.</p>
 
   <details>
-  <summary><h3>A. Definisi HEP untuk pasangan (X, A)</h3></summary>
-
-  <p><strong>Catatan:</strong> Homotopy Extension Property via retraksi silinder dalam kerangka Sifat perpanjangan homotopi.</p>
+  <summary><h3>A. Definisi Homotopy Extension Property (HEP)</h3></summary>
+  <p><strong>Catatan:</strong> Merumuskan sifat perluasan homotopi melalui diagram atau syarat silinder $(X\times\{0\})\cup(A\times I)$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan homotopy Extension Property via retraksi silinder.</p>
-
+  <p>Pembaca mampu menyatakan definisi HEP untuk pasangan $(X,A)$ dan membuktikan ekuivalensinya dengan eksistensi retraksi $X\times I\to(X\times\{0\})\cup(A\times I)$.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Pasangan $(X,A)$ memenuhi HEP bila tiap peta $(X\times\{0\})\cup(A\times I)\to Y$ dapat diperluas.</li><li>Mekanisme kerja: Uji ekuivalensi kunci: $(X,A)$ memenuhi HEP tepat bila $(X\times\{0\})\cup(A\times I)$ adalah retrak.</li><li>Lingkup kajian: Definisi standar HEP (Hatcher Bab 0, Brown).</li></ul>
-
+  <p>Menjelaskan analogi langsung dengan sifat retraksi sebagai masalah perluasan di Bab 6.D. Sifat perpanjangan homotopi (HEP) dan pasangan CW/kofibrasi merujuk pada [S1] Ch. 0 hlm. 14–16 dan [S2] Bab 6.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pasangan $(X,A)$ memenuhi HEP bila tiap peta $(X\times\{0\})\cup(A\times I)\to Y$ dapat diperluas menjadi peta kontinu $X\times I\to Y$.</p>
-
+  <p>Pasangan $(X,A)$ memenuhi <em>HEP</em> jika untuk setiap ruang $Y$, setiap pemetaan $f_0:X\to Y$, dan setiap homotopi $h:A\times I\to Y$ dengan $h(\cdot,0)=f_0|_A$, terdapat perluasan homotopi $H:X\times I\to Y$ yang sepakat pada $X\times\{0\}$ dan $A\times I$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Uji ekuivalensi kunci: $(X,A)$ memenuhi HEP tepat bila $(X\times\{0\})\cup(A\times I)$ adalah retrak dari $X\times I$!</p>
-
+  <p>1) Bentuk subruang $M=(X\times\{0\})\cup(A\times I)\subset X\times I$; 2) ($\Rightarrow$) Terapkan HEP pada $Y=M$ dan $\text{id}_M$ untuk memperoleh retraksi $r:X\times I\to M$; 3) ($\Leftarrow$) Diberi peta pada $M$, perluas dengan komposisi ke $r$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pasangan $(D^n, S^{n-1})$ memenuhi HEP melalui proyeksi radial dari titik $(0, 2)$ di atas silinder $D^n\times I$. Latihan: cek rumus proyeksi dari $(0,2)$ pada $n=1$ ($I\times I$).</p>
-
+  <p>Contoh: pasangan $(D^n, S^{n-1})$ memenuhi HEP karena silinder $D^n\times I$ mudah diretraksikan ke alas dan dindingnya (proyeksi radial dari titik pusat $(0,2)$ di atas tutup silinder!); latihan: tulis rumus proyeksi dari titik $(0,2)$ di $\mathbb{R}^n\times\mathbb{R}$ untuk pasangan $(D^1, \{0,1\})$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Definisi standar HEP (Hatcher Bab 0, Brown).</p>
-
+  <p>Dalam istilah teori homotopi lanjut, pasangan $(X,A)$ ber-HEP disebut <em>kofibrasi</em> (lihat [S2] Bab 6).</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Rumah dengan dua kamar (house with two rooms)</em>, subbab ini membangun landasan langsung menuju <em>Pasangan CW selalu memenuhi HEP</em>. <em>Sumber:</em> Hatcher, A. (2002). Algebraic Topology, Bab 0, Prop. 0.16–0.17; May, J. P. (1999). Concise Course in Algebraic Topology, Bab 6<em>Homotopy extension property</em> (<a href="https://en.wikipedia.org/wiki/Homotopy_extension_property">en.wikipedia.org</a>).</p>
-
+  <p>Memperluas langsung konsep retraksi perluasan Bab 6.D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengira setiap subruang tertutup $A\subset X$ otomatis memenuhi HEP.</p>
-
+  <p>Lupa mengecek syarat kecocokan awal $h(a,0)=f_0(a)$ pada irisan $A\times\{0\}$.</p>
   </details>
 
   <details>
-  <summary><h3>B. Pasangan CW selalu memenuhi HEP</h3></summary>
-
-  <p><strong>Catatan:</strong> Sifat utama pasangan kompleks sel dalam kerangka Sifat perpanjangan homotopi.</p>
+  <summary><h3>B. Teorema menciutkan subruang kontraktif</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan aplikasi terindah dari HEP dalam menyederhanakan tipe homotopi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan sifat utama pasangan kompleks sel.</p>
-
+  <p>Pembaca mampu menyatakan teorema [S1] Prop. 0.17: jika $(X,A)$ memenuhi HEP dan $A$ kontraktif, maka peta kuotien $q:X\to X/A$ adalah ekuivalensi homotopi.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Setiap pasangan $(X, A)$ di mana $X$ kompleks CW dan $A$ subkompleksnya selalu memenuhi HEP (Hatcher.</li><li>Mekanisme kerja: Bangun retraksi $X\times I\to (X\times\{0\})\cup(A\times I)$ secara induktif satu dimensi sel demi satu.</li><li>Lingkup kajian: Alat teknis utama topologi aljabar.</li></ul>
-
+  <p>Menunjukkan bagaimana menciutkan garis, cakram, atau pohon kontraktif ke satu titik mempertahankan seluruh informasi homotopi ruang. Sifat perpanjangan homotopi (HEP) dan pasangan CW/kofibrasi merujuk pada [S1] Ch. 0 hlm. 14–16 dan [S2] Bab 6.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Setiap pasangan $(X, A)$ di mana $X$ kompleks CW dan $A$ subkompleksnya selalu memenuhi HEP (Hatcher, Prop. 0.16).</p>
-
+  <p>Contoh klasik: menciutkan satu segmen garis di antara dua ruang atau menciutkan diameter $I$ dalam lingkaran berdiameter $\theta\to S^1\vee S^1$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bangun retraksi $X\times I\to (X\times\{0\})\cup(A\times I)$ secara induktif satu dimensi sel demi satu dimensi sel memakai retraksi $(D^n\times I)\to (D^n\times\{0\})\cup(\partial D^n\times I)$.</p>
-
+  <p>1) Verifikasi pasangan $(X,A)$ memenuhi HEP; 2) Verifikasi $A$ kontraktif lewat $h_t:A\to A$; 3) Perluas $h_t$ ke $f_t:X\to X$ dengan HEP; 4) Gunakan fakta $f_1(A)=\{a_0\}$ untuk menurunkan peta balik $g:X/A\to X$ dan buktikan $q\circ g\simeq\text{id}$, $g\circ q\simeq\text{id}$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: $(S^1, \{p\})$, $(D^2, S^1)$, dan $(T^2, S^1\vee S^1)$ semuanya pasangan CW sehingga otomatis HEP. Latihan: identifikasi sel-sel pada pasangan $(S^2, S^1)$.</p>
-
+  <p>Contoh: pasangan $(T^2, S^1)$ di mana $A$? ($S^1$ tidak kontraktif! jadi salah!). Contoh benar: pada silinder dengan dua tutupan atau huruf $\theta$ dengan $A=$ diameter $[-1,1]$ kontraktif $\implies \theta/A=S^1\vee S^1\simeq\theta$; latihan: terapkan pada pasangan $(D^2, [0,1])$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Alat teknis utama topologi aljabar.</p>
-
+  <p>Bukti penuh dua homotopi dapat diperiksa di [S1] Ch. 0 Prop. 0.17.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Definisi HEP untuk pasangan (X, A)</em>, subbab ini membangun landasan langsung menuju <em>Akibat utama: jika (X,A) HEP dan A kontraksibel maka X ~ X/A</em>. <em>Sumber:</em> Hatcher, A. (2002), <em>Algebraic Topology</em>, Bab 0, Cambridge University Press (<a href="https://people.dm.unipi.it/benedett/HATCHER.pdf">dm.unipi.it</a>).</p>
-
+  <p>Memberi legitimasi formal bagi langkah <em>collapsing</em> Bab 5.E dan 15.</p>
   <h4>Kesalahan umum</h4>
-  <p>Lupa mengecek bahwa $A$ merupakan subkompleks tertutup dari $X$.</p>
-
+  <p>Menciutkan subruang yang <em>tidak</em> kontraktif (seperti $S^1\subset D^2$, menghasilkan $D^2/S^1=S^2\not\simeq D^2$!).</p>
   </details>
 
   <details>
-  <summary><h3>C. Akibat utama: jika (X,A) HEP dan A kontraksibel maka X ~ X/A</h3></summary>
-
-  <p><strong>Catatan:</strong> Teorema penguncupan Hatcher Prop. 0.17 dalam kerangka Sifat perpanjangan homotopi.</p>
+  <summary><h3>C. Mengapa pasangan tidak memenuhi HEP dapat gagal?</h3></summary>
+  <p><strong>Catatan:</strong> Memberikan contoh tandingan nyata ketika syarat HEP hilang.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan teorema penguncupan Hatcher Prop. 0.17 lengkap dengan pemeriksaan seluruh domain dan kekontinuan bersama.</p>
-
+  <p>Pembaca mampu menjelaskan mengapa <em>comb space</em> dengan titik gigi puncak $A=\{(0,1)\}$ gagal memenuhi HEP.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Jika $(X,A)$ memiliki HEP dan $A$ kontraksibel, peta kuotien $q:X\to X/A$ adalah kesetaraan homotopi!.</li><li>Mekanisme kerja: Perluas kontraksi $A\times I\to A\subset X$ dan $\mathrm{id}_X$ ke $H:X\times I\to X$; $H_1$ konstan.</li><li>Lingkup kajian: Teorema Hatcher paling sering dipakai.</li></ul>
-
+  <p>Menelaah bagaimana ruang <em>comb space</em> kontraktif ($A$ kontraktif!), namun menciutkan satu titik saja selalu menghasilkan ruang yang sama? Gunakan contoh yang lebih tajam: $A=\text{alas}+\text{gigi }1/n$ atau <em>Hawaiian earring</em>. Sifat perpanjangan homotopi (HEP) dan pasangan CW/kofibrasi merujuk pada [S1] Ch. 0 hlm. 14–16 dan [S2] Bab 6.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Jika $(X,A)$ memiliki HEP dan $A$ kontraksibel, peta kuotien $q:X\to X/A$ adalah kesetaraan homotopi!</p>
-
+  <p>Contoh Hatcher [S1] hlm. 15: pada ruang $X=[0,1]$ dan $A=\{0\}\cup\{1/n:n\in\mathbb{N}\}$, pasangan $(X,A)$ gagal memenuhi HEP.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Perluas kontraksi $A\times I\to A\subset X$ dan $\mathrm{id}_X$ ke $H:X\times I\to X$; $H_1$ konstan pada $A$ sehingga terfaktor lewat $X/A$ memberi invers homotopi $g$.</p>
-
+  <p>1) Andaikan ada retraksi $r:X\times I\to (X\times\{0\})\cup(A\times I)$; 2) Perhatikan titik $(0,1)\in A\times I$ dipetakan ke dirinya sendiri; 3) Di dekatnya, celah terbuka antara $1/n$ dan $1/(n+1)$ memaksa $r$ turun ke $t=0$, menciptakan diskontinuitas di $(0,1)$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada $(S^2, \text{busur } [a,b])$, menguncupkan busur menghasilkan ruang yang tetap bertipe homotopi $S^2$! Latihan: periksa $(D^2, \text{jari-jari})$.</p>
-
+  <p>Contoh: meskipun $A=\{0\}\cup\{1/n\}$ tertutup di $[0,1]$, ia tidak memiliki lingkungan teratur untuk HEP; latihan: periksa apakah pasangan $(\mathbb{R}, \{0\})$ memenuhi HEP (ya!).</p>
   <h4>Batas Cakupan</h4>
-  <p>Teorema Hatcher paling sering dipakai.</p>
-
+  <p>Menunjukkan bahwa syarat "$A$ tertutup" saja tidak cukup untuk menjamin HEP.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Pasangan CW selalu memenuhi HEP</em>, subbab ini membangun landasan langsung menuju <em>Contoh penyangkal kegagalan HEP</em>. <em>Sumber:</em> Johns Hopkins Univ. notes, <em>The Homotopy Extension Property</em> (<a href="https://math.jhu.edu/~jmb/note/hep.pdf">math.jhu.edu</a>).</p>
-
+  <p>Sejalan dengan kewaspadaan contoh tandingan [S1] Ch. 0 dan [S4].</p>
   <h4>Kesalahan umum</h4>
-  <p>Menerapkan $X/A\simeq X$ saat $(X,A)$ gagal HEP (lihat Subbab D!).</p>
-
+  <p>Mengira setiap subruang tertutup $A\subset X$ otomatis memenuhi sifat perpanjangan homotopi.</p>
   </details>
 
   <details>
-  <summary><h3>D. Contoh penyangkal kegagalan HEP</h3></summary>
-
-  <p><strong>Catatan:</strong> Lingkaran Warsaw / ruang sisir tanpa titik dalam kerangka Sifat perpanjangan homotopi.</p>
+  <summary><h3>D. Ketergantungan tipe homotopi pada pemetaan <em>attaching</em></h3></summary>
+  <p><strong>Catatan:</strong> Menyambung HEP ke gagasan kompleks CW tanpa mendalami seluruh teorinya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan lingkaran Warsaw / ruang sisir tanpa titik.</p>
-
+  <p>Pembaca mampu menjelaskan bahwa jika $f\simeq g:A\to Y$ dan $(X,A)$ ber-HEP, maka ruang tempel $Y\cup_f X$ bertipe homotopi sama dengan $Y\cup_g X$.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Jika $X$ adalah ruang sisir dan $A=\{(0,1)\}$ (titik yang gagal HEP meski $\{*\}$ kontraksibel!).</li><li>Mekanisme kerja: Tunjukkan ketiadaan retraksi kontinu dari $X\times I$ ke $(X\times\{0\})\cup(A\times I)$.</li><li>Lingkup kajian: Batas penting teorema penguncupan.</li></ul>
-
+  <p>Menjelaskan secara intuitif bahwa menggeser tempat menempelkan lembaran $D^2$ secara kontinu tidak mengubah tipe homotopi ruang hasil. Sifat perpanjangan homotopi (HEP) dan pasangan CW/kofibrasi merujuk pada [S1] Ch. 0 hlm. 14–16 dan [S2] Bab 6.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Jika $X$ adalah ruang sisir dan $A=\{(0,1)\}$ (titik yang gagal HEP meski $\{*\}$ kontraksibel!), menguncupkan $A$ tidak mengubah apa-apa, tetapi pada pasangan ruang sisir dan gigi vertikal terakumulasi $A$, $(X,A)$ gagal HEP.</p>
-
+  <p>Prinsip ini menjadi alasan utama mengapa kita bebas menggambar sel dan merekatkan busur secara elastis dalam topologi aljabar.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tunjukkan ketiadaan retraksi kontinu dari $X\times I$ ke $(X\times\{0\})\cup(A\times I)$.</p>
-
+  <p>1) Verifikasi $(X,A)$ memenuhi HEP (misal $(D^n, S^{n-1})$); 2) Pastikan peta perekat $f$ dan $g$ homotopik; 3) Simpulkan $Y\cup_f X\simeq Y\cup_g X$ ([S1] Prop. 0.18).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada ruang $X=(I\times\{0\})\cup(\{0\}\times I)\cup\bigcup_{n=1}^\infty(\{1/n\}\times I)$ dan $A$ tutup subruang, $(X,A)$ gagal HEP sehingga teorema penguncupan tak berlaku. Latihan: bandingkan dengan pasangan $(D^n, \{p\})$.</p>
-
+  <p>Contoh: menempelkan cakram $D^2$ pada $S^1$ melalui peta konstan menghasilkan $S^1\vee S^2$; menempelkannya melalui peta nulhomotopik lain tetap bertipe homotopi $S^1\vee S^2$; latihan: identifikasi hasil jika ditempelkan via $\text{id}_{S^1}$ (menghasilkan $D^2\simeq\{pt\}$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Batas penting teorema penguncupan.</p>
-
+  <p>Hanya menyatakan prinsip dan ilustrasi tanpa pembuktian penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Akibat utama: jika (X,A) HEP dan A kontraksibel maka X ~ X/A</em>, subbab ini membangun landasan langsung menuju <em>Dualitas kofibrasi dan fibrasi (gambaran singkat)</em>. <em>Sumber:</em> Johns Hopkins Univ. notes, <em>The Homotopy Extension Property</em> (<a href="https://math.jhu.edu/~jmb/note/hep.pdf">math.jhu.edu</a>).</p>
-
+  <p>Menutup pembahasan teknis HEP sebelum invarian homotopi di Bab 10.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyatakan $A$ kontraksibel saja sudah cukup tanpa mengecek HEP.</p>
-
+  <p>Mengira menggeser peta penempelan $f$ ke $g$ menghasilkan ruang yang selalu <em>homeomorfik</em> (hanya <em>setara homotopi</em>!).</p>
   </details>
 
   <details>
-  <summary><h3>E. Dualitas kofibrasi dan fibrasi (gambaran singkat)</h3></summary>
-
-  <p><strong>Catatan:</strong> HEP sebagai kofibrasi vs HLP sebagai fibrasi dalam kerangka Sifat perpanjangan homotopi.</p>
+  <summary><h3>E. Latihan menguji HEP pada pasangan sederhana</h3></summary>
+  <p><strong>Catatan:</strong> Melatih pembuatan retraksi $r:X\times I\to(X\times\{0\})\cup(A\times I)$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan hEP sebagai kofibrasi vs HLP sebagai fibrasi sehingga siap dipakai langsung sebagai landasan grup fundamental di Buku 25.</p>
-
+  <p>Pembaca mampu membuktikan pasangan $([0,1], \{0\})$ dan $([0,1], \{0,1\})$ memenuhi HEP dengan rumus eksplisit.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Dalam bahasa kategori lanjutan, inklusi yang memenuhi HEP disebut kofibrasi, dual dari fibrasi (memenuhi.</li><li>Mekanisme kerja: Bandingkan diagram: HEP memperluas peta keluar dari $X\times\{0\}\cup A\times I$; HLP mengangkat.</li><li>Lingkup kajian: Koneksi ke ruang berkover Buku 26–27.</li></ul>
-
+  <p>Menerapkan proyeksi radial dari satu titik di atas persegi $[0,1]\times[0,1]$. Sifat perpanjangan homotopi (HEP) dan pasangan CW/kofibrasi merujuk pada [S1] Ch. 0 hlm. 14–16 dan [S2] Bab 6.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Dalam bahasa kategori lanjutan, inklusi yang memenuhi HEP disebut <em>kofibrasi</em>, dual dari <em>fibrasi</em> (memenuhi <em>Homotopy Lifting Property</em>).</p>
-
+  <p>Untuk $([0,1],\{0,1\})$, proyeksi dari titik $(1/2, 2)$ memetakan setiap titik $(x,t)$ ke alas bawah atau salah satu dinding samping.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bandingkan diagram: HEP memperluas peta keluar dari $X\times\{0\}\cup A\times I$; HLP mengangkat homotopi ke ruang berkover.</p>
-
+  <p>1) Tentukan garis hubung dari $(1/2,2)$ melalui $(x,t)$; 2) Cari titik potong pertamanya dengan tiga sisi: $t=0$, $x=0$, dan $x=1$; 3) Tulis rumus sepotong-sepotong dan pastikan cocok pada sudut $(0,0)$ dan $(1,0)$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: inklusi $S^{n-1}\hookrightarrow D^n$ adalah kofibrasi; proyeksi ruang berkover $\mathbb{R}\to S^1$ adalah fibrasi. Latihan: sebutkan perbedaan arah panah diagram keduanya.</p>
-
+  <p>Contoh: untuk pasangan $([0,1],\{0\})$, proyeksikan dari titik $(2,2)$ ke dua sisi $t=0$ dan $x=0$; latihan: cek titik $(1/2, 1)$ di bawah proyeksi $(1/2,2)$ (tepat jatuh di $(1/2,0)$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Koneksi ke ruang berkover Buku 26–27.</p>
-
+  <p>Dibatasi pada pasangan 1D dan 2D sederhana.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Contoh penyangkal kegagalan HEP</em>, subbab ini membangun landasan langsung menuju <em>Definisi invarian homotopi F(X)</em>. <em>Sumber:</em> Hatcher, A. (2002). Algebraic Topology, Bab 0, Prop. 0.16–0.17; May, J. P. (1999). Concise Course in Algebraic Topology, Bab 6<em>Homotopy extension property</em> (<a href="https://en.wikipedia.org/wiki/Homotopy_extension_property">en.wikipedia.org</a>).</p>
-
+  <p>Memperkuat penguasaan Bab 9.A.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menukar istilah kofibrasi (HEP) dan fibrasi (HLP).</p>
-
+  <p>Memilih pusat proyeksi di dalam persegi $[0,1]^2$ sehingga garis memotong batas lebih dari satu kali.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 10: Invarian homotopi</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini membahas Invarian homotopi secara runtut melalui: Definisi invarian homotopi F(X), Banyaknya komponen lintasan pi_0(X), Grup fundamental pi_1(X, x_0) sekilas, Sifat yang BUKAN invarian homotopi, Karakteristik Euler chi(X) sebagai invarian homotopi. Seluruh definisi, contoh, dan batas teorema merujuk Hatcher (2002), Munkres (2000), dan May (1999).</p>
+<p><strong>Catatan:</strong> Bab ini membedakan sifat-sifat yang <em>lestari</em> di bawah ekuivalensi homotopi dari sifat yang hanya lestari di bawah homeomorfisma.</p>
 
   <details>
-  <summary><h3>A. Definisi invarian homotopi F(X)</h3></summary>
-
-  <p><strong>Catatan:</strong> Jika $X\simeq Y$ maka $F(X)\cong F(Y)$ dalam kerangka Invarian homotopi.</p>
+  <summary><h3>A. Keterhubungan dan keterhubungan lintasan</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan invarian homotopi paling elementer.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan jika $X\simeq Y$ maka $F(X)\cong F(Y)$ dengan argumentasi topologi aljabar dasar yang presisi dan terukur.</p>
-
+  <p>Pembaca mampu membuktikan bahwa jika $X\simeq Y$, maka $X$ terhubung lintasan $\iff Y$ terhubung lintasan (dan hal sama untuk terhubung).</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Suatu kuantitas/struktur $F$ adalah invarian homotopi bila setiap kesetaraan homotopi $X\simeq Y$ memicu.</li><li>Mekanisme kerja: Gunakan invarian homotopi secara kontrapositif: bila $F(X)\not\cong F(Y)$, maka $X\not\simeq Y$.</li><li>Lingkup kajian: Definisi umum invarian homotopi.</li></ul>
-
+  <p>Menunjukkan bijeksi antara himpunan komponen lintasan $\pi_0(X)\leftrightarrow\pi_0(Y)$. Tinjauan invarian homotopi (keterhubungan lintasan, $\pi_0$, $\pi_1$, dan $\chi$) bersandar pada [S1] Ch. 0–1.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Suatu kuantitas/struktur $F$ adalah invarian homotopi bila setiap kesetaraan homotopi $X\simeq Y$ memicu isomorfisma $F(X)\cong F(Y)$.</p>
-
+  <p>Sebuah sifat topologis $P$ disebut <em>invarian homotopi</em> jika $X\simeq Y\implies(X\text{ memenuhi }P\iff Y\text{ memenuhi }P)$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan invarian homotopi secara kontrapositif: bila $F(X)\not\cong F(Y)$, maka $X\not\simeq Y$.</p>
-
+  <p>1) Ambil $f:X\to Y, g:Y\to X$ dengan $g\circ f\simeq\text{id}_X$ dan $f\circ g\simeq\text{id}_Y$; 2) Jika $Y$ terhubung lintasan, ambil $x_1,x_2\in X$; 3) Hubungkan $x_1$ ke $g(f(x_1))$ via homotopi, $g(f(x_1))$ ke $g(f(x_2))$ via $g(\text{lintasan di }Y)$, dan kembali ke $x_2$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: $\pi_0$, $\pi_1$, dan grup homologi $H_n$ semuanya invarian homotopi. Latihan: mengapa $|\mathbb{R}|\neq|\{0\}|$ bukan alasan menolak $\mathbb{R}\simeq\{0\}$.</p>
-
+  <p>Contoh: karena $[0,1]$ terhubung lintasan dan $\{0,1\}$ tidak, maka $[0,1]\not\simeq\{0,1\}$; latihan: buktikan secara ringkas bahwa jika $X\simeq Y$ maka $|\pi_0(X)|=|\pi_0(Y)|$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Definisi umum invarian homotopi; nilai eksplisit grup pokok dikutip sebagai pratinjau Buku 25.</p>
-
+  <p>Tidak membahas keterhubungan lokal (yang <em>bukan</em> invarian homotopi!).</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Dualitas kofibrasi dan fibrasi (gambaran singkat)</em>, subbab ini membangun landasan langsung menuju <em>Banyaknya komponen lintasan pi_0(X)</em>. <em>Sumber:</em> Hatcher, A. (2002), <em>Algebraic Topology</em>, Bab 0, Cambridge University Press (<a href="https://people.dm.unipi.it/benedett/HATCHER.pdf">dm.unipi.it</a>).</p>
-
+  <p>Melanjutkan pembandingan dari Bab 4.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengira setiap invarian topologis (mis. kekompakan, $\dim$) otomatis invarian homotopi.</p>
-
+  <p>Mengira keterhubungan <em>lokal</em> juga invarian homotopi (gagal! ruang kontraktif tertentu seperti <em>comb</em> + variasi dapat tak terhubung lokal).</p>
   </details>
 
   <details>
-  <summary><h3>B. Banyaknya komponen lintasan pi_0(X)</h3></summary>
-
-  <p><strong>Catatan:</strong> Invarian paling dasar terhadap tipe homotopi dalam kerangka Invarian homotopi.</p>
+  <summary><h3>B. Sekilas grup pokok $\pi_1$ sebagai invarian homotopi</h3></summary>
+  <p><strong>Catatan:</strong> Memperlihatkan mengapa kita bersusah payah mempelajari homotopi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan invarian paling dasar terhadap tipe homotopi.</p>
-
+  <p>Pembaca mampu menyatakan teorema bahwa ekuivalensi homotopi $f:X\to Y$ menginduksi isomorfisma grup $f_*:\pi_1(X,x_0)\xrightarrow{\cong}\pi_1(Y,f(x_0))$.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Homotopi $H:gf\simeq\mathrm{id}_X$ membangun lintasan dari $x$ ke $gf(x)$ sehingga $f$ memicu bijeksi.</li><li>Mekanisme kerja: Hitung jumlah komponen terhubung lintasan masing-masing ruang untuk uji pembeda cepat.</li><li>Lingkup kajian: Invarian homotopi orde nol.</li></ul>
-
+  <p>Menyajikan gambaran besar: lubang 1-dimensi tidak bisa dihilangkan oleh deformasi kontinu. Tinjauan invarian homotopi (keterhubungan lintasan, $\pi_0$, $\pi_1$, dan $\chi$) bersandar pada [S1] Ch. 0–1.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Homotopi $H:gf\simeq\mathrm{id}_X$ membangun lintasan dari $x$ ke $gf(x)$ sehingga $f$ memicu bijeksi $\pi_0(X)\xrightarrow{\sim}\pi_0(Y)$.</p>
-
+  <p>$\pi_1(X,x_0)$ adalah himpunan kelas homotopi *rel $\{0,1\}$<em> dari </em>loop* berpusat di $x_0$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung jumlah komponen terhubung lintasan masing-masing ruang untuk uji pembeda cepat.</p>
-
+  <p>1) Bila $\pi_1(X)\not\cong\pi_1(Y)$, langsung simpulkan $X\not\simeq Y$ (dan otomatis $X\not\cong Y$!); 2) Misalnya $\pi_1(S^1)=\mathbb{Z}$ dan $\pi_1(D^2)=0$, sehingga $S^1\not\simeq D^2$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: $\mathbb{R}^2\setminus L$ ($2$ komponen) tak bertipe homotopi sama dengan $\mathbb{R}^2\setminus\{0\}$ ($1$ komponen). Latihan: uji $\mathbb{R}\setminus\{0\}$ vs $S^1$.</p>
-
+  <p>Contoh: anulus dan $S^1$ sama-sama memiliki $\pi_1=\mathbb{Z}$, konsisten dengan anulus $\simeq S^1$; sebaliknya torus $T^2$ punya $\pi_1=\mathbb{Z}^2$, sehingga $T^2\not\simeq S^1$ dan $T^2\not\simeq S^2$; latihan: gunakan $\pi_1$ untuk membuktikan $\mathbb{R}^2\setminus\{0\}\not\simeq\mathbb{R}^3\setminus\{0\}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Invarian homotopi orde nol.</p>
-
+  <p>Konstruksi detail dan bukti isomorfisma $\pi_1$ menjadi materi utama Buku 25.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Definisi invarian homotopi F(X)</em>, subbab ini membangun landasan langsung menuju <em>Grup fundamental pi_1(X, x_0) sekilas</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;51 &amp; &sect;58, Prentice Hall.</p>
-
+  <p>Menghubungkan langsung Buku 24 ke Buku 25 dalam Kelompok 06.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyamakan komponen terhubung biasa dengan komponen lintasan pada ruang sinus topolog.</p>
-
+  <p>Menyimpulkan $X\simeq Y$ hanya karena $\pi_1(X)\cong\pi_1(Y)$ (bantahan: $S^2$ dan $\{pt\}$ sama-sama punya $\pi_1=0$!).</p>
   </details>
 
   <details>
-  <summary><h3>C. Grup fundamental pi_1(X, x_0) sekilas</h3></summary>
-
-  <p><strong>Catatan:</strong> Invarian utama untuk membedakan lingkaran, titik, dan angka 8 dalam kerangka Invarian homotopi.</p>
+  <summary><h3>C. Karakteristik Euler $\chi$ dan invarian homologi</h3></summary>
+  <p><strong>Catatan:</strong> Mengenalkan secara singkat bahwa jumlah berganti-ganti sel $V-E+F$ tahan terhadap homotopi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan invarian utama untuk membedakan lingkaran, titik, dan angka 8.</p>
-
+  <p>Pembaca mampu menghitung karakteristik Euler $\chi=V-E+F$ pada graf/permukaan sederhana untuk membedakan tipe homotopi.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Setiap kesetaraan homotopi $f:X\to Y$ menginduksi isomorfisma $\pi_1(X,x_0)\cong\pi_1(Y,f(x_0))$.</li><li>Mekanisme kerja: Bandingkan $\pi_1$: titik ($0$), $S^1$ ($\mathbb{Z}$), $T^2$ ($\mathbb{Z}^2$), $S^1\vee S^1$ ($F_2$).</li><li>Lingkup kajian: Pengantar sekilas invarian $\pi_1$ (rinciannya di Buku 25).</li></ul>
-
+  <p>Menunjukkan $\chi(\{pt\})=1$, $\chi(S^1)=0$, $\chi(S^1\vee S^1)=-1$, $\chi(S^2)=2$, dan $\chi(T^2)=0$. Tinjauan invarian homotopi (keterhubungan lintasan, $\pi_0$, $\pi_1$, dan $\chi$) bersandar pada [S1] Ch. 0–1.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Setiap kesetaraan homotopi $f:X\to Y$ menginduksi isomorfisma $\pi_1(X,x_0)\cong\pi_1(Y,f(x_0))$.</p>
-
+  <p>Untuk kompleks CW berhingga, $\chi(X)=\sum_k (-1)^k c_k$ dengan $c_k$ jumlah sel berdimensi $k$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bandingkan $\pi_1$: titik ($0$), $S^1$ ($\mathbb{Z}$), $T^2$ ($\mathbb{Z}^2$), $S^1\vee S^1$ ($F_2$), dan $S^2$ ($0$).</p>
-
+  <p>1) Hitung jumlah simpul $V$, sisi $E$, dan muka $F$ dari dekomposisi sel; 2) Hitung $\chi=V-E+F$; 3) Bandingkan: jika $\chi(X)\ne\chi(Y)$, simpulkan $X\not\simeq Y$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: $S^1\not\simeq\{*\}$ karena $\mathbb{Z}\not\cong 0$, dan $T^2\not\simeq S^1\vee S^1$ karena $\mathbb{Z}^2$ abelian sedangkan $F_2$ tak abelian. Latihan: bedakan $S^2$ vs $S^1$ memakai $\pi_1$.</p>
-
+  <p>Contoh: huruf <strong>O</strong> ($V=1,E=1\implies\chi=0$) berbeda dari huruf <strong>B</strong> ($V=1,E=2\implies\chi=-1$) dan huruf <strong>T</strong> ($V=4,E=3\implies\chi=1$); latihan: hitung $\chi$ untuk torus tertusuk satu titik ($\chi=-1$, sama dengan $S^1\vee S^1$!).</p>
   <h4>Batas Cakupan</h4>
-  <p>Pengantar sekilas invarian $\pi_1$ (rinciannya di Buku 25).</p>
-
+  <p>Bukti penuh invariansi homotopi $\chi$ berada di cabang Homologi (Buku 29–33).</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Banyaknya komponen lintasan pi_0(X)</em>, subbab ini membangun landasan langsung menuju <em>Sifat yang BUKAN invarian homotopi</em>. <em>Sumber:</em> May, J. P. (1999), <em>A Concise Course in Algebraic Topology</em>, University of Chicago Press (<a href="https://www.math.uchicago.edu/~may/CONCISE/ConciseRevised.pdf">math.uchicago.edu</a>).</p>
-
+  <p>Menguatkan alasan di balik rumus $k=E-V+1$ pada Bab 5.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Lupa memindahkan titik dasar $x_0$ ke $f(x_0)$ saat menyatakan isomorfisma.</p>
-
+  <p>Mengira $\chi(X)=\chi(Y)$ menjamin $X\simeq Y$ (bantahan: $\chi(S^1)=0=\chi(T^2)$ namun $S^1\not\simeq T^2$).</p>
   </details>
 
   <details>
-  <summary><h3>D. Sifat yang BUKAN invarian homotopi</h3></summary>
-
-  <p><strong>Catatan:</strong> Kekompakan, dimensi, Hausdorff, dan lokal kompak dalam kerangka Invarian homotopi.</p>
+  <summary><h3>D. Daftar sifat yang <em>bukan</em> invarian homotopi</h3></summary>
+  <p><strong>Catatan:</strong> Mencegah penggunaan alat yang keliru saat menguji $X\simeq Y$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan kekompakan, dimensi, Hausdorff, dan lokal kompak lengkap dengan pemeriksaan seluruh domain dan kekontinuan bersama.</p>
-
+  <p>Pembaca mampu menyebutkan lima sifat topologis yang gagal bertahan di bawah ekuivalensi homotopi.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Ruang $\mathbb{R}^n$ dan $\{*\}$ bertipe homotopi sama tetapi berbeda dalam kekompakan, dimensi, dan.</li><li>Mekanisme kerja: Selalu uji suatu sifat pada pasangan $(\mathbb{R}, \{*\})$ sebagai penyaring pertama apakah ia invarian.</li><li>Lingkup kajian: Pemisahan tegas invarian topologis vs homotopi.</li></ul>
-
+  <p>Mencantumkan: kekompakan, dimensi topologis, sifat lokal-Euklides, keterbatasan, dan <em>metrizabilitas</em>/kardinalitas. Tinjauan invarian homotopi (keterhubungan lintasan, $\pi_0$, $\pi_1$, dan $\chi$) bersandar pada [S1] Ch. 0–1.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Ruang $\mathbb{R}^n$ dan $\{*\}$ bertipe homotopi sama tetapi berbeda dalam kekompakan, dimensi, dan lokal kompak.</p>
-
+  <p>Sebuah sifat yang gagal dipertahankan oleh pasangan $([0,1],\{0\})$ otomatis bukan invarian homotopi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Selalu uji suatu sifat pada pasangan $(\mathbb{R}, \{*\})$ sebagai penyaring pertama apakah ia invarian homotopi.</p>
-
+  <p>1) Uji sifat $P$ pada pasangan $[0,1]\simeq\{0\}$ (mematahkan dimensi, kardinalitas, jumlah titik potong); 2) Uji pada pasangan $[0,1]\simeq\mathbb{R}$ (mematahkan kekompakan dan keterbatasan); 3) Catat sebagai sifat terlarang untuk menolak $X\simeq Y$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: $\dim(\mathbb{R})=1\neq 0=\dim(\{*\})$; kekompakan: $\{*\}$ kompak, $\mathbb{R}$ tidak. Latihan: uji apakah keterpisahan (separabel) merupakan invarian homotopi.</p>
-
+  <p>Contoh: menghapus satu titik memisahkan $\mathbb{R}$ namun tidak memisahkan $D^2$, padahal keduanya bertipe homotopi sama!; latihan: berikan contoh pasangan $X\simeq Y$ di mana $X$ Hausdorff dan $Y$ tidak Hausdorff.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pemisahan tegas invarian topologis vs homotopi.</p>
-
+  <p>Sifat lokal-kompak juga bukan invarian homotopi.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Grup fundamental pi_1(X, x_0) sekilas</em>, subbab ini membangun landasan langsung menuju <em>Karakteristik Euler chi(X) sebagai invarian homotopi</em>. <em>Sumber:</em> Hatcher, A. (2002), <em>Algebraic Topology</em>, Bab 0, Cambridge University Press (<a href="https://people.dm.unipi.it/benedett/HATCHER.pdf">dm.unipi.it</a>).</p>
-
+  <p>Menjadi koreksi silang antara Buku 23 dan Buku 24.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan $X\simeq Y$ mempertahankan dimensi atau kekompakan.</p>
-
+  <p>Menggunakan argumen titik potong atau kekompakan untuk mengklaim dua ruang tidak bertipe homotopi sama.</p>
   </details>
 
   <details>
-  <summary><h3>E. Karakteristik Euler chi(X) sebagai invarian homotopi</h3></summary>
-
-  <p><strong>Catatan:</strong> Sifat chi(X) = chi(Y) pada kompleks CW berhingga dalam kerangka Invarian homotopi.</p>
+  <summary><h3>E. Strategi dua arah: membuktikan vs menyangkal $X\simeq Y$</h3></summary>
+  <p><strong>Catatan:</strong> Menyatukan seluruh metode buku ke dalam satu alur keputusan kerja.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan sifat chi(X) = chi(Y) pada kompleks CW berhingga.</p>
-
+  <p>Pembaca mampu memilih alat yang tepat tergantung apakah dugaan awalnya $X\simeq Y$ (positif) atau $X\not\simeq Y$ (negatif).</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Untuk kompleks hingga, $\chi(X)=\sum (-1)^k c_k$ (jumlah sel) tidak berubah di bawah kesetaraan homotopi.</li><li>Mekanisme kerja: Hitung $V - E + F$ pada model sederhana lalu bandingkan dua ruang.</li><li>Lingkup kajian: Tinjauan singkat invarian numerik $\chi(X)$.</li></ul>
-
+  <p>Dugaan positif dijawab dengan <em>konstruksi eksplisit</em> (homotopi, deformasi-retraksi, HEP), sedangkan dugaan negatif dijawab dengan <em>invarian homotopi</em>. Tinjauan invarian homotopi (keterhubungan lintasan, $\pi_0$, $\pi_1$, dan $\chi$) bersandar pada [S1] Ch. 0–1.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk kompleks hingga, $\chi(X)=\sum (-1)^k c_k$ (jumlah sel) tidak berubah di bawah kesetaraan homotopi.</p>
-
+  <p>Pola kerja standar topologi aljabar: konstruksi untuk <em>setara</em>, invarian untuk <em>berbeda</em>.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung $V - E + F$ pada model sederhana lalu bandingkan dua ruang.</p>
-
+  <p>1) Jika menduga $X\simeq Y$, coba deformasi-retraksi atau ciutkan subruang kontraktif ber-HEP; 2) Jika gagal, coba cari invarian pemisah ($|\pi_0|$, $\pi_1$, $\chi$, atau homologi); 3) Pastikan invarian yang dipakai benar-benar tahan homotopi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: $\chi(S^1)=0, \chi(D^2)=1, \chi(S^2)=2, \chi(T^2)=0, \chi(S^1\vee S^1)=-1$. Latihan: cek bahwa $\chi(D^2\setminus\{p,q\})=\chi(S^1\vee S^1)=-1$.</p>
-
+  <p>Contoh: membuktikan $S^1\times I\simeq S^1$ memakai konstruksi deformasi; membuktikan $S^1\not\simeq T^2$ memakai $\pi_1$ ($\mathbb{Z}\not\cong\mathbb{Z}^2$); latihan: susun rencana bukti untuk $S^1\vee S^1$ vs $S^1\vee S^1\vee S^1$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tinjauan singkat invarian numerik $\chi(X)$.</p>
-
+  <p>Bersifat kerangka kerja strategis untuk seluruh topologi aljabar.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Sifat yang BUKAN invarian homotopi</em>, subbab ini membangun landasan langsung menuju <em>Tabel pasangan kontraksibel vs tak kontraksibel</em>. <em>Sumber:</em> Hatcher, A. (2002), <em>Algebraic Topology</em>, Bab 0, Cambridge University Press (<a href="https://people.dm.unipi.it/benedett/HATCHER.pdf">dm.unipi.it</a>).</p>
-
+  <p>Menyambung ke tabel pasangan ruang di Bab 11.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan $\chi(X)=\chi(Y)$ menjamin $X\simeq Y$ (gagal pada $S^1$ dan $T^2$!).</p>
+  <p>Mencoba menyangkal $X\simeq Y$ dengan menunjukkan satu kandidat peta $f$ gagal menjadi ekuivalensi homotopi.</p>
+  </details>
 
+  <details>
+  <summary><h3>F. Memeriksa apakah sifat terhubung sederhana tahan homotopi</h3></summary>
+  <p><strong>Catatan:</strong> Menyatakan secara tegas sifat <em>simply connected</em> sebagai invarian penting.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu membuktikan bahwa jika $X\simeq Y$, maka $X$ terhubung sederhana $\iff Y$ terhubung sederhana.</p>
+  <h4>Poin bahasan</h4>
+  <p>Meninjau definisi <em>simply connected</em>: terhubung lintasan dan setiap <em>loop</em> nulhomotopik rel titik ujung. Tinjauan invarian homotopi (keterhubungan lintasan, $\pi_0$, $\pi_1$, dan $\chi$) bersandar pada [S1] Ch. 0–1.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap ruang kontraktif selalu terhubung sederhana, tetapi kebalikannya gagal ($S^2$).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1) Gunakan invarian keterhubungan lintasan (Bab 10.A); 2) Gunakan isomorfisma $\pi_1(X)\cong\pi_1(Y)$ (Bab 10.B) sehingga $\pi_1(X)=0\iff\pi_1(Y)=0$; 3) Simpulkan invarian terhubung sederhana.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: $\mathbb{R}^3\setminus\{0\}$ terhubung sederhana karena $\simeq S^2$; latihan: mengapa $S^1\times S^2$ <em>tidak</em> terhubung sederhana?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan penuh tentang $\pi_2(S^2)=\mathbb{Z}$ berada pada teori homotopi ordo tinggi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan jembatan menuju Buku 25 (<em>Grup Pokok</em>).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira <em>simply connected</em> berarti <em>contractible</em>.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 11: Tabel pasangan ruang</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini membahas Tabel pasangan ruang secara runtut melalui: Tabel pasangan kontraksibel vs tak kontraksibel, Tabel contoh deformasi-retraksi klasik, Tabel pasangan bertipe sama namun tak homeomorfis, Tabel pasangan (X,A) HEP vs non-HEP, Tabel invarian pembeda (pi_0, pi_1, chi). Seluruh definisi, contoh, dan batas teorema merujuk Hatcher (2002), Munkres (2000), dan May (1999).</p>
+<p><strong>Catatan:</strong> Bab ini menyusun matriks referensi pasangan ruang untuk membedakan secara cepat: homeomorfisma, tipe homotopi, deformasi-retraksi, dan ketidaksetaraan.</p>
 
   <details>
-  <summary><h3>A. Tabel pasangan kontraksibel vs tak kontraksibel</h3></summary>
-
-  <p><strong>Catatan:</strong> Perbandingan cepat ruang-ruang dasar dalam kerangka Tabel pasangan ruang.</p>
+  <summary><h3>A. Merancang kolom pasangan ruang</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan deskripsi pasangan $(X,Y)$ yang jelas termasuk posisi subruang bila ada.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan perbandingan cepat ruang-ruang dasar sehingga siap dipakai langsung sebagai landasan grup fundamental di Buku 25.</p>
-
+  <p>Pembaca mampu menulis entri pasangan secara spesifik tanpa membiarkan posisi lubang atau titik ambigu.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Kolom: Ruang, Kontraksibel?, Tipe homotopi, Bukti kunci.</li><li>Mekanisme kerja: Kelompokkan ruang konveks, bintang, kerucut, bola $S^n$, dan ruang berlubang.</li><li>Lingkup kajian: Rujukan cepat tipe homotopi dasar.</li></ul>
-
+  <p>Membedakan status <em>subruang</em> ($Y\subset X$) dari <em>pasangan abstrak terpisah</em> ($X$ dan $Y$). Sintesis tabel pasangan ruang merangkum contoh di [S1] Ch. 0 dan [S3] §58.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kolom: Ruang, Kontraksibel?, Tipe homotopi, Bukti kunci.</p>
-
+  <p>Tiga jenis hubungan utama: $\cong$ (homeomorfik), $\simeq$ (setara homotopi), dan $X\searrow Y$ (deformasi-retrak).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kelompokkan ruang konveks, bintang, kerucut, bola $S^n$, dan ruang berlubang.</p>
-
+  <p>1) Tulis $X$ dan $Y$ dengan simbol lengkap; 2) Tandai apakah $Y\subset X$; 3) Catat sifat dasar masing-masing (kompak, terhubung, dimensi).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: <code>R^n | Ya | {*} | garis lurus</code>; <code>S^n | Tidak | S^n | pi_n != 0</code>. Latihan: tambah baris untuk <code>R^2 \\ (sinar)</code>.</p>
-
+  <p>Contoh: bandingkan $(D^2, S^1)$ (bukan $\simeq$) terhadap $(D^2\setminus\{0\}, S^1)$ (deformasi-retrak!); latihan: tulis pasangan untuk torus tertusuk dan buket dua lingkaran.</p>
   <h4>Batas Cakupan</h4>
-  <p>Rujukan cepat tipe homotopi dasar.</p>
-
+  <p>Hanya mencakup ruang yang telah dibahas di Bab 1–10.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Karakteristik Euler chi(X) sebagai invarian homotopi</em>, subbab ini membangun landasan langsung menuju <em>Tabel contoh deformasi-retraksi klasik</em>. <em>Sumber:</em> Hatcher, A. (2002), <em>Algebraic Topology</em>, Bab 0, Cambridge University Press (<a href="https://people.dm.unipi.it/benedett/HATCHER.pdf">dm.unipi.it</a>).</p>
-
+  <p>Mengantar langsung ke pengisian kolom tipe homotopi di subbab B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menulis $S^2$ kontraksibel karena $\pi_1(S^2)=0$.</p>
-
+  <p>Menulis "cakram dan titik" tanpa menyebut apakah cakram terbuka atau tertutup.</p>
   </details>
 
   <details>
-  <summary><h3>B. Tabel contoh deformasi-retraksi klasik</h3></summary>
-
-  <p><strong>Catatan:</strong> Rangkuman rumus H(x,t) paling sering dipakai dalam kerangka Tabel pasangan ruang.</p>
+  <summary><h3>B. Merancang kolom tipe homotopi dan alat bukti</h3></summary>
+  <p><strong>Catatan:</strong> Mewajibkan setiap baris mencantumkan <em>mekanisme</em> pembuktian atau invarian pemisahnya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan rangkuman rumus H(x,t) paling sering dipakai dengan argumentasi topologi aljabar dasar yang presisi dan terukur.</p>
-
+  <p>Pembaca mampu mengisi kolom: *Status $\cong$<em>, </em>Status $\simeq$<em>, </em>Deformasi-retrak<em>, dan </em>Alat Bukti / Invarian*.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Kolom: Ruang induk X, Retrak A, Rumus H(x,t).</li><li>Mekanisme kerja: Catat rumus normalisasi radial, proyeksi vertikal, dan penyusutan koordinat.</li><li>Lingkup kajian: Lembar rujukan rumus homotopi.</li></ul>
-
+  <p>Menjamin tidak ada entri "Ya" atau "Tidak" tanpa rujukan konstruksi atau invarian yang tepat. Sintesis tabel pasangan ruang merangkum contoh di [S1] Ch. 0 dan [S3] §58.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kolom: Ruang induk X, Retrak A, Rumus H(x,t).</p>
-
+  <p>Hubungan hirarkis: $X\cong Y\implies X\simeq Y$ dan $Y\text{ def.-retrak }X\implies X\simeq Y$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Catat rumus normalisasi radial, proyeksi vertikal, dan penyusutan koordinat.</p>
-
+  <p>1) Isi status homeomorfisma ($\cong$); 2) Isi status tipe homotopi ($\simeq$); 3) Cantumkan rumus deformasi jika Ya, atau invarian ($\pi_0, \pi_1, \chi$) jika Tidak.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: <code>R^n\\{0} -> S^{n-1} | (1-t)x + t x/||x||</code>; <code>S^1 x R -> S^1 | (z, (1-t)s)</code>. Latihan: tambah <code>D^2\\{0} -> S^1</code>.</p>
-
+  <p>Contoh: $(\mathbb{R}^2\setminus\{0\}, S^1)$ $\to$ $\cong$ Tidak (kompak), $\simeq$ Ya, Def.-retrak Ya ($H(x,t)=(1-t)x+tx/\|x\|$); latihan: isi kolom untuk $(S^1\times I, M)$ (silinder dan pita Möbius).</p>
   <h4>Batas Cakupan</h4>
-  <p>Lembar rujukan rumus homotopi.</p>
-
+  <p>Status $\cong$ boleh memakai invarian Buku 23 (dimensi/kekompakan).</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Tabel pasangan kontraksibel vs tak kontraksibel</em>, subbab ini membangun landasan langsung menuju <em>Tabel pasangan bertipe sama namun tak homeomorfis</em>. <em>Sumber:</em> Hatcher, A. (2002), <em>Algebraic Topology</em>, Bab 0, Cambridge University Press (<a href="https://people.dm.unipi.it/benedett/HATCHER.pdf">dm.unipi.it</a>).</p>
-
+  <p>Melanjutkan subbab A.</p>
   <h4>Kesalahan umum</h4>
-  <p>Salah menyalin faktor $(1-t)$ dan $t$.</p>
-
+  <p>Mencantumkan "dimensi berbeda" di kolom alasan untuk status $\simeq$ Tidak.</p>
   </details>
 
   <details>
-  <summary><h3>C. Tabel pasangan bertipe sama namun tak homeomorfis</h3></summary>
-
-  <p><strong>Catatan:</strong> Koleksi pembeda paling tajam dalam kerangka Tabel pasangan ruang.</p>
+  <summary><h3>C. Contoh pengisian sepuluh pasangan ruang kunci</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan blok tabel terisi dari kasus konveks hingga permukaan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan koleksi pembeda paling tajam.</p>
-
+  <p>Pembaca mampu membaca dan menverifikasi tabel 10 pasangan standar dari [S1] dan [S3].</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Kolom: Pasangan (X, Y), Tipe sama, Pembeda topologis.</li><li>Mekanisme kerja: Cantumkan alasan mengapa tak homeomorfis (batas, kompak, $\dim$, orientabilitas).</li><li>Lingkup kajian: Pengingat hierarki homeomorfisma vs homotopi.</li></ul>
-
+  <p>Membandingkan pasangan yang setara ($(I,\{0\})$, $(S^1\times I, S^1)$, $(M, S^1)$, $(T^2\setminus\{p\}, S^1\vee S^1)$) dan yang tidak setara ($(S^1, D^2)$, $(S^1, S^2)$, $(S^1, T^2)$, $([0,1],\{0,1\})$). Sintesis tabel pasangan ruang merangkum contoh di [S1] Ch. 0 dan [S3] §58.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kolom: Pasangan (X, Y), Tipe sama, Pembeda topologis.</p>
-
+  <p>Setiap entri harus konsisten dengan hasil Bab 4–10.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Cantumkan alasan mengapa tak homeomorfis (batas, kompak, $\dim$, orientabilitas).</p>
-
+  <p>1) Kelompokkan pasangan positif ($\simeq$) di blok atas; 2) Kelompokkan pasangan negatif ($
+ot\simeq$) di blok bawah; 3) Periksa silang terhadap sifat transitif.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: <code>(R, {*}) | {*} | dimensi</code>; <code>(Mobius, S^1) | S^1 | batas & dimensi</code>. Latihan: tambah <code>(T^2\\{p}, S^1 v S^1)</code>.</p>
-
+  <p>Contoh baris: $(S^1\vee S^1, T^2\setminus\{p\})$ — $\cong$ Tidak, $\simeq$ Ya, $\chi=-1$, Def.-retrak Ya; latihan: tambahkan baris untuk $(\mathbb{R}^3\setminus\{0\}, S^2)$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pengingat hierarki homeomorfisma vs homotopi.</p>
-
+  <p>Tidak memasukkan pasangan berdimensi tinggi yang memerlukan homologi lanjut.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Tabel contoh deformasi-retraksi klasik</em>, subbab ini membangun landasan langsung menuju <em>Tabel pasangan (X,A) HEP vs non-HEP</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;51 &amp; &sect;58, Prentice Hall.</p>
-
+  <p>Menjadi panduan referensi bagi latihan Bab 13–16.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengira pembeda dimensi menolak kesetaraan homotopi.</p>
-
+  <p>Mengisi status homeomorfisma silinder dan pita Möbius sebagai Ya.</p>
   </details>
 
   <details>
-  <summary><h3>D. Tabel pasangan (X,A) HEP vs non-HEP</h3></summary>
-
-  <p><strong>Catatan:</strong> Memetakan ruang CW vs ruang patologis dalam kerangka Tabel pasangan ruang.</p>
+  <summary><h3>D. Memeriksa konsistensi silang memakai sifat transitif</h3></summary>
+  <p><strong>Catatan:</strong> Menguji apakah kombinasi beberapa baris tabel memunculkan kontradiksi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan memetakan ruang CW vs ruang patologis.</p>
-
+  <p>Pembaca mampu mendeteksi entri salah ketik melalui rantai transitivitas $X\simeq Y\simeq Z$.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Kolom: Pasangan (X,A), HEP?, Alasan.</li><li>Mekanisme kerja: Bandingkan pasangan CW $(D^n, S^{n-1}), (S^1, \{p\})$ dengan pasangan sisir non-HEP.</li><li>Lingkup kajian: Rujukan cepat kondisi teorema penguncupan.</li></ul>
-
+  <p>Menggunakan relasi ekuivalensi Bab 4.B untuk memvalidasi baris-baris tabel. Sintesis tabel pasangan ruang merangkum contoh di [S1] Ch. 0 dan [S3] §58.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kolom: Pasangan (X,A), HEP?, Alasan.</p>
-
+  <p>Jika tabel menulis $A\simeq B$ dan $B\simeq C$, maka entri $(A,C)$ wajib bernilai <em>Ya</em>.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bandingkan pasangan CW $(D^n, S^{n-1}), (S^1, \{p\})$ dengan pasangan sisir non-HEP.</p>
-
+  <p>1) Tarik graf hubungan positif dari tabel; 2) Cari siklus yang menggabungkan rantai positif dengan satu klaim negatif; 3) Jika ditemukan, audit segera salah satu baris pada siklus itu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: <code>(D^2, S^1) | Ya | CW pair</code>; <code>(sisir, {(0,1)}) | Tidak | gagal retraksi silinder</code>. Latihan: tambah <code>(T^2, S^1)</code>.</p>
-
+  <p>Contoh: bila tabel menulis $S^1\simeq M$ dan $M\simeq S^1\times I$, maka klaim $S^1\times I\not\simeq S^1$ langsung terdeteksi salah; latihan: periksa rantai $\mathbb{R}^2\setminus\{0\}\simeq S^1\simeq\text{huruf O}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Rujukan cepat kondisi teorema penguncupan.</p>
-
+  <p>Uji logis sederhana atas konsistensi matriks.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Tabel pasangan bertipe sama namun tak homeomorfis</em>, subbab ini membangun landasan langsung menuju <em>Tabel invarian pembeda (pi_0, pi_1, chi)</em>. <em>Sumber:</em> Hatcher, A. (2002). Algebraic Topology, Bab 0, Prop. 0.16–0.17; May, J. P. (1999). Concise Course in Algebraic Topology, Bab 6<em>Homotopy extension property</em> (<a href="https://en.wikipedia.org/wiki/Homotopy_extension_property">en.wikipedia.org</a>).</p>
-
+  <p>Memperkuat standar ketelitian sebelum Bab 12.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menganggap semua subruang tertutup otomatis HEP.</p>
-
+  <p>Mengabaikan uji transitivitas saat menyusun klasifikasi ruang majemuk.</p>
   </details>
 
   <details>
-  <summary><h3>E. Tabel invarian pembeda (pi_0, pi_1, chi)</h3></summary>
-
-  <p><strong>Catatan:</strong> Ringkasan alat pembeda ruang standar dalam kerangka Tabel pasangan ruang.</p>
+  <summary><h3>E. Memeriksa apakah kesetaraan memakai deformasi yang sah</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan tidak ada klaim "Ya" yang bersandar pada deformasi ilegal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan ringkasan alat pembeda ruang standar lengkap dengan pemeriksaan seluruh domain dan kekontinuan bersama.</p>
-
+  <p>Pembaca mampu mengaudit satu baris positif dengan mengecek tiga syarat deformasi-retraksi atau dua komposisi homotopi.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Kolom: Ruang, $\pi_0$, $\pi_1$, $\chi$.</li><li>Mekanisme kerja: Isi untuk $\{*\}, S^0, S^1, S^2, T^2, S^1\vee S^1, \mathbb{R}P^2$.</li><li>Lingkup kajian: Katalog invarian homotopi awal.</li></ul>
-
+  <p>Mengecek khusus kasus lubang, titik terhapus, dan sambungan kuotien. Sintesis tabel pasangan ruang merangkum contoh di [S1] Ch. 0 dan [S3] §58.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kolom: Ruang, $\pi_0$, $\pi_1$, $\chi$.</p>
-
+  <p>Setiap klaim "deformasi-retrak Ya" wajib menyertakan pengecekan tidak melewati lubang dan mengunci subruang.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Isi untuk $\{*\}, S^0, S^1, S^2, T^2, S^1\vee S^1, \mathbb{R}P^2$.</p>
-
+  <p>1) Uji domain dan kodomain $H$; 2) Cek nilai di $t=0$ dan $t=1$; 3) Cek penguncian $A$ (bila diklaim deformasi-retraksi); 4) Pastikan $H$ kontinu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: <code>$T^2$: 1, $\mathbb{Z}^2$, 0</code>; <code>$S^1\vee S^1$: 1, $F_2$, -1</code>. Latihan: tambah botol Klein.</p>
-
+  <p>Contoh: klaim "$D^2$ deformasi-retrak ke $S^1$" gagal pada titik $(0,0)$ sehingga harus langsung ditolak; latihan: audit klaim "$\mathbb{R}^2\setminus\{(0,0),(1,0)\}$ deformasi-retrak ke $S^1$".</p>
   <h4>Batas Cakupan</h4>
-  <p>Katalog invarian homotopi awal; nilai eksplisit grup pokok dikutip sebagai pratinjau Buku 25.</p>
-
+  <p>Berfungsi sebagai daftar periksa akhir Bab 11.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Tabel pasangan (X,A) HEP vs non-HEP</em>, subbab ini membangun landasan langsung menuju <em>Gagal memeriksa kekontinuan bersama pada X x I</em>. <em>Sumber:</em> Hatcher, A. (2002), <em>Algebraic Topology</em>, Bab 0, Cambridge University Press (<a href="https://people.dm.unipi.it/benedett/HATCHER.pdf">dm.unipi.it</a>).</p>
-
+  <p>Menyiapkan pembahasan kesalahan umum di Bab 12.</p>
   <h4>Kesalahan umum</h4>
-  <p>Salah menuliskan $\chi(\mathbb{R}P^2)=0$ alih-alih $1$.</p>
-
+  <p>Meloloskan deformasi yang memiliki pembagian nol di satu titik tunggal.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 12: Kesalahan umum homotopi</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini membahas Kesalahan umum homotopi secara runtut melalui: Gagal memeriksa kekontinuan bersama pada X x I, Keluar dari kodomain saat memakai homotopi garis lurus, Hanya membuktikan g o f ~ id_X tanpa f o g ~ id_Y, Mengira A kontraksibel otomatis memberi X ~ X/A, Mengira pi_1(X)=0 berarti X kontraksibel. Seluruh definisi, contoh, dan batas teorema merujuk Hatcher (2002), Munkres (2000), dan May (1999).</p>
+<p><strong>Catatan:</strong> Bab ini membedah miskonsepsi klasik seputar homotopi, titik ujung, dan retraksi beserta protokol koreksi yang tajam.</p>
 
   <details>
-  <summary><h3>A. Gagal memeriksa kekontinuan bersama pada X x I</h3></summary>
-
-  <p><strong>Catatan:</strong> Bahaya hanya memeriksa irisan t tetap dalam kerangka Kesalahan umum homotopi.</p>
+  <summary><h3>A. Mencampur homeomorfisma dan homotopi</h3></summary>
+  <p><strong>Catatan:</strong> Meluruskan kekeliruan menggunakan alat homeomorfisma untuk soal homotopi (dan sebaliknya).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan bahaya hanya memeriksa irisan t tetap.</p>
-
+  <p>Pembaca mampu memisahkan klaim $\cong$ dari klaim $\simeq$ secara tepat dalam pembuktian.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Fungsi $H(x,t)$ bisa kontinu untuk tiap $t$ tetap dan tiap $x$ tetap namun gagal kontinu bersama di.</li><li>Mekanisme kerja: Gunakan aljabar fungsi dasar, lema tempel domain tertutup, atau batas $\varepsilon$-$\delta$ produk.</li><li>Lingkup kajian: Disiplin kekontinuan produk $X\times I$.</li></ul>
-
+  <p>Menjelaskan dua arah kesalahan: (1) mengira $X\not\cong Y\implies X\not\simeq Y$; (2) mengira $X\simeq Y\implies X\cong Y$. Koreksi miskonsepsi ruang kontraktif dan *comb space* merujuk pada [S1] Ch. 0 dan [S4].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Fungsi $H(x,t)$ bisa kontinu untuk tiap $t$ tetap dan tiap $x$ tetap namun gagal kontinu bersama di $X\times I$.</p>
-
+  <p>Hanya implikasi $X\cong Y\implies X\simeq Y$ dan kontraposisinya $X\not\simeq Y\implies X\not\cong Y$ yang sah.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan aljabar fungsi dasar, lema tempel domain tertutup, atau batas $\varepsilon$-$\delta$ produk.</p>
-
+  <p>1) Cek simbol soal ($\cong$ vs $\simeq$); 2) Bila soal menanyakan $\simeq$, buang argumen kekompakan dan dimensi; 3) Bila soal menanyakan $\cong$, invarian dimensi dan titik potong kembali berlaku penuh.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: $H(x,t)$ dengan lonjakan di $t=1/n$ dekat $x=0$ harus ditolak. Latihan: uji $H(x,t)=\frac{xt}{x^2+t^2}$ di $(0,0)$.</p>
-
+  <p>Contoh: kesalahan "$\mathbb{R}^2\not\simeq\mathbb{R}$ karena dimensinya berbeda" (keduanya kontraktif!); latihan: perbaiki klaim "karena $S^1$ dan anulus bertipe sama, keduanya homeomorfik".</p>
   <h4>Batas Cakupan</h4>
-  <p>Disiplin kekontinuan produk $X\times I$.</p>
-
+  <p>Berlaku lintas seluruh Buku 23 dan 24.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Tabel invarian pembeda (pi_0, pi_1, chi)</em>, subbab ini membangun landasan langsung menuju <em>Keluar dari kodomain saat memakai homotopi garis lurus</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;51 &amp; &sect;58, Prentice Hall.</p>
-
+  <p>Menyambung Bab 4.C dan 10.D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menganggap $H_t$ kontinu untuk tiap $t$ cukup.</p>
-
+  <p>Menulis tanda $\cong$ ketika sebenarnya hanya berhasil membuktikan $\simeq$.</p>
   </details>
 
   <details>
-  <summary><h3>B. Keluar dari kodomain saat memakai homotopi garis lurus</h3></summary>
-
-  <p><strong>Catatan:</strong> Kesalahan pada ruang berlubang atau bola S^n dalam kerangka Kesalahan umum homotopi.</p>
+  <summary><h3>B. Lupa memasang syarat titik ujung (*rel $A$*)</h3></summary>
+  <p><strong>Catatan:</strong> Menangani kebingungan antara homotopi bebas dan homotopi berdasar titik pangkal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan kesalahan pada ruang berlubang atau bola S^n sehingga siap dipakai langsung sebagai landasan grup fundamental di Buku 25.</p>
-
+  <p>Pembaca mampu mendeteksi kapan sebuah homotopi merusak syarat $H(0,t)=H(1,t)=x_0$.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Kombinasi $(1-t)f(x)+tg(x)$ bisa menyentuh titik lubang seperti $0\in\mathbb{R}^2\setminus\{0\}$.</li><li>Mekanisme kerja: Selalu buktikan $(1-t)f(x)+tg(x)\in Y$ untuk semua $(x,t)\in X\times I$.</li><li>Lingkup kajian: Pencegahan error kodomain berlubang.</li></ul>
-
+  <p>Menunjukkan contoh rotasi pada $S^1$ atau geseran titik pangkal pada <em>loop</em>. Koreksi miskonsepsi ruang kontraktif dan *comb space* merujuk pada [S1] Ch. 0 dan [S4].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kombinasi $(1-t)f(x)+tg(x)$ bisa menyentuh titik lubang seperti $0\in\mathbb{R}^2\setminus\{0\}$.</p>
-
+  <p>Untuk kelas di $\pi_1(X,x_0)$, syarat $H(0,t)=x_0$ dan $H(1,t)=x_0$ wajib berlaku untuk <em>seluruh</em> $t\in[0,1]$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Selalu buktikan $(1-t)f(x)+tg(x)\in Y$ untuk semua $(x,t)\in X\times I$.</p>
-
+  <p>1) Evaluasi rumus $H(s,t)$ pada $s=0$ dan $s=1$; 2) Jika hasilnya bergantung pada $t$, nyatakan homotopi tersebut <em>bukan</em> homotopi relatif titik ujung; 3) Modifikasi rumus atau laporkan hanya sebagai homotopi bebas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: $f(z)=z$ dan $g(z)=-z$ di $S^1$ memotong $0$ tepat di $t=0.5$. Latihan: cara aman menghindari $0$ lewat putaran $e^{i\pi t}z$.</p>
-
+  <p>Contoh: $H(s,t)=e^{2\pi i(s+t)}$ sah sebagai homotopi bebas $\text{id}_{S^1}\simeq\text{id}_{S^1}$ namun menggeser titik pangkal $1$ mengelilingi lingkaran; latihan: periksa apakah $H(s,t)=(1-t)\gamma(s)+t\gamma(0)$ di $\mathbb{R}^2$ mengunci titik ujung $\gamma(0)=\gamma(1)$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pencegahan error kodomain berlubang.</p>
-
+  <p>Khusus untuk analisis <em>path-homotopy</em> dan <em>based homotopy</em>.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Gagal memeriksa kekontinuan bersama pada X x I</em>, subbab ini membangun landasan langsung menuju <em>Hanya membuktikan g o f ~ id_X tanpa f o g ~ id_Y</em>. <em>Sumber:</em> Hatcher, A. (2002), <em>Algebraic Topology</em>, Bab 0, Cambridge University Press (<a href="https://people.dm.unipi.it/benedett/HATCHER.pdf">dm.unipi.it</a>).</p>
-
+  <p>Menguatkan Bab 2.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menulis homotopi garis lurus pada $S^n$ tanpa proyeksi radial.</p>
-
+  <p>Menyimpulkan dua <em>loop</em> di $\pi_1$ sama hanya karena salah satunya dapat digeser sepanjang lingkaran.</p>
   </details>
 
   <details>
-  <summary><h3>C. Hanya membuktikan g o f ~ id_X tanpa f o g ~ id_Y</h3></summary>
-
-  <p><strong>Catatan:</strong> Kesalahan klasik kesetaraan homotopi satu sisi dalam kerangka Kesalahan umum homotopi.</p>
+  <summary><h3>C. Menyimpulkan dari satu kegagalan deformasi</h3></summary>
+  <p><strong>Catatan:</strong> Menolak kesimpulan "tidak ada homotopi" hanya karena satu rumus tertentu macet.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan kesalahan klasik kesetaraan homotopi satu sisi dengan argumentasi topologi aljabar dasar yang presisi dan terukur.</p>
-
+  <p>Pembaca mampu menjelaskan mengapa gagalnya homotopi garis lurus tidak membuktikan dua pemetaan tidak homotopik.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Satu sisi saja hanya membuktikan $X$ adalah retrak homotopi (dominasi) dari $Y$, belum setara homotopi!.</li><li>Mekanisme kerja: Wajib cantumkan kedua bukti homotopi (atau teorema invers kiri-kanan Bab 4D).</li><li>Lingkup kajian: Kelengkapan dua sisi kesetaraan.</li></ul>
-
+  <p>Membandingkan kegagalan rumus lurus pada $S^1$ dengan keberhasilan homotopi sudut melingkar. Koreksi miskonsepsi ruang kontraktif dan *comb space* merujuk pada [S1] Ch. 0 dan [S4].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Satu sisi saja hanya membuktikan $X$ adalah retrak homotopi (dominasi) dari $Y$, belum setara homotopi!</p>
-
+  <p>Klaim negatif $\neg(f\simeq g)$ adalah kuantor universal ($\forall H$ gagal) sehingga butuh <em>invarian</em>, bukan satu percobaan gagal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Wajib cantumkan kedua bukti homotopi (atau teorema invers kiri-kanan Bab 4D).</p>
-
+  <p>1) Bila rumus pertama gagal (mis. melewati titik asal), coba koordinat polar/geodetik; 2) Bila masih gagal, curigai $f\not\simeq g$ dan cari invarian (mis. derajat/lilitan atau $\pi_1$); 3) Jangan pernah menulis "karena garis lurus gagal, $f$ dan $g$ tidak homotopik".</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: $X=\{0\}\subset Y=S^1$ memenuhi $r\circ i=\mathrm{id}_{\{0\}}$ tetapi $i\circ r\not\simeq\mathrm{id}_{S^1}$. Latihan: sebutkan syarat agar keduanya terpenuhi.</p>
-
+  <p>Contoh: pada $S^1$, $f(z)=z$ dan $g(z)=-z$ gagal dihubungkan homotopi garis lurus (melewati $0$), namun <em>berhasil</em> dihubungkan lewat rotasi $H(z,t)=e^{i\pi t}z$!; latihan: cari homotopi lain antara $f(z)=1$ dan $g(z)=-1$ di $S^1$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Kelengkapan dua sisi kesetaraan.</p>
-
+  <p>Berlaku pada pembuktian semua pernyataan eksistensi.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Keluar dari kodomain saat memakai homotopi garis lurus</em>, subbab ini membangun landasan langsung menuju <em>Mengira A kontraksibel otomatis memberi X ~ X/A</em>. <em>Sumber:</em> Hatcher, A. (2002), <em>Algebraic Topology</em>, Bab 0, Cambridge University Press (<a href="https://people.dm.unipi.it/benedett/HATCHER.pdf">dm.unipi.it</a>).</p>
-
+  <p>Melengkapi strategi Bab 10.E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Berhenti setelah mengecek $r\circ i=\mathrm{id}_A$.</p>
-
+  <p>Mengira dua peta antipodal di $S^1$ tidak homotopik karena homotopi garis lurus melewati pusat lingkaran.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mengira A kontraksibel otomatis memberi X ~ X/A</h3></summary>
-
-  <p><strong>Catatan:</strong> Melupakan syarat HEP pada pasangan (X, A) dalam kerangka Kesalahan umum homotopi.</p>
+  <summary><h3>D. Strategi sistematis memperbaiki kesalahan pembuktian</h3></summary>
+  <p><strong>Catatan:</strong> Memberi protokol pemeriksaan diri bagi pembuktian homotopi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan melupakan syarat HEP pada pasangan (X, A).</p>
-
+  <p>Pembaca mampu mengoreksi empat jenis cacat: penyebut nol, kegagalan *rel $A$*, komposisi terbalik, dan salah kuantor.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Teorema penguncupan Hatcher Prop.</li><li>Mekanisme kerja: Selalu verifikasi struktur pasangan CW atau retraksi silinder sebelum menguncupkan $A$.</li><li>Lingkup kajian: Kewaspadaan terhadap hipotesis tersembunyi.</li></ul>
-
+  <p>Menerapkan format *identifikasi cacat $\to$ contoh gagal $\to$ perbaikan sah*. Koreksi miskonsepsi ruang kontraktif dan *comb space* merujuk pada [S1] Ch. 0 dan [S4].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Teorema penguncupan Hatcher Prop. 0.17 mewajibkan $(X,A)$ memiliki HEP.</p>
-
+  <p>Setiap rumus homotopi harus lulus <em>uji 4 titik</em>: $t=0$, $t=1$, $t=1/2$, dan batas $a\in A$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Selalu verifikasi struktur pasangan CW atau retraksi silinder sebelum menguncupkan $A$.</p>
-
+  <p>1) Uji $H(x,0)=f(x)$ dan $H(x,1)=g(x)$; 2) Uji titik tengah $t=1/2$ di kodomain $Y$; 3) Uji semua $a\in A$; 4) Pastikan kekontinuan serentak di $X\times I$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada pasangan non-HEP ruang sisir, menguncupkan subruang kontraksibel dapat merusak tipe homotopi. Latihan: uji kapan $X/A$ gagal Hausdorff.</p>
-
+  <p>Contoh: uji $t=1/2$ langsung menangkap kesalahan $H(s,t)=(1-t)e^{i\pi s}+te^{-i\pi s}$ di $\mathbb{C}\setminus\{0\}$ karena $H(1/2,1/2)=0$; latihan: koreksi rumus itu agar tetap berada di $\mathbb{C}\setminus\{0\}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Kewaspadaan terhadap hipotesis tersembunyi.</p>
-
+  <p>Standar verifikasi ringkas sebelum menyerahkan bukti.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Hanya membuktikan g o f ~ id_X tanpa f o g ~ id_Y</em>, subbab ini membangun landasan langsung menuju <em>Mengira pi_1(X)=0 berarti X kontraksibel</em>. <em>Sumber:</em> Johns Hopkins Univ. notes, <em>The Homotopy Extension Property</em> (<a href="https://math.jhu.edu/~jmb/note/hep.pdf">math.jhu.edu</a>).</p>
-
+  <p>Diterapkan pada latihan Bab 13 dan 14.</p>
   <h4>Kesalahan umum</h4>
-  <p>Langsung menulis $X/A\simeq X$ untuk setiap $A$ kontraksibel.</p>
-
+  <p>Melewatkan pengecekan titik tengah $t=1/2$ yang paling sering menyentuh titik terlarang.</p>
   </details>
 
   <details>
-  <summary><h3>E. Mengira pi_1(X)=0 berarti X kontraksibel</h3></summary>
-
-  <p><strong>Catatan:</strong> Contoh penyangkal bola S^2 dan S^n (n>=2) dalam kerangka Kesalahan umum homotopi.</p>
+  <summary><h3>E. Mencatat miskonsepsi seputar ruang kontraktif dan <em>retake</em></h3></summary>
+  <p><strong>Catatan:</strong> Melengkapi log kesalahan dengan dua kasus halus.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan contoh penyangkal bola S^2 dan S^n (n>=2).</p>
-
+  <p>Pembaca mampu mengingat perbedaan: (1) kontraktif vs <em>strong deformation retract</em> ke sebarang titik; (2) retraksi vs deformasi-retraksi.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Bola $S^2$ terhubung sederhana ($\pi_1(S^2)=0$) tetapi tidak kontraksibel karena.</li><li>Mekanisme kerja: Ingat bahwa $\pi_1=0$ hanya merupakan syarat perlu untuk kontraksibel, bukan syarat cukup.</li><li>Lingkup kajian: Batas kekuatan grup fundamental.</li></ul>
-
+  <p>Mencatat <em>comb space</em> dan peta konstan $r:S^1\to\{1\}$ sebagai pengingat permanen. Koreksi miskonsepsi ruang kontraktif dan *comb space* merujuk pada [S1] Ch. 0 dan [S4].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Bola $S^2$ terhubung sederhana ($\pi_1(S^2)=0$) tetapi <em>tidak</em> kontraksibel karena $\pi_2(S^2)=\mathbb{Z}\neq 0$!</p>
-
+  <p>Memiliki satu contoh tandingan tajam lebih efektif daripada menghafal lima kalimat peringatan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Ingat bahwa $\pi_1=0$ hanya merupakan syarat perlu untuk kontraksibel, bukan syarat cukup.</p>
-
+  <p>1) Catat pasangan ruang pengingat (<em>comb space</em> untuk kuat vs lemah; $S^1\to\{1\}$ untuk retraksi vs deformasi-retraksi); 2) Tulis alasan gagal dalam satu kalimat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: seluruh bola $S^n$ untuk $n\ge 2$ punya $\pi_1=0$ namun tak kontraksibel. Latihan: sebutkan invarian yang membedakan $S^2$ dari $\{*\}$.</p>
-
+  <p>Contoh log: <em>Tidak semua retraksi adalah deformasi-retraksi</em> — bukti: $r:S^1\to\{1\}$ adalah retraksi tetapi $\text{id}_{S^1}\not\simeq c_1$; latihan: buat satu entri log untuk *simply connected $\not\implies$ contractible*.</p>
   <h4>Batas Cakupan</h4>
-  <p>Batas kekuatan grup fundamental; nilai eksplisit grup pokok dikutip sebagai pratinjau Buku 25.</p>
-
+  <p>Menjadi penutup Bab 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Mengira A kontraksibel otomatis memberi X ~ X/A</em>, subbab ini membangun landasan langsung menuju <em>Homotopi dua peta polinomial di R dan R^2</em>. <em>Sumber:</em> May, J. P. (1999), <em>A Concise Course in Algebraic Topology</em>, University of Chicago Press (<a href="https://www.math.uchicago.edu/~may/CONCISE/ConciseRevised.pdf">math.uchicago.edu</a>).</p>
-
+  <p>Menyiapkan pembaca masuk ke blok latihan Bab 13–16.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menulis jadi $X$ kontraksibel hanya dari $\pi_1(X)=0$.</p>
-
+  <p>Menganggap retraksi selalu dapat diangkat menjadi homotopi ke identitas.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 13: Latihan menyusun homotopi</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini membahas Latihan menyusun homotopi secara runtut melalui: Homotopi dua peta polinomial di R dan R^2, Homotopi rotasi pada lingkaran S^1, Homotopi peta tak surjektif ke bola S^n, Menyusun homotopi rel {0,1} untuk dua busur di cakram, Menempel tiga homotopi berurutan secara kontinu, Menunjukkan dua peta ke torus T^2 homotopik. Seluruh definisi, contoh, dan batas teorema merujuk Hatcher (2002), Munkres (2000), dan May (1999).</p>
+<p><strong>Catatan:</strong> Bab ini menguji keterampilan langsung menulis rumus $H(x,t)$ secara akurat pada cakram, lingkaran, ruang tertusuk, dan ruang fungsi.</p>
 
   <details>
-  <summary><h3>A. Homotopi dua peta polinomial di R dan R^2</h3></summary>
-
-  <p><strong>Catatan:</strong> Latihan rumus eksplisit H(x,t) linear dalam kerangka Latihan menyusun homotopi.</p>
+  <summary><h3>A. Soal peta pada cakram dan bidang konveks</h3></summary>
+  <p><strong>Catatan:</strong> Melatih pembuatan homotopi linier dan variasi non-linier pada $D^2$ dan $\mathbb{R}^2$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan latihan rumus eksplisit H(x,t) linear lengkap dengan pemeriksaan seluruh domain dan kekontinuan bersama.</p>
-
+  <p>Pembaca mampu membangun homotopi eksplisit antara dua pemetaan kontinu $f,g:S^1\to D^2$ dan antara dua fungsi $\mathbb{R}\to\mathbb{R}$.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Untuk $f,g:\mathbb{R}\to\mathbb{R}^2$, selalu pakai $H(x,t)=(1-t)f(x)+tg(x)$.</li><li>Mekanisme kerja: Cek evaluasi batas $t=0$ dan $t=1$ secara eksplisit.</li><li>Lingkup kajian: Latihan dasar penyusunan rumus.</li></ul>
-
+  <p>Menguji kasus $f(z)=z$ ke $g(z)=z^2$ di dalam $D^2$ serta penyusutan ke titik tertentu $p=(1/2,0)$. Latihan konstruksi rumus homotopi eksplisit mengikuti gaya [S3] §51 dan [S1] Ch. 0.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk $f,g:\mathbb{R}\to\mathbb{R}^2$, selalu pakai $H(x,t)=(1-t)f(x)+tg(x)$.</p>
-
+  <p>Di dalam $D^2$, kombinasi konveks $(1-t)f(z)+tg(z)$ selalu tetap memenuhi $\|\cdot\|\le 1$ oleh ketaksamaan segitiga.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Cek evaluasi batas $t=0$ dan $t=1$ secara eksplisit.</p>
-
+  <p>1) Tulis $H(z,t)=(1-t)f(z)+tg(z)$; 2) Verifikasi $\|H(z,t)\|\le(1-t)\|f(z)\|+t\|g(z)\|\le(1-t)+t=1$; 3) Evaluasi batas $t=0$ dan $t=1$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: $f(x)=(x,x^2)$ dan $g(x)=(2x,1)$ dihubungkan oleh $H(x,t)=((1+t)x, (1-t)x^2+t)$. Latihan: uji di $x=1, t=0.5$.</p>
-
+  <p>Contoh: untuk $f(z)=z$ dan $g(z)=z^2$ pada $S^1\to D^2$, $H(z,t)=(1-t)z+tz^2$ sah; latihan: buat homotopi dari $f(z)=z$ ke peta konstan $g(z)=i/2$ di $D^2$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Latihan dasar penyusunan rumus.</p>
-
+  <p>Tidak berlaku jika kodomain diganti menjadi $S^1$ saja.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Mengira pi_1(X)=0 berarti X kontraksibel</em>, subbab ini membangun landasan langsung menuju <em>Homotopi rotasi pada lingkaran S^1</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;51 &amp; &sect;58, Prentice Hall.</p>
-
+  <p>Menerapkan langsung Bab 1.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Salah menulis $H(x,0)=g(x)$ dan $H(x,1)=f(x)$ (terbalik).</p>
-
+  <p>Memakai kombinasi $(1-t)z+tz^2$ lalu mengira citranya tetap berada di lingkaran tepi $S^1$.</p>
   </details>
 
   <details>
-  <summary><h3>B. Homotopi rotasi pada lingkaran S^1</h3></summary>
-
-  <p><strong>Catatan:</strong> Menghubungkan z -> z dan z -> -z di S^1 dalam kerangka Latihan menyusun homotopi.</p>
+  <summary><h3>B. Soal peta pada lingkaran $S^1$</h3></summary>
+  <p><strong>Catatan:</strong> Melatih penyusunan homotopi sudut pada kodomain tak konveks $S^1$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan menghubungkan z -> z dan z -> -z di S^1.</p>
-
+  <p>Pembaca mampu membangun homotopi antara $f(z)=z$ dan $g(z)=-z$ di $S^1$, serta antara $z\mapsto z$ dan $z\mapsto z e^{i\alpha}$ untuk sudut $\alpha$.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Gunakan perkalian bilangan kompleks $H(z,t)=e^{i\pi t}z$ yang selalu bermodulus $|e^{i\pi t}z|=1$.</li><li>Mekanisme kerja: Tulis ulang dalam koordinat real $(\cos,\sin)$ bila diperlukan.</li><li>Lingkup kajian: Latihan homotopi rotasi di $S^1$.</li></ul>
-
+  <p>Menggunakan perkalian bilangan kompleks satuan $e^{it\alpha}$ agar citra selalu berjarak 1 dari titik asal. Latihan konstruksi rumus homotopi eksplisit mengikuti gaya [S3] §51 dan [S1] Ch. 0.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Gunakan perkalian bilangan kompleks $H(z,t)=e^{i\pi t}z$ yang selalu bermodulus $|e^{i\pi t}z|=1$.</p>
-
+  <p>Perkalian oleh $e^{i\theta(t)}$ mengawetkan modulus: $|z\cdot e^{i\theta(t)}|=|z|=1$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis ulang dalam koordinat real $(\cos,\sin)$ bila diperlukan.</p>
-
+  <p>1) Nyatakan transformasi sudut sebagai $\theta(t)=t\alpha$; 2) Definisikan $H(z,t)=z\cdot e^{it\alpha}$; 3) Pastikan $|H(z,t)|=1$ untuk semua $t\in[0,1]$ dan verifikasi batas $t=0,1$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: $H(z,0)=z$, $H(z,1)=-z$, dan $|H(z,t)|=1$ di seluruh waktu. Latihan: homotopi antara rotasi $90^\circ$ dan identitas di $S^1$.</p>
-
+  <p>Contoh: untuk $f(z)=z$ dan $g(z)=-z=ze^{i\pi}$, ambil $H(z,t)=z e^{i\pi t}$ (rotasi $180^\circ$); latihan: buktikan setiap rotasi $R_\alpha:S^1\to S^1$ homotopik ke identitas $\text{id}_{S^1}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Latihan homotopi rotasi di $S^1$.</p>
-
+  <p>Pemetaan berderajat berbeda seperti $z\mapsto z$ dan $z\mapsto z^2$ <em>tidak</em> homotopik di $S^1$ (dibuktikan di Buku 25).</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Homotopi dua peta polinomial di R dan R^2</em>, subbab ini membangun landasan langsung menuju <em>Homotopi peta tak surjektif ke bola S^n</em>. <em>Sumber:</em> Hatcher, A. (2002), <em>Algebraic Topology</em>, Bab 0, Cambridge University Press (<a href="https://people.dm.unipi.it/benedett/HATCHER.pdf">dm.unipi.it</a>).</p>
-
+  <p>Memperlihatkan solusi bagi masalah kegagalan garis lurus Bab 12.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mencoba garis lurus yang jatuh ke $0$ di $t=1/2$.</p>
-
+  <p>Mencoba menginterpolasi sudut dengan $f(z)=z$ dan $g(z)=\bar{z}$ (refleksi tidak homotopik ke identitas di $S^1$!).</p>
   </details>
 
   <details>
-  <summary><h3>C. Homotopi peta tak surjektif ke bola S^n</h3></summary>
-
-  <p><strong>Catatan:</strong> Memanfaatkan stereografis dari titik kosong p dalam kerangka Latihan menyusun homotopi.</p>
+  <summary><h3>C. Soal campuran <em>path-homotopy</em> dan <em>based homotopy</em></h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan syarat $\text{rel }\{0,1\}$ pada bidang tertusuk dan ruang bola.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan memanfaatkan stereografis dari titik kosong p sehingga siap dipakai langsung sebagai landasan grup fundamental di Buku 25.</p>
-
+  <p>Pembaca mampu menyusun <em>path-homotopy</em> antara dua lintasan berbeda dari $(-1,0)$ ke $(1,0)$ di belahan atas $\mathbb{R}^2\setminus\{0\}$.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Jika $p\notin f(X)$, maka $f(X)\subset S^n\setminus\{p\}\cong\mathbb{R}^n$ yang kontraksibel!.</li><li>Mekanisme kerja: Susun komposisi: stereografis $\varphi_p$, kontraksi garis lurus di $\mathbb{R}^n$, lalu $\varphi_p^{-1}$.</li><li>Lingkup kajian: Trik emas untuk bola $S^n$.</li></ul>
-
+  <p>Menginterpolasi busur setengah lingkaran atas dengan segmen garis melengkung melalui $(0,2)$. Latihan konstruksi rumus homotopi eksplisit mengikuti gaya [S3] §51 dan [S1] Ch. 0.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Jika $p\notin f(X)$, maka $f(X)\subset S^n\setminus\{p\}\cong\mathbb{R}^n$ yang kontraksibel!</p>
-
+  <p>Kedua lintasan berada di dalam belahan terbuka $\{(x,y):y\gt 0\}$ (atau tertutup tanpa $(0,0)$) yang konveks!</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Susun komposisi: stereografis $\varphi_p$, kontraksi garis lurus di $\mathbb{R}^n$, lalu $\varphi_p^{-1}$.</p>
-
+  <p>1) Tulis rumus parametrik $f(s)$ dan $g(s)$ untuk $s\in[0,1]$; 2) Pastikan $f(0)=g(0)$ dan $f(1)=g(1)$; 3) Gunakan homotopi linier dan buktikan $H(s,t)\ne(0,0)$ untuk seluruh $(s,t)$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: setiap peta $f:S^1\to S^2$ yang melewatkan kutub utara nol-homotopik. Latihan: tuliskan rumus homotopi lengkap via $\varphi_N$.</p>
-
+  <p>Contoh: $f(s)=(\cos(\pi(1-s)),\sin(\pi(1-s)))$ dan $g(s)=(2s-1, 4s(1-s))$ sama-sama punya $y\gt 0$ untuk $s\in(0,1)$; latihan: cek bahwa homotopi garis lurus keduanya tidak pernah menyentuh titik asal $(0,0)$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Trik emas untuk bola $S^n$.</p>
-
+  <p>Lintasan atas dan lintasan bawah <em>tidak</em> homotopik rel titik ujung di $\mathbb{R}^2\setminus\{0\}$.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Homotopi rotasi pada lingkaran S^1</em>, subbab ini membangun landasan langsung menuju <em>Menyusun homotopi rel {0,1} untuk dua busur di cakram</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;51 &amp; &sect;58, Prentice Hall.</p>
-
+  <p>Menguji penguasaan Bab 2.A–D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Melupakan syarat $p\notin f(X)$ di luar citra.</p>
-
+  <p>Mencoba menghubungkan lintasan atas dan lintasan bawah memakai interpolasi linier (langsung menabrak $(0,0)$!).</p>
   </details>
 
   <details>
-  <summary><h3>D. Menyusun homotopi rel {0,1} untuk dua busur di cakram</h3></summary>
-
-  <p><strong>Catatan:</strong> Uji empat sisi persegi parameter I x I dalam kerangka Latihan menyusun homotopi.</p>
+  <summary><h3>D. Pembahasan langkah demi langkah soal homotopi</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan panduan verifikasi lengkap bagi latihan A–C.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan uji empat sisi persegi parameter I x I dengan argumentasi topologi aljabar dasar yang presisi dan terukur.</p>
-
+  <p>Pembaca mampu memeriksa bukti norma, modulus, dan kestabilan titik ujung di solusinya.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Pastikan $H(s,0)=\alpha(s)$, $H(s,1)=\beta(s)$, $H(0,t)=x_0$, dan $H(1,t)=x_1$.</li><li>Mekanisme kerja: Gunakan homotopi garis lurus bila kedua busur berada di dalam $D^2$ yang konveks.</li><li>Lingkup kajian: Latihan homotopi lintasan rel ujung.</li></ul>
-
+  <p>Menjabarkan pengecekan $H(s,t)\ne(0,0)$ di subbab C dengan memisahkan kasus ujung $s\in\{0,1\}$ dan interior $s\in(0,1)$. Latihan konstruksi rumus homotopi eksplisit mengikuti gaya [S3] §51 dan [S1] Ch. 0.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pastikan $H(s,0)=\alpha(s)$, $H(s,1)=\beta(s)$, $H(0,t)=x_0$, dan $H(1,t)=x_1$.</p>
-
+  <p>Kombinasi konveks dua titik di $\mathbb{R}^2$ yang keduanya memiliki $y\gt 0$ pasti tetap memiliki $y\gt 0$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan homotopi garis lurus bila kedua busur berada di dalam $D^2$ yang konveks.</p>
-
+  <p>1) Untuk $s=0$, $H(0,t)=(-1,0)\ne(0,0)$; 2) Untuk $s=1$, $H(1,t)=(1,0)\ne(0,0)$; 3) Untuk $s\in(0,1)$, komponen-$y$ adalah $(1-t)\sin(\pi(1-s))+t\cdot 4s(1-s)\gt 0$ sehingga tidak mungkin $(0,0)$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: busur atas dan diameter pada $D^2$ antara $(-1,0)$ dan $(1,0)$. Latihan: cek keempat sisi pada $H(s,t)=(1-t)(\cos\pi(1-s),\sin\pi(1-s))+t(2s-1,0)$.</p>
-
+  <p>Contoh verifikasi: seluruh pengecekan selesai dalam tiga baris tanpa aljabar rumit; latihan: ulangi verifikasi serupa untuk $f(s)=e^{i\pi s}$ dan $g(s)=2e^{i\pi s}$ di $\mathbb{C}\setminus\{0\}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Latihan homotopi lintasan rel ujung.</p>
-
+  <p>Fokus pada keterbacaan dan ketelitian argumen.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Homotopi peta tak surjektif ke bola S^n</em>, subbab ini membangun landasan langsung menuju <em>Menempel tiga homotopi berurutan secara kontinu</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;51 &amp; &sect;58, Prentice Hall.</p>
-
+  <p>Menutup rangkaian latihan Bab 13.A–C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Lupa mengecek apakah titik ujung $(0,t)$ dan $(1,t)$ diam.</p>
-
+  <p>Mengklaim komponen-$y\gt 0$ untuk <em>seluruh</em> $s\in[0,1]$ padahal di $s=0,1$ nilainya $0$.</p>
   </details>
 
   <details>
-  <summary><h3>E. Menempel tiga homotopi berurutan secara kontinu</h3></summary>
-
-  <p><strong>Catatan:</strong> Partisi interval waktu menjadi [0,1/3], [1/3,2/3], [2/3,1] dalam kerangka Latihan menyusun homotopi.</p>
+  <summary><h3>E. Latihan membuktikan ketak-kosongan atau kesamaan kelas $[S^n, S^m]$</h3></summary>
+  <p><strong>Catatan:</strong> Mengaplikasikan normalisasi Bab 1.C pada pemetaan antar-bola.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan partisi interval waktu menjadi [0,1/3], [1/3,2/3], [2/3,1].</p>
-
+  <p>Pembaca mampu membuktikan setiap pemetaan kontinu tak surjektif $f:S^n\to S^n$ bersifat nulhomotopik.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Reskala waktu tiap segmen $t\mapsto 3t, 3t-1, 3t-2$ agar masing-masing berakhir tepat di $0$ atau $1$.</li><li>Mekanisme kerja: Verifikasi kecocokan nilai di dua titik sambungan $t=1/3$ dan $t=2/3$.</li><li>Lingkup kajian: Latihan lema tempel bertingkat.</li></ul>
-
+  <p>Memakai proyeksi stereografik dari titik $p\in S^n\setminus f(S^n)$ ke $\mathbb{R}^n$ yang kontraktif. Latihan konstruksi rumus homotopi eksplisit mengikuti gaya [S3] §51 dan [S1] Ch. 0.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Reskala waktu tiap segmen $t\mapsto 3t, 3t-1, 3t-2$ agar masing-masing berakhir tepat di $0$ atau $1$.</p>
-
+  <p>$S^n\setminus\{p\}\cong\mathbb{R}^n$ bersifat kontraktif.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Verifikasi kecocokan nilai di dua titik sambungan $t=1/3$ dan $t=2/3$.</p>
-
+  <p>1) Ambil titik $p\notin f(S^n)$; 2) Anggap $f$ sebagai pemetaan $S^n\to S^n\setminus\{p\}$; 3) Komposisikan dengan homeomorfisma stereografik ke $\mathbb{R}^n$ lalu ciutkan ke titik asal; 4) Kembalikan ke $S^n$ lewat inklusi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: menyusutkan kotak persegi ke sisi kanan, lalu ke sudut kanan bawah, lalu ke titik asal. Latihan: tulis rumus piecewise ketiga tahap.</p>
-
+  <p>Contoh: setiap pemetaan $f:S^1\to S^1$ yang melewatkan kutub utara $N$ dapat diruntuhkan ke kutub selatan $S$; latihan: apakah setiap pemetaan $f:S^1\to S^2$ <em>smooth</em> (tak menutupi $S^2$ oleh teorema Sard) bersifat nulhomotopik?</p>
   <h4>Batas Cakupan</h4>
-  <p>Latihan lema tempel bertingkat.</p>
-
+  <p>Tidak membahas kasus surjektif yang memerlukan derajat Brouwer.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Menyusun homotopi rel {0,1} untuk dua busur di cakram</em>, subbab ini membangun landasan langsung menuju <em>Menunjukkan dua peta ke torus T^2 homotopik</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;51 &amp; &sect;58, Prentice Hall.</p>
-
+  <p>Menghubungkan proyeksi stereografik Buku 23 Bab 9.A–B dengan homotopi Buku 24.</p>
   <h4>Kesalahan umum</h4>
-  <p>Salah mereskala parameter waktu sehingga melompat keluar dari $[0,1]$.</p>
-
+  <p>Mencoba mengklaim setiap peta <em>kontinu</em> $S^1\to S^2$ melewatkan satu titik (salah! kurva Peano dari Buku 22 dapat surjektif ke $S^2$, jadi perlu hampiran selular!).</p>
   </details>
 
   <details>
-  <summary><h3>F. Menunjukkan dua peta ke torus T^2 homotopik</h3></summary>
-
-  <p><strong>Catatan:</strong> Uji proyeksi masing-masing koordinat S^1 dalam kerangka Latihan menyusun homotopi.</p>
+  <summary><h3>F. Memeriksa apakah deformasi menjaga orientasi atau kelas lilitan</h3></summary>
+  <p><strong>Catatan:</strong> Menutup Bab 13 dengan peringatan intuitif menuju derajat pemetaan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan uji proyeksi masing-masing koordinat S^1.</p>
-
+  <p>Pembaca mampu menguji secara intuitif apakah dua pemetaan $S^1\to S^1$ dapat dideformasi satu sama lain.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Gunakan sifat universal produk $T^2=S^1\times S^1$ dari Bab 3D.</li><li>Mekanisme kerja: Bangun $H_1$ pada faktor pertama dan $H_2$ pada faktor kedua lalu pasangkan $(H_1,H_2)$.</li><li>Lingkup kajian: Latihan homotopi di ruang produk.</li></ul>
-
+  <p>Membandingkan pemetaan $z\mapsto z^n$ untuk $n=0, 1, 2, -1$ dari jumlah putaran mengelilingi titik asal. Latihan konstruksi rumus homotopi eksplisit mengikuti gaya [S3] §51 dan [S1] Ch. 0.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Gunakan sifat universal produk $T^2=S^1\times S^1$ dari Bab 3D.</p>
-
+  <p>Jumlah putaran (<em>winding number</em>) adalah invarian homotopi pada $[S^1,S^1]\cong\mathbb{Z}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bangun $H_1$ pada faktor pertama dan $H_2$ pada faktor kedua lalu pasangkan $(H_1,H_2)$.</p>
-
+  <p>1) Lacak perubahan sudut saat $z$ berputar satu kali berlawanan arah jarum jam; 2) Catat bilangan bulat putaran $n$; 3) Simpulkan dua peta dengan $n$ berbeda tidak bisa saling dideformasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: $f(z)=(z, z^2)$ dan $g(z)=(iz, -z^2)$ homotopik lewat $(e^{i\pi t/2}z, e^{i\pi t}z^2)$. Latihan: uji $f(z)=(z,1)$ vs $g(z)=(z,z)$.</p>
-
+  <p>Contoh: $z\mapsto z$ ($n=1$) dan $z\mapsto\bar{z}=z^{-1}$ ($n=-1$) tidak homotopik di $S^1$; latihan: prediksi apakah $z\mapsto z^2$ dan $z\mapsto -z^2$ homotopik di $S^1$ (ya, keduanya $n=2$!).</p>
   <h4>Batas Cakupan</h4>
-  <p>Latihan homotopi di ruang produk.</p>
-
+  <p>Bukti formal melalui pengangkatan (<em>lifting</em>) ruang berkover berada di Buku 26–27.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Menempel tiga homotopi berurutan secara kontinu</em>, subbab ini membangun landasan langsung menuju <em>Membuktikan S^1 bukan retrak dari D^2</em>. <em>Sumber:</em> May, J. P. (1999), <em>A Concise Course in Algebraic Topology</em>, University of Chicago Press (<a href="https://www.math.uchicago.edu/~may/CONCISE/ConciseRevised.pdf">math.uchicago.edu</a>).</p>
-
+  <p>Memberi pratinjau langsung menuju Kelompok 06 lanjutan.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mencoba menggabungkan koordinat sebelum memisahkan faktor.</p>
-
+  <p>Mengira karena $\deg(-z)=-1$ pada refleksi, maka peta antipodal $-z$ di $S^1$ juga berderajat $-1$ (salah! $-z=e^{i\pi}z$ berderajat $+1$!).</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 14: Latihan retraksi</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini membahas Latihan retraksi secara runtut melalui: Membuktikan S^1 bukan retrak dari D^2, Retraksi eksplisit dari D^2\{0} ke S^1, Retraksi R^3\(sumbu z) ke lingkaran satuan bidang xy, Retraksi dari X ke dua titik ujung (gagal jika terhubung), Deformasi-retraksi dari R^3\(sumbu z U sumbu x) ke baji. Seluruh definisi, contoh, dan batas teorema merujuk Hatcher (2002), Munkres (2000), dan May (1999).</p>
+<p><strong>Catatan:</strong> Bab ini melatih penyusunan rumus retraksi dan deformasi-retraksi pada cakram, kerucut, silinder, dan ruang berlubang.</p>
 
   <details>
-  <summary><h3>A. Membuktikan S^1 bukan retrak dari D^2</h3></summary>
-
-  <p><strong>Catatan:</strong> Bukti klasik berbasis pi_1 dalam kerangka Latihan retraksi.</p>
+  <summary><h3>A. Soal retraksi cakram dan bola pejal</h3></summary>
+  <p><strong>Catatan:</strong> Melatih pembuatan retraksi ke subruang dalam dan subruang batas yang sah.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan bukti klasik berbasis pi_1 lengkap dengan pemeriksaan seluruh domain dan kekontinuan bersama.</p>
-
+  <p>Pembaca mampu membangun retraksi dari $D^2$ ke: (a) titik pusat, (b) diameter $[-1,1]\times\{0\}$, (c) subcakram tertutup $\{r\le 1/2\}$, serta menjelaskan mengapa $S^1$ bukan retrak dari $D^2$.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Andaikan ada retraksi $r:D^2\to S^1$; maka $r_*\circ i_*=\mathrm{id}_{\mathbb{Z}}$ harus melalui.</li><li>Mekanisme kerja: Tulis diagram segitiga $S^1\xrightarrow{i}D^2\xrightarrow{r}S^1$ dan terapkan funktor $\pi_1$.</li><li>Lingkup kajian: Latihan penolak retraksi paling terkenal.</li></ul>
-
+  <p>Menggunakan proyeksi ortogonal untuk diameter dan pemotongan jari-jari untuk subcakram. Latihan pembuktian retraksi dan kerucut bersandar pada [S1] Ch. 0 hlm. 8–10.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Andaikan ada retraksi $r:D^2\to S^1$; maka $r_*\circ i_*=\mathrm{id}_{\mathbb{Z}}$ harus melalui $\pi_1(D^2)=0$, mustahil!</p>
-
+  <p>Pemetaan jepit radial: $r(x)=x$ bila $\|x\|\le 1/2$, dan $r(x)=\frac{x}{2\|x\|}$ bila $\|x\|\gt 1/2$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tulis diagram segitiga $S^1\xrightarrow{i}D^2\xrightarrow{r}S^1$ dan terapkan funktor $\pi_1$.</p>
-
+  <p>1) Pastikan $r$ kontinu pada lingkaran sambungan $\|x\|=1/2$ (<em>Pasting Lemma</em>); 2) Verifikasi $r(a)=a$ pada subcakram $\|a\|\le 1/2$; 3) Uji apakah ia juga dapat diangkat menjadi deformasi-retraksi kuat ($H(x,t)=(1-t)x+tr(x)$!).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: akibat langsungnya adalah Teorema Titik Tetap Brouwer di $D^2$! Latihan: selesaikan bukti Brouwer dari ketiadaan retraksi ini.</p>
-
+  <p>Contoh: proyeksi $(x,y)\mapsto(x,0)$ meretraksi $D^2$ ke diameternya sekaligus merupakan deformasi-retraksi lewat $H((x,y),t)=(x,(1-t)y)$; latihan: buktikan tidak ada retraksi $B^3\to S^2$ (dengan mengandaikan teorema titik tetap Brouwer 3D).</p>
   <h4>Batas Cakupan</h4>
-  <p>Latihan penolak retraksi paling terkenal; nilai eksplisit grup pokok dikutip sebagai pratinjau Buku 25.</p>
-
+  <p>Tidak membahas retraksi <em>lemah</em> non-kontinu.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Menunjukkan dua peta ke torus T^2 homotopik</em>, subbab ini membangun landasan langsung menuju <em>Retraksi eksplisit dari D^2\{0} ke S^1</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;51 &amp; &sect;58, Prentice Hall.</p>
-
+  <p>Mengaplikasikan Bab 6 dan 7 secara berdampingan.</p>
   <h4>Kesalahan umum</h4>
-  <p>Lupa memilih titik dasar $x_0\in S^1$ untuk $\pi_1$.</p>
-
+  <p>Mencoba meretraksi $D^2$ ke <em>anulus</em> $1/2\le\|x\|\le 1$ (mustahil! sebab jika ada, lalu dikomposisikan dengan proyeksi anulus ke $S^1$, akan tercipta retraksi $D^2\to S^1$!).</p>
   </details>
 
   <details>
-  <summary><h3>B. Retraksi eksplisit dari D^2\{0} ke S^1</h3></summary>
-
-  <p><strong>Catatan:</strong> Verifikasi deformasi-retraksi kuat radial dalam kerangka Latihan retraksi.</p>
+  <summary><h3>B. Soal retraksi dan deformasi pada kerucut</h3></summary>
+  <p><strong>Catatan:</strong> Menguji konstruksi pemetaan turun ke alas atau naik ke puncak kerucut $CX$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan verifikasi deformasi-retraksi kuat radial.</p>
-
+  <p>Pembaca mampu membuktikan bahwa kerucut $CX$ selalu ter-deformasi-retraksi kuat ke titik puncaknya $v$, dan $CX\setminus\{v\}$ ter-deformasi-retraksi ke alasnya $X\times\{0\}$.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: $H(x,t)=(1-t)x+t\frac{x}{\|x\|}$ selalu berada di $D^2\setminus\{0\}$ karena jari-jari $(1-t)r+t\in(0,1]$.</li><li>Mekanisme kerja: Cek keempat syarat: $H(x,0)=x$, $H(x,1)\in S^1$, $H(a,t)=a$ untuk $a\in S^1$, dan kontinu.</li><li>Lingkup kajian: Latihan inti deformasi radial.</li></ul>
-
+  <p>Menggunakan koordinat parameter tinggi $s\in[0,1]$ pada kerucut. Latihan pembuktian retraksi dan kerucut bersandar pada [S1] Ch. 0 hlm. 8–10.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>$H(x,t)=(1-t)x+t\frac{x}{\|x\|}$ selalu berada di $D^2\setminus\{0\}$ karena jari-jari $(1-t)r+t\in(0,1]$.</p>
-
+  <p>Pada $CX=(X\times I)/(X\times\{1\})$, alas adalah $s=0$ dan puncak adalah $s=1$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Cek keempat syarat: $H(x,0)=x$, $H(x,1)\in S^1$, $H(a,t)=a$ untuk $a\in S^1$, dan kontinu.</p>
-
+  <p>1) Menuju puncak $v$: $H([x,s],t)=[x,(1-t)s+t]$ (selalu kontinu dan mengunci $s=1$); 2) Menuju alas dari $CX\setminus\{v\}$: $G([x,s],t)=[x,(1-t)s]$ (terdefinisi baik karena $s\lt 1$).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: titik $(0.2, 0)$ bergerak lurus menuju $(1,0)$. Latihan: modifikasi rumus agar berdeformasi ke lingkaran jari-jari $1/2$.</p>
-
+  <p>Contoh: kerucut berlubang puncak $CS^1\setminus\{v\}\cong D^2\setminus\{0\}$ langsung ter-deformasi-retraksi ke lingkaran alas $S^1$; latihan: terapkan pada kerucut atas persegi $CD^2$ yang dikurangi titik puncaknya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Latihan inti deformasi radial.</p>
-
+  <p>Alas $X\times\{0\}$ tidak bisa menjadi retrak dari kerucut penuh $CX$ bila $X$ tidak kontraktif (contoh: $D^2\not\to S^1$!).</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Membuktikan S^1 bukan retrak dari D^2</em>, subbab ini membangun landasan langsung menuju <em>Retraksi R^3\(sumbu z) ke lingkaran satuan bidang xy</em>. <em>Sumber:</em> Hatcher, A. (2002), <em>Algebraic Topology</em>, Bab 0, Cambridge University Press (<a href="https://people.dm.unipi.it/benedett/HATCHER.pdf">dm.unipi.it</a>).</p>
-
+  <p>Menggabungkan Bab 7.A dan Bab 8.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mencantumkan $(0,0)$ di dalam domain sehingga $\|x\|=0$.</p>
-
+  <p>Mencoba menarik seluruh kerucut $CS^1$ ke alasnya $S^1$ dengan $G$ sambil lupa bahwa di puncak $s=1$ nilainya bergantung pada $x$!</p>
   </details>
 
   <details>
-  <summary><h3>C. Retraksi R^3\(sumbu z) ke lingkaran satuan bidang xy</h3></summary>
-
-  <p><strong>Catatan:</strong> Gabungan proyeksi vertikal dan normalisasi radial dalam kerangka Latihan retraksi.</p>
+  <summary><h3>C. Soal campuran retraksi ruang berlubang dan hasil kali</h3></summary>
+  <p><strong>Catatan:</strong> Melatih kreativitas menentukan retrak paling sederhana dari ruang 2D dan 3D.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan gabungan proyeksi vertikal dan normalisasi radial sehingga siap dipakai langsung sebagai landasan grup fundamental di Buku 25.</p>
-
+  <p>Pembaca mampu mencari deformasi-retrak berdimensi rendah untuk: (a) $\mathbb{R}^2\setminus D^2_o$, (b) $S^1\times\mathbb{R}$, (c) $\mathbb{R}^3\setminus\text{sumbu }z$, dan (d) $D^2\times S^1$.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Tulis $H((x,y,z),t)=\left((1-t)(x,y)+t\frac{(x,y)}{\sqrt{x^2+y^2}}, (1-t)z\right)$.</li><li>Mekanisme kerja: Pastikan syarat $(x,y)\neq(0,0)$ menjamin penyebut selalu positif.</li><li>Lingkup kajian: Latihan deformasi dua sumbu sekaligus.</li></ul>
-
+  <p>Mengidentifikasi faktor kontraktif dan menyusutkannya menjadi satu titik. Latihan pembuktian retraksi dan kerucut bersandar pada [S1] Ch. 0 hlm. 8–10.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Tulis $H((x,y,z),t)=\left((1-t)(x,y)+t\frac{(x,y)}{\sqrt{x^2+y^2}}, (1-t)z\right)$.</p>
-
+  <p>Ruang $\mathbb{R}^2\setminus\text{cakram terbuka}$ ter-deformasi-retraksi ke batas $S^1$ lewat $r(x)=x/\|x\|$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pastikan syarat $(x,y)\neq(0,0)$ menjamin penyebut selalu positif.</p>
-
+  <p>1) Identifikasi inti ruang (biasanya $S^1$ atau $S^1\vee S^1$); 2) Tulis pemetaan penyusutan komponen berlebih; 3) Verifikasi seluruh syarat deformasi-retraksi kuat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: titik $(3,4,5)$ bergerak ke $(3/5, 4/5, 0)$ di $t=1$. Latihan: buktikan $S^1$ dan $\mathbb{R}^3\setminus(\text{sumbu } z)$ setara homotopi.</p>
-
+  <p>Contoh: torus pejal $D^2\times S^1$ menyusut ke lingkaran inti $\{0\}\times S^1$ via $H((u,z),t)=((1-t)u,z)$; latihan: cari deformasi-retrak sederhana untuk $T^2\times[0,1]$ dan untuk $(\mathbb{R}^2\setminus\{(0,0)\})\times[0,1]$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Latihan deformasi dua sumbu sekaligus.</p>
-
+  <p>Berfokus pada ruang standar yang sering muncul dalam topologi aljabar.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Retraksi eksplisit dari D^2\{0} ke S^1</em>, subbab ini membangun landasan langsung menuju <em>Retraksi dari X ke dua titik ujung (gagal jika terhubung)</em>. <em>Sumber:</em> Hatcher, A. (2002), <em>Algebraic Topology</em>, Bab 0, Cambridge University Press (<a href="https://people.dm.unipi.it/benedett/HATCHER.pdf">dm.unipi.it</a>).</p>
-
+  <p>Memperkuat Bab 4.D dan 7.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menggunakan $\|x,y,z\|$ alih-alih $\sqrt{x^2+y^2}$ (salah!).</p>
-
+  <p>Salah menganggap $\mathbb{R}^3\setminus\text{sumbu }z$ ter-deformasi-retraksi ke bola $S^2$ (ia runtuh ke $S^1$!).</p>
   </details>
 
   <details>
-  <summary><h3>D. Retraksi dari X ke dua titik ujung (gagal jika terhubung)</h3></summary>
-
-  <p><strong>Catatan:</strong> Penolakan cepat memakai keterhubungan dalam kerangka Latihan retraksi.</p>
+  <summary><h3>D. Pembahasan langkah demi langkah soal retraksi</h3></summary>
+  <p><strong>Catatan:</strong> Memberi rujukan pemeriksaan lengkap untuk latihan A–C.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan penolakan cepat memakai keterhubungan dengan argumentasi topologi aljabar dasar yang presisi dan terukur.</p>
-
+  <p>Pembaca mampu memverifikasi kekontinuan pada sambungan batas dan ketakterdefinisian di titik terlarang.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Jika $X$ terhubung, citra retraksi $r(X)$ wajib terhubung sehingga $S^0=\{-1,1\}$ tak bisa menjadi.</li><li>Mekanisme kerja: Gunakan sifat pewarisan keterhubungan Bab 6D tanpa perlu $\pi_1$.</li><li>Lingkup kajian: Latihan uji cepat retraksi.</li></ul>
-
+  <p>Menguraikan bukti singkat mengapa $D^2$ tak bisa diretraksi ke anulus $1/2\le\|x\|\le 1$ menggunakan komposisi retraksi. Latihan pembuktian retraksi dan kerucut bersandar pada [S1] Ch. 0 hlm. 8–10.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Jika $X$ terhubung, citra retraksi $r(X)$ wajib terhubung sehingga $S^0=\{-1,1\}$ tak bisa menjadi retrak dari $[0,1]$ atau $S^1$.</p>
-
+  <p>Sifat <em>menjadi retrak</em> bersifat transitif: jika $B$ retrak dari $A$ dan $A$ retrak dari $X$, maka $B$ retrak dari $X$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan sifat pewarisan keterhubungan Bab 6D tanpa perlu $\pi_1$.</p>
-
+  <p>1) Misalkan $r_1:D^2\to A$ retraksi ke anulus; 2) Gunakan $r_2:A\to S^1$, $r_2(x)=x/\|x\|$; 3) Komposisi $r_2\circ r_1:D^2\to S^1$ adalah retraksi kontinu, kontradiksi!</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: $[0,1]$ tidak punya retraksi ke $\{0,1\}$. Latihan: apakah $\{0,1\}$ retrak dari $[0,1]\cup[2,3]$?</p>
-
+  <p>Contoh: trik komposisi retraksi ini sering dipakai untuk menyangkal eksistensi retraksi pada ruang berlubang tanpa menghitung ulang $\pi_1$; latihan: gunakan trik sama untuk membuktikan $D^2$ tidak bisa diretraksi ke $D^2\setminus\{0\}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Latihan uji cepat retraksi; nilai eksplisit grup pokok dikutip sebagai pratinjau Buku 25.</p>
-
+  <p>Berlaku pada sebarang rantai subruang $B\subset A\subset X$.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Retraksi R^3\(sumbu z) ke lingkaran satuan bidang xy</em>, subbab ini membangun landasan langsung menuju <em>Deformasi-retraksi dari R^3\(sumbu z U sumbu x) ke baji</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;51 &amp; &sect;58, Prentice Hall.</p>
-
+  <p>Menutup rangkaian latihan Bab 14.A–C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menggunakan $\pi_1$ padahal keterhubungan sudah cukup.</p>
-
+  <p>Lupa mengecek apakah $r_2(r_1(a))=a$ untuk setiap $a\in B$.</p>
   </details>
 
   <details>
-  <summary><h3>E. Deformasi-retraksi dari R^3\(sumbu z U sumbu x) ke baji</h3></summary>
-
-  <p><strong>Catatan:</strong> Analisis bertahap menuju ruang baji lingkaran dalam kerangka Latihan retraksi.</p>
+  <summary><h3>E. Memeriksa apakah deformasi menjaga keutuhan batas $A$</h3></summary>
+  <p><strong>Catatan:</strong> Melakukan audit akhir pada rumus deformasi-retraksi sebelum dipakai di buku lanjutan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan analisis bertahap menuju ruang baji lingkaran.</p>
-
+  <p>Pembaca mampu menguji apakah suatu rumus $H(x,t)$ mengunci setiap titik $a\in A$ sepanjang waktu $t\in[0,1]$.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Pertama retraksikan secara radial ke bola $S^2\setminus\{4\text{ titik}\}$, lalu kembangkan lubang ke.</li><li>Mekanisme kerja: Gunakan transitivitas deformasi-retraksi Bab 7C.</li><li>Lingkup kajian: Latihan visualisasi Hatcher tingkat lanjut.</li></ul>
-
+  <p>Membandingkan rumus yang benar mengunci $A$ versus rumus yang hanya memetakan $A$ kembali ke $A$ di $t=1$. Latihan pembuktian retraksi dan kerucut bersandar pada [S1] Ch. 0 hlm. 8–10.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pertama retraksikan secara radial ke bola $S^2\setminus\{4\text{ titik}\}$, lalu kembangkan lubang ke graf planar $S^1\vee S^1\vee S^1$!</p>
-
+  <p>Syarat kuat: $\forall a\in A,\;\forall t\in[0,1],\;H(a,t)=a$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan transitivitas deformasi-retraksi Bab 7C.</p>
-
+  <p>1) Substitusikan titik generik $a\in A$ ke dalam $H(x,t)$; 2) Sederhanakan hingga seluruh suku $t$ saling meniadakan; 3) Jika variabel $t$ masih tersisa, rumus gagal menjadi deformasi-retraksi kuat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bola $S^2$ dikurangi $4$ titik homeomorfis dengan $\mathbb{R}^2$ dikurangi $3$ titik, yang berdeformasi-retraksi ke baji $3$ lingkaran! Latihan: versi sumbu $z$ saja ($S^2\setminus\{2\text{ titik}\}\simeq S^1$).</p>
-
+  <p>Contoh: pada $X=[0,1]$ dan $A=[0,1/2]$, rumus $H(x,t)=(1-t)x+t\min(x,1/2)$ memberi $H(a,t)=(1-t)a+ta=a$ (variabel $t$ hilang! Sah!); latihan: uji $H(x,t)=(1-t)x+t(x/2)$ terhadap $A=\{0\}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Latihan visualisasi Hatcher tingkat lanjut.</p>
-
+  <p>Uji aljabar langsung untuk keketatan definisi.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Retraksi dari X ke dua titik ujung (gagal jika terhubung)</em>, subbab ini membangun landasan langsung menuju <em>Meruntuhkan pipa silinder berongga menjadi gelang</em>. <em>Sumber:</em> Hatcher, A. (2002), <em>Algebraic Topology</em>, Bab 0, Cambridge University Press (<a href="https://people.dm.unipi.it/benedett/HATCHER.pdf">dm.unipi.it</a>).</p>
-
+  <p>Menyambung ke soal cerita Bab 15.</p>
   <h4>Kesalahan umum</h4>
-  <p>Lupa bahwa 1 garis memotong $S^2$ di tepat $2$ titik.</p>
-
+  <p>Mengira karena $H(a,1)=a$, maka $H(a,t)=a$ otomatis terpenuhi di tengah jalan.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 15: Soal cerita meruntuhkan bentuk</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini membahas Soal cerita meruntuhkan bentuk secara runtut melalui: Meruntuhkan pipa silinder berongga menjadi gelang, Meruntuhkan donat padat (solid torus) menjadi lingkaran, Meruntuhkan kerangka gedung bertingkat menjadi baji lingkaran, Meruntuhkan bola padat berlubang rongga dalam, Memodelkan jaringan selang air dengan sambungan T dan O. Seluruh definisi, contoh, dan batas teorema merujuk Hatcher (2002), Munkres (2000), dan May (1999).</p>
+<p><strong>Catatan:</strong> Bab ini menerapkan konsep deformasi-retraksi dan tipe homotopi untuk menyederhanakan model bentuk fisik, kerangka kawat, dan lintasan robotik.</p>
 
   <details>
-  <summary><h3>A. Meruntuhkan pipa silinder berongga menjadi gelang</h3></summary>
-
-  <p><strong>Catatan:</strong> Aplikasi deformasi silinder ke lingkaran inti dalam kerangka Soal cerita meruntuhkan bentuk.</p>
+  <summary><h3>A. Membaca spesifikasi bentuk menjadi model ruang topologi</h3></summary>
+  <p><strong>Catatan:</strong> Menerjemahkan benda 3D atau pola datar sehari-hari menjadi ruang matematika ideal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan aplikasi deformasi silinder ke lingkaran inti.</p>
-
+  <p>Pembaca mampu memodelkan cangkir bertangkai, gantungan kunci, pipa bercabang-T, dan jaring kawat.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Pipa berongga berbentuk $S^1\times[0,L]\times[r_1,r_2]$ dapat diruntuhkan dalam tinggi dan tebal menjadi.</li><li>Mekanisme kerja: Sempitkan dua dimensi ketebalan secara simultan memakai proyeksi linear ke $(z, L/2, r_1)$.</li><li>Lingkup kajian: Visualisasi teknik meruntuhkan benda 3D.</li></ul>
-
+  <p>Mengabaikan ketebalan kecil untuk mereduksi benda menjadi <em>skeleton</em> berdimensi 1 atau 2. Pemodelan penyederhanaan bentuk mekanis dan huruf memakai ilustrasi [S1] Ch. 0 hlm. 1–2.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pipa berongga berbentuk $S^1\times[0,L]\times[r_1,r_2]$ dapat diruntuhkan dalam tinggi dan tebal menjadi satu lingkaran $S^1$.</p>
-
+  <p>Contoh klasik: cangkir kopi padat bertangkai satu (<em>solid torus</em>!) memiliki tipe homotopi yang sama dengan donat pejal dan lingkaran $S^1$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Sempitkan dua dimensi ketebalan secara simultan memakai proyeksi linear ke $(z, L/2, r_1)$.</p>
-
+  <p>1) Identifikasi apakah benda <em>berongga</em> (permukaan) atau <em>pejal</em> (volume padat); 2) Hitung rongga tembus (<em>tunnel</em>) dan rongga tertutup (<em>cavity</em>); 3) Nyatakan model topologi standarnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: cincin kawin dan pipa panjang memiliki tipe homotopi identik ($S^1$). Latihan: tipe homotopi blok padat berlubang $2$ saluran tembus.</p>
-
+  <p>Contoh: mug bertangkai pejal $\simeq S^1$, sedangkan mug bertangkai berongga berdinding tipis ($T^2$ minus bagian? tetap $T^2$ bila tertutup!) berbeda; latihan: modelkan kerangka meja 4 kaki (permukaan atas + 4 batang kaki).</p>
   <h4>Batas Cakupan</h4>
-  <p>Visualisasi teknik meruntuhkan benda 3D.</p>
-
+  <p>Fokus pada penyederhanaan homotopi, bukan analisis kekuatan struktur.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Deformasi-retraksi dari R^3\(sumbu z U sumbu x) ke baji</em>, subbab ini membangun landasan langsung menuju <em>Meruntuhkan donat padat (solid torus) menjadi lingkaran</em>. <em>Sumber:</em> Hatcher, A. (2002), <em>Algebraic Topology</em>, Bab 0, Cambridge University Press (<a href="https://people.dm.unipi.it/benedett/HATCHER.pdf">dm.unipi.it</a>).</p>
-
+  <p>Mengaplikasikan Bab 5.B dan Bab 7.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengira tebal pipa mengubah tipe homotopi.</p>
-
+  <p>Menyamakan cangkir pejal dengan permukaan cangkir berongga tanpa mengecek tebal dinding.</p>
   </details>
 
   <details>
-  <summary><h3>B. Meruntuhkan donat padat (solid torus) menjadi lingkaran</h3></summary>
-
-  <p><strong>Catatan:</strong> Perbedaan donat padat S^1 x D^2 vs permukaan donat T^2 dalam kerangka Soal cerita meruntuhkan bentuk.</p>
+  <summary><h3>B. Menyusun langkah deformasi meruntuhkan bentuk</h3></summary>
+  <p><strong>Catatan:</strong> Merancang urutan <em>collapsing</em> yang legal secara topologis.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan perbedaan donat padat S^1 x D^2 vs permukaan donat T^2 lengkap dengan pemeriksaan seluruh domain dan kekontinuan bersama.</p>
-
+  <p>Pembaca mampu menyusun urutan 2–4 langkah untuk meruntuhkan benda pejal seperti mug, kunci, atau bingkai kacamata menjadi graf.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Donat padat $S^1\times D^2$ menyusutkan cakram $D^2$ ke titik pusatnya menjadi $S^1$, berbeda jauh dari.</li><li>Mekanisme kerja: Selalu periksa apakah benda yang diruntuhkan padat (berisi) atau berongga (hanya kulit).</li><li>Lingkup kajian: Contoh paling ikonik topologi (cangkir = donat).</li></ul>
-
+  <p>Menyusutkan bagian pejal bebas (seperti badan cangkir, pegangan kunci, atau gagang kacamata) tanpa memotong lubang tembus. Pemodelan penyederhanaan bentuk mekanis dan huruf memakai ilustrasi [S1] Ch. 0 hlm. 1–2.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Donat padat $S^1\times D^2$ menyusutkan cakram $D^2$ ke titik pusatnya menjadi $S^1$, berbeda jauh dari kulit donat $T^2$ ($\pi_1=\mathbb{Z}^2$)!</p>
-
+  <p>Setiap tahap penyusutan harus mempertahankan sifat deformasi-retraksi kuat.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Selalu periksa apakah benda yang diruntuhkan padat (berisi) atau berongga (hanya kulit).</p>
-
+  <p>1) Empiskan seluruh cabang/batang berujung bebas ke badan utama; 2) Tipiskan dinding tebal menjadi permukaan atau kurva inti; 3) Sisakan <em>skeleton</em> minimal berupa titik, $S^1$, atau $\bigvee_k S^1$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: donat padat $\simeq S^1$ ($\pi_1=\mathbb{Z}$), kulit donat $= T^2$ ($\pi_1=\mathbb{Z}^2$). Latihan: tipe homotopi cangkir kopi padat bertangkai.</p>
-
+  <p>Contoh: bingkai kacamata (dua lingkaran bingkai + jembatan hidung + dua gagang bebas): (1) runtuhkan dua gagang ke bingkai, (2) ciutkan jembatan hidung yang kontraktif $\to$ tersisa angka-8 ($S^1\vee S^1$)!; latihan: runtuhkan bentuk <em>pretzel</em> tiga lubang pejal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Contoh paling ikonik topologi (cangkir = donat); nilai eksplisit grup pokok dikutip sebagai pratinjau Buku 25.</p>
-
+  <p>Langkah tidak perlu ditulis sebagai rumus analitis koordinat penuh bila struktur CW jelas.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Meruntuhkan pipa silinder berongga menjadi gelang</em>, subbab ini membangun landasan langsung menuju <em>Meruntuhkan kerangka gedung bertingkat menjadi baji lingkaran</em>. <em>Sumber:</em> Hatcher, A. (2002), <em>Algebraic Topology</em>, Bab 0, Cambridge University Press (<a href="https://people.dm.unipi.it/benedett/HATCHER.pdf">dm.unipi.it</a>).</p>
-
+  <p>Menyambung prinsip <em>collapsing</em> Bab 7.C dan 9.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyamakan solid torus dengan permukaan torus.</p>
-
+  <p>Memotong jembatan di antara dua bingkai alih-alih menciutkannya menjadi satu titik.</p>
   </details>
 
   <details>
-  <summary><h3>C. Meruntuhkan kerangka gedung bertingkat menjadi baji lingkaran</h3></summary>
-
-  <p><strong>Catatan:</strong> Menghitung banyaknya loop independen dari graf V-E+1 dalam kerangka Soal cerita meruntuhkan bentuk.</p>
+  <summary><h3>C. Menyimpulkan jumlah lubang esensial dari tipe homotopi</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung invariansi bentuk untuk membedakan dua objek fisik yang tampak mirip.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menghitung banyaknya loop independen dari graf V-E+1.</p>
-
+  <p>Pembaca mampu membedakan kerangka kawat berbentuk kubus, bola berongga, dan donat pejal dari tipe homotopinya.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Untuk setiap graf terhubung hingga $(V,E)$, runtuhkan pohon rentang (spanning tree) menjadi satu titik.</li><li>Mekanisme kerja: Terapkan teorema Hatcher Prop.</li><li>Lingkup kajian: Aplikasi menakjubkan teorema penguncupan CW.</li></ul>
-
+  <p>Mencatat bahwa kerangka kawat kubus pejal/kosong memiliki $V=8, E=12\implies\chi=-4$, sehingga bertipe homotopi buket 5 lingkaran ($\bigvee_5 S^1$). Pemodelan penyederhanaan bentuk mekanis dan huruf memakai ilustrasi [S1] Ch. 0 hlm. 1–2.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk setiap graf terhubung hingga $(V,E)$, runtuhkan pohon rentang (<em>spanning tree</em>) menjadi satu titik; sisanya tepat $E - V + 1$ lingkaran ($\bigvee_{E-V+1} S^1$)!</p>
-
+  <p>Rumus graf terhubung: jumlah lingkaran pada buket adalah $k=E-V+1=1-\chi$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Terapkan teorema Hatcher Prop. 0.17 karena pohon rentang kontraksibel dan pasangan graf memenuhi HEP.</p>
-
+  <p>1) Hitung simpul dan rusuk dari kerangka kawat; 2) Terapkan $k=E-V+1$; 3) Nyatakan tipe homotopi sebagai $\bigvee_k S^1$ (atau $\{pt\}$ bila $k=0$).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kerangka kubus $Q_3$ ($V=8, E=12$) bertipe homotopi baji $12-8+1 = 5$ lingkaran! Latihan: hitung jumlah lingkaran baji pada kerangka prisma segitiga ($V=6, E=9$).</p>
-
+  <p>Contoh: kerangka tetrahedron ($V=4,E=6$) memiliki $k=6-4+1=3$, sehingga bertipe homotopi $\bigvee_3 S^1$; latihan: hitung tipe homotopi kerangka prisma segitiga ($V=6,E=9$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Aplikasi menakjubkan teorema penguncupan CW.</p>
-
+  <p>Berlaku untuk kerangka 1D (hanya rusuk, tanpa dinding muka tertutup).</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Meruntuhkan donat padat (solid torus) menjadi lingkaran</em>, subbab ini membangun landasan langsung menuju <em>Meruntuhkan bola padat berlubang rongga dalam</em>. <em>Sumber:</em> Hatcher, A. (2002), <em>Algebraic Topology</em>, Bab 0, Cambridge University Press (<a href="https://people.dm.unipi.it/benedett/HATCHER.pdf">dm.unipi.it</a>).</p>
-
+  <p>Menggunakan kembali rumus karakteristik Euler Bab 10.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Lupa menambahkan $+1$ pada rumus $E - V + 1$.</p>
-
+  <p>Menerapkan rumus $k=E-V+1$ pada <em>permukaan tertutup</em> kubus (yang bertipe homotopi $S^2$, bukan $\bigvee_5 S^1$!).</p>
   </details>
 
   <details>
-  <summary><h3>D. Meruntuhkan bola padat berlubang rongga dalam</h3></summary>
-
-  <p><strong>Catatan:</strong> D^3 \ B^3(0, 1/2) berdeformasi ke kulit bola S^2 dalam kerangka Soal cerita meruntuhkan bentuk.</p>
+  <summary><h3>D. Memeriksa kembali apakah ada rongga tertutup yang terlewat</h3></summary>
+  <p><strong>Catatan:</strong> Menghindari kesalahan fatal meruntuhkan bola berongga menjadi titik.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan d^3 \ B^3(0, 1/2) berdeformasi ke kulit bola S^2 sehingga siap dipakai langsung sebagai landasan grup fundamental di Buku 25.</p>
-
+  <p>Pembaca mampu membedakan lubang tembus ($S^1$) dari rongga tertutup di dalam objek ($S^2$).</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Rongga bola di dalam $D^3$ dapat dikembangkan secara radial hingga seluruh benda menyusut ke kulit luar.</li><li>Mekanisme kerja: Bandingkan $D^3\setminus\{p\}$ ($\simeq S^2$) dengan $D^3\setminus\{p,q\}$ ($\simeq S^2\vee S^2$).</li><li>Lingkup kajian: Visualisasi ruang 3D berongga.</li></ul>
-
+  <p>Membandingkan bola tenis pejal ($B^3\simeq\{pt\}$) terhadap bola tenis berongga ($S^2\not\simeq\{pt\}$). Pemodelan penyederhanaan bentuk mekanis dan huruf memakai ilustrasi [S1] Ch. 0 hlm. 1–2.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Rongga bola di dalam $D^3$ dapat dikembangkan secara radial hingga seluruh benda menyusut ke kulit luar $S^2$!</p>
-
+  <p>Rongga tertutup 3D menghasilkan faktor $S^2$ yang tidak bisa diciutkan tanpa merobek permukaan.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bandingkan $D^3\setminus\{p\}$ ($\simeq S^2$) dengan $D^3\setminus\{p,q\}$ ($\simeq S^2\vee S^2$).</p>
-
+  <p>1) Periksa apakah ruang memiliki dinding tertutup tanpa lubang kecil; 2) Jika tertutup utuh (seperti balon terikat), pertahankan sebagai $S^2$ atau $T^2$; 3) Jika tertusuk satu lubang saja (seperti bola kempis bocor), ia langsung runtuh ke titik/graf!</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ruang di antara dua dinding bola konsentris bertipe homotopi $S^2$ ($\pi_1=0, \pi_2=\mathbb{Z}$). Latihan: tipe homotopi balok padat dengan $2$ gelembung udara terpisah di dalamnya.</p>
-
+  <p>Contoh: bola $S^2$ dikurangi 1 titik homeomorfik ke $\mathbb{R}^2$ (kontraktif!), sedangkan bola $S^2$ utuh tidak kontraktif; latihan: tentukan tipe homotopi bola berongga dengan 2 lubang jarum.</p>
   <h4>Batas Cakupan</h4>
-  <p>Visualisasi ruang 3D berongga.</p>
-
+  <p>Tidak membahas bukti homologi $H_2(S^2)=\mathbb{Z}$.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Meruntuhkan kerangka gedung bertingkat menjadi baji lingkaran</em>, subbab ini membangun landasan langsung menuju <em>Memodelkan jaringan selang air dengan sambungan T dan O</em>. <em>Sumber:</em> Hatcher, A. (2002), <em>Algebraic Topology</em>, Bab 0, Cambridge University Press (<a href="https://people.dm.unipi.it/benedett/HATCHER.pdf">dm.unipi.it</a>).</p>
-
+  <p>Menguatkan kembali peringatan Bab 8.E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengira gelembung udara tertutup menghasilkan $S^1$ seperti lubang tembus.</p>
-
+  <p>Mengira balon tertutup berisi udara dapat diruntuhkan menjadi titik seperti bola pejal.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memodelkan jaringan selang air dengan sambungan T dan O</h3></summary>
-
-  <p><strong>Catatan:</strong> Mengabaikan cabang buntu saat mencari tipe homotopi dalam kerangka Soal cerita meruntuhkan bentuk.</p>
+  <summary><h3>E. Mencatat hasil penyederhanaan dalam ringkasan klasifikasi</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum seluruh temuan skenario dalam format yang mudah diaudit.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan mengabaikan cabang buntu saat mencari tipe homotopi dengan argumentasi topologi aljabar dasar yang presisi dan terukur.</p>
-
+  <p>Pembaca mampu membuat daftar klasifikasi benda menurut tipe homotopi: <em>Titik</em>, *$S^1$<em>, </em>$\bigvee_k S^1$<em>, dan </em>$S^2$*.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Setiap pipa berujung buntu (pohon cabang) dapat ditarik mundur ke titik simpulnya tanpa mengubah tipe.</li><li>Mekanisme kerja: Hapus berulang semua daun (simpul derajat $1$) hingga tersisa hanya siklus-siklus utama.</li><li>Lingkup kajian: Prinsip pruning graf untuk tipe homotopi.</li></ul>
-
+  <p>Menyertakan alasan singkat dan jumlah lubang untuk setiap benda. Pemodelan penyederhanaan bentuk mekanis dan huruf memakai ilustrasi [S1] Ch. 0 hlm. 1–2.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Setiap pipa berujung buntu (pohon cabang) dapat ditarik mundur ke titik simpulnya tanpa mengubah tipe homotopi jaringan.</p>
-
+  <p>Klasifikasi homotopi mengelompokkan benda-benda yang tampak sangat berbeda ke dalam sedikit kelas baku.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hapus berulang semua daun (simpul derajat $1$) hingga tersisa hanya siklus-siklus utama.</p>
-
+  <p>1) Tulis nama benda dan model idealnya; 2) Tulis urutan <em>collapsing</em> singkat; 3) Masukkan ke kelas baku akhir beserta nilai $\chi$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jaringan bercabang huruf <code>A</code> dengan $2$ kaki buntu menyusut tepat menjadi satu lingkaran $S^1$. Latihan: runtuhkan gambar jaringan kacamata (dua lingkaran terhubung jembatan).</p>
-
+  <p>Contoh: Mug pejal & sedotan & cincin $\to$ kelas $S^1$ ($\chi=0$); latihan: tambahkan 2 benda rumah tangga baru ke setiap kelas.</p>
   <h4>Batas Cakupan</h4>
-  <p>Prinsip <em>pruning</em> graf untuk tipe homotopi.</p>
-
+  <p>Berlaku pada tingkat pemodelan intuitif.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Meruntuhkan bola padat berlubang rongga dalam</em>, subbab ini membangun landasan langsung menuju <em>Heuristik menghitung lubang 1D (rank bebas / Betti-1)</em>. <em>Sumber:</em> Hatcher, A. (2002), <em>Algebraic Topology</em>, Bab 0, Cambridge University Press (<a href="https://people.dm.unipi.it/benedett/HATCHER.pdf">dm.unipi.it</a>).</p>
-
+  <p>Menutup blok soal cerita sebelum penaksiran cepat Bab 16.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengira panjang jembatan penghubung dua lingkaran menambah loop baru.</p>
-
+  <p>Lupa mencantumkan asumsi <em>pejal</em> vs <em>berongga</em> pada tabel klasifikasi.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 16: Menaksir tipe homotopi</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini membahas Menaksir tipe homotopi secara runtut melalui: Heuristik menghitung lubang 1D (rank bebas / Betti-1), Mengidentifikasi bagian kontraksibel untuk dipangkas, Uji cepat pemisahan lewat pi_0 dan pi_1 yang sudah dikenal, Menaksir efek membuang satu titik dari n-manifold tertutup, Kapan taksiran gagal dan perlu bukti CW/homotopi formal. Seluruh definisi, contoh, dan batas teorema merujuk Hatcher (2002), Munkres (2000), dan May (1999).</p>
+<p><strong>Catatan:</strong> Bab ini melatih strategi estimasi cepat untuk menebak tipe homotopi sebuah ruang kompleks sebelum menulis bukti deformasi formal.</p>
 
   <details>
-  <summary><h3>A. Heuristik menghitung lubang 1D (rank bebas / Betti-1)</h3></summary>
-
-  <p><strong>Catatan:</strong> Menaksir baji lingkaran dari pengamatan cepat dalam kerangka Menaksir tipe homotopi.</p>
+  <summary><h3>A. Menggunakan ruang model pembanding baku</h3></summary>
+  <p><strong>Catatan:</strong> Membangun perpustakaan mental berisi $\{pt\}, S^1, S^2, T^2, \bigvee_k S^1$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan menaksir baji lingkaran dari pengamatan cepat.</p>
-
+  <p>Pembaca mampu mencocokkan ruang baru dengan model baku paling sederhana berdasarkan dimensi inti dan lubangnya.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Untuk ruang graf planar atau cakram berlubang $k$, tipe homotopinya langsung ditaksir sebagai.</li><li>Mekanisme kerja: Hitung banyaknya lubang tembus (bukan rongga tertutup) dan cek rumus $E - V + 1$.</li><li>Lingkup kajian: Heuristik cepat identifikasi $\bigvee_k S^1$.</li></ul>
-
+  <p>Menilai berapa dimensi inti terendah setelah semua bagian "tebal" ditekan habis. Teknik penaksiran tipe homotopi merujuk pada kerangka deformasi [S1] Ch. 0.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk ruang graf planar atau cakram berlubang $k$, tipe homotopinya langsung ditaksir sebagai $\bigvee_{k} S^1$.</p>
-
+  <p>Tipe homotopi suatu ruang terhubung dengan sedikit lubang biasanya jatuh pada titik, $S^n$, $T^2$, atau buket bola $\bigvee S^{n_i}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hitung banyaknya lubang tembus (bukan rongga tertutup) dan cek rumus $E - V + 1$.</p>
-
+  <p>1) Tekan semua bagian berketebalan seragam; 2) Pangkas seluruh ujung bebas; 3) Cocokkan sisa <em>skeleton</em> ke perpustakaan model baku.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: kue pretzel 3 lubang bertipe $\bigvee_3 S^1$. Latihan: taksir tipe homotopi pelat besi dengan $4$ lubang baut.</p>
-
+  <p>Contoh: ruang $\mathbb{R}^2$ dikurangi satu cakram tertutup dan satu titik lain memiliki 2 lubang tembus sehingga ditaksir sebagai $S^1\vee S^1$; latihan: taksir tipe homotopi dari $\mathbb{R}^3$ dikurangi dua bola pejal terpisah ($S^2\vee S^2$!).</p>
   <h4>Batas Cakupan</h4>
-  <p>Heuristik cepat identifikasi $\bigvee_k S^1$.</p>
-
+  <p>Hanya merupakan tebakan terarah untuk memandu bukti formal.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Memodelkan jaringan selang air dengan sambungan T dan O</em>, subbab ini membangun landasan langsung menuju <em>Mengidentifikasi bagian kontraksibel untuk dipangkas</em>. <em>Sumber:</em> Hatcher, A. (2002), <em>Algebraic Topology</em>, Bab 0, Cambridge University Press (<a href="https://people.dm.unipi.it/benedett/HATCHER.pdf">dm.unipi.it</a>).</p>
-
+  <p>Menggunakan pengalaman Bab 5, 11, dan 15.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menghitung rongga bola tertutup sebagai lubang 1D.</p>
-
+  <p>Menebak $\mathbb{R}^3$ dikurangi dua bola pejal sebagai $S^1\vee S^1$ karena menyamakan lubang 3D dengan lubang 2D.</p>
   </details>
 
   <details>
-  <summary><h3>B. Mengidentifikasi bagian kontraksibel untuk dipangkas</h3></summary>
-
-  <p><strong>Catatan:</strong> Menggunakan teorema penguncupan mental sebelum menghitung dalam kerangka Menaksir tipe homotopi.</p>
+  <summary><h3>B. Memeriksa kewajaran taksiran memakai karakteristik Euler</h3></summary>
+  <p><strong>Catatan:</strong> Memakai hitungan cepat $\chi$ untuk menolak tebakan yang keliru.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menggunakan teorema penguncupan mental sebelum menghitung.</p>
-
+  <p>Pembaca mampu menguji apakah tebakan $X\simeq Y$ konsisten dengan $\chi(X)=\chi(Y)$.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Cari subruang kontraksibel (ruas, pohon, cakram yang menempel di satu sisi) lalu bayangkan.</li><li>Mekanisme kerja: Pastikan subruang tersebut memenuhi HEP (biasanya subkompleks tertutup CW).</li><li>Lingkup kajian: Trik visualisasi tercepat Hatcher.</li></ul>
-
+  <p>Menghitung $\chi$ secara kasar dari dekomposisi sel untuk menyingkirkan kandidat yang salah. Teknik penaksiran tipe homotopi merujuk pada kerangka deformasi [S1] Ch. 0.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Cari subruang kontraksibel (ruas, pohon, cakram yang menempel di satu sisi) lalu bayangkan menguncupkannya menjadi satu titik.</p>
-
+  <p>Syarat perlu: jika $X\simeq Y$, maka $\chi(X)=\chi(Y)$ (bila keduanya memiliki sel berhingga).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pastikan subruang tersebut memenuhi HEP (biasanya subkompleks tertutup CW).</p>
-
+  <p>1) Hitung $\chi$ ruang asli dari simpul, sisi, muka; 2) Hitung $\chi$ ruang tebakan; 3) Jika berbeda, tebakan pasti salah dan harus direvisi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: menguncupkan jembatan lurus pada kacamata langsung menghasilkan angka $8$ ($S^1\vee S^1$). Latihan: pangkas pohon rentang pada graf roda $W_4$.</p>
-
+  <p>Contoh: seseorang menebak torus tertusuk satu titik ($T^2\setminus\{p\}$) bertipe homotopi $S^1$ ($\chi=0$); padahal membuang satu muka dari dekomposisi $T^2$ ($V=1,E=2,F=0$) memberi $\chi=-1\ne 0$ (sebenarnya $S^1\vee S^1$!); latihan: cek kewajaran tebakan bahwa kubus pejal dikurangi satu garis tembus bertipe $S^1$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Trik visualisasi tercepat Hatcher.</p>
-
+  <p>Hanya valid untuk ruang yang memiliki dekomposisi kompleks sel berhingga.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Heuristik menghitung lubang 1D (rank bebas / Betti-1)</em>, subbab ini membangun landasan langsung menuju <em>Uji cepat pemisahan lewat pi_0 dan pi_1 yang sudah dikenal</em>. <em>Sumber:</em> Hatcher, A. (2002), <em>Algebraic Topology</em>, Bab 0, Cambridge University Press (<a href="https://people.dm.unipi.it/benedett/HATCHER.pdf">dm.unipi.it</a>).</p>
-
+  <p>Mengaplikasikan kembali Bab 10.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menguncupkan lingkaran $S^1$ seolah-olah kontraksibel.</p>
-
+  <p>Mengabaikan uji $\chi$ sebelum menghabiskan waktu mencari deformasi yang tidak ada.</p>
   </details>
 
   <details>
-  <summary><h3>C. Uji cepat pemisahan lewat pi_0 dan pi_1 yang sudah dikenal</h3></summary>
-
-  <p><strong>Catatan:</strong> Menolak kesamaan tipe sedini mungkin dalam kerangka Menaksir tipe homotopi.</p>
+  <summary><h3>C. Menyimpulkan pengaruh penghapusan titik atau subruang</h3></summary>
+  <p><strong>Catatan:</strong> Memprediksi dampak topologis saat melubangi manifold dengan satu titik.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan menolak kesamaan tipe sedini mungkin lengkap dengan pemeriksaan seluruh domain dan kekontinuan bersama.</p>
-
+  <p>Pembaca mampu menaksir tipe homotopi dari $S^n\setminus\{p\}$, $T^2\setminus\{p\}$, dan $D^n\setminus\{p\}$.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Periksa berurutan: apakah jumlah komponen $\pi_0$ sama?.</li><li>Mekanisme kerja: Berhenti segera begitu satu invarian berbeda.</li><li>Lingkup kajian: Urutan saringan invarian termurah.</li></ul>
-
+  <p>Membandingkan penghapusan titik interior versus titik batas. Teknik penaksiran tipe homotopi merujuk pada kerangka deformasi [S1] Ch. 0.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Periksa berurutan: apakah jumlah komponen $\pi_0$ sama? Apakah $\pi_1$ sama (trivial, abelian, tak abelian)? Apakah $\chi$ sama?</p>
-
+  <p>Penghapusan satu titik interior dari manifold tertutup berdimensi 2 selalu membolehkan ia diruntuhkan ke kerangka 1-dimensi (buket lingkaran).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Berhenti segera begitu satu invarian berbeda.</p>
-
+  <p>1) Cek apakah titik yang dihapus berada di interior atau di batas; 2) Bila di batas (seperti $D^2\setminus\{(1,0)\}$), ruang tetap kontraktif; 3) Bila di interior, ruang melubangi muka 2D sehingga runtuh ke kerangka tepinya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: $S^2$ ($\chi=2$) vs $T^2$ ($\chi=0$) langsung terpisah; $T^2$ ($\pi_1$ abelian) vs $S^1\vee S^1$ ($\pi_1$ tak abelian) langsung terpisah. Latihan: pisahkan $S^1, S^2, T^2, \mathbb{R}P^2$.</p>
-
+  <p>Contoh: $\mathbb{R}P^2\setminus\{p\}$ (kuotien cakram dengan antipodal tepi ditempel) runtuh ke garis proyektif tepinya $\mathbb{R}P^1\cong S^1$!; latihan: prediksi tipe homotopi botol Klein tertusuk satu titik ($S^1\vee S^1$!).</p>
   <h4>Batas Cakupan</h4>
-  <p>Urutan saringan invarian termurah; nilai eksplisit grup pokok dikutip sebagai pratinjau Buku 25.</p>
-
+  <p>Tidak berlaku pada ruang non-manifold seperti <em>topologist's sine curve</em>.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Mengidentifikasi bagian kontraksibel untuk dipangkas</em>, subbab ini membangun landasan langsung menuju <em>Menaksir efek membuang satu titik dari n-manifold tertutup</em>. <em>Sumber:</em> May, J. P. (1999), <em>A Concise Course in Algebraic Topology</em>, University of Chicago Press (<a href="https://www.math.uchicago.edu/~may/CONCISE/ConciseRevised.pdf">math.uchicago.edu</a>).</p>
-
+  <p>Menghubungkan geometri ruang kuotien Buku 23 Bab 18 dengan homotopi.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menghitung grup homologi tinggi sebelum mengecek $\pi_0$ dan $\chi$.</p>
-
+  <p>Menyangka menghapus satu titik dari $S^2$ menghasilkan ruang berlubang seperti $\mathbb{R}^2\setminus\{0\}$ (salah! $S^2\setminus\{p\}\cong\mathbb{R}^2$ kontraktif!).</p>
   </details>
 
   <details>
-  <summary><h3>D. Menaksir efek membuang satu titik dari n-manifold tertutup</h3></summary>
-
-  <p><strong>Catatan:</strong> Memanfaatkan struktur seluler satu sel-n atas dalam kerangka Menaksir tipe homotopi.</p>
+  <summary><h3>D. Mencatat batas penaksiran heuristik pada ruang patologis</h3></summary>
+  <p><strong>Catatan:</strong> Mengingatkan kapan intuisi <em>collapsing</em> bisa menipu.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan memanfaatkan struktur seluler satu sel-n atas.</p>
-
+  <p>Pembaca mampu menyebut dua ruang yang menipu penaksiran visual: <em>comb space</em> dan <em>topologist's sine curve</em>.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Membuang satu titik dari permukaan tertutup ($T^2, K, \mathbb{R}P^2$) selalu meruntuhkan sel-2 menjadi.</li><li>Mekanisme kerja: Hapus $1$ dari karakteristik Euler dan nyatakan ruang tersisa sebagai baji $1 - \chi$ lingkaran (untuk.</li><li>Lingkup kajian: Trik cepat luar biasa untuk permukaan berlubang.</li></ul>
-
+  <p>Menjelaskan bahwa ruang tak terhubung lokal dapat terlihat "satu kesatuan" namun gagal memiliki deformasi sederhana. Teknik penaksiran tipe homotopi merujuk pada kerangka deformasi [S1] Ch. 0.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Membuang satu titik dari permukaan tertutup ($T^2, K, \mathbb{R}P^2$) selalu meruntuhkan sel-2 menjadi kerangka-1!</p>
-
+  <p>Intuisi <em>collapsing</em> paling aman diterapkan pada kompleks CW berhingga dan manifold halus.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Hapus $1$ dari karakteristik Euler dan nyatakan ruang tersisa sebagai baji $1 - \chi$ lingkaran (untuk permukaan kompak terhubung selain $S^2$).</p>
-
+  <p>1) Periksa apakah ruang memiliki akumulasi tak hingga lengkungan/gigi; 2) Bila ya, jangan gunakan taksiran visual; 3) Periksa langsung syarat kekontinuan di titik akumulasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: $S^2\setminus\{p\}\cong\mathbb{R}^2\simeq\{*\}$; $T^2\setminus\{p\}\simeq S^1\vee S^1$; $\mathbb{R}P^2\setminus\{p\}\simeq S^1$. Latihan: taksir tipe homotopi permukaan genus-$2$ dikurangi satu titik.</p>
-
+  <p>Contoh: <em>Warsaw circle</em> terlihat seperti lingkaran tetapi terhubung sederhana secara homotopi ($\pi_1=0$) namun <em>tidak</em> kontraktif (bukan $\simeq\{pt\}$)!; latihan: catat mengapa <em>Warsaw circle</em> berbeda dari $S^1$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Trik cepat luar biasa untuk permukaan berlubang.</p>
-
+  <p>Hanya menyebut <em>Warsaw circle</em> sebagai peringatan batas.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Uji cepat pemisahan lewat pi_0 dan pi_1 yang sudah dikenal</em>, subbab ini membangun landasan langsung menuju <em>Kapan taksiran gagal dan perlu bukti CW/homotopi formal</em>. <em>Sumber:</em> Hatcher, A. (2002), <em>Algebraic Topology</em>, Bab 0, Cambridge University Press (<a href="https://people.dm.unipi.it/benedett/HATCHER.pdf">dm.unipi.it</a>).</p>
-
+  <p>Sejalan dengan kehati-hatian [S1] dan [S4].</p>
   <h4>Kesalahan umum</h4>
-  <p>Menerapkan rumus $\bigvee_{2-\chi} S^1$ untuk $S^2$ tanpa mengecek kasus $1-2=-1$ ($S^2\setminus\{p\}$ adalah titik!).</p>
-
+  <p>Mengira setiap kurva tertutup di bidang bertipe homotopi $S^1$.</p>
   </details>
 
   <details>
-  <summary><h3>E. Kapan taksiran gagal dan perlu bukti CW/homotopi formal</h3></summary>
-
-  <p><strong>Catatan:</strong> Waspada pada ruang patologis dan non-CW dalam kerangka Menaksir tipe homotopi.</p>
+  <summary><h3>E. Latihan menaksir tipe homotopi empat ruang baru</h3></summary>
+  <p><strong>Catatan:</strong> Menguji kecepatan dan ketepatan estimasi pada contoh bervariasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan waspada pada ruang patologis dan non-CW sehingga siap dipakai langsung sebagai landasan grup fundamental di Buku 25.</p>
-
+  <p>Pembaca mampu menaksir tipe homotopi dan menulis 1 kalimat alasan bagi: (a) $\mathbb{R}^2$ dikurangi dua sinar sejajar, (b) silinder tanpa tutup dikurangi satu titik tengah, (c) $S^2$ ditempeli satu tangkai luar, dan (d) $D^3$ dikurangi dua titik interior.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Heuristik pemangkasan dan penguncupan aman pada kompleks CW berhingga, namun rawan menipu pada anting.</li><li>Mekanisme kerja: Selalu konfirmasi apakah ruang memiliki struktur CW atau lokal terhubung sederhana sebelum memakai.</li><li>Lingkup kajian: Batas aman penggunaan heuristik visual.</li></ul>
-
+  <p>Memakai kombinasi pemangkasan bebas, penghapusan titik, dan hitungan rongga. Teknik penaksiran tipe homotopi merujuk pada kerangka deformasi [S1] Ch. 0.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Heuristik pemangkasan dan penguncupan aman pada kompleks CW berhingga, namun rawan menipu pada anting Hawaii (<em>Hawaiian earring</em>) atau ruang sisir.</p>
-
+  <p>Setiap taksiran wajib diikuti <em>uji kewajaran</em> menggunakan $\pi_0$, $\chi$, atau keterhubungan sederhana.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Selalu konfirmasi apakah ruang memiliki struktur CW atau lokal terhubung sederhana sebelum memakai heuristik.</p>
-
+  <p>1) Prediksi ruang model baku; 2) Sketsa langkah <em>collapsing</em> dalam satu kalimat; 3) Lakukan cek cepat invarian.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: anting Hawaii tampak seperti baji tak hingga lingkaran, tetapi gagal lokal terhubung sederhana di titik asal sehingga <em>tidak</em> bertipe homotopi sama dengannya! Latihan: bedakan anting Hawaii dari $\bigvee_{n=1}^\infty S^1$.</p>
-
+  <p>Contoh: (c) $S^2$ ditempeli tangkai garis memiliki tangkai bebas yang dapat diruntuhkan ke titik tempel sehingga $\simeq S^2$; latihan: selesaikan estimasi untuk (a), (b), dan (d).</p>
   <h4>Batas Cakupan</h4>
-  <p>Batas aman penggunaan heuristik visual.</p>
-
+  <p>Taksiran diarahkan menjadi bukti penuh di latihan terstruktur atau Buku 25.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Menaksir efek membuang satu titik dari n-manifold tertutup</em>, subbab ini membangun landasan langsung menuju <em>Funktorisitas dari Top ke hTop dan ke Grup</em>. <em>Sumber:</em> Hatcher, A. (2002), <em>Algebraic Topology</em>, Bab 0, Cambridge University Press (<a href="https://people.dm.unipi.it/benedett/HATCHER.pdf">dm.unipi.it</a>).</p>
-
+  <p>Menyiapkan jembatan menuju Bab 17.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyamakan anting Hawaii dengan baji terhitung lingkaran.</p>
+  <p>Mengira membuang satu titik dari silinder tetap memberi $S^1$ (faktanya ia menjadi $S^1\vee S^1$!).</p>
+  </details>
 
+  <details>
+  <summary><h3>F. Memeriksa apakah dua ruang yang ditaksir sama benar-benar berdimensi inti sama</h3></summary>
+  <p><strong>Catatan:</strong> Menyaring taksiran memakai batas dimensi <em>homotopy skeleton</em>.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menolak taksiran ketika rongga berdimensi lebih tinggi diabaikan.</p>
+  <h4>Poin bahasan</h4>
+  <p>Membedakan rongga 1D ($S^1$) dari rongga 2D ($S^2$) pada taksiran awal. Teknik penaksiran tipe homotopi merujuk pada kerangka deformasi [S1] Ch. 0.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penghapusan titik interior dari $\mathbb{R}^n$ menyisakan bola $S^{n-1}$.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1) Hitung dimensi ruang induk $n$ dan dimensi objek yang dibuang $k$; 2) Jika $k=0$ (titik), bola penghalang berdimensi $n-1$; 3) Jangan pernah mengganti $S^2$ dengan $S^1$ dalam taksiran.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: $\mathbb{R}^4\setminus\{0\}\simeq S^3$, bukan $S^2$ maupun $S^1$; latihan: prediksi ruang penghalang ketika sebuah <em>bidang</em> dihapus dari $\mathbb{R}^3$ (dua komponen kontraktif $\{p,q\}$!).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Berlaku pada subruang bersih di dalam $\mathbb{R}^n$.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi strategi Bab 16.A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyamaratakan setiap "lubang di ruang" sebagai salinan lingkaran $S^1$.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 17: Homotopi dan invarian</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini membahas Homotopi dan invarian secara runtut melalui: Funktorisitas dari Top ke hTop dan ke Grup, Mengaitkan Buku 24 ke Grup Fundamental (Buku 25), Teorema Whitehead sekilas (jembatan ke homotopi tinggi), Perbedaan tipe homotopi vs tipe homeomorfisma pada manifold, Batas cakupan ke Buku 25 dan Aljabar. Seluruh definisi, contoh, dan batas teorema merujuk Hatcher (2002), Munkres (2000), dan May (1999).</p>
+<p><strong>Catatan:</strong> Bab ini merangkum peran sentral homotopi dalam arsitektur topologi aljabar sebagai fondasi bagi grup pokok (Buku 25), ruang berkover (Buku 26–28), dan homologi (Buku 29–33).</p>
 
   <details>
-  <summary><h3>A. Funktorisitas dari Top ke hTop dan ke Grup</h3></summary>
-
-  <p><strong>Catatan:</strong> Mengapa kesetaraan homotopi menginduksi isomorfisma grup dalam kerangka Homotopi dan invarian.</p>
+  <summary><h3>A. Fungtor dari ruang topologi ke aljabar</h3></summary>
+  <p><strong>Catatan:</strong> Memperlihatkan mengapa topologi aljabar mengubah masalah geometri menjadi masalah grup.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan mengapa kesetaraan homotopi menginduksi isomorfisma grup dengan argumentasi topologi aljabar dasar yang presisi dan terukur.</p>
-
+  <p>Pembaca mampu menjelaskan skema umum *ruang $\to$ invarian aljabar<em> dan </em>peta kontinu $\to$ homomorfisma*.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Setiap funktor invarian homotopi $F:\mathbf{hTop}\to\mathbf{Grp}$ mengubah invers dua sisi $([f],[g])$.</li><li>Mekanisme kerja: Gunakan sifat $F(g\circ f)=F(g)\circ F(f)=\mathrm{id}_{F(X)}$ dan $F(f\circ g)=\mathrm{id}_{F(Y)}$.</li><li>Lingkup kajian: Landasan aljabar seluruh topologi aljabar.</li></ul>
-
+  <p>Menunjukkan bagaimana sifat komposisi (Bab 3.D) memastikan pemetaan homotopik menghasilkan homomorfisma yang sama. Peran homotopi sebagai jembatan menuju $\pi_1$ dan homologi mengacu pada [S2] Bab 1 dan [S1] Ch. 0–1.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Setiap funktor invarian homotopi $F:\mathbf{hTop}\to\mathbf{Grp}$ mengubah invers dua sisi $([f],[g])$ menjadi pasangan isomorfisma $(F(f), F(g))$.</p>
-
+  <p>Invarian homotopi aljabar bersifat <em>functorial</em>: $f\simeq g\implies F(f)=F(g)$ dan $X\simeq Y\implies F(X)\cong F(Y)$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan sifat $F(g\circ f)=F(g)\circ F(f)=\mathrm{id}_{F(X)}$ dan $F(f\circ g)=\mathrm{id}_{F(Y)}$.</p>
-
+  <p>1) Mulai dari dua ruang $X,Y$ yang sulit dibandingkan geometrinya; 2) Terapkan invarian $F$ (seperti $\pi_1$ atau $H_n$); 3) Bila $F(X)\not\cong F(Y)$, simpulkan pasti $X\not\simeq Y$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bila $X\simeq Y$, maka $\pi_1(X)\cong\pi_1(Y)$ dan $H_k(X)\cong H_k(Y)$ untuk semua $k$. Latihan: buktikan $F(\text{kontraksibel})$ isomorfik ke $F(\{*\})$.</p>
-
+  <p>Contoh: membuktikan $S^1$ dan $D^2$ tak setara menjadi sepele setelah diubah menjadi $\mathbb{Z}\not\cong 0$; latihan: terapkan pola logika serupa untuk membuktikan tidak ada retraksi $D^2\to S^1$ dari fakta $\text{id}_\mathbb{Z}$ tak bisa difaktorkan lewat $0$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Landasan aljabar seluruh topologi aljabar.</p>
-
+  <p>Tidak membahas aksioma Eilenberg–Steenrod atau definisi kategori formal.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Kapan taksiran gagal dan perlu bukti CW/homotopi formal</em>, subbab ini membangun landasan langsung menuju <em>Mengaitkan Buku 24 ke Grup Fundamental (Buku 25)</em>. <em>Sumber:</em> May, J. P. (1999), <em>A Concise Course in Algebraic Topology</em>, University of Chicago Press (<a href="https://www.math.uchicago.edu/~may/CONCISE/ConciseRevised.pdf">math.uchicago.edu</a>).</p>
-
+  <p>Menjadi peta jalan langsung menuju Buku 25–33.</p>
   <h4>Kesalahan umum</h4>
-  <p>Lupa bahwa funktor $\pi_1$ memerlukan pasangan berpangkalan $(X,x_0)$.</p>
-
+  <p>Menganggap kegagalan invarian membedakan dua ruang berarti kedua ruang pasti setara.</p>
   </details>
 
   <details>
-  <summary><h3>B. Mengaitkan Buku 24 ke Grup Fundamental (Buku 25)</h3></summary>
-
-  <p><strong>Catatan:</strong> Persiapan langsung definisi pi_1 sebagai kelas homotopi loop dalam kerangka Homotopi dan invarian.</p>
+  <summary><h3>B. Jembatan ke grup pokok $\pi_1(X,x_0)$</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan secara tepat materi Bab 24 mana yang langsung dipakai di Buku 25.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan persiapan langsung definisi pi_1 sebagai kelas homotopi loop.</p>
-
+  <p>Pembaca mampu mengidentifikasi tiga bahan utama grup pokok: <em>loop</em>, <em>path-homotopy</em> (Bab 2), dan sifat ekuivalensi (Bab 3).</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Buku 24 menyediakan dua mesin utama Buku 25: homotopi lintasan rel $\{0,1\}$ (Bab 2B) dan invariansi.</li><li>Mekanisme kerja: Rangkum bahwa $\pi_1(X,x_0)$ tak lain adalah himpunan kelas homotopi bertitik dasar $[(S^1,1),(X,x_0)]$.</li><li>Lingkup kajian: Penghubung organik ke Buku 25.</li></ul>
-
+  <p>Memperlihatkan operasi penggabungan (<em>concatenation</em>) dua <em>loop</em> yang hanya menjadi asosiatif <em>setelah</em> mengambil kelas homotopi. Peran homotopi sebagai jembatan menuju $\pi_1$ dan homologi mengacu pada [S2] Bab 1 dan [S1] Ch. 0–1.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Buku 24 menyediakan dua mesin utama Buku 25: homotopi lintasan rel $\{0,1\}$ (Bab 2B) dan invariansi $\pi_1$ di bawah deformasi-retraksi (Bab 7B).</p>
-
+  <p>Perkalian dua lintasan $\gamma_1*\gamma_2$ memenuhi $(\gamma_1*\gamma_2)*\gamma_3\simeq_p\gamma_1*(\gamma_2*\gamma_3)$ melalui reparametrisasi (Bab 2.B).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rangkum bahwa $\pi_1(X,x_0)$ tak lain adalah himpunan kelas homotopi bertitik dasar $[(S^1,1),(X,x_0)]$.</p>
-
+  <p>1) Definisikan elemen sebagai kelas $[\gamma]$ dari <em>loop</em> berdasar $x_0$ (Bab 2.C); 2) Definisikan identitas $[c_{x_0}]$ dan invers $[\bar{\gamma}]$; 3) Verifikasi seluruh aksioma grup melalui homotopi eksplisit.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: membuktikan $\pi_1(\mathbb{R}^2\setminus\{0\})\cong\pi_1(S^1)$ cukup merujuk deformasi radial Bab 5C! Latihan: sebutkan dua teorema Buku 24 yang langsung dipakai menghitung $\pi_1(T^2\setminus\{p\})$.</p>
-
+  <p>Contoh: pada lingkaran $S^1$, kelas lilitan $[z\mapsto z^m]$ dan $[z\mapsto z^n]$ menghasilkan $[z\mapsto z^{m+n}]$, membentuk grup $(\mathbb{Z},+)$; latihan: catat mengapa <em>based homotopy</em> (bukan homotopi bebas) wajib dipakai agar $\gamma_1*\gamma_2$ terdefinisi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Penghubung organik ke Buku 25.</p>
-
+  <p>Teorema Seifert–van Kampen dan perhitungan penuh $\pi_1$ berada di Buku 25.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Funktorisitas dari Top ke hTop dan ke Grup</em>, subbab ini membangun landasan langsung menuju <em>Teorema Whitehead sekilas (jembatan ke homotopi tinggi)</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;51 &amp; &sect;58, Prentice Hall.</p>
-
+  <p>Menghubungkan erat Bab 2–3 ke Buku 25.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mencoba menghitung $\pi_1$ langsung tanpa meruntuhkan ruang terlebih dahulu.</p>
-
+  <p>Mencoba mendefinisikan grup pokok dengan homotopi bebas tanpa mengunci $x_0$.</p>
   </details>
 
   <details>
-  <summary><h3>C. Teorema Whitehead sekilas (jembatan ke homotopi tinggi)</h3></summary>
-
-  <p><strong>Catatan:</strong> Peran kesetaraan homotopi lemah pada kompleks CW dalam kerangka Homotopi dan invarian.</p>
+  <summary><h3>C. Mengapa batas cakupan kita berhenti sebelum homotopi ordo tinggi?</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga disiplin ekspektasi jenjang pembaca.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan peran kesetaraan homotopi lemah pada kompleks CW.</p>
-
+  <p>Pembaca mampu membedakan cakupan $\pi_0$ (komponen), $\pi_1$ (<em>loop</em> dari $S^1$), dan $\pi_n$ (peta dari $S^n$ untuk $n\ge 2$).</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Jika peta $f:X\to Y$ antar kompleks CW menginduksi isomorfisma pada seluruh grup homotopi $\pi_n$ ($n\ge.</li><li>Mekanisme kerja: Catat batasnya: untuk ruang umum non-CW, kesetaraan homotopi lemah tidak selalu menjamin kesetaraan.</li><li>Lingkup kajian: Wawasan lanjutan ke homotopi orde tinggi.</li></ul>
-
+  <p>Menjelaskan secara singkat mengapa menghitung $\pi_n(S^m)$ untuk $n\gt m$ jauh lebih rumit (misalnya $\pi_3(S^2)=\mathbb{Z}$!). Peran homotopi sebagai jembatan menuju $\pi_1$ dan homologi mengacu pada [S2] Bab 1 dan [S1] Ch. 0–1.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Jika peta $f:X\to Y$ antar kompleks CW menginduksi isomorfisma pada <em>seluruh</em> grup homotopi $\pi_n$ ($n\ge 0$), maka $f$ adalah kesetaraan homotopi sejati.</p>
-
+  <p>Grup homotopi tinggi $\pi_n(X,x_0)=[(S^n,s_0),(X,x_0)]_*$ bersifat abelian untuk seluruh $n\ge 2$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Catat batasnya: untuk ruang umum non-CW, kesetaraan homotopi lemah tidak selalu menjamin kesetaraan homotopi sejati.</p>
-
+  <p>1) Pahami bahwa seluruh konsep *homotopi, rel $A$, ekuivalensi, dan HEP* di Buku 24 berlaku umum; 2) Fokuskan aplikasi pada $\pi_1$ (Buku 25) dan homologi (Buku 29); 3) Tunda perhitungan $\pi_n$ ke jenjang pascasarjana.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada kompleks CW terhubung sederhana dengan semua $\pi_n=0$, Whitehead langsung menjamin ruang tersebut kontraksibel! Latihan: sebutkan mengapa syarat $n\ge 0$ semua perlu.</p>
-
+  <p>Contoh: tidak seperti $\pi_1(S^1)=\mathbb{Z}$ dan $\pi_k(S^1)=0$ untuk $k\ge 2$, bola $S^2$ memiliki $\pi_3(S^2)=\mathbb{Z}$ (fibrasi Hopf); latihan: identifikasi satu invarian dasar Buku 24 yang membedakan $S^0$ dan $S^1$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Wawasan lanjutan ke homotopi orde tinggi.</p>
-
+  <p>Tidak menguraikan fibrasi Hopf maupun urutan eksak panjang fibrasi.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Mengaitkan Buku 24 ke Grup Fundamental (Buku 25)</em>, subbab ini membangun landasan langsung menuju <em>Perbedaan tipe homotopi vs tipe homeomorfisma pada manifold</em>. <em>Sumber:</em> Hatcher, A. (2002), <em>Algebraic Topology</em>, Bab 0, Cambridge University Press (<a href="https://people.dm.unipi.it/benedett/HATCHER.pdf">dm.unipi.it</a>).</p>
-
+  <p>Menegaskan batas cakupan resmi di bagian kepala Blueprint.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan teorema Whitehead berlaku untuk ruang metrik umum tanpa syarat CW.</p>
-
+  <p>Mengira $\pi_n(S^m)=0$ untuk semua $n\gt m$ sebagaimana intuisi dimensi.</p>
   </details>
 
   <details>
-  <summary><h3>D. Perbedaan tipe homotopi vs tipe homeomorfisma pada manifold</h3></summary>
-
-  <p><strong>Catatan:</strong> Contoh ruang lensa dan produk dengan R dalam kerangka Homotopi dan invarian.</p>
+  <summary><h3>D. Menaksir kekuatan gabungan dimensi dan homotopi</h3></summary>
+  <p><strong>Catatan:</strong> Memadukan dua senjata dari Buku 23 dan Buku 24.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan contoh ruang lensa dan produk dengan R lengkap dengan pemeriksaan seluruh domain dan kekontinuan bersama.</p>
-
+  <p>Pembaca mampu menggunakan dimensi topologis dan tipe homotopi secara komplementer dalam mengklasifikasikan ruang.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Meski $\mathbb{R}\times S^1$ dan $S^1$ bertipe sama, keduanya berbeda dimensi.</li><li>Mekanisme kerja: Bedakan keduanya secara tegas agar tidak melampaui kekuatan invarian homotopi.</li><li>Lingkup kajian: Batas filosofis invarian homotopi.</li></ul>
-
+  <p>Menunjukkan contoh pasangan ruang yang gagal dibedakan oleh salah satu alat tetapi terpisah tegas oleh alat lainnya. Peran homotopi sebagai jembatan menuju $\pi_1$ dan homologi mengacu pada [S2] Bab 1 dan [S1] Ch. 0–1.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Meski $\mathbb{R}\times S^1$ dan $S^1$ bertipe sama, keduanya berbeda dimensi. Pada dimensi sama, terdapat pula ruang lensa $L(7,1)$ dan $L(7,2)$ yang <em>bertipe homotopi sama</em> namun <em>tidak homeomorfis</em>!</p>
-
+  <p>Kombinasi alat: $\dim$ memisahkan $\mathbb{R}^m$ vs $\mathbb{R}^n$ (keduanya kontraktif!); $\pi_1/\chi$ memisahkan $S^2$ vs $T^2$ (keduanya $\dim=2$!).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bedakan keduanya secara tegas agar tidak melampaui kekuatan invarian homotopi.</p>
-
+  <p>1) Untuk menguji <em>homeomorfisma</em> ($\cong$), uji invarian dimensi (Buku 23) <strong>dan</strong> invarian homotopi (Buku 24); 2) Untuk menguji <em>tipe homotopi</em> ($\simeq$), hanya gunakan invarian homotopi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: invarian homotopi saja tidak bisa membedakan $L(7,1)$ dari $L(7,2)$; diperlukan torsi Reidemeister atau pengklasifikasi PL. Latihan: sebutkan pasangan berdimensi sama lainnya yang bertipe homotopi sama tapi tak homeomorfis.</p>
-
+  <p>Contoh: $(D^2, S^1)$ dipisahkan oleh $\pi_1$ maupun $\dim$; $(D^2, D^3)$ hanya dipisahkan oleh $\dim$; $(S^2, T^2)$ hanya dipisahkan oleh $\pi_1/\chi$; latihan: cari alat yang memisahkan $S^1\times I$ dari pita Möbius (bukan $\dim$ dan bukan $\simeq$ — gunakan orientabilitas atau batas 2 vs 1 komponen!).</p>
   <h4>Batas Cakupan</h4>
-  <p>Batas filosofis invarian homotopi.</p>
-
+  <p>Sintesis lintas buku antara Kelompok 05 dan 06.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Teorema Whitehead sekilas (jembatan ke homotopi tinggi)</em>, subbab ini membangun landasan langsung menuju <em>Batas cakupan ke Buku 25 dan Aljabar</em>. <em>Sumber:</em> Hatcher, A. (2002), <em>Algebraic Topology</em>, Bab 0, Cambridge University Press (<a href="https://people.dm.unipi.it/benedett/HATCHER.pdf">dm.unipi.it</a>).</p>
-
+  <p>Menutup perbandingan strategis sebelum studi kasus Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengira untuk manifold berdimensi sama, $X\simeq Y \iff X\cong Y$.</p>
-
+  <p>Mengabaikan orientabilitas atau jumlah komponen batas ketika $\dim$ dan $\simeq$ keduanya bernilai sama.</p>
   </details>
 
   <details>
-  <summary><h3>E. Batas cakupan ke Buku 25 dan Aljabar</h3></summary>
-
-  <p><strong>Catatan:</strong> Posisi Buku 24 dalam arsitektur cabang Topologi dalam kerangka Homotopi dan invarian.</p>
+  <summary><h3>E. Daftar periksa kesiapan menuju Buku 25</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan seluruh prasyarat teknis telah dikuasai sebelum melangkah ke Grup Pokok.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memahami dan menerapkan posisi Buku 24 dalam arsitektur cabang Topologi.</p>
-
+  <p>Pembaca mampu memverifikasi 4 kompetensi inti: rumus homotopi, *rel $A$*, ekuivalensi homotopi, dan deformasi-retraksi.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Konsep utama: Buku 24 berhenti pada homotopi dasar, tipe homotopi, retraksi, dan HEP; konstruksi grup dasar $\pi_1$.</li><li>Mekanisme kerja: Gunakan teori grup dari cabang Aljabar Buku 12–16 hanya sebagai alat pendukung saat menyebut isomorfisma.</li><li>Lingkup kajian: Penegasan batas antar-buku.</li></ul>
-
+  <p>Merangkum skill yang langsung dieksekusi saat mengerjakan <em>path-homotopy</em> di Buku 25. Peran homotopi sebagai jembatan menuju $\pi_1$ dan homologi mengacu pada [S2] Bab 1 dan [S1] Ch. 0–1.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Buku 24 berhenti pada homotopi dasar, tipe homotopi, retraksi, dan HEP; konstruksi grup dasar $\pi_1$, van Kampen, serta ruang berkover dibahas di Buku 25–28.</p>
-
+  <p>Keberhasilan mempelajari Grup Pokok bergantung pada kelancaran <em>Pasting Lemma</em> dan penguncian titik pangkal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan teori grup dari cabang Aljabar Buku 12–16 hanya sebagai alat pendukung saat menyebut isomorfisma $\mathbb{Z}, \mathbb{Z}^2, F_2$.</p>
-
+  <p>1) Pastikan mampu menulis $H$ balik dan gabungan (Bab 3.A–B); 2) Pastikan mampu memeriksa *rel $\{0,1\}$<em> (Bab 2.C); 3) Pastikan mampu menghitung deformasi-retraksi ke </em>skeleton* (Bab 7); 4) Lanjutkan ke studi kasus cincin Bab 18.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: membedakan $S^1$ dari $D^2$ di Buku 24 bertumpu pada sifat ketiadaan retraksi dan invariansi homotopi. Latihan: identifikasi buku lanjutan untuk menghitung $\pi_1(\mathbb{R}P^2)$.</p>
-
+  <p>Contoh uji cepat: tulis homotopi eksplisit dari lintasan $\gamma(s)=e^{i\pi s}$ ke $\gamma_2(s)=e^{i\pi s^2}$ rel $\{0,1\}$ (cukup $H(s,t)=e^{i\pi((1-t)s+ts^2)}$!); latihan: ulangi untuk lintasan $e^{2\pi i s}$ ke $c_1$? (tidak bisa!).</p>
   <h4>Batas Cakupan</h4>
-  <p>Penegasan batas antar-buku.</p>
-
+  <p>Panduan evaluasi mandiri tanpa skoring numerik.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Perbedaan tipe homotopi vs tipe homeomorfisma pada manifold</em>, subbab ini membangun landasan langsung menuju <em>Definisi cincin (annulus) A = {1 <= ||x|| <= 2} dan versi buka</em>. <em>Sumber:</em> May, J. P. (1999), <em>A Concise Course in Algebraic Topology</em>, University of Chicago Press (<a href="https://www.math.uchicago.edu/~may/CONCISE/ConciseRevised.pdf">math.uchicago.edu</a>).</p>
-
+  <p>Mengantar langsung ke kajian kasus penutup Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Melompat jauh ke barisan eksak panjang homotopi tinggi di luar cakupan buku.</p>
-
+  <p>Melompat ke teorema Seifert–van Kampen tanpa fasih menggunakan <em>Pasting Lemma</em> pada homotopi.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 18: Kajian kasus tipe homotopi cincin</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini membahas Kajian kasus tipe homotopi cincin secara runtut melalui: Definisi cincin (annulus) A = {1 <= ||x|| <= 2} dan versi buka, Konstruksi deformasi-retraksi radial eksplisit ke S^1, Membuktikan kesetaraan homotopi A_c ~ A_b ~ S^1 ~ R^2\{0}, Perbandingan cincin A_c dengan pita Mobius M, Analisis cincin dengan satu atau dua lubang tambahan, Laporan audit final kajian kasus cincin. Seluruh definisi, contoh, dan batas teorema merujuk Hatcher (2002), Munkres (2000), dan May (1999).</p>
+<p><strong>Catatan:</strong> Bab penutup ini membedah secara utuh satu studi kasus integratif: membuktikan bahwa cincin/anulus tertutup, cincin terbuka, bidang tertusuk, dan pita Möbius semuanya bertipe homotopi sama dengan lingkaran $S^1$.</p>
 
   <details>
-  <summary><h3>A. Definisi cincin (annulus) A = {1 <= ||x|| <= 2} dan versi buka</h3></summary>
-
-  <p><strong>Catatan:</strong> Membandingkan annulus tutup, buka, dan bidang berlubang dalam kerangka Kajian kasus tipe homotopi cincin.</p>
+  <summary><h3>A. Membaca spesifikasi keempat ruang keluarga cincin</h3></summary>
+  <p><strong>Catatan:</strong> Mendefinisikan domain eksplisit keempat ruang sehingga tidak ada kerancuan batas.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Membandingkan annulus tutup, buka, dan bidang berlubang sehingga siap dipakai langsung sebagai landasan grup fundamental di Buku 25.</p>
-
+  <p>Pembaca mampu menuliskan definisi himpunan bagi anulus tertutup $A$, anulus terbuka $A^\circ$, bidang tertusuk $\mathbb{R}^2\setminus\{0\}$, dan pita Möbius $M$.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Inti konsep definisi cincin (annulus) a = {1 <= ||x|| <= 2} dan versi buka beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan definisi cincin (annulus) a = {1 <= ||x|| <= 2} dan versi buka dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks spesifikasi kajian kasus cincin tanpa melebar ke cabang lanjutan.</li></ul>
-
+  <p>Menandai mana yang kompak, mana yang tak kompak, dan mana yang merupakan ruang kuotien. Studi kasus anulus, pita Möbius, dan cincin $S^1\times I$ merujuk pada [S1] Ch. 0 hlm. 2–3.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Baik cincin tutup $A_c=\{1\le\|x\|\le 2\}$, cincin buka $A_b=\{1<\|x\|<2\}$, maupun $\mathbb{R}^2\setminus\{0\}$ ketiganya bertipe homotopi $S^1$.</p>
-
+  <p>Keempat ruang: $A=\{x\in\mathbb{R}^2:1\le\|x\|\le 2\}$, $A^\circ=\{1\lt\|x\|\lt 2\}$, $P=\mathbb{R}^2\setminus\{0\}$, dan $M=([0,1]\times[-1,1])/((0,y)\sim(1,-y))$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tunjukkan masing-masing memuat $S^1$ (atau salinannya $r=1.5$) dan menyusut secara radial padanya.</p>
-
+  <p>1) Identifikasi lingkaran inti $S^1$ (atau garis tengah $y=0$ pada $M$) di dalam masing-masing ruang; 2) Periksa bahwa $A, A^\circ, P$ semuanya berdimensi 2 dan saling berbeda sifat kekompakan atau batasnya; 3) Catat bahwa $M$ juga berdimensi 2 dan non-orientabel.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: gunakan lingkaran tengah $C_{1.5}=\{\|x\|=1.5\}$ agar sekaligus bekerja untuk $A_c$ maupun $A_b$! Latihan: mengapa $A_c\not\cong A_b$.</p>
-
+  <p>Contoh: $A$ memuat dua lingkaran batas, $A^\circ$ tak memuat batas, dan $M$ hanya memuat <em>satu</em> lingkaran batas; latihan: pastikan lingkaran tengah $y=0$ di $M$ benar-benar homeomorfik ke $S^1$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Spesifikasi kajian kasus cincin.</p>
-
+  <p>Menggunakan definisi baku $\mathbb{R}^2$ dan kuotien persegi dari Buku 23 Bab 18.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Batas cakupan ke Buku 25 dan Aljabar</em>, subbab ini membangun landasan langsung menuju <em>Konstruksi deformasi-retraksi radial eksplisit ke S^1</em>. <em>Sumber:</em> Hatcher, A. (2002), <em>Algebraic Topology</em>, Bab 0, Cambridge University Press (<a href="https://people.dm.unipi.it/benedett/HATCHER.pdf">dm.unipi.it</a>).</p>
-
+  <p>Mengikat seluruh contoh keluarga $S^1$ dari Bab 5.C dan 7.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyamakan cincin tutup (kompak) dan cincin buka (tak kompak) secara homeomorfisma.</p>
-
+  <p>Tertukar antara jari-jari dalam $r=1$ pada $A$ vs jari-jari $r=3/2$ sebagai lingkaran tengah pada $A^\circ$.</p>
   </details>
 
   <details>
-  <summary><h3>B. Konstruksi deformasi-retraksi radial eksplisit ke S^1</h3></summary>
-
-  <p><strong>Catatan:</strong> Verifikasi kontinu, batas waktu, dan sifat menahan S^1 dalam kerangka Kajian kasus tipe homotopi cincin.</p>
+  <summary><h3>B. Menganalisis deformasi-retraksi eksak menuju $S^1$</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan dan memverifikasi keempat rumus deformasi-retraksi secara ketat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Verifikasi kontinu, batas waktu, dan sifat menahan S^1 dengan argumentasi topologi aljabar dasar yang presisi dan terukur.</p>
-
+  <p>Pembaca mampu membuktikan secara lengkap bahwa $S^1$ (atau lingkaran tengahnya) adalah deformasi-retrak kuat dari $A$, $A^\circ$, $P$, dan $M$.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Inti konsep konstruksi deformasi-retraksi radial eksplisit ke s^1 beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan konstruksi deformasi-retraksi radial eksplisit ke s^1 dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks bukti penuh deformasi-retraksi cincin tanpa melebar ke cabang lanjutan.</li></ul>
-
+  <p>Menjalankan uji 4 titik ($t=0$, $t=1$, interior, dan penguncian lingkaran inti) untuk keempat ruang. Studi kasus anulus, pita Möbius, dan cincin $S^1\times I$ merujuk pada [S1] Ch. 0 hlm. 2–3.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisikan $H(x,t)=(1-t)x+t\frac{x}{\|x\|}$ untuk $x\in A_c, t\in[0,1]$.</p>
-
+  <p>Untuk $A^\circ=\{1\lt\|x\|\lt 2\}$, gunakan lingkaran tengah $C_{3/2}=\{\|x\|=3/2\}$ lewat $H(x,t)=(1-t)x+t\frac{3x}{2\|x\|}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa norm $\|H(x,t)\|=(1-t)\|x\|+t$: karena $1\le\|x\|\le 2$, rata-rata tertimbang selalu di $[1,2]$.</p>
-
+  <p>1) Pada $A$ dan $P$: gunakan $H(x,t)=(1-t)x+t\frac{x}{\|x\|}$ menuju $S^1$; 2) Pada $A^\circ$: gunakan $H_{3/2}(x,t)=(1-t)x+t\frac{3x}{2\|x\|}$ menuju $C_{3/2}\cong S^1$; 3) Pada $M$: gunakan $\widetilde{H}((x,y),t)=(x,(1-t)y)$ lalu turunkan via sifat universal kuotien.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: di $x=(2,0)$ dan $t=0.5$, $H(x,0.5)=(1.5,0)\in A_c$; di $x=(1,0)$, $H(x,t)=(1,0)$ untuk seluruh $t$. Latihan: sesuaikan rumus untuk cincin $\{a\le\|x\|\le b\}$ ke lingkaran jari-jari $c\in[a,b]$.</p>
-
+  <p>Contoh verifikasi $A^\circ$: karena $1\lt\|x\|\lt 2$ dan $1\lt 3/2\lt 2$, kombinasi konveks jari-jari $(1-t)\|x\|+t(3/2)$ selalu terletak di $(1,2)$! Sehingga $H_{3/2}$ tidak pernah keluar dari $A^\circ$; latihan: cek kekonsistenan $\widetilde{H}$ pada $(0,y)\sim(1,-y)$ di pita Möbius $M$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Bukti penuh deformasi-retraksi cincin.</p>
-
+  <p>Verifikasi kekontinuan pada ruang kuotien $M$ memakai fakta $I$ kompak lokal Hausdorff.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Definisi cincin (annulus) A = {1 <= ||x|| <= 2} dan versi buka</em>, subbab ini membangun landasan langsung menuju <em>Membuktikan kesetaraan homotopi A_c ~ A_b ~ S^1 ~ R^2\{0}</em>. <em>Sumber:</em> Hatcher, A. (2002), <em>Algebraic Topology</em>, Bab 0, Cambridge University Press (<a href="https://people.dm.unipi.it/benedett/HATCHER.pdf">dm.unipi.it</a>).</p>
-
+  <p>Menerapkan langsung Bab 7.A dan 8.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Lupa membuktikan bahwa citra $H(x,t)$ tidak keluar dari $[1,2]$.</p>
-
+  <p>Mencoba mendeformasikan $A^\circ=\{1\lt\|x\|\lt 2\}$ ke lingkaran $\|x\|=1$ padahal $S^1$ bahkan bukan himpunan bagian dari $A^\circ$!</p>
   </details>
 
   <details>
-  <summary><h3>C. Membuktikan kesetaraan homotopi A_c ~ A_b ~ S^1 ~ R^2\{0}</h3></summary>
-
-  <p><strong>Catatan:</strong> Merangkai transitivitas dan membedakan homeomorfismanya dalam kerangka Kajian kasus tipe homotopi cincin.</p>
+  <summary><h3>C. Menyusun bukti transitivitas bahwa keempat ruang saling setara homotopi</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan keempat hasil ke dalam satu pernyataan ekuivalensi penuh.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Merangkai transitivitas dan membedakan homeomorfismanya serta menghindari jebakan umum pada ruang berlubang dan non-HEP.</p>
-
+  <p>Pembaca mampu membuktikan $A\simeq A^\circ\simeq P\simeq M\simeq S^1$ tanpa menulis 6 pasang homotopi terpisah.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Inti konsep membuktikan kesetaraan homotopi a_c ~ a_b ~ s^1 ~ r^2\{0} beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan membuktikan kesetaraan homotopi a_c ~ a_b ~ s^1 ~ r^2\{0} dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks perbandingan menyeluruh empat varian cincin tanpa melebar ke cabang lanjutan.</li></ul>
-
+  <p>Memanfaatkan fakta bahwa setiap ruang setara homotopi dengan $S^1$, lalu menggunakan sifat simetris dan transitif Bab 4.B. Studi kasus anulus, pita Möbius, dan cincin $S^1\times I$ merujuk pada [S1] Ch. 0 hlm. 2–3.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Karena $S^1\hookrightarrow A_c$, $S^1\hookrightarrow \mathbb{R}^2\setminus\{0\}$, dan $C_{1.5}\hookrightarrow A_b$ semuanya deformasi-retraksi, transitivitas Bab 4C menyamakan seluruh empat ruang!</p>
-
+  <p>Jika $X_i\simeq S^1$ untuk $i=1,2,3,4$, maka $X_i\simeq X_j$ untuk seluruh pasangan $i,j$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Ringkas diagram bintang menuju $S^1$ beserta sifat homeomorfisma vs tak homeomorfisma di antara mereka.</p>
-
+  <p>1) Simpulkan $A\simeq S^1, A^\circ\simeq S^1, P\simeq S^1, M\simeq S^1$ dari deformasi-retraksi; 2) Gunakan sifat simetris dan transitif untuk menghubungkan $A\simeq M$ dan $A^\circ\simeq P$; 3) Tuliskan secara eksplisit satu peta komposit $A\to M$ sebagai ilustrasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: $A_b\cong S^1\times(1,2)\cong S^1\times\mathbb{R}\cong\mathbb{R}^2\setminus\{0\}$, sedangkan $A_c\cong S^1\times[1,2]$ kompak (tidak homeomorfis dengan tiga lainnya!). Latihan: buktikan $A_b\cong\mathbb{R}^2\setminus\{0\}$ lewat $\ln$.</p>
-
+  <p>Contoh peta langsung $A\to M$: petakan $x\in A$ ke $x/\|x\|\in S^1$, lalu inklusikan ke lingkaran tengah $y=0$ pada pita Möbius $M$; latihan: tulis peta balik $M\to A$ dan periksa komposisinya homotopik ke identitas.</p>
   <h4>Batas Cakupan</h4>
-  <p>Perbandingan menyeluruh empat varian cincin.</p>
-
+  <p>Tidak mengulas klasifikasi homeomorfisma penuh atas keempat ruang (sudah jelas berbeda!).</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Konstruksi deformasi-retraksi radial eksplisit ke S^1</em>, subbab ini membangun landasan langsung menuju <em>Perbandingan cincin A_c dengan pita Mobius M</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;51 &amp; &sect;58, Prentice Hall.</p>
-
+  <p>Memperlihatkan efisiensi sifat ekuivalensi Bab 4.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengira $A_c$ dan $A_b$ tidak mungkin bertipe homotopi sama karena satu tutup satu buka.</p>
-
+  <p>Mencoba membangun enam pasang rumus terpisah dari awal padahal cukup merujuk ke ruang pusat $S^1$.</p>
   </details>
 
   <details>
-  <summary><h3>D. Perbandingan cincin A_c dengan pita Mobius M</h3></summary>
-
-  <p><strong>Catatan:</strong> Kedua ruang bertipe S^1 namun berbeda orientabilitas dalam kerangka Kajian kasus tipe homotopi cincin.</p>
+  <summary><h3>D. Menyusun laporan perbandingan homeomorfisma vs homotopi</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan sintesis akhir mengapa keempat ruang ini adalah contoh emas perbedaan $\cong$ dan $\simeq$.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Kedua ruang bertipe S^1 namun berbeda orientabilitas serta membedakannya secara tegas dari homeomorfisma penuh.</p>
-
+  <p>Pembaca mampu menulis laporan analitis satu halaman yang membandingkan: kekompakan, jumlah komponen batas, orientabilitas, dimensi, tipe homotopi, dan $\pi_1$.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Inti konsep perbandingan cincin a_c dengan pita mobius m beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan perbandingan cincin a_c dengan pita mobius m dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks perbandingan klasik yang memperkaya intuisi tanpa melebar ke cabang lanjutan.</li></ul>
-
+  <p>Mengkontraskan kolom yang <em>berbeda</em> (kompak, batas, orientabilitas) dengan kolom yang <em>identik</em> (tipe homotopi $S^1$, $\pi_1=\mathbb{Z}$, $\chi=0$). Studi kasus anulus, pita Möbius, dan cincin $S^1\times I$ merujuk pada [S1] Ch. 0 hlm. 2–3.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Baik $A_c\cong S^1\times[0,1]$ maupun pita Möbius $M$ berdeformasi-retraksi kuat ke lingkaran inti $S^1$, sehingga $A_c\simeq M$!</p>
-
+  <p>Keempat ruang tidak satu pun yang saling homeomorfik, namun semuanya jatuh pada <em>satu</em> kelas homotopi $S^1$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Bedakan keduanya secara topologis melalui jumlah komponen batas: $\partial A_c = S^1\sqcup S^1$ ($2$ komponen), sedangkan $\partial M = S^1$ ($1$ komponen)!</p>
-
+  <p>1) Sajikan tabel ringkas 4 ruang terhadap 6 atribut; 2) Buktikan tidak ada pasangan yang homeomorfik ($A$ vs $M$: 2 vs 1 batas; $A$ vs $A^\circ$: kompak vs tak kompak; $A^\circ$ vs $P$: periksa? Oh, $A^\circ$ dan $P$ ternyata <em>homeomorfik</em>! Catat pengecualian itu secara jujur!); 3) Simpulkan kekuatan invarian homotopi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: cincin dan pita Möbius membuktikan batas dan orientabilitas bukan invarian homotopi. Latihan: hitung $\chi(A_c)$ dan $\chi(M)$.</p>
-
+  <p>Contoh temuan jujur laporan: **$A^\circ$ dan $\mathbb{R}^2\setminus\{0\}$ sebenarnya homeomorfik** (lewat fungsi jari-jari $r\mapsto\tan(\frac{\pi}{2}(r-1))$!), sehingga dari 4 ruang terdapat tepat 3 kelas homeomorfisma ($\{A\}, \{M\}, \{A^\circ, P\}$) dan tepat 1 kelas homotopi ($S^1$)!; latihan: tuliskan rumus homeomorfisma eksplisit $A^\circ\xrightarrow{\cong}\mathbb{R}^2\setminus\{0\}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Perbandingan klasik yang memperkaya intuisi.</p>
-
+  <p>Koreksi tajam ini memvalidasi pentingnya verifikasi ulang atas asumsi intuitif!</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Membuktikan kesetaraan homotopi A_c ~ A_b ~ S^1 ~ R^2\{0}</em>, subbab ini membangun landasan langsung menuju <em>Analisis cincin dengan satu atau dua lubang tambahan</em>. <em>Sumber:</em> Hatcher, A. (2002), <em>Algebraic Topology</em>, Bab 0, Cambridge University Press (<a href="https://people.dm.unipi.it/benedett/HATCHER.pdf">dm.unipi.it</a>).</p>
-
+  <p>Menyatukan pelajaran Buku 23 dan Buku 24 dalam satu klimaks yang memuaskan.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan $A_c\cong M$ hanya karena keduanya 2-manifold berbatas dengan $\pi_1=\mathbb{Z}$.</p>
-
+  <p>Mengira anulus terbuka $A^\circ$ dan bidang tertusuk $P$ tidak homeomorfik hanya karena salah satunya terbatas.</p>
   </details>
 
   <details>
-  <summary><h3>E. Analisis cincin dengan satu atau dua lubang tambahan</h3></summary>
-
-  <p><strong>Catatan:</strong> Menurunkan tipe homotopi ke baji S^1 v S^1 dan S^1 v S^1 v S^1 dalam kerangka Kajian kasus tipe homotopi cincin.</p>
+  <summary><h3>E. Mencatat batas kajian dan penghubung ke Buku 25</h3></summary>
+  <p><strong>Catatan:</strong> Menutup Blueprint Buku 24 dan menyiapkan transisi ke Grup Pokok.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menurunkan tipe homotopi ke baji S^1 v S^1 dan S^1 v S^1 v S^1 lengkap dengan pemeriksaan seluruh domain dan kekontinuan bersama.</p>
-
+  <p>Pembaca mampu merangkum prasyarat yang telah tuntas dan menentukan langkah berikutnya dalam Kelompok 06.</p>
   <h4>Poin bahasan</h4>
-  <ul><li>Inti konsep analisis cincin dengan satu atau dua lubang tambahan beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan analisis cincin dengan satu atau dua lubang tambahan dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks generalisasi cincin berlubang tanpa melebar ke cabang lanjutan.</li></ul>
-
+  <p>Meninjau bahwa untuk membedakan $S^1$ dari $T^2$, kita kini membutuhkan alat aljabar $\pi_1$ di Buku 25. Studi kasus anulus, pita Möbius, dan cincin $S^1\times I$ merujuk pada [S1] Ch. 0 hlm. 2–3.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Membuang $k$ titik interior dari cincin $A_c$ setara dengan membuang $k+1$ titik dari cakram $D^2$, sehingga bertipe $\bigvee_{k+1} S^1$!</p>
-
+  <p>Blueprint Buku 24 menuntaskan fondasi geometris homotopi; perhitungan grup aljabar dimulai pada Buku 25.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Terapkan rumus Hatcher / Euler: $A_c\setminus\{p\}$ berdeformasi ke angka $8$ ($S^1\vee S^1$).</p>
-
+  <p>1) Rekapitulasi kompetensi inti (homotopi, *rel $A$*, tipe homotopi, retraksi, deformasi-retraksi, kontraktif, HEP); 2) Tandai pertanyaan yang belum terjawab (bukti $\pi_1(S^1)=\mathbb{Z}$ dan ketiadaan retraksi $D^2\to S^1$); 3) Melangkah ke Buku 25 (<em>Grup Pokok dan Loop</em>).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: membuang $2$ titik dari $A_c$ menghasilkan baji $3$ lingkaran dengan $\chi = -2$. Latihan: tentukan tipe homotopi bila titik $p$ yang dibuang berada di batas luar cincin (bukan di interior!).</p>
-
+  <p>Contoh jembatan ke Buku 25: kini ketika Anda membaca "$\pi_1(A)\cong\pi_1(S^1)$ karena $A$ ter-deformasi-retraksi ke $S^1$", seluruh landasan geometrisnya telah tersedia utuh di buku ini; latihan: tulis 2 perbedaan antara <em>homotopi bebas</em> dan <em>path-homotopy</em> tanpa melihat catatan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Generalisasi cincin berlubang.</p>
-
+  <p>Tidak memasuki konstruksi ruang berkover ($\mathbb{R}\to S^1$) yang merupakan materi Buku 26–27.</p>
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Perbandingan cincin A_c dengan pita Mobius M</em>, subbab ini membangun landasan langsung menuju <em>Laporan audit final kajian kasus cincin</em>. <em>Sumber:</em> Hatcher, A. (2002), <em>Algebraic Topology</em>, Bab 0, Cambridge University Press (<a href="https://people.dm.unipi.it/benedett/HATCHER.pdf">dm.unipi.it</a>).</p>
-
+  <p>Penutup resmi Blueprint Buku 24 dan pembuka langsung menuju Buku 25.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengira membuang titik di <em>batas luar</em> cincin menaikkan jumlah loop (tidak — tetap $S^1$!).</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Laporan audit final kajian kasus cincin</h3></summary>
-
-  <p><strong>Catatan:</strong> Checklist lengkap verifikasi kesetaraan tipe homotopi dalam kerangka Kajian kasus tipe homotopi cincin.</p>
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Checklist lengkap verifikasi kesetaraan tipe homotopi dan memverifikasinya pada contoh ruang maupun contoh penyangkal Hatcher.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul><li>Inti konsep laporan audit final kajian kasus cincin beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan laporan audit final kajian kasus cincin dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks sintesis penutup seluruh buku 24 tanpa melebar ke cabang lanjutan.</li></ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Lima bukti wajib: (1) definisi inklusi $i$ dan retraksi $r$; (2) bukti $r\circ i=\mathrm{id}$; (3) homotopi eksplisit $H$ tetap di domain; (4) kekontinuan dan batas waktu; (5) perbandingan invarian ($\pi_0,\pi_1,\chi$) dan sifat non-homotopi.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Sajikan seluruh temuan dalam satu ringkasan padat yang siap direplikasi untuk ruang lain seperti torus berlubang.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk cincin $A_c$: $\pi_0=1, \pi_1=\mathbb{Z}, \chi=0$, kompak, $2$ komponen batas, orientabel, setara $S^1$. Latihan: tulis laporan audit serupa untuk silinder $S^1\times\mathbb{R}$.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Sintesis penutup seluruh Buku 24.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Subbab penutup ini merangkum seluruh alur pembahasan setelah <em>Analisis cincin dengan satu atau dua lubang tambahan</em> sebagai jembatan ke buku berikutnya. <em>Sumber:</em> Hatcher, A. (2002), <em>Algebraic Topology</em>, Bab 0, Cambridge University Press (<a href="https://people.dm.unipi.it/benedett/HATCHER.pdf">dm.unipi.it</a>).</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengabaikan pembuktian bahwa $H(x,t)$ berada di dalam domain sepanjang $t\in[0,1]$.</p>
-
+  <p>Mengira bukti ketiadaan retraksi $D^2\to S^1$ telah tuntas di Buku 24 (ia baru dibuktikan tuntas melalui $\pi_1(S^1)=\mathbb{Z}$ di Buku 25!).</p>
   </details>
 
 </details>
-
-<h2>Daftar Pustaka</h2>
-<ul>
-  <li>Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 0). Cambridge University Press. <a href="https://people.dm.unipi.it/benedett/HATCHER.pdf">dm.unipi.it</a>.</li>
-  <li>Munkres, J. R. (2000). <em>Topology</em> (2nd ed., &sect;51 &amp; &sect;58). Prentice Hall.</li>
-  <li>May, J. P. (1999). <em>A Concise Course in Algebraic Topology</em>. University of Chicago Press. <a href="https://www.math.uchicago.edu/~may/CONCISE/ConciseRevised.pdf">math.uchicago.edu</a>.</li>
-  <li>Hatcher, A. (2002). Algebraic Topology, Bab 0, Prop. 0.16–0.17; May, J. P. (1999). Concise Course in Algebraic Topology, Bab 6. <em>Homotopy extension property</em>. <a href="https://en.wikipedia.org/wiki/Homotopy_extension_property">en.wikipedia.org</a>.</li>
-  <li>Johns Hopkins Univ. notes. <em>The Homotopy Extension Property</em>. <a href="https://math.jhu.edu/~jmb/note/hep.pdf">math.jhu.edu</a>.</li>
-</ul>
