@@ -813,7 +813,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan ini untuk membuktikan SO(2) ≅_{top} S^1 dan R/Z ≅_{top} S^1 tanpa menghitung invers eksplisit.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: peta R/Z → S^1, [t] ↦ e^{2πit} adalah bijeksi kontinu dari ruang kompak ke Hausdorff, otomatis isomorfisma topologis. Latihan: terapkan teorema yang sama pada SU(2) → SO(3) / {±I}.</p>
+  <p>Contoh: peta R/Z → S^1, [t] ↦ e^{2πit} adalah bijeksi kontinu dari ruang kompak ke Hausdorff, otomatis isomorfisma topologis. Latihan: terapkan teorema yang sama pada peta kuotien SU(2) / {±I} → SO(3).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas teorema Peter–Weyl.</p>
   <h4>Keterkaitan</h4>
