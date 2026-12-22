@@ -73,7 +73,7 @@
   <h4>Poin bahasan</h4><p>Kelebihan notasi kompak Legendre untuk perhitungan sifat multiplikatif; keterbatasan definisi hanya untuk p prima.</p>
   <h4>Definisi &amp; notasi</h4><p>Garis waktu: Euler (kriteria pangkat) → Legendre 1798 (notasi (a/p)) → Gauss 1801 (bukti lengkap hukum tambahan dan resiprositas).</p>
   <h4>Rumus &amp; prosedur</h4><p>Identifikasi dua klaim utama Legendre yang kemudian disempurnakan Gauss melalui definisi simbol Jacobi (1837).</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada 1798, Legendre sudah menuliskan (a/p)(b/p) = (ab/p) dan kedua hukum tambahan untuk -1 serta 2. Rujukan: Gauss, C. F. (1801). Disquisitiones Arithmeticae. Fleischer (terjemahan Clarke, Springer, 1986).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada 1798, Legendre sudah menuliskan (a/p)(b/p) = (ab/p) dan kedua hukum tambahan untuk -1 serta 2. Latihan: cocokkan definisi pangkat (a^((p-1)/2) mod p) dari Legendre (1798) dengan nilai simbol (a/11) untuk a ∈ {1, 2, 3, 5}. Rujukan: Gauss, C. F. (1801). Disquisitiones Arithmeticae. Fleischer (terjemahan Clarke, Springer, 1986).</p>
   <h4>Batas Cakupan</h4><p>Biografi sejarah lengkap tidak dibahas; hanya konteks konseptual notasi.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan notasi klasik dengan perluasan simbol Jacobi di Buku 18.</p>
   <h4>Kesalahan umum</h4><p>Mengira hukum tambahan untuk -1 dan 2 hanya berlaku pada prima besar.</p>
@@ -262,7 +262,7 @@
   <h4>Poin bahasan</h4><p>Pasangkan faktor (p - k) ≡ -k (mod p) pada (p - 1)! ≡ -1 (mod p) sehingga muncul (-1)^((p-1)/2) (((p-1)/2)!)².</p>
   <h4>Definisi &amp; notasi</h4><p>Untuk p ≡ 1 (mod 4), x ≡ ±((p-1)/2)! (mod p) adalah dua akar eksplisit dari x² ≡ -1 (mod p).</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung ((p-1)/2)! mod p untuk p = 5, 13, dan 17 lalu verifikasi kuadratnya sama dengan -1 mod p.</p>
-  <h4>Contoh &amp; latihan</h4><p>p=5: 2!=2, 2²=4≡-1. p=13: 6!=720≡5 (mod 13), 5²=25≡-1 (mod 13). p=17: 8!=40320≡4 (mod 17), 4²=16≡-1 (mod 17). Rujukan: Ireland, K., &amp; Rosen, M. (1990). A Classical Introduction to Modern Number Theory (edisi ke-2). Springer-Verlag.</p>
+  <h4>Contoh &amp; latihan</h4><p>p=5: 2!=2, 2²=4≡-1. p=13: 6!=720≡5 (mod 13), 5²=25≡-1 (mod 13). p=17: 8!=40320≡13≡-4 (mod 17), (-4)²=16≡-1 (mod 17). Rujukan: Ireland, K., &amp; Rosen, M. (1990). A Classical Introduction to Modern Number Theory (edisi ke-2). Springer-Verlag.</p>
   <h4>Batas Cakupan</h4><p>Rumus faktorial tidak efisien untuk komputasi prima besar.</p>
   <h4>Keterkaitan</h4><p>Memberikan solusi eksplisit x² ≡ -1 (mod p) yang melengkapi metode Buku 16.</p>
   <h4>Kesalahan umum</h4><p>Menerapkan x = ((p-1)/2)! pada prima p ≡ 3 (mod 4) (kuadratnya justru +1 mod p).</p>
@@ -1074,7 +1074,7 @@
   <h4>Poin bahasan</h4><p>Manipulasi y² + 1 = (x + 2)(x² - 2x + 4) dan pencarian faktor prima p ≡ 3 (mod 4) pada sisi kanan.</p>
   <h4>Definisi &amp; notasi</h4><p>Jika p | (y² + 1) untuk p ≡ 3 (mod 4), maka kontradiksi karena (-1/p) = -1.</p>
   <h4>Rumus &amp; prosedur</h4><p>Tunjukkan langkah penentu pada y² = x³ + 7: jika x genap → mod 4 memberi y² ≡ 3; jika x ganjil → x+2 ≡ 3 (mod 4) sehingga ada faktor prima 4k+3 membagi y²+1.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada x ganjil, x = 4k+1 memberi x²-2x+4 = 16k²+3 ≡ 3 (mod 4), dan x=4k+3 memberi x+2 ≡ 1 (mod 4) namun 4k+3 diuji lagi pada y²+1. Rujukan: Silverman, J. H. (2012). A Friendly Introduction to Number Theory (edisi ke-4). Pearson.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada x ganjil: jika x = 4k+1 maka x+2 ≡ 3 (mod 4) (atau x²-2x+4 = 16k²+3 ≡ 3 (mod 4)); jika x = 4k+3 maka x+2 ≡ 1 (mod 4), tetapi x²-2x+4 = (x-1)²+3 ≡ 3 (mod 4) sehingga tetap memiliki pembagi prima p ≡ 3 (mod 4) yang membagi y²+1. Rujukan: Silverman, J. H. (2012). A Friendly Introduction to Number Theory (edisi ke-4). Pearson.</p>
   <h4>Batas Cakupan</h4><p>Kasus kurva Mordell umum memerlukan teori bilangan aljabar lanjut.</p>
   <h4>Keterkaitan</h4><p>Menunjukkan kekuatan simbol Legendre pada persamaan Diophantine (Buku 20–23).</p>
   <h4>Kesalahan umum</h4><p>Mengambil mod 4 lalu lupa mengecek kedua paritas x genap dan x ganjil.</p>
@@ -1408,9 +1408,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerapkan syarat p ≡ ±1 (mod 8) dan p ≡ 1 (mod 2q) untuk menguji sifat keprimaan M_13 dan memfaktorkan M_23.</p>
   <h4>Poin bahasan</h4><p>Reduksi kandidat pembagi prima secara drastis dari hukum tambahan kedua.</p>
-  <h4>Definisi &amp; notasi</h4><p>M_23 = 2²³ - 1 = 8.388.607 = 47 × 178.481.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Cek pembagi prima pertama p = 2·23 + 1 = 47 terhadap M_23.</p>
-  <h4>Contoh &amp; latihan</h4><p>47 ≡ 7 (mod 8) sehingga (2/47) = 1, dan 8388607 mod 47 = 0. Rujukan: Crandall, R., &amp; Pomerance, C. (2005). Prime Numbers: A Computational Perspective (edisi ke-2). Springer.</p>
+  <h4>Definisi &amp; notasi</h4><p>M_13 = 2¹³ - 1 = 8.191 (prima); M_23 = 2²³ - 1 = 8.388.607 = 47 × 178.481.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk M_13, saring kandidat prima p = 26k + 1 dengan p ≡ ±1 (mod 8) hingga √8.191 ≈ 90,5 (yakni p = 79). Untuk M_23, cek pembagi prima pertama p = 2·23 + 1 = 47.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada M_13 = 8.191, k = 1 memberi 27 (komposit), k = 2 memberi 53 ≡ 5 (mod 8) sehingga gugur, dan k = 3 memberi 79 ≡ 7 (mod 8) dengan 8191 mod 79 = 54 ≠ 0, jadi M_13 prima. Pada M_23, 47 ≡ 7 (mod 8) sehingga (2/47) = 1, dan 8388607 mod 47 = 0. Latihan: uji kandidat pembagi prima pertama untuk M_11 = 2.047. Rujukan: Crandall, R., &amp; Pomerance, C. (2005). Prime Numbers: A Computational Perspective (edisi ke-2). Springer.</p>
   <h4>Batas Cakupan</h4><p>Tidak menguraikan algoritma Lucas-Lehmer penuh.</p>
   <h4>Keterkaitan</h4><p>Integrasi Bab 6.D dengan komputasi faktorial sederhana.</p>
   <h4>Kesalahan umum</h4><p>Menguji 2·23 + 1 tanpa memastikan kandidat itu memenuhi p ≡ ±1 (mod 8).</p>
