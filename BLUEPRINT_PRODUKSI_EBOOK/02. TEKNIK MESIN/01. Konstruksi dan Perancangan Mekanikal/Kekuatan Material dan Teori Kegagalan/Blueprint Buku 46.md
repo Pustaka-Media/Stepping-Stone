@@ -223,7 +223,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>a_c (m): panjang retak kritis (ubah ke mm dengan kali 1.000); sigma_c (MPa): tegangan patah sisa komponen retak.</p>
   <h4>Rumus &amp; prosedur</h4><p>a_c = (1 / pi) * ( K_Ic / (Y * sigma) )^2.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: baja berkekuatan tinggi (K_Ic = 45 MPa.m^(1/2)) memikul sigma = 300 MPa dengan retak tepi (Y = 1,12). Nilai a_c = (1/pi) * (45 / (1,12*300))^2 = 0,00571 m = 5,71 mm! Latihan: hitung a_c jika tegangan diturunkan menjadi 150 MPa (kunci: 22,87 mm, 4 kali lebih besar!).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: baja berkekuatan tinggi (K_Ic = 45 MPa.m^(1/2)) memikul sigma = 300 MPa dengan retak tepi (Y = 1,12). Nilai a_c = (1/pi) * (45 / (1,12*300))^2 = 0,00571 m = 5,71 mm! Latihan: hitung a_c jika tegangan diturunkan menjadi 150 MPa (kunci: 22,84 mm, 4 kali lebih besar!).</p>
   <h4>Batas Cakupan</h4><p>Jika a_c keluar sangat kecil (< batas deteksi NDT), desain tersebut sangat rapuh dan wajib ganti material.</p>
   <h4>Keterkaitan</h4><p>Menjadi landasan langsung bagi Bab 13 dan Bab 16. <strong>Sumber:</strong> Dowling (2013), Mechanical Behavior of Materials, ed. ke-4, Bab 8 & 11, Pearson.</p>
   </details>
@@ -409,7 +409,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>t_max (m): ketebalan maksimum yang masih menoleransi retak tembus seukuran 2t tanpa pecah cepat.</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan tebal desain t dengan nilai (1/pi) * (K_Ic / sigma_theta)^2.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada bejana tekan dengan tekanan tetap p = 10 MPa dan jari-jari r = 500 mm, tegangan hoop sigma_theta = 5.000/t (t dalam mm). Untuk K_Ic = 60 MPa.m^(1/2), LBB mensyaratkan 60 >= (5/t)*sqrt(pi*t) = 5*sqrt(pi/t), memberi t >= pi*(5/60)^2 = 21,8 mm! Latihan: bila tegangan kerja tetap 250 MPa, berapa batas atas t agar a_c >= t untuk K_Ic = 75 MPa.m^(1/2)? (kunci: 28,6 mm).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada bejana tekan dengan tekanan tetap p = 10 MPa dan jari-jari r = 500 mm, tegangan hoop sigma_theta = 5.000/t_mm = 5/t_m (MPa, dengan t_m dalam meter). Untuk K_Ic = 60 MPa.m^(1/2), LBB mensyaratkan 60 >= (5/t)*sqrt(pi*t) = 5*sqrt(pi/t), memberi t >= pi*(5/60)^2 = 21,8 mm! Latihan: bila tegangan kerja tetap 250 MPa, berapa batas atas t agar a_c >= t untuk K_Ic = 75 MPa.m^(1/2)? (kunci: 28,6 mm).</p>
   <h4>Batas Cakupan</h4><p>Perhatikan jika tebal melampaui syarat plane strain, K_Ic adalah batas bawah yang sangat aman.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan ke filosofi fail-safe Bab 1E. <strong>Sumber:</strong> Dowling (2013), Mechanical Behavior of Materials, ed. ke-4, Bab 8 & 11, Pearson.</p>
   </details>
@@ -752,7 +752,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>N_p (siklus): jumlah siklus propagasi dari ukuran awal a_i ke ukuran akhir a_f.</p>
   <h4>Rumus &amp; prosedur</h4><p>Untuk m != 2: N_p = [ a_f^(1 - m/2) - a_i^(1 - m/2) ] / [ C * (1 - m/2) * (Y * Delta_sigma * sqrt(pi))^m ].</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: baja (C = 6,9e-12 m/siklus, m = 3,0) memikul Delta_sigma = 100 MPa pada retak tepi (Y = 1,12) dari a_i = 2 mm (0,002 m) hingga a_f = 18 mm (0,018 m). Nilai 1-m/2 = -0,5. Pembilang = (0,018^-0,5 - 0,002^-0,5) = -14,907. Faktor (Y*Delta_sigma*sqrt(pi))^3 = 7.823.100. Penyebut = 6,9e-12*(-0,5)*7.823.100 = -2.6990e-05. Hasil N_p = 552.326 siklus! Latihan: berapa siklus jika a_i diperkecil ke 1 mm? (kunci: sekitar 900.200 siklus).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: baja (C = 6,9e-12 m/siklus, m = 3,0) memikul Delta_sigma = 100 MPa pada retak tepi (Y = 1,12) dari a_i = 2 mm (0,002 m) hingga a_f = 18 mm (0,018 m). Nilai 1-m/2 = -0,5. Pembilang = (0,018^-0,5 - 0,002^-0,5) = -14,907. Faktor (Y*Delta_sigma*sqrt(pi))^3 = 7.823.100. Penyebut = 6,9e-12*(-0,5)*7.823.100 = -2.6990e-05. Hasil N_p = 552.326 siklus! Latihan: berapa siklus jika a_i diperkecil ke 1 mm? (kunci: sekitar 895.500 siklus).</p>
   <h4>Batas Cakupan</h4><p>Sangat peka terhadap ukuran retak awal a_i (mengurangi a_i separuh memberi umur jauh lebih panjang!).</p>
   <h4>Keterkaitan</h4><p>Mengambil input lengkap dari Bab 6 dan Bab 8. <strong>Sumber:</strong> Dowling (2013), Mechanical Behavior of Materials, ed. ke-4, Bab 8 & 11, Pearson.</p>
   </details>
@@ -902,7 +902,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Sintesis terpadu rumpun Kekuatan Material dan Teori Kegagalan.</p>
   <h4>Rumus &amp; prosedur</h4><p>Pilih metode berdasarkan kondisi fisik awal komponen dan suhu operasinya.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: rangka baja yang sudah terbukti retak 4 mm di temperatur kamar wajib dihitung dengan Buku 46 (K_I dan Paris), bukan Goodman (Buku 43)! Latihan: lanjutkan perbandingan lengkap pada Bab 11.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: rangka baja yang sudah terbukti retak 4 mm di temperatur kamar wajib dihitung dengan Buku 46 (K_I dan Paris), bukan Goodman (Buku 43)! Latihan: komponen bejana bertekanan beroperasi pada 450 derajat C di bawah beban statik tinggi dan retak 3 mm terdeteksi. Kombinasi buku apa yang wajib dirujuk? (kunci: Buku 45 untuk evaluasi creep suhu tinggi dan Buku 46 untuk evaluasi retak terdeteksi).</p>
   <h4>Batas Cakupan</h4><p>Menutup kelompok kesalahan umum.</p>
   <h4>Keterkaitan</h4><p>Membuka jalan ke Bab 11. <strong>Sumber:</strong> Dowling (2013), Mechanical Behavior of Materials, ed. ke-4, Bab 8 & 11, Pearson.</p>
   </details>
@@ -1110,7 +1110,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Y = 1,12 untuk retak tepi sepanjang a_c.</p>
   <h4>Rumus &amp; prosedur</h4><p>a_c,tepi = (1/pi) * ( K_Ic / (1,12 * sigma) )^2.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: data sama dengan Subbab 13A (K_Ic = 60 MPa.m^(1/2), sigma = 240 MPa). Retak tepi memberi a_c = (1/pi)*(60/(1,12*240))^2 = 15,86 mm (sekitar 20% lebih kecil daripada 19,89 mm!). Latihan: hitung tegangan patah kritis sigma_c jika retak tepi berukuran 10 mm (kunci: 302,1 MPa).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: data sama dengan Subbab 13A (K_Ic = 60 MPa.m^(1/2), sigma = 240 MPa). Retak tepi memberi a_c = (1/pi)*(60/(1,12*240))^2 = 15,86 mm (sekitar 20% lebih kecil daripada 19,89 mm!). Latihan: hitung tegangan patah kritis sigma_c jika retak tepi berukuran 10 mm (kunci: 302,2 MPa).</p>
   <h4>Batas Cakupan</h4><p>Jangan mengalikan 2 pada a_c retak tepi karena a sudah mewakili panjang penuh!</p>
   <h4>Keterkaitan</h4><p>Memperkuat pembedaan definisi a di Bab 2B. <strong>Sumber:</strong> Dowling (2013), Mechanical Behavior of Materials, ed. ke-4, Bab 8 & 11, Pearson.</p>
   </details>
