@@ -1,1367 +1,3321 @@
 <h1>Pertidaksamaan Trigonometri</h1>
+
 <h2>Daftar Bab Buku 15</h2>
-<p><strong>Batas Cakupan:</strong> pertidaksamaan trigonometri beserta interval solusinya di lingkaran satuan, garis bilangan periodik, grafik fungsi, pemfaktoran kuadrat, tabel tanda, dan aplikasi selang waktu aman; penyelesaian persamaan trigonometri menjadi milik Buku 14, sedangkan pembangunan model periodik penuh menjadi milik Buku 08.</p>
-<h2>Daftar Pustaka Utama</h2>
-<ul>
-  <li>Lial, M. L., Hornsby, J., Schneider, D. I., &amp; Daniels, C. J. (2021). <em>Trigonometry</em> (ed. ke-12). Pearson. ISBN 978-0-13-592418-1.</li>
-  <li>Stewart, J., Redlin, L., &amp; Watson, S. (2016). <em>Precalculus: Mathematics for Calculus</em> (ed. ke-7). Cengage Learning. ISBN 978-1-305-07175-9.</li>
-  <li>Abramson, J. (2021). <em>Algebra and Trigonometry 2e</em>. OpenStax, Rice University. ISBN 978-1-711494-03-6.</li>
-  <li>Gelfand, I. M., &amp; Saul, M. (2001). <em>Trigonometry</em>. Birkh&#228;user. ISBN 0-8176-3914-4.</li>
-</ul>
+
+<p><strong>Batas Cakupan:</strong> Blueprint ini merancang struktur buku <em>Pertidaksamaan Trigonometri</em> pada Bidang 01. MATEMATIKA, cabang 14. Trigonometri, rumpun 03. Identitas dan Persamaan Trigonometri. Cakupan utamanya adalah analisis tanda, penyelesaian pertidaksamaan elementer dan majemuk, bentuk kuadrat, linear amplitudo-fase, rasional, nilai mutlak, akar dan pangkat, sistem satu variabel, solusi umum periodik, metode grafik dan taksiran numerik dasar, pertidaksamaan klasik serta sudut segitiga, aplikasi terbatas pada rentang aman, dan protokol verifikasi kesalahan. Pembuktian identitas fundamental menjadi milik Buku 10, identitas jumlah/selisih dan sudut ganda milik Buku 11–12, rumus hasil kali milik Buku 13, persamaan trigonometri murni milik Buku 14, serta pemodelan periodik lengkap milik Buku 08.</p>
+
+<p><strong>Ringkasan struktur:</strong> 19 bab, 99 subbab, 99 Brief lengkap (7 label wajib dan 1 label opsional <code>Kesalahan umum</code> pada urutan terakhir). Variasi jumlah bab dipilih 19 bab agar berbeda dari buku tetangga (Buku 10: 23 bab, Buku 11: 22 bab, Buku 12: 20 bab, Buku 13: 20 bab, Buku 14: 22 bab).</p>
 
 <details>
-<summary><h2>Bab 1: Konsep Dasar Pertidaksamaan Trigonometri</h2></summary>
-<p><strong>Catatan:</strong> Bab ini meletakkan fondasi makna pertidaksamaan trigonometri, notasi interval, perbedaan terhadap persamaan, serta peran domain dan batas nilai fungsi. Penyelesaian persamaan murni menjadi milik Buku 14.</p>
+<summary><h2>Bab 1: Pengantar dan Struktur Pertidaksamaan Trigonometri</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini meletakkan kerangka dasar pertidaksamaan trigonometri sebagai masalah penentuan interval sudut yang memenuhi hubungan urutan, bukan sekadar titik akar. Pembahasan berfokus pada perbedaan sifat solusi terhadap persamaan trigonometri, disiplin domain, jenis interval, strategi umum, dan verifikasi titik uji dengan merujuk pada Abramson dkk. (2021) dan Stewart, Redlin, serta Watson (2016).</p>
+
   <details>
-  <summary><h3>A. Perbedaan pertidaksamaan trigonometri dan persamaan trigonometri</h3></summary>
-  <p><strong>Catatan:</strong> Membedakan solusi titik diskrit pada persamaan dari himpunan interval pada pertidaksamaan. Rujukan utama: Lial dkk. (2021) §6.2; Stewart dkk. (2016) §7.4.</p>
+  <summary><h3>A. Membedakan pertidaksamaan dan persamaan trigonometri</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah membedakan pertidaksamaan dan persamaan trigonometri dalam kerangka Pengantar dan Struktur Pertidaksamaan Trigonometri.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membedakan bentuk himpunan solusi persamaan versus pertidaksamaan trigonometri pada interval satu putaran [0, 2π).</p>
-  <h4>Poin bahasan</h4><p>Solusi persamaan berupa titik terisolasi; solusi pertidaksamaan berupa gabungan selang atau busur pada lingkaran satuan; peran tanda ketaksamaan ketat vs tak ketat.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pertidaksamaan trigonometri memuat perbandingan fungsi trigonometri dengan konstanta atau fungsi lain melalui tanda kurang dari, lebih dari, ≤, atau ≥.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk sin x = 1/2 pada [0, 2π) diperoleh {π/6, 5π/6}; untuk sin x ≥ 1/2 diperoleh [π/6, 5π/6] dengan titik ujung termasuk.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: bandingkan sin x = 0 dan sin x &gt; 0 pada [0, 2π); persamaan menghasilkan {0, π}, sedangkan pertidaksamaan menghasilkan (0, π). Latihan: nyatakan selisih solusi cos x = 0 dan cos x ≥ 0 pada [0, 2π).</p>
-  <h4>Batas Cakupan</h4><p>Tidak mengulang teknik pencarian akar persamaan trigonometri dari Buku 14.</p>
-  <h4>Keterkaitan</h4><p>Menjembatani Buku 14 menuju analisis selang pada Bab 1B dan Bab 2. Sumber: Lial dkk. (2021) §6.2; Stewart dkk. (2016) §7.4.</p>
-  <h4>Kesalahan umum</h4><p>Menuliskan jawaban pertidaksamaan sebagai daftar titik terpisah seperti persamaan.</p>
+
+  <h4>Tujuan</h4>
+  <p>Membedakan struktur solusi berupa titik diskret pada persamaan dan gabungan interval kontinu pada pertidaksamaan trigonometri.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Persamaan f(x) = c menghasilkan titik-titik terisolasi; pertidaksamaan f(x) &gt; c atau f(x) ≤ c menghasilkan himpunan interval pada garis bilangan atau busur lingkaran satuan; peran persamaan terkait sebagai pencari titik batas; dampak tanda ketidaksamaan ketat vs tak ketat.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>f(x) simbol fungsi trigonometri; c konstanta real; simbol ketidaksamaan &lt;, ≤, &gt;, ≥; himpunan penyelesaian S = {x in D | f(x) &gt; c}; titik batas x_0 memenuhi f(x_0) = c atau diskontinuitas f.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Ubah sementara ketidaksamaan menjadi persamaan f(x) = c untuk memperoleh kandidat titik batas. 2. Identifikasi titik diskontinuitas f pada domain D. 3. Partisi D menggunakan seluruh titik batas tersebut. 4. Tentukan tanda atau nilai f(x) - c pada tiap subinterval. 5. Pilih subinterval yang memenuhi ketidaksamaan awal (Abramson dkk., 2021).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada [0, 2pi), sin x = 1/2 hanya memberi dua titik {pi/6, 5pi/6}, sedangkan sin x &gt; 1/2 memberi interval (pi/6, 5pi/6). Latihan: bandingkan jumlah elemen solusi cos x = 0 dan himpunan solusi cos x ≥ 0 pada [0, 2pi).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya membahas perbandingan konseptual dan alur umum tanpa menyelesaikan bentuk kuadrat, rasional, atau nilai mutlak. Teknik pencarian akar persamaan rinci menjadi milik Buku 14.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi pintu masuk seluruh bab pertidaksamaan dalam Buku 15 dan merujuk pada hasil akar persamaan dari Buku 14 serta fungsi dasar pada Buku 05 (Abramson dkk., 2021).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap penyelesaian sin x &gt; 1/2 cukup ditulis sebagai x &gt; pi/6 tanpa membatasi ujung atas di 5pi/6 dan tanpa memperhitungkan keperiodikan.</p>
   </details>
+
   <details>
-  <summary><h3>B. Notasi interval terbuka, tertutup, dan setengah terbuka</h3></summary>
-  <p><strong>Catatan:</strong> Menetapkan penulisan baku kurung siku dan kurung biasa untuk batas interval solusi sudut. Rujukan utama: Lial dkk. (2021) §4.1; Abramson (2021).</p>
+  <summary><h3>B. Domain kerja dan batasan himpunan semesta</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah domain kerja dan batasan himpunan semesta dalam kerangka Pengantar dan Struktur Pertidaksamaan Trigonometri.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menuliskan himpunan solusi pertidaksamaan trigonometri menggunakan notasi interval dan notasi pembentuk himpunan secara konsisten.</p>
-  <h4>Poin bahasan</h4><p>Konvensi [a, b] untuk ≤ atau ≥; (a, b) untuk ketaksamaan ketat; penggunaan gabungan ∪ untuk dua selang terpisah; larangan kurung siku pada titik tak terdefinisi.</p>
-  <h4>Definisi &amp; notasi</h4><p>[a, b] = {x ∈ ℝ : a ≤ x ≤ b}; (a, b) = {x ∈ ℝ : a kurang dari x kurang dari b}; himpunan kosong ditulis ∅.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah penentuan jenis kurung: periksa tanda ketaksamaan dan periksa keanggotaan titik ujung di domain fungsi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: cos x ≤ 1/2 pada [0, 2π] ditulis [π/3, 5π/3]; sedangkan cos x ≤ 1/2 untuk tan x terdefinisi pada [0, 2π] mengecualikan π/2 dan 3π/2 sehingga menjadi [π/3, π/2) ∪ (π/2, 3π/2) ∪ (3π/2, 5π/3]. Latihan: ubah 0 ≤ x ≤ π/4 ke notasi interval.</p>
-  <h4>Batas Cakupan</h4><p>Hanya membahas subset garis bilangan real ℝ; tidak membahas selang di bidang kompleks.</p>
-  <h4>Keterkaitan</h4><p>Menjadi bahasa baku bagi seluruh bab berikutnya hingga Bab 19. Sumber: Lial dkk. (2021) §4.1; Abramson (2021).</p>
-  <h4>Kesalahan umum</h4><p>Menutup kurung siku di titik ujung asimtot seperti x = π/2 pada fungsi tangen.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menetapkan domain kerja D secara eksplisit sebelum mempartisi himpunan penyelesaian pertidaksamaan trigonometri.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Perbedaan domain terbatas [0, 2pi), [-pi, pi], atau [0, pi] dengan domain seluruh bilangan real R; pengaruh fungsi tak terdefinisi seperti tan x, cot x, sec x, dan csc x; penulisan himpunan irisan S_akhir = S_awal irisan D.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>D himpunan semesta variabel sudut x (umumnya dalam radian); Dom(f) domain alami fungsi; irisan ditulis dengan simbol irisan; konversi derajat ke radian x_rad = x_deg * pi/180.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Catat batas domain eksplisit dari soal. 2. Tentukan Dom(f) dengan mengecualikan pembuat nol penyebut (mis. cos x = 0 untuk tan x dan sec x). 3. Bentuk domain efektif D_eff = D irisan Dom(f). 4. Pastikan setiap titik uji dan interval akhir berada di dalam D_eff (Stewart dkk., 2016).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: untuk tan x ≥ 1 pada [0, pi], domain efektifnya adalah [0, pi/2) gabungan (pi/2, pi], sehingga solusi menjadi [pi/4, pi/2). Latihan: tuliskan domain efektif untuk sec x + csc x &gt; 0 pada (-pi, pi].</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan tidak mencakup domain fungsi trigonometri invers (arcsin, arccos) secara menyeluruh; materi itu hanya muncul seperlunya saat menaksir batas non-istimewa.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi prasyarat wajib untuk Bab 5 (tangen/kotangen), Bab 6 (sekan/kosekan), dan Bab 11 (pertidaksamaan rasional) (Abramson dkk., 2021).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyertakan titik x = pi/2 dalam jawaban pertidaksamaan yang memuat tan x atau sec x hanya karena tanda soal berupa ≥ atau ≤.</p>
   </details>
+
   <details>
-  <summary><h3>C. Pengaruh batas daerah hasil terhadap eksistensi solusi</h3></summary>
-  <p><strong>Catatan:</strong> Menggunakan rentang nilai [-1, 1] untuk mendeteksi solusi trivial (∅ atau seluruh domain). Rujukan utama: Stewart dkk. (2016) §5.3; Lial dkk. (2021) §3.3.</p>
+  <summary><h3>C. Notasi interval terbuka, tertutup, dan setengah terbuka</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah notasi interval terbuka, tertutup, dan setengah terbuka dalam kerangka Pengantar dan Struktur Pertidaksamaan Trigonometri.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu segera memutuskan kapan sebuah pertidaksamaan sinus atau kosinus memiliki solusi kosong atau mencakup seluruh domain.</p>
-  <h4>Poin bahasan</h4><p>Rentang baku -1 ≤ sin x ≤ 1 dan -1 ≤ cos x ≤ 1; kasus trivial tanpa perhitungan batas sudut; perbedaan terhadap tangen yang daerah hasilnya ℝ.</p>
-  <h4>Definisi &amp; notasi</h4><p>Solusi trivial penuh terjadi saat pernyataan benar untuk semua x di domain; solusi hampa (∅) terjadi saat pernyataan selalu salah.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Jika k &gt; 1: sin x &gt; k memiliki solusi ∅ dan sin x ≤ k memiliki solusi seluruh ℝ. Jika k &lt; -1: sin x &gt; k memiliki solusi ℝ dan sin x ≤ k memiliki solusi ∅.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: 2 sin x - 5 ≥ 0 setara sin x ≥ 5/2 sehingga solusi ∅; cos x ≥ -1,2 memiliki solusi seluruh ℝ. Latihan: tentukan solusi tanpa menghitung sudut invers untuk 3 cos x + 4 &gt; 0 dan 2 sin x + 3 ≤ 0.</p>
-  <h4>Batas Cakupan</h4><p>Berlaku untuk bentuk satu fungsi murni; kasus kombinasi linear a sin x + b cos x dibahas di Bab 11.</p>
-  <h4>Keterkaitan</h4><p>Memanfaatkan daerah hasil dari Buku 05 dan mempercepat penyaringan soal pada Bab 3 hingga Bab 5. Sumber: Stewart dkk. (2016) §5.3; Lial dkk. (2021) §3.3.</p>
-  <h4>Kesalahan umum</h4><p>Mencoba menghitung arcsin(1,5) saat memeriksa pertidaksamaan sin x ≤ 1,5.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menuliskan himpunan solusi pertidaksamaan secara presisi menggunakan notasi interval dan simbol gabungan tanpa ambiguitas ujung.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Pembedaan kurung biasa (a, b) untuk ketidaksamaan ketat dan kurung siku [a, b] untuk ketidaksamaan tak ketat; interval setengah terbuka [a, b) dan (a, b]; aturan ujung tak hingga atau titik asimtot yang selalu memakai kurung biasa; simbol gabungan U untuk komponen terpisah.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>(a, b) = {x | a &lt; x &lt; b}; [a, b] = {x | a ≤ x ≤ b}; [a, b) = {x | a ≤ x &lt; b}; himpunan kosong ditulis {}; gabungan dua interval ditulis I_1 U I_2.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Gunakan kurung siku hanya jika titik ujung termasuk dalam D_eff dan memenuhi ketidaksamaan. 2. Gunakan kurung biasa untuk ketidaksamaan ketat (&lt;, &gt;), untuk titik asimtot, dan untuk batas tak hingga. 3. Urutkan interval dari nilai kiri terkecil ke kanan terbesar. 4. Hindari penulisan tumpang tindih atau [b, a] dengan b &gt; a (Abramson dkk., 2021).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: solusi sin x ≥ 0 pada [0, 2pi) adalah [0, pi] U {0} disederhanakan menjadi [0, pi], bukan [0, pi] U [2pi, 2pi] karena 2pi tidak termasuk domain. Latihan: perbaiki penulisan [pi/2, pi] untuk cot x ≤ 0 pada (0, pi) (jawaban: [pi/2, pi)).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Konversi notasi interval ke notasi umum periodik dengan indeks k in Z dibahas khusus pada Bab 15, bukan diperluas di subbab ini.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan disiplin domain dari Subbab 1.B dan dipakai konsisten di seluruh subbab hingga Bab 19 (Abramson dkk., 2021).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menutup interval di 2pi dengan kurung siku padahal domain yang diminta adalah setengah terbuka [0, 2pi).</p>
   </details>
+
   <details>
-  <summary><h3>D. Peran batas domain soal (satu putaran vs seluruh garis real)</h3></summary>
-  <p><strong>Catatan:</strong> Menyelaraskan interval hasil dengan domain yang diminta agar tidak kehilangan atau menambah ujung putaran. Rujukan utama: Lial dkk. (2021) §6.2; Abramson (2021).</p>
+  <summary><h3>D. Strategi umum penyelesaian satu periode</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah strategi umum penyelesaian satu periode dalam kerangka Pengantar dan Struktur Pertidaksamaan Trigonometri.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membedakan penyajian solusi pada [0, 2π), [0, 2π], [-π, π], dan solusi periodik umum untuk x ∈ ℝ.</p>
-  <h4>Poin bahasan</h4><p>Efek inklusivitas titik ujung x = 0 dan x = 2π; konversi selang dari [0, 2π) ke [-π, π); penulisan keluarga selang dengan parameter k ∈ ℤ.</p>
-  <h4>Definisi &amp; notasi</h4><p>Domain dasar [0, 2π) mewakili satu siklus tanpa duplikasi; solusi umum ditulis sebagai ⋃_{k∈ℤ} [a + 2kπ, b + 2kπ].</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk menggeser [a, b] ke domain [-π, π]: bila a &gt; π, kurangkan 2π dari kedua ujung selang tersebut.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: sin x ≤ -1/2 pada [0, 2π) adalah [7π/6, 11π/6]; pada [-π, π] menjadi [-5π/6, -π/6]. Latihan: konversi solusi cos x ≥ 0 dari [0, 2π] ke [-π, π].</p>
-  <h4>Batas Cakupan</h4><p>Periode standar 2π untuk sinus dan kosinus; perubahan periode oleh argumen nx dibahas di Bab 6.</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan transisi ke Bab 6 (periode berbeda) dan Bab 7 (gabungan interval periodik). Sumber: Lial dkk. (2021) §6.2; Abramson (2021).</p>
-  <h4>Kesalahan umum</h4><p>Menyertakan sekaligus 0 dan 2π saat domain soal tertulis setengah terbuka [0, 2π).</p>
+
+  <h4>Tujuan</h4>
+  <p>Menyusun alur kerja standar lima langkah untuk menyelesaikan pertidaksamaan trigonometri dalam satu periode dasar.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Memindahkan seluruh suku ke ruas kiri menjadi g(x) ≥ 0; mencari akar dan titik singular pada satu periode [0, T); memetakan partisi pada garis bilangan atau lingkaran satuan; mengevaluasi tanda tiap subinterval; memperluas ke domain soal.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>g(x) = LHS(x) - RHS(x); periode dasar T = 2pi untuk sin, cos, sec, csc dan T = pi untuk tan, cot; partisi a_0 &lt; a_1 &lt; ... &lt; a_m.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Normalisasi ke bentuk g(x) ? 0. 2. Selesaikan g(x) = 0 dan tentukan titik diskontinuitas pada [0, T). 3. Urutkan semua titik kritis. 4. Uji satu titik interior per subinterval atau gunakan kontinuitas dan sifat akar. 5. Susun gabungan interval sesuai tanda soal (Axler, 2017).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: untuk 2cos x - 1 ≤ 0 pada [0, 2pi), bentuk g(x) = 2cos x - 1 memiliki nol di pi/3 dan 5pi/3; uji x = pi memberi 2(-1) - 1 = -3 ≤ 0, sehingga solusinya [pi/3, 5pi/3]. Latihan: terapkan 5 langkah pada 2sin x + sqrt(3) &gt; 0 di [0, 2pi).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Belum membahas manipulasi kuadrat, substitusi R sin(x+phi), maupun fungsi majemuk; fokusnya hanya kerangka kerja sistematis satu periode.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Berfungsi sebagai templat algoritmis yang dimodifikasi pada Bab 3 sampai Bab 13 (Abramson dkk., 2021).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Langsung membagi kedua ruas dengan fungsi trigonometri seperti sin x atau cos x tanpa mengetahui tanda positif atau negatifnya pada setiap subinterval.</p>
   </details>
+
   <details>
-  <summary><h3>E. Verifikasi solusi melalui titik uji dan pemeriksaan batas</h3></summary>
-  <p><strong>Catatan:</strong> Membangun kebiasaan memeriksa satu titik interior, satu titik eksterior, dan kedua ujung setiap interval. Rujukan utama: Stewart dkk. (2016) §7.4; Gelfand &amp; Saul (2001).</p>
+  <summary><h3>E. Verifikasi titik uji interior dan batas</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah verifikasi titik uji interior dan batas dalam kerangka Pengantar dan Struktur Pertidaksamaan Trigonometri.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu memvalidasi jawaban pertidaksamaan trigonometri menggunakan minimal tiga titik uji yang mewakili daerah benar, salah, dan batas.</p>
-  <h4>Poin bahasan</h4><p>Pemilihan sudut istimewa sebagai titik uji; pengujian terpisah untuk batas ketat vs tak ketat; pendeteksian batas terbalik.</p>
-  <h4>Definisi &amp; notasi</h4><p>Titik uji adalah nilai xᵢ yang disubstitusikan ke pertidaksamaan awal untuk menguji kebenaran nilai logika pernyataan.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur 3 titik: uji x_tengah ∈ (a, b), x_luar ∉ [a, b], serta x = a dan x = b terhadap tanda asli soal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: klaim solusi cos x ≥ 1/2 pada [0, 2π] adalah [0, π/3] ∪ [5π/3, 2π]; uji x = 0 (cos 0 = 1 ≥ 1/2, benar), x = π (cos π = -1, salah), x = π/3 (1/2 ≥ 1/2, benar). Latihan: rancang titik uji untuk sin x &lt; √2/2 pada [0, 2π].</p>
-  <h4>Batas Cakupan</h4><p>Tidak menggantikan pembuktian batas analitik; berfungsi sebagai lapis verifikasi akhir.</p>
-  <h4>Keterkaitan</h4><p>Dipakai ulang pada seluruh latihan dari Bab 3 sampai Bab 19. Sumber: Stewart dkk. (2016) §7.4; Gelfand &amp; Saul (2001).</p>
-  <h4>Kesalahan umum</h4><p>Menguji titik pada bentuk yang sudah dimodifikasi tanpa mengecek apakah operasi pembagian membalik tanda.</p>
+
+  <h4>Tujuan</h4>
+  <p>Memeriksa kebenaran himpunan penyelesaian melalui pengujian titik interior, titik ujung, dan sifat simetri fungsi.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Pemilihan titik uji sudut istimewa di tengah setiap subinterval; pengecekan langsung titik ujung untuk memastikan status terbuka/tertutup; uji titik di luar interval solusi (negatif check) untuk menghindari kehilangan busur; deteksi cepat kesalahan melalui paritas.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Titik uji interior x_u in (a_i, a_{i+1}); residu r(x_u) = LHS(x_u) - RHS(x_u); indikator valid jika tanda r(x_u) sesuai ketidaksamaan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Ambil minimal satu titik uji pada tiap subinterval yang diterima maupun yang ditolak. 2. Substitusikan ke pertidaksamaan awal (bukan bentuk hasil penyederhanaan). 3. Cek nilai di titik batas apabila tanda berupa ≤ atau ≥. 4. Konfirmasi tidak ada pembagian oleh nol di titik uji atau batas (Sullivan, 2020).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: untuk menguji solusi (pi/6, 5pi/6) dari sin x &gt; 1/2, uji x = pi/2 (sin = 1 &gt; 1/2, valid), x = 0 (sin = 0 &lt; 1/2, tertolak), x = pi (sin = 0 &lt; 1/2, tertolak), dan ujung pi/6 (sin = 1/2, tidak memenuhi &gt;). Latihan: uji klaim solusi [0, pi/3) untuk cos x &gt; 1/2 pada [0, 2pi) dan temukan busur yang hilang.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pengujian numerik untuk sudut non-istimewa menggunakan metode bagi dua dibahas di Bab 16, bukan di sini.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi alat kontrol mutu yang wajib dipakai sebelum menyimpulkan jawaban pada setiap latihan Bab 2–19 (Abramson dkk., 2021).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menguji titik hanya pada bentuk yang sudah dikuadratkan sehingga akar semu lolos dari pemeriksaan.</p>
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 2: Tanda Fungsi dan Busur Lingkaran Satuan</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memetakan tanda positif-negatif keenam fungsi trigonometri pada empat kuadran dan memanfaatkan busur lingkaran satuan untuk membaca interval secara visual.</p>
+<summary><h2>Bab 2: Lingkaran Satuan, Kuadran, dan Tanda Fungsi</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memetakan tanda enam fungsi trigonometri secara geometris pada lingkaran satuan sehingga pembaca dapat langsung membaca busur solusi tanpa menghafal tabel secara mekanis. Uraian mengacu pada Gelfand dan Saul (2001) serta Axler (2017).</p>
+
   <details>
-  <summary><h3>A. Peta tanda sinus, kosinus, dan tangen pada empat kuadran</h3></summary>
-  <p><strong>Catatan:</strong> Menyajikan tanda ketiga fungsi utama beserta titik nol dan titik tak terdefinisinya. Rujukan utama: Lial dkk. (2021) §3.3; Stewart dkk. (2016) §5.1.</p>
+  <summary><h3>A. Peta tanda enam fungsi pada empat kuadran</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah peta tanda enam fungsi pada empat kuadran dalam kerangka Lingkaran Satuan, Kuadran, dan Tanda Fungsi.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menentukan himpunan sudut dengan tanda positif, negatif, nol, atau tak terdefinisi untuk sin x, cos x, dan tan x pada [0, 2π).</p>
-  <h4>Poin bahasan</h4><p>Kuadran I (semua positif); Kuadran II (sinus positif); Kuadran III (tangen positif); Kuadran IV (kosinus positif); batas sumbu 0, π/2, π, 3π/2.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pada lingkaran satuan x² + y² = 1: cos θ = x, sin θ = y, dan tan θ = y/x untuk x ≠ 0.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tanda sin θ = tanda y; tanda cos θ = tanda x; tanda tan θ = tanda(x·y) untuk x ≠ 0.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: tan θ &gt; 0 pada [0, 2π) terjadi di (0, π/2) ∪ (π, 3π/2). Latihan: tulis himpunan sudut [0, 2π) tempat sin θ &lt; 0 sekaligus cos θ &gt; 0.</p>
-  <h4>Batas Cakupan</h4><p>Membahas tanda terhadap ambang 0; ambang konstanta non-nol dibahas di Bab 3 hingga Bab 5.</p>
-  <h4>Keterkaitan</h4><p>Menjadi dasar langsung bagi tabel tanda pada Bab 10. Sumber: Lial dkk. (2021) §3.3; Stewart dkk. (2016) §5.1.</p>
-  <h4>Kesalahan umum</h4><p>Memasukkan sudut sumbu seperti θ = π/2 ke dalam interval solusi tan θ &gt; 0.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menentukan tanda positif dan negatif dari sinus, kosinus, tangen, kotangen, sekan, dan kosekan pada Kuadran I hingga IV.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Definisi koordinat (x, y) = (cos theta, sin theta) pada lingkaran satuan x^2 + y^2 = 1; implikasi tanda pada rasio tan = y/x dan cot = x/y; kesamaan tanda antara fungsi dan kebalikannya (sec dengan cos, csc dengan sin).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Titik P(cos theta, sin theta); KI: x&gt;0, y&gt;0; KII: x&lt;0, y&gt;0; KIII: x&lt;0, y&lt;0; KIV: x&gt;0, y&lt;0; tanda sgn(f(theta)) in {-1, 0, +1}.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Identifikasi kuadran dari rentang sudut theta. 2. Tentukan tanda x (kosinus) dan y (sinus). 3. Turunkan tanda rasio (tan, cot) dari aturan tanda hasil bagi. 4. Turunkan tanda sec dan csc mengikuti pasangan resiprokalnya (Gelfand &amp; Saul, 2001).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada (pi/2, pi) yaitu KII, sin theta &gt; 0, csc theta &gt; 0, sedangkan cos, sec, tan, cot semuanya negatif. Latihan: tentukan semua kuadran tempat tan theta &gt; 0 sekaligus sin theta &lt; 0 (jawaban: KIII, yaitu (pi, 3pi/2)).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas perubahan nilai numerik fungsi secara kontinu, hanya tanda aljabar dan kuadran tempat fungsi berada.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi fondasi geometris untuk Bab 3–6 dan Bab 14 (irisan sistem pertidaksamaan) (Gelfand &amp; Saul, 2001).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap tan theta selalu positif ketika sin theta positif, padahal di KII sin theta positif tetapi tan theta negatif karena cos theta negatif.</p>
   </details>
+
   <details>
-  <summary><h3>B. Tanda fungsi kebalikan (kosekan, sekan, dan kotangen)</h3></summary>
-  <p><strong>Catatan:</strong> Menghubungkan tanda fungsi kebalikan dengan fungsi dasarnya sambil mengisolasi titik asimtot. Rujukan utama: Lial dkk. (2021) §3.3; Abramson (2021).</p>
+  <summary><h3>B. Nilai dan perilaku pada sudut kuadran batas</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah nilai dan perilaku pada sudut kuadran batas dalam kerangka Lingkaran Satuan, Kuadran, dan Tanda Fungsi.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menentukan tanda csc x, sec x, dan cot x dengan tetap mengecualikan titik nol penyebut.</p>
-  <h4>Poin bahasan</h4><p>Kesamaan tanda antara fungsi dan kebalikannya; domain terkecuali csc x (x ≠ kπ), sec x (x ≠ π/2 + kπ), cot x (x ≠ kπ).</p>
-  <h4>Definisi &amp; notasi</h4><p>csc x = 1/sin x (sin x ≠ 0); sec x = 1/cos x (cos x ≠ 0); cot x = cos x/sin x (sin x ≠ 0).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk setiap bilangan real r ≠ 0, tanda(1/r) = tanda(r); karena itu sec x &gt; 0 setara dengan cos x &gt; 0.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: cot x ≤ 0 pada (0, 2π) adalah [π/2, π) ∪ [3π/2, 2π). Latihan: tentukan solusi csc x &lt; 0 pada [0, 2π) dengan tanda kurung tepat.</p>
-  <h4>Batas Cakupan</h4><p>Pertidaksamaan berbentuk sec x &gt; k dengan k ≠ 0 dibahas secara penuh pada Bab 5.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi Bab 2A dan menjadi prasyarat Bab 5 dan Bab 9. Sumber: Lial dkk. (2021) §3.3; Abramson (2021).</p>
-  <h4>Kesalahan umum</h4><p>Menganggap cot(π) = 0 padahal sin π = 0 membuat cot x tak terdefinisi di x = π.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengidentifikasi nilai eksak dan titik tak terdefinisi pada sudut batas kuadran 0, pi/2, pi, 3pi/2, dan 2pi.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Nilai (cos theta, sin theta) pada keempat perpotongan sumbu; asal munculnya nilai nol dan tak terdefinisi pada tan, cot, sec, dan csc; konsekuensi pada pertidaksamaan ketat vs tak ketat di sudut sumbu.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sudut sumbu theta = k*pi/2 untuk k in Z; nilai: theta=0 → (1,0), pi/2 → (0,1), pi → (-1,0), 3pi/2 → (0,-1); tanda tak terdefinisi ditulis td.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Cek apakah sudut batas termasuk dalam kandidat titik kritis. 2. Evaluasi nilai koordinat (x, y) di sumbu. 3. Tandai fungsi dengan penyebut nol sebagai diskontinuitas (wajib kurung biasa). 4. Masukkan sudut bernilai nol hanya jika ketidaksamaan memakai ≤ atau ≥ (Gelfand &amp; Saul, 2001).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada [0, 2pi), sin x ≥ 0 memuat 0 dan pi sehingga menghasilkan [0, pi], sedangkan sin x &gt; 0 menghasilkan (0, pi). Latihan: tentukan himpunan penyelesaian cot x ≥ 0 dan cos x ≤ 0 pada [0, 2pi) dengan perhatian khusus pada sudut pi/2 dan pi.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas limit kiri dan kanan secara formal seperti pada kalkulus; hanya identifikasi titik nol dan ketakterdefinisian.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memperkuat aturan titik ujung terbuka/tertutup dari Subbab 1.C dan langsung dipakai pada Bab 5 dan 6 (Gelfand &amp; Saul, 2001).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis cot(0) = 0 padahal cos(0)/sin(0) = 1/0 tidak terdefinisi.</p>
   </details>
+
   <details>
-  <summary><h3>C. Membaca busur solusi dengan garis mendatar y = c pada lingkaran satuan</h3></summary>
-  <p><strong>Catatan:</strong> Memvisualisasikan sin x ≥ c dan sin x ≤ c sebagai potongan busur di atas atau di bawah garis y = c. Rujukan utama: Stewart dkk. (2016) §5.1; Gelfand &amp; Saul (2001).</p>
+  <summary><h3>C. Membaca busur solusi langsung dari lingkaran satuan</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah membaca busur solusi langsung dari lingkaran satuan dalam kerangka Lingkaran Satuan, Kuadran, dan Tanda Fungsi.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu melokalisasi busur solusi pertidaksamaan sinus langsung dari perpotongan garis mendatar dengan lingkaran satuan.</p>
-  <h4>Poin bahasan</h4><p>Garis y = c memotong lingkaran satuan di dua titik bila -1 &lt; c &lt; 1; pembacaan arah berlawanan jarum jam dari 0 hingga 2π; penanganan lompatan melewati sudut 0.</p>
-  <h4>Definisi &amp; notasi</h4><p>Busur solusi adalah himpunan titik (cos θ, sin θ) pada lingkaran satuan yang memenuhi syarat koordinat y terhadap konstanta c.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Irisan y = c dengan x² + y² = 1 menghasilkan dua sudut θ₁ = arcsin(c) dan θ₂ = π - arcsin(c) (dinormalisasi ke [0, 2π)).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk sin x ≤ 1/2 pada [0, 2π), busur di bawah y = 1/2 mencakup [0, π/6] ∪ [5π/6, 2π). Latihan: gambar lingkaran satuan dan arsir busur sin x ≥ -√3/2 pada [0, 2π).</p>
-  <h4>Batas Cakupan</h4><p>Terbatas pada pembacaan geometris lingkaran satuan; manipulasi aljabar dibahas pada Bab 8.</p>
-  <h4>Keterkaitan</h4><p>Mempermudah pemahaman Bab 3A–3D tanpa menghafal rumus interval. Sumber: Stewart dkk. (2016) §5.1; Gelfand &amp; Saul (2001).</p>
-  <h4>Kesalahan umum</h4><p>Membaca busur secara searah jarum jam sehingga urutan batas kiri dan kanan terbalik.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menerjemahkan garis vertikal x = a dan garis horizontal y = b menjadi busur sudut yang memenuhi pertidaksamaan.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Interpretasi cos theta &gt; a sebagai bagian lingkaran di kanan garis x = a; sin theta &gt; b sebagai bagian di atas garis y = b; orientasi pembacaan berlawanan arah jarum jam dari 0 ke 2pi; cara membaca busur yang melintasi sumbu x positif.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Garis potong vertikal x = a; garis potong horizontal y = b; busur dari sudut alpha ke beta ditulis (alpha, beta) jika alpha &lt; beta; jika melintasi 0, pecah menjadi [0, alpha) U (beta, 2pi).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Gambar lingkaran satuan dan garis batas y = b (untuk sinus) atau x = a (untuk kosinus). 2. Tandai dua titik potong dan sudutnya di [0, 2pi). 3. Arsir busur sesuai sisi yang diminta (atas/bawah atau kanan/kiri). 4. Baca sudut secara monoton naik dari 0 hingga 2pi (Axler, 2017).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: untuk cos theta &gt; sqrt(2)/2 pada [0, 2pi), garis x = sqrt(2)/2 memotong lingkaran di pi/4 dan 7pi/4; busur di kanan garis adalah [0, pi/4) U (7pi/4, 2pi). Latihan: tentukan busur sin theta ≤ -1/2 pada [-pi, pi] (jawaban: [-5pi/6, -pi/6]).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya berlaku untuk satu fungsi sinus atau kosinus; garis miring untuk tangen dan gabungan dibahas pada Bab 5 dan Bab 9.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi intuisi visual utama bagi Bab 3 dan Bab 4 (Gelfand &amp; Saul, 2001).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membaca busur melintasi 0 sebagai (7pi/4, pi/4), yang merupakan interval kosong karena batas kiri lebih besar dari batas kanan.</p>
   </details>
+
   <details>
-  <summary><h3>D. Membaca busur solusi dengan garis tegak x = c pada lingkaran satuan</h3></summary>
-  <p><strong>Catatan:</strong> Memvisualisasikan cos x ≥ c dan cos x ≤ c sebagai potongan busur di kanan atau kiri garis x = c. Rujukan utama: Stewart dkk. (2016) §5.1; Gelfand &amp; Saul (2001).</p>
+  <summary><h3>D. Simetri genap, ganjil, dan identitas komplemen</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah simetri genap, ganjil, dan identitas komplemen dalam kerangka Lingkaran Satuan, Kuadran, dan Tanda Fungsi.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menentukan interval solusi pertidaksamaan kosinus dengan memotong lingkaran satuan memakai garis vertikal x = c.</p>
-  <h4>Poin bahasan</h4><p>Simetri atas-bawah terhadap sumbu mendatar; penggabungan busur yang melintasi sudut 0 / 2π; kasus khusus c = 0, ±1.</p>
-  <h4>Definisi &amp; notasi</h4><p>Titik potong x = c dengan lingkaran satuan adalah (c, ±√(1 - c²)) untuk -1 ≤ c ≤ 1.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Dua titik batas pada [0, 2π) adalah θ₁ = arccos(c) dan θ₂ = 2π - arccos(c).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: cos x &gt; -1/2 pada [0, 2π) berada di kanan x = -1/2, menghasilkan [0, 2π/3) ∪ (4π/3, 2π). Latihan: tentukan busur cos x ≤ √2/2 pada [-π, π].</p>
-  <h4>Batas Cakupan</h4><p>Hanya untuk sudut murni x; argumen linear ax + b ditangani di Bab 6.</p>
-  <h4>Keterkaitan</h4><p>Menjadi pasangan geometris bagi Bab 2C dan landasan Bab 4. Sumber: Stewart dkk. (2016) §5.1; Gelfand &amp; Saul (2001).</p>
-  <h4>Kesalahan umum</h4><p>Menyatukan [0, 2π/3) dan (4π/3, 2π) sebagai (4π/3, 2π/3) karena batas kiri melebihi batas kanan.</p>
+
+  <h4>Tujuan</h4>
+  <p>Memanfaatkan sifat simetri fungsi trigonometri untuk memetakan solusi dari domain [0, pi] ke [-pi, pi] atau [0, 2pi).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Sifat genap cos(-x) = cos x dan sec(-x) = sec x; sifat ganjil sin(-x) = -sin x, tan(-x) = -tan x, cot(-x) = -cot x, csc(-x) = -csc x; transformasi refleksi terhadap sumbu y dan terhadap titik asal; kegunaan untuk mempercepat pembacaan interval simetris.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Genap: f(-x) = f(x); Ganjil: f(-x) = -f(x); Komplemen: sin(pi/2 - x) = cos x; pemetaan interval x in (a, b) menjadi -x in (-b, -a).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Periksa paritas f untuk menentukan apakah solusi simetris terhadap 0. 2. Jika genap, cukup selesaikan di [0, pi] lalu cerminkan ke [-pi, 0]. 3. Jika ganjil dan ketidaksamaan berupa |f(x)| &gt; c atau f(x) = 0, manfaatkan simetri nilai mutlak. 4. Cek ulang tanda apabila mengganti x dengan -x pada fungsi ganjil (Stewart dkk., 2016).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: karena cos x genap, solusi cos x ≥ 1/2 di [-pi, pi] langsung diperoleh dari [0, pi/3] dicerminkan menjadi [-pi/3, pi/3]. Latihan: gunakan sifat ganjil sinus untuk memetakan solusi sin x &gt; 1/2 pada (0, pi) menjadi solusi sin x &lt; -1/2 pada (-pi, 0).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Identitas jumlah/selisih dan sudut ganda yang lebih luas dirujuk ke Buku 11 dan Buku 12.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Membantu penyederhanaan Bab 4 (kosinus) dan Bab 12 (nilai mutlak trigonometri) (Gelfand &amp; Saul, 2001).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencerminkan interval solusi sin x &gt; 1/2 secara langsung ke (-5pi/6, -pi/6) tanpa membalik tanda ketidaksamaan.</p>
   </details>
+
   <details>
-  <summary><h3>E. Interpretasi kemiringan garis untuk pertidaksamaan tangen</h3></summary>
-  <p><strong>Catatan:</strong> Memakai gradien garis sinar dari titik asal untuk membaca daerah solusi tan x &gt; m dan tan x &lt; m. Rujukan utama: Lial dkk. (2021) §4.3; Stewart dkk. (2016) §5.4.</p>
+  <summary><h3>E. Peta diskontinuitas dan bahaya asimtot</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah peta diskontinuitas dan bahaya asimtot dalam kerangka Lingkaran Satuan, Kuadran, dan Tanda Fungsi.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menafsirkan tan x sebagai kemiringan garis melalui titik asal dan menentukan busur solusi pada satu periode (-π/2, π/2).</p>
-  <h4>Poin bahasan</h4><p>Sudut x memberi sinar dengan kemiringan m = tan x; garis x = 0 vertikal (asimtot); perulangan periodik setiap π radian.</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk x ≠ π/2 + kπ, tan x sama dengan rasio y/x atau gradien sinar dari (0, 0) menuju (cos x, sin x).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pada periode utama (-π/2, π/2), tan x bersifat naik tegas sehingga tan x &gt; m setara dengan arctan(m) &lt; x &lt; π/2.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: tan x ≥ 1 pada (-π/2, π/2) adalah [π/4, π/2); pada [0, 2π) menjadi [π/4, π/2) ∪ [5π/4, 3π/2). Latihan: cari solusi tan x &lt; -√3 pada [0, 2π).</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas pertidaksamaan komposisi arctan(x) &gt; c.</p>
-  <h4>Keterkaitan</h4><p>Menjadi dasar langsung bagi Bab 5. Sumber: Lial dkk. (2021) §4.3; Stewart dkk. (2016) §5.4.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan periode 2π untuk solusi umum tangen sehingga separuh selang solusi hilang.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengidentifikasi seluruh lokasi diskontinuitas vertikal bagi empat fungsi non-polinomial pada sembarang domain terbatas.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Rumus posisi asimtot tan x dan sec x di x = pi/2 + k*pi; posisi asimtot cot x dan csc x di x = k*pi; perubahan tanda lompat dari +tak hingga ke -tak hingga di sekitar asimtot; larangan menganggap dua sisi asimtot menyatu.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Asimtot tan/sec: A_1 = {pi/2 + k*pi | k in Z}; asimtot cot/csc: A_2 = {k*pi | k in Z}; batas kiri x → a^- dan kanan x → a^+.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Daftar semua fungsi yang memiliki penyebut sin x atau cos x. 2. Hitung seluruh titik nol penyebut yang jatuh di dalam domain D. 3. Tandai titik-titik itu sebagai pemisah partisi wajib terbuka. 4. Evaluasi tanda secara terpisah di kiri dan kanan setiap asimtot (Gelfand &amp; Saul, 2001).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada [0, 2pi), tan x &lt; 1 tidak boleh ditulis sebagai (-pi/2, pi/4) karena mengandung x = pi/2; pada [0, 2pi) solusinya [0, pi/4) U (pi/2, 5pi/4) U (3pi/2, 2pi). Latihan: daftarkan semua asimtot dari cot(2x) pada [0, pi] (jawaban: 0, pi/2, pi).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas klasifikasi jenis diskontinuitas dalam analisis real, melainkan dampaknya terhadap partisi interval pertidaksamaan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan dasar kehati-hatian untuk Bab 5, Bab 6, Bab 11, dan Bab 19 (Gelfand &amp; Saul, 2001).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggabungkan dua interval yang dipisahkan oleh asimtot sehingga titik tak terdefinisi masuk ke dalam himpunan penyelesaian.</p>
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 3: Pertidaksamaan Dasar Sinus</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memfokuskan prosedur lengkap penyelesaian sin x &gt; c, sin x ≥ c, sin x &lt; c, dan sin x ≤ c beserta sudut istimewa maupun tak istimewa.</p>
+<summary><h2>Bab 3: Pertidaksamaan Sinus Elementer</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengulas secara tuntas pertidaksamaan dasar berbentuk sin x &gt; a, sin x ≥ a, sin x &lt; a, dan sin x ≤ a pada satu periode maupun domain umum, termasuk kasus ekstrem dan nol. Penyajian mengikuti Abramson dkk. (2021) dan Gelfand serta Saul (2001).</p>
+
   <details>
-  <summary><h3>A. Penyelesaian sin x &gt; c dan sin x ≥ c untuk c positif</h3></summary>
-  <p><strong>Catatan:</strong> Menentukan interval tunggal di kuadran I dan II untuk konstanta 0 &lt; c &lt; 1. Rujukan utama: Lial dkk. (2021) §6.2; Stewart dkk. (2016) §7.4.</p>
+  <summary><h3>A. Pertidaksamaan sin x &gt; a dan sin x ≥ a untuk |a| &lt; 1</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah pertidaksamaan sin x &gt; a dan sin x ≥ a untuk |a| &lt; 1 dalam kerangka Pertidaksamaan Sinus Elementer.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan sin x &gt; c dan sin x ≥ c pada [0, 2π) dan seluruh ℝ untuk 0 &lt; c &lt; 1.</p>
-  <h4>Poin bahasan</h4><p>Batas sudut α = arcsin(c) di kuadran I dan π - α di kuadran II; keterhubungan satu selang tunggal pada satu putaran.</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk 0 &lt; c &lt; 1, himpunan solusi pada [0, 2π) berbentuk (α, π - α) untuk tanda ketat dan [α, π - α] untuk tanda tak ketat.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Solusi umum: ⋃_{k∈ℤ} (α + 2kπ, π - α + 2kπ) untuk sin x &gt; c.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: sin x ≥ √3/2 pada [0, 2π) menghasilkan [π/3, 2π/3]. Latihan: selesaikan sin x &gt; √2/2 pada [0, 2π) dan tuliskan solusi umumnya.</p>
-  <h4>Batas Cakupan</h4><p>Hanya untuk 0 &lt; c &lt; 1; kasus c negatif dan c = 1 dibahas pada subbab berikutnya.</p>
-  <h4>Keterkaitan</h4><p>Mengaplikasikan visualisasi busur dari Bab 2C. Sumber: Lial dkk. (2021) §6.2; Stewart dkk. (2016) §7.4.</p>
-  <h4>Kesalahan umum</h4><p>Memasukkan kuadran III sebagai daerah solusi saat c bernilai positif.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menyelesaikan pertidaksamaan sinus lebih besar daripada konstanta real a dengan |a| &lt; 1 pada domain [0, 2pi) dan [-pi, pi].</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Nilai batas utama alpha = arcsin(a) di [-pi/2, pi/2]; pasangan sudut suplemen pi - alpha; pembedaan kasus a &gt; 0 (busur tunggal di KI–KII) dan a &lt; 0 (dua busur terpisah di [0, 2pi) yang menyatu di [-pi, pi]).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>alpha = arcsin(a) in (-pi/2, pi/2); solusi untuk a &gt; 0 di [0, 2pi) adalah (alpha, pi - alpha); untuk a &lt; 0 di [0, 2pi) adalah [0, pi - alpha_pos) U (pi + alpha_pos, 2pi) dengan alpha_pos = |alpha|.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pastikan -1 &lt; a &lt; 1. 2. Hitung alpha = arcsin(a). 3. Tentukan dua titik potong garis y = a dengan lingkaran satuan di [0, 2pi). 4. Ambil busur di atas garis y = a. 5. Gunakan kurung siku bila tanda ≥ dan kurung biasa bila tanda &gt; (Abramson dkk., 2021).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sin x ≥ sqrt(3)/2 pada [0, 2pi) memiliki alpha = pi/3 dan suplemen 2pi/3, sehingga solusinya [pi/3, 2pi/3]. Untuk sin x &gt; -1/2 pada [0, 2pi), titik potong di 7pi/6 dan 11pi/6, sehingga solusinya [0, 7pi/6) U (11pi/6, 2pi). Latihan: selesaikan sin x ≥ sqrt(2)/2 pada [0, 2pi).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya menyelesaikan argumen tunggal x; argumen linear omega x + phi ditangani pada Bab 7.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mengaplikasikan Subbab 2.C secara formal dan menjadi basis untuk Subbab 3.B sampai 3.F (Abramson dkk., 2021).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Untuk sin x &gt; -1/2, menuliskan interval terbalik (7pi/6, 11pi/6) padahal daerah itu justru tempat sin x &lt; -1/2.</p>
   </details>
+
   <details>
-  <summary><h3>B. Penyelesaian sin x &lt; c dan sin x ≤ c untuk c positif</h3></summary>
-  <p><strong>Catatan:</strong> Menangani pelengkap selang dari Bab 3A yang terpecah menjadi dua interval di [0, 2π). Rujukan utama: Lial dkk. (2021) §6.2; Abramson (2021).</p>
+  <summary><h3>B. Pertidaksamaan sin x &lt; a dan sin x ≤ a untuk |a| &lt; 1</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah pertidaksamaan sin x &lt; a dan sin x ≤ a untuk |a| &lt; 1 dalam kerangka Pertidaksamaan Sinus Elementer.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menuliskan dua interval terpisah di [0, 2π) serta menyatukannya menjadi satu interval kontinu pada domain [-π, π] atau solusi umum.</p>
-  <h4>Poin bahasan</h4><p>Komplemen (α, π - α) di [0, 2π) adalah [0, α] ∪ [π - α, 2π); penyatuan periodik menjadi satu selang [π - α - 2π, α] = [-π - α, α].</p>
-  <h4>Definisi &amp; notasi</h4><p>Himpunan komplemen dalam domain D ditulis D \ S.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk sin x &lt; c (0 &lt; c &lt; 1) pada [0, 2π): [0, α) ∪ (π - α, 2π). Secara umum: (π - α + 2kπ, 2π + α + 2kπ).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: sin x ≤ 1/2 pada [0, 2π) adalah [0, π/6] ∪ [5π/6, 2π); dalam bentuk satu selang umum: [5π/6 + 2kπ, 13π/6 + 2kπ]. Latihan: selesaikan sin x &lt; √3/2 pada [0, 2π).</p>
-  <h4>Batas Cakupan</h4><p>Tidak mengulas fungsi bertipe sin(ax + b) yang dibahas pada Bab 6.</p>
-  <h4>Keterkaitan</h4><p>Komplemen langsung dari Bab 3A. Sumber: Lial dkk. (2021) §6.2; Abramson (2021).</p>
-  <h4>Kesalahan umum</h4><p>Mengubah kurung siku pada titik ujung domain 0 menjadi kurung biasa padahal sin 0 = 0 memenuhi sin x &lt; 1/2.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menentukan interval solusi ketika nilai sinus berada di bawah garis ambang y = a untuk -1 &lt; a &lt; 1.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Komplemen dari himpunan solusi sin x ≥ a terhadap domain D; visualisasi busur di bawah garis y = a; contoh kasus a positif (terpecah di 0 dan 2pi) dan a negatif (busur tunggal di KIII–KIV).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>S_{sin x &lt; a} = D \ S_{sin x ≥ a}; untuk a &lt; 0 di [0, 2pi), sudut batasnya pi + |arcsin(a)| dan 2pi - |arcsin(a)|.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Cari dua akar sin x = a pada [0, 2pi). 2. Arsir busur bagian bawah lingkaran satuan. 3. Pastikan titik ujung 0 ikut jika a &gt; 0 dan 0 berada di dalam domain. 4. Tulis gabungan interval dari kiri ke kanan (Axler, 2017).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sin x ≤ -sqrt(2)/2 pada [0, 2pi) menghasilkan satu busur utuh [5pi/4, 7pi/4]. Sedangkan sin x &lt; 1/2 pada [0, 2pi) menghasilkan [0, pi/6) U (5pi/6, 2pi). Latihan: selesaikan sin x &lt; -sqrt(3)/2 pada [-pi, pi].</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengulas kombinasi dua pertidaksamaan sinus sekaligus; irisan sistem dibahas pada Bab 14.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Pasangan komplemen langsung dari Subbab 3.A (Abramson dkk., 2021).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghilangkan subinterval [0, pi/6) saat menyelesaikan sin x &lt; 1/2 pada [0, 2pi).</p>
   </details>
+
   <details>
-  <summary><h3>C. Pertidaksamaan sinus dengan konstanta c negatif</h3></summary>
-  <p><strong>Catatan:</strong> Menangani sudut batas di kuadran III dan IV dengan sudut referensi positif. Rujukan utama: Stewart dkk. (2016) §7.4; Lial dkk. (2021) §6.2.</p>
+  <summary><h3>C. Kasus ekstrem |a| ≥ 1</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah kasus ekstrem |a| ≥ 1 dalam kerangka Pertidaksamaan Sinus Elementer.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menentukan batas sudut π + β dan 2π - β secara akurat saat c bernilai negatif.</p>
-  <h4>Poin bahasan</h4><p>Menggunakan β = arcsin(|c|) di kuadran I; pemetaan batas kuadran III (π + β) dan kuadran IV (2π - β); penyusunan dua selang untuk sin x &gt; c dan satu selang untuk sin x &lt; c.</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk -1 &lt; c &lt; 0, letak nilai sin x = c berada di bawah sumbu mendatar yaitu kuadran III dan IV.</p>
-  <h4>Rumus &amp; prosedur</h4><p>sin x &lt; c pada [0, 2π): (π + β, 2π - β). sin x &gt; c pada [0, 2π): [0, π + β) ∪ (2π - β, 2π).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: sin x ≤ -√2/2 pada [0, 2π) dengan β = π/4 menghasilkan [5π/4, 7π/4]. Latihan: tentukan solusi sin x &gt; -1/2 pada [0, 2π).</p>
-  <h4>Batas Cakupan</h4><p>Kasus sudut negatif dalam domain [-π, π] dibahas khusus pada latihan Bab 12.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi Bab 3A dan 3B untuk seluruh selang (-1, 1). Sumber: Stewart dkk. (2016) §7.4; Lial dkk. (2021) §6.2.</p>
-  <h4>Kesalahan umum</h4><p>Menulis arcsin(-1/2) = -π/6 sebagai batas kanan tanpa mengonversinya ke 11π/6 pada domain [0, 2π).</p>
+
+  <h4>Tujuan</h4>
+  <p>Menentukan secara cepat apakah pertidaksamaan sinus memiliki solusi kosong, titik tunggal, atau seluruh domain saat |a| ≥ 1.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Rentang nilai [-1, 1] sebagai batas mutlak sinus; kasus |a| &gt; 1 (selalu benar atau himpunan kosong); kasus batas a = 1 (sin x ≥ 1 hanya titik pi/2, sin x &gt; 1 kosong, sin x &lt; 1 semua kecuali pi/2); kasus batas a = -1.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk semua x in R, -1 ≤ sin x ≤ 1; himpunan kosong {}; titik terisolasi {pi/2 + 2k*pi}.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Bandingkan konstanta a terhadap -1 dan 1 sebelum menggunakan arcsin. 2. Jika a &gt; 1: sin x &gt; a atau ≥ a kosong, sin x &lt; a atau ≤ a adalah seluruh D. 3. Jika a = 1: bedakan ketat vs tak ketat. 4. Lakukan analisis simetris untuk a ≤ -1 (Abramson dkk., 2021).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sin x ≤ -1 pada [0, 2pi) menghasilkan himpunan titik tunggal {3pi/2}, sedangkan sin x &lt; -1 menghasilkan {}. Untuk sin x &lt; 1 pada [0, 2pi), solusinya [0, pi/2) U (pi/2, 2pi). Latihan: tentukan solusi sin x ≥ 1.2 dan sin x ≤ 1.2 pada R.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya kasus konstanta real a; kasus ekspresi variabel f(x) seperti sin x ≤ cos x berada di Bab 10.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mencegah pemakaian arcsin(a) di luar domain [-1, 1] pada Bab 7 dan 8 (Abramson dkk., 2021).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba menghitung arcsin(2) atau menyimpulkan sin x ≥ 1 tidak memiliki solusi sama sekali.</p>
   </details>
+
   <details>
-  <summary><h3>D. Kasus batas c = -1, c = 0, dan c = 1</h3></summary>
-  <p><strong>Catatan:</strong> Membedakan secara teliti ketaksamaan ketat dan tak ketat pada nilai ekstrem fungsi sinus. Rujukan utama: Stewart dkk. (2016) §5.3; Abramson (2021).</p>
+  <summary><h3>D. Kasus nol sin x &gt; 0, ≥ 0, &lt; 0, dan ≤ 0</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah kasus nol sin x &gt; 0, ≥ 0, &lt; 0, dan ≤ 0 dalam kerangka Pertidaksamaan Sinus Elementer.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menentukan solusi eksak ketika konstanta berada tepat di titik maksimum, nol, atau minimum sinus.</p>
-  <h4>Poin bahasan</h4><p>Perbedaan sin x ≥ 1 (hanya {π/2 + 2kπ}) vs sin x &gt; 1 (∅); perbedaan sin x &lt; 1 (ℝ kecuali π/2 + 2kπ) vs sin x ≤ 1 (seluruh ℝ).</p>
-  <h4>Definisi &amp; notasi</h4><p>Titik ekstrem tunggal: sin x = 1 di π/2 + 2kπ dan sin x = -1 di 3π/2 + 2kπ.</p>
-  <h4>Rumus &amp; prosedur</h4><p>sin x &gt; -1 pada [0, 2π) = [0, 3π/2) ∪ (3π/2, 2π); sin x ≥ -1 pada [0, 2π) = [0, 2π).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: sin x ≤ -1 pada [0, 2π) hanya berisi satu titik {3π/2}, bukan himpunan kosong. Latihan: tentukan solusi sin x &lt; 1 dan sin x &gt; 0 pada [0, 2π].</p>
-  <h4>Batas Cakupan</h4><p>Terbatas pada nilai konstan tunggal c.</p>
-  <h4>Keterkaitan</h4><p>Menyelesaikan klasifikasi seluruh nilai real c untuk sin x. Sumber: Stewart dkk. (2016) §5.3; Abramson (2021).</p>
-  <h4>Kesalahan umum</h4><p>Menyatakan sin x &gt; -1 memiliki solusi seluruh ℝ dengan melupakan titik minimum x = 3π/2.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menyelesaikan empat bentuk pertidaksamaan tanda sinus terhadap nol secara presisi pada berbagai domain.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Hubungan tanda sinus dengan setengah bidang atas dan bawah; penentuan status sudut 0, pi, dan 2pi; pemanfaatan hasil ini sebagai bahan utama tabel tanda pada Bab 10 dan Bab 11.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>sin x &gt; 0 ⇔ x in (2k*pi, (2k+1)pi); sin x &lt; 0 ⇔ x in ((2k+1)pi, (2k+2)pi) untuk k in Z.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Petakan akar sin x = 0 di x = k*pi. 2. Tentukan kuadran positif (KI, KII) dan negatif (KIII, KIV). 3. Sesuaikan status terbuka/tertutup titik k*pi dengan tanda ketidaksamaan (Abramson dkk., 2021).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada [-pi, pi], sin x ≥ 0 memiliki solusi [0, pi] U {-pi} karena sin(-pi) = 0! Pada [0, 2pi), sin x &lt; 0 adalah (pi, 2pi). Latihan: tentukan solusi sin x ≤ 0 pada [-2pi, 2pi].</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas sin(nx) dengan n &gt; 1; lihat Bab 7 untuk penskalaan argumen.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi blok bangunan utama untuk pertidaksamaan rasional Bab 11 dan akar Bab 13 (Abramson dkk., 2021).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan titik terisolasi x = -pi pada domain tertutup [-pi, pi] ketika menyelesaikan sin x ≥ 0.</p>
   </details>
+
   <details>
-  <summary><h3>E. Solusi eksak sudut tak istimewa memakai arcsin</h3></summary>
-  <p><strong>Catatan:</strong> Menyajikan batas selang dalam bentuk simbolik arcsin dan taksiran radian tiga desimal. Rujukan utama: Lial dkk. (2021) §6.2; Abramson (2021).</p>
+  <summary><h3>E. Pendekatan arcsin untuk ambang non-istimewa</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah pendekatan arcsin untuk ambang non-istimewa dalam kerangka Pertidaksamaan Sinus Elementer.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menyatakan batas pertidaksamaan sinus untuk nilai tak istimewa seperti c = 0,3 atau c = -0,6 dalam bentuk eksak maupun aproksimasi.</p>
-  <h4>Poin bahasan</h4><p>Simbol baku arcsin(c) pada [-π/2, π/2]; konversi ke kuadran II menggunakan π - arcsin(c); taksiran radian dengan kalkulator mode RAD.</p>
-  <h4>Definisi &amp; notasi</h4><p>arcsin : [-1, 1] → [-π/2, π/2] adalah invers utama fungsi sinus.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Jika α = arcsin(0,3) ≈ 0,305 rad, maka sin x ≥ 0,3 pada [0, 2π) adalah [arcsin(0,3), π - arcsin(0,3)] ≈ [0,305; 2,837].</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: sin x &lt; 0,4 pada [0, 2π) dengan arcsin(0,4) ≈ 0,412 adalah [0, 0,412) ∪ (2,730; 2π). Latihan: tulis bentuk eksak dan hampiran 3 desimal bagi sin x ≤ -0,6 pada [0, 2π).</p>
-  <h4>Batas Cakupan</h4><p>Pembahasan kalkulus galat pembulatan berada di luar cakupan buku ini.</p>
-  <h4>Keterkaitan</h4><p>Memperluas Bab 3A–3C dari sudut istimewa ke seluruh konstanta c ∈ (-1, 1). Sumber: Lial dkk. (2021) §6.2; Abramson (2021).</p>
-  <h4>Kesalahan umum</h4><p>Mencampur hasil derajat dari kalkulator dengan konstanta π dalam rumus π - arcsin(c).</p>
+
+  <h4>Tujuan</h4>
+  <p>Menyatakan solusi eksak dalam bentuk arcsin(a) dan taksiran desimalnya ketika a bukan nilai sudut istimewa.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Pemanfaatan nilai utama alpha = arcsin(a); koreksi kuadran jika a &lt; 0 supaya kedua batas jatuh di [0, 2pi); pembulatan konservatif bila soal menuntut nilai pasti berada di dalam interval solusi (bukan batas luar).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>alpha = arcsin(a); untuk a = 0.3, alpha ≈ 0.3047 rad dan pi - alpha ≈ 2.8369 rad; rentang ketelitian ±0.0001 rad.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pastikan |a| &lt; 1. 2. Hitung alpha = arcsin(a) dalam radian (bukan derajat). 3. Jika a &gt; 0, pakai (alpha, pi - alpha). 4. Jika a &lt; 0, pakai pi - alpha (di KII/KIII) dan 2pi + alpha (di KIV) agar seluruh batas positif di [0, 2pi) (Abramson dkk., 2021).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: solusi sin x &gt; 0.6 pada [0, 2pi) ditulis eksak sebagai (arcsin(0.6), pi - arcsin(0.6)) ≈ (0.6435, 2.4981). Untuk sin x &lt; -0.4 pada [0, 2pi), alpha = -arcsin(0.4) ≈ -0.4115, sehingga solusi (pi + arcsin(0.4), 2pi - arcsin(0.4)) ≈ (3.5531, 5.8717). Latihan: nyatakan solusi eksak sin x ≥ -0.7 di [0, 2pi).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Algoritma komputasi numerik pencarian akar dibahas di Bab 16; di sini cukup representasi arcsin eksak dan taksiran dasar.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi Subbab 3.A–3.B untuk konstanta sembarang dan menyiapkan Bab 16 serta Bab 18 (Abramson dkk., 2021).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Meninggalkan kalkulator pada mode derajat sehingga arcsin(0.5) tertulis 30 lalu digabung dengan pi menjadi pi - 30.</p>
   </details>
+
+  <details>
+  <summary><h3>F. Penulisan solusi umum periodik 2pi</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah penulisan solusi umum periodik 2pi dalam kerangka Pertidaksamaan Sinus Elementer.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menggeneralisasi himpunan solusi satu periode menjadi himpunan solusi pada seluruh garis bilangan real R.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Struktur pergeseran periodik + 2k*pi dengan k in Z; pemilihan representasi paling ringkas (contoh: menghindari pemecahan dua busur jika pergeseran ke [-pi, pi] menyatukannya); verifikasi k = -1, 0, 1.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>U_{k in Z} (alpha + 2k*pi, pi - alpha + 2k*pi); indeks k bilangan bulat (k in Z).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Temukan satu komponen busur utuh yang mewakili satu periode penuh sepanjang 2pi. 2. Tambahkan + 2k*pi pada kedua ujung interval. 3. Cantumkan kuantifier 'untuk setiap k in Z'. 4. Uji nilai k = 0 dan k = -1 untuk memastikan tidak ada celah atau duplikasi (Abramson dkk., 2021).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sin x ≥ -1/2 pada R paling ringkas ditulis sebagai gabungan k in Z dari [-pi/6 + 2k*pi, 7pi/6 + 2k*pi] (satu interval utuh per periode, panjang 4pi/3). Latihan: tuliskan solusi umum sin x &lt; sqrt(3)/2 pada R dalam bentuk satu busur utuh per periode.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Penggabungan dua atau lebih interval berbeda periode dibahas lengkap pada Bab 15.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi penutup Bab 3 sekaligus transisi ke pola serupa untuk kosinus pada Bab 4 (Abramson dkk., 2021).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa menuliskan syarat 'k in Z' atau hanya menambahkan + 2k*pi pada salah satu ujung interval.</p>
+  </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 4: Pertidaksamaan Dasar Kosinus</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membedah seluruh varian cos x &gt; c, cos x ≥ c, cos x &lt; c, dan cos x ≤ c dengan memanfaatkan simetri genap kosinus terhadap sumbu vertikal.</p>
+<summary><h2>Bab 4: Pertidaksamaan Kosinus Elementer</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengulas penyelesaian pertidaksamaan dasar berbentuk cos x &gt; a, cos x ≥ a, cos x &lt; a, dan cos x ≤ a dengan memanfaatkan simetri genap kosinus terhadap sumbu horizontal pada lingkaran satuan.</p>
+
   <details>
-  <summary><h3>A. Penyelesaian cos x &lt; c dan cos x ≤ c untuk c positif</h3></summary>
-  <p><strong>Catatan:</strong> Menentukan satu interval tengah di [0, 2π) dari kuadran I sampai kuadran IV. Rujukan utama: Lial dkk. (2021) §6.2; Stewart dkk. (2016) §7.4.</p>
+  <summary><h3>A. Pertidaksamaan cos x &gt; a dan cos x ≥ a untuk |a| &lt; 1</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah pertidaksamaan cos x &gt; a dan cos x ≥ a untuk |a| &lt; 1 dalam kerangka Pertidaksamaan Kosinus Elementer.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan cos x &lt; c dan cos x ≤ c pada [0, 2π) untuk 0 &lt; c &lt; 1.</p>
-  <h4>Poin bahasan</h4><p>Batas sudut α = arccos(c) di kuadran I dan 2π - α di kuadran IV; keterhubungan satu selang tunggal melewati kuadran II dan III.</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk 0 &lt; c &lt; 1, arccos(c) ∈ (0, π/2) dan cos x menurun pada [0, π] lalu naik pada [π, 2π].</p>
-  <h4>Rumus &amp; prosedur</h4><p>cos x ≤ c pada [0, 2π) menghasilkan [α, 2π - α]; solusi umum: [α + 2kπ, 2π - α + 2kπ].</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: cos x ≤ 1/2 pada [0, 2π) menghasilkan [π/3, 5π/3]. Latihan: selesaikan cos x &lt; √2/2 pada [0, 2π) dan pada [-π, π].</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada konstanta 0 &lt; c &lt; 1; arah tanda kebalikannya dibahas pada Bab 4B.</p>
-  <h4>Keterkaitan</h4><p>Berkontras dengan bentuk satu selang sinus di Bab 3A. Sumber: Lial dkk. (2021) §6.2; Stewart dkk. (2016) §7.4.</p>
-  <h4>Kesalahan umum</h4><p>Menuliskan batas kedua sebagai π - α (pola sinus) alih-alih 2π - α (pola kosinus).</p>
+
+  <h4>Tujuan</h4>
+  <p>Menyelesaikan pertidaksamaan kosinus lebih besar dari konstanta a dengan |a| &lt; 1 pada [0, 2pi) dan [-pi, pi].</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Nilai batas utama beta = arccos(a) in (0, pi); simetri titik potong terhadap sumbu x di beta dan 2pi - beta (atau -beta); keuntungan domain [-pi, pi] yang selalu menghasilkan satu interval utuh (-beta, beta).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>beta = arccos(a) in (0, pi); di [-pi, pi]: (-beta, beta); di [0, 2pi): [0, beta) U (2pi - beta, 2pi).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pastikan -1 &lt; a &lt; 1. 2. Hitung beta = arccos(a) in (0, pi). 3. Di [0, 2pi), arsir busur kanan: [0, beta) U (2pi - beta, 2pi). 4. Perhatikan bahwa x = 0 memberi cos(0) = 1 &gt; a sehingga selalu termasuk bila 0 in D (Axler, 2017).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: cos x &gt; 1/2 pada [0, 2pi) memberi beta = pi/3 sehingga solusinya [0, pi/3) U (5pi/3, 2pi), sedangkan pada R ditulis (-pi/3 + 2k*pi, pi/3 + 2k*pi). Latihan: selesaikan cos x ≥ -sqrt(2)/2 pada [0, 2pi).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya argumen tunggal x; pergeseran fase dibahas pada Bab 7.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Sejajar dengan Subbab 3.A namun menggunakan simetri sumbu x dan fungsi arccos (Axler, 2017).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis solusi cos x &gt; 1/2 pada [0, 2pi) sebagai (pi/3, 5pi/3), yaitu sisi kiri tempat kosinus justru bernilai kurang dari 1/2.</p>
   </details>
+
   <details>
-  <summary><h3>B. Penyelesaian cos x &gt; c dan cos x ≥ c dengan simetri [-π, π]</h3></summary>
-  <p><strong>Catatan:</strong> Memanfaatkan sifat genap kosinus untuk meringkas dua interval di [0, 2π) menjadi satu interval [-α, α]. Rujukan utama: Stewart dkk. (2016) §5.3; Gelfand &amp; Saul (2001).</p>
+  <summary><h3>B. Pertidaksamaan cos x &lt; a dan cos x ≤ a untuk |a| &lt; 1</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah pertidaksamaan cos x &lt; a dan cos x ≤ a untuk |a| &lt; 1 dalam kerangka Pertidaksamaan Kosinus Elementer.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menyatakan solusi cos x ≥ c dalam dua selang di [0, 2π) maupun satu selang simetris pada [-π, π] dan solusi umum.</p>
-  <h4>Poin bahasan</h4><p>Sifat genap cos(-x) = cos x; dua selang [0, α] ∪ [2π - α, 2π) pada [0, 2π); satu selang [-α, α] pada solusi umum.</p>
-  <h4>Definisi &amp; notasi</h4><p>Bentuk simetris umum untuk cos x ≥ c adalah ⋃_{k∈ℤ} [-α + 2kπ, α + 2kπ].</p>
-  <h4>Rumus &amp; prosedur</h4><p>Jika α = arccos(c), maka |x - 2kπ| ≤ α setara dengan cos x ≥ c.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: cos x ≥ √3/2 pada [0, 2π) adalah [0, π/6] ∪ [11π/6, 2π); dalam solusi umum: [-π/6 + 2kπ, π/6 + 2kπ]. Latihan: selesaikan cos x &gt; 1/2 pada [-π, π] dan [0, 2π).</p>
-  <h4>Batas Cakupan</h4><p>Terbatas pada bentuk cos x murni tanpa pergeseran fase.</p>
-  <h4>Keterkaitan</h4><p>Menyederhanakan penulisan pada Bab 14 (soal rentang waktu aman). Sumber: Stewart dkk. (2016) §5.3; Gelfand &amp; Saul (2001).</p>
-  <h4>Kesalahan umum</h4><p>Menghilangkan tanda minus pada selang [-α, α] ketika merubah dari [0, 2π).</p>
+
+  <h4>Tujuan</h4>
+  <p>Menentukan interval busur di sebelah kiri garis vertikal x = a pada lingkaran satuan.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Karena 0 selalu memiliki cos(0) = 1, daerah cos x &lt; a untuk semua a &lt; 1 selalu berupa satu busur utuh (beta, 2pi - beta) di [0, 2pi) dengan beta = arccos(a).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk |a| &lt; 1 dan beta = arccos(a): solusi cos x &lt; a pada [0, 2pi) adalah (beta, 2pi - beta); solusi cos x ≤ a adalah [beta, 2pi - beta].</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung beta = arccos(a) in (0, pi). 2. Ambil pasangan bawah 2pi - beta in (pi, 2pi). 3. Karena beta &lt; pi &lt; 2pi - beta, susun langsung satu interval (beta, 2pi - beta) tanpa dipecah. 4. Sesuaikan kurung siku/biasa sesuai tanda soal (Axler, 2017).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: cos x ≤ -1/2 pada [0, 2pi) memiliki beta = 2pi/3 sehingga solusinya [2pi/3, 4pi/3]. Latihan: selesaikan cos x &lt; sqrt(3)/2 pada [0, 2pi) dan verifikasi di x = pi (cos pi = -1 &lt; sqrt(3)/2).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengulas kombinasi cos x dengan fungsi lain atau konstanta berubah.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi Subbab 4.A dan memudahkan penyusunan solusi umum (Axler, 2017).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan rumus suplemen pi - beta (milik sinus) untuk mencari titik potong kedua kosinus alih-alih 2pi - beta.</p>
   </details>
+
   <details>
-  <summary><h3>C. Pertidaksamaan kosinus dengan konstanta c negatif</h3></summary>
-  <p><strong>Catatan:</strong> Menentukan batas sudut di kuadran II dan III langsung dari nilai utama arccos(c). Rujukan utama: Lial dkk. (2021) §6.2; Abramson (2021).</p>
+  <summary><h3>C. Kasus ekstrem |a| ≥ 1 dan kasus nol</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah kasus ekstrem |a| ≥ 1 dan kasus nol dalam kerangka Pertidaksamaan Kosinus Elementer.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menggunakan rentang [0, π] dari arccos untuk memproses c negatif tanpa langkah tambahan yang rawan salah.</p>
-  <h4>Poin bahasan</h4><p>Untuk -1 &lt; c &lt; 0, α = arccos(c) langsung berada di kuadran II (π/2 &lt; α &lt; π); batas pasangannya 2π - α di kuadran III.</p>
-  <h4>Definisi &amp; notasi</h4><p>arccos : [-1, 1] → [0, π] memetakan nilai negatif langsung ke kuadran II.</p>
-  <h4>Rumus &amp; prosedur</h4><p>cos x &lt; c pada [0, 2π): (α, 2π - α). cos x ≥ c pada solusi umum: [-(α) + 2kπ, α + 2kπ].</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: cos x ≤ -1/2 pada [0, 2π) dengan α = arccos(-1/2) = 2π/3 menghasilkan [2π/3, 4π/3]. Latihan: tentukan solusi cos x &gt; -√2/2 pada [0, 2π) dan [-π, π].</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas pertidaksamaan dengan koefisien negatif sebelum normalisasi.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi Bab 4A dan 4B. Sumber: Lial dkk. (2021) §6.2; Abramson (2021).</p>
-  <h4>Kesalahan umum</h4><p>Menganggap arccos(-1/2) bernilai negatif seperti arcsin(-1/2).</p>
+
+  <h4>Tujuan</h4>
+  <p>Menangani batas ekstrem cos x terhadap -1, 0, dan 1 secara tepat pada domain tertutup maupun setengah terbuka.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Titik maksimum cos x = 1 di x = 2k*pi dan minimum cos x = -1 di x = (2k+1)pi; kasus cos x ≥ 0 (KI dan KIV) vs cos x ≤ 0 (KII dan KIII); status titik 0, pi/2, 3pi/2.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>cos x = 1 ⇔ x = 2k*pi; cos x = -1 ⇔ x = (2k+1)pi; cos x = 0 ⇔ x = pi/2 + k*pi.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Cek apakah |a| ≥ 1 untuk menghindari arccos tak valid. 2. Untuk a = 0 pada [0, 2pi): cos x &gt; 0 adalah [0, pi/2) U (3pi/2, 2pi); cos x &lt; 0 adalah (pi/2, 3pi/2). 3. Perhatikan status titik x = 0 dan 2pi bila domain adalah [0, 2pi] (Axler, 2017).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada [0, 2pi], cos x ≥ 1 menghasilkan {0, 2pi}; pada [0, 2pi) hanya {0}. Latihan: tentukan solusi cos x &gt; -1 pada [0, 2pi) (jawaban: [0, pi) U (pi, 2pi)).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup fungsi cos(omega x) yang menggeser posisi titik ekstrem.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Pararel dengan Subbab 3.C–3.D dan menjadi masukan utama tabel tanda Bab 11 (Axler, 2017).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyatakan cos x &gt; -1 pada [0, 2pi) sama dengan seluruh [0, 2pi) padahal titik x = pi memberi cos(pi) = -1.</p>
   </details>
+
   <details>
-  <summary><h3>D. Kasus batas c = -1, c = 0, dan c = 1 pada kosinus</h3></summary>
-  <p><strong>Catatan:</strong> Mengulas titik nol dan titik ekstrem kosinus secara cermat untuk tanda ketat maupun tak ketat. Rujukan utama: Stewart dkk. (2016) §5.3; Lial dkk. (2021) §6.2.</p>
+  <summary><h3>D. Perbandingan cepat sinus dan kosinus via pergeseran fase</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah perbandingan cepat sinus dan kosinus via pergeseran fase dalam kerangka Pertidaksamaan Kosinus Elementer.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menuliskan himpunan solusi eksak untuk c ∈ {-1, 0, 1} pada domain satu putaran.</p>
-  <h4>Poin bahasan</h4><p>Titik nol cos x = 0 di π/2 dan 3π/2; maksimum cos x = 1 di 0 (dan 2π bila ujung tertutup); minimum cos x = -1 di π.</p>
-  <h4>Definisi &amp; notasi</h4><p>Perbedaan himpunan satu titik {π} vs himpunan komplemen [0, π) ∪ (π, 2π).</p>
-  <h4>Rumus &amp; prosedur</h4><p>cos x &gt; -1 pada [0, 2π) = [0, π) ∪ (π, 2π); cos x &lt; 1 pada [0, 2π) = (0, 2π).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: cos x ≥ 1 pada [0, 2π] adalah {0, 2π}, sedangkan pada [0, 2π) adalah {0}. Latihan: selesaikan cos x &lt; 0 dan cos x ≤ -1 pada [0, 2π).</p>
-  <h4>Batas Cakupan</h4><p>Terbatas pada bentuk dasar cos x.</p>
-  <h4>Keterkaitan</h4><p>Menyelesaikan seluruh kasus batas untuk kosinus. Sumber: Stewart dkk. (2016) §5.3; Lial dkk. (2021) §6.2.</p>
-  <h4>Kesalahan umum</h4><p>Menambahkan 2π ke dalam solusi cos x ≥ 1 padahal domain soal [0, 2π).</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengubah pertidaksamaan kosinus ke sinus (atau sebaliknya) melalui identitas cofunction pi/2 - x atau x + pi/2.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Penggunaan cos x = sin(x + pi/2) = sin(pi/2 - x); menggeser busur solusi sinus sejauh pi/2 ke kiri untuk mendapatkan busur kosinus; verifikasi panjang interval yang tidak berubah.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>cos x = sin(x + pi/2); jika sin u &gt; a pada (alpha, pi - alpha), maka x = u - pi/2 berada di (alpha - pi/2, pi/2 - alpha).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tulis cos x sebagai sin(x + pi/2). 2. Selesaikan pertidaksamaan sinus untuk u = x + pi/2. 3. Kurangkan pi/2 dari setiap batas interval. 4. Reduksi kembali ke domain target (mis. [0, 2pi)) dengan menambah/mengurang 2pi bila perlu (Gelfand &amp; Saul, 2001).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: cos x &gt; 1/2 ⇔ sin(x + pi/2) &gt; 1/2 ⇒ pi/6 + 2k*pi &lt; x + pi/2 &lt; 5pi/6 + 2k*pi ⇒ -pi/3 + 2k*pi &lt; x &lt; pi/3 + 2k*pi. Latihan: turunkan solusi cos x ≤ 0 dari solusi sin u ≤ 0.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya pergeseran fase tunggal pi/2; identitas gabungan sudut majemuk ada di Bab 10.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi jembatan alami menuju Bab 7 (Argumen Linear dan Pergeseran Fase) (Axler, 2017).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Salah arah menggeser: menambah pi/2 ke hasil solusi u alih-alih mengurangnya untuk mendapatkan x.</p>
   </details>
+
   <details>
-  <summary><h3>E. Solusi eksak sudut tak istimewa memakai arccos</h3></summary>
-  <p><strong>Catatan:</strong> Mengungkapkan selang kosinus untuk konstanta desimal atau pecahan tak istimewa dalam bentuk eksak dan numerik. Rujukan utama: Lial dkk. (2021) §6.2; Abramson (2021).</p>
+  <summary><h3>E. Solusi umum periodik kosinus dengan notasi ringkas</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah solusi umum periodik kosinus dengan notasi ringkas dalam kerangka Pertidaksamaan Kosinus Elementer.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menyusun solusi eksak dalam simbol arccos beserta taksiran radian tiga desimal.</p>
-  <h4>Poin bahasan</h4><p>Pemanfaatan arccos(c) ∈ (0, π); pasangan sudut 2π - arccos(c); pemeriksaan ketelitian dengan nilai numerik.</p>
-  <h4>Definisi &amp; notasi</h4><p>arccos(c) adalah satu-satunya sudut dalam [0, π] yang kosinusnya bernilai c.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Jika c = 0,2, arccos(0,2) ≈ 1,369 rad; cos x ≥ 0,2 pada [-π, π] adalah [-arccos(0,2), arccos(0,2)] ≈ [-1,369; 1,369].</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: cos x &lt; -0,3 pada [0, 2π) dengan arccos(-0,3) ≈ 1,875 adalah (1,875; 4,408). Latihan: selesaikan cos x ≤ 0,7 pada [0, 2π) dalam bentuk eksak dan taksiran.</p>
-  <h4>Batas Cakupan</h4><p>Aproksimasi tiga desimal bersifat ilustratif; analisis perambatan galat tidak dibahas.</p>
-  <h4>Keterkaitan</h4><p>Menggeneralisasi Bab 4A–4C untuk seluruh c ∈ (-1, 1). Sumber: Lial dkk. (2021) §6.2; Abramson (2021).</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan 1,369 pada kedua ujung tanpa menghitung 2π - 1,369 ≈ 4,914 untuk domain [0, 2π).</p>
+
+  <h4>Tujuan</h4>
+  <p>Menyusun bentuk paling ringkas solusi umum cos x &gt; a dan cos x &lt; a pada seluruh bilangan real R.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Keunggulan bentuk (-beta + 2k*pi, beta + 2k*pi) untuk cos x &gt; a (satu interval utuh per periode); bentuk (beta + 2k*pi, 2pi - beta + 2k*pi) untuk cos x &lt; a; ekspresi arccos untuk nilai non-istimewa.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>cos x &gt; a ⇔ |x - 2k*pi| &lt; arccos(a) untuk suatu k in Z; beta = arccos(a).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tentukan beta = arccos(a) in (0, pi). 2. Untuk tanda &gt; atau ≥, gunakan interval simetris di sekitar 2k*pi: (-beta + 2k*pi, beta + 2k*pi). 3. Untuk tanda &lt; atau ≤, gunakan interval simetris di sekitar (2k+1)pi: (beta + 2k*pi, 2pi - beta + 2k*pi). 4. Verifikasi panjang total interval ditambah komplemennya tepat 2pi (Axler, 2017).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: cos x ≥ 0.4 pada R ditulis ringkas sebagai U_{k in Z} [-arccos(0.4) + 2k*pi, arccos(0.4) + 2k*pi]. Latihan: tuliskan solusi umum cos x &lt; -0.25 dalam bentuk gabungan k in Z.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengulas penyederhanaan irisan dua periode berbeda.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyempurnakan Bab 4 sebelum berpindah ke fungsi berperiode pi di Bab 5 (Axler, 2017).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis (arccos(a) + 2k*pi, -arccos(a) + 2k*pi) dengan ujung kiri lebih besar dari ujung kanan.</p>
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 5: Pertidaksamaan Tangen, Kotangen, Sekan, dan Kosekan</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menangani fungsi trigonometri yang memiliki asimtot vertikal sehingga titik tak terdefinisi wajib selalu dikeluarkan dari himpunan solusi.</p>
+<summary><h2>Bab 5: Pertidaksamaan Tangen dan Kotangen Elementer</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini membedah pertidaksamaan tangen dan kotangen yang berperiode pi dan memiliki asimtot vertikal di setiap periode. Penekanan utama diberikan pada pemotongan interval oleh asimtot dan pembacaan rentang dari sumbu tangen pada lingkaran satuan.</p>
+
   <details>
-  <summary><h3>A. Pertidaksamaan tan x &gt; c dan tan x ≥ c pada periode π</h3></summary>
-  <p><strong>Catatan:</strong> Menggunakan kemonotonan naik tangen pada (-π/2, π/2) lalu mereplikasinya setiap π. Rujukan utama: Lial dkk. (2021) §4.3; Stewart dkk. (2016) §5.4.</p>
+  <summary><h3>A. Pertidaksamaan tan x &gt; a dan tan x ≥ a</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah pertidaksamaan tan x &gt; a dan tan x ≥ a dalam kerangka Pertidaksamaan Tangen dan Kotangen Elementer.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan tan x &gt; c dan tan x ≥ c pada satu periode utama, [0, 2π), dan seluruh ℝ.</p>
-  <h4>Poin bahasan</h4><p>Asimtot vertikal di x = π/2 + kπ; tan x naik tegas di tiap cabang; batas kiri mengikuti tanda soal, batas kanan selalu terbuka.</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk setiap c ∈ ℝ, terdapat tepat satu α = arctan(c) ∈ (-π/2, π/2).</p>
-  <h4>Rumus &amp; prosedur</h4><p>tan x ≥ c memiliki solusi umum ⋃_{k∈ℤ} [α + kπ, π/2 + kπ).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: tan x ≥ √3 memiliki solusi umum [π/3 + kπ, π/2 + kπ); pada [0, 2π) menjadi [π/3, π/2) ∪ [4π/3, 3π/2). Latihan: selesaikan tan x &gt; 1 pada [0, 2π).</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas argumen linear tan(ax + b) yang menjadi bahasan Bab 6.</p>
-  <h4>Keterkaitan</h4><p>Memanfaatkan interpretasi gradien dari Bab 2E. Sumber: Lial dkk. (2021) §4.3; Stewart dkk. (2016) §5.4.</p>
-  <h4>Kesalahan umum</h4><p>Menulis [π/3, π/2] dengan kurung siku di kanan pada pertidaksamaan tan x ≥ √3.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menyelesaikan pertidaksamaan tangen lebih besar dari bilangan real sembarang a pada satu periode dan domain [0, 2pi).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Sifat tan x naik ketat pada (-pi/2, pi/2) dengan rentang seluruh bilangan real R; tidak adanya kasus himpunan kosong untuk a berapa pun; batas kanan selalu terbuka di pi/2 karena asimtot vertikal.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>alpha = arctan(a) in (-pi/2, pi/2); solusi satu periode: (alpha, pi/2) untuk &gt;, dan [alpha, pi/2) untuk ≥; solusi umum: U_{k in Z} (alpha + k*pi, pi/2 + k*pi).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung alpha = arctan(a) in (-pi/2, pi/2). 2. Bentuk interval dasar (alpha, pi/2) atau [alpha, pi/2) tanpa pernah menutup pi/2. 3. Tambahkan kelipatan k*pi untuk mendapatkan semua cabang di dalam domain target D. 4. Potong bagian yang berada di luar D (Stewart dkk., 2016).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: tan x ≥ 1 pada [0, 2pi) memberi [pi/4, pi/2) U [5pi/4, 3pi/2). Untuk tan x &gt; -sqrt(3) pada [0, 2pi), alpha = -pi/3, sehingga cabang pada D adalah [0, pi/2) U (2pi/3, 3pi/2) U (5pi/3, 2pi). Latihan: selesaikan tan x ≥ sqrt(3)/3 pada [-pi, pi].</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas tan(omega x + phi) (lihat Bab 7) maupun ekspresi rasional yang memuat tan x (lihat Bab 11).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memanfaatkan disiplin asimtot dari Subbab 2.E dan periode pi (Stewart dkk., 2016).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis solusi tan x ≥ 1 sebagai [pi/4, pi/2] dengan kurung siku di pi/2 atau hanya memberi satu interval pada domain [0, 2pi).</p>
   </details>
+
   <details>
-  <summary><h3>B. Pertidaksamaan tan x &lt; c dan tan x ≤ c beserta asimtotnya</h3></summary>
-  <p><strong>Catatan:</strong> Menyusun interval terbuka di sebelah kiri dan terikat oleh c di sebelah kanan pada tiap cabang periode π. Rujukan utama: Lial dkk. (2021) §4.3; Abramson (2021).</p>
+  <summary><h3>B. Pertidaksamaan tan x &lt; a dan tan x ≤ a</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah pertidaksamaan tan x &lt; a dan tan x ≤ a dalam kerangka Pertidaksamaan Tangen dan Kotangen Elementer.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menentukan solusi tan x &lt; c dan tan x ≤ c tanpa memasukkan titik asimtot vertikal.</p>
-  <h4>Poin bahasan</h4><p>Batas kiri selalu terbuka di -π/2 + kπ; penanganan khusus saat domain mulai di x = 0 dan berakhir di 2π.</p>
-  <h4>Definisi &amp; notasi</h4><p>Cabang utama (-π/2, π/2) membelah menjadi dua bagian ketika dipotong ke domain [0, 2π).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Solusi umum tan x ≤ c: ⋃_{k∈ℤ} (-π/2 + kπ, arctan(c) + kπ].</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: tan x ≤ 1 pada [0, 2π) menjadi [0, π/4] ∪ (π/2, 5π/4] ∪ (3π/2, 2π). Latihan: selesaikan tan x &lt; -1 pada [0, 2π).</p>
-  <h4>Batas Cakupan</h4><p>Fungsi tangen tunggal tanpa faktor perkalian dengan sinus atau kosinus.</p>
-  <h4>Keterkaitan</h4><p>Pasangan komplemen dari Bab 5A. Sumber: Lial dkk. (2021) §4.3; Abramson (2021).</p>
-  <h4>Kesalahan umum</h4><p>Melupakan potongan cabang terakhir (3π/2, 2π) pada domain [0, 2π).</p>
+
+  <h4>Tujuan</h4>
+  <p>Menyelesaikan pertidaksamaan tangen kurang dari bilangan real a dengan menjaga batas kiri terbuka pada -pi/2 + k*pi.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Cabang dasar (-pi/2, alpha) untuk &lt; dan (-pi/2, alpha] untuk ≤; penanganan pemotongan domain [0, 2pi) ketika alpha &gt; 0 maupun alpha &lt; 0; sifat kontinu per cabang.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>alpha = arctan(a) in (-pi/2, pi/2); solusi dasar (-pi/2, alpha) atau (-pi/2, alpha].</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tentukan alpha = arctan(a). 2. Bentuk cabang (-pi/2, alpha] (sesuaikan kurung pada alpha). 3. Geser dengan k*pi untuk k = -1, 0, 1, 2 yang beririsan dengan domain D. 4. Ambil irisan tiap cabang dengan D (Stewart dkk., 2016).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: tan x ≤ 1 pada [0, 2pi): cabang k=0 menghasilkan [0, pi/4], cabang k=1 memberi (pi/2, 5pi/4], cabang k=2 memberi (3pi/2, 2pi). Gabungan akhirnya [0, pi/4] U (pi/2, 5pi/4] U (3pi/2, 2pi). Latihan: selesaikan tan x &lt; -1 pada [0, 2pi).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Belum mencakup nilai mutlak |tan x| &lt; a (Bab 12).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Komplemen dari Subbab 5.A pada domain efektif D \ {pi/2 + k*pi} (Stewart dkk., 2016).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis solusi tan x &lt; 1 pada [0, 2pi) sebagai [0, pi/4) U (pi/4, 5pi/4) yang keliru menyertakan pi/2.</p>
   </details>
+
   <details>
-  <summary><h3>C. Pertidaksamaan kotangen (cot x &gt; c dan cot x &lt; c)</h3></summary>
-  <p><strong>Catatan:</strong> Memanfaatkan sifat turun tegas kotangen pada periode utama (0, π). Rujukan utama: Lial dkk. (2021) §4.3; Stewart dkk. (2016) §5.4.</p>
+  <summary><h3>C. Pertidaksamaan cot x &gt; a dan cot x &lt; a</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah pertidaksamaan cot x &gt; a dan cot x &lt; a dalam kerangka Pertidaksamaan Tangen dan Kotangen Elementer.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan pertidaksamaan kotangen dengan arah interval terbalik dibanding tangen.</p>
-  <h4>Poin bahasan</h4><p>Asimtot vertikal di x = kπ; cot x turun tegas pada (0, π); konversi cot x = 1/tan x harus mengecualikan titik nol dan asimtot.</p>
-  <h4>Definisi &amp; notasi</h4><p>Domain cot x adalah ℝ \ {kπ : k ∈ ℤ} dengan periode π.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Jika α ∈ (0, π) memenuhi cot α = c, maka cot x ≥ c memiliki solusi (kπ, α + kπ] dan cot x ≤ c memiliki solusi [α + kπ, (k+1)π).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: cot x ≥ 1 pada (0, 2π) adalah (0, π/4] ∪ (π, 5π/4]. Latihan: selesaikan cot x &lt; -√3 pada (0, 2π).</p>
-  <h4>Batas Cakupan</h4><p>Tidak mengulas konversi grafik kotangen dari pergeseran tangen (Buku 07).</p>
-  <h4>Keterkaitan</h4><p>Melengkapi Bab 5A dan 5B untuk keluarga fungsi periode π. Sumber: Lial dkk. (2021) §4.3; Stewart dkk. (2016) §5.4.</p>
-  <h4>Kesalahan umum</h4><p>Menerapkan arah naik tangen sehingga menulis [π/4, π) untuk cot x ≥ 1.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menyelesaikan pertidaksamaan kotangen secara langsung menggunakan sifat turun ketat cot x pada (0, pi).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Asimtot cot x berada di x = k*pi; karena cot x turun ketat pada (0, pi), ketidaksamaan cot x &gt; a memilih sisi kiri (0, gamma) sedangkan cot x &lt; a memilih sisi kanan (gamma, pi) dengan gamma = arccot(a) in (0, pi).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>gamma = arccot(a) in (0, pi); jika a &gt; 0, gamma = arctan(1/a); jika a &lt; 0, gamma = pi + arctan(1/a); jika a = 0, gamma = pi/2.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung gamma = arccot(a) in (0, pi). 2. Untuk cot x &gt; a ambil (0, gamma); untuk cot x &lt; a ambil (gamma, pi). 3. Ubah tanda ketidaksamaan jika mengonversi ke 1/tan x karena tan x = 0 juga dilarang. 4. Perluas dengan k*pi lalu iris dengan D (Stewart dkk., 2016).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: cot x ≥ sqrt(3) pada [0, 2pi) memiliki gamma = pi/6; solusi akhirnya (0, pi/6] U (pi, 7pi/6]. Untuk cot x &lt; -1 pada [0, 2pi), gamma = 3pi/4; solusinya (3pi/4, pi) U (7pi/4, 2pi). Latihan: selesaikan cot x &gt; 0 dan cot x ≤ 1 pada (0, pi).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas persamaan kotangen tercampur dengan sinus/kosinus.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi empat fungsi dasar selain sinus dan kosinus (Stewart dkk., 2016).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis arccot(-1) = -pi/4 lalu menulis interval (0, -pi/4) yang salah; pada cabang (0, pi), arccot(-1) adalah 3pi/4.</p>
   </details>
+
   <details>
-  <summary><h3>D. Pertidaksamaan sekan melalui konversi ke kosinus</h3></summary>
-  <p><strong>Catatan:</strong> Mengubah sec x terhadap c menjadi pertidaksamaan cos x dengan memecah kasus positif dan negatif. Rujukan utama: Stewart dkk. (2016) §5.4; Abramson (2021).</p>
+  <summary><h3>D. Perbedaan periodisitas pi vs 2pi pada domain gabungan</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah perbedaan periodisitas pi vs 2pi pada domain gabungan dalam kerangka Pertidaksamaan Tangen dan Kotangen Elementer.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan sec x &gt; c, sec x ≥ c, sec x &lt; c, dan sec x ≤ c termasuk ketika |c| &lt; 1.</p>
-  <h4>Poin bahasan</h4><p>Daerah hasil sec x adalah (-∞, -1] ∪ [1, ∞); pembalikan tanda saat mengambil kebalikan dari dua bilangan bertanda sama; pengecualian cos x = 0.</p>
-  <h4>Definisi &amp; notasi</h4><p>sec x = 1/cos x terdefinisi pada ℝ \ {π/2 + kπ}.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk c ≥ 1: sec x ≥ c setara dengan 0 &lt; cos x ≤ 1/c. Untuk c ≤ -1: sec x ≤ c setara dengan -1/c ≤ cos x &lt; 0.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: sec x ≥ 2 pada [0, 2π) setara 0 &lt; cos x ≤ 1/2, menghasilkan [π/3, π/2) ∪ (3π/2, 5π/3]. Latihan: selesaikan sec x ≤ -√2 pada [0, 2π).</p>
-  <h4>Batas Cakupan</h4><p>Hanya untuk konstanta c tunggal; pertidaksamaan campuran sec x + cos x dibahas di Bab 9.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan Bab 4 dengan konsep fungsi kebalikan di Bab 2B. Sumber: Stewart dkk. (2016) §5.4; Abramson (2021).</p>
-  <h4>Kesalahan umum</h4><p>Mengubah sec x ≥ 2 menjadi cos x ≥ 1/2 sehingga memasukkan selang di dekat x = 0.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengidentifikasi jumlah cabang solusi tangen/kotangen di dalam satu interval panjang 2pi atau lebih.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Satu periode sinus/kosinus (2pi) memuat tepat dua periode penuh tangen/kotangen; cara menghitung jumlah cabang tanpa terlewat saat domain tidak mulai dari 0; risiko kehilangan setengah solusi jika memakai periode 2pi.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Periode dasar tan/cot adalah T = pi; dalam [0, 2pi) terdapat tepat 2 solusi unik untuk tan x = a.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Bagi panjang domain D dengan pi untuk memperkirakan banyaknya cabang (2 untuk panjang 2pi). 2. Tuliskan seluruh indeks k yang mungkin memberi irisan tak kosong dengan D. 3. Periksa ujung kiri dan kanan domain terhadap cabang pertama dan terakhir (Stewart dkk., 2016).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: tan x &gt; 0 pada [-pi, 2pi) memiliki 3 cabang penuh: (-pi, -pi/2) U (0, pi/2) U (pi, 3pi/2). Latihan: hitung dan tuliskan semua cabang tan x ≤ sqrt(3) pada [-pi/2, 3pi/2].</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Irisan sistem campuran periode pi dan 2pi dibahas sistematis pada Bab 14 dan Bab 15.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi langkah pengaman penting sebelum Bab 7 dan Bab 14 (Stewart dkk., 2016).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Hanya menuliskan satu solusi di [0, 2pi) untuk tan x &gt; sqrt(3) dengan memakai + 2k*pi alih-alih + k*pi.</p>
   </details>
+
   <details>
-  <summary><h3>E. Pertidaksamaan kosekan melalui konversi ke sinus</h3></summary>
-  <p><strong>Catatan:</strong> Menyelesaikan csc x terhadap c dengan aturan pembalikan kebalikan dan pengamanan penyebut sin x ≠ 0. Rujukan utama: Stewart dkk. (2016) §5.4; Lial dkk. (2021) §6.2.</p>
+  <summary><h3>E. Konversi rentang dasar (-pi/2, pi/2) ke [0, 2pi)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah konversi rentang dasar (-pi/2, pi/2) ke [0, 2pi) dalam kerangka Pertidaksamaan Tangen dan Kotangen Elementer.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan seluruh varian pertidaksamaan kosekan pada [0, 2π) tanpa kesalahan tanda di dekat titik x = 0 dan x = π.</p>
-  <h4>Poin bahasan</h4><p>Pembagian kasus c &gt; 0, c = 0, dan c &lt; 0; kasus trivial saat |c| &lt; 1 (misalnya csc x &gt; 1/2 setara sin x &gt; 0).</p>
-  <h4>Definisi &amp; notasi</h4><p>csc x = 1/sin x memiliki daerah hasil (-∞, -1] ∪ [1, ∞) dan asimtot di x = kπ.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk c ≥ 1: csc x ≥ c setara 0 &lt; sin x ≤ 1/c. Untuk c = 1/2: csc x &gt; 1/2 setara sin x &gt; 0.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: csc x ≥ √2 pada [0, 2π) setara 0 &lt; sin x ≤ √2/2, yaitu (0, π/4] ∪ [3π/4, π). Latihan: selesaikan csc x &lt; -2 pada [0, 2π).</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas pertidaksamaan invers csc⁻¹(x).</p>
-  <h4>Keterkaitan</h4><p>Pasangan langsung bagi Bab 5D. Sumber: Stewart dkk. (2016) §5.4; Lial dkk. (2021) §6.2.</p>
-  <h4>Kesalahan umum</h4><p>Menyatakan csc x &gt; 1/2 memiliki solusi ∅ karena menyangka csc x harus lebih dari 1.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menyusun prosedur mekanis yang bebas salah saat menggeser interval tangen dari cabang utama ke domain non-negatif [0, 2pi).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Pengambilan nilai k = 0, 1, 2; pemotongan cabang k = 0 di 0 bila alpha &lt; 0; pemotongan cabang k = 2 di 2pi bila diperlukan; verifikasi titik ujung x = 0 dan x = 2pi.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Cabang k = 0: (-pi/2, pi/2); k = 1: (pi/2, 3pi/2); k = 2: (3pi/2, 5pi/2); irisan dengan [0, 2pi).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Bentuk interval solusi pada k = 0. 2. Hitung pula k = 1 dan k = 2 (atau k = -1 jika D memuat nilai negatif). 3. Iris setiap interval dengan [0, 2pi). 4. Evaluasi nilai tan(0) = 0 jika x = 0 berada tepat pada batas (Abramson dkk., 2021).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: untuk tan x &gt; -1 pada [0, 2pi), cabang k=0 (-pi/4, pi/2) dipotong menjadi [0, pi/2); k=1 memberi (3pi/4, 3pi/2); k=2 (7pi/4, 5pi/2) dipotong menjadi (7pi/4, 2pi). Perhatikan x = 0 masuk karena tan 0 = 0 &gt; -1. Latihan: konversikan solusi umum tan x &lt; -sqrt(3)/3 ke [0, 2pi).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya konversi domain linear tanpa perubahan frekuensi argumen.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan Subbab 5.A–5.B dengan standar penulisan jawaban [0, 2pi) di seluruh buku (Stewart dkk., 2016).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis (0, pi/2) alih-alih [0, pi/2) untuk tan x &gt; -1 pada [0, 2pi) padahal x = 0 memenuhi pertidaksamaan.</p>
   </details>
-  <details>
-  <summary><h3>F. Uji perbandingan tanda untuk |sec x| dan |csc x|</h3></summary>
-  <p><strong>Catatan:</strong> Merangkum teknik cepat menangani pertidaksamaan nilai mutlak sekan dan kosekan. Rujukan utama: Abramson (2021); Gelfand &amp; Saul (2001).</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan |sec x| ≥ c dan |csc x| ≤ c dengan mengubahnya ke |cos x| atau |sin x| sambil menjaga titik asimtot.</p>
-  <h4>Poin bahasan</h4><p>Kesetaraan |sec x| ≥ c dengan 0 &lt; |cos x| ≤ 1/c untuk c ≥ 1; dampak |c| &lt; 1 terhadap seluruh domain terdefinisi.</p>
-  <h4>Definisi &amp; notasi</h4><p>|sec x| = 1/|cos x| dan |csc x| = 1/|sin x| pada domain masing-masing.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk c ≥ 1: |sec x| ≤ c setara |cos x| ≥ 1/c (tidak menyentuh asimtot); |sec x| &gt; c setara 0 &lt; |cos x| &lt; 1/c.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: |sec x| ≤ 2 pada [0, 2π) setara |cos x| ≥ 1/2, yaitu [0, π/3] ∪ [2π/3, 4π/3] ∪ [5π/3, 2π). Latihan: selesaikan |csc x| &gt; 2 pada [0, 2π).</p>
-  <h4>Batas Cakupan</h4><p>Nilai mutlak komposit berbentuk |sin x - 1/2| dibahas lebih lengkap pada Bab 16.</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 5 dan menyiapkan teknik normalisasi nilai mutlak di bab lanjut. Sumber: Abramson (2021); Gelfand &amp; Saul (2001).</p>
-  <h4>Kesalahan umum</h4><p>Menulis solusi |sec x| ≥ 1/2 sebagai ℝ tanpa mengeluarkan x = π/2 + kπ.</p>
-  </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 6: Argumen Linear dan Perubahan Periode</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memperluas penyelesaian pertidaksamaan dasar ke argumen berbentuk ax + b melalui substitusi u = ax + b dan transformasi batas domain secara ketat.</p>
+<summary><h2>Bab 6: Pertidaksamaan Sekan dan Kosekan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menyelesaikan pertidaksamaan sec x dan csc x dengan mengubahnya secara aman menjadi pertidaksamaan kosinus dan sinus melalui analisis tanda serta pemisahan kasus |a| &lt; 1, |a| = 1, dan |a| &gt; 1.</p>
+
   <details>
-  <summary><h3>A. Metode substitusi u = ax + b dan transformasi domain</h3></summary>
-  <p><strong>Catatan:</strong> Menyajikan alur lima langkah aman agar tidak kehilangan siklus saat a &gt; 1. Rujukan utama: Lial dkk. (2021) §6.3; Stewart dkk. (2016) §7.5.</p>
+  <summary><h3>A. Pertidaksamaan sec x &gt; a dan sec x ≥ a melalui kosinus</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah pertidaksamaan sec x &gt; a dan sec x ≥ a melalui kosinus dalam kerangka Pertidaksamaan Sekan dan Kosekan.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu mengubah domain x ke domain u = ax + b, menyelesaikan pertidaksamaan dalam u, lalu membalikkan interval ke x.</p>
-  <h4>Poin bahasan</h4><p>Perkalian batas domain dengan a positif vs negatif; penjumlahan b; pendataan seluruh siklus u di domain baru.</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk x ∈ [p, q] dan a &gt; 0, domain variabel pengganti u = ax + b adalah [ap + b, aq + b].</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah baku: (1) petakan domain x → u; (2) selesaikan dalam u; (3) bagi/kurangi balik untuk memperoleh x.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: sin(2x) ≥ 1/2 pada [0, 2π). Set u = 2x ∈ [0, 4π). Solusi u: [π/6, 5π/6] ∪ [13π/6, 17π/6]. Bagi 2: x ∈ [π/12, 5π/12] ∪ [13π/12, 17π/12]. Latihan: selesaikan cos(3x) ≤ 0 pada [0, π].</p>
-  <h4>Batas Cakupan</h4><p>Pembahasan fokus pada argumen linear; argumen kuadrat x² dibahas di luar buku dasar ini.</p>
-  <h4>Keterkaitan</h4><p>Menggunakan seluruh hasil Bab 3–5 sebagai langkah kedua substitusi. Sumber: Lial dkk. (2021) §6.3; Stewart dkk. (2016) §7.5.</p>
-  <h4>Kesalahan umum</h4><p>Mencari solusi u hanya pada [0, 2π) padahal 2x meliputi dua putaran [0, 4π).</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengubah pertidaksamaan sec x &gt; a menjadi kasus kosinus yang ekuivalen tanpa melakukan perkalian silang yang salah tanda.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Ekuivalensi sec x = 1/cos x; sifat bahwa jika a &gt; 0, maka 1/cos x &gt; a ekuivalen dengan 0 &lt; cos x &lt; 1/a; jika a &lt; 0, maka 1/cos x &gt; a dipenuhi oleh semua cos x &gt; 0 ditambah cos x &lt; 1/a; jika a = 0, ekuivalen dengan cos x &gt; 0.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>sec x = 1/cos x dengan cos x ≠ 0; untuk a &gt; 0: sec x &gt; a ⇔ 0 &lt; cos x &lt; 1/a; untuk a &lt; 0: sec x &gt; a ⇔ cos x &gt; 0 atau cos x &lt; 1/a.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pisahkan kasus tanda a (a &gt; 0, a = 0, a &lt; 0). 2. Jika a &gt; 0, selesaikan 0 &lt; cos x &lt; 1/a (cek pula apakah 1/a ≤ 1). 3. Jika a &lt; 0, gabungkan daerah cos x &gt; 0 dengan cos x &lt; 1/a. 4. Pastikan titik cos x = 0 selalu terbuka (Axler, 2017).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sec x ≥ 2 pada [0, 2pi) ekuivalen dengan 0 &lt; cos x ≤ 1/2, sehingga solusinya [pi/3, pi/2) U (3pi/2, 5pi/3]. Sedangkan sec x &gt; -2 pada [0, 2pi) ekuivalen dengan cos x &gt; 0 atau cos x &lt; -1/2, sehingga solusinya [0, pi/2) U (2pi/3, 4pi/3) U (3pi/2, 2pi). Latihan: selesaikan sec x &gt; sqrt(2) pada [0, 2pi).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas ekspresi gabungan sec x + tan x; itu termasuk Bab 10.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan hasil Bab 4 (kosinus) dengan tambahan kendala penyebut tak nol (Axler, 2017).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengalikan sec x ≥ -2 dengan cos x menjadi 1 ≥ -2cos x tanpa memisah kasus cos x &gt; 0 dan cos x &lt; 0.</p>
   </details>
+
   <details>
-  <summary><h3>B. Pertidaksamaan dengan frekuensi kelipatan (sin nx, cos nx)</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung jumlah selang solusi yang muncul ketika frekuensi n diperbesar. Rujukan utama: Stewart dkk. (2016) §7.5; Lial dkk. (2021) §6.3.</p>
+  <summary><h3>B. Pertidaksamaan csc x &lt; a dan csc x ≤ a melalui sinus</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah pertidaksamaan csc x &lt; a dan csc x ≤ a melalui sinus dalam kerangka Pertidaksamaan Sekan dan Kosekan.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu memprediksi jumlah interval solusi dalam [0, 2π) dan menyajikannya secara sistematis untuk n bilangan bulat positif.</p>
-  <h4>Poin bahasan</h4><p>Penyusutan lebar setiap interval sebesar faktor 1/n; penulisan ringkas menggunakan indeks m = 0, 1, ..., n-1.</p>
-  <h4>Definisi &amp; notasi</h4><p>Periode T = 2π/n untuk sin(nx) dan cos(nx) dengan n &gt; 0.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Jika solusi sin u ≥ c pada [0, 2π) adalah [α, π - α], maka sin(nx) ≥ c memiliki n selang [α/n + 2mπ/n, (π - α)/n + 2mπ/n].</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: cos(2x) &gt; √2/2 pada [0, 2π) memiliki 2 siklus u ∈ [0, 4π), menghasilkan x ∈ [0, π/8) ∪ (7π/8, 9π/8) ∪ (15π/8, 2π). Latihan: tentukan solusi sin(3x) &lt; -1/2 pada [0, 2π).</p>
-  <h4>Batas Cakupan</h4><p>Hanya untuk n &gt; 0 rasional atau bulat; n negatif dibahas pada Bab 6D.</p>
-  <h4>Keterkaitan</h4><p>Memperluas Bab 6A dengan pola indeks teratur. Sumber: Stewart dkk. (2016) §7.5; Lial dkk. (2021) §6.3.</p>
-  <h4>Kesalahan umum</h4><p>Membagi lebar α dengan n tetapi lupa membagi periode 2π dengan n.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menyelesaikan pertidaksamaan kosekan dengan mengubahnya secara aman ke bentuk pertidaksamaan sinus.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Kasus a &gt; 0 (csc x &lt; a ⇔ sin x &lt; 0 atau sin x &gt; 1/a); kasus a = 0 (csc x &lt; 0 ⇔ sin x &lt; 0); kasus a &lt; 0 (csc x &lt; a ⇔ 1/a &lt; sin x &lt; 0).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>csc x = 1/sin x dengan sin x ≠ 0; untuk a &lt; 0: csc x &lt; a ⇔ 1/a &lt; sin x &lt; 0; untuk a &gt; 0: csc x &lt; a ⇔ sin x &lt; 0 atau sin x &gt; 1/a.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Periksa tanda a. 2. Gunakan sifat resiprokal yang membalik arah ketidaksamaan hanya bila kedua ruas bertanda sama. 3. Kecualikan selalu sin x = 0 (x = k*pi). 4. Susun gabungan interval berurutan (Axler, 2017).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: csc x ≤ -2 pada [0, 2pi) ekuivalen dengan -1/2 ≤ sin x &lt; 0, memberi (pi, 7pi/6] U [11pi/6, 2pi). Latihan: selesaikan csc x &lt; 2 pada [0, 2pi) dan verifikasi di x = pi/6 (csc = 2, tidak memenuhi &lt;) serta x = 3pi/2 (csc = -1 &lt; 2, memenuhi).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya kosekan murni; kombinasi dengan kuadrat dibahas pada Bab 8.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mengaplikasikan Bab 3 secara langsung pada kebalikan sinus (Axler, 2017).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis solusi csc x &lt; 2 hanya sebagai sin x &gt; 1/2 sehingga seluruh daerah negatif (pi, 2pi) hilang.</p>
   </details>
+
   <details>
-  <summary><h3>C. Pertidaksamaan dengan pergeseran fase f(x - c)</h3></summary>
-  <p><strong>Catatan:</strong> Menangani batas domain yang terpotong akibat pergeseran kiri atau kanan. Rujukan utama: Lial dkk. (2021) §4.2; Abramson (2021).</p>
+  <summary><h3>C. Penanganan khusus konstanta |a| &lt; 1</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah penanganan khusus konstanta |a| &lt; 1 dalam kerangka Pertidaksamaan Sekan dan Kosekan.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menggeser batas domain x menjadi u = x - c, menangkap solusi di ujung kiri atau kanan, lalu mengembalikan ke x.</p>
-  <h4>Poin bahasan</h4><p>Penyelarasan interval negatif pada u = x - c saat c &gt; 0; pemeriksaan titik potong dengan ujung domain 0 dan 2π.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pergeseran fase sebesar c menggeser seluruh himpunan solusi sejauh +c pada sumbu mendatar.</p>
-  <h4>Rumus &amp; prosedur</h4><p>x ∈ [0, 2π) dengan u = x - c ⇒ u ∈ [-c, 2π - c).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: sin(x - π/3) ≥ 1/2 pada [0, 2π). Set u ∈ [-π/3, 5π/3). Solusi u: [π/6, 5π/6]. Tambah π/3: x ∈ [π/2, 7π/6]. Latihan: selesaikan cos(x + π/4) ≤ -1/2 pada [0, 2π).</p>
-  <h4>Batas Cakupan</h4><p>Pergeseran fase gabungan dengan frekuensi sekaligus dirampungkan di Bab 6E.</p>
-  <h4>Keterkaitan</h4><p>Berhubungan dengan grafik pergeseran fase pada Buku 06. Sumber: Lial dkk. (2021) §4.2; Abramson (2021).</p>
-  <h4>Kesalahan umum</h4><p>Mengurangkan π/3 alih-alih menambahkan π/3 saat kembali dari u = x - π/3 ke x.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menyelesaikan pertidaksamaan sec x dan csc x saat konstanta a berada di celah terlarang (-1, 1).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Karena rentang sec x dan csc x adalah (-tak hingga, -1] U [1, tak hingga), maka untuk |a| &lt; 1: |sec x| &gt; a selalu benar di seluruh domain efektif; sec x &gt; a cukup menjadi cos x &gt; 0; sec x &lt; a cukup menjadi cos x &lt; 0.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Range(sec) = Range(csc) = (-infty, -1] U [1, infty); celah nilai kosong (-1, 1).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Cek apakah -1 &lt; a &lt; 1. 2. Jangan memakai arccos(1/a) karena |1/a| &gt; 1. 3. Sederhanakan langsung menjadi syarat tanda fungsi induknya (cos x &gt; 0 atau &lt; 0; sin x &gt; 0 atau &lt; 0). 4. Tetap kecualikan titik asimtot (Axler, 2017).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: untuk sec x ≥ 1/2 pada [0, 2pi), nilai sec tidak mungkin di (0, 1), sehingga ini ekuivalen dengan sec x ≥ 1 yaitu cos x &gt; 0, memberi [0, pi/2) U (3pi/2, 2pi). Latihan: selesaikan csc x &gt; -0.5 pada [0, 2pi).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada nilai konstan |a| &lt; 1 tanpa perubahan argumen.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Analogi dari kasus ekstrem Bab 3.C dan 4.C untuk fungsi resiprokal (Axler, 2017).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba menghitung arccos(2) ketika menyelesaikan sec x &gt; 1/2 lalu mengira tidak ada solusi.</p>
   </details>
+
   <details>
-  <summary><h3>D. Menangani koefisien sudut negatif dengan paritas fungsi</h3></summary>
-  <p><strong>Catatan:</strong> Menyederhanakan sin(-ax + b) dan cos(-ax + b) agar koefisien x menjadi positif. Rujukan utama: Gelfand &amp; Saul (2001); Stewart dkk. (2016) §5.3.</p>
+  <summary><h3>D. Pertidaksamaan nilai mutlak resiprokal |sec x| ≥ a dan |csc x| ≤ a</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah pertidaksamaan nilai mutlak resiprokal |sec x| ≥ a dan |csc x| ≤ a dalam kerangka Pertidaksamaan Sekan dan Kosekan.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menormalisasi argumen dengan koefisien negatif menggunakan sifat ganjil/genap sebelum menyelesaikan pertidaksamaan.</p>
-  <h4>Poin bahasan</h4><p>Penggunaan sin(-θ) = -sin θ (membalik tanda ketaksamaan), cos(-θ) = cos θ (tanda tetap), tan(-θ) = -tan θ (membalik tanda).</p>
-  <h4>Definisi &amp; notasi</h4><p>Normalisasi tanda koefisien x mencegah kesalahan pembalikan arah interval saat membagi dengan bilangan negatif.</p>
-  <h4>Rumus &amp; prosedur</h4><p>sin(-ax + b) ≥ c ⇔ -sin(ax - b) ≥ c ⇔ sin(ax - b) ≤ -c.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: sin(-2x + π/6) ≥ 1/2 ⇔ sin(2x - π/6) ≤ -1/2. Latihan: ubah cos(-3x + π/4) &lt; √2/2 dan tan(-x + π/3) ≥ 1 ke bentuk koefisien x positif.</p>
-  <h4>Batas Cakupan</h4><p>Pembalikan tanda tetap berlaku pada ruas konstan; tidak mengubah syarat domain.</p>
-  <h4>Keterkaitan</h4><p>Menyediakan jalur aman untuk Bab 6E. Sumber: Gelfand &amp; Saul (2001); Stewart dkk. (2016) §5.3.</p>
-  <h4>Kesalahan umum</h4><p>Mengeluarkan tanda minus dari cos(-ax + b) seperti pada sinus.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menyelesaikan pertidaksamaan yang melibatkan |sec x| dan |csc x| melalui reduksi ke |cos x| dan |sin x|.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Untuk a ≥ 1: |sec x| ≥ a ekuivalen dengan 0 &lt; |cos x| ≤ 1/a, dan |sec x| ≤ a ekuivalen dengan |cos x| ≥ 1/a (yang otomatis menghindari nol); pola identik untuk kosekan dan sinus.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk a ≥ 1: |sec x| &gt; a ⇔ 0 &lt; |cos x| &lt; 1/a; |sec x| &lt; a ⇔ |cos x| &gt; 1/a.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Verifikasi nilai a: jika a &lt; 1, |sec x| ≥ a berlaku di seluruh Dom(sec), sedangkan |sec x| ≤ a kosong. 2. Jika a ≥ 1, balik pertidaksamaan dan jaga agar penyebut ≠ 0. 3. Selesaikan pertidaksamaan |cos x| atau |sin x| pada keempat kuadran (Axler, 2017).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: |sec x| ≤ 2 pada [0, 2pi) ⇔ |cos x| ≥ 1/2, memberi [0, pi/3] U [2pi/3, 4pi/3] U [5pi/3, 2pi). Latihan: selesaikan |csc x| &gt; sqrt(2) pada [0, 2pi).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pertidaksamaan nilai mutlak umum yang lebih kompleks dibahas pada Bab 12.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Jembatan antara resiprokal (Bab 6) dan nilai mutlak (Bab 12) (Axler, 2017).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa mengecualikan titik x = pi/2 dan 3pi/2 pada jawaban |sec x| ≥ 2.</p>
   </details>
+
   <details>
-  <summary><h3>E. Kasus gabungan f(ax + b) terhadap konstanta dan parameter tangen</h3></summary>
-  <p><strong>Catatan:</strong> Mengintegrasikan frekuensi, fase, dan asimtot pada pertidaksamaan tan(ax + b) serta bentuk affine sinus/kosinus. Rujukan utama: Lial dkk. (2021) §6.3; Stewart dkk. (2016) §7.5.</p>
+  <summary><h3>E. Tabel pemetaan cepat fungsi resiprokal</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah tabel pemetaan cepat fungsi resiprokal dalam kerangka Pertidaksamaan Sekan dan Kosekan.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan bentuk umum A f(ax + b) + D ≥ C dengan ketelitian penuh pada domain dan asimtot.</p>
-  <h4>Poin bahasan</h4><p>Isolasi f(ax + b) terlebih dahulu; penanganan pembagian oleh A negatif; transformasi asimtot u = π/2 + kπ ke x = (π/2 - b + kπ)/a.</p>
-  <h4>Definisi &amp; notasi</h4><p>Bentuk linear affine trigonometri adalah A f(ax + b) + D dibandingkan dengan C untuk A ≠ 0 dan a ≠ 0.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Jika A &lt; 0, maka A f(u) + D ≥ C setara dengan f(u) ≤ (C - D)/A.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: -2 cos(2x - π/3) + 1 ≥ 0 pada [0, π]. Isolasi: cos(2x - π/3) ≤ 1/2. Set u = 2x - π/3 ∈ [-π/3, 5π/3]. Solusi u: [π/3, 5π/3]. Balik ke x: [π/3, π]. Latihan: selesaikan tan(2x + π/4) &gt; 1 pada [0, π].</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas parameter tak tentu pada koefisien A atau a.</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 6 dan menjadi modal utama bagi latihan terpadu Bab 12–13. Sumber: Lial dkk. (2021) §6.3; Stewart dkk. (2016) §7.5.</p>
-  <h4>Kesalahan umum</h4><p>Membagi dengan -2 tanpa membalik tanda pertidaksamaan.</p>
+
+  <h4>Tujuan</h4>
+  <p>Merangkum aturan konversi tanda dari pertidaksamaan sec/csc ke cos/sin ke dalam tabel keputusan yang bebas ambiguitas.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Pemetaan sistematis seluruh kombinasi tanda (&lt;, ≤, &gt;, ≥) dengan selang nilai a in (-infty, -1), {-1}, (-1, 0), {0}, (0, 1), {1}, (1, infty); uji konsistensi pada titik sampel.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Matriks konversi (bentuk sec/csc, rentang a) → bentuk ekuivalen dalam (cos/sin) beserta larangan penyebut = 0.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Identifikasi rentang a pada tujuh kelas nilai. 2. Baca ekuivalensi dalam fungsi induk (cos atau sin). 3. Verifikasi satu nilai sampel dari masing-masing rentang positif dan negatif. 4. Tulis himpunan solusi akhir dalam bentuk interval terbuka/tertutup yang benar (Axler, 2017).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: untuk a = 1, sec x ≥ 1 ⇔ cos x &gt; 0; sec x &gt; 1 ⇔ 0 &lt; cos x &lt; 1 (mengecualikan x = 2k*pi!). Latihan: buktikan bahwa pada [0, 2pi), sec x ≤ -1 ekuivalen dengan cos x &lt; 0, sedangkan sec x &lt; -1 mengecualikan x = pi.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya rangkuman operasional fungsi resiprokal tunggal.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup blok pertidaksamaan elementer (Bab 3–6) sebelum masuk ke transformasi argumen di Bab 7 (Axler, 2017).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap sec x &gt; 1 ekuivalen dengan cos x &gt; 0 sehingga keliru menyertakan x = 0 tempat sec(0) = 1.</p>
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 7: Gabungan dan Irisan Interval Solusi</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengajarkan aljabar himpunan atas interval solusi trigonometri: operasi gabungan (∪), irisan (∩), komplemen, dan penyederhanaan interval yang saling tumpang tindih.</p>
+<summary><h2>Bab 7: Pertidaksamaan dengan Argumen Linear dan Sudut Majemuk</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memperluas penyelesaian pertidaksamaan dasar ke argumen linear omega*x + phi melalui teknik substitusi variabel antara u, penskalaan domain, penanganan koefisien negatif, dan penyaringan seluruh cabang solusi kembali ke domain awal.</p>
+
   <details>
-  <summary><h3>A. Menyederhanakan gabungan interval yang bersambung atau tumpang tindih</h3></summary>
-  <p><strong>Catatan:</strong> Menggabungkan selang yang bertemu di titik ujung seperti 0 dan 2π atau π/2. Rujukan utama: Abramson (2021); Lial dkk. (2021) §6.2.</p>
+  <summary><h3>A. Substitusi u = omega*x + phi dan pemetaan domain</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah substitusi u = omega*x + phi dan pemetaan domain dalam kerangka Pertidaksamaan dengan Argumen Linear dan Sudut Majemuk.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu mendeteksi kapan dua interval hasil gabungan dapat disatukan menjadi satu interval yang lebih ringkas.</p>
-  <h4>Poin bahasan</h4><p>Uji keanggotaan titik perbatasan (tertutup + terbuka = bersambung; terbuka + terbuka = tetap berlubang); pengurutan dari kiri ke kanan.</p>
-  <h4>Definisi &amp; notasi</h4><p>[a, b] ∪ [b, c] = [a, c], sedangkan [a, b) ∪ (b, c] = [a, c] \ {b}.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk dua selang [a, b] dan [c, d] dengan a ≤ c: irisan tidak kosong bila c ≤ b, sehingga gabungannya [a, max(b, d)].</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: [0, π/3] ∪ [π/3, 2π/3] = [0, 2π/3], tetapi [0, π/3) ∪ (π/3, 2π/3] tidak dapat disatukan karena π/3 tidak termasuk. Latihan: sederhanakan [0, π/4] ∪ [π/6, π/2) ∪ [π/2, 3π/4].</p>
-  <h4>Batas Cakupan</h4><p>Berlaku untuk himpunan berhingga selang pada ℝ.</p>
-  <h4>Keterkaitan</h4><p>Menyempurnakan penulisan hasil akhir dari Bab 3 hingga Bab 6. Sumber: Abramson (2021); Lial dkk. (2021) §6.2.</p>
-  <h4>Kesalahan umum</h4><p>Menghapus lubang titik ujung saat menggabungkan dua selang terbuka.</p>
+
+  <h4>Tujuan</h4>
+  <p>Memetakan domain x ke domain variabel bantu u agar tidak ada cabang solusi yang terlewat atau berlebih.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Transformasi linear interval: jika a ≤ x &lt; b dan omega &gt; 0, maka omega*a + phi ≤ u &lt; omega*b + phi; pemecahan pertidaksamaan elementer pada u; pemetaan balik x = (u - phi)/omega.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>u = omega*x + phi; D_u = {omega*x + phi | x in D}; x = (u - phi)/omega; kelipatan periodik 2k*pi atau k*pi.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tetapkan substitusi u = omega*x + phi. 2. Hitung rentang D_u secara eksak dari domain D. 3. Selesaikan pertidaksamaan elementer dalam u di seluruh D_u (bukan hanya [0, 2pi)). 4. Kembalikan setiap ujung interval u ke x dengan x = (u - phi)/omega (Stewart dkk., 2016).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sin(2x - pi/3) &gt; 1/2 pada [0, pi]. Dengan u = 2x - pi/3, D_u = [-pi/3, 5pi/3]. Pada D_u, sin u &gt; 1/2 memberi (pi/6, 5pi/6). Kembalikan ke x: pi/4 &lt; x &lt; 7pi/12. Latihan: selesaikan cos(3x + pi/4) ≤ 0 pada [0, pi].</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya argumen linear dalam x; argumen kuadrat seperti sin(x^2) tidak tercakup.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi prosedur standar untuk seluruh Bab 8–10 dan aplikasi waktu pada Bab 18 (Stewart dkk., 2016).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyelesaikan sin(2x) &gt; 1/2 hanya di [0, 2pi) lalu membagi dua tanpa memperluas u hingga 4pi saat domain x adalah [0, 2pi).</p>
   </details>
+
   <details>
-  <summary><h3>B. Irisan dua pertidaksamaan trigonometri sekaligus (sistem AND)</h3></summary>
-  <p><strong>Catatan:</strong> Mencari sudut yang secara serentak memenuhi dua syarat ketaksamaan berbeda. Rujukan utama: Stewart dkk. (2016) §7.4; Gelfand &amp; Saul (2001).</p>
+  <summary><h3>B. Penskalaan periode dan penghitungan jumlah siklus</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah penskalaan periode dan penghitungan jumlah siklus dalam kerangka Pertidaksamaan dengan Argumen Linear dan Sudut Majemuk.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menentukan irisan S₁ ∩ S₂ dari dua pertidaksamaan trigonometri pada [0, 2π) menggunakan garis bilangan bertingkat.</p>
-  <h4>Poin bahasan</h4><p>Melukis S₁ di baris atas dan S₂ di baris bawah pada sumbu x berskala sama; pembacaan kolom tumpang tindih; evaluasi titik ujung irisan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Titik x ∈ S₁ ∩ S₂ jika dan hanya jika x memenuhi kedua pertidaksamaan sekaligus.</p>
-  <h4>Rumus &amp; prosedur</h4><p>[a, b] ∩ [c, d] = [max(a, c), min(b, d)] jika max(a, c) ≤ min(b, d), atau ∅ jika sebaliknya.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: sin x ≥ 1/2 dan cos x ≥ 0 pada [0, 2π). S₁ = [π/6, 5π/6], S₂ = [0, π/2] ∪ [3π/2, 2π). Irisan = [π/6, π/2]. Latihan: cari irisan cos x &gt; 0 dan tan x ≤ 1 pada [0, 2π).</p>
-  <h4>Batas Cakupan</h4><p>Sistem dua pertidaksamaan satu variabel; sistem dua variabel dibahas di luar buku ini.</p>
-  <h4>Keterkaitan</h4><p>Diperluas pada Bab 17 untuk sistem tiga syarat. Sumber: Stewart dkk. (2016) §7.4; Gelfand &amp; Saul (2001).</p>
-  <h4>Kesalahan umum</h4><p>Mengambil gabungan (∪) alih-alih irisan (∩) saat soal memakai kata 'dan'.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menentukan jumlah pengulangan busur solusi akibat perubahan frekuensi omega pada domain tetap.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Periode baru T_baru = 2pi/|omega| untuk sin/cos/sec/csc dan T_baru = pi/|omega| untuk tan/cot; cara menentukan banyak siklus di dalam domain panjang L; menjaga keteraturan ujung kiri dan kanan.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>T_baru = T_dasar / |omega|; banyak siklus penuh N = floor(L / T_baru); panjang interval solusi diskalakan oleh faktor 1/|omega|.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung periode efektif T_baru. 2. Cari solusi satu siklus pertama. 3. Geser sejauh m*T_baru untuk setiap bilangan bulat m yang masih beririsan dengan D. 4. Potong cabang pertama dan terakhir tepat di batas D (Stewart dkk., 2016).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: cos(4x) ≥ sqrt(2)/2 pada [0, 2pi) memiliki T_baru = pi/2 (4 siklus penuh). Satu siklus dasar [-pi/16, pi/16] memberi total 4 busur penuh dalam [0, 2pi): [0, pi/16] U [7pi/16, 9pi/16] U [15pi/16, 17pi/16] U [23pi/16, 25pi/16] U [31pi/16, 2pi). Latihan: tentukan panjang total solusi sin(3x) &gt; 0 pada [0, 2pi).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas fungsi dengan dua frekuensi berbeda seperti sin(2x) &gt; cos(3x); kasus itu disinggung pada Bab 10 dan Bab 16.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan Subbab 7.A dan dipakai saat menghitung duty cycle di Bab 16 (Stewart dkk., 2016).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggeser solusi sin(2x) &gt; 1/2 dengan + 2k*pi (periode lama) alih-alih + k*pi (periode baru pi).</p>
   </details>
+
   <details>
-  <summary><h3>C. Gabungan dua pertidaksamaan trigonometri (sistem OR)</h3></summary>
-  <p><strong>Catatan:</strong> Menyelesaikan syarat disjungtif seperti hasil pemfaktoran A(x)B(x) ≥ 0. Rujukan utama: Abramson (2021); Stewart dkk. (2016) §7.4.</p>
+  <summary><h3>C. Penanganan koefisien negatif omega &lt; 0</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah penanganan koefisien negatif omega &lt; 0 dalam kerangka Pertidaksamaan dengan Argumen Linear dan Sudut Majemuk.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menyatukan dua himpunan solusi dengan kata hubung 'atau' secara rapi tanpa duplikasi bagian tumpang tindih.</p>
-  <h4>Poin bahasan</h4><p>Definisi S₁ ∪ S₂; penggabungan arsiran bertingkat; kasus ketika salah satu syarat selalu benar sehingga gabungan menjadi domain penuh.</p>
-  <h4>Definisi &amp; notasi</h4><p>x ∈ S₁ ∪ S₂ jika dan hanya jika x memenuhi minimal salah satu pertidaksamaan.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Hukum de Morgan berguna saat mencari komplemen: (S₁ ∪ S₂)^c = S₁^c ∩ S₂^c.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: sin x ≥ √3/2 atau cos x ≤ -1/2 pada [0, 2π). S₁ = [π/3, 2π/3], S₂ = [2π/3, 4π/3]. Gabungan = [π/3, 4π/3]. Latihan: tentukan gabungan sin x &gt; 1/2 atau sin x &lt; -1/2 pada [0, 2π).</p>
-  <h4>Batas Cakupan</h4><p>Hanya untuk disjungsi logika satu variabel.</p>
-  <h4>Keterkaitan</h4><p>Digunakan dalam Bab 8 saat menyelesaikan pertidaksamaan kuadrat trigonometri. Sumber: Abramson (2021); Stewart dkk. (2016) §7.4.</p>
-  <h4>Kesalahan umum</h4><p>Mengira S₁ ∪ S₂ kosong hanya karena S₁ ∩ S₂ kosong.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menghindari kesalahan arah ketidaksamaan ketika argumen memiliki koefisien x negatif seperti sin(-2x + pi/4) &gt; 0.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Dua strategi ekuivalen: (1) gunakan sifat genap/ganjil terlebih dulu (mis. sin(-A) = -sin(A) dan cos(-A) = cos(A)), atau (2) biarkan u = omega*x + phi lalu balik tanda ketidaksamaan saat membagi dengan omega &lt; 0.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>sin(phi - omega*x) = -sin(omega*x - phi); cos(phi - omega*x) = cos(omega*x - phi); jika a &lt; u &lt; b dan omega &lt; 0, maka (b - phi)/omega &lt; x &lt; (a - phi)/omega.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Direkomendasikan menormalisasi koefisien x menjadi positif memakai paritas fungsi. 2. Jika memakai substitusi langsung, balik kedua tanda ketidaksamaan dan tukar posisi batas kiri-kanan saat membagi oleh omega &lt; 0. 3. Uji satu titik interior pada ekspresi awal (Stewart dkk., 2016).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: cos(pi/3 - 2x) ≥ 1/2 sama dengan cos(2x - pi/3) ≥ 1/2 karena cos genap; pada [0, pi], u = 2x - pi/3 in [-pi/3, 5pi/3] memberi [-pi/3, pi/3] U {5pi/3} sehingga x in [0, pi/3] U {pi}. Latihan: selesaikan sin(pi/6 - x) &gt; 1/2 pada [0, 2pi).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya untuk koefisien real konstan omega ≠ 0; kasus omega = 0 tereduksi menjadi konstanta.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menggunakan sifat paritas dari Subbab 2.D untuk mencegah galat pembalikan tanda (Stewart dkk., 2016).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membagi interval 0 &lt; -2x &lt; pi dengan -2 lalu menulis 0 &lt; x &lt; -pi/2 tanpa menukar arah ketidaksamaan.</p>
   </details>
+
   <details>
-  <summary><h3>D. Menulis solusi umum periodik dengan parameter k ∈ ℤ</h3></summary>
-  <p><strong>Catatan:</strong> Menyusun himpunan solusi pada seluruh garis bilangan real secara presisi menggunakan indeks bilangan bulat. Rujukan utama: Lial dkk. (2021) §6.2; Stewart dkk. (2016) §7.4.</p>
+  <summary><h3>D. Penyaringan solusi umum ke domain terbatas [0, T)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah penyaringan solusi umum ke domain terbatas [0, t) dalam kerangka Pertidaksamaan dengan Argumen Linear dan Sudut Majemuk.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menuliskan himpunan solusi umum baik untuk periode 2π, π, maupun periode majemuk seperti KPK dari 2π dan π.</p>
-  <h4>Poin bahasan</h4><p>Penentuan periode bersama T_bersama = KPK(T₁, T₂); penulisan himpunan terindeks ⋃_{k∈ℤ}; penyederhanaan dua keluarga berjarak setengah periode.</p>
-  <h4>Definisi &amp; notasi</h4><p>Suatu keluarga solusi periodik memiliki periode dasar T terkecil positif sehingga S + T = S.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Jika x ∈ [a, b] ∪ [a + π, b + π] pada [0, 2π), maka solusi umumnya cukup ditulis [a + kπ, b + kπ] dengan k ∈ ℤ.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: solusi [π/6, π/3] ∪ [7π/6, 4π/3] pada [0, 2π) dapat diringkas menjadi [π/6 + kπ, π/3 + kπ]. Latihan: ringkas [0, π/4] ∪ [3π/4, 5π/4] ∪ [7π/4, 2π) menjadi bentuk umum paling ringkas.</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada periode rasional satu terhadap lainnya agar KPK terdefinisi.</p>
-  <h4>Keterkaitan</h4><p>Menjembatani Bab 6B dan analisis batas getaran pada Bab 18. Sumber: Lial dkk. (2021) §6.2; Stewart dkk. (2016) §7.4.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan dua huruf indeks berbeda k dan m padahal keduanya tidak terikat satu sama lain tanpa menyebutkan k, m ∈ ℤ.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menyaring himpunan solusi umum berbentuk indeks k in Z ke dalam domain tertutup maupun setengah terbuka tertentu.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Penyusunan pertidaksamaan indeks k agar komponen solusi beririsan dengan [L, R]; pengecekan ujung terpotong (clipping); pemastian tidak ada komponen k yang terlewat di ujung kiri L atau kanan R.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Syarat irisan [a_k, b_k] irisan [L, R] ≠ {} adalah a_k ≤ R dan b_k ≥ L (ketat bila kurung biasa).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tuliskan interval umum (a + k*T_baru, b + k*T_baru). 2. Selesaikan b + k*T_baru &gt; L dan a + k*T_baru &lt; R untuk menemukan rentang integer k. 3. Evaluasi tiap k yang memenuhi. 4. Ambil irisan masing-masing dengan D = [L, R] (Abramson dkk., 2021).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: dari solusi umum tan(2x) ≥ 1 yaitu [pi/8 + k*pi/2, pi/4 + k*pi/2), syarat irisan dengan [0, pi] adalah k in {0, 1}, memberi [pi/8, pi/4) U [5pi/8, 3pi/4). Cek k = -1 memberi [-3pi/8, -pi/4) di luar [0, pi]. Latihan: saring solusi umum sin(2x + pi/6) ≤ -1/2 ke domain [0, pi].</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Penggabungan dua keluarga interval yang saling berdekatan dianalisis di Bab 15.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memastikan akurasi pemotongan domain untuk semua bab lanjutan (Stewart dkk., 2016).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Hanya mencoba k = 0 dan k = 1 tanpa memeriksa k = -1 saat ada pergeseran fase positif yang menggeser cabang ke kiri.</p>
   </details>
+
   <details>
-  <summary><h3>E. Komplemen himpunan dan teknik menghitung bagian yang gagal</h3></summary>
-  <p><strong>Catatan:</strong> Mempercepat pencarian solusi saat daerah benar terpecah menjadi banyak potongan tetapi daerah salah sangat ringkas. Rujukan utama: Abramson (2021); Gelfand &amp; Saul (2001).</p>
+  <summary><h3>E. Pertidaksamaan tangen dan kotangen berargumen linear</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah pertidaksamaan tangen dan kotangen berargumen linear dalam kerangka Pertidaksamaan dengan Argumen Linear dan Sudut Majemuk.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu memanfaatkan hubungan S = D \ S^c dan membalik tanda ketaksamaan secara akurat.</p>
-  <h4>Poin bahasan</h4><p>Negasi tanda: kebalikan dari ≥ adalah kurang dari; kebalikan dari lebih dari adalah ≤; penghapusan titik ujung domain tak terdefinisi.</p>
-  <h4>Definisi &amp; notasi</h4><p>Komplemen S dalam domain D adalah D \ S = {x ∈ D : x ∉ S}.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Jika D adalah domain fungsi (sudah membuang asimtot), maka {x ∈ D : f(x) ≥ c} = D \ {x ∈ D : f(x) &lt; c}.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk mencari sin x ≤ 0,9 pada [0, 2π), lebih mudah mencari daerah gagal sin x &gt; 0,9 yaitu (α, π - α) lalu menulis [0, α] ∪ [π - α, 2π). Latihan: gunakan komplemen untuk menyelesaikan cos x ≠ 1/2 dan |sin x| &lt; 1 pada [0, 2π].</p>
-  <h4>Batas Cakupan</h4><p>Harus selalu mengecek titik asimtot terpisah agar tidak terambil saat mengomplemenkan.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi operasi himpunan Bab 7A–7D. Sumber: Abramson (2021); Gelfand &amp; Saul (2001).</p>
-  <h4>Kesalahan umum</h4><p>Menganggap komplemen dari cos x &gt; 0 adalah cos x &lt; 0 dengan menghilangkan titik cos x = 0.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menyelesaikan pertidaksamaan tan(omega*x + phi) dan cot(omega*x + phi) dengan melacak posisi seluruh asimtot yang ikut bergeser.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Asimtot tan(omega*x + phi) terletak di omega*x + phi = pi/2 + k*pi; penskalaan jarak antar-asimtot menjadi pi/|omega|; contoh kasus domain memuat beberapa asimtot sekaligus.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Asimtot baru: x = (pi/2 - phi + k*pi)/omega untuk tan, dan x = (-phi + k*pi)/omega untuk cot.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Substitusi u = omega*x + phi dan petakan D ke D_u. 2. Selesaikan tan u atau cot u pada D_u dengan seluruh asimtot tetap terbuka. 3. Kembalikan setiap batas interval dan asimtot ke x. 4. Urutkan dari kiri ke kanan (Axler, 2017).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: tan(2x - pi/4) &lt; sqrt(3) pada [0, pi]. D_u = [-pi/4, 7pi/4]. Cabang tan u &lt; sqrt(3) pada D_u: [-pi/4, pi/3) U (pi/2, 4pi/3) U (3pi/2, 7pi/4]. Konversi ke x: [0, 7pi/24) U (3pi/8, 19pi/24) U (7pi/8, pi]. Latihan: selesaikan cot(3x) ≥ 1 pada (0, pi/2).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas rasional yang memuat tan(omega x) di penyebut sekaligus pembilang.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menggabungkan Bab 5 dengan teknik substitusi linear Bab 7 (Stewart dkk., 2016).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan fakta bahwa asimtot x = pi/2 ikut berubah menjadi x = (pi/2 - phi)/omega ketika argumen ditransformasi.</p>
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 8: Pertidaksamaan Bentuk Kuadrat Trigonometri</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengolah pertidaksamaan polinomial derajat dua dalam satu fungsi trigonometri melalui substitusi t = f(x), pemfaktoran, irisan domain [-1, 1], dan kembalian sudut.</p>
+<summary><h2>Bab 8: Pertidaksamaan Bentuk Kuadrat dalam Satu Fungsi</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini membedah pertidaksamaan kuadrat trigonometri dengan substitusi t = f(x). Kekhususan utamanya adalah kendala rentang |t| ≤ 1 untuk sinus/kosinus dan ketakterbatasan rentang untuk tangen, sesuai metode Sullivan (2020) dan Stewart dkk. (2016).</p>
+
   <details>
-  <summary><h3>A. Substitusi aljabar t = sin x atau t = cos x dengan syarat [-1, 1]</h3></summary>
-  <p><strong>Catatan:</strong> Mengubah pertidaksamaan trigonometri kuadrat menjadi pertidaksamaan kuadrat aljabar biasa yang terbatasi oleh [-1, 1]. Rujukan utama: Lial dkk. (2021) §6.3; Stewart dkk. (2016) §7.5.</p>
+  <summary><h3>A. Substitusi t = f(x) dan kendala rentang variabel baru</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah substitusi t = f(x) dan kendala rentang variabel baru dalam kerangka Pertidaksamaan Bentuk Kuadrat dalam Satu Fungsi.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu memfaktorkan bentuk at² + bt + c ≥ 0, menentukan selang nilai t, lalu memotongnya dengan [-1, 1].</p>
-  <h4>Poin bahasan</h4><p>Pemfaktoran kuadrat; pembacaan tanda parabola untuk t; penyaringan selang t terhadap domain [-1, 1]; terjemahan balik ke x.</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk substitusi t = sin x atau t = cos x, hanya nilai t ∈ [-1, 1] yang dapat dikembalikan ke sudut real x.</p>
-  <h4>Rumus &amp; prosedur</h4><p>(t - r₁)(t - r₂) ≤ 0 dengan r₁ &lt; r₂ ⇒ t ∈ [r₁, r₂]; selanjutnya ambil S_t = [r₁, r₂] ∩ [-1, 1].</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: 2 sin² x - sin x - 1 ≥ 0. Faktorkan (2t + 1)(t - 1) ≥ 0 ⇒ t ≤ -1/2 atau t ≥ 1. Potong dengan [-1, 1]: t ∈ [-1, -1/2] ∪ {1}. Kembalikan ke x pada [0, 2π): {π/2} ∪ [7π/6, 11π/6]. Latihan: selesaikan 2 cos² x - 3 cos x + 1 &lt; 0 pada [0, 2π).</p>
-  <h4>Batas Cakupan</h4><p>Pembahasan fokus pada satu jenis fungsi sebelum pemakaian identitas Pythagoras pada Bab 8C.</p>
-  <h4>Keterkaitan</h4><p>Menjadi dasar bagi Bab 8B–8E dan memanfaatkan Bab 3, 4, serta 7. Sumber: Lial dkk. (2021) §6.3; Stewart dkk. (2016) §7.5.</p>
-  <h4>Kesalahan umum</h4><p>Melupakan titik tunggal t = 1 sehingga solusi x = π/2 terbuang.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mereduksi pertidaksamaan kuadrat trigonometri menjadi pertidaksamaan polinomial derajat dua disertai kendala rentang fungsi induk.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Penetapan t = sin x atau t = cos x dengan kendala wajib -1 ≤ t ≤ 1; t = tan x atau t = cot x dengan t in R; t = sec x atau csc x dengan |t| ≥ 1; pentingnya mengiris solusi aljabar dengan rentang t sebelum kembali ke x.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>P(t) = a*t^2 + b*t + c ? 0; kendala: sin/cos → t in [-1, 1]; tan/cot → t in R; sec/csc → t in (-infty, -1] U [1, infty).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pastikan seluruh suku hanya memuat satu fungsi f(x). 2. Ganti f(x) = t dan catat himpunan rentang R_f. 3. Selesaikan pertidaksamaan kuadrat P(t) ? 0 secara aljabar. 4. Iris himpunan solusi t dengan R_f (Sullivan, 2020).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 2sin^2 x - 3sin x - 2 ≤ 0. Dengan t = sin x in [-1, 1], (2t+1)(t-2) ≤ 0 memberi t in [-1/2, 2]. Iris dengan [-1, 1] menjadi t in [-1/2, 1], sehingga di [0, 2pi) solusinya [0, 7pi/6] U [11pi/6, 2pi). Latihan: tuliskan himpunan t efektif untuk cos^2 x + cos x - 2 &lt; 0.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Belum mencakup persamaan dua fungsi yang perlu identitas Pythagoras terlebih dahulu (lihat Bab 10).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan aljabar pertidaksamaan kuadrat dengan Bab 3–6 (Sullivan, 2020).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyelesaikan (2t+1)(t-2) ≤ 0 lalu mencoba mencari sudut x dengan sin x = 2 sebagai batas atas.</p>
   </details>
+
   <details>
-  <summary><h3>B. Pertidaksamaan kuadrat murni (sin² x ≥ c dan cos² x ≤ c)</h3></summary>
-  <p><strong>Catatan:</strong> Menggunakan konversi nilai mutlak |sin x| ≥ √c untuk mempercepat penyelesaian kuadrat murni. Rujukan utama: Stewart dkk. (2016) §7.5; Gelfand &amp; Saul (2001).</p>
+  <summary><h3>B. Pemfaktoran kuadrat sinus dan kosinus</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah pemfaktoran kuadrat sinus dan kosinus dalam kerangka Pertidaksamaan Bentuk Kuadrat dalam Satu Fungsi.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan bentuk sin² x ≥ c dan cos² x ≤ c tanpa terperangkap kesalahan membuang akar negatif.</p>
-  <h4>Poin bahasan</h4><p>Kesetaraan t² ≥ c dengan |t| ≥ √c (dua cabang); kasus c ≤ 0 (trivial) dan c &gt; 1 (∅ atau ℝ); pemanfaatan simetri kuadran.</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk c ≥ 0, √(t²) = |t| sehingga t² ≤ c ⇔ -√c ≤ t ≤ √c.</p>
-  <h4>Rumus &amp; prosedur</h4><p>sin² x ≥ 1/4 ⇔ |sin x| ≥ 1/2 ⇔ sin x ≥ 1/2 atau sin x ≤ -1/2.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: cos² x ≤ 3/4 pada [0, 2π) ⇔ |cos x| ≤ √3/2 ⇒ x ∈ [π/6, 5π/6] ∪ [7π/6, 11π/6]. Latihan: selesaikan 4 sin² x &gt; 3 pada [0, 2π).</p>
-  <h4>Batas Cakupan</h4><p>Tidak mengulas penurunan sudut ganda cos 2x = 1 - 2 sin² x secara panjang (Buku 12).</p>
-  <h4>Keterkaitan</h4><p>Menjadi alternatif cepat bagi Bab 8A saat koefisien linear b = 0. Sumber: Stewart dkk. (2016) §7.5; Gelfand &amp; Saul (2001).</p>
-  <h4>Kesalahan umum</h4><p>Menarik akar kedua ruas dari sin² x ≥ 1/4 menjadi sin x ≥ 1/2 saja.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menyelesaikan pertidaksamaan kuadrat murni melalui pemfaktoran, metode garis bilangan t, dan pemetaan balik ke sudut.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Pemfaktoran bentuk ax^2 + bx + c dan selisih kuadrat; penentuan tanda + / - / + pada garis bilangan t; translasi interval t = (t_1, t_2) menjadi gabungan busur di lingkaran satuan.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>a(t - t_1)(t - t_2) &gt; 0; jika a &gt; 0, solusi di luar akar (-infty, t_1) U (t_2, infty); jika tanda &lt;, solusi di antara akar (t_1, t_2).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pindahkan semua suku ke satu ruas dengan koefisien a &gt; 0. 2. Faktorkan P(t) menjadi a(t - t_1)(t - t_2). 3. Pilih daerah di antara akar (&lt;) atau di luar akar (&gt;). 4. Iris dengan [-1, 1]. 5. Ubah tiap segmen t menjadi interval x (Sullivan, 2020).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 2cos^2 x - cos x - 1 &gt; 0 pada [0, 2pi). (2t+1)(t-1) &gt; 0 memberi t &lt; -1/2 atau t &gt; 1. Iris dengan [-1, 1] hanya menyisakan -1 ≤ t &lt; -1/2, sehingga cos x &lt; -1/2 ⇒ x in (2pi/3, 4pi/3). Latihan: selesaikan 2sin^2 x - sin x ≥ 0 pada [0, 2pi).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya bentuk yang mudah difaktorkan; akar irasional dibahas pada Subbab 8.E.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Aplikasi langsung Subbab 8.A dengan pola akar ganda (Sullivan, 2020).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap cos x &lt; -1/2 mengharuskan kita mengecualikan cos x = -1 pada tanda &gt;, padahal -1 &lt; -1/2 tetap memenuhi 2(-1)^2 - (-1) - 1 = 2 &gt; 0.</p>
   </details>
+
   <details>
-  <summary><h3>C. Reduksi bentuk campuran menggunakan identitas Pythagoras</h3></summary>
-  <p><strong>Catatan:</strong> Menyeragamkan persamaan campuran cos² x dan sin x ke satu fungsi tunggal. Rujukan utama: Lial dkk. (2021) §5.1; Stewart dkk. (2016) §7.5.</p>
+  <summary><h3>C. Metode garis bilangan t dan pemetaan balik ke busur</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah metode garis bilangan t dan pemetaan balik ke busur dalam kerangka Pertidaksamaan Bentuk Kuadrat dalam Satu Fungsi.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu memilih identitas sin² x = 1 - cos² x atau cos² x = 1 - sin² x untuk mereduksi bentuk kuadrat campuran.</p>
-  <h4>Poin bahasan</h4><p>Mengidentifikasi fungsi berderajat satu sebagai acuan substitusi; menjaga tanda kurung saat substitusi; memeriksa keabsahan selang akhir.</p>
-  <h4>Definisi &amp; notasi</h4><p>Identitas Pythagoras: sin² x + cos² x = 1 untuk semua x ∈ ℝ.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk 2 cos² x + sin x - 1 ≥ 0, ganti cos² x dengan 1 - sin² x sehingga diperoleh 2 - 2 sin² x + sin x - 1 ≥ 0 ⇔ 2 sin² x - sin x - 1 ≤ 0.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: lanjutan bentuk di atas menghasilkan -1/2 ≤ sin x ≤ 1 sehingga pada [0, 2π) menjadi [0, 7π/6] ∪ [11π/6, 2π). Latihan: selesaikan 2 sin² x - 3 cos x &gt; 0 pada [0, 2π).</p>
-  <h4>Batas Cakupan</h4><p>Identitas sudut ganda dan sudut paruh dipakai di Buku 12; di sini hanya memakai Pythagoras dasar.</p>
-  <h4>Keterkaitan</h4><p>Menggunakan identitas dasar dari Buku 10 untuk mendukung Bab 8A. Sumber: Lial dkk. (2021) §5.1; Stewart dkk. (2016) §7.5.</p>
-  <h4>Kesalahan umum</h4><p>Mengalikan dengan -1 saat merapikan koefisien utama tanpa membalik tanda pertidaksamaan.</p>
+
+  <h4>Tujuan</h4>
+  <p>Memetakan dua atau lebih interval t yang terpisah secara sistematis menjadi himpunan sudut terurut pada [0, 2pi).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Menangani kasus t in [-1, t_1) U (t_2, 1] yang menghasilkan hingga empat busur terpisah; pengurutan titik batas sudut secara monoton naik; pengecekan ulang agar tidak ada busur ganda.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemetaan T^{-1}: (t_1, t_2) → gabungan interval di [0, 2pi) dengan t = f(x).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tandai garis horizontal y = t_1 dan y = t_2 (untuk sin) atau vertikal x = t_1 dan x = t_2 (untuk cos) pada lingkaran satuan. 2. Arsir pita di antara atau di luar kedua garis tersebut. 3. Baca semua busur terarsir berlawanan arah jarum jam dari 0 hingga 2pi (Sullivan, 2020).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: untuk 1/2 ≤ sin x &lt; sqrt(3)/2 pada [0, 2pi), pita horizontal antara y = 1/2 dan y = sqrt(3)/2 memotong dua busur terpisah: [pi/6, pi/3) U (2pi/3, 5pi/6]. Latihan: petakan solusi 0 &lt; cos^2 x ≤ 1/4 ke [0, 2pi) (jawaban: 4 busur).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas fungsi komposisi f(g(x)) bertingkat.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mencegah kebingungan urutan interval saat satu himpunan t pecah menjadi banyak busur x (Sullivan, 2020).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencampur status terbuka dan tertutup antara batas t_1 (mis. ≤) dan batas t_2 (mis. &lt;) ketika menulis busur kedua di KII.</p>
   </details>
+
   <details>
-  <summary><h3>D. Pertidaksamaan kuadrat dalam tangen, kotangen, sekan, dan kosekan</h3></summary>
-  <p><strong>Catatan:</strong> Menyelesaikan bentuk kuadrat berdomain tak terbatas seperti tan² x - 1 ≥ 0 dengan tetap menjaga asimtot. Rujukan utama: Lial dkk. (2021) §6.3; Abramson (2021).</p>
+  <summary><h3>D. Kasus diskriminan negatif dan nol (definit positif/negatif)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah kasus diskriminan negatif dan nol (definit positif/negatif) dalam kerangka Pertidaksamaan Bentuk Kuadrat dalam Satu Fungsi.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menangani substitusi t = tan x (t ∈ ℝ) dan t = sec x (|t| ≥ 1) pada pertidaksamaan kuadrat.</p>
-  <h4>Poin bahasan</h4><p>Perbedaan penyaringan t untuk tangen (tanpa batas [-1, 1]) vs sekan (|t| ≥ 1); identitas 1 + tan² x = sec² x; pembuangan titik asimtot.</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk t = tan x, seluruh t ∈ ℝ valid; untuk t = sec x, hanya t ≤ -1 atau t ≥ 1 yang memiliki sudut real.</p>
-  <h4>Rumus &amp; prosedur</h4><p>sec² x - 2 tan x - 4 ≥ 0 diubah dengan sec² x = 1 + tan² x menjadi tan² x - 2 tan x - 3 ≥ 0 ⇔ (tan x - 3)(tan x + 1) ≥ 0.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: tan² x - 1 ≤ 0 pada [0, π) setara -1 ≤ tan x ≤ 1, menghasilkan [0, π/4] ∪ [3π/4, π). Latihan: selesaikan 2 sec² x - 5 sec x + 2 &gt; 0 pada [0, 2π).</p>
-  <h4>Batas Cakupan</h4><p>Hanya untuk bentuk yang dapat difaktorkan atau memakai rumus kuadrat standar.</p>
-  <h4>Keterkaitan</h4><p>Memadukan Bab 5 dan Bab 8A. Sumber: Lial dkk. (2021) §6.3; Abramson (2021).</p>
-  <h4>Kesalahan umum</h4><p>Memotong himpunan t = tan x terhadap [-1, 1] karena terbiasa dengan substitusi sinus.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menganalisis pertidaksamaan kuadrat trigonometri dengan diskriminan Delta ≤ 0 yang berujung pada seluruh domain atau titik terisolasi.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Rumus diskriminan Delta = b^2 - 4ac; kondisi Delta &lt; 0 (bentuk definit positif jika a &gt; 0, definit negatif jika a &lt; 0); kondisi Delta = 0 (akar kembar t_0 = -b/(2a), hanya relevan jika t_0 in R_f).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Delta = b^2 - 4ac; P(t) = a(t + b/(2a))^2 - Delta/(4a).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung Delta sebelum memaksakan pemfaktoran. 2. Jika Delta &lt; 0 dan a &gt; 0: P(t) &gt; 0 benar di semua D_eff, P(t) &lt; 0 kosong. 3. Jika Delta = 0: periksa apakah t_0 in R_f; jika tidak, maka P(t) = 0 tak pernah tercapai sehingga &gt; dan ≥ bernilai sama (Sullivan, 2020).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sin^2 x - sin x + 1 &gt; 0 memiliki Delta = 1 - 4 = -3 &lt; 0, maka benar untuk semua x in R. Untuk sin^2 x - 2sin x + 1 &gt; 0 ⇔ (sin x - 1)^2 &gt; 0, solusinya R \ {pi/2 + 2k*pi}. Latihan: selesaikan cos^2 x + 4cos x + 4 ≥ 0 dan cos^2 x + 4cos x + 4 &gt; 0 pada [0, 2pi).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Analisis definit hanya untuk derajat dua dalam satu fungsi trigonometri.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi seluruh kasus kuadrat sebelum beranjak ke akar kuadrat irasional (Sullivan, 2020).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyatakan (sin x - 1)^2 ≥ 0 memiliki solusi berbeda dari (sin x - 1)^2 &gt; 0 saat diminta pertidaksamaan ketat tanpa mengecualikan pi/2.</p>
   </details>
+
   <details>
-  <summary><h3>E. Analisis diskriminan negatif dan bentuk definit positif/negatif</h3></summary>
-  <p><strong>Catatan:</strong> Mendeteksi kuadrat yang tidak memiliki akar real sehingga menghasilkan solusi seluruh domain atau kosong. Rujukan utama: Stewart dkk. (2016) §7.5; Gelfand &amp; Saul (2001).</p>
+  <summary><h3>E. Akar irasional menggunakan rumus kuadratik</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah akar irasional menggunakan rumus kuadratik dalam kerangka Pertidaksamaan Bentuk Kuadrat dalam Satu Fungsi.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menentukan himpunan solusi bentuk kuadrat dengan diskriminan Δ &lt; 0 tanpa terjebak upaya pemfaktoran paksa.</p>
-  <h4>Poin bahasan</h4><p>Rumus diskriminan Δ = b² - 4ac; syarat definit positif (a &gt; 0, Δ &lt; 0) dan definit negatif (a &lt; 0, Δ &lt; 0); kuadrat akar irasional dengan Δ &gt; 0.</p>
-  <h4>Definisi &amp; notasi</h4><p>Polinomial P(t) = at² + bt + c definit positif jika P(t) &gt; 0 untuk seluruh t ∈ ℝ.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Jika Δ &lt; 0 dan a &gt; 0, maka P(sin x) &gt; 0 benar untuk semua x ∈ ℝ, sedangkan P(sin x) ≤ 0 memiliki solusi ∅.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: 2 cos² x - cos x + 1 &gt; 0 memiliki Δ = 1 - 8 = -7 &lt; 0 dan a = 2 &gt; 0, sehingga solusinya seluruh ℝ. Latihan: uji tanda sin² x + 2 sin x + 3 ≤ 0 dan tan² x + tan x + 1 &gt; 0.</p>
-  <h4>Batas Cakupan</h4><p>Untuk bentuk yang melibatkan fungsi dengan asimtot, solusi 'seluruh domain' tetap mengecualikan titik asimtot.</p>
-  <h4>Keterkaitan</h4><p>Menutup Bab 8 dengan analisis kasus non-faktorable. Sumber: Stewart dkk. (2016) §7.5; Gelfand &amp; Saul (2001).</p>
-  <h4>Kesalahan umum</h4><p>Menyimpulkan tan² x + 1 &gt; 0 memiliki solusi ℝ penuh padahal x = π/2 + kπ tak terdefinisi.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menyelesaikan pertidaksamaan kuadrat trigonometri ketika akar polinomial P(t) tidak rasional.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Penggunaan rumus abc t_{1,2} = (-b +- sqrt(b^2 - 4ac))/(2a); pengecekan apakah t_1, t_2 jatuh di [-1, 1] secara numerik; penulisan batas sudut eksak memakai arcsin/arccos.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>t_{1,2} = (-b +- sqrt(Delta))/(2a); perbandingan terhadap -1 dan 1 tanpa pembulatan prematur.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung Delta &gt; 0 dan nilai akar eksak t_1 &lt; t_2. 2. Taksir posisi numerik t_1, t_2 terhadap -1 dan 1 untuk membuang akar di luar rentang. 3. Nyatakan batas sudut eksak dalam bentuk arcsin(t_i) atau arccos(t_i). 4. Verifikasi dengan titik uji istimewa di sekitar batas (Sullivan, 2020).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sin^2 x + sin x - 1 &gt; 0 memberi akar t_{1,2} = (-1 +- sqrt(5))/2. Karena (-1 - sqrt(5))/2 ≈ -1.618 &lt; -1 dan (-1 + sqrt(5))/2 ≈ 0.618 in (-1, 1), maka solusinya adalah sin x &gt; (sqrt(5)-1)/2, yaitu (arcsin((sqrt(5)-1)/2), pi - arcsin((sqrt(5)-1)/2)) pada [0, 2pi). Latihan: selesaikan cos^2 x - cos x - 1 ≤ 0 pada [0, 2pi).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas metode numerik untuk polinomial berderajat ≥ 3.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memperluas Subbab 8.B dan 3.E ke situasi koefisien umum (Sullivan, 2020).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membuang akar irasional secara keliru karena salah menaksir nilai sqrt(5) ≈ 2.236.</p>
   </details>
+
+  <details>
+  <summary><h3>F. Pertidaksamaan kuadrat dalam tan x, cot x, sec x, dan csc x</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah pertidaksamaan kuadrat dalam tan x, cot x, sec x, dan csc x dalam kerangka Pertidaksamaan Bentuk Kuadrat dalam Satu Fungsi.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyelesaikan pertidaksamaan kuadrat pada empat fungsi tak terbatas dengan tetap menjaga pengecualian asimtot.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Keunggulan tan x dan cot x karena rentangnya seluruh R (tidak ada akar yang terbuang), tetapi asimtot wajib memotong setiap interval solusi; kendala |t| ≥ 1 pada sec x dan csc x.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>P(tan x) ? 0 dengan x ≠ pi/2 + k*pi; P(sec x) ? 0 dengan |sec x| ≥ 1 dan cos x ≠ 0.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Substitusi t = tan x (atau sec x). 2. Selesaikan P(t) ? 0. 3. Jika t = tan x, langsung ubah ke interval sudut lalu potong oleh asimtot pi/2 + k*pi. 4. Jika t = sec x, iris dulu dengan (-infty, -1] U [1, infty) sebelum memetakan ke x (Sullivan, 2020).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: tan^2 x - 3 ≤ 0 pada [0, pi) memberi -sqrt(3) ≤ tan x ≤ sqrt(3). Karena asimtot x = pi/2 berada di tengah, solusinya terpecah menjadi [0, pi/3] U [2pi/3, pi). Latihan: selesaikan sec^2 x - 2sec x ≥ 0 pada [0, 2pi).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas persamaan yang mencampur tan^2 x dan sec x (itu masuk Bab 10 melalui 1 + tan^2 x = sec^2 x).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan teknik Bab 5, 6, dan 8 menjadi keahlian utuh (Sullivan, 2020).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan solusi tan^2 x ≤ 3 pada [0, pi) sebagai [0, pi/3] tanpa menyertakan cabang (2pi/3, pi) yang juga memenuhi -sqrt(3) ≤ tan x ≤ 0.</p>
+  </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 9: Pertidaksamaan dengan Dua Fungsi Trigonometri</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membedah perbandingan langsung dua fungsi berbeda (seperti sin x &gt; cos x), teknik pemfaktoran bersama tanpa pembagian ilegal, dan bentuk rasional.</p>
+<summary><h2>Bab 9: Pertidaksamaan Bentuk Linear a sin x + b cos x terhadap c</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengulas bentuk klasik linear homogen dan non-homogen a sin x + b cos x ? c melalui metode reduksi amplitudo-fase R sin(x + phi) serta alternatif substitusi setengah sudut Weierstrass.</p>
+
   <details>
-  <summary><h3>A. Perbandingan langsung sin x dan cos x</h3></summary>
-  <p><strong>Catatan:</strong> Menyelesaikan sin x &gt; cos x dan sin x ≤ cos x melalui garis y = x pada lingkaran satuan serta metode tangen. Rujukan utama: Gelfand &amp; Saul (2001); Stewart dkk. (2016) §5.3.</p>
+  <summary><h3>A. Reduksi ke bentuk amplitudo-fase R sin(x + phi) &gt; c</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah reduksi ke bentuk amplitudo-fase r sin(x + phi) &gt; c dalam kerangka Pertidaksamaan Bentuk Linear a sin x + b cos x terhadap c.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan perbandingan antara sin x dan cos x secara tepat tanpa membalik tanda saat membagi oleh cos x negatif.</p>
-  <h4>Poin bahasan</h4><p>Pembacaan garis y = x memotong lingkaran satuan di π/4 dan 5π/4; larangan membagi langsung oleh cos x tanpa memecah kasus cos x &gt; 0 dan cos x &lt; 0.</p>
-  <h4>Definisi &amp; notasi</h4><p>Titik potong sin x = cos x pada [0, 2π) adalah π/4 dan 5π/4.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk cos x &gt; 0: sin x &gt; cos x ⇔ tan x &gt; 1. Untuk cos x &lt; 0: sin x &gt; cos x ⇔ tan x &lt; 1.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: sin x &gt; cos x pada [0, 2π) menghasilkan (π/4, 5π/4). Cek di x = π: sin π = 0 &gt; -1 = cos π (benar). Latihan: selesaikan cos x ≥ sin x pada [-π, π].</p>
-  <h4>Batas Cakupan</h4><p>Perbandingan dengan koefisien tak sama (a sin x &gt; b cos x) dibahas pada Bab 9B.</p>
-  <h4>Keterkaitan</h4><p>Memanfaatkan kembali pemahaman lingkaran satuan dari Bab 2. Sumber: Gelfand &amp; Saul (2001); Stewart dkk. (2016) §5.3.</p>
-  <h4>Kesalahan umum</h4><p>Membagi sin x &gt; cos x dengan cos x menjadi tan x &gt; 1 sehingga kehilangan seluruh kuadran II dan III.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengubah kombinasi linear a sin x + b cos x menjadi satu fungsi sinus tunggal agar dapat diselesaikan dengan Bab 3 dan Bab 7.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Rumus R = sqrt(a^2 + b^2); penentuan sudut fase phi dari cos phi = a/R dan sin phi = b/R (atau versi kosinus R cos(x - psi)); identifikasi kuadran phi berdasarkan tanda (a, b).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>a sin x + b cos x = R sin(x + phi), dengan R = sqrt(a^2 + b^2) &gt; 0, cos phi = a/R, sin phi = b/R.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pastikan a dan b tidak keduanya nol. 2. Hitung R = sqrt(a^2 + b^2). 3. Tentukan kuadran phi dari titik (a, b) (hindari arctan(b/a) mentah jika a &lt; 0). 4. Tulis ulang menjadi sin(x + phi) ? c/R. 5. Selesaikan dengan metode substitusi Bab 7 (Gelfand &amp; Saul, 2001).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sin x + sqrt(3) cos x &gt; 1 pada [0, 2pi). R = 2, cos phi = 1/2, sin phi = sqrt(3)/2 ⇒ phi = pi/3. Jadi sin(x + pi/3) &gt; 1/2. Dengan u = x + pi/3 in [pi/3, 7pi/3], didapat [pi/3, 5pi/6) U (13pi/6, 7pi/3), sehingga x in [0, pi/2) U (11pi/6, 2pi). Latihan: ubah sqrt(3) sin x - cos x ≤ -1 ke bentuk amplitudo-fase dan selesaikan di [0, 2pi).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya berlaku apabila frekuensi sinus dan kosinus identik; untuk a sin(2x) + b cos x gunakan metode lain.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memadukan identitas jumlah sudut (Buku 11) dengan pertidaksamaan linear (Bab 7) (Gelfand &amp; Saul, 2001).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan phi = arctan(b/a) tanpa menambahkan pi ketika a &lt; 0 sehingga tanda hasil reduksi terbalik.</p>
   </details>
+
   <details>
-  <summary><h3>B. Perbandingan homogen a sin x &gt; b cos x dengan pemecahan kasus tanda</h3></summary>
-  <p><strong>Catatan:</strong> Menentukan interval solusi bentuk homogen linear tanpa menghilangkan daerah negatif kosinus. Rujukan utama: Lial dkk. (2021) §5.4; Abramson (2021).</p>
+  <summary><h3>B. Syarat eksistensi |c| ≤ sqrt(a^2 + b^2)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah syarat eksistensi |c| ≤ sqrt(a^2 + b^2) dalam kerangka Pertidaksamaan Bentuk Linear a sin x + b cos x terhadap c.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan bentuk a sin x + b cos x ≥ 0 baik lewat pembagian kasus cos x maupun metode amplitudo tunggal.</p>
-  <h4>Poin bahasan</h4><p>Uji terpisah cos x = 0; pembagian kasus cos x &gt; 0 dan cos x &lt; 0; verifikasi dengan sudut uji di tiap kuadran.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pertidaksamaan homogen derajat satu berbentuk a sin x + b cos x ≥ 0 dengan a, b tidak keduanya nol.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Dengan cos φ = a/√(a²+b²) dan sin φ = b/√(a²+b²), berlaku a sin x + b cos x = √(a²+b²) sin(x + φ).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: sin x - √3 cos x ≥ 0 setara 2 sin(x - π/3) ≥ 0 ⇒ x ∈ [π/3, 4π/3] pada [0, 2π). Latihan: selesaikan √3 sin x + cos x &lt; 0 pada [0, 2π).</p>
-  <h4>Batas Cakupan</h4><p>Bentuk tak homogen a sin x + b cos x ≥ c dengan c ≠ 0 diperdalam di Bab 11.</p>
-  <h4>Keterkaitan</h4><p>Menjembatani Bab 9A menuju Bab 11. Sumber: Lial dkk. (2021) §5.4; Abramson (2021).</p>
-  <h4>Kesalahan umum</h4><p>Mengabaikan pengecekan x = π/2 dan 3π/2 saat memakai metode pembagian oleh cos x.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menentukan secara instan apakah pertidaksamaan a sin x + b cos x ? c selalu benar, tidak punya solusi, atau berbentuk interval.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Nilai maksimum adalah R = sqrt(a^2 + b^2) dan minimum adalah -R; klasifikasi kasus |c| &gt; R, c = R, dan c = -R; kaitannya dengan pertidaksamaan Cauchy-Schwarz.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>-R ≤ a sin x + b cos x ≤ R dengan R = sqrt(a^2 + b^2); bukti via (a sin x + b cos x)^2 ≤ (a^2 + b^2)(sin^2 x + cos^2 x).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung R = sqrt(a^2 + b^2) dan bandingkan |c| terhadap R. 2. Jika c &gt; R, tanda &gt; atau ≥ menghasilkan {}. 3. Jika c &lt; -R, tanda &gt; atau ≥ berlaku di seluruh D. 4. Jika c = R, tanda ≥ hanya memuat titik puncak sin(x + phi) = 1 (Gelfand &amp; Saul, 2001).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 3 sin x + 4 cos x &gt; 5 memiliki R = 5 = c sehingga himpunan penyelesaiannya {}. Jika tandanya ≥, maka solusinya titik tunggal x = pi/2 - arcsin(4/5) + 2k*pi. Latihan: tentukan solusi 5 sin x - 12 cos x ≤ -14 pada R.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas kasus dengan parameter a, b bergantung pada x.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mencegah perhitungan sia-sia atau arcsin(c/R) di luar domain [-1, 1] (Gelfand &amp; Saul, 2001).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis batas 3 sin x + 4 cos x ≤ 7 sebagai arcsin(7/5) yang tidak terdefinisi.</p>
   </details>
+
   <details>
-  <summary><h3>C. Pemfaktoran faktor bersama (tanpa mencoret faktor variabel)</h3></summary>
-  <p><strong>Catatan:</strong> Menjaga akar yang hilang dengan memindahkan semua suku ke satu ruas lalu memfaktorkan. Rujukan utama: Lial dkk. (2021) §6.3; Stewart dkk. (2016) §7.5.</p>
+  <summary><h3>C. Bentuk alternatif R cos(x - psi) &gt; c</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah bentuk alternatif r cos(x - psi) &gt; c dalam kerangka Pertidaksamaan Bentuk Linear a sin x + b cos x terhadap c.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan bentuk seperti sin x cos x &gt; sin x dengan memfaktorkan sin x(cos x - 1) &gt; 0.</p>
-  <h4>Poin bahasan</h4><p>Larangan membagi kedua ruas dengan faktor trigonometri bertanda berubah-ubah; pemindahan ke ruas kiri; tabel tanda dua faktor.</p>
-  <h4>Definisi &amp; notasi</h4><p>Faktor bersama adalah ekspresi f(x) yang muncul pada kedua ruas dan berpotensi bernilai nol, positif, atau negatif.</p>
-  <h4>Rumus &amp; prosedur</h4><p>f(x)g(x) &gt; f(x) ⇔ f(x)(g(x) - 1) &gt; 0.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: sin x cos x ≥ sin x ⇔ sin x(cos x - 1) ≥ 0. Karena cos x - 1 ≤ 0 selalu, syarat ini terpenuhi bila sin x ≤ 0 atau cos x = 1. Pada [0, 2π): {0} ∪ [π, 2π). Latihan: selesaikan 2 sin x cos x &lt; cos x pada [0, 2π).</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas pemfaktoran polinomial derajat tiga ke atas.</p>
-  <h4>Keterkaitan</h4><p>Menjadi jembatan langsung ke tabel tanda di Bab 10. Sumber: Lial dkk. (2021) §6.3; Stewart dkk. (2016) §7.5.</p>
-  <h4>Kesalahan umum</h4><p>Mencoret sin x dari sin x cos x ≥ sin x sehingga menjadi cos x ≥ 1.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menyelesaikan a sin x + b cos x ? c dalam bentuk kosinus untuk memanfaatkan simetri genap kosinus.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Identitas a cos x + b sin x = R cos(x - psi) dengan cos psi = a/R dan sin psi = b/R; efisiensi ketika solusi dicari pada domain simetris di sekitar psi.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>a cos x + b sin x = R cos(x - psi), R = sqrt(a^2 + b^2).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Susun koefisien kosinus di depan. 2. Hitung R dan psi sesuai kuadran (a, b). 3. Ubah menjadi cos(x - psi) ? c/R. 4. Gunakan interval simetris (-beta, beta) untuk u = x - psi bila tanda &gt; atau ≥ (Gelfand &amp; Saul, 2001).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: cos x - sin x ≥ sqrt(2)/2 pada [0, 2pi). R = sqrt(2), psi = -pi/4 (atau 7pi/4). Jadi cos(x + pi/4) ≥ 1/2, memberi |x + pi/4 - 2k*pi| ≤ pi/3 ⇒ [0, pi/12] U [17pi/12, 2pi). Latihan: bandingkan hasil sin x + cos x &gt; 1 memakai bentuk R sin dan R cos.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya alternatif setara untuk Subbab 9.A.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan simetri kosinus (Bab 4) dengan kombinasi linear (Gelfand &amp; Saul, 2001).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Salah menukar tanda menjadi cos(x + psi) padahal cos(x - psi) = cos x cos psi + sin x sin psi.</p>
   </details>
+
   <details>
-  <summary><h3>D. Pertidaksamaan perkalian dua fungsi berbeda</h3></summary>
-  <p><strong>Catatan:</strong> Menyelesaikan bentuk f(x)g(x) ≥ 0 dengan menentukan titik nol masing-masing faktor dan menguji tanda. Rujukan utama: Stewart dkk. (2016) §7.5; Abramson (2021).</p>
+  <summary><h3>D. Metode substitusi setengah sudut t = tan(x/2)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah metode substitusi setengah sudut t = tan(x/2) dalam kerangka Pertidaksamaan Bentuk Linear a sin x + b cos x terhadap c.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menentukan himpunan solusi perkalian dua faktor seperti (2 sin x - 1)(cos x + 1/2) ≤ 0 secara sistematis.</p>
-  <h4>Poin bahasan</h4><p>Pengurutan seluruh titik nol kedua faktor di [0, 2π); evaluasi tanda pada setiap subinterval; kehati-hatian pada titik nol ganda.</p>
-  <h4>Definisi &amp; notasi</h4><p>Hasil kali dua fungsi non-negatif/non-positif bergantung pada paritas jumlah faktor negatif.</p>
-  <h4>Rumus &amp; prosedur</h4><p>f(x)g(x) ≥ 0 ⇔ (f ≥ 0 dan g ≥ 0) atau (f ≤ 0 dan g ≤ 0).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: sin x · cos x &gt; 0 pada [0, 2π) berarti kedua fungsi bertanda sama, terjadi di kuadran I dan III: (0, π/2) ∪ (π, 3π/2). Latihan: selesaikan (sin x - 1/2)(cos x) ≥ 0 pada [0, 2π).</p>
-  <h4>Batas Cakupan</h4><p>Untuk tiga faktor atau lebih, gunakan metode penuh pada Bab 10.</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan transisi ke Bab 10A dan 10B. Sumber: Stewart dkk. (2016) §7.5; Abramson (2021).</p>
-  <h4>Kesalahan umum</h4><p>Menganggap titik nol ganda mengubah tanda hasil kali seperti akar tunggal.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menerapkan substitusi Weierstrass sebagai metode alternatif untuk mengubah pertidaksamaan linear menjadi pertidaksamaan rasional aljabar.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Substitusi sin x = 2t/(1 + t^2) dan cos x = (1 - t^2)/(1 + t^2) dengan t = tan(x/2); keuntungan penyebut 1 + t^2 &gt; 0 selalu positif; keharusan memeriksa titik x = (2k+1)pi secara terpisah karena tan(x/2) tak terdefinisi.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>t = tan(x/2); sin x = 2t/(1+t^2), cos x = (1-t^2)/(1+t^2); karena 1 + t^2 &gt; 0, pengalian kedua ruas tidak membalik tanda.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Uji secara langsung apakah x = pi + 2k*pi memenuhi pertidaksamaan awal. 2. Untuk x ≠ pi + 2k*pi, substitusi t = tan(x/2) lalu kalikan kedua ruas dengan 1 + t^2 &gt; 0. 3. Selesaikan pertidaksamaan kuadrat dalam t. 4. Konversikan interval t ke x/2 lalu kalikan 2. 5. Gabungkan titik x = pi jika lulus langkah 1 (Andreescu &amp; Feng, 2005).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 3 sin x + 4 cos x ≥ 4 pada [0, 2pi). Uji x = pi: -4 ≥ 4 (salah). Substitusi: 6t + 4(1 - t^2) ≥ 4(1 + t^2) ⇔ 6t - 8t^2 ≥ 0 ⇔ 2t(3 - 4t) ≥ 0 ⇒ 0 ≤ t ≤ 3/4. Jadi 0 ≤ x/2 ≤ arctan(3/4) ⇒ [0, 2 arctan(3/4)]. Latihan: uji kasus x = pi pada 3 sin x - 4 cos x ≥ 4.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Penggunaan substitusi setengah sudut pada fungsi rasional umum disinggung pada Bab 11.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyediakan jalur aljabar penuh ketika identitas amplitudo-fase kurang nyaman (Gelfand &amp; Saul, 2001).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghilangkan solusi x = pi pada pertidaksamaan seperti sin x - cos x &gt; 0 hanya karena tidak terjangkau oleh substitusi t = tan(x/2).</p>
   </details>
+
   <details>
-  <summary><h3>E. Pertidaksamaan rasional berbentuk f(x)/g(x) dibandingkan dengan 0</h3></summary>
-  <p><strong>Catatan:</strong> Menangani pembagian fungsi trigonometri dengan menjaga syarat penyebut g(x) ≠ 0. Rujukan utama: Abramson (2021); Lial dkk. (2021) §6.3.</p>
+  <summary><h3>E. Perbandingan strategi amplitudo-fase vs setengah sudut</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah perbandingan strategi amplitudo-fase vs setengah sudut dalam kerangka Pertidaksamaan Bentuk Linear a sin x + b cos x terhadap c.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan pertidaksamaan pecahan trigonometri tanpa memindahkan penyebut secara ilegal.</p>
-  <h4>Poin bahasan</h4><p>Pemindahan ke ruas kiri menjadi satu pecahan N(x)/D(x) dibanding 0; pencatatan titik nol pembilang (boleh masuk untuk ≤/≥) dan penyebut (selalu terbuka).</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk N(x)/D(x) ≥ 0, syarat wajib adalah D(x) ≠ 0 sekaligus N(x)D(x) ≥ 0.</p>
-  <h4>Rumus &amp; prosedur</h4><p>N(x)/D(x) ≥ c ⇔ [N(x) - c·D(x)] / D(x) ≥ 0.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: (2 sin x - 1) / cos x ≥ 0 pada [0, 2π). Titik nol pembilang: π/6, 5π/6 (tertutup); penyebut: π/2, 3π/2 (terbuka). Solusi: [π/6, π/2) ∪ [5π/6, 3π/2). Latihan: selesaikan (cos x + 1/2)/sin x &lt; 0 pada (0, 2π).</p>
-  <h4>Batas Cakupan</h4><p>Bentuk rasional majemuk dengan lebih dari dua faktor dibahas pada Bab 10D.</p>
-  <h4>Keterkaitan</h4><p>Menggunakan aturan tanda Bab 9D plus kontrol domain Bab 5. Sumber: Abramson (2021); Lial dkk. (2021) §6.3.</p>
-  <h4>Kesalahan umum</h4><p>Mengalikan kedua ruas dengan cos x saat menyelesaikan (2 sin x - 1)/cos x ≥ 0.</p>
+
+  <h4>Tujuan</h4>
+  <p>Memilih metode tercepat dan paling minim risiko galat antara reduksi R sin(x + phi) dan substitusi t = tan(x/2).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Kelebihan metode amplitudo-fase (tidak kehilangan titik x = pi, langsung memberi interval sudut); kelebihan metode setengah sudut (mengubah sudut irasional ke akar kuadrat aljabar t); perbandingan akurasi ujung interval.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kriteria pemilihan: sudut istimewa/R rasional → amplitudo-fase; kebutuhan ekspresi rasional/tangen → setengah sudut.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Periksa rasio b/a: jika menghasilkan sudut istimewa (1, sqrt(3), 1/sqrt(3)), gunakan R sin atau R cos. 2. Jika soal melibatkan pembagian dengan a sin x + b cos x + d, pertimbangkan t = tan(x/2). 3. Selalu lakukan uji titik x = pi bila memakai metode kedua (Gelfand &amp; Saul, 2001).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada sin x + cos x &gt; 1, amplitudo-fase memberi hasil instan (0, pi/2) dalam 3 baris, sedangkan t = tan(x/2) memberi 2t + 1 - t^2 &gt; 1 + t^2 ⇔ t(1 - t) &gt; 0 ⇒ 0 &lt; t &lt; 1 ⇒ (0, pi/2). Latihan: pilih metode terbaik untuk 5 sin x + 12 cos x &lt; 13 dan jelaskan alasannya.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Perbandingan hanya pada kelas linear homogen/non-homogen.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 9 sebelum memasuki campuran dua fungsi non-linear di Bab 10 (Gelfand &amp; Saul, 2001).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memilih substitusi t = tan(x/2) untuk soal sudut istimewa lalu melakukan kesalahan aljabar dan kehilangan titik batas pi.</p>
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 10: Tabel Tanda dan Analisis Interval</h2></summary>
-<p><strong>Catatan:</strong> Bab ini membakukan metode tabel tanda terstruktur pada garis bilangan periodik untuk menyelesaikan pertidaksamaan trigonometri multifaktor, berpangkat, dan rasional.</p>
+<summary><h2>Bab 10: Pertidaksamaan Campuran Dua Fungsi dan Identitas Pengurang</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memfokuskan penyederhanaan pertidaksamaan yang memuat dua fungsi trigonometri berbeda atau sudut ganda menggunakan identitas Pythagoras, sudut ganda, dan jumlah-ke-hasil kali sebelum analisis tanda.</p>
+
   <details>
-  <summary><h3>A. Menyusun titik kritis dari pembilang, penyebut, dan asimtot</h3></summary>
-  <p><strong>Catatan:</strong> Mengumpulkan seluruh titik pemisah yang berpotensi mengubah tanda ekspresi pada satu domain. Rujukan utama: Stewart dkk. (2016) §7.5; Abramson (2021).</p>
+  <summary><h3>A. Reduksi ke satu fungsi dengan identitas Pythagoras</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah reduksi ke satu fungsi dengan identitas pythagoras dalam kerangka Pertidaksamaan Campuran Dua Fungsi dan Identitas Pengurang.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menginventarisasi, mengurutkan, dan melabeli setiap titik kritis (tertutup, terbuka, atau tak terdefinisi).</p>
-  <h4>Poin bahasan</h4><p>Titik nol faktor pembilang; titik nol faktor penyebut; titik asimtot fungsi tan/cot/sec/csc; pengurutan menaik dalam [0, 2π).</p>
-  <h4>Definisi &amp; notasi</h4><p>Titik kritis adalah nilai x di domain tempat suatu faktor bernilai nol atau tidak terdefinisi.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Jika terdapat m titik kritis berbeda dalam (a, b), domain [a, b] terbagi menjadi m + 1 subinterval uji.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk (sin x)(2 cos x - 1)/tan x, titik kritis di [0, 2π) adalah 0, π/3, π/2, π, 3π/2, 5π/3 (semua penyebut dan asimtot diberi label terbuka). Latihan: daftar dan urutkan titik kritis dari (cos 2x) / (2 sin x + 1) pada [0, 2π).</p>
-  <h4>Batas Cakupan</h4><p>Hanya untuk fungsi kontinu sepotong-sepotong di antara titik kritisnya.</p>
-  <h4>Keterkaitan</h4><p>Menjadi langkah pertama bagi Bab 10B–10E. Sumber: Stewart dkk. (2016) §7.5; Abramson (2021).</p>
-  <h4>Kesalahan umum</h4><p>Melewatkan titik nol pembilang fungsi tangen (x = 0, π) saat menyederhanakan penyebut.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengubah campuran sin^2 x dan cos x (atau tan^2 x dan sec x) menjadi satu fungsi tunggal tanpa mengubah domain.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Penggunaan sin^2 x = 1 - cos^2 x, cos^2 x = 1 - sin^2 x, tan^2 x = sec^2 x - 1, cot^2 x = csc^2 x - 1; kehati-hatian pada domain saat mengganti tan^2 x yang memuat larangan cos x = 0.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>sin^2 x + cos^2 x = 1; 1 + tan^2 x = sec^2 x (cos x ≠ 0); 1 + cot^2 x = csc^2 x (sin x ≠ 0).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pertahankan fungsi berpangkat satu sebagai variabel utama t. 2. Ganti fungsi berpangkat dua memakai identitas Pythagoras. 3. Catat syarat domain asli sebelum penyederhanaan. 4. Selesaikan sebagai pertidaksamaan kuadrat Bab 8 (Abramson dkk., 2021).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 2sin^2 x + 3cos x &gt; 0 pada [0, 2pi). Ganti sin^2 x = 1 - cos^2 x: 2 - 2cos^2 x + 3cos x &gt; 0 ⇔ 2cos^2 x - 3cos x - 2 &lt; 0 ⇔ (2cos x + 1)(cos x - 2) &lt; 0. Karena cos x - 2 &lt; 0 selalu benar, cukup 2cos x + 1 &gt; 0 ⇒ cos x &gt; -1/2 ⇒ [0, 2pi/3) U (4pi/3, 2pi). Latihan: selesaikan tan^2 x - 2sec x + 1 ≤ 0 pada [0, 2pi).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengulang pembuktian identitas Pythagoras (milik Buku 10).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mengubah bentuk campuran menjadi format siap pakai untuk Bab 8 (Abramson dkk., 2021).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengganti sin^2 x dengan 1 - cos^2 x lalu keliru mendistribusikan tanda minus menjadi -1 - cos^2 x.</p>
   </details>
+
   <details>
-  <summary><h3>B. Konstruksi tabel tanda multifaktor pada [0, 2π)</h3></summary>
-  <p><strong>Catatan:</strong> Mengevaluasi tanda setiap baris faktor per subinterval lalu mengalikan tanda kolom ke kolom. Rujukan utama: Lial dkk. (2021) §6.3; Abramson (2021).</p>
+  <summary><h3>B. Eliminasi sudut ganda sin 2x dan cos 2x</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah eliminasi sudut ganda sin 2x dan cos 2x dalam kerangka Pertidaksamaan Campuran Dua Fungsi dan Identitas Pengurang.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membangun tabel tanda tiga faktor atau lebih dengan akurasi 100%.</p>
-  <h4>Poin bahasan</h4><p>Pemilihan satu sudut uji di tiap selang; pencatatan tanda (+) / (-) / 0 / × pada baris masing-masing faktor; aturan perkalian tanda kolom akhir.</p>
-  <h4>Definisi &amp; notasi</h4><p>Simbol 0 menandakan nilai fungsi tepat nol, sedangkan × menandakan fungsi tak terdefinisi.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Jumlah tanda (-) genap pada suatu kolom menghasilkan hasil akhir (+); ganjil menghasilkan (-).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: uji (sin x)(cos x)(2 sin x - 1) ≥ 0 pada [0, 2π) dengan titik kritis 0, π/6, π/2, 5π/6, π, 3π/2. Latihan: susun tabel tanda lengkap untuk (2 cos x - √3)(sin x + 1/2) ≤ 0 pada [0, 2π).</p>
-  <h4>Batas Cakupan</h4><p>Pemakaian tabel ini dibatasi satu siklus periode utama sebelum diperiodikkan.</p>
-  <h4>Keterkaitan</h4><p>Menggeneralisasi aturan dua faktor Bab 9D. Sumber: Lial dkk. (2021) §6.3; Abramson (2021).</p>
-  <h4>Kesalahan umum</h4><p>Langsung memberi tanda selang-seling padahal salah satu faktor memiliki akar genap.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menyelesaikan pertidaksamaan yang mencampur sudut x dan sudut 2x melalui pemilihan identitas sudut ganda yang tepat.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Tiga varian cos 2x (cos^2 - sin^2, 2cos^2 - 1, 1 - 2sin^2); faktorisasi sin 2x = 2 sin x cos x untuk memunculkan faktor bersama; pencegahan pembagian dengan sin x atau cos x.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>sin 2x = 2 sin x cos x; cos 2x = 2cos^2 x - 1 = 1 - 2sin^2 x = cos^2 x - sin^2 x.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Jika ada cos 2x bersama cos x, pilih 2cos^2 x - 1; bersama sin x, pilih 1 - 2sin^2 x. 2. Jika ada sin 2x bersama sin x atau cos x, faktorkan ke satu ruas menjadi sin x (2cos x - 1) ? 0. 3. Buat tabel tanda untuk masing-masing faktor (Sullivan, 2020).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sin 2x &gt; sin x pada [0, 2pi) ⇔ sin x (2cos x - 1) &gt; 0. Titik kritis: 0, pi/3, pi, 5pi/3. Uji tanda memberi (0, pi/3) U (pi, 5pi/3). Latihan: selesaikan cos 2x + cos x ≥ 0 pada [0, 2pi).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas sudut tiga kali lipat kecuali sebagai latihan pengayaan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menggunakan identitas sudut ganda (Buku 12) secara operasional untuk pertidaksamaan (Abramson dkk., 2021).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membagi kedua ruas sin 2x &gt; sin x dengan sin x menjadi cos x &gt; 1/2 sehingga solusi pada kuadran III (pi, 5pi/3) hilang seluruhnya.</p>
   </details>
+
   <details>
-  <summary><h3>C. Pengaruh akar multiplisitas genap dan ganjil</h3></summary>
-  <p><strong>Catatan:</strong> Menangani faktor berpangkat seperti (1 - cos x) atau (2 sin x - 1)² secara aman. Rujukan utama: Stewart dkk. (2016) §7.5; Gelfand &amp; Saul (2001).</p>
+  <summary><h3>C. Transformasi jumlah-ke-hasil kali untuk faktorisasi tanda</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah transformasi jumlah-ke-hasil kali untuk faktorisasi tanda dalam kerangka Pertidaksamaan Campuran Dua Fungsi dan Identitas Pengurang.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menentukan apakah tanda berubah atau bertahan di sekitar titik kritis berpangkat genap maupun ganjil.</p>
-  <h4>Poin bahasan</h4><p>Faktor berpangkat genap tidak pernah negatif (bernilai ≥ 0); kasus khusus titik nol terisolasi pada tanda ≤ atau ≥; faktor definit seperti (2 + sin x).</p>
-  <h4>Definisi &amp; notasi</h4><p>Faktor f(x)^{2m} memiliki multiplisitas genap sehingga tandanya tidak berubah melintasi akar f(x) = 0.</p>
-  <h4>Rumus &amp; prosedur</h4><p>(2 sin x - 1)² · cos x ≥ 0 setara dengan (cos x ≥ 0) atau (sin x = 1/2).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: (1 - cos x) sin x ≤ 0 pada [0, 2π). Karena 1 - cos x ≥ 0 selalu, solusi adalah {0} ∪ [π, 2π). Latihan: selesaikan (2 sin x - 1)²(cos x) &lt; 0 pada [0, 2π).</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas turunan untuk menentukan orde akar.</p>
-  <h4>Keterkaitan</h4><p>Menyempurnakan ketepatan pembacaan tabel pada Bab 10B. Sumber: Stewart dkk. (2016) §7.5; Gelfand &amp; Saul (2001).</p>
-  <h4>Kesalahan umum</h4><p>Melupakan bahwa titik akar faktor pangkat genap wajib masuk untuk ≥ atau ≤, tetapi wajib keluar untuk tanda ketat.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengubah jumlah atau selisih sinus/kosinus menjadi bentuk perkalian agar tanda mudah ditentukan melalui tabel faktor.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Penggunaan rumus sum-to-product untuk bentuk sin(ax) +- sin(bx) ? 0 dan cos(ax) +- cos(bx) ? 0; pentingnya mengalikan tanda dua faktor berperiode berbeda pada satu periode bersama.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>sin A - sin B = 2 cos((A+B)/2) sin((A-B)/2); cos A + cos B = 2 cos((A+B)/2) cos((A-B)/2); cos A - cos B = -2 sin((A+B)/2) sin((A-B)/2).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pindahkan semua suku ke kiri sehingga ruas kanan adalah 0. 2. Terapkan rumus jumlah-ke-hasil kali. 3. Tentukan seluruh pembuat nol tiap faktor pada domain D. 4. Susun tabel tanda gabungan untuk menentukan interval solusi (Abramson dkk., 2021).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sin 3x &gt; sin x pada [0, pi) ⇔ 2 cos 2x sin x &gt; 0. Pada (0, pi), sin x &gt; 0 selalu benar sehingga cukup cos 2x &gt; 0 ⇒ 2x in (0, pi/2) U (3pi/2, 2pi) ⇒ x in (0, pi/4) U (3pi/4, pi). Latihan: selesaikan cos 3x + cos x ≤ 0 pada [0, pi].</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Penurunan rumus jumlah-ke-hasil kali tetap berada di Buku 13.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Membuka jalan untuk menyelesaikan pertidaksamaan multifrekuensi yang tampak rumit (Abramson dkk., 2021).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan tanda minus di depan rumus cos A - cos B = -2 sin((A+B)/2) sin((A-B)/2).</p>
   </details>
+
   <details>
-  <summary><h3>D. Tabel tanda untuk bentuk rasional dan pengecualian lubang</h3></summary>
-  <p><strong>Catatan:</strong> Menggabungkan analisis pembilang dan penyebut dalam satu tabel tunggal. Rujukan utama: Abramson (2021); Lial dkk. (2021) §6.3.</p>
+  <summary><h3>D. Perbandingan langsung sin x &gt; cos x dan variasi kuadrat</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah perbandingan langsung sin x &gt; cos x dan variasi kuadrat dalam kerangka Pertidaksamaan Campuran Dua Fungsi dan Identitas Pengurang.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan pertidaksamaan pecahan dengan faktor ganda atau asimtot tersembunyi.</p>
-  <h4>Poin bahasan</h4><p>Pembedaan antara titik nol yang berasal dari pembilang saja versus penyebut; pemeriksaan lubang hasil pencoretan faktor identik.</p>
-  <h4>Definisi &amp; notasi</h4><p>Titik lubang (removable discontinuity) tetap bukan anggota domain fungsi asli meskipun faktornya tampak terhapus.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk sin(2x) / sin x &gt; 1, tulis sebagai 2 cos x &gt; 1 dengan syarat tambahan sin x ≠ 0.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: sin(2x)/sin x ≥ 1 pada (0, 2π) setara cos x ≥ 1/2 dengan x ≠ π, sehingga hasilnya (0, π/3] ∪ [5π/3, 2π). Latihan: selesaikan (1 - cos² x)/(sin x) ≤ 1/2 pada [0, 2π].</p>
-  <h4>Batas Cakupan</h4><p>Pembahasan limit di sekitar titik lubang menjadi milik Kalkulus.</p>
-  <h4>Keterkaitan</h4><p>Memperdalam Bab 9E dengan disiplin pencatatan domain. Sumber: Abramson (2021); Lial dkk. (2021) §6.3.</p>
-  <h4>Kesalahan umum</h4><p>Menghapus syarat sin x ≠ 0 setelah menyederhanakan sin(2x)/sin x menjadi 2 cos x.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menyelesaikan perbandingan langsung antarfungsi dasar seperti sin x &gt; cos x, sin x ≥ |cos x|, dan sin^2 x &gt; cos^2 x.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Tiga cara ekuivalen: (1) reduksi sin x - cos x = sqrt(2) sin(x - pi/4) &gt; 0; (2) membaca posisi relatif grafik y = sin x dan y = cos x; (3) membagi dengan cos x secara terpisah untuk cos x &gt; 0 dan cos x &lt; 0.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>sin x &gt; cos x ⇔ x in (pi/4 + 2k*pi, 5pi/4 + 2k*pi); sin^2 x &gt; cos^2 x ⇔ cos 2x &lt; 0.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hindari membagi sin x &gt; cos x dengan cos x tanpa memisah kasus. 2. Pindahkan menjadi sin x - cos x &gt; 0 atau pakai perpotongan di pi/4 dan 5pi/4. 3. Untuk bentuk kuadrat sin^2 x &gt; cos^2 x, ubah ke cos 2x &lt; 0 (Axler, 2017).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sin x &gt; cos x pada [0, 2pi) adalah (pi/4, 5pi/4). Sedangkan sin^2 x &gt; cos^2 x pada [0, 2pi) adalah (pi/4, 3pi/4) U (5pi/4, 7pi/4). Latihan: selesaikan sin x ≤ tan x pada (-pi/2, pi/2) tanpa membagi langsung dengan sin x.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Bentuk perbandingan tiga fungsi sekaligus tidak dibahas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Latihan sintesis paling bersih antara Bab 9 dan Bab 10 (Abramson dkk., 2021).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membagi sin x &gt; cos x dengan cos x menjadi tan x &gt; 1 sehingga kehilangan seluruh busur kuadran II dan III tempat cos x &lt; 0.</p>
   </details>
+
   <details>
-  <summary><h3>E. Checklist validasi tabel tanda terhadap grafik sketsa</h3></summary>
-  <p><strong>Catatan:</strong> Menyandingkan keluaran tabel tanda dengan perilaku visual grafik pada beberapa titik kunci. Rujukan utama: Stewart dkk. (2016) §7.5; Gelfand &amp; Saul (2001).</p>
+  <summary><h3>E. Audit kesetaraan domain setelah substitusi identitas</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah audit kesetaraan domain setelah substitusi identitas dalam kerangka Pertidaksamaan Campuran Dua Fungsi dan Identitas Pengurang.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu melakukan audit mandiri cepat untuk memastikan tidak ada kesalahan tanda pada salah satu kolom tabel.</p>
-  <h4>Poin bahasan</h4><p>Pengecekan titik batas x = 0 dan x = 2π (konsistensi periodik); uji cepat di x = π/2, π, 3π/2; kesesuaian tanda kurung dengan soal.</p>
-  <h4>Definisi &amp; notasi</h4><p>Uji konsistensi periodik mensyaratkan f(0) dan f(2π) memiliki tanda yang sama untuk fungsi berperiode 2π.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Jika tanda di kolom paling kiri (dekat 0) berlawanan dengan kolom paling kanan (dekat 2π) tanpa adanya titik nol di 0, pasti terdapat galat hitung.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada (2 cos x - 1)/sin x, tanda di x = 0,1 (+) dan di x = 6,1 (-); ini wajar karena x = 0 adalah asimtot sin x = 0. Latihan: audit tabel tanda (cos x + 1/2)(sin x - 1/2) ≤ 0 menggunakan titik uji kuadran.</p>
-  <h4>Batas Cakupan</h4><p>Merupakan prosedur pemeriksaan akhir, bukan pengganti penyusunan tabel analitik.</p>
-  <h4>Keterkaitan</h4><p>Menutup bagian metode analitik inti (Bab 1–10) sebelum masuk ke bab terapan dan komparatif (Bab 11–19). Sumber: Stewart dkk. (2016) §7.5; Gelfand &amp; Saul (2001).</p>
-  <h4>Kesalahan umum</h4><p>Berhenti setelah menyusun tabel tanpa memverifikasi satu pun nilai numerik di ujung selang.</p>
+
+  <h4>Tujuan</h4>
+  <p>Memeriksa apakah penerapan identitas trigonometri memperluas atau mempersempit domain efektif pertidaksamaan awal.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Bahaya mengganti tan x * cos x dengan sin x tanpa mencatat syarat cos x ≠ 0; mengganti sin 2x / sin x dengan 2 cos x tanpa mencatat sin x ≠ 0; prosedur mencatat kendala domain sejak baris pertama.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>D_awal ≠ D_setelah jika identitas menghapus penyebut atau faktor 0/0.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Daftar seluruh titik terlarang pada ekspresi awal sebelum manipulasi. 2. Lakukan penyederhanaan dengan membawa daftar larangan tersebut. 3. Kecualikan titik terlarang dari himpunan solusi akhir (Abramson dkk., 2021).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: tan x * cos x &gt; 0 pada [0, 2pi) disederhanakan menjadi sin x &gt; 0 dengan syarat cos x ≠ 0, sehingga x = pi/2 wajib dibuang: solusinya (0, pi/2) U (pi/2, pi). Latihan: temukan titik yang wajib dibuang dari (1 - cos^2 x)/sin x ≥ 1/2 pada [0, 2pi).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya audit domain akibat substitusi identitas trigonometri.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi jembatan penting ke Bab 11 (Pertidaksamaan Rasional) dan Bab 19 (Abramson dkk., 2021).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menerima x = pi/2 sebagai solusi tan x * cos x &gt; 0 karena bentuk sederhananya sin(pi/2) = 1 &gt; 0.</p>
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 11: Pertidaksamaan Linear Tak Homogen (a sin x + b cos x)</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengolah pertidaksamaan berbentuk a sin x + b cos x dibandingkan dengan konstanta c ≠ 0 menggunakan bentuk amplitudo tunggal R sin(x + φ) atau R cos(x - φ).</p>
+<summary><h2>Bab 11: Pertidaksamaan Rasional Trigonometri</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menerapkan metode tabel tanda pada hasil bagi P(x)/Q(x) ? 0 yang memuat fungsi trigonometri di pembilang dan penyebut. Aturan utama ialah larangan perkalian silang dengan penyebut bertanda berubah dan pengecualian ketat seluruh akar Q(x).</p>
+
   <details>
-  <summary><h3>A. Reduksi a sin x + b cos x ke bentuk amplitudo tunggal R sin(x + φ)</h3></summary>
-  <p><strong>Catatan:</strong> Mengubah kombinasi linear dua fungsi menjadi satu gelombang sinus agar dapat diselesaikan dengan teknik Bab 6. Rujukan utama: Lial dkk. (2021) §5.4; Stewart dkk. (2016) §5.3.</p>
+  <summary><h3>A. Penentuan titik nol pembilang dan penyebut</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah penentuan titik nol pembilang dan penyebut dalam kerangka Pertidaksamaan Rasional Trigonometri.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menentukan R = √(a² + b²) dan sudut fase φ dengan kuadran yang tepat.</p>
-  <h4>Poin bahasan</h4><p>Identitas penjumlahan sudut; syarat kuadran (cos φ = a/R, sin φ = b/R); uji cepat di x = 0 dan x = π/2.</p>
-  <h4>Definisi &amp; notasi</h4><p>a sin x + b cos x = R sin(x + φ) dengan R = √(a² + b²) &gt; 0.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk a = 1, b = √3: R = 2, cos φ = 1/2, sin φ = √3/2 ⇒ φ = π/3 sehingga sin x + √3 cos x = 2 sin(x + π/3).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: ubah sin x + √3 cos x ≥ 1 menjadi 2 sin(x + π/3) ≥ 1 ⇔ sin(x + π/3) ≥ 1/2. Latihan: reduksi √3 sin x - cos x ≤ √2 menjadi bentuk sinus tunggal.</p>
-  <h4>Batas Cakupan</h4><p>Penurunan penuh identitas jumlah sudut menjadi milik Buku 10.</p>
-  <h4>Keterkaitan</h4><p>Memperluas Bab 9B ke kasus konstanta c ≠ 0. Sumber: Lial dkk. (2021) §5.4; Stewart dkk. (2016) §5.3.</p>
-  <h4>Kesalahan umum</h4><p>Mengambil φ = arctan(b/a) tanpa memeriksa tanda kuadran dari a dan b.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengumpulkan seluruh titik kritis (akar pembilang dan akar penyebut) pada satu periode sebelum membangun partisi.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Pemindahan seluruh suku ke satu ruas menjadi P(x)/Q(x) ? 0; penentuan titik nol P(x) = 0 (calon titik tertutup bila ≤ atau ≥) dan titik nol Q(x) = 0 (selalu terbuka); identifikasi diskontinuitas internal pada P atau Q.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>R(x) = P(x)/Q(x); himpunan kritis K = {x | P(x) = 0} U {x | Q(x) = 0} U Sing(P) U Sing(Q).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Bentuk satu pecahan tunggal P(x)/Q(x) ? 0 dengan menyamakan penyebut. 2. Selesaikan P(x) = 0 dan Q(x) = 0 pada domain D. 3. Tandai setiap titik dengan simbol 'o' (terbuka) atau '●' (tertutup). 4. Urutkan seluruh titik kritis dari terkecil ke terbesar (Sullivan, 2020).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: (2sin x - 1)/(cos x) ≥ 0 pada [0, 2pi). Nol pembilang: pi/6, 5pi/6 (tertutup). Nol penyebut: pi/2, 3pi/2 (terbuka). Titik kritis terurut: pi/6 (●), pi/2 (o), 5pi/6 (●), 3pi/2 (o). Latihan: daftarkan titik kritis dan statusnya untuk (tan x - 1)/(2cos x + 1) ≤ 0 pada [0, 2pi).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Belum membahas rasional dengan nilai mutlak atau akar (lihat Bab 12 dan 13).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menerapkan disiplin titik kritis Bab 1 ke bentuk pecahan (Sullivan, 2020).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan penyebut dengan cara mengalikan silang Q(x) ke ruas kanan lalu menghilangkannya.</p>
   </details>
+
   <details>
-  <summary><h3>B. Uji eksistensi solusi melalui batas amplitudo R</h3></summary>
-  <p><strong>Catatan:</strong> Menggunakan perbandingan |c| terhadap R = √(a² + b²) untuk menyaring soal trivial. Rujukan utama: Stewart dkk. (2016) §5.3; Abramson (2021).</p>
+  <summary><h3>B. Konstruksi tabel tanda rasional satu periode</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah konstruksi tabel tanda rasional satu periode dalam kerangka Pertidaksamaan Rasional Trigonometri.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu langsung menentukan apakah a sin x + b cos x ≥ c memiliki solusi ∅, satu titik per periode, atau seluruh ℝ.</p>
-  <h4>Poin bahasan</h4><p>Batas mutlak -√(a²+b²) ≤ a sin x + b cos x ≤ √(a²+b²); kasus |c| &gt; R dan |c| = R.</p>
-  <h4>Definisi &amp; notasi</h4><p>Nilai maksimum ekspresi linear adalah R dan minimumnya adalah -R.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Jika c &gt; R, maka a sin x + b cos x ≥ c memiliki solusi ∅; jika c &lt; -R, solusinya seluruh ℝ.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: 3 sin x + 4 cos x &gt; 5 memiliki solusi ∅ karena R = 5. Sedangkan 3 sin x + 4 cos x ≥ 5 memiliki solusi tunggal per periode di sin(x + φ) = 1. Latihan: uji eksistensi 5 sin x - 12 cos x &lt; 14.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas pertidaksamaan dua frekuensi berbeda seperti sin x + cos 2x.</p>
-  <h4>Keterkaitan</h4><p>Menyambungkan Bab 1C ke kombinasi dua fungsi. Sumber: Stewart dkk. (2016) §5.3; Abramson (2021).</p>
-  <h4>Kesalahan umum</h4><p>Menjumlahkan amplitudo langsung |a| + |b| (misalnya 3 + 4 = 7) alih-alih √(3² + 4²) = 5.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menentukan tanda akhir P(x)/Q(x) pada setiap subinterval menggunakan tabel tanda faktor demi faktor.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Baris terpisah untuk setiap faktor pembilang dan penyebut; penentuan tanda (+ atau -) di tiap kolom subinterval; aturan perkalian tanda genap negatif menjadi positif dan ganjil negatif menjadi negatif.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>sgn(P(x)/Q(x)) = sgn(P(x)) * sgn(Q(x)) pada setiap subinterval di mana Q(x) ≠ 0.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Buat kolom untuk setiap subinterval di antara titik kritis berurutan. 2. Isi tanda tiap faktor (sebaiknya dengan menguji nilai atau memakai pengetahuan kuadran). 3. Kalikan seluruh tanda secara vertikal untuk memperoleh tanda R(x). 4. Pilih kolom sesuai tanda soal (Sullivan, 2020).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: melanjutkan (2sin x - 1)/(cos x) ≥ 0 pada [0, 2pi): [0, pi/6): (-)/(+) = (-); (pi/6, pi/2): (+)/(+) = (+); (pi/2, 5pi/6): (+)/(-) = (-); (5pi/6, 3pi/2): (-)/(-) = (+); (3pi/2, 2pi): (-)/(+) = (-). Solusi akhir: [pi/6, pi/2) U [5pi/6, 3pi/2). Latihan: susun tabel tanda untuk (sin x)/(1 - 2cos x) &lt; 0 di [0, 2pi).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya pada satu periode dasar; perluasan periodik mengikuti Bab 15.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Metode sentral untuk seluruh variasi Bab 11 (Sullivan, 2020).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa memasukkan titik x = 0 ke dalam evaluasi kolom pertama [0, pi/6) ketika domain berupa [0, 2pi).</p>
   </details>
+
   <details>
-  <summary><h3>C. Penyelesaian lengkap dengan pergeseran fase φ istimewa</h3></summary>
-  <p><strong>Catatan:</strong> Menyelesaikan interval solusi dalam domain [0, 2π) ketika φ berupa sudut istimewa. Rujukan utama: Lial dkk. (2021) §6.3; Stewart dkk. (2016) §7.5.</p>
+  <summary><h3>C. Pengecualian ketat akar penyebut pada tanda ≤ dan ≥</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah pengecualian ketat akar penyebut pada tanda ≤ dan ≥ dalam kerangka Pertidaksamaan Rasional Trigonometri.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menggeser domain x ke u = x + φ, menyelesaikan sin u dibandingkan c/R, lalu membalikkan ke x.</p>
-  <h4>Poin bahasan</h4><p>Pengelolaan selang negatif saat u = x + φ atau x - φ; penyatuan dua selang apabila memotong batas 0/2π.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jika x ∈ [0, 2π), maka u = x + φ ∈ [φ, 2π + φ).</p>
-  <h4>Rumus &amp; prosedur</h4><p>sin(x + π/3) ≥ 1/2 ⇒ u ∈ [π/6, 5π/6] ∪ [13π/6, 17π/6] yang berpotongan dengan [π/3, 7π/3).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: lanjutan sin x + √3 cos x ≥ 1 menghasilkan u ∈ [π/3, 5π/6] ∪ [13π/6, 7π/3), sehingga x ∈ [0, π/2] ∪ [11π/6, 2π). Latihan: selesaikan cos x - sin x ≤ 1 pada [0, 2π).</p>
-  <h4>Batas Cakupan</h4><p>Berfokus pada rasio b/a yang menghasilkan sudut istimewa.</p>
-  <h4>Keterkaitan</h4><p>Menerapkan teknik pergeseran fase dari Bab 6C. Sumber: Lial dkk. (2021) §6.3; Stewart dkk. (2016) §7.5.</p>
-  <h4>Kesalahan umum</h4><p>Melupakan potongan interval di ujung kiri x ∈ [0, π/2] karena hanya mengambil cabang utama [π/6, 5π/6].</p>
+
+  <h4>Tujuan</h4>
+  <p>Memastikan tidak ada satu pun akar penyebut atau titik asimtot yang ikut tertutup pada solusi pertidaksamaan tak ketat.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Alasan mengapa Q(x) = 0 menyebabkan pecahan tak terdefinisi meskipun tanda berupa ≤ atau ≥; penanganan akar yang sama di pembilang dan penyebut (faktor lubang 0/0 tetap harus dikecualikan).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika P(x_0) = 0 dan Q(x_0) = 0, maka x_0 tetap bukan anggota himpunan solusi.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Cek irisan himpunan nol pembilang dan penyebut. 2. Setiap titik yang ada di nol penyebut wajib diberi kurung biasa, bahkan bila terhapus secara aljabar. 3. Periksa kembali seluruh kurung siku pada jawaban akhir terhadap syarat Q(x) ≠ 0 (Sullivan, 2020).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: (sin x * cos x)/(sin x) ≥ 0 ekuivalen dengan cos x ≥ 0 dan sin x ≠ 0. Pada [0, 2pi), solusinya (0, pi/2] U [3pi/2, 2pi) — titik x = 0 dibuang karena membuat penyebut 0! Latihan: selesaikan (1 - cos^2 x)/(sin x) ≤ 0 pada [0, 2pi).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas limit pecahan 0/0.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memperdalam audit domain Subbab 10.E pada konteks pecahan (Sullivan, 2020).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencoret sin x dari pembilang dan penyebut lalu menyertakan x = 0 dan x = pi ke dalam jawaban.</p>
   </details>
+
   <details>
-  <summary><h3>D. Menulis solusi eksak saat sudut fase φ tidak istimewa</h3></summary>
-  <p><strong>Catatan:</strong> Menggunakan simbol φ = arccos(a/R) atau arcsin(b/R) untuk menjaga ketepatan aljabar. Rujukan utama: Abramson (2021); Stewart dkk. (2016) §7.5.</p>
+  <summary><h3>D. Faktor berulang genap dan efek tidak berganti tanda</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah faktor berulang genap dan efek tidak berganti tanda dalam kerangka Pertidaksamaan Rasional Trigonometri.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menuliskan selang solusi eksak untuk pasangan seperti 3 sin x + 4 cos x ≥ 2,5.</p>
-  <h4>Poin bahasan</h4><p>Penetapan φ ∈ (-π, π] secara jelas; simbol α = arcsin(c/R); taksiran radian untuk verifikasi titik uji.</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk a = 3, b = 4, R = 5: φ = arctan(4/3) ≈ 0,927 rad di kuadran I.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Solusi umum 3 sin x + 4 cos x ≥ c (|c| &lt; 5): [α - φ + 2kπ, π - α - φ + 2kπ].</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: 3 sin x + 4 cos x ≥ 2,5 memberi α = arcsin(0,5) = π/6 ≈ 0,524, φ ≈ 0,927; selang x adalah [-0,404 + 2kπ, 1,691 + 2kπ]. Latihan: tulis solusi eksak 4 sin x - 3 cos x ≤ 0.</p>
-  <h4>Batas Cakupan</h4><p>Aproksimasi angka memakai tiga tempat desimal dalam radian.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi Bab 11C dengan sudut umum. Sumber: Abramson (2021); Stewart dkk. (2016) §7.5.</p>
-  <h4>Kesalahan umum</h4><p>Membulatkan φ terlebih dahulu menjadi 0,9 lalu menyatakan hasil akhirnya eksak.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menangani faktor berkuadrat seperti sin^2 x atau (cos x - 1/2)^2 di pembilang maupun penyebut yang tidak mengubah tanda di sekitar akarnya.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Perilaku tanda (+, +) atau (-, -) di kedua sisi akar berordo genap; kasus khusus titik tunggal terisolasi yang memenuhi ≥ atau ≤ ketika pembilang kuadrat bernilai 0 di tengah daerah negatif.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk f(x)^2 ≥ 0, tanda selalu non-negatif; titik f(x_0) = 0 tetap wajib diperiksa secara individual.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tandai setiap faktor berpangkat genap. 2. Di pembilang: periksa apakah titik nolnya menambah titik tunggal pada ≥ atau ≤, atau justru melubangi interval pada &gt; atau &lt;. 3. Di penyebut: titik nolnya selalu melubangi interval (kurung biasa). 4. Jangan mengasumsikan tanda selalu berganti selang-seling (Sullivan, 2020).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: (sin^2 x)*(cos x) ≥ 0 pada [0, 2pi): cos x ≥ 0 memberi [0, pi/2] U [3pi/2, 2pi), ditambah titik nol sin^2 x = 0 yaitu x = pi! Solusi lengkap: [0, pi/2] U {pi} U [3pi/2, 2pi). Latihan: selesaikan (2cos x - 1)^2 / sin x &lt; 0 pada [0, 2pi).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya faktor multiplicity genap/ganjil pada pecahan trigonometri elementer.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mencegah jebakan tanda selang-seling otomatis pada tabel tanda (Sullivan, 2020).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melewatkan titik terisolasi {pi} pada (sin^2 x)(cos x) ≥ 0 karena mengira daerah sekitar pi semuanya negatif.</p>
   </details>
+
   <details>
-  <summary><h3>E. Pengecekan batas menggunakan garis pada lingkaran satuan (ax + by = c)</h3></summary>
-  <p><strong>Catatan:</strong> Memberikan intuisi geometris melalui garis lurus pada bidang (cos θ, sin θ). Rujukan utama: Gelfand &amp; Saul (2001); Lial dkk. (2021) §3.3.</p>
+  <summary><h3>E. Penyederhanaan bentuk pecahan non-nol RHS</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah penyederhanaan bentuk pecahan non-nol rhs dalam kerangka Pertidaksamaan Rasional Trigonometri.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu memvisualisasikan a sin x + b cos x ≥ c sebagai setengah bidang by + ax ≥ c yang memotong lingkaran satuan.</p>
-  <h4>Poin bahasan</h4><p>Substitusi u = cos x, v = sin x dengan u² + v² = 1; jarak titik asal ke garis |c|/√(a² + b²); arti geometris |c| &gt; R.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jarak tegak lurus dari (0, 0) ke garis au + bv = c adalah d = |c|/√(a² + b²).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Garis memotong lingkaran satuan di dua titik tepat ketika d &lt; 1, bersinggungan ketika d = 1, dan terpisah ketika d &gt; 1.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: sin x + cos x ≥ 1 setara dengan u + v ≥ 1; garis melalui (1, 0) dan (0, 1) sehingga busur solusi tepat di kuadran I: [0, π/2]. Latihan: gambarkan daerah u + √3 v ≤ 1 pada lingkaran satuan.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas pemrograman linear umum.</p>
-  <h4>Keterkaitan</h4><p>Mengembalikan bentuk aljabar Bab 11 ke intuisi geometris Bab 2. Sumber: Gelfand &amp; Saul (2001); Lial dkk. (2021) §3.3.</p>
-  <h4>Kesalahan umum</h4><p>Salah menentukan sisi setengah bidang tanpa menguji titik asal (0, 0).</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengubah pertidaksamaan pecahan dengan konstanta tak nol di ruas kanan seperti (sin x + 1)/(sin x - 1) ≤ 2 tanpa perkalian silang.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Pindah ruas kanan ke kiri: P(x)/Q(x) - c ≤ 0 menjadi (P(x) - c*Q(x))/Q(x) ≤ 0; kasus khusus penyebut definit positif (seperti 2 + sin x &gt; 0 atau 1 + cos^2 x &gt; 0) yang justru aman untuk dikalikan silang.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>P(x)/Q(x) ≤ c ⇔ (P(x) - c*Q(x))/Q(x) ≤ 0.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Cek apakah Q(x) definit positif (mis. 2 + sin x ≥ 1 &gt; 0 selalu) atau definit negatif. 2. Jika tanda Q(x) berubah, wajib pindahkan c ke kiri dan samakan penyebut. 3. Jika Q(x) selalu positif, pengalian silang sah dan menghemat langkah (Sullivan, 2020).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: (1 - cos x)/(2 + cos x) ≥ 1/2. Karena 2 + cos x ≥ 1 &gt; 0 selalu, kalikan silang: 2 - 2cos x ≥ 2 + cos x ⇔ -3cos x ≥ 0 ⇔ cos x ≤ 0 ⇒ [pi/2, 3pi/2] pada [0, 2pi). Bandingkan dengan (1 + sin x)/(sin x) ≥ 2 yang penyebutnya berubah tanda sehingga wajib menjadi (1 - sin x)/sin x ≥ 0 ⇒ (0, pi) pada [0, 2pi). Latihan: selesaikan (2cos x)/(2cos x - 1) &gt; 1 pada [0, 2pi).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas fungsi rasional multi-variabel.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 11 sebelum beralih ke nilai mutlak di Bab 12 (Sullivan, 2020).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengalikan silang (1 + sin x)/sin x ≥ 2 dengan sin x sehingga memperoleh interval salah di kuadran III dan IV.</p>
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 12: Kumpulan Latihan Terstruktur Pertidaksamaan Sinus</h2></summary>
-<p><strong>Catatan:</strong> Bab ini berisi rangkaian latihan bertingkat khusus keluarga sinus, dari kasus satu langkah hingga kombinasi kuadrat, argumen linear, dan pecahan.</p>
+<summary><h2>Bab 12: Pertidaksamaan Nilai Mutlak Trigonometri</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengulas berbagai pola nilai mutlak pada fungsi trigonometri, mulai dari |f(x)| &lt; a dan |f(x)| &gt; a, pertidaksamaan ganda a &lt; |f(x)| &lt; b, hingga bentuk |f(x)| &lt; g(x) yang menuntut pengecekan tanda ruas kanan.</p>
+
   <details>
-  <summary><h3>A. Latihan tingkat dasar: sin x terhadap konstanta istimewa</h3></summary>
-  <p><strong>Catatan:</strong> Memantapkan kecepatan dan ketepatan tanda kurung pada domain [0, 2π) dan [-π, π]. Rujukan utama: Lial dkk. (2021) §6.2; Stewart dkk. (2016) §7.4.</p>
+  <summary><h3>A. Pertidaksamaan |sin x| &lt; a dan |sin x| &gt; a</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah pertidaksamaan |sin x| &lt; a dan |sin x| &gt; a dalam kerangka Pertidaksamaan Nilai Mutlak Trigonometri.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan enam variasi dasar pertidaksamaan sinus dengan akurasi batas penuh.</p>
-  <h4>Poin bahasan</h4><p>Variasi positif, negatif, nol, dan ekstrem; konversi antar-domain; pengujian titik ujung.</p>
-  <h4>Definisi &amp; notasi</h4><p>Domain dasar latihan adalah [0, 2π) kecuali dinyatakan berbeda.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan pasangan sudut (α, π - α) untuk c &gt; 0 dan (π + β, 2π - β) untuk c &lt; 0.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: selesaikan sin x ≥ 1/2 ([π/6, 5π/6]) dan sin x &lt; -√3/2 ((4π/3, 5π/3)). Latihan: (1) sin x ≤ √2/2; (2) sin x &gt; -1/2; (3) sin x ≥ 1; (4) sin x &lt; 0 pada [-π, π].</p>
-  <h4>Batas Cakupan</h4><p>Seluruh soal berbentuk sin x murni tanpa transformasi argumen.</p>
-  <h4>Keterkaitan</h4><p>Menguji penguasaan Bab 3 secara menyeluruh. Sumber: Lial dkk. (2021) §6.2; Stewart dkk. (2016) §7.4.</p>
-  <h4>Kesalahan umum</h4><p>Menggabungkan batas kanan 2π ke dalam interval saat domain tertulis terbuka di kanan.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menyelesaikan pertidaksamaan nilai mutlak sinus melalui penguraian menjadi pertidaksamaan ganda atau dua cabang.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Kasus a ≤ 0 (|sin x| &lt; a kosong; |sin x| &gt; a semua kecuali sin x = 0 bila a = 0); kasus 0 &lt; a &lt; 1 (|sin x| &lt; a ⇔ -a &lt; sin x &lt; a); simetri keempat kuadran yang memendekkan periode efektif menjadi pi.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>|sin x| &lt; a ⇔ -a &lt; sin x &lt; a; |sin x| &gt; a ⇔ sin x &gt; a atau sin x &lt; -a (a &gt; 0).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Periksa tanda a terlebih dahulu (a &lt; 0, a = 0, 0 &lt; a &lt; 1, a ≥ 1). 2. Untuk 0 &lt; a &lt; 1, uraikan sesuai aturan nilai mutlak. 3. Manfaatkan simetri periode pi karena |-sin x| = |sin x|. 4. Verifikasi titik x = 0 dan x = pi (Axler, 2017).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: |sin x| ≤ 1/2 pada [0, 2pi) ⇔ -1/2 ≤ sin x ≤ 1/2, memberi [0, pi/6] U [5pi/6, 7pi/6] U [11pi/6, 2pi). Pada R, cukup ditulis U_{k in Z} [-pi/6 + k*pi, pi/6 + k*pi]. Latihan: selesaikan |sin x| &gt; sqrt(3)/2 pada [0, 2pi).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Belum mencakup pergeseran vertikal seperti |sin x - 1/2| &lt; 1/4 (lihat Subbab 12.F).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memperluas Bab 3 dengan simetri nilai mutlak (Axler, 2017).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa memeriksa bahwa |sin x| ≥ -1 selalu benar di seluruh R, atau menganggap |sin x| &gt; 0 berlaku di x = 0.</p>
   </details>
+
   <details>
-  <summary><h3>B. Latihan tingkat menengah: transformasi sin(ax + b)</h3></summary>
-  <p><strong>Catatan:</strong> Melatih disiplin pemetaan domain untuk frekuensi ganda, tiga kali, dan pergeseran fase. Rujukan utama: Lial dkk. (2021) §6.3; Stewart dkk. (2016) §7.5.</p>
+  <summary><h3>B. Pertidaksamaan |cos x| ≤ a dan |cos x| ≥ a</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah pertidaksamaan |cos x| ≤ a dan |cos x| ≥ a dalam kerangka Pertidaksamaan Nilai Mutlak Trigonometri.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan pertidaksamaan sin(ax + b) tanpa kehilangan potongan siklus.</p>
-  <h4>Poin bahasan</h4><p>Pemetaan batas x → u; penyertaan seluruh siklus pada u; pembalikan linear dan pengecekan ujung.</p>
-  <h4>Definisi &amp; notasi</h4><p>Jumlah interval solusi dalam [0, 2π) sebanding dengan besar koefisien |a|.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pastikan setiap batas akhir x tetap berada di dalam domain asal soal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: sin(2x + π/6) ≥ 1/2 pada [0, π] memberi u ∈ [π/6, 13π/6], sehingga x ∈ [0, π/3] ∪ {π}. Latihan: (1) sin(2x) &lt; -1/2 pada [0, 2π); (2) sin(x - π/4) ≥ √2/2 pada [0, 2π); (3) sin(3x) ≤ 0 pada [0, π].</p>
-  <h4>Batas Cakupan</h4><p>Argumen hanya linear; bentuk sin² dibahas di Bab 12C.</p>
-  <h4>Keterkaitan</h4><p>Menguji keterampilan Bab 6. Sumber: Lial dkk. (2021) §6.3; Stewart dkk. (2016) §7.5.</p>
-  <h4>Kesalahan umum</h4><p>Mencantumkan nilai x di luar [0, π] ketika batas akhir belum dipotong.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menentukan interval solusi nilai mutlak kosinus menggunakan simetri sumbu x dan sumbu y.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Hubungan |cos x| ≤ a dengan busur di sekitar pi/2 dan 3pi/2; hubungan |cos x| ≥ a dengan busur di sekitar 0 dan pi; periode efektif pi untuk semua |cos x|.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk 0 &lt; a &lt; 1 dan beta = arccos(a): |cos x| ≤ a pada [0, pi] adalah [beta, pi - beta].</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Cek posisi a terhadap 0 dan 1. 2. Hitung beta = arccos(a) in (0, pi/2). 3. Tentukan solusi pada [0, pi] lalu ulangi dengan pergeseran +pi untuk [pi, 2pi). 4. Pastikan kurung sesuai tanda ketat atau tak ketat (Axler, 2017).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: |cos x| &lt; sqrt(2)/2 pada [0, 2pi) memberi (pi/4, 3pi/4) U (5pi/4, 7pi/4). Latihan: selesaikan |cos x| ≥ 1/2 pada [-pi, pi].</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya argumen tunggal x.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Sejajar dengan Subbab 12.A dan melengkapi Subbab 6.D (Axler, 2017).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis periode umum |cos x| ≥ a sebagai + 2k*pi sehingga hanya menangkap separuh solusi di [0, 2pi).</p>
   </details>
+
   <details>
-  <summary><h3>C. Latihan bentuk kuadrat dan nilai mutlak sinus</h3></summary>
-  <p><strong>Catatan:</strong> Mengasah pemfaktoran t = sin x dan pemisahan cabang |sin x|. Rujukan utama: Stewart dkk. (2016) §7.5; Abramson (2021).</p>
+  <summary><h3>C. Pertidaksamaan |tan x| &gt; a dan |tan x| ≤ a dengan batas asimtot</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah pertidaksamaan |tan x| &gt; a dan |tan x| ≤ a dengan batas asimtot dalam kerangka Pertidaksamaan Nilai Mutlak Trigonometri.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan bentuk kuadrat dan nilai mutlak sinus dengan penyaringan [-1, 1] yang rapi.</p>
-  <h4>Poin bahasan</h4><p>Pemfaktoran kuadrat; penyederhanaan sin² x = |sin x|²; identifikasi solusi titik tunggal.</p>
-  <h4>Definisi &amp; notasi</h4><p>|sin x| ≤ r setara -r ≤ sin x ≤ r untuk r ≥ 0.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan tabel tanda dalam t jika kedua akar berada di dalam (-1, 1).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: 2 sin² x - 3 sin x + 1 ≤ 0 ⇔ (2t - 1)(t - 1) ≤ 0 ⇒ t ∈ [1/2, 1], memberi x ∈ [π/6, 5π/6]. Latihan: (1) 4 sin² x - 1 ≥ 0; (2) |sin x - 1/2| ≤ 1/2; (3) sin² x + sin x - 2 ≥ 0 pada [0, 2π).</p>
-  <h4>Batas Cakupan</h4><p>Tidak memasukkan faktor kosinus campuran (sudah dicakup di Bab 8C).</p>
-  <h4>Keterkaitan</h4><p>Menguji penguasaan Bab 8A dan 8B. Sumber: Stewart dkk. (2016) §7.5; Abramson (2021).</p>
-  <h4>Kesalahan umum</h4><p>Menghapus akar t = 1 pada sin² x + sin x - 2 ≥ 0 karena mengira tidak ada interval lebar.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menyelesaikan pertidaksamaan nilai mutlak tangen sambil tetap menjaga keterbukaan titik asimtot x = pi/2 + k*pi.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Untuk a ≥ 0: |tan x| ≤ a ⇔ -a ≤ tan x ≤ a, selalu terpotong di pi/2; |tan x| &gt; a ⇔ tan x &gt; a atau tan x &lt; -a, selalu terpecah oleh asimtot di tengahnya.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk a &gt; 0, alpha = arctan(a) in (0, pi/2): |tan x| ≤ a pada (-pi/2, pi/2) adalah [-alpha, alpha]; |tan x| &gt; a adalah (-pi/2, -alpha) U (alpha, pi/2).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Cek a &lt; 0 (untuk ≤ kosong; untuk &gt; seluruh Dom(tan)). 2. Hitung alpha = arctan(a). 3. Untuk |tan x| ≤ a, susun cabang [-alpha + k*pi, alpha + k*pi]. 4. Untuk |tan x| &gt; a, susun (alpha + k*pi, pi - alpha + k*pi) tanpa menyertakan titik pi/2 + k*pi (Axler, 2017).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: |tan x| &gt; 1 pada [0, pi) memberi (pi/4, pi/2) U (pi/2, 3pi/4). Latihan: selesaikan |tan x| ≤ sqrt(3)/3 pada [0, 2pi).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengulas |tan(x) + c| &gt; a dengan pergeseran non-nol.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memadukan Bab 5 dengan aturan nilai mutlak (Axler, 2017).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis solusi |tan x| &gt; 1 pada [0, pi) sebagai (pi/4, 3pi/4) sehingga titik asimtot x = pi/2 masuk ke dalam himpunan solusi.</p>
   </details>
+
   <details>
-  <summary><h3>D. Latihan kombinasi sinus dengan faktor aljabar atau rasional</h3></summary>
-  <p><strong>Catatan:</strong> Memadukan kontrol penyebut nol dan pemfaktoran sinus. Rujukan utama: Abramson (2021); Lial dkk. (2021) §6.3.</p>
+  <summary><h3>D. Bentuk |f(x)| &lt; g(x) dan |f(x)| &gt; g(x)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah bentuk |f(x)| &lt; g(x) dan |f(x)| &gt; g(x) dalam kerangka Pertidaksamaan Nilai Mutlak Trigonometri.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan pertidaksamaan sinus berbentuk pecahan dan perkalian berpenyebut.</p>
-  <h4>Poin bahasan</h4><p>Pemindahan ke ruas kiri; pencatatan penyebut sin x ≠ 0; pemilahan kurung siku vs biasa.</p>
-  <h4>Definisi &amp; notasi</h4><p>Titik nol penyebut tidak pernah termasuk dalam himpunan solusi.</p>
-  <h4>Rumus &amp; prosedur</h4><p>(2 sin x - √3) / sin x ≤ 0 ⇔ (sin x - √3/2) / sin x ≤ 0.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: soal di atas menghasilkan x ∈ (0, π/3] ∪ [2π/3, π) pada [0, 2π). Latihan: (1) (2 sin x + 1)/sin x ≥ 0; (2) (sin x)(2 sin x - 1) &gt; 0 pada [0, 2π).</p>
-  <h4>Batas Cakupan</h4><p>Hanya memuat fungsi sinus dan konstanta.</p>
-  <h4>Keterkaitan</h4><p>Latihan praktis bagi Bab 9E dan Bab 10. Sumber: Abramson (2021); Lial dkk. (2021) §6.3.</p>
-  <h4>Kesalahan umum</h4><p>Menutup kurung siku di x = 0 atau x = π saat sin x berada di penyebut.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menyelesaikan pertidaksamaan nilai mutlak yang ruas kanannya berupa fungsi trigonometri atau ekspresi bervariabel g(x).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Aturan baku: |f(x)| &lt; g(x) ⇔ -g(x) &lt; f(x) &lt; g(x) (otomatis menuntut g(x) &gt; 0); |f(x)| &gt; g(x) ⇔ f(x) &gt; g(x) atau f(x) &lt; -g(x) (berlaku juga saat g(x) &lt; 0).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>|f(x)| &lt; g(x) ⇔ (f(x) &lt; g(x)) irisan (f(x) &gt; -g(x)); |f(x)| &gt; g(x) ⇔ (f(x) &gt; g(x)) U (f(x) &lt; -g(x)).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Untuk tanda &lt; atau ≤, pastikan syarat g(x) &gt; 0 (atau ≥ 0) terpenuhi lalu selesaikan sistem f &lt; g dan f &gt; -g. 2. Untuk tanda &gt; atau ≥, gabungkan solusi f &gt; g dengan f &lt; -g tanpa syarat g ≥ 0. 3. Verifikasi titik saat g(x) = 0 (Axler, 2017).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: |sin x| &lt; cos x pada [0, 2pi). Wajib cos x &gt; 0 (KI dan KIV). Pada KI: sin x &lt; cos x ⇒ (0, pi/4); pada KIV: -sin x &lt; cos x ⇒ sin x + cos x &gt; 0 ⇒ (7pi/4, 2pi), serta x = 0 memberi 0 &lt; 1 (benar). Jadi solusi [0, pi/4) U (7pi/4, 2pi). Latihan: selesaikan |cos x| &gt; sin x pada [0, 2pi).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengulas bentuk dua nilai mutlak |f(x)| &lt; |g(x)| selain lewat pengkuadratan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melatih ketelitian irisan vs gabungan sebelum Bab 14 (Axler, 2017).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan syarat cos x &gt; 0 pada |sin x| &lt; cos x atau mengabaikan daerah negatif cos x saat menyelesaikan |sin x| &gt; cos x.</p>
   </details>
+
   <details>
-  <summary><h3>E. Latihan soal bertipe ujian dengan domain sempit dan pembuktian singkat</h3></summary>
-  <p><strong>Catatan:</strong> Menghimpun soal sintetis pada interval non-standar seperti [π/4, 5π/4] atau [0, 3π]. Rujukan utama: Gelfand &amp; Saul (2001); Stewart dkk. (2016) §7.5.</p>
+  <summary><h3>E. Pertidaksamaan ganda a &lt; |f(x)| &lt; b</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah pertidaksamaan ganda a &lt; |f(x)| &lt; b dalam kerangka Pertidaksamaan Nilai Mutlak Trigonometri.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menuntaskan soal pertidaksamaan sinus pada domain sempit maupun melebar lebih dari satu putaran.</p>
-  <h4>Poin bahasan</h4><p>Pemotongan himpunan solusi umum dengan domain sempit; pemeriksaan jumlah solusi; penyusunan langkah kerja yang dapat diaudit.</p>
-  <h4>Definisi &amp; notasi</h4><p>Solusi akhir selalu berupa S_umum ∩ D_soal.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Selesaikan terlebih dahulu di [0, 2π) atau umum, lalu iris dengan D_soal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: sin x ≥ √2/2 pada [π/3, 5π/4] menghasilkan [π/3, 3π/4]. Latihan: (1) sin(2x) &gt; 0 pada [π/4, 5π/4]; (2) sin x ≤ -1/2 pada [0, 3π].</p>
-  <h4>Batas Cakupan</h4><p>Tidak mengulas soal pemodelan fisik (dibahas pada Bab 14).</p>
-  <h4>Keterkaitan</h4><p>Menutup latihan terpadu sinus sebelum berpindah ke kosinus di Bab 13. Sumber: Gelfand &amp; Saul (2001); Stewart dkk. (2016) §7.5.</p>
-  <h4>Kesalahan umum</h4><p>Menuliskan batas awal π/4 padahal sin(π/4) = √2/2 bukan merupakan bagian dari sin(2x) &gt; 0 jika tidak dicek pada argumen 2x.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menyelesaikan pertidaksamaan nilai mutlak dua sisi berbentuk pita 0 ≤ a &lt; |f(x)| &lt; b.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Pemecahan menjadi dua pertidaksamaan yang diiriskan: |f(x)| &gt; a dan |f(x)| &lt; b; interpretasi geometris sebagai dua pita horizontal/vertikal simetris pada lingkaran satuan.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>a &lt; |f(x)| &lt; b ⇔ (a &lt; f(x) &lt; b) U (-b &lt; f(x) &lt; -a).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pastikan a &lt; b dan b &gt; 0 (jika tidak, solusi kosong). 2. Bentuk dua pita positif (a, b) dan negatif (-b, -a). 3. Iris dengan rentang fungsi f. 4. Baca seluruh busur sudut terurut dari kiri ke kanan (Axler, 2017).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 1/2 ≤ |sin x| &lt; sqrt(3)/2 pada [0, 2pi) terdiri dari pita [1/2, sqrt(3)/2) dan (-sqrt(3)/2, -1/2], menghasilkan empat busur: [pi/6, pi/3) U (2pi/3, 5pi/6] U [7pi/6, 4pi/3) U (5pi/3, 11pi/6]. Latihan: selesaikan 0 &lt; |cos x| ≤ 1/2 pada [0, pi].</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya satu fungsi f(x) di dalam tanda mutlak.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Aplikasi langsung Subbab 12.A–12.B pada pita ganda (Axler, 2017).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis satu busur di atas dan lupa menyertakan dua busur simetris di bawah sumbu x.</p>
   </details>
+
+  <details>
+  <summary><h3>F. Nilai mutlak dengan pergeseran konstanta |f(x) - c| &lt; d</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah nilai mutlak dengan pergeseran konstanta |f(x) - c| &lt; d dalam kerangka Pertidaksamaan Nilai Mutlak Trigonometri.</p>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyelesaikan pertidaksamaan nilai mutlak bergeser |f(x) - c| &lt; d dengan mengubahnya ke rentang c - d &lt; f(x) &lt; c + d.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Pola jarak pada garis bilangan antara nilai fungsi f(x) dan titik pusat c sejauh kurang atau lebih dari d; pemotongan rentang oleh batas [-1, 1] untuk sinus dan kosinus.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>|f(x) - c| &lt; d ⇔ c - d &lt; f(x) &lt; c + d (untuk d &gt; 0).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Periksa tanda d (jika d &lt; 0, &lt; kosong dan &gt; seluruh D_eff). 2. Uraikan menjadi c - d &lt; f(x) &lt; c + d. 3. Iris dengan [-1, 1] jika f berupa sin atau cos. 4. Selesaikan sebagai pertidaksamaan pita pada Bab 3 atau Bab 4 (Axler, 2017).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: |sin x - 1/2| ≤ 1/2 pada [0, 2pi) ⇔ 0 ≤ sin x ≤ 1, sehingga solusinya [0, pi]. Sedangkan |cos x + 1/2| &gt; 1/2 pada [0, 2pi) ⇔ cos x &gt; 0 atau cos x &lt; -1 (kosong), sehingga solusinya [0, pi/2) U (3pi/2, 2pi). Latihan: selesaikan |sin x - 1/4| &lt; 3/4 pada [0, 2pi).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas fungsi nilai mutlak bersarang ||sin x| - 1/2| &gt; c kecuali sebagai latihan lanjutan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 12 dan menjadi alat praktis untuk batas toleransi Bab 18 (Axler, 2017).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung batas |cos x + 1/2| &gt; 1/2 hanya untuk bagian positif cos x &gt; 0 tanpa memeriksa bagian negatif cos x &lt; -1.</p>
+  </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 13: Kumpulan Latihan Terstruktur Pertidaksamaan Kosinus</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menyajikan latihan berjenjang khusus keluarga kosinus untuk mempertajam refleks simetri genap, batas kuadran II–III, dan reduksi kuadrat.</p>
+<summary><h2>Bab 13: Pertidaksamaan Trigonometri dengan Bentuk Akar dan Pangkat</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memfokuskan ketelitian domain pada pertidaksamaan irasional sqrt(f(x)) ? g(x) serta perbedaan sifat monotonitas pangkat ganjil dan pangkat genap fungsi trigonometri.</p>
+
   <details>
-  <summary><h3>A. Latihan tingkat dasar: cos x terhadap konstanta istimewa</h3></summary>
-  <p><strong>Catatan:</strong> Memperkuat ketelitian pemetaan arccos dan simetri terhadap sumbu mendatar. Rujukan utama: Lial dkk. (2021) §6.2; Stewart dkk. (2016) §7.4.</p>
+  <summary><h3>A. Syarat domain dalam tanda akar f(x) ≥ 0</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah syarat domain dalam tanda akar f(x) ≥ 0 dalam kerangka Pertidaksamaan Trigonometri dengan Bentuk Akar dan Pangkat.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan enam variasi dasar kosinus pada [0, 2π) dan [-π, π] secara cepat.</p>
-  <h4>Poin bahasan</h4><p>Variasi c positif dan negatif; simetri [-α, α] untuk tanda lebih dari; kasus ekstrem ±1.</p>
-  <h4>Definisi &amp; notasi</h4><p>Fungsi cos x bernilai positif pada kuadran I dan IV, negatif pada kuadran II dan III.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan (α, 2π - α) sebagai pasangan batas utama pada [0, 2π).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: cos x ≤ -√3/2 pada [0, 2π) adalah [5π/6, 7π/6]. Latihan: (1) cos x ≥ 1/2; (2) cos x &lt; √2/2; (3) cos x &gt; -1/2 pada [-π, π]; (4) cos x ≤ -1 pada [0, 2π).</p>
-  <h4>Batas Cakupan</h4><p>Hanya untuk argumen tunggal x.</p>
-  <h4>Keterkaitan</h4><p>Menguji penguasaan Bab 4. Sumber: Lial dkk. (2021) §6.2; Stewart dkk. (2016) §7.4.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap cos x &lt; -√3/2 terletak di kuadran III dan IV.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menetapkan domain definisi riil bagi ekspresi sqrt(f(x)) sebelum melakukan manipulasi aljabar apa pun.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Syarat mutlak radicand f(x) ≥ 0; contoh sqrt(sin x) yang membatasi domain ke [0, pi] per periode; contoh sqrt(cos x - 1/2) yang membatasi ke [-pi/3, pi/3] per periode.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dom(sqrt(f(x))) = {x in D | f(x) ≥ 0}; nilai akar utama selalu tak negatif: sqrt(f(x)) ≥ 0.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Daftar semua bentuk akar genap di dalam pertidaksamaan. 2. Selesaikan syarat f(x) ≥ 0 sebagai sistem awal. 3. Simpan himpunan D_akar ini untuk mengiris setiap hasil penyelesaian akhir (Stewart dkk., 2016).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: untuk sqrt(2sin x - 1) ≤ 1 pada [0, 2pi), syarat domainnya 2sin x - 1 ≥ 0 ⇔ sin x ≥ 1/2, yaitu [pi/6, 5pi/6]. Latihan: tentukan domain riil D_akar dari sqrt(tan x - 1) pada [0, 2pi).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Akar pangkat ganjil seperti cbrt(sin x) tidak membatasi tanda radicand; disinggung singkat di Subbab 13.D.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Prasyarat mutlak untuk Subbab 13.B, 13.C, dan 13.E (Stewart dkk., 2016).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Langsung mengkuadratkan sqrt(2sin x - 1) ≤ 1 menjadi 2sin x - 1 ≤ 1 sehingga memperoleh seluruh [0, 2pi) dan mengabaikan syarat 2sin x - 1 ≥ 0.</p>
   </details>
+
   <details>
-  <summary><h3>B. Latihan tingkat menengah: transformasi cos(ax + b)</h3></summary>
-  <p><strong>Catatan:</strong> Melatih substitusi u = ax + b dengan domain terpotong dan koefisien negatif. Rujukan utama: Stewart dkk. (2016) §7.5; Lial dkk. (2021) §6.3.</p>
+  <summary><h3>B. Kasus sqrt(f(x)) &gt; g(x) dengan pemisahan dua kasus</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah kasus sqrt(f(x)) &gt; g(x) dengan pemisahan dua kasus dalam kerangka Pertidaksamaan Trigonometri dengan Bentuk Akar dan Pangkat.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan pertidaksamaan cos(ax + b) termasuk menormalisasi koefisien sudut negatif.</p>
-  <h4>Poin bahasan</h4><p>Penggunaan cos(-θ) = cos θ; pengindeksan multi-siklus; pemeriksaan ulang ujung domain.</p>
-  <h4>Definisi &amp; notasi</h4><p>Normalisasi tanda koefisien x pada kosinus tidak membalik tanda pertidaksamaan.</p>
-  <h4>Rumus &amp; prosedur</h4><p>cos(-2x + π/3) = cos(2x - π/3).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: cos(2x) ≤ -1/2 pada [0, π] memberi u = 2x ∈ [0, 2π], sehingga u ∈ [2π/3, 4π/3] dan x ∈ [π/3, 2π/3]. Latihan: (1) cos(2x - π/3) &gt; 1/2 pada [0, π]; (2) cos(-3x) ≥ 0 pada [0, 2π/3].</p>
-  <h4>Batas Cakupan</h4><p>Tidak mengulas penulisan dalam bentuk amplitudo gabungan.</p>
-  <h4>Keterkaitan</h4><p>Menguji penerapan Bab 6 untuk kosinus. Sumber: Stewart dkk. (2016) §7.5; Lial dkk. (2021) §6.3.</p>
-  <h4>Kesalahan umum</h4><p>Membalik tanda pertidaksamaan ketika menghapus tanda minus di dalam cos(-3x).</p>
+
+  <h4>Tujuan</h4>
+  <p>Menyelesaikan pertidaksamaan akar lebih besar daripada fungsi g(x) melalui gabungan dua kasus yang saling lepas.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Kasus 1: g(x) &lt; 0 (selalu terpenuhi asalkan f(x) ≥ 0 karena akar tak negatif); Kasus 2: g(x) ≥ 0 (kedua ruas tak negatif sehingga aman dikuadratkan menjadi f(x) &gt; [g(x)]^2); hasil akhir adalah Kasus 1 U Kasus 2.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>sqrt(f) &gt; g ⇔ [f ≥ 0 dan g &lt; 0] U [g ≥ 0 dan f &gt; g^2].</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tuliskan syarat Kasus 1: f(x) ≥ 0 irisan g(x) &lt; 0. 2. Tuliskan syarat Kasus 2: g(x) ≥ 0 irisan f(x) &gt; [g(x)]^2 (syarat f ≥ 0 otomatis terpenuhi di sini). 3. Selesaikan masing-masing sistem. 4. Ambil gabungan kedua kasus (Stewart dkk., 2016).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sqrt(sin x) &gt; cos x pada [0, 2pi). Kasus 1: sin x ≥ 0 dan cos x &lt; 0 ⇒ (pi/2, pi]. Kasus 2: cos x ≥ 0 dan sin x &gt; cos^2 x = 1 - sin^2 x ⇒ sin^2 x + sin x - 1 &gt; 0 dengan cos x ≥ 0 ⇒ (arcsin((sqrt(5)-1)/2), pi/2]. Gabungan: (arcsin((sqrt(5)-1)/2), pi]. Latihan: selesaikan sqrt(2cos x) &gt; 1 pada [0, 2pi).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas jumlah dua akar sqrt(f) + sqrt(g) &gt; c.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menggunakan rumus kuadratik Bab 8.E dan sistem irisan Bab 14 (Stewart dkk., 2016).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengkuadratkan kedua ruas saat g(x) &lt; 0 sehingga membuang seluruh daerah (pi/2, pi] yang sebenarnya memenuhi sqrt(sin x) ≥ 0 &gt; cos x.</p>
   </details>
+
   <details>
-  <summary><h3>C. Latihan bentuk kuadrat dan identitas sudut ganda dasar</h3></summary>
-  <p><strong>Catatan:</strong> Mengasah pemfaktoran cos x dan pengubahan cos 2x menjadi 2 cos² x - 1. Rujukan utama: Lial dkk. (2021) §5.5; Stewart dkk. (2016) §7.5.</p>
+  <summary><h3>C. Kasus sqrt(f(x)) &lt; g(x) dengan syarat tiga serangkai</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah kasus sqrt(f(x)) &lt; g(x) dengan syarat tiga serangkai dalam kerangka Pertidaksamaan Trigonometri dengan Bentuk Akar dan Pangkat.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menyederhanakan pertidaksamaan yang memuat cos 2x bersama cos x menjadi kuadrat satu variabel.</p>
-  <h4>Poin bahasan</h4><p>Substitusi cos 2x = 2 cos² x - 1; pemfaktoran dalam t = cos x; pembuangan akar di luar [-1, 1].</p>
-  <h4>Definisi &amp; notasi</h4><p>cos 2x = 2 cos² x - 1 berlaku identik untuk seluruh x ∈ ℝ.</p>
-  <h4>Rumus &amp; prosedur</h4><p>cos 2x + cos x ≥ 0 ⇔ 2 cos² x + cos x - 1 ≥ 0 ⇔ (2 cos x - 1)(cos x + 1) ≥ 0.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: lanjutan bentuk di atas memberi t ∈ [1/2, 1] ∪ {-1}, sehingga pada [0, 2π): [0, π/3] ∪ {π} ∪ [5π/3, 2π). Latihan: (1) cos 2x - 3 cos x + 2 ≤ 0; (2) 2 cos² x - 1 &gt; 0 pada [0, 2π).</p>
-  <h4>Batas Cakupan</h4><p>Pembuktian identitas sudut ganda berada di Buku 12.</p>
-  <h4>Keterkaitan</h4><p>Memadukan Bab 8A dengan identitas transisi Buku 12. Sumber: Lial dkk. (2021) §5.5; Stewart dkk. (2016) §7.5.</p>
-  <h4>Kesalahan umum</h4><p>Melupakan titik terisolasi x = π yang berasal dari faktor (cos x + 1) = 0.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menyelesaikan pertidaksamaan akar lebih kecil daripada fungsi g(x) sebagai irisan tiga syarat simultan.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Karena sqrt(f(x)) ≥ 0, wajib g(x) &gt; 0 (atau ≥ 0 jika ≤); syarat domain f(x) ≥ 0; syarat kuadrat f(x) &lt; [g(x)]^2.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>sqrt(f) &lt; g ⇔ f ≥ 0 irisan g &gt; 0 irisan f &lt; g^2; untuk ≤, syaratnya f ≥ 0 irisan g ≥ 0 irisan f ≤ g^2.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tulis ketiga syarat secara eksplisit. 2. Selesaikan masing-masing pada domain D. 3. Ambil irisan ketiganya. 4. Periksa titik ujung di mana f(x) = 0 atau g(x) = 0 (Stewart dkk., 2016).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sqrt(cos x) &lt; sin x pada [0, 2pi). Syarat: cos x ≥ 0 (KI, KIV), sin x &gt; 0 (KI, KII) → irisan awal KI (0, pi/2]. Syarat kuadrat: cos x &lt; sin^2 x = 1 - cos^2 x ⇔ cos^2 x + cos x - 1 &lt; 0 ⇒ cos x &lt; (sqrt(5)-1)/2. Solusi akhir: (arccos((sqrt(5)-1)/2), pi/2]. Latihan: selesaikan sqrt(1 - sin x) ≤ cos x pada [0, 2pi).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya satu bentuk akar di ruas kiri.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Pasangan langsung Subbab 13.B (Stewart dkk., 2016).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa menyertakan syarat g(x) &gt; 0 sehingga membiarkan daerah dengan g(x) &lt; 0 masuk setelah dikuadratkan.</p>
   </details>
+
   <details>
-  <summary><h3>D. Latihan rasional kosinus dan pasangan sekan</h3></summary>
-  <p><strong>Catatan:</strong> Melatih kewaspadaan terhadap titik asimtot x = π/2 dan 3π/2 pada penyebut kosinus. Rujukan utama: Abramson (2021); Stewart dkk. (2016) §7.5.</p>
+  <summary><h3>D. Pangkat ganjil vs pangkat genap fungsi trigonometri</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah pangkat ganjil vs pangkat genap fungsi trigonometri dalam kerangka Pertidaksamaan Trigonometri dengan Bentuk Akar dan Pangkat.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan bentuk pecahan dengan penyebut cos x atau (2 cos x - 1).</p>
-  <h4>Poin bahasan</h4><p>Pengecualian titik nol penyebut; perbandingan antara menyelesaikan cos x vs sec x.</p>
-  <h4>Definisi &amp; notasi</h4><p>Setiap nilai x dengan cos x = 0 wajib dikeluarkan dari domain.</p>
-  <h4>Rumus &amp; prosedur</h4><p>(cos x - 1/2) / cos x ≥ 0 ⇔ cos x ≥ 1/2 atau cos x &lt; 0.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada [0, 2π), (cos x - 1/2)/cos x ≥ 0 menghasilkan [0, π/3] ∪ (π/2, 3π/2) ∪ [5π/3, 2π). Latihan: (1) (2 cos x + 1)/cos x ≤ 0; (2) sec x + 2 cos x ≥ 3 pada [0, 2π) (petunjuk: selesaikan dalam cos x &gt; 0 dan cos x &lt; 0).</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada domain satu putaran.</p>
-  <h4>Keterkaitan</h4><p>Menyandingkan Bab 5D dan Bab 9E. Sumber: Abramson (2021); Stewart dkk. (2016) §7.5.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap (2 cos x - 1)/cos x ≥ 0 sama dengan 2 cos x - 1 ≥ 0.</p>
+
+  <h4>Tujuan</h4>
+  <p>Membedakan perilaku tanda dan pemetaan interval pada pertidaksamaan sin^n x, cos^n x, dan tan^n x untuk n ganjil vs n genap.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Untuk n ganjil, x → x^n naik ketat pada R sehingga f(x)^n &gt; a ⇔ f(x) &gt; a^{1/n}; untuk n genap, f(x)^n &gt; a ⇔ |f(x)| &gt; a^{1/n} (saat a &gt; 0); kasus c = 0 untuk keduanya.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>n ganjil: f^n &gt; a ⇔ f &gt; a^{1/n}; n genap (a &gt; 0): f^n &gt; a ⇔ |f| &gt; a^{1/n}.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Periksa paritas pangkat n. 2. Jika n ganjil, langsung ambil akar pangkat n (mempertahankan tanda negatif). 3. Jika n genap, periksa tanda a; bila a &gt; 0 ubah ke nilai mutlak |f(x)| lalu selesaikan via Bab 12 (Stewart dkk., 2016).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sin^3 x ≤ -1/8 pada [0, 2pi) ⇔ sin x ≤ -1/2 ⇒ [7pi/6, 11pi/6]. Bandingkan dengan cos^4 x ≥ 1/16 ⇔ |cos x| ≥ 1/2 ⇒ [0, pi/3] U [2pi/3, 4pi/3] U [5pi/3, 2pi). Latihan: selesaikan tan^3 x &gt; -sqrt(3)^3 pada (-pi/2, pi/2).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas persamaan derajat tinggi campuran seperti sin^4 x + cos^4 x &gt; a (diringkas sebagai latihan pengayaan Bab 10).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan sifat pangkat dengan nilai mutlak Bab 12 (Stewart dkk., 2016).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengekstrak akar genap sin^2 x &gt; 1/4 menjadi sin x &gt; 1/2 saja dan melupakan cabang sin x &lt; -1/2.</p>
   </details>
+
   <details>
-  <summary><h3>E. Latihan sintetis kosinus lintas kuadran dan nilai tak istimewa</h3></summary>
-  <p><strong>Catatan:</strong> Menggabungkan kasus batas arccos dengan pemotongan domain tak simetris. Rujukan utama: Lial dkk. (2021) §6.2; Abramson (2021).</p>
+  <summary><h3>E. Penyaringan akar semu dan verifikasi substitusional</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah penyaringan akar semu dan verifikasi substitusional dalam kerangka Pertidaksamaan Trigonometri dengan Bentuk Akar dan Pangkat.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menuliskan solusi eksak dan numerik dengan pembulatan tiga desimal yang konsisten.</p>
-  <h4>Poin bahasan</h4><p>Pencatatan bentuk arccos; taksiran numerik; uji konsistensi pada titik batas.</p>
-  <h4>Definisi &amp; notasi</h4><p>Nilai hampiran memakai standar satuan radian.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Selesaikan dalam bentuk simbolik dahulu, baru substitusi nilai desimal di langkah terakhir.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: cos x ≥ 0,6 pada [π/4, 3π/2] memberi [π/4, arccos(0,6)] ≈ [0,785; 0,927]. Latihan: (1) cos x &lt; -0,4 pada [0, 2π); (2) cos(2x) ≥ 0,5 pada [π/6, π].</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas metode numerik iteratif (Newton-Raphson).</p>
-  <h4>Keterkaitan</h4><p>Menutup blok latihan kosinus sebelum masuk ke aplikasi rentang waktu aman di Bab 14. Sumber: Lial dkk. (2021) §6.2; Abramson (2021).</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan arccos(0,6) ≈ 53,13° lalu menyandingkannya dengan π/4 dalam radian.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menjalankan protokol pemeriksaan akhir untuk mendeteksi dan membuang interval semu yang muncul akibat pengkuadratan.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Penyebab munculnya interval semu (tanda berlawanan sebelum dikuadratkan); uji titik representatif pada pertidaksamaan awal sebelum pengkuadratan; pengecekan ulang titik batas domain akar.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Implikasi satu arah A ⇒ B tidak menjamin B ⇒ A; setiap x in S_kandidat wajib diuji pada pernyataan asli.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Bandingkan S_kandidat dengan D_akar dan syarat tanda g(x). 2. Pilih satu titik uji interior di tiap komponen interval. 3. Evaluasi LHS dan RHS asli (termasuk tanda akar positif). 4. Buang setiap komponen yang gagal uji (Stewart dkk., 2016).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: saat menyelesaikan sqrt(sin x) = -1/2 (atau ≤ -1/2), pengkuadratan memberi sin x ≤ 1/4 yang tampak valid, namun substitusi balik x = 0 memberi sqrt(0) = 0 &gt; -1/2 (gagal). Solusi sebenarnya {}. Latihan: periksa klaim solusi [0, pi] untuk sqrt(cos x) ≥ sin x pada [0, 2pi) dan buang bagian yang tidak valid.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya verifikasi akar semu akibat operasi pengkuadratan dan akar.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup kelompok teknik aljabar (Bab 7–13) sebelum memasuki sistem pertidaksamaan di Bab 14 (Stewart dkk., 2016).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memeriksa titik uji ke persamaan hasil kuadrat f(x) &lt; g(x)^2 alih-alih ke pertidaksamaan irasional aslinya.</p>
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 14: Soal Cerita Rentang Waktu Aman</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menerjemahkan masalah kontekstual (pasang surut, suhu ruangan, cahaya, dan keselamatan getaran) ke dalam pertidaksamaan trigonometri untuk menentukan selang waktu aman. Pembangunan model periodik penuh menjadi milik Buku 08.</p>
+<summary><h2>Bab 14: Sistem Pertidaksamaan Trigonometri Satu Variabel</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengulas penyelesaian simultan dua atau lebih pertidaksamaan trigonometri dalam satu variabel x melalui irisan himpunan interval, penentuan periode persekutuan, serta deteksi himpunan kosong maupun titik terisolasi.</p>
+
   <details>
-  <summary><h3>A. Menerjemahkan kalimat syarat batas menjadi pertidaksamaan</h3></summary>
-  <p><strong>Catatan:</strong> Memetakan kata kunci seperti 'minimal', 'maksimal', 'tidak melebihi', dan 'aman' ke tanda ≤, ≥, atau ketat. Rujukan utama: Lial dkk. (2021) §4.5; Stewart dkk. (2016) §5.6.</p>
+  <summary><h3>A. Irisan dua interval pada satu periode [0, 2pi)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah irisan dua interval pada satu periode [0, 2pi) dalam kerangka Sistem Pertidaksamaan Trigonometri Satu Variabel.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu mengubah deskripsi verbal kondisi aman menjadi pertidaksamaan trigonometri dengan domain waktu t ≥ 0.</p>
-  <h4>Poin bahasan</h4><p>Kamus kata kunci: minimal (≥), maksimal (≤), di atas (lebih dari), di antara (pertidaksamaan ganda); satuan waktu (detik, menit, jam).</p>
-  <h4>Definisi &amp; notasi</h4><p>Selang waktu aman adalah himpunan nilai waktu t ∈ [0, T_operasi] yang memenuhi batas operasional sistem.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Jika h(t) adalah besaran yang diberikan soal dan H_min batas aman bawah, maka syaratnya h(t) ≥ H_min.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: kedalaman pelabuhan d(t) = 5 + 2 cos(πt/6) m aman bila minimal 6 m ⇒ 5 + 2 cos(πt/6) ≥ 6 ⇔ cos(πt/6) ≥ 1/2. Latihan: tuliskan model pertidaksamaan untuk suhu ruang 'di bawah 26 °C namun tidak kurang dari 20 °C'.</p>
-  <h4>Batas Cakupan</h4><p>Model h(t) diasumsikan sudah diberikan; derivasi model dari data menjadi milik Buku 08.</p>
-  <h4>Keterkaitan</h4><p>Menjadi langkah penerjemahan utama bagi Bab 14B–14E. Sumber: Lial dkk. (2021) §4.5; Stewart dkk. (2016) §5.6.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan tanda kurang dari ketat padahal kata soal menyebutkan 'tidak melebihi'.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menentukan himpunan solusi sistem dua pertidaksamaan trigonometri pada [0, 2pi) melalui operasi irisan interval.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Penyelesaian terpisah S_1 dan S_2; penyusunan kedua himpunan pada dua garis bilangan sejajar dengan skala identik; pengambilan daerah tumpang tindih; aturan kurung ujung irisan (terbuka mengalahkan tertutup).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>S = S_1 irisan S_2; (a, b) irisan [a, b] = (a, b); [a, c] irisan [c, b] = {c}.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Selesaikan pertidaksamaan pertama untuk mendapat S_1 di [0, 2pi). 2. Selesaikan pertidaksamaan kedua untuk mendapat S_2 di [0, 2pi). 3. Sejajarkan semua titik batas dari S_1 dan S_2. 4. Ambil irisan tiap pasangan komponen interval dan terapkan aturan kurung terketat (Gelfand &amp; Saul, 2001).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sin x ≥ 1/2 dan cos x &lt; 0 pada [0, 2pi). S_1 = [pi/6, 5pi/6], S_2 = (pi/2, 3pi/2). Irisannya (pi/2, 5pi/6]. Latihan: cari irisan dari sin x &gt; 0 dan cos x ≥ -1/2 pada [0, 2pi).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya sistem satu variabel; sistem dua variabel x dan y tidak dibahas dalam buku ini.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menggunakan seluruh teknik Bab 3–13 sebagai penghasil himpunan S_1 dan S_2 (Gelfand &amp; Saul, 2001).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengambil gabungan U (atau) alih-alih irisan (dan) ketika diminta menyelesaikan sistem pertidaksamaan.</p>
   </details>
+
   <details>
-  <summary><h3>B. Menentukan jendela waktu pelayaran berdasarkan pasang surut</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung rentang jam aman kapal bersandar dalam siklus pasang surut 12 jam atau 24 jam. Rujukan utama: Stewart dkk. (2016) §5.6; Abramson (2021).</p>
+  <summary><h3>B. Sistem dengan periode berbeda (pi dan 2pi)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah sistem dengan periode berbeda (pi dan 2pi) dalam kerangka Sistem Pertidaksamaan Trigonometri Satu Variabel.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan model pasang surut dan menafsirkannya ke dalam jam dinding aktual.</p>
-  <h4>Poin bahasan</h4><p>Normalisasi u = πt/6; pencatatan dua jendela aman dalam 24 jam; penulisan waktu awal dan akhir.</p>
-  <h4>Definisi &amp; notasi</h4><p>Satu siklus 12 jam berkorespondensi dengan periode argumen 2π.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk 5 + 2 cos(πt/6) ≥ 6 pada t ∈ [0, 12], cos(u) ≥ 1/2 pada u ∈ [0, 2π] memberi u ∈ [0, π/3] ∪ [5π/3, 2π] ⇒ t ∈ [0, 2] ∪ [10, 12] jam.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: jika t = 0 adalah pukul 00.00, maka jendela aman pertama adalah 00.00–02.00 dan berikutnya 10.00–14.00. Latihan: hitung jendela aman untuk d(t) = 4 + 3 sin(πt/6) ≥ 5,5 pada t ∈ [0, 12].</p>
-  <h4>Batas Cakupan</h4><p>Menggunakan pendekatan satu komponen harmonik tunggal (mengabaikan efek angin dan pasang ganda).</p>
-  <h4>Keterkaitan</h4><p>Mengaplikasikan Bab 6B dan Bab 4B ke konteks maritim. Sumber: Stewart dkk. (2016) §5.6; Abramson (2021).</p>
-  <h4>Kesalahan umum</h4><p>Lupa mengalikan balik u dengan 6/π sehingga satuan tetap radian alih-alih jam.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menentukan periode bersama terkecil (KPK periode) untuk sistem yang memuat fungsi berperiode pi, 2pi, atau 2pi/n.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Rumus periode gabungan T_sistem = KPK(T_1, T_2) untuk rasio periode rasional; pencacahan seluruh cabang fungsi berperiode lebih pendek di dalam satu T_sistem; perluasan solusi umum memakai indeks k in Z.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika T_1 = p/q * pi dan T_2 = r/s * pi, maka T_sistem = KPK(p, r) / FPB(q, s) * pi.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung periode masing-masing pertidaksamaan T_1 dan T_2. 2. Tentukan periode bersama T_sistem = KPK(T_1, T_2). 3. Tulis seluruh cabang S_1 dan S_2 pada [0, T_sistem). 4. Lakukan irisan lalu tambahkan + k*T_sistem (k in Z) (Gelfand &amp; Saul, 2001).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: tan x ≥ 1 (periode pi) dan cos x &gt; 0 (periode 2pi) memiliki T_sistem = 2pi. Pada [0, 2pi): S_1 = [pi/4, pi/2) U [5pi/4, 3pi/2), S_2 = [0, pi/2) U (3pi/2, 2pi). Irisannya [pi/4, pi/2). Solusi umum: [pi/4 + 2k*pi, pi/2 + 2k*pi). Latihan: selesaikan sistem sin(2x) &gt; 0 dan cos x ≤ 0 pada R.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya untuk rasio periode rasional; rasio irasional (mis. sin x dan sin(sqrt(2) x)) tidak bersifat periodik.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mengembangkan Subbab 5.D dan 7.B ke konteks sistem simultan (Gelfand &amp; Saul, 2001).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengiris tan x ≥ 1 pada [0, pi) saja dengan cos x &gt; 0 pada [0, pi) sehingga keliru menggunakan periode pi untuk solusi umum sistem.</p>
   </details>
+
   <details>
-  <summary><h3>C. Durasi operasi aman pada siklus termal dan pencahayaan</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung total waktu dan jendela operasi saat mesin atau tanaman berada pada suhu/intensitas ideal. Rujukan utama: Lial dkk. (2021) §4.5; Stewart dkk. (2016) §5.6.</p>
+  <summary><h3>C. Visualisasi busur bertumpuk pada lingkaran satuan</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah visualisasi busur bertumpuk pada lingkaran satuan dalam kerangka Sistem Pertidaksamaan Trigonometri Satu Variabel.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menghitung panjang total selang aman dalam satu hari menggunakan model suhu sinusoidal.</p>
-  <h4>Poin bahasan</h4><p>Penyelesaian pertidaksamaan ganda T_min ≤ T(t) ≤ T_max; penjumlahan panjang subinterval aman.</p>
-  <h4>Definisi &amp; notasi</h4><p>Total durasi aman adalah Σ (bᵢ - aᵢ) untuk semua subinterval saling lepas di dalam horizon waktu.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk T(t) = 24 - 6 cos(πt/12) pada [0, 24], syarat 21 ≤ T(t) ≤ 27 setara -1/2 ≤ cos(πt/12) ≤ 1/2.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: solusi u = πt/12 ∈ [π/3, 2π/3] ∪ [4π/3, 5π/3] memberi t ∈ [4, 8] ∪ [16, 20] jam, total 8 jam/hari. Latihan: hitung durasi harian saat T(t) ≥ 27 °C.</p>
-  <h4>Batas Cakupan</h4><p>Mengabaikan fluktuasi cuaca acak di luar model periodik ideal.</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan teknik pengukuran lebar interval di Bab 15. Sumber: Lial dkk. (2021) §4.5; Stewart dkk. (2016) §5.6.</p>
-  <h4>Kesalahan umum</h4><p>Mengira durasi aman selalu satu blok utuh tanpa memeriksa siklus turun di sore hari.</p>
+
+  <h4>Tujuan</h4>
+  <p>Memecahkan sistem pertidaksamaan secara cepat dan minim galat dengan menumpuk arsir busur pada satu lingkaran satuan.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Penggunaan dua gaya arsir atau radius lingkaran konsentris (lingkaran dalam untuk S_1, lingkaran luar untuk S_2); pembacaan langsung segmen yang memiliki dua arsir sekaligus.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Busur S_1 pada radius r_1 dan busur S_2 pada radius r_2; solusi adalah sektor sudut yang terarsir di kedua cincin.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Gambar lingkaran satuan dengan dua cincin konsentris tipis. 2. Arsir S_1 di cincin dalam dan S_2 di cincin luar. 3. Tandai semua sudut pembatas dari kedua himpunan. 4. Baca sektor sudut yang terarsir ganda dari 0 ke 2pi (Gelfand &amp; Saul, 2001).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: untuk sin x &gt; -1/2, cos x &lt; sqrt(2)/2, dan tan x &gt; 0 pada [0, 2pi), cincin tan x &gt; 0 hanya menyisakan KI (0, pi/2) dan KIII (pi, 3pi/2). Pada KI, cos x &lt; sqrt(2)/2 memotong menjadi (pi/4, pi/2). Pada KIII, sin x &gt; -1/2 memotong menjadi (pi, 7pi/6). Hasil: (pi/4, pi/2) U (pi, 7pi/6). Latihan: gambar cincin konsentris untuk sin x ≤ 1/2 dan tan x ≥ -1 pada [0, 2pi).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya efektif untuk 2–3 syarat sederhana pada satu variabel.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Alternatif visual bagi metode garis bilangan Subbab 14.A (Gelfand &amp; Saul, 2001).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menumpuk arsir tanpa membedakan kurung terbuka/tertutup sehingga titik batas yang gugur ikut tertulis tertutup.</p>
   </details>
+
   <details>
-  <summary><h3>D. Batas ketinggian aman pada wahana dan mekanisme putar</h3></summary>
-  <p><strong>Catatan:</strong> Menentukan proporsi waktu penumpang atau sensor berada di atas ambang ketinggian tertentu. Rujukan utama: Stewart dkk. (2016) §5.6; Abramson (2021).</p>
+  <summary><h3>D. Sistem campuran dengan batas aljabar x in [p, q]</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah sistem campuran dengan batas aljabar x in [p, q] dalam kerangka Sistem Pertidaksamaan Trigonometri Satu Variabel.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menghitung baik rentang waktu absolut maupun persentase waktu aman per putaran.</p>
-  <h4>Poin bahasan</h4><p>Konversi durasi aman ke persentase: (durasi / periode) × 100%; ketidakbergantungan persentase terhadap pergeseran fase.</p>
-  <h4>Definisi &amp; notasi</h4><p>Persentase waktu di atas ambang c adalah rasio lebar selang benar terhadap satu periode penuh T.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk h(t) = H_0 + R sin(2πt/T + φ) ≥ h_batas, fraksi waktu aman = [π - 2 arcsin((h_batas - H_0)/R)] / (2π).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: kincir h(t) = 16 - 14 cos(πt/30) m (T = 60 dtk) berada di atas 23 m bila -14 cos u ≥ 7 ⇔ cos u ≤ -1/2, yakni u ∈ [2π/3, 4π/3] ⇒ t ∈ [20, 40] dtk (33,3%). Latihan: hitung durasi per putaran bila ambang dinaikkan ke 30 m.</p>
-  <h4>Batas Cakupan</h4><p>Gerak putar diasumsikan berkecepatan sudut konstan.</p>
-  <h4>Keterkaitan</h4><p>Menggunakan Bab 4C untuk konteks mekanika gerak melingkar. Sumber: Stewart dkk. (2016) §5.6; Abramson (2021).</p>
-  <h4>Kesalahan umum</h4><p>Menghitung tinggi di bawah 23 m alih-alih di atas 23 m karena tanda negatif di depan kosinus.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menyelesaikan irisan antara himpunan solusi trigonometri dan pertidaksamaan aljabar biasa dalam x seperti x^2 ≤ 4.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Konversi batas aljabar ke nilai numerik radian (mis. |x| ≤ 2 berarti [-2, 2] rad); perbandingan nilai desimal pi/6 ≈ 0.5236, pi/3 ≈ 1.0472, pi/2 ≈ 1.5708 terhadap bilangan bulat p dan q.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>S_akhir = S_trig irisan S_aljabar; acuan: pi ≈ 3.1416, pi/2 ≈ 1.5708, pi/3 ≈ 1.0472, pi/4 ≈ 0.7854, pi/6 ≈ 0.5236.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Selesaikan pertidaksamaan aljabar dalam x untuk mendapat interval bilangan real D_alj. 2. Hitung hampiran radian titik batas trigonometri di sekitar ujung D_alj. 3. Pilih hanya cabang trigonometri yang beririsan dengan D_alj. 4. Tulis batas campuran secara eksak (mis. [pi/6, 2]) (Gelfand &amp; Saul, 2001).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sin x &gt; 1/2 dan x^2 &lt; 4. Dari aljabar didapat (-2, 2). Karena pi/6 ≈ 0.5236 &lt; 2 &lt; 5pi/6 ≈ 2.6180, irisannya adalah (pi/6, 2). Latihan: selesaikan cos x ≥ 0 dan 1 ≤ x ≤ 5 pada R.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas persamaan transenden campuran seperti sin x &gt; x/2 secara analitik penuh (taksiran numeriknya ada di Bab 16).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mempersiapkan kemampuan memadukan batas sudut dan batas fisis pada Bab 18 (Gelfand &amp; Saul, 2001).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membandingkan 2 radian secara salah dengan pi/2 (mengira 2 &lt; pi/2 ≈ 1.5708) atau membandingkan derajat dengan radian.</p>
   </details>
+
   <details>
-  <summary><h3>E. Batas arus dan tegangan aman sesaat pada rangkaian AC</h3></summary>
-  <p><strong>Catatan:</strong> Menentukan waktu dalam satu siklus ketika nilai mutlak tegangan berada di bawah ambang aman komponen. Rujukan utama: Lial dkk. (2021) §4.5; Stewart dkk. (2016) §5.6.</p>
+  <summary><h3>E. Penanganan himpunan kosong dan titik tunggal terisolasi</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah penanganan himpunan kosong dan titik tunggal terisolasi dalam kerangka Sistem Pertidaksamaan Trigonometri Satu Variabel.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan pertidaksamaan |v(t)| ≤ V_aman dalam satu siklus frekuensi listrik.</p>
-  <h4>Poin bahasan</h4><p>Bentuk |V_m sin(ωt)| ≤ V_aman; pembedaan tegangan puncak V_m dan ambang komponen; konversi periode ke milidetik.</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk frekuensi f Hz, kecepatan sudut ω = 2πf rad/dtk dan periode T = 1/f detik.</p>
-  <h4>Rumus &amp; prosedur</h4><p>|V_m sin(2πft)| ≤ V_aman ⇔ |sin(2πft)| ≤ V_aman/V_m.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: v(t) = 100 sin(100πt) V (T = 20 ms). Syarat |v(t)| ≤ 50 V setara |sin u| ≤ 1/2, memberi 4×(1/6)×10 ms = 6,67 ms? Cek tepat: u ∈ [0, π/6] ∪ [5π/6, 7π/6] ∪ [11π/6, 2π], total panjang u = 2π/3, yakni 1/3 periode = 6,67 ms. Latihan: hitung durasi |v(t)| &gt; 50√2 V per siklus.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas analisis daya RMS atau impedansi kompleks (bidang Kelistrikan).</p>
-  <h4>Keterkaitan</h4><p>Menyambungkan Bab 8B dan 14D ke aplikasi teknis dasar. Sumber: Lial dkk. (2021) §4.5; Stewart dkk. (2016) §5.6.</p>
-  <h4>Kesalahan umum</h4><p>Hanya mengambil setengah siklus positif sehingga durasi aman terhitung separuh dari nilai sebenarnya.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengenali sistem yang saling bertentangan (solusi {}) maupun yang bersinggungan di tepat satu titik batas.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Contoh irisan dua syarat kontradiktif (mis. sin x &gt; 1/2 dan sin x &lt; 0); contoh persinggungan tepat pada sudut kuadran (mis. sin x ≥ 1 dan cos x ≤ 0 memberi {pi/2}); keharusan membedakan {x_0} dari [].</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>S_1 irisan S_2 = {}; [a, x_0] irisan [x_0, b] = {x_0}; (a, x_0) irisan [x_0, b] = {}.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Periksa ujung-ujung berdekatan antara interval S_1 dan S_2. 2. Jika dua interval hanya bertemu di satu titik x_0, cek apakah KEDUANYA memakai kurung siku. 3. Jika keduanya tertutup, tulis {x_0}; jika salah satu terbuka, irisan di titik itu kosong (Gelfand &amp; Saul, 2001).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sin x ≥ sqrt(2)/2 dan cos x ≥ sqrt(2)/2 pada [0, 2pi) memberi [pi/4, 3pi/4] irisan ([0, pi/4] U [7pi/4, 2pi)) = {pi/4}. Jika salah satu tanda diubah menjadi ketat (&gt;), solusinya menjadi {}. Latihan: tentukan solusi sistem sin x ≥ 1/2, cos x ≤ -sqrt(3)/2, dan tan x ≥ -sqrt(3)/3 pada [0, 2pi).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya pada sistem pertidaksamaan trigonometri satu variabel.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 14 sebelum beralih ke manipulasi himpunan dan notasi umum di Bab 15 (Gelfand &amp; Saul, 2001).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis [pi/4, pi/4] sebagai interval atau membuang titik {pi/4} karena mengira kedua syarat tidak bertumpang tindih.</p>
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 15: Menaksir dan Menghitung Lebar Interval Solusi</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memfokuskan sifat panjang (ukuran) himpunan solusi dalam satu periode serta bagaimana lebar tersebut berubah saat ambang c atau frekuensi b diubah.</p>
+<summary><h2>Bab 15: Solusi Umum Periodik, Gabungan Interval, dan Notasi Himpunan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memfokuskan kerapian dan keekonomisan penulisan himpunan solusi akhir: menggabungkan interval yang melintasi batas 0/2pi, menyederhanakan periode efektif, dan mengonversi antar-notasi tanpa duplikasi.</p>
+
   <details>
-  <summary><h3>A. Rumus lebar interval solusi sin x ≥ c dan cos x ≥ c</h3></summary>
-  <p><strong>Catatan:</strong> Menurunkan ekspresi tertutup panjang selang pada satu periode 2π. Rujukan utama: Gelfand &amp; Saul (2001); Stewart dkk. (2016) §5.3.</p>
+  <summary><h3>A. Penggabungan interval lintas batas 0 dan 2pi</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah penggabungan interval lintas batas 0 dan 2pi dalam kerangka Solusi Umum Periodik, Gabungan Interval, dan Notasi Himpunan.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menghitung lebar total interval solusi tanpa harus menuliskan ulang batas ujung satu per satu.</p>
-  <h4>Poin bahasan</h4><p>Lebar sin x ≥ c adalah L(c) = π - 2 arcsin(c); lebar cos x ≥ c adalah L(c) = 2 arccos(c); simetri L(-c) = 2π - L(c).</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk gabungan selang saling lepas S = ⋃ [aᵢ, bᵢ], lebar total (ukuran) adalah L(S) = Σ(bᵢ - aᵢ).</p>
-  <h4>Rumus &amp; prosedur</h4><p>L(sin x ≥ c) = π - 2 arcsin(c) untuk c ∈ [-1, 1]; berlaku juga untuk tanda ketat lebih dari.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada c = 1/2, L(sin x ≥ 1/2) = π - 2(π/6) = 2π/3. Pada c = 0, L = π. Pada c = -1/2, L = 4π/3. Latihan: hitung lebar total cos x ≤ √3/2 pada [0, 2π).</p>
-  <h4>Batas Cakupan</h4><p>Berlaku untuk satu periode penuh 2π tanpa pemotongan domain asimetris.</p>
-  <h4>Keterkaitan</h4><p>Menggeneralisasi perhitungan durasi aman Bab 14C dan 14D. Sumber: Gelfand &amp; Saul (2001); Stewart dkk. (2016) §5.3.</p>
-  <h4>Kesalahan umum</h4><p>Mengira lebar interval berubah linear terhadap c (padahal berubah mengikuti fungsi invers trigonometri).</p>
+
+  <h4>Tujuan</h4>
+  <p>Menyatukan dua potongan interval [0, a) U (2pi - b, 2pi) menjadi satu busur periodik utuh (-b + 2k*pi, a + 2k*pi).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Alasan mengapa batas 0 dan 2pi hanyalah potongan buatan pada lingkaran satuan; prosedur menggeser komponen kanan sebesar -2pi agar menyatu dengan komponen kiri; verifikasi titik x = 0.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>[0, a) U (2pi - b, 2pi) berulang setiap 2pi ⇔ (-b + 2k*pi, a + 2k*pi) untuk k in Z.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Periksa apakah solusi pada [0, 2pi) memuat baik [0, a) maupun (c, 2pi). 2. Geser komponen kanan sebesar -2pi menjadi (c - 2pi, 0). 3. Gabungkan dengan [0, a) menjadi satu interval tunggal (c - 2pi, a). 4. Tambahkan + 2k*pi pada kedua ujung (Abramson dkk., 2021).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: cos x ≥ sqrt(3)/2 pada [0, 2pi) tertulis [0, pi/6] U [11pi/6, 2pi). Geser kanan -2pi menjadi [-pi/6, 0). Gabungan dengan [0, pi/6] menghasilkan [-pi/6 + 2k*pi, pi/6 + 2k*pi] untuk k in Z. Latihan: satukan [0, pi/4) U (3pi/4, 2pi) menjadi satu interval umum per periode.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya berlaku untuk solusi umum pada R; untuk domain terbatas [0, 2pi) tetap wajib ditulis terpisah.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyempurnakan penulisan umum dari Bab 3.F dan 4.E (Abramson dkk., 2021).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggeser komponen kanan ke -2pi tetapi membiarkan titik x = 0 terpotong sebagai (-pi/6, 0) U (0, pi/6).</p>
   </details>
+
   <details>
-  <summary><h3>B. Pengaruh penskalaan frekuensi b terhadap lebar tiap interval dan total</h3></summary>
-  <p><strong>Catatan:</strong> Membedakan lebar satu potongan selang versus jumlah lebar seluruh potongan dalam [0, 2π). Rujukan utama: Lial dkk. (2021) §6.3; Stewart dkk. (2016) §7.5.</p>
+  <summary><h3>B. Penulisan himpunan solusi umum dengan indeks k in Z</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah penulisan himpunan solusi umum dengan indeks k in z dalam kerangka Solusi Umum Periodik, Gabungan Interval, dan Notasi Himpunan.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan mengapa lebar satu potongan mengecil sebesar 1/b tetapi total lebar dalam [0, 2π) tetap konstan untuk b bilangan bulat.</p>
-  <h4>Poin bahasan</h4><p>Penskalaan satu selang: L_satu = L_0 / b; jumlah selang dalam [0, 2π) menjadi b; invariansi proporsi total.</p>
-  <h4>Definisi &amp; notasi</h4><p>Proporsi (rasio ukur) solusi pada [0, T) adalah L(S) / T.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk sin(bx) ≥ c dengan b ∈ ℤ⁺: lebar tiap selang = (π - 2 arcsin c)/b; total lebar di [0, 2π) tetap π - 2 arcsin c.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: sin(3x) ≥ 1/2 pada [0, 2π) memiliki 3 selang masing-masing selebar 2π/9, totalnya tetap 2π/3. Latihan: bandingkan lebar satu selang dan total lebar cos(4x) &gt; 0 pada [0, 2π).</p>
-  <h4>Batas Cakupan</h4><p>Untuk b bukan bilangan bulat, potongan terakhir di ujung 2π harus dihitung terpisah.</p>
-  <h4>Keterkaitan</h4><p>Melengkapi analisis frekuensi Bab 6B. Sumber: Lial dkk. (2021) §6.3; Stewart dkk. (2016) §7.5.</p>
-  <h4>Kesalahan umum</h4><p>Menyimpulkan total waktu aman berkurang 3 kali lipat saat frekuensi dipercepat 3 kali lipat.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menstandarkan penggunaan kuantifier bilangan bulat k in Z dan simbol gabungan indeks untuk multi-komponen.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Perbedaan antara penulisan per kalimat 'a + 2k*pi &lt; x &lt; b + 2k*pi, k in Z' dan notasi gabungan terindeks; menghindari penggunaan dua indeks berbeda kecuali komponen benar-benar tidak seperioda.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>S = U_{k in Z} (a_k, b_k) atau {x in R | a + k*T &lt; x &lt; b + k*T, k in Z}.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Identifikasi periode terkecil T dari seluruh komponen solusi. 2. Pastikan setiap batas kiri dan kanan memakai kelipatan integer dari T. 3. Cantumkan k in Z tepat satu kali dengan jelas. 4. Cek untuk k = -1, 0, 1 agar tidak ada interval yang saling bertumpuk (Abramson dkk., 2021).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sin(2x) &gt; 1/2 ditulis {x in R | pi/12 + k*pi &lt; x &lt; 5pi/12 + k*pi, k in Z}. Latihan: tulis ulang [0, pi/6] U [5pi/6, 7pi/6] U [11pi/6, 2pi) (solusi |sin x| ≤ 1/2 pada [0, 2pi)) menjadi satu rumus terindeks k in Z.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas penulisan formal teori himpunan tingkat lanjut (aksiomatik).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi konvensi baku bagi seluruh kunci jawaban soal R dalam buku ini (Abramson dkk., 2021).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menambahkan + 2k*pi pada batas kiri dan + k*pi pada batas kanan sehingga lebar interval berubah setiap nilai k.</p>
   </details>
+
   <details>
-  <summary><h3>C. Lebar interval solusi untuk tangen dan kotangen</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung lebar selang pada periode π dari fungsi tak terbatas. Rujukan utama: Lial dkk. (2021) §4.3; Abramson (2021).</p>
+  <summary><h3>C. Penyederhanaan periode efektif akibat simetri</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah penyederhanaan periode efektif akibat simetri dalam kerangka Solusi Umum Periodik, Gabungan Interval, dan Notasi Himpunan.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menghitung lebar dan fraksi domain untuk tan x ≥ c dan cot x ≤ c pada satu periode π.</p>
-  <h4>Poin bahasan</h4><p>L(tan x ≥ c) = π/2 - arctan(c); batas ketika c → +∞ (lebar → 0) dan c → -∞ (lebar → π).</p>
-  <h4>Definisi &amp; notasi</h4><p>Pada satu periode penuh (-π/2, π/2) sepanjang π, lebar solusi tan x ≥ c berada di (0, π).</p>
-  <h4>Rumus &amp; prosedur</h4><p>L(tan x ≥ c) = π/2 - arctan(c); L(tan x ≤ c) = π/2 + arctan(c).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk tan x ≥ 1, L = π/2 - π/4 = π/4 (25% dari periode). Untuk tan x ≥ -1, L = π/2 - (-π/4) = 3π/4 (75%). Latihan: hitung fraksi domain tan x &gt; √3 dan cot x ≤ 1.</p>
-  <h4>Batas Cakupan</h4><p>Hanya untuk satu periode murni; tidak mencakup kasus kombinasi rasional.</p>
-  <h4>Keterkaitan</h4><p>Menyambungkan Bab 5A–5C ke konsep ukuran himpunan. Sumber: Lial dkk. (2021) §4.3; Abramson (2021).</p>
-  <h4>Kesalahan umum</h4><p>Menganggap L(tan x ≥ c) mendekati 0 di c = 0 padahal nilainya π/2.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mereduksi penulisan dua busur berperiode 2pi yang berjarak tepat pi menjadi satu keluarga interval berperiode pi.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Kapan dua busur I_1 dan I_2 di [0, 2pi) berulang simetris (I_2 = I_1 + pi); manfaat penyederhanaan pada pertidaksamaan kuadrat genap (cos^2 x &gt; a), nilai mutlak (|sin x| &lt; a), dan sudut ganda.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika S_{1 periode} = (a, b) U (a + pi, b + pi) dengan periode 2pi, maka S_R = U_{k in Z} (a + k*pi, b + k*pi).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung selisih antara ujung kiri busur kedua dan ujung kiri busur pertama, serta ujung kanan kedua dan pertama. 2. Jika keduanya sama dengan T/2 (mis. pi) dan status kurung identik, gabungkan menjadi satu keluarga berperiode T/2. 3. Periksa panjang dan status ujung untuk k = 0 dan k = 1 (Abramson dkk., 2021).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: cos^2 x &gt; 3/4 pada [0, 2pi) memberi [0, pi/6) U (5pi/6, 7pi/6) U (11pi/6, 2pi). Setelah digeser, ini setara dengan (-pi/6, pi/6) dan (5pi/6, 7pi/6) yang berjarak tepat pi, sehingga disederhanakan menjadi U_{k in Z} (-pi/6 + k*pi, pi/6 + k*pi). Latihan: periksa apakah solusi sin x cos x &gt; 0 pada [0, 2pi) dapat disederhanakan ke periode pi.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya bila pergeseran tepat membagi periode menjadi bagian identik; untuk busur tak simetris tetap tulis dua keluarga.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan hasil Bab 8, 10, dan 12 ke bentuk teringkas (Abramson dkk., 2021).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyederhanakan dua interval yang selisih ujung kirinya pi tetapi panjangnya berbeda menjadi satu rumus berperiode pi.</p>
   </details>
+
   <details>
-  <summary><h3>D. Menaksir perubahan lebar di dekat nilai ekstrem c ≈ ±1</h3></summary>
-  <p><strong>Catatan:</strong> Mengamati kelengkungan kurva puncak sinus/kosinus yang membuat lebar interval menyusut lambat di dekat puncak. Rujukan utama: Gelfand &amp; Saul (2001); Stewart dkk. (2016) §5.3.</p>
+  <summary><h3>D. Konversi antara notasi interval dan notasi pembentuk himpunan</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah konversi antara notasi interval dan notasi pembentuk himpunan dalam kerangka Solusi Umum Periodik, Gabungan Interval, dan Notasi Himpunan.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menaksir lebar interval untuk c = 1 - ε (ε kecil) tanpa terkejut oleh skala √ε.</p>
-  <h4>Poin bahasan</h4><p>Taksiran sederhana cos x ≥ 1 - ε memakai 1 - x²/2 ≥ 1 - ε ⇒ |x| ≤ √(2ε); lebar total ≈ 2√(2ε).</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk ε &gt; 0 kecil, aproksimasi kuadratik kosinus di sekitar puncak x = 0 adalah cos x ≈ 1 - x²/2.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Lebar cos x ≥ 1 - ε kira-kira 2√(2ε); perbandingan ε = 0,01 (≈ 0,283 rad) vs ε = 0,04 (≈ 0,566 rad).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk cos x ≥ 0,98 (ε = 0,02), taksiran lebar = 2√0,04 = 0,400 rad; nilai eksak 2 arccos(0,98) ≈ 0,401 rad. Latihan: taksir lebar sin x ≥ 0,95 lalu bandingkan dengan nilai eksaknya.</p>
-  <h4>Batas Cakupan</h4><p>Taksiran ini bersifat heuristik untuk ε ≤ 0,1; pembuktian deret Taylor dibahas dalam Kalkulus.</p>
-  <h4>Keterkaitan</h4><p>Memberikan intuisi toleransi puncak bagi aplikasi teknis di Bab 14 dan 18. Sumber: Gelfand &amp; Saul (2001); Stewart dkk. (2016) §5.3.</p>
-  <h4>Kesalahan umum</h4><p>Menaksir bahwa memperkecil toleransi ε menjadi separuh akan mempersempit lebar waktu tepat separuh (sebenarnya faktor 1/√2).</p>
+
+  <h4>Tujuan</h4>
+  <p>Menerjemahkan secara bolak-balik dan tanpa galat antara notasi interval [a, b], notasi pertidaksamaan ganda a ≤ x ≤ b, dan notasi pembentuk himpunan.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Aturan padanan kurung siku dengan ≤ / ≥ dan kurung biasa dengan &lt; / &gt;; konversi gabungan U dengan kata hubung 'atau' (disjungsi); penulisan himpunan berlubang D \ {x_0}.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>[a, b) ⇔ {x in R | a ≤ x &lt; b}; I_1 U I_2 ⇔ x in I_1 atau x in I_2; D \ {x_0} ⇔ x in D dan x ≠ x_0.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Identifikasi jenis ujung (terbuka/tertutup) pada notasi asal. 2. Salin ke bentuk target satu komponen demi satu komponen. 3. Gunakan kata 'atau' untuk gabungan komponen terpisah (jangan gunakan 'dan'). 4. Verifikasi keekivalenan dengan satu titik dalam, satu titik luar, dan titik ujung (Abramson dkk., 2021).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: (pi/4, pi/2) U (pi/2, 3pi/4] setara dengan {x in R | pi/4 &lt; x ≤ 3pi/4, x ≠ pi/2}. Latihan: ubah {x in [0, 2pi) | x ≤ pi/3 atau x &gt; 5pi/3} ke notasi interval dan periksa batas 0 serta 2pi.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas notasi interval di ruang berdimensi lebih tinggi.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjaga konsistensi bahasa matematis di seluruh buku (Abramson dkk., 2021).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis (pi/4, pi/2) dan (pi/2, 3pi/4) dengan kata hubung 'dan' sehingga secara logika berarti irisan (himpunan kosong).</p>
   </details>
+
   <details>
-  <summary><h3>E. Monotonisitas lebar interval terhadap ambang dan irisan domain</h3></summary>
-  <p><strong>Catatan:</strong> Menguji sifat tak naik lebar solusi terhadap c dan menghitung lebar himpunan hasil irisan. Rujukan utama: Gelfand &amp; Saul (2001); Abramson (2021).</p>
+  <summary><h3>E. Audit ketunggalan dan keterpisahan komponen solusi</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah audit ketunggalan dan keterpisahan komponen solusi dalam kerangka Solusi Umum Periodik, Gabungan Interval, dan Notasi Himpunan.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membandingkan lebar solusi tanpa menghitung batas eksak ketika satu ambang lebih ketat daripada ambang lain.</p>
-  <h4>Poin bahasan</h4><p>Jika c₁ &lt; c₂, maka {f(x) ≥ c₂} ⊆ {f(x) ≥ c₁} sehingga L₂ ≤ L₁; efek pemotongan domain terbatas.</p>
-  <h4>Definisi &amp; notasi</h4><p>Monotonisitas inklusi: A ⊆ B ⇒ L(A) ≤ L(B).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk dua selang bebas pada satu putaran: L(S₁ ∪ S₂) = L(S₁) + L(S₂) - L(S₁ ∩ S₂).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: tanpa kalkulator, L(sin x ≥ 0,6) jelas lebih kecil daripada L(sin x ≥ 0,5) = 2π/3. Latihan: buktikan urutan lebar untuk sin x ≥ 0,8; sin x ≥ 0,5; sin x ≥ -0,2.</p>
-  <h4>Batas Cakupan</h4><p>Berlaku untuk domain terukur berhingga.</p>
-  <h4>Keterkaitan</h4><p>Menyiapkan alat komparasi cepat sebelum masuk ke analisis grafik di Bab 16. Sumber: Gelfand &amp; Saul (2001); Abramson (2021).</p>
-  <h4>Kesalahan umum</h4><p>Membalik urutan monotonisitas saat tanda soal adalah ≤ alih-alih ≥.</p>
+
+  <h4>Tujuan</h4>
+  <p>Memastikan himpunan solusi akhir ditulis dalam bentuk kanonik: saling lepas, berurutan naik, dan tanpa interval kosong.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Pengurutan naik dari kiri ke kanan; penggabungan dua komponen yang bersambung [a, c) U [c, b] menjadi [a, b]; pembuangan interval kosong seperti (a, a) atau [b, a] dengan b &gt; a.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bentuk kanonik S = U_{i=1}^m I_i dengan sup(I_i) ≤ inf(I_{i+1}) dan tidak dapat digabung lagi.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Urutkan seluruh interval berdasarkan batas kiri. 2. Jika ujung kanan I_i sama dengan ujung kiri I_{i+1} dan minimal satu tertutup, gabungkan menjadi satu interval. 3. Buang interval degenerasi (a, a) dan periksa apakah [a, a] seharusnya ditulis {a}. 4. Pastikan tidak ada tumpang tindih (Abramson dkk., 2021).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: [0, pi/2) U [pi/2, pi] disederhanakan menjadi [0, pi]; (0, pi/2) U (pi/2, pi) tidak dapat digabung karena pi/2 terbuka di keduanya. Latihan: audit dan rapikan bentuk [pi/3, 2pi/3) U [pi/2, pi] U {pi} U (pi, pi).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya audit bentuk penulisan himpunan solusi satu dimensi.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi standar pemeriksaan sebelum masuk ke metode grafik Bab 16 (Abramson dkk., 2021).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan [pi/6, pi/2) U [pi/2, 5pi/6] tertulis terpisah padahal fungsi kontinu dan terdefinisi di x = pi/2.</p>
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 16: Pertidaksamaan dan Interpretasi Grafik</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengaitkan seluruh hasil aljabar pertidaksamaan dengan pembacaan posisi relatif dua kurva, garis ambang mendatar, serta nilai mutlak secara grafis.</p>
+<summary><h2>Bab 16: Metode Grafik dan Penaksiran Lebar Interval</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menggabungkan pembacaan visual grafik fungsi trigonometri dengan metode penaksiran numerik dasar untuk akar tak istimewa, perhitungan panjang total himpunan solusi, dan rasio cakupan ambang (duty cycle).</p>
+
   <details>
-  <summary><h3>A. Membaca f(x) ≥ c sebagai daerah grafik di atas garis y = c</h3></summary>
-  <p><strong>Catatan:</strong> Menerjemahkan posisi vertikal kurva terhadap garis mendatar menjadi interval sumbu-x. Rujukan utama: Lial dkk. (2021) §4.1; Stewart dkk. (2016) §5.3.</p>
+  <summary><h3>A. Pembacaan grafik terhadap garis ambang y = a</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah pembacaan grafik terhadap garis ambang y = a dalam kerangka Metode Grafik dan Penaksiran Lebar Interval.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu melokalisasi himpunan solusi langsung dari sketsa grafik y = a sin(b(x - c)) + d dan garis y = k.</p>
-  <h4>Poin bahasan</h4><p>Titik potong sebagai batas selang; bagian kurva di atas garis untuk ≥ dan di bawah untuk ≤; proyeksi tegak lurus ke sumbu-x.</p>
-  <h4>Definisi &amp; notasi</h4><p>Secara grafis, {x : f(x) ≥ k} adalah proyeksi ke sumbu-x dari seluruh titik kurva y = f(x) yang memenuhi y ≥ k.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Ubah y = a sin(b(x - c)) + d ≥ k menjadi sin(b(x - c)) ≥ (k - d)/a (atau ≤ bila a &lt; 0).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: grafik y = 2 sin x + 1 berada di atas atau pada garis y = 2 saat 2 sin x + 1 ≥ 2 ⇔ sin x ≥ 1/2, yakni [π/6, 5π/6] pada [0, 2π). Latihan: sketsa dan tentukan selang y = 3 cos x - 1 kurang dari 0,5 pada [0, 2π).</p>
-  <h4>Batas Cakupan</h4><p>Teknik menggambar lengkap grafik sinus/kosinus telah dibahas di Buku 06.</p>
-  <h4>Keterkaitan</h4><p>Menghubungkan Bab 3–6 dengan geometri grafik Buku 06. Sumber: Lial dkk. (2021) §4.1; Stewart dkk. (2016) §5.3.</p>
-  <h4>Kesalahan umum</h4><p>Membaca nilai koordinat-y puncak sebagai bagian dari interval jawaban sumbu-x.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menentukan interval solusi pertidaksamaan f(x) &gt; a atau f(x) ≤ a langsung dari sketsa grafik y = f(x) dan garis horizontal y = a.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Arti geometris f(x) &gt; a sebagai segmen kurva tepat di atas garis y = a; pembacaan absis titik potong sebagai batas interval; identifikasi cepat asimtot vertikal dari grafik tan, cot, sec, csc.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>S = {x in D | kurva y = f(x) berada di atas garis y = a} untuk f(x) &gt; a.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Gambar satu periode penuh kurva y = f(x) dengan titik puncak, lembah, nol, dan asimtot. 2. Tarik garis horizontal y = a. 3. Proyeksi vertikal semua segmen kurva di atas/bawah garis ke sumbu x. 4. Sesuaikan kurung terbuka/tertutup (Axler, 2017).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: grafik y = 2sin x - 1 terhadap sumbu x (y = 0) memotong di pi/6 dan 5pi/6 dalam [0, 2pi); bagian kurva di atas sumbu x langsung terbaca (pi/6, 5pi/6). Latihan: gunakan sketsa grafik untuk menentukan solusi cos(2x) ≤ -1/2 pada [0, pi].</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menggantikan bukti aljabar eksak untuk sudut istimewa, melainkan berperan sebagai alat verifikasi dan intuisi.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Sejalan dengan Bab 2.C namun pada koordinat Kartesius alih-alih lingkaran satuan (Sullivan, 2020).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membaca nilai y pada titik puncak alih-alih absis x pada titik potong saat menuliskan interval solusi.</p>
   </details>
+
   <details>
-  <summary><h3>B. Perbandingan posisi relatif dua kurva f(x) &gt; g(x)</h3></summary>
-  <p><strong>Catatan:</strong> Menyelesaikan dua kurva berpotongan dengan mencari absis potong dan mengevaluasi kurva mana di atas. Rujukan utama: Stewart dkk. (2016) §5.3; Abramson (2021).</p>
+  <summary><h3>B. Perpotongan dua kurva y = f(x) dan y = g(x)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah perpotongan dua kurva y = f(x) dan y = g(x) dalam kerangka Metode Grafik dan Penaksiran Lebar Interval.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menentukan interval saat satu gelombang berada di atas gelombang lain pada [0, 2π).</p>
-  <h4>Poin bahasan</h4><p>Reduksi f(x) &gt; g(x) menjadi h(x) = f(x) - g(x) &gt; 0; identifikasi semua titik potong pada domain; pembacaan selang dominasi.</p>
-  <h4>Definisi &amp; notasi</h4><p>Kurva f berada di atas kurva g di selang I jika f(x) &gt; g(x) untuk seluruh x ∈ I.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk sin x &gt; sin 2x: sin x - 2 sin x cos x &gt; 0 ⇔ sin x(1 - 2 cos x) &gt; 0.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada (0, 2π), sin x &gt; sin 2x saat sin x(1 - 2 cos x) &gt; 0 ⇒ x ∈ (π/3, π) ∪ (5π/3, 2π). Latihan: tentukan interval saat 2 sin x ≥ cos x pada [0, 2π).</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada pasangan dua fungsi yang menghasilkan bentuk dapat difaktorkan atau linear.</p>
-  <h4>Keterkaitan</h4><p>Menyambungkan Bab 9C ke visualisasi dua gelombang. Sumber: Stewart dkk. (2016) §5.3; Abramson (2021).</p>
-  <h4>Kesalahan umum</h4><p>Mengasumsikan kedua kurva hanya berpotongan sekali karena sketsa tangan kurang teliti.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menentukan himpunan solusi f(x) &gt; g(x) dengan mencari titik potong kedua kurva dan membandingkan posisi relatifnya.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Konsep selisih vertikal d(x) = f(x) - g(x); perubahan dominasi kurva di setiap titik potong transversal; kasus singgungan (kurva hanya menyentuh lalu memantul tanpa bertukar posisi).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>f(x) &gt; g(x) ⇔ kurva f berada di atas kurva g ⇔ d(x) = f(x) - g(x) &gt; 0.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Sketsa kedua kurva pada sistem sumbu yang sama di domain D. 2. Tandai seluruh absis perpotongan f(x) = g(x). 3. Di tiap subinterval, identifikasi kurva mana yang lebih tinggi. 4. Perhatikan titik singgung agar tidak menganggap selalu ada pertukaran tanda (Sullivan, 2020).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada [0, 2pi), grafik y = sin x dan y = cos x berpotongan di pi/4 dan 5pi/4; kurva sin x di atas cos x pada (pi/4, 5pi/4). Untuk y = sin x dan y = 1, kurva hanya bersinggungan di pi/2 tanpa melintas. Latihan: bandingkan grafik y = sin x dan y = sin(2x) pada [0, pi] untuk menyelesaikan sin(2x) &gt; sin x.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya kurva satu variabel yang mudah disketsa atau dihitung secara elementer.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memperkuat Subbab 10.D dan mempersiapkan perbandingan fungsi non-trigonometri seperti sin x vs x (Sullivan, 2020).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap setiap titik perpotongan selalu diikuti pertukaran kurva atas dan bawah (mengabaikan titik singgung).</p>
   </details>
+
   <details>
-  <summary><h3>C. Grafik nilai mutlak |f(x)| ≤ c dan |f(x) - d| ≥ c</h3></summary>
-  <p><strong>Catatan:</strong> Memvisualisasikan pemantulan bagian negatif kurva ke atas sumbu-x sebagai pita horizontal. Rujukan utama: Lial dkk. (2021) §4.2; Gelfand &amp; Saul (2001).</p>
+  <summary><h3>C. Penaksiran akar batas dengan metode bagi dua (bisection)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah penaksiran akar batas dengan metode bagi dua (bisection) dalam kerangka Metode Grafik dan Penaksiran Lebar Interval.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membaca daerah solusi pertidaksamaan nilai mutlak sebagai irisan grafik terhadap pita [-c, c] atau [d - c, d + c].</p>
-  <h4>Poin bahasan</h4><p>Pemantulan kurva negatif ke atas; pemetaan |f(x)| ≤ c ke -c ≤ f(x) ≤ c; efek c ≤ 0.</p>
-  <h4>Definisi &amp; notasi</h4><p>|f(x) - d| ≤ c ⇔ d - c ≤ f(x) ≤ d + c untuk c ≥ 0.</p>
-  <h4>Rumus &amp; prosedur</h4><p>|sin x| ≤ 1/2 ⇔ -1/2 ≤ sin x ≤ 1/2.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: |sin x| ≤ 1/2 pada [0, 2π) menghasilkan [0, π/6] ∪ [5π/6, 7π/6] ∪ [11π/6, 2π). Latihan: gambarkan dan selesaikan |cos x - 1/2| ≤ 1/2 pada [0, 2π).</p>
-  <h4>Batas Cakupan</h4><p>Nilai mutlak ganda |sin x| + |cos x| dibahas sebagai tantangan lanjutan pada Bab 17.</p>
-  <h4>Keterkaitan</h4><p>Memperluas Bab 8B dan 14E dengan sudut pandang grafis. Sumber: Lial dkk. (2021) §4.2; Gelfand &amp; Saul (2001).</p>
-  <h4>Kesalahan umum</h4><p>Melupakan bahwa untuk c = 0, |sin x| ≤ 0 tetap memiliki solusi diskrit {0, π}.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menaksir batas interval solusi dari pertidaksamaan transenden atau sudut non-istimewa dengan ketelitian terkendali.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Syarat perubahan tanda f(a) - g(a) dan f(b) - g(b) berlawanan (Teorema Nilai Antara); iterasi titik tengah m = (a + b)/2; batas galat |x* - m_n| ≤ (b - a)/2^n.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>h(x) = f(x) - g(x); jika h(a)*h(b) &lt; 0, maka akar x* in (a, b); iterasi m = (a+b)/2.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Bentuk fungsi selisih h(x) = f(x) - g(x) yang kontinu pada [a, b]. 2. Verifikasi h(a)*h(b) &lt; 0. 3. Hitung titik tengah m dan tanda h(m). 4. Ganti ujung interval yang tandanya sama dengan h(m). 5. Hentikan saat lebar interval ≤ 2*epsilon (Sullivan, 2020).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: menaksir akar x* dari cos x = x (batas untuk cos x &gt; x pada [0, pi/2]). Pada [0, 1]: h(0) = 1 &gt; 0, h(1) ≈ -0.4597 &lt; 0. Iterasi: m_1 = 0.5 → h(0.5) ≈ 0.3776 &gt; 0; m_2 = 0.75 → h(0.75) ≈ -0.0183 &lt; 0; m_3 = 0.625 → h(0.625) ≈ 0.1860 &gt; 0; m_4 = 0.6875 → h(0.6875) ≈ 0.0853 &gt; 0; jadi x* ≈ 0.74 (eksak ≈ 0.7391). Latihan: lakukan 3 iterasi bagi dua untuk sin x = 0.4 pada [0, pi/2].</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya metode bagi dua elementer; metode Newton-Raphson berada di luar cakupan prakalulus buku ini.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyempurnakan Subbab 3.E ketika batas tidak dapat dinyatakan dalam arcsin/arccos/arctan sederhana (Sullivan, 2020).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan metode bagi dua melewati titik asimtot tan x di pi/2 sehingga menyangka perubahan tanda + ke - menandakan akar.</p>
   </details>
+
   <details>
-  <summary><h3>D. Grafik berasimtot: menandai cabang tangen dan sekan</h3></summary>
-  <p><strong>Catatan:</strong> Menjaga pembaca agar tidak melintasi asimtot vertikal saat menarik garis lurus mendatar. Rujukan utama: Lial dkk. (2021) §4.3; Stewart dkk. (2016) §5.4.</p>
+  <summary><h3>D. Perhitungan panjang total himpunan solusi dalam satu periode</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah perhitungan panjang total himpunan solusi dalam satu periode dalam kerangka Metode Grafik dan Penaksiran Lebar Interval.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan tan x ≥ c dan sec x ≤ c langsung dari sketsa grafik bercabang.</p>
-  <h4>Poin bahasan</h4><p>Garis putus-putus asimtot sebagai dinding pemisah; ketidakterhubungan antar-cabang; verifikasi celah di sekitar π/2 dan 3π/2.</p>
-  <h4>Definisi &amp; notasi</h4><p>Asimtot vertikal x = a memutus interval solusi menjadi bagian kiri (x &lt; a) dan kanan (x &gt; a).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk grafik sec x: daerah |sec x| &lt; 1 selalu kosong sehingga garis y = k dengan -1 &lt; k &lt; 1 tidak pernah memotong kurva.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: dari grafik y = sec x pada [0, 2π), bagian yang berada di bawah garis y = 1 hanya berada di (π/2, 3π/2) tempat sec x ≤ -1. Latihan: gunakan grafik y = tan x untuk mencari daerah y ≤ -1 pada [0, 2π).</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas asimtot miring pada fungsi rasional non-trigonometri.</p>
-  <h4>Keterkaitan</h4><p>Menyajikan padanan visual bagi Bab 5. Sumber: Lial dkk. (2021) §4.3; Stewart dkk. (2016) §5.4.</p>
-  <h4>Kesalahan umum</h4><p>Menghubungkan ujung bawah cabang pertama ke ujung atas cabang kedua melintasi garis asimtot.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung ukuran total (jumlah panjang seluruh komponen interval saling lepas) himpunan solusi pada domain terbatas.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Definisi panjang interval mu((a, b)) = mu([a, b]) = b - a; sifat penjumlahan pada interval saling lepas; panjang titik terisolasi bernilai 0; efek penskalaan 1/|omega| terhadap panjang total.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>L_total = sum_{i=1}^m (b_i - a_i) untuk interval I_i saling lepas; status ujung terbuka/tertutup tidak mengubah panjang.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pastikan himpunan solusi sudah dalam bentuk kanonik (saling lepas dan terurut). 2. Hitung b_i - a_i untuk tiap interval. 3. Jumlahkan seluruh panjang tersebut. 4. Cek bahwa 0 ≤ L_total ≤ panjang domain D (Sullivan, 2020).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: solusi |sin x| ≤ 1/2 pada [0, 2pi) adalah [0, pi/6] U [5pi/6, 7pi/6] U [11pi/6, 2pi). Panjang total = pi/6 + pi/3 + pi/6 = 2pi/3. Bandingkan dengan |sin(3x)| ≤ 1/2 pada [0, 2pi): panjang total tetap 2pi/3 karena 3 siklus × (2pi/9) = 2pi/3! Latihan: hitung panjang total solusi cos x &gt; -1/2 pada [0, 2pi).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas teori ukuran Lebesgue abstrak; cukup panjang gabungan hingga interval elementer.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan metrik rasio cakupan pada Subbab 16.E dan durasi aktif pada Bab 18 (Sullivan, 2020).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menjumlahkan panjang interval yang saling tumpang tindih sehingga menghasilkan total panjang melebihi 2pi.</p>
   </details>
+
   <details>
-  <summary><h3>E. Menaksir solusi secara grafis untuk pertidaksamaan transendental campuran</h3></summary>
-  <p><strong>Catatan:</strong> Menyelesaikan secara hampiran bentuk seperti sin x ≥ x/2 yang tidak memiliki solusi aljabar eksak. Rujukan utama: Stewart dkk. (2016) §5.3; Abramson (2021).</p>
+  <summary><h3>E. Rasio cakupan (duty cycle) ambang pada sinyal periodik</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah rasio cakupan (duty cycle) ambang pada sinyal periodik dalam kerangka Metode Grafik dan Penaksiran Lebar Interval.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menaksir interval solusi pertidaksamaan campuran trigonometri-polinomial melalui sketsa dan uji titik.</p>
-  <h4>Poin bahasan</h4><p>Plot dua kurva terpisah y = sin x dan y = x/2; pencarian titik potong memakai metode bagi dua (bisection) sederhana; penyajian batas hampiran.</p>
-  <h4>Definisi &amp; notasi</h4><p>Pertidaksamaan transendental campuran memuat baik fungsi trigonometri maupun suku aljabar bebas seperti x.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Jika h(a) &gt; 0 dan h(b) &lt; 0 untuk h kontinu, terdapat akar di (a, b); persempit selang dengan titik tengah (a + b)/2.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk sin x ≥ x/2 (x ≥ 0): di x = 1,89 sin 1,89 ≈ 0,949 &gt; 0,945; di x = 1,90 sin 1,90 ≈ 0,946 &lt; 0,950. Jadi selang solusi kira-kira [0, 1,895]. Latihan: taksir selang x &gt; 0 tempat cos x ≥ x sampai dua desimal.</p>
-  <h4>Batas Cakupan</h4><p>Hanya pengenalan taksiran grafis; analisis numerik formal dibahas di cabang Metode Numerik.</p>
-  <h4>Keterkaitan</h4><p>Menjelaskan batas metode eksak analitik dan membuka perspektif ke Bab 18. Sumber: Stewart dkk. (2016) §5.3; Abramson (2021).</p>
-  <h4>Kesalahan umum</h4><p>Mencoba menggunakan arcsin pada sin x ≥ x/2 untuk mengisolasi x secara aljabar.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menghitung proporsi waktu atau sudut dalam satu periode ketika nilai fungsi trigonometri melampaui ambang tertentu.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Rumus duty cycle eta = L_total / T; sifat invariansi eta terhadap frekuensi omega dan pergeseran fase phi; rumus tertutup untuk sin(x) &gt; a: eta = (pi - 2*arcsin(a))/(2pi) = 1/2 - arcsin(a)/pi.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>eta = L_total / T in [0, 1]; persen cakupan = 100% * eta.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung panjang total solusi L_total dalam satu periode penuh T. 2. Bagi L_total dengan T. 3. Nyatakan dalam pecahan eksak dan persentase. 4. Gunakan simetri untuk mengecek (mis. a = 0 selalu memberi eta = 50%) (Sullivan, 2020).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: untuk sin x ≥ sqrt(3)/2, L_total = 2pi/3 - pi/3 = pi/3, sehingga eta = (pi/3)/(2pi) = 1/6 ≈ 16.67%. Untuk sin x ≥ 1/2, L_total = 2pi/3, sehingga eta = 1/3 ≈ 33.33%. Latihan: hitung duty cycle untuk |cos(5x)| ≤ sqrt(2)/2 dan jelaskan mengapa hasilnya tidak bergantung pada angka 5.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya rasio cakupan untuk sinyal sinus/kosinus tunggal atau transformasi linearnya.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Penghubung kuantitatif langsung menuju Bab 18 (Aplikasi Rentang Aman) (Sullivan, 2020).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membagi panjang solusi pada domain [0, 2pi) dengan pi alih-alih 2pi sehingga memperoleh rasio dua kali lipat dari seharusnya.</p>
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 17: Gabungan dan Sistem Pertidaksamaan Majemuk</h2></summary>
-<p><strong>Catatan:</strong> Bab ini mengolah sistem tiga syarat sekaligus, pertidaksamaan ganda (a ≤ f(x) ≤ b), serta soal gabungan nilai mutlak yang menuntut ketelitian irisan dan gabungan.</p>
+<summary><h2>Bab 17: Pertidaksamaan Klasik dan Analisis Sudut Segitiga</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memperkenalkan pertidaksamaan trigonometri analitik klasik yang berlaku universal (seperti sin x &lt; x &lt; tan x dan pertidaksamaan Jordan) serta pertidaksamaan sudut segitiga A + B + C = pi merujuk pada Andreescu dan Feng (2005) serta Gelfand dan Saul (2001).</p>
+
   <details>
-  <summary><h3>A. Pertidaksamaan ganda a ≤ f(x) ≤ b</h3></summary>
-  <p><strong>Catatan:</strong> Memecah pertidaksamaan rantai menjadi irisan {f(x) ≥ a} ∩ {f(x) ≤ b}. Rujukan utama: Lial dkk. (2021) §6.2; Abramson (2021).</p>
+  <summary><h3>A. Pertidaksamaan dasar sin x &lt; x &lt; tan x untuk 0 &lt; x &lt; pi/2</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah pertidaksamaan dasar sin x &lt; x &lt; tan x untuk 0 &lt; x &lt; pi/2 dalam kerangka Pertidaksamaan Klasik dan Analisis Sudut Segitiga.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan bentuk rantai pada sinus, kosinus, dan tangen secara terpisah lalu mengiriskannya.</p>
-  <h4>Poin bahasan</h4><p>Pemecahan menjadi dua syarat AND; pemeriksaan konsistensi a ≤ b; kasus bila sebagian rentang melampaui [-1, 1].</p>
-  <h4>Definisi &amp; notasi</h4><p>a ≤ f(x) ≤ b setara dengan (a ≤ f(x)) dan (f(x) ≤ b).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk sin x ∈ [a, b] dengan a &lt; b: iris [a, b] dengan [-1, 1] terlebih dahulu agar batas langsung valid.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: -1/2 ≤ sin x ≤ √3/2 pada [0, 2π) menghasilkan [0, π/3] ∪ [2π/3, 7π/6] ∪ [11π/6, 2π). Latihan: selesaikan -1 ≤ tan x &lt; √3 pada [0, 2π).</p>
-  <h4>Batas Cakupan</h4><p>Kedua batas luar berupa konstanta; fungsi sebagai batas ditangani di Bab 17B.</p>
-  <h4>Keterkaitan</h4><p>Mengaplikasikan operasi irisan dari Bab 7B. Sumber: Lial dkk. (2021) §6.2; Abramson (2021).</p>
-  <h4>Kesalahan umum</h4><p>Mengabaikan bagian interval di kuadran IV saat menyelesaikan -1/2 ≤ sin x ≤ √3/2.</p>
+
+  <h4>Tujuan</h4>
+  <p>Membuktikan secara geometris perbandingan luas pada lingkaran satuan bahwa sin x &lt; x &lt; tan x berlaku untuk seluruh sudut lancip positif.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Perbandingan luas tiga bangun bersarang: segitiga OAP (luas (1/2)sin x), juring lingkaran OAP (luas (1/2)x), dan segitiga siku-siku besar OAT (luas (1/2)tan x); konsekuensi batas cos x &lt; sin x / x &lt; 1.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk 0 &lt; x &lt; pi/2 (x dalam radian): 0 &lt; sin x &lt; x &lt; tan x; akibatnya cos x &lt; (sin x)/x &lt; 1.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Gambar lingkaran satuan berjari-jari 1 dengan sudut pusat x in (0, pi/2) dalam radian. 2. Hitung luas segitiga dalam = (1/2)sin x, luas juring = (1/2)x, dan luas segitiga luar = (1/2)tan x. 3. Dari ketidaksamaan luas bersarang, kalikan 2 untuk memperoleh sin x &lt; x &lt; tan x. 4. Bagi dengan sin x &gt; 0 dan balik untuk mendapat cos x &lt; (sin x)/x &lt; 1 (Gelfand &amp; Saul, 2001).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: uji x = pi/6 ≈ 0.5236: sin(pi/6) = 0.5 &lt; 0.5236 &lt; tan(pi/6) ≈ 0.5774. Cek akibat: cos(pi/6) ≈ 0.8660 &lt; 0.5/0.5236 ≈ 0.9549 &lt; 1. Latihan: gunakan sin x &lt; x untuk membuktikan bahwa tidak ada x &gt; 0 yang memenuhi sin x = 1.1x.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Wajib dalam satuan radian; pernyataan ini salah dalam derajat (mis. sin 30 deg = 0.5 &lt; 30, tetapi tan 89 deg ≈ 57.3 &lt; 89!).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Fondasi klasik yang mendasari hampiran sudut kecil pendulum di Bab 18.C (Andreescu &amp; Feng, 2005).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan pertidaksamaan sin x &lt; x &lt; tan x dengan memasukkan sudut x dalam derajat.</p>
   </details>
+
   <details>
-  <summary><h3>B. Sistem dua dan tiga pertidaksamaan trigonometri sekaligus</h3></summary>
-  <p><strong>Catatan:</strong> Menentukan himpunan sudut bersama menggunakan diagram garis bilangan tiga lapis. Rujukan utama: Stewart dkk. (2016) §7.4; Gelfand &amp; Saul (2001).</p>
+  <summary><h3>B. Pertidaksamaan Jordan (2/pi)x ≤ sin x pada [0, pi/2]</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah pertidaksamaan jordan (2/pi)x ≤ sin x pada [0, pi/2] dalam kerangka Pertidaksamaan Klasik dan Analisis Sudut Segitiga.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menentukan irisan S₁ ∩ S₂ ∩ S₃ pada domain [0, 2π) dengan pencatatan ujung tepat.</p>
-  <h4>Poin bahasan</h4><p>Urutan kerja dari syarat paling ketat untuk mempersempit pencarian; pengecekan ulang titik ujung pada ketiga syarat asli.</p>
-  <h4>Definisi &amp; notasi</h4><p>Sistem pertidaksamaan konsisten bila S₁ ∩ S₂ ∩ S₃ ≠ ∅.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Strategi efisien: hitung S₁ ∩ S₂ terlebih dahulu, lalu uji S₃ hanya pada selang tersisa.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: sin x ≥ 0, cos x ≤ 1/2, dan tan x ≥ -1 pada [0, 2π). S₁ = [0, π]; S₂ = [π/3, 5π/3]; S₁∩S₂ = [π/3, π]. Syarat tan x ≥ -1 pada [π/3, π] memberi [π/3, π/2) ∪ [3π/4, π]. Latihan: cari irisan sin x &gt; 1/2, cos x &lt; 0, dan tan x ≥ -√3 pada [0, 2π).</p>
-  <h4>Batas Cakupan</h4><p>Hanya untuk satu variabel sudut x.</p>
-  <h4>Keterkaitan</h4><p>Perluasan langsung Bab 7B. Sumber: Stewart dkk. (2016) §7.4; Gelfand &amp; Saul (2001).</p>
-  <h4>Kesalahan umum</h4><p>Membiarkan titik asimtot x = π/2 masuk ke irisan padahal syarat ketiga memuat tan x.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menyatakan batas bawah linear terbaik bagi sin x pada sudut lancip [0, pi/2] beserta interpretasi tali busur cekung.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Geometri tali busur yang menghubungkan (0, 0) ke (pi/2, 1) pada grafik cekung ke bawah y = sin x; verifikasi titik kesamaan hanya di x = 0 dan x = pi/2; perbandingan terhadap batas atas sin x ≤ x.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk 0 ≤ x ≤ pi/2: (2/pi)x ≤ sin x ≤ x; kesamaan kiri di x = 0 atau pi/2, kesamaan kanan di x = 0.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Identifikasi bahwa grafik y = sin x cekung ke bawah pada [0, pi/2] (kemiringan menurun). 2. Bentuk persamaan garis tali busur dari (0, 0) ke (pi/2, 1) yaitu y = (2/pi)x. 3. Karena kurva berada di atas tali busur, simpulkan (2/pi)x ≤ sin x. 4. Uji titik tengah x = pi/4 untuk verifikasi numerik (Andreescu &amp; Feng, 2005).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada x = pi/4 ≈ 0.7854: (2/pi)(pi/4) = 0.5 ≤ sin(pi/4) ≈ 0.7071 ≤ 0.7854. Pada x = pi/6: 1/3 ≈ 0.3333 ≤ 0.5 ≤ 0.5236. Latihan: gunakan batas Jordan untuk membuktikan sin(pi/10) ≥ 0.2.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Bukti kecekungan tanpa kalkulus cukup memakai intuisi geometri tali busur dan tabel kemiringan secant.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi batas atas Subbab 17.A menjadi pengapit dua sisi bagi sinus (Andreescu &amp; Feng, 2005).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan (2/pi)x ≤ sin x pada x &gt; pi/2 (mis. x = pi memberi 2 ≤ 0, salah fatal).</p>
   </details>
+
   <details>
-  <summary><h3>C. Pertidaksamaan dengan parameter konstanta (diskusi kasus)</h3></summary>
-  <p><strong>Catatan:</strong> Mengklasifikasikan solusi berdasarkan nilai parameter k (misalnya sin x ≥ k atau a sin x ≥ 1). Rujukan utama: Gelfand &amp; Saul (2001); Abramson (2021).</p>
+  <summary><h3>C. Pertidaksamaan sudut segitiga A + B + C = pi</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah pertidaksamaan sudut segitiga a + b + c = pi dalam kerangka Pertidaksamaan Klasik dan Analisis Sudut Segitiga.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membagi domain parameter k ke dalam kasus-kasus yang saling lepas dan tuntas.</p>
-  <h4>Poin bahasan</h4><p>Pemisahan k &lt; -1, k = -1, -1 &lt; k &lt; 1, k = 1, dan k &gt; 1; kelengkapan himpunan solusi di setiap kasus.</p>
-  <h4>Definisi &amp; notasi</h4><p>Diskusi parameter menyajikan jawaban lengkap untuk setiap nilai parameter real yang mungkin.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk a sin x ≥ 1 dengan a ∈ ℝ: pisahkan kasus a &gt; 1, a = 1, 0 ≤ a &lt; 1, -1 &lt; a &lt; 0, a = -1, dan a &lt; -1.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: solusi a sin x ≥ 1 pada [0, 2π): untuk a &gt; 1 adalah [arcsin(1/a), π - arcsin(1/a)]; untuk a = 1 adalah {π/2}; untuk -1 &lt; a &lt; 1 adalah ∅; untuk a = -1 adalah {3π/2}; untuk a &lt; -1 adalah [π - arcsin(1/a), 2π + arcsin(1/a)]. Latihan: diskusikan solusi cos x &gt; k pada [0, 2π) untuk semua k ∈ ℝ.</p>
-  <h4>Batas Cakupan</h4><p>Hanya melibatkan satu parameter tunggal.</p>
-  <h4>Keterkaitan</h4><p>Menggeneralisasi seluruh klasifikasi konstanta pada Bab 3 dan 4. Sumber: Gelfand &amp; Saul (2001); Abramson (2021).</p>
-  <h4>Kesalahan umum</h4><p>Membagi kedua ruas dengan parameter a tanpa memisahkan kasus a &gt; 0, a = 0, dan a &lt; 0.</p>
+
+  <h4>Tujuan</h4>
+  <p>Memanfaatkan hubungan A + B + C = pi untuk menyederhanakan dan membuktikan pertidaksamaan trigonometri pada segitiga sembarang.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Identitas reduksi sin C = sin(A + B) dan cos C = -cos(A + B); transformasi jumlah kosinus menjadi bentuk terfaktor; kasus khusus segitiga lancip vs tumpul.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada segitiga ABC: A, B, C &gt; 0 dan A + B + C = pi; sin(A/2) &gt; 0, cos(A/2) &gt; 0.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Nyatakan salah satu sudut (biasanya C) sebagai pi - (A + B). 2. Ubah dua suku pertama memakai rumus jumlah-ke-hasil kali. 3. Keluarkan faktor positif sin(C/2) atau cos(C/2). 4. Manfaatkan batas -1 ≤ cos((A-B)/2) ≤ 1 (Andreescu &amp; Feng, 2005).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: buktikan sin A + sin B &gt; sin C pada segitiga ABC. Karena A+B+C = pi, sin A + sin B = 2 sin((A+B)/2) cos((A-B)/2) = 2 cos(C/2) cos((A-B)/2), sedangkan sin C = 2 sin(C/2) cos(C/2). Karena cos(C/2) &gt; 0, cukup buktikan cos((A-B)/2) &gt; sin(C/2) = cos((A+B)/2), yang benar karena 0 ≤ |A-B|/2 &lt; (A+B)/2 &lt; pi/2 dan kosinus turun ketat di [0, pi/2]. Latihan: uji ketidaksamaan tan A + tan B + tan C &gt; 0 untuk segitiga lancip.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya berlaku untuk sudut dalam segitiga Euclidean (jumlah pi).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menggunakan rumus jumlah-ke-hasil kali dari Subbab 10.C pada konteks geometri segitiga (Andreescu &amp; Feng, 2005).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap cos A &gt; 0 selalu benar untuk setiap sudut segitiga, padahal pada segitiga tumpul salah satu kosinus bernilai negatif.</p>
   </details>
+
   <details>
-  <summary><h3>D. Bentuk nilai mutlak gabungan dan batas |sin x| + |cos x|</h3></summary>
-  <p><strong>Catatan:</strong> Menganalisis sifat kuadrat dari |sin x| + |cos x| untuk memperoleh batas bawah dan atas. Rujukan utama: Gelfand &amp; Saul (2001); Lial dkk. (2021) §5.5.</p>
+  <summary><h3>D. Pembuktian cos A + cos B + cos C ≤ 3/2</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah pembuktian cos a + cos b + cos c ≤ 3/2 dalam kerangka Pertidaksamaan Klasik dan Analisis Sudut Segitiga.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membuktikan 1 ≤ |sin x| + |cos x| ≤ √2 dan menyelesaikan pertidaksamaannya.</p>
-  <h4>Poin bahasan</h4><p>Penguadratan kedua ruas yang non-negatif: (|sin x| + |cos x|)² = 1 + |sin 2x|; batas nilai |sin 2x| ∈ [0, 1].</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk bilangan non-negatif A dan B, A ≤ B ⇔ A² ≤ B².</p>
-  <h4>Rumus &amp; prosedur</h4><p>|sin x| + |cos x| ≥ c (c ≥ 0) ⇔ 1 + |sin 2x| ≥ c² ⇔ |sin 2x| ≥ c² - 1.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: |sin x| + |cos x| ≥ √(3/2) ⇔ |sin 2x| ≥ 1/2 ⇒ 2x ∈ [π/6, 5π/6] ∪ ... pada [0, 4π). Latihan: tentukan solusi |sin x| + |cos x| = 1 dan |sin x| + |cos x| &gt; √2.</p>
-  <h4>Batas Cakupan</h4><p>Tidak membahas pertidaksamaan Jensen atau ketaksamaan segitiga abstrak.</p>
-  <h4>Keterkaitan</h4><p>Memadukan Bab 8B, 16C, dan manipulasi identitas dasar. Sumber: Gelfand &amp; Saul (2001); Lial dkk. (2021) §5.5.</p>
-  <h4>Kesalahan umum</h4><p>Menguadratkan kedua ruas ketika c bernilai negatif.</p>
+
+  <h4>Tujuan</h4>
+  <p>Membuktikan pertidaksamaan klasik maksimum jumlah kosinus sudut segitiga dan menentukan kapan kesamaan tercapai.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Dua metode bukti: (1) reduksi ke bentuk kuadrat dalam cos(C/2) atau sin(C/2); (2) bentuk identitas cos A + cos B + cos C = 1 + 4 sin(A/2) sin(B/2) sin(C/2) digabung AM-GM. Kasus kesamaan tepat saat A = B = C = pi/3.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>cos A + cos B + cos C ≤ 3/2 pada setiap segitiga ABC; kesamaan ⇔ segitiga sama sisi.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Terapkan cos A + cos B = 2 cos((A+B)/2) cos((A-B)/2) = 2 sin(C/2) cos((A-B)/2). 2. Gunakan cos C = 1 - 2sin^2(C/2). 3. Dari cos((A-B)/2) ≤ 1, peroleh cos A + cos B + cos C ≤ 1 + 2sin(C/2) - 2sin^2(C/2). 4. Lengkapi kuadrat: 3/2 - 2(sin(C/2) - 1/2)^2 ≤ 3/2 (Andreescu &amp; Feng, 2005).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: segitiga siku-siku (90, 60, 30) memberi 0 + 0.5 + 0.8660 = 1.3660 &lt; 1.5. Segitiga sama sisi (60, 60, 60) memberi 0.5 + 0.5 + 0.5 = 1.5 (kesamaan). Latihan: gunakan langkah kuadrat di atas untuk menentukan batas bawah cos A + cos B + cos C pada segitiga tak degenerasi (jawaban: &gt; 1).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Fokus pada bukti aljabar-trigonometri elementer tanpa menggunakan teorema Jensen multivariabel.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Contoh puncak penggunaan identitas sudut setengah dan kuadrat dalam pembuktian ketidaksamaan (Andreescu &amp; Feng, 2005).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Hanya membuktikan ≤ 3/2 tanpa membuktikan syarat tercapainya kesamaan (sin(C/2) = 1/2 dan A = B).</p>
   </details>
+
   <details>
-  <summary><h3>E. Pertidaksamaan bersyarat domain terpotong (logaritma dan akar)</h3></summary>
-  <p><strong>Catatan:</strong> Menentukan domain real dari ekspresi seperti √(2 sin x - 1) dan ln(cos x). Rujukan utama: Stewart dkk. (2016) §7.4; Abramson (2021).</p>
+  <summary><h3>E. Optimasi sederhana berbasis pertidaksamaan trigonometri</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah optimasi sederhana berbasis pertidaksamaan trigonometri dalam kerangka Pertidaksamaan Klasik dan Analisis Sudut Segitiga.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menentukan domain alami fungsi komposit yang memuat ekspresi trigonometri di dalam akar genap atau logaritma.</p>
-  <h4>Poin bahasan</h4><p>Syarat akar genap: f(x) ≥ 0; syarat logaritma: f(x) &gt; 0; irisan dengan syarat penyebut tidak nol.</p>
-  <h4>Definisi &amp; notasi</h4><p>Domain alami D_f adalah himpunan terbesar x ∈ ℝ tempat f(x) terdefinisi sebagai bilangan real.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Untuk y = √(g(x)) / ln(h(x)), syaratnya: g(x) ≥ 0, h(x) &gt; 0, dan h(x) ≠ 1.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: domain y = √(2 sin x - 1) / cos x pada [0, 2π) adalah [π/6, π/2) ∪ (π/2, 5π/6]. Latihan: tentukan domain y = √(cos 2x) + ln(sin x) pada [0, 2π).</p>
-  <h4>Batas Cakupan</h4><p>Fokus pada penentuan domain; tidak membahas penurunan fungsi komposit.</p>
-  <h4>Keterkaitan</h4><p>Menunjukkan aplikasi langsung sistem pertidaksamaan Bab 17B pada Kalkulus. Sumber: Stewart dkk. (2016) §7.4; Abramson (2021).</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan syarat ln(cos x) ≥ 0 alih-alih cos x &gt; 0.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menentukan nilai maksimum dan minimum ekspresi trigonometri menggunakan pertidaksamaan AM-GM dan Cauchy-Schwarz.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Bentuk a sin^2 x + b csc^2 x ≥ 2 sqrt(ab) untuk sin x ≠ 0; bentuk a sin x + b cos x ≤ sqrt(a^2 + b^2); pemeriksaan wajib apakah nilai yang menghasilkan kesamaan benar-benar dapat dicapai oleh x.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>AM-GM: (u + v)/2 ≥ sqrt(uv) untuk u, v ≥ 0; kesamaan ⇔ u = v.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pastikan setiap suku bernilai non-negatif sebelum memakai AM-GM. 2. Terapkan pertidaksamaan untuk memperoleh batas bawah/atas. 3. Selesaikan syarat kesamaan u = v untuk mencari sudut x yang nyata. 4. Jika x tidak ada di domain real, batas tersebut tidak tercapai (bukan nilai minimum sejati) (Andreescu &amp; Feng, 2005).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: cari nilai minimum 4 sin^2 x + csc^2 x untuk sin x ≠ 0. Dengan AM-GM: ≥ 2 sqrt(4 sin^2 x * csc^2 x) = 4. Syarat kesamaan: 4 sin^2 x = 1/sin^2 x ⇔ sin^4 x = 1/4 ⇔ sin^2 x = 1/2 (tercapai di x = pi/4 + k*pi/2). Latihan: periksa apakah nilai minimum 9 sin^2 x + csc^2 x sama dengan 6 atau lebih besar (petunjuk: cek apakah sin^2 x = 1/3 mungkin).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya optimasi elementer tanpa turunan (kalkulus).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan Subbab 9.B (Cauchy-Schwarz) dengan teknik olimpiade ringan (Andreescu &amp; Feng, 2005).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan AM-GM pada sin^2 x + 4 csc^2 x dan langsung menjawab minimum 4 tanpa menyadari syarat kesamaan sin^2 x = 2 mustahil dipenuhi.</p>
   </details>
+
   <details>
-  <summary><h3>F. Strategi klasifikasi soal majemuk sebelum berhitung</h3></summary>
-  <p><strong>Catatan:</strong> Menyajikan pohon keputusan cepat untuk memilih metode paling hemat langkah. Rujukan utama: Lial dkk. (2021) §6.3; Stewart dkk. (2016) §7.5.</p>
+  <summary><h3>F. Pemeriksaan kasus kesamaan (equality case)</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah pemeriksaan kasus kesamaan (equality case) dalam kerangka Pertidaksamaan Klasik dan Analisis Sudut Segitiga.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu mengidentifikasi metode optimal (lingkaran satuan, substitusi, amplitudo tunggal, tabel tanda, atau grafik) dalam 30 detik pertama.</p>
-  <h4>Poin bahasan</h4><p>Tipe 1 fungsi murni (Bab 3–5); tipe argumen linear (Bab 6); tipe kuadrat (Bab 8); tipe rasional/perkalian (Bab 9–10); tipe linear tak homogen (Bab 11).</p>
-  <h4>Definisi &amp; notasi</h4><p>Pohon keputusan adalah diagram alur biner berbasis ciri struktural persamaan.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Cek berurutan: (1) satu fungsi? (2) linear a sin x + b cos x? (3) bisa difaktorkan ke satu ruas? (4) ada penyebut/asimtot?</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk (2 sin x - 1) cos x ≥ 0, pilih tabel tanda; untuk sin x + cos x ≥ 1, pilih amplitudo tunggal. Latihan: klasifikasikan 5 soal acak tanpa menyelesaikannya terlebih dahulu.</p>
-  <h4>Batas Cakupan</h4><p>Berfungsi sebagai panduan strategi, bukan rumus tunggal.</p>
-  <h4>Keterkaitan</h4><p>Merangkum seluruh teknik buku sebelum masuk ke kajian kasus penutup Bab 18 dan audit kesalahan Bab 19. Sumber: Lial dkk. (2021) §6.3; Stewart dkk. (2016) §7.5.</p>
-  <h4>Kesalahan umum</h4><p>Langsung memakai identitas kompleks padahal soal dapat diselesaikan dengan batas [-1, 1] dalam satu baris.</p>
+
+  <h4>Tujuan</h4>
+  <p>Memverifikasi keabsahan klaim batas ekstrem dengan membuktikan keberadaan titik sudut yang benar-benar mencapai tanda sama dengan.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Perbedaan antara batas (bound) dan ekstrem (maximum/minimum); contoh jebakan batas longgar; uji balik seluruh syarat kesamaan secara bersamaan.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>m adalah minimum sejati f pada D ⇔ (forall x in D, f(x) ≥ m) DAN (exists x_0 in D, f(x_0) = m).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Dari setiap langkah pertidaksamaan yang digunakan, catat syarat kesamaannya. 2. Cari irisan seluruh syarat kesamaan tersebut di dalam domain D. 3. Substitusikan titik x_0 yang ditemukan ke ekspresi asli untuk memastikan nilainya tepat sama dengan batas (Andreescu &amp; Feng, 2005).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada sin^2 x + 4 csc^2 x, AM-GM memberi ≥ 4 (batas sah), namun syarat kesamaan sin^2 x = 2 mustahil! Minimum sejatinya dicapai di ujung rentang sin^2 x = 1 yaitu 1 + 4 = 5 (karena g(t) = t + 4/t turun ketat pada (0, 1]). Latihan: tentukan nilai minimum sejati cos^2 x + 9 sec^2 x (jawaban: 10, bukan 6).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya pemeriksaan kesamaan untuk pertidaksamaan trigonometri elementer.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 17 dengan standar rigor pembuktian matematika yang utuh (Andreescu &amp; Feng, 2005).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira bukti f(x) ≥ m sudah cukup untuk menyimpulkan bahwa m adalah nilai minimum fungsi f.</p>
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 18: Kajian Kasus Batas Getaran Aman</h2></summary>
-<p><strong>Catatan:</strong> Bab ini memadukan seluruh keterampilan pertidaksamaan trigonometri dalam satu studi kasus terpadu mengenai analisis selang aman pada getaran mesin sederhana.</p>
+<summary><h2>Bab 18: Aplikasi Terbatas pada Rentang Aman dan Batas Operasional</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menerjemahkan pertidaksamaan trigonometri ke beberapa kasus fisis-teknis terisolasi yang berfokus pada penentuan interval aman atau ambang kerja. Pemodelan lengkap sistem periodik tetap berada di Buku 08.</p>
+
   <details>
-  <summary><h3>A. Spesifikasi ambang getaran dan model simpangan harmonik</h3></summary>
-  <p><strong>Catatan:</strong> Menetapkan parameter massa-pegas sederhana, frekuensi operasi, serta batas simpangan yang diizinkan. Rujukan utama: Lial dkk. (2021) §4.5; Stewart dkk. (2016) §5.6.</p>
+  <summary><h3>A. Rentang waktu aman simpangan getaran harmonik sederhana</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah rentang waktu aman simpangan getaran harmonik sederhana dalam kerangka Aplikasi Terbatas pada Rentang Aman dan Batas Operasional.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu merumuskan pertidaksamaan simpangan |y(t)| ≤ y_maks dari data parameter fisik sederhana.</p>
-  <h4>Poin bahasan</h4><p>Model ideal y(t) = A cos(ωt + φ); satuan SI (meter, detik, rad/dtk); arti batas keamanan operasional.</p>
-  <h4>Definisi &amp; notasi</h4><p>Simpangan aman terjadi saat jarak benda dari posisi kesetimbangan tidak melampaui toleransi y_maks.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Syarat keamanan: |A cos(ωt + φ)| ≤ y_maks dengan 0 &lt; y_maks &lt; A.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: sensor getaran membaca y(t) = 8 cos(4πt) mm dengan ambang aman 4 mm. Pertidaksamaan: |8 cos(4πt)| ≤ 4 ⇔ |cos(4πt)| ≤ 1/2. Latihan: susun syarat untuk y(t) = 10 sin(2πt - π/3) mm dengan batas 5√3 mm.</p>
-  <h4>Batas Cakupan</h4><p>Mengasumsikan getaran harmonik murni tanpa redaman eksponensial (getaran teredam di luar buku ini).</p>
-  <h4>Keterkaitan</h4><p>Mengintegrasikan Bab 14A dan Bab 8B dalam studi kasus. Sumber: Lial dkk. (2021) §4.5; Stewart dkk. (2016) §5.6.</p>
-  <h4>Kesalahan umum</h4><p>Mencampur satuan milimeter dan meter dalam satu pertidaksamaan.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menentukan interval waktu t dalam satu periode ketika simpangan osilasi x(t) = A sin(omega*t + phi) tetap berada di dalam batas toleransi |x(t)| ≤ x_max.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Translasi kendala fisis ke pertidaksamaan |sin(omega*t + phi)| ≤ x_max / A; identifikasi durasi aman total per periode; interpretasi satuan detik dan radian.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>x(t) = A sin(omega*t + phi); syarat aman |x(t)| ≤ x_max ⇔ |sin(omega*t + phi)| ≤ x_max/A.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pastikan satuan omega dalam rad/s dan A &gt; 0. 2. Bagi batas x_max dengan A; jika x_max ≥ A, seluruh waktu aman. 3. Selesaikan pertidaksamaan nilai mutlak (Bab 12.A) dalam u = omega*t + phi. 4. Kembalikan ke waktu t in [0, T] (Abramson dkk., 2021).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: x(t) = 10 sin(pi*t) cm dengan batas aman |x(t)| ≤ 5 cm pada t in [0, 2] s. Didapat |sin(pi*t)| ≤ 1/2 ⇒ pi*t in [0, pi/6] U [5pi/6, 7pi/6] U [11pi/6, 2pi], sehingga t in [0, 1/6] U [5/6, 7/6] U [11/6, 2] s (total 2/3 s aman per siklus 2 s). Latihan: tentukan durasi aman dalam satu periode jika batas diperketat menjadi |x(t)| ≤ 5 sqrt(2) cm.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas redaman, resonansi, maupun penurunan hukum Hooke; fokus murni pada penyelesaian pertidaksamaan waktunya.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mengaplikasikan Bab 7, 12, dan 16.E pada kasus kinematika sederhana (Stewart dkk., 2016).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa memeriksa satuan omega (rad/s vs derajat/s) sebelum membagi interval sudut dengan omega.</p>
   </details>
+
   <details>
-  <summary><h3>B. Menghitung selang waktu aman pada satu periode operasi</h3></summary>
-  <p><strong>Catatan:</strong> Menyelesaikan |cos(4πt)| ≤ 1/2 dan memetakan seluruh interval aman dalam 0,5 detik. Rujukan utama: Stewart dkk. (2016) §5.6; Abramson (2021).</p>
+  <summary><h3>B. Sudut elevasi pencahayaan dan ambang efisiensi panel surya</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah sudut elevasi pencahayaan dan ambang efisiensi panel surya dalam kerangka Aplikasi Terbatas pada Rentang Aman dan Batas Operasional.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menentukan batas awal, batas akhir, dan durasi total kondisi aman dalam satu siklus getaran.</p>
-  <h4>Poin bahasan</h4><p>Pemetaan t ∈ [0, 0,5] → u = 4πt ∈ [0, 2π]; dua jendela aman per periode; konversi radian ke milidetik.</p>
-  <h4>Definisi &amp; notasi</h4><p>Periode T = 2π / (4π) = 0,5 detik = 500 ms.</p>
-  <h4>Rumus &amp; prosedur</h4><p>|cos u| ≤ 1/2 pada [0, 2π] memberi u ∈ [π/3, 2π/3] ∪ [4π/3, 5π/3]. Bagi 4π: t ∈ [1/12, 1/6] ∪ [1/3, 5/12] dtk.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: dalam satu siklus 500 ms, selang aman adalah [83,3; 166,7] ms dan [333,3; 416,7] ms, total 166,7 ms (33,3%). Latihan: hitung selang aman untuk y(t) = 10 sin(2πt) mm dengan ambang |y| ≤ 5 mm.</p>
-  <h4>Batas Cakupan</h4><p>Perhitungan mengabaikan waktu respons keterlambatan sensor.</p>
-  <h4>Keterkaitan</h4><p>Mengaplikasikan Bab 6A, 8B, dan 15B. Sumber: Stewart dkk. (2016) §5.6; Abramson (2021).</p>
-  <h4>Kesalahan umum</h4><p>Menganggap hanya terdapat satu jendela aman per siklus karena lupa cabang negatif kosinus.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menentukan rentang sudut elevasi matahari theta yang menjaga komponen intensitas tegak lurus I(theta) = I_0 sin theta berada di atas ambang daya.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Hukum proyeksi kosinus sudut datang atau sinus elevasi; konversi syarat I(theta) ≥ eta * I_0 menjadi sin theta ≥ eta; pembatasan domain fisis theta in [0, pi] (di atas cakrawala).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>I(theta) = I_0 sin theta untuk theta in [0, pi]; ambang I(theta) ≥ I_min ⇔ sin theta ≥ I_min / I_0.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tetapkan domain fisis sudut elevasi [0, pi]. 2. Normalisasi rasio I_min/I_0 in [0, 1]. 3. Selesaikan sin theta ≥ r pada [0, pi] untuk mendapat [arcsin(r), pi - arcsin(r)]. 4. Hitung lebar sudut kerja efektif pi - 2*arcsin(r) (Stewart dkk., 2016).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: panel horizontal butuh minimal 50% intensitas puncak I_0, sehingga sin theta ≥ 0.5 ⇒ theta in [pi/6, 5pi/6] (30 derajat sampai 150 derajat). Latihan: tentukan rentang sudut elevasi agar intensitas minimal 86.6% dari I_0.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Mengabaikan atenuasi atmosfer dan kemiringan atap tiga dimensi.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Aplikasi langsung pertidaksamaan sinus dasar Bab 3.A dengan domain fisis [0, pi] (Stewart dkk., 2016).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menambahkan + 2k*pi ke jawaban sudut elevasi fisis padahal matahari hanya berada di atas cakrawala pada [0, pi].</p>
   </details>
+
   <details>
-  <summary><h3>C. Syarat keamanan ganda: simpangan sekaligus batas kecepatan</h3></summary>
-  <p><strong>Catatan:</strong> Mengiriskan interval simpangan aman dengan syarat kecepatan |v(t)| ≤ v_maks sebagai sistem pertidaksamaan. Rujukan utama: Lial dkk. (2021) §4.5; Gelfand &amp; Saul (2001).</p>
+  <summary><h3>C. Batas keabsahan hampiran sudut kecil pendulum</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah batas keabsahan hampiran sudut kecil pendulum dalam kerangka Aplikasi Terbatas pada Rentang Aman dan Batas Operasional.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menggabungkan dua syarat sinus dan kosinus secara serentak menggunakan irisan interval.</p>
-  <h4>Poin bahasan</h4><p>Diberikan fungsi kecepatan v(t) = -Aω sin(ωt); penurunan batas |sin(ωt)| ≤ r₂; irisan dua selang di [0, T].</p>
-  <h4>Definisi &amp; notasi</h4><p>Kondisi aman penuh mensyaratkan |cos u| ≤ r₁ dan |sin u| ≤ r₂ secara bersamaan.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Perhatikan sin² u + cos² u = 1 ⇒ bila r₁² + r₂² &lt; 1, irisan pasti kosong (∅)!</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: uji |cos u| ≤ 1/2 dan |sin u| ≤ √3/2. Karena (1/2)² + (√3/2)² = 1, irisan hanya berupa 4 titik batas {π/3, 2π/3, 4π/3, 5π/3}. Jika ambang kecepatan dilonggarkan ke |sin u| ≤ 0,9, muncul 4 interval aman terbuka. Latihan: uji kelayakan |cos u| ≤ 0,6 dan |sin u| ≤ 0,6.</p>
-  <h4>Batas Cakupan</h4><p>Fungsi v(t) diberikan langsung; teknik diferensiasi tidak dibahas.</p>
-  <h4>Keterkaitan</h4><p>Menjadi aplikasi nyata bagi sistem pertidaksamaan Bab 17B. Sumber: Lial dkk. (2021) §4.5; Gelfand &amp; Saul (2001).</p>
-  <h4>Kesalahan umum</h4><p>Mencari gabungan (∪) alih-alih irisan (∩) ketika mesin harus memenuhi kedua syarat sekaligus.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menentukan rentang sudut simpangan maksimum theta_0 agar galat relatif antara sin theta dan theta tetap di bawah toleransi tertentu.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Penggunaan hampiran sin theta ≈ theta dari Bab 17.A; definisi galat relatif e(theta) = |theta - sin theta| / |sin theta| (atau terhadap theta); penaksiran ambang theta untuk toleransi 1% dan 5%.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>e(theta) = (theta - sin theta)/theta ≤ tol untuk 0 &lt; theta &lt; pi/2; karena sin theta &lt; theta, tanda mutlak hilang untuk theta &gt; 0.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Nyatakan batas toleransi galat relatif dalam bentuk desimal (mis. 0.01 untuk 1%). 2. Uji beberapa sudut acuan dalam radian memakai kalkulator atau deret Taylor sin theta ≈ theta - theta^3/6. 3. Peroleh batas atas |theta| ≤ theta_max. 4. Konversikan theta_max ke derajat bila diperlukan (Stewart dkk., 2016).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: dengan pendekatan theta^2/6 ≤ 0.01, didapat theta ≤ sqrt(0.06) ≈ 0.2449 rad ≈ 14.0 derajat (eksak: pada 0.244 rad, (0.244 - sin 0.244)/0.244 ≈ 0.99%). Untuk toleransi 5%, theta ≤ sqrt(0.30) ≈ 0.548 rad ≈ 31.4 derajat. Latihan: cek galat relatif sin theta terhadap theta tepat pada theta = pi/12 (15 derajat).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Penurunan formal deret Taylor tidak diwajibkan; cukup dipakai sebagai penaksir dibandingkan uji langsung nilai sin theta.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Penerapan praktis dari ketidaksamaan klasik Bab 17.A (Stewart dkk., 2016).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memasukkan sudut 15 derajat langsung ke rumus theta^2/6 ≤ tol tanpa mengonversinya ke radian (pi/12 ≈ 0.2618 rad).</p>
   </details>
+
   <details>
-  <summary><h3>D. Analisis sensitivitas ketika ambang aman diperketat</h3></summary>
-  <p><strong>Catatan:</strong> Membandingkan durasi aman pada tiga skenario toleransi (ketat, normal, longgar). Rujukan utama: Stewart dkk. (2016) §5.6; Gelfand &amp; Saul (2001).</p>
+  <summary><h3>D. Interval sudut pandang tanpa halangan optik</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah interval sudut pandang tanpa halangan optik dalam kerangka Aplikasi Terbatas pada Rentang Aman dan Batas Operasional.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu membuat tabel perbandingan lebar selang dan persentase waktu aman terhadap perubahan ambang.</p>
-  <h4>Poin bahasan</h4><p>Perbandingan r = 0,25; r = 0,50; dan r = 0,75 pada |cos u| ≤ r; interpretasi non-linearitas kurva arccos.</p>
-  <h4>Definisi &amp; notasi</h4><p>Fraksi aman untuk |cos u| ≤ r adalah f(r) = 1 - (2/π) arccos(r) = (2/π) arcsin(r).</p>
-  <h4>Rumus &amp; prosedur</h4><p>r = 0,25 ⇒ 16,1%; r = 0,50 ⇒ 33,3%; r = 0,75 ⇒ 54,0%.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: menaikkan batas toleransi dari 4 mm (r = 0,50) ke 6 mm (r = 0,75) memperluas waktu aman dari 166,7 ms menjadi 270,0 ms (+62%). Latihan: hitung fraksi aman untuk r = √2/2 dan r = √3/2.</p>
-  <h4>Batas Cakupan</h4><p>Analisis bersifat deterministik untuk satu komponen harmonik.</p>
-  <h4>Keterkaitan</h4><p>Menerapkan rumus lebar interval Bab 15A dan 15E. Sumber: Stewart dkk. (2016) §5.6; Gelfand &amp; Saul (2001).</p>
-  <h4>Kesalahan umum</h4><p>Mengasumsikan r = 0,75 menghasilkan tepat 75% waktu aman.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menentukan rentang sudut elevasi atau azimut kamera/sensor ketika tinggi garis pandang harus melampaui rintangan dengan kendala sudut.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Pemodelan jarak horizontal d dan tinggi rintangan h melalui tan theta ≥ h/d; kombinasi dua syarat (batas bawah rintangan dan batas atas ruang pandang) menjadi sistem pertidaksamaan tangen.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>h_min/d ≤ tan theta ≤ h_max/d dengan theta in (-pi/2, pi/2).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Nyatakan masing-masing rintangan sebagai batas pada tan theta. 2. Selesaikan masing-masing menggunakan arctan pada domain fisis (-pi/2, pi/2). 3. Ambil irisan interval apabila terdapat beberapa rintangan sekaligus (Stewart dkk., 2016).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sensor pada jarak horizontal d = 10 m harus melewati pagar setinggi 5.77 m (tan theta ≥ 0.577) dan tidak melampaui plafon setinggi 10 m (tan theta ≤ 1.0). Solusi: [arctan(0.577), arctan(1.0)] ≈ [pi/6, pi/4] (30 derajat sampai 45 derajat). Latihan: tentukan rentang sudut bila tinggi pagar naik menjadi 17.32 m.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas pembiasan optik atau kelengkungan bumi.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Penerapan langsung Bab 5.A–5.B dan sistem irisan Bab 14.A (Stewart dkk., 2016).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap sudut elevasi selalu bisa diperluas hingga pi/2 untuk objek yang berjarak horizontal d &gt; 0.</p>
   </details>
+
   <details>
-  <summary><h3>E. Verifikasi laporan akhir dan batas validitas model</h3></summary>
-  <p><strong>Catatan:</strong> Menutup kajian kasus dengan audit satuan, batas waktu, titik uji numerik, dan catatan keterbatasan asumsi. Rujukan utama: Lial dkk. (2021) §4.5; Stewart dkk. (2016) §5.6.</p>
+  <summary><h3>E. Interpretasi satuan radian, detik, dan pembulatan konservatif</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah interpretasi satuan radian, detik, dan pembulatan konservatif dalam kerangka Aplikasi Terbatas pada Rentang Aman dan Batas Operasional.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menyusun laporan ringkas batas getaran aman yang lengkap, dapat diverifikasi, dan jujur atas keterbatasan model.</p>
-  <h4>Poin bahasan</h4><p>Daftar cek: satuan SI konsisten, kurung interval tepat, persentase diverifikasi, serta pemaparan asumsi tanpa redaman.</p>
-  <h4>Definisi &amp; notasi</h4><p>Laporan batas aman mencantumkan himpunan interval, total durasi, fraksi siklus, dan titik uji verifikasi.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Substitusikan titik tengah tiap interval aman ke y(t) asli dan pastikan |y(t_uji)| ≤ y_maks.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada siklus 500 ms dengan batas 4 mm, uji t = 125 ms ⇒ y = 8 cos(π/2) = 0 mm ≤ 4 mm (aman). Latihan: lakukan verifikasi 3 titik pada skenario r = 0,75.</p>
-  <h4>Batas Cakupan</h4><p>Hasil berlaku untuk desain konseptual dasar; sertifikasi mesin aktual membutuhkan analisis getaran spektral dan standar teknik mesin.</p>
-  <h4>Keterkaitan</h4><p>Menutup studi kasus Bab 18 sebelum masuk ke audit kesalahan akhir Bab 19. Sumber: Lial dkk. (2021) §4.5; Stewart dkk. (2016) §5.6.</p>
-  <h4>Kesalahan umum</h4><p>Menggeneralisasi hasil model harmonik murni ke kondisi resonansi tanpa analisis redaman.</p>
+
+  <h4>Tujuan</h4>
+  <p>Memastikan hasil akhir pertidaksamaan aplikasi ditulis dalam satuan fisis yang benar dengan arah pembulatan yang menjaga keamanan batas.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Perbedaan pembulatan matematis terdekat (nearest) vs pembulatan ke dalam interval (inward/conservative rounding); aturan bahwa untuk batas aman [a, b], a dibulatkan ke ATAS dan b dibulatkan ke BAWAH.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika [a_eksak, b_eksak] adalah interval aman, maka [ceil_d(a_eksak), floor_d(b_eksak)] tetap berada sepenuhnya di dalam interval aman.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Konversikan seluruh batas interval ke satuan akhir yang diminta soal (detik, derajat, atau meter). 2. Untuk batas aman, bulatkan ujung kiri ke atas dan ujung kanan ke bawah. 3. Uji balik nilai hasil pembulatan ke dalam pertidaksamaan awal untuk memastikan margin keselamatan tidak terlanggar (Stewart dkk., 2016).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: jika batas aman sudut adalah [0.5236, 2.6180] rad ([30.00 deg, 150.00 deg]), atau [0.6435, 2.4981] rad, pembulatan 2 desimal yang konservatif adalah [0.65, 2.49] rad (bukan [0.64, 2.50] yang keluar sedikit dari daerah aman). Latihan: bulatkan konservatif ke 1 desimal derajat rentang aman [arcsin(0.6), pi - arcsin(0.6)].</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya kaidah pelaporan akhir pada soal aplikasi pertidaksamaan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 18 sebelum sintesis diagnosis kesalahan di Bab 19 (Stewart dkk., 2016).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membulatkan ujung interval keluar sehingga titik uji tepat pada angka hasil pembulatan justru melanggar ambang batas.</p>
   </details>
+
 </details>
 
 <details>
-<summary><h2>Bab 19: Audit Kesalahan Umum dan Daftar Cek Penyelesaian</h2></summary>
-<p><strong>Catatan:</strong> Bab penutup ini merangkum seluruh kesalahan paling sering terjadi dalam pertidaksamaan trigonometri sekaligus menyediakan daftar cek sembilan poin sebelum mengakhiri pengerjaan.</p>
+<summary><h2>Bab 19: Diagnosis Kesalahan Umum, Verifikasi, dan Studi Kasus Sintesis</h2></summary>
+
+<p><strong>Catatan:</strong> Bab penutup ini merangkum kesalahan tersering dalam penyelesaian pertidaksamaan trigonometri, merumuskan protokol verifikasi 4 langkah, dan memandu satu studi kasus sintesis lengkap dari perumusan domain hingga audit hasil akhir.</p>
+
   <details>
-  <summary><h3>A. Kesalahan pembalikan tanda saat mengalikan atau membagi</h3></summary>
-  <p><strong>Catatan:</strong> Menganalisis kekeliruan saat membagi dengan bilangan negatif atau dengan fungsi trigonometri bertanda berubah. Rujukan utama: Lial dkk. (2021) §6.3; Gelfand &amp; Saul (2001).</p>
+  <summary><h3>A. Kesalahan membagi atau mengalikan dengan ekspresi bertanda berubah</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah kesalahan membagi atau mengalikan dengan ekspresi bertanda berubah dalam kerangka Diagnosis Kesalahan Umum, Verifikasi, dan Studi Kasus Sintesis.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu mengenali dan memperbaiki langkah manipulasi ilegal seperti mencoret sin x atau membagi oleh cos x tanpa kasus.</p>
-  <h4>Poin bahasan</h4><p>Tiga kasus rawan: (1) koefisien negatif; (2) fungsi kebalikan 1/f(x); (3) pencoretan faktor variabel bersama.</p>
-  <h4>Definisi &amp; notasi</h4><p>Operasi pemelihara himpunan solusi adalah operasi ekuivalen (⇔) pada domain yang tetap.</p>
-  <h4>Rumus &amp; prosedur</h4><p>a &lt; b ⇔ ka &gt; kb untuk k &lt; 0; 0 &lt; a &lt; b ⇔ 1/a &gt; 1/b &gt; 0.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: kesalahan 'sin x cos x &gt; sin x ⇒ cos x &gt; 1 ⇒ ∅' gagal karena membuang daerah sin x &lt; 0. Solusi benar pada [0, 2π) adalah (π, 2π) (saat sin x &lt; 0 dan cos x &lt; 1). Latihan: temukan galat pada '-2 cos x ≥ 1 ⇒ cos x ≥ -1/2' lalu perbaiki.</p>
-  <h4>Batas Cakupan</h4><p>Berfokus pada kesalahan aljabar dasar pertidaksamaan satu variabel.</p>
-  <h4>Keterkaitan</h4><p>Merangkum peringatan dari Bab 5D, 6D, 9A, dan 9C. Sumber: Lial dkk. (2021) §6.3; Gelfand &amp; Saul (2001).</p>
-  <h4>Kesalahan umum</h4><p>Mengira pencoretan faktor variabel hanya menghilangkan satu titik padahal dapat membalik tanda seluruh setengah siklus.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mendeteksi dan memperbaiki kesalahan fatal akibat membagi atau mengalikan kedua ruas pertidaksamaan dengan sin x, cos x, atau ekspresi penyebut bertanda tidak tetap.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Audit contoh salah: membagi sin 2x &gt; sin x dengan sin x; mengalikan (cos x - 1)/sin x &gt; 0 dengan sin x; membandingkan himpunan solusi yang hilang atau muncul secara semu; aturan pengganti berupa pemfaktoran dan tabel tanda.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Prinsip urutan: jika a &gt; b dan c &lt; 0, maka ac &lt; bc; jika tanda c bergantung pada x, pemisahan kasus wajib dilakukan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Periksa setiap langkah aljabar dari baris ke baris: tandai setiap pembagian atau perkalian yang memuat variabel x. 2. Tanyakan apakah ekspresi tersebut selalu &gt; 0 di seluruh domain efektif. 3. Jika tidak, batalkan langkah itu, pindahkan semua suku ke kiri, faktorkan, dan gunakan tabel tanda (Abramson dkk., 2021).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: seorang siswa menyelesaikan sin x cos x ≥ (1/2) sin x dengan mencoret sin x sehingga mendapat cos x ≥ 1/2 ([0, pi/3] U [5pi/3, 2pi)). Padahal sin x = 0 (yaitu 0, pi) juga solusi, dan saat sin x &lt; 0 (yaitu (pi, 2pi)) tandanya berbalik menjadi cos x ≤ 1/2, memberi (pi, 5pi/3]! Solusi benar: [0, pi/3] U [pi, 5pi/3]. Latihan: perbaiki pengerjaan salah '1/cos x &lt; 2 ⇒ 1 &lt; 2cos x ⇒ cos x &gt; 1/2'.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya audit kesalahan aljabar arah ketidaksamaan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Merangkum peringatan dari Bab 1.D, 6.A, 10.B, dan 11.E (Abramson dkk., 2021).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menerima pengerjaan yang 'kebetulan' benar di Kuadran I tanpa menguji Kuadran II, III, dan IV.</p>
   </details>
+
   <details>
-  <summary><h3>B. Kesalahan titik ujung: asimtot, kurung siku, dan akar ganda</h3></summary>
-  <p><strong>Catatan:</strong> Menjaga ketelitian tanda kurung pada titik kritis, nol penyebut, dan batas domain terbuka. Rujukan utama: Abramson (2021); Stewart dkk. (2016) §7.5.</p>
+  <summary><h3>B. Kesalahan batas ujung: asimtot tertutup dan titik nol hilang</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah kesalahan batas ujung: asimtot tertutup dan titik nol hilang dalam kerangka Diagnosis Kesalahan Umum, Verifikasi, dan Studi Kasus Sintesis.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu mengaudit setiap kurung siku dan biasa pada jawaban akhir.</p>
-  <h4>Poin bahasan</h4><p>Pengeluaran wajib titik asimtot; pembedaan domain [0, 2π) vs [0, 2π]; perlakuan titik terisolasi pada faktor berpangkat genap.</p>
-  <h4>Definisi &amp; notasi</h4><p>Kurung siku [ ] menyatakan keanggotaan; kurung biasa ( ) menyatakan pengecualian.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Cek wajib: apakah x_ujung ∈ Domain? Apakah f(x_ujung) memenuhi tanda ketaksamaan soal?</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk tan x ≥ 1 pada [0, 2π), jawaban [π/4, π/2] salah di π/2; bentuk benar adalah [π/4, π/2) ∪ [5π/4, 3π/2). Latihan: koreksi kurung pada jawaban sin² x ≥ 1 ⇒ [π/2, π/2] dan (sin x)(2 cos x - 1) ≥ 0 pada [0, 2π).</p>
-  <h4>Batas Cakupan</h4><p>Terbatas pada interval bilangan real.</p>
-  <h4>Keterkaitan</h4><p>Merangkum pengamanan domain dari Bab 1B, 5, dan 10C. Sumber: Abramson (2021); Stewart dkk. (2016) §7.5.</p>
-  <h4>Kesalahan umum</h4><p>Menyalin kurung siku otomatis dari tanda ≥ tanpa mengecek penyebut.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengaudit seluruh tanda kurung siku/biasa dan keberadaan titik terisolasi pada himpunan solusi pertidaksamaan.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Empat sumber salah ujung: (1) menutup titik asimtot tan/cot/sec/csc; (2) menutup akar penyebut pecahan; (3) melupakan titik batas domain 0 atau 2pi; (4) membuang titik nol terisolasi pada tanda ≥ atau ≤.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Daftar cek ujung: {x | Q(x) = 0} selalu terbuka; {x | P(x) = 0 dan Q(x) ≠ 0} tertutup hanya untuk ≤ / ≥.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Lingkari seluruh kurung siku '[' dan ']' pada jawaban akhir. 2. Substitusikan masing-masing nilai tersebut ke fungsi awal: pastikan terdefinisi dan memenuhi tanda. 3. Lingkari seluruh titik pembuat nol penyebut dan asimtot: pastikan tidak satu pun masuk ke interval. 4. Cek batas ujung domain D (Abramson dkk., 2021).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: klaim solusi tan x ≤ 1 di [0, 2pi) tertulis [0, pi/4] U [pi/2, 5pi/4] — kurung siku di pi/2 salah fatal dan interval (3pi/2, 2pi) hilang. Jawaban benar: [0, pi/4] U (pi/2, 5pi/4] U (3pi/2, 2pi). Latihan: audit kurung pada jawaban [0, pi/2] U [3pi/2, 2pi] untuk csc x * sin x ≥ 0 pada [0, 2pi).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas ketidaksamaan multi-variabel.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mengintegrasikan disiplin domain dari Bab 1.B, 2.E, 5, 6, dan 11.C (Abramson dkk., 2021).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap tan x * cot x = 1 sehingga menulis solusi tan x * cot x ≥ 1 pada [0, 2pi) sebagai seluruh [0, 2pi) padahal semua kelipatan pi/2 terlarang.</p>
   </details>
+
   <details>
-  <summary><h3>C. Kesalahan transformasi domain pada argumen ax + b</h3></summary>
-  <p><strong>Catatan:</strong> Memeriksa hilangnya siklus atau terselipnya nilai di luar domain akibat salah urutan invers. Rujukan utama: Lial dkk. (2021) §6.3; Stewart dkk. (2016) §7.5.</p>
+  <summary><h3>C. Kesalahan penggabungan interval dan lompatan periode</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah kesalahan penggabungan interval dan lompatan periode dalam kerangka Diagnosis Kesalahan Umum, Verifikasi, dan Studi Kasus Sintesis.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu mendeteksi kapan solusi u = ax + b belum lengkap mencakup seluruh domain yang diminta.</p>
-  <h4>Poin bahasan</h4><p>Menulis rentang u secara eksplisit sebelum menyelesaikan; mengecek batas terendah dan tertinggi x sesudah transformasi balik.</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk pemetaan linier monoton u = ax + b, citra domain [p, q] wajib dihitung dulu sebelum mencari sudut.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Bila a &gt; 0: ap + b ≤ u ≤ aq + b. Bila a &lt; 0: aq + b ≤ u ≤ ap + b.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada sin(2x) &gt; 1/2 untuk x ∈ [0, 2π), mengambil hanya x ∈ (π/12, 5π/12) kehilangan siklus kedua (13π/12, 17π/12). Latihan: audit jawaban 'cos(2x - π/3) ≥ 1/2 ⇒ x ∈ [0, π/3]' pada [0, π].</p>
-  <h4>Batas Cakupan</h4><p>Berlaku untuk pemetaan argumen linear.</p>
-  <h4>Keterkaitan</h4><p>Merangkum kewaspadaan Bab 6 dan Bab 11. Sumber: Lial dkk. (2021) §6.3; Stewart dkk. (2016) §7.5.</p>
-  <h4>Kesalahan umum</h4><p>Mengubah domain di akhir saja tanpa menyusun daftar siklus penuh pada variabel u.</p>
+
+  <h4>Tujuan</h4>
+  <p>Mengidentifikasi kesalahan ketika menulis solusi umum berindeks k in Z serta penggabungan komponen yang terpisah oleh asimtot atau daerah negatif.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Kesalahan memakai + 2k*pi untuk tangen/kotangen; kesalahan menggabungkan (-pi/2, pi/4) dan (pi/4, 3pi/4) melompati pi/2; kesalahan lupa memetakan u ke x saat menggunakan domain [0, 2pi).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>T_tan = pi, T_sin = 2pi, T_{sin(nx)} = 2pi/|n|.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Bandingkan periode pada rumus solusi umum dengan periode asli fungsi di soal. 2. Pastikan dua interval yang digabung tidak mengapit titik terlarang. 3. Uji solusi umum dengan k = -1, 0, dan 1 untuk memverifikasi kelengkapan cabang (Abramson dkk., 2021).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: untuk tan(2x) &gt; 0, seorang siswa menulis (0 + 2k*pi, pi/4 + 2k*pi), melewatkan 3 dari 4 cabang di dalam [0, 2pi). Periode benar adalah pi/2 sehingga solusi umumnya (k*pi/2, pi/4 + k*pi/2). Latihan: periksa klaim solusi umum (pi/6 + 2k*pi, 5pi/6 + 2k*pi) untuk |sin x| &gt; 1/2.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya audit konsistensi periodisitas dan penggabungan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mengaudit penerapan Bab 5.D, 7.B, dan Bab 15 (Abramson dkk., 2021).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengecek solusi hanya pada k = 0 sehingga periode yang terlalu besar tidak terdeteksi.</p>
   </details>
+
   <details>
-  <summary><h3>D. Kesalahan mencampur satuan derajat dan radian serta salah kuadran invers</h3></summary>
-  <p><strong>Catatan:</strong> Mencegah keluaran tidak bermakna akibat mode kalkulator keliru atau penggunaan nilai utama negatif. Rujukan utama: Abramson (2021); Lial dkk. (2021) §6.2.</p>
+  <summary><h3>D. Protokol verifikasi 4 langkah sebelum finalisasi jawaban</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah protokol verifikasi 4 langkah sebelum finalisasi jawaban dalam kerangka Diagnosis Kesalahan Umum, Verifikasi, dan Studi Kasus Sintesis.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu memastikan konsistensi radian di sepanjang perhitungan dan mengonversi nilai utama negatif ke domain positif.</p>
-  <h4>Poin bahasan</h4><p>arcsin(-c) ∈ (-π/2, 0) bukan di [0, 2π); arccos(-c) ∈ (π/2, π); tanda π/180 hanya dipakai saat diminta derajat.</p>
-  <h4>Definisi &amp; notasi</h4><p>Ekspresi seperti π - 30° tidak valid secara satuan dan harus diseragamkan ke 180° - 30° atau π - π/6.</p>
-  <h4>Rumus &amp; prosedur</h4><p>α_rad = α_deg × π/180; bila α ∈ (-π/2, 0), tambahkan 2π untuk memindahkannya ke kuadran IV pada [0, 2π).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk sin x ≤ -1/2 pada [0, 2π), menulis [-π/6, 7π/6] salah karena batas kiri negatif dan sin 0 = 0 tidak memenuhi. Benarnya adalah [7π/6, 11π/6]. Latihan: perbaiki penulisan π - arcsin(0,5) = π - 30.</p>
-  <h4>Batas Cakupan</h4><p>Standar utama buku adalah radian; derajat dipakai bila diminta eksplisit.</p>
-  <h4>Keterkaitan</h4><p>Merangkum peringatan Bab 3E, 4E, dan 13E. Sumber: Abramson (2021); Lial dkk. (2021) §6.2.</p>
-  <h4>Kesalahan umum</h4><p>Menggunakan angka hasil kalkulator mode DEG di dalam rumus selang 2π.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menerapkan daftar periksa ringkas empat tahap (Domain – Batas – Uji Interior – Periodisitas) pada setiap penyelesaian pertidaksamaan trigonometri.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Langkah 1 Domain (seluruh penyebut tak nol dan radicand ≥ 0); Langkah 2 Batas (seluruh akar dan asimtot terurut, kurung benar); Langkah 3 Uji Interior (satu titik uji di tiap interval diterima dan ditolak); Langkah 4 Periodisitas &amp; Kanonik (seluruh cabang terwakili tanpa tumpang tindih).</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Checklist D-B-U-P: Domain → Batas → Uji Interior → Periodisitas.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Verifikasi D_eff sebelum mulai dan di akhir. 2. Cocokkan status terbuka/tertutup setiap batas dengan ekspresi asli. 3. Substitusikan minimal satu titik dari setiap interval masuk dan setiap interval keluar ke ekspresi asli. 4. Rapikan notasi ke bentuk kanonik (Bab 15.E) (Abramson dkk., 2021).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: uji klaim salah (0, pi/3) U (2pi/3, pi) untuk sistem sin x &gt; 0 dan cos x &lt; 1/2 di [0, pi]. Uji x = pi/6 memberi sin = 1/2 &gt; 0 tetapi cos = sqrt(3)/2 &gt; 1/2 (gagal!). Uji x = pi/2 memberi sin = 1 &gt; 0 dan cos = 0 &lt; 1/2 (memenuhi, tetapi hilang dari klaim!). Dengan D-B-U-P, solusi dikoreksi menjadi (pi/3, pi). Latihan: jalankan D-B-U-P pada solusi klaim [0, pi/2) untuk tan x &gt; 0 di [0, 2pi).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Berfungsi sebagai protokol mutu mandiri bagi seluruh soal dalam Buku 15.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan teknik verifikasi Bab 1.E dan 13.E menjadi satu prosedur final (Abramson dkk., 2021).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melewatkan langkah uji pada subinterval yang ditolak sehingga busur solusi tambahan yang terlewat tidak pernah ditemukan.</p>
   </details>
+
   <details>
-  <summary><h3>E. Daftar cek sembilan poin sebelum mengakhiri pengerjaan</h3></summary>
-  <p><strong>Catatan:</strong> Protokol audit cepat yang siap dipakai pembaca untuk setiap soal pertidaksamaan trigonometri. Rujukan utama: Lial dkk. (2021) §6.3; Stewart dkk. (2016) §7.5.</p>
+  <summary><h3>E. Studi kasus sintesis: pertidaksamaan rasional-mutlak campuran</h3></summary>
+
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah studi kasus sintesis: pertidaksamaan rasional-mutlak campuran dalam kerangka Diagnosis Kesalahan Umum, Verifikasi, dan Studi Kasus Sintesis.</p>
+
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca mampu menjalankan sembilan langkah pemeriksaan akhir untuk meminimalkan peluang galat menjadi mendekati nol.</p>
-  <h4>Poin bahasan</h4><p>1) Domain soal dicatat; 2) Asimtot/penyebut nol ditandai; 3) Satuan konsisten; 4) Pemetaan u = ax + b lengkap; 5) Tidak ada pembagian ilegal; 6) Penyaringan [-1, 1] dilakukan; 7) Kurung siku/biasa benar; 8) Titik uji interior dan eksterior dicek; 9) Format solusi sesuai permintaan.</p>
-  <h4>Definisi &amp; notasi</h4><p>Daftar cek mutu adalah instrumen verifikasi mandiri pasca-pengerjaan.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Semua 9 butir bernilai Ya sebelum hasil dianggap final.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: jalankan 9 cek pada soal (2 sin x - 1)/cos x ≥ 0 di [0, 2π) untuk mengonfirmasi jawaban [π/6, π/2) ∪ [5π/6, 3π/2). Latihan: gunakan daftar cek ini pada satu soal campuran dari Bab 17B dan satu soal dari Bab 18B.</p>
-  <h4>Batas Cakupan</h4><p>Menjadi penutup keseluruhan Blueprint Buku 15.</p>
-  <h4>Keterkaitan</h4><p>Mengikat kembali seluruh Bab 1–18 menjadi satu prosedur baku siap pakai. Sumber: Lial dkk. (2021) §6.3; Stewart dkk. (2016) §7.5.</p>
-  <h4>Kesalahan umum</h4><p>Menganggap jawaban sudah benar hanya karena perhitungan aljabar terlihat rapi tanpa menguji titik di domain asli.</p>
+
+  <h4>Tujuan</h4>
+  <p>Menyelesaikan secara utuh satu soal sintesis yang memadukan nilai mutlak, reduksi batas, tabel tanda rasional, dan protokol D-B-U-P.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Soal sintesis: (|2cos x - 1| - 1) / (sin x - cos x) ≤ 0 pada [0, 2pi); pemetaan seluruh titik kritis pembilang dan penyebut; konstruksi tabel tanda 5 subinterval; pemeriksaan nilai ujung, titik terisolasi {0}, dan verifikasi D-B-U-P.</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>LHS = (|2cos x - 1| - 1) / (sin x - cos x); domain efektif: [0, 2pi) \ {pi/4, 5pi/4}.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tentukan penyebut nol: sin x = cos x ⇔ x in {pi/4, 5pi/4} (terbuka). 2. Cari nol pembilang: |2cos x - 1| = 1 ⇔ cos x = 1 (x = 0) atau cos x = 0 (x = pi/2, 3pi/2), semuanya tertutup. 3. Urutkan titik kritis: 0 (●), pi/4 (o), pi/2 (●), 5pi/4 (o), 3pi/2 (●). 4. Uji tanda tiap subinterval langsung ke LHS: (0, pi/4) via pi/6 → (-)/(-) = (+); (pi/4, pi/2) via pi/3 → (-)/(+) = (-); (pi/2, 5pi/4) via pi → (+)/(+) = (+); (5pi/4, 3pi/2) via 4pi/3 → (+)/(-) = (-); (3pi/2, 2pi) via 5pi/3 → (-)/(-) = (+). 5. Gabungkan daerah bertanda (-) bersama titik nol pembilang yang valid: {0} U (pi/4, pi/2] U (5pi/4, 3pi/2] (Abramson dkk., 2021).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh verifikasi: di x = 0 didapat (|2 - 1| - 1)/(0 - 1) = 0 ≤ 0 (sah); di x = pi/3 didapat (0 - 1)/(sqrt(3)/2 - 1/2) &lt; 0 (sah); di x = pi didapat (| -2 - 1| - 1)/(0 + 1) = 2 &gt; 0 (tertolak); di x = 4pi/3 didapat (| -1 - 1| - 1)/(-sqrt(3)/2 + 1/2) = 1/(-0.366) &lt; 0 (sah); di x = 5pi/3 didapat (0 - 1)/(-sqrt(3)/2 - 1/2) &gt; 0 (tertolak). Latihan: selesaikan variasi (|2sin x - 1| - 1)/(sin x + cos x) ≥ 0 pada [0, 2pi) memakai protokol D-B-U-P.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Studi kasus sintesis ini berada pada domain [0, 2pi) dan mengakhiri keseluruhan materi Buku 15.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memadukan Bab 1, 2, 10.D, 11, 12, dan 19.D dalam satu alur penyelesaian lengkap (Abramson dkk., 2021).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menebak tanda pembilang |2cos x - 1| - 1 berganti selang-seling tanpa melakukan uji nilai langsung di setiap subinterval.</p>
   </details>
+
 </details>
 
+<details>
+<summary><h2>Daftar Pustaka</h2></summary>
+<p><strong>Catatan:</strong> Seluruh referensi di bawah ini telah diverifikasi terhadap katalog penerbit resmi dan digunakan secara langsung dalam perancangan konsep, metode, notasi, serta latihan Buku 15.</p>
+<ol>
+  <li>Abramson, J., Falduto, V., Gross, R., Lippman, D., Rasmussen, M., Norwood, R., Belloit, N., Whipple, H., Magnier, J.-M., &amp; Fernandez, C. (2021). <em>Algebra and Trigonometry 2e</em>. OpenStax, Rice University. ISBN 978-1-71149-404-3. (Bab 9: <em>Trigonometric Identities and Equations</em>, khususnya 9.5 <em>Solving Trigonometric Equations</em>).</li>
+  <li>Andreescu, T., &amp; Feng, Z. (2005). <em>103 Trigonometry Problems: From the Training of the USA IMO Team</em>. Birkhäuser Boston. ISBN 978-0-8176-4334-6.</li>
+  <li>Axler, S. (2017). <em>Precalculus: A Prelude to Calculus</em> (3rd ed.). John Wiley &amp; Sons. ISBN 978-1-119-32151-4 (cetak 978-1-119-05581-5). (Bab 4–5: fungsi dan aljabar trigonometri).</li>
+  <li>Gelfand, I. M., &amp; Saul, M. (2001). <em>Trigonometry</em>. Birkhäuser Boston. ISBN 978-3-7643-3914-2.</li>
+  <li>Stewart, J., Redlin, L., &amp; Watson, S. (2016). <em>Precalculus: Mathematics for Calculus</em> (7th ed.). Cengage Learning. ISBN 978-1-305-07175-9.</li>
+  <li>Sullivan, M. (2020). <em>Precalculus</em> (11th ed.). Pearson. ISBN 978-0-13-518940-5. (Bab 6–7: fungsi trigonometri dan trigonometri analitik; metode tabel tanda pertidaksamaan).</li>
+</ol>
+</details>
