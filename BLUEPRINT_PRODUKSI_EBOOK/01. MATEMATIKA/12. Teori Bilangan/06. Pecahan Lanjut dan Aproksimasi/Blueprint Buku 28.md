@@ -311,13 +311,13 @@
   <p><strong>Catatan:</strong> Unit 4.5 — Latihan menyusun langkah D = 19 (p = 6).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung solusi fundamental berangka tiga digit D = 19 menggunakan ekspansi [4; (2, 1, 3, 1, 2, 8)].</p>
-  <h4>Poin bahasan</h4><p>Menghitung solusi fundamental berangka tiga digit D = 19 menggunakan ekspansi [4; (2, 1, 3, 1, 2, 8)]; Hitung konvergen: 4/1, 9/2, 13/3, 48/11, 61/14, 170/39; waspadai: Berhenti pada 61/14 (indeks 4) yang baru memberi norma −5.</p>
+  <h4>Poin bahasan</h4><p>Menghitung solusi fundamental berangka tiga digit D = 19 menggunakan ekspansi [4; (2, 1, 3, 1, 2, 8)]; Hitung konvergen: 4/1, 9/2, 13/3, 48/11, 61/14, 170/39; waspadai: Berhenti pada 61/14 (indeks 4) yang baru memberi norma −3.</p>
   <h4>Definisi &amp; notasi</h4><p>Karena p = 6 genap, solusi fundamental berada di indeks k = 5 (p₅/q₅) (Burton, 2011, Bab 15).</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung konvergen: 4/1, 9/2, 13/3, 48/11, 61/14, 170/39.</p>
   <h4>Contoh &amp; latihan</h4><p>Cek (170, 39): 170² − 19·39² = 28.900 − 19·1.521 = 28.900 − 28.899 = 1! Solusi: (170, 39). Latihan: Cek digit satuan 170² − 19·39² untuk validasi cepat.</p>
   <h4>Batas Cakupan</h4><p>Latihan tingkat menengah periode p = 6.</p>
   <h4>Keterkaitan</h4><p>Menunjukkan kekuatan pecahan lanjut pada solusi besar.</p>
-  <h4>Kesalahan umum</h4><p>Berhenti pada 61/14 (indeks 4) yang baru memberi norma −5.</p>
+  <h4>Kesalahan umum</h4><p>Berhenti pada 61/14 (indeks 4) yang baru memberi norma −3.</p>
   </details>
 
   <details>
@@ -540,7 +540,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menganalisis kapan xₙ dan yₙ bisa sama-sama genap atau sama-sama ganjil.</p>
   <h4>Poin bahasan</h4><p>Menganalisis kapan xₙ dan yₙ bisa sama-sama genap atau sama-sama ganjil; Gunakan uji modulo 2 pada persamaan sebagai saringan cepat solusi; waspadai: Menerima solusi salah yang berparitas genap-genap (selisihnya selalu kelipatan 4 ≠ 1!).</p>
-  <h4>Definisi &amp; notasi</h4><p>Karena x² − D·y² = 1: bila D genap, x wajib selalu ganjil; bila D ganjil, x dan y berlawanan paritas (kecuali jika D ≡ 1 mod 4 di mana x bisa ganjil dan y genap) (Rosen, 2011, Bab 11).</p>
+  <h4>Definisi &amp; notasi</h4><p>Karena x² − D·y² = 1: bila D genap, x wajib selalu ganjil; bila D ganjil, x dan y selalu berlawanan paritas; secara khusus untuk D ≡ 1 (mod 4), x wajib ganjil dan y wajib genap, sedangkan untuk D ≡ 3 (mod 4), keduanya mungkin (mis. (2, 1) dan (7, 4) pada D = 3) (Rosen, 2011, Bab 11).</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan uji modulo 2 pada persamaan sebagai saringan cepat solusi.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada D = 2 (genap), x = 3, 17, 99, 577 semuanya ganjil. Pada D = 5 (ganjil), (9, 4) ganjil-genap dan (161, 72) ganjil-genap. Latihan: Mungkinkah x² − 3y² = 1 memiliki solusi dengan x dan y keduanya ganjil?</p>
   <h4>Batas Cakupan</h4><p>Cek cepat berbasis modulo 2.</p>
@@ -1037,13 +1037,13 @@
   <p><strong>Catatan:</strong> Unit 13.5 — Latihan menyusun persamaan Pell untuk target y₁ spesifik.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membuat persamaan Pell sederhana dari bentuk m² − 1 dan m² + 1.</p>
-  <h4>Poin bahasan</h4><p>Membuat persamaan Pell sederhana dari bentuk m² − 1 dan m² + 1; Substitusikan m sesuai permintaan soal untuk langsung membentuk D; waspadai: Mengira persamaan dengan solusi (10, 1) hanya ada untuk D = 99 (cek: 100 − D = 1 memaksa D = 99 tunggal!).</p>
+  <h4>Poin bahasan</h4><p>Membuat persamaan Pell sederhana dari bentuk m² − 1 dan m² + 1; Substitusikan m sesuai permintaan soal untuk langsung membentuk D; waspadai: Mengira ada nilai D lain selain D = 99 yang memiliki solusi (10, 1), padahal substitusi langsung 10² − D·1² = 1 memaksa D = 99 tunggal.</p>
   <h4>Definisi &amp; notasi</h4><p>Untuk sembarang m ≥ 2, D = m² − 1 menjamin solusi fundamental tepat (m, 1) (Silverman, 2012, Bab 28).</p>
   <h4>Rumus &amp; prosedur</h4><p>Substitusikan m sesuai permintaan soal untuk langsung membentuk D.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk m = 6: D = 35 memberi x² − 35y² = 1 dengan solusi fundamental (6, 1). Untuk m = 7: D = 48 memberi (7, 1). Latihan: Buat satu persamaan Pell yang memiliki solusi fundamental (10, 1).</p>
   <h4>Batas Cakupan</h4><p>Latihan konstruksi balik persamaan.</p>
   <h4>Keterkaitan</h4><p>Memperdalam rumus keluarga Bab 4.D.</p>
-  <h4>Kesalahan umum</h4><p>Mengira persamaan dengan solusi (10, 1) hanya ada untuk D = 99 (cek: 100 − D = 1 memaksa D = 99 tunggal!).</p>
+  <h4>Kesalahan umum</h4><p>Mengira ada nilai D lain selain D = 99 yang memiliki solusi (10, 1), padahal substitusi langsung 10² − D·1² = 1 memaksa D = 99 tunggal.</p>
   </details>
 
   <details>
@@ -1344,7 +1344,7 @@
   <h4>Poin bahasan</h4><p>Membandingkan kecepatan kuadratik Newton (n → 2n) vs kecepatan linear-eksponensial rekursi Pell (n → n + 1); Pilih Newton bila hanya butuh ketelitian desimal sangat tinggi dalam sedikit langkah; waspadai: Mengira metode Newton lebih hemat bila soal meminta semua solusi berurutan n = 1, 2, 3, 4.</p>
   <h4>Definisi &amp; notasi</h4><p>Rekursi Pell menghasilkan seluruh suku berurutan (cocok untuk tabel lengkap), sementara Newton melompat cepat ke pangkat dua n = 1, 2, 4, 8 (Burton, 2011, Bab 15).</p>
   <h4>Rumus &amp; prosedur</h4><p>Pilih Newton bila hanya butuh ketelitian desimal sangat tinggi dalam sedikit langkah.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada D = 2, tiga langkah Newton dari 3/2 langsung mencapai indeks n = 8 (penyebut y₈ = 47.321, akurat 10 digit!). Latihan: Jelaskan kapan rekursi Pell lebih baik daripada metode Newton.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada D = 2, tiga langkah Newton dari 3/2 langsung mencapai indeks n = 8 (penyebut y₈ = 470.832, akurat 11–12 digit!). Latihan: Jelaskan kapan rekursi Pell lebih baik daripada metode Newton.</p>
   <h4>Batas Cakupan</h4><p>Analisis perbandingan praktis dua metode.</p>
   <h4>Keterkaitan</h4><p>Melengkapi temuan Bab 10.D.</p>
   <h4>Kesalahan umum</h4><p>Mengira metode Newton lebih hemat bila soal meminta semua solusi berurutan n = 1, 2, 3, 4.</p>
