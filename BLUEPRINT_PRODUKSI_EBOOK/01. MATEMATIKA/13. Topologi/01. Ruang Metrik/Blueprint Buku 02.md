@@ -1833,7 +1833,7 @@
   <p>Ruang metrik (X,d) terpisahkan jika terdapat D ⊆ X yang terhitung dan cl(D) = X; untuk 1 ≤ p kurang dari ∞, ℓp = {x = (xₖ) : Σₖ |xₖ|^p kurang dari ∞}, dengan dₚ(x,y) = (Σₖ |xₖ − yₖ|^p)^(1/p).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Ambil x ∈ ℓp dan ε lebih dari 0. (2) Pilih N sehingga (Σₖ lebih dari N |xₖ|^p)^(1/p) kurang dari ε dibagi 2. (3) Aproksimasi x₁,…,xₙ oleh bilangan rasional hingga galat ℓp kurang dari ε dibagi 2; hasilnya barisan berdukungan hingga rasional berjarak kurang dari ε dari x.</p>
+  <p>(1) Ambil x ∈ ℓp dan ε lebih dari 0. (2) Pilih N sehingga (Σₖ lebih dari N |xₖ|^p)^(1/p) kurang dari ε dibagi 2. (3) Aproksimasi x₁,…,x_N oleh bilangan rasional hingga galat ℓp kurang dari ε dibagi 2; hasilnya barisan berdukungan hingga rasional berjarak kurang dari ε dari x.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Dalam ℓ², x = (1, 1/2, 1/4, 0, 0, …) sudah merupakan barisan berdukungan hingga rasional, sehingga termasuk himpunan padat terhitung yang digunakan untuk membuktikan keterpisahan ℓ². Latihan: hitung jarak ℓ² antara (1, 1/2, 0, …) dan (1, 0, 0, …).</p>
@@ -2703,7 +2703,7 @@
   <p>(1) Definisikan f(x) = d(x,A)/(d(x,A)+d(x,B)); penyebut positif untuk setiap x. (2) Ambil U = {x ∈ X : f(x) kurang dari 1/3} dan V = {x ∈ X : f(x) lebih dari 2/3}. (3) Kontinuitas f membuat U,V terbuka, serta A ⊆ U, B ⊆ V, dan U ∩ V = ∅.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada R, ambil A = {0} dan B = {2}; fungsi f(x) = |x|/(|x|+|x−2|) menghasilkan U = (−1,1/2) dan V = (3/2,3), yang terbuka, saling lepas, serta memuat A dan B masing-masing. Latihan: Untuk A = {0} dan B = {4} di R, hitung f(1) dan tentukan apakah 1 ∈ U dengan U = {x : f(x) kurang dari 1/3}.</p>
+  <p>Pada R, ambil A = {0} dan B = {2}; fungsi f(x) = |x|/(|x|+|x−2|) dengan U = {x : f(x) kurang dari 1/3} dan V = {x : f(x) lebih dari 2/3} menghasilkan U = (−2, 2/3) dan V = (4/3, 4), yang terbuka, saling lepas, serta memuat A dan B masing-masing. Latihan: Untuk A = {0} dan B = {4} di R, hitung f(1) dan tentukan apakah 1 ∈ U dengan U = {x : f(x) kurang dari 1/3}.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pemisahan ini memakai metrik dasar Buku 01 dan tidak memerlukan kekompakan Buku 04; pembahasan ruang normal secara umum berada di Buku 09, sedangkan Logika Buku 19-25 bukan cakupan bab ini.</p>
