@@ -1437,7 +1437,7 @@
   <h4>Contoh &amp; latihan</h4><p>d_∞: max | persegi | 4 | [1/√2, 1] · d₂; d₂: √(Δx²+Δy²) | cakram | 5 | 1; d₁: |Δx|+|Δy| | belah ketupat | 7 | [1, √2]. Latihan: Tambahkan kolom &#x27;Status Kelengkapan ℝ²&#x27; pada tabel tersebut.</p>
   <h4>Batas Cakupan</h4><p>Keluaran rujukan akhir buku.</p>
   <h4>Keterkaitan</h4><p>Menutup dokumentasi kajian kasus Buku 05.</p>
-  <h4>Kesalahan umum</h4><p>Menulis konstanta d_∞ vs d₂ sebagai [1, 2] alih-alih batas tajam [1, √2].</p>
+  <h4>Kesalahan umum</h4><p>Menulis konstanta d_∞ terhadap d₂ sebagai [1, √2] atau [1/2, 1] alih-alih batas tajam [1/√2, 1] (atau menulis konstanta d₁ terhadap d₂ sebagai [1, 2] alih-alih batas tajam [1, √2]).</p>
   </details>
 
   <details>
