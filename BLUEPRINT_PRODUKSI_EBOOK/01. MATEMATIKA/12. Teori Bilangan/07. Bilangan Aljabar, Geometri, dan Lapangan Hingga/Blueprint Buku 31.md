@@ -1733,7 +1733,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Daftarkan pembagi sejati |N(α)|. 2. Uji ketiadaan solusi x² + |d|y² = k. 3. Susun bukti dua faktorisasi berbeda.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: di Z[√−6], 10 = 2·5 = (2 + √−6)(2 − √−6). Karena x² + 6y² = 2 dan 5 tak bersolusi bulat, keempat faktor tak teruraikan. Latihan: temukan dua faktorisasi berbeda dari 14 di Z[√−5] dan buktikan tak berasosiasi.</p>
+  <p>Contoh: di Z[√−6], 10 = 2·5 = (2 + √−6)(2 − √−6). Karena x² + 6y² = 2 dan 5 tak bersolusi bulat, keempat faktor tak teruraikan. Latihan: temukan dua faktorisasi berbeda dari 22 di Z[√−6] (2·11 vs (4 + √−6)(4 − √−6)) dan buktikan tak berasosiasi.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak menyentuh hitungan grup kelas ideal.</p>
   <h4>Keterkaitan</h4>
@@ -2278,7 +2278,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Hitung jumlah embedding real r₁. 2. Hitung jumlah pasang embedding kompleks r₂. 3. Hitung rank = r₁ + r₂ − 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Q(√−5): r₁=0, r₂=1 → rank 0 (unit hingga). Q(√2): r₁=2, r₂=0 → rank 1 (satu pembangkit). Q(∛2): r₁=1, r₂=1 → rank 1 (unit ∛2 − 1 bernorma 1). Latihan: verifikasi N(∛2 − 1) = (∛2)³ − 1 = 1.</p>
+  <p>Q(√−5): r₁=0, r₂=1 → rank 0 (unit hingga). Q(√2): r₁=2, r₂=0 → rank 1 (satu pembangkit). Q(∛2): r₁=1, r₂=1 → rank 1 (unit ∛2 − 1 bernorma 1). Latihan: verifikasi bahwa (∛2 − 1)(∛4 + ∛2 + 1) = (∛2)³ − 1³ = 1 sehingga N(∛2 − 1) = 1.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya pengantar intuitif derajat 3.</p>
   <h4>Keterkaitan</h4>
