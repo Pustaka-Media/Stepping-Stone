@@ -62,7 +62,7 @@
   <p>Langkah: (1) Uji sebarang x ∈ X dengan mengambil terbuka dasar B yang memuat x; (2) Periksa apakah B selalu memuat anggota A selain x; (3) Kumpulkan seluruh x yang lolos ke dalam A'; (4) Bandingkan A' dengan A untuk menguji ketertutupan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Di R standar, jika A = (0, 1) ∪ {2}, maka A' = [0, 1] dan titik 2 adalah titik terpencil karena (1,5, 2,5) ∩ A = {2}. Pada topologi tak diskrit {∅, X} dengan |X| ≥ 2, setiap x ∈ X adalah titik limit dari {a} untuk x ≠ a. Latihan: tentukan A' untuk A = {1/n : n ∈ N} di R standar (jawaban: A' = {0}) (Munkres, 2000).</p>
+  <p>Di R standar, jika A = (0, 1) ∪ {2}, maka A' = [0, 1] dan titik 2 adalah titik terpencil karena (3/2, 5/2) ∩ A = {2}. Pada topologi tak diskrit {∅, X} dengan |X| ≥ 2, setiap x ∈ X adalah titik limit dari {a} untuk x ≠ a. Latihan: tentukan A' untuk A = {1/n : n ∈ N} di R standar (jawaban: A' = {0}) (Munkres, 2000).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Berfokus pada definisi titik limit topologis; tidak membahas titik kumpul barisan metrik secara terpisah.</p>
@@ -794,7 +794,7 @@
   <p>Langkah: (1) Tuliskan kedua keluarga sinar terbuka di Y; (2) Hitung prapeta kedua sinar tersebut di X; (3) Periksa keterbukaannya terhadap τ_X.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Ambil X = R standar dan Y = [0, 1]² dengan urutan leksikografis; tinjau f(t) = (t, 0). Prapeta sinar {(x, y) : (x, y) &lt; (a, b)} adalah (−∞, a] jika b &gt; 0 dan (−∞, a) jika b = 0. Karena (−∞, a] tidak terbuka di R standar, f tidak kontinu! Latihan: periksa apakah g(t) = (0, t) dari (0, 1) ke [0, 1]² leksikografis kontinu (Munkres, 2000).</p>
+  <p>Ambil X = R standar dan Y = R × [0, 1] dengan urutan leksikografis; tinjau f(t) = (t, 0). Prapeta sinar {(x, y) : (x, y) &lt; (a, b)} adalah (−∞, a] jika b &gt; 0 dan (−∞, a) jika b = 0. Karena (−∞, a] tidak terbuka di R standar, f tidak kontinu! Latihan: periksa apakah g(t) = (0, t) dari (0, 1) ke [0, 1]² leksikografis kontinu (Munkres, 2000).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Konstruksi detail topologi urutan berada di Buku 07.</p>
@@ -1899,7 +1899,7 @@
   <p>Langkah: (1) Gunakan f: R → R atau ruang 2 titik {0, 1}; (2) Verifikasi masing-masing sifat langsung dari definisinya; (3) Susun dalam satu tabel kontras.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh kontinu namun tidak terbuka &amp; tidak tertutup: f(x) = arctan(x) dari R ke R (f(R) = (−π/2, π/2) terbuka tapi untuk F = [0, ∞) citranya [0, π/2) tidak tertutup, dan f(x) = sin x: f(R) = [−1, 1] tidak terbuka, dan f({2πn + 1/(n+1) : n ≥ 1}) tidak tertutup!). Contoh terbuka namun tidak kontinu: ambil ambil X = {0, 1} tak diskrit dan Y = {0, 1} diskrit: f = id, f(∅) = ∅, f(X) = Y terbuka, jadi terbuka &amp; tertutup tetapi tidak kontinu! Latihan: cari f: R → R yang kontinu, terbuka, tetapi tidak tertutup (jawaban: π_1: R² → R atau f(x) = e^x dari R ke R) (Kelley, 1975).</p>
+  <p>Contoh kontinu namun tidak terbuka &amp; tidak tertutup: f(x) = sin x dari R ke R (f(R) = [−1, 1] tidak terbuka, dan citra himpunan tertutup {2πn + 1/(n+1) : n ≥ 1} tidak tertutup!). Sementara f(x) = arctan(x) dari R ke R kontinu dan terbuka (memetakan (a, b) ke (arctan a, arctan b)), namun tidak tertutup (citra [0, ∞) adalah [0, π/2)). Contoh terbuka namun tidak kontinu: ambil X = {0, 1} tak diskrit dan Y = {0, 1} diskrit: f = id, f(∅) = ∅, f(X) = Y terbuka, jadi terbuka &amp; tertutup tetapi tidak kontinu! Latihan: cari f: R → R yang kontinu, terbuka, tetapi tidak tertutup (jawaban: π_1: R² → R atau f(x) = e^x dari R ke R) (Kelley, 1975).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Fokus pada independensi logis ketiga sifat; tidak membahas klasifikasi peta proper.</p>
@@ -2400,7 +2400,7 @@
   <p>Langkah: (1) Di x_0 ∈ Q: ambil ε = 1/(2q); karena R \ Q rapat, di setiap (x_0 − δ, x_0 + δ) ada irasional dengan f(x) = 0; (2) Di x_0 ∉ Q: untuk ε &gt; 0, hanya ada hingga titik rasional p/q di [x_0 − 1, x_0 + 1] dengan 1/q ≥ ε; pilih δ lebih kecil dari jarak terdekat ke semua titik itu.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk ε = 1/3 di sekitar x_0 = √2, dalam selang [0, 2] hanya ada hingga pecahan berpenyebut q ≤ 3 (yaitu 0, 1/3, 1/2, 2/3, 1, 4/3, 3/2, 5/3, 2). Jarak terkecil ke √2 adalah |3/2 − √2| ≈ 0,086; ambil δ = 0,08 sehingga untuk |x − √2| &lt; 0,08 berlaku 0 ≤ f(x) &lt; 1/3! Latihan: tunjukkan bahwa himpunan titik kontinu fungsi Thomae adalah R \ Q (Willard, 2004).</p>
+  <p>Untuk ε = 1/3 di sekitar x_0 = √2, dalam selang [0, 2] hanya ada hingga pecahan berpenyebut q ≤ 3 (yaitu 0, 1/3, 1/2, 2/3, 1, 4/3, 3/2, 5/3, 2). Jarak terkecil ke √2 adalah |√2 − 4/3| ≈ 0,0809; ambil δ = 0,08 sehingga untuk |x − √2| &lt; 0,08 berlaku 0 ≤ f(x) &lt; 1/3! Latihan: tunjukkan bahwa himpunan titik kontinu fungsi Thomae adalah R \ Q (Willard, 2004).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas klasifikasi titik kontinu G_δ secara umum (milik Rumpun Baire).</p>
