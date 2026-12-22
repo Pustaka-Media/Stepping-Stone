@@ -2,3083 +2,2876 @@
 
 <h2>Daftar Bab Buku 04</h2>
 
-<p><strong>Batas Cakupan:</strong> kelengkapan abstrak dalam ruang metrik — barisan Cauchy, ruang lengkap, pewarisan pada subruang tertutup dan ruang produk, Teorema Irisan Cantor, ruang fungsi dan barisan lengkap, ruang Banach, Teorema Kategori Baire, keterbatasan total, ekstensi fungsi kontinu seragam, konstruksi serta ketunggalan penyempurnaan ruang metrik, dan ruang G_δ. Aksioma kelengkapan dan konstruksi bilangan real menjadi milik cabang Calculus Buku 39, serta teorema titik tetap pemetaan kontraktif menjadi milik Buku 20.</p>
+<p><strong>Batas Cakupan:</strong> kelengkapan abstrak pada ruang metrik (X, d) — barisan Cauchy, teorema perpotongan tertutup-mengecil (Cantor), pewarisan sifat lengkap ke subruang dan hasil kali, isometri serta non-topologisitas kelengkapan, konstruksi dan ketunggalan penyempurnaan ruang metrik, perluasan pemetaan kontinu seragam, dan kajian kasus ruang fungsi serta bilangan p-adik; aksioma kelengkapan serta konstruksi bilangan real menjadi milik cabang Calculus Buku 39, dan teorema titik tetap pemetaan kontraktif Banach menjadi milik Buku 20.</p>
 
-<p><strong>Sumber Utama:</strong></p>
+<ol>
+  <li><strong>Bab 1: Gagasan Kelengkapan dalam Ruang Metrik</strong> (5 subbab)</li>
+  <li><strong>Bab 2: Barisan Cauchy dan Sifat Aljabar-Metrik Dasarnya</strong> (6 subbab)</li>
+  <li><strong>Bab 3: Perbedaan Konvergensi dan Sifat Cauchy serta Subbarisan</strong> (5 subbab)</li>
+  <li><strong>Bab 4: Katalog Ruang Metrik Lengkap Klasik</strong> (6 subbab)</li>
+  <li><strong>Bab 5: Katalog Ruang Metrik Tak Lengkap dan Fenomena Celah</strong> (5 subbab)</li>
+  <li><strong>Bab 6: Teorema Perpotongan Tertutup-Mengecil (Cantor)</strong> (6 subbab)</li>
+  <li><strong>Bab 7: Pewarisan Sifat Lengkap ke Subruang Tertutup dan Rapat</strong> (5 subbab)</li>
+  <li><strong>Bab 8: Kelengkapan Ruang Hasil Kali Berhingga dan Terhitung</strong> (6 subbab)</li>
+  <li><strong>Bab 9: Isometri, Ekuivalensi Metrik, dan Non-Topologisitas Kelengkapan</strong> (5 subbab)</li>
+  <li><strong>Bab 10: Gagasan dan Spesifikasi Universal Penyempurnaan Ruang Metrik</strong> (6 subbab)</li>
+  <li><strong>Bab 11: Konstruksi Penyempurnaan via Kelas Ekuivalensi Barisan Cauchy</strong> (5 subbab)</li>
+  <li><strong>Bab 12: Ketunggalan Penyempurnaan dan Perluasan Pemetaan Kontinu Seragam</strong> (6 subbab)</li>
+  <li><strong>Bab 13: Ruang Fungsi Kontinu dan Konvergensi Seragam dalam Kelengkapan</strong> (5 subbab)</li>
+  <li><strong>Bab 14: Ilustrasi Penyempurnaan: Ruang Bilangan p-Adik dan Ruang L¹</strong> (6 subbab)</li>
+  <li><strong>Bab 15: Tabel Perbandingan Ruang dan Status Kelengkapannya</strong> (5 subbab)</li>
+  <li><strong>Bab 16: Kesalahan Umum, Miskonsepsi, dan Contoh Tandingan</strong> (5 subbab)</li>
+  <li><strong>Bab 17: Latihan Terstruktur Barisan Cauchy dan Uji Kelengkapan</strong> (6 subbab)</li>
+  <li><strong>Bab 18: Latihan Terstruktur Teorema Cantor dan Penyempurnaan</strong> (5 subbab)</li>
+  <li><strong>Bab 19: Kajian Kasus Penyempurnaan Ruang Fungsi dan Jembatan Analisis</strong> (6 subbab)</li>
+</ol>
+
+<details>
+<summary><h2>Bab 1: Gagasan Kelengkapan dalam Ruang Metrik</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini membingkai konsep kelengkapan secara abstrak pada ruang metrik (X, d) tanpa mengulang konstruksi aksioma bilangan real. Fokus utamanya adalah intuisi ketiadaan 'celah' limit, peran metrik dalam mendefinisikan kedekatan internal, serta peta batas buku terhadap Calculus Buku 39 dan Analisis Buku 20.</p>
+
+  <details>
+  <summary><h3>A. Motivasi 'celah limit' pada ruang metrik abstrak</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa konvergensi internal tidak otomatis menjamin keberadaan titik limit di dalam ruang.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memahami celah limit melalui contoh barisan pendekatan tanpa titik tujuan di dalam ruang asal.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Fenomena barisan yang sukunya saling merapat tetapi tidak memiliki limit di dalam X</li>
+    <li>Perbedaan intuisi lubang geometris pada (0, 1) dan lubang aljabar pada ℚ</li>
+    <li>Kaitan celah limit dengan kebutuhan analisis di ruang berdimensi tak hingga (Kreyszig, 1978)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ruang metrik (X, d) dengan fungsi jarak d: X × X → [0, ∞) yang memenuhi non-negativitas, identitas tak terbedakan, simetri, dan ketaksamaan segitiga. Barisan (xₙ) di X disebut konvergen ke x ∈ X bila ∀ε lebih dari 0, ∃N ∈ ℕ sehingga n ≥ N mengakibatkan d(xₙ, x) kurang dari ε.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur deteksi celah awal: (1) Bangun barisan (xₙ) di X; (2) Ukur selisih antarsuku d(xₙ, xₘ) untuk n, m besar; (3) Periksa apakah kandidat limit x* berada di X atau di luar X. Bila d(xₙ, xₘ) → 0 namun tidak ada x ∈ X dengan d(xₙ, x) → 0, maka X memiliki celah limit.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada X = (0, 2) dengan d(x, y) = |x − y|, barisan xₙ = 1/(n+1) mempunyai jarak d(xₙ, xₘ) = |1/(n+1) − 1/(m+1)| ≤ 1/min(n+1, m+1) → 0, namun kandidat limit x* = 0 ∉ (0, 2). Jawaban: (0, 2) memiliki celah di 0 sehingga tidak lengkap. Latihan: Tunjukkan bahwa barisan yₙ = 2 − 1/(n+2) di X = (0, 2) juga membentuk celah di batas kanan ruang.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Belum menurunkan sifat umum barisan Cauchy atau membuktikan ketunggalan penyempurnaan; konstruksi Dedekind/supremum ℝ berada di Calculus Buku 39.</p>
+  <h4>Keterkaitan</h4>
+  <p>Prasyarat: definisi dasar ruang metrik dan bola terbuka pada Buku 01–03. Berlanjut ke Subbab B untuk definisi formal kelengkapan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap setiap ruang yang memiliki batas atas otomatis bebas dari celah limit, padahal himpunan terbatas seperti (0, 1) tetap kehilangan titik batasnya.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Definisi formal ruang metrik lengkap</h3></summary>
+  <p><strong>Catatan:</strong> Merumuskan syarat tepat agar suatu pasangan (X, d) disebut ruang metrik lengkap.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menguasai definisi formal kelengkapan serta membedakan peran X dan metrik d.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rumusan kuantor definisi kelengkapan (Munkres, 2000; Sutherland, 2009)</li>
+    <li>Penekanan bahwa kelengkapan adalah sifat pasangan (X, d), bukan himpunan X semata</li>
+    <li>Hubungan langsung antara definisi lengkap dan ketiadaan barisan Cauchy yang gagal konvergen</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pasangan (X, d) disebut ruang metrik lengkap apabila setiap barisan Cauchy (xₙ) di X konvergen ke suatu titik x ∈ X. Artinya, bila ∀ε lebih dari 0 ∃N ∈ ℕ dengan ∀m, n ≥ N berlaku d(xₙ, xₘ) kurang dari ε, maka ∃x ∈ X sehingga ∀ε lebih dari 0 ∃M ∈ ℕ dengan ∀n ≥ M berlaku d(xₙ, x) kurang dari ε.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah verifikasi kelengkapan langsung: (1) Ambil sembarang barisan Cauchy (xₙ) di X; (2) Gunakan sifat khusus ruang (X, d) untuk mengonstruksi kandidat limit x*; (3) Buktikan keanggotaan x* ∈ X; (4) Buktikan lim_{n→∞} d(xₙ, x*) = 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada ruang himpunan satu titik X = {a} dengan d(a, a) = 0, setiap barisan berbentuk xₙ = a dan d(xₙ, a) = 0 kurang dari ε untuk semua n ≥ 1. Jawaban: ({a}, d) lengkap secara trivial. Latihan: Periksa apakah ruang dua titik X = {0, 1} dengan metrik diskrit d(x, y) = 1 untuk x ≠ y bersifat lengkap.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya menetapkan definisi kerja; contoh-contoh besar ruang fungsi dan ruang urutan dikaji khusus pada Bab 4 dan Bab 5.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperluas intuisi Subbab A; menjadi fondasi seluruh Bab 2–19.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis kuantor '∃x ∈ X' sebelum syarat 'untuk setiap barisan Cauchy', sehingga maknanya keliru menjadi satu titik untuk semua barisan.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Ketergantungan kelengkapan pada metrik d</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bahwa satu himpunan dasar yang sama dapat lengkap terhadap satu metrik tetapi tak lengkap terhadap metrik lain.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membandingkan dua metrik pada himpunan yang sama dari sisi sifat kelengkapannya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Dua metrik topologis setara dapat memiliki status kelengkapan berbeda</li>
+    <li>Contoh klasik ℝ dengan metrik Euclidean vs metrik arctan</li>
+    <li>Konsekuensi bahwa kelengkapan adalah invarian metrik seragam, bukan topologis (Carothers, 2000)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Diberikan dua metrik d₁ dan d₂ pada X. Keduanya disebut setara secara topologis jika menghasilkan koleksi himpunan terbuka yang sama. Metrik terbatas standar pada ℝ dapat didefinisikan oleh d_arctan(x, y) = |arctan(x) − arctan(y)|.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur pembandingan: (1) Buktikan d₁ dan d₂ menginduksi topologi yang sama; (2) Bangun barisan (xₙ) yang memenuhi syarat Cauchy di d₂; (3) Uji apakah (xₙ) memiliki limit di X. Jika tidak, (X, d₂) tak lengkap meski (X, d₁) lengkap.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada X = ℝ, bandingkan d₁(x, y) = |x − y| dan d₂(x, y) = |arctan(x) − arctan(y)|. Ambil xₙ = n. Di d₂, d₂(n, m) = |arctan(n) − arctan(m)| → |π/2 − π/2| = 0 sehingga (n) Cauchy di d₂, namun tidak ada x ∈ ℝ dengan arctan(n) → arctan(x). Jawaban: (ℝ, d₁) lengkap, sedangkan (ℝ, d₂) tak lengkap. Latihan: Uji kelengkapan (ℝ, d₃) dengan d₃(x, y) = |e⁻ˣ − e⁻ʸ| memakai barisan xₙ = n.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Klasifikasi menyeluruh tentang ekuivalensi Lipschitz dan isometri dibahas mendalam di Bab 9; di sini cukup bukti pemisahan konsep dasar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menguatkan Subbab B dengan contoh nyata; menjadi jembatan menuju Bab 9.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan bahwa karena d₁ dan d₂ menghasilkan himpunan terbuka yang identik, maka kelengkapan otomatis ikut sama.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Peran kelengkapan dalam analisis dan topologi modern</h3></summary>
+  <p><strong>Catatan:</strong> Memetakan posisi strategis ruang lengkap dalam teorema fundamental analisis tanpa mengambil alih bukti teorema di luar cakupan buku.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengidentifikasi tiga pilar besar yang bertumpu pada sifat kelengkapan suatu ruang metrik.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kelengkapan sebagai jembatan menuju ruang Banach dan Hilbert (Kreyszig, 1978)</li>
+    <li>Keterkaitan dengan teorema kategori Baire dan keberadaan solusi limit</li>
+    <li>Penegasan batas buku: titik tetap pemetaan kontraktif Banach milik Buku 20</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ruang bernorma lengkap disebut ruang Banach; ruang hasil kali dalam lengkap disebut ruang Hilbert. Sifat kelengkapan menjamin barisan aproksimasi yang jaraknya mengecil secara geometris memiliki limit di ruang tersebut.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kerangka pemetaan kebutuhan: (1) Identifikasi apakah masalah membutuhkan eksistensi limit suatu proses iterasi atau deret; (2) Periksa apakah ruang kerja lengkap; (3) Jika tidak lengkap, beralih ke penyempurnaan atau subruang tertutup yang lengkap.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Dalam ruang polinom P([0,1]) dengan norma sup ‖f‖∞ = sup_{t∈[0,1]} |f(t)|, barisan jumlah parsial Taylor Sₙ(t) = ∑_{k=0}ⁿ tᵏ/k! memenuhi ‖Sₙ − Sₘ‖∞ ≤ ∑_{k=m+1}ⁿ 1/k! → 0 (untuk n lebih dari m), namun limitnya f(t) = eᵗ bukan polinom. Jawaban: agar eᵗ tersedia sebagai limit, ruang perlu disempurnakan menjadi C([0,1]). Latihan: Sebutkan satu alasan mengapa ketiadaan kelengkapan menghambat penjumlahan deret mutlak di ruang bernorma.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Teorema titik tetap kontraktif (Banach, 1922) hanya disinggung sebagai motivasi dan sepenuhnya menjadi cakupan Buku 20; aksioma kelengkapan ℝ menjadi cakupan Calculus Buku 39.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan Topologi ruang metrik dengan cabang Analisis Fungsional di buku lanjut.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencampurkan kelengkapan dengan kekompakan sekuensial, padahal ℝ lengkap tetapi tidak kompak.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Peta cakupan buku dan prasyarat pembaca</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan prasyarat minimal, tujuan akhir, dan alur kerja Bab 1–19 secara presisi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menyusun kontrak belajar antara teori abstrak, contoh konkret, dan latihan terstruktur.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Ringkasan tiga blok besar buku: teori Cauchy (Bab 1–8), penyempurnaan (Bab 9–14), evaluasi & kasus (Bab 15–19)</li>
+    <li>Notasi baku yang dipertahankan di seluruh buku</li>
+    <li>Rujukan lintas buku dalam rumpun 01. Ruang Metrik</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi konsisten: (X, d) ruang metrik, B(x, r) = {y ∈ X : d(x, y) kurang dari r} bola terbuka, B̄(x, r) atau D(x, r) bola tertutup, diam(A) = sup{d(x, y) : x, y ∈ A}, cl(A) atau Ā penutupan himpunan A, dan (X̂, d̂) penyempurnaan ruang (X, d) (Sutherland, 2009).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Alur pembacaan yang disarankan: kuasai definisi dan bukti ketaksamaan di Bab 1–3, bangun intuisi lewat contoh lengkap/tak lengkap di Bab 4–5, pahami teorema struktural di Bab 6–8, lalu kuasai konstruksi universal penyempurnaan di Bab 10–12.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada ruang C([0,1]) dengan d∞(f, g) = max_{t∈[0,1]} |f(t) − g(t)|, diameter bola B(0, 2) tepat sama dengan diam(B(0, 2)) = 4 karena fungsi konstan f(t) = 1,9 dan g(t) = −1,9 memberi jarak 3,8 dan batas atas 4 tercapai dalam supremum. Jawaban: diam(B(0, 2)) = 4. Latihan: Tentukan diameter bola terbuka B(0, 2) pada ruang diskrit dengan tiga elemen.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengulang pembuktian aksioma ruang metrik dari Buku 01 maupun sifat kekompakan dasar dari Buku 03.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 1 dan mengarahkan pembaca langsung ke definisi teknis barisan Cauchy pada Bab 2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melewatkan Bab 4–5 dan langsung melompat ke konstruksi kuosien penyempurnaan tanpa repertoar contoh ruang.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 2: Barisan Cauchy dan Sifat Aljabar-Metrik Dasarnya</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini membedah definisi barisan Cauchy, karakterisasi ekuivalen menggunakan diameter ekor barisan, sifat keterbatasan, serta kestabilan barisan Cauchy terhadap manipulasi indeks dan pemetaan Lipschitz/kontinu seragam.</p>
+
+  <details>
+  <summary><h3>A. Definisi formal barisan Cauchy dan makna kuantor</h3></summary>
+  <p><strong>Catatan:</strong> Membedah struktur logika ε–N pada definisi barisan Cauchy dan menuliskan negasinya secara presisi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menerapkan definisi Cauchy untuk membuktikan atau menyangkal suatu barisan bersifat Cauchy.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rumusan formal ε–N dengan dua indeks n dan m (Rudin, 1976)</li>
+    <li>Negasi logis: tidak Cauchy berarti terdapat ε₀ lebih dari 0 dan pasangan indeks besar berjarak ≥ ε₀</li>
+    <li>Mengapa kondisi d(xₙ, xₙ₊₁) → 0 tidak cukup sebagai pengganti Cauchy</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Barisan (xₙ) di (X, d) disebut Cauchy jika ∀ε lebih dari 0, ∃N ∈ ℕ sehingga ∀m, n ≥ N berlaku d(xₙ, xₘ) kurang dari ε. Negasinya: ∃ε₀ lebih dari 0 sehingga ∀N ∈ ℕ, ∃m, n ≥ N dengan d(xₙ, xₘ) ≥ ε₀.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Uji positif Cauchy: (1) Tetapkan ε lebih dari 0; (2) Cari batas atas d(xₙ, xₘ) dalam bentuk φ(min(n, m)) yang menuju 0; (3) Pilih N sehingga φ(N) kurang dari ε. Uji negatif: tunjukkan pasangan indeks spesifik (n_k, m_k) → ∞ dengan d(x_{n_k}, x_{m_k}) ≥ ε₀.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada ℝ dengan metrik biasa, tinjau barisan harmonik Hₙ = ∑_{k=1}ⁿ 1/k. Walaupun d(Hₙ, Hₙ₊₁) = 1/(n+1) → 0, ambil m = 2n: H_{2n} − Hₙ = ∑_{k=n+1}^{2n} 1/k ≥ n · (1/(2n)) = 1/2. Jawaban: (Hₙ) bukan barisan Cauchy dengan saksi ε₀ = 1/2. Latihan: Tunjukkan bahwa xₙ = √n juga memenuhi |xₙ₊₁ − xₙ| → 0 tetapi bukan barisan Cauchy (gunakan m = 4n).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Belum membahas konvergensi barisan Cauchy di ruang lengkap; fokus pada sifat intrinsik barisan di sembarang ruang metrik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menggunakan notasi Bab 1; menjadi prasyarat langsung bagi Subbab B–F dan Bab 3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira syarat 'd(xₙ, xₙ₊₁) kurang dari ε untuk semua n ≥ N' setara dengan syarat Cauchy.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Karakterisasi ekor barisan menggunakan diameter</h3></summary>
+  <p><strong>Catatan:</strong> Menyatakan sifat Cauchy melalui diameter himpunan ekor Eₙ = {x_k : k ≥ n}.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghubungkan syarat dua indeks pada barisan Cauchy dengan barisan diameter yang monoton turun ke nol.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi himpunan ekor Eₙ = {xₙ, xₙ₊₁, xₙ₊₂, …}</li>
+    <li>Teorema: (xₙ) Cauchy ⇔ lim_{n→∞} diam(Eₙ) = 0 (Carothers, 2000)</li>
+    <li>Keuntungan perspektif ekor dalam membuktikan teorema perpotongan Cantor</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk himpunan tak kosong A ⊂ X, diam(A) = sup{d(x, y) : x, y ∈ A}. Ekor ke-N adalah E_N = {x_k : k ≥ N}, yang membentuk rantai mengecil E₁ ⊃ E₂ ⊃ E₃ ⊃ …</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bukti dua arah: (⇒) Jika (xₙ) Cauchy, untuk ε lebih dari 0 pilih N sehingga d(xₙ, xₘ) kurang dari ε/2 bagi n, m ≥ N; maka diam(E_N) ≤ ε/2 kurang dari ε. (⇐) Jika diam(E_N) → 0, pilih N dengan diam(E_N) kurang dari ε; maka ∀n, m ≥ N berlaku d(xₙ, xₘ) ≤ diam(E_N) kurang dari ε.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk xₙ = (−1)ⁿ / n² di ℝ, elemen E_N seluruhnya terletak dalam [−1/N², 1/N²]. Maka diam(E_N) ≤ 2/N² → 0 (untuk N = 10, diam(E₁₀) ≤ 0,02). Jawaban: (xₙ) Cauchy karena diameter ekornya menuju 0. Latihan: Hitung nilai eksak diam(E_N) untuk barisan xₙ = 1/n di ℝ.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Sifat penutupan cl(E_N) dan kesamaan diam(cl(E_N)) = diam(E_N) disiapkan untuk Bab 6.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjembatani definisi titik Subbab A ke teori himpunan Cantor pada Bab 6.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan diam(A) kurang dari ε menyiratkan seluruh elemen memiliki jarak lebih ketat tanpa memperhatikan supremum (batas ≤ ε, bukan selalu kurang dari ε).</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Keterbatasan setiap barisan Cauchy</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan bahwa setiap barisan Cauchy di sembarang ruang metrik pasti terbatas.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menurunkan jari-jari bola yang memuat seluruh suku barisan Cauchy dengan konstruksi eksplisit.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi himpunan terbatas pada ruang metrik (Sutherland, 2009)</li>
+    <li>Bukti pemilihan ε = 1 dan penjumlahan maksimum jarak hingga</li>
+    <li>Catatan bahwa kebalikannya gagal di ℝ maupun ruang metrik diskrit/tak terbatas</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Barisan (xₙ) disebut terbatas apabila ∃x₀ ∈ X dan ∃R lebih dari 0 sehingga xₙ ∈ B(x₀, R) untuk semua n ∈ ℕ (setara dengan diam({xₙ : n ∈ ℕ}) kurang dari ∞).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah bukti: (1) Ambil ε = 1 dalam definisi Cauchy untuk memperoleh N ∈ ℕ; (2) Untuk semua n ≥ N, berlaku d(xₙ, x_N) kurang dari 1; (3) Tetapkan R = 1 + max{d(x₁, x_N), d(x₂, x_N), …, d(x_{N−1}, x_N)}; (4) Maka d(xₙ, x_N) kurang dari R untuk seluruh n ∈ ℕ.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada ℝ dengan xₙ = 3 + 1/n, pilih ε = 1 sehingga N = 2 memberi |xₙ − x₂| = |1/n − 1/2| kurang dari 1 untuk semua n ≥ 2. Jarak suku awal |x₁ − x₂| = |4 − 3,5| = 0,5. Jadi R = 1 + 0,5 = 1,5 menjamin seluruh suku termuat di B(3,5; 1,5). Jawaban: barisan terbatas dalam (2; 5). Latihan: Tunjukkan bahwa barisan terbatas yₙ = (−1)ⁿ di ℝ tidak bersifat Cauchy.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Keterbatasan total (totally bounded) dipisahkan untuk materi kekompakan di Buku 03.</p>
+  <h4>Keterkaitan</h4>
+  <p>Sifat dasar yang langsung dipakai saat membuktikan ketak-kosongan limit subbarisan dan ketiadaan lari ke tak hingga.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan ε = 1 tetapi lupa memperhitungkan suku awal x₁, …, x_{N−1} saat menentukan jari-jari R.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Ketunggalan kondisi Cauchy terhadap perubahan hingga suku</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan bahwa sifat Cauchy hanya bergantung pada ekor barisan, tidak pada sejumlah berhingga suku pertama.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menganalisis invariansi Cauchy di bawah pergeseran indeks dan modifikasi berhingga.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Modifikasi pada himpunan indeks berhingga tidak mengubah status Cauchy</li>
+    <li>Pergeseran indeks (x_{n+k}) Cauchy ⇔ (xₙ) Cauchy</li>
+    <li>Penyatuan dua barisan Cauchy berselang-seling: syarat perlu dan cukup d(xₙ, yₙ) → 0</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Barisan (yₙ) disebut ekor-identik dengan (xₙ) bila ∃K ∈ ℕ sehingga yₙ = xₙ untuk semua n ≥ K. Barisan selang-seling (zₙ) didefinisikan oleh z_{2k−1} = x_k dan z_{2k} = y_k (Carothers, 2000).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur bukti: jika yₙ = xₙ untuk n ≥ K dan (xₙ) Cauchy dengan ambang N₁(ε), maka ambil N = max(K, N₁(ε)) sehingga untuk m, n ≥ N berlaku d(yₙ, yₘ) = d(xₙ, xₘ) kurang dari ε.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Misalkan xₙ = 1/n dan yₙ = 1000 untuk n ≤ 50 lalu yₙ = 1/n untuk n lebih dari 50. Untuk ε = 0,01, ambil N = max(51, 101) = 101; maka untuk m, n ≥ 101, |yₙ − yₘ| = |1/n − 1/m| kurang dari 1/101 kurang dari 0,01. Jawaban: (yₙ) Cauchy meski memiliki 50 suku awal besar. Latihan: Jika xₙ = 1/n dan yₙ = 1 + 1/n, buktikan bahwa barisan selang-seling (zₙ) bukan Cauchy.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Relasi ekuivalensi d(xₙ, yₙ) → 0 untuk konstruksi ruang penyempurnaan dibahas penuh pada Bab 11.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mempersiapkan intuisi relasi ekuivalensi barisan Cauchy pada Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan bahwa jika (xₙ) dan (yₙ) masing-masing Cauchy, maka barisan selang-seling (x₁, y₁, x₂, y₂, …) otomatis Cauchy.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Kriteria deret jarak yang konvergen</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan bahwa jika ∑_{n=1}^∞ d(xₙ, xₙ₊₁) konvergen, maka (xₙ) pasti merupakan barisan Cauchy.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memakai ketaksamaan segitiga berulang untuk membatasi d(xₙ, xₘ) oleh ekor deret.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penerapan ketaksamaan segitiga teleskopik</li>
+    <li>Kondisi cukup praktis: rasio geometris d(xₙ₊₁, xₙ₊₂) ≤ r · d(xₙ, xₙ₊₁) dengan 0 ≤ r kurang dari 1</li>
+    <li>Peringatan bahwa kondisi ini cukup, bukan perlu (Kreyszig, 1978)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Diberikan m lebih dari n ≥ 1, ketaksamaan segitiga memberi d(xₙ, xₘ) ≤ ∑_{k=n}^{m−1} d(x_k, x_{k+1}). Bila deret S = ∑_{k=1}^∞ d(x_k, x_{k+1}) konvergen, maka ekor deret ∑_{k=n}^∞ d(x_k, x_{k+1}) → 0.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah aplikasi: (1) Hitung batas atas d(x_k, x_{k+1}) ≤ a_k; (2) Buktikan ∑ a_k konvergen (misalnya uji rasio atau deret geometri); (3) Pilih N sehingga ∑_{k=N}^∞ a_k kurang dari ε; (4) Simpulkan d(xₙ, xₘ) kurang dari ε bagi m, n ≥ N.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada suatu ruang metrik, misalkan d(xₙ, xₙ₊₁) ≤ (1/3)ⁿ. Untuk m lebih dari n ≥ N, berlaku d(xₙ, xₘ) ≤ ∑_{k=n}^{m−1} (1/3)ᵏ ≤ (1/3)ⁿ / (1 − 1/3) = (3/2)(1/3)ⁿ = 1/(2 · 3^{n−1}). Untuk ε = 0,01, cukup pilih N = 5 karena 1/(2 · 3⁴) = 1/162 ≈ 0,00617 kurang dari 0,01. Jawaban: (xₙ) pasti Cauchy. Latihan: Berikan contoh barisan Cauchy di ℝ sehingga ∑ |xₙ − xₙ₊₁| divergen (petunjuk: xₙ = (−1)ⁿ / n).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya membuktikan sifat Cauchy dari deret jarak; aplikasi ke iterasi kontraktif Banach dibatasi ke Buku 20.</p>
+  <h4>Keterkaitan</h4>
+  <p>Dipakai pada bukti kelengkapan ruang fungsi/norma (Bab 4) dan uji numerik (Bab 17).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap semua barisan Cauchy harus memiliki deret jarak ∑ d(xₙ, xₙ₊₁) yang konvergen.</p>
+  </details>
+
+  <details>
+  <summary><h3>F. Citra barisan Cauchy di bawah pemetaan kontinu seragam</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan bahwa pemetaan kontinu seragam dan Lipschitz selalu memetakan barisan Cauchy ke barisan Cauchy.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membedakan perilaku pemetaan kontinu biasa versus kontinu seragam terhadap barisan Cauchy.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi kontinu seragam (Munkres, 2000)</li>
+    <li>Bukti singkat komposisi δ–ε dengan definisi Cauchy</li>
+    <li>Contoh tandingan pemetaan kontinu f(x) = 1/x pada (0, 1) yang merusak sifat Cauchy</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fungsi f: (X, d_X) → (Y, d_Y) disebut kontinu seragam jika ∀ε lebih dari 0, ∃δ lebih dari 0 sehingga ∀x, x′ ∈ X, d_X(x, x′) kurang dari δ ⇒ d_Y(f(x), f(x′)) kurang dari ε. Kasus khusus: pemetaan L-Lipschitz memenuhi d_Y(f(x), f(x′)) ≤ L · d_X(x, x′).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bukti: Ambil ε lebih dari 0. Dari kekontinuan seragam f diperoleh δ lebih dari 0. Karena (xₙ) Cauchy di X, ada N sehingga d_X(xₙ, xₘ) kurang dari δ untuk m, n ≥ N. Maka d_Y(f(xₙ), f(xₘ)) kurang dari ε untuk m, n ≥ N.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada X = (0, 1), fungsi f(x) = 1/x kontinu tetapi tidak kontinu seragam. Barisan xₙ = 1/n bersifat Cauchy di (0, 1), tetapi f(xₙ) = n tidak terbatas sehingga bukan Cauchy di ℝ. Sebaliknya, g(x) = 3x + 2 adalah 3-Lipschitz sehingga g(1/n) = 3/n + 2 tetap Cauchy. Jawaban: kekontinuan biasa gagal menjaga Cauchy. Latihan: Buktikan bahwa f(x) = x² pada [0, 5] adalah kontinu seragam (L = 10) sehingga menjaga semua barisan Cauchy di [0, 5].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Teorema perluasan pemetaan kontinu seragam ke penyempurnaan X̂ ditunda hingga Bab 12.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi alat utama pada Bab 9 (invariansi metrik) dan Bab 12 (perluasan ke penyempurnaan).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap setiap fungsi kontinu atau homeomorfisme pasti memetakan barisan Cauchy ke barisan Cauchy.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 3: Perbedaan Konvergensi dan Sifat Cauchy serta Subbarisan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengklarifikasi asimetri logis antara 'konvergen' dan 'Cauchy', membuktikan lemma emas subbarisan konvergen, serta menunjukkan kondisi tambahan apa yang menjamin kebalikan implikasi.</p>
+
+  <details>
+  <summary><h3>A. Bukti setiap barisan konvergen adalah Cauchy</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan arah mudah implikasi Konvergen ⇒ Cauchy menggunakan ketaksamaan segitiga.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menggunakan teknik pembagian ε/2 untuk membuktikan jarak antarsuku mengecil.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Struktur bukti ε/2 melalui titik limit x</li>
+    <li>Mengapa sifat ini berlaku di SEMUA ruang metrik tanpa syarat kelengkapan</li>
+    <li>Interpretasi geometris bola B(x, ε/2) yang berdiameter paling besar ε</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika xₙ → x dalam (X, d), maka ∀ε lebih dari 0, ∃N ∈ ℕ sehingga ∀k ≥ N berlaku d(x_k, x) kurang dari ε/2. Dengan ketaksamaan segitiga: d(xₙ, xₘ) ≤ d(xₙ, x) + d(x, xₘ) kurang dari ε/2 + ε/2 = ε (Rudin, 1976).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah verifikasi numerik: (1) Hitung batas d(xₙ, x) ≤ ψ(n); (2) Selesaikan ψ(N) kurang dari ε/2; (3) Pastikan untuk m, n ≥ N berlaku d(xₙ, xₘ) ≤ 2ψ(N) kurang dari ε.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada ℝ, barisan xₙ = (2n+1)/n = 2 + 1/n konvergen ke x = 2. Untuk ε = 0,04, kita perlukan |x_k − 2| = 1/k kurang dari ε/2 = 0,02, sehingga pilih N = 51. Maka untuk m, n ≥ 51 berlaku |xₙ − xₘ| ≤ 1/51 + 1/51 = 2/51 ≈ 0,0392 kurang dari 0,04. Jawaban: N = 51 menjamin syarat Cauchy dengan ε = 0,04. Latihan: Tentukan N yang memenuhi d(xₙ, xₘ) kurang dari 0,01 untuk xₙ = 1/(n² + 1) di ℝ.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengasumsikan keunikan limit ulang (sudah dibahas pada Buku 01–02), cukup memakainya langsung.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi definisi Bab 2 dengan relasi satu arah terhadap konvergensi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memilih batas ε alih-alih ε/2 sehingga ketaksamaan akhir menghasilkan 2ε.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Mengapa arah sebaliknya gagal pada ruang tak lengkap</h3></summary>
+  <p><strong>Catatan:</strong> Membedah kontras logis antara syarat 'konvergen' (membutuhkan x ∈ X) dan 'Cauchy' (hanya membandingkan sesama suku).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menyusun argumen contoh tandingan yang rapi untuk menggugurkan implikasi Cauchy ⇒ Konvergen.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perbedaan keberadaan eksternal (titik limit x) vs kondisi internal (jarak d(xₙ, xₘ))</li>
+    <li>Tiga mekanisme kegagalan: batas terbuka hilang, lubang titik tunggal terbuang, bilangan irasional hilang</li>
+    <li>Pengujian melalui pembenaman ke ruang yang lebih besar (Rudin, 1976)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ruang X tak lengkap bila ∃(xₙ) Cauchy di X sedemikian sehingga ¬∃x ∈ X dengan xₙ → x. Apabila X ⊂ Y dan xₙ → y ∈ Y dengan y ∉ X, maka ketunggalan limit di Y memastikan (xₙ) tidak mungkin konvergen di X.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur bukti gagal konvergen: (1) Bangun (xₙ) di X; (2) Buktikan (xₙ) konvergen ke y di ruang induk Y (sehingga otomatis Cauchy di Y dan di X); (3) Buktikan y ∉ X; (4) Gunakan ketunggalan limit di Y untuk menyimpulkan (xₙ) tidak konvergen di X.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada X = (1, 3] ⊂ ℝ, ambil xₙ = 1 + 1/n. Di ruang induk ℝ, xₙ → 1, sehingga (xₙ) Cauchy di ℝ dan juga Cauchy di X. Namun karena 1 ∉ (1, 3] dan limit di ℝ tunggal, tidak ada x ∈ (1, 3] dengan xₙ → x. Jawaban: (xₙ) Cauchy di (1, 3] namun divergen di (1, 3]. Latihan: Gunakan metode ruang induk Y = ℝ untuk membuktikan bahwa X = ℝ \ {5} memuat barisan Cauchy yang tidak konvergen di X.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Katalog lengkap ruang tak lengkap termasuk ruang fungsi dibahas terpisah pada Bab 5.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperjelas motivasi mengapa definisi kelengkapan di Bab 1 tidak redundan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengatakan 'xₙ = 1 + 1/n tidak konvergen' tanpa menyebut ruang asalnya (1, 3].</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Lemma emas: barisan Cauchy dengan subbarisan konvergen</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan bahwa jika satu saja subbarisan dari barisan Cauchy konvergen ke x ∈ X, maka seluruh barisan ikut konvergen ke x.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menguasai teknik penting yang menjadi tulang punggung pembuktian kelengkapan di hampir semua ruang.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi subbarisan (x_{n_k}) dengan n₁ kurang dari n₂ kurang dari … (sehingga n_k ≥ k)</li>
+    <li>Bukti ε/2 dengan memadukan indeks Cauchy N₁ dan indeks subbarisan K</li>
+    <li>Implikasi langsung pada ruang kompak sekuensial (Sutherland, 2009)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Teorema: Misalkan (xₙ) adalah barisan Cauchy di (X, d). Jika terdapat subbarisan (x_{n_k}) dan titik x ∈ X sehingga lim_{k→∞} x_{n_k} = x, maka lim_{n→∞} xₙ = x.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah bukti: (1) Ambil ε lebih dari 0; (2) Pilih N₁ dari sifat Cauchy agar d(xₙ, xₘ) kurang dari ε/2 untuk m, n ≥ N₁; (3) Pilih K sehingga d(x_{n_k}, x) kurang dari ε/2 untuk k ≥ K; (4) Tetapkan satu k₀ ≥ max(K, N₁), maka n_{k₀} ≥ k₀ ≥ N₁; (5) Untuk semua n ≥ N₁, d(xₙ, x) ≤ d(xₙ, x_{n_{k₀}}) + d(x_{n_{k₀}}, x) kurang dari ε/2 + ε/2 = ε.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Diketahui suatu barisan Cauchy (xₙ) di ℝ memenuhi x_{2k} = 4 − 1/k. Subbarisan genap konvergen ke x = 4. Untuk ε = 0,1, pilih k₀ sehingga 1/k₀ kurang dari 0,05 (yakni k₀ = 21, sehingga n_{21} = 42). Jika N₁ adalah ambang Cauchy untuk ε/2 = 0,05, maka untuk semua n ≥ max(N₁, 42) berlaku |xₙ − 4| kurang dari 0,1. Jawaban: seluruh barisan (xₙ) pasti konvergen ke 4. Latihan: Tunjukkan mengapa asumsi '(xₙ) Cauchy' tidak dapat dihapus dengan memberi contoh barisan (xₙ) yang memiliki subbarisan konvergen ke 0 tetapi gagal konvergen.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Teorema kekompakan Bolzano–Weierstrass diasumsikan sudah dikenal dari Buku 03; di sini hanya fokus pada lemma subbarisan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Dipakai langsung dalam bukti kelengkapan ℝⁿ (Bab 4), ruang kompak (Bab 4), dan teorema Cantor (Bab 6).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa memastikan bahwa indeks n_{k₀} cukup besar (n_{k₀} ≥ N₁) sebelum menerapkan ketaksamaan Cauchy.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Subbarisan dari barisan Cauchy dan ketunggalan titik klaster</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bahwa setiap subbarisan dari barisan Cauchy tetap Cauchy dan sebuah barisan Cauchy memiliki paling banyak satu titik limit (klaster).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menganalisis himpunan titik klaster barisan Cauchy dalam konteks kelengkapan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bukti setiap subbarisan dari barisan Cauchy tetap Cauchy</li>
+    <li>Titik klaster z: setiap bola B(z, ε) memuat suku xₙ untuk tak hingga banyak n</li>
+    <li>Ketunggalan: jika z₁ dan z₂ titik klaster barisan Cauchy, maka d(z₁, z₂) = 0 sehingga z₁ = z₂</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Himpunan titik klaster suatu barisan (xₙ) didefinisikan sebagai {z ∈ X : ∀ε lebih dari 0, ∀N ∈ ℕ, ∃n ≥ N dengan d(xₙ, z) kurang dari ε} (Rudin, 1976).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah bukti ketunggalan: Andaikan z₁, z₂ keduanya titik klaster barisan Cauchy (xₙ). Untuk ε lebih dari 0, pilih N sehingga d(xₙ, xₘ) kurang dari ε/3 untuk m, n ≥ N. Pilih n ≥ N dengan d(xₙ, z₁) kurang dari ε/3 dan m ≥ N dengan d(xₘ, z₂) kurang dari ε/3. Maka d(z₁, z₂) ≤ ε/3 + ε/3 + ε/3 = ε. Karena ε sembarang, z₁ = z₂.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada ℝ, barisan xₙ = (−1)ⁿ memiliki dua titik klaster {−1, 1} dengan jarak d(−1, 1) = 2 lebih dari 0. Jawaban: karena memiliki lebih dari satu titik klaster, (xₙ) mustahil bersifat Cauchy. Latihan: Jika suatu barisan (xₙ) di ruang metrik diskrit memiliki titik klaster z, buktikan bahwa xₙ konstan sama dengan z untuk n cukup besar.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas limit atas/bawah lim sup dan lim inf yang hanya berlaku pada ruang terurut ℝ.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperkuat Subbab C dengan perspektif titik klaster; berguna pada Bab 6 (titik limit barisan wakil).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap memiliki tepat satu titik klaster otomatis membuat suatu barisan konvergen di ruang tak kompak (contoh tandingan di ℝ: xₙ = 0 untuk n genap dan xₙ = n untuk n ganjil).</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Ringkasan kriteria setara konvergensi di ruang lengkap</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum kondisi operasional kapan seorang matematikawan dapat menyimpulkan suatu barisan konvergen di ruang lengkap.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menyusun tabel alur keputusan antara uji definisi, uji Cauchy, uji deret jarak, dan uji subbarisan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kesetaraan: pada ruang lengkap, Konvergen ⇔ Cauchy</li>
+    <li>Peta tiga jalan pembuktian konvergensi tanpa mengetahui kandidat limit</li>
+    <li>Perbandingan beban komputasi dan bukti pada tiap kriteria</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada ruang metrik lengkap (X, d), pernyataan berikut setara bagi barisan (xₙ): (i) (xₙ) konvergen di X; (ii) (xₙ) Cauchy; (iii) lim_{n→∞} diam(Eₙ) = 0; (iv) terdapat subbarisan (x_{n_k}) yang konvergen dan (xₙ) Cauchy (Rudin, 1976).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aturan pilih uji: gunakan (ii) bila rumus jarak |xₙ − xₘ| mudah difaktorkan; gunakan (iii) pada masalah geometri/himpunan; gunakan kriteria deret ∑ d(xₙ, xₙ₊₁) kurang dari ∞ bila jarak antarsuku berurutan meluruh cepat.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Tentukan apakah xₙ = ∑_{k=1}ⁿ (−1)ᵏ / k! konvergen di ℝ tanpa menghitung nilainya (e⁻¹). Kita punya d(xₙ, xₙ₊₁) = 1/(n+1)!, dan ∑ 1/(n+1)! ≤ ∑ (1/2)ⁿ⁻¹ = 2 kurang dari ∞. Jawaban: karena ℝ lengkap dan deret jarak konvergen, (xₙ) Cauchy sehingga pasti konvergen di ℝ. Latihan: Pilih kriteria terbaik untuk membuktikan konvergensi yₙ = ∑_{k=1}ⁿ sin(k)/k² di ℝ.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Contoh lanjutan dengan tingkat kesulitan tinggi ditempatkan pada Bab 17.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup blok teori dasar (Bab 1–3) sebelum masuk ke katalog ruang pada Bab 4 dan Bab 5.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan kriteria Cauchy untuk membuktikan konvergensi di ruang yang belum terbukti lengkap.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 4: Katalog Ruang Metrik Lengkap Klasik</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menyusun repertoar ruang metrik lengkap utama yang wajib dikuasai: ruang Euclidean ℝⁿ, ruang diskrit, ruang barisan terbatas ℓ^∞, ruang barisan ℓ^p, ruang fungsi kontinu terbatas C_b(X), serta ruang kompak sekuensial.</p>
+
+  <details>
+  <summary><h3>A. Kelengkapan ruang Euclidean ℝⁿ dan ℂⁿ</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan kelengkapan ℝⁿ dan ℂⁿ dengan memanfaatkan sifat kelengkapan ℝ secara koordinat demi koordinat.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghubungkan sifat Cauchy vektor di ℝⁿ dengan sifat Cauchy setiap komponen realnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Ketaksamaan |xₙ^(j) − xₘ^(j)| ≤ ‖xₙ − xₘ‖₂ ≤ √n · max_j |xₙ^(j) − xₘ^(j)|</li>
+    <li>Penerapan sifat kelengkapan ℝ per koordinat (Rudin, 1976)</li>
+    <li>Perluasan langsung ke ℂⁿ melalui bagian real dan imajiner</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk x = (x^(1), …, x^(k)) ∈ ℝᵏ, metrik Euclidean adalah d₂(x, y) = √(∑_{j=1}ᵏ (x^(j) − y^(j))²). Karena setiap suku kuadrat tak negatif, berlaku |x^(j) − y^(j)| ≤ d₂(x, y).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bukti kelengkapan: (1) Ambil (xₙ) Cauchy di ℝᵏ; (2) Untuk tiap j = 1, …, k, |xₙ^(j) − xₘ^(j)| ≤ d₂(xₙ, xₘ) menunjukkan (xₙ^(j)) Cauchy di ℝ; (3) Karena ℝ lengkap, ada y^(j) ∈ ℝ dengan xₙ^(j) → y^(j); (4) Tetapkan y = (y^(1), …, y^(k)) ∈ ℝᵏ dan buktikan d₂(xₙ, y) → 0 memakai batas √k · (ε/√k) = ε.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada ℝ², tinjau xₙ = (1 + 1/n, 3 − 2/n²). Koordinat 1 menuju 1 dan koordinat 2 menuju 3, maka kandidat y = (1, 3) ∈ ℝ². Jarak d₂(xₙ, y) = √(1/n² + 4/n⁴). Untuk n = 10, d₂(x₁₀, y) = √(0,01 + 0,0004) ≈ 0,102. Jawaban: ℝ² lengkap dan limitnya (1, 3). Latihan: Buktikan kelengkapan ℝᵏ terhadap metrik maksimum d∞(x, y) = max_j |x^(j) − y^(j)|.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Sifat kelengkapan ℝ diterima sebagai prasyarat dari Calculus Buku 39 dan tidak dikonstruksi ulang di sini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Dasar bagi ruang hasil kali berhingga pada Bab 8 dan pembenaman ruang dimensi hingga.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya membuktikan tiap koordinat konvergen tetapi lupa menunjukkan bahwa vektor limit konvergen dalam metrik d₂.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Kelengkapan ruang metrik diskrit</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan bahwa setiap himpunan tak kosong X dengan metrik diskrit bersifat lengkap.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menganalisis karakter barisan Cauchy pada metrik bernilai biner {0, 1}.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Barisan Cauchy di ruang diskrit wajib akhirnya konstan (eventually constant)</li>
+    <li>Tidak bergantung pada kardinalitas X (berhingga, terhitung, maupun tak terhitung)</li>
+    <li>Bukti hanya membutuhkan pemilihan ε = 1/2 (Munkres, 2000)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Metrik diskrit pada himpunan X didefinisikan oleh d(x, y) = 0 jika x = y, dan d(x, y) = 1 jika x ≠ y.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah bukti: (1) Ambil sembarang barisan Cauchy (xₙ) di (X, d); (2) Pilih ε = 1/2 untuk mendapatkan N ∈ ℕ; (3) Untuk semua m, n ≥ N, d(xₙ, xₘ) kurang dari 1/2 memaksa d(xₙ, xₘ) = 0, artinya xₙ = x_N; (4) Dengan demikian d(xₙ, x_N) = 0 kurang dari ε untuk seluruh ε lebih dari 0 dan n ≥ N, sehingga xₙ → x_N ∈ X.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada X = ℚ dengan metrik diskrit d_disc, barisan xₙ = 1 + 1/n TIDAK Cauchy karena untuk m ≠ n, d_disc(xₙ, xₘ) = 1. Hanya barisan seperti yₙ = 1/n (n ≤ 5) dan yₙ = 3/7 (n lebih dari 5) yang Cauchy, dan ia langsung konvergen ke 3/7 ∈ ℚ. Jawaban: (ℚ, d_disc) lengkap meskipun (ℚ, |·|) tak lengkap. Latihan: Apakah ruang diskrit tak terhitung (ℝ, d_disc) lengkap? Beri bukti singkat.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Sifat tidak terpisahkan (non-separable) ruang diskrit tak terhitung tidak dibahas di buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Contoh ekstrem yang menegaskan Subbab 1.C bahwa kelengkapan bergantung pada metrik.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyatakan ruang diskrit lengkap hanya jika himpunan X berhingga.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Kelengkapan ruang barisan terbatas ℓ^∞ dan B(A)</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan kelengkapan ruang fungsi terbatas B(A) dan kasus khususnya ℓ^∞ = B(ℕ) dengan metrik supremum.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menguasai pola baku bukti kelengkapan tiga tahap: titik-demi-titik, keterbatasan limit, dan konvergensi seragam.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pola tiga tahap (pointwise limit → boundedness → uniform convergence)</li>
+    <li>Pembuktian untuk B(A) sekaligus menurunkan kelengkapan ℓ^∞ (Kreyszig, 1978)</li>
+    <li>Keunggulan metrik supremum dalam menahan celah limit</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>B(A) adalah himpunan semua fungsi terbatas f: A → ℝ dengan metrik d∞(f, g) = sup_{t∈A} |f(t) − g(t)|. Ruang ℓ^∞ adalah himpunan barisan real terbatas x = (ξ_j) dengan d∞(x, y) = sup_{j∈ℕ} |ξ_j − η_j|.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pola 3 tahap: (1) Untuk tiap t ∈ A, |fₙ(t) − fₘ(t)| ≤ d∞(fₙ, fₘ) menunjukkan (fₙ(t)) Cauchy di ℝ, sehingga f(t) = lim_{n→∞} fₙ(t) ada; (2) Ambil m → ∞ dalam |fₙ(t) − fₘ(t)| kurang dari ε untuk mendapat |fₙ(t) − f(t)| ≤ ε bagi semua t ∈ A (n ≥ N); (3) Gunakan |f(t)| ≤ |f(t) − f_N(t)| + |f_N(t)| ≤ ε + sup|f_N| untuk memastikan f ∈ B(A), dan d∞(fₙ, f) ≤ ε.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada ℓ^∞, tinjau barisan vektor x⁽ⁿ⁾ = (1, 1/2, …, 1/n, 0, 0, …). Untuk m lebih dari n, d∞(x⁽ⁿ⁾, x⁽ᵐ⁾) = max_{n+1≤j≤m} 1/j = 1/(n+1) → 0, sehingga (x⁽ⁿ⁾) Cauchy. Limit titik-demi-titiknya adalah x = (1, 1/2, 1/3, …) yang terbatas (‖x‖∞ = 1), dan d∞(x⁽ⁿ⁾, x) = 1/(n+1) → 0. Jawaban: x ∈ ℓ^∞ dan x⁽ⁿ⁾ → x dalam ℓ^∞. Latihan: Tunjukkan bahwa c₀ (barisan yang menuju 0) juga merupakan subruang lengkap dari ℓ^∞.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Perbedaan antara ℓ^∞ dan subruang c₀ hanya dicontohkan ringkas; struktur subruang tertutup umum dibahas di Bab 7.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi fondasi utama bukti kelengkapan C([a, b]) pada Bab 4.D dan C_b(X) pada Bab 13.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan tahap (2) untuk membuktikan bahwa fungsi limit f tetap terbatas sehingga benar-benar berada di B(A).</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Kelengkapan ruang fungsi kontinu C([a, b]) dengan metrik sup</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan bahwa batas seragam dari barisan fungsi kontinu pada interval kompak [a, b] tetap kontinu.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menerapkan trik ε/3 untuk menjamin kekontinuan fungsi limit f.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kesamaan d∞ pada C([a, b]) dengan max_{t∈[a,b]} |f(t) − g(t)|</li>
+    <li>Pengurutan logika: eksistensi limit seragam → kekontinuan limit (Rudin, 1976)</li>
+    <li>Penjelasan mengapa kelengkapan gagal jika metrik diganti dengan L¹ (dibahas di Bab 5)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>C([a, b]) adalah ruang semua fungsi kontinu f: [a, b] → ℝ dengan metrik supremum d∞(f, g) = sup_{t∈[a,b]} |f(t) − g(t)| = max_{t∈[a,b]} |f(t) − g(t)|.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Trik ε/3 membuktikan kekontinuan f di t₀ ∈ [a, b]: (1) Pilih N sehingga d∞(f_N, f) kurang dari ε/3; (2) Karena f_N kontinu di t₀, pilih δ lebih dari 0 sehingga |t − t₀| kurang dari δ ⇒ |f_N(t) − f_N(t₀)| kurang dari ε/3; (3) Maka |f(t) − f(t₀)| ≤ |f(t) − f_N(t)| + |f_N(t) − f_N(t₀)| + |f_N(t₀) − f(t₀)| kurang dari ε.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada C([0, 1]), ambil fₙ(t) = t + (1/n)sin(nt). Untuk m, n lebih dari 0, d∞(fₙ, fₘ) ≤ 1/n + 1/m → 0. Limit seragamnya f(t) = t tetap kontinu pada [0, 1], dengan d∞(fₙ, f) = 1/n → 0. Untuk ε = 0,05, cukup n = 21. Jawaban: (C([0,1]), d∞) lengkap. Latihan: Tunjukkan apakah barisan gₙ(t) = √(t² + 1/n) Cauchy di C([−1, 1]) dan tentukan limit seragamnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Kasus fungsi kontinu terbatas pada ruang tak kompak C_b(X) diperdalam di Bab 13.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi kontras langsung terhadap C([a, b]) dengan metrik integral pada Bab 5.C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan ketaksamaan ε/3 dengan nilai N yang bergantung pada t (membuatnya hanya titik-demi-titik, bukan seragam).</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Kelengkapan ruang barisan ℓ^p (1 ≤ p kurang dari ∞)</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan kelengkapan ruang barisan terjumlahkan p-kuadrat ℓ^p dengan pola batas ekor jumlah parsial.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memakai ketaksamaan Minkowski dan pengambilan limit M → ∞ pada jumlah berhingga.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi ruang ℓ^p dan norma ‖x‖_p = (∑_{j=1}^∞ |ξ_j|^p)^{1/p} (Kreyszig, 1978)</li>
+    <li>Bukti ketertutupan limit x ∈ ℓ^p via jumlah parsial berhingga M</li>
+    <li>Catatan kasus khusus ruang Hilbert ℓ² (p = 2)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>ℓ^p adalah himpunan barisan real (ξ_j) dengan ∑_{j=1}^∞ |ξ_j|^p kurang dari ∞, diberi metrik d_p(x, y) = (∑_{j=1}^∞ |ξ_j − η_j|^p)^{1/p} untuk 1 ≤ p kurang dari ∞.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah bukti: (1) Untuk tiap j, |ξ_j⁽ⁿ⁾ − ξ_j⁽ᵐ⁾| ≤ d_p(x⁽ⁿ⁾, x⁽ᵐ⁾) sehingga ξ_j⁽ⁿ⁾ → ξ_j di ℝ; (2) Untuk sembarang M ∈ ℕ dan m, n ≥ N, ∑_{j=1}^M |ξ_j⁽ⁿ⁾ − ξ_j⁽ᵐ⁾|^p kurang dari ε^p; (3) Ambil m → ∞ lalu M → ∞ untuk memperoleh d_p(x⁽ⁿ⁾, x) ≤ ε; (4) Dengan ketaksamaan Minkowski, x = (x − x⁽ᴺ⁾) + x⁽ᴺ⁾ ∈ ℓ^p.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada ℓ², ambil x⁽ⁿ⁾ = (1, 1/2, …, 1/n, 0, …). Untuk m lebih dari n, d₂(x⁽ⁿ⁾, x⁽ᵐ⁾)² = ∑_{j=n+1}^m 1/j² ≤ ∑_{j=n+1}^∞ 1/(j(j−1)) = 1/n → 0. Limit koordinatnya x = (1, 1/2, 1/3, …) memenuhi ‖x‖₂² = π²/6 kurang dari ∞, jadi x ∈ ℓ² dan d₂(x⁽ⁿ⁾, x) ≤ 1/√n. Jawaban: (x⁽ⁿ⁾) konvergen ke x di ℓ². Latihan: Periksa apakah barisan yang sama (1, 1/2, …, 1/n, 0, …) merupakan barisan Cauchy di ℓ¹.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembuktian ketaksamaan Hölder dan Minkowski diasumsikan sudah dikuasai pada Analisis; di sini hanya digunakan sebagai alat bukti kelengkapan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperlihatkan varian kelengkapan berbeda dari ℓ^∞ (Subbab C) dan menyiapkan kajian ruang L¹ di Bab 14.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung mengambil limit m → ∞ di dalam deret tak hingga tanpa memotong menjadi jumlah berhingga M lebih dulu.</p>
+  </details>
+
+  <details>
+  <summary><h3>F. Setiap ruang metrik kompak adalah lengkap</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan bahwa sifat kompak sekuensial otomatis mengimplikasikan kelengkapan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghubungkan kekompakan dengan sifat Cauchy melalui lemma emas subbarisan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rantai implikasi: Kompak ⇒ Kompak sekuensial ⇒ Lengkap (Munkres, 2000; Sutherland, 2009)</li>
+    <li>Mengapa kebalikannya salah (contoh ℝ dan ruang diskrit tak terhingga)</li>
+    <li>Keterkaitan dengan sifat terbatas total (sekilas sebagai jembatan)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ruang metrik (X, d) kompak sekuensial bila setiap barisan di X memiliki subbarisan yang konvergen ke suatu titik di X. Pada ruang metrik, kompak ⇔ kompak sekuensial.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah bukti: (1) Ambil sembarang barisan Cauchy (xₙ) di ruang kompak (X, d); (2) Karena X kompak sekuensial, terdapat subbarisan (x_{n_k}) yang konvergen ke suatu x ∈ X; (3) Menurut Lemma Emas (Bab 3.C), seluruh barisan (xₙ) ikut konvergen ke x ∈ X; (4) Maka (X, d) lengkap.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Interval tertutup [−2, 5] ⊂ ℝ kompak (Heine–Borel) sehingga setiap barisan Cauchy di [−2, 5] pasti konvergen ke titik di [−2, 5]. Sebaliknya, ruang diskrit (ℕ, d_disc) lengkap tetapi tidak kompak karena barisan (1, 2, 3, …) tidak memiliki subbarisan konvergen. Jawaban: Kompak ⇒ Lengkap, tetapi Lengkap tidak mengimplikasikan Kompak. Latihan: Tunjukkan bahwa himpunan Cantor standar C ⊂ [0, 1] adalah ruang metrik lengkap.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Karakterisasi penuh 'Kompak ⇔ Lengkap dan Terbatas Total' masuk ke cabang Kekompakan Buku 03.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi aplikasi paling elegan dari Lemma Emas Bab 3.C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyatakan ruang lengkap dan tertutup otomatis kompak (gagal di ℝ karena tidak terbatas, dan gagal di bola tertutup ℓ² karena tidak terbatas total).</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 5: Katalog Ruang Metrik Tak Lengkap dan Fenomena Celah</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menginventarisasi contoh-contoh ruang tak lengkap yang penting untuk menguji intuisi dan memotivasi konstruksi penyempurnaan. Setiap ruang disajikan bersama satu saksi barisan Cauchy yang gagal konvergen.</p>
+
+  <details>
+  <summary><h3>A. Ketak-lengkapan himpunan bilangan rasional ℚ</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan secara langsung bahwa (ℚ, |·|) tidak lengkap dengan membangun barisan Cauchy rasional yang menuju bilangan irasional.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menyajikan konstruksi saksi barisan rasional tanpa bergantung pada sifat desimal informal.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Barisan Newton rasional untuk √2: q₁ = 1, q_{n+1} = (qₙ + 2/qₙ)/2</li>
+    <li>Pemotongan desimal sebagai alternatif saksi (Rudin, 1976)</li>
+    <li>Fakta bahwa ℚ tetap rapat di ℝ meski tak lengkap</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>ℚ = {p/q : p ∈ ℤ, q ∈ ℕ} dengan metrik Euclidean d(r, s) = |r − s|. Barisan Newton: q₁ = 1, q_{n+1} = qₙ/2 + 1/qₙ ∈ ℚ.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah bukti: (1) Induksi menunjukkan qₙ ∈ ℚ dan qₙ ≥ 1; (2) Hitung q_{n+1}² − 2 = (qₙ² − 2)²/(4qₙ²) ≥ 0 sehingga qₙ ≥ √2 untuk n ≥ 2; (3) Barisan turun dan terbatas di bawah oleh √2 sehingga konvergen di ℝ ke √2; (4) Karena √2 ∉ ℚ, (qₙ) Cauchy di ℚ namun gagal konvergen di ℚ.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Empat suku pertama barisan Newton: q₁ = 1; q₂ = 3/2 = 1,5; q₃ = 17/12 ≈ 1,41667; q₄ = 577/408 ≈ 1,4142157 (galat terhadap √2 kurang dari 2,2 × 10⁻⁶). Jawaban: (qₙ) adalah barisan Cauchy di ℚ tanpa limit di ℚ. Latihan: Konstruksi barisan Cauchy rasional dengan metode Newton yang menuju √3 dan hitung suku q₃.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Bukti irasionalitas √2 diasumsikan dasar aljabar; fokus pada status ketak-lengkapan ℚ sebagai ruang metrik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi prototipe utama untuk penyempurnaan ℚ menjadi ℝ dan ℚ_p (Bab 14).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap barisan pemotongan desimal qₙ bukan barisan Cauchy hanya karena nilainya terus bertambah.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Ketak-lengkapan interval terbuka dan setengah terbuka</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bagaimana pembuangan titik batas tunggal langsung merusak kelengkapan subruang ℝ.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membangun barisan saksi yang mendekati titik batas yang terbuang.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Interval (a, b), [a, b), (a, b], serta ℝ \ {c}</li>
+    <li>Fakta bahwa secara topologis (0, 1) homeomorfik dengan ℝ tetapi berbeda status kelengkapan (Munkres, 2000)</li>
+    <li>Implikasi terhadap sifat ketertutupan di ruang induk</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Interval terbuka terbatas (a, b) = {x ∈ ℝ : a kurang dari x kurang dari b} dengan metrik d(x, y) = |x − y|.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Konstruksi saksi standar: untuk titik batas a yang tidak termuat di X, definisikan xₙ = a + (b − a)/(n + 1) ∈ (a, b). Karena xₙ → a di ℝ dan a ∉ (a, b), (xₙ) Cauchy di (a, b) tanpa limit di dalamnya.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada X = (2, 7], pilih titik batas hilang a = 2 dan barisan xₙ = 2 + 5/(n + 1). Maka x₁ = 4,5; x₂ ≈ 3,667; x₁₀ ≈ 2,455. Untuk m, n ≥ N, |xₙ − xₘ| ≤ 5/(N+1) → 0, tetapi limitnya 2 ∉ (2, 7]. Jawaban: (2, 7] tak lengkap. Latihan: Tunjukkan bahwa himpunan A = {1/n : n ∈ ℕ} dengan metrik biasa tak lengkap.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan umum pewarisan kelengkapan pada subruang tertutup disajikan di Bab 7.</p>
+  <h4>Keterkaitan</h4>
+  <p>Ilustrasi geometris paling langsung dari Subbab 1.C dan 3.B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira interval setengah tak hingga (0, ∞) lengkap karena tak terbatas.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Ketak-lengkapan C([a, b]) dengan metrik integral L¹</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan bahwa perubahan metrik dari supremum d∞ ke integral d₁ membuat C([a, b]) kehilangan kelengkapannya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membangun barisan fungsi kontinu potongan-linear yang mendekati fungsi tangga tak kontinu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi metrik integral d₁(f, g) = ∫_a^b |f(t) − g(t)| dt (Carothers, 2000; Kreyszig, 1978)</li>
+    <li>Bukti barisan fungsi kontinu fₙ Cauchy di d₁</li>
+    <li>Bukti tidak ada fungsi kontinu g ∈ C([a, b]) dengan d₁(fₙ, g) → 0</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada C([−1, 1]), metrik L¹ adalah d₁(f, g) = ∫_{−1}^{1} |f(t) − g(t)| dt. Definisikan fₙ(t) = 0 untuk t ≤ 0, fₙ(t) = nt untuk 0 kurang dari t kurang dari 1/n, dan fₙ(t) = 1 untuk t ≥ 1/n.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah bukti: (1) Untuk m lebih dari n ≥ 1, |fₙ(t) − fₘ(t)| membentuk segitiga di [0, 1/n] dengan luas d₁(fₙ, fₘ) = (1/2)(1/n − 1/m) ≤ 1/(2n) → 0; (2) Andaikan ∃g ∈ C([−1,1]) dengan d₁(fₙ, g) → 0; (3) Maka ∫_{−1}^0 |g(t)| dt = 0 dan ∫_0^1 |g(t) − 1| dt = 0; (4) Karena g kontinu, g(t) = 0 untuk t ≤ 0 dan g(t) = 1 untuk t lebih dari 0, kontradiksi dengan kekontinuan g di t = 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Hitung tepat d₁(f₂, f₄) untuk barisan di atas: pada [0, 1/4], f₄(t) − f₂(t) = 2t (luas 1/16); pada [1/4, 1/2], 1 − 2t (luas 1/16); total d₁(f₂, f₄) = 1/8 = (1/2)(1/2 − 1/4). Jawaban: (fₙ) Cauchy di (C([−1, 1]), d₁) tanpa limit kontinu. Latihan: Modifikasi barisan fₙ untuk menunjukkan (C([0, 2]), d₁) tak lengkap dengan loncatan di t = 1.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Penyempurnaan (C([a, b]), d₁) menjadi ruang L¹([a, b]) hanya diringkas sebagai ilustrasi di Bab 14 tanpa membangun teori integral Lebesgue penuh.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menegaskan bahwa kelengkapan ruang fungsi sangat peka terhadap pilihan metrik; menjadi jembatan ke Bab 14 dan 19.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan dari '∫_a^b |h(t)| dt = 0' bahwa h(t) = 0 untuk semua t tanpa memakai syarat kekontinuan h.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Ketak-lengkapan ruang polinom P([0, 1]) dan barisan c₀₀</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan bahwa ruang barisan berhingga nol c₀₀ dan ruang polinom P([0, 1]) tidak lengkap.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengidentifikasi batas dari jumlah parsial polinom dan vektor basis tak hingga.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Barisan c₀₀ (hanya berhingga banyak suku tak nol) sebagai subruang tak lengkap ℓ^p dan ℓ^∞</li>
+    <li>Ruang polinom P([0, 1]) dengan metrik sup</li>
+    <li>Mengapa sifat aljabar ruang vektor tak menjamin ketertutupan limit (Kreyszig, 1978)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>c₀₀ = {(ξ_j) : ∃K, ξ_j = 0 untuk semua j lebih dari K}. P([0, 1]) adalah himpunan semua polinom real pada [0, 1] dengan d∞(p, q) = max_{t∈[0,1]} |p(t) − q(t)|.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bukti untuk c₀₀ di norma d∞: ambil x⁽ⁿ⁾ = (1, 1/2, …, 1/n, 0, …) ∈ c₀₀. Limitnya di ℓ^∞ adalah x = (1, 1/2, 1/3, …) yang memiliki tak hingga banyak suku tak nol, sehingga x ∉ c₀₀.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada P([0, 1]), barisan pₙ(t) = ∑_{k=0}ⁿ tᵏ/k! Cauchy di d∞ karena d∞(pₙ, pₘ) ≤ ∑_{k=n+1}^m 1/k! → 0. Limitnya adalah eᵗ yang tidak berderajat hingga (turunan ke-k di 0 selalu 1 ≠ 0). Jawaban: P([0, 1]) tak lengkap. Latihan: Buktikan bahwa c₀₀ juga tidak lengkap terhadap metrik d₁(x, y) = ∑ |ξ_j − η_j| memakai x⁽ⁿ⁾ = (1, 1/2², …, 1/n², 0, …).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Teorema aproksimasi Weierstrass (kerapatan P([0, 1]) dalam C([0, 1])) disebut sebagai fakta pendukung tanpa pembuktian panjang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan pembahasan subruang rapat tak tertutup pada Bab 7.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira kombinasi linear berhingga dari elemen ruang lengkap otomatis membentuk subruang lengkap.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Ketak-lengkapan ruang fungsi terdiferensialkan C¹([0, 1]) di d∞</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bahwa norm/metrik supremum tidak cukup kuat untuk menjaga sifat keterdiferensialan di limit.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membangun barisan fungsi mulus yang menghampiri fungsi bernilai mutlak yang berujung lancip.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Barisan fₙ(t) = √((t − 1/2)² + 1/n²) ∈ C¹([0, 1])</li>
+    <li>Estimasi seragam d∞(fₙ, |t − 1/2|) ≤ 1/n</li>
+    <li>Mengapa C¹([0, 1]) menjadi lengkap jika metrik diganti dengan d_{C¹}(f, g) = d∞(f, g) + d∞(f′, g′)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>C¹([0, 1]) adalah ruang fungsi yang terdiferensialkan kontinu pada [0, 1]. Limit kandidat f(t) = |t − 1/2| gagal terdiferensialkan di t = 1/2 (Carothers, 2000).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah bukti: (1) Hitung selisih |fₙ(t) − |t − 1/2|| = (1/n²) / (√((t−1/2)² + 1/n²) + |t − 1/2|) ≤ 1/n; (2) Oleh ketaksamaan segitiga, d∞(fₙ, fₘ) ≤ 1/n + 1/m → 0; (3) Karena limit seragamnya |t − 1/2| ∉ C¹([0, 1]), ruang tak lengkap di bawah d∞.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada n = 10, f₁₀(t) = √((t − 1/2)² + 0,01). Selisih maksimum terhadap |t − 1/2| terjadi di t = 1/2, bernilai 0,1 = 1/10. Jawaban: (C¹([0, 1]), d∞) tidak lengkap. Latihan: Verifikasi bahwa turunan fₙ′(t) = (t − 1/2)/√((t−1/2)² + 1/n²) tidak konvergen seragam di sekitar t = 1/2.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembuktian penuh kelengkapan norma C¹ masuk kajian kasus Bab 19.</p>
+  <h4>Keterkaitan</h4>
+  <p>Contoh penting bahwa 'kehalusan' fungsi dapat hilang akibat pemilihan metrik yang terlalu lemah.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap limit seragam dari barisan fungsi mulus selalu tetap mulus.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 6: Teorema Perpotongan Tertutup-Mengecil (Cantor)</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengupas karakterisasi geometris paling terkenal bagi kelengkapan ruang metrik, yakni Teorema Perpotongan Cantor untuk barisan himpunan tertutup bersarang yang diameternya menuju nol, beserta tiga contoh tandingan bila salah satu hipotesis dicabut.</p>
+
+  <details>
+  <summary><h3>A. Pernyataan formal Teorema Perpotongan Cantor</h3></summary>
+  <p><strong>Catatan:</strong> Merumuskan tiga syarat mutlak dalam Teorema Perpotongan Cantor beserta kesimpulan eksistensi dan ketunggalannya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memeriksa kelayakan sebuah barisan himpunan F₁ ⊃ F₂ ⊃ … terhadap hipotesis teorema.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tiga syarat: tertutup, tak kosong dan bersarang (F_{n+1} ⊂ Fₙ), serta diam(Fₙ) → 0</li>
+    <li>Kesimpulan: ⋂_{n=1}^∞ Fₙ memuat tepat satu titik {x*}</li>
+    <li>Catatan bahwa syarat keterbatasan sudah terkandung dalam diam(Fₙ) → 0 (Kreyszig, 1978; Sutherland, 2009)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Teorema (Cantor): Ruang metrik (X, d) lengkap jika dan hanya jika untuk setiap barisan bersarang F₁ ⊃ F₂ ⊃ F₃ ⊃ … dari himpunan tertutup tak kosong di X dengan lim_{n→∞} diam(Fₙ) = 0, perpotongan ⋂_{n=1}^∞ Fₙ berisi tepat satu titik.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Daftar periksa aplikasi: (1) Apakah X lengkap? (2) Apakah setiap Fₙ tertutup di X? (3) Apakah Fₙ ≠ ∅ dan F_{n+1} ⊂ Fₙ untuk semua n? (4) Apakah lim_{n→∞} diam(Fₙ) = 0?</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada ℝ, tinjau Fₙ = [1 − 1/n, 1 + 1/n]. Setiap Fₙ tertutup tak kosong, F_{n+1} ⊂ Fₙ, dan diam(Fₙ) = 2/n → 0. Jawaban: ⋂_{n=1}^∞ Fₙ = {1} (tepat satu titik). Latihan: Periksa semua empat syarat teorema untuk Fₙ = [−1/n², 1/n²] di ℝ dan tentukan perpotongannya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Arah 'jika' (pembuktian kelengkapan dari Cantor) dipisahkan khusus pada Subbab C agar bobot bukti seimbang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Membangun di atas konsep diameter ekor Bab 2.B; mengarah ke bukti dua arah di Subbab B–C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap teorema Cantor hanya berlaku untuk interval tertutup di ℝ dan bukan untuk ruang metrik umum.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Bukti arah perlu: lengkap mengimplikasikan sifat Cantor</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan secara rinci eksistensi dan ketunggalan titik x* di perpotongan ⋂ Fₙ ketika ruang X lengkap.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengonstruksi barisan Cauchy dari pemilihan satu titik per himpunan bersarang.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemilihan xₙ ∈ Fₙ untuk setiap n ∈ ℕ</li>
+    <li>Estimasi d(xₙ, xₘ) ≤ diam(F_N) untuk m, n ≥ N</li>
+    <li>Penggunaan sifat tertutup F_k untuk memastikan limit x* ∈ F_k (Carothers, 2000)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Karena Fₙ ≠ ∅, aksioma pemilihan terhitung memungkinkan pemilihan satu titik xₙ ∈ Fₙ. Sifat bersarang menjamin ∀n ≥ k, xₙ ∈ F_k.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah bukti: (1) Ambil ε lebih dari 0, pilih N dengan diam(F_N) kurang dari ε; (2) Bagi m, n ≥ N, keduanya di F_N sehingga d(xₙ, xₘ) ≤ diam(F_N) kurang dari ε ⇒ (xₙ) Cauchy; (3) Karena X lengkap, xₙ → x* ∈ X; (4) Untuk tiap k, ekor (xₙ)_{n≥k} berada di F_k yang tertutup sehingga x* ∈ F_k; (5) Ketunggalan: jika x*, y* ∈ ⋂ Fₙ, maka d(x*, y*) ≤ diam(Fₙ) → 0 ⇒ x* = y*.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada ℓ^∞, misalkan Fₙ = {x ∈ ℓ^∞ : x₁ = 1, |x_j| ≤ 1/n untuk j ≥ 2}. Maka diam(Fₙ) = 2/n → 0. Pilih x⁽ⁿ⁾ = (1, 1/n, 0, …) ∈ Fₙ. Limitnya adalah x* = (1, 0, 0, …) yang berada di setiap F_k. Jawaban: ⋂ Fₙ = {(1, 0, 0, …)}. Latihan: Buktikan ketunggalan titik perpotongan tanpa menggunakan ketaksamaan d(x*, y*) ≤ diam(Fₙ) langsung (misal via kontradiksi ε = d(x*, y*)/2).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menguji versi himpunan kompak (Finite Intersection Property) karena diam → 0 tak diperlukan di versi kompak.</p>
+  <h4>Keterkaitan</h4>
+  <p>Pembuktian langsung kelengkapan → Cantor; melengkapi arah sebaliknya pada Subbab C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya membuktikan x* adalah limit barisan tetapi gagal memakai sifat tertutup F_k untuk menyimpulkan x* ∈ ⋂ Fₙ.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Bukti arah cukup: sifat Cantor mengimplikasikan lengkap</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan bahwa jika setiap rantai tertutup-mengecil memiliki perpotongan tak kosong, maka ruang X wajib lengkap.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengubah sembarang barisan Cauchy menjadi rantai himpunan tertutup Fₙ = cl(Eₙ).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi ekor Eₙ = {x_k : k ≥ n} dan penutupannya Fₙ = cl(Eₙ)</li>
+    <li>Lemma penting: diam(cl(A)) = diam(A) di setiap ruang metrik</li>
+    <li>Bukti x* ∈ ⋂ Fₙ menjadi limit barisan (xₙ)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Diberikan barisan Cauchy (xₙ), definisikan Eₙ = {x_k : k ≥ n} dan Fₙ = cl(Eₙ). Maka Fₙ tertutup, tak kosong (memuat xₙ), dan bersarang F_{n+1} ⊂ Fₙ (Munkres, 2000).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah bukti: (1) Buktikan diam(cl(A)) = diam(A) memakai ketaksamaan segitiga dan titik aproksimasi dalam A; (2) Karena (xₙ) Cauchy, diam(Fₙ) = diam(Eₙ) → 0; (3) Berdasarkan hipotesis Cantor, ∃x* ∈ ⋂_{n=1}^∞ Fₙ; (4) Untuk semua n, baik xₙ maupun x* berada di Fₙ sehingga d(xₙ, x*) ≤ diam(Fₙ) → 0; (5) Jadi xₙ → x* ∈ X.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada ruang (ℝ, |·|), untuk barisan xₙ = (−1)ⁿ/n, ekor Eₙ memiliki diameter diam(Eₙ) = 1/n + 1/(n+1) (untuk n ganjil). Penutupannya Fₙ = cl(Eₙ) = Eₙ ∪ {0} memiliki diameter yang persis sama. Jawaban: diam(cl(Eₙ)) = diam(Eₙ) → 0, dan ⋂ Fₙ = {0}. Latihan: Buktikan secara formal bahwa diam(cl(A)) ≤ diam(A) untuk sembarang himpunan tak kosong A ⊂ X.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas karakterisasi kelengkapan via sifat Baire pada bagian ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyelesaikan kesetaraan penuh Teorema Perpotongan Cantor.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira Eₙ sendiri sudah tertutup sehingga lupa mengambil closure Fₙ = cl(Eₙ).</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Contoh tandingan jika syarat 'diam(Fₙ) → 0' dicabut</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bahwa tanpa penyusutan diameter menuju nol, perpotongan tertutup bersarang bisa kosong meskipun ruang lengkap.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membangun rantai himpunan tertutup tak terbatas yang melarikan diri ke tak hingga.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rantai Fₙ = [n, ∞) di ruang lengkap ℝ</li>
+    <li>Versi terbatas pada ruang berdimensi tak hingga (misal bola satuan tertutup di ℓ² atau c₀)</li>
+    <li>Mengapa kekompakan mengeliminasi kebutuhan diam → 0 sedangkan kelengkapan tidak</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada ruang lengkap ℝ, definisikan Fₙ = [n, ∞) untuk n ∈ ℕ. Setiap Fₙ tertutup, tak kosong, dan F_{n+1} ⊂ Fₙ, namun diam(Fₙ) = ∞ (Munkres, 2000).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Verifikasi perpotongan kosong: Andaikan ∃x ∈ ⋂_{n=1}^∞ [n, ∞). Berdasarkan sifat Archimedean ℝ, ada N ∈ ℕ dengan N lebih dari x, sehingga x ∉ [N, ∞), kontradiksi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada ℝ, Fₙ = [n, ∞) memiliki diam(Fₙ) = ∞ dan ⋂ Fₙ = ∅. Bahkan dengan diameter berhingga pun masih bisa gagal: di ℓ², ambil Fₙ = {e_k : k ≥ n} yang tertutup, tak kosong, bersarang, diam(Fₙ) = √2, namun ⋂ Fₙ = ∅. Jawaban: syarat diam(Fₙ) → 0 mutlak diperlukan. Latihan: Tunjukkan bahwa di ℓ^∞, Fₙ = {x : ‖x‖∞ = 1, x₁ = … = xₙ = 0} memiliki diameter 2 dan perpotongan kosong.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Teorema perpotongan himpunan kompak berpusat di Buku 03.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mempertajam batas keberlakuan Teorema Cantor terhadap asumsi diam(Fₙ) → 0.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira 'setiap Fₙ tertutup dan terbatas' saja sudah menjamin perpotongan tak kosong di semua ruang metrik lengkap.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Contoh tandingan jika syarat 'tertutup' atau 'lengkap' dicabut</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan saksi kegagalan ketika himpunan Fₙ terbuka atau ruang induk X tidak lengkap.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memisahkan secara tegas peran sifat tertutup dan peran kelengkapan ruang.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Saksi tanpa sifat tertutup: Fₙ = (0, 1/n) di ruang lengkap ℝ</li>
+    <li>Saksi tanpa kelengkapan ruang: Fₙ = (√2 − 1/n, √2 + 1/n) ∩ ℚ di ℚ</li>
+    <li>Saksi non-ketunggalan saat diam(Fₙ) → c lebih dari 0 (misal [−1 − 1/n, 1 + 1/n])</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada X = ℝ, Fₙ = (0, 1/n) tak kosong, bersarang, dan diam(Fₙ) = 1/n → 0, tetapi Fₙ tidak tertutup. Pada X = ℚ, Fₙ = {q ∈ ℚ : |q − √2| ≤ 1/n} tertutup di ℚ, tak kosong, bersarang, dan diam(Fₙ) ≤ 2/n → 0, tetapi ℚ tak lengkap (Munkres, 2000).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Uji kekosongan: Untuk Fₙ = (0, 1/n), setiap x lebih dari 0 melampaui 1/N untuk N lebih dari 1/x sehingga x ∉ F_N. Untuk Fₙ di ℚ, satu-satunya kandidat di ℝ adalah √2 yang tidak berada di ℚ.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada Fₙ = (0, 1/n), diam(F₁₀) = 0,1 tetapi ⋂ Fₙ = ∅. Sementara untuk Fₙ = [−1 − 1/n, 1 + 1/n] di ℝ, semua syarat terpenuhi kecuali diam(Fₙ) → 2 ≠ 0, menghasilkan ⋂ Fₙ = [−1, 1] (tidak tunggal). Jawaban: kehilangan satu syarat meruntuhkan eksistensi atau ketunggalan. Latihan: Beri satu contoh himpunan tertutup bersarang berdiameter menuju 0 di X = (0, 1) yang perpotongannya kosong.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Kombinasi contoh tandingan lintas bab dirangkum lebih lanjut pada Bab 16.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyempurnakan pemahaman logis setiap kata kunci pada pernyataan Subbab A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa bahwa himpunan Fₙ = [a, b] ∩ ℚ dengan batas irasional justru tertutup sekaligus terbuka (clopen) di ℚ.</p>
+  </details>
+
+  <details>
+  <summary><h3>F. Aplikasi singkat: Teorema Kategori Baire sebagai akibat Cantor</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan Teorema Kategori Baire secara ringkas sebagai konsekuensi langsung dari Teorema Perpotongan Cantor.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Melihat bagaimana rantai bola tertutup mengecil mengonstruksi titik yang menghindari koleksi rapat.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi himpunan rapat (dense), tak pernah rapat (nowhere dense), dan kategori (Munkres, 2000)</li>
+    <li>Bukti konstruktif irisan terhitung himpunan terbuka rapat tetap rapat</li>
+    <li>Batas cakupan: aplikasi mendalam ke Analisis Fungsional (Uniform Boundedness) milik cabang lain</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ruang metrik lengkap (X, d) bersifat ruang Baire: jika {Uₙ}_{n=1}^∞ adalah koleksi terhitung himpunan terbuka rapat di X, maka ⋂_{n=1}^∞ Uₙ tetap rapat di X.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Skema bukti: (1) Ambil bola terbuka tak kosong V₀ = B(x₀, r₀); (2) Karena U₁ terbuka rapat, U₁ ∩ V₀ ≠ ∅, pilih bola tertutup D₁ = D(x₁, r₁) ⊂ U₁ ∩ V₀ dengan r₁ kurang dari 1/2; (3) Induktif pilih Dₙ ⊂ Uₙ ∩ B(x_{n−1}, r_{n−1}) dengan rₙ kurang dari 1/n; (4) Cantor memberi x* ∈ ⋂ Dₙ ⊂ V₀ ∩ ⋂ Uₙ.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada ℝ (lengkap), U_q = ℝ \ {q} untuk q ∈ ℚ adalah koleksi terhitung himpunan terbuka rapat. Menurut Teorema Baire, himpunan irasional ℝ \ ℚ = ⋂_{q∈ℚ} U_q rapat di ℝ dan tak mungkin ditulis sebagai gabungan terhitung himpunan tertutup berinterior kosong. Jawaban: ℝ tak terhitung sebagai akibat cepat Baire. Latihan: Gunakan Baire untuk membuktikan ℚ tidak dapat ditulis sebagai irisan terhitung himpunan terbuka di ℝ.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas teorema pemetaan terbuka, grafik tertutup, atau fungsi kontinu tak terdiferensialkan secara panjang di sini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 6 dengan memperlihatkan daya jangkau Teorema Cantor ke topologi kategori.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira gabungan terhitung himpunan tertutup berinterior kosong harus kosong, padahal contohnya adalah ℚ.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 7: Pewarisan Sifat Lengkap ke Subruang Tertutup dan Rapat</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menjawab pertanyaan struktural: kapan sebuah bagian (subruang) A dari ruang metrik X mewarisi kelengkapan? Jawabannya mengunci kesetaraan mutlak antara sifat tertutup di ruang lengkap dan kelengkapan subruang.</p>
+
+  <details>
+  <summary><h3>A. Subruang tertutup dari ruang lengkap adalah lengkap</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan arah pertama teorema pewarisan: tertutup dalam ruang lengkap menjamin kelengkapan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memakai definisi penutupan sekuensial untuk menangkap limit barisan Cauchy di dalam subruang.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Barisan Cauchy di (A, d|_A) tetap Cauchy di (X, d)</li>
+    <li>Sifat tertutup menjamin x = lim xₙ berada di A</li>
+    <li>Contoh klasik bola tertutup, bidang hiper, dan c₀ ⊂ ℓ^∞ (Kreyszig, 1978)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Diberikan subruang (A, d_A) dengan d_A(x, y) = d(x, y) untuk x, y ∈ A. A tertutup di X berarti setiap barisan di A yang konvergen ke x ∈ X memenuhi x ∈ A.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah bukti: (1) Ambil sembarang barisan Cauchy (xₙ) di A; (2) Karena d_A = d|_A, (xₙ) juga Cauchy di X; (3) Karena X lengkap, ada x ∈ X dengan xₙ → x; (4) Karena A tertutup di X, x ∈ A; (5) Maka xₙ → x di A, sehingga A lengkap.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Himpunan A = {(x, y) ∈ ℝ² : x² + y² ≤ 9} adalah bola tertutup di ruang lengkap ℝ². Karena fungsi g(x, y) = x² + y² kontinu, A = g⁻¹((−∞, 9]) tertutup, sehingga (A, d₂) otomatis lengkap. Jawaban: cakram tertutup berjari-jari 3 lengkap. Latihan: Buktikan bahwa himpunan C([0, 1]) merupakan subruang tertutup dari B([0, 1]) di bawah metrik supremum.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Penggunaan sifat tertutup pra-peta fungsi kontinu hanya sebagai alat verifikasi cepat.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memakai konsep dasar Bab 4 dan menjadi separuh teorema karakterisasi utama Bab 7.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap subruang terbuka di ruang lengkap juga bisa lengkap (gagal untuk (0, 1) di ℝ, namun hati-hati dengan himpunan clopen seperti ℝ di ℝ atau {0} di ruang diskrit).</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Subruang lengkap di sembarang ruang metrik adalah tertutup</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan arah kedua teorema pewarisan yang tidak memerlukan kelengkapan ruang induk X.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memakai fakta bahwa setiap titik closure dapat dihampiri oleh barisan dari A.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Karakterisasi x ∈ cl(A) ⇔ ∃(xₙ) di A dengan xₙ → x</li>
+    <li>Ketiadaan kebutuhan agar X sendiri lengkap (Munkres, 2000; Sutherland, 2009)</li>
+    <li>Contoh: [0, 1] ∩ ℚ tak lengkap, sedangkan {1, 2, 3} lengkap sehingga tertutup di ℚ</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Misalkan (A, d|_A) lengkap dan A ⊂ (X, d). Untuk setiap x ∈ cl(A), terdapat barisan (xₙ) di A sedemikian sehingga lim_{n→∞} d(xₙ, x) = 0.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah bukti: (1) Ambil sembarang x ∈ cl(A); (2) Bangun barisan (xₙ) ⊂ A dengan xₙ → x di X; (3) Karena konvergen di X, (xₙ) Cauchy di X dan oleh sebab itu Cauchy di A; (4) Karena A lengkap, ∃y ∈ A dengan xₙ → y; (5) Ketunggalan limit di X memberi x = y ∈ A, sehingga cl(A) = A.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada ruang tak lengkap X = ℚ dengan metrik biasa, himpunan berhingga A = {1/2, 3/4, 5/6} bersifat lengkap sehingga pasti tertutup di ℚ. Sebaliknya, B = (0, 1) ∩ ℚ tidak tertutup di ℚ sehingga langsung terdeteksi tak lengkap di ℚ. Jawaban: kelengkapan subruang memaksa ketertutupan di ruang induk mana pun. Latihan: Buktikan bahwa himpunan A = {0} ∪ {1/n : n ∈ ℕ} tertutup dan lengkap di ℝ.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya berlaku bila A mewarisi metrik pembatasan d|_A dari X, bukan metrik lain yang tidak sebanding.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi Subbab A membentuk ekuivalensi 'dalam ruang lengkap X: A lengkap ⇔ A tertutup di X'.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira bukti arah ini masih memerlukan asumsi bahwa ruang induk X lengkap.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Uji cepat kelengkapan melalui ketertutupan dan himpunan clopen</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan karakterisasi dua arah untuk menentukan kelengkapan subruang kompleks dengan ringkas.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghindari pembuktian Cauchy dari nol dengan memanfaatkan pra-peta kontinu atau gabungan/irisan tertutup.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Irisan sebarang koleksi subruang lengkap adalah lengkap</li>
+    <li>Gabungan berhingga subruang lengkap adalah lengkap</li>
+    <li>Pra-peta f⁻¹(F) untuk f kontinu dan F tertutup di ruang lengkap</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika X lengkap dan {A_i}_{i∈I} adalah keluarga subruang lengkap dari X, maka ⋂_{i∈I} A_i tetap lengkap karena irisan sebarang himpunan tertutup adalah tertutup (Sutherland, 2009).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur uji cepat: (1) Tanamkan ruang A ke ruang induk lengkap yang dikenal (ℝⁿ, ℓ^p, ℓ^∞, C([a, b])); (2) Periksa apakah A dapat ditulis sebagai pra-peta himpunan tertutup oleh fungsi kontinu; (3) Jika ya, simpulkan A lengkap.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Tinjau A = {f ∈ C([0, 1]) : ∫_0^1 f(t) dt = 5} dengan metrik d∞. Fungsional L(f) = ∫_0^1 f(t) dt kontinu pada (C([0,1]), d∞) karena |L(f) − L(g)| ≤ d∞(f, g). Maka A = L⁻¹({5}) tertutup di ruang lengkap C([0,1]). Jawaban: A lengkap. Latihan: Buktikan bahwa B = {f ∈ C([0, 1]) : f(0) = f(1) = 0} lengkap terhadap d∞.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Gabungan terhitung subruang lengkap belum tentu lengkap (misal ℚ = ⋃_{q∈ℚ} {q} di ℝ).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi alat praktis bagi Bab 15 (tabel klasifikasi) dan Bab 17 (latihan).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira gabungan tak hingga terhitung dari himpunan lengkap otomatis tetap lengkap.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Kriteria kelengkapan menggunakan subruang rapat</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan teorema kunci: ruang X lengkap jika setiap barisan Cauchy di subruang rapat D konvergen di X.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memakai pendekatan diagonal/aproksimasi suku-demi-suku dari subruang rapat D.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi subruang rapat D: cl(D) = X</li>
+    <li>Bukti bahwa menguji konvergensi barisan Cauchy dari D di X sudah cukup untuk menjamin kelengkapan X (Carothers, 2000)</li>
+    <li>Peran sentral teorema ini dalam verifikasi penyempurnaan (Bab 11)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Himpunan D ⊂ X disebut rapat di X jika ∀x ∈ X dan ∀ε lebih dari 0, ∃y ∈ D dengan d(x, y) kurang dari ε.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah bukti: (1) Ambil sembarang barisan Cauchy (xₙ) di X; (2) Untuk tiap n ∈ ℕ, pilih yₙ ∈ D dengan d(xₙ, yₙ) kurang dari 1/n; (3) Ketaksamaan segitiga memberi d(yₙ, yₘ) ≤ 1/n + d(xₙ, xₘ) + 1/m → 0 sehingga (yₙ) Cauchy di D; (4) Dengan hipotesis, yₙ → x ∈ X; (5) Maka d(xₙ, x) ≤ d(xₙ, yₙ) + d(yₙ, x) kurang dari 1/n + d(yₙ, x) → 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: D = ℚ rapat di ℝ. Untuk menguji kelengkapan ℝ, cukup memastikan setiap barisan Cauchy rasional memiliki limit di ℝ; untuk barisan real sembarang xₙ = √2 + 1/n, cukup pilih yₙ ∈ ℚ dengan |xₙ − yₙ| kurang dari 1/n. Jawaban: (yₙ) tetap Cauchy di ℚ dan limitnya sama dengan limit (xₙ). Latihan: Terapkan teorema ini untuk membuktikan bahwa bila setiap barisan Cauchy di c₀₀ konvergen di ℓ², maka ℓ² lengkap.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan mengenai kerapatan ruang bagian berhingga pada penyempurnaan diperluas pada Bab 10–12.</p>
+  <h4>Keterkaitan</h4>
+  <p>Persiapan langsung bagi konstruksi penyempurnaan (Bab 11) dan ketunggalannya (Bab 12).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa menunjukkan bahwa barisan aproksimasi (yₙ) yang dipilih dari D juga bersifat Cauchy.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Penutupan subruang sebagai penyempurnaan praktis</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bahwa jika ruang tak lengkap A sudah berada di dalam ruang lengkap X, maka cl_X(A) adalah penyempurnaannya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghubungkan teori subruang tertutup dan rapat menjadi model konkret penyempurnaan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kombinasi Subbab A (cl(A) lengkap) dan sifat rapat A ⊂ cl(A)</li>
+    <li>Contoh: cl_ℝ(ℚ) = ℝ, cl_ℝ((0,1)) = [0,1], cl_{C([0,1])}(P([0,1])) = C([0,1])</li>
+    <li>Mengapa konstruksi abstrak Bab 11 tetap dibutuhkan saat X belum tersedia</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Apabila (A, d|_A) adalah subruang dari ruang lengkap (X, d), maka penutupan cl_X(A) bersama pembatasan metrik d adalah ruang lengkap yang memuat A sebagai subruang rapat isometris (Sutherland, 2009).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur identifikasi penyempurnaan konkret: (1) Cari ruang lengkap induk X yang memuat A secara isometris; (2) Hitung himpunan seluruh titik limit barisan dari A di X, yaitu cl_X(A); (3) Verifikasi tidak ada titik asing di luar limit barisan A.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk A = c₀₀ ⊂ ℓ^∞, titik limit seluruh barisan dari c₀₀ di norma supremum tepat adalah ruang c₀ = {(ξ_j) : lim_{j→∞} ξ_j = 0}, bukan seluruh ℓ^∞. Jawaban: cl_{ℓ^∞}(c₀₀) = c₀. Latihan: Tentukan cl_{ℝ}({1/n : n ∈ ℕ}) dan cl_{ℓ²}(c₀₀).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Teorema keunikan hingga isometri baru dibuktikan penuh pada Bab 12.</p>
+  <h4>Keterkaitan</h4>
+  <p>Jembatan konseptual mulus dari Bab 7 ke Bab 10–12.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap penyempurnaan c₀₀ di bawah norma sup adalah seluruh ℓ^∞ (faktanya c₀₀ tidak rapat di ℓ^∞).</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 8: Kelengkapan Ruang Hasil Kali Berhingga dan Terhitung</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini mengkaji bagaimana sifat kelengkapan diturunkan ke hasil kali Kartesius berhingga X₁ × … × X_k dan hasil kali terhitung ∏_{n=1}^∞ Xₙ menggunakan metrik produk baku.</p>
+
+  <details>
+  <summary><h3>A. Pilihan metrik pada ruang hasil kali berhingga</h3></summary>
+  <p><strong>Catatan:</strong> Mendefinisikan tiga metrik produk standar (d₁, d₂, d∞) pada X₁ × … × X_k dan membuktikan ekuivalensi ketaksamaannya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membandingkan batas bawah dan atas antar-metrik produk berhingga.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rumus d₁, d₂, dan d∞ pada X₁ × … × X_k (Sutherland, 2009)</li>
+    <li>Ketaksamaan rantai d∞ ≤ d₂ ≤ d₁ ≤ k · d∞</li>
+    <li>Pembuktian sifat Cauchy berlaku serentak pada ketiga metrik</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk x = (x₁, …, x_k) dan y = (y₁, …, y_k) di ∏_{j=1}^k X_j, definisikan d∞(x, y) = max_j d_j(x_j, y_j), d₁(x, y) = ∑_{j=1}^k d_j(x_j, y_j), dan d₂(x, y) = √(∑_{j=1}^k d_j(x_j, y_j)²).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah perbandingan: (1) Untuk setiap indeks r, d_r(x_r, y_r) ≤ d₂(x, y) ≤ d₁(x, y); (2) Sebaliknya d₁(x, y) ≤ k · d∞(x, y); (3) Oleh sebab itu, barisan Cauchy pada salah satu metrik otomatis Cauchy pada keduanya yang lain.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada ℝ² dengan x = (0, 0) dan y = (3, 4), diperoleh d∞(x, y) = 4, d₂(x, y) = 5, dan d₁(x, y) = 7. Jelas 4 ≤ 5 ≤ 7 ≤ 2 · 4 = 8. Jawaban: ketaksamaan rantai terpenuhi tepat. Latihan: Tentukan nilai konstanta terbaik pada d₂(x, y) ≤ C · d∞(x, y) untuk hasil kali k ruang metrik.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan ekuivalensi metrik umum dibahas pada Bab 9.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan alat metrik untuk bukti kelengkapan produk berhingga di Subbab B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira ketaksamaan d₁ ≤ k · d∞ tetap berlaku jika jumlah faktor k tak hingga.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Teorema kelengkapan hasil kali berhingga</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan bahwa ∏_{j=1}^k X_j lengkap jika dan hanya jika setiap faktor X_j lengkap.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengerjakan kedua arah implikasi: dari faktor ke produk dan dari produk ke masing-masing faktor.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Arah (⇐): proyeksi π_j tidak memperbesar jarak sehingga menjaga sifat Cauchy</li>
+    <li>Arah (⇒): penyematan tetap (a₁, …, x_j, …, a_k) mengisometrikan X_j ke dalam produk</li>
+    <li>Syarat tak kosong agar arah (⇒) tidak gagal secara vakum (Munkres, 2000)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Teorema: Misalkan X₁, …, X_k adalah ruang metrik tak kosong. Hasil kali (∏_{j=1}^k X_j, d∞) lengkap ⇔ setiap (X_j, d_j) lengkap.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bukti (⇒): Fix satu titik tetap a_i ∈ X_i untuk i ≠ j. Diberikan (xₙ^(j)) Cauchy di X_j, bentuk barisan zₙ dengan koordinat ke-j adalah xₙ^(j) dan lainnya a_i. Jarak d∞(zₙ, zₘ) = d_j(xₙ^(j), xₘ^(j)) → 0. Karena produk lengkap, zₙ → z, dan koordinat ke-j memberi xₙ^(j) → z^(j) ∈ X_j.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Tinjau hasil kali X = ℝ × [0, 1] × ℚ. Karena faktor ketiga ℚ tak lengkap, ambil barisan zₙ = (0, 0, qₙ) dengan qₙ adalah barisan Newton menuju √2. Barisan ini Cauchy di X tetapi tidak memiliki limit di X. Jawaban: ℝ × [0, 1] × ℚ tidak lengkap. Latihan: Buktikan bahwa silinder S¹ × ℝ dengan metrik produk d₂ lengkap.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Peringatan penting tentang faktor kosong: jika salah satu X_j = ∅, maka produknya ∅ yang lengkap secara vakum meskipun faktor lain tak lengkap.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperluas kelengkapan ℝⁿ (Bab 4.A) ke hasil kali sembarang ruang metrik abstrak.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa menyertakan syarat 'semua X_j tak kosong' ketika membuktikan arah sebaliknya (produk lengkap ⇒ tiap faktor lengkap).</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Konstruksi metrik baku pada hasil kali terhitung ∏_{n=1}^∞ Xₙ</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan metrik berbobot yang menginduksi topologi produk pada hasil kali terhitung ruang metrik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memeriksa aksioma metrik dan pemotongan jarak d̄_n = min(d_n, 1).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rumus D(x, y) = ∑_{n=1}^∞ 2⁻ⁿ · min(dₙ(xₙ, yₙ), 1) (Munkres, 2000; Carothers, 2000)</li>
+    <li>Bukti bahwa D menginduksi konvergensi koordinat-demi-koordinat</li>
+    <li>Alternatif metrik sup berbobot D'(x, y) = sup_n min(dₙ(xₙ, yₙ), 1)/n</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk x = (xₙ), y = (yₙ) ∈ ∏_{n=1}^∞ Xₙ, metrik terhitung didefinisikan oleh D(x, y) = ∑_{n=1}^∞ 2⁻ⁿ d̄ₙ(xₙ, yₙ) dengan d̄ₙ(a, b) = min(dₙ(a, b), 1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Relasi koordinat: (1) Untuk tiap k ∈ ℕ, d̄_k(x_k, y_k) ≤ 2^k · D(x, y); (2) Untuk ε lebih dari 0, pilih K sehingga ∑_{n=K+1}^∞ 2⁻ⁿ = 2⁻ᴷ kurang dari ε/2; (3) Maka cukup kontrol d̄_k(x_k, y_k) kurang dari ε/2 untuk k = 1, …, K agar D(x, y) kurang dari ε.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada ∏_{n=1}^∞ ℝ, misalkan x = (0, 0, …) dan y = (1, 1, 1, …). Nilai D(x, y) = ∑_{n=1}^∞ 2⁻ⁿ · 1 = 1. Jika hanya koordinat ke-3 yang berbeda sebesar 5, d̄₃(0, 5) = 1 sehingga D(x, y) = 2⁻³ = 0,125. Jawaban: jarak selalu terletak di [0, 1]. Latihan: Hitung nilai batas atas D(x, y) jika x_k = y_k untuk seluruh k ≤ 10.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hasil kali tak terhitung tidak dapat dimetrisasi secara umum sehingga berada di luar cakupan buku.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi fondasi bagi bukti kelengkapan ruang barisan ℝ^ℕ pada Subbab D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan ∑ 2⁻ⁿ dₙ(xₙ, yₙ) tanpa memotong dₙ menjadi min(dₙ, 1), sehingga deret bisa divergen.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Bukti kelengkapan hasil kali terhitung</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan bahwa ruang produk terhitung (∏_{n=1}^∞ Xₙ, D) lengkap jika dan hanya jika setiap (Xₙ, dₙ) lengkap.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menggunakan teknik koordinat-demi-koordinat bersama pemotongan ekor deret geometris.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pembuktian sifat Cauchy setiap koordinat memakai batas d̄_k ≤ 2^k D</li>
+    <li>Pemilihan K sehingga ekor ∑_{n=K+1}^∞ 2⁻ⁿ kurang dari ε/2</li>
+    <li>Aplikasi langsung pada ruang semua barisan real ℝ^ℕ (Fréchet)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Teorema: Diberikan barisan ruang metrik tak kosong (Xₙ, dₙ). Ruang produk terhitung (∏_{n=1}^∞ Xₙ, D) lengkap ⇔ setiap (Xₙ, dₙ) lengkap (Munkres, 2000).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bukti (⇐): (1) Ambil (x⁽ᵐ⁾) Cauchy di D; (2) Untuk tiap k, d̄_k(x_k⁽ᵐ⁾, x_k⁽ʳ⁾) ≤ 2^k D(x⁽ᵐ⁾, x⁽ʳ⁾) → 0, maka bagi ε lebih dari 0 kurang dari 1 diperoleh d_k(x_k⁽ᵐ⁾, x_k⁽ʳ⁾) = d̄_k → 0; (3) Karena X_k lengkap, ada y_k ∈ X_k dengan x_k⁽ᵐ⁾ → y_k; (4) Tetapkan y = (y_k) dan pilih K sehingga 2⁻ᴷ kurang dari ε/2; (5) Pilih M sehingga ∀k ≤ K, d̄_k(x_k⁽ᵐ⁾, y_k) kurang dari ε/2 bagi m ≥ M; (6) Maka D(x⁽ᵐ⁾, y) kurang dari (ε/2)∑_{k=1}^K 2⁻ᵏ + 2⁻ᴷ kurang dari ε.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada ℝ^ℕ = ∏_{n=1}^∞ ℝ, tinjau x⁽ᵐ⁾ = (1, 2, …, m, 0, 0, …). Meski tidak terbatas dalam norma sup, untuk r lebih dari m, D(x⁽ᵐ⁾, x⁽ʳ⁾) ≤ ∑_{n=m+1}^∞ 2⁻ⁿ = 2⁻ᵐ → 0! Limitnya adalah y = (1, 2, 3, 4, …) ∈ ℝ^ℕ. Jawaban: (ℝ^ℕ, D) lengkap dan x⁽ᵐ⁾ → (1, 2, 3, …). Latihan: Buktikan bahwa ruang Cantor {0, 1}^ℕ dengan metrik D (memakai dₙ diskrit) lengkap.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Struktur ruang Fréchet bervektor (seminorma terhitung) hanya disinggung sebagai motivasi lanjutan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan produk berhingga (Subbab B) ke ruang barisan umum tak terbatas.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira pemotongan ε kurang dari 1 tidak diperlukan saat menyimpulkan d_k = min(d_k, 1).</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Perbandingan konvergensi di ℝ^ℕ versus ℓ^∞</h3></summary>
+  <p><strong>Catatan:</strong> Memperlihatkan mengapa barisan yang gagal Cauchy di ℓ^∞ dapat Cauchy dan konvergen di ℝ^ℕ.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membandingkan topologi produk (koordinat-demi-koordinat) dengan topologi seragam (supremum).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Fakta bahwa identitas id: (ℓ^∞, d∞) → (ℓ^∞, D) kontinu tetapi inversnya tidak</li>
+    <li>Ilustrasi barisan vektor basis standar eₙ di kedua ruang</li>
+    <li>Implikasi terhadap sifat kelengkapan subruang ℓ^∞ di dalam ℝ^ℕ</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada barisan basis standar eₙ = (0, …, 0, 1, 0, …) (angka 1 di posisi ke-n): di ℓ^∞ berlaku d∞(eₙ, eₘ) = 1 untuk n ≠ m, sedangkan di (ℝ^ℕ, D) berlaku D(eₙ, 0) = 2⁻ⁿ → 0 (Munkres, 2000).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Analisis perbandingan: untuk mengevaluasi barisan dalam subruang X ⊂ ℝ^ℕ, periksa apakah bobot 2⁻ⁿ menyamarkan pertumbuhan koordinat jauh. Jika ya, sifat Cauchy di D tidak menjamin sifat Cauchy di d∞.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada eₙ di ℓ^∞, eₙ → 0 di (ℝ^ℕ, D), sehingga eₙ Cauchy di D namun tidak Cauchy di d∞. Selain itu, ℓ^∞ tidak tertutup di (ℝ^ℕ, D) karena (1, 2, …, n, 0, …) ∈ ℓ^∞ menuju (1, 2, 3, …) ∉ ℓ^∞. Jawaban: (ℓ^∞, D) tidak lengkap meski (ℓ^∞, d∞) lengkap. Latihan: Tunjukkan bahwa D(eₙ, eₘ) ≤ 2⁻ⁿ + 2⁻ᵐ dan tentukan nilai eksaknya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan topologi kotak (box topology) berada di luar cakupan ruang metrik buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi jembatan penting ke analisis ekuivalensi metrik di Bab 9.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap dua ruang lengkap yang satu termuat dalam yang lain otomatis memiliki hubungan ketertutupan.</p>
+  </details>
+
+  <details>
+  <summary><h3>F. Ringkasan sifat pewarisan kelengkapan pada konstruksi ruang</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun peta lengkap operasi himpunan dan ruang yang menjaga atau merusak sifat kelengkapan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memeriksa kelengkapan untuk subruang, irisan, gabungan, produk berhingga, dan produk terhitung.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tabel ringkas ya/tidak untuk 6 operasi dasar ruang metrik</li>
+    <li>Penegasan bahwa hasil kuosien (quotient) belum tentu lengkap tanpa syarat tambahan</li>
+    <li>Rujukan silang ke konstruksi penyempurnaan di Bab 11</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Daftar operasi: (1) Subruang tertutup: Ya; (2) Subruang terbuka: Tidak selalu; (3) Irisan sebarang: Ya; (4) Gabungan berhingga: Ya; (5) Produk berhingga & terhitung: Ya; (6) Citra kontinu: Tidak selalu (Munkres, 2000).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur audit ruang gabungan: pecah ruang kompleks menjadi blok penyusun (misal produk/irisan/penutupan), verifikasi kelengkapan tiap blok, lalu terapkan teorema pewarisan yang sesuai.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Ruang A = {(x, y, z) ∈ ℝ³ : x ≥ 0, y² + z² = 1} × ℚ^ℕ dapat dilihat sebagai produk subruang tertutup ℝ³ dengan ℚ^ℕ. Karena faktor ℚ tidak lengkap, produk terhitungnya tidak lengkap. Jawaban: A tak lengkap. Latihan: Beri contoh citra kontinu f(X) dari ruang lengkap X yang tidak lengkap.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Ruang kuosien barisan Cauchy merupakan topik khusus Bab 11.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup blok teori struktural (Bab 6–8) sebelum beralih ke isometri dan penyempurnaan (Bab 9–12).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan bahwa semua citra fungsi kontinu dari ruang lengkap (misal ℝ) harus lengkap.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 9: Isometri, Ekuivalensi Metrik, dan Non-Topologisitas Kelengkapan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini membedakan tiga tingkat kesamaan antar-ruang metrik: isometri, ekuivalensi Lipschitz (seragam), dan ekuivalensi topologis (homeomorfisme). Ditekankan mana yang melestarikan kelengkapan dan mana yang tidak.</p>
+
+  <details>
+  <summary><h3>A. Isometri dan pelestarian kelengkapan</h3></summary>
+  <p><strong>Catatan:</strong> Mendefinisikan pemetaan isometri dan membuktikan bahwa isometri surjektif menjaga sifat lengkap secara penuh.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengonversi barisan Cauchy antar-ruang isometris tanpa kehilangan informasi jarak.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi isometri f: (X, d_X) → (Y, d_Y) dengan d_Y(f(x), f(y)) = d_X(x, y)</li>
+    <li>Setiap isometri otomatis injektif dan kontinu seragam</li>
+    <li>Bukti X lengkap ⇔ f(X) lengkap (Kreyszig, 1978; Sutherland, 2009)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemetaan f: (X, d_X) → (Y, d_Y) disebut isometri bila ∀x, y ∈ X berlaku d_Y(f(x), f(y)) = d_X(x, y). Bila f surjektif, X dan Y disebut isometris (ditulis X ≅ Y).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah bukti: Jika X ≅ Y melalui isometri bijektif f, maka (xₙ) Cauchy di X ⇔ (f(xₙ)) Cauchy di Y, dan xₙ → x ⇔ f(xₙ) → f(x). Jadi X lengkap ⇔ Y lengkap.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pemetaan f: ℝ → ℝ oleh f(x) = −x + 5 adalah isometri surjektif karena |f(x) − f(y)| = |y − x| = |x − y|. Sementara g: (0, ∞) → (1, ∞) oleh g(x) = x + 1 juga isometri surjektif antar-ruang tak lengkap. Jawaban: keduanya melestarikan status kelengkapan. Latihan: Tunjukkan bahwa pemetaan φ: ℂ → ℝ² dengan φ(a + bi) = (a, b) adalah isometri surjektif antara (ℂ, |·|) dan (ℝ², d₂).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Isometri belum tentu linear pada ruang bernorma (pergeseran f(x) = x + c juga isometri); aspek linear tidak diperlukan di ruang metrik umum.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi bahasa utama untuk menyatakan ketunggalan penyempurnaan 'hingga isometri' pada Bab 12.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira pemetaan isometri yang tidak surjektif selalu memetakan X lengkap ke seluruh Y lengkap (faktanya f(X) tertutup dan lengkap di Y).</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Ekuivalensi metrik kuat (Lipschitz / bi-Lipschitz)</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan bahwa jika dua metrik d₁ dan d₂ sebanding secara bi-Lipschitz, keduanya pasti memiliki status kelengkapan identik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memakai ketaksamaan c·d₁ ≤ d₂ ≤ C·d₁ untuk memindahkan barisan Cauchy dan konvergensi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi ekuivalensi bi-Lipschitz: ∃c, C lebih dari 0 sehingga c·d₁(x, y) ≤ d₂(x, y) ≤ C·d₁(x, y)</li>
+    <li>Setiap norma pada ℝⁿ saling ekuivalen bi-Lipschitz</li>
+    <li>Bukti kelengkapan invarian di bawah bi-Lipschitz (Carothers, 2000)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dua metrik d₁, d₂ pada X disebut ekuivalen kuat (bi-Lipschitz) bila terdapat konstanta 0 kurang dari c ≤ C kurang dari ∞ sehingga ∀x, y ∈ X, c · d₁(x, y) ≤ d₂(x, y) ≤ C · d₁(x, y).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bukti: (1) Jika (xₙ) Cauchy di d₂, maka d₁(xₙ, xₘ) ≤ (1/c) d₂(xₙ, xₘ) → 0 sehingga (xₙ) Cauchy di d₁; (2) Jika (X, d₁) lengkap, ada x ∈ X dengan d₁(xₙ, x) → 0; (3) Maka d₂(xₙ, x) ≤ C · d₁(xₙ, x) → 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada X = ℝ², d∞ ≤ d₂ ≤ √2 · d∞. Ambil c = 1, C = √2. Karena (ℝ², d∞) lengkap, (ℝ², d₂) otomatis lengkap. Sebaliknya, pada X = C([0, 1]), d₁(f, g) ≤ d∞(f, g) tetapi tidak ada c lebih dari 0 dengan c · d∞ ≤ d₁. Jawaban: bi-Lipschitz menjaga kelengkapan, sedangkan batas satu arah tidak. Latihan: Buktikan bahwa metrik d_b(x, y) = 5|x − y| pada ℝ ekuivalen bi-Lipschitz dengan metrik standar.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Konsep ekuivalensi seragam yang lebih umum (tanpa konstanta linear) dibahas ringkas di Subbab C.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyempurnakan pembahasan norma pada ℝⁿ di Bab 4.A dan hasil kali berhingga Bab 8.A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyangka ketaksamaan satu arah d₁(x, y) ≤ C · d₂(x, y) saja sudah cukup untuk memastikan kelengkapan kedua metrik sama.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Homeomorfisme seragam dan pelestarian kelengkapan</h3></summary>
+  <p><strong>Catatan:</strong> Memperluas Subbab B ke homeomorfisme yang kontinu seragam di kedua arah.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengidentifikasi mengapa homeomorfisme seragam melestarikan barisan Cauchy tanpa syarat Lipschitz.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi isomorfisme seragam (uniform homeomorphism)</li>
+    <li>Metrik terbatas baku d_std(x, y) = d(x, y)/(1 + d(x, y)) sebagai contoh non-Lipschitz yang melestarikan kelengkapan</li>
+    <li>Bukti bahwa d_std lengkap ⇔ d lengkap (Munkres, 2000)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Diberikan sembarang metrik d pada X, metrik terbatas baku adalah d_std(x, y) = d(x, y) / (1 + d(x, y)). Ia bersifat naik monoton sebagai fungsi t ↦ t/(1 + t) pada [0, ∞).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Verifikasi Cauchy: Untuk 0 ≤ ε kurang dari 1, berlaku d_std(x, y) kurang dari ε ⇔ d(x, y) kurang dari ε/(1 − ε). Karena konversi ε ↔ δ bersifat universal (tidak tergantung titik), identitas id: (X, d) → (X, d_std) adalah homeomorfisme seragam.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada X = ℝ, ambil d(x, y) = |x − y| dan d_std(x, y) = |x − y|/(1 + |x − y|). Barisan xₙ = n memiliki d_std(n, 2n) = n/(1 + n) → 1 ≠ 0 sehingga tidak Cauchy di d_std. Jawaban: (ℝ, d_std) tetap lengkap meski metriknya terbatas oleh 1! Latihan: Tunjukkan bahwa d_min(x, y) = min(d(x, y), 1) juga menghasilkan ruang lengkap jika dan hanya jika (X, d) lengkap.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Kajian mendalam ruang seragam (uniform spaces) berada di luar ruang lingkup buku.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjawab paradoks klasik: mengapa ℝ terbatas di d_arctan menjadi tak lengkap tetapi terbatas di d_std tetap lengkap.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira setiap metrik terbatas pada ℝ otomatis merusak kelengkapan seperti d_arctan.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Bukti kelengkapan bukan sifat topologis</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan bukti kontras bahwa ruang metrik lengkap dan ruang metrik tak lengkap dapat bersifat homeomorfik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membangun homeomorfisme eksplisit antara (−π/2, π/2) dan ℝ serta menganalisis kegagalan kekontinuan seragam.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Homeomorfisme f: (−π/2, π/2) → ℝ oleh f(x) = tan(x)</li>
+    <li>Definisi konsep 'ruang dapat dilengkapkan' (completely metrizable) (Munkres, 2000)</li>
+    <li>Contoh klasik bilangan irasional ℝ \ ℚ yang homeomorfik dengan ruang lengkap ℕ^ℕ</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dua ruang (X, d_X) dan (Y, d_Y) disebut homeomorfik bila ada bijeksi kontinu f: X → Y yang inversnya f⁻¹ juga kontinu.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bukti non-topologisitas: (1) Bangun f(x) = tan(x) dari (−π/2, π/2) ke ℝ dengan invers arctan; (2) Verifikasi kedua arah kontinu; (3) Tunjukkan (−π/2, π/2) tak lengkap (saksi xₙ = π/2 − 1/n); (4) Tunjukkan ℝ lengkap. Kesimpulan: kelengkapan tidak dilestarikan oleh homeomorfisme.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada f(x) = tan(x), barisan xₙ = π/2 − 1/n Cauchy di (−π/2, π/2), tetapi f(xₙ) = cot(1/n) ≈ n → ∞ tidak Cauchy di ℝ. Jawaban: sifat lengkap bukan invarian topologi. Latihan: Gunakan f(x) = (2x − 1)/(x(1 − x)) atau g(x) = tan(π(x − 1/2)) untuk menunjukkan (0, 1) homeomorfik dengan ℝ.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Teorema Alexandrov (subruang G_δ dari ruang lengkap dapat dimetrisasi lengkap) cukup dikutip sebagai wawasan penutup.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi penjelasan awal Bab 1.C secara tuntas.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan bahwa karena ℝ \ ℚ tak lengkap pada metrik biasa, maka topologinya tidak mungkin menerima metrik lengkap apa pun (salah besar: ℝ \ ℚ ≅ ℕ^ℕ lengkap!).</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Ringkasan hierarki invarian dan tabel perbandingan</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum seluruh hubungan antara isometri, bi-Lipschitz, homeomorfisme seragam, dan homeomorfisme.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengklasifikasikan transformasi ruang menurut apakah ia menjaga sifat Cauchy, keterbatasan, dan kelengkapan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Diagram alur implikasi 4 tingkat kesetaraan ruang metrik</li>
+    <li>Tabel pengujian sifat: Cauchy, terbatas, lengkap, terbuka/tertutup</li>
+    <li>Panduan cepat memilih kelas transformasi pada Bab 10–12</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Hierarki: Isometri ⇒ Bi-Lipschitz ⇒ Homeomorfisme seragam ⇒ Homeomorfisme topologis. Tiga yang pertama menjaga kelengkapan; yang keempat hanya menjaga keterbukaan dan konvergensi (Sutherland, 2009).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah identifikasi: ketika memindahkan status kelengkapan antar-ruang lewat peta bijektif f, periksa apakah f dan f⁻¹ keduanya kontinu seragam. Jika hanya kontinu, tolak pemindahan kelengkapan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Tinjau bijeksi f: ℝ → ℝ oleh f(x) = x³. Ia adalah homeomorfisme dan bahkan ℝ tetap lengkap di kedua sisi, tetapi f tidak kontinu seragam: ambil xₙ = n dan yₙ = n + 1/n, maka |xₙ − yₙ| = 1/n → 0 sedangkan |xₙ³ − yₙ³| = 3n + 3/n + 1/n³ → ∞. Jawaban: bijeksi menjaga kelengkapan secara kebetulan pada contoh ini, namun bukan karena f menjaga sifat Cauchy. Latihan: Klasifikasikan f(x) = x/(1 + |x|) dari ℝ ke (−1, 1) ke dalam 4 tingkat hierarki tersebut.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menyiapkan panggung formal bagi definisi penyempurnaan di Bab 10.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup kajian transformasi dan menghubungkan langsung ke blok penyempurnaan (Bab 10–14).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap jika f menjaga kelengkapan antara dua ruang, maka f pasti merupakan isometri atau kontinu seragam.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 10: Gagasan dan Spesifikasi Universal Penyempurnaan Ruang Metrik</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini merumuskan secara presisi apa yang dimaksud dengan 'penyempurnaan' (completion) suatu ruang metrik (X, d), bagaimana membedakannya dari sekadar memuat X secara isometris, serta sifat universal yang mengikat perluasan pemetaan.</p>
+
+  <details>
+  <summary><h3>A. Definisi formal penyempurnaan ruang metrik</h3></summary>
+  <p><strong>Catatan:</strong> Merumuskan tiga syarat mutlak yang mendefinisikan sebuah penyempurnaan (X̂, d̂) bagi (X, d).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memeriksa apakah sebuah ruang kandidat memenuhi semua syarat penyempurnaan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tiga syarat: (1) (X̂, d̂) lengkap; (2) ada isometri i: X → X̂; (3) citra i(X) rapat di X̂ (Kreyszig, 1978; Munkres, 2000)</li>
+    <li>Alasan teknis mengapa syarat 'rapat' mutlak diperlukan</li>
+    <li>Penegasan bahwa X yang sudah lengkap adalah penyempurnaan bagi dirinya sendiri</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penyempurnaan dari ruang metrik (X, d) adalah pasangan ((X̂, d̂), i) sedemikian sehingga: (i) (X̂, d̂) adalah ruang metrik lengkap; (ii) i: X → X̂ adalah isometri; dan (iii) i(X) rapat di X̂, yakni cl_{X̂}(i(X)) = X̂.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Daftar periksa 3 langkah: (1) Pastikan ruang target lengkap; (2) Pastikan d̂(i(x), i(y)) = d(x, y) untuk semua x, y ∈ X; (3) Pastikan setiap z ∈ X̂ merupakan limit dari suatu barisan (i(xₙ)) dengan xₙ ∈ X.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Apakah ℝ adalah penyempurnaan dari (0, 1)? Syarat (1) ℝ lengkap (Ya); syarat (2) penyematan inklusi i adalah isometri (Ya); syarat (3) apakah (0, 1) rapat di ℝ? Tidak, karena 2 ∈ ℝ tidak bisa didekati dari (0, 1). Jawaban: penyempurnaan (0, 1) adalah [0, 1], bukan ℝ. Latihan: Verifikasi bahwa [a, b] adalah penyempurnaan dari (a, b) dan [a, b).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Konstruksi eksistensi (membuktikan bahwa SETIAP ruang metrik punya penyempurnaan) dibahas pada Bab 11.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperluas intuisi penutupan konkret Bab 7.E menjadi spesifikasi aksiomatis.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa memeriksa syarat kerapatan sehingga menerima ruang yang terlalu besar (seperti ℝ untuk ℤ atau ℓ^∞ untuk c₀₀).</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Mengapa penyempurnaan tidak mengubah jarak lama</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan makna geometris isometri i: X → X̂ yang mempertahankan seluruh struktur metrik asal.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menganalisis hubungan metrik antara salinan i(X) di dalam X̂ dan ruang asal X.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Identifikasi praktis X sebagai subruang i(X) ⊂ X̂</li>
+    <li>Konsekuensi bahwa titik limit yang ditambahkan berada di himpunan sisa X̂ \ i(X)</li>
+    <li>Contoh perbandingan ℚ ⊂ ℝ dan titik-titik irasional sebagai 'tambalan celah'</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Himpunan titik baru yang ditambahkan untuk menutup celah disebut batas penyempurnaan (corona/remainder) R = X̂ \ i(X). Karena i(X) rapat di X̂, setiap r ∈ R adalah titik limit dari i(X) (Kreyszig, 1978).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Analisis struktur: jika X sudah lengkap, maka karena i(X) ≅ X lengkap, Subbab 7.B memastikan i(X) tertutup di X̂. Bersama kerapatan cl(i(X)) = X̂, diperoleh i(X) = X̂ sehingga R = ∅.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk X = {1/n : n ∈ ℕ} dengan metrik Euclidean, ruang X̂ = {0} ∪ {1/n : n ∈ ℕ} memenuhi semua syarat penyempurnaan. Himpunan tambahan R = X̂ \ X = {0} tepat hanya berisi satu titik. Jawaban: R = {0}. Latihan: Tentukan himpunan titik tambahan R untuk X = ℝ \ {−3, 4} dengan metrik biasa.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Belum mengklasifikasikan kardinalitas R pada ruang fungsi umum.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperjelas geometri sebelum masuk ke konstruksi formal kelas ekuivalensi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap semua penyempurnaan harus menambahkan tak hingga banyak titik.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Intuisi penamaan 'titik imajiner' oleh barisan Cauchy</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan ide besar Cantor dan Hausdorff: bila titik limit belum ada, jadikan barisan Cauchy itu sendiri sebagai objek pengganti limit.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memetakan mengapa dua barisan Cauchy berbeda dapat mewakili titik celah yang sama.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Analogi dari konstruksi ℝ: 3, 3.1, 3.14, … dan barisan Newton untuk π/√2</li>
+    <li>Masalah kelebihan perwakilan: barisan (xₙ) dan (yₙ) dengan d(xₙ, yₙ) → 0 menunjuk ke 'lubang' yang sama</li>
+    <li>Solusi elegan: pembentukan kelas ekuivalensi (Sutherland, 2009)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dua barisan Cauchy (xₙ) dan (yₙ) di (X, d) dirasakan menuju 'titik tujuan virtual yang sama' jika lim_{n→∞} d(xₙ, yₙ) = 0.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ilustrasi pemetaan: setiap titik lama x ∈ X otomatis diwakili oleh barisan konstan c_x = (x, x, x, …) yang jelas Cauchy. Titik celah baru diwakili oleh barisan Cauchy non-konvergen seperti qₙ = (1; 1,5; 1,4167; …) di ℚ.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Di ℚ, tinjau xₙ = 3 + 1/n dan yₙ = 3 − 1/n². Jarak suku ke-n adalah |xₙ − yₙ| = |1/n + 1/n²| → 0. Keduanya menunjuk ke titik 3 ∈ ℚ yang sama. Untuk titik baru √2, barisan pemotongan desimal (1,4; 1,41; 1,414; …) dan barisan Newton qₙ juga memenuhi |dₙ − qₙ| → 0. Jawaban: kedua barisan berbeda tersebut harus disatukan dalam satu kelas ekuivalensi. Latihan: Tunjukkan bahwa xₙ = 1 + 1/n dan yₙ = 1 + 2/n di (1, 2) menunjuk ke lubang yang sama.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembuktian formal aksioma relasi ekuivalensi dan metrik kuosien dikerjakan di Bab 11.</p>
+  <h4>Keterkaitan</h4>
+  <p>Motivasi intuitif langsung untuk konstruksi teknis Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjadikan himpunan semua barisan Cauchy C(X) langsung sebagai penyempurnaan tanpa melakukan kuosien (akan gagal aksioma d(a, b) = 0 ⇒ a = b).</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Sifat universal penyempurnaan</h3></summary>
+  <p><strong>Catatan:</strong> Merumuskan sifat universal yang menjadikan penyempurnaan unik hingga isometri.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memahami diagram komutatif antara i: X → X̂, f: X → Y (lengkap), dan perluasan tunggal f̂: X̂ → Y.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pernyataan sifat universal untuk sembarang pemetaan kontinu seragam f: X → Y dengan Y lengkap</li>
+    <li>Ketunggalan perluasan f̂ sebagai konsekuensi kerapatan i(X) (Carothers, 2000)</li>
+    <li>Implikasi terhadap isometri bila f sendiri adalah isometri</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sifat Universal: Misalkan (X̂, d̂, i) penyempurnaan dari X. Untuk setiap ruang metrik lengkap (Y, d_Y) dan setiap pemetaan kontinu seragam f: X → Y, terdapat tepat satu pemetaan kontinu seragam f̂: X̂ → Y sedemikian sehingga f̂ ∘ i = f.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Makna praktis: (1) Jika Anda sudah tahu cara mendefinisikan fungsi kontinu seragam pada ruang sederhana (seperti polinom atau ℚ), sifat universal menjamin fungsi itu meluas secara tunggal ke seluruh ruang lengkap (C([a, b]) atau ℝ); (2) Setiap dua objek yang memenuhi sifat universal pasti saling isometris.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Fungsi f: ℚ → ℝ oleh f(q) = 2q + 1 adalah 2-Lipschitz (kontinu seragam) dan kodomain ℝ lengkap. Perluasan tunggalnya ke penyempurnaan X̂ = ℝ adalah f̂(x) = 2x + 1. Sebaliknya, jika f: ℚ → ℚ oleh f(q) = q², kodomain tak lengkap dan f tak kontinu seragam global sehingga sifat universal tidak berlaku langsung. Jawaban: f̂(x) = 2x + 1 tunggal pada ℝ. Latihan: Tentukan perluasan tunggal f̂: [0, 1] → ℝ dari fungsi f: (0, 1) → ℝ yang diberikan oleh f(x) = sin(πx).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembuktian eksistensi dan ketunggalan f̂ ditempatkan lengkap pada Bab 12.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memberikan kerangka besar bagi Bab 11 (eksistensi) dan Bab 12 (ketunggalan & perluasan).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira sifat universal berlaku untuk semua fungsi kontinu f: X → Y tanpa syarat kontinu seragam.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Contoh-contoh penyempurnaan yang sudah dikenal</h3></summary>
+  <p><strong>Catatan:</strong> Mengumpulkan lima pasangan (X, X̂) konkret sebelum melakukan konstruksi abstrak.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memverifikasi ketiga syarat definisi pada setiap pasangan ruang klasik.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pasangan (1): (0, 1) → [0, 1]</li>
+    <li>Pasangan (2): ℚ → ℝ</li>
+    <li>Pasangan (3): c₀₀ → c₀ (di d∞) dan c₀₀ → ℓ² (di d₂)</li>
+    <li>Pasangan (4): P([a, b]) → C([a, b]) (di d∞) berkat Weierstrass</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tabel pasangan: untuk setiap (X, d), identifikasi X̂ dan periksa kelengkapan X̂, isometri penyematan, dan kerapatan X di X̂ (Kreyszig, 1978).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Verifikasi ringkas: untuk pasangan (P([a, b]), d∞) dan (C([a, b]), d∞), C([a, b]) lengkap (Bab 4.D), metrik sama sehingga inklusi adalah isometri, dan teorema Weierstrass menjamin setiap fungsi kontinu dapat didekati secara seragam oleh polinom.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada X = P([0, 1]) dengan d∞, fungsi f(t) = |t − 1/2| bukan polinom, namun dapat didekati seragam oleh polinom Bernstein Bₙ(f; t) dengan d∞(Bₙ(f), f) → 0. Jawaban: penyempurnaan (P([0, 1]), d∞) adalah (C([0, 1]), d∞). Latihan: Sebutkan ruang penyempurnaan dari X = c₀₀ terhadap metrik d₁(x, y) = ∑_{j=1}^∞ |ξ_j − η_j|.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Kasus khusus (ℚ, |·|_p) → ℚ_p dan (C([a, b]), d₁) → L¹([a, b]) dibahas tersendiri di Bab 14.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memberikan gambaran nyata dari hasil abstrak Bab 11–12.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyatakan penyempurnaan P([0, 1]) di bawah norma d∞ adalah B([0, 1]), padahal B([0, 1]) memuat fungsi tak kontinu.</p>
+  </details>
+
+  <details>
+  <summary><h3>F. Batas cakupan penyempurnaan pada buku ini</h3></summary>
+  <p><strong>Catatan:</strong> Menegaskan batas antara penyempurnaan ruang metrik murni versus penyempurnaan ruang bernorma/Banach dan ruang Hilbert.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menjaga fokus buku tetap pada struktur jarak d tanpa memaksakan operasi aljabar vektor.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penegasan bahwa Bab 11–12 hanya mengonstruksi metrik d̂ tanpa memerlukan penjumlahan vektor</li>
+    <li>Penyinggungan singkat bahwa jika X ruang bernorma, operasi vektor juga meluas kontinu seragam</li>
+    <li>Rujukan ke buku lanjut Analisis Fungsional</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada ruang bernorma, operasi (x, y) ↦ x + y memenuhi ‖(x + y) − (x′ + y′)‖ ≤ ‖x − x′‖ + ‖y − y′‖ (kontinu seragam), sehingga struktur aljabar ikut terbawa ke penyempurnaan (Kreyszig, 1978).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pemisahan cakupan: pada buku ini, uji cukup berhenti pada (X̂, d̂) sebagai ruang metrik lengkap dan isometri i: X → X̂.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada ruang metrik X = {1, 2, 3, …} tanpa struktur vektor, penyempurnaan abstrak tetap dapat dibangun dan kebetulan menghasilkan X̂ = X karena d biasa membuat ℕ lengkap. Jawaban: penyempurnaan tidak mensyaratkan struktur ruang vektor. Latihan: Jelaskan satu perbedaan antara penyempurnaan ruang metrik umum dan penyempurnaan ruang bernorma.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas teorema Hahn–Banach atau pembenaman kanonik X ↪ X**.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 10 dan mempersiapkan masuknya pembaca ke konstruksi formal penuh di Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap setiap penyempurnaan ruang metrik otomatis memiliki struktur ruang Banach.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 11: Konstruksi Penyempurnaan via Kelas Ekuivalensi Barisan Cauchy</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini merupakan jantung konstruktif buku: membuktikan bahwa SETIAP ruang metrik (X, d) memiliki penyempurnaan (X̂, d̂) menggunakan lima langkah klasik: relasi ekuivalensi pada barisan Cauchy, definisi metrik limit, verifikasi aksioma, isometri penyematan rapat, dan bukti kelengkapan X̂ via argumen diagonal.</p>
+
+  <details>
+  <summary><h3>A. Himpunan barisan Cauchy dan relasi ekuivalensi ~</h3></summary>
+  <p><strong>Catatan:</strong> Mendefinisikan relasi ekuivalensi ~ pada himpunan semua barisan Cauchy C(X) dan membuktikan sifat refleksif, simetris, serta transitifnya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menguasai verifikasi tiga aksioma relasi ekuivalensi pada C(X).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi C(X) = {(xₙ) : (xₙ) barisan Cauchy di (X, d)}</li>
+    <li>Relasi (xₙ) ~ (yₙ) ⇔ lim_{n→∞} d(xₙ, yₙ) = 0 (Kreyszig, 1978; Munkres, 2000)</li>
+    <li>Himpunan kuosien X̂ = C(X)/~ berisi kelas ekuivalensi [(xₙ)]</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk x = (xₙ) dan y = (yₙ) di C(X), tulis x ~ y jika lim_{n→∞} d(xₙ, yₙ) = 0. Kelas ekuivalensi dari x dinyatakan sebagai [x] = {y ∈ C(X) : y ~ x}, dan ruang kandidat didefinisikan sebagai X̂ = {[x] : x ∈ C(X)}.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bukti 3 aksioma: (1) Refleksif: d(xₙ, xₙ) = 0 → 0; (2) Simetris: d(yₙ, xₙ) = d(xₙ, yₙ) → 0; (3) Transitif: d(xₙ, zₙ) ≤ d(xₙ, yₙ) + d(yₙ, zₙ) → 0 + 0 = 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada X = (0, 1), tinjau tiga barisan Cauchy: aₙ = 1/(n+1), bₙ = 1/(2n+2), dan cₙ = 1 − 1/(n+1). Diperoleh d(aₙ, bₙ) = 1/(2n+2) → 0 sehingga [a] = [b]. Sedangkan d(aₙ, cₙ) = |1 − 2/(n+1)| → 1 ≠ 0 sehingga [a] ≠ [c]. Jawaban: [a] = [b] ≠ [c] di X̂. Latihan: Periksa apakah xₙ = (n)/(n+1) dan yₙ = (n+2)/(n+3) berada pada kelas ekuivalensi yang sama di ℚ.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Catatan: konstruksi ini mengasumsikan sifat kelengkapan ℝ hanya untuk mengambil limit barisan jarak real d(xₙ, yₙ) ∈ [0, ∞).</p>
+  <h4>Keterkaitan</h4>
+  <p>Mewujudkan intuisi Bab 10.C menjadi objek himpunan yang sah.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan bukti transitivitas memakai ketaksamaan segitiga atau mencampurkan dua barisan yang sama-sama tidak Cauchy.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Definisi metrik d̂ dan pembuktian well-defined</h3></summary>
+  <p><strong>Catatan:</strong> Mendefinisikan jarak d̂([x], [y]) = lim_{n→∞} d(xₙ, yₙ) dan membuktikan limitnya selalu ada serta bebas dari pemilihan wakil.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menggunakan ketaksamaan segitiga segi empat |d(xₙ, yₙ) − d(xₘ, yₘ)| ≤ d(xₙ, xₘ) + d(yₙ, yₘ).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bukti bahwa barisan bilangan real aₙ = d(xₙ, yₙ) selalu Cauchy di ℝ</li>
+    <li>Bukti bebas wakil (well-defined): bila x ~ x′ dan y ~ y′, maka lim d(xₙ, yₙ) = lim d(xₙ′, yₙ′)</li>
+    <li>Verifikasi keutuhan batas di ℝ (Rudin, 1976; Sutherland, 2009)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Didefinisikan d̂: X̂ × X̂ → [0, ∞) dengan d̂([(xₙ)], [(yₙ)]) = lim_{n→∞} d(xₙ, yₙ).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah bukti: (1) Eksistensi limit: |d(xₙ, yₙ) − d(xₘ, yₘ)| ≤ d(xₙ, xₘ) + d(yₙ, yₘ) → 0 sehingga (d(xₙ, yₙ)) Cauchy di ℝ dan pasti punya limit di ℝ; (2) Bebas wakil: |d(xₙ, yₙ) − d(xₙ′, yₙ′)| ≤ d(xₙ, xₙ′) + d(yₙ, yₙ′) → 0 + 0 = 0, sehingga kedua limit tepat sama.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada X = (0, 2), ambil xₙ = 1/(n+1), xₙ′ = 1/(n²+1), dan yₙ = 2 − 1/(n+1). Jarak d(xₙ, yₙ) = 2 − 2/(n+1) → 2, dan d(xₙ′, yₙ) = 2 − 1/(n²+1) − 1/(n+1) → 2. Jawaban: d̂([x], [y]) = d̂([x′], [y]) = 2. Latihan: Buktikan ketaksamaan segi empat |d(x, y) − d(u, v)| ≤ d(x, u) + d(y, v) hanya dari aksioma segitiga dan simetri.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Konstruksi ini sengaja memakai kelengkapan ℝ sebagai fakta yang sudah mapan dari Calculus Buku 39.</p>
+  <h4>Keterkaitan</h4>
+  <p>Prasyarat langsung sebelum memverifikasi keempat aksioma ruang metrik di Subbab C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung menuliskan lim d(xₙ, yₙ) tanpa terlebih dahulu membuktikan bahwa barisan real tersebut konvergen.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Verifikasi aksioma ruang metrik untuk (X̂, d̂)</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan bahwa d̂ memenuhi seluruh aksioma metrik: non-negativitas, identitas tak terbedakan, simetri, dan ketaksamaan segitiga.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menurunkan keempat aksioma d̂ dari sifat limit barisan real dan aksioma metrik d asal.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Non-negativitas d̂([x], [y]) ≥ 0 dari d(xₙ, yₙ) ≥ 0</li>
+    <li>Identitas: d̂([x], [y]) = 0 ⇔ lim d(xₙ, yₙ) = 0 ⇔ x ~ y ⇔ [x] = [y]</li>
+    <li>Simetri dan ketaksamaan segitiga lewat sifat limit (Carothers, 2000)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pasangan (X̂, d̂) adalah ruang metrik bila ∀[x], [y], [z] ∈ X̂ berlaku: d̂([x], [y]) ≥ 0; d̂([x], [y]) = 0 ⇔ [x] = [y]; d̂([x], [y]) = d̂([y], [x]); dan d̂([x], [z]) ≤ d̂([x], [y]) + d̂([y], [z]).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Alur bukti segitiga: untuk setiap n ∈ ℕ, d(xₙ, zₙ) ≤ d(xₙ, yₙ) + d(yₙ, zₙ). Mengambil limit n → ∞ di kedua ruas (menggunakan sifat monotonitas limit di ℝ) memberikan d̂([x], [z]) ≤ d̂([x], [y]) + d̂([y], [z]).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada X = ℚ dengan xₙ = 0, yₙ = 1 + 1/n, zₙ = 3 − 1/n, diperoleh d̂([x], [y]) = 1, d̂([y], [z]) = 2, dan d̂([x], [z]) = 3, sehingga d̂([x], [z]) ≤ d̂([x], [y]) + d̂([y], [z]) terpenuhi tepat (3 ≤ 1 + 2). Jawaban: seluruh aksioma metrik berlaku pada (X̂, d̂). Latihan: Jelaskan bagian aksioma mana yang gagal bila X̂ didefinisikan langsung sebagai C(X) tanpa membagi oleh relasi ~.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengulang pembuktian aksioma ruang metrik dari buku dasar untuk (X, d).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjamin (X̂, d̂) sah menjadi ruang metrik sebelum dibuktikan isometri penyematan dan kelengkapannya.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengatakan d̂([x], [y]) = 0 berarti xₙ = yₙ untuk setiap n (sebenarnya hanya x ~ y, yakni selisihnya menuju 0).</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Isometri penyematan i: X → X̂ dan kerapatan i(X)</h3></summary>
+  <p><strong>Catatan:</strong> Mendefinisikan pemetaan kanonik i(x) = [(x, x, x, …)], membuktikan i adalah isometri, dan membuktikan i(X) rapat di X̂.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghampiri sembarang kelas [x] ∈ X̂ oleh titik-titik dari salinan isometris i(X).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pemetaan barisan konstan c_x = (x, x, …) dan i(x) = [c_x]</li>
+    <li>Bukti isometri d̂(i(x), i(y)) = lim d(x, y) = d(x, y)</li>
+    <li>Bukti kerapatan: untuk [x] = [(xₙ)], d̂(i(xₙ), [x]) → 0 (Kreyszig, 1978)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Definisikan i: X → X̂ oleh i(x) = [(x, x, x, …)]. Barisan konstan jelas Cauchy karena d(x, x) = 0.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bukti kerapatan: (1) Ambil sembarang [x] = [(xₙ)] ∈ X̂ dan ε lebih dari 0; (2) Karena (xₙ) Cauchy di X, ∃N ∈ ℕ sehingga ∀m, n ≥ N berlaku d(xₙ, xₘ) kurang dari ε/2; (3) Fix n = N, maka d̂(i(x_N), [x]) = lim_{m→∞} d(x_N, xₘ) ≤ ε/2 kurang dari ε; (4) Jadi i(x_N) ∈ B_{X̂}([x], ε) ∩ i(X).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada X = ℚ, ambil kelas [q] yang diwakili barisan Newton q₁ = 1, q₂ = 1,5, q₃ = 17/12 ≈ 1,41667, q₄ = 577/408 ≈ 1,4142157. Titik rasional i(q₄) ∈ i(ℚ) memiliki jarak d̂(i(q₄), [q]) = |q₄ − √2| ≈ 2,12 × 10⁻⁶ terhadap [q]. Jawaban: setiap bola terbuka sekitar [q] selalu memuat titik dari i(ℚ), membuktikan kerapatan. Latihan: Buktikan bahwa untuk setiap barisan Cauchy (xₙ) di X, berlaku lim_{n→∞} i(xₙ) = [(xₙ)] di X̂.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Identifikasi notasi X ⊂ X̂ setelah Bab 11 selalu merujuk pada isometri i ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyelesaikan syarat (ii) dan (iii) dari definisi penyempurnaan Bab 10.A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyangka d̂(i(x_N), [x]) = lim_{m→∞} d(x_N, xₘ) masih ketat kurang dari ε/2 padahal pengambilan limit mengubah 'kurang dari' menjadi '≤'.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Bukti kelengkapan (X̂, d̂) melalui barisan diagonal</h3></summary>
+  <p><strong>Catatan:</strong> Menyelesaikan teorema eksistensi penyempurnaan dengan membuktikan bahwa setiap barisan Cauchy di X̂ konvergen di X̂.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menggunakan hasil Bab 7.D (uji kelengkapan lewat subruang rapat) atau konstruksi barisan wakil diagonal.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Dua jalur bukti: jalur langsung (diagonal dari wakil) vs jalur ringkas Bab 7.D (cukup uji Cauchy di i(X))</li>
+    <li>Detail jalur langsung: pilih aₙ ∈ X dengan d̂(ξ⁽ⁿ⁾, i(aₙ)) kurang dari 1/n</li>
+    <li>Pembuktian ξ⁽ⁿ⁾ → [(aₙ)] di X̂ (Munkres, 2000)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Misalkan (ξ⁽ⁿ⁾) adalah barisan Cauchy di X̂. Karena i(X) rapat di X̂, untuk tiap n ∈ ℕ terdapat aₙ ∈ X sehingga d̂(ξ⁽ⁿ⁾, i(aₙ)) kurang dari 1/n.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah bukti: (1) Tunjukkan a = (aₙ) Cauchy di X melalui d(aₙ, aₘ) = d̂(i(aₙ), i(aₘ)) ≤ d̂(i(aₙ), ξ⁽ⁿ⁾) + d̂(ξ⁽ⁿ⁾, ξ⁽ᵐ⁾) + d̂(ξ⁽ᵐ⁾, i(aₘ)) kurang dari 1/n + d̂(ξ⁽ⁿ⁾, ξ⁽ᵐ⁾) + 1/m → 0; (2) Tetapkan ξ = [a] ∈ X̂; (3) Oleh Subbab D, i(aₙ) → ξ; (4) Maka d̂(ξ⁽ⁿ⁾, ξ) ≤ d̂(ξ⁽ⁿ⁾, i(aₙ)) + d̂(i(aₙ), ξ) kurang dari 1/n + d̂(i(aₙ), ξ) → 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada X = (0, 1), ambil ξ⁽ⁿ⁾ ∈ X̂ yang berada pada jarak 1/n dari titik tambahan 0, yaitu d̂(ξ⁽ⁿ⁾, 0) = 1/(n+1). Pilih aₙ = 1/(2n+2) ∈ (0, 1) sehingga d̂(ξ⁽ⁿ⁾, i(aₙ)) kurang dari 1/n. Barisan (aₙ) Cauchy di (0, 1) menuju kelas ξ = [(aₙ)] = 0 ∈ X̂. Jawaban: (X̂, d̂) lengkap. Latihan: Tulis ulang bukti kelengkapan X̂ secara lebih singkat menggunakan Teorema Subruang Rapat dari Bab 7.D.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tuntasnya eksistensi penyempurnaan ini belum membuktikan ketunggalan (dibahas langsung di Bab 12).</p>
+  <h4>Keterkaitan</h4>
+  <p>Puncak konstruktif buku: menyatukan Bab 2, 3, 7, 10, dan 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira bukti kelengkapan X̂ hanya cukup mengonstruksi aₙ tanpa memverifikasi bahwa barisan (aₙ) benar-benar Cauchy di X.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 12: Ketunggalan Penyempurnaan dan Perluasan Pemetaan Kontinu Seragam</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini membuktikan teorema perluasan pemetaan kontinu seragam dari subruang rapat ke ruang lengkap, kemudian memakainya untuk membuktikan bahwa penyempurnaan (X̂, d̂) tunggal hingga isometri surjektif yang mempertahankan titik-titik X.</p>
+
+  <details>
+  <summary><h3>A. Teorema perluasan pemetaan kontinu seragam dari subruang rapat</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan bahwa setiap fungsi kontinu seragam f: D → Y dari subruang rapat D ⊂ X ke ruang lengkap Y meluas secara tunggal menjadi f̄: X → Y.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mendefinisikan f̄(x) = lim_{n→∞} f(xₙ) dan membuktikan sifat bebas barisan serta kekontinuan seragam.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tiga tahap bukti: eksistensi limit di Y, bebas pemilihan barisan xₙ → x, dan pelestarian sifat kontinu seragam</li>
+    <li>Bukti ketunggalan memakai kerapatan D dan sifat Hausdorff/metrik Y</li>
+    <li>Aplikasi saat f adalah isometri (Carothers, 2000)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Teorema: Misalkan D rapat di (X, d_X), (Y, d_Y) lengkap, dan f: D → Y kontinu seragam. Maka terdapat tepat satu pemetaan kontinu f̄: X → Y dengan f̄|_D = f. Lebih lanjut, f̄ tetap kontinu seragam.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Alur bukti: (1) Untuk x ∈ X, pilih (xₙ) ⊂ D dengan xₙ → x. Karena (xₙ) Cauchy dan f kontinu seragam, (f(xₙ)) Cauchy di Y lengkap sehingga limit y = lim f(xₙ) ∈ Y ada; (2) Jika xₙ′ → x juga di D, maka d_X(xₙ, xₙ′) → 0 ⇒ d_Y(f(xₙ), f(xₙ′)) → 0 sehingga limit sama; (3) Untuk x, z ∈ X, pilih xₙ → x dan zₙ → z di D; bila d_X(x, z) kurang dari δ/2, untuk n besar d_X(xₙ, zₙ) kurang dari δ ⇒ d_Y(f(xₙ), f(zₙ)) kurang dari ε ⇒ d_Y(f̄(x), f̄(z)) ≤ ε.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada D = (0, 1) yang rapat di X = [0, 1], fungsi f(x) = x sin(1/x) kontinu seragam pada (0, 1) karena |f(x)| ≤ x → 0 saat x → 0⁺. Dengan f̄(0) = lim_{n→∞} f(1/n) = 0 dan f̄(1) = sin(1) ≈ 0,8415, diperoleh perluasan kontinu seragam tunggal pada [0, 1]. Jawaban: f̄(0) = 0, f̄(1) = sin(1). Latihan: Buktikan bahwa f(x) = sin(1/x) pada (0, 1) tidak memiliki perluasan kontinu ke [0, 1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Batas penting: kodomain Y WAJIB lengkap; tanpa kelengkapan Y, limit lim f(xₙ) dapat gagal berada di Y.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi mesin pembuktian utama bagi seluruh sisa Bab 12.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba memperluas fungsi kontinu biasa (seperti f(x) = 1/x di (0, 1)) menggunakan teorema ini tanpa memeriksa kekontinuan seragam.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Perluasan isometri dari subruang rapat</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan bahwa jika f: D → Y pada Subbab A adalah sebuah isometri, maka perluasan tunggalnya f̄: X → Y juga merupakan isometri.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memindahkan kesamaan jarak dari barisan aproksimasi di D ke titik limit di X melalui limit real.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bukti d_Y(f̄(x), f̄(z)) = lim d_Y(f(xₙ), f(zₙ)) = lim d_X(xₙ, zₙ) = d_X(x, z)</li>
+    <li>Penggabungan sifat tertutup f̄(X) bila X lengkap</li>
+    <li>Kondisi cukup agar f̄ surjektif (ketika f(D) rapat di Y)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika f: D → Y isometri, D rapat di X, dan Y lengkap, maka perluasan tunggal f̄: X → Y memenuhi d_Y(f̄(x), f̄(z)) = d_X(x, z) untuk seluruh x, z ∈ X (Carothers, 2000).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bukti surjektivitas saat X lengkap dan f(D) rapat di Y: karena f̄ isometri dan X lengkap, citra f̄(X) lengkap sehingga tertutup di Y (Bab 7.B). Karena f(D) ⊂ f̄(X) ⊂ Y dan f(D) rapat di Y, maka Y = cl(f(D)) ⊂ f̄(X) ⊂ Y, sehingga f̄(X) = Y.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada D = ℚ yang rapat di X = ℝ, fungsi inklusi f: ℚ → ℝ adalah isometri dengan citra rapat di ℝ. Perluasan tunggalnya f̄: ℝ → ℝ wajib merupakan identitas f̄(x) = x. Jika g: ℚ → ℝ diberikan oleh g(q) = −q, perluasan isometri surjektif tunggalnya adalah ḡ(x) = −x. Jawaban: ḡ(x) = −x. Latihan: Tunjukkan bahwa jika f: (0, 1) → [0, 1] oleh f(x) = 1 − x diperluas ke [0, 1], maka f̄ adalah isometri surjektif.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas isometri nonlinear antara ruang Banach (Teorema Mazur–Ulam berada di luar ruang lingkup).</p>
+  <h4>Keterkaitan</h4>
+  <p>Langsung digunakan untuk membuktikan ketunggalan penyempurnaan di Subbab C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira perluasan isometri f̄ otomatis surjektif meskipun f(D) tidak rapat di Y.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Teorema ketunggalan penyempurnaan hingga isometri</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan bahwa jika (X₁, d₁, i₁) dan (X₂, d₂, i₂) keduanya penyempurnaan dari (X, d), maka terdapat tepat satu isometri bijektif Φ: X₁ → X₂ dengan Φ ∘ i₁ = i₂.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memakai Subbab B pada pemetaan komposisi f = i₂ ∘ i₁⁻¹ dari i₁(X) ke X₂.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Konstruksi Φ: X₁ → X₂ dan kebalikannya Ψ: X₂ → X₁</li>
+    <li>Pembuktian Ψ ∘ Φ = id_{X₁} memakai sifat ketunggalan pada subruang rapat i₁(X)</li>
+    <li>Arti filosofis 'unik hingga isometri kanonik' (Kreyszig, 1978; Munkres, 2000)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Teorema Ketunggalan: Misalkan (X₁, d₁, i₁) dan (X₂, d₂, i₂) dua penyempurnaan bagi (X, d). Ada tepat satu isometri surjektif Φ: X₁ → X₂ sehingga Φ(i₁(x)) = i₂(x) untuk seluruh x ∈ X.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah bukti: (1) Definisikan f: i₁(X) → X₂ oleh f(i₁(x)) = i₂(x), jelas isometri dengan domain dan citra rapat; (2) Berdasarkan Subbab B, f meluas tunggal menjadi isometri surjektif Φ: X₁ → X₂; (3) Setiap isometri lain Φ′ yang memenuhi Φ′ ∘ i₁ = i₂ berhimpit dengan Φ di subruang rapat i₁(X), sehingga Φ′ = Φ.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Dua konstruksi berbeda untuk ℝ—potongan Dedekind (X₁) dan kelas ekuivalensi barisan Cauchy rasional (X₂)—keduanya adalah penyempurnaan dari (ℚ, |·|). Teorema ketunggalan langsung menjamin ada tepat satu isometri bijektif Φ: X₁ → X₂ yang memetakan tiap q ∈ ℚ ke dirinya sendiri. Jawaban: secara metrik keduanya identik. Latihan: Gunakan teorema ketunggalan untuk membuktikan bahwa penyempurnaan dari ruang yang sudah lengkap (X, d) pasti isometris dengan (X, d).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Isometri bijektif Φ di sini hanya mempertahankan jarak metrik; tidak perlu dibahas keterpeliharaan struktur aljabar lapangan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyelesaikan tujuan besar Bab 10–12: eksistensi sekaligus ketunggalan penyempurnaan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengatakan penyempurnaan 'unik sebagai himpunan' (sebenarnya unik hingga isometri kanonik, bukan identik secara elemen himpunan).</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Perluasan pemetaan Lipschitz dan operator terbatas</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan sifat universal Subbab A pada kasus khusus pemetaan L-Lipschitz dan menunjukkan konstanta Lipschitz tidak berubah.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengestimasi batas ‖f̄(x) − f̄(z)‖ ≤ L · d(x, z) melalui pengambilan limit.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pembuktian L-Lipschitz di D tetap L-Lipschitz di X̂ dengan konstanta L yang sama</li>
+    <li>Kasus khusus operator linear terbatas T: D → Y pada ruang bernorma (Kreyszig, 1978)</li>
+    <li>Pelestarian norma operator ‖T̄‖ = ‖T‖</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bila f: D → Y memenuhi d_Y(f(x), f(z)) ≤ L · d_X(x, z) untuk semua x, z ∈ D, maka f̄: X̂ → Y memenuhi d_Y(f̄(x), f̄(z)) ≤ L · d_X(x, z) untuk semua x, z ∈ X̂.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Verifikasi: Ambil xₙ → x dan zₙ → z di D. Ketaksamaan d_Y(f(xₙ), f(zₙ)) ≤ L · d_X(xₙ, zₙ) tetap berlaku saat n → ∞, menghasilkan d_Y(f̄(x), f̄(z)) ≤ L · d_X(x, z).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada D = ℚ dengan fungsi f(q) = 3q − 4 menuju Y = ℝ, f adalah 3-Lipschitz (L = 3). Perluasan tunggalnya f̄: ℝ → ℝ adalah f̄(x) = 3x − 4 dan tetap memiliki konstanta Lipschitz L = 3. Jawaban: konstanta Lipschitz tidak membesar. Latihan: Jika f: (0, 2) → ℝ adalah f(x) = x², tentukan konstanta Lipschitz terkecil L pada (0, 2) dan perluasan tunggalnya ke [0, 2].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan mendalam teori operator linear terbatas masuk pada buku Analisis Fungsional.</p>
+  <h4>Keterkaitan</h4>
+  <p>Aplikasi langsung Subbab A yang paling sering dipakai dalam analisis numerik dan PDE.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira konstanta Lipschitz bisa membesar atau berubah tak hingga saat diperluas ke titik batas penutupan.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Contoh perluasan fungsional integral dari polinom ke C([a, b])</h3></summary>
+  <p><strong>Catatan:</strong> Mendemonstrasikan kekuatan Subbab D pada fungsional nyata: perluasan integral Riemann dari P([0, 1]) ke C([0, 1]).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghitung konstanta Lipschitz fungsional integral terhadap norma d∞.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi I(p) = ∫_0^1 p(t) dt untuk p ∈ P([0, 1])</li>
+    <li>Estimasi |I(p) − I(q)| ≤ d∞(p, q) (1-Lipschitz)</li>
+    <li>Keterpaduan dengan teorema ketunggalan penyempurnaan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fungsional I: (P([0, 1]), d∞) → ℝ oleh I(p) = ∫_0^1 p(t) dt. Kerapatan P([0, 1]) di C([0, 1]) dijamin teorema Weierstrass (Carothers, 2000).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah perluasan: (1) Hitung |I(p) − I(q)| = |∫_0^1 (p(t) − q(t)) dt| ≤ ∫_0^1 |p(t) − q(t)| dt ≤ d∞(p, q); (2) Karena ℝ lengkap dan I 1-Lipschitz, I meluas tunggal menjadi Ī: C([0, 1]) → ℝ yang tetap 1-Lipschitz.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk f(t) = eᵗ ∈ C([0, 1]), ambil polinom Taylor pₙ(t) = ∑_{k=0}ⁿ tᵏ/k!. Untuk n = 4, I(p₄) = 1 + 1/2 + 1/6 + 1/24 + 1/120 = 206/120 ≈ 1,71667, mendekati nilai eksak Ī(eᵗ) = e − 1 ≈ 1,71828 (galat 0,00161). Jawaban: Ī(f) = lim I(pₙ) terdefinisi tunggal. Latihan: Tunjukkan bahwa fungsional evaluasi δ_{1/2}(p) = p(1/2) juga 1-Lipschitz pada (P([0, 1]), d∞) dan tentukan perluasannya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pendekatan ini tidak menggantikan definisi integral Lebesgue pada ruang L¹.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan teori penyempurnaan Bab 10–12 dengan kajian kasus ruang fungsi pada Bab 13 dan 19.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan norma d₁ tanpa mengecek bahwa integral tetap 1-Lipschitz (meski kebetulan juga 1-Lipschitz di d₁).</p>
+  </details>
+
+  <details>
+  <summary><h3>F. Batas kegagalan perluasan jika fungsi hanya kontinu biasa</h3></summary>
+  <p><strong>Catatan:</strong> Mengulas mengapa syarat kontinu seragam tidak dapat digantikan oleh syarat kontinu biasa pada teorema perluasan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menganalisis dua saksi klasik: f(x) = 1/x dan f(x) = sin(1/x) di (0, 1).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Dua modus kegagalan: lari ke tak hingga (1/x) dan osilasi tanpa limit (sin(1/x))</li>
+    <li>Mengapa sifat kontinu pada ruang kompak [a, b] menolong menghindari masalah ini</li>
+    <li>Tabel ringkas 'bisa diperluas vs tidak bisa diperluas' pada (0, 1) → [0, 1]</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Fungsi f: (0, 1) → ℝ tidak bisa diperluas kontinu ke x = 0 jika lim_{x→0⁺} f(x) tidak ada di ℝ (tak hingga atau berosilasi) (Carothers, 2000).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Uji diagnostik perluasan ke titik batas x₀: (1) Ambil dua barisan xₙ → x₀ dan yₙ → x₀ di D; (2) Jika f(xₙ) tidak terbatas atau lim f(xₙ) ≠ lim f(yₙ), tolak perluasan kontinu.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada f(x) = sin(1/x) di (0, 1), ambil xₙ = 1/(2nπ + π/2) → 0 sehingga f(xₙ) = 1, dan yₙ = 1/(2nπ) → 0 sehingga f(yₙ) = 0. Karena 1 ≠ 0, limit di 0 tidak ada. Jawaban: f tidak dapat diperluas kontinu ke [0, 1]. Latihan: Uji apakah g(x) = cos(x)/x dapat diperluas kontinu dari (0, 1) ke [0, 1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Klasifikasi titik diskontinuitas loncat atau dapat dihapus dari kalkulus tidak dibahas ulang secara menyeluruh.</p>
+  <h4>Keterkaitan</h4>
+  <p>Penegas batas yang menutup Bab 12 secara kritis.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira setiap fungsi terbatas dan kontinu pada (0, 1) pasti memiliki perluasan kontinu ke [0, 1] (terbantahkan oleh sin(1/x)).</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 13: Ruang Fungsi Kontinu dan Konvergensi Seragam dalam Kelengkapan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memperluas pembahasan C([a, b]) dari Bab 4.D ke ruang fungsi kontinu terbatas C_b(X) pada sembarang ruang metrik X, membahas sifat konvergensi seragam, uji-M Weierstrass, dan kasus ruang C¹([a, b]) yang lengkap di bawah norma yang tepat.</p>
+
+  <details>
+  <summary><h3>A. Kelengkapan ruang fungsi kontinu terbatas C_b(X)</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan bahwa untuk sembarang ruang metrik (X, d), ruang C_b(X) lengkap di bawah metrik supremum.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menggabungkan bukti kelengkapan B(X) (Bab 4.C) dan ketertutupan C_b(X) di dalam B(X).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi C_b(X) = {f: X → ℝ : f kontinu dan terbatas} (Munkres, 2000; Carothers, 2000)</li>
+    <li>Pembuktian C_b(X) tertutup dalam ruang lengkap B(X)</li>
+    <li>Mengapa syarat 'terbatas' tak dapat dibuang pada X tak kompak seperti ℝ</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk sembarang ruang metrik X, C_b(X) adalah subruang B(X) dengan metrik d∞(f, g) = sup_{x∈X} |f(x) − g(x)|.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah bukti: (1) B(X) lengkap (Bab 4.C); (2) Ambil barisan (fₙ) ⊂ C_b(X) yang konvergen seragam ke f ∈ B(X); (3) Trik ε/3 di titik x₀ ∈ X membuktikan f kontinu di x₀; (4) Maka C_b(X) tertutup di B(X), sehingga lengkap oleh Bab 7.A.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada X = ℝ, fungsi fₙ(x) = arctan(x) + sin(x)/n semuanya kontinu dan terbatas (|fₙ(x)| ≤ π/2 + 1). Jarak d∞(fₙ, fₘ) ≤ 1/n + 1/m → 0, dan limit seragamnya f(x) = arctan(x) ∈ C_b(ℝ). Jawaban: (C_b(ℝ), d∞) lengkap. Latihan: Tunjukkan bahwa C_0(ℝ) (fungsi kontinu yang menuju 0 saat |x| → ∞) adalah subruang tertutup dan lengkap dari C_b(ℝ).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Ruang fungsi kontinu tak terbatas C(ℝ) tidak bisa diberi metrik d∞ karena nilainya bisa ∞; ia butuh topologi konvergensi kompak.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperumum Bab 4.D tanpa membatasi domain pada interval kompak [a, b].</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira d∞(f, g) selalu terdefinisi sebagai bilangan real pada semua fungsi kontinu di ℝ.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Konvergensi titik-demi-titik versus seragam dalam sifat Cauchy</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan secara tajam kriteria Cauchy titik-demi-titik dan kriteria Cauchy seragam pada barisan fungsi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menyusun contoh barisan fungsi kontinu yang Cauchy titik-demi-titik tetapi gagal Cauchy seragam.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Barisan fₙ(t) = tⁿ pada [0, 1] sebagai contoh kanonik</li>
+    <li>Hitungan eksplisit d∞(fₙ, f₂ₙ) → 1/4 ≠ 0 (Rudin, 1976)</li>
+    <li>Penjelasan mengapa kelengkapan ruang fungsi menuntut konvergensi seragam</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Barisan (fₙ) Cauchy titik-demi-titik jika ∀t, ∀ε lebih dari 0, ∃N(t, ε). Ia Cauchy seragam jika ∃N(ε) yang tidak bergantung pada t.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur bukti gagal Cauchy seragam: cari barisan titik tₙ ∈ [a, b] dan pasangan indeks (n, m) besar sehingga |fₙ(tₙ) − fₘ(tₙ)| ≥ c lebih dari 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada C([0, 1]), tinjau fₙ(t) = tⁿ. Untuk tiap t ∈ [0, 1], fₙ(t) konvergen ke f(t) = 0 (t kurang dari 1) dan 1 (t = 1), sehingga Cauchy titik-demi-titik. Namun untuk tₙ = (1/2)^{1/n} ∈ (0, 1), berlaku |fₙ(tₙ) − f_{2n}(tₙ)| = |1/2 − 1/4| = 1/4 untuk semua n. Jawaban: (tⁿ) tidak Cauchy dalam d∞. Latihan: Tunjukkan bahwa gₙ(t) = t²/(t² + (1/n)) pada [0, 1] konvergen titik-demi-titik ke fungsi tak kontinu dan hitung sup |gₙ − g_{2n}|.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Teorema Dini (konvergensi monoton ke fungsi kontinu di ruang kompak menjadi seragam) hanya disinggung sebagai bacaan tambahan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperjelas kembali mengapa 'metrik yang tepat' adalah kunci kelengkapan ruang fungsi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap konvergensi titik-demi-titik ke suatu fungsi kontinu sudah menjamin konvergensi di C([a, b]).</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Uji-M Weierstrass sebagai kriteria Cauchy seragam pada deret fungsi</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan Uji-M Weierstrass langsung dari kelengkapan C_b(X) dan kriteria deret jarak (Bab 2.E).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membuktikan konvergensi seragam dan kekontinuan jumlah deret fungsi tanpa menghitung rumus tertutupnya.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pernyataan Uji-M Weierstrass: |u_k(x)| ≤ M_k dan ∑ M_k kurang dari ∞</li>
+    <li>Pembuktian barisan jumlah parsial Sₙ(x) = ∑_{k=1}ⁿ u_k(x) Cauchy di d∞</li>
+    <li>Contoh deret klasik yang mendefinisikan fungsi kontinu baru (Rudin, 1976)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika u_k ∈ C_b(X) memenuhi d∞(u_k, 0) ≤ M_k untuk setiap k ∈ ℕ dan ∑_{k=1}^∞ M_k kurang dari ∞, maka deret ∑_{k=1}^∞ u_k konvergen seragam di C_b(X).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah bukti: (1) Untuk m lebih dari n, d∞(Sₙ, Sₘ) = sup |∑_{k=n+1}^m u_k(x)| ≤ ∑_{k=n+1}^m M_k; (2) Karena ∑ M_k konvergen, ekor deret menuju 0 sehingga (Sₙ) Cauchy di C_b(X); (3) Karena C_b(X) lengkap, Sₙ → S ∈ C_b(X).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Tinjau deret fungsi S(t) = ∑_{k=1}^∞ cos(k²t) / k² pada X = ℝ. Diperoleh |u_k(t)| ≤ 1/k² = M_k, dan ∑_{k=1}^∞ 1/k² = π²/6 kurang dari ∞. Untuk N = 100, galat ekor memenuhi d∞(S₁₀₀, S) ≤ ∑_{k=101}^∞ 1/k² ≤ 1/100 = 0,01. Jawaban: deret konvergen seragam ke fungsi kontinu terbatas di ℝ. Latihan: Terapkan Uji-M Weierstrass pada deret ∑_{k=0}^∞ tᵏ / 2ᵏ di interval [−1, 1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membuktikan ketidakterdiferensialan fungsi Weierstrass secara penuh di sini (hanya contoh aplikasi Uji-M).</p>
+  <h4>Keterkaitan</h4>
+  <p>Aplikasi paling produktif dari Bab 2.E dan Bab 13.A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai Uji-M Weierstrass untuk deret yang tidak mutlak konvergen (misal deret selang-seling).</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Kelengkapan ruang C¹([a, b]) dengan norma/metrik C¹</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan bahwa jika metrik pada C¹([a, b]) diperkuat untuk mengontrol fungsi sekaligus turunannya, maka C¹([a, b]) menjadi lengkap.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menggabungkan kelengkapan C([a, b]) untuk (fₙ) dan (fₙ′) bersama Teorema Dasar Kalkulus.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Metrik d_{C¹}(f, g) = d∞(f, g) + d∞(f′, g′) (Kreyszig, 1978)</li>
+    <li>Bukti f′ = g (limit seragam turunan adalah turunan dari limit seragam)</li>
+    <li>Kontras langsung terhadap kegagalan C¹([0, 1]) di bawah d∞ pada Bab 5.E</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada C¹([a, b]), definisikan d_{C¹}(f, g) = max_{t∈[a,b]} |f(t) − g(t)| + max_{t∈[a,b]} |f′(t) − g′(t)|.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah bukti: (1) Jika (fₙ) Cauchy di d_{C¹}, maka (fₙ) Cauchy di d∞ dan (fₙ′) Cauchy di d∞; (2) Karena C([a, b]) lengkap, ∃f, g ∈ C([a, b]) dengan fₙ → f dan fₙ′ → g seragam; (3) Berdasarkan Teorema Dasar Kalkulus, fₙ(t) − fₙ(a) = ∫_a^t fₙ′(s) ds; (4) Ambil limit seragam n → ∞ sehingga f(t) − f(a) = ∫_a^t g(s) ds; (5) Jadi f terdiferensialkan kontinu dengan f′ = g, sehingga f ∈ C¹([a, b]) dan d_{C¹}(fₙ, f) → 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada C¹([0, 1]), tinjau fₙ(t) = eᵗ + t²/n. Diperoleh fₙ′(t) = eᵗ + 2t/n. Jarak d_{C¹}(fₙ, eᵗ) = 1/n + 2/n = 3/n → 0. Limitnya adalah eᵗ ∈ C¹([0, 1]). Jawaban: (C¹([0, 1]), d_{C¹}) lengkap. Latihan: Tunjukkan bahwa d_{C¹} juga setara bi-Lipschitz dengan max(d∞(f, g), d∞(f′, g′)).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Ruang Sobolev H¹ dan turunan lemah tidak masuk cakupan ruang metrik dasar ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyelesaikan tanda tanya dari Bab 5.E sekaligus mendemonstrasikan prinsip 'perkuat metrik untuk menutup celah'.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya membuktikan fₙ → f dan fₙ′ → g tanpa memakai integral/teorema turunan untuk memastikan f′ = g.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Ruang fungsi Lipschitz Lip([a, b]) dan sifat kelengkapannya</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan ruang fungsi Lipschitz terbatas dengan metrik komposit dan membuktikan kelengkapannya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menggunakan ketertutupan limit seragam konstanta Lipschitz.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi konstanta Lipschitz seminaorm [f]_{Lip} = sup_{x≠y} |f(x) − f(y)| / |x − y|</li>
+    <li>Metrik d_{Lip}(f, g) = d∞(f, g) + [f − g]_{Lip}</li>
+    <li>Kestabilan batas Lipschitz di bawah limit titik-demi-titik</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk f ∈ Lip([a, b]), definisikan |f|_{Lip} = sup_{x≠y} |f(x) − f(y)| / |x − y|. Metrik penuhnya d_{Lip}(f, g) = d∞(f, g) + |f − g|_{Lip} (Rudin, 1976).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah bukti: (1) Ambil (fₙ) Cauchy di d_{Lip}, maka (fₙ) Cauchy di d∞ sehingga fₙ → f seragam; (2) Untuk tiap x ≠ y dan m, n ≥ N, |((fₙ(x)−fₘ(x)) − (fₙ(y)−fₘ(y)))/(x−y)| kurang dari ε; (3) Ambil m → ∞ sehingga |fₙ − f|_{Lip} ≤ ε; (4) Dengan ketaksamaan segitiga seminorma, f ∈ Lip([a, b]) dan d_{Lip}(fₙ, f) → 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada [0, 1], misalkan fₙ(t) = (1 + 1/n)t. Maka fₙ(t) − fₘ(t) = (1/n − 1/m)t, sehingga d∞(fₙ, fₘ) = |1/n − 1/m| dan |fₙ − fₘ|_{Lip} = |1/n − 1/m|. Total d_{Lip}(fₙ, fₘ) = 2|1/n − 1/m| → 0 menuju f(t) = t ∈ Lip([0, 1]). Jawaban: Lip([0, 1]) lengkap di bawah d_{Lip}. Latihan: Tunjukkan bahwa himpunan {f ∈ C([0,1]) : |f|_{Lip} ≤ 3} tertutup di (C([0,1]), d∞).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas ruang Hölder C^{0,α} secara rinci.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menambah variasi ruang fungsi lengkap non-klasik sebelum kajian kasus Bab 19.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa memeriksa bahwa |f|_{Lip} sendiri tidak boleh dipakai sebagai metrik karena |f − g|_{Lip} = 0 hanya berarti f − g konstan.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 14: Ilustrasi Penyempurnaan: Ruang Bilangan p-Adik dan Ruang L¹</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memperlihatkan keajaiban teori penyempurnaan: satu ruang asal yang sama (ℚ atau C([a, b])) bila diberi metrik berbeda akan menghasilkan penyempurnaan yang sama sekali berbeda — ℚ_p alih-alih ℝ, dan L¹([a, b]) alih-alih C([a, b]).</p>
+
+  <details>
+  <summary><h3>A. Nilai mutlak p-adik pada ℚ dan ketaksamaan ultrametrik</h3></summary>
+  <p><strong>Catatan:</strong> Mendefinisikan metrik p-adik d_p pada ℚ untuk bilangan prima p dan membuktikan ketaksamaan segitiga kuat (ultrametrik).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghitung jarak p-adik antara dua bilangan rasional dari faktorisasi prima.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Definisi valuasi v_p(r) dan nilai mutlak |r|_p = p^{−v_p(r)}</li>
+    <li>Ketaksamaan ultrametrik: |x + y|_p ≤ max(|x|_p, |y|_p)</li>
+    <li>Ciri unik: setiap segitiga di (ℚ, d_p) adalah sama kaki</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk prima p dan r ∈ ℚ \ {0}, tulis r = p^k · (a/b) dengan k ∈ ℤ serta p ∤ a dan p ∤ b. Definisikan |r|_p = p^{−k} dan |0|_p = 0, serta metrik d_p(x, y) = |x − y|_p (Kreyszig, 1978).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur hitung jarak: (1) Hitung selisih r = x − y sebagai pecahan tereduksi; (2) Keluarkan pangkat tertinggi p^k dari pembilang (positif) atau penyebut (negatif); (3) Nilai jaraknya adalah p^{−k}.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada p = 5, hitung d₅(1, 26). Selisihnya 26 − 1 = 25 = 5², maka v₅(25) = 2 dan d₅(1, 26) = 5⁻² = 1/25 = 0,04! Sementara d₅(1, 2) = |−1|₅ = 5⁰ = 1. Jawaban: di metrik 5-adik, 26 jauh lebih dekat ke 1 daripada 2 ke 1. Latihan: Hitung d₃(7, 34) dan d₃(1/9, 0).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Teori bilangan aljabar lanjut di atas ℚ_p tidak masuk cakupan; di sini hanya fokus sebagai ilustrasi metrik non-Archimedean.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menunjukkan contoh paling dramatis dari klaim Bab 1.C bahwa metrik menentukan geometri dan kelengkapan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira bahwa semakin besar |x − y| secara Euclidean, semakin besar pula d_p(x, y).</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Barisan Cauchy p-adik dan kriteria suku menuju nol</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan keunikan ultrametrik: sebuah barisan (xₙ) bersifat Cauchy di d_p jika dan hanya jika d_p(xₙ, xₙ₊₁) → 0.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menggunakan ketaksamaan segitiga kuat untuk menyederhanakan uji Cauchy menjadi satu langkah.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bukti cepat: d_p(xₙ, xₘ) ≤ max_{n≤k≤m−1} d_p(x_k, x_{k+1})</li>
+    <li>Konsekuensi bahwa deret ∑ aₙ di ℚ_p konvergen ⇔ |aₙ|_p → 0</li>
+    <li>Contoh barisan Cauchy 5-adik: 1 + 5 + 5² + … + 5ⁿ</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada ruang ultrametrik, d(x, z) ≤ max(d(x, y), d(y, z)). Untuk m lebih dari n, d(xₙ, xₘ) ≤ max{d(xₙ, xₙ₊₁), …, d(x_{m−1}, xₘ)} (Kreyszig, 1978).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Uji Cauchy ultrametrik: cukup periksa lim_{n→∞} d_p(xₙ, xₙ₊₁) = 0; tidak perlu membandingkan dua indeks jauh m dan n.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada p = 5, tinjau barisan jumlah parsial sₙ = ∑_{k=0}ⁿ 5ᵏ = (5^{n+1} − 1)/4. Selisih berurutan d₅(sₙ, s_{n+1}) = |5^{n+1}|₅ = 5^{−(n+1)} → 0. Barisan ini Cauchy 5-adik dan menuju −1/4 karena sₙ − (−1/4) = 5^{n+1}/4 sehingga d₅(sₙ, −1/4) = 5^{−(n+1)} → 0! Jawaban: ∑_{k=0}^∞ 5ᵏ = −1/4 di (ℚ, d₅). Latihan: Buktikan bahwa barisan tₙ = ∑_{k=0}ⁿ 2ᵏ Cauchy di d₂ dan tentukan limit rasionalnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Ingat bahwa uji d(xₙ, xₙ₊₁) → 0 ini HANYA sah di ruang ultrametrik, tidak sah di metrik Euclidean ℝ!</p>
+  <h4>Keterkaitan</h4>
+  <p>Kontras tajam terhadap Bab 2.A (di mana deret harmonik menggagalkan d(xₙ, xₙ₊₁) → 0 di ℝ).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai rumus 'Cauchy ⇔ d(xₙ, xₙ₊₁) → 0' pada ruang Euclidean biasa karena terbawa sifat ultrametrik.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Ketak-lengkapan (ℚ, d_p) dan definisi ℚ_p sebagai penyempurnaan</h3></summary>
+  <p><strong>Catatan:</strong> Memahami bahwa (ℚ, d_p) tidak lengkap dan penyempurnaan abstraknya (Bab 11) menghasilkan lapangan bilangan p-adik ℚ_p.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengaitkan bilangan p-adik dengan ekspansi deret pangkat p ke arah tak hingga positif.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Barisan p-adik yang divergen di ℚ (contoh solusi x² = −1 pada p = 5)</li>
+    <li>Penggabungan teori penyempurnaan Bab 11 pada (ℚ, d_p) → ℚ_p</li>
+    <li>Perbandingan langsung: (ℚ, d_∞)̂ = ℝ sedangkan (ℚ, d_p)̂ = ℚ_p</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penyempurnaan dari ruang metrik (ℚ, d_p) adalah ruang bilangan p-adik (ℚ_p, |·|_p). Setiap elemen tak nolnya dapat ditulis tunggal sebagai deret ∑_{k=m}^∞ c_k p^k dengan c_k ∈ {0, 1, …, p − 1} dan c_m ≠ 0 (Kreyszig, 1978).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Contoh konstruksi Hensel (ilustrasi 5-adik): cari xₙ ∈ ℤ dengan xₙ² ≡ −1 (mod 5ⁿ). Dimulai dari x₁ = 2 (2² = 4 ≡ −1 mod 5), langkah berikutnya x₂ = 7 (49 ≡ −1 mod 25), x₃ = 57 (3249 ≡ −1 mod 125). Karena x_{n+1} − xₙ habis dibagi 5ⁿ, d₅(xₙ, x_{n+1}) ≤ 5⁻ⁿ → 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Tiga suku pertama x₁ = 2, x₂ = 7, x₃ = 57 memenuhi d₅(x₁, x₂) = |5|₅ = 1/5 dan d₅(x₂, x₃) = |50|₅ = 1/25. Limitnya i di ℚ₅ bukan bilangan rasional (karena tidak ada rasional yang kuadratnya −1). Jawaban: (ℚ, d₅) tak lengkap dan i ∈ ℚ₅. Latihan: Tunjukkan bahwa d₅(57², −1) = 1/125.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembuktian lemma Hensel penuh berada di luar cakupan Topologi; cukup disajikan sebagai bukti ketak-lengkapan (ℚ, d₅).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghidupkan kembali Teorema Eksistensi Penyempurnaan Bab 11 pada kasus bilangan yang non-trivial.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyangka ℚ memiliki hanya satu penyempurnaan alami (yaitu ℝ).</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Penyempurnaan (C([a, b]), d₁) menuju ruang fungsi L¹([a, b])</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan secara konseptual bahwa ruang Lebesgue L¹([a, b]) adalah penyempurnaan abstrak dari (C([a, b]), d₁).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengidentifikasi makna elemen baru kelas ekuivalensi barisan Cauchy fungsi kontinu di metrik integral.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rekoleksi ketak-lengkapan (C([a, b]), d₁) dari Bab 5.C</li>
+    <li>Makna relasi ekuivalensi fₙ ~ gₙ ⇔ ∫_a^b |fₙ(t) − gₙ(t)| dt → 0</li>
+    <li>Identifikasi kelas ekuivalensi dengan fungsi terintegralkan Lebesgue hingga 'hampir di mana-mana' (Carothers, 2000; Kreyszig, 1978)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>L¹([a, b]) adalah penyempurnaan (C([a, b]), d₁) di mana d₁(f, g) = ∫_a^b |f(t) − g(t)| dt. Dalam penyempurnaan ini, dua fungsi dianggap sama bila berbeda hanya pada himpunan berukuran nol.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ilustrasi makna: barisan fungsi kontinu fₙ pada [−1, 1] dari Bab 5.C tidak punya limit kontinu, tetapi di L¹([−1, 1]) kelas ekuivalensinya direpresentasikan oleh fungsi tangga H(t) = 0 (t ≤ 0) dan 1 (t lebih dari 0).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada [0, 1], misalkan g(t) = 0 di seluruh [0, 1] kecuali g(1/2) = 100. Jarak integralnya terhadap fungsi nol z(t) ≡ 0 adalah ∫_0^1 |g(t) − 0| dt = 0. Oleh karena itu dalam ruang hasil penyempurnaan L¹([0, 1]), keduanya berada pada kelas ekuivalensi yang sama [g] = [z]. Jawaban: d₁([g], [z]) = 0. Latihan: Jelaskan mengapa fungsi tangga H pada [−1, 1] memiliki nilai d₁(fₙ, H) = 1/(2n) → 0.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Konstruksi ukuran Lebesgue dan Teorema Konvergensi Terdominasi merupakan cakupan Analisis Real lanjutan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyelesaikan tanda tanya dari Bab 5.C melalui mesin penyempurnaan Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira setiap titik dalam penyempurnaan L¹([a, b]) adalah sebuah fungsi tunggal di setiap titik t (faktanya ia adalah kelas ekuivalensi).</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Perbandingan tiga penyempurnaan: C([a,b]) vs L¹([a,b]) vs L²([a,b])</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan hasil penyempurnaan ruang fungsi C([a, b]) ketika diberi tiga metrik berbeda: d∞, d₁, dan d₂.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membedakan ketajaman batas jarak antar-metrik pada ruang yang sama.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Ketaksamaan Cauchy–Schwarz: d₁ ≤ √(b − a) · d₂ ≤ (b − a) · d∞</li>
+    <li>Perbandingan kelonggaran kelas limit: C([a, b]) ⊂ L²([a, b]) ⊂ L¹([a, b])</li>
+    <li>Ilustrasi bahwa metrik lebih kuat menghasilkan penyempurnaan lebih kecil</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada C([a, b]), definisikan d∞(f, g) = sup|f − g|, d₂(f, g) = (∫_a^b |f − g|² dt)^{1/2}, dan d₁(f, g) = ∫_a^b |f − g| dt (Kreyszig, 1978).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prinsip hierarki metrik: bila d₁ ≤ C · d₂, setiap barisan Cauchy di d₂ pasti Cauchy di d₁, sehingga lebih banyak barisan yang perlu 'ditambal' oleh d₁. Akibatnya ruang hasil penyempurnaan L¹ lebih besar daripada L², dan L² lebih besar daripada C([a, b]).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada [0, 1], tinjau fungsi f(t) = t^{−1/2}. Integralnya ∫_0^1 t^{−1/2} dt = 2 kurang dari ∞ sehingga f ∈ L¹([0, 1]). Namun ∫_0^1 (t^{−1/2})² dt = ∫_0^1 t⁻¹ dt = ∞ sehingga f ∉ L²([0, 1]) dan jelas f ∉ C([0, 1]). Jawaban: t^{−1/2} berada di penyempurnaan d₁ tetapi tidak di d₂ maupun d∞. Latihan: Periksa keanggotaan h(t) = t^{−1/3} di C([0, 1]), L²([0, 1]), dan L¹([0, 1]).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan ruang L^p untuk p umum (1 ≤ p ≤ ∞) hanya dicantumkan sebagai konteks perbandingan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperlihatkan kesatuan ide antara Bab 4, Bab 5, dan Bab 14.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap semua metrik pada C([a, b]) menghasilkan ruang fungsi lengkap yang sama besar.</p>
+  </details>
+
+  <details>
+  <summary><h3>F. Penyempurnaan ruang metrik hingga dan diskrit</h3></summary>
+  <p><strong>Catatan:</strong> Menyimpulkan kasus-kasus degenerasi di mana penyempurnaan tidak menambahkan satu titik pun.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengidentifikasi secara cepat ruang-ruang yang sudah tertutup penuh terhadap barisan Cauchy.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Ruang metrik berhingga (kardinalitas |X| kurang dari ∞)</li>
+    <li>Ruang metrik diskrit berapapun kardinalitasnya</li>
+    <li>Ruang lengkap secara umum (i(X) = X̂)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ruang (X, d) bersifat 'sudah sempurna' (self-complete) bila penyematan isometri i: X → X̂ surjektif (Kreyszig, 1978).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Uji cepat: hitung apakah setiap barisan Cauchy pada X akhirnya konstan atau memiliki limit di X; jika ya, X̂ ≅ X tanpa titik tambahan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk himpunan X = {−5, 0, 7} dengan d(x, y) = |x − y|, jarak positif terkecilnya δ_min = 5. Setiap barisan Cauchy (xₙ) untuk ε = 1 akhirnya konstan, sehingga konvergen di X. Jawaban: X̂ ≅ X (himpunan tambahan R = ∅). Latihan: Buktikan bahwa setiap ruang metrik berhingga pasti lengkap tanpa memakai sifat kompak.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menutup Bab 14 sebelum beralih ke sintesis tabel klasifikasi di Bab 15.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengunci kembali fakta Bab 4.B dan 10.B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba mengonstruksi 'celah baru' pada himpunan berhingga karena mengira selalu ada titik limit tambahan.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 15: Tabel Perbandingan Ruang dan Status Kelengkapannya</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini menyusun rujukan cepat terpadu yang merangkum puluhan pasangan (X, d), status kelengkapan, status kekompakan, saksi barisan Cauchy bila tak lengkap, dan ruang penyempurnaannya.</p>
+
+  <details>
+  <summary><h3>A. Tabel ruang bilangan dan subruang ℝⁿ</h3></summary>
+  <p><strong>Catatan:</strong> Mengelompokkan seluruh subruang dasar bilangan real, rasional, irasional, dan Euclidean dalam satu perbandingan sistematis.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membandingkan kelengkapan, kekompakan, dan penyempurnaan pada 8 ruang bilangan klasik.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>ℝ, ℂ, ℤ, ℕ, [a, b] (semua lengkap)</li>
+    <li>ℚ, ℝ \ ℚ, (a, b), ℝ \ {0} (semua tak lengkap pada metrik biasa)</li>
+    <li>Catatan penting: (ℝ, d_arctan) tak lengkap meski homeomorfik ℝ</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Format tabel perbandingan 4 atribut: Ruang (X, d) | Lengkap? | Saksi Cauchy bila tidak | Penyempurnaan X̂ (Sutherland, 2009).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cara baca: gunakan kolom 'Saksi Cauchy' sebagai argumen cepat dalam pembuktian atau ujian; gunakan kolom 'X̂' untuk melihat ruang penutup terkecil.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Baris untuk X = ℝ \ {0} dengan d(x, y) = |x − y|: Lengkap? Tidak; Saksi: xₙ = 1/n; Penyempurnaan: ℝ. Baris untuk X = ℤ dengan d biasa: Lengkap? Ya (barisan Cauchy akhirnya konstan); Saksi: tidak ada; Penyempurnaan: ℤ. Jawaban: perbedaan status mudah diverifikasi dari jarak terkecil atau titik batas hilang. Latihan: Lengkapi baris tabel untuk X = (0, ∞) ∩ ℚ.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tabel tidak mencantumkan metrik eksotis selain d biasa, d_arctan, d_std, dan d_p.</p>
+  <h4>Keterkaitan</h4>
+  <p>Merangkum Bab 4, 5, 7, 9, dan 14 menjadi alat referensi tunggal.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyalin status 'lengkap' milik ℝ ke subruangnya seperti ℝ \ ℚ atau (0, 1) tanpa memeriksa ketertutupan.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Tabel ruang barisan (sequence spaces)</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan status kelengkapan ruang barisan c₀₀, c₀, c, ℓ¹, ℓ², ℓ^∞, dan ℝ^ℕ di bawah metrik yang sesuai.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menunjukkan peran metrik d∞, d₁, d₂, dan metrik produk terhitung D.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Ruang lengkap: ℓ¹, ℓ², ℓ^∞, c₀, c, dan (ℝ^ℕ, D)</li>
+    <li>Ruang tak lengkap: c₀₀ pada d₁/d₂/d∞, serta ℓ^∞ pada D</li>
+    <li>Penyempurnaan c₀₀ berubah mengikuti metrik yang dipakai</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Definisi singkat c = {(ξ_j) : lim_{j→∞} ξ_j ada di ℝ} dan c₀ = {(ξ_j) : lim_{j→∞} ξ_j = 0}, keduanya subruang tertutup ℓ^∞ (Sutherland, 2009).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Verifikasi cepat: untuk c₀₀ ⊂ X, penyempurnaan di d₁ adalah ℓ¹, di d₂ adalah ℓ², dan di d∞ adalah c₀ (bukan ℓ^∞!).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Ambil x⁽ⁿ⁾ = (1, 1/2, …, 1/n, 0, …) ∈ c₀₀. Di d∞ ia menuju x ∈ c₀; di d₂ ia menuju x ∈ ℓ²; namun di d₁ ia TIDAK Cauchy karena deret harmonik divergen (d₁(x⁽ⁿ⁾, x⁽²ⁿ⁾) ≥ 1/2). Jawaban: status Cauchy satu barisan bergantung penuh pada metrik ruang barisan. Latihan: Tentukan apakah (c, d∞) lengkap dan berikan bukti ringkas bahwa c tertutup di ℓ^∞.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas ruang Orlicz atau ruang barisan Lorentz.</p>
+  <h4>Keterkaitan</h4>
+  <p>Merangkum hasil Bab 4.C, 4.E, 5.D, 7.E, dan 8.D–E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap c₀₀ rapat di (ℓ^∞, d∞).</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Tabel ruang fungsi pada [a, b] dan domain tak kompak</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan status kelengkapan C([a, b]), C_b(X), P([a, b]), C¹([a, b]), dan Lip([a, b]) pada metrik d∞, d₁, d₂, d_{C¹}, dan d_{Lip}.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memetakan pasangan 'ruang + metrik' mana yang aman dipakai untuk limit analisis.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pasangan lengkap: (C([a, b]), d∞), (C_b(X), d∞), (C¹([a, b]), d_{C¹}), (Lip([a, b]), d_{Lip}), (B(A), d∞)</li>
+    <li>Pasangan tak lengkap: (C([a, b]), d₁), (C([a, b]), d₂), (P([a, b]), d∞), (C¹([a, b]), d∞)</li>
+    <li>Penyempurnaan yang dihasilkan: L¹, L², C([a, b])</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ringkasan pasangan ruang-metrik dengan fokus pada alasan kegagalan bila tak lengkap: 'hilang kekontinuan', 'hilang keterdiferensialan', atau 'hilang sifat polinom' (Sutherland, 2009).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Alur keputusan memilih ruang kerja: bila limit perlu tetap kontinu, pakai d∞; bila limit perlu tetap mulus C¹, pakai d_{C¹}; bila limit boleh terputus tetapi tetap terintegralkan, beralih ke penyempurnaan L¹.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada fₙ(t) = √((t − 1/2)² + 1/n²), di (C¹([0, 1]), d∞) ia Cauchy tetapi tak konvergen; di (C([0, 1]), d∞) ia konvergen ke |t − 1/2|; di (C¹([0, 1]), d_{C¹}) ia TIDAK Cauchy karena turunan fₙ′ tidak konvergen seragam. Jawaban: status berubah drastis antar-baris tabel. Latihan: Tentukan pasangan mana di tabel yang cocok untuk menguji konvergensi deret Fourier secara energi kuadrat.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas ruang distribusi Schwartz atau ruang Hölder.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan hasil Bab 4.D, 5.C–E, 13, dan 14.D–E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap (C([0, 1]), d₂) lengkap karena C([0, 1]) adalah ruang hasil kali dalam.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Tabel sifat pelestarian di bawah operasi dan transformasi</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan matriks 2 dimensi antara operasi/transformasi ruang dan sifat metrik yang dijaga.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membedakan sifat yang bertahan pada homeomorfisme, homeomorfisme seragam, bi-Lipschitz, dan isometri.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Baris operasi: subruang tertutup, terbuka, rapat, irisan, gabungan berhingga, produk berhingga, produk terhitung</li>
+    <li>Kolom transformasi: kontinu, kontinu seragam, homeomorfisme, bi-Lipschitz, isometri</li>
+    <li>Fokus khusus pada kolom 'Menjaga Lengkap?' dan 'Menjaga Cauchy?'</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Matriks kebenaran Ya/Tidak berdasarkan pembuktian Bab 6–9 dan Bab 12 (Sutherland, 2009).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cara pakai: saat membuktikan ruang baru lengkap, periksa apakah ada jalur 'Ya' dari ruang lengkap yang sudah diketahui menuju ruang baru tersebut.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Ambil X = (ℝ, d_std) × ℓ². Karena id: (ℝ, |·|) → (ℝ, d_std) adalah homeomorfisme seragam (kolom: Ya menjaga lengkap), faktor pertama lengkap; ℓ² lengkap; produk berhingga menjaga lengkap (baris: Ya). Jawaban: X pasti lengkap. Latihan: Isi status 'Ya/Tidak' untuk gabungan tak hingga terhitung ruang lengkap.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Operasi ruang kuosien umum oleh relasi ekuivalensi arbitrer tidak masuk dalam matriks.</p>
+  <h4>Keterkaitan</h4>
+  <p>Konsolidasi cepat Bab 7, 8, dan 9.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap peta kontinu bijektif dari ruang lengkap ke ruang lain selalu membuat ruang target lengkap.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Daftar periksa cepat penentuan kelengkapan satu ruang baru</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun algoritma 5 langkah praktis saat menghadapi ruang metrik (X, d) yang belum pernah ditemui sebelumnya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memilih metode terpendek dan teraman untuk menentukan status kelengkapan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Langkah 1: cek jarak terkecil δ_min lebih dari 0 (otomatis diskrit/lengkap)</li>
+    <li>Langkah 2: cek kekompakan (otomatis lengkap)</li>
+    <li>Langkah 3: cek apakah X subruang tertutup/terbuka dari ruang lengkap yang dikenal</li>
+    <li>Langkah 4: uji saksi barisan Cauchy atau buktikan langsung dari definisi</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pohon keputusan berurut: Diskrit? → Kompak? → Subruang tertutup dari ruang lengkap? → Isometris/bi-Lipschitz ke ruang lengkap? → Bukti langsung / Cari saksi gagal (Sutherland, 2009).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Terapkan dari langkah paling murah ke paling mahal: bila gagal membuktikan tertutup, langsung coba bangun barisan di X yang konvergen ke titik batas di luar X.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Uji X = {A ∈ M₂(ℝ) : det(A) = 1} (SL₂(ℝ)) dengan metrik Frobenius. Bukan diskrit dan bukan kompak (matriks [[n, 0], [0, 1/n]] tak terbatas). Namun det: M₂(ℝ) → ℝ kontinu dan {1} tertutup di ℝ, sehingga X = det⁻¹({1}) tertutup di ruang lengkap ℝ⁴. Jawaban: X lengkap (Langkah 3). Latihan: Gunakan pohon keputusan untuk menguji Y = {A ∈ M₂(ℝ) : det(A) ≠ 0} (GL₂(ℝ)).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Strategi heuristik ini tidak menggantikan bukti formal; tiap cabang tetap harus ditutup dengan argumen tepat.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjembatani tabel referensi Bab 15 ke latihan terstruktur Bab 17–18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung mencoba membuktikan definisi ε–N dari nol padahal himpunan jelas berupa pra-peta tertutup.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 16: Kesalahan Umum, Miskonsepsi, dan Contoh Tandingan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini membedah secara khusus kesalahan konseptual dan kesalahan teknis pembuktian yang paling sering muncul ketika mempelajari ruang metrik lengkap dan penyempurnaan, masing-masing disertai contoh tandingan tajam.</p>
+
+  <details>
+  <summary><h3>A. Miskonsepsi 1: d(xₙ, xₙ₊₁) → 0 sudah cukup untuk Cauchy</h3></summary>
+  <p><strong>Catatan:</strong> Mengoreksi kekeliruan paling populer dalam mengenali barisan Cauchy di ruang metrik non-ultrametrik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membandingkan deret harmonik, √n, dan ln(n) terhadap syarat Cauchy sejati.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Asal kekeliruan: tertukar dengan syarat ruang ultrametrik (Bab 14.B) atau deret geometri</li>
+    <li>Tiga contoh tandingan sederhana di ℝ: Hₙ, √n, ln(n)</li>
+    <li>Mengapa melompat dari n ke 2n membongkar akumulasi jarak kecil</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kondisi lim_{n→∞} d(xₙ, xₙ₊₁) = 0 adalah syarat PERLU bagi barisan Cauchy, bukan syarat CUKUP (Carothers, 2000).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur sanggahan: ambil selisih d(xₙ, x_{2n}) atau d(xₙ, x_{4n}) dan tunjukkan batas bawah konstanta positif c lebih dari 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk xₙ = ln(n) di ℝ, d(xₙ, xₙ₊₁) = ln(1 + 1/n) → 0, namun d(xₙ, x_{2n}) = ln(2n) − ln(n) = ln(2) ≈ 0,693 lebih dari 0 untuk setiap n ∈ ℕ. Jawaban: xₙ = ln(n) bukan barisan Cauchy. Latihan: Tunjukkan bahwa yₙ = sin(√n) juga memenuhi |yₙ₊₁ − yₙ| → 0 tetapi tidak bersifat Cauchy di ℝ.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengulang kembali bukti ultrametrik Bab 14.B.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menguatkan kembali peringatan pada Bab 2.A dengan kumpulan contoh tandingan baru.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira jika suatu barisan bertambah lambat (sublinear), ia pasti akhirnya mengerucut ke suatu titik.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Miskonsepsi 2: Lengkap disamakan dengan tertutup atau kompak</h3></summary>
+  <p><strong>Catatan:</strong> Memisahkan secara tegas tiga konsep fundamental: tertutup (sifat relatif terhadap ruang induk), lengkap (sifat intrinsik pasangan (X, d)), dan kompak (lebih kuat dari lengkap).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menyajikan contoh yang membedakan ketiga sifat satu per satu.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tertutup tapi tak lengkap: ℚ tertutup di dirinya sendiri tetapi tak lengkap</li>
+    <li>Lengkap tapi tak kompak: ℝ dan (ℕ, d_disc)</li>
+    <li>Kompak ⇒ Lengkap dan Tertutup di ruang induk (Sutherland, 2009)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Peta kebenaran: Tertutup bergantung pada ruang induk Y ⊃ X; Lengkap bergantung pada metrik d; Kompak tidak bergantung pada ruang induk dan otomatis menjamin keduanya.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Diagnostik: selalu tanyakan 'tertutup di mana?' ketika menyebut sebuah himpunan tertutup.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Himpunan X = (0, 1) tertutup di ruang induk Y = (0, 1) (karena setiap ruang tertutup di dirinya sendiri!), namun X tidak lengkap dan tidak tertutup di ℝ. Sebaliknya, X = [0, ∞) tertutup di ℝ dan lengkap, tetapi tidak kompak. Jawaban: ketiganya adalah sifat berbeda. Latihan: Beri contoh himpunan yang lengkap dan terbatas di ℓ² tetapi tidak kompak.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Uraian mendalam sifat terbatas total tidak dibahas ulang di luar rujukan Buku 03.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperjelas Bab 4.F dan Bab 7.A–B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menulis kalimat ambigu 'himpunan A tertutup' tanpa menyebut ruang induknya.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Miskonsepsi 3: Kelengkapan dianggap sifat topologis</h3></summary>
+  <p><strong>Catatan:</strong> Membongkar anggapan salah bahwa ruang homeomorfik pasti memiliki status kelengkapan yang sama.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menekankan kembali peran metrik seragam versus keterbukaan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kontras homeomorfisme (−1, 1) ≅ ℝ (tak lengkap vs lengkap)</li>
+    <li>Kontras (ℝ, |·|) vs (ℝ, d_arctan)</li>
+    <li>Pembedaan 'lengkap' versus 'dapat dilengkapkan' (completely metrizable)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ruang topologis disebut dapat dilengkapkan (completely metrizable) bila terdapat setidaknya SATU metrik kompatibel yang membuatnya lengkap (Carothers, 2000).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cara menguji argumen kelengkapan: jika sebuah bukti hanya menggunakan kata 'himpunan terbuka' tanpa pernah menyebut 'jarak d(x, y)', 'ε', atau 'kontinu seragam', hampir pasti bukti itu memiliki celah fatal.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Bilangan irasional ℝ \ ℚ tidak lengkap pada metrik biasa |x − y| (saksi: barisan rasional yang didekati irasional menuju 0). Namun secara topologis ia homeomorfik dengan ruang lengkap ℕ^ℕ sehingga tetap dapat dilengkapkan. Jawaban: 'tak lengkap' adalah sifat metrik tertentu, bukan kutukan topologis. Latihan: Buktikan bahwa (0, 1) dapat diberi metrik kompatibel sehingga menjadi ruang lengkap.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Teorema Alexandrov hanya dikutip sebagai latar belakang.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menekankan ulang pelajaran inti Bab 9.D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira karena d₁ dan d₂ menghasilkan barisan konvergen yang sama, maka keduanya juga menghasilkan barisan Cauchy yang sama.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Miskonsepsi 4: Kekeliruan kuantifikasi ε–N dan batas limit</h3></summary>
+  <p><strong>Catatan:</strong> Mendaftar kesalahan logika klasik dalam penulisan bukti ε–N untuk barisan Cauchy dan ruang fungsi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memperbaiki empat potongan bukti yang tampak benar tetapi cacat secara formal.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Urutan kuantor salah: memilih N bergantung pada t pada konvergensi seragam</li>
+    <li>Salah batas ε: menghasilkan 2ε alih-alih ε tanpa penjelasan</li>
+    <li>Lupa memverifikasi keanggotaan titik limit di ruang target X (misal batas f ∈ C([a, b]) atau x ∈ ℓ^p)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kesalahan paling sering di bukti ruang lengkap: membuktikan d(xₙ, x*) → 0 untuk suatu kandidat x*, lalu langsung berhenti tanpa membuktikan x* ∈ X (Carothers, 2000).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Checklist audit bukti mandiri: (1) Apakah ε diperkenalkan sebelum N? (2) Apakah N bebas dari m, n, dan t? (3) Apakah batas akhir benar-benar ≤ ε atau kurang dari ε? (4) Apakah keanggotaan limit di X dibuktikan eksplisit?</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Potongan bukti cacat pada B([0,1]): 'Misal f(t) = lim fₙ(t). Karena d∞(fₙ, f) ≤ ε, maka B([0,1]) lengkap.' Cacatnya: belum dibuktikan f terbatas (|f(t)| ≤ |f(t) − f_N(t)| + |f_N(t)| ≤ ε + ‖f_N‖∞). Jawaban: wajib tambahkan 1 baris pembuktian keterbatasan f ∈ B([0,1]). Latihan: Temukan cacat kuantor dalam pernyataan '∀N ∃ε lebih dari 0 ∀m, n ≥ N, d(xₙ, xₘ) kurang dari ε'.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas kesalahan khusus pada pembuktian teorema titik tetap Banach (Buku 20).</p>
+  <h4>Keterkaitan</h4>
+  <p>Sangat berguna sebagai pedoman koreksi saat mengerjakan Bab 17–18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap 'd(xₙ, x*) kurang dari 2ε' tidak salah karena ε sembarang tanpa menyatakan pembagian ε/2 dari awal.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Miskonsepsi 5: Mengacaukan penyempurnaan dengan penutupan sembarang</h3></summary>
+  <p><strong>Catatan:</strong> Memperlihatkan kesalahan ketika menganggap sembarang ruang lengkap yang memuat X otomatis adalah penyempurnaan X.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menguji syarat kerapatan dan keunikan pada contoh konkret.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Kesalahan 1: ℝ memuat (0, 1) namun bukan penyempurnaan (0, 1)</li>
+    <li>Kesalahan 2: ℓ^∞ memuat c₀₀ namun bukan penyempurnaan c₀₀</li>
+    <li>Kesalahan 3: menganggap himpunan penyempurnaan tunggal secara elemen (bukan hingga isometri)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Penyempurnaan X̂ harus 'minimal': ia tepat adalah cl_Y(X) di dalam sembarang ruang lengkap Y yang memuat X secara isometris (Carothers, 2000).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Uji minimalitas: bila ada titik y ∈ Y yang berjarak lebih dari r lebih dari 0 dari seluruh titik X, maka Y terlalu besar untuk menjadi penyempurnaan X.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Di dalam Y = ℓ^∞, elemen y = (1, 1, 1, …) memiliki jarak d∞(y, x) ≥ 1 untuk setiap x ∈ c₀₀ (karena x hanya punya berhingga suku tak nol). Jadi c₀₀ tidak rapat di ℓ^∞. Jawaban: penyempurnaan c₀₀ di d∞ adalah c₀, bukan ℓ^∞. Latihan: Tunjukkan bahwa bola B(y, 1/2) di ℓ^∞ kosong dari elemen c₀₀ untuk y = (1, 1, 1, …).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menutup Bab 16 sebelum masuk ke dua bab latihan berjenjang (Bab 17 dan 18).</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengunci definisi penyempurnaan Bab 10.A dan Bab 7.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hanya memeriksa 'X ⊂ Y dan Y lengkap' lalu langsung mengklaim Y adalah penyempurnaan X.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 17: Latihan Terstruktur Barisan Cauchy dan Uji Kelengkapan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini berisi rangkaian soal terstruktur dari tingkat dasar hingga analitis untuk menguji penguasaan definisi barisan Cauchy, subbarisan, deret jarak, kelengkapan ruang bilangan/barisan/fungsi, dan produk ruang.</p>
+
+  <details>
+  <summary><h3>A. Latihan penentuan N pada definisi Cauchy dan penyangkalan</h3></summary>
+  <p><strong>Catatan:</strong> Melatih perhitungan eksplisit nilai N(ε) dan konstruksi saksi (n_k, m_k) untuk menyangkal sifat Cauchy.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengonversi argumen ketaksamaan menjadi angka konkret.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Barisan pecahan rasional dan alternating di ℝ</li>
+    <li>Barisan divergen dengan selisih berurutan menuju 0</li>
+    <li>Evaluasi batas ketat versus batas longgar</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk barisan (xₙ), targetnya adalah menemukan fungsi eksplisit N(ε) sehingga ∀m, n ≥ N(ε) berlaku d(xₙ, xₘ) kurang dari ε, atau konstanta ε₀ lebih dari 0 penyangkal (Rudin, 1976).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Strategi: jika xₙ monoton menuju L, gunakan |xₙ − xₘ| ≤ |x_N − L|; jika berosilasi, gunakan |xₙ − xₘ| ≤ |xₙ − L| + |xₘ − L|.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh selesai: Tentukan N eksplisit untuk xₙ = 3n/(n + 2) di ℝ pada ε = 0,05. Tulis xₙ = 3 − 6/(n + 2). Untuk m, n ≥ N, |xₙ − xₘ| ≤ 6/(N + 2) (karena monoton naik menuju 3). Selesaikan 6/(N + 2) kurang dari 0,05 ⇒ N + 2 lebih dari 120 ⇒ N = 119. Jawaban: N = 119. Latihan: Tentukan N(0,01) untuk yₙ = (2n − 1)/(n + 1) dan buktikan zₙ = cos(nπ/3) bukan barisan Cauchy.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan khusus barisan p-adik dipisahkan di Bab 14 dan 18.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menguji kembali Bab 2.A–C dan 3.A.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai rumus |xₙ − xₘ| ≤ |xₙ − L| + |xₘ − L| padahal pada barisan monoton cukup satu suku |x_N − L|.</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Latihan kriteria deret jarak dan diameter ekor</h3></summary>
+  <p><strong>Catatan:</strong> Melatih penggunaan ∑ d(xₙ, xₙ₊₁) kurang dari ∞ dan lim diam(Eₙ) = 0 pada barisan rekursif serta ruang metrik abstrak.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menurunkan estimasi ekor geometris untuk barisan iterasi sederhana.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Barisan rekursif x_{n+1} = g(xₙ) dengan kontraksi numerik eksplisit</li>
+    <li>Perhitungan diameter ekor Eₙ</li>
+    <li>Batas galat aproksimasi terhadap limit</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bila d(x_{k+1}, x_{k+2}) ≤ r · d(x_k, x_{k+1}) dengan 0 ≤ r kurang dari 1, maka d(xₙ, xₘ) ≤ (rⁿ / (1 − r)) · d(x₀, x₁) untuk m lebih dari n (Rudin, 1976).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah pengerjaan: (1) Hitung d(x₀, x₁) dan rasio r; (2) Terapkan rumus batas deret geometri; (3) Selesaikan pertidaksamaan untuk mendapatkan N.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh selesai: Pada suatu ruang metrik lengkap, misalkan d(x₀, x₁) = 4 dan d(x_{k+1}, x_{k+2}) ≤ (1/2) d(x_k, x_{k+1}). Hitung batas atas d(xₙ, x*) terhadap limitnya x* untuk n = 10. Diperoleh d(x₁₀, x*) ≤ ((1/2)¹⁰ / (1 − 1/2)) · 4 = (1/512) · 4 = 1/128 ≈ 0,00781. Jawaban: galat paling besar 1/128. Latihan: Tentukan n terkecil agar d(xₙ, x*) kurang dari 10⁻⁴ untuk d(x₀, x₁) = 1 dan r = 1/3.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Penggunaan ini hanya menghitung batas deret Cauchy geometris; tidak mengklaim atau membuktikan teorema titik tetap Banach (Buku 20).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menguji penerapan praktis Bab 2.B dan Bab 2.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan faktor 1/(1 − r) saat menjumlahkan ekor deret geometri.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Latihan kelengkapan subruang dan pra-peta kontinu</h3></summary>
+  <p><strong>Catatan:</strong> Melatih uji cepat kelengkapan menggunakan teorema pewarisan Bab 7.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengenali struktur tertutup di dalam ruang lengkap ℝⁿ, ℓ^p, dan C([a, b]).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Subruang aljabar dan bola tertutup/terbuka di ℝⁿ</li>
+    <li>Subruang fungsi yang ditentukan syarat batas atau integral</li>
+    <li>Subruang barisan yang memenuhi kendala limit</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Strategi Bab 7: tanamkan himpunan A ke ruang lengkap induk X; periksa apakah A tertutup di X memakai sifat kontinu atau definisi barisan (Rudin, 1976).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jika diduga tak lengkap, cukup bangun satu barisan di A yang limitnya di X melanggar syarat keanggotaan A.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh selesai: Uji kelengkapan S = {f ∈ C([0, 1]) : f(t) ≥ 0 untuk semua t, dan f(0) = 1} di d∞. Tulis S = (⋂_{t∈[0,1]} δ_t⁻¹([0, ∞))) ∩ δ₀⁻¹({1}). Karena tiap fungsional evaluasi δ_t kontinu di d∞, S adalah irisan himpunan tertutup sehingga tertutup di C([0, 1]). Jawaban: (S, d∞) lengkap. Latihan: Uji kelengkapan T = {f ∈ C([0, 1]) : f(t) lebih dari 0 untuk semua t ∈ [0, 1]} di d∞.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menguji sifat manifold diferensial atau topologi kuat lainnya.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mempraktikkan seluruh perangkat Bab 7.A–C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap syarat ketat f(t) lebih dari 0 tetap terjaga di bawah limit seragam (gagal untuk fₙ(t) = t + 1/n → t).</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Latihan kelengkapan ruang barisan ℓ^p dan c₀</h3></summary>
+  <p><strong>Catatan:</strong> Menguji keterampilan membuktikan sifat Cauchy, menentukan limit koordinat, dan memverifikasi keanggotaan limit pada ℓ¹, ℓ², ℓ^∞, dan c₀.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghitung norma selisih dan membedakan ruang barisan berbeda.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Uji keanggotaan vektor limit pada ℓ¹, ℓ², dan c₀</li>
+    <li>Contoh barisan yang Cauchy di ℓ² tetapi tidak di ℓ¹</li>
+    <li>Bukti subruang tertutup w = {(ξ_j) ∈ ℓ^∞ : ξ_{2k} = 0}</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk barisan vektor x⁽ⁿ⁾ = (ξ_j⁽ⁿ⁾), selalu selesaikan dalam 3 langkah: Cauchy → kandidat koordinat ξ_j → bukti d(x⁽ⁿ⁾, x) → 0 dan x ∈ ruang (Rudin, 1976).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Perhatikan laju peluruhan pangkat p: deret ∑ 1/j^α konvergen ⇔ α lebih dari 1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh selesai: Tinjau x⁽ⁿ⁾ = (1, 1/2^{3/4}, …, 1/n^{3/4}, 0, …). Pada ℓ², jumlah kuadrat sukunya adalah ∑ 1/j^{3/2} yang konvergen (3/2 lebih dari 1), sehingga x⁽ⁿ⁾ Cauchy dan konvergen di ℓ². Namun pada ℓ¹, jumlah mutlaknya ∑ 1/j^{3/4} divergen (3/4 ≤ 1), sehingga x⁽ⁿ⁾ TIDAK Cauchy di ℓ¹. Jawaban: Cauchy di ℓ², bukan di ℓ¹. Latihan: Buktikan bahwa ruang c₀ (barisan menuju 0) merupakan subruang tertutup dari (ℓ^∞, d∞).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas dualitas (ℓ¹)* ≅ ℓ^∞.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menguatkan Bab 4.C, 4.E, dan 15.B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa mengecek apakah deret ‖x‖_p^p benar-benar berhingga sebelum mengklaim limitnya berada di ℓ^p.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Latihan kelengkapan ruang hasil kali dan ekuivalensi metrik</h3></summary>
+  <p><strong>Catatan:</strong> Melatih penentuan kelengkapan produk Kartesius berhingga/terhitung dan metrik modifikasi pada ℝ atau ruang umum.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memeriksa ekuivalensi bi-Lipschitz, homeomorfisme seragam, dan saksi kegagalan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Produk X = [0, 1] × (0, 1) dan Y = ℤ^ℕ</li>
+    <li>Metrik modifikasi d(x, y) = |x³ − y³| atau |e^x − e^y| pada ℝ</li>
+    <li>Penggunaan metrik terbatas baku d/(1 + d)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk metrik yang diinduksi injeksi φ: X → ℝ yakni d_φ(x, y) = |φ(x) − φ(y)|, ruang (X, d_φ) isometris dengan citra φ(X) ⊂ ℝ, sehingga lengkap ⇔ φ(X) tertutup di ℝ! (Rudin, 1976).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Trik emas d_φ: (1) Hitung citra φ(X) di ℝ; (2) Periksa apakah φ(X) tertutup di ℝ; (3) Simpulkan kelengkapan seketika.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh selesai: Uji kelengkapan (ℝ, d_φ) untuk d_φ(x, y) = |e^x − e^y|. Pemetaan φ(x) = e^x memetakan ℝ secara isometris ke citra φ(ℝ) = (0, ∞) ⊂ ℝ. Karena (0, ∞) tidak tertutup di ℝ (celah di 0), ruang tak lengkap (saksi xₙ = −n). Jawaban: (ℝ, d_φ) tak lengkap. Latihan: Gunakan trik emas yang sama untuk menguji d_ψ(x, y) = |x³ − y³| pada ℝ (citra ψ(ℝ) = ℝ tertutup!).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya berlaku untuk metrik berbentuk |φ(x) − φ(y)| dengan φ: X → ℝ injektif.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyintesis Bab 8 dan Bab 9 secara kreatif.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan d_φ(x, y) = |e^x − e^y| lengkap hanya karena x ↦ e^x kontinu dan ℝ lengkap.</p>
+  </details>
+
+  <details>
+  <summary><h3>F. Latihan barisan fungsi dan uji konvergensi seragam</h3></summary>
+  <p><strong>Catatan:</strong> Melatih pembedaan Cauchy seragam versus titik-demi-titik serta aplikasi Uji-M Weierstrass dan norma C¹.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghitung nilai supremum selisih dan mengevaluasi ruang limit.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Estimasi d∞(fₙ, f) lewat turunan atau batas analitik</li>
+    <li>Evaluasi deret fungsi trigonometri/pangkat memakai Uji-M</li>
+    <li>Evaluasi sifat C¹ pada barisan fungsi halus</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk mencari supremum |fₙ(t) − f(t)| pada [a, b], tentukan titik kritis melalui turunan pertama dan periksa kedua ujung interval (Rudin, 1976).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pada deret ∑ u_k(t), cari konstanta M_k = sup |u_k(t)| yang bebas dari t lalu periksa konvergensi ∑ M_k.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh selesai: Tentukan apakah fₙ(t) = t e^{−nt} konvergen seragam ke 0 pada [0, ∞). Turunan fₙ′(t) = (1 − nt)e^{−nt} = 0 di t = 1/n. Nilai maksimumnya fₙ(1/n) = (1/n)e⁻¹ → 0. Jawaban: konvergen seragam (sehingga Cauchy di C_b([0, ∞))), dengan d∞(fₙ, 0) = 1/(en). Latihan: Gunakan metode titik kritis yang sama untuk menguji gₙ(t) = n t e^{−nt} pada [0, ∞).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas konvergensi seragam pada domain kompleks.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 17 dengan penguasaan penuh atas Bab 13.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung batas titik-demi-titik lalu langsung menganggap supremum ikut menuju 0 (gagal pada gₙ(t) = nte^{−nt} karena max = e⁻¹).</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 18: Latihan Terstruktur Teorema Cantor dan Penyempurnaan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini memfokuskan latihan pada pembuktian dan aplikasi Teorema Perpotongan Cantor, konstruksi penyempurnaan kelas ekuivalensi barisan Cauchy, perluasan pemetaan kontinu seragam, dan identifikasi ruang penyempurnaan.</p>
+
+  <details>
+  <summary><h3>A. Latihan penerapan dan penyangkalan Teorema Cantor</h3></summary>
+  <p><strong>Catatan:</strong> Melatih verifikasi empat syarat Cantor serta identifikasi syarat mana yang dilanggar pada rantai himpunan gagal.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghitung diameter dan perpotongan rantai tertutup bersarang di ℝ, ℝ², dan ℓ^∞.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rantai bola tertutup bersarang di ℝ²</li>
+    <li>Rantai interval di ℚ dan (0, 1)</li>
+    <li>Rantai tertutup terbatas di c₀ dengan diameter tetap</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk bola tertutup D(xₙ, rₙ), syarat Cantor terpenuhi jika D(x_{n+1}, r_{n+1}) ⊂ D(xₙ, rₙ) dan rₙ → 0 (karena diam(D(x, r)) ≤ 2r) (Munkres, 2000).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Strategi cepat: periksa ketertutupan, tak kosong, inklusi bersarang (d(xₙ, x_{n+1}) + r_{n+1} ≤ rₙ), dan rₙ → 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh selesai: Di ℝ, tinjau Fₙ = [2 − 1/n, 2 + 1/n²]. Setiap Fₙ tertutup tak kosong. Untuk n ≥ 1, 2 − 1/(n+1) ≥ 2 − 1/n dan 2 + 1/(n+1)² ≤ 2 + 1/n², sehingga F_{n+1} ⊂ Fₙ. Diameter diam(Fₙ) = 1/n + 1/n² → 0. Jawaban: ⋂_{n=1}^∞ Fₙ = {2}. Latihan: Di ℝ, buktikan apakah Gₙ = [0, 1/n) memenuhi Cantor dan tentukan ⋂ Gₙ.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas teorema perpotongan Cantor pada ruang topologis non-metrik.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menguji kembali seluruh rincian Bab 6.A–E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira bahwa rₙ → 0 saja sudah cukup tanpa memeriksa apakah D(x_{n+1}, r_{n+1}) benar-benar termuat di dalam D(xₙ, rₙ).</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Latihan bukti konstruktif kelas ekuivalensi [x] dan d̂</h3></summary>
+  <p><strong>Catatan:</strong> Melatih manipulasi aljabar dan limit pada konstruksi penyempurnaan X̂ = C(X)/~.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menentukan apakah dua barisan Cauchy berada dalam kelas yang sama dan menghitung jarak d̂([x], [y]).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Uji ekuivalensi (xₙ) ~ (yₙ) di (0, 1), ℚ, dan (ℚ, d₅)</li>
+    <li>Perhitungan langsung d̂([(xₙ)], [(yₙ)])</li>
+    <li>Verifikasi bahwa kelas barisan konstan i(x) tunggal</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ingat rumus operasional: [(xₙ)] = [(yₙ)] ⇔ lim_{n→∞} d(xₙ, yₙ) = 0, dan d̂([(xₙ)], [(yₙ)]) = lim_{n→∞} d(xₙ, yₙ) (Munkres, 2000).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Selesaikan limit jarak terlebih dulu di ℝ (atau ℚ_p), lalu tafsirkan apakah nilainya nol (sama kelas) atau positif.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh selesai: Di X = (0, 5) dengan d biasa, misalkan xₙ = (n + 1)/(n + 2), yₙ = 1 − 1/n², dan zₙ = 5 − 1/√n. Hitung d̂([x], [y]) dan d̂([x], [z]). Karena lim xₙ = 1 dan lim yₙ = 1, maka d̂([x], [y]) = |1 − 1| = 0 sehingga [x] = [y]. Sedangkan lim zₙ = 5 sehingga d̂([x], [z]) = |1 − 5| = 4. Jawaban: [x] = [y] dan d̂([x], [z]) = 4. Latihan: Hitung d̂([a], [b]) di (ℚ, d₃) untuk aₙ = 1 + 3ⁿ dan bₙ = 1 + 2 · 3ⁿ.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Perhitungan dilakukan dalam batas metrik biasa dan p-adik sederhana.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mempraktikkan langsung definisi Bab 11.A–C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap (xₙ) ~ (yₙ) hanya bila xₙ = yₙ untuk n cukup besar (terlalu ketat!).</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Latihan identifikasi ruang penyempurnaan X̂ untuk subruang</h3></summary>
+  <p><strong>Catatan:</strong> Melatih penggunaan Bab 7.E dan Bab 12.C untuk menemukan penyempurnaan tanpa harus mengulang konstruksi kuosien.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mencari ruang lengkap induk Y dan menghitung cl_Y(X).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Himpunan diskrit tak terbatas dan barisan di ℝ</li>
+    <li>Subruang ℝ² seperti cakram terbuka dan irisan kuadran</li>
+    <li>Subruang ruang fungsi/barisan seperti polinom genap</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika X ⊂ Y (Y lengkap), maka penyempurnaan X isometris dengan cl_Y(X) (Munkres, 2000).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah: (1) Pilih ruang induk lengkap Y yang paling alamiah; (2) Temukan seluruh titik batas yang bisa didekati dari X; (3) Pastikan tidak ada titik berlebih di luar cl_Y(X).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh selesai: Tentukan penyempurnaan dari X = {m/2ⁿ : m ∈ ℤ, n ∈ ℕ} (bilangan diadik) dengan metrik Euclidean. Himpunan X termuat di ruang lengkap ℝ dan rapat di ℝ (untuk tiap x ∈ ℝ dan n ∈ ℕ, ada m = ⌊2ⁿ x⌋ sehingga |x − m/2ⁿ| kurang dari 1/2ⁿ). Jawaban: penyempurnaan X adalah (ℝ, |·|). Latihan: Tentukan penyempurnaan dari Y = {(x, y) ∈ ℝ² : x² + y² kurang dari 1, y lebih dari 0} dengan metrik d₂.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Penggunaan teorema ketunggalan menjamin hasil cl_Y(X) isometris dengan konstruksi kuosien Bab 11.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menggabungkan Bab 7.E, 10.A, dan 12.C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa menyertakan garis batas datar y = 0 saat menghitung penutupan setengah cakram terbuka.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Latihan perluasan fungsi kontinu seragam ke penyempurnaan</h3></summary>
+  <p><strong>Catatan:</strong> Melatih penerapan Teorema Perluasan Bab 12.A untuk mendefinisikan fungsi di titik batas atau ruang lengkap.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memeriksa syarat kontinu seragam, menghitung nilai perluasan f̄(x), dan menguji ketunggalan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Fungsi rasional/trigonometri pada domain berlubang</li>
+    <li>Operator pergeseran pada c₀₀ → ℓ²</li>
+    <li>Uji ketunggalan dua perluasan yang berhimpit di subruang rapat</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rumus praktis: untuk menghitung f̄(x*) di titik batas x*, cukup ambil satu barisan sederhana xₙ ∈ D dengan xₙ → x* lalu hitung lim_{n→∞} f(xₙ) (Munkres, 2000).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Wajib verifikasi terlebih dulu bahwa f kontinu seragam di D (misal lewat batas turunan |f′| ≤ L atau definisi ε–δ).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh selesai: Fungsi f: (0, 2) \ {1} → ℝ diberikan oleh f(x) = (x² − 1)/(x − 1). Untuk x ≠ 1, f(x) = x + 1 yang merupakan 1-Lipschitz sehingga kontinu seragam. Perluasan tunggalnya ke penyempurnaan [0, 2] adalah f̄(x) = x + 1, dengan f̄(0) = 1, f̄(1) = 2, dan f̄(2) = 3. Jawaban: f̄(x) = x + 1 pada [0, 2]. Latihan: Tentukan perluasan tunggal ke ℝ dari f: ℚ → ℝ oleh f(q) = |q|/(1 + |q|) dan buktikan f adalah 1-Lipschitz.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas perluasan fungsi analitik kompleks (domain di luar metrik real).</p>
+  <h4>Keterkaitan</h4>
+  <p>Mempraktikkan langsung Bab 12.A–B dan 12.D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung lim_{x→x*} f(x) tanpa memeriksa bahwa f kontinu seragam secara global pada D (bisa gagal di titik batas lain).</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Latihan konseptual sifat universal dan ketunggalan</h3></summary>
+  <p><strong>Catatan:</strong> Menguji kemampuan merangkai argumen abstrak dari sifat universal penyempurnaan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membuktikan akibat-akibat langsung dari eksistensi dan ketunggalan penyempurnaan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Bukti jika X̂ penyempurnaan X dan f: X → Y isometri ke ruang lengkap, maka X̂ isometris ke cl_Y(f(X))</li>
+    <li>Bukti penyempurnaan hasil kali: (X × Y)̂ ≅ X̂ × Ŷ</li>
+    <li>Refleksi: mengapa X̂̂ ≅ X̂</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Teorema penyempurnaan hasil kali: karena X̂ × Ŷ lengkap (Bab 8.B), i_X × i_Y: X × Y → X̂ × Ŷ adalah isometri (pada d∞), dan i_X(X) × i_Y(Y) rapat di X̂ × Ŷ, maka oleh ketunggalan (X × Y)̂ ≅ X̂ × Ŷ (Munkres, 2000).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pola bukti ketunggalan: jangan membangun isometri dengan tangan jika Anda cukup menunjukkan suatu kandidat ruang memenuhi 3 syarat definisi Bab 10.A.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh selesai: Buktikan bahwa penyempurnaan dari X × Y dengan metrik d∞ isometris dengan (X̂ × Ŷ, d∞). (1) X̂ × Ŷ lengkap oleh Bab 8.B; (2) d∞((i_X(x₁), i_Y(y₁)), (i_X(x₂), i_Y(y₂))) = max(d_X(x₁, x₂), d_Y(y₁, y₂)) = d∞((x₁, y₁), (x₂, y₂)); (3) Untuk (a, b) ∈ X̂ × Ŷ, pilih xₙ → a dan yₙ → b maka (i_X(xₙ), i_Y(yₙ)) → (a, b). Jawaban: terbukti (X × Y)̂ ≅ X̂ × Ŷ. Latihan: Buktikan bahwa penyempurnaan dari (X̂, d̂) isometris dengan (X̂, d̂) sendiri.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Bukti untuk produk terhitung dapat dijadikan pengayaan mandiri.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup Bab 18 dan menghubungkan seluruh konstruksi abstrak ke kajian kasus akhir Bab 19.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba membuktikan (X × Y)̂ ≅ X̂ × Ŷ lewat manipulasi kelas ekuivalensi panjang padahal definisi universal menyelesaikannya dalam 4 baris.</p>
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 19: Kajian Kasus Penyempurnaan Ruang Fungsi dan Jembatan Analisis</h2></summary>
+
+<p><strong>Catatan:</strong> Bab penutup ini menyajikan kajian kasus terpadu yang menunjukkan bagaimana seluruh teori buku — barisan Cauchy, kelengkapan, metrik sup vs integral, penyempurnaan, dan perluasan kontinu seragam — bekerja serempak dalam masalah nyata analisis ruang fungsi, sekaligus memetakan jembatan ke buku lanjut.</p>
+
+  <details>
+  <summary><h3>A. Kajian kasus 1: Mendekati eᵗ dan fungsi tak mulus di C([0, 1])</h3></summary>
+  <p><strong>Catatan:</strong> Menelusuri secara utuh bagaimana P([0, 1]) disempurnakan menjadi C([0, 1]) melalui polinom Bernstein dan Taylor.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membandingkan laju konvergensi barisan aproksimasi polinom dalam metrik d∞.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Barisan polinom Taylor untuk eᵗ (konvergensi cepat) vs polinom Bernstein untuk |t − 1/2| (konvergensi O(1/√n))</li>
+    <li>Mengapa kedua barisan ini Cauchy di (P([0, 1]), d∞) tetapi hanya konvergen di penyempurnaan C([0, 1])</li>
+    <li>Perhitungan galat numerik eksplisit</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Polinom Bernstein ke-n dari fungsi f ∈ C([0, 1]) adalah Bₙ(f; t) = ∑_{k=0}ⁿ f(k/n) C(n, k) tᵏ (1 − t)^{n−k} (Kreyszig, 1978).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Analisis kasus: untuk f(t) = |t − 1/2|, galat terbesar d∞(Bₙ(f), f) terjadi di titik lancip t = 1/2 dengan nilai ≈ 1/√(2πn) → 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk n = 4 pada f(t) = |t − 1/2|, nilai f(k/4) adalah 1/2, 1/4, 0, 1/4, 1/2. Di t = 1/2, B₄(f; 1/2) = (1/16)(1·1/2 + 4·1/4 + 6·0 + 4·1/4 + 1·1/2) = 3/16 = 0,1875, sedangkan nilai eksak f(1/2) = 0. Galatnya 0,1875 → 0 saat n → ∞. Jawaban: Bₙ(f) Cauchy di P([0, 1]) dan menuju |t − 1/2| di penyempurnaan C([0, 1]). Latihan: Hitung B₂(f; 1/2) untuk f(t) = |t − 1/2| dan bandingkan dengan B₄(f; 1/2).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembuktian penuh Teorema Weierstrass tidak diulang; kasus ini hanya memakai hasil eksplisit untuk demonstrasi kelengkapan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghidupkan kembali Bab 5.D dan Bab 10.E dalam satu kajian kasus terhitung.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira semua fungsi kontinu di C([0, 1]) dapat didekati oleh deret Taylornya (gagal untuk fungsi tak terdiferensialkan seperti |t − 1/2|).</p>
+  </details>
+
+  <details>
+  <summary><h3>B. Kajian kasus 2: Kegagalan C([0, 1]) di d₁ dan jembatan ke L¹</h3></summary>
+  <p><strong>Catatan:</strong> Mengkaji kasus pendekatan fungsi tangga dan fungsi diskontinu terisolasi memakai barisan fungsi kontinu di metrik L¹.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membandingkan perilaku d∞ dan d₁ secara berdampingan pada satu barisan fungsi yang sama.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Barisan fₙ(t) kontinu potongan-linear mendekati fungsi karakteristik χ_{[1/2, 1]}</li>
+    <li>Bukti bahwa d∞(fₙ, f_{2n}) = 1/2 (gagal Cauchy di d∞) tetapi d₁(fₙ, f_{2n}) = 1/(8n) → 0 (Cauchy di d₁)</li>
+    <li>Makna praktis penyelesaian numerik dan pengolahan sinyal</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Definisikan pada [0, 1]: fₙ(t) = 0 untuk t ≤ 1/2 − 1/n, fₙ(t) = n(t − 1/2 + 1/n) untuk 1/2 − 1/n kurang dari t kurang dari 1/2, dan fₙ(t) = 1 untuk t ≥ 1/2 (Kreyszig, 1978).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Perbandingan serentak: di metrik sup, tinggi segitiga selalu memuncak di 1/2 pada t = 1/2 − 1/(2n); di metrik integral, luas segitiga menyusut seiring lebar alas 1/n → 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Hitung tepat d∞(f₁₀, f₂₀) dan d₁(f₁₀, f₂₀). Pada t = 0,45 = 1/2 − 1/20, f₁₀(0,45) = 0,5 sedangkan f₂₀(0,45) = 0, sehingga d∞(f₁₀, f₂₀) = 0,5. Luas segitiga selisihnya ber-alas 0,1 dan tinggi 0,5, memberi d₁(f₁₀, f₂₀) = (1/2)(0,1)(0,5) = 0,025. Jawaban: barisan tidak Cauchy di d∞ tetapi Cauchy di d₁ menuju χ_{[1/2, 1]} ∈ L¹([0, 1]). Latihan: Hitung nilai eksak d₂(f₁₀, f₂₀) untuk barisan yang sama.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membangun teori integral Lebesgue penuh di buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyintesis Bab 5.C, 14.D, dan 14.E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghakimi suatu barisan sinyal gagal konvergen hanya karena osilasi tajam di satu titik padahal energinya (L¹/L²) menuju nol.</p>
+  </details>
+
+  <details>
+  <summary><h3>C. Kajian kasus 3: Perluasan integral dan transformasi pada ruang fungsi</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan alur lengkap: definisi operator sederhana pada P([a, b]) → bukti Lipschitz → perluasan tunggal ke C([a, b]) atau L¹([a, b]).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menerapkan Teorema Perluasan Bab 12.D pada operator linear nyata.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Operator integral Volterra (Vf)(t) = ∫_0^t f(s) ds pada P([0, 1]) → C([0, 1])</li>
+    <li>Estimasi 1-Lipschitz d∞(Vf, Vg) ≤ d∞(f, g)</li>
+    <li>Verifikasi bahwa perluasan V̄ tetap sama dengan rumus integral pada fungsi kontinu umum</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Operator V: (P([0, 1]), d∞) → (C([0, 1]), d∞) didefinisikan oleh (Vf)(t) = ∫_0^t f(s) ds (Kreyszig, 1978).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Verifikasi: |((Vf)(t) − (Vg)(t))| ≤ ∫_0^t |f(s) − g(s)| ds ≤ t · d∞(f, g) ≤ d∞(f, g), sehingga V adalah 1-Lipschitz. Karena C([0, 1]) lengkap dan P([0, 1]) rapat di C([0, 1]), V meluas tunggal ke V̄.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk f(t) = √t ∈ C([0, 1]) (bukan polinom), nilai eksaknya (V̄f)(t) = (2/3)t^{3/2}. Pada t = 1, (V̄f)(1) = 2/3 ≈ 0,6667. Dengan mengaproksimasi √t secara seragam oleh polinom pₙ, diperoleh lim_{n→∞} ∫_0^1 pₙ(s) ds = 2/3. Jawaban: V̄ adalah operator integral yang sama dengan konstanta Lipschitz L = 1. Latihan: Tunjukkan bahwa operator diferensiasi D(p) = p′ pada (P([0, 1]), d∞) TIDAK kontinu seragam sehingga gagal diperluas ke C([0, 1]) (gunakan pₙ(t) = tⁿ).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Sifat spektral dan kekompakan operator Volterra dibahas pada buku Analisis Fungsional.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menggabungkan Bab 12.D–E dan Bab 13.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira operator diferensiasi D dapat diperluas ke seluruh C([0, 1]) hanya karena ia linear dan terdefinisi pada subruang rapat P([0, 1]).</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Kajian kasus 4: Mengapa C¹([0, 1]) menyelamatkan operator diferensiasi</h3></summary>
+  <p><strong>Catatan:</strong> Memperlihatkan solusi dari kegagalan operator diferensiasi di Subbab C: mengganti domain dengan ruang lengkap (C¹([0, 1]), d_{C¹}).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghitung konstanta Lipschitz operator D: (C¹([0, 1]), d_{C¹}) → (C([0, 1]), d∞).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Estimasi d∞(Df, Dg) = d∞(f′, g′) ≤ d∞(f, g) + d∞(f′, g′) = d_{C¹}(f, g)</li>
+    <li>Perbandingan langsung L = ∞ (di d∞) vs L = 1 (di d_{C¹})</li>
+    <li>Pelajaran metodologis: pilih metrik sesuai kebutuhan operator</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dengan memindahkan domain ke ruang lengkap (C¹([0, 1]), d_{C¹}), operator D(f) = f′ memenuhi d∞(Df, Dg) ≤ 1 · d_{C¹}(f, g) (Kreyszig, 1978).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah verifikasi: (1) Domain (C¹([0, 1]), d_{C¹}) lengkap (Bab 13.D); (2) Kodomain (C([0, 1]), d∞) lengkap (Bab 4.D); (3) Operator D bersifat 1-Lipschitz; (4) Konsekuensinya bila fₙ → f di C¹ maka fₙ′ → f′ seragam.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada fₙ(t) = (1/n) sin(nt) ∈ C¹([0, 1]), di d∞ berlaku d∞(fₙ, 0) = 1/n → 0, tetapi d∞(Dfₙ, 0) = d∞(cos(nt), 0) = 1 (tidak menuju 0!). Sebaliknya di d_{C¹}, d_{C¹}(fₙ, 0) = 1/n + 1 → 1 ≠ 0, sehingga fₙ tidak dianggap dekat dengan 0. Jawaban: norma C¹ memaksa turunan ikut terkendali sehingga D menjadi 1-Lipschitz. Latihan: Hitung d_{C¹}(gₙ, 0) untuk gₙ(t) = (1/n²) sin(nt) dan tentukan apakah Dgₙ → 0 seragam.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Ruang Sobolev dan turunan distribusi dibahas di luar cakupan buku Topologi ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan Bab 13.D dan kajian kasus Subbab C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba menyalahkan teorema perluasan saat operator D gagal, padahal masalahnya adalah pilihan metrik domain yang terlalu lemah.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Jembatan ke Buku 20 (Titik Tetap Kontraktif Banach)</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan secara ringkas bagaimana seluruh fondasi kelengkapan buku ini menjadi syarat wajib pada buku lanjut tentang titik tetap kontraktif.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memetakan keterkaitan batas cakupan tanpa mengambil alih bukti teorema milik Buku 20.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rekoleksi definisi pemetaan kontraktif d(Tx, Ty) ≤ c · d(x, y) dengan 0 ≤ c kurang dari 1 (Banach, 1922)</li>
+    <li>Peran eksklusif buku ini: membuktikan barisan iterasi xₙ₊₁ = T(xₙ) bersifat Cauchy (Bab 2.E)</li>
+    <li>Mengapa ketiadaan kelengkapan menggugurkan eksistensi titik tetap (contoh T(x) = x/2 pada (0, 1))</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada ruang metrik (X, d), T: X → X disebut kontraktif jika ∃c ∈ [0, 1) sehingga d(Tx, Ty) ≤ c · d(x, y) untuk semua x, y ∈ X.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kaitan batas: di buku ini kita sudah tahu (Bab 2.E & 17.B) bahwa barisan iterasi xₙ = Tⁿ(x₀) pasti Cauchy. Buku 20 mengambil alih dari titik tersebut untuk membuktikan eksistensi dan ketunggalan titik tetap x* serta aplikasinya pada persamaan diferensial/integral.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh batas: Pada ruang tak lengkap X = (0, 1), pemetaan T(x) = x/2 bersifat kontraktif dengan c = 1/2. Barisan iterasi xₙ = 1/2ⁿ⁺¹ bersifat Cauchy, namun kandidat titik tetapnya x* = 0 ∉ (0, 1). Jawaban: sifat lengkap adalah jembatan mutlak menuju teori Buku 20. Latihan: Tunjukkan bahwa T(x) = x/2 memiliki titik tetap tunggal di penyempurnaan X̂ = [0, 1].</p>
+  <h4>Batas Cakupan</h4>
+  <p>Teorema titik tetap Banach beserta aplikasinya ke Picard–Lindelöf dan sistem persamaan linear tetap menjadi milik Buku 20, bukan buku ini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memenuhi kontrak batas cakupan pada halaman judul buku.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyertakan bukti penuh eksistensi/ketunggalan titik tetap kontraktif yang seharusnya berada di Buku 20.</p>
+  </details>
+
+  <details>
+  <summary><h3>F. Peta lanjutan ke Ruang Banach, Hilbert, dan Topologi Umum</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum jalur studi berikutnya setelah pembaca menuntaskan seluruh 19 bab Ruang Metrik Lengkap dan Penyempurnaan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memetakan bagaimana konsep kelengkapan bercabang ke Analisis Fungsional, Teori Ukuran, dan Topologi.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Ruang Banach = ruang bernorma lengkap (Kreyszig, 1978)</li>
+    <li>Ruang Hilbert = ruang hasil kali dalam lengkap (ℓ², L²)</li>
+    <li>Keterhubungan ke Calculus Buku 39 (kelengkapan ℝ) dan Buku 03 (kekompakan + terbatas total)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Peta keterkaitan lintas bidang: (ℝ, |·|) dari Calculus Buku 39 → Ruang Metrik Lengkap & Penyempurnaan (Buku 04) → Titik Tetap Banach (Buku 20) & Analisis Fungsional.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Rekomendasi urutan belajar selanjutnya: (1) Gabungkan kelengkapan (Buku 04) dengan terbatas total (Buku 03) untuk memahami karakterisasi penuh kekompakan; (2) Pelajari teorema titik tetap kontraktif (Buku 20); (3) Lanjutkan ke teori operator ruang Banach/Hilbert.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh orientasi: Ruang ℓ² yang kita buktikan lengkap di Bab 4.E otomatis merupakan ruang Hilbert jika dilengkapi hasil kali dalam ⟨x, y⟩ = ∑ ξ_j η_j. Untuk x = (1, 1/2, 0, …) dan y = (1, −1, 0, …), diperoleh ⟨x, y⟩ = 1 − 1/2 = 1/2 dan ‖x‖₂ = √(5/4) = √5/2 ≈ 1,118. Jawaban: struktur ruang metrik lengkap adalah fondasi geometris analisis modern. Latihan: Sebutkan satu alasan mengapa kelengkapan ℝ pada Calculus Buku 39 berbeda pendekatannya (aksioma supremum) dibanding kelengkapan abstrak Buku 04 (barisan Cauchy).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengulas teori ruang Hilbert atau teorema spektral secara teknis.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup keseluruhan Buku 04 secara utuh dan terhubung rapi dengan seri Matematika Stepping-Stone.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap selesainya konstruksi penyempurnaan berarti seluruh sifat analisis (seperti kekompakan) sudah otomatis dimiliki ruang hasil.</p>
+  </details>
+
+</details>
+
+<h2>Daftar Pustaka</h2>
+
 <ul>
-  <li>Carothers, N. L. (2000). <em>Real Analysis</em>. Cambridge University Press. ISBN 0-521-49756-6.</li>
-  <li>Copson, E. T. (1968). <em>Metric Spaces</em>. Cambridge University Press. ISBN 0-521-04722-6.</li>
-  <li>Munkres, J. R. (2000). <em>Topology</em> (2nd ed.). Prentice Hall. ISBN 0-13-181629-2.</li>
-  <li>Ó Searcóid, M. (2006). <em>Metric Spaces</em>. Springer London. ISBN 1-84628-369-8.</li>
+  <li>Banach, S. (1922). Sur les opérations dans les ensembles abstraits et leur application aux équations intégrales. <em>Fundamenta Mathematicae</em>, 3, 133–181. (Dirujuk khusus untuk penegasan batas cakupan ke Buku 20.)</li>
+  <li>Carothers, N. L. (2000). <em>Real Analysis</em>. Cambridge University Press. ISBN 978-0-521-49756-5.</li>
+  <li>Kreyszig, E. (1978). <em>Introductory Functional Analysis with Applications</em>. John Wiley &amp; Sons. ISBN 978-0-471-50731-8.</li>
+  <li>Munkres, J. R. (2000). <em>Topology</em> (2nd ed.). Prentice Hall. ISBN 978-0-13-181629-9.</li>
+  <li>Rudin, W. (1976). <em>Principles of Mathematical Analysis</em> (3rd ed.). McGraw-Hill. ISBN 978-0-07-054235-8.</li>
   <li>Sutherland, W. A. (2009). <em>Introduction to Metric and Topological Spaces</em> (2nd ed.). Oxford University Press. ISBN 978-0-19-956308-1.</li>
 </ul>
-
-<details>
-<summary><h2>Bab 1: Barisan Cauchy dan Intuisi Kelengkapan</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini membahas definisi barisan Cauchy, sifat-sifat dasarnya, dan perbedaan antara menjadi Cauchy dan memiliki limit di dalam ruang. Contoh di Q dan (0, 1) menunjukkan mengapa kelengkapan ruang metrik penting.</p>
-
-  <details>
-  <summary><h3>A. Definisi barisan Cauchy dalam ruang metrik (X, d)</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini memeriksa definisi Cauchy melalui jarak antara dua suku yang indeksnya cukup besar.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menguji apakah barisan yang diberikan memenuhi kriteria Cauchy pada metrik yang ditentukan.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Syarat Cauchy mengendalikan jarak antara pasangan suku, bukan jarak suku terhadap titik limit yang telah diketahui. Pembahasan barisan dan kelengkapan ruang metrik terkait dengan kerangka ruang metrik pada Munkres (2000, §43) dan Sutherland (2009).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Barisan (x_n) di (X, d) disebut Cauchy jika untuk setiap ε lebih dari 0 terdapat N di bilangan asli sehingga untuk semua m, n ≥ N berlaku d(x_m, x_n) kurang dari ε.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Ambil ε lebih dari 0. (2) Tentukan N sehingga m, n ≥ N mengakibatkan d(x_m, x_n) kurang dari ε. (3) Periksa bahwa N memenuhi syarat untuk setiap ε lebih dari 0.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Dalam R dengan metrik biasa, x_n = 1/n adalah Cauchy: untuk m, n ≥ N berlaku |1/m − 1/n| ≤ 2/N, sehingga untuk setiap ε lebih dari 0 dapat dipilih N dengan 2/N kurang dari ε. Latihan: Tunjukkan bahwa x_n = 4 + 1/n adalah Cauchy di R.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini membatasi pembahasan pada definisi Cauchy; Buku 01 membahas metrik dasar, Buku 02 topologi terbuka dan tertutup, Buku 03 kontinuitas dan barisan, Buku 20 titik tetap kontraktif, sedangkan Calculus Buku 39 membahas konstruksi real.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Definisi ini menjadi dasar untuk memahami kelengkapan pada bab berikutnya dan membedakan sifat barisan dari sifat ruang tempat barisan berada.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum adalah hanya memeriksa jarak x_n terhadap x_(n+1), padahal definisi menuntut kendali atas d(x_m, x_n) untuk semua m dan n yang cukup besar.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Setiap barisan konvergen selalu merupakan barisan Cauchy</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini membuktikan bahwa konvergensi suatu barisan di ruang metrik mengakibatkan sifat Cauchy.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menurunkan syarat Cauchy dari definisi konvergensi menggunakan ketaksamaan segitiga.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Jika x_n menuju x, maka dua suku dengan indeks besar masing-masing berjarak kecil dari x, sehingga jarak di antara keduanya juga kecil. Implikasi ini merupakan sifat dasar barisan dalam pembahasan ruang metrik (Munkres, 2000, §21; Sutherland, 2009).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Barisan (x_n) konvergen ke x di (X, d) jika untuk setiap ε lebih dari 0 terdapat N sehingga n ≥ N mengakibatkan d(x_n, x) kurang dari ε.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Untuk ε lebih dari 0, pilih N sehingga n ≥ N mengakibatkan d(x_n, x) kurang dari ε/2. (2) Jika m, n ≥ N, maka d(x_m, x_n) ≤ d(x_m, x) + d(x, x_n). (3) Akibatnya d(x_m, x_n) kurang dari ε.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Di R, x_n = 3 + 1/n menuju 3. Untuk ε lebih dari 0, jika n ≥ N dan N dipilih sehingga 1/N kurang dari ε/2, maka untuk m, n ≥ N berlaku |x_m − x_n| ≤ 1/m + 1/n ≤ 2/N kurang dari ε; jadi barisan itu Cauchy. Latihan: Buktikan bahwa x_n = 5 − 2/n merupakan barisan Cauchy di R.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini membuktikan satu arah implikasi; Buku 01 membahas metrik dasar, Buku 02 topologi terbuka dan tertutup, Buku 03 kontinuitas dan barisan, Buku 20 titik tetap kontraktif, sedangkan Calculus Buku 39 membahas konstruksi real.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Hasil ini menjadi pembanding bagi kelengkapan, yang menyatakan bahwa setiap barisan Cauchy di ruang tertentu juga memiliki limit di ruang itu.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum adalah menganggap bahwa implikasi ini dapat dibalik di setiap ruang metrik, padahal barisan Cauchy belum tentu konvergen di ruang yang tidak lengkap.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Keterbatasan setiap barisan Cauchy dalam sembarang ruang metrik</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini menunjukkan bahwa semua suku suatu barisan Cauchy berada dalam suatu bola beradius hingga.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat membuktikan keterbatasan barisan Cauchy dengan mengendalikan ekor barisan dan memeriksa sejumlah suku awal.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Pilih ambang Cauchy ε = 1 untuk memperoleh kendali seragam pada semua suku setelah indeks tertentu. Gabungan ekor yang berjarak kurang dari 1 dari satu suku tetap dan sejumlah suku awal yang berhingga menghasilkan himpunan terbatas (Carothers, 2000; Ó Searcóid, 2006).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Himpunan A di (X, d) terbatas jika terdapat p di X dan R lebih dari 0 sehingga d(a, p) ≤ R untuk setiap a di A.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pilih N sehingga m, n ≥ N mengakibatkan d(x_m, x_n) kurang dari 1. (2) Ambil p = x_N; untuk n ≥ N berlaku d(x_n, p) kurang dari 1. (3) Tetapkan R = 1 + maksimum d(x_n, p) untuk 1 ≤ n kurang dari N; jika tidak ada suku awal, ambil R = 1.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Barisan x_n = (−1)^n di R terbatas: semua sukunya berada di antara −1 dan 1, sehingga d(x_n, 0) ≤ 1. Latihan: Tentukan satu batas atas R yang memenuhi definisi keterbatasan untuk barisan x_n = 2n/(n + 1) di R.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya menyimpulkan keterbatasan barisan Cauchy; Buku 01 membahas metrik dasar, Buku 02 topologi terbuka dan tertutup, Buku 03 kontinuitas dan barisan, Buku 20 titik tetap kontraktif, sedangkan Calculus Buku 39 membahas konstruksi real.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Keterbatasan merupakan salah satu sifat yang dapat dibandingkan dengan kriteria kekompakan, tetapi tidak dengan sendirinya menjamin konvergensi di ruang metrik sembarang.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum adalah menyimpulkan bahwa barisan Cauchy konvergen hanya karena terbatas, padahal keterbatasan tidak menjamin adanya limit.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Subbarisan konvergen dari barisan Cauchy menarik seluruh barisan</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini memeriksa bahwa limit subbarisan Cauchy juga menjadi limit seluruh barisan.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat membuktikan konvergensi seluruh barisan dengan menggabungkan syarat Cauchy dan konvergensi suatu subbarisan.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Pilih suku subbarisan yang indeksnya cukup besar agar dekat dengan limit, lalu gunakan sifat Cauchy untuk membandingkan suku barisan mana pun pada ekornya dengan suku tersebut. Argumen ini menjelaskan peran barisan Cauchy dalam karakterisasi kelengkapan (Munkres, 2000, §43; Sutherland, 2009).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbarisan (x_(n_k)) dari (x_n) memiliki indeks n_1 kurang dari n_2 kurang dari n_3 dan seterusnya; jika (x_n) Cauchy dan x_(n_k) konvergen ke x di X, maka x_n konvergen ke x.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Untuk ε lebih dari 0, pilih N sehingga m, n ≥ N mengakibatkan d(x_m, x_n) kurang dari ε/2. (2) Pilih k sehingga n_k ≥ N dan d(x_(n_k), x) kurang dari ε/2. (3) Untuk n ≥ N, d(x_n, x) ≤ d(x_n, x_(n_k)) + d(x_(n_k), x) kurang dari ε.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Ambil x_n = 2 + 1/n di R dan subbarisan x_(n_k) dengan n_k = 2k. Subbarisan itu menuju 2; seluruh barisan juga menuju 2 karena |x_n − 2| = 1/n. Latihan: Untuk x_n = 7 + 1/n dan n_k = 3k, tentukan limit subbarisan dan simpulkan limit seluruh barisan.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini membahas pengaruh subbarisan konvergen pada barisan Cauchy; Buku 01 membahas metrik dasar, Buku 02 topologi terbuka dan tertutup, Buku 03 kontinuitas dan barisan, Buku 20 titik tetap kontraktif, sedangkan Calculus Buku 39 membahas konstruksi real.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Kriteria ini menghubungkan perilaku subbarisan dengan kelengkapan dan berguna ketika suatu subbarisan lebih mudah dianalisis daripada barisan asal.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum adalah menyimpulkan seluruh barisan konvergen hanya dari adanya subbarisan konvergen tanpa memastikan bahwa barisan asal bersifat Cauchy.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Contoh barisan Cauchy yang gagal konvergen di Q dan (0, 1)</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini memberikan contoh bahwa barisan Cauchy dapat gagal memiliki limit di dalam ruang tempat suku-sukunya berada.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat mengidentifikasi barisan Cauchy yang limitnya berada di luar Q atau di luar interval terbuka (0, 1).</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Di Q, pemotongan desimal dari √2 membentuk barisan rasional Cauchy yang tidak mempunyai limit rasional. Di (0, 1), barisan 1/(n + 1) Cauchy tetapi limitnya 0 yang tidak termasuk ruang; contoh-contoh ini menunjukkan ketidaklengkapan (Munkres, 2000, §43; Ó Searcóid, 2006).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ruang metrik disebut lengkap jika setiap barisan Cauchy di dalamnya konvergen ke suatu titik yang juga berada di ruang tersebut.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Untuk setiap n, ambil q_n sebagai pemotongan desimal √2 hingga n angka di belakang koma. (2) Karena q_n menuju √2 di R, untuk setiap ε lebih dari 0 terdapat N sehingga m, n ≥ N mengakibatkan |q_m − q_n| kurang dari ε. (3) Di (0, 1), x_n = 1/(n + 1) menuju 0 di R, tetapi 0 bukan anggota (0, 1).</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Barisan q_1 = 1,4; q_2 = 1,41; q_3 = 1,414; dan seterusnya terdiri atas bilangan rasional, bersifat Cauchy, dan tidak konvergen di Q karena limitnya di R adalah √2 yang irasional. Barisan 1/2, 1/3, 1/4, dan seterusnya bersifat Cauchy di (0, 1), tetapi tidak konvergen di ruang itu karena limitnya 0. Latihan: Tunjukkan bahwa y_n = 1 − 1/(n + 1) Cauchy di (0, 1), lalu tentukan apakah barisan itu konvergen di ruang tersebut.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menggunakan contoh untuk membedakan sifat Cauchy dari kelengkapan; Buku 01 membahas metrik dasar, Buku 02 topologi terbuka dan tertutup, Buku 03 kontinuitas dan barisan, Buku 20 titik tetap kontraktif, sedangkan Calculus Buku 39 membahas konstruksi real.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Contoh-contoh ini memotivasi penyempurnaan ruang metrik dengan menambahkan limit yang belum terdapat dalam ruang asal.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum adalah menyebut barisan tersebut tidak konvergen di ruang mana pun, padahal barisan q_n konvergen di R dan 1/(n + 1) juga konvergen di R.</p>
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 2: Ruang Metrik Lengkap dan Contoh Dasar</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini membahas kelengkapan melalui barisan Cauchy dan menguji sifat tersebut pada beberapa ruang metrik dasar. Perbandingan metrik Lipschitz dan metrik yang hanya ekuivalen topologis menunjukkan bahwa kelengkapan bergantung pada metrik, bukan semata-mata pada topologi.</p>
-
-  <details>
-  <summary><h3>A. Definisi formal ruang metrik lengkap (complete metric space)</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini menetapkan definisi kelengkapan dengan menggunakan konvergensi barisan Cauchy di dalam ruang yang sama.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat memeriksa apakah suatu ruang metrik lengkap dengan menguji lokasi limit setiap barisan Cauchy.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Barisan (xₙ) di ruang metrik (X,d) disebut Cauchy apabila untuk setiap ε lebih dari 0 terdapat N sehingga d(xₘ,xₙ) kurang dari ε ketika m,n ≥ N. Ruang metrik lengkap jika setiap barisan Cauchy di dalamnya konvergen ke suatu titik X (Munkres, 2000, §43; Sutherland, 2009).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>(X,d) lengkap jika untuk setiap barisan (xₙ) di X, kondisi: untuk setiap ε lebih dari 0 terdapat N sehingga m,n ≥ N mengakibatkan d(xₘ,xₙ) kurang dari ε, menjamin terdapat x ∈ X dengan d(xₙ,x) menuju 0.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Ambil barisan (xₙ) di X dan ε lebih dari 0. (2) Periksa apakah terdapat N sehingga m,n ≥ N mengakibatkan d(xₘ,xₙ) kurang dari ε. (3) Jika barisan itu Cauchy, cari x ∈ X sehingga d(xₙ,x) menuju 0.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Dalam R dengan metrik biasa, xₙ = 2 + 1/n adalah Cauchy dan konvergen ke 2 ∈ R, sehingga contoh barisan ini memiliki limit di ruangnya. Latihan: untuk barisan xₙ = 5 − 1/n di R, tentukan limitnya dan nyatakan apakah barisan tersebut Cauchy.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini membatasi pembahasan pada definisi kelengkapan, bukan metrik dasar Buku 01, teori terbuka dan tertutup Buku 02, kontinuitas dan barisan Buku 03, titik tetap kontraktif Buku 20, atau konstruksi real Calculus Buku 39.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Definisi ini menjadi landasan bagi pembuktian kelengkapan ruang Euclid dan bagi teorema titik tetap pada Buku 20.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah menganggap barisan Cauchy otomatis konvergen di X tanpa memastikan bahwa limitnya termasuk X.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Kelengkapan R, R^k (metrik l_1, l_2, l_∞), dan ruang metrik diskrit</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini memeriksa kelengkapan bilangan real, ruang berdimensi hingga dengan beberapa norma, dan ruang bermetrik diskrit.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menguji kelengkapan ruang-ruang tersebut dengan mereduksi kondisi Cauchy ke koordinat atau ke perilaku jarak diskrit.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Kelengkapan R mengakibatkan setiap barisan Cauchy di R^k konvergen koordinat demi koordinat, sehingga metrik yang berasal dari norma l₁, l₂, dan l∞ menghasilkan ruang lengkap. Dalam metrik diskrit, barisan Cauchy harus akhirnya konstan, sehingga konvergen di ruangnya (Munkres, 2000, §20 dan §43; Ó Searcóid, 2006).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk x,y ∈ R^k, d₁(x,y) = Σᵢ₌₁ᵏ |xᵢ − yᵢ|, d₂(x,y) = (Σᵢ₌₁ᵏ |xᵢ − yᵢ|²)^(1/2), dan d∞(x,y) = maxᵢ |xᵢ − yᵢ|; metrik diskrit δ(x,y) bernilai 0 jika x = y dan 1 jika x ≠ y.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Jika (xₙ) Cauchy dalam d∞, setiap koordinat (xₙᵢ) Cauchy di R. (2) Ambil limit koordinat xᵢ ∈ R dan bentuk x = (x₁,…,xₖ). (3) Untuk setiap ε lebih dari 0, barisan akhirnya berjarak kurang dari ε dari x dalam d₁, d₂, dan d∞.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk x = (1,2) dan y = (4,6), d₁(x,y) = 7, d₂(x,y) = 5, dan d∞(x,y) = 4. Latihan: hitung d₁, d₂, dan d∞ antara (−1,3) dan (2,−1).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini membatasi pembahasan pada contoh kelengkapan, bukan metrik dasar Buku 01, teori terbuka dan tertutup Buku 02, kontinuitas dan barisan Buku 03, titik tetap kontraktif Buku 20, atau konstruksi real Calculus Buku 39.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Hasil ini menjadi contoh dasar untuk memahami bagaimana kelengkapan berperilaku pada produk berhingga ruang metrik.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah menyamakan nilai tiga metrik pada pasangan titik, padahal ketiganya hanya mengukur jarak dengan rumus yang berbeda.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Ketaklengkapan Q, himpunan irasional, dan interval terbuka (0, 1)</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini menunjukkan ketaklengkapan beberapa subruang R dengan membangun barisan Cauchy yang limitnya berada di luar subruang.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat membuktikan ketaklengkapan subruang dengan menentukan limit barisan Cauchy di ruang induk dan memeriksa keanggotaan limit tersebut.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Subruang Q tidak lengkap karena barisan rasional yang mendekati √2 merupakan barisan Cauchy dengan limit irasional. Himpunan irasional juga tidak lengkap, dan (0,1) tidak lengkap, sebab masing-masing memiliki barisan Cauchy yang limitnya di R berada di luar subruang terkait (Munkres, 2000, §16, §17, dan §43; Carothers, 2000).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk A ⊆ R dengan metrik biasa, kelengkapan berarti setiap barisan Cauchy dalam A memiliki limit yang termasuk A; metrik subruang adalah d_A(x,y) = |x − y| untuk x,y ∈ A.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Ambil qₙ = ⌊10ⁿ√2⌋/10ⁿ ∈ Q. (2) Karena qₙ menuju √2 di R, (qₙ) Cauchy. (3) Karena √2 ∉ Q, barisan itu tidak konvergen di Q.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Barisan qₙ tersebut membuktikan Q tidak lengkap; √2 bukan anggota Q. Latihan: gunakan rₙ = ⌊10ⁿπ⌋/10ⁿ untuk menguji kelengkapan himpunan irasional dengan metrik biasa.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini membatasi pembahasan pada contoh ketaklengkapan, bukan metrik dasar Buku 01, teori terbuka dan tertutup Buku 02, kontinuitas dan barisan Buku 03, titik tetap kontraktif Buku 20, atau konstruksi real Calculus Buku 39.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Contoh-contoh ini menghubungkan kelengkapan dengan teori subruang dan penutupan di R yang dibahas pada Buku 02.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah menyimpulkan bahwa barisan Cauchy di subruang tidak memiliki limit sama sekali, padahal limitnya dapat ada di R tetapi tidak berada di subruang.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Ekuivalensi Lipschitz menjaga sifat kelengkapan ruang metrik</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini membuktikan bahwa dua metrik yang saling mengendalikan secara Lipschitz menghasilkan status kelengkapan yang sama.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menggunakan pertidaksamaan dua arah untuk memindahkan sifat Cauchy dan konvergensi antara dua metrik.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Jika terdapat konstanta positif a dan b sehingga a d₁(x,y) ≤ d₂(x,y) ≤ b d₁(x,y) untuk semua x,y, kedua metrik memiliki barisan Cauchy yang sama dan konvergensi yang sama. Karena itu, kelengkapan terhadap d₁ ekuivalen dengan kelengkapan terhadap d₂ (Munkres, 2000, §43; Ó Searcóid, 2006).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dua metrik d₁ dan d₂ pada X ekuivalen Lipschitz jika terdapat a,b lebih dari 0 sehingga a d₁(x,y) ≤ d₂(x,y) ≤ b d₁(x,y) untuk semua x,y ∈ X.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Jika (xₙ) Cauchy terhadap d₁, gunakan d₂(xₘ,xₙ) ≤ b d₁(xₘ,xₙ) untuk memperoleh sifat Cauchy terhadap d₂. (2) Jika X lengkap terhadap d₁, barisan itu memiliki limit x dalam d₁. (3) Gunakan d₂(xₙ,x) ≤ b d₁(xₙ,x) untuk memperoleh konvergensi dalam d₂; arah sebaliknya mengikuti batas bawah a d₁ ≤ d₂.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada R², d∞(x,y) ≤ d₂(x,y) ≤ √2 d∞(x,y), sehingga kedua metrik ekuivalen Lipschitz dan kelengkapan terhadap d₂ mengikuti kelengkapan terhadap d∞. Latihan: tentukan konstanta a dan b yang memenuhi a d∞ ≤ d₁ ≤ b d∞ pada R³.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini membatasi pembahasan pada ekuivalensi Lipschitz, bukan metrik dasar Buku 01, teori terbuka dan tertutup Buku 02, kontinuitas dan barisan Buku 03, titik tetap kontraktif Buku 20, atau konstruksi real Calculus Buku 39.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Kriteria ini menjelaskan mengapa norma-norma pada R^k yang saling mengendalikan mempertahankan kelengkapan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah menganggap satu pertidaksamaan Lipschitz saja cukup untuk menyimpulkan ekuivalensi dan kelengkapan yang sama.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Contoh dua metrik ekuivalen topologis dengan kelengkapan berbeda</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini menunjukkan bahwa metrik yang menghasilkan topologi sama belum tentu memiliki status kelengkapan yang sama.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat membedakan ekuivalensi topologis dari ekuivalensi Lipschitz melalui contoh eksplisit pada R.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Ekuivalensi topologis hanya menyatakan bahwa kedua metrik menghasilkan himpunan terbuka yang sama, sedangkan kelengkapan bergantung pada barisan Cauchy masing-masing metrik. Metrik yang ditarik balik melalui homeomorfisme dapat menghasilkan topologi yang sama tetapi ruang tak lengkap (Munkres, 2000, §20 dan §43; Sutherland, 2009).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada R, tetapkan f(x) = x/(1 + |x|) dan ρ(x,y) = |f(x) − f(y)|; karena f adalah homeomorfisme dari R ke (−1,1), ρ adalah metrik yang menghasilkan topologi biasa pada R.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Ambil xₙ = n. (2) Karena f(n) = n/(1+n) menuju 1, barisan (xₙ) Cauchy dalam ρ. (3) Tidak ada x ∈ R dengan ρ(n,x) menuju 0, sebab hal itu mengharuskan f(x) = 1, padahal f(x) kurang dari 1 untuk setiap x ∈ R.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Dengan metrik biasa, barisan bilangan asli xₙ = n bukan Cauchy karena |xₙ₊₁ − xₙ| = 1 dan jarak antarsuku tidak menuju 0; dengan ρ, barisan itu Cauchy tetapi tidak konvergen di R. Latihan: hitung ρ(0,2) dan ρ(0,−2).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini membatasi pembahasan pada perbedaan kelengkapan untuk metrik ekuivalen topologis, bukan metrik dasar Buku 01, teori terbuka dan tertutup Buku 02, kontinuitas dan barisan Buku 03, titik tetap kontraktif Buku 20, atau konstruksi real Calculus Buku 39.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Contoh ini menyiapkan pembahasan tentang kelengkapan yang tidak bersifat topologis dan peran metrik dalam analisis.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah menyimpulkan bahwa dua metrik dengan topologi yang sama harus memiliki barisan Cauchy yang sama.</p>
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 3: Subruang Tertutup dan Pewarisan Kelengkapan</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini membahas hubungan antara kelengkapan subruang dan sifat tertutupnya, dengan kelengkapan ruang ambien sebagai syarat penting untuk karakterisasi dua arah. Contoh pada interval satuan dan himpunan Cantor memperlihatkan perbedaan perilaku subruang rasional dan subruang tertutup.</p>
-
-  <details>
-  <summary><h3>A. Subruang lengkap dari ruang metrik selalu tertutup</h3></summary>
-
-  <p><strong>Catatan:</strong> Diperiksa bahwa kelengkapan subruang memaksa setiap limit di ruang ambien dari barisan subruang tetap berada dalam subruang tersebut.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mahasiswa dapat membuktikan ketertutupan subruang lengkap dengan menggunakan kelengkapan dan keunikan limit barisan.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Jika Y ⊆ X lengkap dengan metrik terinduksi, setiap barisan di Y yang konvergen di X adalah barisan Cauchy di Y dan memiliki limit di Y. Keunikan limit di X menyamakan kedua limit tersebut, sehingga Y tertutup di X; hubungan kelengkapan dan ketertutupan ini dibahas dalam konteks ruang metrik lengkap (Munkres, 2000, §43; Sutherland, 2009).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Metrik terinduksi pada Y ⊆ X ialah dY(u,v) = dX(u,v) untuk u,v ∈ Y; Y lengkap berarti setiap barisan Cauchy di Y konvergen ke suatu anggota Y.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Ambil yₙ ∈ Y dengan yₙ → x di X; (2) dari konvergensi, (yₙ) Cauchy di Y dan terdapat y ∈ Y dengan yₙ → y; (3) keunikan limit memberi x = y ∈ Y.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Ambil X = ℝ dengan metrik biasa dan Y = [0,1]. Jika yₙ ∈ Y serta yₙ → x di ℝ, maka 0 ≤ x ≤ 1, sehingga x ∈ Y dan Y tertutup. Latihan: Untuk Y = {0} ∪ {1/n : n bilangan bulat positif} di ℝ, tentukan apakah Y tertutup dengan memeriksa limit barisan 1/n.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini membatasi pembahasan pada ketertutupan subruang lengkap, bukan metrik dasar Buku 01, teori terbuka dan tertutup Buku 02, kontinuitas dan barisan Buku 03, titik tetap kontraktif Buku 20, atau konstruksi real Calculus Buku 39.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Hasil ini menjadi arah pertama karakterisasi pada subbab C dan menggunakan pemahaman limit barisan dari Buku 03.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah menganggap barisan Cauchy di Y otomatis konvergen di Y tanpa terlebih dahulu memakai asumsi bahwa Y lengkap.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Subruang tertutup dari ruang metrik lengkap selalu lengkap</h3></summary>
-
-  <p><strong>Catatan:</strong> Diperiksa bahwa barisan Cauchy dalam subruang tertutup memiliki limit di subruang apabila ruang ambiennya lengkap.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mahasiswa dapat menunjukkan kelengkapan subruang tertutup dengan mengidentifikasi limit di ruang ambien dan menerapkan ketertutupan.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Misalkan X lengkap dan Y ⊆ X tertutup; setiap barisan Cauchy di Y juga Cauchy di X, sehingga konvergen di X. Karena semua sukunya berada di Y dan Y tertutup, limitnya berada di Y, sesuai karakterisasi kelengkapan melalui barisan Cauchy (Munkres, 2000, §43; Carothers, 2000).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subruang Y ⊆ X tertutup jika setiap limit di X dari barisan anggota Y juga anggota Y; ruang X lengkap jika setiap barisan Cauchy di X konvergen di X.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Ambil (yₙ) Cauchy di Y; (2) kelengkapan X memberi x ∈ X dengan yₙ → x; (3) ketertutupan Y memberi x ∈ Y, maka (yₙ) konvergen di Y.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Dalam ℝ dengan metrik biasa, Y = [2,5] tertutup. Untuk barisan yₙ = 2 + 3/n, setiap suku berada di Y dan limitnya 2 ∈ Y; secara umum, kelengkapan ℝ dan ketertutupan Y menjamin setiap barisan Cauchy di Y konvergen di Y. Latihan: Di ℝ, tentukan limit barisan xₙ = 4 − 1/n dan periksa apakah limit tersebut berada di [3,4].</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini membahas pewarisan kelengkapan dari ruang ambien, bukan metrik dasar Buku 01, teori terbuka dan tertutup Buku 02, kontinuitas dan barisan Buku 03, titik tetap kontraktif Buku 20, atau konstruksi real Calculus Buku 39.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Hasil ini melengkapi arah sebaliknya dari subbab A dan menjadi alat untuk membuktikan kelengkapan himpunan Cantor pada subbab D.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah menyimpulkan subruang tertutup pasti lengkap tanpa memastikan bahwa ruang ambiennya lengkap.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Karakterisasi kelengkapan subruang Y ⊆ X lengkap: Y lengkap ⇔ Y tertutup</h3></summary>
-
-  <p><strong>Catatan:</strong> Diperiksa karakterisasi dua arah dengan syarat eksplisit bahwa ruang ambien X lengkap.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mahasiswa dapat menyatakan dan membuktikan ekuivalensi antara kelengkapan dan ketertutupan subruang dalam ruang metrik lengkap.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Untuk ruang metrik lengkap X dan subruang Y ⊆ X, berlaku Y lengkap jika dan hanya jika Y tertutup: arah pertama mengikuti subbab A dan arah kedua mengikuti subbab B. Syarat kelengkapan X esensial untuk arah dari tertutup ke lengkap (Munkres, 2000, §43; Ó Searcóid, 2006).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Jika X lengkap dan Y ⊆ X memakai metrik terinduksi, maka Y lengkap ⇔ Y tertutup di X; simbol ⇔ menyatakan implikasi dalam kedua arah.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Asumsikan Y lengkap; dari subbab A, Y tertutup di X; (2) asumsikan Y tertutup dan ambil X lengkap; dari subbab B, Y lengkap; (3) simpulkan Y lengkap ⇔ Y tertutup.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Ambil X = ℝ dan Y = [0,2]. Karena ℝ lengkap dan [0,2] tertutup di ℝ, Y lengkap; sebaliknya, kelengkapan Y juga memastikan Y tertutup di ℝ. Latihan: Untuk Z = (0,1] sebagai subruang ℝ, tentukan apakah Z lengkap dan apakah Z tertutup di ℝ.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini membatasi ekuivalensi pada ruang ambien lengkap, bukan metrik dasar Buku 01, teori terbuka dan tertutup Buku 02, kontinuitas dan barisan Buku 03, titik tetap kontraktif Buku 20, atau konstruksi real Calculus Buku 39.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Karakterisasi ini merangkum subbab A dan B serta digunakan untuk membedakan subruang rasional dan himpunan Cantor pada subbab D.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah menghilangkan asumsi X lengkap dan menganggap setiap subruang tertutup dari ruang metrik apa pun pasti lengkap.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Contoh himpunan bagian [0, 1] ∩ Q dan himpunan Cantor di [0, 1]</h3></summary>
-
-  <p><strong>Catatan:</strong> Dibandingkan ketidaklengkapan bilangan rasional dalam interval satuan dengan kelengkapan himpunan Cantor sebagai subruang tertutup.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mahasiswa dapat menggunakan barisan Cauchy dan ketertutupan untuk mengklasifikasikan kelengkapan dua subruang konkret di [0,1].</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Dengan metrik biasa, [0,1] ∩ Q tidak lengkap karena barisan bilangan rasional yang mendekati bilangan irasional dalam interval tersebut merupakan barisan Cauchy tanpa limit di [0,1] ∩ Q. Himpunan Cantor tertutup di [0,1], sehingga lengkap karena [0,1] lengkap; kriteria subruang tertutup ini mengikuti hasil kelengkapan ruang metrik (Munkres, 2000, §43; Sutherland, 2009).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>[0,1] ∩ Q ialah himpunan bilangan rasional antara 0 dan 1, termasuk kedua ujung; himpunan Cantor C diperoleh dari [0,1] dengan membuang sepertiga tengah secara berulang.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Tetapkan α = √2/2 dan qₙ = ⌊10ⁿα⌋/10ⁿ untuk n bilangan bulat positif; (2) qₙ rasional dan |qₙ − α| ≤ 10⁻ⁿ, sehingga (qₙ) Cauchy; (3) limitnya α, yang irasional, maka [0,1] ∩ Q tidak lengkap, sedangkan C tertutup di [0,1] dan lengkap.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada konstruksi C, tahap pertama membuang (1/3,2/3), sehingga 1/3 ∈ C; karena C tertutup di [0,1] dan [0,1] lengkap, C lengkap. Untuk ketidaklengkapan [0,1] ∩ Q, barisan qₙ pada rumus di atas memiliki limit irasional √2/2 ∈ [0,1], bukan anggota [0,1] ∩ Q. Latihan: Tentukan dua suku pertama q₁ dan q₂ dari rumus tersebut.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya memakai contoh subruang interval dan himpunan Cantor, bukan metrik dasar Buku 01, teori terbuka dan tertutup Buku 02, kontinuitas dan barisan Buku 03, titik tetap kontraktif Buku 20, atau konstruksi real Calculus Buku 39.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Contoh ini menerapkan karakterisasi subbab C dan menghubungkan kelengkapan dengan konstruksi klasik himpunan Cantor.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah menganggap [0,1] ∩ Q lengkap karena tertutup relatif terhadap [0,1], padahal himpunan itu tidak tertutup di [0,1].</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Pewarisan kelengkapan pada irisan tak hingga himpunan tertutup</h3></summary>
-
-  <p><strong>Catatan:</strong> Diperiksa bahwa irisan sebarang, termasuk irisan tak hingga, himpunan tertutup tetap tertutup dan karenanya lengkap dalam ruang ambien lengkap.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mahasiswa dapat membuktikan kelengkapan irisan tak hingga himpunan tertutup dengan memanfaatkan kestabilan ketertutupan terhadap irisan.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Jika X lengkap dan setiap Fᵢ tertutup di X, maka irisan ⋂ᵢ Fᵢ tertutup di X, sebab komplemennya merupakan gabungan himpunan terbuka. Karena subruang tertutup dari ruang lengkap adalah lengkap, irisan tersebut lengkap dengan metrik terinduksi (Munkres, 2000, §43; Ó Searcóid, 2006).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk keluarga himpunan (Fᵢ)ᵢ∈I, irisan ⋂ᵢ∈I Fᵢ ialah himpunan semua titik yang berada pada setiap Fᵢ; irisan kosong dipahami sebagai X.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Misalkan X lengkap dan setiap Fᵢ tertutup di X; (2) X ∖ (⋂ᵢ∈I Fᵢ) = ⋃ᵢ∈I (X ∖ Fᵢ), yang terbuka; (3) irisan tertutup di X, maka lengkap dengan subruang metrik.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Dalam X = ℝ, tetapkan Fₙ = [−1/n,1/n] untuk setiap n bilangan bulat positif. Irisannya adalah ⋂ₙ Fₙ = {0}, yang tertutup dan lengkap di ℝ. Latihan: Hitung ⋂ₙ₌₁³ [−1/n,1/n] dan nyatakan apakah hasilnya lengkap dalam ℝ.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini membatasi pewarisan kelengkapan pada irisan himpunan tertutup dalam ruang ambien lengkap, bukan metrik dasar Buku 01, teori terbuka dan tertutup Buku 02, kontinuitas dan barisan Buku 03, titik tetap kontraktif Buku 20, atau konstruksi real Calculus Buku 39.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Hasil ini memperluas prinsip subruang tertutup dari subbab B ke keluarga himpunan dan dapat dipakai dalam konstruksi himpunan tertutup seperti himpunan Cantor.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah menyimpulkan irisan tertutup lengkap tanpa menyebut bahwa ruang ambiennya lengkap.</p>
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 4: Ruang Produk dan Kelengkapan Berhingga/Terhitung</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini menguji bagaimana kelengkapan berperilaku pada produk berhingga dan terhitung melalui metrik yang sesuai. Perhatian khusus diberikan pada konvergensi koordinat, metrik seragam, dan posisi ruang Hilbert l² dalam ruang barisan.</p>
-
-  <details>
-  <summary><h3>A. Kelengkapan ruang produk berhingga X × Y dengan metrik d_1, d_2, d_∞</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini membandingkan tiga metrik produk berhingga dan menelaah pengaruh kelengkapan masing-masing faktor.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat membuktikan kesetaraan kelengkapan untuk ketiga metrik produk ketika kedua faktor lengkap.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Metrik d_1, d_2, dan d_∞ pada X × Y menghasilkan topologi yang sama karena saling membatasi dengan konstanta positif, sehingga kelengkapan salah satunya setara dengan kelengkapan yang lain. Jika X dan Y lengkap, setiap barisan Cauchy pada produk memiliki barisan koordinat Cauchy yang konvergen di masing-masing faktor, lalu konvergen pada produk (Munkres, 2000, §19; Munkres, 2000, §43).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk metrik d_X pada X dan d_Y pada Y, definisikan d_1((x,y),(x',y')) = d_X(x,x') + d_Y(y,y'), d_2((x,y),(x',y')) = (d_X(x,x')² + d_Y(y,y')²)^(1/2), dan d_∞((x,y),(x',y')) = max{d_X(x,x'), d_Y(y,y')}.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) d_∞ ≤ d_2 ≤ d_1; (2) d_1 ≤ 2d_∞; (3) karena d_∞ ≤ d_2 ≤ d_1 ≤ 2d_∞, ketiganya memberi kelengkapan yang sama.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada R² dengan metrik Euclid, barisan p_n = (1/n, 2/n) konvergen ke (0,0), sebab kedua koordinatnya konvergen dan d_2(p_n,(0,0)) = √5/n menuju nol. Latihan: Hitung d_1, d_2, dan d_∞ antara (1,−2) dan (4,2).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini tidak mengulang metrik dasar Buku 01, teori terbuka dan tertutup Buku 02, kontinuitas dan barisan Buku 03, titik tetap kontraktif Buku 20, ataupun konstruksi real Calculus Buku 39.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Hasil kesetaraan metrik ini menjadi landasan untuk memahami metrik produk terhitung pada subbab B.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah menyimpulkan kelengkapan produk hanya dari kelengkapan satu faktor tanpa memeriksa faktor lainnya.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Metrik produk terhitung pada ∏ X_n yang menjaga kelengkapan</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini membangun metrik terbatas pada produk terhitung dan menghubungkan sifat Cauchy produk dengan sifat Cauchy tiap koordinat.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menunjukkan bahwa produk terhitung ruang metrik lengkap tetap lengkap di bawah metrik produk berbobot yang dinyatakan.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Untuk ruang metrik lengkap (X_n,d_n), metrik D(x,y) = Σ dari n=1 hingga tak berhingga 2^(-n) min{1,d_n(x_n,y_n)} menghasilkan topologi produk dan mempertahankan kelengkapan. Barisan Cauchy terhadap D tepat ketika setiap barisan koordinatnya Cauchy, sehingga kelengkapan tiap X_n memberi limit koordinat yang membentuk limit di produk (Munkres, 2000, §19; Sutherland, 2009).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Produk terhitung ∏ X_n ialah himpunan barisan x = (x_n) dengan x_n ∈ X_n; metrik produk terbatasnya adalah D(x,y) = Σ dari n=1 hingga tak berhingga 2^(-n) min{1,d_n(x_n,y_n)}.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Untuk setiap n tetap, D(x^k,x^j) ≥ 2^(-n) min{1,d_n(x_n^k,x_n^j)}; (2) kekonvergenan Cauchy koordinat pada semua n memberi kontrol pada sejumlah suku awal; (3) ekor jumlah setelah indeks N paling besar 2^(-N), sehingga D(x^k,x^j) menuju nol.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Ambil X_n = R dengan metrik biasa dan x^(k) yang koordinat ke-n bernilai 1/n untuk n ≤ k serta nol untuk n lebih dari k. Untuk setiap n tetap, koordinat x_n^(k) akhirnya sama dengan 1/n, dan D(x^(k),x) menuju nol bagi x = (1/n). Latihan: Untuk bobot 3^(-n), hitung jumlah bobot ekor mulai n = 4.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini tidak mengulang metrik dasar Buku 01, teori terbuka dan tertutup Buku 02, kontinuitas dan barisan Buku 03, titik tetap kontraktif Buku 20, ataupun konstruksi real Calculus Buku 39.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Metrik berbobot ini diterapkan langsung pada ruang semua barisan real di subbab C.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah menganggap bahwa bobot positif saja cukup, padahal agar jumlah ekor terkendali bobot harus memiliki jumlah total yang konvergen.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Kelengkapan ruang barisan R^ω dengan metrik produk standar</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini mengidentifikasi konvergensi dalam R^ω dengan konvergensi koordinat dan membuktikan kelengkapannya.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menggunakan metrik produk standar untuk membuktikan bahwa R^ω lengkap.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Pada R^ω, metrik D(x,y) = Σ dari n=1 hingga tak berhingga 2^(-n) min{1,|x_n−y_n|} menginduksi topologi produk. Karena R lengkap dan setiap barisan Cauchy terhadap D Cauchy pada tiap koordinat, limit koordinatnya berada di R^ω dan barisan tersebut konvergen terhadap D (Munkres, 2000, §19; Munkres, 2000, §43).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>R^ω = ∏ dari n=1 hingga tak berhingga R adalah ruang semua barisan real x = (x_n), dengan metrik standar D(x,y) = Σ dari n=1 hingga tak berhingga 2^(-n) min{1,|x_n−y_n|}.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) D(x,y) ≤ Σ dari n=1 hingga N 2^(-n) min{1,|x_n−y_n|} + 2^(-N); (2) pilih N agar 2^(-N) kecil; (3) gunakan konvergensi pada koordinat 1 sampai N untuk membuat jumlah hingga tersebut kecil.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk x^(k) = (1, 1/2, …, 1/k, 0, 0, …), limit koordinatnya x = (1, 1/2, 1/3, …), dan D(x^(k),x) = Σ dari n=k+1 hingga tak berhingga 2^(-n) min{1,1/n} ≤ 2^(-k), sehingga konvergen ke nol. Latihan: Untuk y^(k) yang koordinat ke-n bernilai k jika n = 1 dan bernilai nol selainnya, tentukan apakah y^(k) Cauchy terhadap D.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini tidak mengulang metrik dasar Buku 01, teori terbuka dan tertutup Buku 02, kontinuitas dan barisan Buku 03, titik tetap kontraktif Buku 20, ataupun konstruksi real Calculus Buku 39.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Karakterisasi limit koordinat dalam R^ω menjadi pembanding bagi konvergensi seragam pada subbab D.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah menyamakan konvergensi dalam metrik produk dengan konvergensi seragam pada semua koordinat.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Perbedaan konvergensi Cauchy per koordinat vs seragam</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini membedakan syarat Cauchy koordinat demi koordinat dari syarat Cauchy yang seragam terhadap indeks koordinat.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menguji dengan contoh bahwa sifat Cauchy per koordinat tidak menjamin sifat Cauchy seragam.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Metrik produk terbatas mengukur koordinat melalui jumlah berbobot, sehingga Cauchy pada metrik itu ekuivalen dengan Cauchy pada setiap koordinat. Pada ruang barisan terbatas dengan metrik supremum, syarat Cauchy menuntut satu ambang indeks yang berlaku serentak bagi semua koordinat, yang lebih kuat daripada syarat koordinat demi koordinat (Munkres, 2000, §21; Ó Searcóid, 2006).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Barisan x^(k) di R^ω Cauchy per koordinat jika untuk setiap n dan setiap ε lebih dari nol terdapat K yang dapat bergantung pada n sehingga |x_n^(k)−x_n^(j)| kurang dari ε untuk k,j ≥ K; ia Cauchy seragam jika terdapat satu K yang bekerja untuk semua n.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Cauchy per koordinat: untuk setiap n, lim saat k,j menuju tak berhingga |x_n^(k)−x_n^(j)| = 0; (2) Cauchy seragam: lim saat k,j menuju tak berhingga sup_n |x_n^(k)−x_n^(j)| = 0; (3) Cauchy seragam mengakibatkan Cauchy per koordinat, tetapi kebalikannya tidak berlaku.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Definisikan x_n^(k) = 1 jika n ≤ k dan x_n^(k) = 0 jika n lebih dari k. Untuk setiap n tetap, x_n^(k) akhirnya konstan 1, tetapi untuk setiap k terdapat koordinat n = k+1 dengan |x_n^(k+1)−x_n^(k)| = 1; jadi barisan ini Cauchy per koordinat, tetapi bukan Cauchy seragam. Latihan: Ganti nilai 1 pada definisi dengan 1/k untuk semua koordinat n ≤ k, lalu uji sifat Cauchy seragam.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini tidak mengulang metrik dasar Buku 01, teori terbuka dan tertutup Buku 02, kontinuitas dan barisan Buku 03, titik tetap kontraktif Buku 20, ataupun konstruksi real Calculus Buku 39.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Pembedaan dua jenis Cauchy ini menjelaskan mengapa metrik produk pada subbab C tidak menuntut kontrol supremum.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah memindahkan indeks ambang yang bergantung pada koordinat menjadi satu indeks seragam tanpa pembuktian.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Contoh ruang Hilbert l^2 sebagai bagian lengkap dari R^ω</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini membedakan kelengkapan l² dalam norma Hilbert dari kelengkapan yang diwarisi melalui metrik produk pada R^ω.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat membuktikan kelengkapan l² dalam norma dan mengenali bahwa topologi produk terinduksi tidak memberi kelengkapan pada l².</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Ruang l² = {x ∈ R^ω : Σ |x_n|² bernilai hingga} lengkap terhadap norma ‖x‖₂ = (Σ |x_n|²)^(1/2), sehingga merupakan ruang Hilbert. Namun, sebagai subruang R^ω dengan metrik produk standar, l² tidak lengkap karena barisan pemotongan dari barisan (1/n) konvergen dalam metrik produk ke limit yang bukan anggota l² (Carothers, 2000; Ó Searcóid, 2006).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>l² = {x = (x_n) ∈ R^ω : Σ dari n=1 hingga tak berhingga |x_n|² kurang dari tak berhingga}; metrik normanya adalah d₂(x,y) = (Σ dari n=1 hingga tak berhingga |x_n−y_n|²)^(1/2).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) ‖x−y‖₂ = (Σ |x_n−y_n|²)^(1/2); (2) untuk u^(k) = (1, 1/2, …, 1/k, 0, …), D(u^(k),u) ≤ 2^(-k), dengan u = (1/n); (3) Σ dari n=1 hingga tak berhingga |u_n|² = Σ 1/n² bernilai hingga, maka contoh ini belum menunjukkan limit di luar l²; gunakan v = (1/√n), yang memenuhi Σ |v_n|² = Σ 1/n dan tidak berada di l².</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Ambil v^(k) = (1, 1/√2, …, 1/√k, 0, …) ∈ l². Barisan ini konvergen dalam metrik produk ke v = (1/√n), sebab ekor metrik paling besar 2^(-k); tetapi v bukan anggota l² karena Σ 1/n divergen, sehingga l² tidak lengkap untuk metrik produk terinduksi. Latihan: Tentukan apakah barisan w^(k) = (1, 1/2, …, 1/k, 0, …) konvergen dalam norma l².</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini tidak mengulang metrik dasar Buku 01, teori terbuka dan tertutup Buku 02, kontinuitas dan barisan Buku 03, titik tetap kontraktif Buku 20, ataupun konstruksi real Calculus Buku 39.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Perbandingan dua metrik pada l² memperjelas bahwa kelengkapan bergantung pada metrik, bukan semata-mata pada himpunan dasarnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah menyatakan l² lengkap sebagai subruang R^ω tanpa menyebut norma yang digunakan, sebab l² tidak lengkap untuk metrik produk terinduksi.</p>
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 5: Teorema Irisan Cantor (Nested Closed Sets)</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini membahas teorema irisan Cantor untuk barisan himpunan tertutup bersarang berdiameter menuju nol, termasuk contoh penyangkal dan karakterisasi kelengkapan ruang metrik. Pembuktian menautkan kekompakan sifat tertutup dengan kekonvergenan barisan Cauchy.</p>
-
-  <details>
-  <summary><h3>A. Syarat barisan himpunan tertutup F_1 ⊇ F_2 ⊇ ... dengan diam(F_n) → 0</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini menguraikan asumsi yang diperlukan agar barisan himpunan bersarang menghasilkan irisan yang tidak kosong dan berisi satu titik.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menyatakan hipotesis teorema irisan Cantor dan menjelaskan peran setiap hipotesisnya.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Dalam ruang metrik lengkap, barisan himpunan tertutup tak kosong yang bersarang dan berdiameter menuju nol memiliki irisan tepat satu titik (Munkres, 2000). Ketak-kosongan setiap himpunan memungkinkan pemilihan titik, sedangkan kelengkapan dan ketertutupan menjamin limit barisan pilihan tetap berada dalam semua himpunan (Sutherland, 2009).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk A tak kosong, diam(A) = sup{d(x,y): x,y ∈ A}; barisan (F_n) bersarang jika F_1 ⊇ F_2 ⊇ ...; syarat diameter menyatakan bahwa untuk setiap ε lebih dari 0 terdapat N sehingga n ≥ N mengakibatkan diam(F_n) kurang dari ε.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) F_n ≠ ∅ dan F_n tertutup untuk setiap n ∈ ℕ; (2) F_{n+1} ⊆ F_n untuk setiap n ∈ ℕ; (3) lim_{n→∞} diam(F_n) = 0.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Dalam ℝ dengan metrik biasa, F_n = [0, 1/n] tertutup, tak kosong, dan bersarang; diam(F_n) = 1/n menuju nol serta ⋂_{n=1}^∞ F_n = {0}. Latihan: Untuk G_n = [2, 2 + 3/n] di ℝ, tentukan diam(G_n) dan ⋂_{n=1}^∞ G_n.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini mengandalkan metrik dasar dari Buku 01 dan konsep himpunan tertutup dari Buku 02, tanpa mengulang teori kontinuitas dan barisan Buku 03, titik tetap kontraktif Buku 20, ataupun konstruksi real Calculus Buku 39.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Syarat-syarat ini menjadi dasar pembuktian ketunggalan dan keberadaan titik pada Subbab B.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap sifat bersarang dan diameter menuju nol saja cukup tanpa mensyaratkan setiap F_n tak kosong serta tertutup.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Pembuktian ketunggalan dan keberadaan titik pada ⋂ F_n</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini membuktikan keberadaan titik irisan melalui barisan Cauchy dan ketunggalannya melalui batas diameter.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat membuktikan bahwa irisan barisan himpunan tertutup bersarang dengan diameter menuju nol berisi tepat satu titik.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Pilih x_n ∈ F_n; untuk m ≥ n, sifat bersarang memberi x_m ∈ F_n sehingga d(x_m,x_n) ≤ diam(F_n), dan barisan (x_n) menjadi Cauchy (Munkres, 2000). Kelengkapan menghasilkan limit x, ketertutupan setiap F_n menempatkan x di dalamnya, sedangkan diameter yang menuju nol meniadakan kemungkinan dua titik irisan berbeda (Ó Searcóid, 2006).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Titik p berada dalam ⋂_{n=1}^∞ F_n tepat jika p ∈ F_n untuk setiap n ∈ ℕ; barisan (x_n) Cauchy jika untuk setiap ε lebih dari 0 terdapat N sehingga m,n ≥ N mengakibatkan d(x_m,x_n) kurang dari ε.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pilih x_n ∈ F_n; jika m ≥ n, maka d(x_m,x_n) ≤ diam(F_n). (2) Kelengkapan memberi x_n → x, dan untuk setiap n, x_m ∈ F_n saat m ≥ n sehingga x ∈ F_n. (3) Jika x,y ∈ ⋂_{n=1}^∞ F_n, maka d(x,y) ≤ diam(F_n) untuk setiap n, jadi d(x,y) = 0 dan x = y.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk F_n = [0, 1/n] di ℝ, pilihan x_n = 1/n memenuhi x_n → 0; titik 0 berada dalam setiap F_n dan irisan tepat {0}. Latihan: Untuk H_n = [−1/n, 2/n] di ℝ, pilih satu x_n ∈ H_n yang konvergen dan tentukan titik irisan seluruh H_n.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini memakai kelengkapan ruang metrik dan ketertutupan himpunan sebagai perangkat pembuktian, bukan mengembangkan teori barisan Buku 03 atau konstruksi bilangan real Calculus Buku 39.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Argumen Cauchy pada subbab ini digunakan kembali untuk membuktikan arah konvers pada Subbab E.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Membuktikan ketunggalan hanya dari fakta bahwa barisan pilihan konvergen, tanpa menggunakan diameter yang menuju nol.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh penyangkal tanpa syarat diam(F_n) → 0</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini menunjukkan bahwa ketak-kosongan dan sifat tertutup-bersarang tidak menjamin irisan tak kosong jika diameter tidak menuju nol.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat membangun contoh barisan tertutup bersarang yang irisan kosong ketika syarat diameter dihilangkan.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Di ℝ, himpunan F_n = [n, ∞) tertutup, tak kosong, dan memenuhi F_{n+1} ⊆ F_n, tetapi diam(F_n) tidak menuju nol dan irisannya kosong. Contoh ini menunjukkan bahwa syarat diameter dalam teorema irisan Cantor tidak dapat dihapus begitu saja (Sutherland, 2009; Ó Searcóid, 2006).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Irisan barisan himpunan adalah ⋂_{n=1}^∞ F_n = {x: x ∈ F_n untuk setiap n ∈ ℕ}; diameter tak terbatas dinyatakan dengan diam(F_n) = ∞.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) F_n = [n, ∞), sehingga F_{n+1} ⊆ F_n dan diam(F_n) = ∞. (2) Jika x berada dalam semua F_n, maka x ≥ n untuk setiap n ∈ ℕ. (3) Tidak ada x ∈ ℝ yang memenuhi ketaksamaan tersebut, sehingga ⋂_{n=1}^∞ F_n = ∅.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Ambil F_n = [n, ∞) di ℝ; misalnya F_1 = [1, ∞) dan F_2 = [2, ∞), tetapi tidak ada bilangan real yang sekurang-kurangnya sebesar setiap bilangan asli, sehingga irisannya kosong. Latihan: Untuk K_n = [3n, ∞) di ℝ, periksa sifat tertutup dan bersarangnya serta tentukan irisannya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini berfokus pada kegagalan kesimpulan ketika syarat diameter dihilangkan, dengan prasyarat metrik dari Buku 01 dan himpunan tertutup dari Buku 02.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Contoh ini melengkapi contoh keberhasilan pada Subbab A dan memperjelas perlunya hipotesis teorema.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Mengira bahwa irisan barisan himpunan tertutup tak kosong yang bersarang selalu tak kosong, padahal ruang ℝ tidak kompak.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Contoh penyangkal tanpa syarat ketertutupan atau tanpa kelengkapan</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini memisahkan kegagalan kesimpulan akibat himpunan tidak tertutup dari kegagalan akibat ruang metrik tidak lengkap.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat memberikan contoh irisan kosong ketika ketertutupan atau kelengkapan tidak dipenuhi, meskipun syarat lain tetap berlaku.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Di ℝ, F_n = (0, 1/n] bersarang dan berdiameter menuju nol, tetapi tidak tertutup dan irisannya kosong. Di ℚ dengan metrik biasa, F_n = {q ∈ ℚ: |q − √2| ≤ 1/n} tertutup relatif, tak kosong, bersarang, dan berdiameter menuju nol, tetapi irisannya kosong karena √2 bukan anggota ℚ (Carothers, 2000; Sutherland, 2009).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Himpunan F tertutup dalam ruang X jika komplemennya terbuka dalam X; ruang metrik X lengkap jika setiap barisan Cauchy di X konvergen ke suatu titik X.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Untuk F_n = (0, 1/n] di ℝ, diam(F_n) = 1/n dan ⋂_{n=1}^∞ F_n = ∅. (2) Untuk G_n = {q ∈ ℚ: |q − √2| ≤ 1/n}, setiap G_n tak kosong dan tertutup relatif di ℚ. (3) Diam(G_n) ≤ 2/n, tetapi ⋂_{n=1}^∞ G_n = ∅.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada ℝ, F_n = (0, 1/n] memiliki diameter 1/n dan irisan kosong karena satu-satunya kandidat irisan, 0, tidak termasuk F_1; pada ℚ, G_n = {q ∈ ℚ: |q − √2| ≤ 1/n} tidak kosong karena bilangan rasional dapat dipilih sedekat apa pun dengan √2, tetapi irisan semua G_n kosong. Latihan: Untuk A_n = (2, 2 + 1/n] di ℝ, hitung diam(A_n) dan tentukan irisannya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini memakai pengertian tertutup dari Buku 02 dan kelengkapan ruang metrik, tanpa membahas konstruksi real Calculus Buku 39 atau titik tetap kontraktif Buku 20.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Kedua contoh mengisolasi hipotesis yang diperlukan dan menjadi motivasi bagi karakterisasi kelengkapan pada Subbab E.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menyebut G_n tertutup dalam ℝ, padahal yang benar adalah tertutup relatif dalam ℚ.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Konvers: Teorema Irisan Cantor mencirikan kelengkapan ruang metrik</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini membuktikan bahwa sifat irisan Cantor untuk semua barisan himpunan tertutup bersarang berdiameter menuju nol setara dengan kelengkapan ruang metrik.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat membuktikan arah konvers dengan membentuk penutup ekor dari barisan Cauchy dan menggunakan titik irisan untuk memperoleh limit.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Setiap ruang metrik lengkap memenuhi kesimpulan teorema irisan Cantor; sebaliknya, jika semua barisan himpunan tertutup tak kosong yang bersarang dan berdiameter menuju nol memiliki irisan tak kosong, ruang metrik itu lengkap (Munkres, 2000). Untuk arah balik, penutup ekor suatu barisan Cauchy membentuk himpunan tertutup bersarang dengan diameter menuju nol, dan titik irisan menjadi limit barisan tersebut (Ó Searcóid, 2006).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Sifat irisan Cantor pada X berarti setiap barisan (F_n) himpunan tertutup tak kosong di X dengan F_{n+1} ⊆ F_n dan diam(F_n) → 0 memenuhi ⋂_{n=1}^∞ F_n ≠ ∅.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Ambil barisan Cauchy (x_k) di X dan tetapkan F_n = penutup{x_k: k ≥ n}; setiap F_n tertutup tak kosong serta F_{n+1} ⊆ F_n. (2) Untuk setiap ε lebih dari 0, pilih N sehingga d(x_j,x_k) kurang dari ε untuk j,k ≥ N; maka diam(F_N) ≤ ε. (3) Jika x ∈ ⋂_{n=1}^∞ F_n, untuk setiap ε lebih dari 0 pilih N dengan diam(F_N) kurang dari ε; karena x ∈ F_N dan x_k ∈ F_N untuk k ≥ N, diperoleh d(x,x_k) kurang dari ε, sehingga x_k → x.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada ℚ dengan metrik biasa, barisan desimal rasional x_n yang merupakan pemotongan desimal √2 pada n tempat adalah Cauchy tetapi tidak konvergen di ℚ; penutup ekornya F_n = penutup{x_k: k ≥ n} di ℚ merupakan himpunan tertutup bersarang dengan diameter menuju nol dan irisan kosong. Latihan: Gunakan pemotongan desimal π pada n tempat untuk membentuk barisan Cauchy di ℚ dan jelaskan mengapa limitnya tidak berada di ℚ.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini mencirikan kelengkapan melalui irisan himpunan dan tidak menggantikan pembahasan dasar metrik Buku 01, topologi himpunan tertutup Buku 02, barisan Buku 03, titik tetap Buku 20, atau konstruksi real Calculus Buku 39.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Karakterisasi ini menghubungkan Bab 5 dengan pembahasan ruang metrik lengkap dan teorema Baire.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan diameter seluruh himpunan ekor tanpa memastikan bahwa barisan Cauchy membuat diameter penutup ekor menuju nol.</p>
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 6: Ruang Fungsi Terbatas B(X, Y) dan C_b(X, Y)</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini membangun metrik seragam pada ruang fungsi terbatas dan menelaah kelengkapan serta hubungan antara konvergensi seragam dan konvergensi integral. Contoh pada interval tertutup menunjukkan bahwa kelengkapan bergantung pada metrik yang digunakan.</p>
-
-  <details>
-  <summary><h3>A. Metrik sup d_∞(f, g) pada himpunan fungsi terbatas B(X, Y)</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini memeriksa definisi jarak seragam pada fungsi terbatas dan sifat metriknya.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mahasiswa dapat menghitung jarak sup dan menjelaskan mengapa metrik itu terdefinisi pada B(X, Y).</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Jika (Y, d_Y) adalah ruang metrik, fungsi f dari X ke Y terbatas apabila terdapat y₀ di Y sehingga sup d_Y(f(x), y₀) untuk x di X bernilai hingga. Metrik sup d_∞(f, g) = sup d_Y(f(x), g(x)) untuk x di X merupakan metrik pada B(X, Y) ketika X tidak kosong (Munkres, 2000, §20; Sutherland, 2009).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>B(X, Y) = {f: X → Y : terdapat y₀ ∈ Y dengan supₓ∈X d_Y(f(x), y₀) kurang dari tak hingga}; d_∞(f, g) = supₓ∈X d_Y(f(x), g(x)).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Hitung d_Y(f(x), g(x)) untuk setiap x ∈ X. (2) Ambil supremum nilai-nilai tersebut. (3) Untuk Y = ℝ dan X = {1, 2}, jika f(1) = 1, f(2) = 4, g(1) = 2, g(2) = 1, maka d_∞(f, g) = max{1, 3} = 3.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada X = {1, 2} dan Y = ℝ dengan metrik biasa, fungsi f(1) = 1, f(2) = 4 dan g(1) = 2, g(2) = 1 memenuhi d_∞(f, g) = 3. Latihan: Untuk h(1) = 0, h(2) = 5 dan k(1) = 3, k(2) = 1, hitung d_∞(h, k).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan ini berfokus pada metrik fungsi dan bukan pengembangan metrik dasar di Buku 01, topologi terbuka dan tertutup di Buku 02, kontinuitas serta barisan di Buku 03, titik tetap kontraktif di Buku 20, atau konstruksi real di Calculus Buku 39.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Metrik sup menjadi landasan untuk menguji kelengkapan ruang fungsi pada subbab berikutnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah memakai supremum jarak tanpa memastikan bahwa jarak itu hingga untuk setiap pasangan fungsi dalam ruang yang sedang dibahas.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti bahwa B(X, Y) lengkap jika Y lengkap</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini membuktikan kelengkapan B(X, Y) dengan mengambil limit titik demi titik dari barisan Cauchy seragam.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mahasiswa dapat menyusun bukti bahwa setiap barisan Cauchy dalam metrik sup memiliki limit yang tetap terbatas.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Untuk barisan Cauchy (fₙ) di B(X, Y), setiap barisan nilai (fₙ(x)) Cauchy di Y dan karena Y lengkap, nilai tersebut memiliki limit f(x). Ketaksamaan Cauchy seragam memberi konvergensi fₙ ke f dalam metrik sup dan, dengan membandingkan f terhadap satu fungsi f_N, memastikan f terbatas (Munkres, 2000, §43; Ó Searcóid, 2006).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Barisan (fₙ) di B(X, Y) Cauchy jika untuk setiap ε lebih dari 0 terdapat N sehingga d_∞(fₙ, fₘ) kurang dari ε untuk n, m ≥ N; ruang metrik lengkap jika setiap barisan Cauchy di dalamnya konvergen ke anggota ruang itu.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Untuk setiap x ∈ X, tetapkan f(x) = limₙ→∞ fₙ(x). (2) Jika n ≥ N, ambil limit m menuju tak hingga pada d_Y(fₙ(x), fₘ(x)) kurang dari ε untuk memperoleh d_Y(fₙ(x), f(x)) ≤ ε. (3) Maka d_∞(fₙ, f) ≤ ε dan f terbatas karena d_Y(f(x), y₀) ≤ d_Y(f(x), f_N(x)) + d_Y(f_N(x), y₀).</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Ambil X = {1, 2}, Y = ℝ, dan fₙ(1) = 1 + 1/n serta fₙ(2) = −2 + 2/n. Untuk n, m ≥ 1, d_∞(fₙ, fₘ) = 2|1/n − 1/m|, sehingga barisan konvergen seragam ke f(1) = 1 dan f(2) = −2. Latihan: Untuk gₙ(1) = 3 − 1/n dan gₙ(2) = 2 + 3/n, tentukan limit seragamnya dan nilai d_∞(gₙ, gₘ).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan ini membuktikan kelengkapan ruang fungsi, bukan pengembangan metrik dasar di Buku 01, topologi terbuka dan tertutup di Buku 02, kontinuitas serta barisan di Buku 03, titik tetap kontraktif di Buku 20, atau konstruksi real di Calculus Buku 39.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Hasil ini menjadi induk bagi kelengkapan ruang fungsi kontinu terbatas ketika sifat kontinuitas limit diperiksa.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah menyimpulkan kelengkapan hanya dari keberadaan limit titik demi titik tanpa membuktikan konvergensi seragam dan keterbatasan fungsi limit.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Ketertutupan C_b(X, Y) di dalam B(X, Y) melalui Teorema Limit Seragam</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini menunjukkan bahwa limit seragam fungsi kontinu terbatas tetap kontinu dan dengan demikian C_b(X, Y) tertutup di B(X, Y).</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mahasiswa dapat menggunakan limit seragam untuk membuktikan ketertutupan C_b(X, Y) dalam metrik sup.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Teorema limit seragam menyatakan bahwa limit seragam fungsi kontinu bernilai dalam ruang metrik tetap kontinu. Karena limit metrik sup dari barisan di C_b(X, Y) juga merupakan limit seragam, limit tersebut berada di C_b(X, Y), sehingga himpunan itu tertutup di B(X, Y) (Munkres, 2000, §21; Munkres, 2000, §43).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>C_b(X, Y) = {f ∈ B(X, Y) : f kontinu}; suatu himpunan A tertutup di B(X, Y) jika setiap limit di B(X, Y) dari barisan anggota A tetap berada di A.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Ambil fₙ ∈ C_b(X, Y) dan anggap d_∞(fₙ, f) menuju 0 untuk f ∈ B(X, Y). (2) Konvergensi dalam d_∞ berarti fₙ konvergen seragam ke f. (3) Teorema limit seragam memberi f kontinu, maka f ∈ C_b(X, Y).</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada [0, 1], tetapkan fₙ(x) = x/(1 + nx). Setiap fₙ kontinu, dan 0 ≤ fₙ(x) ≤ 1/(n + 1), sehingga d_∞(fₙ, 0) = 1/(n + 1) menuju 0; limitnya adalah fungsi nol yang kontinu dan terbatas. Latihan: Untuk hₙ(x) = x²/(n + 1), hitung d_∞(hₙ, 0) pada [0, 1] dan tentukan limit seragamnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan ini membatasi diri pada ketertutupan melalui limit seragam, bukan metrik dasar di Buku 01, topologi terbuka dan tertutup di Buku 02, kontinuitas serta barisan di Buku 03, titik tetap kontraktif di Buku 20, atau konstruksi real di Calculus Buku 39.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ketertutupan ini bersama kelengkapan B(X, Y) menunjukkan bahwa C_b(X, Y) lengkap jika Y lengkap.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah menganggap limit titik demi titik fungsi kontinu selalu kontinu tanpa memeriksa konvergensi seragam.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Kelengkapan C([a, b]) terhadap metrik seragam ||f||_∞</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini menerapkan kelengkapan ruang fungsi terbatas pada fungsi kontinu di interval tertutup dan terbatas.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mahasiswa dapat menjelaskan mengapa ruang fungsi kontinu bernilai real pada interval tertutup lengkap dalam norma seragam.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Setiap fungsi kontinu pada [a, b] terbatas, sehingga C([a, b]) merupakan C_b([a, b], ℝ). Karena ℝ lengkap dan C_b tertutup di ruang fungsi terbatas yang lengkap, norma seragam menjadikan C([a, b]) lengkap (Munkres, 2000, §43; Carothers, 2000).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>C([a, b]) = {f: [a, b] → ℝ : f kontinu}; ||f||_∞ = supₓ∈[a,b] |f(x)| dan d_∞(f, g) = ||f − g||_∞.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Setiap barisan Cauchy untuk d_∞ memiliki limit f di B([a, b], ℝ), sebab ℝ lengkap. (2) Limit seragam fungsi kontinu itu kontinu. (3) Jadi f ∈ C([a, b]) dan ||fₙ − f||_∞ menuju 0.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada [0, 1], fₙ(x) = x + 1/n adalah fungsi kontinu dan ||fₙ − f||_∞ = 1/n untuk f(x) = x, sehingga fₙ konvergen seragam di C([0, 1]). Latihan: Untuk gₙ(x) = 2x − 1/n pada [0, 1], tentukan limit seragam dan norma selisihnya dari limit.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan ini membatasi kelengkapan pada norma seragam, bukan metrik dasar di Buku 01, topologi terbuka dan tertutup di Buku 02, kontinuitas serta barisan di Buku 03, titik tetap kontraktif di Buku 20, atau konstruksi real di Calculus Buku 39.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Kelengkapan ini dapat dibandingkan dengan perilaku ruang yang sama saat metrik integral L¹ digunakan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah menyebut semua norma pada C([a, b]) menghasilkan kelengkapan tanpa memeriksa metrik yang dipakai.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Ketaklengkapan C([a, b]) terhadap metrik integral L^1</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini menggunakan barisan fungsi kontinu yang konvergen dalam metrik integral menuju fungsi tak kontinu untuk menunjukkan ketaklengkapan.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mahasiswa dapat membuktikan bahwa C([0, 1]) tidak lengkap terhadap jarak yang ditentukan oleh integral nilai mutlak selisih.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Pada C([0, 1]), d₁(f, g) = ∫₀¹ |f(x) − g(x)| dx merupakan metrik, tetapi limit barisan Cauchy terhadap metrik ini tidak harus kontinu. Barisan ramp fₙ(x) = min(1, nx) merupakan Cauchy dalam d₁ dan mendekati fungsi indikator yang tidak kontinu, sehingga tidak memiliki limit di C([0, 1]) (Carothers, 2000; Ó Searcóid, 2006).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>d₁(f, g) = ∫₀¹ |f(x) − g(x)| dx untuk f, g ∈ C([0, 1]); kelengkapan menuntut setiap barisan Cauchy menurut d₁ memiliki limit yang juga berada di C([0, 1]).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Tetapkan fₙ(x) = min(1, nx) pada [0, 1]. (2) Untuk m ≥ n, d₁(fₙ, fₘ) = (1/n − 1/m)/2 ≤ 1/(2n), sehingga barisan Cauchy. (3) Limit titik demi titik bernilai 0 di x = 0 dan 1 untuk x lebih dari 0; galat integral terhadap limit itu adalah 1/(2n), tetapi limit tersebut tidak kontinu.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk fₙ(x) = min(1, nx), jika m ≥ n, kedua fungsi sama dengan 1 pada [1/n, 1], sedangkan integrasi selisih pada [0, 1/n] memberi d₁(fₙ, fₘ) = (1/n − 1/m)/2. Maka barisan Cauchy tidak memiliki limit kontinu dalam d₁. Latihan: Untuk uₙ(x) = min(1, 2nx), hitung d₁(uₙ, u₂ₙ).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan ini berfokus pada ketaklengkapan untuk metrik integral, bukan metrik dasar di Buku 01, topologi terbuka dan tertutup di Buku 02, kontinuitas serta barisan di Buku 03, titik tetap kontraktif di Buku 20, atau konstruksi real di Calculus Buku 39.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Contoh ini menyiapkan perbandingan langsung antara syarat Cauchy untuk metrik sup dan metrik L¹.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah menganggap limit hampir di setiap titik dari barisan Cauchy L¹ harus merupakan fungsi kontinu.</p>
-  </details>
-
-  <details>
-  <summary><h3>F. Perbandingan barisan Cauchy pada metrik sup vs metrik L^1</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini membandingkan kekuatan kedua metrik melalui implikasi antarsyarat Cauchy dan contoh barisan yang hanya Cauchy dalam L¹.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mahasiswa dapat membuktikan bahwa kekonvergenan seragam mengakibatkan kekonvergenan L¹ pada interval terbatas, tetapi implikasi baliknya gagal.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Pada [a, b], d₁(f, g) ≤ (b − a)d_∞(f, g), sehingga setiap barisan Cauchy seragam merupakan barisan Cauchy dalam L¹. Ramp fₙ(x) = min(1, nx) pada [0, 1] Cauchy dalam L¹, tetapi bukan Cauchy seragam karena ||f₂ₙ − fₙ||_∞ = 1/2 (Munkres, 2000, §21; Carothers, 2000).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk fungsi kontinu pada [a, b], d_∞(f, g) = supₓ∈[a,b] |f(x) − g(x)| dan d₁(f, g) = ∫ₐᵇ |f(x) − g(x)| dx; barisan Cauchy dinilai menurut metrik yang dinyatakan.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Karena |f(x) − g(x)| ≤ d_∞(f, g), integrasi memberi d₁(f, g) ≤ (b − a)d_∞(f, g). (2) Pada [0, 1], untuk fₙ(x) = min(1, nx), jika m ≥ n maka d₁(fₙ, fₘ) = (1/n − 1/m)/2. (3) Untuk pasangan f₂ₙ dan fₙ, d_∞(f₂ₙ, fₙ) = 1/2, sehingga barisan itu bukan Cauchy seragam.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada [0, 1], barisan fₙ(x) = min(1, nx) memenuhi d₁(fₙ, f₂ₙ) = 1/(8n), yang menuju 0, tetapi d_∞(fₙ, f₂ₙ) = 1/2 untuk setiap n. Jadi pasangan metrik tersebut membedakan perilaku Cauchy barisan ini. Latihan: Pada [0, 2], jika d_∞(p, q) = 0,3, tentukan batas atas d₁(p, q) dari ketaksamaan umum.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan ini terbatas pada perbandingan dua metrik fungsi, bukan metrik dasar di Buku 01, topologi terbuka dan tertutup di Buku 02, kontinuitas serta barisan di Buku 03, titik tetap kontraktif di Buku 20, atau konstruksi real di Calculus Buku 39.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Perbandingan ini menjelaskan mengapa kelengkapan C([a, b]) dalam norma seragam tidak menjamin kelengkapan untuk metrik integral.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah membalik ketaksamaan d₁(f, g) ≤ (b − a)d_∞(f, g) dan menyimpulkan bahwa Cauchy dalam L¹ pasti Cauchy seragam.</p>
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 7: Ruang Barisan Lengkap l^p, c_0, dan c</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini membahas metrik norma pada ruang barisan, pembuktian kelengkapan melalui koordinat, serta hubungan subruang konvergen dengan ruang barisan terbatas. Contoh truncation menunjukkan bahwa c_00 tidak lengkap dalam metrik supremum.</p>
-
-  <details>
-  <summary><h3>A. Definisi ruang l^1, l^2, dan l^∞ beserta metriknya</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini menetapkan ruang barisan yang jumlah nilai mutlaknya terhingga, kuadrat jumlahnya terhingga, atau nilainya terbatas, berikut metrik normanya.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menguji keanggotaan barisan konkret pada l^1, l^2, dan l^∞ serta menghitung jarak yang diinduksi oleh normanya.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Norma l^1 dan l^2 dibentuk dari jumlah nilai mutlak dan jumlah kuadrat, sedangkan norma l^∞ adalah supremum nilai mutlak koordinat (Carothers, 2000). Metrik tiap ruang diperoleh sebagai norma selisih dua barisan, sesuai pembahasan metrik dan kelengkapan ruang metrik (Munkres, 2000).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk x=(x_n) dengan koordinat real, l^1={x: jumlah n≥1 |x_n| berhingga}, l^2={x: jumlah n≥1 |x_n|² berhingga}, dan l^∞={x: sup n≥1 |x_n| berhingga}; normanya masing-masing ||x||₁=jumlah n≥1 |x_n|, ||x||₂=(jumlah n≥1 |x_n|²)^(1/2), dan ||x||∞=sup n≥1 |x_n|, dengan metrik d_p(x,y)=||x−y||_p.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Hitung jumlah |x_n| untuk menguji x di l^1; (2) hitung jumlah |x_n|² untuk menguji x di l^2; (3) cari supremum |x_n| untuk menguji x di l^∞ dan menghitung normanya.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk x_n=1/2^n dengan n≥1, ||x||₁=1, ||x||₂=(1/3)^(1/2), dan ||x||∞=1/2, sehingga x berada di ketiga ruang. Latihan: Tentukan norma l^1, l^2, dan l^∞ dari y=(1, 1/2, 1/4, 0, 0, ...).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini membatasi pembahasan pada definisi ruang dan metriknya; Buku 01 membahas metrik dasar, Buku 02 membahas terbuka dan tertutup, Buku 03 membahas kontinuitas dan barisan, Buku 20 membahas titik tetap kontraktif, sedangkan Calculus Buku 39 membahas konstruksi real.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Norma yang diperkenalkan menjadi dasar untuk menyatakan kekonvergenan dan kelengkapan dalam subbab berikutnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menjumlahkan koordinat x_n alih-alih nilai mutlaknya dapat keliru menguji keanggotaan di l^1 karena suku positif dan negatif mungkin saling meniadakan.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Pembuktian kelengkapan ruang l^∞ (barisan terbatas)</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini membuktikan bahwa barisan Cauchy dalam norma supremum memiliki limit yang tetap terbatas dan konvergen dalam norma tersebut.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat membangun limit koordinat dari barisan Cauchy di l^∞ dan membuktikan konvergensi seragamnya.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Jika (x^(k)) Cauchy dalam norma supremum, setiap barisan koordinat (x_n^(k)) Cauchy di bilangan real dan memiliki limit x_n. Batas seragam dari syarat Cauchy memastikan x terbatas serta ||x^(k)−x||∞ menuju nol, sehingga l^∞ lengkap (Munkres, 2000; Carothers, 2000).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>l^∞ adalah himpunan semua x=(x_n) dengan sup n≥1 |x_n| berhingga, bermetrik d∞(x,y)=sup n≥1 |x_n−y_n|; ruang metrik lengkap jika setiap barisan Cauchy di dalamnya konvergen ke unsur ruang itu.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Dari sifat Cauchy, untuk ε lebih dari 0 pilih K sehingga k,j≥K mengakibatkan sup_n |x_n^(k)−x_n^(j)| kurang dari ε; (2) tetapkan x_n=lim_j x_n^(j), lalu ambil limit j untuk memperoleh |x_n^(k)−x_n|≤ε bagi setiap n; (3) simpulkan ||x^(k)−x||∞≤ε dan x terbatas.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Ambil x_n^(k)=1 jika n≤k dan x_n^(k)=0 jika n lebih dari k. Setiap x^(k) berada di l^∞, tetapi d∞(x^(k),x^(j))=1 untuk k≠j, sehingga barisan ini bukan Cauchy; sebagai contoh Cauchy, barisan konstan x^(k)=(1/3, 1/3, ...) konvergen di l^∞. Latihan: Hitung d∞ antara u=(1, 1/2, 1/4, ...) dan v=(1/2, 1/2, 1/4, ...).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini membuktikan kelengkapan l^∞ tanpa membahas kelengkapan ruang fungsi; Buku 01 membahas metrik dasar, Buku 02 membahas terbuka dan tertutup, Buku 03 membahas kontinuitas dan barisan, Buku 20 membahas titik tetap kontraktif, sedangkan Calculus Buku 39 membahas konstruksi real.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Kelengkapan l^∞ menjadi ruang induk untuk mengenali c dan c_0 sebagai subruang tertutup.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Konvergensi setiap koordinat saja tidak cukup untuk menyimpulkan konvergensi dalam l^∞ karena metriknya menuntut kendali supremum yang seragam.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Pembuktian kelengkapan ruang l^1 dan l^2 melalui argumen koordinat</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini menggunakan limit koordinat dan kendali jumlah norma untuk membuktikan kelengkapan l^1 dan l^2.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menerapkan argumen koordinat untuk menunjukkan bahwa limit barisan Cauchy l^1 atau l^2 tetap berada di ruang yang sama dan merupakan limit norma.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Untuk barisan Cauchy dalam l^p dengan p=1 atau p=2, tiap koordinatnya Cauchy, sehingga terdapat limit koordinat x_n. Ketaksamaan pada jumlah hingga dan limit inferior menunjukkan x berada di l^p, lalu kendali Cauchy memberikan konvergensi norma ke x (Carothers, 2000; Ó Searcóid, 2006).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk p=1 atau p=2, l^p={x: jumlah n≥1 |x_n|^p berhingga} dengan norma ||x||_p=(jumlah n≥1 |x_n|^p)^(1/p); kelengkapan berarti setiap barisan Cauchy menurut d_p(x,y)=||x−y||_p memiliki limit dalam l^p.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Dari Cauchy norma, ambil limit koordinat x_n=lim_k x_n^(k); (2) untuk setiap N, jumlah n=1 sampai N |x_n|^p adalah limit jumlah hingga dan dibatasi seragam, maka jumlah tak hingga berhingga; (3) terapkan argumen yang sama pada x^(k)−x dan syarat Cauchy untuk memperoleh ||x^(k)−x||_p menuju nol.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk p=1 dan p=2, barisan x=(1/2, 1/4, 1/8, ...) berada di l^p karena jumlah n≥1 (1/2^n)^p=1/(2^p−1); khususnya normanya di l^1 adalah 1 dan di l^2 adalah 1/√3. Latihan: Hitung norma l^1 dan l^2 dari z=(1/3, 1/9, 1/27, ...).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini membatasi pembuktian pada l^1 dan l^2 dengan argumen koordinat; Buku 01 membahas metrik dasar, Buku 02 membahas terbuka dan tertutup, Buku 03 membahas kontinuitas dan barisan, Buku 20 membahas titik tetap kontraktif, sedangkan Calculus Buku 39 membahas konstruksi real.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Kelengkapan l^1 dan l^2 memperluas contoh ruang lengkap di luar ruang supremum l^∞.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan jumlah tak hingga berhingga hanya dari konvergensi tiap koordinat mengabaikan kebutuhan akan batas seragam pada jumlah parsial.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Subruang tertutup c (konvergen) dan c_0 (konvergen ke 0) di l^∞</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini menunjukkan bahwa limit seragam dari barisan konvergen tetap konvergen dan bahwa limit tersebut mempertahankan nilai batas nol untuk c_0.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat membuktikan bahwa c dan c_0 tertutup di l^∞ dengan memakai konvergensi seragam.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>c terdiri atas barisan konvergen dan c_0 terdiri atas barisan yang konvergen ke nol, keduanya dipandang sebagai subruang l^∞. Limit dalam norma supremum adalah limit seragam, sehingga sifat konvergen dan nilai batas nol dipertahankan; akibatnya kedua subruang tertutup (Munkres, 2000; Sutherland, 2009).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>c={x∈l^∞: lim_n x_n ada} dan c_0={x∈l^∞: lim_n x_n=0}; subruang Y tertutup di l^∞ jika setiap limit l^∞ dari barisan unsur Y juga berada di Y.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Ambil x^(k)∈c dan x^(k) menuju x dalam norma supremum; (2) untuk ε lebih dari 0, pilih k sehingga ||x−x^(k)||∞ kurang dari ε/3, lalu pilih N sehingga |x_n^(k)−L| kurang dari ε/3 untuk n≥N; (3) ketaksamaan segitiga memberi |x_n−L| kurang dari ε untuk n≥N, dan jika x^(k)∈c_0 maka L=0.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk x_n^(k)=1−1/k bagi setiap n, setiap x^(k) adalah barisan konstan di c dan d∞(x^(k),x)=1/k untuk x_n=1; limit x berada di c. Latihan: Untuk y_n^(k)=1/k bagi setiap n, tentukan limitnya dalam norma supremum dan periksa apakah limit itu berada di c_0.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini membahas ketertutupan c dan c_0 di l^∞; Buku 01 membahas metrik dasar, Buku 02 membahas terbuka dan tertutup, Buku 03 membahas kontinuitas dan barisan, Buku 20 membahas titik tetap kontraktif, sedangkan Calculus Buku 39 membahas konstruksi real.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Karena l^∞ lengkap dan c serta c_0 tertutup di dalamnya, kedua subruang itu juga lengkap dengan metrik terinduksi.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap setiap limit koordinat dari barisan di c_0 harus berada di c_0 tanpa memastikan konvergensi supremum mencampuradukkan konvergensi titik demi titik dengan konvergensi seragam.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Ketaklengkapan subruang c_00 (barisan berdukungan hingga)</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini memperlihatkan bahwa barisan berdukungan hingga tidak lengkap ketika menggunakan metrik supremum yang diwarisi dari l^∞.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat membuktikan ketaklengkapan c_00 dengan membangun barisan Cauchy yang limit supremumnya tidak berdukungan hingga.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>c_00 memuat barisan yang hanya memiliki sejumlah berhingga koordinat tak nol dan merupakan subruang dari l^∞. Truncation barisan tak hingga memberi barisan Cauchy dalam norma supremum yang limitnya tidak berada di c_00, sehingga subruang ini tidak lengkap (Carothers, 2000; Ó Searcóid, 2006).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>c_00={x∈l^∞: terdapat N sehingga x_n=0 untuk semua n lebih dari N}, dengan metrik terinduksi d∞(x,y)=sup n≥1 |x_n−y_n|; kelengkapan c_00 dinilai terhadap metrik ini.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Tetapkan a_n=1/n dan a^(k)_n=1/n jika n≤k, serta a^(k)_n=0 jika n lebih dari k; (2) untuk j≥k, ||a^(j)−a^(k)||∞=1/(k+1); (3) a^(k) menuju a dalam norma supremum karena ||a−a^(k)||∞=1/(k+1), tetapi a bukan anggota c_00.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk k=2, a^(2)=(1, 1/2, 0, 0, ...), sedangkan limitnya a=(1, 1/2, 1/3, 1/4, ...); jarak a dengan a^(2) adalah 1/3 dan secara umum jarak dengan a^(k) adalah 1/(k+1). Latihan: Hitung d∞(a^(3),a^(5)) untuk truncation barisan a_n=1/n.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini membatasi ketaklengkapan pada c_00 dengan metrik supremum; Buku 01 membahas metrik dasar, Buku 02 membahas terbuka dan tertutup, Buku 03 membahas kontinuitas dan barisan, Buku 20 membahas titik tetap kontraktif, sedangkan Calculus Buku 39 membahas konstruksi real.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Contoh ini menegaskan bahwa subruang dari ruang lengkap tidak harus lengkap jika subruang tersebut tidak tertutup.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menyebut a^(k) konvergen dalam c_00 hanya karena semua sukunya berada di c_00 mengabaikan bahwa limitnya a memiliki dukungan tak hingga.</p>
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 8: Ruang Banach dan Deret Konvergen Mutlak</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini membahas kelengkapan ruang bernorma melalui barisan Cauchy dan deret yang jumlah norma sukunya konvergen. Penerapannya mencakup ruang l^1, ruang fungsi kontinu, dan ruang operator linear terbatas.</p>
-
-  <details>
-  <summary><h3>A. Definisi ruang bernorma lengkap (ruang Banach)</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini memeriksa hubungan antara norma, barisan Cauchy, dan keberadaan limit di dalam ruang.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat mengenali ruang Banach dengan menguji apakah setiap barisan Cauchy dalam norma memiliki limit di ruang yang sama.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Kelengkapan ruang bernorma berarti setiap barisan Cauchy menurut metrik yang diturunkan dari normanya konvergen ke anggota ruang tersebut (Sutherland, 2009). Gagasan ini merupakan penerapan kelengkapan ruang metrik pada metrik yang berasal dari norma (Munkres, 2000, §43).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ruang bernorma (X, ||·||) disebut Banach jika untuk setiap barisan (x_n) di X yang memenuhi: untuk setiap ε lebih dari 0 terdapat N sehingga m,n ≥ N mengakibatkan ||x_m − x_n|| kurang dari ε, terdapat x di X dengan ||x_n − x|| → 0.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Definisikan d(x,y) = ||x − y||. (2) Barisan Cauchy dalam X memenuhi: untuk setiap ε lebih dari 0, terdapat N sehingga m,n ≥ N mengakibatkan d(x_m,x_n) kurang dari ε. (3) X Banach jika setiap barisan demikian mempunyai x di X dengan d(x_n,x) → 0.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: R dengan norma |·| lengkap; barisan x_n = 1/n memenuhi |x_n − 0| = 1/n → 0 dan limitnya berada di R. Latihan: Untuk barisan y_n = 2 + 1/n di R, tentukan limitnya dan nilai |y_5 − limit|.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan ini memakai metrik dan norma sebagai prasyarat (Buku 01 = metrik dasar; Buku 02 = terbuka/tertutup; Buku 03 = kontinuitas/barisan; Buku 20 = titik tetap kontraktif; Calculus Buku 39 = konstruksi real), tanpa mengembangkan pembuktian konstruksi bilangan real.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Konsep ini memperluas pembahasan barisan Cauchy pada ruang metrik menjadi kelengkapan yang kompatibel dengan operasi linear.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan yang umum ialah menyebut ruang bernorma lengkap hanya karena setiap barisan konvergen di ruang itu memenuhi kriteria Cauchy.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Uji kelengkapan melalui konvergensi deret: ∑ ||x_n|| konvergen ⇒ ∑ x_n konvergen</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini memeriksa bagaimana kelengkapan ruang menjamin konvergensi deret vektor ketika deret norma sukunya konvergen.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat membuktikan bahwa jumlah parsial deret vektor konvergen dengan menunjukkan bahwa jumlah parsial itu membentuk barisan Cauchy.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Jika X Banach dan ∑ ||x_n|| konvergen, maka deret jumlah parsial ∑ x_n konvergen di X karena ekor jumlah parsialnya dibatasi oleh ekor deret norma (Sutherland, 2009). Prinsip ini menggunakan kriteria Cauchy dan kelengkapan ruang metrik, bukan sekadar konvergensi setiap suku x_n ke nol (Munkres, 2000, §43).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Deret ∑ x_n di ruang bernorma X konvergen jika jumlah parsial s_N = ∑_{n=1}^N x_n konvergen dalam norma ke suatu s di X; deretnya konvergen mutlak jika deret bilangan ∑_{n=1}^∞ ||x_n|| konvergen.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Ambil m lebih dari n, sehingga ||s_m − s_n|| = ||∑_{k=n+1}^m x_k||. (2) Gunakan ||s_m − s_n|| ≤ ∑_{k=n+1}^m ||x_k||. (3) Karena ekor deret norma menuju nol, (s_N) Cauchy; kelengkapan X memberikan limit s di X.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Di R, deret x_n = 1/2^n untuk n ≥ 1 memenuhi ∑_{n=1}^∞ |x_n| = 1, sehingga ∑_{n=1}^∞ x_n = 1. Latihan: Hitung jumlah deret x_n = 1/3^n untuk n ≥ 1 dan pastikan jumlah deret normanya berhingga.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Uji ini tidak menyatakan bahwa setiap deret konvergen di ruang bernorma konvergen mutlak (Buku 01 = metrik dasar; Buku 02 = terbuka/tertutup; Buku 03 = kontinuitas/barisan; Buku 20 = titik tetap kontraktif; Calculus Buku 39 = konstruksi real).</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Hasil ini menjadi alat utama untuk membuktikan kelengkapan ruang fungsi dan ruang operator pada subbab berikutnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan yang umum ialah mengabaikan asumsi bahwa X Banach, padahal kriteria jumlah norma yang konvergen sendiri hanya menjamin jumlah parsial Cauchy.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Aplikasi uji deret mutlak pada l^1 dan C([a, b])</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini memeriksa penggunaan uji deret mutlak pada ruang barisan jumlah mutlak dan ruang fungsi kontinu dengan norma supremum.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menguji konvergensi mutlak pada l^1 dan C([a, b]) menggunakan norma masing-masing.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Pada l^1, norma suatu barisan adalah jumlah nilai mutlak koordinatnya, sedangkan pada C([a,b]) norma supremumnya mengukur batas seragam fungsi pada interval tertutup terbatas (Ó Searcóid, 2006). Kelengkapan kedua ruang tersebut memungkinkan penerapan uji deret mutlak untuk memperoleh limit yang tetap berada dalam ruang terkait (Sutherland, 2009).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>l^1 = {(a_k): ∑_{k=1}^∞ |a_k| kurang dari tak hingga} dengan ||a||_1 = ∑_{k=1}^∞ |a_k|; C([a,b]) adalah ruang fungsi kontinu bernilai real pada [a,b] dengan ||f||_∞ = sup_{t∈[a,b]} |f(t)|.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Untuk a di l^1, hitung ||a||_1 = ∑_{k=1}^∞ |a_k|. (2) Untuk f di C([a,b]), hitung ||f||_∞ = sup_{t∈[a,b]} |f(t)|. (3) Jika jumlah norma suku suatu deret berhingga, gunakan kelengkapan ruang terkait untuk menyimpulkan konvergensi deret di ruang itu.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Pada C([0,1]), ambil f_n(t) = t^n/3^n untuk n ≥ 1; ||f_n||_∞ = 1/3^n, sehingga jumlah norma adalah 1/2 dan deret fungsi konvergen seragam ke f(t) = t/(3 − t). Latihan: Pada l^1, tentukan norma barisan a = (1/2, 1/4, 1/8, 0, 0, …).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini memakai kelengkapan l^1 dan C([a,b]) sebagai hasil ruang fungsi tertentu, bukan membahas seluruh ruang fungsi atau ruang distribusi (Buku 01 = metrik dasar; Buku 02 = terbuka/tertutup; Buku 03 = kontinuitas/barisan; Buku 20 = titik tetap kontraktif; Calculus Buku 39 = konstruksi real).</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Penerapan pada C([a,b]) berkaitan dengan konvergensi seragam fungsi yang dibahas dalam topologi metrik.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan yang umum ialah menganggap konvergensi titik demi titik deret fungsi sudah cukup untuk menerapkan uji deret mutlak dalam norma supremum.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Kelengkapan ruang operator linear terbatas L(X, Y) jika Y Banach</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini memeriksa kelengkapan ruang operator dengan norma operator saat ruang kodomainnya Banach.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menjelaskan mengapa barisan Cauchy operator memiliki limit operator terbatas apabila ruang kodomain lengkap.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Untuk ruang bernorma X dan Y, norma operator terbatas T adalah sup_{||x||≤1} ||Tx||; jika Y Banach, setiap barisan Cauchy dalam norma ini memiliki limit operator yang masih terbatas (Ó Searcóid, 2006). Bukti mengonstruksi limit pada setiap x di X dan menggunakan batas seragam norma operator untuk menunjukkan keterbatasan limit tersebut (Sutherland, 2009).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>L(X,Y) adalah himpunan pemetaan linear terbatas dari X ke Y dengan ||T|| = sup_{||x||≤1} ||Tx||; T_n konvergen ke T dalam norma operator jika ||T_n − T|| → 0.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Ambil barisan Cauchy (T_n) di L(X,Y); untuk setiap x di X, berlaku ||T_nx − T_mx|| ≤ ||T_n − T_m|| ||x||. (2) Kelengkapan Y memberikan T(x) = lim_{n→∞} T_nx. (3) Limit T linear dan terbatas, serta ||T_n − T|| → 0, sehingga L(X,Y) Banach.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Ambil X = Y = R dan T_n(x) = (1 − 1/2^n)x untuk n ≥ 1; operator identitas I memenuhi ||T_n − I|| = 1/2^n, sehingga T_n konvergen ke I dalam norma operator. Latihan: Untuk S_n(x) = (2 + 1/3^n)x pada R, hitung ||S_n − S|| jika S(x) = 2x.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Hasil ini mensyaratkan Y Banach dan tidak menyatakan bahwa X harus lengkap (Buku 01 = metrik dasar; Buku 02 = terbuka/tertutup; Buku 03 = kontinuitas/barisan; Buku 20 = titik tetap kontraktif; Calculus Buku 39 = konstruksi real).</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ruang operator Banach menyediakan kerangka untuk kajian operator linear dalam analisis fungsional.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan yang umum ialah menukar syarat kelengkapan kodomain Y dengan kelengkapan domain X dalam teorema ini.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Batas cakupan terhadap analisis fungsional lanjut</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini menetapkan batas pembahasan agar hasil kelengkapan tidak disamakan dengan teorema analisis fungsional yang lebih lanjut.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat membedakan konsekuensi kelengkapan yang telah dibuktikan dari teorema yang memerlukan hipotesis dan perangkat tambahan.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Kelengkapan dan konvergensi deret mutlak yang dibahas di sini tidak dengan sendirinya membuktikan teorema Hahn–Banach atau prinsip pemetaan terbuka. Hasil tersebut memerlukan argumen dan asumsi tambahan yang berada di luar cakupan pembahasan metrik ini (Carothers, 2000; Sutherland, 2009).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam bab ini, hasil yang dicakup adalah definisi ruang Banach, uji konvergensi deret dengan jumlah norma berhingga, contoh kelengkapan ruang tertentu, dan kelengkapan L(X,Y) ketika Y Banach.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Jika X Banach dan ∑ ||x_n|| berhingga, maka ∑ x_n konvergen di X. (2) Jika Y Banach, maka L(X,Y) Banach untuk setiap ruang bernorma X. (3) Kedua implikasi ini tidak menyimpulkan teorema Hahn–Banach atau prinsip pemetaan terbuka.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Di R^2 dengan norma Euclid, v_n = (1/n, 1/n) memenuhi ||v_n|| = √2/n → 0, sehingga v_n konvergen ke (0,0); fakta ini saja tidak membuktikan teorema Hahn–Banach. Latihan: Untuk w_n = (1/n, 2/n) di R^2, hitung limit w_n dan norma ||w_n||.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini tidak membahas teorema Hahn–Banach, prinsip pemetaan terbuka, atau prinsip grafik tertutup (Buku 01 = metrik dasar; Buku 02 = terbuka/tertutup; Buku 03 = kontinuitas/barisan; Buku 20 = titik tetap kontraktif; Calculus Buku 39 = konstruksi real).</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Hasil bab ini menjadi prasyarat bagi studi lanjutan tentang operator terbatas dan teorema-teorema utama analisis fungsional.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan yang umum ialah menyimpulkan bahwa setiap operator linear terbatas bersifat surjektif hanya karena domain dan kodomainnya Banach.</p>
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 9: Himpunan Tak Padat di Mana-Mana dan Ruang Baire</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini mengkaji himpunan tak padat di mana-mana, dua bentuk Teorema Kategori Baire, serta akibatnya bagi himpunan kategori pertama dan kedua. Pembuktian menggunakan kelengkapan ruang metrik melalui teorema irisan Cantor.</p>
-
-  <details>
-  <summary><h3>A. Definisi himpunan tak padat di mana-mana (nowhere dense) dan terbuka padat</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini memeriksa hubungan antara interior penutupan suatu himpunan dan sifat kepadatan himpunan terbuka.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menentukan apakah suatu himpunan tak padat di mana-mana dan apakah suatu himpunan terbuka padat.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Himpunan A disebut tak padat di mana-mana apabila penutupannya tidak memiliki interior, sedangkan himpunan G padat apabila penutupannya sama dengan seluruh ruang (Munkres, 2000, §17; Sutherland, 2009). Himpunan terbuka padat menggabungkan kedua sifat tersebut, tetapi tidak harus sama dengan seluruh ruang.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam ruang topologis X, A ⊆ X tak padat di mana-mana jika int(cl(A)) = ∅; G ⊆ X padat jika cl(G) = X, dan terbuka padat jika G terbuka serta cl(G) = X.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Hitung cl(A). (2) Periksa apakah int(cl(A)) = ∅. (3) Untuk G, periksa keterbukaan dan apakah cl(G) = X.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Di R dengan metrik biasa, A = {0} tak padat di mana-mana karena cl(A) = {0} dan int({0}) = ∅; G = R \ {0} terbuka padat karena cl(G) = R. Latihan: Tentukan apakah {2} tak padat di mana-mana dalam R dan apakah R \ {2} terbuka padat.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan ini memakai konsep topologi yang diasumsikan dari Buku 02 tentang himpunan terbuka dan tertutup, bukan mengulang metrik dasar Buku 01, kontinuitas dan barisan Buku 03, titik tetap kontraktif Buku 20, ataupun konstruksi real Calculus Buku 39.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sifat tak padat di mana-mana menjadi dasar untuk merumuskan himpunan kategori pertama dan teorema Baire pada subbab berikutnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah menyamakan tak padat di mana-mana dengan himpunan yang interiornya kosong, padahal yang harus diperiksa adalah interior penutupannya.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Pernyataan Teorema Kategori Baire dalam dua bentuk ekuivalen</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini memeriksa dua formulasi Teorema Kategori Baire untuk ruang metrik lengkap.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menyatakan dan menghubungkan formulasi irisan terbuka padat dengan formulasi gabungan himpunan tak padat di mana-mana.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Setiap ruang metrik lengkap adalah ruang Baire: irisan terhitung himpunan terbuka padat tetap padat (Munkres, 2000, §43 dan §48). Secara ekuivalen, ruang tersebut tidak dapat ditulis sebagai gabungan terhitung himpunan tak padat di mana-mana, sebagaimana formulasi ruang Baire dalam Munkres (2000, §48).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ruang X disebut ruang Baire jika setiap irisan terhitung himpunan terbuka padat di X padat; secara ekuivalen, setiap gabungan terhitung himpunan tak padat di mana-mana memiliki interior kosong.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Ambil himpunan terbuka padat G₁, G₂, …. (2) Dalam ruang Baire, cl(⋂ₙGₙ) = X. (3) Secara ekuivalen, jika Aₙ tak padat di mana-mana, maka int(⋃ₙAₙ) = ∅.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada R, setiap Gₙ = R \ {n} terbuka padat; irisannya adalah R \ {1, 2, 3, …}, yang padat dalam R. Latihan: Untuk n bilangan bulat positif, ambil Gₙ = R \ {1/n}; nyatakan irisan seluruh Gₙ.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menyatakan akibat kelengkapan yang relevan bagi Buku 04, tanpa mengulang metrik dasar Buku 01, topologi terbuka dan tertutup Buku 02, kontinuitas dan barisan Buku 03, titik tetap kontraktif Buku 20, atau konstruksi real Calculus Buku 39.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Kedua formulasi ini menghubungkan kelengkapan ruang metrik dengan pembahasan himpunan kategori pada subbab D.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah menganggap Teorema Baire menyatakan irisan terbuka padat sama dengan seluruh ruang, padahal kesimpulannya hanya bahwa irisan itu padat.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Bukti Teorema Kategori Baire menggunakan Teorema Irisan Cantor</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini memeriksa pembuktian kepadatan irisan terhitung himpunan terbuka padat melalui bola tertutup bersarang.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat membangun bola tertutup bersarang dengan diameter menuju nol dan menggunakan kelengkapan untuk memperoleh titik dalam irisan yang dimaksud.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Mulai dari sebarang himpunan terbuka tak kosong U dan himpunan terbuka padat Gₙ, bola tertutup dapat dipilih bersarang sehingga bola ke-n berada dalam U ∩ G₁ ∩ … ∩ Gₙ dan diameternya menuju nol (Munkres, 2000, §43 dan §48). Teorema irisan Cantor pada ruang lengkap menjamin bahwa bola-bola tersebut memiliki titik bersama, sehingga U beririsan dengan ⋂ₙGₙ dan irisan itu padat.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam ruang metrik lengkap, jika F₁ ⊇ F₂ ⊇ … adalah himpunan tertutup tak kosong dan diam(Fₙ) menuju nol, maka ⋂ₙFₙ berisi tepat satu titik.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pilih bola tertutup B₁ di dalam U ∩ G₁ dengan jari-jari paling besar 1/2. (2) Pilih Bₙ₊₁ di dalam int(Bₙ) ∩ Gₙ₊₁ dengan jari-jari paling besar 1/2ⁿ⁺¹. (3) Teorema irisan Cantor memberi x ∈ ⋂ₙBₙ, sehingga x ∈ U ∩ ⋂ₙGₙ.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Dalam R, ambil U = (0, 1) dan Gₙ = R \ {n}; bola tertutup bersarang yang dipilih di dalam U dan menghindari titik n pada tahap ke-n memiliki titik irisan, sehingga U beririsan dengan ⋂ₙGₙ. Latihan: Dalam R, mulai dari U = (2, 3) dan Gₙ = R \ {n}; tentukan satu titik yang berada dalam U ∩ ⋂ₙGₙ.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Bukti ini berfokus pada peran kelengkapan Buku 04, bukan mengulang metrik dasar Buku 01, keterbukaan dan ketertutupan Buku 02, kontinuitas dan barisan Buku 03, titik tetap kontraktif Buku 20, ataupun konstruksi real Calculus Buku 39.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Argumen bola bersarang menerapkan teorema irisan Cantor dan menjelaskan mekanisme di balik formulasi Teorema Baire pada subbab B.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah memakai kelengkapan tanpa memastikan bola-bola tertutup bersarang dan diameternya menuju nol.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Contoh himpunan kategori pertama (Q) dan kedua (R, [0, 1])</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini menggolongkan bilangan rasional sebagai himpunan kategori pertama serta R dan [0, 1] sebagai himpunan kategori kedua dalam topologi relatif masing-masing.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat membedakan kategori pertama dan kedua serta memverifikasi penggolongan contoh pada ruang metrik lengkap.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Q adalah gabungan terhitung singleton {q}, dan setiap singleton tersebut tak padat di mana-mana dalam R; karena itu Q berkategori pertama di R (Munkres, 2000, §48; Sutherland, 2009). Ruang R dan [0, 1] lengkap serta tak kosong, sehingga Teorema Baire memastikan keduanya bukan kategori pertama dalam dirinya sendiri.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>A ⊆ X berkategori pertama jika A merupakan gabungan terhitung himpunan tak padat di mana-mana dalam X; A berkategori kedua jika A tidak berkategori pertama dalam X.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Tuliskan Q = ⋃ₙ₌₁∞{qₙ}, dengan (qₙ) suatu enumerasi Q. (2) Setiap {qₙ} tak padat di mana-mana dalam R. (3) Maka Q berkategori pertama di R, sedangkan R dan [0, 1] berkategori kedua dalam dirinya sendiri.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Enumerasi Q dapat dimulai dengan q₁ = 0, q₂ = 1, q₃ = −1, q₄ = 1/2, dan q₅ = −1/2; gabungan lima singleton pertama adalah {−1, −1/2, 0, 1/2, 1}. Latihan: Tentukan gabungan lima singleton pertama jika enumerasi dimulai dengan 0, 1, −1, 1/2, −1/2, 2.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Penggolongan ini menggunakan kelengkapan Buku 04 dan konsep topologi dari Buku 02, tanpa mengulang metrik dasar Buku 01, kontinuitas dan barisan Buku 03, titik tetap kontraktif Buku 20, atau konstruksi real Calculus Buku 39.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Contoh ini memperlihatkan bahwa himpunan padat seperti Q tetap dapat berkategori pertama, sementara Teorema Baire memberi kategori kedua bagi ruang lengkap.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah menyimpulkan bahwa Q berkategori kedua di R karena Q padat, padahal kepadatan tidak mencegah suatu himpunan menjadi kategori pertama.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Aplikasi: ketakterhinggaan tak terhitung pada ruang lengkap tanpa titik terisolasi</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini menggunakan Teorema Baire untuk menunjukkan bahwa ruang metrik lengkap tak kosong tanpa titik terisolasi tidak terhitung.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menyusun kontradiksi dari anggapan bahwa ruang lengkap tanpa titik terisolasi dapat dihitung.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Jika X memiliki titik terisolasi, singleton titik tersebut terbuka dan tidak tak padat di mana-mana; tanpa titik terisolasi, setiap singleton tertutup dengan interior kosong (Munkres, 2000, §17 dan §48). Andaikan X terhitung, X menjadi gabungan terhitung singleton tak padat di mana-mana, bertentangan dengan Teorema Baire karena X lengkap dan tak kosong (Munkres, 2000, §43 dan §48).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Titik x ∈ X disebut terisolasi jika {x} terbuka di X; ruang metrik X tanpa titik terisolasi memenuhi int({x}) = ∅ untuk setiap x ∈ X.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Andaikan X terhitung dan tak kosong, sehingga X = ⋃ₓ∈X{x}. (2) Karena tidak ada titik terisolasi, setiap {x} tak padat di mana-mana. (3) Teorema Baire melarang X menjadi gabungan terhitung himpunan tak padat di mana-mana, sehingga X tidak terhitung.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>R dengan metrik biasa lengkap dan tanpa titik terisolasi; untuk setiap x ∈ R, setiap lingkungan terbuka x memuat titik selain x, sehingga R tidak terhitung menurut argumen Teorema Baire. Latihan: Periksa apakah ruang [0, 1] dengan metrik biasa memenuhi kedua hipotesis tersebut.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Aplikasi ini membahas akibat kelengkapan Buku 04, bukan mengulang metrik dasar Buku 01, topologi terbuka dan tertutup Buku 02, kontinuitas dan barisan Buku 03, titik tetap kontraktif Buku 20, ataupun konstruksi real Calculus Buku 39.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Hasil ini menerapkan definisi titik terisolasi dari topologi dan kriteria kategori kedua untuk memperoleh kesimpulan tentang kardinalitas ruang.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah mengabaikan syarat tak kosong atau menyimpulkan ketakterhitungan tanpa terlebih dahulu membuktikan bahwa setiap singleton tak padat di mana-mana.</p>
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 10: Aplikasi Klasik Teorema Kategori Baire</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini menerapkan teorema kategori Baire pada struktur himpunan real, fungsi kontinu, dan ruang Banach. Bab ini juga memperkenalkan kaitan teorema tersebut dengan Prinsip Keterbatasan Seragam.</p>
-
-  <details>
-  <summary><h3>A. Pembuktian himpunan irasional bukan gabungan terhitung himpunan tertutup (F_σ)</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini memeriksa mengapa himpunan irasional tidak dapat ditulis sebagai gabungan terhitung himpunan tertutup di R.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menggunakan argumen kategori Baire untuk membedakan representasi F_σ dari representasi G_δ.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Jika R\Q merupakan F_σ di R, maka Q menjadi G_δ, yakni irisan terhitung himpunan terbuka; argumen interval bersarang yang menghindari enumerasi Q menunjukkan bahwa Q bukan G_δ di R (Munkres, 2000, §48). Konsekuensinya, himpunan irasional bukan F_σ di R, meskipun himpunan itu merupakan irisan terhitung himpunan terbuka (Sutherland, 2009).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>F_σ di R berarti himpunan yang berbentuk gabungan terhitung himpunan tertutup di R; G_δ berarti irisan terhitung himpunan terbuka di R; R\Q = {x ∈ R : x bukan anggota Q}.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Andaikan R\Q = gabungan F_n untuk n ∈ N, dengan setiap F_n tertutup. (2) Maka Q = irisan (R\F_n), sehingga Q adalah G_δ. (3) Kontradiksi dengan fakta bahwa Q bukan G_δ di R.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk setiap bilangan bulat n, himpunan {n} tertutup dan berinterior kosong, sehingga Z = gabungan {n} untuk n ∈ Z merupakan F_σ; ini tidak menyatakan bahwa R\Q adalah F_σ. Latihan: Nyatakan himpunan bilangan genap sebagai gabungan terhitung himpunan tertutup, lalu tentukan apakah gabungan itu padat di R.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini membatasi pembahasan pada kategori himpunan di R, bukan pengembangan metrik dasar (Buku 01), teori terbuka dan tertutup (Buku 02), kontinuitas dan barisan (Buku 03), titik tetap kontraktif (Buku 20), atau konstruksi real (Calculus Buku 39).</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Hasil ini menghubungkan sifat F_σ dan G_δ dari topologi R dengan teorema kategori Baire yang dibahas dalam bab ini.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah menyimpulkan bahwa setiap gabungan terhitung himpunan tertutup pasti bukan seluruh R, padahal kesimpulan khusus tentang R\Q memerlukan argumen bahwa Q bukan G_δ.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Keberadaan fungsi kontinu yang tidak terdiferensialkan di mana-mana (gambaran Baire)</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini menguraikan gambaran argumen kategori untuk memperoleh fungsi kontinu yang tidak memiliki turunan di titik mana pun.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menjelaskan peran ruang fungsi lengkap dan himpunan terbuka padat dalam argumen keberadaan fungsi tersebut.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Dalam ruang Banach C([0,1]) dengan norma supremum, argumen kategori dapat menunjukkan bahwa himpunan fungsi kontinu yang tidak terdiferensialkan di mana pun merupakan residual, yaitu memuat irisan terhitung himpunan terbuka padat (Munkres, 2000, §48). Pernyataan ini merupakan gambaran teorema keberadaan dan tidak dengan sendirinya memberikan satu rumus eksplisit bagi fungsi tersebut (Sutherland, 2009).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Norma supremum pada C([0,1]) didefinisikan oleh ||f||∞ = sup{|f(x)| : x ∈ [0,1]}; himpunan residual memuat irisan terhitung himpunan terbuka padat.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Ambil ruang lengkap X = C([0,1]) dengan norma ||·||∞. (2) Bentuk himpunan terbuka padat U_n yang menyatakan adanya osilasi kemiringan pada skala yang cukup kecil di sekitar setiap titik. (3) Teorema Baire memberi bahwa irisan U_n padat dan tidak kosong; anggota irisan yang dibangun dengan kondisi semua titik ini tidak terdiferensialkan di mana pun.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Fungsi f(x) = |x| kontinu pada [-1,1], tetapi tidak terdiferensialkan di x = 0 karena hasil bagi selisih dari kanan bernilai 1 dan dari kiri bernilai -1; contoh ini hanya menunjukkan kegagalan terdiferensialkan di satu titik, bukan di semua titik. Latihan: Hitung hasil bagi selisih kanan dan kiri fungsi g(x) = |x - 2| di x = 2.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini memberi gambaran kategori bagi keberadaan fungsi, bukan metrik dasar (Buku 01), teori terbuka dan tertutup (Buku 02), teori kontinuitas dan barisan (Buku 03), titik tetap kontraktif (Buku 20), atau konstruksi real (Calculus Buku 39).</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Kelengkapan ruang fungsi yang digunakan di sini menghubungkan teorema kategori Baire dengan teori ruang Banach dalam analisis fungsional.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah menganggap contoh |x| sudah membuktikan keberadaan fungsi yang tidak terdiferensialkan di setiap titik, padahal contoh itu hanya gagal terdiferensialkan di satu titik.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Mengapa R bukan gabungan terhitung selang tertutup berinterior kosong</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini menggunakan kelengkapan R untuk menolak penutupan R oleh gabungan terhitung selang tertutup berinterior kosong.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menerapkan teorema kategori Baire untuk membuktikan bahwa suatu ruang lengkap bukan gabungan terhitung himpunan tertutup nowhere dense.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Karena R lengkap, teorema kategori Baire menyatakan bahwa R tidak dapat menjadi gabungan terhitung himpunan tertutup yang masing-masing berinterior kosong (Munkres, 2000, §§43, 48). Setiap selang tertutup berinterior kosong adalah himpunan tertutup nowhere dense, sehingga klaim tersebut langsung mengikuti (Ó Searcóid, 2006).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Selang tertutup berinterior kosong di R adalah himpunan [a,b] dengan a = b; secara umum, himpunan tertutup F nowhere dense jika interior penutupannya kosong.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Andaikan R = gabungan F_n, dengan setiap F_n tertutup dan berinterior kosong. (2) Maka setiap R\F_n terbuka dan padat di R. (3) Teorema Baire menyatakan irisan semua R\F_n padat, tetapi irisan itu sama dengan R\R = ∅, kontradiksi.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Setiap {n}, untuk n ∈ Z, adalah selang tertutup [n,n] berinterior kosong, dan gabungan semua {n} adalah Z, bukan R; misalnya 1/2 tidak berada di Z. Latihan: Tentukan apakah gabungan [n,n] untuk n ∈ Z memuat bilangan 3/2.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini membahas penerapan kelengkapan R pada kategori, bukan metrik dasar (Buku 01), teori terbuka dan tertutup (Buku 02), kontinuitas dan barisan (Buku 03), titik tetap kontraktif (Buku 20), atau konstruksi real (Calculus Buku 39).</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Argumen ini merupakan bentuk langsung teorema kategori Baire untuk ruang lengkap dan menjadi pola bagi penerapannya pada ruang Banach.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah menyamakan selang tertutup berinterior kosong dengan selang tertutup tak degenerat, padahal setiap [a,b] dengan a kurang dari b memiliki interior tidak kosong.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Keterbatasan basis Hamel berhingga/terhitung pada ruang Banach tak berhingga</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini membuktikan bahwa ruang Banach berdimensi tak berhingga tidak memiliki basis Hamel berhingga ataupun terhitung.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menggunakan sifat tertutup subruang berdimensi hingga dan teorema Baire untuk menolak basis Hamel terhitung.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Jika ruang Banach berdimensi tak berhingga memiliki basis Hamel terhitung, ruang itu menjadi gabungan terhitung rentang hingga dari anggota basis tersebut. Setiap rentang hingga tertutup dan berinterior kosong, sehingga gabungan itu bertentangan dengan teorema kategori Baire (Munkres, 2000, §§43, 48; Carothers, 2000).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Basis Hamel B bagi ruang vektor X adalah himpunan vektor bebas linear yang setiap x ∈ X dapat ditulis sebagai kombinasi linear hingga anggota B; span{v_1,…,v_n} adalah himpunan semua kombinasi linear hingga v_1,…,v_n.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Andaikan B = {b_1,b_2,…} adalah basis Hamel bagi ruang Banach X berdimensi tak berhingga. (2) Tetapkan X_n = span{b_1,…,b_n}; setiap X_n tertutup dan berinterior kosong. (3) Karena X = gabungan X_n, teorema Baire memberi kontradiksi.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Ruang ℓ² berdimensi tak berhingga karena vektor e_n, yang bernilai 1 pada koordinat ke-n dan 0 pada koordinat lainnya, bebas linear untuk setiap n; maka ℓ² tidak memiliki basis Hamel terhitung. Latihan: Tunjukkan bahwa e_1, e_2, e_3 bebas linear di ℓ².</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini membatasi diri pada dimensi Hamel ruang Banach, bukan metrik dasar (Buku 01), teori terbuka dan tertutup (Buku 02), kontinuitas dan barisan (Buku 03), titik tetap kontraktif (Buku 20), atau konstruksi real (Calculus Buku 39).</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Hasil ini membedakan basis Hamel dari basis ortonormal yang digunakan dalam analisis ruang Hilbert.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah menyimpulkan bahwa tidak adanya basis Hamel terhitung berarti ruang tersebut tidak mempunyai basis Hamel, padahal teorema hanya menolak basis yang berhingga atau terhitung.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Pengantar hubungan Baire terhadap Prinsip Keterbatasan Seragam</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini memperkenalkan cara teorema kategori Baire menghasilkan Prinsip Keterbatasan Seragam bagi keluarga operator linear kontinu.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menyatakan hipotesis dan kesimpulan Prinsip Keterbatasan Seragam serta mengenali peran kelengkapan domainnya.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Untuk keluarga operator linear kontinu T_i dari ruang Banach X ke ruang bernorma Y, keterbatasan titik demi titik, yaitu sup_i ||T_i x|| kurang dari tak hingga untuk setiap x ∈ X, mengakibatkan sup_i ||T_i|| kurang dari tak hingga. Pembuktiannya memakai himpunan tertutup E_n = {x ∈ X : sup_i ||T_i x|| ≤ n} dan teorema kategori Baire untuk memperoleh batas seragam pada suatu bola (Munkres, 2000, §48; Carothers, 2000).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Norma operator ||T|| = sup{||Tx|| : x ∈ X, ||x|| ≤ 1}; keluarga {T_i} terbatas titik demi titik jika untuk setiap x ∈ X terdapat C_x hingga dengan ||T_i x|| ≤ C_x untuk semua i.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Definisikan E_n = irisan_i {x ∈ X : ||T_i x|| ≤ n}; setiap E_n tertutup dan X = gabungan E_n. (2) Teorema Baire memberi E_n yang memuat bola B(x_0,r). (3) Untuk ||h|| ≤ r, diperoleh ||T_i h|| ≤ 2n, sehingga ||T_i|| ≤ 2n/r untuk semua i.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk X = R dan T_n(x) = x/n, berlaku sup_n |T_n(x)| = |x| untuk setiap x, sedangkan ||T_n|| = 1/n; jadi keluarga ini terbatas titik demi titik dan norma operatornya terbatas, dengan sup_n ||T_n|| = 1. Latihan: Untuk S_n(x) = x/(n+1) pada R, hitung ||S_1|| dan sup_n ||S_n||.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini memperkenalkan satu aplikasi analisis fungsional, bukan metrik dasar (Buku 01), teori terbuka dan tertutup (Buku 02), kontinuitas dan barisan (Buku 03), titik tetap kontraktif (Buku 20), atau konstruksi real (Calculus Buku 39).</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Prinsip Keterbatasan Seragam merupakan aplikasi teorema kategori Baire yang menjadi salah satu teorema dasar analisis fungsional.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah menghilangkan asumsi bahwa domain X lengkap, padahal kelengkapan itulah yang memungkinkan penerapan teorema kategori Baire.</p>
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 11: Keterbatasan Total dan Hubungan dengan Kekompakan</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini membahas keterbatasan total melalui jaring berhingga dan hubungannya dengan kekompakan pada ruang metrik. Perhatian khusus diberikan pada perbedaan keterbatasan biasa dan keterbatasan total di ruang berdimensi tak berhingga.</p>
-
-  <details>
-  <summary><h3>A. Definisi himpunan terbatas total (totally bounded) dan ε-net berhingga</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini memeriksa definisi keterbatasan total dan cara menutup himpunan dengan bola-bola berjari-jari kecil.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menentukan apakah suatu himpunan memiliki jaring berhingga untuk setiap skala positif.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Keterbatasan total menuntut penutupan oleh sejumlah berhingga bola terbuka berjari-jari ε untuk setiap ε positif, bukan hanya untuk satu skala tertentu. Pusat bola dapat dipilih di ruang ambien, sedangkan pusat dari himpunan itu sendiri memberi ε-net dalam arti lazim (Sutherland, 2009; Ó Searcóid, 2006).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk A bagian dari ruang metrik (X,d), A terbatas total jika untuk setiap ε positif terdapat x₁, ..., xₙ di X sehingga A ⊆ gabungan B(xᵢ,ε) untuk i dari 1 sampai n; himpunan pusat {x₁, ..., xₙ} disebut ε-net bagi A.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pilih ε positif. (2) Cari x₁, ..., xₙ sehingga untuk setiap a di A berlaku d(a,xᵢ) kurang dari ε untuk suatu i. (3) Jika pilihan berhingga itu tersedia untuk setiap ε positif, simpulkan A terbatas total.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk A = [0,1] dengan metrik biasa dan ε = 0,3, pusat 0; 0,25; 0,5; 0,75; 1 membentuk ε-net karena setiap titik interval berjarak kurang dari 0,3 dari salah satu pusat. Latihan: tentukan banyak pusat minimum dari bentuk k/4, dengan k bilangan bulat dari 0 sampai 4, yang diperlukan agar menjadi 0,26-net bagi [0,1].</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Cakupan subbab ini dibatasi pada jaring berhingga, sedangkan Buku 01 membahas metrik dasar, Buku 02 topologi terbuka dan tertutup, Buku 03 kontinuitas dan barisan, Buku 20 titik tetap kontraktif, serta Calculus Buku 39 konstruksi real.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Definisi ini menjadi alat utama untuk menghubungkan struktur ruang metrik dengan kriteria kekompakan pada subbab D.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah menganggap satu penutupan berhingga untuk satu nilai ε sudah membuktikan keterbatasan total.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Perbedaan terbatas biasa dengan terbatas total (contoh basis baku di l^2)</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini membedakan keterbatasan biasa dari keterbatasan total melalui vektor basis baku di l².</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menunjukkan bahwa himpunan terbatas belum tentu terbatas total dengan menghitung jarak antarvektor.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Setiap himpunan terbatas total dalam ruang metrik terbatas, tetapi kebalikannya tidak berlaku secara umum. Di l², vektor basis baku memiliki norma satu dan jarak antarvektor yang berbeda sama dengan akar dua, sehingga tidak dapat dicakup oleh sejumlah berhingga bola berjari-jari tertentu yang kecil (Munkres, 2000, §45; Carothers, 2000).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Himpunan A terbatas jika terdapat x₀ di X dan R positif sehingga d(a,x₀) ≤ R untuk setiap a di A; A terbatas total jika untuk setiap ε positif terdapat ε-net berhingga.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk basis baku eₙ di l², ‖eₙ‖₂ = 1 dan, jika m ≠ n, ‖eₙ − eₘ‖₂² = 1² + 1² = 2, sehingga ‖eₙ − eₘ‖₂ = √2.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Himpunan A = {eₙ : n bilangan asli} terbatas karena setiap elemennya berjarak 1 dari vektor nol. Himpunan ini bukan terbatas total: bola berjari-jari 0,6 tidak dapat memuat dua vektor basis berbeda karena jarak dua titik dalam bola itu kurang dari 1,2, sedangkan jarak antarvektor basis adalah √2, yang lebih dari 1,2. Latihan: hitung jarak antara e₂ dan e₇ di l².</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Cakupan subbab ini dibatasi pada perbandingan dua jenis keterbatasan, sedangkan Buku 01 membahas metrik dasar, Buku 02 topologi terbuka dan tertutup, Buku 03 kontinuitas dan barisan, Buku 20 titik tetap kontraktif, serta Calculus Buku 39 konstruksi real.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Contoh basis baku ini menjelaskan mengapa keterbatasan biasa saja tidak cukup untuk menjamin kekompakan di ruang berdimensi tak berhingga.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah menyimpulkan bahwa semua himpunan terbatas dalam ruang metrik pasti terbatas total.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Setiap ruang kompak bersifat lengkap dan terbatas total</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini menguraikan dua konsekuensi kekompakan dalam ruang metrik, yaitu kelengkapan dan keterbatasan total.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menerapkan kekompakan untuk menyimpulkan kelengkapan dan keterbatasan total suatu ruang metrik.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Setiap ruang metrik kompak adalah lengkap, sebab setiap barisan Cauchy memiliki subbarisan konvergen dan karena itu barisan asalnya konvergen. Ruang metrik kompak juga terbatas total, karena penutupannya oleh bola berjari-jari ε memiliki subpenutup berhingga (Munkres, 2000, §43 dan §45).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ruang metrik X lengkap jika setiap barisan Cauchy di X konvergen ke titik X; X terbatas total jika untuk setiap ε positif terdapat penutup oleh berhingga banyak bola terbuka berjari-jari ε.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Ambil barisan Cauchy di X. (2) Kekompakan memberi subbarisan konvergen ke x di X. (3) Sifat Cauchy membuat seluruh barisan konvergen ke x.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Interval [0,1] dengan metrik biasa kompak, sehingga lengkap dan terbatas total; untuk ε = 0,4, pusat 0; 0,3; 0,6; 0,9 membentuk ε-net karena setiap titik interval berjarak kurang dari 0,4 dari salah satu pusat. Latihan: berikan ε-net berhingga bagi [0,1] untuk ε = 0,2.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Cakupan subbab ini dibatasi pada konsekuensi kekompakan metrik, sedangkan Buku 01 membahas metrik dasar, Buku 02 topologi terbuka dan tertutup, Buku 03 kontinuitas dan barisan, Buku 20 titik tetap kontraktif, serta Calculus Buku 39 konstruksi real.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Hasil ini menjadi arah perlu dari kriteria kekompakan metrik yang dibuktikan pada subbab D.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah menggunakan fakta bahwa ruang kompak lengkap untuk menyimpulkan bahwa setiap ruang lengkap pasti kompak.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Implikasi sebaliknya: lengkap + terbatas total ⇒ kompak sekuensial</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini memeriksa kriteria yang mengubah kelengkapan dan keterbatasan total menjadi kekompakan sekuensial.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menjelaskan konstruksi subbarisan Cauchy dari barisan dalam ruang metrik terbatas total.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Dalam ruang metrik terbatas total, setiap barisan memiliki subbarisan Cauchy yang diperoleh dengan penyaringan berturut-turut melalui penutup berhingga pada skala yang makin kecil. Kelengkapan membuat subbarisan Cauchy tersebut konvergen di ruang, sehingga ruang itu kompak sekuensial (Munkres, 2000, §43 dan §45; Sutherland, 2009).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ruang metrik X kompak sekuensial jika setiap barisan di X memiliki subbarisan yang konvergen ke suatu titik X; jika X lengkap dan terbatas total, maka X kompak sekuensial.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Tutupi X dengan bola berjari-jari 1. (2) Pilih bola yang memuat tak berhingga banyak suku barisan, lalu ulangi dengan jari-jari 1/2, 1/3, dan seterusnya. (3) Pilih indeks meningkat dari himpunan suku yang tersaring; subbarisan hasilnya Cauchy dan konvergen karena X lengkap.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk barisan xₙ = 1/n dalam [0,1], subbarisan x₂ₖ = 1/(2k) konvergen ke 0, yang berada di [0,1]. Latihan: tentukan limit subbarisan x₃ₖ dari barisan xₙ = 2 + 1/n di ruang [2,3].</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Cakupan subbab ini dibatasi pada kriteria kekompakan sekuensial metrik, sedangkan Buku 01 membahas metrik dasar, Buku 02 topologi terbuka dan tertutup, Buku 03 kontinuitas dan barisan, Buku 20 titik tetap kontraktif, serta Calculus Buku 39 konstruksi real.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Kriteria ini melengkapi implikasi dari kekompakan menuju kelengkapan dan keterbatasan total yang dibahas pada subbab C.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah mengabaikan kelengkapan, padahal subbarisan Cauchy yang terbentuk belum tentu memiliki limit di ruang tersebut.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Contoh bola satuan tertutup di l^2: lengkap tetapi tidak terbatas total</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini menggunakan bola satuan tertutup di l² untuk memperlihatkan ruang lengkap yang gagal terbatas total.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat membuktikan kelengkapan bola satuan tertutup dan menolak keterbatasan totalnya dengan keluarga vektor berjarak seragam.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Ruang l² lengkap, dan bola satuan tertutupnya merupakan himpunan tertutup di dalam ruang tersebut, sehingga bola itu lengkap dengan metrik terbatasan. Vektor basis baku berada di bola itu dan saling berjarak √2, sehingga bola satuan tertutup tidak terbatas total (Munkres, 2000, §43 dan §45; Ó Searcóid, 2006).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bola satuan tertutup di l² adalah B = {x di l² : ‖x‖₂ ≤ 1}; kelengkapan B berarti setiap barisan Cauchy di B memiliki limit di B.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk setiap n, ‖eₙ‖₂ = 1, sehingga eₙ di B; untuk m ≠ n, d(eₙ,eₘ) = √2. Jika B ditutup oleh bola berjari-jari 0,6, setiap bola dapat memuat paling banyak satu vektor eₙ karena 2(0,6) = 1,2 kurang dari √2.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Karena l² lengkap dan B tertutup, B lengkap; tetapi B tidak terbatas total sebab ε = 0,6 tidak memungkinkan penutup berhingga, mengingat setiap bola berjari-jari 0,6 memuat paling banyak satu vektor basis dan terdapat tak berhingga banyak vektor basis. Latihan: hitung jarak e₃ dan e₈, lalu nyatakan apakah satu bola berjari-jari 0,7 dapat memuat keduanya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Cakupan subbab ini dibatasi pada bola satuan tertutup di l², sedangkan Buku 01 membahas metrik dasar, Buku 02 topologi terbuka dan tertutup, Buku 03 kontinuitas dan barisan, Buku 20 titik tetap kontraktif, serta Calculus Buku 39 konstruksi real.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Contoh ini menunjukkan bahwa kelengkapan saja tidak menjamin kekompakan, sesuai kebutuhan syarat keterbatasan total dalam subbab D.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah mengira bola satuan tertutup di l² kompak hanya karena bola itu lengkap dan terbatas.</p>
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 12: Ekstensi Fungsi Kontinu Seragam</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini mengembangkan fungsi kontinu seragam pada subruang padat ke seluruh ruang dan membuktikan keunikan serta kekontinuan seragam hasil ekstensi. Contoh osilasi sin(1/x) menunjukkan mengapa kontinuitas biasa tidak cukup.</p>
-
-  <details>
-  <summary><h3>A. Fungsi kontinu seragam memetakan barisan Cauchy menjadi barisan Cauchy</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini memeriksa bagaimana modulus kontinuitas seragam mengendalikan jarak antara suku-suku citra barisan Cauchy.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mahasiswa dapat membuktikan bahwa citra setiap barisan Cauchy tetap Cauchy di ruang kodomain.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Jika f kontinu seragam, untuk setiap ε lebih dari 0 terdapat δ lebih dari 0 sehingga jarak sumber kurang dari δ menjamin jarak citra kurang dari ε; syarat ini diterapkan pada semua pasangan suku yang indeksnya cukup besar. Hasil tersebut merupakan dasar untuk membangun ekstensi melalui limit citra barisan, selaras dengan pembahasan kontinuitas seragam dan barisan di Munkres (2000, §21) serta ruang metrik lengkap di Munkres (2000, §43).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Barisan (x_n) di X adalah Cauchy jika untuk setiap ε lebih dari 0 terdapat N sehingga d_X(x_m,x_n) kurang dari ε untuk m,n ≥ N; f : X → Y kontinu seragam jika untuk setiap ε lebih dari 0 terdapat δ lebih dari 0 sehingga d_X(x,y) kurang dari δ mengakibatkan d_Y(f(x),f(y)) kurang dari ε.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Ambil ε lebih dari 0. (2) Pilih δ dari kontinuitas seragam f untuk ε. (3) Pilih N sehingga d_X(x_m,x_n) kurang dari δ bagi m,n ≥ N; maka d_Y(f(x_m),f(x_n)) kurang dari ε.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk f(x)=3x pada R dengan metrik biasa, barisan x_n=1+1/n memenuhi |x_m−x_n| ≤ 1/N² untuk m,n ≥ N, sehingga citranya 3+3/n adalah Cauchy. Latihan: Untuk f(x)=2x dan x_n=2−1/n, tentukan batas atas |f(x_m)−f(x_n)| bagi m,n ≥ 4.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini memakai metrik yang telah dibahas di Buku 01, bukan teori terbuka dan tertutup Buku 02, teori kontinuitas dan barisan Buku 03, titik tetap kontraktif Buku 20, ataupun konstruksi real Calculus Buku 39.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Implikasi ini menjadi alat utama dalam Bab 12.B untuk mendefinisikan ekstensi melalui limit di ruang kodomain lengkap.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan yang sering terjadi ialah menganggap kontinuitas biasa cukup untuk membawa setiap barisan Cauchy menjadi barisan Cauchy.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Teorema ekstensi unik f : D → Y lengkap dari subruang padat D ⊆ X</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini merumuskan keberadaan dan keunikan ekstensi kontinu seragam ketika D padat di X dan Y lengkap.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mahasiswa dapat menyatakan serta menerapkan teorema ekstensi kontinu seragam pada subruang padat.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Untuk ruang metrik X, subruang padat D ⊆ X, ruang metrik lengkap Y, dan fungsi kontinu seragam f : D → Y, terdapat tepat satu ekstensi kontinu seragam ke X. Kelengkapan Y menjamin limit citra barisan pendekat tersedia, sedangkan kepadatan D menyediakan barisan pendekat untuk setiap titik X; prinsip kelengkapan ini dibahas dalam Munkres (2000, §43) dan Sutherland (2009).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>D padat di X berarti setiap bola terbuka berpusat di titik X beririsan dengan D; ekstensi f adalah fungsi f_bar : X → Y yang memenuhi f_bar(d)=f(d) untuk setiap d ∈ D.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Untuk x ∈ X, pilih d_n ∈ D dengan d_X(d_n,x) → 0. (2) Tetapkan f_bar(x)=lim f(d_n), dengan limit di Y. (3) Untuk d ∈ D, barisan konstan d_n=d memberi f_bar(d)=f(d).</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Ambil X=R, D=Q, Y=R, dan f(q)=q. Fungsi f kontinu seragam dan f_bar(x)=x; khususnya, untuk x=√2, limit citra barisan rasional 1,4; 1,41; 1,414; … adalah √2. Latihan: Untuk f(q)=2q pada Q, tentukan nilai f_bar(3/2).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini memakai metrik dasar Buku 01, tidak mengulang topologi terbuka dan tertutup Buku 02 atau kontinuitas dan barisan Buku 03, serta tidak membahas titik tetap kontraktif Buku 20 maupun konstruksi real Calculus Buku 39.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Teorema ini menghubungkan kepadatan subruang dengan kelengkapan kodomain, dua gagasan yang juga menopang konstruksi penyelesaian dalam analisis real.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan spesifik ialah menganggap kepadatan D saja cukup, padahal limit citra barisan pendekat perlu dijamin ada oleh kelengkapan Y.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Pembuktian definisi f_bar(x) = lim f(d_n) tidak bergantung pada barisan</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini membuktikan bahwa semua barisan di D yang menuju titik sama menghasilkan limit citra yang sama.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mahasiswa dapat membuktikan keterbebasan definisi f_bar dari pemilihan barisan pendekat.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Misalkan d_n dan e_n di D sama-sama menuju x ∈ X; gabungan kedua barisan tersebut saling mendekat dalam arti d_X(d_n,e_n) → 0. Kontinuitas seragam membuat jarak f(d_n) dan f(e_n) menuju 0, sehingga kedua limit citra sama di Y; argumen ini menggunakan barisan Cauchy dan kelengkapan sebagaimana dalam Munkres (2000, §43) dan Ó Searcóid (2006).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi f_bar(x)=lim f(d_n) bebas dari pilihan jika untuk setiap dua barisan (d_n) dan (e_n) di D dengan d_X(d_n,x) → 0 dan d_X(e_n,x) → 0 berlaku lim f(d_n)=lim f(e_n).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Karena d_n → x dan e_n → x, maka d_X(d_n,e_n) ≤ d_X(d_n,x)+d_X(e_n,x) → 0. (2) Untuk ε lebih dari 0, pilih δ dari kontinuitas seragam f. (3) Untuk n cukup besar, d_X(d_n,e_n) kurang dari δ, sehingga d_Y(f(d_n),f(e_n)) kurang dari ε dan limit keduanya sama.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada D=(0,1), f(t)=2t, dan x=1, ambil d_n=1−1/n serta e_n=1−1/(2n). Kedua barisan menuju 1 dan citranya masing-masing menuju 2, sehingga definisi ekstensi di 1 tidak berubah oleh pilihan barisan. Latihan: Untuk f(t)=3t pada D=(0,2), bandingkan limit citra d_n=2−1/n dan e_n=2−1/(3n) di titik 2.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Pembuktian ini berangkat dari metrik dasar Buku 01, bukan uraian terbuka dan tertutup Buku 02 atau pengantar kontinuitas dan barisan Buku 03, serta tidak masuk ke titik tetap kontraktif Buku 20 atau konstruksi real Calculus Buku 39.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Keterbebasan pilihan ini melengkapi konstruksi ekstensi dalam Bab 12.B dan mendahului pembuktian kontinuitas seragamnya dalam Bab 12.D.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan yang umum ialah membandingkan d_n hanya dengan x, tanpa menunjukkan bahwa dua barisan pendekat menghasilkan citra yang saling mendekat.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Pelestarian sifat kontinu seragam pada hasil ekstensi f_bar</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini menunjukkan bahwa ekstensi yang dibangun tetap kontinu seragam pada seluruh X.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mahasiswa dapat menurunkan kontrol jarak untuk f_bar dari kontrol jarak yang dimiliki f pada D.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Untuk ε lebih dari 0, pilih δ yang berlaku bagi f pada D; jika d_X(x,y) kurang dari δ, barisan pendekat x dan y akhirnya memiliki jarak kurang dari δ setelah toleransi dipilih dengan cukup longgar. Dengan mengambil limit citra, diperoleh d_Y(f_bar(x),f_bar(y)) ≤ ε, dan penerapan argumen dengan toleransi yang lebih kecil memberikan syarat ketat yang diperlukan; hal ini sejalan dengan pembahasan kontinuitas seragam Munkres (2000, §21) dan Ó Searcóid (2006).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>f_bar kontinu seragam pada X jika untuk setiap ε lebih dari 0 terdapat δ lebih dari 0 sehingga d_X(x,y) kurang dari δ mengakibatkan d_Y(f_bar(x),f_bar(y)) kurang dari ε untuk semua x,y ∈ X.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Untuk ε lebih dari 0, pilih δ dari kontinuitas seragam f dengan toleransi ε/3. (2) Pilih a_n,b_n ∈ D sehingga a_n → x dan b_n → y. (3) Jika d_X(x,y) kurang dari δ/3, maka untuk n cukup besar d_X(a_n,b_n) kurang dari δ; akibatnya d_Y(f(a_n),f(b_n)) kurang dari ε/3 dan setelah limit d_Y(f_bar(x),f_bar(y)) ≤ ε/3 kurang dari ε.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada D=(0,1), fungsi f(t)=t² memenuhi |f(s)−f(t)|=|s−t||s+t| ≤ 2|s−t|. Ekstensinya ke [0,1] ialah f_bar(x)=x²; dengan ε lebih dari 0 dan δ=ε/2, jarak sumber kurang dari δ menjamin jarak citra kurang dari ε. Latihan: Untuk f(t)=4t pada D=(0,1), pilih δ dalam fungsi ε agar ekstensi ke [0,1] memenuhi syarat kontinuitas seragam.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menggunakan metrik Buku 01, tidak mengulang topologi terbuka dan tertutup Buku 02 atau materi kontinuitas dan barisan Buku 03, dan tidak membahas titik tetap kontraktif Buku 20 maupun konstruksi real Calculus Buku 39.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Pelestarian kontinuitas seragam memastikan ekstensi dalam Bab 12.B memenuhi sifat yang sama dengan fungsi asal.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan spesifik ialah menyimpulkan jarak citra kurang dari ε hanya dari hasil limit yang memberi batas kurang dari atau sama dengan ε tanpa memilih toleransi yang lebih kecil.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Contoh kegagalan ekstensi bila f hanya kontinu biasa (sin(1/x) di (0, 1])</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini menggunakan osilasi sin(1/x) untuk membedakan kontinuitas biasa dari syarat yang menjamin ekstensi kontinu.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mahasiswa dapat membuktikan bahwa sin(1/x) tidak memiliki ekstensi kontinu ke 0 pada domain (0,1].</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Fungsi f(x)=sin(1/x) kontinu pada (0,1], tetapi nilainya berosilasi tanpa limit ketika x mendekati 0. Barisan x_n=1/(π/2+2πn) dan y_n=1/(3π/2+2πn) sama-sama menuju 0, sedangkan citranya berturut-turut 1 dan −1; kontras antara kontinuitas biasa dan seragam dibahas dalam Sutherland (2009) dan Carothers (2000).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ekstensi kontinu ke 0 memerlukan nilai L ∈ R sehingga untuk setiap ε lebih dari 0 terdapat δ lebih dari 0 dengan 0 kurang dari x kurang dari δ mengakibatkan |sin(1/x)−L| kurang dari ε.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Tetapkan x_n=1/(π/2+2πn), sehingga x_n → 0 dan sin(1/x_n)=1. (2) Tetapkan y_n=1/(3π/2+2πn), sehingga y_n → 0 dan sin(1/y_n)=−1. (3) Karena kedua limit citra berbeda, limit f(x) saat x → 0 tidak ada dan ekstensi kontinu tidak mungkin.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk n=1, x_1=2/(5π) memberi sin(1/x_1)=1, sedangkan y_1=2/(7π) memberi sin(1/y_1)=−1; kedua jenis titik ini mendekati 0 saat n bertambah. Latihan: Hitung x_2 dan y_2 dari rumus barisan tersebut, lalu tentukan nilai sin(1/x_2) dan sin(1/y_2).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Contoh ini mengandaikan metrik dasar Buku 01, tidak mengulang teori terbuka dan tertutup Buku 02 atau kontinuitas dan barisan Buku 03, serta tidak membahas titik tetap kontraktif Buku 20 ataupun konstruksi real Calculus Buku 39.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Contoh ini menjelaskan mengapa hipotesis kontinuitas seragam dalam teorema ekstensi Bab 12.B tidak dapat diganti begitu saja dengan kontinuitas biasa.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan yang sering terjadi ialah menyimpulkan adanya ekstensi kontinu hanya karena sin(1/x) kontinu pada setiap titik domain (0,1].</p>
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 13: Ide Konstruksi Penyempurnaan (Completion)</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini membangun ruang penyempurnaan dari kelas-kelas ekuivalensi barisan Cauchy. Fokusnya ialah keterdefinisian metrik kuosien dan pembenaman isometrik kanonik.</p>
-
-  <details>
-  <summary><h3>A. Tujuan penyempurnaan: membenamkan (X, d) secara isometrik dan padat ke ruang lengkap</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini menjelaskan sasaran konstruksi, yakni menempatkan ruang metrik asal sebagai subruang padat dari suatu ruang metrik lengkap.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menyatakan sifat universal dasar penyempurnaan sebagai pembenaman isometrik dengan citra padat.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Penyempurnaan ruang metrik X adalah ruang lengkap yang memuat salinan isometrik X sebagai subruang padat. Konstruksi melalui barisan Cauchy memberikan realisasi konkret gagasan kelengkapan ruang metrik (Sutherland, 2009; Ó Searcóid, 2006).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Penyempurnaan X adalah pasangan (X̂, ι), dengan X̂ ruang metrik lengkap dan ι: X → X̂ injeksi yang memenuhi d̂(ι(x), ι(y)) = d(x, y) untuk semua x, y ∈ X serta ι(X) padat di X̂.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pilih ruang metrik lengkap X̂; (2) tentukan injeksi isometrik ι: X → X̂; (3) pastikan setiap z ∈ X̂ dan setiap ε lebih dari 0 memiliki x ∈ X dengan d̂(z, ι(x)) kurang dari ε.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Ruang Q dengan metrik d(p,q) = |p − q| dibenamkan ke R melalui ι(q) = q; pembenaman ini isometrik dan Q padat di R, sedangkan R lengkap. Latihan: tentukan apakah himpunan desimal berhingga dengan metrik nilai mutlak padat di R.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menetapkan sasaran penyempurnaan, bukan mengulang metrik dasar Buku 01, topik terbuka dan tertutup Buku 02, kontinuitas dan barisan Buku 03, titik tetap kontraktif Buku 20, atau konstruksi real Calculus Buku 39.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sasaran ini menjadi landasan bagi konstruksi eksplisit melalui barisan Cauchy pada subbab berikutnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kelengkapan X̂ saja tidak cukup untuk menjadikannya penyempurnaan X apabila citra ι(X) tidak padat atau ι tidak isometrik.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Hubungan ekuivalensi barisan Cauchy: (x_n) ~ (y_n) ⇔ d(x_n, y_n) → 0</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini memeriksa relasi yang mengidentifikasi dua barisan Cauchy apabila jarak suku-suku yang bersesuaian menuju nol.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat mengenali kelas ekuivalensi barisan Cauchy dan menjelaskan mengapa relasi tersebut tidak bergantung pada pemilihan wakil.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Pada himpunan barisan Cauchy di X, tetapkan (x_n) ~ (y_n) jika d(x_n,y_n) → 0; relasi ini refleksif, simetris, dan transitif. Kelas-kelasnya menjadi unsur calon ruang penyempurnaan (Sutherland, 2009; Ó Searcóid, 2006).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk barisan Cauchy (x_n) dan (y_n) di X, definisikan (x_n) ~ (y_n) jika untuk setiap ε lebih dari 0 terdapat N sehingga n ≥ N mengakibatkan d(x_n,y_n) kurang dari ε.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) d(x_n,x_n) = 0; (2) d(x_n,y_n) = d(y_n,x_n); (3) d(x_n,z_n) ≤ d(x_n,y_n) + d(y_n,z_n), sehingga dua relasi ekuivalensi berturut-turut mengakibatkan relasi ekuivalensi ketiga.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Di Q dengan metrik nilai mutlak, ambil x_n = 1 + 1/n dan y_n = 1 + 2/n; keduanya barisan Cauchy dan d(x_n,y_n) = 1/n → 0, jadi keduanya ekuivalen. Latihan: untuk u_n = 2 + 1/n dan v_n = 2 + 3/n di Q, tentukan apakah kedua barisan ekuivalen.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini membahas identifikasi barisan Cauchy, bukan metrik dasar Buku 01, terbuka dan tertutup Buku 02, teori umum kontinuitas dan barisan Buku 03, titik tetap kontraktif Buku 20, atau konstruksi real Calculus Buku 39.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Relasi ini menyediakan kelas-kelas yang menjadi domain metrik kuosien pada Subbab C.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menguji d(x_n,y_n) → 0 hanya untuk sebagian indeks atau hanya untuk satu pasangan suku tidak membuktikan ekuivalensi barisan.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Definisi metrik kuosien d_hat([(x_n)], [(y_n)]) = lim d(x_n, y_n)</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini mendefinisikan jarak antarkelas ekuivalensi sebagai limit jarak suku-suku bersesuaian.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menghitung jarak dua kelas dan menjelaskan alasan nilai limitnya tidak berubah ketika wakil kelas diganti.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Untuk dua barisan Cauchy, barisan jarak suku bersesuaian memiliki limit karena ketaksamaan segitiga membatasi selisih dua nilai jarak tersebut. Jika wakil diganti dengan barisan yang ekuivalen, limitnya tetap sama, sehingga rumus tersebut mendefinisikan fungsi pada kelas-kelas (Ó Searcóid, 2006; Sutherland, 2009).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk kelas [(x_n)] dan [(y_n)] dari barisan Cauchy di X, tetapkan d̂([(x_n)],[(y_n)]) = lim ketika n menuju tak hingga dari d(x_n,y_n).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) |d(x_n,y_n) − d(x_m,y_m)| ≤ d(x_n,x_m) + d(y_n,y_m); (2) barisan d(x_n,y_n) adalah Cauchy di R; (3) d̂([(x_n)],[(y_n)]) = lim d(x_n,y_n).</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Di Q, ambil x_n = 1/n dan y_n = 1/2 untuk setiap n; maka d̂([(x_n)],[(y_n)]) = lim |1/n − 1/2| = 1/2. Latihan: di Q, hitung d̂ untuk kelas barisan konstan 0 dan barisan y_n = 2 + 1/n.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini merumuskan jarak antarkelas, bukan mengulang metrik dasar Buku 01, terbuka dan tertutup Buku 02, kontinuitas dan barisan Buku 03, titik tetap kontraktif Buku 20, atau konstruksi real Calculus Buku 39.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Keterdefinisian rumus ini menjadi prasyarat untuk memeriksa aksioma metrik pada Subbab D.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap nilai d̂ bergantung pada wakil kelas akan keliru karena perubahan wakil yang ekuivalen mengubah jarak suku bersesuaian sebesar nilai yang menuju nol.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Verifikasi limit ada dan d_hat memenuhi ketiga aksioma metrik</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini membuktikan keberadaan limit jarak serta sifat nonnegatif, pemisahan titik, simetri, dan ketaksamaan segitiga pada d̂.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat memeriksa bahwa rumus d̂ menghasilkan metrik pada himpunan kelas ekuivalensi barisan Cauchy.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Barisan jarak d(x_n,y_n) konvergen karena ketaksamaan segitiga menunjukkan bahwa ia Cauchy di R, yang lengkap. Sifat pemisahan pada kelas mengikuti kesetaraan dengan relasi ekuivalensi, sedangkan simetri dan ketaksamaan segitiga diwarisi melalui limit (Sutherland, 2009; Ó Searcóid, 2006).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Fungsi d̂ merupakan metrik pada himpunan kelas tersebut jika d̂(A,B) ≥ 0, d̂(A,B) = 0 tepat ketika A = B, d̂(A,B) = d̂(B,A), dan d̂(A,C) ≤ d̂(A,B) + d̂(B,C).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) 0 ≤ d(x_n,y_n) dan d(x_n,y_n) memiliki limit; (2) d̂(A,B) = 0 jika dan hanya jika wakil A dan B ekuivalen; (3) ambil limit pada d(x_n,z_n) ≤ d(x_n,y_n) + d(y_n,z_n) untuk memperoleh ketaksamaan segitiga d̂.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Di Q, kelas barisan x_n = 1/n sama dengan kelas barisan konstan 0 karena |1/n − 0| → 0; akibatnya jarak kedua kelas adalah 0. Untuk kelas barisan konstan 0 dan 1, jaraknya 1 dan memenuhi simetri. Latihan: hitung jarak antara kelas barisan konstan 2 dan 5 di Q.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini membuktikan aksioma metrik kuosien, bukan mengulang metrik dasar Buku 01, terbuka dan tertutup Buku 02, kontinuitas dan barisan Buku 03, titik tetap kontraktif Buku 20, atau konstruksi real Calculus Buku 39.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Setelah metrik kuosien terverifikasi, kelas barisan konstan dapat digunakan untuk membangun pembenaman kanonik pada Subbab E.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Jika d̂(A,B) = 0, menyimpulkan A = B tanpa menggunakan definisi relasi ekuivalensi mengabaikan syarat pemisahan titik.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Pembenaman isometrik kanonik ι(x) = [(x, x, x, ...)]</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini memetakan setiap titik ruang asal ke kelas barisan konstan dan memeriksa bahwa pemetaan tersebut mempertahankan jarak.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat membuktikan bahwa pemetaan kelas barisan konstan adalah injeksi isometrik dan mengenali citranya di ruang kuosien.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Setiap barisan konstan merupakan barisan Cauchy, sehingga ι(x) = [(x,x,x,...)] terdefinisi. Untuk x,y ∈ X, jarak kedua kelas konstan sama dengan d(x,y), sehingga ι adalah pembenaman isometrik (Munkres, 2000, §43; Sutherland, 2009).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisikan ι: X → X̂ dengan ι(x) = [(x_n)] untuk x_n = x bagi setiap n; X̂ menyatakan himpunan kelas ekuivalensi barisan Cauchy yang dilengkapi d̂.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) d̂(ι(x),ι(y)) = lim d(x,y); (2) d̂(ι(x),ι(y)) = d(x,y); (3) jika ι(x) = ι(y), maka d(x,y) = 0 dan x = y.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Di Q, ι(1/3) dan ι(2/3) adalah kelas barisan konstan, dan d̂(ι(1/3),ι(2/3)) = |1/3 − 2/3| = 1/3. Latihan: tentukan jarak antara ι(−2) dan ι(4) untuk metrik nilai mutlak di Q.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini membahas pembenaman kanonik, bukan mengulang metrik dasar Buku 01, terbuka dan tertutup Buku 02, kontinuitas dan barisan Buku 03, titik tetap kontraktif Buku 20, atau konstruksi real Calculus Buku 39.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Pembenaman ini mengidentifikasi ruang asal dengan subruang ruang kuosien dan menghubungkan konstruksi abstrak dengan titik-titik semula.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menuliskan ι(x) sebagai kelas semua barisan Cauchy mengacaukan satu kelas khusus, yaitu kelas barisan konstan bernilai x.</p>
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 14: Bukti Kelengkapan dan Kepadatan Penyempurnaan</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini membuktikan bahwa penyisipan ruang metrik ke dalam penyempurnaannya memiliki citra padat dan bahwa penyempurnaan tersebut lengkap. Lima penerapan mengidentifikasi penyempurnaan pada interval terbuka, ruang polinomial, dan ruang barisan bersuport hingga.</p>
-
-  <details>
-  <summary><h3>A. Pembuktian citra ι(X) padat di dalam X_hat</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini memeriksa kepadatan citra penyisipan kanonik melalui pemilihan wakil yang mendekati suatu kelas barisan Cauchy.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat membuktikan bahwa setiap bola terbuka di X_hat berpusat di suatu kelas barisan Cauchy memuat titik dari ι(X).</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Untuk kelas [x_n] dan ε lebih dari nol, sifat Cauchy memberikan indeks N sehingga d(x_n,x_m) kurang dari ε untuk n,m ≥ N; karena itu [x_n] berjarak kurang dari atau sama dengan ε dari ι(x_N). Pemilihan indeks dengan toleransi lebih kecil dari ε membuktikan kepadatan ι(X) dalam X_hat (Sutherland, 2009; Ó Searcóid, 2006).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Jika X_hat adalah himpunan kelas ekuivalensi barisan Cauchy di X dan ι(x)=[(x,x,...)], maka ι(X) padat di X_hat berarti untuk setiap ξ ∈ X_hat dan ε lebih dari nol terdapat x ∈ X dengan d_hat(ξ,ι(x)) kurang dari ε.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Ambil ξ=[x_n] dan ε lebih dari nol. (2) Pilih N sehingga d(x_n,x_m) kurang dari ε untuk n,m ≥ N. (3) Maka d_hat(ξ,ι(x_N)) = lim saat m menuju tak hingga d(x_N,x_m) ≤ ε.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Di X=(0,1) dengan metrik biasa, kelas barisan x_n=1/2+1/(n+2) didekati oleh ι(x_8), sebab d_hat([x_n],ι( x_8))=1/10. Latihan: Untuk x_n=1/3+1/(n+3), tentukan jarak kelas [x_n] ke ι(x_7).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini membuktikan kepadatan dalam penyempurnaan, bukan membahas metrik dasar Buku 01, himpunan terbuka atau tertutup Buku 02, kontinuitas atau barisan Buku 03, titik tetap kontraktif Buku 20, maupun konstruksi real Calculus Buku 39.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Hasil ini menjadi pasangan dari teorema kelengkapan penyempurnaan dan menyediakan kerangka bagi identifikasi ruang fungsi serta ruang barisan yang padat.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan yang umum ialah menganggap setiap kelas [x_n] harus memiliki wakil konstan di X, padahal kepadatan hanya menjamin pendekatan oleh ι(x_N).</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Pembuktian X_hat lengkap dengan argumen diagonal barisan Cauchy</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini membangun limit bagi setiap barisan Cauchy di X_hat dengan memilih titik-titik X yang semakin dekat dan mengendalikan indeks secara diagonal.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menunjukkan bahwa setiap barisan Cauchy di X_hat konvergen ke suatu kelas barisan Cauchy di X.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Untuk barisan Cauchy (ξ_n) di X_hat, kepadatan ι(X) memungkinkan pemilihan a_k ∈ X dengan d_hat(ι(a_k),ξ_{n_k}) kurang dari 2 pangkat negatif k, setelah dipilih subbarisan indeks n_k yang meningkat. Sifat Cauchy ξ_n menjadikan (a_k) Cauchy, dan kelas [a_k] menjadi limit ξ_n; argumen ini merupakan bukti kelengkapan konstruksi penyempurnaan (Munkres, 2000, §43; Sutherland, 2009).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ruang metrik Y lengkap jika setiap barisan Cauchy di Y konvergen ke suatu titik Y; untuk penyempurnaan, titik limit yang dibangun adalah kelas [a_k] dengan (a_k) barisan Cauchy di X.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pilih n_k sehingga m,n ≥ n_k mengakibatkan d_hat(ξ_m,ξ_n) kurang dari 2 pangkat negatif k. (2) Pilih a_k ∈ X dengan d_hat(ι(a_k),ξ_{n_k}) kurang dari 2 pangkat negatif k. (3) Maka (a_k) Cauchy dan ξ_n konvergen ke [a_k].</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Dalam penyempurnaan Q dengan metrik biasa, ambil ξ_n=ι(q_n), dengan q_n rasional dan |q_n−√2| kurang dari 1/n. Barisan ξ_n Cauchy dan konvergen di Q_hat ke kelas rasional yang mendefinisikan √2. Latihan: Jika q_n=⌊10n√2⌋/(10n), hitung q_2 dan batas atas |q_2−√2| yang diberikan oleh pembulatan tersebut.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini membuktikan kelengkapan X_hat, bukan membahas metrik dasar Buku 01, himpunan terbuka atau tertutup Buku 02, kontinuitas atau barisan Buku 03, titik tetap kontraktif Buku 20, maupun konstruksi real Calculus Buku 39.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Kelengkapan yang dibuktikan di sini dipakai untuk mengenali C([0,1]) dan l^p sebagai ruang hasil penyempurnaan pada subbab berikutnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan yang umum ialah menyimpulkan (a_k) Cauchy hanya dari kedekatannya dengan ξ_{n_k} tanpa terlebih dahulu menggunakan sifat Cauchy ξ_n dan membuat indeks n_k meningkat.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Penyempurnaan ruang (0, 1) menghasilkan [0, 1]</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini mengidentifikasi penyempurnaan interval terbuka dengan interval tertutup menggunakan metrik biasa dan citra identitas.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat membuktikan bahwa penyempurnaan (0,1) isometrik dengan [0,1] dan citra (0,1) padat di dalamnya.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Ruang [0,1] lengkap dengan metrik biasa, sedangkan (0,1) merupakan subruang padat di dalam [0,1]. Teorema keunikan penyempurnaan mengidentifikasi X_hat secara isometrik dengan [0,1], dengan penyisipan kanonik bersesuaian dengan inklusi (Munkres, 2000, §43; Sutherland, 2009).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Metrik biasa pada kedua ruang ialah d(x,y)=|x−y|; penyempurnaan (0,1) adalah ruang lengkap yang memuat isometri ι((0,1)) sebagai himpunan padat.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Lengkap: setiap barisan Cauchy di [0,1] konvergen di R dan limitnya tetap berada di [0,1]. (2) Padat: untuk x ∈ [0,1] dan ε lebih dari nol, pilih y ∈ (0,1) dengan |x−y| kurang dari ε. (3) Maka penyempurnaan (0,1) isometrik dengan [0,1].</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Barisan x_n=1/(n+1) berada di (0,1), Cauchy, dan konvergen ke 0 di [0,1]; karena 0 tidak berada di (0,1), limit itu menambahkan titik baru pada penyempurnaan. Latihan: Untuk y_n=1−1/(n+2), tentukan limitnya di [0,1] dan jarak y_4 ke limit tersebut.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini mengidentifikasi penyempurnaan interval, bukan membahas metrik dasar Buku 01, himpunan terbuka atau tertutup Buku 02, kontinuitas atau barisan Buku 03, titik tetap kontraktif Buku 20, maupun konstruksi real Calculus Buku 39.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Contoh ini menerapkan kriteria kepadatan dan kelengkapan dari dua subbab sebelumnya pada ruang metrik konkret.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan yang umum ialah menyatakan 0 atau 1 termasuk ruang asal (0,1), padahal kedua titik itu hanya muncul sebagai titik batas dalam penyempurnaan.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Penyempurnaan ruang polinomial P([0, 1]) terhadap metrik sup menghasilkan C([0, 1])</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini menggunakan kelengkapan ruang fungsi kontinu dan teorema aproksimasi Weierstrass untuk mengidentifikasi penyempurnaan polinomial.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat membuktikan bahwa polinomial padat di C([0,1]) terhadap norma sup dan bahwa ruang tersebut lengkap.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Ruang C([0,1]) lengkap terhadap norma sup karena limit seragam barisan Cauchy fungsi kontinu tetap kontinu, sedangkan teorema Weierstrass menyatakan setiap fungsi kontinu pada interval tertutup dapat dihampiri seragam oleh polinomial. Oleh sebab itu, penyempurnaan P([0,1]) terhadap metrik sup isometrik dengan C([0,1]) (Munkres, 2000, §21 dan §43; Carothers, 2000).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>P([0,1]) adalah himpunan fungsi polinomial real pada [0,1], C([0,1]) adalah himpunan fungsi kontinu real pada [0,1], dan d_sup(f,g)=sup_{x∈[0,1]}|f(x)−g(x)|.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Untuk f ∈ C([0,1]) dan ε lebih dari nol, pilih polinomial p dengan d_sup(f,p) kurang dari ε. (2) Jika (p_n) Cauchy dalam d_sup, terdapat f ∈ C([0,1]) dengan p_n konvergen seragam ke f. (3) Maka P([0,1]) padat dan C([0,1]) lengkap.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk f(x)=e^x, polinomial p_3(x)=1+x+x²/2+x³/6 memenuhi 0 ≤ e^x−p_3(x) ≤ e/24 pada 0 ≤ x ≤ 1, sehingga d_sup(f,p_3) ≤ e/24. Latihan: Hitung nilai p_3(1/2) sebagai pendekatan terhadap e^(1/2).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini membahas penyempurnaan ruang fungsi, bukan metrik dasar Buku 01, himpunan terbuka atau tertutup Buku 02, kontinuitas atau barisan Buku 03, titik tetap kontraktif Buku 20, maupun konstruksi real Calculus Buku 39.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Identifikasi ini menghubungkan teorema kelengkapan ruang fungsi dengan aproksimasi seragam yang dipelajari dalam analisis real.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan yang umum ialah menganggap limit seragam fungsi polinomial harus berupa polinomial, padahal limitnya dapat berupa fungsi kontinu nonpolinomial seperti e^x.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Penyempurnaan c_00 terhadap norma l^p menghasilkan l^p (1 ≤ p kurang dari ∞)</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini membuktikan kepadatan barisan bersuport hingga di l^p dan menggunakan kelengkapan l^p untuk mengidentifikasi penyempurnaannya.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat membuktikan bahwa pemotongan barisan l^p menghampiri barisan semula dalam norma l^p dan menyimpulkan c_00 padat di l^p.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Untuk 1 ≤ p kurang dari ∞, setiap x ∈ l^p memiliki ekor p-summabel yang normanya menuju nol, sehingga pemotongan koordinatnya berada di c_00 dan konvergen ke x dalam norma l^p. Karena l^p lengkap, penyempurnaan c_00 terhadap norma tersebut isometrik dengan l^p (Sutherland, 2009; Ó Searcóid, 2006).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>c_00 adalah himpunan barisan yang hanya memiliki sejumlah berhingga koordinat tak nol; l^p={x=(x_j): jumlah j=1 hingga tak hingga |x_j|^p bernilai hingga}, dengan norma ||x||_p=(jumlah j=1 hingga tak hingga |x_j|^p)^(1/p).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Untuk x ∈ l^p, definisikan x^(N)_j=x_j jika j ≤ N dan x^(N)_j=0 jika j lebih dari N. (2) Maka ||x−x^(N)||_p^p=jumlah j=N+1 hingga tak hingga |x_j|^p. (3) Ekor deret konvergen menuju nol, sehingga x^(N) konvergen ke x dalam l^p.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk p=2 dan x_j=2 pangkat −j, norma galat pemotongan setelah N koordinat memenuhi ||x−x^(N)||_2=2 pangkat −N dibagi √3; khusus N=2, galatnya 1/(4√3). Latihan: Untuk p=1 dan x_j=3 pangkat −j, hitung ||x−x^(2)||_1.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini membuktikan penyempurnaan ruang barisan, bukan membahas metrik dasar Buku 01, himpunan terbuka atau tertutup Buku 02, kontinuitas atau barisan Buku 03, titik tetap kontraktif Buku 20, maupun konstruksi real Calculus Buku 39.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Konstruksi melalui pemotongan koordinat sejajar dengan pendekatan polinomial seragam pada subbab sebelumnya: objek hingga mendekati unsur ruang lengkap.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan yang umum ialah menyamakan c_00 dengan l^p, padahal l^p juga memuat barisan bersuport tak hingga seperti x_j=2 pangkat −j untuk p=2.</p>
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 15: Ketunggalan Penyempurnaan Hingga Isometri</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini membahas sifat universal penyempurnaan, ketunggalannya hingga isometri, dan konstruksi alternatif melalui pembenaman Kuratowski. Pembahasan ditutup dengan penyempurnaan ℚ dan batas cakupan identifikasinya dengan ℝ.</p>
-
-  <details>
-  <summary><h3>A. Sifat universal penyempurnaan terhadap pemetaan kontinu seragam</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini memeriksa perpanjangan unik pemetaan kontinu seragam dari ruang metrik ke ruang metrik lengkap.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mahasiswa mampu membangun perpanjangan pemetaan kontinu seragam pada penyempurnaan dan menunjukkan keunikannya.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Jika X̂ adalah penyempurnaan X dan Y lengkap, setiap pemetaan kontinu seragam f: X → Y memiliki perpanjangan kontinu seragam f̂: X̂ → Y yang unik. Nilai f̂ pada titik di X̂ diperoleh sebagai limit citra barisan Cauchy di X yang mendekati titik tersebut (Sutherland, 2009; Ó Searcóid, 2006).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Penyempurnaan X̂ dari X terdiri atas ruang metrik lengkap X̂ dan isometri i: X → X̂ dengan i(X) rapat di X̂; perpanjangan f̂ memenuhi f̂∘i = f.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pilih xₙ di X sehingga i(xₙ) → u di X̂; (2) tetapkan f̂(u) = limₙ→∞ f(xₙ); (3) kontinuitas seragam f memastikan limit ada dan tidak bergantung pada pilihan barisan.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Ambil f: ℚ → ℝ dengan f(q) = 2q. Karena |f(q) − f(r)| = 2|q − r|, f kontinu seragam dan perpanjangannya pada ℝ ialah f̂(x) = 2x; untuk barisan qₙ = 1 − 1/n, berlaku f̂(1) = limₙ→∞ 2qₙ = 2. Latihan: hitung f̂(3/4) dan nilai f̂ pada limit barisan qₙ = 1/2 + 1/n.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menggunakan metrik dasar Buku 01, tidak mengulang teori terbuka dan tertutup Buku 02 atau kontinuitas dan barisan Buku 03, tidak membahas titik tetap kontraktif Buku 20, serta tidak membangun bilangan real seperti Calculus Buku 39.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sifat universal ini menjadi alat utama dalam pembuktian ketunggalan penyempurnaan pada subbab B.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah menyimpulkan perpanjangan ada hanya dari kelengkapan X̂, padahal kelengkapan ruang sasaran Y juga diperlukan.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Bukti ketunggalan: jika X_1 dan X_2 penyempurnaan X, maka X_1 ≅ X_2 secara isometrik</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini mengonstruksi isometri antara dua penyempurnaan yang berimpit pada salinan rapat dari X.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mahasiswa mampu membuktikan adanya isometri bijektif antara dua penyempurnaan yang mempertahankan titik-titik asal.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Identitas pada X, dipandang melalui isometri i₁: X → X₁ dan i₂: X → X₂, diperpanjang menjadi isometri F: X₁ → X₂ karena X₂ lengkap. Pemetaan serupa dari X₂ ke X₁ merupakan invers F, sehingga penyempurnaan tunggal hingga isometri yang mempertahankan salinan X (Munkres, 2000, §43; Sutherland, 2009).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dua penyempurnaan X₁ dan X₂ dari X isometrik relatif terhadap X jika ada isometri bijektif F: X₁ → X₂ sehingga F(i₁(x)) = i₂(x) untuk setiap x di X.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Untuk u di X₁, pilih i₁(xₙ) → u; (2) tetapkan F(u) = limₙ→∞ i₂(xₙ); (3) jarak terjaga karena d₂(i₂(xₙ), i₂(yₙ)) = d(xₙ, yₙ), dan konstruksi simetris membuktikan F surjektif.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Ambil X = ℚ∩[0,1], X₁ = [0,1], dan X₂ = [2,3], dengan metrik biasa serta i₂(q) = q + 2. Keduanya lengkap dan memuat salinan rapat X; F(x) = x + 2 memenuhi |F(x) − F(y)| = |x − y| dan F(i₁(q)) = i₂(q). Latihan: tentukan F(3/8) dan F(7/10).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menggunakan metrik dasar Buku 01, tidak mengulang teori terbuka dan tertutup Buku 02 atau kontinuitas dan barisan Buku 03, tidak membahas titik tetap kontraktif Buku 20, serta tidak membangun bilangan real seperti Calculus Buku 39.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Hasil ini menjelaskan mengapa konstruksi kelas ekuivalensi Cauchy dan konstruksi Kuratowski pada subbab C menghasilkan objek yang sama hingga isometri.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah menyatakan X₁ dan X₂ identik sebagai himpunan, padahal kesimpulannya adalah adanya isometri yang mempertahankan salinan X.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Konstruksi alternatif penyempurnaan via pembenaman Kuratowski ke C_b(X)</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini memeriksa pembenaman isometrik ruang metrik ke ruang fungsi terbatas dan pembentukan penyempurnaan sebagai penutup citra.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mahasiswa mampu membuktikan pembenaman isometrik Kuratowski dan mengenali penutup citranya sebagai penyempurnaan.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Tetapkan a di X dan definisikan κ(x)(t) = d(x,t) − d(a,t); fungsi ini terbatas karena |κ(x)(t)| ≤ d(x,a), serta kontinu sebagai fungsi t. Norma supremum memberi ‖κ(x) − κ(y)‖∞ = d(x,y), sedangkan C_b(X) lengkap dengan norma tersebut, sehingga penutup κ(X) merupakan penyempurnaan X (Ó Searcóid, 2006; Carothers, 2000).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>C_b(X) adalah ruang fungsi kontinu terbatas dari X ke ℝ dengan norma ‖g‖∞ = supₜ∈X |g(t)|; pembenaman Kuratowski berbasis a ialah κ: X → C_b(X), κ(x)(t) = d(x,t) − d(a,t).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pilih a di X dan bentuk κ(x); (2) hitung ‖κ(x) − κ(y)‖∞ = supₜ |d(x,t) − d(y,t)| = d(x,y); (3) ambil penutup κ(X) di C_b(X) sebagai ruang lengkap.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk X = {0,2} dengan metrik biasa dan a = 0, κ(0) bernilai 0 pada kedua titik, sedangkan κ(2)(0) = 2 dan κ(2)(2) = 0. Maka ‖κ(2) − κ(0)‖∞ = 2 = d(2,0). Latihan: hitung norma supremum antara κ(0) dan κ(5) untuk X = {0,5} dengan basis a = 0.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menggunakan metrik dasar Buku 01, tidak mengulang teori terbuka dan tertutup Buku 02 atau kontinuitas dan barisan Buku 03, tidak membahas titik tetap kontraktif Buku 20, serta tidak membangun bilangan real seperti Calculus Buku 39.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Konstruksi ini memberi representasi penyempurnaan yang berbeda dari kelas barisan Cauchy, tetapi setara dengannya berdasarkan ketunggalan pada subbab B.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah memakai fungsi t ↦ d(x,t) tanpa mengurangi d(a,t), sehingga fungsi tersebut umumnya tidak terbatas pada X.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Membandingkan metode kelas ekuivalensi Cauchy vs metode Kuratowski</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini membandingkan cara merepresentasikan titik baru dan cara memperoleh metrik pada dua konstruksi penyempurnaan.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mahasiswa mampu membedakan objek yang dibangun oleh kedua metode dan mengaitkannya melalui isometri yang identik pada X.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Metode Cauchy menggunakan kelas ekuivalensi barisan Cauchy di X, dengan jarak antarkelas ditentukan oleh limit jarak suku-suku yang bersesuaian. Metode Kuratowski mengambil penutup citra isometrik X di C_b(X); keduanya menghasilkan penyempurnaan yang isometrik relatif terhadap X (Munkres, 2000, §43; Ó Searcóid, 2006).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dua barisan Cauchy (xₙ) dan (yₙ) di X ekuivalen jika d(xₙ,yₙ) → 0; kelasnya dapat dipasangkan dengan titik limit citra κ(xₙ) dalam penutup κ(X).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Bentuk kelas [(xₙ)] dari barisan Cauchy; (2) tetapkan d̂([(xₙ)],[(yₙ)]) = limₙ→∞ d(xₙ,yₙ); (3) pasangkan [(xₙ)] dengan limₙ→∞ κ(xₙ), yang jaraknya sama dengan d̂.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Di ℚ, barisan xₙ = 1 − 1/n dan yₙ = 1 − 1/(n+1) ekuivalen karena |xₙ − yₙ| = 1/(n(n+1)) → 0. Dalam metode Kuratowski berbasis 0, κ(xₙ) konvergen di penutup citra ke fungsi κ̄ dengan κ̄(0) = 1 dan κ̄(1) = 0, yang mewakili titik baru 1. Latihan: periksa apakah barisan uₙ = 1/n dan vₙ = 2/n ekuivalen di ℚ.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menggunakan metrik dasar Buku 01, tidak mengulang teori terbuka dan tertutup Buku 02 atau kontinuitas dan barisan Buku 03, tidak membahas titik tetap kontraktif Buku 20, serta tidak membangun bilangan real seperti Calculus Buku 39.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Perbandingan ini menghubungkan definisi abstrak kelas Cauchy dengan representasi konkret melalui ruang fungsi.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah menganggap barisan Cauchy yang berbeda selalu mewakili titik berbeda, padahal barisan yang selisih jaraknya menuju nol berada dalam kelas yang sama.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Aplikasi: penyempurnaan Q secara abstrak terhadap metrik |x − y| dan batas cakupan R</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini mengidentifikasi penyempurnaan ℚ dengan ℝ melalui kelas barisan Cauchy dan membedakan hasil tersebut dari konstruksi bilangan real.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Mahasiswa mampu menjelaskan bahwa penyempurnaan metrik ℚ menghasilkan ruang isometrik dengan ℝ tanpa menganggap identifikasi itu sebagai konstruksi aksiomatik ℝ.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Dengan metrik d(p,q) = |p − q|, ℚ tidak lengkap, dan kelas barisan Cauchy rasional membentuk ruang lengkap yang memuat ℚ secara rapat. ℝ dengan metrik biasa juga lengkap dan ℚ rapat di dalamnya, sehingga ketunggalan penyempurnaan memberikan isometri yang mempertahankan setiap bilangan rasional (Munkres, 2000, §43; Carothers, 2000).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Penyempurnaan abstrak ℚ ialah ruang lengkap Q̂ dengan isometri i: ℚ → Q̂ yang citranya rapat; kesimpulan ketunggalan memberi isometri F: Q̂ → ℝ dengan F(i(q)) = q untuk setiap q di ℚ.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Ambil kelas [(qₙ)] dari barisan Cauchy rasional; (2) tetapkan F([(qₙ)]) = limₙ→∞ qₙ di ℝ; (3) berlaku d̂([(qₙ)],[(rₙ)]) = limₙ→∞ |qₙ − rₙ| = |F([(qₙ)]) − F([(rₙ)])|.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk qₙ = 1 + 1/n, kelas [(qₙ)] menentukan titik di Q̂ yang dipetakan oleh F ke 1, sebab limₙ→∞ qₙ = 1; jarak titik itu dari i(1/2) adalah |1 − 1/2| = 1/2. Latihan: tentukan citra di bawah F dari kelas barisan qₙ = 2 − 1/n dan jaraknya dari i(1).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menggunakan metrik dasar Buku 01, tidak mengulang teori terbuka dan tertutup Buku 02 atau kontinuitas dan barisan Buku 03, tidak membahas titik tetap kontraktif Buku 20, serta tidak membangun bilangan real seperti Calculus Buku 39.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Aplikasi ini memakai ketunggalan pada subbab B dan membedakan hasil analisis metrik dari konstruksi real yang dibahas dalam Calculus Buku 39.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah menyatakan bahwa teorema penyempurnaan sendiri membangun ℝ dari awal, padahal teorema tersebut hanya mengidentifikasi suatu penyempurnaan dengan ℝ yang sudah diketahui lengkap.</p>
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 16: Metrik Lengkap dan Ruang Poles (G_δ Sets)</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini membahas keterlengkapan sebagai sifat topologi, metrik lengkap yang kompatibel pada himpunan terbuka dan himpunan G_δ, serta ruang Poles. Contoh utama menunjukkan bahwa bilangan irasional tidak lengkap dengan metrik biasa, tetapi completely metrizable.</p>
-
-  <details>
-  <summary><h3>A. Definisi ruang dapat dilengkapi (completely metrizable) dan ruang Poles</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini membedakan kelengkapan suatu metrik dari kemungkinan memberi ruang topologis metrik kompatibel yang lengkap.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menentukan apakah suatu ruang metrizable completely metrizable dan apakah ruang itu Poles.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Metrik yang lengkap menginduksi topologi yang sama dengan topologi ruang merupakan syarat completely metrizable, meskipun metrik lain pada ruang itu mungkin tidak lengkap (Munkres, 2000, §43). Ruang Poles adalah ruang topologis yang metrizable, separabel, dan completely metrizable.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ruang topologis X completely metrizable jika terdapat metrik lengkap ρ pada X yang menginduksi topologi X; X disebut ruang Poles jika selain itu X separabel.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) ρ adalah metrik lengkap pada X; (2) τρ = τ; (3) jika X separabel, maka X adalah ruang Poles.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada R, metrik ρ(x,y)=|x−y| lengkap dan menginduksi topologi biasanya, sehingga R adalah ruang Poles karena Q rapat dan terhitung. Latihan: tentukan apakah himpunan satu titik dengan metrik nol adalah ruang Poles.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan berfokus pada kelengkapan dan keterlengkapan topologis; Buku 01 membahas metrik dasar, Buku 02 topologi terbuka dan tertutup, Buku 03 kontinuitas dan barisan, Buku 20 titik tetap kontraktif, sedangkan Calculus Buku 39 membahas konstruksi real.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Konsep ini menjadi landasan bagi teorema kategori Baire untuk ruang lengkap pada Munkres §48.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah menyimpulkan bahwa ruang tidak completely metrizable hanya karena satu metrik tertentu pada ruang itu tidak lengkap.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Himpunan terbuka U di dalam ruang lengkap dapat diberi metrik lengkap ekuivalen</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini memeriksa cara mengganti metrik pada himpunan terbuka agar topologinya tetap sama dan metriknya menjadi lengkap.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menerangkan mengapa setiap himpunan terbuka dalam ruang metrik lengkap adalah completely metrizable.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Jika X lengkap dan U terbuka di X, metrik pada U dapat diperkuat dengan suku yang mengukur kedekatan ke komplemen sehingga barisan Cauchy tidak mendekati batas U (Munkres, 2000, §43). Metrik baru menginduksi topologi subruang yang sama, tetapi kelengkapannya tidak mengharuskan metrik subruang semula lengkap.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk U terbuka dalam ruang metrik lengkap (X,d), U completely metrizable jika terdapat metrik lengkap ρ pada U yang menginduksi topologi subruang U.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Tetapkan F=X\U; (2) untuk F tidak kosong, tetapkan ρ(x,y)=d(x,y)+|1/d(x,F)−1/d(y,F)|; (3) jika F kosong, ambil ρ=d.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk U=(0,1) dalam R dengan d(x,y)=|x−y|, F=R\U dan d(1/3,F)=1/3, d(1/2,F)=1/2; maka ρ(1/3,1/2)=1/6+|3−2|=7/6. Latihan: hitung ρ(1/4,3/4) untuk U=(0,1).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan hanya mencakup metrik lengkap ekuivalen pada himpunan terbuka; Buku 01 membahas metrik dasar, Buku 02 terbuka dan tertutup, Buku 03 kontinuitas dan barisan, Buku 20 titik tetap kontraktif, sedangkan Calculus Buku 39 membahas konstruksi real.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Konstruksi ini adalah kasus dasar yang dipakai untuk membuktikan keterlengkapan topologis himpunan G_δ.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah menganggap metrik subruang pada setiap himpunan terbuka otomatis lengkap.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Konstruksi metrik Alexandroff d*(x, y) = d(x, y) + |1/d(x, F) − 1/d(y, F)|</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini menguraikan fungsi jarak ke komplemen sebagai penghalang bagi barisan Cauchy untuk mencapai batas himpunan terbuka.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menggunakan metrik Alexandroff dan menjelaskan peran suku kebalikan jarak ke F.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Untuk F tertutup dan U=X\F, setiap x di U memiliki d(x,F) positif; suku kebalikan jarak membuat titik yang mendekati F berjauhan dalam metrik baru (Munkres, 2000, §43). Metrik tersebut lengkap apabila d lengkap, dan menginduksi topologi subruang U.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk F=X\U tidak kosong, d(x,F)=inf{d(x,z):z∈F} dan d*(x,y)=d(x,y)+|1/d(x,F)−1/d(y,F)| bagi x,y∈U.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Hitung r(x)=d(x,F), r(y)=d(y,F); (2) hitung s=|1/r(x)−1/r(y)|; (3) tetapkan d*(x,y)=d(x,y)+s.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk X=R, U=(0,1), x=1/3 dan y=1/2, jarak ke F=R\(0,1) masing-masing 1/3 dan 1/2, sehingga d*(x,y)=1/6+1=7/6. Latihan: hitung d*(1/5,2/5) pada U yang sama.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini membatasi diri pada konstruksi metrik Alexandroff untuk komplemen tertutup; Buku 01 membahas metrik dasar, Buku 02 terbuka dan tertutup, Buku 03 kontinuitas dan barisan, Buku 20 titik tetap kontraktif, sedangkan Calculus Buku 39 membahas konstruksi real.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Metrik Alexandroff digunakan langsung dalam pembuktian bahwa himpunan terbuka dan himpunan G_δ dalam ruang lengkap completely metrizable.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah memakai rumus ini saat F kosong atau saat x berada di F, sehingga penyebutnya tidak terdefinisi.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Irisan terhitung himpunan terbuka (G_δ) dalam ruang lengkap tetap completely metrizable</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini memeriksa bagaimana keterbukaan terhitung dalam ruang lengkap menghasilkan metrik lengkap yang kompatibel pada irisan tersebut.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menyatakan teorema G_δ dan memahami bahwa metrik subruang awal tidak harus lengkap.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Jika X bermetrik lengkap dan A=irisan U_n untuk n=1,2,… dengan setiap U_n terbuka, maka A completely metrizable (Munkres, 2000, §43). Metrik lengkap yang kompatibel dapat dibangun dengan menggabungkan metrik awal dan ukuran yang mencegah barisan Cauchy mendekati setiap komplemen X\U_n.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Himpunan A disebut G_δ dalam X jika terdapat himpunan terbuka U_n⊆X untuk setiap bilangan bulat positif n sehingga A=irisan seluruh U_n.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Tuliskan A=irisan U_n; (2) tetapkan F_n=X\U_n; (3) lengkapi topologi relatif pada A dengan mengendalikan jarak ke setiap F_n.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Dalam R, A=irisan_{n≥1}{x∈R: |x−0| lebih dari 0 dan |x−q_n| lebih dari 0 untuk setiap q_n dalam daftar rasional} dapat disederhanakan menjadi irisan_{n≥1}(R\{q_n})=R\Q, dengan (q_n) daftar Q. Latihan: tuliskan R\{0} sebagai satu irisan terhitung himpunan terbuka.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini membahas teorema G_δ dalam ruang lengkap; Buku 01 membahas metrik dasar, Buku 02 terbuka dan tertutup, Buku 03 kontinuitas dan barisan, Buku 20 titik tetap kontraktif, sedangkan Calculus Buku 39 membahas konstruksi real.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Teorema ini menjelaskan mengapa ruang bilangan irasional merupakan ruang Poles meskipun metrik subruangnya tidak lengkap.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah menyimpulkan bahwa metrik subruang pada irisan G_δ selalu lengkap, padahal yang dijamin adalah adanya metrik lengkap kompatibel.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Contoh himpunan irasional R \ Q sebagai ruang G_δ lengkap secara topologis</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini menerapkan teorema G_δ pada himpunan irasional dan membedakan metrik biasanya dari metrik lengkap kompatibel.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menunjukkan bahwa R\Q adalah ruang Poles dan mengidentifikasi alasan metrik biasanya tidak lengkap.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Karena Q terhitung, R\Q merupakan irisan terhitung himpunan terbuka R\{q_n}, dengan (q_n) suatu enumerasi Q; teorema G_δ di ruang lengkap menyatakan bahwa ruang itu completely metrizable (Munkres, 2000, §43). Ruang tersebut separabel karena bilangan aljabar irasional merupakan himpunan terhitung yang rapat di R\Q, sehingga R\Q adalah ruang Poles.</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>R\Q={x∈R: x bukan bilangan rasional}; untuk enumerasi Q={q_1,q_2,…}, berlaku R\Q=irisan_{n≥1}(R\{q_n}).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Q=gabungan_{n≥1}{q_n}; (2) R\Q=irisan_{n≥1}(R\{q_n}); (3) setiap R\{q_n} terbuka dalam R.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Bilangan √2 termasuk R\Q, sedangkan barisan rasional q_n=⌊10^n√2⌋/10^n konvergen ke √2; jadi metrik biasa pada R\Q tidak lengkap, tetapi teorema G_δ menjamin adanya metrik kompatibel yang lengkap. Latihan: tentukan apakah barisan rasional ⌊10^nπ⌋/10^n memiliki limit di R\Q.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menggunakan bilangan irasional sebagai contoh teorema G_δ; Buku 01 membahas metrik dasar, Buku 02 terbuka dan tertutup, Buku 03 kontinuitas dan barisan, Buku 20 titik tetap kontraktif, sedangkan Calculus Buku 39 membahas konstruksi real.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Contoh ini menghubungkan keterlengkapan topologis dengan separabilitas dalam definisi ruang Poles.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kesalahan umum ialah menyebut metrik biasanya pada R\Q lengkap karena limit barisan rasional yang digunakan justru berada di luar R\Q.</p>
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 17: Strategi Uji Kelengkapan dan Kesalahan Umum</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini membandingkan strategi untuk membuktikan kelengkapan atau ketaklengkapan ruang metrik, sekaligus menyoroti batas antara sifat metrik dan sifat topologis. Pembahasan ditutup dengan jembatan konseptual menuju teorema titik tetap Banach.</p>
-
-  <details>
-  <summary><h3>A. Peta keputusan: subruang tertutup, Cantor, produk, atau ekstensi</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini memeriksa cara memilih kriteria kelengkapan berdasarkan bentuk ruang dan informasi yang tersedia.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menentukan apakah bukti kelengkapan lebih tepat memakai subruang tertutup, teorema Cantor, produk, atau penyelesaian.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Jika X lengkap dan A tertutup dalam X, maka A lengkap dengan metrik terinduksi; sebaliknya, subruang lengkap A tertutup dalam X. Teorema irisan Cantor menyatakan bahwa irisan himpunan tertutup tak kosong yang bersarang dengan diameter menuju nol adalah satu titik dalam ruang lengkap (Munkres, 2000, §43; Sutherland, 2009).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Metrik terinduksi pada A ⊆ X ialah d_A(a,b) = d(a,b) untuk a,b ∈ A; diameter E ialah diam(E) = sup{d(x,y): x,y ∈ E).</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Periksa apakah ruang merupakan subruang tertutup dari ruang lengkap. (2) Jika tersedia himpunan tertutup bersarang, hitung batas diameter irisannya. (3) Untuk produk berhingga, periksa kelengkapan setiap faktor dengan metrik produk.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada R dengan metrik biasa, A = [0,1] tertutup sehingga lengkap; himpunan F_n = [0,1/n] bersarang, tertutup, dan diam(F_n) = 1/n, sehingga irisan semua F_n adalah {0}. Latihan: Tentukan irisan semua G_n = [2, 2 + 1/n] dan hitung diam(G_5).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini memakai metrik dasar dari Buku 01, konsep terbuka dan tertutup dari Buku 02, kontinuitas dan barisan dari Buku 03, bukan teori titik tetap kontraktif Buku 20 atau konstruksi real Calculus Buku 39.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Kriteria subruang tertutup menghubungkan kelengkapan dalam bab ini dengan pembahasan himpunan tertutup pada Buku 02.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan teorema subruang tertutup tanpa memastikan bahwa ruang induknya lengkap tidak membuktikan kelengkapan subruang.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Memilih barisan Cauchy penyangkal untuk membuktikan ketaklengkapan</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini memeriksa cara membangun barisan Cauchy yang tidak memiliki limit di dalam ruang yang sedang diuji.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat membuktikan ketaklengkapan dengan memilih barisan Cauchy dan menunjukkan bahwa kandidat limitnya berada di luar ruang.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Satu barisan Cauchy tanpa limit dalam X cukup untuk membuktikan bahwa X tidak lengkap. Dalam ruang metrik, kelengkapan berarti setiap barisan Cauchy memiliki limit di ruang itu (Munkres, 2000, §43; Ó Searcóid, 2006).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Barisan (x_n) di X Cauchy jika untuk setiap ε lebih dari 0 terdapat N sehingga d(x_m,x_n) kurang dari ε untuk semua m,n ≥ N; X lengkap jika setiap barisan Cauchy di X konvergen ke suatu titik X.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pilih (x_n) ⊆ X yang diduga mendekati titik batas yang tidak termasuk X. (2) Buktikan bahwa untuk setiap ε lebih dari 0, jarak d(x_m,x_n) kurang dari ε saat m,n cukup besar. (3) Andaikan x_n konvergen ke x ∈ X, lalu gunakan ketunggalan limit atau sifat ruang untuk memperoleh kontradiksi.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Di Q dengan metrik biasa, x_n = 1 + 1/n adalah Cauchy dan konvergen di R ke 1, yang justru termasuk Q; jadi contoh itu tidak menegasikan kelengkapan Q. Sebagai gantinya, ambil x_n sebagai pendekatan desimal rasional berhingga ke √2: barisan itu Cauchy di Q dan tidak memiliki limit di Q. Latihan: Tunjukkan bahwa x_n = 1/n di ruang (0,1) merupakan barisan Cauchy yang tidak konvergen di ruang tersebut.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini mengandalkan metrik dasar Buku 01, konsep terbuka dan tertutup Buku 02, serta barisan Buku 03, tanpa membahas titik tetap kontraktif Buku 20 atau konstruksi real Calculus Buku 39.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Barisan Cauchy penyangkal menjadi pasangan metode pembuktian dengan kriteria kelengkapan yang digunakan dalam Bab 17A.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menyatakan barisan pendekatan √2 sebagai penyangkal di Q tanpa menjelaskan bahwa limitnya bukan bilangan rasional membuat alasan ketaklengkapan tidak lengkap.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Membedakan kelengkapan metrik dari sifat topologis murni</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini memeriksa mengapa kelengkapan bergantung pada metrik, meskipun beberapa metrik dapat menghasilkan topologi yang sama.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat membedakan kelengkapan suatu metrik dari sifat yang hanya ditentukan oleh topologi ruang.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Kelengkapan bukan sifat topologis murni karena metrik-metrik yang menghasilkan topologi sama dapat berbeda dalam kelengkapan. Pada R, metrik biasa lengkap, sedangkan metrik d(x,y) = |f(x) − f(y)| dengan f(x) = arctan x menghasilkan topologi biasa tetapi tidak lengkap (Munkres, 2000, §20, §43; Sutherland, 2009).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dua metrik d dan ρ pada X setara secara topologis jika keduanya menghasilkan himpunan terbuka yang sama; kelengkapan dinilai terhadap masing-masing metrik, bukan hanya terhadap topologi.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Tetapkan f(x) = arctan x untuk x ∈ R. (2) Definisikan ρ(x,y) = |f(x) − f(y)|. (3) Ambil x_n = n; maka (x_n) Cauchy terhadap ρ, tetapi tidak memiliki limit dalam R terhadap ρ.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk x_n = n, berlaku ρ(x_m,x_n) = |arctan m − arctan n| yang menuju nol seragam saat m,n menuju tak hingga, sehingga barisan Cauchy; jika x_n konvergen terhadap ρ ke x ∈ R, maka arctan x_n konvergen ke arctan x, padahal arctan n menuju π/2 dan π/2 bukan arctan dari bilangan real mana pun. Latihan: Periksa apakah barisan x_n = −n Cauchy terhadap metrik ρ tersebut.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini menggunakan metrik dasar Buku 01, topologi dari Buku 02, dan barisan Buku 03; ia tidak mengembangkan titik tetap kontraktif Buku 20 atau konstruksi real Calculus Buku 39.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Perbedaan antara metrik dan topologi ini menjelaskan mengapa ekuivalensi topologis saja tidak cukup untuk memindahkan kesimpulan kelengkapan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap bahwa dua metrik yang menghasilkan topologi sama harus sama-sama lengkap adalah keliru.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Kesalahan klasik: mengira barisan d(x_n, x_{n+1}) → 0 selalu Cauchy</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini memeriksa perbedaan antara jarak antarsuku berurutan yang mengecil dan syarat Cauchy yang mengendalikan semua pasangan suku.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menguji klaim keliru tersebut dengan membedakan kontrol jarak lokal dari kontrol jarak ekor barisan.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Syarat Cauchy mengharuskan d(x_m,x_n) kecil untuk setiap m,n yang cukup besar, bukan hanya untuk pasangan berurutan. Barisan jumlah parsial harmonik di R memiliki jarak antarsuku berurutan menuju nol tetapi tidak Cauchy karena tidak terbatas (Munkres, 2000, §21, §43; Carothers, 2000).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk barisan (x_n), kondisi d(x_n,x_{n+1}) → 0 hanya membatasi jarak suku berurutan; kondisi Cauchy menuntut bahwa untuk setiap ε lebih dari 0 terdapat N sehingga d(x_m,x_n) kurang dari ε bagi semua m,n ≥ N.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Tetapkan x_n = Σ_{k=1}^n 1/k di R. (2) Hitung |x_{n+1} − x_n| = 1/(n+1), yang menuju nol. (3) Untuk setiap N, x_{2N} − x_N = Σ_{k=N+1}^{2N} 1/k ≥ 1/2, sehingga barisan bukan Cauchy.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada barisan x_n = Σ_{k=1}^n 1/k, jarak antarsuku berurutan ialah 1/(n+1) dan menuju nol, tetapi x_{2N} − x_N ≥ N/(2N) = 1/2 untuk setiap N; jadi syarat Cauchy gagal. Latihan: Untuk y_n = √n, hitung |y_{n+1} − y_n| dan tentukan apakah (y_n) Cauchy di R.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini memakai metrik dasar Buku 01, konsep barisan Buku 03, dan kelengkapan Buku 17, bukan titik tetap kontraktif Buku 20 atau konstruksi real Calculus Buku 39.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Contoh ini memperjelas syarat barisan Cauchy yang menjadi dasar pembuktian kelengkapan dan ketaklengkapan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan bahwa (x_n) Cauchy hanya dari d(x_n,x_{n+1}) → 0 mengabaikan jarak antara suku-suku yang tidak berurutan.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Pengantar jembatan menuju teorema titik tetap Banach (Buku 20)</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini memeriksa bagaimana kelengkapan menjamin limit iterasi dalam argumen titik tetap kontraktif.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menjelaskan peran kelengkapan dalam membuktikan bahwa iterasi kontraksi menuju titik tetap.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Jika T adalah kontraksi pada ruang metrik lengkap, iterasi x_{n+1} = T(x_n) membentuk barisan Cauchy dan konvergen di ruang tersebut. Kekonvergenan saja belum menghasilkan titik tetap tanpa kesinambungan T, yang dipenuhi oleh setiap kontraksi (Munkres, 2000, §43; Sutherland, 2009).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pemetaan T: X → X adalah kontraksi jika terdapat q dengan 0 ≤ q kurang dari 1 sehingga d(Tx,Ty) ≤ q d(x,y) untuk semua x,y ∈ X.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Tetapkan x_{n+1} = T(x_n). (2) Gunakan d(x_n,x_{n+1}) ≤ q^n d(x_0,x_1) untuk mengendalikan ekor dengan deret geometri. (3) Dari kelengkapan, peroleh x_n → p; kesinambungan T memberi T(p) = p.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada R, tetapkan T(x) = x/2 + 1 dan x_0 = 0; iterasinya memenuhi x_n = 2(1 − 2^(−n)), sehingga x_n menuju 2 dan T(2) = 2. Latihan: Untuk S(x) = x/3 + 2 pada R dan x_0 = 0, hitung x_1, x_2, dan titik tetap S.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini memakai metrik dasar Buku 01, himpunan tertutup Buku 02, barisan Buku 03, dan kelengkapan bab ini sebagai prasyarat; pembuktian penuh titik tetap kontraktif ditempatkan di Buku 20, sedangkan konstruksi real dibahas di Calculus Buku 39.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Bab ini menyiapkan peran kelengkapan yang akan digunakan secara sistematis dalam teorema titik tetap Banach pada Buku 20.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap kontraksi pada ruang yang tidak lengkap selalu memiliki titik tetap mengabaikan kemungkinan limit iterasi berada di luar ruang.</p>
-  </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 18: Sintesis Kelengkapan dan Batas Cakupan</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini merangkum kriteria kelengkapan, contoh kanonik, dan peran ruang lengkap dalam analisis serta topologi. Bab ini juga menandai topik yang dikembangkan dalam buku lain agar pembuktian tidak menggandakan cakupan buku terkait.</p>
-
-  <details>
-  <summary><h3>A. Ringkasan ekuivalensi Cauchy, irisan Cantor, dan deret mutlak di Banach</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini memeriksa hubungan kriteria kelengkapan melalui barisan Cauchy, himpunan tertutup bersarang, dan deret yang jumlah norma sukunya konvergen.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menyatakan kriteria kelengkapan dan menerapkannya untuk memastikan konvergensi barisan Cauchy atau deret mutlak.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Dalam ruang metrik, kelengkapan berarti setiap barisan Cauchy konvergen di ruang itu; kriteria irisan Cantor memerlukan himpunan tertutup tak kosong bersarang dengan diameter menuju nol. Dalam ruang Banach, jika jumlah norma suku suatu deret terbatas, deret vektornya konvergen, sedangkan kebalikan kedua kriteria tersebut memerlukan hipotesis yang sesuai (Munkres, 2000; Sutherland, 2009).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Barisan (xₙ) di (X,d) disebut Cauchy jika untuk setiap ε lebih dari 0 ada N sehingga m,n ≥ N mengakibatkan d(xₘ,xₙ) kurang dari ε; X lengkap jika setiap barisan Cauchy di X mempunyai limit di X.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Cauchy: untuk setiap ε lebih dari 0, ada N sehingga m,n ≥ N mengakibatkan d(xₘ,xₙ) kurang dari ε; (2) Cantor: F₁ ⊇ F₂ ⊇ ⋯, setiap Fₙ tertutup tak kosong, dan diam(Fₙ) menuju 0 mengakibatkan irisan semua Fₙ berisi tepat satu titik dalam ruang lengkap; (3) Jika Σ‖xₙ‖ konvergen di Banach, maka Σxₙ konvergen.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Di ℝ dengan metrik biasa, Fₙ = [0, 1/n] tertutup, bersarang, dan berdiameter 1/n yang menuju 0; irisannya adalah {0}. Latihan: Tentukan irisan keluarga Fₙ = [2, 2 + 1/n] untuk n bilangan bulat positif.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Pembahasan ini memakai metrik dasar Buku 01, konsep terbuka dan tertutup Buku 02, serta kontinuitas dan barisan Buku 03; titik tetap kontraktif dibahas di Buku 20 dan konstruksi real di Calculus Buku 39.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Kriteria-kriteria ini menghubungkan sifat barisan dan himpunan tertutup dengan keberadaan limit yang diperlukan dalam analisis real.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan kriteria Cantor tanpa memastikan setiap himpunan tertutup dan tidak kosong dapat menghasilkan kesimpulan kelengkapan yang tidak sah.</p>
-  </details>
-
-  <details>
-  <summary><h3>B. Daftar contoh kanonik ruang lengkap versus tak lengkap</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini menguji kelengkapan pada ruang bilangan dan subruang metrik yang menjadi contoh standar.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat membedakan kelengkapan ruang dari kelengkapan subruangnya dengan memeriksa barisan Cauchy yang relevan.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Ruang ℝ dengan metrik biasa lengkap, dan setiap ruang metrik kompak lengkap. Sebaliknya, ℚ dengan metrik biasa tak lengkap karena terdapat barisan rasional Cauchy yang limitnya irasional, sedangkan subruang terbuka tak kosong dari ℝ umumnya tidak lengkap dengan metrik warisan (Munkres, 2000; Ó Searcóid, 2006).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Metrik warisan pada A ⊆ X adalah pembatasan d ke A × A; kelengkapan A dinilai terhadap barisan Cauchy dalam metrik tersebut, bukan terhadap barisan yang Cauchy hanya di ruang induk.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Di ℚ, pilih qₙ sebagai pendekatan desimal terpotong ke √2 dengan n angka di belakang koma; (2) berlaku |qₘ − qₙ| ≤ 10 pangkat minus n untuk m ≥ n; (3) barisan itu Cauchy di ℚ, tetapi tidak memiliki limit di ℚ.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Ambil qₙ = ⌊10ⁿ√2⌋/10ⁿ; qₙ rasional dan barisan ini Cauchy karena |qₘ − qₙ| ≤ 10 pangkat minus n untuk m ≥ n, tetapi limitnya √2 yang bukan anggota ℚ. Latihan: Berikan barisan rasional Cauchy lain yang limitnya bukan bilangan rasional.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Uji contoh ini mengandaikan metrik dasar Buku 01, topologi subruang Buku 02, dan barisan Buku 03; konstruksi bilangan real dirujuk ke Calculus Buku 39, sedangkan titik tetap kontraktif ke Buku 20.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Perbandingan ℝ, ℚ, dan subruangnya memberi model konkret bagi proses penyempurnaan ruang metrik.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap bahwa subruang dari ruang lengkap pasti lengkap mengabaikan kemungkinan limit barisan Cauchy berada di luar subruang.</p>
-  </details>
-
-  <details>
-  <summary><h3>C. Rujukan batas cakupan ke Calculus Buku 39 (konstruksi bilangan real)</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini membatasi pembahasan konstruksi ℝ dan menjelaskan kaitannya dengan kelengkapan ℚ.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menjelaskan mengapa konstruksi bilangan real menjadi dasar bagi contoh ruang lengkap tanpa mengulang konstruksi tersebut.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Dengan metrik biasa, ℚ tidak lengkap, sementara ℝ lengkap; salah satu cara memahami hubungan ini adalah melalui penyempurnaan ℚ. Konstruksi bilangan real dari kelas ekuivalensi barisan Cauchy atau dari potongan Dedekind berada di luar pembuktian bab ini dan dirujuk ke Calculus Buku 39 (Munkres, 2000; Carothers, 2000).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Penyempurnaan ruang metrik X adalah ruang lengkap yang memuat salinan isometrik X sebagai subruang rapat; setiap titik penyempurnaan dapat dipandang sebagai kelas ekuivalensi barisan Cauchy di X.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Ambil barisan Cauchy (qₙ) di ℚ; (2) identifikasi dua barisan jika jarak suku-suku bersesuaian menuju 0; (3) kelas [qₙ] menjadi titik penyempurnaan dan dapat mewakili limit irasional.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Barisan qₙ = ⌊10ⁿ√2⌋/10ⁿ menentukan kelas Cauchy di ℚ yang mewakili √2 dalam penyempurnaan ℚ. Latihan: Nyatakan bilangan real yang diwakili kelas barisan rasional qₙ = ⌊10ⁿπ⌋/10ⁿ.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Konstruksi real dirujuk ke Calculus Buku 39; Buku 01 membahas metrik dasar, Buku 02 membahas terbuka dan tertutup, Buku 03 membahas kontinuitas dan barisan, sedangkan Buku 20 membahas titik tetap kontraktif.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Penyempurnaan ℚ menjelaskan mengapa limit Cauchy yang hilang dari ℚ tersedia di ℝ.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menyamakan kelas barisan Cauchy dengan satu barisan tertentu mengabaikan relasi ekuivalensi yang mendefinisikan titik penyempurnaan.</p>
-  </details>
-
-  <details>
-  <summary><h3>D. Rujukan batas cakupan ke Buku 20 (pemetaan kontraktif &amp; titik tetap)</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini mengisolasi penggunaan kelengkapan dalam teorema titik tetap untuk pemetaan kontraktif.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat mengenali hipotesis kelengkapan dan kontraksi yang menjamin keberadaan serta ketunggalan titik tetap.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Teorema titik tetap Banach menyatakan bahwa pemetaan kontraktif dari ruang metrik lengkap tak kosong ke dirinya mempunyai tepat satu titik tetap. Pembuktian melalui iterasi dan estimasi jarak geometris dirujuk ke Buku 20, sementara bab ini menekankan bahwa kelengkapan menyediakan limit iterasi di dalam ruang (Munkres, 2000; Sutherland, 2009).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pemetaan T: X → X kontraktif jika terdapat k dengan 0 ≤ k kurang dari 1 sehingga d(Tx,Ty) ≤ k d(x,y) untuk semua x,y di X; titik tetap adalah p ∈ X dengan T(p) = p.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Pilih x₀ ∈ X dan tetapkan xₙ₊₁ = T(xₙ); (2) berlaku d(xₙ₊₁,xₙ) ≤ kⁿd(x₁,x₀); (3) kelengkapan memberi limit p bagi iterasi, lalu kekontinuan T memberi T(p) = p.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada X = ℝ, T(x) = x/2 kontraktif dengan k = 1/2 dan titik tetapnya p = 0, sebab x = x/2 tepat ketika x = 0. Latihan: Untuk T(x) = x/3 + 2 pada ℝ, tentukan konstanta kontraksi dan titik tetapnya.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Teorema titik tetap dan pembuktiannya menjadi cakupan Buku 20; Buku 01 membahas metrik dasar, Buku 02 terbuka dan tertutup, Buku 03 kontinuitas dan barisan, serta Calculus Buku 39 konstruksi real.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Teorema ini menunjukkan bahwa kelengkapan bukan sekadar sifat abstrak, melainkan hipotesis untuk menjamin solusi persamaan T(p) = p.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan keberadaan titik tetap hanya dari kontraksi tanpa mensyaratkan kelengkapan ruang dapat keliru.</p>
-  </details>
-
-  <details>
-  <summary><h3>E. Daftar periksa akhir sifat kelengkapan dan penyempurnaan</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini memeriksa hipotesis yang harus diverifikasi saat menguji kelengkapan atau menggunakan penyempurnaan.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat menyusun pemeriksaan singkat atas barisan Cauchy, limit dalam ruang, dan kepadatan subruang.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Kelengkapan harus diuji dengan barisan Cauchy dalam metrik ruang yang sedang dibahas, lalu dipastikan limitnya berada di ruang itu. Penyempurnaan melengkapi kekurangan limit tanpa mengubah jarak pada salinan isometrik ruang asal (Munkres, 2000; Ó Searcóid, 2006).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subruang A rapat di X jika setiap bola terbuka berpusat di titik X beririsan dengan A; penyematan isometrik i: A → X memenuhi d(i(a),i(b)) = d(a,b) untuk semua a,b ∈ A.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Tetapkan ruang dan metrik yang diuji; (2) ambil barisan Cauchy sembarang dan uji keberadaan limit di ruang itu; (3) untuk penyempurnaan, verifikasi kelengkapan, kepadatan citra, dan pelestarian jarak.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>ℚ rapat di ℝ karena setiap interval terbuka tak kosong memuat bilangan rasional, dan ℝ lengkap dengan metrik biasa; karena itu ℝ adalah model penyempurnaan ℚ. Latihan: Periksa apakah himpunan bilangan bulat ℤ rapat di ℝ dengan metrik biasa.</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Daftar periksa ini menggunakan metrik dasar Buku 01, topologi subruang Buku 02, barisan Buku 03, titik tetap Buku 20, dan konstruksi real Calculus Buku 39 sebagai rujukan batas cakupan.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Pemeriksaan ini menyatukan teknik pembuktian kelengkapan dengan konsep penyempurnaan yang mendasari konstruksi ℝ.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Memeriksa hanya beberapa barisan Cauchy tertentu tidak membuktikan kelengkapan, yang menuntut kesimpulan untuk setiap barisan Cauchy.</p>
-  </details>
-
-  <details>
-  <summary><h3>F. Pemetaan peran ruang lengkap dalam analisis real dan topologi lanjutan</h3></summary>
-
-  <p><strong>Catatan:</strong> Subbab ini memetakan fungsi kelengkapan dalam pembuktian analisis dan hasil topologi yang lebih lanjut.</p>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Pembaca dapat mengidentifikasi peran kelengkapan dalam konvergensi deret, teorema titik tetap, dan teorema kategori Baire.</p>
-
-  <h4>Poin bahasan</h4>
-  <p>Kelengkapan menjamin bahwa limit barisan Cauchy dan deret yang memenuhi syarat tertentu tetap berada di ruang, sehingga mendukung argumen analisis. Ruang metrik lengkap juga menjadi lingkungan penting bagi teorema kategori Baire dan teorema titik tetap Banach (Munkres, 2000; Carothers, 2000).</p>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ruang Baire adalah ruang topologis tempat irisan terhitung himpunan terbuka rapat tetap rapat; setiap ruang metrik lengkap merupakan ruang Baire.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>(1) Untuk setiap n ≥ 1, ambil Uₙ terbuka dan rapat dalam X; (2) pada ruang metrik lengkap, irisan semua Uₙ rapat; (3) akibatnya, setiap himpunan terbuka tak kosong beririsan dengan irisan tersebut.</p>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>ℝ lengkap, sehingga teorema Baire menyatakan irisan terhitung himpunan terbuka rapat di ℝ tetap rapat; contohnya, irisan semua himpunan ℝ tanpa titik rasional tetap rapat karena himpunan irrasonal rapat di ℝ. Latihan: Berikan satu bilangan irasional dalam interval terbuka (0, 1).</p>
-
-  <h4>Batas Cakupan</h4>
-  <p>Penerapan ini memakai metrik dasar Buku 01, terbuka dan tertutup Buku 02, kontinuitas dan barisan Buku 03, titik tetap Buku 20, serta konstruksi real Calculus Buku 39.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Kelengkapan menghubungkan analisis konvergensi dengan struktur topologis seperti sifat Baire dan hasil titik tetap.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Menerapkan teorema Baire pada ruang metrik yang belum terbukti lengkap tanpa memeriksa hipotesis dapat menggugurkan kesimpulan kerapatan.</p>
-  </details>
-
-</details>
