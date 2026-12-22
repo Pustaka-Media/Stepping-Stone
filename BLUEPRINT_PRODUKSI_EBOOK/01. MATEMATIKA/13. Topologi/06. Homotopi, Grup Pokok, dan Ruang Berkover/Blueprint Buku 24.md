@@ -973,7 +973,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Jika $X$ atau $Y$ kontraktif, maka setiap dua pemetaan kontinu $f,g:X\to Y$ (dengan syarat komponen target sama bila $X$ kontraktif) homotopik.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Bila $Y$ kontraktif ($	ext{id}_Y\simeq c_{y_0}$), maka $f=\text{id}_Y\circ f\simeq c_{y_0}\circ f=c_{y_0}$; 2) Bila $X$ kontraktif ($	ext{id}_X\simeq c_{x_0}$), maka $f=f\circ\text{id}_X\simeq f\circ c_{x_0}=c_{f(x_0)}$.</p>
+  <p>1) Bila $Y$ kontraktif ($ ext{id}_Y\simeq c_{y_0}$), maka $f=\text{id}_Y\circ f\simeq c_{y_0}\circ f=c_{y_0}$; 2) Bila $X$ kontraktif ($ ext{id}_X\simeq c_{x_0}$), maka $f=f\circ\text{id}_X\simeq f\circ c_{x_0}=c_{f(x_0)}$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: setiap peta kontinu $S^1\to\mathbb{R}^2$ nulhomotopik karena $\mathbb{R}^2$ kontraktif; setiap peta kontinu $[0,1]\to S^1$ nulhomotopik karena $[0,1]$ kontraktif; latihan: jelaskan mengapa bila $X$ kontraktif, <em>semua</em> $f:X\to Y$ tetap homotopik hanya jika $Y$ terhubung lintasan.</p>
   <h4>Batas Cakupan</h4>
@@ -1321,8 +1321,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Setiap entri harus konsisten dengan hasil Bab 4–10.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Kelompokkan pasangan positif ($\simeq$) di blok atas; 2) Kelompokkan pasangan negatif ($
-ot\simeq$) di blok bawah; 3) Periksa silang terhadap sifat transitif.</p>
+  <p>1) Kelompokkan pasangan positif ($\simeq$) di blok atas; 2) Kelompokkan pasangan negatif ($\not\simeq$) di blok bawah; 3) Periksa silang terhadap sifat transitif.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh baris: $(S^1\vee S^1, T^2\setminus\{p\})$ — $\cong$ Tidak, $\simeq$ Ya, $\chi=-1$, Def.-retrak Ya; latihan: tambahkan baris untuk $(\mathbb{R}^3\setminus\{0\}, S^2)$.</p>
   <h4>Batas Cakupan</h4>
@@ -1806,7 +1805,7 @@ ot\simeq$) di blok bawah; 3) Periksa silang terhadap sifat transitif.</p>
   <h4>Poin bahasan</h4>
   <p>Mencatat bahwa kerangka kawat kubus pejal/kosong memiliki $V=8, E=12\implies\chi=-4$, sehingga bertipe homotopi buket 5 lingkaran ($\bigvee_5 S^1$). Pemodelan penyederhanaan bentuk mekanis dan huruf memakai ilustrasi [S1] Ch. 0 hlm. 1–2.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Rumus graf terhubung: jumlah lingkaran pada buket adalah $k=E-V+1=1-\chi$.</p>
+  <p>Rumus graf terhubung: jumlah lingkaran pada buket adalah $k=E-V+1=2 - \chi$.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Hitung simpul dan rusuk dari kerangka kawat; 2) Terapkan $k=E-V+1$; 3) Nyatakan tipe homotopi sebagai $\bigvee_k S^1$ (atau $\{pt\}$ bila $k=0$).</p>
   <h4>Contoh &amp; latihan</h4>
