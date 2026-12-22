@@ -460,7 +460,7 @@
   <ul>
     <li>Lima psp(3) terkecil: 91, 121, 286, 671, 703 (termasuk komposit genap seperti 286)</li>
     <li>Mengapa bilangan komposit genap bisa menjadi psp(3) bila gcd(3, n) = 1</li>
-    <li>Lima psp(5) terkecil: 217, 781, 1.541, 1.729, 1.891</li>
+    <li>Lima psp(5) terkecil menurut definisi umum (termasuk genap dan Carmichael): 4, 124, 217, 561, 781</li>
     <li>Perbandingan faktor prima kecil pada psp(3) dan psp(5)</li>
     <li>Rujukan: Rosen (2011), Bab 6; Pomerance (1992)</li>
   </ul>
@@ -1833,7 +1833,7 @@
     <li>Cek 3^5 = 243 = 2×121 + 1 ≡ 1 (mod 121)</li>
     <li>Karena 120 = 24 × 5, maka 3^120 = (3^5)^24 ≡ 1 (mod 121)</li>
     <li>Kontras dengan Carmichael: 121 gagal karena tidak bebas kuadrat (Kriteria Korselt)</li>
-    <li>Tunjukkan saksi basis 2: 2^120 mod 121 = 3 ≠ 1</li>
+    <li>Tunjukkan saksi basis 2: 2^120 mod 121 = 56 ≠ 1</li>
     <li>Rujukan: Rosen (2011), Bab 6; Conrad (2012)</li>
   </ul>
   <h4>Definisi &amp; notasi</h4>
@@ -2426,7 +2426,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Hitung pangkat dua 2^0, 2^1, …, 2^8 mod 341. 2) Pilih suku sesuai bit '1' pada 340 = 256 + 64 + 16 + 4. 3) Kalikan keempat suku tersebut modulo 341.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk a = 2, n = 341: 2^1=2, 2^2=4, 2^4=16, 2^8=256, 2^16≡64, 2^32≡4, 2^64≡16, 2^128≡256, 2^256≡64 (mod 341). Bit '1' ada di 2^2, 2^4, 2^6, 2^8: maka 4 × 16 × 16 × 64 mod 341 = 65536 mod 341 = 64! Latihan: Lakukan tabel identik untuk 3^340 mod 341 (hasil akhir = 56).</p>
+  <p>Contoh: Untuk a = 2, n = 341: 2^1=2, 2^2=4, 2^4=16, 2^8=256, 2^16≡64, 2^32≡4, 2^64≡16, 2^128≡256, 2^256≡64 (mod 341). Bit '1' ada pada pangkat 2^2 = 4, 2^4 = 16, 2^6 = 64, dan 2^8 = 256 (nilai 2^4 ≡ 16, 2^16 ≡ 64, 2^64 ≡ 16, 2^256 ≡ 64 mod 341): maka 16 × 64 × 16 × 64 mod 341 = 1.048.576 mod 341 = 1! Latihan: Lakukan tabel identik untuk 3^340 mod 341 (hasil akhir = 56).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mengulas aritmetika Montgomery untuk pemangkatan di perangkat keras.</p>
   <h4>Keterkaitan</h4>
