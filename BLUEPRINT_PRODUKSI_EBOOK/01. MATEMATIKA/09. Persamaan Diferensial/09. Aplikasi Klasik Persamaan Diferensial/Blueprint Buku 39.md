@@ -8,7 +8,7 @@
 
 <p><strong>Rujukan Utama:</strong></p>
 <ul>
-  <li><strong>[S1]</strong> Alexander, C. K., &amp; Sadiku, M. N. O. (2021). <em>Fundamentals of Electric Circuits</em> (7th ed.). McGraw-Hill (Ch. 1–2, Basic Laws; Ch. 4.3, Superposition; Ch. 7–8, First/Second-Order Circuits; Ch. 9 &amp; 11, Sinusoids &amp; AC Power; Ch. 10.4, Frequency-Domain Superposition; Ch. 14, Frequency Response).</li>
+  <li><strong>[S1]</strong> Alexander, C. K., &amp; Sadiku, M. N. O. (2021). <em>Fundamentals of Electric Circuits</em> (7th ed.). McGraw-Hill (Ch. 1–2, Basic Laws; Ch. 4.3, Superposition; Ch. 6.2–6.4, Capacitors &amp; Inductors; Ch. 7–8, First/Second-Order Circuits; Ch. 9 &amp; 11, Sinusoids &amp; AC Power; Ch. 10.4, Frequency-Domain Superposition; Ch. 14, Frequency Response).</li>
   <li><strong>[S2]</strong> Boyce, W. E., DiPrima, R. C., &amp; Meade, D. B. (2021). <em>Elementary Differential Equations and Boundary Value Problems</em> (12th ed.). Wiley (Ch. 2.1, First-Order Linear; Ch. 3.4–3.5 &amp; 3.7, Vibrations &amp; Electrical Circuits; Ch. 8, Numerical Methods: Euler &amp; Runge-Kutta).</li>
   <li><strong>[S3]</strong> Edwards, C. H., &amp; Penney, D. E. (2014). <em>Differential Equations and Boundary Value Problems: Computing and Modeling</em> (5th ed.). Pearson (Ch. 2.4–2.6, Numerical Methods; Ch. 3.4 &amp; 3.6–3.7, Oscillations &amp; RLC Circuits).</li>
 </ul>
@@ -232,7 +232,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Total energi disipasi resistor $\int_0^\infty i^2 R\,dt$ selalu sama dengan $\frac{1}{2}CV_s^2$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Tuliskan arus transien pengosongan/pengisian RC $i(t) = (V_0/R)e^{-t/\tau}$. 2) Kuadratkan arus untuk memperoleh daya sesaat $p_R(t) = i(t)^2 R$. 3) Integrasikan daya dari nol hingga tak hingga $W_R = \int_0^\infty i(t)^2 R\,dt$. 4) Verifikasi $W_R = \frac{1}{2}CV_0^2$ sebagai bukti kekekalan energi.</p>
+  <p>1) Tuliskan arus transien pengosongan/pengisian RC $i(t) = (V_s/R)e^{-t/\tau}$. 2) Kuadratkan arus untuk memperoleh daya sesaat $p_R(t) = i(t)^2 R$. 3) Integrasikan daya dari nol hingga tak hingga $W_R = \int_0^\infty i(t)^2 R\,dt$. 4) Verifikasi $W_R = \frac{1}{2}CV_s^2$ sebagai bukti kekekalan energi.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada $C=100\,\mu$F dan $V_s=10$ V, energi tersimpan 5 mJ dan energi hilang panas di $R$ juga 5 mJ (efisiensi pengisian 50%). Latihan: Cek apakah nilai $R$ mengubah total panas.</p>
   <h4>Batas Cakupan</h4>
@@ -420,7 +420,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Akar karakteristik ditentukan langsung oleh perbandingan $\alpha$ terhadap $\omega_0$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Susun persamaan KVL loop seri dan turunkan sekali jika berbentuk integro-diferensial. 2) Terapkan relasi utama $s_{1,2} = -\alpha \pm \sqrt{\alpha^2 - \omega_0^2}, \quad \alpha = \frac{R}{2L}, \; \omega_0 = \frac{1}{\sqrt{LC}}$. 3) Hitung parameter $\alpha = R/(2L)$ dan $\omega_0 = 1/\sqrt{LC}$. 4) Evaluasi diskriminan $\Delta = \alpha^2 - \omega_0^2$ untuk menentukan jenis akar karakteristik.</p>
+  <p>1) Bentuk PD homogen standar $i'' + (R/L)i' + (1/LC)i = 0$ dari KVL loop seri. 2) Padankan koefisien untuk memperoleh faktor redaman $\alpha = R/(2L)$ dan frekuensi alami $\omega_0 = 1/\sqrt{LC}$. 3) Verifikasi dimensi keduanya sama-sama $\text{rad/s}$ (atau $\text{Np/s}$). 4) Catat bahwa $\alpha$ mengatur laju peluruhan eksponensial sedangkan $\omega_0$ mengatur kecepatan osilasi murni.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada kasus utama ($R=100, L=0,5, C=50\,\mu$F): $\alpha=100$ rad/s dan $\omega_0=200$ rad/s. Latihan: Tentukan nilai $\alpha$ bila $R$ naik menjadi $250\,\Omega$.</p>
   <h4>Batas Cakupan</h4>
@@ -442,7 +442,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Rasio redaman memadatkan tiga parameter komponen ke satu angka tunggal.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Susun persamaan KVL loop seri dan turunkan sekali jika berbentuk integro-diferensial. 2) Terapkan relasi utama $\zeta = \frac{\alpha}{\omega_0} = \frac{R}{2}\sqrt{\frac{C}{L}}$. 3) Hitung parameter $\alpha = R/(2L)$ dan $\omega_0 = 1/\sqrt{LC}$. 4) Evaluasi diskriminan $\Delta = \alpha^2 - \omega_0^2$ untuk menentukan jenis akar karakteristik.</p>
+  <p>1) Normalisasi redaman terhadap frekuensi alami memakai rasio tak berdimensi $\zeta = \alpha / \omega_0 = \frac{R}{2}\sqrt{C/L}$. 2) Tuliskan ulang PD karakteristik dalam bentuk kanonik $i'' + 2\zeta\omega_0 i' + \omega_0^2 i = 0$. 3) Petakan nilai $\zeta$ ke tiga rezim fisis: $\zeta > 1$ (*overdamped*), $\zeta = 1$ (*critically damped*), dan $0 < \zeta < 1$ (*underdamped*).</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada kasus utama, $\zeta = 100/200 = 0,50$ (berosilasi meluruh). Latihan: Hitung $\zeta$ bila $R=200\,\Omega$.</p>
   <h4>Batas Cakupan</h4>
@@ -464,7 +464,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Resistansi kritis adalah batas tercepat kembali ke tunak tanpa osilasi.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Susun persamaan KVL loop seri dan turunkan sekali jika berbentuk integro-diferensial. 2) Terapkan relasi utama $R_{\text{kritis}} = 2\sqrt{\frac{L}{C}}$. 3) Hitung parameter $\alpha = R/(2L)$ dan $\omega_0 = 1/\sqrt{LC}$. 4) Evaluasi diskriminan $\Delta = \alpha^2 - \omega_0^2$ untuk menentukan jenis akar karakteristik.</p>
+  <p>1) Tetapkan syarat batas redaman kritis berupa diskriminan nol ($\Delta = 0 \iff \alpha = \omega_0$). 2) Substitusikan $R/(2L) = 1/\sqrt{LC}$ lalu pecahkan terhadap resistansi untuk memperoleh $R_{\text{kritis}} = 2\sqrt{L/C}$. 3) Bandingkan resistansi rangkaian aktual $R$ terhadap ambang $R_{\text{kritis}}$ untuk menentukan apakah osilasi muncul.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Untuk $L=0,5$ H dan $C=50\,\mu$F, $R_{\text{kritis}} = 2\sqrt{10.000} = 200\,\Omega$. Latihan: Tentukan jenis redaman saat $R=180\,\Omega$.</p>
   <h4>Batas Cakupan</h4>
@@ -486,7 +486,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Seluruh elemen pasif positif menghasilkan $\operatorname{Re}(s) \lt 0$ sehingga rangkaian stabil asimtotik.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Susun persamaan KVL loop seri dan turunkan sekali jika berbentuk integro-diferensial. 2) Terapkan relasi utama $\text{Stabil pasif} \iff \operatorname{Re}(s_{1,2}) \lt 0$. 3) Hitung parameter $\alpha = R/(2L)$ dan $\omega_0 = 1/\sqrt{LC}$. 4) Evaluasi diskriminan $\Delta = \alpha^2 - \omega_0^2$ untuk menentukan jenis akar karakteristik.</p>
+  <p>1) Faktorkan persamaan karakteristik kuadrat $s^2 + 2\alpha s + \omega_0^2 = 0$ menggunakan rumus kuadrat. 2) Plot bagian riil $\operatorname{Re}(s)$ dan imajiner $\operatorname{Im}(s)$ pada bidang kompleks-$s$. 3) Pastikan untuk seluruh komponen pasif ($R, L, C > 0$), kedua kutub berada di setengah-bidang kiri ($\operatorname{Re}(s) < 0$) sehingga sistem stabil asimtotik.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada kasus utama, $s_{1,2} = -100 \pm j173,21$ rad/s di kuadran kiri bidang-$s$. Latihan: Tentukan letak akar bila $R=250\,\Omega$ ($s_1=-100, s_2=-400$).</p>
   <h4>Batas Cakupan</h4>
@@ -602,7 +602,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p><em>Critically damped</em> paling cepat tanpa <em>overshoot</em>; <em>underdamped</em> naik cepat namun berayun; <em>overdamped</em> paling lamban.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Identifikasi waktu puncak $t_p = \pi/\omega_d$ dan waktu penetapan $t_s$. 2) Terapkan relasi utama $\text{Settling: } t_s \approx \frac{4}{\alpha} \text{ (envelope underdamped)}.$. 3) Hitung persen overshoot terhadap nilai tunak. 4) Nilai apakah lonjakan tegangan masih aman bagi komponen.</p>
+  <p>1) Identifikasi waktu puncak $t_p = \pi/\omega_d$ dan waktu penetapan $t_s$. 2) Terapkan relasi utama $\text{Settling: } t_s \approx \frac{4}{\alpha}$ (selubung <em>underdamped</em>). 3) Hitung persen overshoot terhadap nilai tunak. 4) Nilai apakah lonjakan tegangan masih aman bagi komponen.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pada $\alpha=100$ rad/s, waktu <em>settling</em> selubung adalah $t_s \approx 4/100 = 40$ ms. Latihan: Bandingkan $t_s$ bila $R$ turun menjadi $10\,\Omega$ ($\alpha=10$).</p>
   <h4>Batas Cakupan</h4>
@@ -2156,7 +2156,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Cek keseimbangan dimensi seluruh persamaan: $[\alpha] = [\omega_0] = [BW] = \text{rad/s}$ dan $[Q] = 1$. 2) Verifikasi identitas geometri $\omega_1\omega_2 = \omega_0^2$ serta $\omega_2 - \omega_1 = \omega_0/Q$. 3) Silangkan neraca energi $W_L + W_C + W_R = W_{\text{sumber}}$ pada titik operasi acuan. 4) Konfirmasi keselarasan seluruh angka desain antara model waktu, fasor, dan numerik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Seluruh contoh utama diverifikasi otomatis Python: $\omega_0=200$ rad/s, $f_0=31,83$ Hz, $R_{\text{kritis}}=200\,\Omega$, $BW=200$ rad/s ($Q=1$), dan $P_{\text{res}}=0,50$ W. Latihan: Latihan sintesis: Untuk RLC seri $R=20\,\Omega$, $L=0{,}4\text{ H}$, $C=10\,\mu\text{F}$, hitung $\omega_0$, $\alpha$, $Q$, $BW$, serta frekuensi setengah daya $\omega_1$ dan $\omega_2$ lalu cek $\omega_1\omega_2 = \omega_0^2$.</p>
+  <p>Seluruh contoh utama diverifikasi otomatis Python: $\omega_0=200$ rad/s, $f_0=31,83$ Hz, $R_{\text{kritis}}=200\,\Omega$, $BW=200$ rad/s ($Q=1$), dan $P_{\text{res}}=0,50$ W. Latihan sintesis: Untuk RLC seri $R=20\,\Omega$, $L=0{,}4\text{ H}$, $C=10\,\mu\text{F}$, hitung $\omega_0$, $\alpha$, $Q$, $BW$, serta frekuensi setengah daya $\omega_1$ dan $\omega_2$ lalu cek $\omega_1\omega_2 = \omega_0^2$.</p>
   <h4>Batas Cakupan</h4>
   <p>Penutup tuntas seluruh kajian sirkuit listrik orde satu dan dua.</p>
   <h4>Keterkaitan</h4>
