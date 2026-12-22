@@ -1,7 +1,7 @@
 <h1>Pecahan Desimal Periodik dan Periode Primitif</h1>
 
 <p>Cetak biru ini merancang buku <strong>Pecahan Desimal Periodik dan Periode Primitif</strong> (Buku 14, Cabang 12. Teori Bilangan, Rumpun 03. Fungsi Aritmetik dan Akar Primitif). Buku ini menguraikan secara sistematis mekanisme pengulangan digit desimal, kriteria desimal berhenti (m = 2^a·5^b) dan panjang digit max(a, b), panjang periode sebagai keterbagian 10^t − 1 dan ordo ord_m(10), prima periode penuh dan bilangan siklik, periode primitif pada pangkat prima p^k, konversi desimal berulang ke pecahan biasa, panjang awalan tak berulang pada desimal campuran, penyebut gabungan via lcm, taksiran batas atas λ(m') dan batas bawah logaritmik, Teorema Midy, daftar kesalahan umum, latihan bertingkat, aplikasi digit ke-N dan audit salah ketik, struktur subgrup sisa dan koset ⟨10⟩, serta kajian kasus lengkap tabel periode penyebut prima p ≤ 47.</p>
-<p><strong>Posisi dan batas antar-buku:</strong> Ordo bilangan, akar primitif, dan teori indeks dibahas pada Buku 13. Buku 14 menutup Rumpun 03 dan menjembatani syarat periode penuh (10^23.0 ≡ −1 mod p) menuju Rumpun 04 (Buku 15–19: Residu Kuadratik dan Resiprokusi Kuadratik).</p>
+<p><strong>Posisi dan batas antar-buku:</strong> Ordo bilangan, akar primitif, dan teori indeks dibahas pada Buku 13. Buku 14 menutup Rumpun 03 dan menjembatani syarat periode penuh (10^{(p-1)/2} ≡ −1 mod p) menuju Rumpun 04 (Buku 15–19: Residu Kuadratik dan Resiprokusi Kuadratik).</p>
 
 <h2>Daftar Bab Buku 14</h2>
 <ol>
@@ -14,13 +14,13 @@
 <li>Bab 7: Mengubah desimal berulang menjadi pecahan (6 subbab)</li>
 <li>Bab 8: Desimal dengan awalan tak berulang (5 subbab)</li>
 <li>Bab 9: Periode pada penyebut gabungan (5 subbab)</li>
-<li>Bab 10: Menaksir panjang periode (5 subbab)</li>
+<li>Bab 10: Batas atas dan bawah panjang periode (5 subbab)</li>
 <li>Bab 11: Tabel pecahan dan periode (5 subbab)</li>
 <li>Bab 12: Kesalahan umum desimal periodik (5 subbab)</li>
 <li>Bab 13: Latihan pecahan berhenti (5 subbab)</li>
 <li>Bab 14: Latihan periode (5 subbab)</li>
 <li>Bab 15: Soal cerita siklus angka desimal (5 subbab)</li>
-<li>Bab 16: Menaksir panjang periode (5 subbab)</li>
+<li>Bab 16: Heuristik perbandingan periode pecahan besar (5 subbab)</li>
 <li>Bab 17: Periode dan struktur sisa (5 subbab)</li>
 <li>Bab 18: Kajian kasus tabel periode penyebut prima (5 subbab)</li>
 </ol>
@@ -497,7 +497,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>9 = 3^2, 99 = 9·11, 999 = 27·37, 9999 = 9·11·101, 99999 = 9·41·271. Maka 1/11 berperiode 2, 1/27 dan 1/37 berperiode 3, 1/41 dan 1/271 berperiode 5! Latihan: gunakan fakta 999999 = 9·7·11·13·37 untuk menentukan periode 1/7 dan 1/13.</p>
+  <p>9 = 3^2, 99 = 9·11, 999 = 27·37, 9999 = 9·11·101, 99999 = 9·41·271. Maka 1/11 berperiode 2, 1/27 dan 1/37 berperiode 3, 1/41 dan 1/271 berperiode 5! Latihan: gunakan fakta 999999 = 27·7·11·13·37 untuk menentukan periode 1/7 dan 1/13.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Khusus desimal periodik murni (gcd(m, 10) = 1).</p>
@@ -776,7 +776,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk p = 31 (φ = 30 = 2·3·5): 10^{15} ≡ 1 (mod 31) → k=15; cek 10^5 ≡ 5 ≠ 1 dan 10^3 ≡ 8 ≠ 1 (mod 31) → berhenti! Jadi periode 1/31 tepat 15 digit. Latihan: gunakan algoritma sama untuk p = 41 (hasil: 5).</p>
+  <p>Untuk p = 31 (φ = 30 = 2·3·5): 10^{15} ≡ 1 (mod 31) → k=15; cek 10^5 ≡ 25 ≠ 1 dan 10^3 ≡ 8 ≠ 1 (mod 31) → berhenti! Jadi periode 1/31 tepat 15 digit. Latihan: gunakan algoritma sama untuk p = 41 (hasil: 5).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Aplikasi langsung algoritma Bab 2B Buku 13.</p>
@@ -815,7 +815,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk p = 1009 (φ = 1008 = 2^4·3^2·7), kita tidak perlu membagi panjang untuk mengetahui 10^{252} ≡ 1 (mod 1009), sehingga periodenya tepat 252 digit (jauh lebih kecil dari 1008). Latihan: tentukan periode 1/137 (hasil: 8) tanpa membagi bersusun.</p>
+  <p>Untuk p = 1009 (φ = 1008 = 2^4·3^2·7), kita tidak perlu membagi panjang untuk mengetahui 10^{252} ≡ 1 (mod 1009) serta uji minimalitas faktor prima q ∈ {2, 3, 7} memberi 10^{126} ≡ 1008, 10^{84} ≡ 634, dan 10^{36} ≡ 394 (semuanya ≢ 1 mod 1009), sehingga periodenya tepat 252 digit (jauh lebih kecil dari 1008). Latihan: tentukan periode 1/137 (hasil: 8) tanpa membagi bersusun.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Fokus pada prediksi panjang; penulisan digit penuh di luar cakupan manual.</p>
@@ -1001,7 +1001,7 @@
   <h4>Poin bahasan</h4>
   <ul>
     <li>Kaitan 10^{(p-1)/2} ≡ −1 (mod p) dengan 10 non-residu kuadratik mod p</li>
-    <li>Pengamatan pada p ≡ 3, 7, 9, 13, 27, 31, 37, 39 (mod 40)</li>
+    <li>Pengamatan pada p ≡ 7, 11, 17, 19, 21, 23, 29, 33 (mod 40)</li>
     <li>Kasus gagal pada p = 11, 37, 41 (10 residu kuadratik → periode tidak pernah maksimum)</li>
   </ul>
 
@@ -1010,7 +1010,7 @@
 
   <h4>Rumus &amp; prosedur</h4>
   <ol>
-    <li>Periksa apakah p ≡ ±3, ±13, ±7, ±9 (mod 40) atau uji langsung 10^{(p-1)/2} mod p.</li>
+    <li>Periksa apakah p ≡ ±7, ±11, ±17, ±19 (mod 40) atau uji langsung 10^{(p-1)/2} mod p.</li>
     <li>Jika hasilnya ≡ +1, langsung coret p (tidak mungkin periode penuh!).</li>
     <li>Jika hasilnya ≡ −1, lanjutkan uji faktor prima ganjil p−1.</li>
   </ol>
@@ -1952,7 +1952,7 @@
 
 </details>
 <details>
-<summary><h2>Bab 10: Menaksir panjang periode</h2></summary>
+<summary><h2>Bab 10: Batas atas dan bawah panjang periode</h2></summary>
 
 <p><strong>Catatan:</strong> Bab ini membahas cara memberi batas atas dan bawah kasar untuk panjang periode 1/m tanpa menghitung ordo secara lengkap.</p>
 
@@ -3158,7 +3158,7 @@
 
 </details>
 <details>
-<summary><h2>Bab 16: Menaksir panjang periode</h2></summary>
+<summary><h2>Bab 16: Heuristik perbandingan periode pecahan besar</h2></summary>
 
 <p><strong>Catatan:</strong> Bab ini memantapkan heuristik cepat membandingkan dan menaksir panjang periode dua pecahan besar tanpa menghitung seluruh blok digitnya.</p>
 
