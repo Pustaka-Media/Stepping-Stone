@@ -319,7 +319,7 @@
   <h4>Poin bahasan</h4><p>c_n = rank(ker d_n) + rank(im d_n); β_n = rank(ker d_n) − rank(im d_{n+1}); teleskop saling meniadakan.</p>
   <h4>Definisi &amp; notasi</h4><p>Untuk setiap kompleks rantai grup abelian bebas terhingga-pembangkit 0 → C_d → ... → C₀ → 0, berlaku Σ (−1)ⁿ rank(C_n) = Σ (−1)ⁿ rank(H_n) (Hatcher, 2002, Bab 2, Teorema 2.44).</p>
   <h4>Rumus &amp; prosedur</h4><p>Substitusi c_n = z_n + b_n dan β_n = z_n − b_{n+1} (z_n = rank ker d_n, b_n = rank im d_n), lalu amati suku b_n saling menghapus secara teleskop!</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada kompleks ℝP² (0 → ℤ →^{×2} ℤ → 0 → ℤ → 0): Σ(−1)ⁿ c_n = 1 − 1 + 1 = 1, dan bilangan Betti (β₀, β₁, β₂) = (1, 0, 0) juga memberi 1 − 0 + 0 = 1! Latihan: Verifikasi kesamaan teleskop serupa pada ℝP³ dan botol Klein K.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada kompleks ℝP² (0 → ℤ →^{×2} ℤ →^{0} ℤ → 0): Σ(−1)ⁿ c_n = 1 − 1 + 1 = 1, dan bilangan Betti (β₀, β₁, β₂) = (1, 0, 0) juga memberi 1 − 0 + 0 = 1! Latihan: Verifikasi kesamaan teleskop serupa pada ℝP³ dan botol Klein K.</p>
   <h4>Batas Cakupan</h4><p>Bukti 4 baris yang berlaku bagi semua dimensi.</p>
   <h4>Keterkaitan</h4><p>Menjelaskan secara penuh hasil Bab 4.B.</p>
   <h4>Kesalahan umum</h4><p>Memasukkan bagian torsi ℤ₂ ke dalam perhitungan β_1 = rank H₁ (torsi tidak memengaruhi rank!).</p>
