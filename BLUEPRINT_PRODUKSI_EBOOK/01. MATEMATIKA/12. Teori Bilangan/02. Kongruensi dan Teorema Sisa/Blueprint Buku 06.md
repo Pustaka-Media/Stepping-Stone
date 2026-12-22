@@ -1172,7 +1172,7 @@
   <p>Sederhanakan tiap suku terpisah mod m lalu jumlahkan di langkah paling akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada mod 8: 7≡−1 ⇒ 7^{10}≡1; 11≡3 ⇒ 3^2=9≡1 ⇒ 11^4≡1. Maka total ≡ 1 + 5(1) = 6 (mod 8)! Latihan: selesaikan 5^{21} mod 17 (hasil: 5).</p>
+  <p>Pada mod 8: 7≡−1 ⇒ 7^{10}≡1; 11≡3 ⇒ 3^2=9≡1 ⇒ 11^4≡1. Maka total ≡ 1 + 5(1) = 6 (mod 8)! Latihan: selesaikan 5^{21} mod 17 (hasil: 14).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Latihan operasional aritmetika modular.</p>
@@ -2182,7 +2182,7 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Contoh tandingan 2^6 mod 7 = 1 vs. 2^6 mod 7 ≠ 2^0? (ambil contoh gagal: 2^5 mod 5 = 2 vs. 2^0 = 1!)</li>
+    <li>Contoh tandingan gagal: 2^5 ≡ 2 (mod 5) sedangkan 2^{5 mod 5} = 2^0 = 1 ≠ 2</li>
     <li>Bedakan reduksi basis (sah) dari reduksi eksponen (harus mod periode/φ(m))</li>
     <li>Rujukan ke Teorema Fermat di Rumpun 03</li>
   </ul>
@@ -2229,7 +2229,7 @@
   <p>Periksa FPB kedua penguji terlebih dahulu sebelum mengalikannya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Angka 18 habis dibagi 3 dan 6 namun gagal dibagi 18? (benar 18; ambil 12: habis dibagi 3 dan 6? Ya, tapi tidak habis dibagi 18!). Latihan: cari satu bilangan terkecil yang habis dibagi 4 dan 6 tetapi tidak habis dibagi 24.</p>
+  <p>Angka 12 habis dibagi 3 dan 6, tetapi 12 tidak habis dibagi 18 karena gcd(3, 6) = 3 ≠ 1. Latihan: cari satu bilangan terkecil yang habis dibagi 4 dan 6 tetapi tidak habis dibagi 24.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Audit aturan gabungan Bab 11C.</p>
@@ -2993,7 +2993,7 @@
   <p>Cari sisa mod 4 dan mod 25 secara terpisah, lalu temukan satu bilangan di [0, 99] yang cocok keduanya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dua digit terakhir 7^{2026}: mod 4 → (−1)^{2026} = 1; mod 25 → 7^2 = 49 ≡ −1 ⇒ 7^{2026} = (7^2)^{1013} ≡ (−1)^{1013} = −1 ≡ 24 (mod 25). Angka di [0,99] yang ≡ 24 (mod 25) dan ≡ 1 (mod 4) adalah <strong>49</strong>! Latihan: cari dua digit terakhir dari 3^{100}.</p>
+  <p>Dua digit terakhir 13^{102}: mod 4 → 1^{102} = 1; mod 25 → karena 13^2 = 169 ≡ 19 dan 13^4 ≡ 361 ≡ 11 serta 13^{20} ≡ 1 (mod 25), maka 13^{102} ≡ 13^2 = 169 ≡ 19 (mod 25). Angka di [0,99] yang ≡ 19 (mod 25) dan ≡ 1 (mod 4) adalah <strong>69</strong>! Latihan: cari dua digit terakhir dari 3^{100}.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Penerapan ringan prinsip CRT (Buku 08).</p>
@@ -3281,7 +3281,7 @@
   <p>Susun persamaan Σ i·d_i ≡ 0 (mod 7) lalu selesaikan untuk digit cek.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Tiket 5 digit 3-1-4-2-0 dengan bobot (1,2,3,4,5): 3+2+12+8+0 = 25 ≡ 4 (mod 7). Ditambah 6·d_6 ≡ −d_6 ≡ −4 (mod 7) → d_6 = 3? Cek: 25 + 18 = 43 ≡ 1 (salah!); 6·d_6 ≡ 3 ⇒ −d_6 ≡ 3 ⇒ <strong>d_6 = 4</strong> (25+24=49≡0!). Latihan: cari d_6 untuk 2-5-1-3-4.</p>
+  <p>Tiket 5 digit 3-1-4-2-0 dengan bobot (1,2,3,4,5): 3+2+12+8+0 = 25 ≡ 4 (mod 7). Ditambah 6·d_6 ≡ 0 (mod 7) ⇒ 4 − d_6 ≡ 0 (mod 7) ⇒ <strong>d_6 = 4</strong>. Cek: 25 + 6(4) = 49 ≡ 0 (mod 7). Latihan: cari d_6 untuk 2-5-1-3-4.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Simulasi desain digit cek sederhana.</p>
@@ -3402,7 +3402,7 @@
   <p>Memperluas kajian kasus Bab 16B ke mod 100. Sumber: Rosen (2011, Bab 4); Niven, Zuckerman, &amp; Montgomery (1991, Bab 2).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menulis 2^{2026} ≡ 2^6 (mod 100) tanpa menyertakan faktor 76 (secara kebetulan 64 sama, tetapi pada 2^{22}: 76×4=4 ≠ 4? Cek 2^{22} ≡ 4, sedangkan 2^{23} ≡ 8, dan 2^{24} ≡ 16 — cek 2^{20} = 76 ≠ 1!).</p>
+  <p>Menganggap 2^{20} ≡ 1 (mod 100) sehingga menulis 2^{20} ≡ 2^0 = 1 atau 2^{21} ≡ 2^1 = 2 (padahal 2^{20} ≡ 76 dan 2^{21} ≡ 52 mod 100).</p>
 
   </details>
 
@@ -3416,7 +3416,7 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Fakta 7^4 = 2.401 ⇒ 7^{20} ≡ 1 (mod 1000) (cek: 401×5 = 2005? tidak, gunakan binom!)</li>
+    <li>Fakta 7^4 = 2.401 ⇒ 7^{20} = (2400 + 1)^5 ≡ 1 (mod 1000) melalui ekspansi binomial</li>
     <li>Kuadrat berulang tetap ringkas untuk 3 digit terakhir</li>
     <li>Verifikasi hasil mod 100 cocok dengan Bab 18B</li>
   </ul>
@@ -3463,7 +3463,7 @@
   <p>Pastikan digit akhir dari tiap baris sesuai satu sama lain.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Arsip: 7^{2026} mod 1000 = 649 → mod 100 = 49 → mod 10 = 9 (selaras!). Status: Buku 06 selesai dan siap melangkah ke Buku 07 (*Persamaan Kongruensi Linier*). Latihan: susun tabel serupa untuk 3^{2026}.</p>
+  <p>Arsip: 7^{2026} mod 1000 = 649 → mod 100 = 49 → mod 10 = 9 (selaras!). Status: Buku 06 selesai dan siap melangkah ke Buku 07 (<em>Persamaan Kongruensi Linier</em>). Latihan: susun tabel serupa untuk 3^{2026}.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Penutup Buku 06.</p>
