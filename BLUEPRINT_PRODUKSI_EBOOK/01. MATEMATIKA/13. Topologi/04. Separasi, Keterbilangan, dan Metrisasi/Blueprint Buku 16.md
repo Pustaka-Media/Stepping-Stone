@@ -642,7 +642,7 @@
   <h4>Tujuan</h4><p>Mampu menuliskan dan memverifikasi rumus integral/infimum Hausdorff untuk memperluas fungsi f: A → [m, M] di ruang metrik.</p>
   <h4>Poin bahasan</h4><p>Formula perkalian Hausdorff g(x) = inf_{a ∈ A} (f(a) · d(x, a) / d(x, A)) untuk f: A → [m, M] (m &gt; 0) dan x ∉ A, varian aditif g(x) = inf_{a ∈ A} (f(a) + M · (d(x, a) / d(x, A) − 1)), serta perbandingan dengan rumus rata-rata terboboti f(a) / d(x, a) untuk x ∉ A (versi Brouwer–Urysohn).</p>
   <h4>Definisi &amp; notasi</h4><p>Untuk f: A → [m, M] positif (m lebih dari 0), g(x) = inf_{a ∈ A} f(a) · d(x, a) / d(x, A) untuk x ∉ A dan g(x) = f(x) untuk x ∈ A (formula Hausdorff).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Pastikan f terbatas dengan batas bawah positif m &gt; 0. 2. Verifikasi g(x) ≥ m karena d(x, a) ≥ d(x, A), dan g(x) ≤ M karena f(a) ≤ M serta inf_{a ∈ A} d(x, a) / d(x, A) = 1. 3. Periksa kekontinuan di luar A memakai sifat batas dan kekontinuan fungsi jarak (d(x, a)/d(x, A) terukur terhadap bola sekitar x). 4. Buktikan kekontinuan di titik x₀ ∈ A menggunakan ε-δ.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Pastikan f terbatas dengan batas bawah positif m &gt; 0. 2. Verifikasi g(x) ≥ m karena d(x, a) ≥ d(x, A), dan g(x) ≤ M karena f(a) ≤ M serta inf_{a ∈ A} d(x, a) / d(x, A) = 1. 3. Periksa kekontinuan di luar A memakai sifat batas dan kekontinuan fungsi jarak (d(x, a)/d(x, A) terbatas seragam pada persekitaran x). 4. Buktikan kekontinuan di titik x₀ ∈ A menggunakan ε-δ.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: jika A = {0, 1} dengan f(0) = 1, f(1) = 2 di ℝ, hitung g(1/2) = min(1·(1/2)/(1/2), 2·(1/2)/(1/2)) = 1. Latihan: uji kekontinuan formula tersebut saat x → 0 dan x → 1.</p>
   <h4>Batas Cakupan</h4><p>Hanya menyoroti versi positif terbatas; kasus umum digeser dengan menambahkan konstanta.</p>
   <h4>Keterkaitan</h4><p>Membandingkan rumus eksplisit metrik dengan deret geometris Bab 5C. Sumber utama: Munkres (2000), §33 &amp; §35, ISBN 0-13-181629-2; Willard (2004), §15 &amp; §23, ISBN 0-486-43479-6.</p>
@@ -923,7 +923,7 @@
   <h4>Poin bahasan</h4><p>Kombinasi definisi T₆ (T₄ + setiap tertutup adalah G_δ) dengan deret seragam f = ∑ 2⁻ⁿ f_n dari Bab 3D.</p>
   <h4>Definisi &amp; notasi</h4><p>A tertutup G_δ ⇒ A = ⋂_{n=1}^∞ U_n ⇒ f(x) = ∑_{n=1}^∞ 2⁻ⁿ f_n(x) memenuhi f⁻¹({0}) = A.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Tuliskan A sebagai irisan terbilang himpunan terbuka U_n. 2. Gunakan Lemma Urysohn pada A dan X \ U_n untuk membangun f_n. 3. Buktikan kekontinuan jumlah deret dan cek f(x) = 0 ⇔ x ∈ A.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: buktikan juga kebalikannya bahwa bila setiap himpunan tertutup adalah zero-set, maka X normal sempurna. Latihan: tunjukkan bahwa bila A dan B tertutup saling asing di T₆, ada f: X → [0, 1] dengan f⁻¹({0})=A dan f⁻¹({1})=B.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada ℝ dengan topologi biasa, A = [0, 1] adalah irisan terbilang U_n = (−1/n, 1 + 1/n); dengan f_n(x) = min(1, n · d(x, [0, 1])) diperoleh f(x) = ∑_{n=1}^∞ 2⁻ⁿ f_n(x) yang memenuhi f⁻¹({0}) = [0, 1]. Latihan: tunjukkan bahwa bila A dan B tertutup saling asing di T₆, ada f: X → [0, 1] dengan f⁻¹({0})=A dan f⁻¹({1})=B.</p>
   <h4>Batas Cakupan</h4><p>Hanya menggunakan alat Bab 2–3 tanpa teorema metrisasi.</p>
   <h4>Keterkaitan</h4><p>Menguji penguasaan Lemma Urysohn kuat. Sumber utama: Munkres (2000), §33, ISBN 0-13-181629-2; Willard (2004), §15, ISBN 0-486-43479-6.</p>
   <h4>Kesalahan umum</h4><p>Lupa menunjukkan f(x) ∈ [0, 1] untuk semua x ketika membentuk jumlah deret tak hingga.</p>
@@ -948,7 +948,7 @@
   <h4>Tujuan</h4><p>Mampu menggunakan Lemma Urysohn untuk membuktikan sifat sekunder: pemisahan kuat dua himpunan tertutup dengan cl(U) ∩ cl(V) = ∅ dan eksistensi fungsi pada ruang terhubung.</p>
   <h4>Poin bahasan</h4><p>U = f⁻¹([0, 1/3)), V = f⁻¹((2/3, 1]); kardinalitas ruang T₄ terhubung dengan |X| ≥ 2.</p>
   <h4>Definisi &amp; notasi</h4><p>X terhubung dan T₄ dengan minimal dua titik ⇒ |X| ≥ 𝔠 (kardinalitas kontinum).</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Ambil x ≠ y di X. 2. Bangun fungsi Urysohn f dengan f(x)=0, f(y)=1. 3. Gunakan Teorema Nilai Antara untuk menyimpulkan f surjektif ke [0, 1]. 4. Simpulkan |X| ≥ |[0, 1]| = 𝔠.</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Untuk dua himpunan tertutup saling asing A dan B di ruang normal X, bangun fungsi Urysohn f: X → [0, 1] dengan f(A) = {0} dan f(B) = {1}. 2. Definisikan U = f⁻¹([0, 1/3)) dan V = f⁻¹((2/3, 1]) sebagai himpunan terbuka yang memuat A dan B. 3. Karena f kontinu, diperoleh cl(U) ⊆ f⁻¹([0, 1/3]) dan cl(V) ⊆ f⁻¹([2/3, 1]), sehingga cl(U) ∩ cl(V) = ∅. 4. Untuk pembuktian kardinalitas |X| ≥ 𝔠 pada ruang T₄ terhubung tak trivial, rujuk alur Bab 4E.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: setiap ruang metrik terhubung tak trivial wajib tak terhitung. Latihan: buktikan tidak ada ruang T₄ terhubung dengan tepat 5 titik.</p>
   <h4>Batas Cakupan</h4><p>Memanfaatkan hasil Bab 4E tanpa mengulang konstruksi inti Bab 2.</p>
   <h4>Keterkaitan</h4><p>Melatih penggunaan Lemma Urysohn sebagai kotak hitam dalam pembuktian. Sumber utama: Munkres (2000), §33, ISBN 0-13-181629-2; Willard (2004), §15, ISBN 0-486-43479-6.</p>
@@ -1019,7 +1019,7 @@
   <h4>Poin bahasan</h4><p>Bukti retraksi bola tertutup Dⁿ; bukti setiap himpunan tertutup di ruang normal memiliki fungsi kontinu penentu (jika T₆).</p>
   <h4>Definisi &amp; notasi</h4><p>X normal, A tertutup, f: A → Dⁿ kontinu ⇒ ∃ g: X → Dⁿ kontinu dengan g|_A = f.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Identifikasi Dⁿ homeomorfik dengan [0, 1]ⁿ (atau gunakan proyeksi radial seperti subbab C). 2. Perluas komponen demi komponen ke ℝⁿ. 3. Proyeksikan kembali ke Dⁿ.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: buktikan bahwa jika A ⊆ X tertutup dan homeomorfik dengan ruang Euklides ℝⁿ, maka A adalah retrak dari setiap ruang normal X yang memuatnya. Latihan: buktikan bahwa ruang kompak Hausdorff X dengan subruang tertutup A memungkinkan perluasan C(A, ℂ) → C(X, ℂ).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: perluas f: S¹ → D² dengan f(x, y) = (x/2, y/2) dari lingkaran satuan S¹ ke bidang ℝ² menggunakan Tietze per komponen, lalu terapkan proyeksi radial p(z) = z / max(1, |z|) sehingga citra perluasan tetap berada di cakram tertutup D². Latihan: buktikan bahwa ruang kompak Hausdorff X dengan subruang tertutup A memungkinkan perluasan C(A, ℂ) → C(X, ℂ).</p>
   <h4>Batas Cakupan</h4><p>Hanya memanfaatkan alat Bab 5–7.</p>
   <h4>Keterkaitan</h4><p>Menutup rangkaian latihan inti Bab 13–14 sebelum masuk ke aplikasi cerita (Bab 15–18). Sumber utama: Munkres (2000), §35, ISBN 0-13-181629-2; Engelking (1989), §2.1, ISBN 3-88538-006-4.</p>
   <h4>Kesalahan umum</h4><p>Lupa bahwa perluasan f: A → Dⁿ tidak otomatis mempertahankan norma Euklides tanpa proyeksi radial.</p>
