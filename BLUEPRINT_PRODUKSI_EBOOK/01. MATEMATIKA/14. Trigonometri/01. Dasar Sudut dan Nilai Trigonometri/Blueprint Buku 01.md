@@ -2,2122 +2,1555 @@
 
 <h2>Daftar Bab Buku 01</h2>
 
-<p><strong>Batas Cakupan:</strong> konversi derajat-radian, sistem seksagesimal DMS, ukuran busur, luas juring dan tembereng, sudut bertanda dan koterminal, serta aplikasi roda/gir dan piringan mesin; perbandingan trigonometri segitiga siku-siku serta nilai lingkaran satuan menjadi milik Buku 02–03, dan geometri sudut serta bangun datar menjadi milik cabang Geometri.</p>
-
-<p><strong>Daftar Pustaka Utama:</strong></p>
-<ul>
-<li>Abramson, J. (2015). <em>Algebra and Trigonometry</em> (1st ed.). OpenStax College, Rice University. ISBN 978-1-938168-37-6. https://openstax.org/books/algebra-and-trigonometry/pages/index</li>
-<li>Gelfand, I. M., &amp; Saul, M. (2001). <em>Trigonometry</em>. Birkhäuser Boston. ISBN 978-0-8176-3914-3. https://www.abebooks.com/9780817639143/Trigonometry-Gelfand-I.M-Saul-Mark-0817639144/plp</li>
-<li>Stewart, J., Redlin, L., &amp; Watson, S. (2016). <em>Precalculus: Mathematics for Calculus</em> (7th ed.). Cengage Learning. ISBN 978-1-305-07175-9. https://www.cengage.com/c/precalculus-mathematics-for-calculus-7e-stewart-redlin-watson/9781305071759</li>
-</ul>
+<p><strong>Bidang:</strong> 01. Matematika | <strong>Cabang:</strong> 14. Trigonometri | <strong>Rumpun:</strong> 01. Dasar Sudut dan Nilai Trigonometri</p>
+<p><strong>Batas Cakupan:</strong> gagasan sudut terarah, sistem derajat–menit–detik (DMS), ukuran radian dan statusnya dalam SI, konversi derajat–radian, panjang busur, luas juring, luas tembereng geometris dasar, putaran ganda, sudut koterminal, serta aplikasi roda, gir, dan piringan mesin; perbandingan trigonometri segitiga siku-siku menjadi milik Buku 02, lingkaran satuan dan nilai sudut istimewa menjadi milik Buku 03, sudut berelasi serta sudut referensi di empat kuadran menjadi milik Buku 04, dan geometri aksiomatik bangun datar menjadi milik cabang Geometri.</p>
 
 <details>
 <summary><h2>Bab 1: Gagasan sudut dan arah putar</h2></summary>
-<p><strong>Catatan:</strong> Membangun definisi sudut dalam posisi baku sebagai hasil rotasi sinar terhadap titik pangkal, lengkap dengan konvensi arah putar.</p>
+<p><strong>Catatan:</strong> Bab pembuka ini memetakan definisi sudut sebagai rotasi sinar pada bidang, arah putar baku, posisi standar, serta notasi dasar sebelum masuk ke sistem satuan derajat dan radian.</p>
+
   <details>
-  <summary><h3>A. Pengertian sudut sebagai rotasi sinar</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan sudut terbentuk oleh sinar awal yang berputar menuju sinar akhir terhadap titik sudut.</p>
+  <summary><h3>A. Sinar pangkal, titik sudut, dan sinar akhir</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan komponen pembentuk sudut terarah sebagai rotasi satu sinar terhadap titik pangkal tetap.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membedakan definisi sudut statis geometri dengan definisi sudut dinamis berbasis rotasi.</p>
-  <h4>Poin bahasan</h4>
-  <p>Sinar awal (initial side); sinar akhir (terminal side); titik sudut (vertex) di titik asal.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Sudut θ adalah ukuran rotasi sinar dari sisi awal menuju sisi akhir; sudut dapat bernilai positif, negatif, atau melebihi satu putaran (Abramson, 2015, Bab 7.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tetapkan titik pangkal O. 2. Gambar sinar awal. 3. Putar sinar tersebut ke posisi akhir dan beri panah arah rotasi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Rotasi seperempat putaran berlawanan jarum jam dari sumbu-x positif menghasilkan sinar akhir pada sumbu-y positif (90°). Latihan: gambarkan posisi sinar akhir dari rotasi setengah putaran.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Belum membahas nilai sinus atau kosinus dari sudut tersebut (milik Buku 02–03).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi landasan konseptual bagi pengukuran derajat (Bab 2) dan radian (Bab 3).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira sudut hanya berupa bukaan dua segmen garis yang nilainya selalu antara 0° dan 180°.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengidentifikasi titik sudut (vertex), sinar pangkal (initial side), dan sinar akhir (terminal side) pada sudut bidang.</p>
+  <h4>Poin bahasan</h4><ul><li>Perbedaan sudut statis geometri versus sudut rotasi trigonometri</li><li>Konstruksi sudut dari pasangan sinar berpangkal sama O</li><li>Penamaan sudut tiga huruf seperti ∠AOB dan simbol Yunani θ</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Titik sudut (vertex) \(O\); sinar pangkal \(\overrightarrow{OA}\); sinar akhir \(\overrightarrow{OB}\); sudut terarah \(\theta\) (Sullivan, 2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Tetapkan titik pangkal \(O\) sebagai pusat putar. (2) Gambarkan sinar pangkal \(\overrightarrow{OA}\). (3) Putar sinar tersebut ke posisi sinar akhir \(\overrightarrow{OB}\) dan tandai busur arah putar dengan panah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika jarum jam menunjuk angka 3 sebagai sinar pangkal lalu berputar ke angka 12 sebagai sinar akhir, titik pusat poros adalah \(O\), dan sudut terarahnya bernilai \(90^\circ\) ke arah berlawanan jarum jam. Latihan: sebutkan titik sudut, sinar pangkal, dan sinar akhir dari rotasi sinar \(\overrightarrow{OP}\) menuju \(\overrightarrow{OQ}\) yang membentuk seperempat putaran.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas sifat kongruensi segitiga atau bukti aksioma sudut Euclid (ranah cabang Geometri) (Gelfand &amp; Saul, 2001).</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar seluruh Bab 1–12; prasyarat langsung untuk konvensi sudut positif/negatif di Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Menggambar busur sudut tanpa panah sehingga arah rotasi dari sinar pangkal ke sinar akhir tidak terbaca.</p>
   </details>
+
   <details>
-  <summary><h3>B. Sudut dalam posisi baku (standard position)</h3></summary>
-  <p><strong>Catatan:</strong> Menetapkan orientasi standar sudut pada bidang koordinat Kartesius.</p>
+  <summary><h3>B. Arah putar berlawanan dan searah jarum jam</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan konvensi internasional tanda sudut berdasarkan orientasi rotasi pada bidang Kartesius.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menempatkan titik sudut dan sisi awal secara konsisten agar kuadran sudut dapat dibaca langsung.</p>
-  <h4>Poin bahasan</h4>
-  <p>Titik sudut di (0, 0); sisi awal pada sumbu-x positif; kuadran I–IV.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Suatu sudut berada dalam posisi baku bila titik sudutnya di titik asal O(0, 0) dan sisi awalnya berimpit dengan sumbu-x positif (Stewart dkk., 2016, Bab 6.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Letakkan O di (0, 0). 2. Gambar sisi awal sepanjang sumbu-x positif. 3. Identifikasi kuadran tempat sisi akhir jatuh.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sudut 140° dalam posisi baku memiliki sisi akhir di kuadran II, sedangkan sudut 225° berada di kuadran III. Latihan: tentukan kuadran posisi baku bagi 310° dan 40°.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas transformasi koordinat polar maupun rotasi sumbu.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mempersiapkan penentuan tanda kuadran pada Buku 03 dan sudut koterminal Bab 12.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggambar sisi awal pada sumbu-y positif saat diminta menggambar posisi baku.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan arah putar positif (berlawanan jarum jam) dari arah putar negatif (searah jarum jam).</p>
+  <h4>Poin bahasan</h4><ul><li>Alasan historis-matematis konvensi berlawanan jarum jam (CCW)</li><li>Visualisasi panah putar searah jarum jam (CW)</li><li>Keterkaitan orientasi kanan pada sumbu koordinat Kartesius</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Orientasi berlawanan jarum jam (counterclockwise, CCW) bernilai positif; searah jarum jam (clockwise, CW) bernilai negatif (Sullivan, 2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Posisikan diri memandang bidang dari depan sumbu \(+z\). (2) Ikuti lintasan panah dari sinar pangkal ke sinar akhir. (3) Beri tanda positif bila gerak berlawanan jarum jam dan negatif bila searah jarum jam.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sinar pada arah timur yang diputar ke arah utara menempuh seperempat putaran CCW (positif). Sebaliknya, putaran dari arah timur ke selatan menempuh seperempat putaran CW (negatif). Latihan: tentukan tanda arah putar saat jarum menit bergerak dari angka 12 menuju angka 4.</p>
+  <h4>Batas Cakupan</h4><p>Perhitungan besar angka derajat atau radian spesifik ditunda ke Bab 2 dan Bab 3 (Sullivan, 2020).</p>
+  <h4>Keterkaitan</h4><p>Prasyarat: 1.A. Diperdalam secara kuantitatif pada Bab 10 (Sudut positif dan negatif).</p>
+  <h4>Kesalahan umum</h4><p>Menyangka arah jarum jam bernilai positif karena jarum jam bergerak ‘maju’ secara waktu.</p>
   </details>
+
   <details>
-  <summary><h3>C. Konvensi arah berlawanan vs searah jarum jam</h3></summary>
-  <p><strong>Catatan:</strong> Mengaitkan arah rotasi dengan tanda aljabar sudut.</p>
+  <summary><h3>C. Contoh sudut pada jarum jam dan kompas</h3></summary>
+  <p><strong>Catatan:</strong> Melatih pembacaan fraksi putaran dari perangkat nyata berupa jam analog dan arah mata angin.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menentukan tanda positif dan negatif berdasarkan arah putar sinar akhir terhadap sinar awal.</p>
-  <h4>Poin bahasan</h4>
-  <p>Berlawanan jarum jam (CCW) = positif; searah jarum jam (CW) = negatif.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Rotasi berlawanan arah jarum jam (counterclockwise) diberi tanda positif, sedangkan searah jarum jam (clockwise) diberi tanda negatif (Abramson, 2015, Bab 7.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Perhatikan kepala panah lengkung sudut. 2. Bila mengarah dari sumbu-x positif menuju sumbu-y positif, catat tanda (+). 3. Bila menuju sumbu-y negatif, catat tanda (−).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Putaran seperempat lingkaran dari sumbu-x positif ke sumbu-y negatif adalah −90° (CW), berbeda arah dengan +270° (CCW). Latihan: nyatakan arah putar sudut −45° dan +135°.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Konvensi arah navigasi (azimut kompas searah jarum jam dari Utara) dicatat hanya sebagai pengecualian kontekstual.</p>
-  <h4>Keterkaitan</h4>
-  <p>Diterapkan kembali secara penuh pada Bab 10 (sudut positif dan negatif).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menukar tanda positif dan negatif karena terbiasa membaca arah putar jarum jam.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung fraksi putaran antara dua posisi jarum jam atau dua arah mata angin utama.</p>
+  <h4>Poin bahasan</h4><ul><li>Pembagian 12 jam menjadi 12 interval sudut sama besar</li><li>Pergerakan jarum menit (60 langkah) dan jarum jam (12 langkah)</li><li>Perbedaan acuan 0° pada kompas (Utara, CW) versus matematika (Timur, CCW)</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>1 putaran penuh \(= 1\text{ rev}\); selisih antar-angka jam \(= \frac{1}{12}\) putaran (Gelfand &amp; Saul, 2001).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Hitung selisih jumlah langkah skala (misal 12 jam atau 60 menit). (2) Bagi selisih tersebut dengan total langkah dalam satu putaran penuh. (3) Sertakan arah putar (CW atau CCW) sesuai konteks soal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari angka 12 ke angka 3 pada jam dinding, jarum menempuh \(\frac{3}{12} = \frac{1}{4}\) putaran searah jarum jam. Pada saat pukul 03.00, sudut terkecil antara jarum jam dan jarum menit tepat \(\frac{1}{4}\) putaran. Latihan: tentukan fraksi putaran terkecil antara jarum jam dan jarum menit tepat pada pukul 04.00.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas koreksi gerak kontinu jarum jam pada menit tak bulat selain pengantar di 2.C (Gelfand &amp; Saul, 2001).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan 1.B ke konversi derajat penuh pada Bab 2.A.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan azimut kompas (diukur dari Utara searah jarum jam) dengan posisi standar trigonometri (dari sumbu-\(x\) positif CCW).</p>
   </details>
+
   <details>
-  <summary><h3>D. Sudut kuadrantal pada sumbu koordinat</h3></summary>
-  <p><strong>Catatan:</strong> Mengenali sudut-sudut yang sisi akhirnya tepat jatuh di sumbu-x atau sumbu-y.</p>
+  <summary><h3>D. Mencatat besar putaran dalam posisi standar</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan posisi standar sudut pada bidang Kartesius agar setiap sudut memiliki titik acuan seragam.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membedakan sudut kuadrantal dari sudut yang terletak di dalam interior salah satu kuadran.</p>
-  <h4>Poin bahasan</h4>
-  <p>0°, 90°, 180°, 270°, 360°; posisi pada batas antar-kuadran.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Sudut kuadrantal adalah sudut dalam posisi baku yang sisi akhirnya berimpit dengan salah satu sumbu koordinat (Stewart dkk., 2016, Bab 6.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Bagi 360° menjadi 4 bagian sama besar (90°). 2. Periksa apakah sudut merupakan kelipatan bulat 90°. 3. Catat ia tidak berada di dalam kuadran mana pun.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sudut −180° dan +540° keduanya merupakan sudut kuadrantal pada sumbu-x negatif. Latihan: periksa apakah 450° dan 600° termasuk sudut kuadrantal.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Nilai fungsi trigonometri pada sudut kuadrantal dipelajari di Buku 03.</p>
-  <h4>Keterkaitan</h4>
-  <p>Penting saat memetakan batas kuadran pada Bab 11–12.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memasukkan sudut 90° ke dalam kuadran I atau kuadran II.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menggambar sudut dalam posisi standar dan menentukan apakah sinar akhir terletak di kuadran I–IV atau pada sumbu.</p>
+  <h4>Poin bahasan</h4><ul><li>Definisi posisi standar: vertex di (0,0), sinar pangkal di sumbu-x positif</li><li>Pembedaan sudut kuadran versus sudut kuadrantal</li><li>Pencatatan fraksi putaran beserta arahnya</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Posisi standar: \(O = (0,0)\) dan sinar pangkal pada \(\{(x,0) : x \ge 0\}\); sudut kuadrantal (quadrantal angle) (Sullivan, 2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Letakkan vertex pada titik asal \((0,0)\). (2) Himpitkan sinar pangkal dengan sumbu-\(x\) positif. (3) Putar sesuai fraksi dan arah putar, lalu catat kuadran atau sumbu tempat sinar akhir berhenti.</p>
+  <h4>Contoh &amp; latihan</h4><p>Rotasi sebesar \(\frac{3}{8}\) putaran CCW menempatkan sinar akhir di antara \(\frac{1}{4}\) dan \(\frac{1}{2}\) putaran, yaitu pada Kuadran II. Rotasi \(\frac{1}{2}\) putaran mendarat tepat di sumbu-\(x\) negatif (sudut kuadrantal). Latihan: tentukan letak sinar akhir dari rotasi \(\frac{5}{8}\) putaran CCW dan \(\frac{1}{4}\) putaran CW.</p>
+  <h4>Batas Cakupan</h4><p>Rumus relasi sudut di keempat kuadran menjadi milik Buku 04 (Sullivan, 2020).</p>
+  <h4>Keterkaitan</h4><p>Prasyarat untuk Bab 10, Bab 12 (koterminal), dan Buku 04.</p>
+  <h4>Kesalahan umum</h4><p>Meletakkan sinar pangkal di sumbu-\(y\) positif saat diminta menggambar sudut dalam posisi standar.</p>
   </details>
+
   <details>
-  <summary><h3>E. Peta cakupan dan peran sudut dalam Buku 01</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan alur buku dari ukuran derajat/radian menuju busur, juring, tembereng, dan aplikasi mekanik.</p>
+  <summary><h3>E. Sudut pada putaran roda dan poros sederhana</h3></summary>
+  <p><strong>Catatan:</strong> Mengaitkan gagasan rotasi sudut dengan gerak melingkar benda berputar seperti roda, kipas, dan kincir.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mengidentifikasi batas tegas antara Buku 01 (ukuran sudut & busur) dan Buku 02–03 (perbandingan trigonometri).</p>
-  <h4>Poin bahasan</h4>
-  <p>Bab 1–4: ukuran & konversi; Bab 5–9: busur, juring, tembereng; Bab 10–19: sudut umum & aplikasi.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Buku 01 membatasi diri pada geometri metrik lingkaran dan ukuran sudut tanpa mendefinisikan rasio sinus, kosinus, maupun tangen (Gelfand & Saul, 2001, Bab 1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Kuasai satuan derajat dan radian (Bab 2–4). 2. Terapkan pada panjang busur dan luas irisan lingkaran (Bab 5–9). 3. Perluas ke sudut sebarang dan soal terapan (Bab 10–19).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Roda berdiameter 70 cm yang berputar 1 putaran menempuh jarak πd ≈ 219,91 cm; perhitungan ini selesai hanya dengan alat Buku 01. Latihan: sebutkan dua topik yang diserahkan ke Buku 02 dan 03.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Perbandingan sisi segitiga siku-siku menjadi cakupan Buku 02.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mengaitkan seluruh 19 bab Buku 01 sebagai satu kesatuan pra-trigonometri.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mencampuradukkan panjang busur dengan nilai sinus sudut pada soal pemanasan.</p>
+  <h4>Tujuan</h4><p>Pembaca dapat menyatakan jumlah rotasi sebuah poros dalam satuan putaran penuh atau fraksi putaran.</p>
+  <h4>Poin bahasan</h4><ul><li>Satu rotasi titik penanda pada pinggir roda</li><li>Perbandingan kecepatan sudut dua roda berporos sama</li><li>Pemodelan rotasi berulang dalam rentang waktu tertentu</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Jumlah putaran \(N\); sudut rotasi sebagai kelipatan putaran penuh \(N\text{ rev}\) (ISO 80000-3, 2006).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Tandai satu titik acuan \(P\) pada tepi roda. (2) Hitung berapa kali \(P\) kembali melintasi garis pangkal awal selama waktu pengamatan. (3) Catat putaran penuh dan sisa fraksi putaran terakhir.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah bilah kincir angin berputar 5 kali penuh lalu berhenti pada posisi seperempat putaran berikutnya; total rotasi sudutnya adalah \(5{,}25\) putaran. Latihan: bila roda berputar 12 putaran per menit, hitung fraksi atau jumlah putaran yang ditempuh dalam waktu 10 detik.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menghitung jarak tempuh linier atau keliling roda pada subbab ini; hal tersebut dibahas di Bab 9 dan Bab 13 (ISO 80000-3, 2006).</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan intuisi gerak rotasi sebelum Bab 11 (putaran ganda) dan Bab 13 (roda dan gir).</p>
+  <h4>Kesalahan umum</h4><p>Menyisihkan sisa fraksi putaran sehingga hanya mencatat bilangan bulat putaran penuh.</p>
   </details>
+
+  <details>
+  <summary><h3>F. Memeriksa keterkaitan sudut dan panjang busur secara kualitatif</h3></summary>
+  <p><strong>Catatan:</strong> Menanamkan intuisi proporsionalitas antara besar sudut pusat dan panjang busur pada satu lingkaran.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memprediksi secara kualitatif bahwa menggandakan sudut pusat pada jari-jari tetap akan menggandakan panjang busur.</p>
+  <h4>Poin bahasan</h4><ul><li>Perbandingan dua busur dari sudut pusat berbeda pada lingkaran sama</li><li>Pengaruh perubahan jari-jari terhadap panjang busur untuk sudut tetap</li><li>Pengantar awal bahwa sudut tidak bergantung pada ukuran jari-jari</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Busur \(s\) yang dihadap sudut pusat \(\theta\) pada lingkaran berjari-jari \(r\); proporsionalitas \(s \propto \theta\) (Gelfand &amp; Saul, 2001).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Gambar dua lingkaran sepusat (konsentris) berjari-jari \(r_1 &lt; r_2\). (2) Tarik dua sinar sudut pusat \(\theta\) yang memotong kedua lingkaran. (3) Bandingkan secara visual bahwa busur di lingkaran luar lebih panjang, namun sudut pusatnya tetap sama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada sebuah pizza berdiameter tetap, potongan bersudut pusat dua kali lebih besar memiliki panjang pinggiran (busur) tepat dua kali lebih panjang. Latihan: jika jari-jari lingkaran digandakan sedangkan sudut pusat tetap sama, jelaskan bagaimana perubahan panjang busur dibandingkan panjang tali busurnya.</p>
+  <h4>Batas Cakupan</h4><p>Rumus kuantitatif \(s = r\theta\) belum dipakai sebelum sistem radian didefinisikan pada Bab 3 dan Bab 5 (Gelfand &amp; Saul, 2001).</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 1 dan mengantar langsung ke ukuran derajat di Bab 2 serta ukuran radian di Bab 3.</p>
+  <h4>Kesalahan umum</h4><p>Mengira bahwa tali busur (chord) juga otomatis berlipat ganda ketika sudut pusatnya digandakan.</p>
+  </details>
+
 </details>
 
 <details>
 <summary><h2>Bab 2: Ukuran derajat menit dan detik</h2></summary>
-<p><strong>Catatan:</strong> Menguraikan sistem seksagesimal (basis 60) untuk sudut: derajat (°), menit busur (′), dan detik busur (″), beserta konversi ke derajat desimal.</p>
+<p><strong>Catatan:</strong> Bab ini memformalkan sistem seksagesimal—derajat (°), menit busur (′), dan detik busur (″)—serta konversi dua arah antara format desimal derajat dan DMS.</p>
+
   <details>
-  <summary><h3>A. Sistem seksagesimal dalam pembagian lingkaran</h3></summary>
-  <p><strong>Catatan:</strong> Menelusuri struktur basis 60 yang membagi satu putaran penuh menjadi 360 bagian sama besar.</p>
+  <summary><h3>A. Satu putaran penuh dan pembagian 360 derajat</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan definisi derajat sebagai 1/360 dari satu putaran penuh serta klasifikasi sudut dasar.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memahami hubungan 1° = 60′ dan 1′ = 60″ beserta asal historisnya pada pengukuran astronomi.</p>
-  <h4>Poin bahasan</h4>
-  <p>1 putaran = 360°; 1° = 60′ (menit busur); 1′ = 60″ (detik busur); 1° = 3.600″.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam sistem DMS (Degrees, Minutes, Seconds), satu derajat dibagi atas 60 menit dan satu menit dibagi atas 60 detik (Abramson, 2015, Bab 7.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Kalikan derajat dengan 60 untuk menit. 2. Kalikan menit dengan 60 untuk detik. 3. Pastikan nilai akhir menit dan detik berada dalam rentang 0 sampai kurang dari 60.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Setengah derajat sama dengan 30′, dan sepersepuluh derajat sama dengan 6′ atau 360″. Latihan: ubah 2,5′ ke dalam satuan detik busur.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas koordinat geografi lintang–bujur secara mendalam.</p>
-  <h4>Keterkaitan</h4>
-  <p>Prasyarat langsung untuk konversi DMS ke derajat desimal pada Bab 2B.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan basis 100 alih-alih basis 60 sehingga menulis 1,5° sebagai 1° 50′.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengonversi fraksi putaran menjadi derajat dan mengklasifikasikan sudut lancip, siku-siku, tumpul, dan lurus.</p>
+  <h4>Poin bahasan</h4><ul><li>Definisi \(1^\circ = \frac{1}{360}\) putaran penuh</li><li>Nilai sudut patokan: \(90^\circ, 180^\circ, 270^\circ, 360^\circ\)</li><li>Catatan BIPM mengenai status derajat sebagai satuan non-SI yang diterima untuk digunakan bersama SI</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Derajat \(^\circ\): \(1\text{ putaran penuh} = 360^\circ\); \(1^\circ = \frac{\pi}{180}\text{ rad}\) (BIPM, 2026; ISO 80000-3, 2006).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Nyatakan besar rotasi sebagai fraksi putaran \(f\). (2) Kalikan \(f\) dengan \(360^\circ\). (3) Kelompokkan hasil menurut rentang: lancip (\(0^\circ &lt; \theta &lt; 90^\circ\)), siku-siku (\(90^\circ\)), tumpul (\(90^\circ &lt; \theta &lt; 180^\circ\)), lurus (\(180^\circ\)), atau refleks (\(180^\circ &lt; \theta &lt; 360^\circ\)).</p>
+  <h4>Contoh &amp; latihan</h4><p>Satu perenam putaran penuh sama dengan \(\frac{1}{6} \times 360^\circ = 60^\circ\) (sudut lancip), sedangkan \(\frac{5}{12}\) putaran adalah \(150^\circ\) (sudut tumpul). Latihan: hitung besar derajat dari \(\frac{3}{8}\) putaran penuh dan sebutkan jenis sudutnya.</p>
+  <h4>Batas Cakupan</h4><p>Konversi sudut derajat ke radian dibahas rinci pada Bab 4 (BIPM, 2026).</p>
+  <h4>Keterkaitan</h4><p>Lanjutan dari 1.C dan 1.D; menjadi dasar notasi DMS di 2.B.</p>
+  <h4>Kesalahan umum</h4><p>Menulis nilai sudut tanpa simbol derajat \(^\circ\), yang dapat disalahartikan sebagai radian dalam perhitungan kalkulus.</p>
   </details>
+
   <details>
-  <summary><h3>B. Konversi DMS ke derajat desimal (DD)</h3></summary>
-  <p><strong>Catatan:</strong> Mengubah notasi D° M′ S″ menjadi bilangan desimal derajat untuk perhitungan kalkulator.</p>
+  <summary><h3>B. Pembagian menit busur dan detik busur (sistem DMS)</h3></summary>
+  <p><strong>Catatan:</strong> Memperkenalkan subdivisi seksagesimal: \(1^\circ = 60'\) dan \(1' = 60'' = \frac{1}{3600}^\circ\).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menguasai rumus penjumlahan pecahan berpenyebut 60 dan 3.600 dengan pembulatan terkontrol.</p>
-  <h4>Poin bahasan</h4>
-  <p>DD = D + M/60 + S/3.600 (untuk sudut negatif: −(D + M/60 + S/3.600)).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk D ≥ 0, 0 ≤ M ≤ 59, dan 0 ≤ S ≤ 59,99..., derajat desimalnya adalah D + M/60 + S/3.600 (Stewart dkk., 2016, Bab 6.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Pisahkan komponen D, M, S. 2. Hitung M/60 dan S/3.600. 3. Jumlahkan bersama D lalu bulatkan sesuai ketelitian yang diminta.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>37° 15′ 36″ = 37 + 15/60 + 36/3.600 = 37 + 0,25 + 0,01 = 37,26°. Latihan: konversikan 18° 45′ 18″ ke derajat desimal eksak.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Sudut negatif diproses nilai mutlaknya terlebih dahulu sebelum memberi tanda minus.</p>
-  <h4>Keterkaitan</h4>
-  <p>Digunakan sebelum mengonversi sudut DMS ke radian pada Bab 4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membagi detik dengan 60 bukan 3.600, atau menerapkan tanda minus hanya pada komponen derajat D.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyatakan hubungan antar-satuan derajat, menit busur, dan detik busur serta melakukan operasi penjumlahan-pengurangan sederhana.</p>
+  <h4>Poin bahasan</h4><ul><li>Definisi \(1^\circ = 60'\) (menit busur) dan \(1' = 60''\) (detik busur)</li><li>Pembagian desimal versus sistem basis-60 dalam navigasi dan astronomi</li><li>Aturan peminjaman (borrowing) saat mengurangkan sudut DMS</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>\(1^\circ = 60'\), \(1' = 60''\), \(1^\circ = 3600''\); sistem DMS (Degrees-Minutes-Seconds) (Sullivan, 2020; BIPM, 2026).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Untuk penjumlahan, jumlahkan detik, menit, dan derajat secara terpisah. (2) Bila detik atau menit \(\ge 60\), kurangi 60 dan bawa 1 ke satuan di sebelah kiri. (3) Untuk pengurangan, bila nilai yang dikurangi lebih kecil, pinjam 1 dari satuan di sebelah kiri sebagai 60.</p>
+  <h4>Contoh &amp; latihan</h4><p>Penjumlahan \(24^\circ 42' 35'' + 15^\circ 30' 40''\) menghasilkan \(39^\circ 72' 75'' = 39^\circ 73' 15'' = 40^\circ 13' 15''\). Latihan: hitung selisih \(90^\circ - 37^\circ 15' 20''\) dalam format DMS.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas konversi koordinat lintang-bujur GPS atau koreksi refraksi atmosfer astronomi (BIPM, 2026).</p>
+  <h4>Keterkaitan</h4><p>Prasyarat: 2.A. Diterapkan pada konversi desimal di 2.C.</p>
+  <h4>Kesalahan umum</h4><p>Melakukan peminjaman sebagai 100 alih-alih 60 saat mengurangkan menit atau detik busur.</p>
   </details>
+
   <details>
-  <summary><h3>C. Konversi derajat desimal (DD) ke DMS</h3></summary>
-  <p><strong>Catatan:</strong> Mengembalikan nilai derajat desimal ke bentuk derajat, menit, dan detik bulat.</p>
+  <summary><h3>C. Konversi contoh 37° 15′ dan desimal derajat dua arah</h3></summary>
+  <p><strong>Catatan:</strong> Melatih konversi numerik bolak-balik antara format DMS dan format derajat desimal (DD).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menerapkan pemisahan bagian bulat dan bagian pecahan secara bertahap.</p>
-  <h4>Poin bahasan</h4>
-  <p>D = ⌊DD⌋; M = ⌊60·(DD − D)⌋; S = 60·(60·(DD − D) − M).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Setiap nilai DD ≥ 0 terurai unik menjadi D° M′ S″ dengan mengambil bagian bulat pada tiap tahap perkalian 60 (Abramson, 2015, Bab 7.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Ambil bagian bulat sebagai D. 2. Kalikan sisa desimal dengan 60; ambil bagian bulat sebagai M. 3. Kalikan sisa desimal kedua dengan 60 sebagai S.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Ubah 42,625°: D = 42°; 0,625 × 60 = 37,5 → M = 37′; 0,5 × 60 = 30″; hasilnya 42° 37′ 30″. Latihan: ubah 125,31° menjadi DMS.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembulatan detik ke 60″ wajib dinaikkan (carry) menambah 1′.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi siklus dua arah dengan Bab 2B dan tabel Bab 14.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa melakukan carry ketika hasil pembulatan detik mencapai 60″ atau menit mencapai 60′.</p>
+  <h4>Tujuan</h4><p>Pembaca dapat mengonversi \(37^\circ 15'\) ke desimal derajat dan mengonversi \(32{,}479^\circ\) kembali ke format DMS.</p>
+  <h4>Poin bahasan</h4><ul><li>Rumus DD \(= D + \frac{M}{60} + \frac{S}{3600}\)</li><li>Algoritma kali-60 berulang untuk mengubah DD menjadi DMS</li><li>Pembulatan detik busur terdekat pada aplikasi praktis</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>\(\mathrm{DD} = D + \frac{M}{60} + \frac{S}{3600}\) untuk \(D \in \mathbb{Z}\), \(0 \le M, S &lt; 60\) (Sullivan, 2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) DMS ke DD: bagi menit dengan 60 dan detik dengan 3600, lalu jumlahkan ke derajat. (2) DD ke DMS: pisahkan bagian bulat \(D\); kalikan bagian pecahan dengan 60 untuk memperoleh menit bulat \(M\). (3) Kalikan sisa pecahan menit dengan 60 untuk memperoleh detik \(S\).</p>
+  <h4>Contoh &amp; latihan</h4><p>Sudut \(37^\circ 15'\) sama dengan \(37 + \frac{15}{60} = 37{,}25^\circ\). Sebaliknya, pada \(32{,}479^\circ\): \(0{,}479 \times 60 = 28{,}74'\) dan \(0{,}74 \times 60 = 44{,}4'' \approx 44''\), sehingga hasilnya \(32^\circ 28' 44''\). Latihan: ubah \(48^\circ 36' 18''\) menjadi derajat desimal eksak dan ubah \(12{,}625^\circ\) ke DMS.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas aturan angka penting pengukuran survei geodesi tingkat lanjut (Sullivan, 2020).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan 2.B ke penulisan lambang baku 2.D dan tabel konversi Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Menulis \(37^\circ 15'\) sebagai \(37{,}15^\circ\) (menganggap 15 menit adalah 15/100 derajat).</p>
   </details>
+
   <details>
-  <summary><h3>D. Penjumlahan dan pengurangan sudut DMS</h3></summary>
-  <p><strong>Catatan:</strong> Melakukan aritmetika kolom derajat, menit, dan detik dengan aturan simpan dan pinjam basis 60.</p>
+  <summary><h3>D. Menuliskan lambang sudut dan aturan spasi baku</h3></summary>
+  <p><strong>Catatan:</strong> Memantapkan standar tipografi matematis dan metrologi untuk penulisan derajat, menit, dan detik.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menyelesaikan operasi penjumlahan dengan carry 60 dan pengurangan dengan meminjam 1° = 60′ atau 1′ = 60″.</p>
-  <h4>Poin bahasan</h4>
-  <p>Carry: 60″ → 1′, 60′ → 1°; Pinjam: 1° → 60′, 1′ → 60″.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Operasi penjumlahan dan pengurangan DMS mengikuti aritmetika tempat basis 60 pada kolom menit dan detik (Stewart dkk., 2016, Bab 6.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Sejajarkan kolom °, ′, ″. 2. Kurangkan atau jumlahkan dari kolom detik ke kiri. 3. Lakukan pinjam atau carry kelipatan 60.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>24° 48′ 35″ + 15° 22′ 40″ = 39° 70′ 75″ = 40° 11′ 15″. Latihan: hitung 90° 00′ 00″ − 38° 27′ 19″.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas perkalian sudut oleh pecahan kompleks di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Berguna pada soal pembagian sudut piringan mesin Bab 19.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Meminjam 100 alih-alih 60 saat mengurangkan kolom menit atau detik.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menulis lambang \(^\circ, ', ''\) sesuai aturan BIPM dan menghindari salah tafsir satuan.</p>
+  <h4>Poin bahasan</h4><ul><li>Tidak ada spasi di antara angka dan simbol \(^\circ, ', ''\) menurut BIPM</li><li>Pembedaan tanda prime (\(^\prime\)) dari apostrof lurus komputer (')</li><li>Pembedaan menit busur (\('\)) dari menit waktu (min)</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Simbol resmi derajat \(^\circ\), menit busur \(^\prime\), detik busur \(^{\prime\prime}\) (BIPM, 2026; ISO 80000-3, 2006).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Tulis angka diikuti langsung simbol tanpa spasi, misal \(30^\circ\). (2) Pisahkan blok derajat, menit, dan detik dengan spasi tipis: \(37^\circ 15' 20''\). (3) Cantumkan kata ‘menit busur’ jika konteks teks memuat satuan waktu untuk mencegah ambiguitas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Penulisan baku untuk koordinat sudut adalah \(45^\circ 30' 15''\), bukan \(45\ ^\circ 30\ ' 15\ ''\). Latihan: koreksi penulisan ‘sudut 22,5 deg selama 15 menit gerak rotasi’ agar memenuhi kaidah notasi baku.</p>
+  <h4>Batas Cakupan</h4><p>Aturan tipografi LaTeX umum tidak diulas rinci di luar simbol sudut (BIPM, 2026).</p>
+  <h4>Keterkaitan</h4><p>Menunjang kerapian penulisan seluruh tabel konversi di Bab 14 dan laporan di Bab 19.</p>
+  <h4>Kesalahan umum</h4><p>Menghilangkan tanda derajat pada hasil akhir sehingga nilai \(45^\circ\) tertukar dengan \(45\text{ rad}\).</p>
   </details>
+
   <details>
-  <summary><h3>E. Ketelitian pengukuran dan satuan busur kecil</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan seberapa kecil satu menit dan satu detik busur pada skala lingkaran nyata.</p>
+  <summary><h3>E. Memeriksa keterbatasan satuan derajat pada perhitungan busur</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan mengapa rumus panjang busur dalam derajat selalu memuat faktor koreksi \(\frac{1}{360} \cdot 2\pi\).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menghitung panjang busur yang bersesuaian dengan 1′ dan 1″ pada jari-jari tertentu.</p>
-  <h4>Poin bahasan</h4>
-  <p>1′ ≈ 0,0002909 rad; 1″ ≈ 0,000004848 rad.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada bola bumi dengan jari-jari rata-rata 6.371 km, satu menit busur di lingkaran besar mendekati 1,853 km (mendekati satu mil laut) (Abramson, 2015, Bab 7.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Ubah 1′ ke derajat (1/60°). 2. Konversi ke radian. 3. Kalikan dengan jari-jari R.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada jangka bidik berjari-jari 1 m, pergeseran sudut 1″ hanya menggeser titik ujung sejauh ≈ 4,85 mikrometer! Latihan: taksir jarak busur 1′ pada lingkaran berjari-jari 100 m.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya sebagai contoh skala ketelitian, bukan materi geodesi.</p>
-  <h4>Keterkaitan</h4>
-  <p>Memberi konteks praktis mengapa radian menjadi penting pada Bab 3.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap kesalahan 1° selalu sepele pada jarak pandang jauh.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan alasan munculnya konstanta ekstra \(\frac{\pi}{180}\) saat menghitung busur memakai derajat.</p>
+  <h4>Poin bahasan</h4><ul><li>Rumus busur dalam derajat: \(s = \frac{\theta^\circ}{360^\circ} \cdot 2\pi r\)</li><li>Kebutuhan satuan alami yang menghapus konstanta konversi</li><li>Transisi menuju definisi radian di Bab 3</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>\(s = \frac{\theta^\circ}{180^\circ}\pi r\) untuk sudut dalam derajat (Gelfand &amp; Saul, 2001).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Hitung fraksi putaran \(\theta^\circ / 360^\circ\). (2) Kalikan dengan keliling lingkaran \(2\pi r\). (3) Bandingkan kompleksitas rumus dengan bentuk \(s = r\theta\) yang hanya berlaku untuk radian.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk sudut \(60^\circ\) pada lingkaran berjari-jari \(r = 6\text{ cm}\), panjang busur adalah \(\frac{60}{360} \cdot 2\pi(6) = 2\pi\text{ cm} \approx 6{,}28\text{ cm}\). Latihan: hitung panjang busur untuk sudut \(45^\circ\) dan \(120^\circ\) pada lingkaran \(r = 9\text{ cm}\) menggunakan fraksi keliling.</p>
+  <h4>Batas Cakupan</h4><p>Aplikasi penuh rumus panjang busur \(s = r\theta\) diperdalam pada Bab 5 (Gelfand &amp; Saul, 2001).</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 2 dan memotivasi langsung lahirnya ukuran radian pada Bab 3.</p>
+  <h4>Kesalahan umum</h4><p>Mengalikan langsung \(60 \times 6 = 360\text{ cm}\) tanpa menyertakan faktor \(\pi / 180\).</p>
   </details>
+
 </details>
 
 <details>
 <summary><h2>Bab 3: Ukuran radian</h2></summary>
-<p><strong>Catatan:</strong> Memperkenalkan radian sebagai ukuran sudut tanpa dimensi alami yang didefinisikan langsung dari nisbah panjang busur terhadap jari-jari.</p>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan radian sebagai ukuran sudut alami dalam matematika dan Sistem Internasional (SI), meliputi definisi busur sepanjang jari-jari, sifat tak berdimensi, dan estimasi numerik.</p>
+
   <details>
-  <summary><h3>A. Definisi satu radian melalui busur dan jari-jari</h3></summary>
-  <p><strong>Catatan:</strong> Merumuskan 1 radian sebagai sudut pusat yang panjang busurnya tepat sama dengan jari-jari lingkaran.</p>
+  <summary><h3>A. Busur sepanjang jari-jari sebagai definisi 1 radian</h3></summary>
+  <p><strong>Catatan:</strong> Mendefinisikan 1 radian secara geometris sebagai sudut pusat yang menghadap busur sepanjang jari-jari lingkaran.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memahami mengapa besar 1 radian bersifat konstan dan tidak bergantung pada ukuran jari-jari.</p>
-  <h4>Poin bahasan</h4>
-  <p>θ (rad) = s / r; bila s = r maka θ = 1 rad.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Satu radian adalah ukuran sudut pusat lingkaran yang memotong busur sepanjang jari-jari lingkaran tersebut (Stewart dkk., 2016, Bab 6.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Gambar lingkaran berjari-jari r. 2. Ukur busur sepanjang r di sepanjang keliling. 3. Sudut pusat yang terbentuk tepat 1 rad.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada lingkaran r = 5 cm, busur sepanjang 15 cm membentuk sudut pusat θ = 15/5 = 3 rad. Latihan: berapakah sudut pusat dalam radian bila r = 8 cm dan s = 12 cm?</p>
-  <h4>Batas Cakupan</h4>
-  <p>Kajian formal sudut sebagai nisbah tak berdimensi diperdalam di Bab 8.</p>
-  <h4>Keterkaitan</h4>
-  <p>Landasan langsung bagi rumus konversi Bab 4 dan panjang busur Bab 5.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira 1 radian bergantung pada apakah lingkaran itu kecil (r = 2 cm) atau besar (r = 2 m).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menggambarkan sudut pusat 1 rad pada lingkaran sebarang dan menyatakan definisi formalnya.</p>
+  <h4>Poin bahasan</h4><ul><li>Konstruksi fisik melengkungkan tali sepanjang \(r\) di tepi lingkaran</li><li>Definisi umum \(\theta = s/r\) (rad)</li><li>Konsistensi nilai 1 rad terhadap perubahan jari-jari lingkaran</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>\(1\text{ rad}\) adalah sudut pusat dengan \(s = r\); secara umum \(\theta = \frac{s}{r}\) (rad) (BIPM, 2026; Gelfand &amp; Saul, 2001).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Gambar lingkaran berjari-jari \(r\). (2) Ukur busur sepanjang \(s = r\) di sekeliling lingkaran dari titik awal \(A\) ke titik \(B\). (3) Tarik jari-jari \(OB\); sudut \(\angle AOB\) tepat berukuran \(1\text{ rad}\).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada lingkaran berjari-jari \(5\text{ cm}\), busur sepanjang \(5\text{ cm}\) membentuk sudut pusat tepat \(1\text{ rad}\). Pada lingkaran berjari-jari \(20\text{ cm}\), sudut pusat \(1\text{ rad}\) membentuk busur sepanjang \(20\text{ cm}\). Latihan: berapa panjang busur yang dibentuk sudut \(2{,}5\text{ rad}\) pada lingkaran berjari-jari \(8\text{ cm}\)?</p>
+  <h4>Batas Cakupan</h4><p>Bukti penuh invariansi nisbah \(s/r\) dari kesebangunan diperdalam pada Bab 8 (Gelfand &amp; Saul, 2001).</p>
+  <h4>Keterkaitan</h4><p>Prasyarat: 1.F dan 2.E. Dasar utama bagi Bab 4, 5, 6, dan 8.</p>
+  <h4>Kesalahan umum</h4><p>Mengira sudut \(1\text{ rad}\) diperoleh dari tali busur sepanjang \(r\) (itu menghasilkan \(60^\circ\), bukan \(57{,}3^\circ\)).</p>
   </details>
+
   <details>
-  <summary><h3>B. Independensi ukuran lingkaran melalui kesebangunan</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan bahwa untuk sudut pusat θ tetap, rasio s/r sama pada semua lingkaran konsentris.</p>
+  <summary><h3>B. Hubungan radian dengan satu putaran penuh (2π)</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan keliling lingkaran \(K = 2\pi r\) dengan nilai sudut penuh \(2\pi\text{ rad}\).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membuktikan bahwa radian adalah ukuran sudut yang intrinsik dan bebas satuan panjang.</p>
-  <h4>Poin bahasan</h4>
-  <p>s₁ / r₁ = s₂ / r₂ = θ.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Karena setiap dua lingkaran saling sebangun, perbandingan panjang busur terhadap jari-jari untuk sudut pusat sama adalah invarian (Gelfand & Saul, 2001, Bab 1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Pertimbangkan dua lingkaran sepusat berjari-jari r₁ dan r₂. 2. Busur berskala sebanding dengan jari-jari: s₂ = (r₂/r₁)·s₁. 3. Bagi kedua ruas dengan r₂ untuk memperoleh s₂/r₂ = s₁/r₁.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sudut 60° memotong busur π cm pada r = 3 cm dan busur 4π cm pada r = 12 cm; keduanya memberi nisbah identik π/3 rad. Latihan: buktikan s = 2πr untuk satu putaran penuh selalu memberi 2π rad.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulang pembuktian aksiomatik kesebangunan Geometri.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjelaskan mengapa radian merupakan satuan tanpa dimensi (cm/cm = 1).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menuliskan satuan panjang seperti '3 rad cm' alih-alih '3 rad'.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menurunkan kesetaraan \(1\text{ putaran penuh} = 2\pi\text{ rad} = 360^\circ\) serta nilai sudut kuadrantal dalam radian.</p>
+  <h4>Poin bahasan</h4><ul><li>Penurunan \(\theta_{\mathrm{penuh}} = \frac{2\pi r}{r} = 2\pi\text{ rad}\)</li><li>Daftar patokan: \(\frac{\pi}{2}, \pi, \frac{3\pi}{2}, 2\pi\)</li><li>Perbandingan kasar \(2\pi \approx 6{,}283\) busur jari-jari</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>\(1\text{ rev} = 2\pi\text{ rad} = 360^\circ\); \(\frac{1}{2}\text{ rev} = \pi\text{ rad} = 180^\circ\) (ISO 80000-3, 2006; Sullivan, 2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Gunakan keliling lingkaran penuh \(s = 2\pi r\). (2) Substitusi ke \(\theta = s/r\) sehingga \(r\) tereliminasi. (3) Bagi \(2\pi\) dengan pecahan putaran untuk mendapat sudut siku-siku (\(\pi/2\)) dan sudut lurus (\(\pi\)).</p>
+  <h4>Contoh &amp; latihan</h4><p>Seperempat putaran penuh sama dengan \(\frac{1}{4}(2\pi) = \frac{\pi}{2}\text{ rad}\), sedangkan tiga perempat putaran sama dengan \(\frac{3\pi}{2}\text{ rad}\). Latihan: nyatakan \(\frac{1}{3}\), \(\frac{1}{6}\), dan \(\frac{5}{6}\) putaran penuh dalam kelipatan \(\pi\) radian.</p>
+  <h4>Batas Cakupan</h4><p>Konversi untuk sudut derajat sembarang dibahas lengkap pada Bab 4 (Sullivan, 2020).</p>
+  <h4>Keterkaitan</h4><p>Prasyarat: 3.A. Menghubungkan langsung ke Bab 4 dan Bab 9 (keliling).</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan satu putaran penuh dengan \(\pi\text{ rad}\) (padahal \(\pi\text{ rad}\) baru setengah putaran).</p>
   </details>
+
   <details>
-  <summary><h3>C. Keliling lingkaran sebagai 2π radian</h3></summary>
-  <p><strong>Catatan:</strong> Menghubungkan satu putaran penuh dengan 2π radian melalui definisi bilangan π.</p>
+  <summary><h3>C. Menaksir nilai numerik satu radian (≈ 57,2958°)</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung pendekatan desimal dari \(1\text{ rad}\) dalam derajat serta membandingkannya terhadap \(60^\circ\).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menurunkan nilai radian untuk setengah putaran (π) dan seperempat putaran (π/2).</p>
-  <h4>Poin bahasan</h4>
-  <p>K = 2πr ⇒ θ_penuh = 2πr / r = 2π rad ≈ 6,2832 rad.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Karena keliling lingkaran adalah 2πr, sudut pusat satu putaran penuh tepat berukuran 2π radian (Abramson, 2015, Bab 7.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Gunakan s = 2πr. 2. Bagi dengan r → 2π rad. 3. Bagi dua untuk setengah putaran (π rad) dan bagi empat untuk siku-siku (π/2 rad).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Seperenam putaran = 2π/6 = π/3 rad; seperdelapan putaran = 2π/8 = π/4 rad. Latihan: nyatakan 3/4 putaran dan 5/12 putaran dalam kelipatan π.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Asal-usul irasionalitas π berada di luar cakupan buku ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dipakai langsung untuk membentuk faktor konversi 180° = π rad pada Bab 4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menulis satu putaran penuh sebagai π rad (terlalu kecil separuh!).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menurunkan \(1\text{ rad} = \frac{180^\circ}{\pi} \approx 57{,}2958^\circ\) dan menaksir kelipatan radian bulat.</p>
+  <h4>Poin bahasan</h4><ul><li>Perhitungan \(\frac{180}{\pi} \approx 57{,}29578^\circ \approx 57^\circ 17' 45''\)</li><li>Alasan \(1\text{ rad}\) sedikit lebih kecil dari \(60^\circ\) (tali busur lebih pendek dari busur)</li><li>Taksiran cepat untuk \(2\text{ rad} \approx 114{,}6^\circ\) dan \(3\text{ rad} \approx 171{,}9^\circ\)</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>\(1\text{ rad} = \frac{180^\circ}{\pi} \approx 57{,}2958^\circ \approx 57^\circ 17' 45''\) (Gelfand &amp; Saul, 2001).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Bagi kedua ruas \(2\pi\text{ rad} = 360^\circ\) dengan \(2\pi\). (2) Sederhanakan menjadi \(1\text{ rad} = \frac{180^\circ}{\pi}\). (3) Gunakan \(\pi \approx 3{,}14159265\) untuk menghitung pendekatan desimal dan DMS.</p>
+  <h4>Contoh &amp; latihan</h4><p>Karena \(\pi \approx 3{,}14159\), maka sudut \(3\text{ rad} \approx 171{,}89^\circ\), sedikit di bawah sudut lurus \(180^\circ\). Sementara \(6\text{ rad} \approx 343{,}77^\circ\), sedikit di bawah putaran penuh. Latihan: hitung pendekatan derajat dari \(0{,}5\text{ rad}\) dan \(4\text{ rad}\) hingga dua angka desimal.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas sejarah panjang penentuan konstanta \(\pi\) atau metode Archimedes (Gelfand &amp; Saul, 2001).</p>
+  <h4>Keterkaitan</h4><p>Memperkuat intuisi visual sebelum latihan konversi di Bab 4 dan Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Mengira \(1\text{ rad}\) lebih besar dari \(60^\circ\) karena keliru membandingkan panjang busur dan tali busur.</p>
   </details>
+
   <details>
-  <summary><h3>D. Taksiran numerik 1 radian terhadap derajat</h3></summary>
-  <p><strong>Catatan:</strong> Memahami posisi 1 rad ≈ 57,2958° di dalam kuadran I sebagai alat cek kewajaran.</p>
+  <summary><h3>D. Menuliskan nilai eksak versus pendekatan desimal radian</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan penulisan radian sebagai kelipatan eksak \(\pi\) dari pendekatan bilangan desimal.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menghitung nilai pendekatan 1 rad, 2 rad, dan 3 rad dalam derajat untuk estimasi cepat.</p>
-  <h4>Poin bahasan</h4>
-  <p>1 rad = 180°/π ≈ 57,2958° ≈ 57° 17′ 45″.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Satu radian sedikit lebih kecil daripada 60° (sudut segitiga sama sisi), dan π ≈ 3,1416 rad tepat sama dengan 180° (Stewart dkk., 2016, Bab 6.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung 180 ÷ 3,14159265. 2. Kalikan dengan bilangan radian bulat (1, 2, 3, 4, 5, 6) untuk memetakan kuadran.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sudut 2 rad ≈ 114,6° berada di kuadran II; sudut 5 rad ≈ 286,5° berada di kuadran IV. Latihan: tentukan kuadran posisi baku bagi sudut 3 rad dan 4 rad tanpa kalkulator.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Bukan pengganti perhitungan eksak kelipatan π.</p>
-  <h4>Keterkaitan</h4>
-  <p>Membantu menghindari kesalahan penulisan satuan pada Bab 15.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira sudut '3' tanpa simbol derajat berarti 3°, padahal tanpa simbol ia adalah 3 rad ≈ 171,9°!</p>
+  <h4>Tujuan</h4><p>Pembaca dapat memilih kapan menulis \(\frac{\pi}{3}\) (eksak) dan kapan menulis \(1{,}047\text{ rad}\) (desimal).</p>
+  <h4>Poin bahasan</h4><ul><li>Keunggulan bentuk eksak \(\frac{a}{b}\pi\) dalam aljabar dan identitas</li><li>Penggunaan desimal pada pengukuran fisik, mesin, dan kalkulator</li><li>Aturan penulisan satuan ‘rad’ sebagai satuan turunan tak berdimensi</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Radian sebagai satuan turunan SI koheren dengan nama khusus: \(1\text{ rad} = 1\text{ m/m} = 1\) (BIPM, 2026).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Untuk sudut istimewa atau pecahan rasional dari putaran, tulis dalam bentuk pecahan paling sederhana dikali \(\pi\). (2) Untuk data numerik eksperimen, gunakan desimal yang konsisten dengan ketelitian alat ukur. (3) Cantumkan label ‘rad’ bila memperjelas konteks fisik (misal \(\text{rad/s}\)).</p>
+  <h4>Contoh &amp; latihan</h4><p>Sudut \(120^\circ\) ditulis secara eksak sebagai \(\frac{2\pi}{3}\) (atau \(\frac{2\pi}{3}\text{ rad}\)) dan bukan \(2{,}09\), kecuali diminta pendekatan desimal (\(2{,}094\text{ rad}\)). Latihan: nyatakan \(\frac{5\pi}{6}\) dalam bentuk desimal 3 angka di belakang koma.</p>
+  <h4>Batas Cakupan</h4><p>Evaluasi fungsi trigonometri sudut istimewa menjadi milik Buku 03 (BIPM, 2026).</p>
+  <h4>Keterkaitan</h4><p>Menjembatani 3.B ke aturan ketelitian tabel di Bab 14.D.</p>
+  <h4>Kesalahan umum</h4><p>Membulatkan \(\pi\) menjadi \(3{,}14\) di tengah perhitungan panjang sehingga menghasilkan galat kumulatif besar.</p>
   </details>
+
   <details>
-  <summary><h3>E. Alasan kalkulus dan fisika memilih radian</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan secara ringkas mengapa rumus busur, kecepatan sudut, dan turunan bekerja paling sederhana dalam radian.</p>
+  <summary><h3>E. Status radian sebagai satuan tak berdimensi dalam SI</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan secara ringkas mengapa radian dapat dihilangkan atau ditulis dalam rumus fisika dan kalkulus.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membandingkan kebersihan s = rθ (radian) vs s = (π/180)rθ (derajat).</p>
-  <h4>Poin bahasan</h4>
-  <p>Radian: s = rθ, A = (1/2)r²θ; Derajat: muncul faktor π/180.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pemakaian radian menghilangkan faktor pengali π/180 dalam seluruh rumus geometri lingkaran dan analisis kalkulus (Gelfand & Saul, 2001, Bab 1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Bandingkan dua bentuk rumus panjang busur. 2. Identifikasi konstanta ekstra π/180 pada rumus derajat. 3. Amati kesederhanaan bentuk radian.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada r = 10 cm, untuk θ = π/4 rad cukup hitung 10 × π/4 = 2,5π cm. Latihan: bandingkan jumlah langkah menghitung luas juring bila sudut diberikan dalam derajat vs radian.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Rumus turunan limit (sin θ)/θ → 1 hanya disinggung sebagai motivasi, tidak dibuktikan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyiapkan pembaca memasuki Bab 5–7 dengan satu konvensi baku.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memasukkan nilai sudut dalam derajat langsung ke rumus s = rθ.</p>
+  <h4>Tujuan</h4><p>Pembaca memahami status metrologi radian menurut Brosur SI BIPM edisi ke-9 dan ISO 80000-3.</p>
+  <h4>Poin bahasan</h4><ul><li>Radian sebagai nisbah dua panjang \(\mathrm{L} \cdot \mathrm{L}^{-1} = 1\)</li><li>Pemakaian satuan ‘rad’ agar tidak tertukar dengan siklus/putaran (rev) pada kecepatan sudut</li><li>Peringatan BIPM mengenai perbedaan kuantitas sudut bidang dan jumlah putaran</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Dimensi sudut bidang \(\dim(\theta) = \mathrm{L}/\mathrm{L} = 1\); \(\mathrm{rad} = \mathrm{m}\cdot\mathrm{m}^{-1}\) (BIPM, 2026; ISO 80000-3, 2006).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Tulis \(\theta = s/r\) dengan satuan \(s\) dan \(r\) identik (misal sama-sama meter). (2) Batalkan satuan panjang sehingga tersisa bilangan murni dengan nama khusus ‘rad’. (3) Saat menghitung kecepatan linier \(v = r\omega\), pertahankan meter dari \(r\) dan hilangkan ‘rad’ sehingga satuan menjadi \(\text{m/s}\).</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika roda berjari-jari \(0{,}4\text{ m}\) berputar dengan \(\omega = 5\text{ rad/s}\), kelajuan tepinya adalah \(v = 0{,}4\text{ m} \times 5\text{ rad/s} = 2{,}0\text{ m/s}\). Latihan: periksa kesesuaian satuan pada rumus panjang busur \(s = r\theta\) jika \(r = 15\text{ cm}\) dan \(\theta = 0{,}8\text{ rad}\).</p>
+  <h4>Batas Cakupan</h4><p>Perdebatan lanjutan komite metrologi tentang menjadikan radian satuan pokok tidak dibahas mendalam (BIPM, 2026).</p>
+  <h4>Keterkaitan</h4><p>Memperkuat Bab 5.C dan aplikasi roda di Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Menulis satuan kelajuan linier sebagai \(\text{m}\cdot\text{rad/s}\) alih-alih \(\text{m/s}\).</p>
   </details>
+
 </details>
 
 <details>
 <summary><h2>Bab 4: Konversi derajat dan radian</h2></summary>
-<p><strong>Catatan:</strong> Menguasai prosedur konversi dua arah secara eksak (dalam kelipatan π) maupun desimal antara derajat dan radian.</p>
+<p><strong>Catatan:</strong> Bab ini memantapkan prosedur konversi dua arah derajat–radian menggunakan faktor pengali eksak, contoh kerja bervariasi, serta uji kewajaran arah konversi.</p>
+
   <details>
-  <summary><h3>A. Menurunkan faktor konversi dari 180° = π rad</h3></summary>
-  <p><strong>Catatan:</strong> Menyusun dua faktor konversi bernilai 1 untuk perpindahan satuan yang aman.</p>
+  <summary><h3>A. Faktor konversi π/180 dan 180/π</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan kedua faktor konversi langsung dari kesetaraan \(\pi\text{ rad} = 180^\circ\).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menggunakan analisis satuan agar pembilang dan penyebut tidak pernah tertukar.</p>
-  <h4>Poin bahasan</h4>
-  <p>1° = π/180 rad; 1 rad = 180°/π.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Karena setengah putaran sama dengan 180° sekaligus π rad, kedua rasio (π rad / 180°) dan (180° / π rad) sama dengan satu (Abramson, 2015, Bab 7.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tulis sudut awal beserta satuannya. 2. Kalikan dengan rasio yang mencoret satuan lama. 3. Sederhanakan pecahan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk mengubah derajat ke radian, tempatkan 180° di penyebut agar simbol derajat saling mencoret. Latihan: tuliskan faktor konversi yang tepat untuk mengubah radian ke derajat.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Konversi satuan gradian (400 grad = 360°) tidak dibahas sebagai fokus utama.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi rumus inti untuk seluruh soal Bab 14 dan Bab 16.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menukar letak π dan 180 sehingga menghasilkan angka ratusan untuk radian.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menurunkan dan memilih faktor konversi yang benar sesuai satuan awal dan satuan sasaran.</p>
+  <h4>Poin bahasan</h4><ul><li>Identitas dasar \(\pi\text{ rad} = 180^\circ\)</li><li>Pembentukan dua rasio bernilai 1: \(\frac{\pi\text{ rad}}{180^\circ}\) dan \(\frac{180^\circ}{\pi\text{ rad}}\)</li><li>Teknik analisis dimensi (mencoret satuan lama)</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>\(\theta_{\mathrm{rad}} = \theta^\circ \cdot \frac{\pi}{180^\circ}\) dan \(\theta^\circ = \theta_{\mathrm{rad}} \cdot \frac{180^\circ}{\pi}\) (Sullivan, 2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Tulis nilai sudut beserta satuan awalnya. (2) Kalikan dengan pecahan konversi yang menempatkan satuan awal di penyebut agar tercoret. (3) Sederhanakan pecahan angka sebelum mengevaluasi desimal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk mengubah \(72^\circ\) ke radian: \(72^\circ \times \frac{\pi\text{ rad}}{180^\circ} = \frac{72}{180}\pi = \frac{2\pi}{5}\text{ rad}\). Latihan: ubah \(135^\circ\) dan \(210^\circ\) ke radian dalam bentuk pecahan paling sederhana.</p>
+  <h4>Batas Cakupan</h4><p>Konversi sudut ke sistem gradian (gon) hanya disebut sebagai catatan perbandingan bila perlu (ISO 80000-3, 2006).</p>
+  <h4>Keterkaitan</h4><p>Prasyarat: 2.A dan 3.B. Dipakai langsung di 4.B–4.F dan Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Membalik pecahan konversi sehingga satuan derajat tidak tercoret (misal mengalikan \(72^\circ\) dengan \(180/\pi\)).</p>
   </details>
+
   <details>
-  <summary><h3>B. Mengubah derajat ke radian dalam bentuk eksak π</h3></summary>
-  <p><strong>Catatan:</strong> Menyederhanakan pecahan derajat/180 ke bentuk paling sederhana dikali π.</p>
+  <summary><h3>B. Contoh terhitung konversi 150 derajat dan sudut tumpul</h3></summary>
+  <p><strong>Catatan:</strong> Menjalankan langkah penyederhanaan FPB untuk mengubah sudut tumpul/refleks derajat menjadi kelipatan \(\pi\).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menghitung FPB pembilang dan penyebut sebelum menulis hasil akhir.</p>
-  <h4>Poin bahasan</h4>
-  <p>θ_rad = (θ_deg × π) / 180.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Bentuk eksak radian diperoleh dengan menyederhanakan pecahan θ_deg/180 menggunakan faktor persekutuan terbesar tanpa mengganti π dengan desimal (Stewart dkk., 2016, Bab 6.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tulis θ_deg/180. 2. Bagi pembilang dan penyebut dengan FPB. 3. Kalikan hasil dengan π.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>135° = (135/180)π = 3π/4 rad (FPB 45); 210° = (210/180)π = 7π/6 rad (FPB 30). Latihan: ubah 150°, 315°, dan −240° ke radian eksak.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Jangan membulatkan π kecuali soal secara tegas meminta desimal.</p>
-  <h4>Keterkaitan</h4>
-  <p>Digunakan terus saat membaca tabel sudut istimewa di Buku 03.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membulatkan 3π/4 menjadi 2,36 rad ketika soal meminta bentuk eksak.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengonversi \(150^\circ, 225^\circ, 300^\circ, 315^\circ\) ke radian secara cepat tanpa kalkulator.</p>
+  <h4>Poin bahasan</h4><ul><li>Penggunaan FPB dari pembilang dan 180</li><li>Pemecahan lewat patokan \(30^\circ = \pi/6\) dan \(45^\circ = \pi/4\)</li><li>Pengecekan kuadran hasil radian terhadap nilai \(\pi/2, \pi, 3\pi/2, 2\pi\)</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>\(150^\circ = 5 \times 30^\circ = \frac{5\pi}{6}\text{ rad}\); \(\gcd(150, 180) = 30\) (Sullivan, 2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Tulis \(150^\circ \times \frac{\pi}{180^\circ}\). (2) Bagi pembilang dan penyebut dengan FPB(150, 180) = 30. (3) Dapatkan hasil eksak \(\frac{5\pi}{6}\text{ rad}\) dan periksa bahwa \(\frac{1}{2} &lt; \frac{5}{6} &lt; 1\) (Kuadran II).</p>
+  <h4>Contoh &amp; latihan</h4><p>Sudut \(315^\circ = 7 \times 45^\circ = \frac{7\pi}{4}\text{ rad}\), berada di Kuadran IV karena \(\frac{3}{2} &lt; \frac{7}{4} &lt; 2\). Latihan: ubah sudut \(240^\circ\), \(330^\circ\), dan \(108^\circ\) ke bentuk eksak radian.</p>
+  <h4>Batas Cakupan</h4><p>Evaluasi nilai sinus/kosinus dari \(150^\circ\) atau \(\frac{5\pi}{6}\) diserahkan ke Buku 03–04 (Sullivan, 2020).</p>
+  <h4>Keterkaitan</h4><p>Lanjutan 4.A; menyiapkan tabel lengkap di Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Menulis \(150^\circ\) sebagai \(\frac{15}{18}\pi\) tanpa menyederhanakan ke bentuk terkecil \(\frac{5\pi}{6}\).</p>
   </details>
+
   <details>
-  <summary><h3>C. Mengubah radian ke derajat (bentuk π dan desimal)</h3></summary>
-  <p><strong>Catatan:</strong> Mengubah kedua jenis input radian: kelipatan rasional π maupun bilangan real desimal.</p>
+  <summary><h3>C. Contoh terhitung konversi 2π/3 dan radian tak ber-π</h3></summary>
+  <p><strong>Catatan:</strong> Melatih konversi dari radian ke derajat baik untuk bentuk eksak \(\frac{2\pi}{3}\) maupun bilangan desimal murni seperti \(2\text{ rad}\).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memakai substitusi cepat π = 180° untuk bentuk π dan perkalian 180/π untuk desimal.</p>
-  <h4>Poin bahasan</h4>
-  <p>aπ/b rad = (a·180/b)°; k rad = (180k/π)°.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Jika sudut tertulis sebagai kelipatan π, cukup ganti π dengan 180°; jika tertulis sebagai desimal murni, kalikan dengan 180/π ≈ 57,2958° (Abramson, 2015, Bab 7.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Cek apakah ada simbol π. 2. Bila ada, substitusi π = 180° dan sederhanakan. 3. Bila tidak ada, kalikan dengan 180/π.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>5π/6 rad = 5(180°)/6 = 150°; sedangkan 1,5 rad = 1,5 × 180°/π ≈ 85,94°. Latihan: ubah 11π/4 rad dan 2,2 rad ke derajat.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Selalu cantumkan simbol ° pada jawaban akhir.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi konversi dua arah sebelum Bab 14 dan 16.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membagi dengan 180/π alih-alih mengalikan saat mengubah 1,5 rad ke derajat.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengubah \(\frac{2\pi}{3}\) menjadi \(120^\circ\) dan mengubah bilangan desimal radian ke DMS.</p>
+  <h4>Poin bahasan</h4><ul><li>Pencoretan \(\pi\) pada bentuk eksak \(\frac{2\pi}{3} \cdot \frac{180^\circ}{\pi}\)</li><li>Konversi bilangan desimal murni seperti \(1{,}5\text{ rad}\) dan \(2{,}3\text{ rad}\)</li><li>Pemeriksaan akhir dengan perkiraan \(1\text{ rad} \approx 57{,}3^\circ\)</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>\(\frac{2\pi}{3}\text{ rad} = \frac{2}{3}(180^\circ) = 120^\circ\); \(2\text{ rad} \approx 114{,}59^\circ\) (Gelfand &amp; Saul, 2001).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Kalikan nilai radian dengan \(\frac{180^\circ}{\pi}\). (2) Jika ada \(\pi\), coret langsung dan hitung perkalian bulat. (3) Jika tidak ada \(\pi\), bagi dengan \(\pi \approx 3{,}14159265\) dan konversikan desimal ke DMS jika diminta.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk \(\frac{2\pi}{3}\text{ rad}\): \(\frac{2\pi}{3} \times \frac{180^\circ}{\pi} = 2 \times 60^\circ = 120^\circ\). Untuk \(1{,}5\text{ rad}\): \(1{,}5 \times \frac{180^\circ}{\pi} \approx 85{,}94^\circ\). Latihan: konversikan \(\frac{7\pi}{6}\), \(\frac{5\pi}{4}\), dan \(3{,}5\text{ rad}\) ke satuan derajat.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas invers fungsi trigonometri untuk mencari sudut dari rasio sisi (Buku 02/15) (Gelfand &amp; Saul, 2001).</p>
+  <h4>Keterkaitan</h4><p>Berpasangan dengan 4.B dan dipakai di latihan Bab 16.B.</p>
+  <h4>Kesalahan umum</h4><p>Mengganti \(\pi\) dengan \(3{,}14\) padahal \(\pi\) seharusnya saling tercoret secara eksak.</p>
   </details>
+
   <details>
-  <summary><h3>D. Konversi berantai DMS ke radian</h3></summary>
-  <p><strong>Catatan:</strong> Menggabungkan prosedur Bab 2B (DMS → DD) dengan Bab 4B (DD → radian).</p>
+  <summary><h3>D. Memeriksa kewajaran arah konversi dengan uji skala</h3></summary>
+  <p><strong>Catatan:</strong> Memberikan ceklis mental cepat agar pembaca segera mendeteksi faktor konversi yang terbalik.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menjaga ketelitian angka penting selama langkah antara agar tidak terjadi akumulasi galat pembulatan.</p>
-  <h4>Poin bahasan</h4>
-  <p>D° M′ S″ → D + M/60 + S/3.600 → dikali π/180 rad.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Konversi DMS ke radian dilakukan melalui derajat desimal dengan mempertahankan minimal dua digit ekstra selama proses antara (Stewart dkk., 2016, Bab 6.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Ubah DMS ke derajat desimal. 2. Kalikan nilai penuh dengan π/180. 3. Bulatkan hanya di langkah terakhir.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>22° 30′ = 22,5° = (22,5/180)π = π/8 rad ≈ 0,3927 rad. Latihan: ubah 12° 18′ 00″ ke radian desimal (4 angka di belakang koma).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas pembulatan trigonometri lanjut.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyatukan keterampilan Bab 2 dan Bab 4.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membulatkan derajat desimal terlalu dini sebelum dikalikan π/180.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengecek dalam 5 detik bahwa angka numerik radian selalu jauh lebih kecil (sekitar \(1/57{,}3\)) daripada angka derajat.</p>
+  <h4>Poin bahasan</h4><ul><li>Aturan cepat: \(\theta_{\mathrm{num,rad}} \ll \theta_{\mathrm{num,deg}}\) untuk sudut positif</li><li>Uji balik (round-trip check) mengonversi hasil kembali ke satuan asal</li><li>Penggunaan sudut patokan \(180^\circ \leftrightarrow 3{,}14\) sebagai jangkar</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Rasio numerik \(\frac{\theta^\circ}{\theta_{\mathrm{rad}}} = \frac{180}{\pi} \approx 57{,}30\) (Sullivan, 2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Bandingkan besar angka hasil terhadap angka masukan. (2) Bila mengubah derajat ke radian, pastikan angkanya menyusut hampir 57 kali lipat. (3) Bila mengubah radian ke derajat, pastikan angkanya membesar hampir 57 kali lipat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika seseorang mengubah \(30^\circ\) ke radian dan mendapat hasil \(1718{,}9\), uji skala langsung menolak jawaban tersebut karena angka seharusnya menyusut menjadi sekitar \(0{,}524\text{ rad}\). Latihan: tanpa menghitung eksak, tandai mana yang pasti salah: (a) \(45^\circ = 0{,}79\text{ rad}\), (b) \(2\text{ rad} = 0{,}035^\circ\), (c) \(270^\circ = 4{,}71\text{ rad}\).</p>
+  <h4>Batas Cakupan</h4><p>Uji skala hanya memeriksa urutan besaran (order of magnitude), tidak menggantikan penyederhanaan eksak (Sullivan, 2020).</p>
+  <h4>Keterkaitan</h4><p>Menjadi alat verifikasi penting bagi Bab 15 (Kesalahan umum).</p>
+  <h4>Kesalahan umum</h4><p>Memercayai keluaran kalkulator tanpa mengecek apakah mode sudut kalkulator sedang di DEG atau RAD.</p>
   </details>
+
   <details>
-  <summary><h3>E. Pengecekan kewajaran (sanity check) hasil konversi</h3></summary>
-  <p><strong>Catatan:</strong> Menguji hasil konversi menggunakan perbandingan kuadran dan patokan 180° = π.</p>
+  <summary><h3>E. Konversi sudut pada putaran roda dan motor</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan konversi derajat–radian pada satuan teknis seperti rpm (revolution per minute) dan derajat per detik.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mendeteksi segera salah tulis faktor konversi dengan uji besar relatif terhadap π.</p>
-  <h4>Poin bahasan</h4>
-  <p>0°–90° ↔ 0–1,57 rad; 90°–180° ↔ 1,57–3,14 rad; 180°–360° ↔ 3,14–6,28 rad.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Rentang numerik sudut dalam radian selalu jauh lebih kecil dari nilainya dalam derajat sebesar faktor kira-kira 57,3 (Gelfand & Saul, 2001, Bab 1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Pastikan sudut dalam derajat dan hasil radiannya berada di kuadran yang sama. 2. Cek rasio θ_deg / θ_rad ≈ 57,3.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika 60° salah dihitung menjadi 10.800π/180 atau 3.437 rad, rasio 60/3.437 jauh dari 57,3 sehingga langsung terdeteksi keliru. Latihan: cek kewajaran dua hasil konversi '45° = 0,785 rad' dan '120° = 6,87 rad'.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Uji cepat tidak menggantikan perhitungan eksak.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi filter mutu pada seluruh latihan Bab 16.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyerahkan hasil ujian tanpa mengecek kesesuaian kuadran.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengubah laju putar dalam rpm menjadi kecepatan sudut \(\omega\) dalam \(\text{rad/s}\).</p>
+  <h4>Poin bahasan</h4><ul><li>Kesetaraan \(1\text{ rpm} = \frac{2\pi\text{ rad}}{60\text{ s}} = \frac{\pi}{30}\text{ rad/s}\)</li><li>Konversi derajat/detik ke radian/detik</li><li>Contoh laju motor listrik dan piringan putar</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>\(\omega\ (\text{rad/s}) = \mathrm{rpm} \times \frac{2\pi}{60}\) (Sullivan, 2020; ISO 80000-3, 2006).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Ubah jumlah putaran (rev) menjadi radian dengan mengalikan \(2\pi\). (2) Ubah satuan menit menjadi detik dengan membagi 60. (3) Sederhanakan hasil ke bentuk eksak atau desimal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah motor berputar \(1200\text{ rpm}\); kecepatan sudutnya adalah \(1200 \times \frac{2\pi}{60} = 40\pi\text{ rad/s} \approx 125{,}66\text{ rad/s}\). Latihan: ubah laju putar \(90^\circ/\text{detik}\) dan \(300\text{ rpm}\) ke satuan \(\text{rad/s}\).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menghitung torsi, daya, atau gaya sentripetal (ranah cabang Fisika/Teknik Mesin) (ISO 80000-3, 2006).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan 1.E dan 4.A menuju soal roda di Bab 13 dan piringan mesin di Bab 19.</p>
+  <h4>Kesalahan umum</h4><p>Mengalikan rpm dengan \(\frac{\pi}{180}\) alih-alih \(\frac{2\pi}{60}\).</p>
   </details>
+
+  <details>
+  <summary><h3>F. Memeriksa pengaruh galat konversi pada panjang busur</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung seberapa besar galat panjang busur jika pembulatan \(\pi\) atau nilai radian terlalu kasar.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu membandingkan panjang busur hasil nilai eksak versus pembulatan 2 desimal.</p>
+  <h4>Poin bahasan</h4><ul><li>Galat mutlak \(|s_{\mathrm{eksak}} - s_{\mathrm{bulat}}|\) dan galat relatif</li><li>Pembesaran galat oleh jari-jari \(r\) yang besar</li><li>Kapan perlu mempertahankan minimal 4–6 angka penting</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>\(\Delta s = r \cdot \Delta\theta\) untuk galat sudut \(\Delta\theta\) dalam radian (BIPM, 2026).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Hitung \(s_{\mathrm{eksak}}\) menggunakan \(\pi\) presisi penuh. (2) Hitung \(s_{\mathrm{bulat}}\) memakai sudut radian yang dibulatkan. (3) Ambil selisih mutlaknya dan bandingkan dengan toleransi ukuran.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk \(r = 100\text{ m}\) dan sudut \(1\text{ rad}\), pembulatan \(\theta\) sebesar \(0{,}01\text{ rad}\) menghasilkan selisih busur \(\Delta s = 100 \times 0{,}01 = 1\text{ m}\)! Latihan: hitung selisih panjang busur antara pemakaian \(\pi \approx 3{,}14\) dan \(\pi \approx 3{,}1416\) untuk sudut \(180^\circ\) pada lingkaran berjari-jari \(500\text{ m}\).</p>
+  <h4>Batas Cakupan</h4><p>Analisis propagasi galat statistik lanjutan dibahas di cabang Statistika/Fisika (BIPM, 2026).</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan kesadaran ketelitian sebelum Bab 5 (Panjang busur) dan Bab 14.D.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap pembulatan dua angka di belakang koma pada radian selalu aman untuk semua ukuran jari-jari.</p>
+  </details>
+
 </details>
 
 <details>
 <summary><h2>Bab 5: Panjang busur</h2></summary>
-<p><strong>Catatan:</strong> Menurunkan dan menerapkan rumus panjang busur lingkaran s = rθ untuk mencari s, jari-jari r, ataupun sudut pusat θ.</p>
+<p><strong>Catatan:</strong> Bab ini memformalkan rumus panjang busur \(s = r\theta\), memverifikasi syarat wajib radian, menyelesaikan soal balik (mencari \(r\) atau \(\theta\)), serta membahas aplikasi sederhana.</p>
+
   <details>
-  <summary><h3>A. Penurunan rumus s = rθ dari proporsi keliling</h3></summary>
-  <p><strong>Catatan:</strong> Menghubungkan proporsi panjang busur terhadap keliling dengan proporsi sudut terhadap 2π.</p>
+  <summary><h3>A. Rumus panjang busur s = rθ dari sudut pusat</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan rumus \(s = r\theta\) langsung dari definisi radian dan menerapkannya pada berbagai ukuran lingkaran.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menyusun perbandingan s / (2πr) = θ / (2π) lalu menyederhanakannya menjadi s = rθ.</p>
-  <h4>Poin bahasan</h4>
-  <p>s / (2πr) = θ / (2π) ⇒ s = rθ (θ dalam radian).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk lingkaran berjari-jari r > 0 dan sudut pusat θ ≥ 0 dalam radian, panjang busur yang dibentuk adalah s = rθ (Abramson, 2015, Bab 7.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Pastikan θ sudah dalam radian. 2. Kalikan jari-jari r dengan θ. 3. Berikan satuan panjang yang sama dengan r.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada r = 10 cm dan θ = π/3 rad, panjang busur s = 10·(π/3) = 10π/3 ≈ 10,47 cm. Latihan: hitung panjang busur untuk r = 14 cm dan θ = 90°.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Busur kurva non-lingkaran (elips, parabola) memerlukan integral kalkulus di luar buku ini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi dasar bagi luas juring (Bab 6) dan jarak tempuh roda (Bab 13).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memasukkan nilai 90° langsung ke rumus s = rθ sehingga memperoleh 1.260 cm!</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menurunkan dan memanipulasi rumus \(s = r\theta\) untuk mencari \(s\), \(r\), atau \(\theta\).</p>
+  <h4>Poin bahasan</h4><ul><li>Penurunan langsung dari \(\theta = s/r\)</li><li>Bentuk terbalik: \(r = s/\theta\) dan \(\theta = s/r\)</li><li>Validitas untuk sudut \(\theta &gt; 2\pi\) sebagai jarak tempuh busur ganda</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>\(s = r\theta\), dengan \(\theta\) dalam radian dan \(s, r\) bersatuan panjang sama (Gelfand &amp; Saul, 2001; Sullivan, 2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Pastikan sudut \(\theta\) sudah dinyatakan dalam radian. (2) Pastikan satuan \(r\) sesuai satuan \(s\) yang diminta. (3) Substitusi ke \(s = r\theta\) (atau bentuk terbaliknya) dan laporkan satuan panjang akhir.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah lingkaran berjari-jari \(r = 12\text{ cm}\) memiliki sudut pusat \(\theta = \frac{5\pi}{6}\text{ rad}\). Panjang busurnya adalah \(s = 12 \times \frac{5\pi}{6} = 10\pi\text{ cm} \approx 31{,}42\text{ cm}\). Latihan: bila panjang busur \(s = 18\text{ cm}\) dan \(r = 6\text{ cm}\), hitung sudut pusat \(\theta\) dalam radian dan derajat.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas panjang busur kurva umum dengan integral kalkulus (ranah cabang Calculus) (Gelfand &amp; Saul, 2001).</p>
+  <h4>Keterkaitan</h4><p>Prasyarat: 3.A dan 4.A. Digunakan pada Bab 6, 7, 13, dan 17.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan nilai sudut dalam derajat langsung ke \(s = r\theta\) tanpa konversi ke radian.</p>
   </details>
+
   <details>
-  <summary><h3>B. Versi derajat dan kapan memakainya</h3></summary>
-  <p><strong>Catatan:</strong> Menuliskan rumus alternatif berbasis derajat untuk situasi ketika data hanya diberikan dalam derajat bulat.</p>
+  <summary><h3>B. Contoh terhitung panjang busur 60 derajat</h3></summary>
+  <p><strong>Catatan:</strong> Mengerjakan contoh klasik sudut \(60^\circ\) secara berurutan baik lewat konversi radian maupun fraksi keliling.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mengubah rumus proporsi s = (θ° / 360°) × 2πr dan membandingkannya dengan s = rθ.</p>
-  <h4>Poin bahasan</h4>
-  <p>s = (θ° / 360°) · 2πr = (θ° / 180°) · πr.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Jika sudut pusat diberikan dalam derajat θ°, panjang busurnya adalah s = (θ°/180°)πr (Stewart dkk., 2016, Bab 6.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Sederhanakan pecahan θ°/360°. 2. Kalikan dengan keliling 2πr. 3. Pastikan satuan hasil mengikuti r.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk r = 21 cm dan θ = 120°: s = (120/360)·2·(22/7)·21 = (1/3)·132 = 44 cm. Latihan: hitung panjang busur untuk r = 18 m dan θ = 40° dalam bentuk π.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Jangan mencampur θ° ke dalam rumus radian maupun sebaliknya.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mempermudah soal cerita sehari-hari Bab 17.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan pembagi 180° tetapi tetap mengalikan 2πr (hasil menjadi dua kali lipat!).</p>
+  <h4>Tujuan</h4><p>Pembaca dapat memverifikasi bahwa kedua metode (radian dan fraksi \(60/360\)) memberi hasil identik.</p>
+  <h4>Poin bahasan</h4><ul><li>Metode 1: konversi \(60^\circ = \pi/3\), lalu \(s = r\pi/3\)</li><li>Metode 2: \(s = \frac{60^\circ}{360^\circ} \cdot 2\pi r = \frac{1}{6}(2\pi r)\)</li><li>Pembandingan terhadap panjang tali busur sama sisi (\(s &gt; r\))</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Busur \(60^\circ\): \(s = \frac{\pi}{3}r \approx 1{,}0472\,r\) (Sullivan, 2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Ubah \(60^\circ\) menjadi \(\frac{\pi}{3}\text{ rad}\). (2) Kalikan dengan jari-jari \(r\) yang diberikan. (3) Bandingkan dengan \(r\) untuk memastikan bahwa \(s\) sedikit lebih besar dari panjang tali busur \(r\).</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk \(r = 21\text{ cm}\) dan \(\theta = 60^\circ\): \(s = 21 \times \frac{\pi}{3} = 7\pi\text{ cm} \approx 21{,}99\text{ cm}\) (dengan \(\pi \approx 22/7\) diperoleh \(22\text{ cm}\) sebagai pendekatan cepat). Latihan: hitung panjang busur untuk sudut \(72^\circ\) pada lingkaran berdiameter \(20\text{ cm}\).</p>
+  <h4>Batas Cakupan</h4><p>Perhitungan diameter harus selalu dibagi 2 menjadi jari-jari terlebih dulu (Sullivan, 2020).</p>
+  <h4>Keterkaitan</h4><p>Melatih langsung 5.A dan menjadi model soal pada Bab 17.A.</p>
+  <h4>Kesalahan umum</h4><p>Mengalikan sudut dengan diameter \(d\) alih-alih jari-jari \(r\) pada rumus \(s = r\theta\).</p>
   </details>
+
   <details>
-  <summary><h3>C. Mencari jari-jari r dan sudut pusat θ dari busur</h3></summary>
-  <p><strong>Catatan:</strong> Membalik rumus s = rθ menjadi r = s/θ dan θ = s/r dengan kehati-hatian satuan.</p>
+  <summary><h3>C. Memeriksa syarat satuan radian dan konsistensi dimensi</h3></summary>
+  <p><strong>Catatan:</strong> Menegaskan aturan pemeriksaan satuan sebelum setiap perkalian \(r\theta\) dilakukan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menyelesaikan masalah invers dengan memastikan satuan s dan r selalu seragam.</p>
-  <h4>Poin bahasan</h4>
-  <p>r = s / θ; θ = s / r (θ dalam radian).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Jika dua dari tiga besaran (s, r, θ) diketahui dengan s dan r bersatuan panjang sama, besaran ketiga ditentukan langsung oleh s = rθ (Abramson, 2015, Bab 7.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Samakan satuan panjang s dan r (misal keduanya meter). 2. Gunakan r = s/θ atau θ = s/r. 3. Konversi θ ke derajat bila diminta.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Busur sepanjang 1,5 m pada lingkaran berjari-jari 60 cm (0,6 m) membentuk sudut θ = 1,5/0,6 = 2,5 rad ≈ 143,24°. Latihan: cari jari-jari bila s = 18 cm dan θ = 3π/4 rad.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Nilai θ dan r harus positif untuk geometri busur baku.</p>
-  <h4>Keterkaitan</h4>
-  <p>Digunakan pada perhitungan roda gigi dan penggerak sabuk Bab 13.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membagi meter langsung dengan sentimeter tanpa menyamakan satuan.</p>
+  <h4>Tujuan</h4><p>Pembaca dapat mengaudit perhitungan panjang busur untuk menangkap kesalahan satuan panjang (cm vs. m) dan satuan sudut (deg vs. rad).</p>
+  <h4>Poin bahasan</h4><ul><li>Konsistensi satuan \(s\) dan \(r\) (mm, cm, m, km)</li><li>Eliminasi nama satuan khusus ‘rad’ saat hasil akhir berdimensi panjang</li><li>Uji kasus batas: \(\theta = 0 \implies s = 0\) dan \(\theta = 2\pi \implies s = 2\pi r\)</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Analisis dimensi \([s] = [r] \cdot [\theta] = \mathrm{L} \cdot 1 = \mathrm{L}\) (BIPM, 2026).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Samakan terlebih dulu satuan panjang \(s\) dan \(r\). (2) Periksa tanda/label sudut; jika bertanda \(^\circ\), konversikan ke radian. (3) Setelah mengalikan, tuliskan satuan panjang akhir saja.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika \(r = 1{,}5\text{ m}\) dan busur \(s = 75\text{ cm}\), ubah keduanya ke meter (\(s = 0{,}75\text{ m}\)) sehingga \(\theta = \frac{0{,}75}{1{,}5} = 0{,}5\text{ rad}\). Latihan: temukan sudut pusat dalam radian bila \(r = 2\text{ m}\) dan \(s = 40\text{ cm}\).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas konversi satuan imperial rumit di luar satuan metrik SI dasar (BIPM, 2026).</p>
+  <h4>Keterkaitan</h4><p>Mengaitkan 3.E dengan latihan pencegahan galat di Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Membagi \(75\text{ cm}\) dengan \(1{,}5\text{ m}\) lalu melaporkan sudut sebesar \(50\text{ rad}\text{!}\)</p>
   </details>
+
   <details>
-  <summary><h3>D. Panjang busur pada sudut lebih dari satu putaran</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung jarak lintasan total benda yang mengitari tepi lingkaran berkali-kali.</p>
+  <summary><h3>D. Menghitung panjang busur besar dan busur kecil</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan dua busur yang dibentuk oleh dua titik pada satu lingkaran: busur minor (\(\theta &lt; \pi\)) dan busur mayor (\(2\pi - \theta\)).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membedakan jarak tempuh kumulatif (memakai θ penuh) dengan posisi akhir sudut koterminal.</p>
-  <h4>Poin bahasan</h4>
-  <p>s_total = r · θ_total = r · (2πk + θ_0).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk rotasi k putaran ditambah sudut sisa θ_0, jarak tempuh sepanjang keliling memakai sudut total θ_total, bukan sudut koterminalnya (Stewart dkk., 2016, Bab 6.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung sudut rotasi total θ_total. 2. Kalikan dengan r. 3. Jangan mereduksi θ modulo 2π sebelum mengalikan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Titik di tepi piringan r = 0,2 m yang berputar 5,5 putaran menempuh jarak s = 0,2 × 11π = 2,2π ≈ 6,91 m. Latihan: berapa jarak tempuh jarum menit sepanjang 12 cm selama 2 jam 15 menit?</p>
-  <h4>Batas Cakupan</h4>
-  <p>Analisis kecepatan linier dan sudut disinggung secara ringkas di Bab 13.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyiapkan pembahasan sudut lebih dari satu putaran (Bab 11) dan soal roda (Bab 18).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mereduksi 5,5 putaran menjadi 0,5 putaran sehingga jarak tempuh tercatat terlalu pendek.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung kedua panjang busur dan memastikan jumlahnya selalu tepat sama dengan keliling \(2\pi r\).</p>
+  <h4>Poin bahasan</h4><ul><li>Definisi busur minor, busur mayor, dan setengah lingkaran</li><li>Hubungan komplemen \(s_{\mathrm{mayor}} = 2\pi r - s_{\mathrm{minor}} = r(2\pi - \theta)\)</li><li>Penerapan pada lintasan sabuk dan katrol</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>\(s_{\mathrm{minor}} = r\theta\) (\(0 &lt; \theta &lt; \pi\)); \(s_{\mathrm{mayor}} = r(2\pi - \theta)\) (Gelfand &amp; Saul, 2001).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Hitung sudut pusat kecil \(\theta\) di antara dua sinar. (2) Cari sudut pelengkap putaran penuh \(2\pi - \theta\). (3) Hitung kedua busur dan verifikasi \(s_{\mathrm{minor}} + s_{\mathrm{mayor}} = 2\pi r\).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada lingkaran \(r = 10\text{ cm}\) dengan sudut minor \(\frac{2\pi}{5}\text{ rad}\) (\(72^\circ\)), busur minor \(s_1 = 4\pi\text{ cm}\) dan busur mayor \(s_2 = 10(2\pi - \frac{2\pi}{5}) = 16\pi\text{ cm}\), dengan jumlah \(20\pi\text{ cm} = 2\pi(10)\). Latihan: tentukan panjang busur minor dan mayor untuk dua titik pada lingkaran \(r = 14\text{ cm}\) yang membentuk sudut \(135^\circ\).</p>
+  <h4>Batas Cakupan</h4><p>Konstruksi geometri garis singgung sabuk luar-dalam tidak diuraikan penuh di sini (Gelfand &amp; Saul, 2001).</p>
+  <h4>Keterkaitan</h4><p>Prasyarat: 5.A. Dipakai pada soal tembereng di Bab 7 dan juring di Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Menghitung busur mayor memakai sudut refleks tanpa mengurangi \(2\pi\) atau memakai \(360^\circ - \theta^\circ\) dalam rumus radian.</p>
   </details>
+
   <details>
-  <summary><h3>E. Keliling irisan juring (perimeter sektor)</h3></summary>
-  <p><strong>Catatan:</strong> Membedakan panjang busur s dengan keliling total bangun juring yang memuat dua jari-jari penutup.</p>
+  <summary><h3>E. Memeriksa aplikasi busur pada pendulum dan lintasan lengkung</h3></summary>
+  <p><strong>Catatan:</strong> Mengilustrasikan pemakaian \(s = r\theta\) untuk mengestimasi lintasan ujung bandul, wiper mobil, dan kelengkungan bumi sederhana.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menghitung K_juring = s + 2r = r(θ + 2).</p>
-  <h4>Poin bahasan</h4>
-  <p>K_juring = s + 2r = r(θ + 2) (θ dalam radian).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Keliling suatu juring lingkaran sama dengan jumlah panjang busur lengkung dan dua kali panjang jari-jari pembatasnya (Gelfand & Saul, 2001, Bab 1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung panjang busur s = rθ. 2. Tambahkan 2r untuk kedua sisi lurus pembatas. 3. Faktorkan menjadi r(θ + 2) bila diperlukan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah juring r = 8 cm dengan sudut 1,5 rad memiliki busur 12 cm dan keliling total 12 + 16 = 28 cm. Latihan: jika keliling juring adalah 40 cm dan r = 10 cm, tentukan sudut pusatnya dalam radian.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup luas juring (dibahas pada Bab 6).</p>
-  <h4>Keterkaitan</h4>
-  <p>Mencegah kekeliruan umum antara panjang lengkung vs keliling bangun tertutup.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menuliskan keliling juring sama dengan panjang busur s saja tanpa menambahkan 2r.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu memodelkan ayunan busur sebagai bagian lingkaran berjari-jari tetap \(L\).</p>
+  <h4>Poin bahasan</h4><ul><li>Jarak tempuh ujung bandul sepanjang \(s = L\theta\)</li><li>Selisih lintasan ujung luar dan dalam bilah wiper</li><li>Hampiran sudut kecil untuk lebar bidang pandang kamera (Sullivan, 2020)</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Model bandul: jari-jari \(r = L\), lintasan \(s = L\theta\); lebar pandang kamera \(w \approx d\theta\) (Sullivan, 2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Identifikasi poros putar dan panjang lengan sebagai \(r\). (2) Nyatakan sudut sapuan dalam radian. (3) Hitung panjang lintasan \(s = r\theta\) dan periksa apakah nilainya masuk akal terhadap panjang lengan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah bandul sepanjang \(L = 0{,}8\text{ m}\) berayun membentuk sudut total \(30^\circ = \frac{\pi}{6}\text{ rad}\); lintasan ujung bandul adalah \(s = 0{,}8 \times \frac{\pi}{6} \approx 0{,}419\text{ m}\) (\(41{,}9\text{ cm}\)). Latihan: bilah wiper sepanjang \(50\text{ cm}\) menyapu sudut \(120^\circ\); hitung selisih panjang busur antara ujung luar dan titik pangkal yang berjarak \(10\text{ cm}\) dari poros.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas persamaan diferensial gerak harmonik bandul (ranah cabang Fisika/Kalkulus) (Sullivan, 2020).</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 5 dan menyiapkan perluasan ke luas juring di Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan panjang busur lintasan bandul dengan jarak lurus (tali busur) antara dua posisi ujungnya.</p>
   </details>
+
 </details>
 
 <details>
 <summary><h2>Bab 6: Luas juring</h2></summary>
-<p><strong>Catatan:</strong> Menurunkan rumus luas juring lingkaran A = (1/2)r²θ dan memanfaatkannya untuk perbandingan bagian serta masalah optimasi keliling tetap.</p>
+<p><strong>Catatan:</strong> Bab ini menurunkan rumus luas juring \(L = \frac{1}{2}r^2\theta\) dari proporsi luas lingkaran, mengaitkannya dengan panjang busur \(L = \frac{1}{2}rs\), serta melatih variasi perhitungan.</p>
+
   <details>
-  <summary><h3>A. Penurunan rumus A = (1/2)r²θ</h3></summary>
-  <p><strong>Catatan:</strong> Menurunkan luas juring melalui proporsi terhadap luas lingkaran penuh πr².</p>
+  <summary><h3>A. Rumus luas juring L = ½ r² θ dan L = ½ r s</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan dua bentuk baku rumus luas juring (sector) dari proporsi luas lingkaran \(\pi r^2\).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menyusun A / (πr²) = θ / (2π) sehingga menghasilkan rumus ringkas (1/2)r²θ.</p>
-  <h4>Poin bahasan</h4>
-  <p>A = (1/2) r² θ (θ dalam radian); versi derajat: A = (θ°/360°)πr².</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Luas juring lingkaran berjari-jari r dengan sudut pusat θ (radian, 0 ≤ θ ≤ 2π) adalah A = (1/2)r²θ (Abramson, 2015, Bab 7.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Pastikan sudut dalam rentang 0 hingga 2π rad. 2. Kuadratkan jari-jari r. 3. Kalikan dengan 1/2 dan θ.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada r = 12 cm dan θ = 2π/3 rad, luas juring A = (1/2)(144)(2π/3) = 48π ≈ 150,80 cm². Latihan: hitung luas juring dengan r = 7 cm dan θ = 90°.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Rumus luas dibatasi 0 ≤ θ ≤ 2π agar juring tidak saling tumpang tindih.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi prasyarat langsung menghitung luas tembereng pada Bab 7.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa menguadratkan r atau lupa faktor 1/2 pada rumus radian.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menurunkan dan memilih di antara \(L = \frac{1}{2}r^2\theta\) dan \(L = \frac{1}{2}rs\) sesuai data yang diketahui.</p>
+  <h4>Poin bahasan</h4><ul><li>Proporsi \(\frac{L}{\pi r^2} = \frac{\theta}{2\pi} \implies L = \frac{1}{2}r^2\theta\)</li><li>Substitusi \(s = r\theta\) menghasilkan analogi segitiga \(L = \frac{1}{2}rs\)</li><li>Persyaratan mutlak \(\theta\) dalam radian untuk bentuk \(\frac{1}{2}r^2\theta\)</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Luas juring \(L = \frac{1}{2}r^2\theta = \frac{1}{2}rs\), dengan \(\theta\) dalam radian (Sullivan, 2020; Gelfand &amp; Saul, 2001).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Periksa pasangan data yang diketahui: \((r, \theta)\) atau \((r, s)\). (2) Bila memakai \((r, \theta)\), konversikan \(\theta\) ke radian lalu hitung \(\frac{1}{2}r^2\theta\). (3) Bila memakai \((r, s)\), samakan satuan panjang lalu hitung \(\frac{1}{2}rs\).</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk juring dengan \(r = 10\text{ cm}\) dan \(\theta = 0{,}6\text{ rad}\), luasnya \(L = \frac{1}{2}(10^2)(0{,}6) = 30\text{ cm}^2\). Memakai \(s = r\theta = 6\text{ cm}\), kita peroleh hasil identik \(L = \frac{1}{2}(10)(6) = 30\text{ cm}^2\). Latihan: hitung luas juring bila diketahui \(r = 8\text{ cm}\) dan panjang busur \(s = 12\text{ cm}\).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas integrasi polar \(\int \frac{1}{2}r^2\,d\theta\) untuk kurva non-lingkaran (cabang Calculus) (Sullivan, 2020).</p>
+  <h4>Keterkaitan</h4><p>Prasyarat: 5.A. Dipakai langsung pada Bab 7 (tembereng) dan Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Lupa faktor \(\frac{1}{2}\) atau lupa menguadratkan jari-jari \(r\) pada rumus \(L = \frac{1}{2}r^2\theta\).</p>
   </details>
+
   <details>
-  <summary><h3>B. Hubungan langsung luas juring dan panjang busur</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan analogi luas juring terhadap luas segitiga: A = (1/2)·s·r.</p>
+  <summary><h3>B. Contoh terhitung juring seperempat dan seperenam lingkaran</h3></summary>
+  <p><strong>Catatan:</strong> Memverifikasi rumus luas juring menggunakan pecahan geometris yang mudah divisualisasikan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mengubah (1/2)r²θ dengan substitusi s = rθ menjadi (1/2)rs.</p>
-  <h4>Poin bahasan</h4>
-  <p>A = (1/2) r s.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Substitusi s = rθ ke dalam A = (1/2)r²θ memberikan A = (1/2)rs, setara dengan luas segitiga beralas lengkung s dan tinggi r (Stewart dkk., 2016, Bab 6.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Gunakan rumus ini saat r dan s sudah diketahui tanpa perlu mencari θ. 2. Pastikan satuan s dan r identik.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika r = 9 cm dan panjang busur s = 14 cm, luas juringnya langsung A = (1/2)(9)(14) = 63 cm². Latihan: hitung luas juring bila s = 20 cm dan r = 5 cm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tetap berlaku selama busur tidak melampaui keliling penuh.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mempercepat perhitungan pada latihan Bab 17.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira rumus A = (1/2)rs memerlukan sudut dalam radian lagi.</p>
+  <h4>Tujuan</h4><p>Pembaca dapat menghitung luas juring \(90^\circ, 60^\circ, 45^\circ\) dengan kedua cara (radian dan fraksi luas) secara konsisten.</p>
+  <h4>Poin bahasan</h4><ul><li>Juring seperempat lingkaran (\(\theta = \pi/2\)) menghasilkan \(\frac{1}{4}\pi r^2\)</li><li>Juring seperenam lingkaran (\(\theta = \pi/3\)) menghasilkan \(\frac{1}{6}\pi r^2\)</li><li>Perbandingan keliling batas juring (\(2r + s\)) versus panjang busur (\(s\))</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Keliling juring \(K_{\mathrm{juring}} = 2r + r\theta\); luas juring \(90^\circ = \frac{1}{4}\pi r^2\) (Gelfand &amp; Saul, 2001).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Hitung luas lingkaran penuh \(\pi r^2\). (2) Kalikan dengan fraksi sudut \(\frac{\theta}{2\pi}\). (3) Cek bahwa hasilnya persis sama dengan \(\frac{1}{2}r^2\theta\).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada lingkaran \(r = 8\text{ cm}\), juring seperempat lingkaran (\(\theta = \frac{\pi}{2}\)) memiliki luas \(L = \frac{1}{2}(64)(\frac{\pi}{2}) = 16\pi\text{ cm}^2 \approx 50{,}27\text{ cm}^2\), tepat seperempat dari \(64\pi\text{ cm}^2\). Latihan: hitung luas dan keliling total sebuah juring bersudut pusat \(60^\circ\) dengan jari-jari \(12\text{ cm}\).</p>
+  <h4>Batas Cakupan</h4><p>Bagian segitiga di dalam juring baru dikurangkan pada Bab 7 (tembereng) (Gelfand &amp; Saul, 2001).</p>
+  <h4>Keterkaitan</h4><p>Lanjutan 6.A dan menjadi persiapan untuk 7.B.</p>
+  <h4>Kesalahan umum</h4><p>Menulis keliling juring hanya sebagai panjang busur \(s\) tanpa menambahkan dua jari-jari \(2r\).</p>
   </details>
+
   <details>
-  <summary><h3>C. Mencari jari-jari dan sudut dari luas juring</h3></summary>
-  <p><strong>Catatan:</strong> Memecahkan masalah invers ketika luas juring A diketahui bersama salah satu dari r atau θ.</p>
+  <summary><h3>C. Memeriksa perbandingan luas terhadap sudut dan jari-jari</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis penskalaan kuadratik luas juring terhadap jari-jari \(r\) dibandingkan penskalaan linier terhadap sudut \(\theta\).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menggunakan r = √(2A/θ) dan θ = 2A/r² dengan memeriksa satuan kuadrat.</p>
-  <h4>Poin bahasan</h4>
-  <p>r = √(2A / θ); θ = 2A / r².</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Penyelesaian invers luas juring selalu mengambil akar kuadrat positif untuk r karena jari-jari bernilai non-negatif (Abramson, 2015, Bab 7.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Kalikan A dengan 2 terlebih dahulu. 2. Bagi dengan θ untuk memperoleh r², lalu tarik akar. 3. Pastikan satuan A = (satuan r)².</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Suatu juring memiliki luas 75 cm² dan sudut pusat 1,5 rad: r² = 150/1,5 = 100 sehingga r = 10 cm. Latihan: tentukan sudut pusat (dalam derajat) bila A = 12π cm² dan r = 6 cm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Periksa bahwa hasil θ tidak melebihi 2π rad.</p>
-  <h4>Keterkaitan</h4>
-  <p>Latihan aljabar praktis sebelum Bab 17.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa mengalikan A dengan 2 sebelum membagi dengan θ atau r².</p>
+  <h4>Tujuan</h4><p>Pembaca mampu memprediksi perubahan luas juring jika \(r\) digandakan atau \(\theta\) dibagi dua.</p>
+  <h4>Poin bahasan</h4><ul><li>Hubungan \(L \propto r^2\) untuk \(\theta\) tetap</li><li>Hubungan \(L \propto \theta\) untuk \(r\) tetap</li><li>Rasio luas dua juring \(L_1/L_2 = (r_1^2 \theta_1) / (r_2^2 \theta_2)\)</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Faktor skala luas juring: \(\frac{L_2}{L_1} = \left(\frac{r_2}{r_1}\right)^2 \frac{\theta_2}{\theta_1}\) (Sullivan, 2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Tulis rasio jari-jari dan kuadratkan. (2) Kalikan dengan rasio sudut pusat (dalam satuan yang sama, baik sama-sama derajat maupun radian). (3) Terapkan faktor skala tersebut ke luas awal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Menggandakan jari-jari pizza dari \(10\text{ cm}\) menjadi \(20\text{ cm}\) sambil menjaga sudut potong tetap akan memperbesar luas juring menjadi \(2^2 = 4\) kali lipat! Latihan: dua juring memiliki luas yang sama; bila \(r_2 = 2r_1\), berapa rasio sudut pusat \(\theta_2 / \theta_1\)?</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas optimasi keliling juring minimum menggunakan kalkulus turunan (Sullivan, 2020).</p>
+  <h4>Keterkaitan</h4><p>Memperdalam 1.F ke ranah luas 2-dimensi.</p>
+  <h4>Kesalahan umum</h4><p>Menyangka bahwa menggandakan jari-jari hanya menggandakan luas juring menjadi 2 kali lipat.</p>
   </details>
+
   <details>
-  <summary><h3>D. Luas cincin-juring (annulus sector)</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung luas daerah di antara dua busur konsentris berjari-jari R dan r pada sudut θ yang sama.</p>
+  <summary><h3>D. Menghitung jari-jari atau sudut balik dari luas juring</h3></summary>
+  <p><strong>Catatan:</strong> Melatih manipulasi aljabar rumus \(L = \frac{1}{2}r^2\theta\) untuk menyelesaikan variabel tak diketahui \(r\) atau \(\theta\).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mengurangkan luas juring dalam dari luas juring luar.</p>
-  <h4>Poin bahasan</h4>
-  <p>A_cincin = (1/2)(R² − r²)θ.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Selisih dua juring sepusat berjari-jari luar R dan dalam r dengan sudut θ menghasilkan A = (1/2)(R² − r²)θ (Gelfand & Saul, 2001, Bab 1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Kuadratkan R dan r secara terpisah. 2. Hitung selisih R² − r². 3. Kalikan dengan (1/2)θ.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Kipas penghapus kaca (wiper) menyapu sudut 2 rad dengan ujung luar R = 50 cm dan pangkal karet r = 10 cm: A = (1/2)(2.500 − 100)(2) = 2.400 cm². Latihan: hitung luas sapuan bila sudutnya 120°.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas geometri 3D kerucut terpancung.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mempersiapkan aplikasi sapuan lengan mesin dan kipas.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menghitung (R − r)² alih-alih R² − r².</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menemukan \(r = \sqrt{2L/\theta}\) dan \(\theta = 2L/r^2\) beserta uji satuan.</p>
+  <h4>Poin bahasan</h4><ul><li>Isolasi \(r\): ambil akar positif karena \(r &gt; 0\)</li><li>Isolasi \(\theta\): pastikan hasil dinyatakan dalam radian sebelum diubah ke derajat</li><li>Contoh aplikasi lahan kipas dan alat semprot taman</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>\(r = \sqrt{\frac{2L}{\theta}}\) dan \(\theta = \frac{2L}{r^2}\) dengan \(r &gt; 0,\, \theta &gt; 0\) (Sullivan, 2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Kalikan kedua ruas dengan 2 sehingga \(2L = r^2\theta\). (2) Bagi dengan variabel yang diketahui. (3) Jika mencari \(r\), tarik akar kuadrat positif; jika mencari \(\theta\), konversikan ke derajat bila diminta.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika sebuah sprinkler taman membasahi juring seluas \(L = 50\pi\text{ m}^2\) dengan sudut sapuan \(90^\circ = \frac{\pi}{2}\text{ rad}\), jangkauannya adalah \(r = \sqrt{\frac{2(50\pi)}{\pi/2}} = \sqrt{200} = 10\sqrt{2}\text{ m} \approx 14{,}14\text{ m}\). Latihan: tentukan sudut pusat (radian dan derajat) dari juring seluas \(24\text{ cm}^2\) berjari-jari \(4\text{ cm}\).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pola tumpang tindih beberapa sprinkler (ranah Geometri/Teknik Sipil) (Sullivan, 2020).</p>
+  <h4>Keterkaitan</h4><p>Aplikasi aljabar langsung dari 6.A dan bahan soal campuran Bab 17.C.</p>
+  <h4>Kesalahan umum</h4><p>Lupa mengalikan luas \(L\) dengan 2 sebelum membagi dengan \(\theta\) atau \(r^2\).</p>
   </details>
+
   <details>
-  <summary><h3>E. Juring maksimum pada keliling tetap</h3></summary>
-  <p><strong>Catatan:</strong> Mengamati sifat menarik bahwa untuk keliling K = 2r + s tetap, luas juring terbesar tercapai saat θ = 2 rad.</p>
+  <summary><h3>E. Membandingkan bentuk juring dalam radian dan derajat</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan ceklis singkat perbedaan pemakaian rumus luas juring pada satuan radian dan derajat.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menyatakan luas sebagai fungsi kuadrat dari r tanpa kalkulus.</p>
-  <h4>Poin bahasan</h4>
-  <p>s = K − 2r ⇒ A(r) = (1/2)r(K − 2r) = −r² + (K/2)r; puncak di r = K/4, θ = 2 rad.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dari seluruh juring berkeliling tetap K, luas maksimum A_max = K²/16 terjadi tepat ketika r = K/4 dan s = K/2, yakni θ = 2 radian (Stewart dkk., 2016, Bab 6.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Substitusi s = K − 2r ke A = (1/2)rs. 2. Gunakan rumus titik puncak parabola r = −b/(2a). 3. Hitung kembali s dan θ = s/r.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika tersedia pagar sepanjang K = 40 m untuk kebun berbentuk juring, luas terbesar 40²/16 = 100 m² terjadi saat r = 10 m, s = 20 m, dan θ = 2 rad (≈ 114,6°). Latihan: tentukan ukuran optimal untuk keliling K = 24 m.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Menggunakan aljabar parabola tanpa turunan kalkulus.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menunjukkan keindahan tak terduga ukuran sudut 2 radian.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyangka sudut maksimum selalu setengah lingkaran (π rad) atau 90°.</p>
+  <h4>Tujuan</h4><p>Pembaca dapat mengonfirmasi bahwa \(\frac{\theta^\circ}{360^\circ}\pi r^2\) dan \(\frac{1}{2}r^2\theta_{\mathrm{rad}}\) menghasilkan nilai numerik sama.</p>
+  <h4>Poin bahasan</h4><ul><li>Tabel pembanding dua rumus beserta syarat satuan</li><li>Contoh verifikasi ganda pada sudut \(40^\circ\) dan \(135^\circ\)</li><li>Catatan tentang penghitungan luas cincin sebagian (annulus sector)</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>\(L_{\mathrm{annulus}} = \frac{1}{2}(R^2 - r^2)\theta\) untuk juring cincin berjari-jari dalam \(r\) dan luar \(R\) (Gelfand &amp; Saul, 2001).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Pilih rumus sesuai satuan sudut yang tersedia agar meminimalkan langkah. (2) Untuk juring cincin, kurangkan luas juring dalam dari luas juring luar. (3) Lakukan cek cepat bahwa \(0 &lt; L_{\mathrm{juring}} \le \pi r^2\) (untuk \(\theta \le 2\pi\)).</p>
+  <h4>Contoh &amp; latihan</h4><p>Wilayah sapuan bilah wiper dengan \(R = 60\text{ cm}\), \(r = 20\text{ cm}\), dan \(\theta = 120^\circ = \frac{2\pi}{3}\) memiliki luas \(\frac{1}{2}(60^2 - 20^2)\frac{2\pi}{3} = \frac{3200\pi}{3} \approx 3351{,}03\text{ cm}^2\). Latihan: verifikasi luas juring \(45^\circ\) berjari-jari \(10\text{ cm}\) memakai kedua versi rumus.</p>
+  <h4>Batas Cakupan</h4><p>Integral ganda untuk daerah tak seragam di luar cakupan Buku 01 (Gelfand &amp; Saul, 2001).</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 6 dan mempersiapkan langkah pengurangan segitiga di Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Menulis luas juring cincin sebagai \(\frac{1}{2}(R - r)^2\theta\) alih-alih \(\frac{1}{2}(R^2 - r^2)\theta\).</p>
   </details>
+
 </details>
 
 <details>
 <summary><h2>Bab 7: Luas tembereng</h2></summary>
-<p><strong>Catatan:</strong> Menguraikan perhitungan luas tembereng lingkaran sebagai selisih luas juring dengan luas segitiga sama kaki pembentuknya.</p>
+<p><strong>Catatan:</strong> Bab ini menguraikan perhitungan luas tembereng lingkaran sebagai selisih juring dan segitiga sama kaki untuk sudut-sudut geometris dasar (\(90^\circ, 60^\circ, 120^\circ\)) tanpa mengambil alih materi trigonometri segitiga Buku 02.</p>
+
   <details>
-  <summary><h3>A. Definisi tembereng minor dan mayor</h3></summary>
-  <p><strong>Catatan:</strong> Membedakan daerah yang dibatasi satu busur dan satu tali busur menjadi tembereng minor (θ ≤ π) dan mayor (θ > π).</p>
+  <summary><h3>A. Konsep tembereng sebagai selisih juring dan segitiga</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan daerah tembereng (circular segment) dari juring (sector) dan merumuskan strateginya lewat pengurangan luas.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memahami hubungan jumlah luas tembereng minor + tembereng mayor = πr².</p>
-  <h4>Poin bahasan</h4>
-  <p>Tembereng minor: θ ∈ (0, π); tembereng mayor: θ ∈ (π, 2π).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Tembereng lingkaran adalah daerah di antara busur lingkaran dan tali busur yang menghubungkan kedua ujung busur tersebut (Gelfand & Saul, 2001, Bab 1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Gambar tali busur AB. 2. Identifikasi daerah lebih kecil (minor) dan lebih besar (mayor). 3. Pastikan sudut pusat sesuai daerah yang diminta.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Tali busur yang merupakan diameter membagi lingkaran menjadi dua tembereng sama besar (masing-masing setengah lingkaran, θ = π). Latihan: tentukan sudut pusat tembereng mayor bila minornya 70°.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas segmen bola tiga dimensi.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dasar pemilihan rumus pada Bab 7B dan 7C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan tali busur sebagai pengganti panjang busur.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menggambarkan batas tembereng (busur dan tali busur) serta menyusun rumus \(L_{\mathrm{tembereng}} = L_{\mathrm{juring}} - L_{\mathrm{segitiga}}\).</p>
+  <h4>Poin bahasan</h4><ul><li>Identifikasi dua titik pada lingkaran, busur penghubung, dan tali busur (chord)</li><li>Pemecahan daerah juring menjadi tembereng + segitiga sama kaki \(OAB\)</li><li>Kasus tembereng mayor sebagai \(L_{\mathrm{lingkaran}} - L_{\mathrm{tembereng\ minor}}\)</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>\(L_{\mathrm{tembereng}} = L_{\mathrm{juring}} - L_{\triangle OAB}\) dengan \(OA = OB = r\) (Gelfand &amp; Saul, 2001).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Hitung luas juring \(OAB\) memakai \(\frac{1}{2}r^2\theta\). (2) Hitung luas segitiga sama kaki \(OAB\) dari geometri dasar (alas dan tinggi ke tali busur). (3) Kurangkan luas segitiga dari luas juring.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk tembereng minor pada setengah lingkaran (\(\theta = \pi\)), tali busur adalah diameter sehingga segitiga \(OAB\) kolaps (luas = 0) dan luas tembereng tepat \(\frac{1}{2}\pi r^2\). Latihan: gambarkan dan jelaskan mengapa untuk sudut refleks \(\theta &gt; \pi\), luas tembereng mayor diperoleh dengan *menambahkan* luas segitiga ke luas juring mayor.</p>
+  <h4>Batas Cakupan</h4><p>Rumus umum luas segitiga memakai \(\frac{1}{2}r^2\sin\theta\) ditunda ke Buku 02–03 dan Buku 18 agar sesuai Batas Cakupan (Gelfand &amp; Saul, 2001).</p>
+  <h4>Keterkaitan</h4><p>Prasyarat: 6.A dan geometri luas segitiga dasar. Dipakai untuk latihan Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan istilah tembereng (dibatasi busur dan tali busur) dengan juring (dibatasi busur dan dua jari-jari).</p>
   </details>
+
   <details>
-  <summary><h3>B. Rumus luas tembereng minor lewat juring dikurangi segitiga</h3></summary>
-  <p><strong>Catatan:</strong> Menyusun A_tembereng = A_juring − A_segitiga dengan rumus luas segitiga (1/2)r² sin θ.</p>
+  <summary><h3>B. Contoh terhitung tembereng 90 derajat</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung secara eksak luas tembereng bersudut pusat \(90^\circ\) menggunakan segitiga siku-siku sama kaki.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menyederhanakan rumus menjadi bentuk terfaktor (1/2)r²(θ − sin θ).</p>
-  <h4>Poin bahasan</h4>
-  <p>A_minor = (1/2)r²θ − (1/2)r² sin θ = (1/2)r²(θ − sin θ).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Catatan: di sini faktor tinggi segitiga (r sin θ) digunakan sebagai hasil geometri dasar untuk melengkapi rumus tembereng (Abramson, 2015, Bab 7.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung θ dalam radian. 2. Evaluasi sin θ. 3. Kurangkan θ − sin θ lalu kalikan dengan (1/2)r².</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada r = 10 cm dan θ = π/2 rad: A = (1/2)(100)(π/2 − 1) = 50(0,5708) ≈ 28,54 cm². Latihan: hitung luas tembereng minor bila r = 10 cm dan θ = π/3 rad.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembuktian formal sifat umum sinus dibahas mendalam pada Buku 02.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyelesaikan perhitungan bidang datar irisan lingkaran.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memasukkan nilai θ dalam derajat ke dalam (θ − sin θ) tanpa mengonversinya ke radian.</p>
+  <h4>Tujuan</h4><p>Pembaca dapat menurunkan dan menghitung rumus \(L = (\frac{\pi}{4} - \frac{1}{2})r^2\) pada sembarang nilai \(r\).</p>
+  <h4>Poin bahasan</h4><ul><li>Luas juring \(90^\circ\): \(\frac{1}{4}\pi r^2\)</li><li>Luas segitiga siku-siku sama kaki: \(\frac{1}{2} \cdot r \cdot r = \frac{1}{2}r^2\)</li><li>Penyederhanaan dan estimasi persentase luas terhadap juring (\(\approx 36{,}3\%\))</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>\(L_{\mathrm{tembereng},90^\circ} = \left(\frac{\pi}{4} - \frac{1}{2}\right)r^2 \approx 0{,}2854\,r^2\) (Gelfand &amp; Saul, 2001).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Hitung luas juring seperempat lingkaran \(\frac{1}{4}\pi r^2\). (2) Hitung luas segitiga siku-siku dengan alas dan tinggi \(r\): \(\frac{1}{2}r^2\). (3) Kurangkan keduanya dan faktorkan \(r^2\).</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk lingkaran berjari-jari \(r = 10\text{ cm}\), tembereng \(90^\circ\) memiliki luas \(25\pi - 50 \approx 78{,}54 - 50 = 28{,}54\text{ cm}^2\). Latihan: hitung luas tembereng \(90^\circ\) pada lingkaran berdiameter \(28\text{ cm}\) menggunakan \(\pi \approx 22/7\) lalu bandingkan dengan \(\pi\) presisi penuh.</p>
+  <h4>Batas Cakupan</h4><p>Pengukuran sudut menggunakan busur derajat manual berada di ranah Geometri dasar (Gelfand &amp; Saul, 2001).</p>
+  <h4>Keterkaitan</h4><p>Penerapan langsung 6.B dan 7.A.</p>
+  <h4>Kesalahan umum</h4><p>Menghitung luas segitiga sama kaki \(90^\circ\) menggunakan \(r\sqrt{2}\) sebagai tinggi alih-alih kaki tegak \(r\).</p>
   </details>
+
   <details>
-  <summary><h3>C. Kasus sudut istimewa tanpa kalkulator (90° dan 60°)</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung luas tembereng minor secara eksak memakai bentuk akar dan π.</p>
+  <summary><h3>C. Tembereng sudut 60 dan 120 derajat lewat segitiga sama sisi</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung luas tembereng \(60^\circ\) dan \(120^\circ\) murni memakai teorema Pythagoras pada segitiga sama sisi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memanfaatkan fakta segitiga siku-siku sama kaki (90°) dan segitiga sama sisi (60°).</p>
-  <h4>Poin bahasan</h4>
-  <p>θ = π/2: r²(π/4 − 1/2); θ = π/3: r²(π/6 − √3/4).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk sudut 90°, segitiga dalamnya berbentuk siku-siku berluas r²/2; untuk 60°, berbentuk segitiga sama sisi berluas (√3/4)r² (Gelfand & Saul, 2001, Bab 1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung luas juring dalam bentuk πr². 2. Hitung luas segitiga memakai geometri elementer. 3. Kurangkan keduanya.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada r = 12 cm dan θ = 60°: A_juring = 24π cm², A_segitiga = 36√3 cm², maka A_tembereng = 24π − 36√3 ≈ 13,04 cm². Latihan: hitung bentuk eksak untuk r = 6 cm dan θ = 90°.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya sudut yang luas segitiganya mudah dihitung secara elementer.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mempersiapkan contoh sebelum memasuki Buku 03.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menulis √3/2 alih-alih √3/4 pada rumus luas segitiga sama sisi.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menurunkan tinggi segitiga sama sisi \(h = \frac{\sqrt{3}}{2}r\) dan menggunakannya untuk luas tembereng \(60^\circ\) dan \(120^\circ\).</p>
+  <h4>Poin bahasan</h4><ul><li>Segitiga \(OAB\) untuk \(60^\circ\) bersifat sama sisi dengan luas \(\frac{\sqrt{3}}{4}r^2\)</li><li>Segitiga \(OAB\) untuk \(120^\circ\) terbagi dua menjadi dua segitiga \(30^\circ\)–\(60^\circ\)–\(90^\circ\) dengan luas total sama: \(\frac{\sqrt{3}}{4}r^2\)</li><li>Pengurangan dari juring \(\frac{\pi}{6}r^2\) dan \(\frac{\pi}{3}r^2\)</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>\(L_{\triangle,60^\circ} = L_{\triangle,120^\circ} = \frac{\sqrt{3}}{4}r^2\); \(L_{\mathrm{tembereng},60^\circ} = \left(\frac{\pi}{6} - \frac{\sqrt{3}}{4}\right)r^2\) (Gelfand &amp; Saul, 2001).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Bagi sudut pusat menjadi dua sama besar dengan garis tinggi ke tali busur. (2) Gunakan Pythagoras untuk mendapat tinggi segitiga. (3) Kurangkan luas segitiga dari luas juring masing-masing.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk \(r = 6\text{ cm}\) dan \(\theta = 60^\circ\), luas juring adalah \(\frac{\pi}{6}(36) = 6\pi \approx 18{,}85\text{ cm}^2\), sedangkan luas segitiga sama sisi adalah \(\frac{\sqrt{3}}{4}(36) = 9\sqrt{3} \approx 15{,}59\text{ cm}^2\), sehingga luas tembereng sekitar \(3{,}26\text{ cm}^2\). Latihan: hitung luas tembereng \(120^\circ\) untuk lingkaran \(r = 6\text{ cm}\).</p>
+  <h4>Batas Cakupan</h4><p>Tembereng dengan sudut sembarang (misal \(37^\circ\) atau \(1\text{ rad}\)) membutuhkan nilai fungsi sinus di Buku 02–03 (Gelfand &amp; Saul, 2001).</p>
+  <h4>Keterkaitan</h4><p>Memperluas 7.B sebelum memasuki sintesis 7.D.</p>
+  <h4>Kesalahan umum</h4><p>Mengira luas segitiga \(120^\circ\) dua kali lipat dari luas segitiga \(60^\circ\) karena sudutnya dua kali lipat.</p>
   </details>
+
   <details>
-  <summary><h3>D. Luas tembereng mayor (θ > π)</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung luas tembereng mayor dengan mengurangkan tembereng minor dari luas lingkaran penuh (atau menjumlahkan juring + segitiga).</p>
+  <summary><h3>D. Memeriksa kewajaran selisih luas dan tanda positif</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun ceklis ketelitian agar luas tembereng minor selalu berada di antara \(0\) dan luas juring.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memverifikasi mengapa untuk θ > π, suku −sin θ berubah menjadi positif secara otomatis.</p>
-  <h4>Poin bahasan</h4>
-  <p>A_mayor = πr² − A_minor = (1/2)r²(θ − sin θ) untuk π < θ < 2π.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Rumus (1/2)r²(θ − sin θ) tetap berlaku sama untuk tembereng mayor karena untuk θ ∈ (π, 2π), nilai sin θ negatif sehingga −sin θ menambahkan luas segitiga (Stewart dkk., 2016, Bab 6.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Cara 1: hitung A_minor untuk sudut (2π − θ) lalu hitung πr² − A_minor. 2. Cara 2: substitusi langsung θ > π ke (1/2)r²(θ − sin θ).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk r = 10 cm dan θ = 3π/2 rad: A_mayor = π(100) − 28,54 ≈ 285,62 cm² (sama dengan 75π + 50!). Latihan: buktikan kesamaan kedua cara pada θ = 3π/2.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pastikan 0 < θ < 2π.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghilangkan kebingungan tanda minus pada sudut tumpul/refleks.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengurangkan luas segitiga pada tembereng mayor alih-alih menambahkannya.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menolak hasil negatif atau hasil yang melampaui luas juring saat menghitung tembereng minor.</p>
+  <h4>Poin bahasan</h4><ul><li>Ketaksamaan batas: \(0 &lt; L_{\mathrm{tembereng}} &lt; L_{\mathrm{juring}}\) untuk \(0 &lt; \theta &lt; \pi\)</li><li>Cek proporsi: untuk sudut kecil, tembereng jauh lebih kecil daripada segitiga</li><li>Uji konsistensi terhadap tembereng mayor</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>\(0 &lt; L_{\mathrm{tembereng\ minor}} &lt; L_{\mathrm{juring}} &lt; \frac{1}{2}\pi r^2\) (Sullivan, 2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Pastikan \(L_{\mathrm{juring}} &gt; L_{\triangle}\) untuk sudut \(0 &lt; \theta &lt; \pi\). (2) Bandingkan perbandingan luas tembereng \(60^\circ\) (\(\approx 9\%\) dari juring) versus \(90^\circ\) (\(\approx 36\%\) dari juring). (3) Pastikan tembereng minor + tembereng mayor tepat \(\pi r^2\).</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika untuk sudut \(60^\circ\) diperoleh luas tembereng \(30\text{ cm}^2\) pada juring seluas \(18{,}85\text{ cm}^2\), maka dipastikan ada salah hitung atau salah rumus karena tembereng adalah bagian sejati dari juring. Latihan: hitung luas tembereng mayor untuk sudut \(90^\circ\) pada \(r = 10\text{ cm}\) dan buktikan jumlahnya dengan 7.B sama dengan \(100\pi\text{ cm}^2\).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas deret Taylor untuk hampiran \(\theta - \sin\theta \approx \theta^3/6\) (ranah Calculus) (Sullivan, 2020).</p>
+  <h4>Keterkaitan</h4><p>Memperkuat kepekaan verifikasi numerik sebelum Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Membulatkan \(\pi/6 \approx 0{,}52\) dan \(\sqrt{3}/4 \approx 0{,}43\) terlalu awal sehingga galat relatif tembereng \(60^\circ\) melonjak.</p>
   </details>
+
   <details>
-  <summary><h3>E. Aplikasi volume air pada tangki silinder horizontal</h3></summary>
-  <p><strong>Catatan:</strong> Mengaitkan luas tembereng dengan penampang cairan di dalam pipa atau tangki silinder mendatar.</p>
+  <summary><h3>E. Contoh aplikasi tembereng pada penampang pipa dan tangki</h3></summary>
+  <p><strong>Catatan:</strong> Memodelkan tinggi cairan di dalam pipa silinder horizontal sebagai perhitungan luas tembereng sederhana.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menghitung volume cairan V = A_tembereng × panjang tangki L.</p>
-  <h4>Poin bahasan</h4>
-  <p>V = L · A_tembereng.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada tangki silinder horizontal sepanjang L berisi cairan sedalam h ≤ r, luas penampang basahnya adalah tembereng minor dengan V = L·A_tembereng (Abramson, 2015, Bab 7.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tentukan kedalaman cairan h. 2. Cari sudut pusat θ yang bersesuaian (melalui r − h). 3. Hitung A_tembereng lalu kalikan L.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika penampang tangki berjari-jari 1 m terisi setengah penuh (h = 1 m), luas temberengnya π/2 ≈ 1,571 m²; untuk panjang 4 m, volumenya ≈ 6,283 m³. Latihan: bila θ = π/2 dan L = 3 m, berapa liter cairan di dalamnya?</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas rumus tinggi cairan invers cos⁻¹ secara penuh.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menunjukkan relevansi teknik dari rumus Bab 7.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira volume tangki silinder horizontal berbanding lurus dengan tinggi cairan h.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu memodelkan penampang cairan terisi sebagian pada tangki bundar untuk kasus tinggi setengah kurang sebagian.</p>
+  <h4>Poin bahasan</h4><ul><li>Hubungan kedalaman cairan \(d\) dengan tinggi segitiga \(h = r - d\)</li><li>Pemodelan kasus khusus ketika \(h = r/\sqrt{2}\) (\(\theta = 90^\circ\)) dan \(h = r/2\) (\(\theta = 120^\circ\))</li><li>Volume sebagian = luas tembereng \(\times\) panjang tangki</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Jarak pusat ke permukaan cairan \(h = r - d\); volume cairan \(V = L_{\mathrm{tembereng}} \cdot P\) (Sullivan, 2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Gambar penampang lingkaran berjari-jari \(r\) dan garis air mendatar. (2) Hitung \(h = r - d\) dan tentukan sudut pusat yang terbentuk (untuk kasus istimewa \(h = r/2\) atau \(r/\sqrt{2}\)). (3) Kalikan luas tembereng dengan panjang tangki \(P\).</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah tangki silinder horizontal berjari-jari \(r = 2\text{ m}\) dan panjang \(P = 5\text{ m}\) terisi air hingga jarak permukaan dari pusat sebesar \(h = 1\text{ m}\) (sehingga \(d = 1\text{ m}\), membentuk sudut \(120^\circ\)). Luas tembereng adalah \(\left(\frac{\pi}{3} - \frac{\sqrt{3}}{4}\right)(4) \approx 2{,}457\text{ m}^2\), sehingga volume air sekitar \(12{,}28\text{ m}^3\). Latihan: hitung luas penampang air bila \(d = r - r/\sqrt{2}\) pada \(r = 2\text{ m}\).</p>
+  <h4>Batas Cakupan</h4><p>Kasus umum kedalaman air sebarang memerlukan fungsi \(\arccos\) di luar cakupan Buku 01 (Sullivan, 2020).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan geometri lingkaran ke pemodelan praktis Bab 18–19.</p>
+  <h4>Kesalahan umum</h4><p>Mengira tinggi cairan \(d = r/2\) berarti tangki terisi tepat setengah (padahal seperempat bagian jauh lebih kecil karena lebarnya menyempit di dasar).</p>
   </details>
+
+  <details>
+  <summary><h3>F. Mencatat hubungan busur, tali busur, juring, dan tembereng</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum keempat besaran geometris pada satu sudut pusat \(\theta\) agar tidak saling tertukar.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan simbol, satuan, dan rumus bagi busur, tali busur, juring, dan tembereng dalam satu kartu ringkasan.</p>
+  <h4>Poin bahasan</h4><ul><li>Tabel pembeda: Busur (L), Tali busur (L), Juring (L²), Tembereng (L²)</li><li>Urutan pertumbuhan terhadap sudut pusat kecil</li><li>Peta pemakaian di buku lanjutan</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Empat besaran sudut pusat \(\theta\): \(s\), tali busur \(c\), \(L_{\mathrm{juring}}\), \(L_{\mathrm{tembereng}}\) (Gelfand &amp; Saul, 2001).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Daftarkan dimensi masing-masing besaran (panjang vs. luas). (2) Tulis rumus khusus yang berlaku di Buku 01. (3) Tandai rumus yang memerlukan fungsi trigonometri dari Buku 02–03.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk sudut pusat \(90^\circ\) pada \(r = 10\text{ cm}\): panjang busur \(5\pi \approx 15{,}71\text{ cm}\), tali busur \(10\sqrt{2} \approx 14{,}14\text{ cm}\), luas juring \(25\pi \approx 78{,}54\text{ cm}^2\), dan luas tembereng \(25\pi - 50 \approx 28{,}54\text{ cm}^2\). Latihan: lengkapi keempat angka tersebut untuk sudut pusat \(60^\circ\) dan \(r = 10\text{ cm}\).</p>
+  <h4>Batas Cakupan</h4><p>Rumus tali busur umum \(c = 2r\sin(\theta/2)\) diserahkan ke Buku 02–03 (Gelfand &amp; Saul, 2001).</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 7 dan mengantar ke kajian teoretis nisbah di Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Menukar satuan panjang (\(\text{cm}\)) dan luas (\(\text{cm}^2\)) saat merangkum keempat besaran.</p>
+  </details>
+
 </details>
 
 <details>
 <summary><h2>Bab 8: Sudut sebagai nisbah busur dan jari-jari</h2></summary>
-<p><strong>Catatan:</strong> Mengkaji sifat tak berdimensi dari ukuran sudut θ = s/r, konsistensi analisis dimensi, serta kelebihannya dalam rumus sains dan teknik.</p>
+<p><strong>Catatan:</strong> Bab ini membedah secara konseptual mengapa sudut dalam radian terdefinisi dengan baik sebagai nisbah \(\theta = s/r\) yang bebas dari ukuran lingkaran.</p>
+
   <details>
-  <summary><h3>A. Analisis dimensi dari θ = s / r</h3></summary>
-  <p><strong>Catatan:</strong> Membuktikan bahwa radian secara fisik merupakan besaran tanpa dimensi (L/L = 1).</p>
+  <summary><h3>A. Definisi formal sudut lewat nisbah panjang</h3></summary>
+  <p><strong>Catatan:</strong> Memformalkan radian sebagai bilangan real murni yang diperoleh dari pembagian panjang busur oleh jari-jari lingkaran sepusat.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memahami perbedaan satuan SI turunan tak berdimensi 'rad' dengan satuan dasar panjang.</p>
-  <h4>Poin bahasan</h4>
-  <p>[θ] = [s] / [r] = L / L = 1.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam Sistem Internasional (SI), radian adalah satuan tak berdimensi yang muncul sebagai nisbah dua panjang (m/m = 1) (Stewart dkk., 2016, Bab 6.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tulis dimensi panjang [s] = m dan [r] = m. 2. Bagi keduanya → m/m = 1. 3. Perlakukan 'rad' sebagai penanda konteks sudut saja.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada rumus kecepatan linier v = ωr, satuan ω adalah rad/s dan r adalah m; perkaliannya menghasilkan m/s (bukan rad·m/s!). Latihan: cek dimensi dari percepatan sentripetal a_c = ω²r.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas steradian (sudut ruang 3D).</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi Bab 3 dengan kejelasan dimensi fisika.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyimpan label 'rad' di dalam satuan jarak atau gaya hasil perkalian.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyatakan definisi nisbah \(\theta = s/r\) beserta syarat bahwa \(s\) dan \(r\) berasal dari lingkaran yang sama.</p>
+  <h4>Poin bahasan</h4><ul><li>Pembangunan dua titik potong busur pada lingkaran berjari-jari \(r\)</li><li>Rasio dua besaran sejenis (panjang terhadap panjang)</li><li>Hubungan dengan definisi BIPM satuan koheren rad</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>\(\theta = \frac{s}{r}\), dengan \(s &gt; 0\) panjang busur dan \(r &gt; 0\) jari-jari lingkaran (BIPM, 2026; Gelfand &amp; Saul, 2001).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Gambar sudut pusat dengan titik sudut \(O\). (2) Buat lingkaran berpusat di \(O\) dengan jari-jari \(r\) pilihan sendiri. (3) Ukur panjang busur \(s\) yang terjepit di antara kedua sinar lalu hitung nisbah \(s/r\).</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah sudut pusat memotong busur \(s = 14\text{ cm}\) pada lingkaran berjari-jari \(r = 7\text{ cm}\), sehingga besar sudutnya adalah \(\theta = \frac{14}{7} = 2\text{ rad}\). Latihan: tentukan besar sudut (dalam radian) bila busur \(s = 3{,}6\text{ m}\) dihadapkan oleh lingkaran berjari-jari \(2{,}4\text{ m}\).</p>
+  <h4>Batas Cakupan</h4><p>Perluasan ke sudut berarah (positif/negatif) dibahas di Bab 10 (Gelfand &amp; Saul, 2001).</p>
+  <h4>Keterkaitan</h4><p>Memperdalam definisi Bab 3.A dan menjadi landasan bagi 8.B–8.E.</p>
+  <h4>Kesalahan umum</h4><p>Membagi panjang busur \(s\) dari satu lingkaran dengan jari-jari \(r\) dari lingkaran lain.</p>
   </details>
+
   <details>
-  <summary><h3>B. Skala seragam dan ketidaktergantungan terhadap satuan panjang</h3></summary>
-  <p><strong>Catatan:</strong> Memverifikasi bahwa mengukur s dan r dalam inci, cm, atau km selalu menghasilkan nilai θ radian yang identik.</p>
+  <summary><h3>B. Contoh busur dua kali jari-jari (θ = 2 rad)</h3></summary>
+  <p><strong>Catatan:</strong> Mengeksplorasi sudut \(2\text{ rad}\) pada beberapa lingkaran konsentris untuk melihat kestabilan nilai nisbah.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membuktikan invarian faktor konversi panjang k pada nisbah (ks)/(kr) = s/r.</p>
-  <h4>Poin bahasan</h4>
-  <p>θ = (ks) / (kr) = s / r untuk semua k > 0.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Mengubah satuan panjang bersama-sama pada s dan r mengalikan pembilang dan penyebut dengan konstanta positif k yang saling meniadakan (Gelfand & Saul, 2001, Bab 1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Ukur s dan r dalam satuan A. 2. Konversi keduanya ke satuan B (kali k). 3. Amati hasil bagi tetap sama.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika s = 2 inci dan r = 4 inci, θ = 0,5 rad. Dalam cm: s = 5,08 cm dan r = 10,16 cm, θ = 0,5 rad! Latihan: cek kesamaan rasio untuk s = 1 km dan r = 500 m.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Berlaku hanya bila s dan r memakai satuan panjang yang sama.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menegaskan sifat universal ukuran sudut.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengukur s dalam cm dan r dalam m lalu membagi langsung.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung dan mengonversi \(\theta = 2\text{ rad}\) (\(\approx 114{,}59^\circ\)) pada berbagai ukuran jari-jari.</p>
+  <h4>Poin bahasan</h4><ul><li>Uji pada \(r = 1\text{ cm}, 5\text{ cm}, 12\text{ cm}\)</li><li>Posisi sinar akhir \(\theta = 2\text{ rad}\) di Kuadran II (\(\pi/2 \approx 1{,}57 &lt; 2 &lt; 3{,}14 \approx \pi\))</li><li>Perbandingan terhadap sudut \(120^\circ = \frac{2\pi}{3} \approx 2{,}094\text{ rad}\)</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Sudut \(\theta = 2\text{ rad} = \frac{360^\circ}{\pi} \approx 114{,}59^\circ\) (Gelfand &amp; Saul, 2001).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Pilih nilai \(r\). (2) Kalikan \(r\) dengan \(2\) untuk mendapatkan \(s\). (3) Verifikasi kembali bahwa \(\frac{s}{r} = 2\) dan ubah ke derajat menggunakan \(\frac{180^\circ}{\pi}\).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada tiga lingkaran konsentris berjari-jari \(3\text{ cm}, 7{,}5\text{ cm},\) dan \(10\text{ cm}\), panjang busur sudut \(2\text{ rad}\) berturut-turut \(6\text{ cm}, 15\text{ cm},\) dan \(20\text{ cm}\); semuanya menghasilkan rasio identik \(2\). Latihan: buat tabel serupa untuk tiga jari-jari pilihan Anda pada sudut \(\theta = 1{,}5\text{ rad}\).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas penentuan koordinat Kartesius ujung busur (ranah Buku 03) (Gelfand &amp; Saul, 2001).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan 8.A ke pembuktian invariansi di 8.C.</p>
+  <h4>Kesalahan umum</h4><p>Menyangka sudut \(2\text{ rad}\) berada di Kuadran III karena angka 2 tampak besar dibanding 1.</p>
   </details>
+
   <details>
-  <summary><h3>C. Sudut kecil: perbandingan busur vs tali busur</h3></summary>
-  <p><strong>Catatan:</strong> Membandingkan panjang busur s dengan tali busur c ketika θ sangat kecil (dalam radian).</p>
+  <summary><h3>C. Memeriksa kebebasan ukuran lingkaran lewat kesebangunan</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa rasio \(s_1/r_1 = s_2/r_2\) selalu berlaku untuk semua lingkaran sepusat.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mengamati pendekatan c ≈ s = rθ untuk sudut kecil seperti 0,01 rad hingga 0,1 rad.</p>
-  <h4>Poin bahasan</h4>
-  <p>c = 2r sin(θ/2) ≈ rθ = s untuk θ kecil.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Ketika θ → 0 (dalam radian), rasio panjang tali busur terhadap panjang busur mendekati 1 (Gelfand & Saul, 2001, Bab 1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Bandingkan nilai θ dengan 2 sin(θ/2) pada sudut 0,1 rad, 0,05 rad, dan 0,01 rad. 2. Hitung galat relatifnya.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada r = 100 m dan θ = 0,02 rad (≈ 1,15°), panjang busur s = 2,0000 m sedangkan tali busur c = 1,9999 m (selisih hanya 0,1 mm!). Latihan: taksir lebar objek di kejauhan 1 km bila sudut pandangnya 0,005 rad.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembuktian limit formal diserahkan ke Kalkulus.</p>
-  <h4>Keterkaitan</h4>
-  <p>Dasar estimasi sudut kecil dalam astronomi dan optik.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan aproksimasi sudut kecil untuk sudut sebesar 1 rad (galat sudah besar!).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membuktikan secara argumen skala/kesebangunan bahwa ukuran radian tidak bergantung pada jari-jari lingkaran.</p>
+  <h4>Poin bahasan</h4><ul><li>Penskalaan dilatasi berpusat di \(O\) dengan faktor \(k = r_2/r_1\)</li><li>Keliling dan panjang busur ikut berskala linier dengan faktor \(k\)</li><li>Eliminasi faktor \(k\): \(\frac{ks_1}{kr_1} = \frac{s_1}{r_1}\)</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Kesetaraan nisbah: \(\frac{s_2}{r_2} = \frac{k s_1}{k r_1} = \frac{s_1}{r_1}\) untuk setiap faktor skala \(k &gt; 0\) (Gelfand &amp; Saul, 2001; Sullivan, 2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Pilih dua lingkaran konsentris berjari-jari \(r_1\) dan \(r_2 = k r_1\). (2) Terapkan fakta bahwa dilatasi mengalikan seluruh jarak dan panjang lengkung dengan faktor \(k\). (3) Sederhanakan pecahan \(s_2/r_2\) untuk membuktikan independensi terhadap \(r\).</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika sebuah lingkaran berjari-jari \(r_1 = 4\text{ cm}\) memiliki busur \(s_1 = 5\text{ cm}\), maka pada lingkaran konsentris \(r_2 = 12\text{ cm}\) (\(k = 3\)), panjang busur menjadi \(s_2 = 15\text{ cm}\), sehingga \(s_2/r_2 = 15/12 = 5/4 = 1{,}25\text{ rad}\). Latihan: diketahui \(s_1 = 7\text{ cm}\) pada \(r_1 = 5\text{ cm}\); tentukan panjang busur \(s_2\) pada lingkaran konsentris \(r_2 = 25\text{ cm}\).</p>
+  <h4>Batas Cakupan</h4><p>Bukti aksiomatik penuh panjang kurva di bidang Euclid tidak dibahas di luar argumen dilatasi (Gelfand &amp; Saul, 2001).</p>
+  <h4>Keterkaitan</h4><p>Memberikan dasar kokoh bagi pengenalan lingkaran satuan (\(r = 1\)) di Buku 03.</p>
+  <h4>Kesalahan umum</h4><p>Berpikir bahwa lingkaran yang lebih besar otomatis menghasilkan nilai sudut radian yang lebih besar.</p>
   </details>
+
   <details>
-  <summary><h3>D. Peran sudut paralaks dan diameter sudut dalam astronomi</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan aplikasi nyata nisbah s/r untuk menaksir diameter bulan atau jarak bintang.</p>
+  <summary><h3>D. Menyimpulkan keunggulan definisi nisbah untuk lingkaran satuan</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bahwa dengan memilih \(r = 1\), panjang busur \(s\) persis sama secara numerik dengan sudut \(\theta\) dalam radian.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menerapkan rumus D ≈ r·θ pada pengamatan jarak jauh.</p>
-  <h4>Poin bahasan</h4>
-  <p>θ ≈ D / r (θ dalam radian, D diameter benda, r jarak pengamat).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Diameter sudut θ suatu objek langit yang berdiameter linier D pada jarak r memenuhi θ ≈ D/r bila D jauh lebih kecil dari r (Abramson, 2015, Bab 7.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Pastikan diameter sudut dalam radian. 2. Kalikan dengan jarak r untuk menaksir D (atau r ≈ D/θ).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Bulan memiliki diameter sudut sekitar 0,5° (≈ 0,00873 rad) pada jarak rata-rata 384.400 km: D ≈ 384.400 × 0,00873 ≈ 3.356 km (nilai sebenarnya ≈ 3.474 km!). Latihan: hitung diameter sudut sebuah menara setinggi 100 m dari jarak 5 km.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya aproksimasi jarak jauh (D ≪ r).</p>
-  <h4>Keterkaitan</h4>
-  <p>Memberi contoh sains autentik tanpa memerlukan tabel trigonometri.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan diameter sudut dalam derajat langsung ke rumus D = r·θ.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan hubungan \(s = \theta\) pada lingkaran satuan dan kaitannya dengan persiapan Buku 03.</p>
+  <h4>Poin bahasan</h4><ul><li>Substitusi \(r = 1\) ke \(s = r\theta\) menghasilkan \(s = \theta\)</li><li>Jembatan konseptual menuju fungsi melingkar (circular functions)</li><li>Alasan mengapa turunan sinus dan kosinus sederhana hanya pada radian</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Pada lingkaran satuan (\(r = 1\)): \(s = 1 \cdot \theta = \theta\) (Sullivan, 2020; Gelfand &amp; Saul, 2001).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Tetapkan lingkaran \(x^2 + y^2 = 1\) dengan \(r = 1\). (2) Pasangkan setiap sudut pusat \(\theta\) (rad) dengan panjang busur berarah \(s\) dari titik \((1,0)\). (3) Catat bahwa korespondensi ini membuat input fungsi trigonometri berupa bilangan real biasa.</p>
+  <h4>Contoh &amp; latihan</h4><p>Berjalan sejauh \(\frac{\pi}{2} \approx 1{,}571\) satuan sepanjang tepi lingkaran satuan dari \((1,0)\) membawa kita tepat ke titik puncak \((0,1)\). Latihan: tentukan panjang lintasan di lingkaran satuan dari \((1,0)\) menuju titik \((-1,0)\) dan kembali ke \((1,0)\).</p>
+  <h4>Batas Cakupan</h4><p>Evaluasi koordinat \((\cos\theta, \sin\theta)\) pada sudut istimewa menjadi milik Buku 03 (Sullivan, 2020).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan langsung Buku 01 dengan Buku 03 (Lingkaran Satuan dan Nilai Sudut Istimewa).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap penyederhanaan \(s = \theta\) juga berlaku untuk lingkaran berjari-jari bukan 1.</p>
   </details>
+
   <details>
-  <summary><h3>E. Mengapa sudut tidak pernah lebih bermakna tanpa titik acuan</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan perlunya menentukan lingkaran acuan, titik pusat, dan sisi awal saat menafsirkan θ = s/r.</p>
+  <summary><h3>E. Memeriksa nisbah panjang busur pada dua lingkaran berbeda</h3></summary>
+  <p><strong>Catatan:</strong> Melatih soal perbandingan dua lingkaran yang panjang busurnya sama namun sudut pusatnya berbeda.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membedakan sudut pusat dari sudut keliling yang memotong busur sama.</p>
-  <h4>Poin bahasan</h4>
-  <p>θ_pusat = 2 · θ_keliling pada busur lingkaran yang sama.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Rumus s = rθ hanya berlaku bila θ adalah sudut pusat lingkaran berjari-jari r, bukan sudut keliling pada tepi lingkaran (Stewart dkk., 2016, Bab 6.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Pastikan titik sudut berada tepat di pusat lingkaran O. 2. Bila berada di keliling lingkaran, kalikan sudutnya dengan 2 terlebih dahulu.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sudut keliling 30° pada r = 10 cm menghadap sudut pusat 60° (π/3 rad), sehingga busurnya s = 10π/3 cm, bukan 10π/6 cm! Latihan: cari panjang busur bila sudut kelilingnya 45° dan r = 8 cm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Bukti teorema sudut keliling merujuk ke cabang Geometri.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mencegah kesalahan besar saat membaca gambar soal.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memasukkan sudut keliling langsung ke rumus s = rθ.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyimpulkan bahwa untuk busur tetap \(s\), sudut pusat \(\theta\) berbanding terbalik terhadap jari-jari \(r\).</p>
+  <h4>Poin bahasan</h4><ul><li>Proporsi terbalik \(\theta_1 r_1 = \theta_2 r_2 = s\)</li><li>Aplikasi pada dua roda gigi atau katrol yang terhubung sabuk</li><li>Pengecekan kewajaran: roda kecil berputar sudut lebih besar</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Jika \(s_1 = s_2\), maka \(\frac{\theta_1}{\theta_2} = \frac{r_2}{r_1}\) (Sullivan, 2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Samakan panjang busur \(r_1 \theta_1 = r_2 \theta_2\). (2) Susun rasio \(\theta_1 / \theta_2 = r_2 / r_1\). (3) Pastikan roda yang berjari-jari lebih kecil memiliki sudut putar lebih besar.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sabuk bergerak sejauh \(s = 30\text{ cm}\) pada dua katrol berjari-jari \(r_1 = 5\text{ cm}\) dan \(r_2 = 15\text{ cm}\). Sudut putar katrol kecil adalah \(\theta_1 = 30/5 = 6\text{ rad}\), sedangkan katrol besar hanya \(\theta_2 = 30/15 = 2\text{ rad}\) (rasio 3:1). Latihan: jika dua busur sama panjang menghadap sudut \(60^\circ\) pada lingkaran pertama dan \(45^\circ\) pada lingkaran kedua, hitung rasio jari-jari \(r_1 : r_2\).</p>
+  <h4>Batas Cakupan</h4><p>Slip sabuk atau efisiensi gesekan mekanis di luar cakupan Buku 01 (Sullivan, 2020).</p>
+  <h4>Keterkaitan</h4><p>Mengantar langsung ke aplikasi roda dan gir pada Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Memakai proporsi lurus \(\theta_1 / \theta_2 = r_1 / r_2\) ketika yang tetap adalah panjang busur \(s\).</p>
   </details>
+
 </details>
 
 <details>
 <summary><h2>Bab 9: Keliling dan putaran penuh</h2></summary>
-<p><strong>Catatan:</strong> Menghubungkan satuan putaran (revolution / rotasi), derajat, dan radian beserta konversi kecepatan sudut rpm ke rad/s.</p>
+<p><strong>Catatan:</strong> Bab ini mengaitkan rumus keliling lingkaran \(K = 2\pi r = \pi d\) sebagai kasus khusus busur satu putaran penuh, dilengkapi contoh perhitungan roda serta konversi jarak ke putaran.</p>
+
   <details>
-  <summary><h3>A. Konversi antar tiga satuan: putaran, derajat, dan radian</h3></summary>
-  <p><strong>Catatan:</strong> Menyusun segitiga konversi 1 putaran = 360° = 2π rad.</p>
+  <summary><h3>A. Keliling sebagai busur satu putaran penuh</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan kembali \(K = 2\pi r\) dengan rumus busur \(s = r\theta\) saat \(\theta = 2\pi\).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mengubah pecahan putaran ke derajat maupun radian secara cepat.</p>
-  <h4>Poin bahasan</h4>
-  <p>1 put = 360° = 2π rad; n put = 360n° = 2πn rad.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Satu putaran penuh (revolution) tepat sama dengan 360° atau 2π radian (Abramson, 2015, Bab 7.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Kalikan jumlah putaran dengan 360 untuk derajat. 2. Kalikan jumlah putaran dengan 2π untuk radian.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>2,5 putaran = 900° = 5π rad; 3/8 putaran = 135° = 3π/4 rad. Latihan: ubah 7/12 putaran ke derajat dan radian eksak.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup sistem gradian.</p>
-  <h4>Keterkaitan</h4>
-  <p>Landasan langsung bagi Bab 11 (sudut lebih dari satu putaran) dan Bab 13 (roda).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengalikan jumlah putaran dengan π saja alih-alih 2π.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menurunkan keliling dari \(s = r(2\pi)\) dan memakai hubungan diameter \(d = 2r\).</p>
+  <h4>Poin bahasan</h4><ul><li>Substitusi \(\theta = 2\pi\) ke \(s = r\theta\)</li><li>Hubungan ekuivalen \(K = 2\pi r = \pi d\)</li><li>Makna konstanta \(\pi = K/d\) sebagai nisbah keliling terhadap diameter</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>\(K = 2\pi r = \pi d\), dengan \(d = 2r\) (Gelfand &amp; Saul, 2001).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Identifikasi apakah yang diketahui jari-jari \(r\) atau diameter \(d\). (2) Bila diketahui \(d\), langsung hitung \(K = \pi d\). (3) Bila diketahui \(r\), hitung \(K = 2\pi r\).</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah kolam bundar berdiameter \(d = 10\text{ m}\) memiliki keliling \(K = 10\pi \approx 31{,}42\text{ m}\). Latihan: hitung keliling dan jari-jari lingkaran yang memiliki diameter \(14\text{ cm}\) (gunakan nilai eksak dalam \(\pi\) dan pendekatan 2 desimal).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas penurunan batas poligon Archimedes untuk \(\pi\) secara mendalam (Gelfand &amp; Saul, 2001).</p>
+  <h4>Keterkaitan</h4><p>Prasyarat: 3.B dan 5.A. Digunakan pada Bab 13 dan Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Mengalikan diameter \(d\) dengan \(2\pi\) sehingga mendapat dua kali keliling sebenarnya.</p>
   </details>
+
   <details>
-  <summary><h3>B. Keliling lingkaran dari sudut satu putaran penuh</h3></summary>
-  <p><strong>Catatan:</strong> Mengaitkan K = 2πr = πd dengan perubahan sudut penuh Δθ = 2π.</p>
+  <summary><h3>B. Contoh terhitung roda berjari-jari 35 sentimeter</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung keliling roda \(r = 35\text{ cm}\) secara eksak maupun menggunakan pendekatan praktis \(\pi \approx 22/7\).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memakai diameter d maupun jari-jari r dengan konsisten.</p>
-  <h4>Poin bahasan</h4>
-  <p>K = 2πr = πd.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Keliling suatu lingkaran tepat sama dengan panjang busur satu putaran penuh s = r(2π) = 2πr = πd (Stewart dkk., 2016, Bab 6.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Jika diketahui diameter d, hitung r = d/2 atau langsung K = πd. 2. Hitung jarak tempuh k putaran = k · K.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Ban sepeda berdiameter 66 cm memiliki keliling 66π ≈ 207,35 cm ≈ 2,07 m per putaran. Latihan: berapa putaran dibutuhkan agar ban itu menempuh jarak tepat 1 km?</p>
-  <h4>Batas Cakupan</h4>
-  <p>Asumsi ban menggelinding tanpa slip.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan langsung ke Bab 13 dan Bab 18.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memasukkan nilai diameter d ke rumus 2πr sehingga keliling menjadi dua kali lipat.</p>
+  <h4>Tujuan</h4><p>Pembaca dapat membandingkan hasil keliling \(70\pi\text{ cm}\) terhadap pendekatan \(220\text{ cm}\) beserta besar selisihnya.</p>
+  <h4>Poin bahasan</h4><ul><li>Perhitungan eksak \(K = 2\pi(35) = 70\pi\text{ cm} \approx 219{,}91\text{ cm}\)</li><li>Pendekatan pecahan \(\frac{22}{7}\) saat \(r\) kelipatan 7: \(2 \cdot \frac{22}{7} \cdot 35 = 220\text{ cm}\)</li><li>Perhitungan jarak untuk beberapa putaran roda penuh</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Untuk \(r = 35\text{ cm}\): \(K = 70\pi\text{ cm} \approx 219{,}911\text{ cm}\); selisih terhadap \(220\text{ cm}\) adalah \(0{,}089\text{ cm}\) (Sullivan, 2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Hitung keliling eksak dalam kelipatan \(\pi\). (2) Konversikan ke desimal menggunakan \(\pi \approx 3{,}14159\). (3) Jika menggunakan \(\frac{22}{7}\) untuk perhitungan cepat, nyatakan bahwa hasilnya adalah pendekatan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Roda berjari-jari \(35\text{ cm}\) menempuh jarak sekitar \(2{,}20\text{ m}\) tiap satu putaran penuh. Untuk 500 putaran penuh, jarak eksaknya \(350\pi\text{ m} \approx 1099{,}56\text{ m}\) (pendekatan \(\frac{22}{7}\) memberi \(1100\text{ m}\)). Latihan: hitung jarak eksak (dalam meter) dari 250 putaran roda berjari-jari \(28\text{ cm}\).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menghitung perubahan diameter efektif ban akibat tekanan udara (Sullivan, 2020).</p>
+  <h4>Keterkaitan</h4><p>Menjadi acuan langsung bagi soal cerita jarak tempuh roda di Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap \(\pi = \frac{22}{7}\) sebagai nilai eksak tanpa menyadari selisih sekitar \(0{,}04\%\).</p>
   </details>
+
   <details>
-  <summary><h3>C. Kecepatan sudut: rpm menuju rad/s</h3></summary>
-  <p><strong>Catatan:</strong> Mengonversi laju putaran industri (rpm = revolutions per minute) ke satuan SI radian per detik (rad/s).</p>
+  <summary><h3>C. Hubungan jumlah putaran N dengan total sudut radian</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah jumlah putaran \(N\) (termasuk pecahan) menjadi sudut total \(\theta = 2\pi N\text{ rad}\) dan sebaliknya.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menerapkan dua faktor konversi berantai: 1 put = 2π rad dan 1 menit = 60 detik.</p>
-  <h4>Poin bahasan</h4>
-  <p>ω (rad/s) = rpm × (2π / 60) = rpm × (π / 30).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kecepatan sudut ω = θ/t mengubah rpm menjadi rad/s melalui faktor konversi 2π/60 = π/30 rad·menit/(put·s) (Abramson, 2015, Bab 7.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Kalikan nilai rpm dengan 2π. 2. Bagi dengan 60 (atau langsung kalikan π/30).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Motor berputar pada 600 rpm memiliki ω = 600 × π/30 = 20π ≈ 62,83 rad/s. Latihan: ubah 1.800 rpm dan 45 rpm ke rad/s.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas torsi atau daya mesin.</p>
-  <h4>Keterkaitan</h4>
-  <p>Jembatan praktis menuju soal mekanik Bab 13.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membagi dengan 60 tetapi lupa mengalikan 2π sehingga satuan masih put/s.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung \(N = \frac{\theta}{2\pi}\) dan \(\theta = 2\pi N\) untuk gerak melingkar.</p>
+  <h4>Poin bahasan</h4><ul><li>Rumus \(\theta = 2\pi N\) (rad) dan \(\theta = 360^\circ N\)</li><li>Pecahan putaran \(N = s / K\)</li><li>Satuan putaran (rev/turn) sebagai besaran tersendiri menurut ISO 80000-3</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>\(N = \frac{\theta}{2\pi} = \frac{s}{2\pi r}\), dengan \(N\) dalam satuan putaran (rev) (ISO 80000-3, 2006; BIPM, 2026).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Ubah jarak tempuh \(s\) dan keliling \(K\) ke satuan panjang yang sama. (2) Bagi \(s\) dengan \(K\) untuk mendapat \(N\). (3) Kalikan \(N\) dengan \(2\pi\) bila total sudut dalam radian diminta.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk menempuh jarak \(440\text{ m}\), roda berjari-jari \(35\text{ cm}\) (\(K \approx 2{,}1991\text{ m}\)) berputar sebanyak \(N \approx \frac{440}{2{,}1991} \approx 200{,}08\) putaran, setara dengan sudut total \(\theta \approx 1257{,}1\text{ rad}\). Latihan: berapa putaran penuh dan sisa radian yang ditempuh oleh roda berdiameter \(0{,}5\text{ m}\) untuk jarak \(100\text{ m}\)?</p>
+  <h4>Batas Cakupan</h4><p>Perhitungan jumlah putaran tidak mencakup selip roda saat pengereman (ISO 80000-3, 2006).</p>
+  <h4>Keterkaitan</h4><p>Prasyarat untuk Bab 11 (sudut lebih dari satu putaran) dan Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Mencampur jarak dalam meter (\(440\text{ m}\)) dengan keliling dalam sentimeter (\(220\text{ cm}\)) sehingga mendapat \(N = 2\).</p>
   </details>
+
   <details>
-  <summary><h3>D. Kecepatan linier tepi lingkaran v = rω</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung kelajuan linier titik pada tepi benda yang berputar menggunakan s = rθ dibagi waktu t.</p>
+  <summary><h3>D. Menghitung jari-jari atau diameter dari keliling</h3></summary>
+  <p><strong>Catatan:</strong> Melatih perhitungan mundur untuk memperoleh \(r = \frac{K}{2\pi}\) dan \(d = \frac{K}{\pi}\) dari pengukuran keliling.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menurunkan v = s/t = r(θ/t) = rω beserta kewajiban ω dalam rad/s.</p>
-  <h4>Poin bahasan</h4>
-  <p>v = r ω = (2π r · rpm) / 60.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kelajuan tangensial titik pada jarak r dari sumbu putar adalah v = rω dengan ω wajib dalam radian per satuan waktu (Stewart dkk., 2016, Bab 6.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Pastikan ω dalam rad/s. 2. Kalikan dengan jari-jari r (dalam meter). 3. Peroleh v dalam m/s (kalikan 3,6 untuk km/jam).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Titik tepi cakram r = 0,1 m berputar pada ω = 20π rad/s bergerak dengan v = 0,1 × 20π = 2π ≈ 6,28 m/s. Latihan: hitung kelajuan linier ujung baling-baling r = 2 m pada 120 rpm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Arah vektor kecepatan (tegak lurus jari-jari) dipelajari di Fisika/Vektor.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyatukan konsep putaran dan panjang busur dalam konteks gerak.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memakai nilai ω dalam derajat/detik atau rpm langsung ke rumus v = rω.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu memperkirakan ukuran pipa atau batang silinder dari panjang pita ukur yang melilitinya.</p>
+  <h4>Poin bahasan</h4><ul><li>Isolasi \(d = K/\pi\) dan \(r = K/(2\pi)\)</li><li>Contoh pengukuran lingkar batang pohon atau ban</li><li>Uji balik: kalikan kembali \(d\) dengan \(\pi\)</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>\(d = \frac{K}{\pi}\) dan \(r = \frac{K}{2\pi}\) (Gelfand &amp; Saul, 2001).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Catat panjang lilitan satu putaran penuh sebagai \(K\). (2) Bagi \(K\) dengan \(\pi \approx 3{,}14159\) untuk memperoleh diameter \(d\). (3) Bagi hasil dengan 2 jika jari-jari \(r\) yang diminta.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika seutas pita pengukur menunjukkan keliling pipa sebesar \(K = 31{,}42\text{ cm}\), maka diameternya \(d \approx \frac{31{,}42}{\pi} \approx 10{,}00\text{ cm}\) dan jari-jarinya \(r \approx 5{,}00\text{ cm}\). Latihan: tentukan jari-jari lintasan lari melingkar yang panjang satu putarannya tepat \(400\text{ m}\).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pengukuran keliling elips (tidak berumus elementer) (Gelfand &amp; Saul, 2001).</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 9 dan menyiapkan soal cerita Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Membagi keliling dengan \(\pi\) lalu melaporkan hasilnya sebagai jari-jari \(r\) alih-alih diameter \(d\).</p>
   </details>
+
   <details>
-  <summary><h3>E. Frekuensi dan periode satu putaran</h3></summary>
-  <p><strong>Catatan:</strong> Mengaitkan frekuensi f (Hz = put/s) dan periode T (s/put) dengan kecepatan sudut ω.</p>
+  <summary><h3>E. Mencatat total jarak lintasan sebagai sudut berlipat ganda</h3></summary>
+  <p><strong>Catatan:</strong> Menegaskan konsistensi antara total putaran, sudut dalam radian, dan keliling dalam satu tabel verifikasi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menggunakan f = 1/T dan ω = 2πf = 2π/T.</p>
-  <h4>Poin bahasan</h4>
-  <p>f = 1 / T; ω = 2π f = 2π / T.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Periode T adalah waktu yang diperlukan untuk tepat satu putaran (2π rad), sedangkan frekuensi f = 1/T adalah banyak putaran per detik (Abramson, 2015, Bab 7.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Dari periode T, hitung f = 1/T. 2. Kalikan f dengan 2π untuk memperoleh ω.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jarum detik jam memiliki periode T = 60 s, frekuensi f = 1/60 Hz, dan ω = π/30 rad/s. Latihan: hitung periode dan ω dari gelombang listrik berfrekuensi 50 Hz.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Bentuk grafik gelombang sinus dibahas pada Buku 05–06.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menguatkan dasar periodisitas sebelum Buku 05.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyamakan ω (rad/s) dengan f (put/s) tanpa faktor 2π.</p>
+  <h4>Tujuan</h4><p>Pembaca dapat memverifikasi ketiga hubungan \(s = r\theta\), \(s = NK\), dan \(\theta = 2\pi N\) secara serempak.</p>
+  <h4>Poin bahasan</h4><ul><li>Segitiga konsistensi \((s, \theta, N)\) pada jari-jari tetap \(r\)</li><li>Contoh pengisian 3 baris untuk \(N = 0{,}5; 1; 2{,}5\)</li><li>Pencegahan galat faktor \(2\pi\)</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>\(s = NK = N(2\pi r) = r(2\pi N) = r\theta\) (Sullivan, 2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Mulai dari satu besaran yang diketahui (\(s, \theta,\) atau \(N\)). (2) Hitung dua besaran sisanya dengan rumus langsung. (3) Periksa konsistensi memakai persamaan ketiga.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk \(r = 10\text{ cm}\) dan \(N = 2{,}5\text{ rev}\): \(\theta = 2\pi(2{,}5) = 5\pi\text{ rad} \approx 15{,}71\text{ rad}\), sehingga \(s = 10(5\pi) = 50\pi\text{ cm} \approx 157{,}08\text{ cm}\), cocok dengan \(2{,}5 \times 20\pi = 50\pi\text{ cm}\). Latihan: lengkapi nilai \(N\) dan \(s\) untuk \(r = 15\text{ cm}\) dan \(\theta = 7\pi\text{ rad}\).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas kecepatan tangensial terhadap percepatan sentripetal (ranah Fisika) (Sullivan, 2020).</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 9 sebelum memasuki sudut bertanda pada Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan rumus \(s = N\pi r\) (keliru mengira satu putaran bernilai \(\pi r\)).</p>
   </details>
+
 </details>
 
 <details>
 <summary><h2>Bab 10: Sudut positif dan negatif</h2></summary>
-<p><strong>Catatan:</strong> Mempelajari sudut bertanda positif dan negatif beserta interpretasi geometris pencerminan terhadap sumbu-x.</p>
+<p><strong>Catatan:</strong> Bab ini memformalkan sudut bertanda pada garis bilangan real \((-\infty, +\infty)\), mengaitkan tanda dengan arah rotasi, serta melatih konversi dan visualisasi sudut negatif.</p>
+
   <details>
-  <summary><h3>A. Representasi sudut negatif dalam posisi baku</h3></summary>
-  <p><strong>Catatan:</strong> Menggambar sudut negatif dengan memutar sisi akhir searah jarum jam dari sumbu-x positif.</p>
+  <summary><h3>A. Arah berlawanan jarum jam sebagai sudut positif</h3></summary>
+  <p><strong>Catatan:</strong> Memantapkan pemetaan sudut positif ke rotasi berlawanan jarum jam pada posisi standar.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menentukan kuadran bagi sudut −α ketika α ∈ (0°, 360°).</p>
-  <h4>Poin bahasan</h4>
-  <p>−90° &lt; −α &lt; 0° ⇒ kuadran IV; −180° &lt; −α &lt; −90° ⇒ kuadran III.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Sudut negatif diukur searah jarum jam dari sumbu-x positif; untuk 0° ≤ α ≤ 90°, sisi akhir −α berada di kuadran IV (Stewart dkk., 2016, Bab 6.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Mulai dari sumbu-x positif. 2. Putar searah jarum jam sebesar |θ|. 3. Tandai posisi kuadran akhir.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sudut −60° jatuh di kuadran IV (berimpit dengan +300°); sudut −150° jatuh di kuadran III (berimpit dengan +210°). Latihan: tentukan kuadran posisi baku bagi −200° dan −300°.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Belum membahas sifat paritas sin(−θ) = −sin θ (milik Buku 05).</p>
-  <h4>Keterkaitan</h4>
-  <p>Melanjutkan Bab 1C dan mendasari sudut koterminal Bab 12.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menempatkan −120° di kuadran II karena mengabaikan tanda negatif.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menempatkan sudut positif \(0^\circ\) hingga \(360^\circ\) (atau \(0\) hingga \(2\pi\)) pada bidang Kartesius.</p>
+  <h4>Poin bahasan</h4><ul><li>Batas kuadran I–IV untuk sudut positif</li><li>Pola penambahan sudut bertahap dari sumbu-\(x\) positif</li><li>Keterkaitan dengan parameter kurva standar</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>\(\theta &gt; 0\): rotasi CCW dari sumbu-\(x\) positif; Kuadran I: \((0, \pi/2)\), II: \((\pi/2, \pi)\), III: \((\pi, 3\pi/2)\), IV: \((3\pi/2, 2\pi)\) (Sullivan, 2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Mulai di sumbu-\(x\) positif (\(0^\circ\)). (2) Putar CCW melewati \(90^\circ\) (atas), \(180^\circ\) (kiri), dan \(270^\circ\) (bawah). (3) Hentikan panah di kuadran yang sesuai.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sudut \(+215^\circ\) melewati \(180^\circ\) namun belum mencapai \(270^\circ\), sehingga terletak di Kuadran III. Dalam radian, \(215^\circ = \frac{43\pi}{36}\text{ rad} \approx 3{,}75\text{ rad}\). Latihan: tentukan kuadran letak sudut \(+125^\circ\), \(+\frac{5\pi}{3}\), dan \(+3\text{ rad}\).</p>
+  <h4>Batas Cakupan</h4><p>Aturan tanda nilai sinus, kosinus, dan tangen di tiap kuadran menjadi cakupan Buku 04 (Sullivan, 2020).</p>
+  <h4>Keterkaitan</h4><p>Prasyarat: 1.B dan 1.D. Berpasangan dengan sudut negatif di 10.B.</p>
+  <h4>Kesalahan umum</h4><p>Memetakan kuadran searah jarum jam (menaruh Kuadran II di kanan-bawah alih-alih kiri-atas).</p>
   </details>
+
   <details>
-  <summary><h3>B. Pencerminan geometris θ dan −θ terhadap sumbu-x</h3></summary>
-  <p><strong>Catatan:</strong> Melihat simetri posisi titik ujung θ dan −θ pada lingkaran berpusat di titik asal.</p>
+  <summary><h3>B. Contoh minus 45 derajat dan pemetaan sudut negatif</h3></summary>
+  <p><strong>Catatan:</strong> Memvisualisasikan sudut negatif seperti \(-45^\circ, -120^\circ, -\frac{\pi}{3}\) melalui rotasi searah jarum jam.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mengamati bahwa absis kedua titik sama dan ordinatnya berlawanan tanda.</p>
-  <h4>Poin bahasan</h4>
-  <p>P(θ) = (x, y) ⇒ P(−θ) = (x, −y).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada lingkaran berjari-jari r, rotasi berlawanan jarum jam sebesar θ dan searah jarum jam sebesar θ menghasilkan pasangan titik simetris terhadap sumbu-x (Gelfand & Saul, 2001, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Plot titik akhir θ. 2. Cerminkan secara vertikal melewati sumbu-x. 3. Dapatkan posisi sisi akhir −θ.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika titik akhir +45° di r = 1 berada di (√2/2, √2/2), titik akhir −45° berada di (√2/2, −√2/2). Latihan: tentukan letak cerminan titik (0, 1) pada sudut +90°.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya memanfaatkan simetri koordinat dasar Kartesius.</p>
-  <h4>Keterkaitan</h4>
-  <p>Memberi intuisi visual awal untuk Buku 03 dan sifat genap/ganjil Buku 05.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mencerminkan titik terhadap sumbu-y alih-alih sumbu-x.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menggambar sudut negatif pada posisi standar dan menentukan kuadran atau sumbu tempat sinar akhir berada.</p>
+  <h4>Poin bahasan</h4><ul><li>Batas kuadran untuk sudut negatif: IV \((-90^\circ, 0^\circ)\), III \((-180^\circ, -90^\circ)\), dst.</li><li>Contoh konkret \(-45^\circ = -\frac{\pi}{4}\) membagi dua Kuadran IV</li><li>Padanan posisi dengan sudut positif \(360^\circ - |\theta|\)</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>\(\theta &lt; 0\): rotasi CW dari sumbu-\(x\) positif; contoh \(-45^\circ = -\frac{\pi}{4}\text{ rad}\) (Gelfand &amp; Saul, 2001; Sullivan, 2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Mulai di sumbu-\(x\) positif. (2) Putar searah jarum jam (ke bawah dahulu) sebesar \(|\theta|\). (3) Tentukan kuadran: \(-90^\circ\) di sumbu-\(y\) negatif, \(-180^\circ\) di sumbu-\(x\) negatif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sudut \(-45^\circ\) berputar \(45^\circ\) ke bawah dari sumbu-\(x\) positif, mendarat tepat di tengah Kuadran IV — posisi yang sama dengan \(+315^\circ\). Latihan: tentukan letak kuadran dan padanan positif terkecil untuk \(-120^\circ\), \(-225^\circ\), dan \(-\frac{5\pi}{6}\).</p>
+  <h4>Batas Cakupan</h4><p>Sifat fungsi ganjil/genap \(\sin(-\theta) = -\sin\theta\) dibahas pada Buku 05 (Gelfand &amp; Saul, 2001).</p>
+  <h4>Keterkaitan</h4><p>Lanjutan 10.A dan menyiapkan konsep koterminal di Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Mengira \(-45^\circ\) berada di Kuadran I atau mengabaikan tanda negatif saat menentukan kuadran.</p>
   </details>
+
   <details>
-  <summary><h3>C. Konversi sudut negatif ke padanan positif terkecil</h3></summary>
-  <p><strong>Catatan:</strong> Menambahkan kelipatan 360° (atau 2π) pada sudut negatif sampai jatuh di [0°, 360°).</p>
+  <summary><h3>C. Memeriksa tanda dalam operasi penjumlahan sudut</h3></summary>
+  <p><strong>Catatan:</strong> Melatih penjumlahan dan pengurangan sudut bertanda sebagai komposisi dua rotasi berurutan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menerapkan algoritma penambahan berulang +360° atau operasi modulo.</p>
-  <h4>Poin bahasan</h4>
-  <p>θ_pos = θ + 360°k sehingga 0° ≤ θ_pos &lt; 360°.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Setiap sudut negatif memiliki tepat satu sudut positif koterminal pada interval [0°, 360°) atau [0, 2π) (Abramson, 2015, Bab 7.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tambahkan 360° (atau 2π) bila θ negatif. 2. Ulangi hingga hasil ≥ 0. 3. Pastikan hasil kurang dari 360°.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>−120° + 360° = 240°; −π/3 + 2π = 5π/3 rad; −450° + 2(360°) = 270°. Latihan: cari padanan positif di [0, 2π) untuk −7π/6 dan −9π/4.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Detail lengkap relasi koterminal dibahas pada Bab 12.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghindari kesalahan kuadran pada Buku 03.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Hanya menambahkan 180° alih-alih 360° saat mencari padanan positif searah posisi.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung hasil bersih dari rangkaian rotasi CCW dan CW.</p>
+  <h4>Poin bahasan</h4><ul><li>Penjumlahan dua rotasi: \(\theta_{\mathrm{total}} = \theta_1 + \theta_2\)</li><li>Pembatalan rotasi berlawanan arah (\(\theta + (-\theta) = 0\))</li><li>Konversi tanda tetap saat berpindah derajat \(\leftrightarrow\) radian</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>\(\theta_{\mathrm{akhir}} = \theta_1 + \theta_2\), dengan CCW \(+\) dan CW \(-\) (Sullivan, 2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Nyatakan tiap langkah rotasi lengkap dengan tanda (\(+\) atau \(-\)). (2) Samakan satuan (keduanya derajat atau keduanya radian). (3) Jumlahkan secara aljabar untuk memperoleh sudut bersih.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika sebuah poros berputar \(+150^\circ\) (CCW) lalu diputar balik \(-210^\circ\) (CW), sudut bersihnya adalah \(150^\circ - 210^\circ = -60^\circ\) (netto \(60^\circ\) CW). Latihan: hitung sudut bersih dalam radian dari rotasi \(+\frac{3\pi}{4}\) diikuti \(-\frac{7\pi}{6}\).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas penjumlahan sudut non-komutatif pada rotasi 3-dimensi (ranah Aljabar Linier/Fisika) (Sullivan, 2020).</p>
+  <h4>Keterkaitan</h4><p>Mengaitkan 10.A–10.B ke konsep putaran ganda di Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Menjumlahkan nilai mutlaknya (\(150 + 210 = 360\)) ketika arah kedua rotasi saling berlawanan.</p>
   </details>
+
   <details>
-  <summary><h3>D. Interpretasi fisik sudut bertanda positif dan negatif</h3></summary>
-  <p><strong>Catatan:</strong> Memaknai tanda + dan − dalam navigasi kemudi, poros mesin, dan elevasi/depresi.</p>
+  <summary><h3>D. Mencatat posisi sinar akhir terhadap sudut pelengkap</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun notasi pasangan sudut positif-negatif yang berbagi satu sinar akhir yang sama.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menghubungkan sudut positif (naik/CCW) dengan sudut negatif (turun/CW).</p>
-  <h4>Poin bahasan</h4>
-  <p>Elevasi = +α; Depresi = −α (terhadap garis horizontal).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam sistem acuan teknik, tanda sudut membedakan arah belok kiri vs kanan atau rotasi maju vs mundur sebuah poros (Stewart dkk., 2016, Bab 6.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tetapkan garis acuan nol. 2. Tetapkan arah positif sesuai kesepakatan soal. 3. Beri tanda sesuai arah perubahan sudut.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah kamera pengawas berputar +40° (kiri) lalu −105° (kanan), menghasilkan posisi akhir −65° dari garis tengah. Latihan: bila roda gigi berputar +2,5 rad lalu −4,2 rad, berapa perubahan bersihnya?</p>
-  <h4>Batas Cakupan</h4>
-  <p>Soal elevasi/depresi segitiga siku-siku dipelajari penuh di Buku 02.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menguatkan makna aljabar penjumlahan sudut bertanda.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menganggap sudut −105° pada kamera berarti kamera berputar ke kanan sebesar 105° lagi dari −105° (lupa menjumlahkan bertanda).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengonversi rentang sudut \([0, 2\pi)\) ke \((-\pi, \pi]\) yang sering dipakai di ilmu komputer dan navigasi.</p>
+  <h4>Poin bahasan</h4><ul><li>Peta konversi \(0^\circ \dots 360^\circ\) ke \((-180^\circ, 180^\circ]\)</li><li>Pemakaian rentang \((-\pi, \pi]\) pada fungsi `atan2` dan teknik kendali</li><li>Pencatatan sudut terkecil menuju sinar akhir</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Rentang utama simetris \((-\pi, \pi]\) atau \((-180^\circ, 180^\circ]\) (ISO 80000-3, 2006).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Ambil sudut \(\theta \in [0^\circ, 360^\circ)\). (2) Jika \(\theta \le 180^\circ\), biarkan tetap. (3) Jika \(\theta &gt; 180^\circ\), kurangi \(360^\circ\) agar masuk ke \((-180^\circ, 0^\circ)\).</p>
+  <h4>Contoh &amp; latihan</h4><p>Sudut \(300^\circ\) dalam rentang \((-180^\circ, 180^\circ]\) ditulis sebagai \(300^\circ - 360^\circ = -60^\circ\) (atau \(-\frac{\pi}{3}\text{ rad}\)). Latihan: ubah \(210^\circ\), \(\frac{7\pi}{4}\), dan \(330^\circ\) ke rentang simetris \((-\pi, \pi]\).</p>
+  <h4>Batas Cakupan</h4><p>Implementasi pemrograman fungsi `atan2` dibahas di bidang Ilmu Komputer (ISO 80000-3, 2006).</p>
+  <h4>Keterkaitan</h4><p>Jembatan konseptual menuju Bab 12 (Sudut koterminal).</p>
+  <h4>Kesalahan umum</h4><p>Mengurangi \(180^\circ\) alih-alih \(360^\circ\) saat memindahkan sudut ke rentang negatif (itu membalik arah sinar!).</p>
   </details>
+
   <details>
-  <summary><h3>E. Operasi aljabar pada pasangan sudut bertanda</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung selisih sudut Δθ = θ_akhir − θ_awal dan menentukan arah gerak terpendek.</p>
+  <summary><h3>E. Sudut bertanda pada gerak bolak-balik roda dan engkol</h3></summary>
+  <p><strong>Catatan:</strong> Memodelkan arah gerak maju-mundur sebuah roda atau katup sebagai sudut positif dan negatif.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membedakan Δθ positif (CCW) dan negatif (CW) pada lingkaran.</p>
-  <h4>Poin bahasan</h4>
-  <p>Δθ = θ_akhir − θ_awal.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Perpindahan sudut Δθ = θ_2 − θ_1 menyatakan besar dan arah rotasi dari posisi θ_1 menuju θ_2 (Abramson, 2015, Bab 7.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Kurangkan sudut awal dari sudut akhir. 2. Perhatikan tanda hasil. 3. Jika |Δθ| > 180°, rute terpendek adalah arah sebaliknya.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Berpindah dari 350° ke 20° memiliki Δθ = −330° (CW) atau secara terpendek +30° (CCW). Latihan: tentukan perpindahan sudut terpendek dari 15° ke 300°.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya melibatkan perpindahan sudut 2D.</p>
-  <h4>Keterkaitan</h4>
-  <p>Berguna pada masalah pemrograman arah rotasi robot dan piringan mesin.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan perpindahan dari 350° ke 20° harus selalu berputar 330° mundur.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan perpindahan sudut bersih (\(\Delta\theta\)) dari total jarak sudut yang ditempuh.</p>
+  <h4>Poin bahasan</h4><ul><li>Perpindahan sudut bertanda \(\Delta\theta = \theta_{\mathrm{akhir}} - \theta_{\mathrm{awal}}\)</li><li>Total lintasan sudut \(|\theta_1| + |\theta_2|\) untuk menghitung panjang busur/keausan</li><li>Contoh engkol pintu dan katup putar</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Perpindahan sudut bersih \(\Delta\theta = \sum \theta_i\) versus total jarak busur \(s_{\mathrm{total}} = r \sum |\theta_i|\) (Sullivan, 2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Catat urutan perubahan sudut beserta tandanya. (2) Jumlahkan aljabar untuk mencari posisi akhir. (3) Jumlahkan nilai mutlaknya lalu kalikan \(r\) untuk mencari total jarak tempuh titik tepi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah roda katup berjari-jari \(20\text{ cm}\) diputar \(+\frac{\pi}{2}\text{ rad}\) lalu dikembalikan \(-\frac{\pi}{2}\text{ rad}\). Perpindahan sudut bersihnya \(0\text{ rad}\), namun titik tepi sudah menempuh total busur \(20(\frac{\pi}{2} + \frac{\pi}{2}) = 20\pi \approx 62{,}83\text{ cm}\). Latihan: hitung posisi bersih dan total jarak busur titik tepi roda \(r = 10\text{ cm}\) bila diputar \(+120^\circ\) lalu \(-180^\circ\).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas inersia rotasi atau gesekan bantalan (Sullivan, 2020).</p>
+  <h4>Keterkaitan</h4><p>Aplikasi nyata 10.C yang selaras dengan Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan perpindahan sudut bersih \(0\) untuk menyimpulkan bahwa titik tepi tidak menempuh jarak.</p>
   </details>
+
+  <details>
+  <summary><h3>F. Memeriksa perbedaan besar sudut dan panjang busur mutlak</h3></summary>
+  <p><strong>Catatan:</strong> Menegaskan bahwa panjang busur fisik selalu tak negatif sekalipun sudut rotasinya negatif.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca dapat menerapkan \(s = r|\theta|\) untuk mencari panjang busur pada sudut negatif tanpa memperoleh panjang negatif.</p>
+  <h4>Poin bahasan</h4><ul><li>Panjang busur sebagai besaran skalar tak negatif \(s = r|\theta|\)</li><li>Perbandingan busur berarah (signed arc length) pada lingkaran satuan vs. panjang fisik</li><li>Verifikasi tanda pada semua aplikasi geometri</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Panjang busur fisik: \(s = r|\theta| \ge 0\) untuk \(\theta \in \mathbb{R}\) (Gelfand &amp; Saul, 2001).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Pisahkan informasi arah (tanda \(-\)) dari besar sudut (\(|\theta|\)). (2) Gunakan \(|\theta|\) dalam radian saat menghitung panjang busur fisik \(s\) atau luas juring \(L\). (3) Cantumkan keterangan ‘searah jarum jam’ secara verbal bila arah diperlukan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Rotasi sudut \(\theta = -\frac{\pi}{3}\text{ rad}\) pada lingkaran \(r = 9\text{ cm}\) menyapu busur sepanjang \(s = 9 \cdot |-\frac{\pi}{3}| = 3\pi\text{ cm} \approx 9{,}42\text{ cm}\) ke arah searah jarum jam. Latihan: hitung panjang busur dan luas juring fisik yang disapu sudut \(-135^\circ\) pada lingkaran berjari-jari \(8\text{ cm}\).</p>
+  <h4>Batas Cakupan</h4><p>Konvensi luas bertanda pada integral kalkulus tidak dipakai di sini (Gelfand &amp; Saul, 2001).</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 10 dan menyiapkan Bab 11 (Putaran ganda).</p>
+  <h4>Kesalahan umum</h4><p>Melaporkan luas juring sebagai bilangan negatif ketika sudut pusatnya negatif.</p>
+  </details>
+
 </details>
 
 <details>
 <summary><h2>Bab 11: Sudut lebih dari satu putaran</h2></summary>
-<p><strong>Catatan:</strong> Menguraikan sudut besar (θ ≥ 360° atau θ ≤ −360°) ke dalam komponen putaran penuh ditambah sudut sisa di [0°, 360°).</p>
+<p><strong>Catatan:</strong> Bab ini mengulas sudut bernilai \(|\theta| \ge 360^\circ\) atau \(|\theta| \ge 2\pi\), prosedur reduksi ke rentang standar \([0^\circ, 360^\circ)\), serta pencatatan jumlah putaran penuh dan sisa.</p>
+
   <details>
-  <summary><h3>A. Dekomposisi pembagian sudut besar</h3></summary>
-  <p><strong>Catatan:</strong> Menyatakan sudut sebarang θ sebagai θ = k·360° + r (atau 2πk + r) menggunakan algoritma pembagian.</p>
+  <summary><h3>A. Putaran ganda dan dekomposisi θ = 360°k + α</h3></summary>
+  <p><strong>Catatan:</strong> Menyatakan setiap sudut real sebagai jumlah bilangan bulat putaran penuh ditambah satu sudut sisa standar.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menentukan nilai bilangan bulat k (jumlah putaran penuh) dan sisa r ∈ [0°, 360°).</p>
-  <h4>Poin bahasan</h4>
-  <p>θ = 360°k + r, k ∈ Z, 0° ≤ r &lt; 360°.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Setiap sudut θ dalam derajat dapat didekomposisi unik sebagai 360°k + r dengan k = ⌊θ/360°⌋ dan r ∈ [0°, 360°) (Abramson, 2015, Bab 7.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Bagi θ dengan 360. 2. Ambil fungsi lantai k = ⌊θ/360⌋. 3. Hitung r = θ − 360k.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>750° = 2(360°) + 30° (k = 2, r = 30°); −400° = −2(360°) + 320° (k = −2, r = 320°). Latihan: dekomposisi 1.230° dan −810°.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Gunakan fungsi lantai untuk sudut negatif agar r tetap non-negatif.</p>
-  <h4>Keterkaitan</h4>
-  <p>Prasyarat langsung bagi definisi relasi koterminal Bab 12.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengambil sisa negatif −40° untuk −400° lalu melupakan syarat r ≥ 0.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu mendekomposisi sudut besar ke bentuk \(\theta = 360^\circ k + \alpha\) atau \(\theta = 2\pi k + \alpha\) dengan \(k \in \mathbb{Z}\).</p>
+  <h4>Poin bahasan</h4><ul><li>Algoritma pembagian Euclid untuk derajat (pembagi 360°)</li><li>Pembagian serupa untuk radian (pembagi 2π)</li><li>Syarat tunggal sisa \(0^\circ \le \alpha &lt; 360^\circ\) atau \(0 \le \alpha &lt; 2\pi\)</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>\(\theta = 360^\circ k + \alpha\) (\(k \in \mathbb{Z},\ 0^\circ \le \alpha &lt; 360^\circ\)); versi radian \(\theta = 2\pi k + \alpha\) (Sullivan, 2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Bagi \(\theta\) dengan \(360^\circ\) (atau \(2\pi\)). (2) Ambil fungsi lantai \(k = \lfloor \theta/360^\circ \rfloor\) sebagai jumlah putaran penuh (berlaku juga untuk sudut negatif!). (3) Hitung sisa \(\alpha = \theta - 360^\circ k\).</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk \(\theta = 1125^\circ\): \(\lfloor 1125 / 360 \rfloor = 3\), sehingga \(1125^\circ = 3(360^\circ) + 45^\circ\) (3 putaran penuh plus \(45^\circ\)). Latihan: dekomposisikan \(850^\circ\) dan \(-400^\circ\) ke bentuk \(360^\circ k + \alpha\) dengan \(0^\circ \le \alpha &lt; 360^\circ\).</p>
+  <h4>Batas Cakupan</h4><p>Teori umum aritmetika modular menjadi cakupan cabang Teori Bilangan (Sullivan, 2020).</p>
+  <h4>Keterkaitan</h4><p>Prasyarat: 10.A–10.B. Dipakai langsung pada 11.B–11.E dan Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Untuk sudut negatif \(-400^\circ\), menulis sisa negatif \(-40^\circ\) tanpa menaikkan putaran ke \(k = -2\) agar sisa menjadi \(+320^\circ\).</p>
   </details>
+
   <details>
-  <summary><h3>B. Dekomposisi sudut besar dalam radian</h3></summary>
-  <p><strong>Catatan:</strong> Menggunakan pembilang dan penyebut pecahan aπ/b untuk memisahkan kelipatan 2π.</p>
+  <summary><h3>B. Contoh terhitung reduksi 450 derajat dan 13π/3</h3></summary>
+  <p><strong>Catatan:</strong> Mempraktikkan penyederhanaan sudut besar dalam kedua satuan (derajat dan pecahan radian).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menulis a/b sebagai bilangan campuran 2k + sisa.</p>
-  <h4>Poin bahasan</h4>
-  <p>aπ/b = 2πk + r, 0 ≤ r &lt; 2π.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk pecahan aπ/b, satu putaran penuh setara dengan 2bπ/b sehingga kita membagi a dengan 2b (Stewart dkk., 2016, Bab 6.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung 2b (satu putaran dalam penyebut b). 2. Bagi a dengan 2b untuk memperoleh k dan sisa s. 3. Tulis sisa sebagai sπ/b.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>17π/4: 2b = 8; 17 = 2(8) + 1 → 2(2π) + π/4 = 4π + π/4. Latihan: dekomposisi 25π/6 dan −19π/3 ke dalam kelipatan 2π ditambah sisa di [0, 2π).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hindari desimal agar posisi sudut istimewa tetap eksak.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyiapkan perhitungan nilai sudut besar di Buku 03.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membagi pembilang a dengan b (kelipatan π) alih-alih 2b (kelipatan 2π)!</p>
+  <h4>Tujuan</h4><p>Pembaca dapat mereduksi \(450^\circ\) ke \(90^\circ\) dan \(\frac{13\pi}{3}\) ke \(\frac{\pi}{3}\) secara tepat.</p>
+  <h4>Poin bahasan</h4><ul><li>Reduksi \(450^\circ = 1(360^\circ) + 90^\circ\)</li><li>Trik pembilang bagi \(2 \times \text{penyebut}\) untuk pecahan radian \(\frac{13\pi}{3}\)</li><li>Penentuan kuadran akhir setelah reduksi</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>\(\frac{13\pi}{3} = 2(2\pi) + \frac{\pi}{3}\); \(450^\circ = 360^\circ + 90^\circ\) (Gelfand &amp; Saul, 2001).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Untuk derajat: kurangi kelipatan \(360^\circ\) terbesar yang tidak melampaui \(\theta\). (2) Untuk radian \(\frac{a}{b}\pi\): bagi \(a\) dengan \(2b\), ambil hasil bagi \(k\) dan sisa \(r_0\). (3) Tulis ulang sebagai \(2\pi k + \frac{r_0}{b}\pi\).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada \(\frac{13\pi}{3}\), penyebut \(b = 3\) sehingga \(2b = 6\). Membagi \(13\) dengan \(6\) memberi \(k = 2\) dan sisa \(1\), jadi \(\frac{13\pi}{3} = 4\pi + \frac{\pi}{3}\). Latihan: reduksikan \(780^\circ\), \(\frac{17\pi}{4}\), dan \(-\frac{11\pi}{6}\) ke rentang \([0, 2\pi)\).</p>
+  <h4>Batas Cakupan</h4><p>Evaluasi nilai trigonometri sudut-sudut tersebut menjadi milik Buku 03–04 (Gelfand &amp; Saul, 2001).</p>
+  <h4>Keterkaitan</h4><p>Melatih langsung prosedur 11.A.</p>
+  <h4>Kesalahan umum</h4><p>Membagi pembilang \(a\) dengan penyebut \(b\) (bukan \(2b\)), yang menghasilkan reduksi modulo \(\pi\) alih-alih \(2\pi\).</p>
   </details>
+
   <details>
-  <summary><h3>C. Memetakan kuadran sudut ratusan atau ribuan derajat</h3></summary>
-  <p><strong>Catatan:</strong> Menentukan kuadran sisi akhir sudut besar secara cepat melalui sisa r.</p>
+  <summary><h3>C. Menyederhanakan sudut besar negatif ke satu putaran</h3></summary>
+  <p><strong>Catatan:</strong> Memberikan perhatian khusus pada reduksi sudut negatif agar tidak terjadi kesalahan tanda sisa.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mengenali kuadran I–IV langsung dari rentang nilai r.</p>
-  <h4>Poin bahasan</h4>
-  <p>r ∈ (0, 90) I; (90, 180) II; (180, 270) III; (270, 360) IV.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Karena setiap penambahan kelipatan penuh 360° mengembalikan sinar ke posisi semula, kuadran θ sama persis dengan kuadran sisa r (Abramson, 2015, Bab 7.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung sisa r ∈ [0°, 360°). 2. Jika r kelipatan 90°, catat sebagai sudut kuadrantal. 3. Selain itu cocokkan dengan rentang kuadran.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>1.000° = 2(360°) + 280° → sisa 280° ada di kuadran IV. Latihan: tentukan kuadran untuk 1.560° dan 13π/3 rad.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Sisa 0°, 90°, 180°, 270° tidak termasuk dalam kuadran mana pun.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyiapkan latihan reduksi sudut di Buku 03.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mencoba mengurangkan 180° alih-alih 360° saat mencari kuadran.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menambahkan kelipatan positif \(360^\circ\) atau \(2\pi\) hingga masuk tepat ke rentang \([0^\circ, 360^\circ)\).</p>
+  <h4>Poin bahasan</h4><ul><li>Penambahan berulang \(+360^\circ\) atau \(+2\pi\)</li><li>Pengecekan \(0^\circ \le \alpha &lt; 360^\circ\)</li><li>Contoh konkret \(-750^\circ\) dan \(-\frac{19\pi}{6}\)</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Jika \(\theta &lt; 0\), pilih bilangan bulat positif terkecil \(m\) sehingga \(\theta + 360^\circ m \ge 0^\circ\) (Sullivan, 2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Hitung \(\lceil |\theta|/360^\circ \rceil\) sebagai nilai \(m\). (2) Kalikan \(m\) dengan \(360^\circ\) (atau \(2\pi\)). (3) Jumlahkan ke \(\theta\) dan verifikasi hasilnya berada di \([0^\circ, 360^\circ)\) (atau \([0, 2\pi)\)).</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk \(\theta = -750^\circ\): \(750 / 360 \approx 2{,}08\), jadi pilih \(m = 3\). Maka \(-750^\circ + 3(360^\circ) = -750^\circ + 1080^\circ = 330^\circ\) (Kuadran IV). Latihan: sederhanakan \(-990^\circ\) dan \(-\frac{19\pi}{6}\) ke rentang \([0, 2\pi)\).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pergeseran fasa gelombang sinusoida (milik Buku 06–07) (Sullivan, 2020).</p>
+  <h4>Keterkaitan</h4><p>Melengkapi 11.B untuk domain bilangan real negatif.</p>
+  <h4>Kesalahan umum</h4><p>Berhenti pada penambahan \(m = 2\) untuk \(-750^\circ\) lalu mendapat \(-30^\circ\) sebagai jawaban akhir rentang positif.</p>
   </details>
+
   <details>
-  <summary><h3>D. Visualisasi spiral sudut putaran banyak</h3></summary>
-  <p><strong>Catatan:</strong> Menggambar panah spiral melingkar yang menunjukkan jumlah putaran penuh sekaligus posisi akhir.</p>
+  <summary><h3>D. Mencatat putaran penuh dan sisa pada aplikasi mekanik</h3></summary>
+  <p><strong>Catatan:</strong> Menekankan kapan jumlah putaran \(k\) boleh dibuang (mencari posisi) dan kapan wajib dipertahankan (mencari jarak atau jumlah lilitan).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menunjukkan perbedaan visual antara 30°, 390°, dan 750° meski sisi akhirnya berimpit.</p>
-  <h4>Poin bahasan</h4>
-  <p>Garis spiral melingkar k kali sebelum berhenti di sisi akhir.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Panah spiral membedakan besar rotasi aktual suatu benda yang berputar lebih dari sekali dari sekadar orientasi akhirnya (Gelfand & Saul, 2001, Bab 1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Mulai lengkungan sedikit di luar pusat pada sumbu-x positif. 2. Putar k lingkaran makin melebar. 3. Akhiri pada sudut sisa r.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sudut 750° digambar melingkar penuh 2 kali lalu berhenti pada 30° di kuadran I. Latihan: sketsakan perbedaan gambar sudut 120° dan −240°.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Bukan grafik spiral Archimedes formal.</p>
-  <h4>Keterkaitan</h4>
-  <p>Membantu membedakan besaran fisis rotasi (misal pada pegas/motor) dari posisi sudut.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggambar sudut 750° tanpa menunjukkan dua putaran penuh sebelumnya.</p>
+  <h4>Tujuan</h4><p>Pembaca dapat membedakan informasi posisi akhir (\(\alpha\)) dari informasi total lintasan (\(k\) putaran + \(\alpha\)).</p>
+  <h4>Poin bahasan</h4><ul><li>Kasus posisi jarum/arah: cukup sisa \(\alpha\)</li><li>Kasus gulungan kabel/ban berjalan/pengereman: wajib pertahankan \(k\)</li><li>Format laporan ‘\(k\) putaran penuh, sisa \(\alpha\)’</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Total sudut \(= k \text{ putaran} + \alpha\); panjang gulungan \(s = r(2\pi k + \alpha)\) (ISO 80000-3, 2006).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Identifikasi pertanyaan soal: posisi orientasi atau total panjang/jumlah rotasi. (2) Jika orientasi, gunakan sisa \(\alpha\). (3) Jika panjang atau energi rotasi, gunakan total \(\theta = 2\pi k + \alpha\).</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah katrol derek berjari-jari \(25\text{ cm}\) berputar sebesar \(1800^\circ + 90^\circ = 1890^\circ = 10{,}5\pi\text{ rad}\). Posisi penandanya sama dengan \(90^\circ\), tetapi panjang tali yang tergulung adalah \(s = 0{,}25 \times 10{,}5\pi \approx 8{,}25\text{ m}\). Latihan: tentukan posisi akhir dan panjang busur tempuh roda \(r = 30\text{ cm}\) jika berputar sebesar \(\frac{11\pi}{2}\text{ rad}\).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas ketebalan bertumpuk lapisan kabel yang mengubah jari-jari katrol (ISO 80000-3, 2006).</p>
+  <h4>Keterkaitan</h4><p>Jembatan langsung menuju Bab 12 (koterminal) dan Bab 13 (roda dan gir).</p>
+  <h4>Kesalahan umum</h4><p>Membuang \(k = 5\) putaran penuh saat menghitung panjang tali yang digulung katrol.</p>
   </details>
+
   <details>
-  <summary><h3>E. Perbedaan makna fisis putaran total vs posisi akhir</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan kapan putaran penuh dapat diabaikan (posisi) dan kapan tidak boleh diabaikan (energi, jarak, hitung putaran).</p>
+  <summary><h3>E. Memeriksa panjang busur dari sudut lebih dari 2π</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan rumus \(s = r\theta\) tetap sah sepenuhnya saat \(\theta &gt; 2\pi\) sebagai total panjang lintasan berulang.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membandingkan sudut jarum jam vs meteran odometer kendaraan.</p>
-  <h4>Poin bahasan</h4>
-  <p>Posisi: θ mod 2π; Jarak tempuh: s = r·θ_total.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam masalah posisi titik pada lingkaran, θ dan θ + 2πk identik; namun dalam jarak tempuh roda atau lilitan tali, nilai k wajib dipertahankan (Stewart dkk., 2016, Bab 6.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Identifikasi pertanyaan soal: menanyakan 'di mana letaknya?' atau 'berapa jauh/banyak putar?'. 2. Gunakan reduksi mod 360° hanya untuk pertanyaan posisi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sumbu mesin berputar 10.800° = 30 putaran penuh; posisinya kembali ke 0°, namun bantalan sudah menanggung 30 siklus gesekan penuh! Latihan: beri satu contoh masalah lain di mana θ mod 360° menyesatkan.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pembatasan konteks mekanika dasar.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan Bab 5D dan Bab 12.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mereduksi sudut sebelum menghitung panjang kabel yang tergulung pada katrol.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung total panjang busur yang dilalui titik tepi selama banyak putaran tanpa salah mereduksi \(\theta\).</p>
+  <h4>Poin bahasan</h4><ul><li>Validitas \(s = r\theta\) untuk semua \(\theta \ge 0\)</li><li>Perbandingan terhadap luas juring yang bertumpuk (maksimum tetap \(\pi r^2\) untuk bidang fisik)</li><li>Contoh roda dan pita ukur</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>\(s_{\mathrm{lintasan}} = r\theta\) berlaku untuk \(\theta \ge 0\) tanpa batas atas \(2\pi\) (Sullivan, 2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Nyatakan total sudut \(\theta\) (termasuk semua putaran penuh) dalam radian. (2) Kalikan dengan jari-jari \(r\). (3) Jika ditanya luas daerah tersapu secara fisik tanpa tumpang tindih, batasi \(\theta_{\mathrm{efektif}} = \min(\theta, 2\pi)\).</p>
+  <h4>Contoh &amp; latihan</h4><p>Roda sepeda berjari-jari \(35\text{ cm}\) berputar \(10\text{ rad}\) (lebih dari satu setengah putaran); panjang busur lintasan yang dilewati adalah \(s = 35 \times 10 = 350\text{ cm} = 3{,}5\text{ m}\), sementara luas daerah tanah di bawah roda bukan juring lingkaran penuh. Latihan: bila jarum menit panjang \(12\text{ cm}\) bergerak dari pukul 12.00 hingga 14.30, hitung total sudut (radian) dan panjang lintasan ujung jarum.</p>
+  <h4>Batas Cakupan</h4><p>Analisis gerak kinematika dengan percepatan sudut dibahas di cabang Fisika (Sullivan, 2020).</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 11 dan mengantar langsung ke definisi sudut koterminal di Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Menerapkan rumus luas juring \(\frac{1}{2}r^2\theta\) pada \(\theta = 10\text{ rad}\) lalu mengklaim luas daerah terarsir melebihi luas lingkaran \(\pi r^2\).</p>
   </details>
+
 </details>
 
 <details>
 <summary><h2>Bab 12: Sudut koterminal</h2></summary>
-<p><strong>Catatan:</strong> Mendefinisikan relasi ekuivalensi sudut koterminal (selisih kelipatan bulat 360° atau 2π) dan penggunaannya untuk normalisasi sudut.</p>
+<p><strong>Catatan:</strong> Bab ini memformalkan relasi ekuivalensi koterminal (dua sudut berselisih kelipatan bulat putaran penuh), contoh pasangan positif-negatif, serta penerapannya pada gerak melingkar.</p>
+
   <details>
-  <summary><h3>A. Definisi formal dua sudut koterminal</h3></summary>
-  <p><strong>Catatan:</strong> Merumuskan syarat dua sudut berbagi sisi akhir yang sama dalam posisi baku.</p>
+  <summary><h3>A. Definisi dua sudut berselisih putaran penuh</h3></summary>
+  <p><strong>Catatan:</strong> Mendefinisikan pasangan sudut koterminal sebagai dua sudut dalam posisi standar yang berbagi sinar akhir yang sama.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menguji apakah θ₂ − θ₁ merupakan kelipatan bulat 360° atau 2π.</p>
-  <h4>Poin bahasan</h4>
-  <p>θ₁ ~ θ₂ ⇔ θ₂ − θ₁ = 360°k (k ∈ Z) atau 2πk.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dua sudut dalam posisi baku disebut koterminal bila keduanya memiliki sisi akhir yang berimpit, yaitu selisihnya merupakan kelipatan bulat satu putaran penuh (Abramson, 2015, Bab 7.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung selisih Δ = θ₂ − θ₁. 2. Bagi Δ dengan 360° (atau 2π). 3. Bila hasilnya bilangan bulat k, maka koterminal.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>120° dan −240° koterminal karena 120° − (−240°) = 360° = 1·360°. Sebaliknya 120° dan 300° tidak koterminal (selisih 180°). Latihan: uji apakah 5π/4 dan −3π/4 koterminal.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas sudut berpelurus (suplemen) atau berpenyiku (komplemen).</p>
-  <h4>Keterkaitan</h4>
-  <p>Merangkum hasil Bab 10–11 dalam satu relasi matematika bersih.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyangka dua sudut yang selisihnya 180° (saling berlawanan garis) termasuk koterminal.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyatakan syarat formal \(\theta_2 - \theta_1 = 360^\circ k\) atau \(2\pi k\) untuk suatu \(k \in \mathbb{Z}\).</p>
+  <h4>Poin bahasan</h4><ul><li>Makna kata ‘koterminal’ (co-terminal: sinar akhir bersama)</li><li>Daftar tak berhingga sudut koterminal \(\{\theta + 360^\circ k : k \in \mathbb{Z}\}\)</li><li>Hubungan dengan kelas ekuivalensi rotasi</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>\(\theta_1\) dan \(\theta_2\) koterminal \(\iff \theta_2 - \theta_1 = 360^\circ k\) (\(\iff \theta_2 - \theta_1 = 2\pi k\)), \(k \in \mathbb{Z}\) (Sullivan, 2020; Gelfand &amp; Saul, 2001).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Hitung selisih \(\theta_2 - \theta_1\) dalam satuan yang sama. (2) Bagi selisih dengan \(360^\circ\) (atau \(2\pi\)). (3) Simpulkan koterminal tepat bila hasil baginya merupakan bilangan bulat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pasangan \(40^\circ\) dan \(-320^\circ\) koterminal karena \(40^\circ - (-320^\circ) = 360^\circ = 1 \times 360^\circ\). Sebaliknya, \(40^\circ\) dan \(220^\circ\) tidak koterminal karena selisihnya \(180^\circ\) (setengah putaran). Latihan: uji apakah \(\frac{\pi}{6}\) dan \(-\frac{11\pi}{6}\) merupakan pasangan sudut koterminal.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas sifat periodisitas enam fungsi trigonometri (milik Buku 05) (Sullivan, 2020).</p>
+  <h4>Keterkaitan</h4><p>Prasyarat: 10.D dan 11.A. Menyiapkan pemahaman relasi sudut pada Buku 04 dan Buku 05.</p>
+  <h4>Kesalahan umum</h4><p>Mengira dua sudut yang berselisih \(180^\circ\) sudah koterminal (itu berlawanan arah, bukan berimpit).</p>
   </details>
+
   <details>
-  <summary><h3>B. Relasi ekuivalensi pada himpunan sudut</h3></summary>
-  <p><strong>Catatan:</strong> Memverifikasi sifat refleksif, simetris, dan transitif dari relasi koterminal.</p>
+  <summary><h3>B. Contoh pasangan 30° dan 390° serta pasangan radian</h3></summary>
+  <p><strong>Catatan:</strong> Membedah pasangan koterminal positif-positif dan positif-negatif baik dalam derajat maupun radian.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memahami setiap posisi sinar akhir mewakili satu kelas sudut tak berhingga.</p>
-  <h4>Poin bahasan</h4>
-  <p>{θ + 360°k : k ∈ Z} = kelas koterminal θ.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Relasi koterminal mempartisi seluruh garis bilangan real menjadi kelas-kelas ekuivalensi yang masing-masing memuat tepat satu wakil di [0, 2π) (Gelfand & Saul, 2001, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Refleksif: θ − θ = 0·360°. 2. Simetris: balik tanda k. 3. Transitif: jumlahkan kedua kelipatan bulat.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Kelas koterminal 45° memuat {..., −675°, −315°, 45°, 405°, 765°, ...}. Latihan: tuliskan 4 anggota kelas koterminal bagi π/6.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Konsep kelas ekuivalensi formal merujuk ke cabang Logika/Teori Himpunan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Landasan sifat periodik 2π fungsi sinus dan kosinus di Buku 05.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Hanya menuliskan k ∈ N sehingga melupakan anggota sudut negatif di dalam kelas.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghasilkan minimal dua sudut koterminal (satu positif, satu negatif) dari sembarang sudut acuan.</p>
+  <h4>Poin bahasan</h4><ul><li>Pembangkitan pasangan dari \(30^\circ\): \(390^\circ, 750^\circ, -330^\circ, -690^\circ\)</li><li>Pembangkitan pasangan dari \(\frac{\pi}{6}\): \(\frac{13\pi}{6}, -\frac{11\pi}{6}\)</li><li>Sudut koterminal terkecil positif pada \([0, 2\pi)\)</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Keluarga koterminal \(30^\circ\): \(\{30^\circ + 360^\circ k \mid k \in \mathbb{Z}\}\) (Sullivan, 2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Tambah \(360^\circ\) (atau \(2\pi\)) untuk memperoleh sudut koterminal positif lebih besar. (2) Kurangi \(360^\circ\) (atau \(2\pi\)) untuk memperoleh sudut koterminal negatif. (3) Ulangi untuk nilai \(k = \pm 2, \pm 3, \dots\) bila diperlukan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari \(\theta = \frac{\pi}{4}\), menambah \(2\pi = \frac{8\pi}{4}\) menghasilkan \(\frac{9\pi}{4}\) dan mengurangi \(2\pi\) menghasilkan \(-\frac{7\pi}{4}\); ketiganya mendarat di sinar \(45^\circ\) Kuadran I. Latihan: tuliskan satu sudut koterminal positif dan satu negatif untuk (a) \(135^\circ\), (b) \(-50^\circ\), dan (c) \(\frac{2\pi}{3}\).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas penyelesaian persamaan trigonometri umum (ranah Buku 14) (Sullivan, 2020).</p>
+  <h4>Keterkaitan</h4><p>Lanjutan 12.A dan bahan soal campuran Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Menulis koterminal dari \(\frac{\pi}{4}\) sebagai \(\frac{5\pi}{4}\) (hanya menambah \(\pi\), bukan \(2\pi\)).</p>
   </details>
+
   <details>
-  <summary><h3>C. Mencari wakil positif terkecil dan wakil negatif terbesar</h3></summary>
-  <p><strong>Catatan:</strong> Menemukan pasangan sudut koterminal terdekat dari suatu sudut diberikan.</p>
+  <summary><h3>C. Memeriksa selisih dua sudut beda satuan</h3></summary>
+  <p><strong>Catatan:</strong> Melatih pengujian koterminal ketika satu sudut ditulis dalam derajat dan sudut lain dalam radian.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menentukan wakil di [0°, 360°) dan di [−360°, 0°).</p>
-  <h4>Poin bahasan</h4>
-  <p>Positif terkecil ∈ [0°, 360°); negatif terbesar ∈ [−360°, 0°).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk setiap sudut θ ∈ R, selalu terdapat tepat satu wakil koterminal positif di [0°, 360°) dan satu wakil negatif di [−360°, 0°) (Stewart dkk., 2016, Bab 6.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Cari wakil r ∈ [0°, 360°). 2. Kurangkan 360° dari r (bila r > 0) untuk mendapatkan wakil negatif terbesar.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk θ = 500°: wakil positif terkecil 140°, wakil negatif terbesar −220°. Latihan: tentukan keduanya untuk −5π/3 dan 19π/6.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Untuk sudut tepat 0° (atau 2πk), wakil positif terkecil adalah 0° dan wakil negatif terbesar adalah −360°.</p>
-  <h4>Keterkaitan</h4>
-  <p>Sering muncul pada soal identifikasi sudut Buku 01 dan Buku 03.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menjawab −580° sebagai wakil negatif terbesar bagi 500° (lupa −220° lebih besar dari −580°!).</p>
+  <h4>Tujuan</h4><p>Pembaca dapat mengonversi salah satu sudut terlebih dulu sebelum menguji kelipatan putaran penuh.</p>
+  <h4>Poin bahasan</h4><ul><li>Strategi konversi ke derajat (bila radian berbentuk pecahan \(\pi\))</li><li>Uji desimal hati-hati terhadap pembulatan</li><li>Contoh campuran \(60^\circ\) versus \(-\frac{5\pi}{3}\)</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Uji lintas satuan: ubah \(\theta_2\) ke satuan \(\theta_1\), lalu cek \(\frac{\theta_2 - \theta_1}{360^\circ} \in \mathbb{Z}\) (Gelfand &amp; Saul, 2001).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Samakan satuan kedua sudut terlebih dulu (derajat semua atau radian semua). (2) Hitung selisihnya secara eksak. (3) Periksa apakah selisih berupa kelipatan bulat dari \(360^\circ\) atau \(2\pi\).</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk menguji \(60^\circ\) dan \(-\frac{5\pi}{3}\): konversikan \(-\frac{5\pi}{3} = -300^\circ\). Selisih \(60^\circ - (-300^\circ) = 360^\circ\), sehingga keduanya koterminal! Latihan: periksa apakah \(150^\circ\) dan \(\frac{17\pi}{6}\) koterminal, lalu cek \(45^\circ\) dan \(7{,}07\text{ rad}\).</p>
+  <h4>Batas Cakupan</h4><p>Toleransi ketidakpastian desimal pada instrumen pengukuran berada di luar cakupan (Gelfand &amp; Saul, 2001).</p>
+  <h4>Keterkaitan</h4><p>Menggabungkan keterampilan Bab 4 dan 12.A.</p>
+  <h4>Kesalahan umum</h4><p>Langsung mengurangkan angka \(360 - \frac{5\pi}{3}\) tanpa menyamakan satuan.</p>
   </details>
+
   <details>
-  <summary><h3>D. Mencari sudut koterminal dalam interval khusus</h3></summary>
-  <p><strong>Catatan:</strong> Memilih anggota kelas θ + 360°k yang jatuh pada interval seperti [−180°, 180°].</p>
+  <summary><h3>D. Mencatat pasangan koterminal terkecil dan sudut kuadran</h3></summary>
+  <p><strong>Catatan:</strong> Menstandarkan pencarian sudut koterminal utama di \([0^\circ, 360^\circ)\) untuk penentuan kuadran.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mengatur nilai k sehingga pertidaksamaan a ≤ θ + 360°k ≤ b terpenuhi.</p>
-  <h4>Poin bahasan</h4>
-  <p>−π ≤ θ_utama ≤ π (rentang prinsipal).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam navigasi dan pengolahan sinyal, sudut sering dinormalisasi ke interval simetris [−180°, 180°) atau [−π, π) (Abramson, 2015, Bab 7.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Cari sisa r ∈ [0°, 360°). 2. Bila r ≥ 180°, kurangkan 360° untuk menempatkannya di [−180°, 0°).</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sudut 250° berada di [180°, 360°), sehingga bentuk utamanya adalah 250° − 360° = −110°. Latihan: nyatakan 315° dan 7π/4 di dalam interval [−π, π).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Bukan interval nilai utama fungsi invers (milik Buku 08).</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyiapkan dasar pembatasan sudut pada grafik dan navigasi.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira sudut −180° dan +180° keduanya masuk dalam interval setengah terbuka [−180°, 180°).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu memilih perwakilan kanonik (canonical representative) dari sebuah kelas koterminal.</p>
+  <h4>Poin bahasan</h4><ul><li>Definisi perwakilan kanonik \(\theta_0 \in [0^\circ, 360^\circ)\)</li><li>Hubungan dengan sudut referensi (pengantar ringan menuju Buku 04)</li><li>Contoh sudut kuadrantal koterminal (\(-90^\circ \leftrightarrow 270^\circ\))</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Perwakilan utama: \(\theta_0 \in [0^\circ, 360^\circ)\) atau \([0, 2\pi)\) (Sullivan, 2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Reduksi sudut sembarang ke \(\theta_0 \in [0^\circ, 360^\circ)\) seperti di Bab 11. (2) Bila hasil tepat \(0^\circ, 90^\circ, 180^\circ,\) atau \(270^\circ\), tandai sebagai sudut kuadrantal. (3) Bila tidak, catat kuadran I–IV.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk sudut \(-450^\circ\), perwakilan utamanya adalah \(-450^\circ + 2(360^\circ) = 270^\circ\), yang merupakan sudut kuadrantal pada sumbu-\(y\) negatif. Latihan: tentukan perwakilan utama di \([0, 2\pi)\) dan kuadran/sumbu dari \(-\frac{13\pi}{4}\) dan \(1000^\circ\).</p>
+  <h4>Batas Cakupan</h4><p>Rumus sudut referensi \(\theta'\) di keempat kuadran menjadi cakupan Buku 04 (Sullivan, 2020).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan langsung ke Buku 04 (Sudut Berelasi, Kuadran, dan Sudut Referensi).</p>
+  <h4>Kesalahan umum</h4><p>Menyebut sudut \(270^\circ\) berada di Kuadran III atau IV, padahal ia sudut kuadrantal tepat di sumbu.</p>
   </details>
+
   <details>
-  <summary><h3>E. Mengapa identitas koterminal memudahkan pembacaan tabel</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan bagaimana seluruh bilangan real diringkas cukup ke dalam satu putaran [0, 2π).</p>
+  <summary><h3>E. Mencatat relasi koterminal dalam bentuk umum radian</h3></summary>
+  <p><strong>Catatan:</strong> Membiasakan pembaca menulis himpunan solusi koterminal secara padat dalam notasi radian \(2k\pi\).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menjelaskan manfaat praktis mereduksi sudut sebelum mencari nilai di Buku 03.</p>
-  <h4>Poin bahasan</h4>
-  <p>θ_reduksi = θ mod 360°.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pemetaan setiap sudut real ke wakil koterminalnya di [0, 2π) mereduksi masalah pencarian nilai tak terhingga menjadi satu lingkaran saja (Gelfand & Saul, 2001, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Reduksi sudut ke [0°, 360°). 2. Cocokkan posisi dengan kuadran I–IV.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk menghitung nilai yang berkaitan dengan sudut 1.110°, cukup pakai 1.110° mod 360° = 30°! Latihan: reduksi 2.295° ke [0°, 360°).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya mereduksi posisi sudut, bukan jarak tempuh.</p>
-  <h4>Keterkaitan</h4>
-  <p>Jembatan akhir dari teori sudut Buku 01 ke nilai sudut istimewa Buku 03.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menerapkan reduksi ini pada perhitungan jarak gulungan kabel.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menuliskan himpunan seluruh sudut koterminal dari suatu sudut \(\theta\) menggunakan notasi pembentuk himpunan.</p>
+  <h4>Poin bahasan</h4><ul><li>Notasi baku \(\{\theta_0 + 2k\pi \mid k \in \mathbb{Z}\}\)</li><li>Uji keanggotaan suatu sudut dalam keluarga koterminal tertentu</li><li>Persiapan notasi solusi periodik di buku-buku lanjutan</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Himpunan koterminal: \([\theta_0] = \{\theta_0 + 2k\pi : k \in \mathbb{Z}\}\) (Gelfand &amp; Saul, 2001).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Cari perwakilan utama \(\theta_0 \in [0, 2\pi)\). (2) Tulis \(\theta_0 + 2k\pi,\ k \in \mathbb{Z}\). (3) Uji satu nilai \(k = 1\) dan \(k = -1\) untuk memastikan keduanya masuk rentang yang diharapkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Seluruh sudut yang berimpit dengan sumbu-\(y\) positif adalah \(\{\frac{\pi}{2} + 2k\pi : k \in \mathbb{Z}\}\), sedangkan yang berimpit dengan kedua arah sumbu-\(y\) adalah \(\{\frac{\pi}{2} + k\pi : k \in \mathbb{Z}\}\). Latihan: tuliskan notasi umum bagi sudut-sudut yang koterminal dengan \(\frac{3\pi}{4}\) dan bagi sudut-sudut yang berada di sumbu-\(x\) negatif.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas ruang kuotient topologis \(\mathbb{R}/2\pi\mathbb{Z}\) (milik cabang Topologi Buku 08) (Gelfand &amp; Saul, 2001).</p>
+  <h4>Keterkaitan</h4><p>Menutup kelompok teori sudut (Bab 1–12) sebelum masuk ke aplikasi roda &amp; gir Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Lupa menuliskan syarat \(k \in \mathbb{Z}\) sehingga seolah mengizinkan \(k\) bernilai pecahan.</p>
   </details>
+
 </details>
 
 <details>
 <summary><h2>Bab 13: Busur pada roda dan gir</h2></summary>
-<p><strong>Catatan:</strong> Menerapkan panjang busur, putaran, dan kecepatan sudut pada sistem mekanis dua roda/gir yang terhubung sabuk atau saling bersinggungan.</p>
+<p><strong>Catatan:</strong> Bab ini menerapkan konsep keliling, panjang busur, dan perbandingan jari-jari pada sistem transmisi mekanis sederhana seperti roda sepeda, katrol, dan roda gigi (gir).</p>
+
   <details>
-  <summary><h3>A. Hubungan putaran dua gir bersinggungan</h3></summary>
-  <p><strong>Catatan:</strong> Menggunakan fakta bahwa kedua gir menempuh panjang busur yang sama di titik singgung.</p>
+  <summary><h3>A. Pemodelan jari-jari roda dan kecepatan tepi</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan kecepatan sudut \(\omega\) (\(\text{rad/s}\)) dan jari-jari \(r\) dengan kelajuan linier \(v = r\omega\).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menurunkan r₁θ₁ = r₂θ₂ dan hubungan jumlah gigi N₁θ₁ = N₂θ₂.</p>
-  <h4>Poin bahasan</h4>
-  <p>s₁ = s₂ ⇒ r₁ θ₁ = r₂ θ₂.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada dua roda gigi atau katrol yang terhubung tanpa slip, panjang busur kontak kedua tepi sama besar sehingga r₁θ₁ = r₂θ₂ (Abramson, 2015, Bab 7.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Identifikasi jari-jari r₁, r₂ (atau jumlah gigi N₁, N₂). 2. Gunakan θ₂ = (r₁/r₂)θ₁. 3. Perhatikan arah putaran berlawanan untuk gir bersinggungan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gir kecil r₁ = 4 cm berputar 90° memutar gir besar r₂ = 12 cm sebesar θ₂ = (4/12)·90° = 30°! Latihan: jika gir 1 berjari-jari 6 cm berputar 5 putaran, berapa putaran gir 2 berjari-jari 15 cm?</p>
-  <h4>Batas Cakupan</h4>
-  <p>Mengasumsikan tidak ada kehilangan gesekan atau slip.</p>
-  <h4>Keterkaitan</h4>
-  <p>Aplikasi langsung rumus s = rθ dari Bab 5.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menulis r₁/r₂ = θ₁/θ₂ (terbalik: gir kecil justru berputar lebih banyak!).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung kelajuan linier titik pada tepi roda dari jari-jari dan laju putar sudut.</p>
+  <h4>Poin bahasan</h4><ul><li>Penurunan \(v = \frac{s}{t} = \frac{r\theta}{t} = r\omega\)</li><li>Pemakaian satuan SI baku: \(r\) (m), \(\omega\) (rad/s), \(v\) (m/s)</li><li>Perbandingan kecepatan titik di dekat poros versus di tepi roda</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>\(v = r\omega\), dengan \(\omega = \frac{\theta}{t}\) (rad/s) (Sullivan, 2020; ISO 80000-3, 2006).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Pastikan laju putar diubah ke \(\omega\) dalam \(\text{rad/s}\) (gunakan 4.E bila dalam rpm). (2) Ubah jari-jari \(r\) ke meter. (3) Kalikan \(v = r\omega\) dan tulis satuan \(\text{m/s}\).</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah titik di tepi roda berjari-jari \(0{,}3\text{ m}\) yang berputar pada \(10\text{ rad/s}\) bergerak dengan kelajuan linier \(v = 0{,}3 \times 10 = 3{,}0\text{ m/s}\). Titik di setengah jari-jari (\(0{,}15\text{ m}\)) bergerak dengan \(v = 1{,}5\text{ m/s}\) pada \(\omega\) yang sama. Latihan: hitung kelajuan linier tepi ban berdiameter \(70\text{ cm}\) yang berputar \(120\text{ rpm}\).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas percepatan sentripetal \(a_c = r\omega^2\) atau dinamika gaya (cabang Fisika) (Sullivan, 2020).</p>
+  <h4>Keterkaitan</h4><p>Prasyarat: 4.E dan 5.A. Digunakan di 13.B–13.F dan Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Mengalikan \(r\) langsung dengan nilai rpm tanpa mengonversi rpm ke \(\text{rad/s}\).</p>
   </details>
+
   <details>
-  <summary><h3>B. Roda penggerak bersabuk (belt & pulley)</h3></summary>
-  <p><strong>Catatan:</strong> Menganalisis dua katrol berbeda ukuran yang dihubungkan sabuk berjalan.</p>
+  <summary><h3>B. Contoh roda sepeda dan gir rantai</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis hubungan antara putaran pedal (chainring), gir belakang (cassette), dan roda sepeda.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membandingkan kecepatan linier sabuk v = r₁ω₁ = r₂ω₂ dengan arah putaran yang sama.</p>
-  <h4>Poin bahasan</h4>
-  <p>r₁ ω₁ = r₂ ω₂ ⇒ ω₂ / ω₁ = r₁ / r₂.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada sistem dua katrol bersabuk terbuka tanpa slip, kecepatan linier tepi kedua katrol sama besar dan arah putarnya searah (Stewart dkk., 2016, Bab 6.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung kecepatan sabuk v = r₁ω₁. 2. Bagi dengan r₂ untuk memperoleh ω₂. 3. Konversi ke rpm bila diminta.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Katrol penggerak r₁ = 5 cm berputar 1.200 rpm terhubung ke katrol r₂ = 20 cm: ω₂ = (5/20)·1.200 = 300 rpm. Latihan: bila ingin menaikkan laju dari 400 rpm ke 1.000 rpm memakai r₂ = 8 cm, berapa r₁?</p>
-  <h4>Batas Cakupan</h4>
-  <p>Panjang total sabuk singgung tidak dibahas rinci di sini.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mengembangkan Bab 9C ke sistem dua poros.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira arah putar dua katrol bersabuk terbuka saling berlawanan.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung putaran roda belakang dan jarak tempuh sepeda dari satu kayuhan penuh pedal.</p>
+  <h4>Poin bahasan</h4><ul><li>Rasio gigi: \(\frac{N_{\mathrm{belakang}}}{N_{\mathrm{depan}}} = \frac{Z_{\mathrm{depan}}}{Z_{\mathrm{belakang}}}\)</li><li>Panjang rantai yang ditarik sama pada kedua gir</li><li>Pengalian putaran roda belakang dengan keliling ban</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>\(Z_1 \theta_1 = Z_2 \theta_2\) atau \(r_1 \theta_1 = r_2 \theta_2\) untuk gir terhubung rantai/bersinggungan (Sullivan, 2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Hitung rasio jumlah gigi \(Z_{\mathrm{depan}} / Z_{\mathrm{belakang}}\). (2) Kalikan dengan jumlah putaran pedal untuk memperoleh putaran roda belakang. (3) Kalikan putaran roda belakang dengan keliling ban \(2\pi r_{\mathrm{ban}}\).</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika gir depan memiliki \(Z_1 = 48\) gigi dan gir belakang memiliki \(Z_2 = 16\) gigi, satu putaran pedal memutar roda belakang sebanyak \(\frac{48}{16} = 3\) putaran. Pada ban berjari-jari \(35\text{ cm}\) (\(K \approx 2{,}199\text{ m}\)), satu kayuhan membawa sepeda maju sekitar \(3 \times 2{,}199 \approx 6{,}60\text{ m}\). Latihan: hitung jarak maju per satu kayuhan pedal bila \(Z_1 = 42\), \(Z_2 = 14\), dan diameter ban \(66\text{ cm}\).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas efisiensi mekanis rantai, koefisien gesek ban, atau gaya kayuh (Sullivan, 2020).</p>
+  <h4>Keterkaitan</h4><p>Penerapan langsung invariansi panjang busur dari Bab 8.E dan Bab 9.B.</p>
+  <h4>Kesalahan umum</h4><p>Membalik rasio gigi menjadi \(Z_{\mathrm{belakang}} / Z_{\mathrm{depan}}\) sehingga mengira gir depan besar membuat roda berputar lebih lambat.</p>
   </details>
+
   <details>
-  <summary><h3>C. Roda seporos (coaxial gears)</h3></summary>
-  <p><strong>Catatan:</strong> Membedakan sistem seporos (θ₁ = θ₂, ω₁ = ω₂) dari sistem bersinggungan (r₁θ₁ = r₂θ₂).</p>
+  <summary><h3>C. Menghitung jarak tempuh dari putaran dan kelajuan</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung jarak lintasan kendaraan atau konveyor dalam jangka waktu tertentu dari laju putar poros.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menghitung perbedaan kecepatan linier pada roda besar vs kecil di satu poros.</p>
-  <h4>Poin bahasan</h4>
-  <p>ω₁ = ω₂ ⇒ v₁ / r₁ = v₂ / r₂.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dua roda yang dipasang kaku pada satu poros yang sama memiliki kecepatan sudut identik, sehingga kelajuan linier sebanding dengan jari-jarinya (Abramson, 2015, Bab 7.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tetapkan θ₁ = θ₂ dan ω₁ = ω₂. 2. Hitung masing-masing v_i = r_i·ω.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada gir belakang sepeda r_gir = 5 cm dan roda belakang r_roda = 35 cm yang berputar 10 rad/s, titik tepi gir bergerak 0,5 m/s sedangkan tepi ban bergerak 3,5 m/s! Latihan: hitung perbandingan kecepatan linier v_roda / v_gir.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Sangat penting bagi sistem transmisi sepeda dan jam mekanik.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyandingkan dua mekanisme berbeda agar tidak tertukar.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menerapkan r₁ω₁ = r₂ω₂ pada dua roda yang berada di satu poros yang sama.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengonversi laju rpm dan waktu tempuh menjadi jarak meter maupun kilometer.</p>
+  <h4>Poin bahasan</h4><ul><li>Rumus gabungan \(s = r \cdot \omega \cdot t = N \cdot 2\pi r\)</li><li>Konversi satuan waktu (detik, menit, jam) dan jarak (cm, m, km)</li><li>Contoh roda mobil dan sabuk konveyor</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>\(s = v \cdot t = (r\omega)t = 2\pi r (\mathrm{rpm}) \cdot t_{\mathrm{menit}}\) (Sullivan, 2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Hitung total putaran \(N = \mathrm{rpm} \times t_{\mathrm{menit}}\). (2) Hitung keliling roda \(K = 2\pi r\) dalam meter. (3) Kalikan \(s = N \cdot K\), lalu ubah ke km bila perlu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Roda truk berdiameter \(1\text{ m}\) (\(K = \pi\text{ m}\)) berputar konstan \(300\text{ rpm}\) selama \(10\) menit. Total putaran \(N = 3000\), jarak tempuh \(s = 3000\pi \approx 9424{,}78\text{ m} \approx 9{,}42\text{ km}\). Latihan: berapa kilometer yang ditempuh sepeda selama \(15\) menit bila bannya berjari-jari \(32\text{ cm}\) dan berputar \(150\text{ rpm}\)?</p>
+  <h4>Batas Cakupan</h4><p>Tidak memasukkan koreksi perubahan jari-jari ban akibat beban atau keausan (Sullivan, 2020).</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan metode kerja untuk soal cerita di Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Lupa mengubah satuan keliling dari sentimeter ke meter saat menghitung kecepatan dalam \(\text{km/jam}\).</p>
   </details>
+
   <details>
-  <summary><h3>D. Rangkaian tiga gir atau lebih (gear train)</h3></summary>
-  <p><strong>Catatan:</strong> Menyusun rasio reduksi berantai dari gir input menuju gir output.</p>
+  <summary><h3>D. Memeriksa arah dan sudut putaran dua gir bersinggungan</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan sistem dua gir bersinggungan (arah berlawanan) versus dua katrol bersabuk terbuka (arah sama).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menghitung rasio total menggunakan hasil kali rasio per pasangan.</p>
-  <h4>Poin bahasan</h4>
-  <p>ω_akhir / ω_awal = (N₁/N₂) × (N₂/N₃) = N₁ / N₃.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada rangkaian gir sederhana berurutan, gir perantara (idler) membalik arah putar tetapi tidak mengubah rasio kecepatan antara gir pertama dan terakhir (Stewart dkk., 2016, Bab 6.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Pasangkan gir secara berurutan. 2. Kalikan rasio jumlah gigi. 3. Hitung paritas banyak gir untuk mengetahui arah akhir.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gir A (10 gigi) → B (25 gigi) → C (40 gigi): rasio total = 10/40 = 1/4, dan arah C sama dengan arah A! Latihan: cari kecepatan C bila A berputar 800 rpm searah jarum jam.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas gir planetarium (epicyclic).</p>
-  <h4>Keterkaitan</h4>
-  <p>Penerapan gabungan Bab 13A dan 13C.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira gir tengah (idler) mengubah rasio kecepatan akhir.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan arah tanda sudut (\(\pm\)) dan besar sudut putar gir kedua dari gir pertama.</p>
+  <h4>Poin bahasan</h4><ul><li>Gir bersinggungan langsung: arah putar berlawanan (\(\theta_2 = -\frac{r_1}{r_2}\theta_1\))</li><li>Katrol sabuk terbuka: arah putar sama (\(\theta_2 = +\frac{r_1}{r_2}\theta_1\))</li><li>Penggabungan rasio tiga gir berurutan</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Bersinggungan: \(\omega_2 = -\frac{r_1}{r_2}\omega_1\); sabuk terbuka: \(\omega_2 = +\frac{r_1}{r_2}\omega_1\) (Sullivan, 2020; ISO 80000-3, 2006).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Periksa jenis sambungan (kontak langsung vs. sabuk terbuka vs. sabuk silang). (2) Tetapkan tanda positif/negatif arah putar. (3) Hitung besar sudut menggunakan rasio jari-jari atau jumlah gigi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Gir A (\(Z_A = 20\)) berputar \(+90^\circ\) (CCW) dan bersinggungan dengan gir B (\(Z_B = 60\)). Gir B akan berputar sebesar \(-\frac{20}{60}(90^\circ) = -30^\circ\) (CW). Latihan: jika gir B tadi kemudian bersinggungan dengan gir C (\(Z_C = 15\)), tentukan besar dan arah putaran gir C.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas profil gigi involut atau tegangan tekan roda gigi (ranah Teknik Mesin) (ISO 80000-3, 2006).</p>
+  <h4>Keterkaitan</h4><p>Memadukan konsep sudut bertanda (Bab 10) dengan busur sama panjang (Bab 8.E).</p>
+  <h4>Kesalahan umum</h4><p>Melupakan pembalikan arah putar pada pasangan gir yang bersinggungan langsung.</p>
   </details>
+
   <details>
-  <summary><h3>E. Transmisi sepeda: kayuhan pedal ke jarak tempuh</h3></summary>
-  <p><strong>Catatan:</strong> Menggabungkan gir depan bersambung rantai (s sama) dengan poros belakang (θ sama) ke jalan.</p>
+  <summary><h3>E. Sudut pada rangkaian katrol dan sabuk penggerak</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis dua katrol seporos (rigidly attached) dibandingkan dua katrol tersambung sabuk.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menghitung jarak tempuh sepeda per satu kayuhan penuh pedal.</p>
-  <h4>Poin bahasan</h4>
-  <p>s_jalan = 2π · r_roda · (N_depan / N_belakang).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Rantai menghubungkan gir depan dan belakang dengan panjang busur sama, lalu gir belakang dan roda belakang berbagi sudut putar yang sama (Gelfand & Saul, 2001, Bab 1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung jumlah putaran roda belakang = N_depan / N_belakang. 2. Kalikan dengan keliling ban 2πr_roda.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Gir depan 48 gigi, gir belakang 16 gigi, jari-jari ban 0,35 m: satu kayuhan memutar roda 3 kali → jarak 3 × 2π(0,35) ≈ 6,60 m! Latihan: berapa jarak per kayuhan pada gir menanjak 32/32?</p>
-  <h4>Batas Cakupan</h4>
-  <p>Mengabaikan panjang engkol pedal.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyatukan semua konsep mekanika busur dalam satu contoh keseharian.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira rasio gigi menanjak memiliki jarak per kayuhan lebih jauh.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan syarat ‘sudut sama’ (seporos) dari syarat ‘panjang busur sama’ (tersambung sabuk).</p>
+  <h4>Poin bahasan</h4><ul><li>Dua roda seporos: \(\theta_1 = \theta_2\) dan \(\omega_1 = \omega_2\), tetapi \(v_1 \neq v_2\)</li><li>Dua roda bersabuk: \(s_1 = s_2\) dan \(v_1 = v_2\), tetapi \(\omega_1 \neq \omega_2\)</li><li>Contoh transmisi bertingkat 3 tahap</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Seporos: \(\omega_1 = \omega_2\); bersabuk: \(r_1\omega_1 = r_2\omega_2\) (Sullivan, 2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Identifikasi koneksi antara setiap pasangan roda: seporos atau bersabuk. (2) Salin nilai \(\omega\) jika seporos; gunakan rasio \(r_1/r_2\) jika bersabuk. (3) Hitung kecepatan linier akhir pada roda keluaran.</p>
+  <h4>Contoh &amp; latihan</h4><p>Motor berputar \(100\text{ rad/s}\) pada katrol A (\(r_A = 5\text{ cm}\)) yang bersabuk ke katrol B (\(r_B = 20\text{ cm}\)), sehingga \(\omega_B = 25\text{ rad/s}\). Katrol C (\(r_C = 10\text{ cm}\)) seporos dengan B sehingga \(\omega_C = 25\text{ rad/s}\) dan kelajuan tepinya \(v_C = 0{,}1 \times 25 = 2{,}5\text{ m/s}\). Latihan: hitung kelajuan linier katrol D (\(r_D = 15\text{ cm}\)) jika dihubungkan sabuk ke katrol C.</p>
+  <h4>Batas Cakupan</h4><p>Tidak memodelkan kelenturan atau regangan sabuk karet (Sullivan, 2020).</p>
+  <h4>Keterkaitan</h4><p>Memperluas 13.D untuk model mesin sederhana sebelum kajian piringan di Bab 19.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan kecepatan sudut dua katrol yang dihubungkan sabuk (alih-alih menyamakan kelajuan tepinya).</p>
   </details>
+
+  <details>
+  <summary><h3>F. Memeriksa jarak busur pada kasus batas satu putaran gir</h3></summary>
+  <p><strong>Catatan:</strong> Memvalidasi bahwa satu putaran penuh gir penggerak memindahkan titik kontak sepanjang keliling lingkaran pitch.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memverifikasi hasil rasio gir dengan menghitung kembali panjang busur di kedua gir.</p>
+  <h4>Poin bahasan</h4><ul><li>Pengecekan \(s_1 = r_1 \theta_1\) versus \(s_2 = r_2 \theta_2\)</li><li>Uji kekonsistenan \(Z_1 / r_1 = Z_2 / r_2\) (modul gigi sama)</li><li>Pencatatan satuan yang seragam</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Uji konsistensi kontak: \(r_1 |\theta_1| = r_2 |\theta_2|\) (Gelfand &amp; Saul, 2001).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Hitung panjang busur yang dilalui titik pada gir 1: \(s_1 = r_1|\theta_1|\). (2) Hitung panjang busur pada gir 2: \(s_2 = r_2|\theta_2|\). (3) Pastikan \(s_1 = s_2\) (dalam toleransi pembulatan).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada contoh 13.D dengan \(r_A = 4\text{ cm}, \theta_A = \frac{\pi}{2}\text{ rad}\) dan \(r_B = 12\text{ cm}, \theta_B = -\frac{\pi}{6}\text{ rad}\), diperoleh \(s_A = 2\pi\text{ cm}\) dan \(s_B = 2\pi\text{ cm}\) — tepat sama! Latihan: periksa konsistensi busur pada katrol \(r_1 = 8\text{ cm}\) (\(\theta_1 = 150^\circ\)) dan \(r_2 = 10\text{ cm}\) (\(\theta_2 = 120^\circ\)).</p>
+  <h4>Batas Cakupan</h4><p>Hanya membahas lingkaran pitch ideal; geometri celah gigi (backlash) tidak diuraikan (Gelfand &amp; Saul, 2001).</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 13 dan mengantar ke penyusunan tabel konversi Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Mengalikan \(r\) dengan sudut derajat saat melakukan uji konsistensi panjang busur.</p>
+  </details>
+
 </details>
 
 <details>
 <summary><h2>Bab 14: Tabel konversi sudut</h2></summary>
-<p><strong>Catatan:</strong> Menyediakan matriks referensi terstruktur pasangan derajat, radian eksak, radian desimal, dan pecahan putaran untuk penggunaan cepat.</p>
+<p><strong>Catatan:</strong> Bab ini menyusun panduan pembangunan, pengisian, dan verifikasi ketelitian tabel konversi derajat–radian–fraksi putaran untuk sudut-sudut baku \(0^\circ\) sampai \(360^\circ\).</p>
+
   <details>
-  <summary><h3>A. Tabel sudut baku kuadran I (0° sampai 90°)</h3></summary>
-  <p><strong>Catatan:</strong> Merekap sudut 0°, 15°, 30°, 45°, 60°, 75°, 90° dalam empat representasi setara.</p>
+  <summary><h3>A. Kolom derajat dan pemilihan sudut patokan</h3></summary>
+  <p><strong>Catatan:</strong> Merancang kolom derajat yang mencakup seluruh kelipatan \(30^\circ\) dan \(45^\circ\) beserta sudut kuadrantal.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mengidentifikasi pola penambahan kelipatan π/12 pada tabel.</p>
-  <h4>Poin bahasan</h4>
-  <p>0°, 30°=π/6, 45°=π/4, 60°=π/3, 90°=π/2.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Tabel standar sudut kuadran I berpusat pada kelipatan π/6 dan π/4 yang menjadi inti nilai istimewa di Buku 03 (Abramson, 2015, Bab 7.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Cek pola selisih 15° = π/12. 2. Verifikasi setiap baris dengan 180° = π. 3. Gunakan untuk membaca radian desimal 4 angka.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>15° = π/12 ≈ 0,2618 rad; 75° = 5π/12 ≈ 1,3090 rad. Latihan: lengkapi baris 15° hingga 90° dengan nilai desimal masing-masing.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Nilai sinus, kosinus, dan tangen disimpan untuk Buku 03.</p>
-  <h4>Keterkaitan</h4>
-  <p>Alat rujukan utama sebelum mengerjakan latihan Bab 16.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Tertukar antara π/6 (30°) dan π/3 (60°).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyusun 17 baris sudut baku dari \(0^\circ\) sampai \(360^\circ\) secara terurut dan tanpa celah.</p>
+  <h4>Poin bahasan</h4><ul><li>Daftar sudut patokan: \(0^\circ, 30^\circ, 45^\circ, 60^\circ, 90^\circ, \dots, 360^\circ\)</li><li>Tambahan sudut praktis seperti \(15^\circ, 72^\circ, 75^\circ\)</li><li>Pengelompokan baris per kuadran</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Kelipatan \(30^\circ\) dan \(45^\circ\) dalam \([0^\circ, 360^\circ]\); 17 baris lengkap termasuk titik ujung (Sullivan, 2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Daftarkan semua kelipatan \(30^\circ\) (13 nilai) dan \(45^\circ\) (9 nilai). (2) Gabungkan tanpa duplikasi sudut kuadrantal (\(0^\circ, 90^\circ, 180^\circ, 270^\circ, 360^\circ\)). (3) Tandai batas kuadran I–IV.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dalam Kuadran I terdapat tepat tiga sudut patokan non-sumbu: \(30^\circ, 45^\circ,\) dan \(60^\circ\), ditambah dua batas sumbu \(0^\circ\) dan \(90^\circ\). Latihan: lengkapi daftar sudut kelipatan \(30^\circ\) dan \(45^\circ\) yang jatuh pada Kuadran III (\(180^\circ &lt; \theta &lt; 270^\circ\)).</p>
+  <h4>Batas Cakupan</h4><p>Tabel tidak memuat kolom nilai sinus, kosinus, dan tangen karena itu cakupan Buku 03 (Sullivan, 2020).</p>
+  <h4>Keterkaitan</h4><p>Menyatukan hasil Bab 2 dan Bab 4 menjadi tabel referensi cepat.</p>
+  <h4>Kesalahan umum</h4><p>Melupakan sudut \(225^\circ\) atau menggandakan baris \(90^\circ\) dan \(180^\circ\) saat menggabung kelipatan \(30^\circ\) dan \(45^\circ\).</p>
   </details>
+
   <details>
-  <summary><h3>B. Tabel sudut baku kuadran II dan III (120° sampai 270°)</h3></summary>
-  <p><strong>Catatan:</strong> Menyajikan padanan derajat, radian eksak, dan putaran untuk sudut 120°, 135°, 150°, 180°, 210°, 225°, 240°, 270°.</p>
+  <summary><h3>B. Kolom radian eksak dan pendekatan desimal</h3></summary>
+  <p><strong>Catatan:</strong> Memasangkan setiap baris derajat dengan bentuk pecahan \(\pi\) paling sederhana serta nilai desimal 4 angka di belakang koma.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mengenali pola simetri penjumlahan π − α dan π + α.</p>
-  <h4>Poin bahasan</h4>
-  <p>180° − 30° = 5π/6; 180° + 30° = 7π/6.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Sudut istimewa di kuadran II dan III diperoleh sebagai π − θ_ref dan π + θ_ref dengan θ_ref ∈ {π/6, π/4, π/3} (Stewart dkk., 2016, Bab 6.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Gunakan patokan 180° = π. 2. Kurangkan sudut acuan untuk kuadran II. 3. Tambahkan sudut acuan untuk kuadran III.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>225° = π + π/4 = 5π/4 ≈ 3,9270 rad = 5/8 putaran. Latihan: tuliskan pecahan putaran dan radian eksak bagi 150° dan 240°.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Batas kuadran 180° dan 270° ditandai sebagai sudut kuadrantal.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi jembatan langsung ke Buku 03 Bab 8–9.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menulis 150° sebagai 2π/3 (sebenarnya 120°!).</p>
+  <h4>Tujuan</h4><p>Pembaca dapat menuliskan pasangan eksak-desimal radian untuk setiap sudut baku secara presisi.</p>
+  <h4>Poin bahasan</h4><ul><li>Pecahan eksak paling sederhana (\(\gcd(a, b) = 1\))</li><li>Pendekatan desimal 4 angka di belakang koma (\(\pi \approx 3{,}14159265\))</li><li>Kolom tambahan fraksi putaran (\(0, \frac{1}{12}, \frac{1}{8}, \dots, 1\))</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Representasi tiga kolom: \(\theta^\circ \mid \frac{a}{b}\pi\text{ rad} \mid \text{desimal rad}\) (BIPM, 2026).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Bagi sudut derajat dengan \(180^\circ\) dan sederhanakan ke \(\frac{a}{b}\). (2) Kalikan \(\frac{a}{b}\) dengan \(\pi\) presisi penuh, lalu bulatkan ke 4 angka desimal. (3) Cantumkan fraksi putaran \(\frac{a}{2b}\) untuk cek kewajaran.</p>
+  <h4>Contoh &amp; latihan</h4><p>Baris untuk \(135^\circ\) memuat \(\frac{3\pi}{4}\text{ rad}\), desimal \(2{,}3562\text{ rad}\), dan fraksi putaran \(\frac{3}{8}\). Baris untuk \(300^\circ\) memuat \(\frac{5\pi}{3}\text{ rad}\), desimal \(5{,}2360\text{ rad}\), dan fraksi \(\frac{5}{6}\). Latihan: lengkapi baris radian eksak, desimal 4 digit, dan fraksi putaran untuk \(210^\circ\) dan \(315^\circ\).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas tabel logaritma trigonometri historis (BIPM, 2026).</p>
+  <h4>Keterkaitan</h4><p>Prasyarat: 14.A dan 4.A–4.C.</p>
+  <h4>Kesalahan umum</h4><p>Menulis pecahan belum sederhana seperti \(\frac{4\pi}{6}\) atau \(\frac{6\pi}{4}\) di kolom radian eksak.</p>
   </details>
+
   <details>
-  <summary><h3>C. Tabel sudut baku kuadran IV dan satu putaran penuh</h3></summary>
-  <p><strong>Catatan:</strong> Merangkum sudut 300°, 315°, 330°, dan 360° beserta padanan sudut negatif utamanya.</p>
+  <summary><h3>C. Contoh pengisian tabel lengkap dengan sudut pelengkap</h3></summary>
+  <p><strong>Catatan:</strong> Mendemonstrasikan teknik mengisi tabel lewat pola simetri antar-kuadran dan penjumlahan tetap.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menunjukkan pasangan koterminal negatif (−60°, −45°, −30°).</p>
-  <h4>Poin bahasan</h4>
-  <p>300° = 5π/3 (~−60°); 315° = 7π/4 (~−45°); 330° = 11π/6 (~−30°).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Setiap sudut baku kuadran IV adalah 2π − θ_ref dan berimpit dengan −θ_ref dalam posisi baku (Abramson, 2015, Bab 7.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Gunakan 360° = 2π sebagai patokan atas. 2. Kurangkan sudut acuan. 3. Catat versi negatifnya.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>330° = 2π − π/6 = 11π/6 ≈ 5,7596 rad = 11/12 putaran. Latihan: sebutkan wakil negatif terkecil (terbesar secara aljabar) bagi 300° dan 315°.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak menyertakan tabel desimal untuk semua bilangan bulat.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi siklus satu putaran penuh untuk Buku 03 Bab 10.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menulis 330° sebagai 7π/6 (padahal 7π/6 = 210°!).</p>
+  <h4>Tujuan</h4><p>Pembaca mampu memverifikasi dan mengisi ulang tabel konversi dari nol dalam waktu singkat memakai pola penjumlahan \(\pi/6\) dan \(\pi/4\).</p>
+  <h4>Poin bahasan</h4><ul><li>Pola lompatan tetap \(+30^\circ = +\frac{\pi}{6}\) dan \(+45^\circ = +\frac{\pi}{4}\)</li><li>Uji simetri pasangan berjumlah \(180^\circ\) (jumlah radian = \(\pi\))</li><li>Uji simetri pasangan berjumlah \(360^\circ\) (jumlah radian = \(2\pi\))</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Invarian penjumlahan: \(\theta^\circ + (180^\circ - \theta^\circ) = 180^\circ \iff \theta_{\mathrm{rad}} + (\pi - \theta_{\mathrm{rad}}) = \pi\) (Gelfand &amp; Saul, 2001).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Isi terlebih dulu Kuadran I (\(0, \frac{\pi}{6}, \frac{\pi}{4}, \frac{\pi}{3}, \frac{\pi}{2}\)). (2) Bentuk Kuadran II memakai \(\pi - \theta\), Kuadran III memakai \(\pi + \theta\), dan Kuadran IV memakai \(2\pi - \theta\). (3) Cek bahwa tiap pasangan sejarak dari \(180^\circ\) berjumlah tepat \(\pi\).</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari \(\frac{\pi}{6}\) (\(30^\circ\)), kita langsung memperoleh \(\pi - \frac{\pi}{6} = \frac{5\pi}{6}\) (\(150^\circ\)), \(\pi + \frac{\pi}{6} = \frac{7\pi}{6}\) (\(210^\circ\)), dan \(2\pi - \frac{\pi}{6} = \frac{11\pi}{6}\) (\(330^\circ\)). Latihan: gunakan metode simetri serupa dari \(\frac{\pi}{4}\) untuk mengisi ketiga sudut pasangannya di Kuadran II, III, dan IV.</p>
+  <h4>Batas Cakupan</h4><p>Makna fungsi trigonometri dari sudut simetris tersebut diulas pada Buku 04 (Gelfand &amp; Saul, 2001).</p>
+  <h4>Keterkaitan</h4><p>Menjembatani Buku 01 langsung menuju konsep sudut berelasi di Buku 04.</p>
+  <h4>Kesalahan umum</h4><p>Mengalikan ulang satu per satu dengan kesalahan hitung saat pola simetri memberi jaminan konsistensi lebih tinggi.</p>
   </details>
+
   <details>
-  <summary><h3>D. Tabel kelipatan radian bulat (1 sampai 6 rad)</h3></summary>
-  <p><strong>Catatan:</strong> Menyajikan perkiraan derajat dan posisi kuadran bagi 1, 2, 3, 4, 5, dan 6 radian.</p>
+  <summary><h3>D. Memeriksa ketelitian pembulatan dan selisih antar-baris</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan audit numerik pada kolom desimal tabel agar kesalahan ketik atau pembulatan dini segera tertangkap.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menumbuhkan intuisi lokasi numerik sudut tanpa simbol π.</p>
-  <h4>Poin bahasan</h4>
-  <p>1 ≈ 57,3° (I); 2 ≈ 114,6° (II); 3 ≈ 171,9° (II); 4 ≈ 229,2° (III); 5 ≈ 286,5° (IV); 6 ≈ 343,8° (IV).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Enam nilai radian bulat membagi empat kuadran hampir merata dan selalu digunakan dalam uji cepat lokasi sudut (Gelfand & Saul, 2001, Bab 1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Kalikan 57,2958° dengan bilangan bulat 1–6. 2. Bandingkan dengan batas 90°, 180°, 270°, 360°.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Perhatikan bahwa 3 rad ≈ 171,9° masih berada di kuadran II (sedikit di bawah π ≈ 3,1416), bukan kuadran III! Latihan: sudut 4,7 rad berada di kuadran mana (ingat 3π/2 ≈ 4,7124)?</p>
-  <h4>Batas Cakupan</h4>
-  <p>Taksiran dibulatkan ke satu desimal derajat.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghindari kesalahan posisi kuadran pada soal radian desimal.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menempatkan 3 rad di kuadran III karena mengira 3 > π.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu memakai uji beda tetap (selisih konstan \(0{,}5236\text{ rad}\) per \(30^\circ\)) untuk mengaudit tabel konversi.</p>
+  <h4>Poin bahasan</h4><ul><li>Beda antar-kelipatan \(30^\circ\): \(\frac{\pi}{6} \approx 0{,}523599\text{ rad}\)</li><li>Beda antar-kelipatan \(15^\circ\): \(\frac{\pi}{12} \approx 0{,}261799\text{ rad}\)</li><li>Deteksi galat pembulatan \(\pm 0{,}0001\)</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Selisih konstan \(\Delta\theta_{30^\circ} = \frac{\pi}{6} \approx 0{,}5236\text{ rad}\); \(\Delta\theta_{45^\circ} = \frac{\pi}{4} \approx 0{,}7854\text{ rad}\) (BIPM, 2026).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Hitung selisih nilai desimal antara dua baris yang berjarak \(30^\circ\). (2) Bandingkan terhadap \(0{,}5236\text{ rad}\). (3) Tandai baris yang selisihnya menyimpang lebih dari \(0{,}0002\) sebagai dugaan salah hitung.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika baris \(120^\circ\) tertulis \(2{,}0944\text{ rad}\) dan baris \(150^\circ\) tertulis \(2{,}6810\text{ rad}\), selisihnya \(0{,}5866\) (bukan \(0{,}5236\)), langsung menangkap typo pertukaran digit \(2{,}6180 \to 2{,}6810\)! Latihan: periksa apakah baris \(270^\circ = 4{,}7124\) dan \(300^\circ = 5{,}2360\) lolos uji beda tetap \(0{,}5236\).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas interpolasi linier tabel fungsi trigonometri (BIPM, 2026).</p>
+  <h4>Keterkaitan</h4><p>Memperkuat 4.F dan menjadi alat audit tabel pada Bab 19.</p>
+  <h4>Kesalahan umum</h4><p>Menjumlahkan nilai yang sudah dibulatkan (`0,5236`) terus-menerus 12 kali (dapat meleset di digit terakhir dibanding menghitung langsung \(k\pi/6\)).</p>
   </details>
+
   <details>
-  <summary><h3>E. Tabel pembagian lingkaran genap (n = 2 hingga 12)</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung besar satu sudut pusat 360°/n dan 2π/n untuk pembagian lingkaran beraturan.</p>
+  <summary><h3>E. Memakai tabel konversi untuk taksiran cepat panjang busur</h3></summary>
+  <p><strong>Catatan:</strong> Melatih pembaca menggunakan nilai desimal tabel untuk memperkirakan panjang busur tanpa kalkulator.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menyiapkan nilai praktis untuk desain poligon beraturan dan piringan mesin.</p>
-  <h4>Poin bahasan</h4>
-  <p>n = 3 (120°), 4 (90°), 5 (72°), 6 (60°), 8 (45°), 10 (36°), 12 (30°).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Membagi satu putaran penuh menjadi n sektor kongruen memberikan sudut pusat tepat 360°/n = 2π/n rad (Stewart dkk., 2016, Bab 6.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Bagi 360° dengan n. 2. Bagi 2π dengan n dan sederhanakan pecahan. 3. Gunakan DMS bila tidak habis dibagi.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk n = 7 (heptagon): 360°/7 ≈ 51,4286° = 51° 25′ 43″ = 2π/7 rad. Latihan: hitung sudut pusat untuk pembagian n = 9 dan n = 16.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Bukan konstruksi jangka-penggaris.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyiapkan studi kasus pembagian piringan mesin Bab 19.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan 180°/n alih-alih 360°/n untuk sudut pusat pembagian lingkaran.</p>
+  <h4>Tujuan</h4><p>Pembaca dapat menaksir \(s = r\theta\) dalam hitungan detik dari nilai radian pada tabel.</p>
+  <h4>Poin bahasan</h4><ul><li>Pembacaan langsung \(\theta_{\mathrm{desimal}}\) untuk sudut baku</li><li>Perkalian mental pada jari-jari bulat (\(r = 10, 20, 100\))</li><li>Contoh cek cepat panjang busur \(150^\circ\) dan \(270^\circ\)</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Estimasi cepat \(s = r \cdot \theta_{\mathrm{tabel}}\) (Sullivan, 2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Cari baris sudut derajat di tabel. (2) Baca nilai radian desimalnya. (3) Kalikan dengan jari-jari \(r\) dan periksa apakah masuk akal terhadap keliling \(2\pi r\).</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk sudut \(150^\circ\) (\(\approx 2{,}6180\text{ rad}\)) pada \(r = 10\text{ cm}\), panjang busurnya segera terbaca \(26{,}18\text{ cm}\) (kurang sedikit dari setengah keliling \(31{,}42\text{ cm}\)). Latihan: gunakan tabel untuk menaksir panjang busur dan luas juring \(270^\circ\) pada lingkaran \(r = 10\text{ cm}\).</p>
+  <h4>Batas Cakupan</h4><p>Untuk kebutuhan presisi tinggi tetap dianjurkan mempertahankan bentuk eksak \(\pi\) hingga langkah akhir (Sullivan, 2020).</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 14 dan mengantar ke katalog kesalahan umum di Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan angka dari kolom fraksi putaran ke dalam \(s = r\theta\) tanpa mengalikannya dengan \(2\pi\).</p>
   </details>
+
 </details>
 
 <details>
 <summary><h2>Bab 15: Kesalahan umum ukuran sudut</h2></summary>
-<p><strong>Catatan:</strong> Mengumpulkan lima kesalahan teknis paling sering terjadi saat mengonversi satuan sudut, menghitung busur/juring, atau menafsirkan notasi tanpa simbol.</p>
+<p><strong>Catatan:</strong> Bab ini membedah lima sumber galat yang paling sering merusak perhitungan sudut, konversi, panjang busur, dan luas juring beserta protokol perbaikannya.</p>
+
   <details>
-  <summary><h3>A. Lupa mengubah derajat ke radian di rumus s = rθ</h3></summary>
-  <p><strong>Catatan:</strong> Menunjukkan betapa besarnya galat (faktor 57,3×!) saat derajat dimasukkan langsung ke rumus radian.</p>
+  <summary><h3>A. Mencampur derajat dan radian dalam satu rumus</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis kesalahan klasik memasukkan angka derajat ke dalam rumus \(s = r\theta\) atau \(L = \frac{1}{2}r^2\theta\).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membandingkan hasil benar vs hasil salah pada angka nyata.</p>
-  <h4>Poin bahasan</h4>
-  <p>Galat pengali = 180 / π ≈ 57,2958 kali lebih besar.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Rumus s = rθ dan A = (1/2)r²θ hanya sah jika θ bersatuan radian (Abramson, 2015, Bab 7.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Lingkari satuan sudut pada soal. 2. Bila tertulis °, ubah segera ke radian atau pindah ke rumus bertanda derajat.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada r = 10 cm dan θ = 30°, jawaban benar s = 10(π/6) ≈ 5,24 cm; kesalahan umum menghasilkan 10(30) = 300 cm (nyaris 57 kali lebih panjang!). Latihan: deteksi kesalahan dalam perhitungan luas juring A = 0,5 × 4² × 60° = 480 cm².</p>
-  <h4>Batas Cakupan</h4>
-  <p>Gunakan uji kewajaran dibandingkan keliling penuh 2πr.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menekankan kembali disiplin satuan Bab 5–6.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memasukkan angka derajat bulat langsung ke rumus radian kalkulator.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu segera mendeteksi hasil yang membesar \(\approx 57\) kali lipat akibat pencampuran satuan sudut.</p>
+  <h4>Poin bahasan</h4><ul><li>Gejala galat: panjang busur melampaui keliling lingkaran penuh</li><li>Contoh kalkulator pada mode DEG versus RAD</li><li>Perbaikan: selalu sertakan label satuan di setiap baris perhitungan</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Rasio pembesaran galat: \(\frac{\theta^\circ}{\theta_{\mathrm{rad}}} = \frac{180}{\pi} \approx 57{,}30\) (Sullivan, 2020; BIPM, 2026).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Periksa apakah hasil \(s\) lebih besar dari keliling \(2\pi r\) padahal \(\theta &lt; 360^\circ\). (2) Bila ya, cek apakah \(\theta\) masih dalam derajat. (3) Konversikan \(\theta\) ke radian lalu ulangi perkalian.</p>
+  <h4>Contoh &amp; latihan</h4><p>Galat: untuk \(r = 5\text{ cm}\) dan \(\theta = 60^\circ\), menulis \(s = 5 \times 60 = 300\text{ cm}\) (padahal keliling lingkaran penuh hanya \(31{,}42\text{ cm}\)!). Perbaikan: \(s = 5 \times \frac{\pi}{3} \approx 5{,}24\text{ cm}\). Latihan: temukan dan perbaiki galat dalam perhitungan luas juring \(L = \frac{1}{2}(4^2)(45) = 360\text{ cm}^2\).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas error mode sudut pada tombol fungsi \(\sin/\cos\) (Buku 02–03) (Sullivan, 2020).</p>
+  <h4>Keterkaitan</h4><p>Rujukan balik ke 4.D dan 5.C.</p>
+  <h4>Kesalahan umum</h4><p>Menulis angka polos seperti ‘\(\theta = 30\)’ tanpa satuan sehingga pembaca menganggapnya \(30\text{ rad}\).</p>
   </details>
+
   <details>
-  <summary><h3>B. Salah menafsirkan angka tanpa simbol ° sebagai derajat</h3></summary>
-  <p><strong>Catatan:</strong> Meluruskan konvensi baku matematika internasional bahwa sudut tanpa simbol selalu berarti radian.</p>
+  <summary><h3>B. Lupa atau membalik faktor konversi</h3></summary>
+  <p><strong>Catatan:</strong> Membongkar galat menulis \(\theta_{\mathrm{rad}} = \theta^\circ \cdot \frac{180}{\pi}\) atau melupakan \(\pi\) pada faktor konversi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membedakan θ = 2° (≈ 0,035 rad) vs θ = 2 (rad ≈ 114,6°).</p>
-  <h4>Poin bahasan</h4>
-  <p>2 ≠ 2°; simbol ° wajib ditulis eksplisit untuk derajat.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Dalam literatur matematika dan sains, bilangan real tanpa simbol satuan derajat selalu dimaknai dalam satuan radian (Stewart dkk., 2016, Bab 6.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Periksa keberadaan simbol °. 2. Bila tidak ada simbol, perlakukan sebagai radian.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Sudut '4' dalam posisi baku ada di kuadran III (≈ 229,2°), sangat jauh dari 4° yang ada di kuadran I! Latihan: bandingkan posisi kuadran sudut 5 vs 5°.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Berlaku pada semua soal tingkat SMA/perguruan tinggi dan kalkulator.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjadi peringatan krusial sebelum memasuki Buku 02–03.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membaca 'sin(1)' di buku kalkulus sebagai sinus 1 derajat.</p>
+  <h4>Tujuan</h4><p>Pembaca dapat menerapkan uji dimensi pencoretan satuan agar faktor konversi tidak pernah terbalik.</p>
+  <h4>Poin bahasan</h4><ul><li>Dua kesalahan utama: membalik pecahan dan menghilangkan simbol \(\pi\)</li><li>Cek nilai jangkar \(180^\circ = \pi\text{ rad} \approx 3{,}14\)</li><li>Kebiasaan menulis satuan di pembilang dan penyebut</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Faktor konversi bernilai satu: \(\frac{\pi\text{ rad}}{180^\circ} = 1\) dan \(\frac{180^\circ}{\pi\text{ rad}} = 1\) (BIPM, 2026).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Tulis faktor konversi lengkap dengan kata ‘rad’ dan simbol ‘\(^\circ\)’. (2) Coret satuan yang sama di atas dan bawah. (3) Bila kedua satuan sama-sama tertinggal (menjadi \(^\circ \cdot ^\circ / \text{rad}\)), balik pecahan tersebut.</p>
+  <h4>Contoh &amp; latihan</h4><p>Galat: mengubah \(\frac{\pi}{3}\text{ rad}\) menjadi \(\frac{\pi}{3} \times \frac{\pi}{180} = \frac{\pi^2}{540}\). Perbaikan: \(\frac{\pi}{3}\text{ rad} \times \frac{180^\circ}{\pi\text{ rad}} = 60^\circ\). Latihan: diagnosis dan koreksi konversi keliru ‘\(2\text{ rad} = 2 \times \frac{\pi}{180} \approx 0{,}0349^\circ\)’.</p>
+  <h4>Batas Cakupan</h4><p>Hanya berfokus pada konversi derajat \(\leftrightarrow\) radian (BIPM, 2026).</p>
+  <h4>Keterkaitan</h4><p>Penguatan langsung dari 4.A dan 4.D.</p>
+  <h4>Kesalahan umum</h4><p>Menghafal pecahan tanpa menyertakan satuan sehingga kehilangan mekanisme pemeriksaan sendiri.</p>
   </details>
+
   <details>
-  <summary><h3>C. Keliru basis 100 pada aritmetika DMS</h3></summary>
-  <p><strong>Catatan:</strong> Memperbaiki kesalahan menafsirkan 1,5° = 1° 50′ dan meminjam 100 saat mengurangkan menit/detik.</p>
+  <summary><h3>C. Salah memakai diameter sebagai jari-jari</h3></summary>
+  <p><strong>Catatan:</strong> Mengatasi kesalahan umum memasukkan diameter \(d\) ke tempat \(r\) pada \(s = r\theta\) dan \(L = \frac{1}{2}r^2\theta\).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mengingat 1° = 60′ (basis seksagesimal) bukan 100′.</p>
-  <h4>Poin bahasan</h4>
-  <p>1,5° = 1° 30′; 0,25° = 15′; 0,75° = 45′.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Sistem DMS bersifat basis 60, sehingga 0,1° tepat sama dengan 6′ bukan 10′ (Abramson, 2015, Bab 7.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Kalikan bagian desimal dengan 60, bukan 100. 2. Saat mengurangkan, pinjam 60 bukan 100.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Menulis 12,4° sebagai 12° 40′ meleset sebesar 16′ (benar: 12° 24′!). Latihan: perbaiki penulisan salah '35,8° = 35° 80′'.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya menyangkut notasi DMS.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menguatkan kembali ketelitian Bab 2.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memakai tombol kalkulator desimal secara mentah sebagai menit/detik.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengukur dampak galat (faktor 2 pada busur, faktor 4 pada luas juring) akibat tertukarnya \(d\) dan \(r\).</p>
+  <h4>Poin bahasan</h4><ul><li>Dampak \(s\): memakai \(d\) menggandakan panjang busur (2×)</li><li>Dampak \(L\): memakai \(d\) melipat-empatkan luas juring (4×)</li><li>Kebiasaan wajib menulis \(r = d/2\) di baris pertama solusi</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Jika \(d\) disubstitusi menggantikan \(r\): \(s_{\mathrm{salah}} = 2s_{\mathrm{benar}}\) dan \(L_{\mathrm{salah}} = 4L_{\mathrm{benar}}\) (Gelfand &amp; Saul, 2001).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Garis bawahi kata ‘jari-jari’ atau ‘diameter’ pada teks soal. (2) Jika yang disebut diameter, segera tulis \(r = d/2\) sebelum memilih rumus. (3) Pastikan hanya nilai \(r\) yang masuk ke \(s = r\theta\) dan \(L = \frac{1}{2}r^2\theta\).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada sebuah pizza berdiameter \(d = 28\text{ cm}\) dengan potongan \(90^\circ = \frac{\pi}{2}\), galat memasukkan \(r = 28\) memberi luas juring \(L = \frac{1}{2}(28^2)\frac{\pi}{2} \approx 615{,}75\text{ cm}^2\) — sama dengan luas seluruh pizza! Nilai benarnya memakai \(r = 14\text{ cm}\), yaitu \(153{,}94\text{ cm}^2\). Latihan: hitung galat mutlak panjang busur \(60^\circ\) jika \(d = 12\text{ cm}\) keliru dipakai sebagai \(r\).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas eksentrisitas atau dua sumbu elips (Gelfand &amp; Saul, 2001).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan 5.B, 6.A, dan soal roda di Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Langsung memasukkan angka pertama berlabel ‘cm’ di soal ke variabel \(r\) tanpa membaca kata ‘diameter’.</p>
   </details>
+
   <details>
-  <summary><h3>D. Menukar rasio π/180 dan 180/π</h3></summary>
-  <p><strong>Catatan:</strong> Memberi trik pencoretan satuan agar pembilang dan penyebut tidak pernah tertukar.</p>
+  <summary><h3>D. Protokol audit empat langkah untuk memperbaiki jawaban</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan daftar periksa perbaikan sistematis yang bisa dijalankan pada setiap soal sudut, busur, dan juring.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Uji cepat: hasil derajat harus angka besar, hasil radian biasanya angka kecil (0–6,28).</p>
-  <h4>Poin bahasan</h4>
-  <p>deg → rad: kali π/180; rad → deg: kali 180/π.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Rasio konversi selalu dipilih sehingga satuan asal berada di penyebut untuk saling meniadakan (Gelfand & Saul, 2001, Bab 1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tulis satuan di pembilang dan penyebut. 2. Coret satuan lama. 3. Pastikan rasio masuk akal secara numerik.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika 90° dikalikan 180/π, hasilnya ≈ 5.156 rad (salah besar! Harusnya π/2 ≈ 1,57 rad). Latihan: koreksi perhitungan 'π/4 rad × (π/180) = π²/720°'.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Berlaku pada setiap satuan ber-rasio konstan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Mencegah kesalahan ceroboh di seluruh latihan Bab 16.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menghafal pecahan tanpa memeriksa posisi satuan asal.</p>
+  <h4>Tujuan</h4><p>Pembaca dapat mengaudit penyelesaian sendiri melalui urutan: Satuan → Jari-jari → Rumus → Kewajaran.</p>
+  <h4>Poin bahasan</h4><ul><li>Langkah 1: Samakan satuan panjang (cm/m) dan pastikan sudut dalam rad</li><li>Langkah 2: Pastikan \(r = d/2\) bila soal memberi diameter</li><li>Langkah 3: Cek eksponen dan konstanta (\(\frac{1}{2}r^2\theta\) vs. \(r\theta\))</li><li>Langkah 4: Uji batas kewajaran (\(s \le 2\pi r\), \(L \le \pi r^2\) untuk \(\theta \le 2\pi\))</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Protokol audit 4-gerbang (Unit–Radius–Formula–Bound) (Sullivan, 2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Centang kesesuaian satuan panjang dan radian. (2) Cek definisi \(r\) dari gambar/soal. (3) Periksa apakah tanda \(\frac{1}{2}\) dan kuadrat \(r^2\) tertulis benar. (4) Bandingkan hasil terhadap keliling \(2\pi r\) atau luas lingkaran penuh \(\pi r^2\).</p>
+  <h4>Contoh &amp; latihan</h4><p>Mengaudit klaim: ‘Juring \(120^\circ\) pada lingkaran berdiameter \(6\text{ m}\) seluas \(54\text{ m}^2\)’. Langkah 4 langsung membunyikan alarm: luas lingkaran penuh \(r = 3\text{ m}\) saja hanya \(9\pi \approx 28{,}27\text{ m}^2\), tidak mungkin juringnya \(54\text{ m}^2\)! Audit menemukan dua galat: memakai \(d = 6\) dan mengabaikan faktor \(\frac{1}{2}\)/konversi. Latihan: jalankan protokol 4 langkah pada klaim ‘keliling tembereng \(90^\circ\) berjari-jari \(10\text{ cm}\) adalah \(100\text{ cm}\)’.</p>
+  <h4>Batas Cakupan</h4><p>Protokol ini berfokus pada aritmetika geometri dasar di Buku 01 (Sullivan, 2020).</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan pembaca menghadapi latihan campuran Bab 16 dan 17.</p>
+  <h4>Kesalahan umum</h4><p>Langsung menghapus jawaban salah dan menghitung ulang dari nol tanpa mengidentifikasi langkah mana yang rusak.</p>
   </details>
+
   <details>
-  <summary><h3>E. Mencampur diameter dengan jari-jari pada busur & juring</h3></summary>
-  <p><strong>Catatan:</strong> Menjelaskan dampak galat 2× pada panjang busur dan galat 4× pada luas juring bila memakai diameter d.</p>
+  <summary><h3>E. Kesalahan dalam pembulatan dan penulisan DMS/radian</h3></summary>
+  <p><strong>Catatan:</strong> Mencatat galat ketelitian seperti menulis \(37^\circ 30' = 37{,}3^\circ\), atau salah membawa sisa 60 ke derajat.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Selalu bagi dua diameter d → r = d/2 di langkah pertama.</p>
-  <h4>Poin bahasan</h4>
-  <p>s = (d/2)θ; A = (1/8)d²θ.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Karena luas sebanding dengan kuadrat jari-jari, menggunakan diameter d sebagai r menghasilkan luas empat kali lebih besar dari nilai sebenarnya (Stewart dkk., 2016, Bab 6.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Baca teliti kata 'diameter' atau 'jari-jari'. 2. Jika diameter, langsung tulis r = d/2 di baris pertama.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk roda berdiameter 60 cm (r = 30 cm) dan θ = 2 rad: benar s = 60 cm, A = 900 cm²; bila keliru memakai 60 sebagai r: s = 120 cm, A = 3.600 cm² (4× lipat!). Latihan: hitung luas juring piza berdiameter 32 cm yang dipotong menjadi 8 irisan sama besar.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Mengecek langsung dari pernyataan soal.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi lima kesalahan inti sebelum masuk latihan Bab 16–17.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Langsung menyubstitusi ukuran lebar/diameter lingkaran ke rumus r.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan sistem basis-60 dari sistem desimal serta mempertahankan ketelitian sepanjang langkah antara.</p>
+  <h4>Poin bahasan</h4><ul><li>Salah tafsir \(30' = 0{,}3^\circ\) (yang benar \(0{,}5^\circ\))</li><li>Galat membawa 100 menit alih-alih 60 menit</li><li>Galat pembulatan dini pada \(\pi\)</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Aturan basis-60: \(M' = (M/60)^\circ\); \(S'' = (S/3600)^\circ\) (BIPM, 2026).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Setiap melihat menit/detik busur, langsung bagi dengan \(60\) atau \(3600\). (2) Jangan membulatkan \(\pi\) atau nilai radian sebelum langkah paling akhir. (3) Cek ulang bahwa bagian menit \(M\) dan detik \(S\) berada di \([0, 60)\).</p>
+  <h4>Contoh &amp; latihan</h4><p>Menulis \(20^\circ 45' = 20{,}45^\circ\) menimbulkan galat \(0{,}30^\circ\) (karena nilai benarnya \(20{,}75^\circ\)). Pada lingkaran \(r = 1\text{ km}\), galat \(0{,}30^\circ\) berarti selisih busur sekitar \(5{,}24\text{ m}\)! Latihan: perbaiki penulisan \(15^\circ 75' 80''\) menjadi format DMS baku dan nyatakan juga dalam derajat desimal.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas perambatan galat kuadratik pada pengukuran ilmiah (BIPM, 2026).</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 15 sebelum sesi latihan terstruktur Bab 16–17.</p>
+  <h4>Kesalahan umum</h4><p>Memakai kalkulator secara langsung dengan memasukkan \(20{,}45\) sebagai pengganti \(20^\circ 45'\).</p>
   </details>
+
 </details>
 
 <details>
 <summary><h2>Bab 16: Latihan konversi sudut</h2></summary>
-<p><strong>Catatan:</strong> Paket latihan terpadu konversi derajat, DMS, radian eksak/desimal, putaran, dan identifikasi sudut koterminal.</p>
+<p><strong>Catatan:</strong> Bab ini menyediakan rangkaian soal terstruktur dan strategi pembahasan mengenai konversi derajat–radian, format DMS, sudut negatif, putaran ganda, serta koterminal.</p>
+
   <details>
-  <summary><h3>A. Latihan derajat ke radian eksak dan desimal</h3></summary>
-  <p><strong>Catatan:</strong> Mengonversi kumpulan sudut kuadran I–IV dan sudut negatif ke radian.</p>
+  <summary><h3>A. Soal konversi derajat ke radian (eksak dan desimal)</h3></summary>
+  <p><strong>Catatan:</strong> Melatih konversi dari sudut derajat lancip, tumpul, refleks, dan negatif ke bentuk eksak \(\frac{a}{b}\pi\) serta desimal.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menyederhanakan pecahan π serta membulatkan desimal 4 angka.</p>
-  <h4>Poin bahasan</h4>
-  <p>θ_rad = θ° · π/180.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Latihan disusun mengikuti kaidah penyederhanaan eksak FPB sebelum pendekatan desimal (Abramson, 2015, Bab 7.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Ubah masing-masing sudut. 2. Sederhanakan pecahan. 3. Cocokkan dengan kuadran asalnya.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 225° = 5π/4 ≈ 3,9270 rad; −315° = −7π/4 ≈ −5,4978 rad. Latihan: konversikan 72°, 165°, 288°, dan −135° ke radian eksak.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak memerlukan nilai fungsi trigonometri.</p>
-  <h4>Keterkaitan</h4>
-  <p>Penerapan langsung Bab 4 dan Bab 14.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Meninggalkan pecahan belum sederhana seperti 120π/180.</p>
+  <h4>Tujuan</h4><p>Pembaca dapat mengonversi minimal 6 tipe sudut derajat berbeda ke radian dengan akurasi penuh.</p>
+  <h4>Poin bahasan</h4><ul><li>Sudut lancip dan tumpul standar (\(15^\circ, 75^\circ, 165^\circ\))</li><li>Sudut non-istimewa (\(36^\circ, 108^\circ, 144^\circ\))</li><li>Sudut negatif dan lebih dari \(360^\circ\) (\(-225^\circ, 540^\circ\))</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>\(\theta_{\mathrm{rad}} = \theta^\circ \cdot \frac{\pi}{180^\circ}\) dengan penyederhanaan \(\gcd\) (Sullivan, 2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Kalikan nilai derajat dengan \(\frac{\pi}{180^\circ}\). (2) Bagi pembilang dan penyebut dengan FPB keduanya. (3) Jika diminta desimal, kalikan pecahan sederhana dengan \(\pi \approx 3{,}14159265\).</p>
+  <h4>Contoh &amp; latihan</h4><p>Konversi \(165^\circ\): \(\frac{165}{180}\pi = \frac{11\pi}{12}\text{ rad} \approx 2{,}8798\text{ rad}\) (FPB = 15). Konversi \(-225^\circ\): \(-\frac{5\pi}{4}\text{ rad} \approx -3{,}9270\text{ rad}\). Latihan: ubah \(15^\circ\), \(144^\circ\), \(540^\circ\), dan \(-315^\circ\) ke bentuk eksak radian dan tentukan nilai desimal 3 digit untuk \(144^\circ\).</p>
+  <h4>Batas Cakupan</h4><p>Soal evaluasi fungsi trigonometri berada di Buku 03 (Sullivan, 2020).</p>
+  <h4>Keterkaitan</h4><p>Melatih langsung Bab 4.A–4.B dan Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Melupakan tanda negatif ketika mengonversi \(-225^\circ\) ke radian.</p>
   </details>
+
   <details>
-  <summary><h3>B. Latihan radian ke derajat (eksak dan desimal)</h3></summary>
-  <p><strong>Catatan:</strong> Mengubah kelipatan π maupun angka desimal murni ke derajat.</p>
+  <summary><h3>B. Soal konversi radian ke derajat dan DMS</h3></summary>
+  <p><strong>Catatan:</strong> Melatih konversi dari bentuk eksak \(\frac{a}{b}\pi\) maupun bilangan real murni ke derajat desimal dan DMS.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memakai π = 180° untuk eksak dan 180/π untuk desimal.</p>
-  <h4>Poin bahasan</h4>
-  <p>θ° = θ_rad · 180°/π.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Evaluasi dua jenis masukan melatih pembaca membedakan notasi π dan desimal tanpa simbol (Stewart dkk., 2016, Bab 6.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Identifikasi ada/tidaknya simbol π. 2. Kalikan faktor sesuai jenisnya. 3. Tulis simbol ° pada hasil.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 7π/12 = 105°; 2,5 rad ≈ 143,24°. Latihan: konversikan 13π/6, −5π/9, 0,75 rad, dan 4,2 rad ke derajat.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Bulatkan desimal derajat ke dua angka di belakang koma.</p>
-  <h4>Keterkaitan</h4>
-  <p>Melengkapi Bab 16A.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membagi 2,5 dengan π lalu lupa mengalikan 180.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengubah baik kelipatan rasional \(\pi\) maupun radian desimal menjadi derajat yang presisi.</p>
+  <h4>Poin bahasan</h4><ul><li>Pecahan eksak \(\frac{7\pi}{12}, \frac{11\pi}{6}, -\frac{5\pi}{3}\)</li><li>Radian tanpa simbol \(\pi\): \(0{,}75\text{ rad}, 1{,}2\text{ rad}, 4\text{ rad}\)</li><li>Pengubahan hasil desimal ke format DMS terdekat</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>\(\theta^\circ = \theta_{\mathrm{rad}} \cdot \frac{180^\circ}{\pi}\); konversi lanjutan ke DMS (BIPM, 2026).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Kalikan nilai radian dengan \(\frac{180^\circ}{\pi}\). (2) Untuk bentuk ber-\(\pi\), coret \(\pi\) dan hitung hasil bulat/pecahan. (3) Untuk bentuk tak ber-\(\pi\), bagi dengan \(\pi\) lalu ubah sisa desimal menjadi menit dan detik (\(\times 60\)).</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk \(\frac{7\pi}{12}\text{ rad}\): \(\frac{7}{12} \times 180^\circ = 7 \times 15^\circ = 105^\circ\). Untuk \(1{,}2\text{ rad}\): \(1{,}2 \times \frac{180^\circ}{\pi} \approx 68{,}7549^\circ \approx 68^\circ 45' 18''\). Latihan: ubah \(\frac{11\pi}{9}\), \(-\frac{5\pi}{3}\), dan \(2{,}5\text{ rad}\) ke derajat (dan nyatakan \(2{,}5\text{ rad}\) dalam DMS terdekat).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas invers trigonometri dari nilai sisi (ranah Buku 02) (BIPM, 2026).</p>
+  <h4>Keterkaitan</h4><p>Melatih langsung 2.C dan 4.C.</p>
+  <h4>Kesalahan umum</h4><p>Mengalikan \(1{,}2\) dengan \(180\) tanpa membagi \(\pi\).</p>
   </details>
+
   <details>
-  <summary><h3>C. Latihan konversi dua arah DMS ↔ DD ↔ radian</h3></summary>
-  <p><strong>Catatan:</strong> Mengonversi data survei lapangan berformat DMS ke derajat desimal dan radian.</p>
+  <summary><h3>C. Soal campuran sudut koterminal, putaran ganda, dan DMS</h3></summary>
+  <p><strong>Catatan:</strong> Mengintegrasikan beberapa konsep sekaligus dalam satu soal multi-langkah.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Melatih akurasi aritmetika basis 60 serta carry/pinjam.</p>
-  <h4>Poin bahasan</h4>
-  <p>D + M/60 + S/3.600.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Presisi antara minimal 5 digit desimal mencegah galat pembulatan saat berpindah dari DMS ke radian (Abramson, 2015, Bab 7.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. DMS → DD dengan rumus bagi 60 dan 3.600. 2. DD → DMS dengan kali 60 berulang. 3. DD → rad dengan π/180.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 53° 07′ 48″ = 53,13° ≈ 0,9273 rad. Latihan: ubah 108° 24′ 18″ ke DD dan radian; lalu ubah 64,875° ke DMS.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Gunakan pembulatan standar setengah-ke-atas.</p>
-  <h4>Keterkaitan</h4>
-  <p>Aplikasi langsung Bab 2 dan Bab 4D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membulatkan menit ke bilangan bulat saat masih harus menghitung detik.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengonversi sudut DMS ke radian lalu menentukan sudut koterminal terkecil positif dan kuadrannya.</p>
+  <h4>Poin bahasan</h4><ul><li>Rantai: DMS \(\to\) DD \(\to\) Radian \(\to\) Reduksi \([0, 2\pi)\)</li><li>Perbandingan dua sudut lintas satuan untuk uji koterminal</li><li>Penentuan kuadran untuk radian murni tanpa \(\pi\) (misal \(5\text{ rad}\))</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Peta komposisi: \(\mathrm{DMS} \to \mathrm{DD} \to \theta_{\mathrm{rad}} \to \theta_0 \in [0, 2\pi)\) (Sullivan, 2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Ubah semua masukan ke satu satuan kerja yang konsisten. (2) Lakukan reduksi putaran penuh \(k \cdot 2\pi\) atau \(k \cdot 360^\circ\). (3) Tentukan kuadran atau sumbu dari perwakilan utama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk \(5\text{ rad}\): karena \(\frac{3\pi}{2} \approx 4{,}7124 &lt; 5 &lt; 6{,}2832 \approx 2\pi\), sudut \(5\text{ rad}\) berada di Kuadran IV; dalam derajat nilainya \(5 \times \frac{180^\circ}{\pi} \approx 286{,}48^\circ\). Latihan: tentukan kuadran dan sudut koterminal terkecil positif dari (a) \(495^\circ 30'\) dan (b) \(-\frac{19\pi}{4}\).</p>
+  <h4>Batas Cakupan</h4><p>Tidak menuntut pencarian sudut referensi lanjutan (ranah Buku 04) (Sullivan, 2020).</p>
+  <h4>Keterkaitan</h4><p>Menguji sintesis Bab 2, 4, 10, 11, dan 12.</p>
+  <h4>Kesalahan umum</h4><p>Menentukan kuadran \(5\text{ rad}\) dengan membandingkan terhadap \(360^\circ\) alih-alih \(2\pi \approx 6{,}28\).</p>
   </details>
+
   <details>
-  <summary><h3>D. Latihan menentukan sudut koterminal dan kuadran</h3></summary>
-  <p><strong>Catatan:</strong> Menentukan wakil di [0°, 360°), [−360°, 0°), dan [−180°, 180°) untuk sudut besar/negatif.</p>
+  <summary><h3>D. Pembahasan terstruktur dan strategi cek cepat</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan pola kunci jawaban berlapis dengan langkah verifikasi mandiri untuk tiap kategori soal.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menerapkan algoritma pembagian dengan 360° atau 2π.</p>
-  <h4>Poin bahasan</h4>
-  <p>r = θ − 360°⌊θ/360°⌋.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Identifikasi kuadran dilakukan murni dari sisa pembagian satu putaran penuh (Gelfand & Saul, 2001, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tentukan sisa r ∈ [0°, 360°). 2. Catat kuadran (atau kuadrantal). 3. Cari wakil negatif dengan mengurangkan 360°.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 945° → sisa 225° (kuadran III), wakil negatif −135°. Latihan: tentukan wakil positif, negatif, dan kuadran untuk 1.320°, −600°, dan 23π/4.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Jangan mereduksi sudut bila ditanya jarak putaran total.</p>
-  <h4>Keterkaitan</h4>
-  <p>Latihan integratif Bab 10–12.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Melaporkan kuadran dari sudut mentah sebelum mereduksi.</p>
+  <h4>Tujuan</h4><p>Pembaca dapat mengoreksi pekerjaannya sendiri menggunakan cek silang dua arah (round-trip) dan cek skala.</p>
+  <h4>Poin bahasan</h4><ul><li>Langkah verifikasi balik dari hasil ke soal awal</li><li>Pemisahan nilai eksak dan pendekatan desimal pada akhir jawaban</li><li>Pola koreksi galat umum dari Bab 15</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Uji balik: \(T^{-1}(T(\theta)) = \theta\), dengan \(T(\theta) = \theta \cdot \frac{\pi}{180}\) (Gelfand &amp; Saul, 2001).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Tulis jawaban akhir beserta satuannya. (2) Terapkan faktor konversi kebalikannya secara cepat. (3) Pastikan angka kembali tepat sama dengan soal awal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada hasil 16.A (\(165^\circ \to \frac{11\pi}{12}\)), uji balik memberi \(\frac{11}{12} \times 180^\circ = 11 \times 15^\circ = 165^\circ\) — terverifikasi tepat! Latihan: lakukan uji balik terhadap jawaban yang Anda peroleh di 16.B untuk \(\frac{11\pi}{9}\) dan \(2{,}5\text{ rad}\).</p>
+  <h4>Batas Cakupan</h4><p>Hanya berfokus pada teknik verifikasi konversi sudut (Gelfand &amp; Saul, 2001).</p>
+  <h4>Keterkaitan</h4><p>Menerapkan protokol audit 15.D.</p>
+  <h4>Kesalahan umum</h4><p>Berhenti setelah mendapat hasil kalkulator tanpa menguji kembali kewajaran kuadran dan besarannya.</p>
   </details>
+
   <details>
-  <summary><h3>E. Latihan konversi laju putar rpm, Hz, dan rad/s</h3></summary>
-  <p><strong>Catatan:</strong> Mengubah spesifikasi kecepatan motor dan turbin antar satuan putaran.</p>
+  <summary><h3>E. Latihan konversi laju putaran roda dan RPM</h3></summary>
+  <p><strong>Catatan:</strong> Menerapkan konversi sudut ke satuan gerak putar seperti rpm, putaran/detik, dan derajat/menit.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mengaplikasikan ω = 2πf = (π/30)·rpm.</p>
-  <h4>Poin bahasan</h4>
-  <p>1 Hz = 60 rpm = 2π rad/s.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Konversi satuan laju sudut menjadi keterampilan dasar mekanika teknik dan fisika gerak melingkar (Abramson, 2015, Bab 7.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tentukan satuan awal. 2. Gunakan rasio 60 s/menit dan 2π rad/put. 3. Periksa kembali nilai periode T = 1/f.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 3.000 rpm = 50 Hz = 100π rad/s (T = 0,02 s). Latihan: ubah 900 rpm ke Hz dan rad/s; lalu ubah 15π rad/s ke rpm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas percepatan sudut.</p>
-  <h4>Keterkaitan</h4>
-  <p>Jembatan ke Bab 18 (soal cerita roda).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengalikan rpm dengan 60 alih-alih membaginya dengan 60 untuk memperoleh Hz.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengubah secara lancar di antara rpm, \(\text{rad/s}\), dan \(^\circ/\text{s}\).</p>
+  <h4>Poin bahasan</h4><ul><li>Konversi \(1\text{ rev/s} = 2\pi\text{ rad/s} = 360^\circ/\text{s}\)</li><li>Konversi rpm ke derajat/detik (\(1\text{ rpm} = 6^\circ/\text{s}\))</li><li>Contoh laju putar jarum jam, piringan hitam, dan turbin</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>\(1\text{ rpm} = \frac{\pi}{30}\text{ rad/s} = 6^\circ/\text{s}\) (ISO 80000-3, 2006).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Ubah ‘putaran’ menjadi \(2\pi\text{ rad}\) atau \(360^\circ\). (2) Ubah ‘menit’ menjadi \(60\text{ s}\). (3) Sederhanakan pecahan angka lalu laporkan satuannya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah piringan hitam berputar \(33\frac{1}{3}\text{ rpm}\): kecepatan sudutnya adalah \(\frac{100}{3} \times 6^\circ/\text{s} = 200^\circ/\text{s}\) atau \(\frac{100}{3} \times \frac{\pi}{30} = \frac{10\pi}{9}\text{ rad/s} \approx 3{,}49\text{ rad/s}\). Latihan: nyatakan kecepatan sudut jarum detik, jarum menit, dan jarum jam pada jam dinding dalam \(\text{rad/s}\).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas frekuensi resonansi atau spektrum getaran (ISO 80000-3, 2006).</p>
+  <h4>Keterkaitan</h4><p>Mengaitkan 4.E dan 13.A.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap \(1\text{ rpm} = 1\text{ rad/s}\) atau lupa membagi \(60\) untuk detik.</p>
   </details>
+
+  <details>
+  <summary><h3>F. Memeriksa konversi sudut dari data panjang busur</h3></summary>
+  <p><strong>Catatan:</strong> Melatih perhitungan sudut dari pengukuran geometris \((s, r)\) lalu mengonversinya ke derajat dan DMS.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengolah data pasangan \((s, r)\) menjadi sudut dalam radian, derajat desimal, dan DMS.</p>
+  <h4>Poin bahasan</h4><ul><li>Langkah awal \(\theta = s/r\) (selalu menghasilkan radian)</li><li>Konversi lanjutan ke derajat desimal dan DMS</li><li>Cek satuan panjang \(s\) dan \(r\) sebelum membagi</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>\(\theta_{\mathrm{rad}} = \frac{s}{r} \implies \theta^\circ = \frac{s}{r} \cdot \frac{180^\circ}{\pi}\) (Gelfand &amp; Saul, 2001).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Samakan satuan \(s\) dan \(r\). (2) Bagi \(s/r\) untuk memperoleh sudut radian. (3) Konversikan ke derajat dan DMS jika soal memintanya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika seutas busur sepanjang \(s = 5\text{ cm}\) berada pada lingkaran berjari-jari \(r = 8\text{ cm}\), sudut pusatnya adalah \(\theta = 0{,}625\text{ rad} \approx 35{,}81^\circ \approx 35^\circ 48' 36''\). Latihan: tentukan sudut pusat dalam radian dan DMS untuk \(s = 1{,}2\text{ m}\) dan \(r = 90\text{ cm}\).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas galat pembacaan penggaris lengkung (Gelfand &amp; Saul, 2001).</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 16 dan membuka latihan busur &amp; juring di Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap rasio \(s/r\) menghasilkan angka dalam derajat sehingga lupa mengalikannya dengan \(\frac{180^\circ}{\pi}\).</p>
+  </details>
+
 </details>
 
 <details>
 <summary><h2>Bab 17: Latihan busur dan juring</h2></summary>
-<p><strong>Catatan:</strong> Paket latihan terpadu menghitung panjang busur, keliling juring, luas juring, cincin-juring, dan luas tembereng.</p>
+<p><strong>Catatan:</strong> Bab ini memadukan soal-soal bertingkat mengenai panjang busur, keliling juring, luas juring, dan luas tembereng geometris dasar beserta pembahasannya.</p>
+
   <details>
-  <summary><h3>A. Latihan panjang busur dan inversnya</h3></summary>
-  <p><strong>Catatan:</strong> Mengerjakan soal langsung s = rθ maupun pencarian r dan θ dari data gabungan satuan.</p>
+  <summary><h3>A. Soal panjang busur langsung dan terbalik</h3></summary>
+  <p><strong>Catatan:</strong> Melatih perhitungan mencari \(s\), \(r\), maupun \(\theta\) pada lingkaran dengan sudut dalam derajat maupun radian.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menyertakan konversi cm ↔ m dan derajat ↔ radian.</p>
-  <h4>Poin bahasan</h4>
-  <p>s = rθ; r = s/θ; θ = s/r.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Seluruh pasangan perhitungan mengikuti keseragaman satuan panjang antara s dan r (Stewart dkk., 2016, Bab 6.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Konversi semua panjang ke satu satuan. 2. Konversi sudut ke radian. 3. Hitung variabel yang dicari.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: s = 2,4 m dan r = 80 cm (0,8 m) ⇒ θ = 3 rad ≈ 171,89°. Latihan: hitung s bila d = 28 cm dan θ = 135°; hitung d bila s = 11π cm dan θ = 5π/6 rad.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Gunakan bentuk π bila diminta eksak.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menerapkan langsung Bab 5.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa mengubah diameter d ke jari-jari r.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan ketiga bentuk persamaan \(s = r\theta\), \(r = s/\theta\), dan \(\theta = s/r\) secara tepat.</p>
+  <h4>Poin bahasan</h4><ul><li>Pencarian \(s\) dari \((r, \theta^\circ)\) dan \((r, \theta_{\mathrm{rad}})\)</li><li>Pencarian \(r\) dari \((s, \theta)\)</li><li>Penggunaan data diameter \(d\) yang harus dibagi 2</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>\(s = r\theta\), \(r = \frac{s}{\theta}\), \(\theta = \frac{s}{r}\) (radian) (Sullivan, 2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Identifikasi variabel yang dicari. (2) Ubah sudut ke radian dan diameter ke jari-jari bila perlu. (3) Substitusikan ke rumus yang sesuai dan tulis satuan akhir.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah busur sepanjang \(s = 15\pi\text{ cm}\) menghadap sudut pusat \(150^\circ = \frac{5\pi}{6}\text{ rad}\). Jari-jari lingkarannya adalah \(r = \frac{15\pi}{5\pi/6} = 18\text{ cm}\). Latihan: (a) hitung panjang busur untuk \(d = 24\text{ cm}, \theta = 135^\circ\); (b) hitung sudut pusat (derajat) jika \(r = 10\text{ cm}\) dan \(s = 5\pi\text{ cm}\).</p>
+  <h4>Batas Cakupan</h4><p>Panjang busur kurva parabolik atau elips tidak dibahas (ranah Calculus) (Sullivan, 2020).</p>
+  <h4>Keterkaitan</h4><p>Melatih langsung Bab 5.</p>
+  <h4>Kesalahan umum</h4><p>Lupa membalik pecahan \(\frac{5\pi}{6}\) menjadi \(\frac{6}{5\pi}\) saat menghitung \(r = s/\theta\).</p>
   </details>
+
   <details>
-  <summary><h3>B. Latihan luas juring dan keliling juring</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung luas dan keliling berbagai sektor lingkaran, termasuk soal invers r dari luas.</p>
+  <summary><h3>B. Soal luas juring dan keliling batas juring</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan soal luas juring (\(\frac{1}{2}r^2\theta\)) dari soal keliling juring (\(2r + r\theta\)).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memakai kedua bentuk A = (1/2)r²θ dan A = (1/2)rs.</p>
-  <h4>Poin bahasan</h4>
-  <p>A = (1/2)r²θ = (1/2)rs; K = s + 2r.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pemilihan rumus paling ringkas mencegah perhitungan sudut yang tidak diperlukan (Abramson, 2015, Bab 7.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Cek besaran yang diketahui. 2. Pilih rumus luas paling langsung. 3. Untuk keliling, selalu tambahkan 2r.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: r = 10 cm, s = 16 cm ⇒ A = 80 cm² dan K = 36 cm. Latihan: bila A = 18π cm² dan θ = π/4 rad, tentukan jari-jari dan keliling juring.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Pastikan satuan luas berpangkat dua.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menerapkan langsung Bab 6.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menjawab keliling juring dengan nilai busur saja.</p>
+  <h4>Tujuan</h4><p>Pembaca dapat menghitung luas sekaligus keliling sebuah juring serta mencari dimensi juring dari keliling yang diketahui.</p>
+  <h4>Poin bahasan</h4><ul><li>Pencarian luas dari \((r, \theta)\) dan dari \((r, s)\)</li><li>Perhitungan keliling pagar taman berbentuk kipas \(K = 2r + s\)</li><li>Soal balik: diketahui \(K\) dan \(r\), cari luas juring \(L\)</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>\(L = \frac{1}{2}r^2\theta = \frac{1}{2}rs\); \(K_{\mathrm{juring}} = 2r + s\) (Sullivan, 2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Jika keliling juring \(K\) dan \(r\) diketahui, cari panjang busur \(s = K - 2r\). (2) Substitusi \(s\) ke \(L = \frac{1}{2}rs\) tanpa perlu mencari \(\theta\). (3) Jika sudut diminta, hitung \(\theta = s/r\).</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah taman kipas berjari-jari \(r = 10\text{ m}\) membutuhkan pagar sekeliling sepanjang \(K = 35\text{ m}\). Panjang busurnya adalah \(s = 35 - 20 = 15\text{ m}\), sehingga luasnya \(L = \frac{1}{2}(10)(15) = 75\text{ m}^2\) (dan \(\theta = 1{,}5\text{ rad}\)). Latihan: sebidang juring memiliki luas \(60\text{ cm}^2\) dan keliling \(34\text{ cm}\); bila \(r = 5\text{ cm}\), periksa apakah nilai \(s\) konsisten.</p>
+  <h4>Batas Cakupan</h4><p>Optimasi mencari \(r\) pemaksimum luas untuk keliling tetap (turunan) diserahkan ke Calculus (Sullivan, 2020).</p>
+  <h4>Keterkaitan</h4><p>Melatih langsung Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Lupa mengurangkan \(2r\) dari keliling juring sebelum menghitung luas menggunakan \(L = \frac{1}{2}rs\).</p>
   </details>
+
   <details>
-  <summary><h3>C. Latihan luas cincin-juring (annulus sector)</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung luas sapuan kipas, lintasan pelari lengkung, dan piringan berlubang.</p>
+  <summary><h3>C. Soal campuran juring cincin dan tembereng dasar</h3></summary>
+  <p><strong>Catatan:</strong> Menguji penerapan gabungan rumus juring, juring cincin (annulus sector), dan tembereng \(60^\circ, 90^\circ, 120^\circ\).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menggunakan A = (1/2)(R² − r²)θ.</p>
-  <h4>Poin bahasan</h4>
-  <p>A = (1/2)(R² − r²)θ.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Selisih kuadrat jari-jari dapat difaktorkan menjadi (R − r)(R + r) untuk mempermudah hitung mental (Gelfand & Saul, 2001, Bab 1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Pastikan R > r. 2. Hitung R² − r². 3. Kalikan dengan (1/2)θ.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: lintasan lengkung setengah lingkaran dengan R = 40 m dan r = 30 m memiliki luas (1/2)(1.600 − 900)π = 350π m². Latihan: hitung luas wiper sudut 150° dengan R = 60 cm dan r = 15 cm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas keliling lintasan stadion lurus.</p>
-  <h4>Keterkaitan</h4>
-  <p>Memperluas variasi geometri Bab 6D.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menghitung selisih jari-jari terlebih dahulu lalu menguadratkannya.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu memotong-motong bangun gabungan melengkung menjadi jumlah atau selisih juring dan segitiga dasar.</p>
+  <h4>Poin bahasan</h4><ul><li>Luas jalur lari melengkung \(L = \frac{1}{2}(R^2 - r^2)\theta\)</li><li>Tembereng \(90^\circ\) dan \(60^\circ\) pada konstruksi jendela lengkung atau taman</li><li>Pengecekan batas luas total</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>\(L_{\mathrm{annulus}} = \frac{1}{2}(R^2 - r^2)\theta\); \(L_{\mathrm{tembereng},90^\circ} = (\frac{\pi}{4} - \frac{1}{2})r^2\) (Gelfand &amp; Saul, 2001).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Gambar batas bangun terarsir. (2) Urai menjadi juring luar, juring dalam, atau juring dikurangi segitiga. (3) Hitung tiap bagian secara eksak sebelum menjumlahkan atau mengurangkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah jalan setapak melengkung memiliki jari-jari dalam \(r = 8\text{ m}\), lebar jalur \(2\text{ m}\) (sehingga \(R = 10\text{ m}\)), dan sudut \(90^\circ = \frac{\pi}{2}\). Luasnya adalah \(\frac{1}{2}(100 - 64)\frac{\pi}{2} = 9\pi \approx 28{,}27\text{ m}^2\). Latihan: hitung luas bangun yang dibentuk satu tembereng \(120^\circ\) pada lingkaran \(r = 12\text{ cm}\).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas daerah irisan dua lingkaran sebarang yang memerlukan sudut tak istimewa (Gelfand &amp; Saul, 2001).</p>
+  <h4>Keterkaitan</h4><p>Memadukan Bab 6.E dan Bab 7.B–7.C.</p>
+  <h4>Kesalahan umum</h4><p>Menulis \(R = 2\text{ m}\) (lebar jalur) alih-alih menjumlahkannya ke jari-jari dalam (\(R = 8 + 2 = 10\text{ m}\)).</p>
   </details>
+
   <details>
-  <summary><h3>D. Latihan luas tembereng minor dan mayor</h3></summary>
-  <p><strong>Catatan:</strong> Menyelesaikan soal tembereng pada sudut istimewa (60°, 90°) dan sudut umum.</p>
+  <summary><h3>D. Pembahasan berlapis dan pemeriksaan satuan akhir</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun contoh solusi lengkap dengan pembedaan satuan panjang (\(\text{cm}, \text{m}\)) dan satuan luas (\(\text{cm}^2, \text{m}^2\)).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mengaplikasikan A = (1/2)r²(θ − sin θ).</p>
-  <h4>Poin bahasan</h4>
-  <p>A_minor = (1/2)r²(θ − sin θ); A_mayor = πr² − A_minor.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Hasil eksak dipertahankan dengan bentuk π dan akar bila sudut merupakan sudut istimewa (Stewart dkk., 2016, Bab 6.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tentukan jenis tembereng (minor atau mayor). 2. Ubah sudut ke radian. 3. Evaluasi juring dan segitiga lalu selisihkan.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: r = 8 cm, θ = π/2 ⇒ A_minor = 16π − 32 ≈ 18,27 cm². Latihan: hitung luas tembereng minor dan mayor untuk r = 10 cm dan θ = 60°.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Gunakan kalkulator mode radian saat sudut bukan istimewa.</p>
-  <h4>Keterkaitan</h4>
-  <p>Penerapan langsung Bab 7.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa mengganti mode kalkulator ke radian saat mengevaluasi sin θ.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengecek kembali apakah tiap persamaan menjaga homogenitas dimensi di ruas kiri dan kanan.</p>
+  <h4>Poin bahasan</h4><ul><li>Struktur solusi 4 baris: Diketahui – Rumus – Substitusi – Verifikasi batas</li><li>Contoh cek proporsi terhadap lingkaran penuh</li><li>Audit satuan \(\text{cm}\) vs. \(\text{cm}^2\)</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Homogenitas dimensi: \([s] = \mathrm{L}\), \([L_{\mathrm{juring}}] = \mathrm{L}^2\), \([\theta] = 1\) (BIPM, 2026).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Tulis nilai diketahui dengan satuannya. (2) Periksa dimensi rumus yang dipilih. (3) Hitung hasil eksak lalu desimal, dan akhiri dengan cek proporsi terhadap \(2\pi r\) atau \(\pi r^2\).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada soal 17.C (\(R = 10, r = 8, \theta = \pi/2\)), luas penuh cincin adalah \(\pi(100 - 64) = 36\pi\text{ m}^2\); seperempatnya tepat \(9\pi\text{ m}^2\), mengonfirmasi jawaban benar! Latihan: verifikasi jawaban Anda pada soal 17.A(a) dan 17.B dengan membandingkan terhadap keliling atau luas lingkaran penuh.</p>
+  <h4>Batas Cakupan</h4><p>Format pemeriksaan ini khusus untuk soal geometri lingkaran Buku 01 (BIPM, 2026).</p>
+  <h4>Keterkaitan</h4><p>Menerapkan protokol 15.D.</p>
+  <h4>Kesalahan umum</h4><p>Mencantumkan satuan \(\text{cm}\) untuk luas juring atau \(\text{cm}^2\) untuk panjang busur.</p>
   </details>
+
   <details>
-  <summary><h3>E. Latihan masalah optimasi sederhana keliling tetap</h3></summary>
-  <p><strong>Catatan:</strong> Menentukan dimensi juring maksimum dengan variasi konteks pagar dan lempeng logam.</p>
+  <summary><h3>E. Memeriksa hubungan balik antara panjang busur dan luas juring</h3></summary>
+  <p><strong>Catatan:</strong> Mengulas situasi di mana dua dari tiga besaran \((s, L, r)\) diketahui dan pembaca harus mencari yang ketiga.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menggunakan kondisi puncak θ = 2 rad dan r = K/4.</p>
-  <h4>Poin bahasan</h4>
-  <p>A_max = K² / 16 pada θ = 2 rad.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kondisi θ = 2 rad berlaku universal tanpa memandang nilai keliling K > 0 (Gelfand & Saul, 2001, Bab 1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Nyatakan K = 2r + s. 2. Substitusi ke A(r). 3. Verifikasi puncak pada r = K/4.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: lempeng juring ber-keliling 32 cm memiliki luas terbesar 32²/16 = 64 cm² pada r = 8 cm dan s = 16 cm. Latihan: bila ingin luas juring 25 m², berapa keliling minimum yang diperlukan?</p>
-  <h4>Batas Cakupan</h4>
-  <p>Jawab latihan: K_min = √(16×25) = 20 m!</p>
-  <h4>Keterkaitan</h4>
-  <p>Menyatukan aljabar kuadrat dan geometri lingkaran.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira bentuk setengah lingkaran (θ = π) menghasilkan luas juring lebih besar dari θ = 2 rad.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menurunkan \(r = \frac{2L}{s}\) dan \(\theta = \frac{s^2}{2L}\) tanpa menghafal terlalu banyak rumus.</p>
+  <h4>Poin bahasan</h4><ul><li>Substitusi silang antara \(s = r\theta\) dan \(L = \frac{1}{2}r^2\theta\)</li><li>Rumus cepat \(r = \frac{2L}{s}\) dari \(L = \frac{1}{2}rs\)</li><li>Rumus cepat \(\theta = \frac{s^2}{2L}\)</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>\(r = \frac{2L}{s}\) dan \(\theta = \frac{s^2}{2L}\) (radian) untuk \(s, L &gt; 0\) (Sullivan, 2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Mulai dari \(L = \frac{1}{2}rs\) untuk memperoleh \(r = \frac{2L}{s}\). (2) Gunakan \(s = r\theta\) untuk memperoleh \(\theta = s/r = \frac{s^2}{2L}\). (3) Periksa bahwa satuan \(\frac{s^2}{2L}\) saling membatalkan menjadi tak berdimensi (rad).</p>
+  <h4>Contoh &amp; latihan</h4><p>Diketahui sebuah juring memiliki busur \(s = 12\text{ cm}\) dan luas \(L = 54\text{ cm}^2\). Maka jari-jarinya \(r = \frac{2(54)}{12} = 9\text{ cm}\) dan sudut pusatnya \(\theta = \frac{12}{9} = \frac{4}{3}\text{ rad} \approx 76{,}39^\circ\). Latihan: temukan jari-jari dan sudut pusat (radian dan derajat) bila \(s = 10\text{ m}\) dan \(L = 25\text{ m}^2\).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas kasus \(\theta &gt; 2\pi\) untuk rumus luas daerah fisik (Sullivan, 2020).</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 17 dan menyiapkan soal cerita komprehensif di Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Salah menurunkan \(r = \frac{L}{2s}\) karena keliru memindah faktor \(\frac{1}{2}\) ke ruas kiri.</p>
   </details>
+
 </details>
 
 <details>
 <summary><h2>Bab 18: Soal cerita jarak tempuh roda</h2></summary>
-<p><strong>Catatan:</strong> Menerjemahkan persoalan nyata — odometer sepeda, mobil, katrol, dan jam dinding — menjadi model panjang busur dan rotasi.</p>
+<p><strong>Catatan:</strong> Bab ini memandu pemecahan satu soal cerita lengkap langkah demi langkah—mulai dari membaca data diameter roda, menghitung keliling, menentukan jumlah putaran, hingga memeriksa satuan dan kesimpulan jarak.</p>
+
   <details>
-  <summary><h3>A. Jarak tempuh kendaraan dari diameter ban dan putaran</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung jarak tempuh total dari ukuran ban (cm/inci) dan jumlah putaran.</p>
+  <summary><h3>A. Membaca spesifikasi jari-jari dan diameter roda</h3></summary>
+  <p><strong>Catatan:</strong> Menyaring data relevan dan mengonversi satuan ukuran ban atau roda ke satuan standar meter.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mengonversi diameter ban menjadi keliling lalu mengalikan jumlah putaran.</p>
-  <h4>Poin bahasan</h4>
-  <p>Jarak = n × πd.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Untuk roda yang menggelinding murni tanpa slip, satu putaran penuh tepat memindahkan pusat roda sejauh keliling lingkaran luarnya (Abramson, 2015, Bab 7.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Ubah diameter ban ke meter. 2. Hitung keliling πd. 3. Kalikan dengan banyak putaran n.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Roda berdiameter 70 cm (0,7 m) berputar 500 kali menempuh 500 × 0,7π = 350π ≈ 1.099,56 m ≈ 1,10 km. Latihan: berapa kali ban berjari-jari 30 cm harus berputar untuk menempuh 3 km?</p>
-  <h4>Batas Cakupan</h4>
-  <p>Mengabaikan deformasi elastis ban.</p>
-  <h4>Keterkaitan</h4>
-  <p>Aplikasi nyata dari Bab 5 dan Bab 9.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengalikan jumlah putaran dengan luas lingkaran πr² alih-alih keliling.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengekstrak \(r\), \(d\), dan target jarak \(s\) dari teks cerita tanpa tertukar antara diameter dan jari-jari.</p>
+  <h4>Poin bahasan</h4><ul><li>Pembedaan ukuran diameter total roda versus jari-jari</li><li>Konversi sentimeter/milimeter/inci (bila diberikan) ke meter</li><li>Pencatatan kecepatan putar atau waktu tempuh</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Data input: \(d\) atau \(r\) (m), jarak \(s\) (m/km), laju \(N/t\) (rpm) (Sullivan, 2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Tandai semua angka bersatuan panjang dalam teks soal cerita. (2) Bedakan apakah angka tersebut diameter (\(d\)) atau jari-jari (\(r\)). (3) Konversikan seluruh ukuran panjang ke meter agar seragam.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada soal ‘Roda sepeda memiliki diameter \(70\text{ cm}\) dan menggelinding tanpa selip sejauh \(1{,}1\text{ km}\)’, kita mencatat \(d = 0{,}70\text{ m}\) (\(r = 0{,}35\text{ m}\)) dan \(s = 1100\text{ m}\). Latihan: ekstraksi \(r\) (meter) dan \(s\) (meter) dari soal ‘Roda gerobak berdiameter \(56\text{ cm}\) menempuh jarak \(440\text{ m}\) selama \(5\) menit’.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas kode ukuran ban otomotif rumit (misal 205/55 R16) secara penuh (Sullivan, 2020).</p>
+  <h4>Keterkaitan</h4><p>Penerapan langsung Bab 9.B dan protokol 15.C.</p>
+  <h4>Kesalahan umum</h4><p>Langsung memakai angka \(70\text{ cm}\) sebagai \(r\) atau lupa mengubah \(1{,}1\text{ km}\) menjadi \(1100\text{ m}\).</p>
   </details>
+
   <details>
-  <summary><h3>B. Mengukur kelajuan kendaraan dari rpm roda</h3></summary>
-  <p><strong>Catatan:</strong> Menghubungkan putaran mesin/roda (rpm) ke kecepatan jalan dalam km/jam.</p>
+  <summary><h3>B. Menghitung keliling roda secara eksak dan pendekatan</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan jarak tempuh untuk tepat satu putaran penuh roda baik dalam kelipatan \(\pi\) maupun desimal.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menerapkan v = rω dengan konversi m/s ke km/jam (kali 3,6).</p>
-  <h4>Poin bahasan</h4>
-  <p>v (m/s) = (π d · rpm) / 60; v (km/jam) = 3,6 · v (m/s).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kelajuan translasi pusat roda yang menggelinding tanpa slip identik dengan kelajuan tangensial titik tepinya (Stewart dkk., 2016, Bab 6.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung ω = π·rpm/30. 2. Hitung v = rω (m/s). 3. Kalikan 3,6 untuk km/jam.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Ban berjari-jari 0,32 m berputar 600 rpm: ω = 20π rad/s → v = 6,4π ≈ 20,11 m/s ≈ 72,38 km/jam! Latihan: hitung rpm roda r = 0,35 m ketika mobil melaju 90 km/jam.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Mengasumsikan jari-jari efektif konstan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menghubungkan Bab 9C–D dengan kehidupan sehari-hari.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Membagi dengan 3,6 alih-alih mengalikan saat mengubah m/s ke km/jam.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung keliling roda dan menjelaskan selisih kecil akibat pendekatan \(\pi \approx 22/7\).</p>
+  <h4>Poin bahasan</h4><ul><li>Rumus \(K = \pi d = 2\pi r\)</li><li>Keliling eksak \(0{,}70\pi\text{ m} \approx 2{,}199115\text{ m}\)</li><li>Bandingkan terhadap pendekatan praktis \(2{,}20\text{ m}\)</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Jarak 1 putaran penuh: \(K = \pi d = 2\pi r\) (m) (Gelfand &amp; Saul, 2001).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Hitung \(K = \pi d\) dengan \(d\) dalam meter. (2) Simpan bentuk eksak \(\pi\) atau minimal 5 angka penting untuk langkah selanjutnya. (3) Catat pendekatan cepat \(\frac{22}{7}\) hanya sebagai pembanding.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk roda berdiameter \(0{,}70\text{ m}\): keliling eksaknya \(K = 0{,}70\pi \approx 2{,}1991\text{ m}\) (pendekatan \(\frac{22}{7}\) memberi \(2{,}2000\text{ m}\)). Latihan: hitung keliling eksak dan pendekatan desimal 4 angka untuk roda gerobak berdiameter \(56\text{ cm}\).</p>
+  <h4>Batas Cakupan</h4><p>Mengasumsikan roda menggelinding murni (tanpa selip) pada permukaan datar (Gelfand &amp; Saul, 2001).</p>
+  <h4>Keterkaitan</h4><p>Lanjutan 18.A dan dasar bagi perhitungan putaran di 18.C.</p>
+  <h4>Kesalahan umum</h4><p>Membulatkan keliling \(2{,}1991\text{ m}\) menjadi \(2{,}2\text{ m}\) lalu menganggap hasil pembagian jarak bebas galat.</p>
   </details>
+
   <details>
-  <summary><h3>C. Jarak lintas dua titik sudut berbeda pada jarum jam</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung panjang busur dan selisih jarak ujung jarum jam dan jarum menit.</p>
+  <summary><h3>C. Menghitung jumlah putaran dan total sudut tempuh</h3></summary>
+  <p><strong>Catatan:</strong> Membagi total jarak lintasan dengan keliling roda untuk memperoleh jumlah putaran penuh, sisa pecahan, dan sudut dalam radian.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menghitung sudut putar masing-masing jarum per menit dan per jam.</p>
-  <h4>Poin bahasan</h4>
-  <p>ω_menit = 6°/menit (π/30 rad/menit); ω_jam = 0,5°/menit (π/360 rad/menit).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Jarum menit menyelesaikan 1 putaran per 60 menit (6°/menit), sedangkan jarum jam memerlukan 720 menit (0,5°/menit) (Gelfand & Saul, 2001, Bab 1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tentukan lama waktu Δt (menit). 2. Hitung Δθ = ω·Δt (dalam radian). 3. Kalikan dengan panjang jarum r.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jarum menit sepanjang 15 cm selama 20 menit menempuh sudut 2π/3 rad → busur 15 × 2π/3 = 10π ≈ 31,42 cm. Latihan: berapa cm yang ditempuh jarum jam sepanjang 10 cm selama 3 jam 30 menit?</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak membahas sudut terkecil di antara kedua jarum (kecuali sekilas sebagai bonus).</p>
-  <h4>Keterkaitan</h4>
-  <p>Latihan favorit sudut kontinu berbasis waktu.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira jarum jam diam di angka 3 pada pukul 03.30.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung \(N = s / K\) serta menyatakan hasil dalam putaran penuh + sisa sudut.</p>
+  <h4>Poin bahasan</h4><ul><li>Pembagian \(N = s / K\)</li><li>Pemisahan bilangan bulat putaran penuh \(\lfloor N \rfloor\) dan sisa pecahan</li><li>Konversi sisa pecahan ke derajat atau radian</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>\(N = \frac{s}{K}\); sudut total \(\theta = 2\pi N = \frac{s}{r}\) (rad) (ISO 80000-3, 2006; Sullivan, 2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Bagi total jarak \(s\) (meter) dengan keliling \(K\) (meter). (2) Pisahkan bagian bulat sebagai putaran penuh. (3) Kalikan bagian pecahan dengan \(360^\circ\) atau \(2\pi\) bila posisi akhir pentil ban ditanyakan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk \(s = 1100\text{ m}\) dan \(K = 0{,}70\pi \approx 2{,}199115\text{ m}\), jumlah putaran eksaknya \(N = \frac{1100}{0{,}70\pi} \approx 500{,}20\) putaran (sekitar 500 putaran penuh ditambah \(0{,}20 \times 360^\circ \approx 72{,}4^\circ\)). Latihan: hitung jumlah putaran eksak dan sudut total radian roda gerobak (\(d = 56\text{ cm}\)) pada jarak \(440\text{ m}\).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas selip ban di permukaan licin atau pengereman mendadak (ISO 80000-3, 2006).</p>
+  <h4>Keterkaitan</h4><p>Menggabungkan 9.C, 11.D, dan 18.B.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan \(N = s / r\) sebagai jumlah putaran (itu sebenarnya sudut total dalam radian, bukan putaran!).</p>
   </details>
+
   <details>
-  <summary><h3>D. Mekanisme kerekan/katrol penarik beban vertikal</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung ketinggian angkat beban dari sudut putar drum penggulung tali.</p>
+  <summary><h3>D. Menyimpulkan jarak tempuh balik dan kelajuan rata-rata</h3></summary>
+  <p><strong>Catatan:</strong> Melakukan pemeriksaan balik (dari \(N\) ke \(s\)) serta menghitung laju kendaraan dari rpm dan keliling.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mengaitkan Δh = r·θ_total (termasuk banyak putaran).</p>
-  <h4>Poin bahasan</h4>
-  <p>Δh = r · θ_total = 2π r · n.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Setiap radian rotasi drum penggulung berjari-jari r menggulung tali sepanjang r, sehingga mengangkat beban tepat sejauh s = rθ (Abramson, 2015, Bab 7.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Pastikan jari-jari efektif drum r (dalam m). 2. Hitung total radian rotasi. 3. Peroleh tinggi angkat Δh.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Drum katrol r = 0,25 m diputar 8 putaran penuh (16π rad) menarik beban naik sejauh 0,25 × 16π = 4π ≈ 12,57 m. Latihan: berapa putaran diperlukan untuk mengangkat beban 10 m memakai drum berdiameter 40 cm?</p>
-  <h4>Batas Cakupan</h4>
-  <p>Mengabaikan pertambahan radius akibat lapisan tali yang bertumpuk.</p>
-  <h4>Keterkaitan</h4>
-  <p>Penerapan Bab 11E (putaran penuh tidak boleh direduksi).</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mereduksi 8 putaran menjadi 0° lalu menyimpulkan beban tidak berpindah!</p>
+  <h4>Tujuan</h4><p>Pembaca dapat menyimpulkan kalimat jawaban kontekstual lengkap dengan satuan jarak dan kelajuan yang benar.</p>
+  <h4>Poin bahasan</h4><ul><li>Cek balik \(N \times K = s\)</li><li>Konversi kelajuan \(\text{m/s}\) ke \(\text{km/jam}\) (\(\times 3{,}6\))</li><li>Penulisan kesimpulan naratif dengan angka dan toleransi pembulatan</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>\(v\ (\text{m/s}) = \frac{s}{t}\); \(v\ (\text{km/jam}) = 3{,}6 \cdot v\ (\text{m/s})\) (Sullivan, 2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Kalikan kembali \(N \times K\) untuk memvalidasi jarak \(s\). (2) Bila waktu \(t\) diberikan, bagi \(s/t\) untuk memperoleh kelajuan rata-rata. (3) Tulis kesimpulan satu kalimat yang menjawab tepat pertanyaan soal cerita.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika sepeda pada contoh 18.C menempuh \(1100\text{ m}\) dalam waktu \(5\) menit (\(300\text{ s}\)), kelajuan rata-ratanya \(v = \frac{1100}{300} \approx 3{,}67\text{ m/s} \approx 13{,}2\text{ km/jam}\), dan roda berputar rata-rata \(\approx 100{,}04\text{ rpm}\). Latihan: hitung kelajuan rata-rata (dalam \(\text{m/s}\) dan \(\text{km/jam}\)) roda gerobak pada latihan 18.A–C.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas energi kinetik rotasi roda atau gaya gesek udara (Sullivan, 2020).</p>
+  <h4>Keterkaitan</h4><p>Lanjutan 18.C dan selaras dengan 13.C.</p>
+  <h4>Kesalahan umum</h4><p>Membagi \(3{,}6\) alih-alih mengalikan saat mengubah \(\text{m/s}\) menjadi \(\text{km/jam}\).</p>
   </details>
+
   <details>
-  <summary><h3>E. Galat odometer akibat mengganti ukuran ban</h3></summary>
-  <p><strong>Catatan:</strong> Menganalisis selisih pembacaan jarak tempuh bila ban standar diganti ban berdiameter lebih besar.</p>
+  <summary><h3>E. Mencatat hasil sudut tempuh dalam radian dan verifikasi</h3></summary>
+  <p><strong>Catatan:</strong> Mendokumentasikan hubungan langsung \(\theta = s/r\) sebagai jalan pintas elegan tanpa menghitung keliling terlebih dahulu.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menghitung rasio kesalahan (d_baru − d_lama) / d_lama.</p>
-  <h4>Poin bahasan</h4>
-  <p>Jarak_aktual = Jarak_terbaca × (d_baru / d_lama).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Odometer menghitung jumlah putaran poros; bila keliling ban membesar, jarak nyata per putaran melampaui kalibrasi pabrik (Stewart dkk., 2016, Bab 6.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung rasio keliling baru terhadap lama = d_baru / d_lama. 2. Kalikan jarak terbaca dengan rasio tersebut.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika ban d = 60 cm diganti d = 66 cm (+10%), saat odometer membaca 100 km jarak sebenarnya sudah 110 km! Latihan: bila speedometer menunjuk 80 km/jam pada ban baru tersebut, berapa kelajuan sebenarnya?</p>
-  <h4>Batas Cakupan</h4>
-  <p>Asumsi tidak ada kalibrasi ulang komputer kendaraan.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menunjukkan kegunaan analisis perbandingan sederhana dari rumus keliling.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan ban lebih besar membuat odometer membaca terlalu jauh.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu memverifikasi hasil sudut tempuh roda dari dua rute berbeda: lewat \(2\pi N\) dan langsung lewat \(s/r\).</p>
+  <h4>Poin bahasan</h4><ul><li>Rute cepat \(\theta = s/r\) langsung dalam radian</li><li>Pencocokan \(\theta_1 = 2\pi N\) versus \(\theta_2 = s/r\)</li><li>Ringkasan jejak data dalam satu baris tabel</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Verifikasi ganda: \(\theta = 2\pi N = \frac{s}{r}\) (rad) (BIPM, 2026).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Hitung \(\theta_1 = 2\pi N\) dari hasil 18.C. (2) Hitung \(\theta_2 = s/r\) langsung dari data 18.A. (3) Pastikan \(\theta_1 = \theta_2\) hingga digit pembulatan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada jarak \(s = 1100\text{ m}\) dan \(r = 0{,}35\text{ m}\), rute langsung memberi \(\theta = \frac{1100}{0{,}35} \approx 3142{,}86\text{ rad}\), sama persis dengan \(2\pi(500{,}201) \approx 3142{,}86\text{ rad}\)! Latihan: jalankan verifikasi ganda ini untuk soal roda gerobak (\(s = 440\text{ m}, r = 0{,}28\text{ m}\)).</p>
+  <h4>Batas Cakupan</h4><p>Menutup soal cerita jarak tempuh roda sebagai model standar (BIPM, 2026).</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 18 dan mengantar ke kajian kasus penutup Bab 19.</p>
+  <h4>Kesalahan umum</h4><p>Membulatkan \(N\) menjadi bilangan bulat \(500\) sebelum menghitung \(\theta = 2\pi N\), sehingga muncul selisih semu terhadap \(s/r\).</p>
   </details>
+
 </details>
 
 <details>
 <summary><h2>Bab 19: Kajian kasus pembagian lingkaran pada piringan mesin</h2></summary>
-<p><strong>Catatan:</strong> Studi kasus terpadu merancang indeks pembagian lingkaran (indexing plate) pada piringan mesin: lubang baut, toleransi sudut DMS, panjang busur antar lubang, dan jarak tali busur.</p>
+<p><strong>Catatan:</strong> Bab penutup ini menyajikan studi kasus tuntas tentang pembagian keliling piringan mesin (indexing plate / bolt circle) menjadi \(n\) lubang berjarak sama menggunakan derajat, radian, panjang busur, dan luas juring.</p>
+
   <details>
-  <summary><h3>A. Spesifikasi piringan mesin dan pembagian N sektor</h3></summary>
-  <p><strong>Catatan:</strong> Menetapkan parameter desain: piringan logam berdiameter D = 240 mm (r = 120 mm) dengan N = 12 lubang simetris pada lingkaran baut.</p>
+  <summary><h3>A. Membaca ukuran piringan dan spesifikasi bolt circle</h3></summary>
+  <p><strong>Catatan:</strong> Memodelkan piringan mesin dengan lingkaran pusat lubang (pitch/bolt circle diameter, PCD) berdiameter tertentu.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menghitung sudut antar lubang Δθ = 360°/N = 2π/N.</p>
-  <h4>Poin bahasan</h4>
-  <p>D = 240 mm, r_baut = 100 mm, N = 12 ⇒ Δθ = 30° = π/6 rad.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada piringan pembagi (bolt circle) berjari-jari r_baut dengan N lubang berjarak seragam, sudut pusat antara dua lubang berurutan adalah 2π/N radian (Stewart dkk., 2016, Bab 6.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Pisahkan diameter luar piringan dari diameter lingkaran baut. 2. Hitung Δθ = 360°/N dan 2π/N. 3. Daftarkan posisi sudut lubang ke-k: θ_k = k·Δθ.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk N = 12 pada r_baut = 100 mm: Δθ = 30° = π/6 rad; lubang ke-0 di 0°, ke-1 di 30°, ..., ke-11 di 330°. Latihan: susun daftar sudut untuk desain N = 8 lubang.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas kekuatan tarik baut atau ketebalan pelat.</p>
-  <h4>Keterkaitan</h4>
-  <p>Memadukan Bab 1–4 dan Bab 14E dalam satu studi kasus nyata.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menggunakan diameter luar 240 mm sebagai jari-jari lingkaran baut.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan diameter luar piringan dari diameter lingkaran pusat lubang (PCD) yang menjadi acuan \(r\).</p>
+  <h4>Poin bahasan</h4><ul><li>Identifikasi diameter luar \(D_{\mathrm{luar}}\) versus PCD \(d_{\mathrm{PCD}}\)</li><li>Penetapan jari-jari lingkaran lubang \(r = d_{\mathrm{PCD}}/2\)</li><li>Jumlah pembagian lubang \(n\) (misal \(n = 6, 8, 12\))</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Jari-jari lingkaran lubang \(r = \frac{d_{\mathrm{PCD}}}{2}\); jumlah pembagian \(n \in \mathbb{N},\ n \ge 2\) (ISO 80000-3, 2006).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Catat ukuran \(D_{\mathrm{luar}}\) untuk menghitung batas fisik piringan. (2) Ekstrak \(d_{\mathrm{PCD}}\) dan bagi 2 untuk memperoleh \(r\). (3) Catat jumlah lubang \(n\) yang harus dibagi merata.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah flens (flange) mesin memiliki diameter luar \(240\text{ mm}\), PCD \(180\text{ mm}\) (\(r = 90\text{ mm}\)), dan \(n = 8\) lubang baut merata. Jari-jari kerja untuk penempatan sudut dan busur lubang adalah \(r = 90\text{ mm}\) (bukan \(120\text{ mm}\)). Latihan: identifikasi \(r\) kerja dan \(n\) untuk piringan dengan \(D_{\mathrm{luar}} = 300\text{ mm}\), PCD \(= 240\text{ mm}\), dan \(n = 12\) lubang.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas toleransi mekanis pengeboran atau kekuatan baut (ranah Teknik Mesin) (ISO 80000-3, 2006).</p>
+  <h4>Keterkaitan</h4><p>Mengintegrasikan pemahaman jari-jari/diameter Bab 9 dan 15.C ke konteks nyata.</p>
+  <h4>Kesalahan umum</h4><p>Memakai diameter luar piringan \(D_{\mathrm{luar}}\) untuk menghitung jarak busur antar-pusat lubang.</p>
   </details>
+
   <details>
-  <summary><h3>B. Pembagian tak habis (N = 7 dan N = 9) dalam format DMS</h3></summary>
-  <p><strong>Catatan:</strong> Menangani sudut antar lubang ketika 360° tidak habis dibagi N.</p>
+  <summary><h3>B. Membagi sudut sama besar dalam derajat, DMS, dan radian</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung sudut langkah \(\Delta\theta = \frac{360^\circ}{n} = \frac{2\pi}{n}\text{ rad}\) serta daftar posisi sudut kumulatif.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Mengubah sudut pecahan derajat ke DMS akurat dengan pembulatan terkontrol.</p>
-  <h4>Poin bahasan</h4>
-  <p>N = 7 ⇒ Δθ = 51° 25′ 42,86″; N = 9 ⇒ Δθ = 40° 00′ 00″.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengaturan kepala pembagi (dividing head) bengkel membutuhkan ketelitian DMS dan akumulasi posisi absolut agar galat tidak menumpuk (Abramson, 2015, Bab 7.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung sudut absolut k·(360°/N) langsung dari rasio, bukan menjumlahkan nilai terbulat berulang. 2. Ubah tiap posisi ke DMS.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Pada N = 7, lubang ke-1 = 51° 25′ 43″, ke-2 = 102° 51′ 26″ (bukan 2 × 43″ = 86″ yang menumpuk galat!), ..., ke-6 = 308° 34′ 17″. Latihan: hitung posisi lubang ke-3 untuk N = 7 dan N = 11.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Hanya berfokus pada aritmetika sudut indeks.</p>
-  <h4>Keterkaitan</h4>
-  <p>Penerapan langsung Bab 2B–C dan pengendalian galat pembulatan.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Menjumlahkan nilai DMS yang sudah dibulatkan sehingga lubang terakhir bergeser dari 360°.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyusun jadwal posisi sudut seluruh \(n\) lubang dalam derajat, DMS (bila tidak bulat), dan radian.</p>
+  <h4>Poin bahasan</h4><ul><li>Sudut langkah \(\Delta\theta = 360^\circ/n = 2\pi/n\)</li><li>Kasus pembagian bulat (\(n = 6, 8, 12\)) versus pembagian tak bulat (\(n = 7\))</li><li>Posisi kumulatif \(\theta_k = k \cdot \Delta\theta\) untuk \(k = 0, 1, \dots, n-1\)</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>\(\Delta\theta = \frac{360^\circ}{n} = \frac{2\pi}{n}\text{ rad}\); \(\theta_k = k\Delta\theta\) (\(k = 0, \dots, n-1\)) (Gelfand &amp; Saul, 2001).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Bagi \(360^\circ\) dan \(2\pi\) dengan \(n\) untuk mendapat sudut langkah \(\Delta\theta\). (2) Bila tidak bulat (misal \(n = 7\)), nyatakan dalam DMS terdekat dan radian 4 desimal. (3) Daftarkan posisi \(\theta_0 = 0\) hingga \(\theta_{n-1} = (n-1)\Delta\theta\).</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk flens \(n = 8\) lubang: \(\Delta\theta = \frac{360^\circ}{8} = 45^\circ = \frac{\pi}{4}\text{ rad}\), sehingga posisinya \(0^\circ, 45^\circ, 90^\circ, \dots, 315^\circ\). Untuk \(n = 7\) lubang: \(\Delta\theta = \frac{360^\circ}{7} \approx 51{,}4286^\circ \approx 51^\circ 25' 43'' \approx 0{,}8976\text{ rad}\). Latihan: susun posisi kumulatif seluruh lubang untuk \(n = 5\) dan \(n = 12\) dalam derajat dan radian eksak.</p>
+  <h4>Batas Cakupan</h4><p>Konstruksi kompas-penggaris poligon beraturan berada di ranah Geometri/Aljabar (Gelfand &amp; Saul, 2001).</p>
+  <h4>Keterkaitan</h4><p>Penerapan langsung Bab 2, 4, dan 14.</p>
+  <h4>Kesalahan umum</h4><p>Lupa mengecek bahwa sudut terakhir ditambah satu langkah lagi kembali tepat ke \(360^\circ\) (\(2\pi\)).</p>
   </details>
+
   <details>
-  <summary><h3>C. Jarak busur vs jarak lurus (tali busur) antar lubang</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung jarak sepanjang keliling lingkaran baut s serta jarak lurus c untuk pemeriksaan jangka sorong.</p>
+  <summary><h3>C. Memeriksa panjang busur dan luas sektor tiap segmen</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung panjang busur antar-pusat lubang dan luas juring per satu pembagian pada piringan mesin.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Membandingkan s = r·Δθ dengan c = 2r·sin(Δθ/2).</p>
-  <h4>Poin bahasan</h4>
-  <p>s = r Δθ; c = 2 r sin(Δθ / 2).</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada pengukuran bengkel, jangka sorong mengukur panjang tali busur lurus c, bukan panjang busur lengkung s (Gelfand & Saul, 2001, Bab 1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung busur s = r_baut·(2π/N). 2. Hitung tali busur c = 2·r_baut·sin(π/N). 3. Catat selisih s − c.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Untuk N = 12 dan r_baut = 100 mm: s = 100(π/6) ≈ 52,36 mm, sedangkan c = 200·sin(15°) ≈ 51,76 mm (selisih 0,60 mm!). Latihan: hitung s dan c untuk desain N = 6 lubang (petunjuk: c = r_baut = 100 mm!).</p>
-  <h4>Batas Cakupan</h4>
-  <p>Memperkenalkan rumus tali busur sebagai jembatan menuju Buku 02.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menjelaskan secara konkret pentingnya membedakan busur dan tali busur.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Memeriksa jarak dua lubang memakai jangka sorong lalu mengharapkan angka s = 52,36 mm.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung \(s = r\Delta\theta\) dan \(L_{\mathrm{segmen}} = \frac{1}{2}r^2\Delta\theta\) serta memverifikasi jumlah totalnya.</p>
+  <h4>Poin bahasan</h4><ul><li>Panjang busur antar-lubang \(s = \frac{2\pi r}{n} = r\Delta\theta\)</li><li>Luas juring satu segmen pada \(R_{\mathrm{luar}} = D_{\mathrm{luar}}/2\)</li><li>Uji konsistensi: \(n \cdot s = 2\pi r\) dan \(n \cdot L = \pi R_{\mathrm{luar}}^2\)</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>\(s_{\mathrm{langkah}} = r\Delta\theta = \frac{2\pi r}{n}\); \(L_{\mathrm{segmen}} = \frac{\pi R_{\mathrm{luar}}^2}{n}\) (Sullivan, 2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Hitung panjang busur antar-lubang menggunakan \(r = d_{\mathrm{PCD}}/2\). (2) Hitung luas sektor menggunakan \(R_{\mathrm{luar}} = D_{\mathrm{luar}}/2\). (3) Kalikan kembali keduanya dengan \(n\) untuk mengonfirmasi sama dengan keliling PCD dan luas penuh piringan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada flens 19.A (\(r = 90\text{ mm}, R_{\mathrm{luar}} = 120\text{ mm}, n = 8, \Delta\theta = \pi/4\)): jarak busur antar-lubang \(s = 90 \times \frac{\pi}{4} = 22{,}5\pi \approx 70{,}69\text{ mm}\), dan luas satu segmen piringan \(\frac{1}{2}(120^2)\frac{\pi}{4} = 1800\pi \approx 5654{,}87\text{ mm}^2\) (8 segmen = \(14400\pi\text{ mm}^2 = \pi \cdot 120^2\)). Latihan: hitung \(s\) dan \(L_{\mathrm{segmen}}\) untuk piringan \(D_{\mathrm{luar}} = 300\text{ mm}\), PCD \(= 240\text{ mm}\), dan \(n = 12\).</p>
+  <h4>Batas Cakupan</h4><p>Jarak lurus antar-lubang (tali busur \(c = 2r\sin(\pi/n)\)) dibahas setelah fungsi sinus di Buku 02–03 (Sullivan, 2020).</p>
+  <h4>Keterkaitan</h4><p>Memadukan Bab 5, 6, dan 9 dalam satu perhitungan terverifikasi.</p>
+  <h4>Kesalahan umum</h4><p>Mengira jarak busur antar-lubang \(70{,}69\text{ mm}\) sama dengan jarak lurus jangka sorong (tali busur selalu lebih pendek!).</p>
   </details>
+
   <details>
-  <summary><h3>D. Luas juring pendinginan dan pengurangan material</h3></summary>
-  <p><strong>Catatan:</strong> Menghitung luas tiap sektor piringan serta luas bersih logam setelah dibuat N lubang.</p>
+  <summary><h3>D. Menyusun laporan teknis spesifikasi pembagian sudut</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum seluruh hasil sudut, busur, luas, dan verifikasi ke dalam satu format laporan yang rapi dan siap baca.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menggabungkan luas juring A = (1/2)r²Δθ dan luas lubang kecil πr_lubang².</p>
-  <h4>Poin bahasan</h4>
-  <p>A_sektor = (1/2) R² Δθ; A_bersih = π R² − N π r_l².</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pembagian bidang piringan menjadi N sektor kongruen memastikan distribusi massa simetris di sekitar sumbu putar (Stewart dkk., 2016, Bab 6.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Hitung luas satu sektor piringan luar R = 120 mm. 2. Kurangkan luas satu lubang r_l = 8 mm di tiap sektor. 3. Kalikan N untuk total.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Tiap sektor N = 12: A_sektor = (1/2)(120²)(π/6) = 1.200π ≈ 3.769,91 mm²; satu lubang r_l = 8 mm berluas 64π ≈ 201,06 mm²; sisa bersih ≈ 3.568,85 mm² per sektor. Latihan: hitung persentase logam yang hilang akibat 12 lubang tersebut.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mencakup analisis tegangan mekanis.</p>
-  <h4>Keterkaitan</h4>
-  <p>Penerapan gabungan Bab 6 dan geometri lingkaran.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Lupa mengalikan luas lubang dengan N saat menghitung luas total sisa.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyajikan spesifikasi pembagian \(n\) bagian dalam tabel ringkas yang memuat semua satuan baku.</p>
+  <h4>Poin bahasan</h4><ul><li>Header laporan: ukuran piringan, PCD, \(n\), sudut langkah</li><li>Tabel baris lubang \(k = 0 \dots n-1\) (derajat, radian, busur kumulatif)</li><li>Catatan batas: pembedaan busur vs. tali busur untuk pengukuran jangka</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Format laporan: Tabel \((k, \theta_k^\circ, \theta_k\ \mathrm{rad}, s_k\ \mathrm{mm})\) dengan cek jumlah akhir (BIPM, 2026).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Tulis ringkasan parameter input di bagian atas laporan. (2) Susun tabel posisi kumulatif lengkap beserta satuannya. (3) Cantumkan baris verifikasi total (\(n \times s_{\mathrm{langkah}} = 2\pi r\)) dan catatan batas penerapan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk flens \(n = 8\), baris \(k = 0\) adalah \((0, 0^\circ, 0, 0\text{ mm})\), baris \(k = 3\) adalah \((3, 135^\circ, \frac{3\pi}{4}, 212{,}06\text{ mm})\), dan baris penutup \(k = 7\) adalah \((7, 315^\circ, \frac{7\pi}{4}, 494{,}80\text{ mm})\). Latihan: lengkapi baris \(k = 1, 2, 4, 5, 6\) pada tabel spesifikasi flens tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup pembuatan gambar teknik CAD atau kode CNC G-code (BIPM, 2026).</p>
+  <h4>Keterkaitan</h4><p>Menutup siklus aplikasi praktis dengan standar dokumentasi metrologi.</p>
+  <h4>Kesalahan umum</h4><p>Melaporkan busur kumulatif tanpa satuan \(\text{mm}\) atau tanpa menyatakan referensi lubang \(k = 0\).</p>
   </details>
+
   <details>
-  <summary><h3>E. Evaluasi toleransi sudut dan penutupan Buku 01</h3></summary>
-  <p><strong>Catatan:</strong> Menilai dampak toleransi sudut ±0,1° terhadap pergeseran posisi lubang di tepi piringan.</p>
+  <summary><h3>E. Sudut pada putaran kepala pembagi (indexing head)</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan pembagian \(n\) lubang pada piringan dengan rasio putaran engkol kepala pembagi (umumnya 40:1).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Menerapkan Δs = r·Δθ_tol dalam radian untuk konversi toleransi sudut ke milimeter.</p>
-  <h4>Poin bahasan</h4>
-  <p>Δs = r · (0,1° × π/180) ≈ 0,001745 r.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pada jari-jari lingkaran baut r = 100 mm, toleransi sudut sebesar ±0,1° menghasilkan pergeseran busur ±0,175 mm (Abramson, 2015, Bab 7.1).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Konversi batas toleransi derajat ke radian. 2. Kalikan dengan jari-jari lingkaran baut. 3. Bandingkan dengan kelonggaran lubang baut.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Jika kelonggaran baut yang diizinkan ±0,2 mm, maka toleransi sudut ±0,1° (±0,175 mm) masih aman; namun bila r diperbesar menjadi 200 mm, pergeseran menjadi ±0,349 mm (melebihi batas!). Latihan: tentukan toleransi sudut maksimum (dalam menit busur) agar Δs ≤ 0,1 mm pada r = 100 mm.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Batas akhir Buku 01; seluruh perbandingan trigonometri segitiga siku-siku dimulai pada Buku 02.</p>
-  <h4>Keterkaitan</h4>
-  <p>Menutup seluruh rangkaian 19 bab Buku 01 dengan aplikasi presisi industri.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Mengira toleransi sudut ±0,1° menghasilkan pergeseran milimeter yang sama untuk semua ukuran piringan.</p>
+  <h4>Tujuan</h4><p>Pembaca dapat menghitung jumlah putaran penuh dan sisa fraksi engkol yang dibutuhkan untuk berpindah satu langkah lubang.</p>
+  <h4>Poin bahasan</h4><ul><li>Rasio klasik kepala pembagi \(40:1\) (40 putaran engkol = 1 putaran benda kerja)</li><li>Rumus putaran engkol per langkah: \(M = \frac{40}{n}\)</li><li>Sudut putar engkol dalam radian: \(\theta_{\mathrm{engkol}} = 40 \cdot \Delta\theta\)</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>\(M = \frac{40}{n}\text{ putaran engkol}\); \(\theta_{\mathrm{engkol}} = \frac{80\pi}{n}\text{ rad}\) (Sullivan, 2020).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Bagi angka rasio mesin (misal 40) dengan jumlah pembagian \(n\). (2) Pisahkan bagian bulat sebagai putaran penuh engkol. (3) Ubah sisa pecahan menjadi sudut atau lubang pada pelat indeks.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk membagi piringan menjadi \(n = 8\) lubang pada kepala pembagi 40:1, tiap langkah memerlukan \(M = \frac{40}{8} = 5\) putaran penuh engkol (sudut engkol \(10\pi\text{ rad}\)). Untuk \(n = 12\) lubang, diperlukan \(M = \frac{40}{12} = 3\frac{1}{3}\) putaran (3 putaran penuh ditambah \(120^\circ\)). Latihan: hitung putaran penuh dan sisa derajat engkol yang diperlukan untuk \(n = 6\) dan \(n = 16\) pada rasio 40:1.</p>
+  <h4>Batas Cakupan</h4><p>Pemilihan pelat indeks lubang khusus (misal pelat 18 atau 20 lubang) dibahas di modul pemesinan (Sullivan, 2020).</p>
+  <h4>Keterkaitan</h4><p>Mengaitkan Bab 11 (putaran ganda) dan Bab 13 (rasio gir) pada studi kasus akhir.</p>
+  <h4>Kesalahan umum</h4><p>Menukar rasio menjadi \(\frac{n}{40}\) sehingga mendapat angka putaran engkol yang lebih kecil dari satu untuk \(n = 8\).</p>
   </details>
+
   <details>
-  <summary><h3>F. Daftar periksa penguasaan ukuran sudut dan busur</h3></summary>
-  <p><strong>Catatan:</strong> Merangkum standar kesiapan pembaca sebelum melangkah ke Buku 02 (Perbandingan Trigonometri dan Segitiga Siku-Siku).</p>
+  <summary><h3>F. Mencatat hasil penutup dan jembatan menuju Buku 02–03</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum penguasaan seluruh kompetensi Buku 01 dan menunjukkan peta lanjut menuju perbandingan trigonometri serta lingkaran satuan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4>
-  <p>Memverifikasi kemampuan konversi, perhitungan busur/juring/tembereng, dan disiplin satuan.</p>
-  <h4>Poin bahasan</h4>
-  <p>4 pilar: DMS ↔ DD ↔ rad; s = rθ; A = (1/2)r²θ; koterminal mod 360°.</p>
-  <h4>Definisi &amp; notasi</h4>
-  <p>Kesiapan menuju Buku 02 tercapai bila pembaca bebas dari kesalahan pencampuran satuan derajat-radian dan menguasai dekomposisi kuadran (Abramson, 2015; Gelfand & Saul, 2001; Stewart dkk., 2016).</p>
-  <h4>Rumus &amp; prosedur</h4>
-  <p>1. Uji ulang 1 konversi DMS → rad. 2. Uji ulang 1 soal busur/juring/tembereng. 3. Uji ulang 1 soal koterminal negatif.</p>
-  <h4>Contoh &amp; latihan</h4>
-  <p>Tantangan akhir: pada jam dinding dengan r_menit = 14 cm, berapa sudut (dalam radian dan derajat) dan panjang busur yang ditempuh selama 35 menit? (Jawab: 7π/6 rad = 210°, s ≈ 51,31 cm). Latihan: hitung pula luas juring yang disapu jarum tersebut.</p>
-  <h4>Batas Cakupan</h4>
-  <p>Tidak mengulas rumus sinus/kosinus segitiga siku-siku (milik Buku 02).</p>
-  <h4>Keterkaitan</h4>
-  <p>Transisi resmi dari Buku 01 ke Buku 02.</p>
-  <h4>Kesalahan umum</h4>
-  <p>Melompat ke Buku 02 sebelum menguasai konversi derajat–radian tanpa salah.</p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengevaluasi kesiapan diri terhadap konversi derajat–radian, busur, juring, dan sudut bertanda sebelum melanjutkan ke Buku 02.</p>
+  <h4>Poin bahasan</h4><ul><li>Daftar periksa kompetensi inti Buku 01 (Bab 1–19)</li><li>Ringkasan 4 rujukan utama (BIPM 2026, ISO 80000-3 2006, Gelfand &amp; Saul 2001, Sullivan 2020)</li><li>Pratinjau langsung: perbandingan sisi (Buku 02), lingkaran satuan (Buku 03), sudut berelasi (Buku 04)</li></ul>
+  <h4>Definisi &amp; notasi</h4><p>Peta transisi cabang Trigonometri: Buku 01 (Sudut &amp; Busur) \(\to\) Buku 02 (Segitiga Siku-Siku) \(\to\) Buku 03 (Lingkaran Satuan) \(\to\) Buku 04 (Sudut Berelasi) (Sullivan, 2020; Gelfand &amp; Saul, 2001).</p>
+  <h4>Rumus &amp; prosedur</h4><p>(1) Pastikan setiap rumus utama (\(s = r\theta\), \(L = \frac{1}{2}r^2\theta\), \(\pi\text{ rad} = 180^\circ\)) dapat diturunkan ulang dari definisi. (2) Uji kemampuan mendeteksi salah satuan dan salah diameter memakai protokol 15.D. (3) Lanjutkan ke Buku 02 untuk menambahkan perbandingan sisi sinus, kosinus, dan tangen.</p>
+  <h4>Contoh &amp; latihan</h4><p>Setelah menyelesaikan kajian flens \(n = 8\), pertanyaan lanjutan alami adalah ‘berapa jarak lurus (tali busur) dari satu lubang ke lubang berikutnya?’—pertanyaan ini akan terjawab begitu pembaca mempelajari perbandingan sinus pada Buku 02 dan sudut istimewa pada Buku 03! Latihan: susun satu kartu rangkuman setengah halaman berisi rumus wajib Buku 01 beserta syarat satuannya masing-masing.</p>
+  <h4>Batas Cakupan</h4><p>Seluruh fungsi trigonometri (\(\sin, \cos, \tan, \csc, \sec, \cot\)) resmi dimulai di Buku 02 dan Buku 03 (Gelfand &amp; Saul, 2001).</p>
+  <h4>Keterkaitan</h4><p>Penutup resmi seluruh rangkaian Bab 1–19 Blueprint Buku 01.</p>
+  <h4>Kesalahan umum</h4><p>Melompat ke Buku 02–03 tanpa membiasakan diri berpikir dalam satuan radian dan memeriksa arah putar sudut.</p>
   </details>
+
 </details>
+
+<h2>Daftar Pustaka</h2>
+<ul>
+  <li>Bureau International des Poids et Mesures (BIPM). (2026). <em>Le Système international d'unités / The International System of Units (SI Brochure)</em> (9th ed., Version 4.01, June 2026). https://doi.org/10.59161/AUEZ1291</li>
+  <li>Gelfand, I. M., &amp; Saul, M. (2001). <em>Trigonometry</em>. Birkhäuser Boston. ISBN 978-0-8176-3914-3.</li>
+  <li>International Organization for Standardization (ISO). (2006). <em>ISO 80000-3:2006 Quantities and units — Part 3: Space and time</em>. ISO.</li>
+  <li>Sullivan, M. (2020). <em>Precalculus</em> (11th ed.). Pearson Education. ISBN 978-0-13-518940-5.</li>
+</ul>
