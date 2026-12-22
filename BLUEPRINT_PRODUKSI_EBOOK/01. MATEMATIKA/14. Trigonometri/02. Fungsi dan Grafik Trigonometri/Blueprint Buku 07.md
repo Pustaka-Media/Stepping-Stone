@@ -1171,7 +1171,7 @@
   <p>Contoh: pada $y = 2\sec x + 3$, pita kosong adalah $(3 - 2, 3 + 2) = (1, 5)$. Semua cabang atas berada di $y \ge 5$ dan cabang bawah di $y \le 1$. Pada kasus ini, seluruh grafik masih tidak memotong sumbu-$x$ karena $y = 0 \le 1$ berada di cabang bawah! Latihan: cari kisaran dan cek apakah $y = 2\sec x - 1$ memotong sumbu-$x$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Menjelaskan kapan sumbu-$x$ terpotong (yakni bila $0$ jatuh di luar pita kosong, $|d| \le |a|$ tidak berlaku, yaitu $|d| \lt |a|$ bukan, tepat ketika $0 \le d-|a|$ atau $0 \ge d+|a|$ yaitu $|d| \ge |a|$).</p>
+  <p>Menjelaskan kondisi perpotongan atau persinggungan kurva dengan sumbu-$x$, yakni ketika $0 \notin (d - |a|, d + |a|)$ atau secara ekivalen memenuhi $|d| \ge |a|$.</p>
 
   <h4>Keterkaitan</h4>
   <p>Mengoreksi anggapan keliru dari Bab 7.B bahwa grafik sekan tidak pernah bisa memotong sumbu-$x$ setelah digeser vertikal.</p>
@@ -1388,7 +1388,7 @@
   <p>Contoh: $\csc(-\pi/2) = -1 = -\csc(\pi/2)$ dan $\csc(-\pi/6) = -2 = -\csc(\pi/6)$. Latihan: tentukan semua titik ekstrem lokal $y = \csc x$ pada interval $[-2\pi, 2\pi]$ dan klasifikasikan jenisnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Menjaga kejelasan istilah bahwa $( \pi/2, 1)$ adalah minimum lokal (bukan minimum global karena cabang bawah mencapai $-\infty$).</p>
+  <p>Menjaga kejelasan istilah bahwa $(\pi/2, 1)$ adalah minimum lokal (bukan minimum global karena cabang bawah mencapai $-\infty$).</p>
 
   <h4>Keterkaitan</h4>
   <p>Membedakan secara tajam simetri ganjil kosekan terhadap titik asal $(0,0)$ dengan simetri genap sekan terhadap sumbu-$y$.</p>
@@ -2140,7 +2140,7 @@
   <p>Prosedur sketsa balik: (1) gambar garis tengah putus-putus $y = d$; (2) tandai perpotongan setiap asimtot dengan garis $y = d$; (3) hubungkan titik-titik tersebut secara bergelombang mulus melewati semua titik ekstrem cabang atas dan bawah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dari data $d = 2, |a| = 3, T = \pi$ dengan asimtot di $x = \pi/4, 3\pi/4, 5\pi/4$, puncak bawah cabang atas di $(\pi/2, 5)$ dan puncak atas cabang bawah di $(\pi, -1)$, kurva panduan melewati $(\pi/4, 2) \to (\pi/2, 5) \to (3\pi/4, 2) \to (\pi, -1) \to (5\pi/4, 2)$. Itu adalah satu gelombang sinus positif yang mulai di $c = \pi/4$. Latihan: rekonstruksi kurva panduan dari grafik dengan asimtot $x = -\pi, 0, \pi$ dan cabang bawah di $( -\pi/2, -2)$.</p>
+  <p>Contoh: dari data $d = 2, |a| = 3, T = \pi$ dengan asimtot di $x = \pi/4, 3\pi/4, 5\pi/4$, puncak bawah cabang atas di $(\pi/2, 5)$ dan puncak atas cabang bawah di $(\pi, -1)$, kurva panduan melewati $(\pi/4, 2) \to (\pi/2, 5) \to (3\pi/4, 2) \to (\pi, -1) \to (5\pi/4, 2)$. Itu adalah satu gelombang sinus positif yang mulai di $c = \pi/4$. Latihan: rekonstruksi kurva panduan dari grafik dengan asimtot $x = -\pi, 0, \pi$ dan cabang bawah di $(-\pi/2, -2)$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Teknik rekonstruksi ini hanya mengandalkan pola geometri gelombang sinus/kosinus dari Buku 06 tanpa perhitungan invers.</p>
@@ -2641,7 +2641,7 @@
   <p>Langkah analisis: (1) gabungkan seluruh titik terlarang kedua fungsi; (2) sketsakan kedua grafik dalam interval target; (3) hitung dan verifikasi koordinat perpotongan pada tiap sub-interval yang bersih dari asimtot.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh soal: berapa banyak titik potong $y = \tan x$ dan $y = \sec x$ pada $(0, 2\pi)$? Melalui aljabar singkat $\sin x / \cos x = 1 / \cos x \Rightarrow \sin x = 1$ dengan syarat $\cos x \neq 0$. Di $x = \pi/2$, $\cos(\pi/2) = 0$ (asimtot bersama, bukan titik potong!). Jadi ada **0** titik potong! Latihan: cari jumlah titik potong pada $(0, 2\pi)$ untuk (a) $y = \tan x$ dan $y = \csc x$ (sketsa), (b) $y = \cot x$ dan $y = 1$, (c) $y = \sec x$ dan $y = 2$.</p>
+  <p>Contoh soal: berapa banyak titik potong $y = \tan x$ dan $y = \sec x$ pada $(0, 2\pi)$? Pemeriksaan aljabar singkat $\sin x / \cos x = 1 / \cos x \Rightarrow \sin x = 1$ dengan syarat $\cos x \neq 0$. Di $x = \pi/2$, $\cos(\pi/2) = 0$ (asimtot bersama, bukan titik potong!). Jadi ada **0** titik potong! Latihan: cari jumlah titik potong pada $(0, 2\pi)$ untuk (a) $y = \tan x$ dan $y = \csc x$ (sketsa), (b) $y = \cot x$ dan $y = 1$, (c) $y = \sec x$ dan $y = 2$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Persamaan trigonometri aljabar umum yang membutuhkan identitas lanjut dialihkan ke Rumpun 03; di sini utamakan intuisi visual grafik.</p>
