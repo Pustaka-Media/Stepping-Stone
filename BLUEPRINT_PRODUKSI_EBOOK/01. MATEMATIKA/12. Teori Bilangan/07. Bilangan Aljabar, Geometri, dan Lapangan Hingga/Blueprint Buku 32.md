@@ -148,7 +148,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Setiap teorema tentang bilangan bulat, ganti pembagi oleh polinomial monik. 2. Ganti syarat 0 ≤ r < |b| oleh deg(r) < deg(g). 3. Periksa karakter khusus F (seperti karakteristik p).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Teorema Fermat kecil a^{p−1} ≡ 1 (mod p) memiliki analog polinomial x^{q} − x ≡ 0 (mod f(x)) atas F_q! Latihan: sebutkan analog polinomial dari gcd(a, b) = 1.</p>
+  <p>Teorema Fermat kecil a^{p−1} ≡ 1 (mod p) memiliki analog untuk polinomial tak teruraikan f(x) berderajat n atas F_q: x^{q^n} − x ≡ 0 (mod f(x)) dan g(x)^{q^n − 1} ≡ 1 (mod f(x)) untuk gcd(g, f) = 1. Latihan: sebutkan analog polinomial dari gcd(a, b) = 1.</p>
   <h4>Batas Cakupan</h4>
   <p>Sifat unik karakteristik p (seperti (f + g)^p = f^p + g^p) tidak memiliki padanan di Z.</p>
   <h4>Keterkaitan</h4>
@@ -1733,7 +1733,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Pastikan semua modulus saling prima. 2. Gunakan metode substitusi atau bobot M_iN_i. 3. Uji sisa di masing-masing modulus.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: di F₂[x], f ≡ x (mod x² + x + 1) dan f ≡ 1 (mod x): tulis f = 1 + x·t; maka xt ≡ x + 1 (mod x²+x+1). Karena x⁻¹ = x+1, maka t = (x+1)² = x²+1 ≡ x. Jadi f = 1 + x²! Cek: x²+1 mod x = 1, x²+1 mod (x²+x+1) = x. Latihan: selesaikan f ≡ 2 (mod x + 1) dan f ≡ x (mod x² + 1) di F₃[x].</p>
+  <p>Contoh: di F₂[x], f ≡ x + 1 (mod x² + x + 1) dan f ≡ 0 (mod x): tulis f = x·t; maka xt ≡ x + 1 (mod x²+x+1). Karena x⁻¹ = x+1, diperoleh t = (x+1)² = x²+1 ≡ x (mod x²+x+1), sehingga f = x·x = x² (cek: x² mod x = 0 dan x² mod (x²+x+1) = x + 1). Latihan: selesaikan f ≡ 2 (mod x + 1) dan f ≡ x (mod x² + 1) di F₃[x].</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mengulang contoh Bab 9.</p>
   <h4>Keterkaitan</h4>
@@ -1838,7 +1838,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Keluarkan konstanta tertinggi. 2. Hitung gcd(f, f') untuk memeriksa faktor berulang. 3. Cari faktor linear lalu kuadrat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: di F₂[x], faktorkan x⁶ + x⁵ + x⁴ + x² + x + 1: f(1)=0 → (x+1)(x⁵+x³+x²+1). Cek 1 lagi: 0! → (x+1)²(x⁴+x³+x²+x+1). Karena kuartik terakhir ada di tabel Bab 11, selesai! Latihan: faktorkan lengkap (a) x⁵ + x⁴ + x³ + x² + x + 1 di F₂[x], (b) x⁴ − 1 di F₅[x].</p>
+  <p>Contoh: di F₂[x], faktorkan x⁶ + x⁵ + x⁴ + x² + x + 1: f(1)=0 memberi (x+1)(x⁵+x³+x²+1); pembagian ulang oleh (x+1) memberi (x⁴+x³+x+1) = (x+1)(x³+1) = (x+1)²(x²+x+1). Jadi faktorisasi lengkapnya adalah (x+1)⁴(x²+x+1) (cek: (x⁴+1)(x²+x+1) = x⁶+x⁵+x⁴+x²+x+1). Latihan: faktorkan lengkap (a) x⁵ + x⁴ + x³ + x² + x + 1 di F₂[x], (b) x⁴ − 1 di F₅[x].</p>
   <h4>Batas Cakupan</h4>
   <p>Dibatasi hingga derajat 6 untuk pengerjaan manual.</p>
   <h4>Keterkaitan</h4>
@@ -1918,7 +1918,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Pilih polinomial primitif derajat 3 dari Bab 11. 2. Tulis aturan geser s_{k+3} = s_{k+1} ⊕ s_k. 3. Mulai dari (0, 0, 1) dan catat hingga berulang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Mulai (001) → (010) → (100) → (011) → (110) → (111) → (101) → kembali (001) (tepat 7 keadaan unik!). Latihan: susun urutan 7 keadaan untuk polinomial primitif x³ + x² + 1.</p>
+  <p>Dengan jendela state (s_k, s_{k+1}, s_{k+2}) dan aturan s_{k+3} = s_{k+1} ⊕ s_k, urutannya: (001) → (010) → (101) → (011) → (111) → (110) → (100) → kembali (001) (tepat 7 keadaan unik). Latihan: susun urutan 7 keadaan untuk polinomial primitif x³ + x² + 1.</p>
   <h4>Batas Cakupan</h4>
   <p>Analisis kriptanalisis LFSR (Berlekamp–Massey) berada di cabang Ilmu Komputer.</p>
   <h4>Keterkaitan</h4>
@@ -2422,5 +2422,4 @@
 <ol>
   <li>Lidl, R., &amp; Niederreiter, H. (2008). <em>Finite Fields</em> (2nd ed.). Cambridge University Press. ISBN 978-0-521-06567-2. URL: https://www.cambridge.org/gb/universitypress/subjects/mathematics/algebra/finite-fields-2nd-edition</li>
   <li>Stewart, I., &amp; Tall, D. (2025). <em>Algebraic Number Theory and Fermat's Last Theorem</em> (5th ed.). Chapman &amp; Hall / Routledge. ISBN 978-1-032-61093-1. URL: https://www.routledge.com/Algebraic-Number-Theory-and-Fermats-Last-Theorem/Stewart-Tall/p/book/9781032610931</li>
-  <li>Rosen, K. H. (2011). <em>Elementary Number Theory and Its Applications</em> (6th ed.). Pearson / Addison-Wesley. ISBN 978-0-321-50031-1.</li>
 </ol>
