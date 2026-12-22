@@ -2086,7 +2086,7 @@
   <p>Menjelaskan secara intuitif peran teorema aproksimasi seluler agar sembarang peta pengait φ: S¹ → X¹ tetap terjamin dapat ditulis sebagai kata dalam S. (Hatcher, 2002; Lee, 2011)</p>
 
   <h4>Poin bahasan</h4>
-  <p>Peta seluler φ: S¹ → X¹; homotopi pengait (tidak mengubah π₁ sesuai Bab 12.C); pengabaian kasus pengait mengisi interior X¹? (S¹ berdimensi 1 sehingga selalu terhomotopi ke X¹).</p>
+  <p>Peta seluler φ: S¹ → X¹; homotopi pengait (tidak mengubah π₁ sesuai Bab 12.C); jaminan homotopi ke 1-rangka karena domain S¹ berdimensi 1.</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Berdasarkan teorema aproksimasi seluler, setiap peta kontinu φ: S¹ → X (dengan X kompleks CW) homotopis bebas dengan suatu peta seluler φ̃: S¹ → X¹ yang melintasi berhingga 1-sel.</p>
@@ -2123,13 +2123,13 @@
   <p>Pita Möbius M memiliki π₁(M) ≅ ℤ (sama dengan lingkaran inti). Dunce hat D memiliki satu 0-sel, satu 1-sel (a), dan satu 2-sel dengan relator a a a⁻¹ = a, sehingga π₁(D) = ⟨a | a = 1⟩ = {1}.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur perhitungan: (1) pada pita Möbius (persegi dengan sisi kiri-kanan b teridentifikasi terbalik dan atas-bawah a, c bebas): ada 2 simpul, 3 sisi {a, b, c}; pilih pohon rentang T = {b} atau satu sisi? Cek: sisi atas a adalah gelung dari v₁ ke v₁, sisi bawah c dari v₂ ke v₂, sisi kiri-kanan b menghubungkan v₁ ke v₂. Pohon T = {b}; pembangkit {a, c}; relator dari batas persegi a b c b⁻¹ = 1 ⇒ c = a⁻¹; tersisa ⟨a | ∅⟩ ≅ ℤ. (2) Pada dunce hat: 1 simpul, 1 sisi a, relator a·a·a⁻¹ = a = 1 ⇒ {1}.</p>
+  <p>Prosedur perhitungan: (1) pada pita Möbius (persegi dengan sisi kiri-kanan b teridentifikasi terbalik dan atas-bawah a, c bebas): ada 2 simpul, 3 sisi {a, b, c}; pelacakan sudut menghasilkan 2 simpul v₁ dan v₂, dengan ketiga sisi a, b, c masing-masing menghubungkan v₁ dan v₂ (tidak ada gelung). Pilih pohon rentang T = {b} sehingga pembangkit tersisa {a, c}. Penelusuran batas persegi memberikan relator c b⁻¹ a⁻¹ b⁻¹ = 1; setelah menghapus b⁻¹, diperoleh c a⁻¹ = 1 (c = a), sehingga π₁(M) ≅ ⟨a | ∅⟩ ≅ ℤ. (2) Pada dunce hat: 1 simpul, 1 sisi a, relator a·a·a⁻¹ = a = 1 ⇒ {1}.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dunce hat adalah contoh terkenal ruang CW 2-dimensi yang dapat dikerutkan (kontraktibel) namun tidak dapat dikerutkan secara kolaps elementer (collapsible) karena setiap sisi bebas tidak ada. Untuk pita Möbius, periksa abelisasi dari ⟨a, c | ac = 1⟩: M = [1 1], hasilnya ℤ. Latihan: Hitung π₁ dari ruang yang dibentuk dari segitiga dengan batas diberi label a, a, a (tiga kali arah yang sama).</p>
+  <p>Dunce hat adalah contoh terkenal ruang CW 2-dimensi yang dapat dikerutkan (kontraktibel) namun tidak dapat dikerutkan secara kolaps elementer (collapsible) karena setiap sisi bebas tidak ada. Untuk pita Möbius, periksa abelisasi dari ⟨a, c | c a⁻¹ = 1⟩: M = [−1 1], hasilnya ℤ. Latihan: Hitung π₁ dari ruang yang dibentuk dari segitiga dengan batas diberi label a, a, a (tiga kali arah yang sama). Kunci ringkas latihan: ruang segitiga a, a, a (3-fold dunce hat) memiliki π₁ = ⟨a | a³ = 1⟩ ≅ ℤ₃.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Catatan latihan: ruang segitiga a, a, a (3-fold dunce hat) memiliki π₁ = ⟨a | a³ = 1⟩ ≅ ℤ₃. Sifat kontraktibel penuh dunce hat dirujuk ke teori homotopi CW lanjutan.</p>
+  <p>Sifat kontraktibel penuh dunce hat dan teorema kolapsibilitas sederhana berada di luar cakupan buku ini serta dirujuk ke teori homotopi CW lanjutan.</p>
 
   <h4>Keterkaitan</h4>
   <p>Prasyarat: Subbab 13.B. Menguji pemahaman pada kasus identifikasi sisi tak-standar.</p>
@@ -2388,7 +2388,7 @@
   <p>Prosedur penurunan: (1) identifikasi 1-rangka sebagai buket k lingkaran R_k dengan π₁(R_k) = F_k = ⟨c₁, …, c_k⟩; (2) buang titik pusat poligon p ∈ int(P_{2k}) sehingga N_k \ {p} ≃ R_k; (3) tempel kembali cakram D² sepanjang batas c₁²c₂²⋯c_k²; (4) terapkan Subbab 12.B untuk memperoleh kuosien F_k / ⟨⟨c₁²⋯c_k²⟩⟩.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk k = 1: π₁(ℝP²) = ⟨c₁ | c₁² = 1⟩ ≅ ℤ₂. Untuk k = 3: π₁(N₃) = ⟨c₁, c₂, c₃ | c₁²c₂²c₃² = 1⟩. Uji ketidakabelianan N₃: petakan ke S₃ lewat c₁ ↦ (12), c₂ ↦ (23), c₃ ↦ (12); cek relator: (12)²(23)²(12)² = id·id·id = id (sah), atau petakan ke D₃ dengan c₁ = s, c₂ = sr, c₃ = r? Cek c₃² = r² ≠ 1! Lebih baik c₁ ↦ (12), c₂ ↦ (23), c₃ ↦ id — citra ⟨(12), (23)⟩ = S₃ tak-abelian, jadi π₁(N₃) tak-abelian. Latihan: Gunakan sifat universal untuk membuktikan π₁(N_k) tak-abelian untuk semua k ≥ 2.</p>
+  <p>Untuk k = 1: π₁(ℝP²) = ⟨c₁ | c₁² = 1⟩ ≅ ℤ₂. Untuk k = 3: π₁(N₃) = ⟨c₁, c₂, c₃ | c₁²c₂²c₃² = 1⟩. Uji ketidakabelianan N₃: petakan ke S₃ lewat c₁ ↦ (12), c₂ ↦ (23), c₃ ↦ (12); cek relator: (12)²(23)²(12)² = id·id·id = id (sah), secara lebih sederhana petakan c₁ ↦ (12), c₂ ↦ (23), dan c₃ ↦ id — citra ⟨(12), (23)⟩ = S₃ tak-abelian, jadi π₁(N₃) tak-abelian (pola ini berlaku pula untuk semua k ≥ 2 dengan c₃, …, c_k ↦ id). Latihan: Gunakan sifat universal untuk membuktikan π₁(N_k) tak-abelian untuk semua k ≥ 2.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Sifat bahwa π₁(N_k) bebas torsi untuk semua k ≥ 2 tidak dibuktikan di sini; pembuktian geometris memanfaatkan kover universal ℝ² (Buku 26).</p>
@@ -2481,10 +2481,10 @@
   <p>Prosedur verifikasi: (1) uji relator c₁²⋯c_k²: φ(c₁²⋯c_k²) = 2 + 2 + ⋯ + 2 = 2k ≡ 0 (mod 2), sah; (2) karena φ surjektif, ker(φ) berindeks 2 di π₁(N_k); (3) hitung karakteristik Euler kover: 2 − 2g = 2χ(N_k) = 2(2 − k) = 4 − 2k ⇒ g = k − 1.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Kasus k = 1 (ℝP²): g = 1 − 1 = 0, jadi kover 2-lembarnya adalah S² = Σ₀. Kasus k = 2 (botol Klein K): g = 2 − 1 = 1, jadi kover orientasinya adalah torus T² = Σ₁. Kasus k = 3 (N₃): g = 2, jadi kover orientasinya adalah Σ₂. Latihan: Untuk botol Klein ⟨a, b | aba⁻¹ = b⁻¹⟩, tentukan peta φ: π₁(K) → ℤ₂ yang benar agar ker(φ) = ⟨a, b²⟩? atau ⟨a², b⟩ ≅ ℤ²? (Periksa dengan hati-hati mana yang abelian).</p>
+  <p>Kasus k = 1 (ℝP²): g = 1 − 1 = 0, jadi kover 2-lembarnya adalah S² = Σ₀. Kasus k = 2 (botol Klein K): g = 2 − 1 = 1, jadi kover orientasinya adalah torus T² = Σ₁. Kasus k = 3 (N₃): g = 2, jadi kover orientasinya adalah Σ₂. Latihan: Untuk botol Klein ⟨a, b | aba⁻¹ = b⁻¹⟩, tentukan peta φ: π₁(K) → ℤ₂ yang benar agar ker(φ) isomorfik dengan ℤ² dengan menguji apakah ⟨a, b²⟩ atau ⟨a², b⟩ yang bersifat abelian. Kunci ringkas latihan: pada aba⁻¹ = b⁻¹ berlaku a² b a⁻² = b, sehingga ⟨a², b⟩ ≅ ℤ² merupakan subgrup normal indeks 2 yang sesuai dengan kover torus (φ(a) = 1, φ(b) = 0).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Catatan latihan: pada ab = b⁻¹a (atau aba⁻¹ = b⁻¹), kita peroleh a² b a⁻² = b, sehingga ⟨a², b⟩ ≅ ℤ² adalah subgrup normal indeks 2 yang sesuai dengan kover torus (φ(a) = 1, φ(b) = 0).</p>
+  <p>Hanya membahas kover orientasi dua-lembar dari permukaan tertutup N_k; klasifikasi umum seluruh subgrup berindeks hingga pada π₁(N_k) merujuk Buku 26 dan Buku 29.</p>
 
   <h4>Keterkaitan</h4>
   <p>Prasyarat: Subbab 15.B–15.D dan Bab 26 (ruang berkover). Menghubungkan kembali Bab 14 dan 15.</p>
@@ -2547,10 +2547,10 @@
   <p>Terdapat isomorfisme grup ⟨a, b, c | [a, b] c² = 1⟩ ≅ ⟨x, y, z | x² y² z² = 1⟩, yang mencerminkan teorema geometris Dyck: T² # ℝP² ≅ N₃.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pembuktian aljabar (perubahan basis bebas di F₃): (1) mulai dari kata relator w = aba⁻¹b⁻¹c²; (2) perhatikan bahwa menukar orientasi pada satu pita silang-topi mengubah abab⁻¹ menjadi pola kuadrat; (3) periksa substitusi eksplisit di tingkat F₃ yang memetakan [a, b]c² ke x²y²z²: tetapkan u = a⁻¹bc, v = c⁻¹a, w_0 = c⁻¹b⁻¹? (Mari cek dengan cermat di contoh berikut!).</p>
+  <p>Rantai transformasi Tietze lengkap dari ⟨x, y, z | x²y²z² = 1⟩: (1) tetapkan p = x dan q = xy (sehingga x = p, y = p⁻¹q), sehingga relator menjadi p²(p⁻¹q)(p⁻¹q)z² = pqp⁻¹qz² = 1; (2) tetapkan c = qz (q = cz⁻¹), diperoleh pcz⁻¹p⁻¹cz = 1; (3) tetapkan u = cz (z = c⁻¹u), diperoleh pcu⁻¹cp⁻¹u = 1; (4) tetapkan a = pc (p = ac⁻¹), diperoleh (ac⁻¹)cu⁻¹c(ca⁻¹)u = au⁻¹c²a⁻¹u = 1; (5) susun ulang secara siklik menjadi ua⁻¹u⁻¹ac⁻² = 1, lalu ganti nama a′ = u, b′ = a⁻¹, dan c′ = c⁻¹ untuk memperoleh ⟨a′, b′, c′ | a′b′a′⁻¹b′⁻¹c′² = 1⟩.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Verifikasi langsung perubahan pembangkit terbalik (Massey 1991 Bab I / Hatcher 2002): mulai dari r = x²y²z² = 1 di F₃. Tetapkan a = xy, b = xz, c = x⁻¹? Cek lebih mudah lewat kata batas K # ℝP² = T² # ℝP²: mulai dari ⟨p, q, c | pqp⁻¹q c² = 1⟩ (botol Klein # ℝP²). Substitusi q = p⁻¹ r (atau gunakan y₁ = pq, y₂ = q⁻¹c) → terlebih dahulu cek ⟨a, b, c | aba⁻¹b⁻¹c² = 1⟩ ke abelisasi: vektor eksponen [0, 0, 2] → ℤ² ⊕ ℤ₂, sama persis dengan N₃^{ab} = ℤ² ⊕ ℤ₂. Latihan: Tunjukkan bahwa pada presentasi K # ℝP² = ⟨p, q, c | pqp⁻¹q⁻¹? Tidak, botol Klein adalah pq p⁻¹ q!⟩, periksa vektor eksponen [0, 2, 2] dan reduksi menjadi ℤ² ⊕ ℤ₂.</p>
+  <p>Verifikasi cepat substitusi balik pada ⟨a′, b′, c′ | a′b′a′⁻¹b′⁻¹c′² = 1⟩: dengan c = c′⁻¹, u = a′, a = b′⁻¹, diperoleh u = cz = a′, a = pc = b′⁻¹, sehingga p = b′⁻¹c′, z = c′u = c′a′, q = cz⁻¹ = c′⁻²a′⁻¹. Sebagai kontrol konsistensi, abelisasi kedua presentasi sama-sama memberikan ℤ² ⊕ ℤ₂ (vektor eksponen [0, 0, 2] untuk [a, b]c² = 1 dan [2, 2, 2] untuk x²y²z² = 1). Latihan: Periksa vektor eksponen abelisasi dari presentasi K # ℝP² = ⟨p, q, c | pqp⁻¹qc² = 1⟩, yaitu [0, 2, 2], dan reduksi menjadi ℤ² ⊕ ℤ₂.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Bukti geometris penuh dengan gunting-dan-tempel poligon Dyck (mengubah pegangan torus menjadi 2 silang-topi saat ada 1 silang-topi) dirujuk ke Massey (1991) Bab I §5.</p>
@@ -2712,10 +2712,10 @@
   <p>Prosedur penyaringan berjenjang: (1) bandingkan abelisasi lewat matriks relasi (Bab 6.B); (2) bila abelisasi sama, uji apakah salah satunya abelian sementara satunya tak-abelian (mis. lewat epimorfisme ke grup tak-abelian kecil seperti S₃); (3) bila keduanya tak-abelian, periksa keberadaan elemen berorde hingga atau subgrup ℤ².</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Bandingkan tiga grup berabelisasi ℤ²: ℤ² (torus T²), F₂ (angka delapan R₂), dan BS(1, 2)? (Cek: abelisasi BS(1,2) = ⟨a,b | aba⁻¹=b²⟩ adalah ℤ karena b = b² ⇒ b = 1). Contoh tepat: ℤ², F₂, dan π₁(Σ₁) = ℤ² (sama), sedangkan ⟨a, b, c | ab = ba, ac = ca, bc = cb, c² = 1⟩ berabelisasi ℤ² ⊕ ℤ₂ yang berbeda dari ℤ². Contoh abelisasi sama tapi beda: π₁(S¹) = ℤ vs grup trefoil ⟨a, b | a² = b³⟩ (abelisasi sama-sama ℤ, tetapi grup trefoil tak-abelian karena memetakan surjektif ke S₃!). Latihan: Gunakan urutan invarian di atas untuk membedakan ℤ × ℤ₂, ℤ₂ ∗ ℤ, dan K (botol Klein).</p>
+  <p>Bandingkan dua grup berabelisasi ℤ²: ℤ² (torus T², abelian) dan F₂ (angka delapan R₂, tak-abelian), serta bandingkan dengan ⟨a, b, c | ab = ba, ac = ca, bc = cb, c² = 1⟩ yang berabelisasi ℤ² ⊕ ℤ₂ sehingga langsung terpisah dari ℤ². Contoh abelisasi sama tapi beda: π₁(S¹) = ℤ vs grup trefoil ⟨a, b | a² = b³⟩ (abelisasi sama-sama ℤ, tetapi grup trefoil tak-abelian karena memetakan surjektif ke S₃!). Latihan: Gunakan urutan invarian di atas untuk membedakan ℤ × ℤ₂, ℤ₂ ∗ ℤ, dan K (botol Klein). Kunci ringkas latihan: abelisasi ketiganya sama-sama ℤ ⊕ ℤ₂; ℤ × ℤ₂ abelian, sedangkan ℤ₂ ∗ ℤ dan K tak-abelian; ℤ₂ ∗ ℤ memuat elemen berorde 2, sedangkan K bebas torsi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Catatan latihan: abelisasi ketiganya sama-sama ℤ ⊕ ℤ₂; ℤ × ℤ₂ abelian, sedangkan ℤ₂ ∗ ℤ dan K tak-abelian; ℤ₂ ∗ ℤ punya elemen berorde 2, sedangkan K bebas torsi.</p>
+  <p>Hanya mencakup uji abelisasi, sifat abelian, dan keberadaan torsi; invarian penghitungan homomorfisme ke grup berhingga dibahas di Subbab 17.C.</p>
 
   <h4>Keterkaitan</h4>
   <p>Prasyarat: Bab 6.B dan Bab 2.E. Dilengkapi oleh invarian |Hom(G, H)| pada Subbab 17.C.</p>
@@ -2743,7 +2743,7 @@
   <p>Prosedur perhitungan |Hom(G, S₃)|: (1) daftar semua elemen S₃ beserta ordenya: 1 elemen orde 1, 3 transposisi orde 2, 2 siklus-3 orde 3; (2) petakan tiap pembangkit s_j ke elemen S₃ yang memenuhi relator; (3) hitung jumlah tupel sah secara sistematis; (4) bandingkan hasil untuk G₁ dan G₂ — bila berbeda, G₁ ≇ G₂.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Hitung |Hom(G, S₃)| untuk grup trefoil G₁ = ⟨a, b | a² = b³⟩ dan G₂ = ℤ (S¹): di G₂ = ⟨t | ∅⟩, t dapat dipetakan ke semua 6 elemen S₃, jadi |Hom(ℤ, S₃)| = 6. Di G₁ = ⟨a, b | a² = b³⟩, nilai h = a² = b³ harus berorde membagi FPB(2, 3) = 1? Cek elemen S₃: a² ∈ {id, (123), (132)} (karena (123)² = (132)) dan b³ ∈ {id, (12), (13), (23)}. Irisan himpunan keduanya hanyalah {id}. Maka a² = id (4 pilihan: id atau 3 transposisi) dan b³ = id (3 pilihan: id atau 2 siklus-3). Total |Hom(G₁, S₃)| = 4 × 3 = 12 ≠ 6. Maka G₁ ≇ ℤ. Latihan: Hitung |Hom(G, S₃)| untuk grup simpul torus T(2, 5) = ⟨a, b | a² = b⁵⟩.</p>
+  <p>Hitung |Hom(G, S₃)| untuk grup trefoil G₁ = ⟨a, b | a² = b³⟩ dan G₂ = ℤ (S¹): di G₂ = ⟨t | ∅⟩, t dapat dipetakan ke semua 6 elemen S₃, jadi |Hom(ℤ, S₃)| = 6. Di G₁ = ⟨a, b | a² = b³⟩, di S₃, himpunan nilai kuadrat adalah {a² : a ∈ S₃} = {id, (123), (132)} dan himpunan nilai pangkat tiga adalah {b³ : b ∈ S₃} = {id, (12), (13), (23)}, sehingga irisan keduanya hanyalah {id}. Maka a² = id (4 pilihan: id atau 3 transposisi) dan b³ = id (3 pilihan: id atau 2 siklus-3). Total |Hom(G₁, S₃)| = 4 × 3 = 12 ≠ 6. Maka G₁ ≇ ℤ. Latihan: Hitung |Hom(G, S₃)| untuk grup simpul torus T(2, 5) = ⟨a, b | a² = b⁵⟩.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Untuk penghitungan dengan H besar, disarankan membagi berdasarkan kelas konjugasi atau memakai perhitungan komputer terpisah.</p>
@@ -2805,7 +2805,7 @@
   <p>Prosedur eksekusi cepat: (1) uji apakah salah satu trivial dan satunya tak-trivial; (2) hitung dan bandingkan abelisasi; (3) uji sifat abelian; (4) periksa pusat dan torsi; (5) hitung |Hom(π₁, S₃)| atau |Hom(π₁, A₄)|; (6) bila semua masih sama, uji apakah keduanya memang isomorfik dengan mencari transformasi Tietze eksplisit.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Bedakan ketiga ruang: T² ∨ S¹, ℝP² # T², dan S¹ ∨ S¹ ∨ S¹. Abelisasi berturut-turut: ℤ³, ℤ² ⊕ ℤ₂, dan ℤ³. Ini langsung memisahkan ℝP² # T² dari dua lainnya. Untuk memisahkan T² ∨ S¹ (π₁ = ℤ² ∗ ℤ) dari R₃ (π₁ = F₃), hitung |Hom(−, S₃)|? Tunggu: F₃ punya 6³ = 216, sedangkan ℤ² ∗ ℤ punya |Hom(ℤ², S₃)| × 6. Di S₃, pasangan elemen yang saling komutatif: 1×6 + 3×2 + 2×3 = 18 pasangan, sehingga |Hom(ℤ² ∗ ℤ, S₃)| = 18 × 6 = 108 ≠ 216. Langsung terpisah! Latihan: Hitung |Hom(G, S₃)| untuk π₁(Σ₂) dan bandingkan dengan |Hom(F₄, S₃)|.</p>
+  <p>Bedakan ketiga ruang: T² ∨ S¹, ℝP² # T², dan S¹ ∨ S¹ ∨ S¹. Abelisasi berturut-turut: ℤ³, ℤ² ⊕ ℤ₂, dan ℤ³. Ini langsung memisahkan ℝP² # T² dari dua lainnya. Untuk memisahkan T² ∨ S¹ (π₁ = ℤ² ∗ ℤ) dari R₃ (π₁ = F₃), bandingkan |Hom(−, S₃)|: F₃ memiliki 6³ = 216 homomorfisme, sedangkan ℤ² ∗ ℤ memiliki |Hom(ℤ², S₃)| × 6. Di S₃, pasangan elemen yang saling komutatif: 1×6 + 3×2 + 2×3 = 18 pasangan, sehingga |Hom(ℤ² ∗ ℤ, S₃)| = 18 × 6 = 108 ≠ 216. Langsung terpisah! Latihan: Hitung |Hom(G, S₃)| untuk π₁(Σ₂) dan bandingkan dengan |Hom(F₄, S₃)|.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Bila semua invarian di atas cocok, metode ini belum cukup untuk membuktikan isomorfisme; isomorfisme wajib dibuktikan dengan peta eksplisit dua arah atau Tietze.</p>
@@ -2843,10 +2843,10 @@
   <p>Prosedur bukti untuk SX: (1) definisikan dua potongan terbuka U = SX \ {kutub utara} dan V = SX \ {kutub selatan}; (2) U terdeformasi-retraksi ke kutub selatan sehingga U kontraktibel (π₁(U) = {1}); demikian pula V kontraktibel (π₁(V) = {1}); (3) irisan U ∩ V ≅ X × (−1, 1) terhubung jalan karena X terhubung jalan; (4) terapkan Seifert–van Kampen: π₁(SX) ≅ {1} ∗_{π₁(X)} {1} = {1}.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Kasus khusus: suspensi dari lingkaran S¹ adalah bola S², sehingga langsung terkonfirmasi π₁(S²) = {1}. Suspensi dari torus T² adalah ST², yang ternyata terhubung sederhana meski bukan manifold. Bandingkan bila X tidak terhubung jalan, misalnya X = S⁰ = {−1, +1}: maka SX = S¹, dan syarat keterhubungan U ∩ V gagal karena S⁰ × (−1, 1) punya 2 komponen jalan — dan memang π₁(S¹) = ℤ ≠ {1}. Latihan: Jelaskan mengapa pada X = ℝP² ⊔ S¹, π₁(SX) tidak trivial dan hitung nilainya secara tepat.</p>
+  <p>Kasus khusus: suspensi dari lingkaran S¹ adalah bola S², sehingga langsung terkonfirmasi π₁(S²) = {1}. Suspensi dari torus T² adalah ST², yang ternyata terhubung sederhana meski bukan manifold. Bandingkan bila X tidak terhubung jalan, misalnya X = S⁰ = {−1, +1}: maka SX = S¹, dan syarat keterhubungan U ∩ V gagal karena S⁰ × (−1, 1) punya 2 komponen jalan — dan memang π₁(S¹) = ℤ ≠ {1}. Latihan: Jelaskan mengapa pada X = ℝP² ⊔ S¹, π₁(SX) tidak trivial dan hitung nilainya secara tepat. Kunci ringkas latihan: suspensi gabungan terpisah dari dua ruang terhubung jalan membentuk dua kutub yang dihubungkan oleh dua bagian kontraktibel sehingga setara homotopi dengan S¹ (π₁ ≅ ℤ).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Catatan latihan: suspensi gabungan terpisah dari 2 ruang terhubung jalan membentuk dua kutub terhubung oleh dua bagian kontraktibel, yang setara homotopi dengan S¹ sehingga π₁ = ℤ.</p>
+  <p>Hanya membahas grup pokok kerucut dan suspensi biasa (unreduced suspension); suspensi tereduksi dan teorema suspensi Freudenthal berada di luar cakupan buku ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Prasyarat: Bab 7.A dan Bab 8.A. Mengilustrasikan peran tajam syarat keterhubungan jalan pada ruang abstrak.</p>
@@ -2871,10 +2871,10 @@
   <p>Untuk lingkaran standar S¹ ⊂ ℝ³, komplemen ℝ³ \ S¹ terdeformasi-retraksi ke S¹ ∨ S² sehingga π₁(ℝ³ \ S¹) ≅ ℤ. Pada S³, S³ \ S¹ ≅ S¹ × ℝ² sehingga π₁(S³ \ S¹) ≅ ℤ.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur van Kampen pada ℝ³ \ S¹ (Hatcher 2002 Contoh 1.23): (1) ambil U = ℝ³ \ (S¹ ∪ sumbu z) yang berupa ruang terbuka berlubang lingkaran (diperoleh dengan memutar setengah-bidang terbuka berlubang satu titik sekitar sumbu z, sehingga U ≅ (ℝ² \ {p}) × S¹ ≃ T²!); (2) ambil V = bola terbuka di sekitar titik asal atau silinder terbuka kecil di sekitar sumbu z? Lebih mudah: pilih titik sumbu z dan gunakan fakta S³ \ S¹ ≅ S¹ × ℝ² (dengan S³ = {(z₁, z₂) ∈ ℂ² : |z₁|² + |z₂|² = 1} dan S¹ = {z₂ = 0}); (3) buang satu titik ∞ ∈ S³ \ S¹ (sebuah sel-3 di luar S¹) — berdasarkan Bab 12.F/7.E, membuang 1 titik dari 3-manifold tidak mengubah π₁!</p>
+  <p>Prosedur pada ℝ³ \ S¹ melalui kompakfikasi satu titik S³ (Hatcher 2002 Contoh 1.23): (1) pandang S³ = {(z₁, z₂) ∈ ℂ² : |z₁|² + |z₂|² = 1} dengan lingkaran standar S¹ = {z₂ = 0}; (2) tunjukkan S³ \ S¹ ≅ S¹ × ℝ² sehingga π₁(S³ \ S¹) ≅ ℤ; (3) buang satu titik ∞ ∈ S³ \ S¹ untuk memperoleh ℝ³ \ S¹, dan berdasarkan Bab 7.E serta Bab 12.F (membuang satu titik dari 3-manifold tidak mengubah π₁ karena lingkungan bola berlubang B³ \ {∞} ≃ S² terhubung sederhana), simpulkan π₁(ℝ³ \ S¹) ≅ ℤ.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Verifikasi pada ℝ³ \ S¹ dengan U = ℝ³ \ {(x, y, 0) : x² + y² ≤ 1} (komplemen cakram tertutup D²) dan V = B((0,0,0), 1) (bola satuan terbuka): sebenarnya U ∪ V = ℝ³ \ S¹! Cek: U ≅ ℝ³ \ {0} ≃ S² (terhubung sederhana!), V ≅ ℝ³ (terhubung sederhana!), tetapi U ∩ V = B(0,1) \ {(x,y,0)} terbelah dua belahan atas dan bawah (tak-terhubung jalan!). Karena itu gunakan U = ℝ³ \ {(x,y,0) : x² + y² = 1, z = 0} dengan irisan yang benar, atau S³ \ S¹ ≅ S¹ × ℝ² yang langsung memberi π₁(ℝ³ \ S¹) ≅ π₁(S³ \ S¹) ≅ ℤ. Latihan: Tunjukkan secara eksplisit mengapa ℝ³ \ (S¹ ∪ sumbu z) homeomorfik ke T² × ℝ.</p>
+  <p>Sebagai pengingat bahaya pemotongan naif pada ℝ³ \ S¹: memilih U = ℝ³ \ D² (komplemen cakram tertutup satuan) dan V = B((0,0,0), 1) memang memberikan U ≃ S² dan V ≃ {0} (keduanya terhubung sederhana), tetapi irisan U ∩ V = B((0,0,0), 1) \ {(x, y, 0)} terpecah menjadi dua belahan terbuka sehingga syarat keterhubungan jalan irisan gagal. Dengan kompakfikasi S³ \ S¹ ≅ S¹ × ℝ², diperoleh π₁(ℝ³ \ S¹) ≅ π₁(S³ \ S¹) ≅ ℤ tanpa jebakan irisan terputus. Latihan: Tunjukkan secara eksplisit mengapa ℝ³ \ (S¹ ∪ sumbu z) homeomorfik ke T² × ℝ.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Perhitungan untuk simpul non-trivial (bukan lingkaran standar) memerlukan metode Wirtinger atau dekomposisi torus yang dibahas di Bab 19.</p>
@@ -2936,7 +2936,7 @@
   <p>Prosedur evaluasi kasus ini: (1) pastikan apakah irisan U ∩ V terhubung jalan — ya, ℝ² \ {2 titik} terhubung jalan; (2) perhatikan bahwa pada U ∩ V ada dua pembangkit a, b (mengelilingi kedua titik potong S¹); (3) di dalam U (sebelah kanan), busur S¹ menghubungkan kedua titik sehingga memaksa relasi ab = 1; (4) di dalam V (sebelah kiri), busur S¹ memaksa relasi yang sama ab = 1; (5) hasilnya bukan {1}, melainkan ⟨a, b | ab = 1⟩ ≅ ℤ!</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebuah kesalahan fatal yang sering terjadi adalah mengklaim 'karena U dan V keduanya kontraktibel maka pushoutnya pasti trivial {1}' (itu hanya benar bila π₁(U ∩ V) trivial atau kedua peta membunuh seluruh π₁(U ∩ V)!). Di sini, peta dari π₁(U ∩ V) = F₂ ke π₁(U) = {1} membunuh semua, sehingga rumus pushout *masih gagal*? Tunggu — cek: busur terbuka yang menggantung di x = 0 sampai x = 1 di dalam setengah ruang U = {x &gt; −ε} tetap dapat ditarik ke batas? TIDAK! U = {x &gt; −ε} \ (setengah lingkaran) memiliki π₁(U) ≅ ℤ (gelung yang mengait setengah lingkaran!), BUKAN kontraktibel! Itulah mengapa π₁(U) ≅ ℤ, π₁(V) ≅ ℤ, dan π₁(U ∩ V) = ⟨a, b⟩ ≅ F₂ dengan φ₁(a) = t, φ₁(b) = t⁻¹ dan φ₂(a) = s, φ₂(b) = s⁻¹ → pushout ⟨t, s | t = s, t⁻¹ = s⁻¹⟩ ≅ ℤ!</p>
+  <p>Kesalahan umum yang sering terjadi adalah mengklaim bahwa setengah-ruang U = {x &gt; −ε} \ (setengah lingkaran) bersifat kontraktibel sehingga menyimpulkan pushout pasti trivial {1}. Faktanya, sebuah gelung yang mengait setengah lingkaran di dalam U tidak dapat dikerutkan, sehingga π₁(U) = ⟨t⟩ ≅ ℤ dan π₁(V) = ⟨s⟩ ≅ ℤ. Dengan irisan U ∩ V ≃ ℝ² \ {2 titik} yang memiliki π₁(U ∩ V) = ⟨a, b⟩ ≅ F₂ serta peta inklusi φ₁(a) = t, φ₁(b) = t⁻¹ dan φ₂(a) = s, φ₂(b) = s⁻¹, pushout Seifert–van Kampen menghasilkan ⟨t, s | t = s, t⁻¹ = s⁻¹⟩ ≅ ℤ secara konsisten.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Evaluasi tajam ini menegaskan mengapa sebelum menulis π₁(U) = {1}, seseorang wajib memeriksa apakah sebuah busur yang ujung-ujungnya di batas dapat dikerutkan.</p>
@@ -3126,13 +3126,13 @@
   <p>Presentasi Wirtinger simpul trefoil tereduksi menjadi presentasi kepang (braid presentation) ⟨x, y | xyx = yxy⟩, yang isomorfik dengan presentasi torus ⟨a, b | a² = b³⟩.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur transformasi Tietze membuktikan ⟨x, y | xyx = yxy⟩ ≅ ⟨a, b | a² = b³⟩: (1) tambahkan a = xyx dan b = xy (T3); (2) perhatikan x = b⁻¹a? Cek: b⁻¹a = y⁻¹x⁻¹xyx = y⁻¹yx = x, jadi x = b⁻¹a. Dan y = x⁻¹b = a⁻¹b²; (3) periksa relator: xyx = a, sedangkan yxy = (a⁻¹b²)(b⁻¹a)(a⁻¹b²) = a⁻¹b³. Menyamakan keduanya memberi a = a⁻¹b³ ⇔ a² = b³; (4) hapus x dan y (T4).</p>
+  <p>Prosedur transformasi Tietze membuktikan ⟨x, y | xyx = yxy⟩ ≅ ⟨a, b | a² = b³⟩: (1) tambahkan a = xyx dan b = xy (T3); (2) verifikasi bahwa x = b⁻¹a (karena b⁻¹a = y⁻¹x⁻¹xyx = x) dan y = x⁻¹b = a⁻¹b²; (3) periksa relator: xyx = a, sedangkan yxy = (a⁻¹b²)(b⁻¹a)(a⁻¹b²) = a⁻¹b³. Menyamakan keduanya memberi a = a⁻¹b³ ⇔ a² = b³; (4) hapus x dan y (T4).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Verifikasi balik di ⟨a, b | a² = b³⟩: tetapkan x = b⁻¹a dan y = a⁻¹b². Hitung xy = (b⁻¹a)(a⁻¹b²) = b. Hitung xyx = b(b⁻¹a) = a. Hitung yxy = (a⁻¹b²)b = a⁻¹b³ = a⁻¹a² = a. Jadi xyx = yxy terpenuhi eksak. Latihan: Gunakan transformasi ini untuk memetakan trefoil langsung ke grup simetri S₃ dengan x ↦ (12), y ↦ (23) lalu hitung citra a dan b (harus berorde 2 dan 3).</p>
+  <p>Verifikasi balik di ⟨a, b | a² = b³⟩: tetapkan x = b⁻¹a dan y = a⁻¹b². Hitung xy = (b⁻¹a)(a⁻¹b²) = b. Hitung xyx = b(b⁻¹a) = a. Hitung yxy = (a⁻¹b²)b = a⁻¹b³ = a⁻¹a² = a. Jadi xyx = yxy terpenuhi eksak. Latihan: Gunakan transformasi ini untuk memetakan trefoil langsung ke grup simetri S₃ dengan x ↦ (12), y ↦ (23) lalu hitung citra a dan b (harus berorde 2 dan 3). Kunci ringkas latihan: a = xyx ↦ (12)(23)(12) = (13) (orde 2) dan b = xy ↦ (12)(23) = (123) (orde 3), sesuai Bab 3.E.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Catatan latihan: a = xyx ↦ (12)(23)(12) = (13) (orde 2), b = xy ↦ (12)(23) = (123) (orde 3) — tepat cocok dengan Bab 3.E.</p>
+  <p>Hanya membahas simpul trefoil T(2, 3); perluasan presentasi Wirtinger untuk simpul figure-eight dan simpul berpersilangan banyak merujuk Buku 28 dan Lickorish (1997).</p>
 
   <h4>Keterkaitan</h4>
   <p>Prasyarat: Subbab 19.B–19.C dan Bab 6.D. Mempertunjukkan kekuatan transformasi Tietze dalam menyatukan dua rumus topologis berbeda.</p>
@@ -3229,10 +3229,10 @@
   <p>Prosedur lengkap: (1) lacak kelas simpul secara sistematis (jangan berasumsi |V| = 1); (2) pilih pohon rentang T = {a} (menghubungkan v₁ ke v₂); (3) hapus a dan a⁻¹ dari relator: tersisa b c b⁻¹ c⁻¹ = 1; (4) baca hasil: π₁(H) = ⟨b, c | bcb⁻¹c⁻¹ = 1⟩ ≅ ℤ² (ternyata torus T²!).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Verifikasi topologis: jika kita tempel sepasang sisi yang sama lalu gabungkan dua segitiga, heksagon abca⁻¹b⁻¹c⁻¹ adalah representasi torus standar yang simpul utamanya dibagi menjadi 2 titik (sudut ganjil vs sudut genap), sehingga 1-rangkanya graf dua simpul dengan 3 sisi paralel (graf Θ ditambah... bukan, 3 sisi yang menghubungkan v₁ dan v₂). Dengan pohon rentang T = {a}, sisa 2 sisi memberi F₂ dan 1 sel-2 memberi [b, c] = 1 ⇒ ℤ². Latihan: Hitung |V|, pohon rentang, presentasi π₁, dan abelisasi dari heksagon dengan kata batas a b c a b c.</p>
+  <p>Verifikasi topologis: jika kita tempel sepasang sisi yang sama lalu gabungkan dua segitiga, heksagon abca⁻¹b⁻¹c⁻¹ adalah representasi torus standar yang simpul utamanya dibagi menjadi 2 titik (sudut ganjil vs sudut genap), sehingga 1-rangkanya graf dua simpul dengan 3 sisi paralel (graf dengan 2 simpul dan 3 sisi paralel, yakni graf Θ). Dengan pohon rentang T = {a}, sisa 2 sisi memberi F₂ dan 1 sel-2 memberi [b, c] = 1 ⇒ ℤ². Latihan: Hitung |V|, pohon rentang, presentasi π₁, dan abelisasi dari heksagon dengan kata batas a b c a b c. Kunci ringkas latihan: pelacakan sudut memberi |V| = 3, pohon rentang 2 sisi, dan 1 pembangkit tersisa d dengan relator d² = 1 sehingga menghasilkan ℝP².</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Catatan latihan: pada kata a b c a b c, pelacakan sudut memberi |V| = 3? Atau |V| = 1? Cek dengan saksama (sebenarnya |V| = 3, pohon rentang 2 sisi, sisa 1 pembangkit d dengan relator d² = 1 → ℝP²!).</p>
+  <p>Hanya meninjau satu contoh heksagon teridentifikasi; klasifikasi penuh seluruh skema poligon 2n-sisi dibahas sistematis pada Buku 29.</p>
 
   <h4>Keterkaitan</h4>
   <p>Prasyarat: Bab 13.B, Bab 14.A, dan Bab 15.A. Melatih disiplin menghitung kelas simpul secara akurat.</p>
@@ -3288,13 +3288,13 @@
   <p>Jika kita mengambil bola S² dengan dua titik kutub diidentifikasi menjadi satu titik (pinched torus S² / (N ~ S)), ruang tersebut setara homotopi dengan S² ∨ S¹ sehingga π₁ ≅ ℤ.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur bukti untuk S² / (N ~ S): (1) gunakan ruang bantu Z = S² ∪ [0, 1] dengan 0 ditempel di N dan 1 ditempel di S; (2) Z setara homotopi dengan S² / (N ~ S) (karena [0, 1] kontraktibel dan pasangan CW baik); (3) pilih U = Z \ {titik tengah 1/2} yang terdeformasi-retraksi ke S² (π₁(U) = {1}), dan V = S²? Tidak! Gunakan cara baji langsung: tarik meridian dari N ke S di atas S² lalu kerutkan meridian tersebut (kontraktibel!) sehingga S² / (N ~ S) ≃ S² ∨ S¹; (4) maka π₁(S² / (N ~ S)) ≅ π₁(S²) ∗ π₁(S¹) = ℤ.</p>
+  <p>Prosedur bukti untuk S² / (N ~ S): (1) gunakan ruang bantu Z = S² ∪ [0, 1] dengan 0 ditempel di N dan 1 ditempel di S; (2) Z setara homotopi dengan S² / (N ~ S) (karena [0, 1] kontraktibel dan pasangan CW baik); (3) gunakan strategi baji langsung: tarik sebuah busur meridian γ dari N ke S di atas S², lalu kerutkan meridian tersebut (karena γ kontraktibel di dalam pasangan CW baik) sehingga S² / (N ~ S) ≃ S² ∨ S¹; (4) maka π₁(S² / (N ~ S)) ≅ π₁(S²) ∗ π₁(S¹) = ℤ.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Perumuman langsung: bila k buah pasangan titik berbeda di S² diidentifikasi ke satu titik tunggal, hasilnya homotopis dengan S² ∨ (⋁_{i=1}^{k} S¹) atau untuk 2k titik diidentifikasi jadi 1 titik: S² ∨ R_{2k−1}, sehingga π₁ ≅ F_{2k−1}. Latihan: Gunakan trik kerutkan jalur kontraktibel ini untuk menghitung π₁ dari torus T² yang dua titik berbeda p₁ ≠ p₂ diidentifikasi menjadi satu titik.</p>
+  <p>Perumuman langsung: bila k buah pasangan titik berbeda di S² diidentifikasi ke satu titik tunggal, hasilnya homotopis dengan S² ∨ (⋁_{i=1}^{k} S¹) atau untuk 2k titik diidentifikasi jadi 1 titik: S² ∨ R_{2k−1}, sehingga π₁ ≅ F_{2k−1}. Latihan: Gunakan trik kerutkan jalur kontraktibel ini untuk menghitung π₁ dari torus T² yang dua titik berbeda p₁ ≠ p₂ diidentifikasi menjadi satu titik. Kunci ringkas latihan: kerutkan satu busur penghubung dari p₁ ke p₂ sehingga ruangnya homotopis dengan T² ∨ S¹, menghasilkan π₁ ≅ ℤ² ∗ ℤ.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Catatan latihan: pada T² / (p₁ ~ p₂), kerutkan satu busur dari p₁ ke p₂ sehingga ruangnya homotopis dengan T² ∨ S¹, menghasilkan π₁ ≅ ℤ² ∗ ℤ.</p>
+  <p>Fokus pada teknik pengkerutan busur kontraktibel untuk identifikasi titik; pembahasan umum ekstensi HNN dari penempelan silinder berada di luar cakupan buku ini.</p>
 
   <h4>Keterkaitan</h4>
   <p>Prasyarat: Bab 10.A, Bab 11.B, dan Bab 14.B. Teknik ampuh menyederhanakan identifikasi titik.</p>
