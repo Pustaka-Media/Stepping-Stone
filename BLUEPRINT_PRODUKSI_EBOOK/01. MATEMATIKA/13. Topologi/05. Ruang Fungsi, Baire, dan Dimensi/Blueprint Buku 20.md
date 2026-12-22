@@ -7,6 +7,7 @@
 <h2>Daftar Pustaka Utama</h2>
 <ul>
 <li>Burden, R. L., &amp; Faires, J. D. (2011). <em>Numerical Analysis</em> (Ed. 9). Brooks/Cole.</li>
+<li>Folland, G. B. (1999). <em>Real Analysis: Modern Techniques and Their Applications</em> (Ed. 2). Wiley.</li>
 <li>Kreyszig, E. (1978). <em>Introductory Functional Analysis with Applications</em>. Wiley.</li>
 <li>Munkres, J. R. (2000). <em>Topology</em> (Ed. 2). Prentice Hall.</li>
 <li>Rudin, W. (1976). <em>Principles of Mathematical Analysis</em> (Ed. 3). McGraw-Hill.</li>
@@ -371,7 +372,7 @@
   <h4>Poin bahasan</h4><p>Keterangan k = 0,5; hitung x₁..x₄; evaluasi kedua batas galat; bandingkan dengan galat eksak.</p>
   <h4>Definisi &amp; notasi</h4><p>Pembandingan antara batas a priori, batas a posteriori, dan galat sesungguhnya mengonfirmasi keamanan taksiran Banach dalam praktik (Burden dan Faires, 2011, Bab 2).</p>
   <h4>Rumus &amp; prosedur</h4><p>Tulis k = 0,5, hitung |x₁ − x₀| dan |x₄ − x₃|, substitusi ke kedua rumus, lalu bandingkan dengan nilai acuan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada T(x) = 0,5(cos x + 1), k = 0,5·sin(1) ≈ 0,4207; x₀ = 0, x₁ = 1, x₂ = 0,7702, x₃ = 0,8588, x₄ = 0,8267. A priori (n=4): (0,4207⁴ / 0,5793)·1 ≈ 0,0541. A posteriori (n=4): (0,4207 / 0,5793)·0,0321 ≈ 0,0233! Latihan: Lakukan perhitungan kedua batas untuk n = 5 dan cek seberapa cepat batas menyusut.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada T(x) = 0,5(cos x + 1), k = 0,5·sin(1) ≈ 0,4207; x₀ = 0, x₁ = 1, x₂ = 0,7702, x₃ = 0,8589, x₄ = 0,8266. A priori (n=4): (0,4207⁴ / 0,5793)·1 ≈ 0,0541. A posteriori (n=4): (0,4207 / 0,5793)·0,0323 ≈ 0,0235! Latihan: Lakukan perhitungan kedua batas untuk n = 5 dan cek seberapa cepat batas menyusut.</p>
   <h4>Batas Cakupan</h4><p>Latihan hitung komprehensif.</p>
   <h4>Keterkaitan</h4><p>Menyiapkan Bab 14 dan Bab 16.</p>
   <h4>Kesalahan umum</h4><p>Lupa menggunakan k = 0,4207 yang sama di kedua rumus saat membandingkan ketajamannya.</p>
@@ -542,7 +543,7 @@
   <h4>Poin bahasan</h4><p>Norma ∞ = maks jumlah baris; norma 1 = maks jumlah kolom; kebebasan memilih metrik lengkap.</p>
   <h4>Definisi &amp; notasi</h4><p>Karena seluruh norma pada ℝⁿ ekuivalen dan lengkap, sebuah matriks B menjamin konvergensi iterasi titik tetap cukup bila ‖B‖ kurang dari 1 pada salah satu norma terinduksi (Kreyszig, 1978, Bab 5, §5.2).</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung ketiga angka: k_∞ = max_i Σ_j |b_{ij}|, k_1 = max_j Σ_i |b_{ij}|, dan (bila perlu) norma Frobenius k_F = √(Σ b_{ij}²); cukup satu yang tegas kurang dari 1.</p>
-  <h4>Contoh &amp; latihan</h4><p>Misal B = [[0, 0,8], [0,4, 0]] → k_∞ = 0,8, k_1 = 0,8; untuk B = [[0, 0,6], [0,6, 0]]? Pakai B = [[0,5; 0,7], [0,2; 0,1]]: k_∞ = max(1,2; 0,3) = 1,2 (GAGAL di ∞!), tetapi k_1 = max(0,7; 0,8) = 0,8 (LULUS di 1!)! Latihan: Hitung norma Frobenius k_F untuk matriks B = [[0,4; 0,3], [0,2; 0,5]].</p>
+  <h4>Contoh &amp; latihan</h4><p>Misal B = [[0,5; 0,7], [0,2; 0,1]]: k_∞ = max(1,2; 0,3) = 1,2 (GAGAL di ∞!), tetapi k_1 = max(0,7; 0,8) = 0,8 (LULUS di 1!)! Latihan: Hitung norma Frobenius k_F untuk matriks B = [[0,4; 0,3], [0,2; 0,5]].</p>
   <h4>Batas Cakupan</h4><p>Penerapan langsung kesetaraan metrik dari Buku 05.</p>
   <h4>Keterkaitan</h4><p>Menghindari penolakan palsu terhadap sistem yang sebenarnya konvergen.</p>
   <h4>Kesalahan umum</h4><p>Menolak konvergensi iterasi hanya karena ‖B‖_∞ ≥ 1 tanpa memeriksa ‖B‖_1 atau ‖B‖_F.</p>
@@ -682,7 +683,7 @@
   <h4>Poin bahasan</h4><p>Identitas T(x) = x; T(x) = x³ pada [−1, 1]; tiga titik tetap {−1, 0, 1}.</p>
   <h4>Definisi &amp; notasi</h4><p>Tanpa konstanta penyusutan jarak k kurang dari 1, sifat topologis kompak dan cembung hanya mengunci eksistensi (≥ 1 titik tetap), bukan ketunggalan (Sutherland, 2009, Bab 9).</p>
   <h4>Rumus &amp; prosedur</h4><p>Cari fungsi kontinu sederhana pada [−1, 1] yang memotong garis y = x lebih dari satu kali untuk memperlihatkan hilangnya ketunggalan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Fungsi T(x) = x³ memetakan [−1, 1] ke [−1, 1] secara kontinu, namun memotong y = x di tiga titik (−1, 0, 1); bahkan T(x) = −x² + x²? Pakai T(x) = x³ yang langsung memberi 3 titik tetap! Latihan: Beri satu contoh peta kontinu D² → D² yang memiliki tepat seluruh tepi lingkaran S¹ sebagai titik tetap.</p>
+  <h4>Contoh &amp; latihan</h4><p>Fungsi T(x) = x³ memetakan [−1, 1] ke [−1, 1] secara kontinu, namun memotong garis y = x di tiga titik sekaligus (−1, 0, dan 1) sehingga ketunggalan hilang. Latihan: Beri satu contoh peta kontinu D² → D² yang memiliki tepat seluruh tepi lingkaran S¹ sebagai titik tetap.</p>
   <h4>Batas Cakupan</h4><p>Perbandingan konseptual ringan.</p>
   <h4>Keterkaitan</h4><p>Memperkuat Bab 6.</p>
   <h4>Kesalahan umum</h4><p>Menganggap setiap ruang cembung kompak yang punya titik tetap hanya boleh memiliki satu.</p>
@@ -721,7 +722,7 @@
   <h4>Poin bahasan</h4><p>T(x) = x/3 + 1; T(x) = cos(x) di [0, π]; T(x) = x + 1 di ℝ; T(x) = 3y^{2/3} (PDB).</p>
   <h4>Definisi &amp; notasi</h4><p>Klasifikasi cepat berdasarkan syarat domain (lengkap vs kompak cembung) dan syarat peta (kontraktif vs kontinu) menghemat waktu pembuktian (Sutherland, 2009, Bab 9).</p>
   <h4>Rumus &amp; prosedur</h4><p>Uji berurutan: (1) lengkap + T(X)⊆X + k kurang dari 1 → Banach; (2) kompak cembung + kontinu → Brouwer/IVT; (3) selainnya → cek langsung.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kunci ringkas: T(x) = x/3 + 1 → Banach (k = 1/3); T(x) = cos(x) di [0, π] → Brouwer/IVT saja (k = 1 di π/2, citra [−1, 1] keluar? Perbaiki: di [0, 1] → Banach!); T(x) = x + 1 di ℝ → tidak ada titik tetap! Latihan: Tentukan teorema mana yang tepat untuk membuktikan f(x) = x³ − x − 1 memiliki akar di [1, 2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Kunci ringkas: T(x) = x/3 + 1 → Banach (k = 1/3); T(x) = 1 − x² pada [0, 1] → Brouwer/IVT saja (karena |T&#x27;(1)| = 2 ≥ 1 sehingga gagal kontraktif di [0, 1], namun kontinu dengan citra [0, 1] ⊆ [0, 1] sehingga pasti punya titik tetap x* ≈ 0,6180 menurut Brouwer/IVT); T(x) = x + 1 di ℝ → tidak ada titik tetap! Latihan: Tentukan teorema mana yang tepat untuk membuktikan f(x) = x³ − x − 1 memiliki akar di [1, 2].</p>
   <h4>Batas Cakupan</h4><p>Latihan keputusan konseptual.</p>
   <h4>Keterkaitan</h4><p>Menyiapkan tabel perbandingan Bab 11.</p>
   <h4>Kesalahan umum</h4><p>Memaksakan Banach untuk semua fungsi kontinu di selang [a, b].</p>
