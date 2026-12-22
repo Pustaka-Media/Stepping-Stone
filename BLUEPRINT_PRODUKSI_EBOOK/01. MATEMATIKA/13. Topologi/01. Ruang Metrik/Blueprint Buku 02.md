@@ -38,7 +38,7 @@
   <p>(1) Tetapkan pusat a dan radius r positif. (2) Hitung d(a,x) untuk setiap calon anggota x. (3) Masukkan x ke B(a,r) tepat ketika d(a,x) kurang dari r.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada R dengan metrik biasa, B(2,3) = {x ∈ R : kurang dari −1 dan lebih dari 5 tidak terpenuhi}, yaitu interval (−1,5); misalnya 4 termasuk dan 5 tidak termasuk. Latihan: Tentukan apakah 1, 4, dan 6 termasuk B(3,2) pada R.</p>
+  <p>Pada R dengan metrik biasa, B(2,3) = {x ∈ R : |x − 2| kurang dari 3} = (−1, 5). Latihan: Tentukan apakah 1, 4, dan 6 termasuk B(3,2) pada R.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini menggunakan metrik yang telah dipelajari di Buku 01, tidak membahas kekompakan Buku 04 atau topologi umum Buku 09, dan tidak mengembangkan teori himpunan formal dalam Logika Buku 19–25.</p>
@@ -102,7 +102,7 @@
   <p>(1) Pada R, B(a,r)=(a−r,a+r). (2) Pada R², B(a,r)={x : d(a,x) kurang dari r}. (3) Pada ruang diskrit, B(a,1)={a}.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dalam R², B((0,0),1) memuat (3/5,4/5) karena jaraknya 1, sehingga titik itu tidak termasuk; titik (0,1/2) termasuk karena jaraknya 1/2. Latihan: Tentukan apakah (1,1) termasuk B((0,0),2) dalam R².</p>
+  <p>Dalam R², B((0,0),1) tidak memuat (3/5,4/5) karena jaraknya dari (0,0) adalah 1; titik (0,1/2) termasuk karena jaraknya 1/2. Latihan: Tentukan apakah (1,1) termasuk B((0,0),2) dalam R².</p>
 
   <h4>Batas Cakupan</h4>
   <p>Contoh ini bertumpu pada metrik dasar Buku 01, tidak membahas kekompakan Buku 04 atau topologi umum Buku 09, dan tidak mengembangkan teori himpunan Logika Buku 19–25.</p>
@@ -304,7 +304,7 @@
   <p>Untuk X = ℝ dan Y = [0,2], himpunan V = [0,1) memenuhi V = (−1,1) ∩ Y, sehingga V terbuka relatif di Y meskipun tidak terbuka di ℝ. Latihan: Tunjukkan bahwa [1,2] terbuka relatif pada Y = [0,2] atau berikan alasan bahwa tidak demikian.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini memakai metrik terbatas dari Buku 01, bukan teori kekompakan Buku 04, kerangka topologi umum Buku 09, atau teori himpunan pada Logika Buku 19-25.</p>
+  <p>Subbab ini memakai metrik terbatas dari Buku 01, bukan teori kekompakan Buku 04, kerangka topologi umum Buku 09, atau teori himpunan pada Logika Buku 19-25; pembuktian penuh pencirian subruang serta sifat penutup dan interior relatif diserahkan ke Bab 13.</p>
 
   <h4>Keterkaitan</h4>
   <p>Kriteria ini digunakan dalam pembahasan subruang metrik dan membantu membedakan keterbukaan relatif dari keterbukaan pada ruang induk.</p>
@@ -928,7 +928,7 @@
   <p>Pembaca dapat membuktikan sifat titik limit menggunakan barisan yang suku-sukunya merupakan anggota A dan berbeda satu sama lain.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Dalam ruang metrik, x merupakan titik limit A tepat ketika terdapat barisan anggota A yang suku-sukunya berbeda berpasangan dan konvergen ke x. Karakterisasi barisan ini mengikuti sifat ruang metrik dalam analisis dan pembahasan limit dalam Munkres, 2000, §19 (Carothers, 2000).</p>
+  <p>Dalam ruang metrik, x merupakan titik limit A tepat ketika terdapat barisan anggota A yang suku-sukunya berbeda berpasangan dan konvergen ke x. Karakterisasi barisan ini mengikuti sifat ruang metrik dalam analisis dan pembahasan limit dalam Munkres, 2000, §17 (Carothers, 2000).</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>x adalah titik limit A ⊆ X jika dan hanya jika terdapat barisan (aₙ) di A dengan aₙ ≠ aₘ untuk n ≠ m dan limₙ→∞ d(aₙ,x) = 0.</p>
@@ -960,7 +960,7 @@
   <p>Pembaca dapat menentukan A' untuk himpunan sederhana dengan mengidentifikasi semua titik yang didekati oleh anggota-anggota A.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Himpunan turunan A' terdiri atas seluruh titik limit A, yang tidak harus merupakan anggota A. Untuk A = {1/n : n bilangan asli positif} di R, A' = {0}; definisi dan sifat titik limit dibahas dalam Munkres, 2000, §19 (Ó Searcóid, 2006).</p>
+  <p>Himpunan turunan A' terdiri atas seluruh titik limit A, yang tidak harus merupakan anggota A. Untuk A = {1/n : n bilangan asli positif} di R, A' = {0}; definisi dan sifat titik limit dibahas dalam Munkres, 2000, §17 (Ó Searcóid, 2006).</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>A' = {x ∈ X : untuk setiap r lebih dari 0, B(x,r) ∩ (A \ {x}) ≠ ∅}.</p>
@@ -992,7 +992,7 @@
   <p>Pembaca dapat menguji keterisolasian suatu anggota A dengan mencari bola yang tidak memuat anggota A lainnya.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Anggota a ∈ A terisolasi dalam A jika terdapat r lebih dari 0 sehingga B(a,r) ∩ A = {a}. Karena titik limit A selalu didefinisikan dengan menghapus titik yang diuji, titik terisolasi dalam A tepat merupakan anggota A yang tidak berada di A'; pembahasan titik limit terdapat dalam Munkres, 2000, §19 (Copson, 1968).</p>
+  <p>Anggota a ∈ A terisolasi dalam A jika terdapat r lebih dari 0 sehingga B(a,r) ∩ A = {a}. Karena titik limit A selalu didefinisikan dengan menghapus titik yang diuji, titik terisolasi dalam A tepat merupakan anggota A yang tidak berada di A'; pembahasan titik limit terdapat dalam Munkres, 2000, §17 (Copson, 1968).</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Himpunan titik terisolasi A adalah A \ A'. Secara ekuivalen, a ∈ A terisolasi dalam A jika terdapat r lebih dari 0 dengan B(a,r) ∩ A = {a}.</p>
@@ -1024,7 +1024,7 @@
   <p>Pembaca dapat menggunakan sifat ketertutupan himpunan turunan dan memberi contoh himpunan dengan turunan kosong.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Untuk setiap A dalam ruang metrik X, himpunan turunannya A' tertutup di X. Jika A' kosong, tidak ada titik X yang menjadi titik limit A; kondisi ini tidak dengan sendirinya menyatakan bahwa A berhingga, sebagaimana pembahasan titik limit dan himpunan tertutup dalam Munkres, 2000, §19 (Sutherland, 2009).</p>
+  <p>Untuk setiap A dalam ruang metrik X, himpunan turunannya A' tertutup di X. Jika A' kosong, tidak ada titik X yang menjadi titik limit A; kondisi ini tidak dengan sendirinya menyatakan bahwa A berhingga, sebagaimana pembahasan titik limit dan himpunan tertutup dalam Munkres, 2000, §17 (Sutherland, 2009).</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>A' tertutup jika X \ A' terbuka. A' = ∅ berarti tidak terdapat x ∈ X yang memenuhi definisi titik limit A.</p>
@@ -1252,7 +1252,7 @@
 <p><strong>Catatan:</strong> Bab ini mengkaji batas suatu himpunan dalam ruang metrik melalui penutupan, interior, dan perilaku bola terbuka. Sifat batas kemudian digunakan untuk mempartisi ruang serta menguji keterbukaan dan ketertutupan.</p>
 
   <details>
-  <summary><h3>A. Definisi batas bd(A) = cl(A) \\ int(A)</h3></summary>
+  <summary><h3>A. Definisi batas bd(A) = cl(A) \ int(A)</h3></summary>
 
   <p><strong>Catatan:</strong> Subbab ini memeriksa definisi batas sebagai bagian penutupan yang bukan bagian interior.</p>
 
@@ -1608,7 +1608,7 @@
   <p>Pada R dengan metrik biasa, U = [−1,2] merupakan lingkungan 0 karena B(0,1) bagian dari U, meskipun U bukan himpunan terbuka. Latihan: Tentukan apakah [0,3] merupakan lingkungan 1 di R dan berikan satu nilai r yang sesuai.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Buku 01 = metrik dasar; Buku 04 = kekompakan; Buku 09 = topologi umum; Logika Buku 19-25 = teori himpunan.</p>
+  <p>Subbab ini membatasi bahasan pada lingkungan dan basis lokal dalam ruang metrik; definisi metrik dasar menjadi milik Buku 01, sifat kekompakan menjadi milik Buku 04, perluasan ke ruang topologi umum menjadi milik Buku 09, dan fondasi teori himpunan berada pada cabang Logika Matematika Buku 19–25.</p>
 
   <h4>Keterkaitan</h4>
   <p>Pengertian ini menjadi landasan pembahasan keterbukaan dan kekontinuan dalam ruang metrik.</p>
@@ -1640,7 +1640,7 @@
   <p>Di R, untuk x = 2 dan U = B(2,0,4), pilihan n = 3 memberikan B(2,1/3) bagian dari U karena 1/3 kurang dari 0,4. Latihan: Untuk U = B(5,0,2), tentukan bilangan bulat positif n terkecil sehingga B(5,1/n) bagian dari U.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Buku 01 = metrik dasar; Buku 04 = kekompakan; Buku 09 = topologi umum; Logika Buku 19-25 = teori himpunan.</p>
+  <p>Subbab ini membatasi bahasan pada lingkungan dan basis lokal dalam ruang metrik; definisi metrik dasar menjadi milik Buku 01, sifat kekompakan menjadi milik Buku 04, perluasan ke ruang topologi umum menjadi milik Buku 09, dan fondasi teori himpunan berada pada cabang Logika Matematika Buku 19–25.</p>
 
   <h4>Keterkaitan</h4>
   <p>Basis lokal terhitung menghubungkan geometri bola metrik dengan konsep ketercacahan pertama.</p>
@@ -1672,7 +1672,7 @@
   <p>Pada R² dengan metrik Euklides, di titik (0,0), keluarga B((0,0),1/n) untuk n bilangan bulat positif merupakan basis lingkungan terhitung. Latihan: Untuk lingkungan B((1,2),0,1) di R², tentukan n terkecil sehingga B((1,2),1/n) termuat di dalamnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Buku 01 = metrik dasar; Buku 04 = kekompakan; Buku 09 = topologi umum; Logika Buku 19-25 = teori himpunan.</p>
+  <p>Subbab ini membatasi bahasan pada lingkungan dan basis lokal dalam ruang metrik; definisi metrik dasar menjadi milik Buku 01, sifat kekompakan menjadi milik Buku 04, perluasan ke ruang topologi umum menjadi milik Buku 09, dan fondasi teori himpunan berada pada cabang Logika Matematika Buku 19–25.</p>
 
   <h4>Keterkaitan</h4>
   <p>Hasil ini menjadi penghubung antara barisan konvergen dalam ruang metrik dan sifat lokal ruang topologi.</p>
@@ -1704,7 +1704,7 @@
   <p>Pada X = {a,b,c} dengan metrik diskrit, B(a,0,5) = {a}, sedangkan B(a,2) = X. Latihan: Pada ruang barisan ℓ² dengan metrik normanya, tuliskan bola berpusat di v berjari-jari 1/4 dan bola basis lokalnya untuk n = 4.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Buku 01 = metrik dasar; Buku 04 = kekompakan; Buku 09 = topologi umum; Logika Buku 19-25 = teori himpunan.</p>
+  <p>Subbab ini membatasi bahasan pada lingkungan dan basis lokal dalam ruang metrik; definisi metrik dasar menjadi milik Buku 01, sifat kekompakan menjadi milik Buku 04, perluasan ke ruang topologi umum menjadi milik Buku 09, dan fondasi teori himpunan berada pada cabang Logika Matematika Buku 19–25.</p>
 
   <h4>Keterkaitan</h4>
   <p>Perbandingan ini memperjelas bahwa struktur lokal ditentukan oleh metrik, bukan oleh apakah ruang berdimensi berhingga.</p>
@@ -1736,7 +1736,7 @@
   <p>Untuk x_k = 1/k di R, bagi setiap n bilangan bulat positif, jika k ≥ n+1 maka |x_k| kurang dari 1/n; jadi x_k konvergen ke 0. Latihan: Untuk x_k = 3 + 1/k, tentukan K agar k ≥ K menjamin x_k berada dalam B(3,0,1).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Buku 01 = metrik dasar; Buku 04 = kekompakan; Buku 09 = topologi umum; Logika Buku 19-25 = teori himpunan.</p>
+  <p>Subbab ini membatasi bahasan pada lingkungan dan basis lokal dalam ruang metrik; definisi metrik dasar menjadi milik Buku 01, sifat kekompakan menjadi milik Buku 04, perluasan ke ruang topologi umum menjadi milik Buku 09, dan fondasi teori himpunan berada pada cabang Logika Matematika Buku 19–25.</p>
 
   <h4>Keterkaitan</h4>
   <p>Uji basis lokal ini menyiapkan pembahasan kekonvergenan dan kekontinuan dalam bab-bab analisis berikutnya.</p>
@@ -2097,7 +2097,7 @@
   <p>Pembaca dapat menghitung jarak dan bola terbuka pada subruang menggunakan metrik induksi.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Untuk subruang Y dari ruang metrik (X, d), metrik induksi diperoleh dengan membatasi d pada Y × Y. Bola relatif adalah irisan bola di X dengan Y, sebagaimana konstruksi topologi subruang dalam Munkres (2000, §12, “The Subspace Topology”).</p>
+  <p>Untuk subruang Y dari ruang metrik (X, d), metrik induksi diperoleh dengan membatasi d pada Y × Y. Bola relatif adalah irisan bola di X dengan Y, sebagaimana konstruksi topologi subruang dalam Munkres (2000, §16, “The Subspace Topology”).</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Jika y dan z anggota Y, tetapkan d_Y(y, z) = d(y, z); untuk r lebih dari 0, B_Y(y, r) = {z ∈ Y : d_Y(y, z) kurang dari r} = B_X(y, r) ∩ Y.</p>
@@ -2129,7 +2129,7 @@
   <p>Pembaca dapat membuktikan keterbukaan relatif dengan menyajikan himpunan terbuka yang sesuai di ruang ambien.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Untuk Y ⊆ X dengan topologi subruang, U terbuka di Y jika dan hanya jika terdapat V terbuka di X sehingga U = V ∩ Y. Pencirian ini mengikuti definisi topologi subruang yang dibahas Munkres (2000, §12, “The Subspace Topology”).</p>
+  <p>Untuk Y ⊆ X dengan topologi subruang, U terbuka di Y jika dan hanya jika terdapat V terbuka di X sehingga U = V ∩ Y. Pencirian ini mengikuti definisi topologi subruang yang dibahas Munkres (2000, §16, “The Subspace Topology”).</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Himpunan U ⊆ Y terbuka relatif di Y jika untuk setiap y ∈ U terdapat r lebih dari 0 sehingga B_X(y, r) ∩ Y ⊆ U; ekuivalen dengan adanya V terbuka di X yang memenuhi U = V ∩ Y.</p>
@@ -2161,7 +2161,7 @@
   <p>Pembaca dapat menentukan ketertutupan relatif dengan mencari himpunan tertutup di ruang ambien yang irisannya dengan subruang menghasilkan himpunan tersebut.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Untuk F ⊆ Y, F tertutup relatif di Y jika dan hanya jika terdapat K tertutup di X sehingga F = K ∩ Y. Pernyataan ini merupakan bentuk tertutup dari pencirian topologi subruang Munkres (2000, §12, “The Subspace Topology”).</p>
+  <p>Untuk F ⊆ Y, F tertutup relatif di Y jika dan hanya jika terdapat K tertutup di X sehingga F = K ∩ Y. Pernyataan ini merupakan bentuk tertutup dari pencirian topologi subruang Munkres (2000, §16, “The Subspace Topology”).</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Himpunan F ⊆ Y tertutup relatif di Y jika komplemennya Y ∖ F terbuka relatif di Y; ekuivalen dengan adanya K tertutup di X yang memenuhi F = K ∩ Y.</p>
@@ -2193,7 +2193,7 @@
   <p>Pembaca dapat menghitung penutupan relatif dan menjelaskan mengapa interior relatif tidak selalu diperoleh dengan mengiriskan interior ambien dengan subruang.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Untuk A ⊆ Y, penutupan relatif memenuhi cl_Y(A) = cl_X(A) ∩ Y, sebab penutupan di Y terdiri atas titik Y yang setiap lingkungannya memotong A. Sebaliknya, umumnya int_Y(A) ≠ int_X(A) ∩ Y; perbedaan antara sifat relatif dan ambien ini sejalan dengan topologi subruang Munkres (2000, §12, “The Subspace Topology”).</p>
+  <p>Untuk A ⊆ Y, penutupan relatif memenuhi cl_Y(A) = cl_X(A) ∩ Y, sebab penutupan di Y terdiri atas titik Y yang setiap lingkungannya memotong A. Sebaliknya, umumnya int_Y(A) ≠ int_X(A) ∩ Y; perbedaan antara sifat relatif dan ambien ini sejalan dengan topologi subruang Munkres (2000, §16, “The Subspace Topology”).</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>cl_Y(A) adalah himpunan titik y ∈ Y sehingga setiap bola relatif B_Y(y, r), untuk r lebih dari 0, beririsan dengan A; int_Y(A) adalah gabungan semua himpunan terbuka relatif di Y yang termuat dalam A.</p>
@@ -2225,7 +2225,7 @@
   <p>Pembaca dapat menunjukkan keterbukaan relatif suatu interval dengan representasi irisan dan menguji keterbukaannya di ℝ.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Untuk Y = [0, 1], himpunan [0, 1/2) terbuka relatif karena merupakan irisan Y dengan himpunan terbuka (-1, 1/2) di ℝ. Himpunan itu tidak terbuka di ℝ karena tidak ada bola terbuka berpusat di 0 yang seluruhnya termuat di dalamnya, sesuai pencirian subruang Munkres (2000, §12, “The Subspace Topology”).</p>
+  <p>Untuk Y = [0, 1], himpunan [0, 1/2) terbuka relatif karena merupakan irisan Y dengan himpunan terbuka (-1, 1/2) di ℝ. Himpunan itu tidak terbuka di ℝ karena tidak ada bola terbuka berpusat di 0 yang seluruhnya termuat di dalamnya, sesuai pencirian subruang Munkres (2000, §16, “The Subspace Topology”).</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Keterbukaan relatif berarti terbuka dalam metrik induksi pada Y; keterbukaan di ℝ berarti setiap titik himpunan memiliki interval terbuka di ℝ yang termuat seluruhnya dalam himpunan tersebut.</p>
@@ -2568,7 +2568,7 @@
   <p>Jika D = U × V, maka (x,0) ∈ D mengakibatkan x ∈ U dan 0 ∈ V; (0,y) ∈ D mengakibatkan 0 ∈ U dan y ∈ V; akibatnya (x,y) ∈ U × V setiap kali kedua titik tersebut berada di D.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Titik (3/5,0) dan (0,3/5) berada di D karena jumlah kuadrat koordinatnya 9/25, tetapi (3/5,3/5) tidak berada di D karena jumlahnya 18/25, yang lebih dari 1; jadi D bukan persegi panjang U × V. Latihan: gunakan titik (4/5,0) dan (0,4/5) untuk membuktikan bahwa cakram terbuka satuan bukan hasil kali dua himpunan.</p>
+  <p>Titik (4/5, 0) dan (0, 4/5) berada di D karena jumlah kuadrat koordinatnya 16/25 kurang dari 1, tetapi (4/5, 4/5) tidak berada di D karena jumlah kuadrat koordinatnya 32/25 lebih dari 1. Latihan: gunakan titik (4/5,0) dan (0,4/5) untuk membuktikan bahwa cakram terbuka satuan bukan hasil kali dua himpunan.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Contoh ini menggunakan metrik dasar Buku 01, tidak membahas kekompakan Buku 04, topologi umum Buku 09, atau teori himpunan pada Logika Buku 19-25.</p>
@@ -3011,7 +3011,7 @@
   <p>Subbab ini menggunakan metrik ruang barisan dari Buku 01 dan tidak mengembangkan kekompakan Buku 04, topologi umum Buku 09, ataupun teori himpunan Logika Buku 19-25.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Kepadatan c₀₀ menjadi pembanding bagi subruang polinomial yang dibahas pada subbab D.</p>
+  <p>Melanjutkan hasil penutup cl(c₀₀) = l^p dari Bab 7F dengan menitikberatkan ketidaktertutupan c₀₀ dan struktur bola satuan tertutup di l^2. Kepadatan c₀₀ menjadi pembanding bagi subruang polinomial yang dibahas pada subbab D.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Kesalahan umum ialah menyimpulkan c₀₀ tertutup hanya karena setiap pemotongan koordinatnya memiliki dukungan hingga.</p>
@@ -3043,7 +3043,7 @@
   <p>Subbab ini berfokus pada kepadatan dalam ruang metrik, bukan metrik dasar Buku 01, kekompakan Buku 04, topologi umum Buku 09, atau teori himpunan Logika Buku 19-25.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Contoh ini mengembangkan gagasan aproksimasi yang juga muncul pada pemotongan barisan di subbab C.</p>
+  <p>Melanjutkan hasil penutup polinomial cl(P) = C([0,1]) dari Bab 7F dengan menitikberatkan bukti ketidaktertutupannya di C([0,1]). Contoh ini mengembangkan gagasan aproksimasi yang juga muncul pada pemotongan barisan di subbab C.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Kesalahan umum ialah menyamakan kepadatan dengan ketertutupan, padahal Π rapat dan tidak tertutup di C([0,1]).</p>
