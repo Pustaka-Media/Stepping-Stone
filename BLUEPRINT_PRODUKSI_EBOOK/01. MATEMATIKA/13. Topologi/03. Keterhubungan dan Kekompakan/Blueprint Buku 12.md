@@ -1426,7 +1426,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah uji: (1) untuk membuktikan terbatas total, berikan rumus eksplisit n(ε) dan posisi jaring {x_i} bagi ε sembarang; (2) untuk membantah, temukan satu ε_0 &gt; 0 dan barisan tak hingga titik berjarak saling ≥ ε_0.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: selang (0, 1) terbatas total (untuk ε &gt; 0, pilih titik k·ε dengan 1 ≤ k ≤ ⌊1/ε⌋), sedangkan ℓ^2 dengan bola satuan tertutup tidak terbatas total karena ‖e_n − e_m‖_2 = √2. Latihan: buktikan bahwa setiap himpunan terbatas total pasti terbatas (bounded), tetapi tidak sebaliknya.</p>
+  <p>Contoh: selang (0, 1) terbatas total (untuk ε ≥ 1, cukup pilih satu titik {1/2}; untuk 0 &lt; ε &lt; 1, pilih titik k·ε dengan 1 ≤ k ≤ ⌈1/ε⌉ - 1 sehingga semua pusat berada di (0, 1) dan B((⌈1/ε⌉ - 1)ε, ε) tetap menjangkau hingga 1), sedangkan ℓ^2 dengan bola satuan tertutup tidak terbatas total karena ‖e_n − e_m‖_2 = √2. Latihan: buktikan bahwa setiap himpunan terbatas total pasti terbatas (bounded), tetapi tidak sebaliknya.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mengasumsikan ruang metrik sudah lengkap (contohnya (0, 1) terbatas total namun tidak lengkap).</p>
   <h4>Keterkaitan</h4>
