@@ -91,7 +91,7 @@
   <h4>Poin bahasan</h4><p>Buku 33: CW, Euler, derajat, Lefschetz; Buku 35: kompleks simplicial dan triangulasi; Buku 32: Mayer-Vietoris.</p>
   <h4>Definisi &amp; notasi</h4><p>Buku 33 memadukan homologi seluler dengan derajat pemetaan serta teorema titik tetap Lefschetz, sedangkan triangulasi simplicial menjadi milik Buku 35 (Hatcher, 2002, Bab 2, §2.2–§2.C).</p>
   <h4>Rumus &amp; prosedur</h4><p>Pilih pendekatan sesuai kebutuhan: bila ruang mudah dipotong sebagai sedikit sel CW → Buku 33; bila menuntut syarat segitiga simplicial ketat → Buku 35.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: torus T² cukup 4 sel CW di Buku 33 (bandingkan 18 segitiga/triangulasi minimum pada simplicial di Buku 35!). Latihan: Klasifikasikan mana yang termasuk Buku 33: (a) menghitung derajat f(z) = z³, (b) membuktikan tiap permukaan bisa ditriangulasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: torus T² cukup 4 sel CW di Buku 33 (bandingkan 14 segitiga (7 simpul, 21 rusuk) sebagai triangulasi simplicial minimum di Buku 35!). Latihan: Klasifikasikan mana yang termasuk Buku 33: (a) menghitung derajat f(z) = z³, (b) membuktikan tiap permukaan bisa ditriangulasi.</p>
   <h4>Batas Cakupan</h4><p>Penjaga batas cakupan lintas buku.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 1 menautkan Buku 32 → 33 → 35.</p>
   <h4>Kesalahan umum</h4><p>Mencoba menguraikan triangulasi poliedron secara penuh di dalam Buku 33.</p>
@@ -1198,7 +1198,7 @@
   <h4>Poin bahasan</h4><p>CW: peta tempel bebas; simplicial: irisan dua simpleks kosong atau tepat satu sisi muka.</p>
   <h4>Definisi &amp; notasi</h4><p>Homologi simplicial pada Buku 35 memberikan versi kombinatorial paling konkret dari homologi seluler Buku 33 untuk ruang yang dapat ditriangulasi (Munkres, 1984, Bab 1, §1–§11).</p>
   <h4>Rumus &amp; prosedur</h4><p>Tandai dua modal utama dari Buku 33 ke Buku 35: perhitungan matriks batas integer dan rumus Euler Σ (−1)ⁿ c_n.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada torus T², kompleks CW cukup 1 sel-2 (persegi), sedangkan kompleks simplicial menuntut minimal 18 segitiga agar tak ada dua segitiga berbagi dua rusuk! Latihan: Sebutkan satu keuntungan kompleks CW dibanding simplicial.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada torus T², kompleks CW cukup 1 sel-2 (persegi), sedangkan kompleks simplicial menuntut minimal 14 segitiga (7 simpul dan 21 rusuk) agar tak ada dua segitiga berbagi dua rusuk! Latihan: Sebutkan satu keuntungan kompleks CW dibanding simplicial.</p>
   <h4>Batas Cakupan</h4><p>Transisi halus menuju Buku 35.</p>
   <h4>Keterkaitan</h4><p>Menjaga batas cakupan lintas buku.</p>
   <h4>Kesalahan umum</h4><p>Mencoba menganggap setiap poligon CW persegi otomatis merupakan kompleks simplicial.</p>
