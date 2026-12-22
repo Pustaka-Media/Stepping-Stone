@@ -1406,7 +1406,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Metrik efisiensi: jumlah reduksi dan pertukaran.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung dan cocokkan hasil akhir kedua jalur.</p>
-  <h4>Contoh &amp; latihan</h4><p>Jalur 2: +(1009/357)=(295/357)=&minus;(357/295)=&minus;(62/295)=&minus;(2/295)(31/295)=+(295/31)=(16/31)=+1. Latihan: konfirmasi lewat Jalur 1.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jalur 2: +(1009/357)=(295/357)=+(357/295)=(62/295)=(2/295)(31/295)=(+1)(&minus;(295/31))=&minus;(16/31)=&minus;1. Latihan: konfirmasi lewat Jalur 1: (3/1009)(7/1009)(17/1009)=(+1)(+1)(&minus;1)=&minus;1.</p>
   <h4>Batas Cakupan</h4><p>Analisis asimtotik lengkap berada di Bab 17.</p>
   <h4>Keterkaitan</h4><p>Menutup latihan murni menuju soal cerita Bab 16.</p>
   <h4>Kesalahan umum</h4><p>Salah tanda di salah satu faktor kecil Jalur 1.</p>
