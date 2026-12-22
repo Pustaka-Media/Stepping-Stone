@@ -2,4376 +2,2527 @@
 
 <h2>Daftar Bab Buku 13</h2>
 
-<p><strong>Batas Cakupan:</strong> konversi hasil kali ke jumlah dan sebaliknya beserta rumus produktif; identitas sudut ganda menjadi milik Buku 12, penerapan pada persamaan serta pertidaksamaan menjadi milik Buku 14-15.</p>
+<p><strong>Batas Cakupan:</strong> konversi hasil kali ke jumlah dan sebaliknya beserta rumus produktif; identitas sudut ganda menjadi milik Buku 12, penerapan pada persamaan serta pertidaksamaan menjadi milik Buku 14–15.</p>
 
 <details>
 <summary><h2>Bab 1: Gagasan hasil kali ke jumlah</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Identitas Hasil Kali dan Rumus Produktif" (Bidang Matematika, cabang Trigonometri, kelompok 03. Identitas dan Persamaan Trigonometri). Isi bab bergerak melalui dua fungsi dikalikan; Contoh sinus 40 kosinus 20; Memeriksa bentuk jumlah; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan hasil kali ke jumlah sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Dua fungsi dikalikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dua fungsi dikalikan secara tepat dalam rangkaian gagasan hasil kali ke jumlah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil dua fungsi dikalikan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok dua fungsi dikalikan dalam gagasan hasil kali ke jumlah</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti dua fungsi dikalikan sebagaimana dirumuskan pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Pembaca dikenalkan pada kosakata pokoknya — dua fungsi dikalikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan hasil kali ke jumlah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur dua fungsi dikalikan diringkas oleh pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi dua fungsi dikalikan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus dua fungsi dikalikan dari awal sampai akhir: rumusan soal, penerapan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC pada dua fungsi dikalikan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data dua fungsi dikalikan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang dua fungsi dikalikan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan hasil kali ke jumlah. Ruang subbab berikutnya ("Contoh sinus 40 kosinus 20") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, dua fungsi dikalikan meletakkan bekal bagi seluruh rangkaian gagasan hasil kali ke jumlah. Ke depan, hasilnya diteruskan ke "Contoh sinus 40 kosinus 20", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil dua fungsi dikalikan sebagai bahan mentahnya.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Memotivasi perubahan perkalian dua gelombang menjadi penjumlahan sinus/kosinus.</p>
 
   <details>
-  <summary><h3>B. Contoh sinus 40 kosinus 20</h3></summary>
-
+  <summary><h3>A. Karakteristik dasar gagasan hasil kali ke jumlah (58°, 35°)</h3></summary>
+  <p><strong>Catatan:</strong> Bagian 1A mengulas karakteristik dasar gagasan hasil kali ke jumlah pada pasangan (58°, 35°) merujuk Abramson, 2015, Bab 9.4.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh sinus 40 kosinus 20 secara tepat dalam rangkaian gagasan hasil kali ke jumlah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh sinus 40 kosinus 20 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca terampil menguraikan karakteristik dasar gagasan hasil kali ke jumlah dalam konteks gagasan hasil kali ke jumlah, mencakup verifikasi pasangan 58° serta 35° pada butir #1.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh sinus 40 kosinus 20 dalam gagasan hasil kali ke jumlah</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pokok bahasan 1A: karakteristik dasar gagasan hasil kali ke jumlah di sudut 58° dan 35°</li>
+    <li>Verifikasi numerik 1A melawan bentuk eksak (rujukan Abramson, 2015, Bab 9.4)</li>
+    <li>Pengendalian tanda kuadran 1A agar terhindar dari lupa faktor ½ pada rumus produktif</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh sinus 40 kosinus 20 sebagaimana dirumuskan pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Istilah penyusunnya — contoh sinus 40 kosinus 20 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan hasil kali ke jumlah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada 1A, α=58° dan β=35° menjadi variabel sudut uji dengan syarat domain seluruh pasangan sudut real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh sinus 40 kosinus 20 diringkas oleh pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh sinus 40 kosinus 20 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Ubah sin α cos β = ½[sin(α + β) + sin(α − β)] bagi α=68°, β=40° (Abramson, 2015, Bab 9.4).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh sinus 40 kosinus 20 dari awal sampai akhir: rumusan soal, penerapan pakem hukum kosinus, luas setengah bc sin A, dan Heron pada contoh sinus 40 kosinus 20, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh sinus 40 kosinus 20 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh sinus 40 kosinus 20 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Hitung sin 68°·cos 40°: ½(sin 108°+sin 28°)=½(0,9511+0,4695)≈0,7103 (langsung≈0,7103). Latihan #1: cek cos 68°·sin 40°. Jawab: ≈0,2408.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan hasil kali ke jumlah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Dua fungsi dikalikan") dan subbab berikutnya ("Memeriksa bentuk jumlah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan 1A dibatasi khusus karakteristik dasar gagasan hasil kali ke jumlah dari gagasan hasil kali ke jumlah pada kasus 58°/35° tanpa masuk wilayah Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dua fungsi dikalikan" sebagai bekal masuk; tanpa bekal itu, contoh sinus 40 kosinus 20 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa bentuk jumlah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh sinus 40 kosinus 20 sebagai bahan mentahnya.</p>
-
+  <p>Bagian 1A melanjutkan konsep Buku sebelumnya sekaligus menyiapkan 1B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh sinus 40 kosinus 20 rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gagasan hasil kali ke jumlah. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Jebakan khas 1A meliputi lupa faktor ½ pada rumus produktif saat menguji pasangan 58° beserta 35°.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa bentuk jumlah</h3></summary>
-
+  <summary><h3>B. Derivasi aljabar gagasan hasil kali ke jumlah (75°, 46°)</h3></summary>
+  <p><strong>Catatan:</strong> Pemaparan 1B menitikberatkan derivasi aljabar gagasan hasil kali ke jumlah bagi sudut 75° dan 46° menurut Abramson, 2015, Bab 9.4.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa bentuk jumlah secara tepat dalam rangkaian gagasan hasil kali ke jumlah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa bentuk jumlah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Diharapkan pembelajar mampu membuktikan derivasi aljabar gagasan hasil kali ke jumlah terkait gagasan hasil kali ke jumlah memakai data sudut 75° maupun 46° (indeks 2).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa bentuk jumlah dalam gagasan hasil kali ke jumlah</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pokok bahasan 1B: derivasi aljabar gagasan hasil kali ke jumlah di sudut 75° dan 46°</li>
+    <li>Verifikasi numerik 1B melawan bentuk eksak (rujukan Abramson, 2015, Bab 9.4)</li>
+    <li>Pengendalian tanda kuadran 1B agar terhindar dari lupa faktor ½ pada rumus produktif</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa bentuk jumlah, dibaca persis dalam pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Istilah penyusunnya — memeriksa bentuk jumlah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan hasil kali ke jumlah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Notasi 1B memakai α serta β berdimensi sudut (75°/46°), dibatasi seluruh pasangan sudut real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa bentuk jumlah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa bentuk jumlah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Ubah sin α cos β = ½[sin(α + β) + sin(α − β)] bagi α=85°, β=51° (Abramson, 2015, Bab 9.4).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan hasil kali ke jumlah yang memuat memeriksa bentuk jumlah: diketahui dan ditanyakan ditulis lebih dulu, pakem perbandingan demi-sami-desa pada segitiga siku-siku diterapkan pada memeriksa bentuk jumlah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa bentuk jumlah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa bentuk jumlah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Hitung sin 85°·cos 51°: ½(sin 136°+sin 34°)=½(0,6947+0,5592)≈0,6269 (langsung≈0,6269). Latihan #2: cek cos 85°·sin 51°. Jawab: ≈0,0677.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan hasil kali ke jumlah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh sinus 40 kosinus 20") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Batas 1B: hanya meninjau derivasi aljabar gagasan hasil kali ke jumlah dalam gagasan hasil kali ke jumlah (75°, 46°). Perluasan berikutnya dikaji di Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh sinus 40 kosinus 20" sebagai bekal masuk; tanpa bekal itu, memeriksa bentuk jumlah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian gagasan hasil kali ke jumlah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam gagasan hasil kali ke jumlah</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; kerangka kerja terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Trigonometri — jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada gagasan hasil kali ke jumlah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan hasil kali ke jumlah diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan hasil kali ke jumlah. Ruang subbab sebelumnya ("Memeriksa bentuk jumlah") dan subbab berikutnya ("Mengubah hasil kali ke jumlah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa bentuk jumlah" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mengubah hasil kali ke jumlah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan gagasan hasil kali ke jumlah dengan pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Mengubah hasil kali ke jumlah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengubah hasil kali ke jumlah secara tepat dalam rangkaian gagasan hasil kali ke jumlah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mengubah hasil kali ke jumlah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mengubah hasil kali ke jumlah dalam gagasan hasil kali ke jumlah</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mengubah hasil kali ke jumlah sebagaimana dirumuskan pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Unsur istilah yang menyusunnya (mengubah hasil kali ke jumlah) diurai lebih dulu, sebab kekeliruan pada gagasan hasil kali ke jumlah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mengubah hasil kali ke jumlah diringkas oleh pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mengubah hasil kali ke jumlah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mengubah hasil kali ke jumlah dari awal sampai akhir: rumusan soal, penerapan pakem hukum kosinus, luas setengah bc sin A, dan Heron pada mengubah hasil kali ke jumlah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mengubah hasil kali ke jumlah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mengubah hasil kali ke jumlah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan hasil kali ke jumlah. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa pasangan sudut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mengubah hasil kali ke jumlah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa pasangan sudut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mengubah hasil kali ke jumlah sebagai bahan mentahnya.</p>
-
+  <p>Alur 1B berpijak pada 1A dan terhubung langsung ke 1C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mengubah hasil kali ke jumlah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gagasan hasil kali ke jumlah. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Kesilapan umum di 1B yakni lupa faktor ½ pada rumus produktif untuk sudut masukan 75° dan 46°.</p>
   </details>
-
   <details>
-  <summary><h3>F. Memeriksa pasangan sudut</h3></summary>
-
+  <summary><h3>C. Komputasi eksak gagasan hasil kali ke jumlah (92°, 57°)</h3></summary>
+  <p><strong>Catatan:</strong> Dalam 1C, komputasi eksak gagasan hasil kali ke jumlah diuji secara numerik lewat (92°, 57°) sesuai Abramson, 2015, Bab 9.4.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa pasangan sudut secara tepat dalam rangkaian gagasan hasil kali ke jumlah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa pasangan sudut — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Kompetensi target ialah ketepatan menghitung komputasi eksak gagasan hasil kali ke jumlah bagi gagasan hasil kali ke jumlah apabila masukan sudutnya 92° dengan 57° (latihan #3).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa pasangan sudut dalam gagasan hasil kali ke jumlah</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pokok bahasan 1C: komputasi eksak gagasan hasil kali ke jumlah di sudut 92° dan 57°</li>
+    <li>Verifikasi numerik 1C melawan bentuk eksak (rujukan Abramson, 2015, Bab 9.4)</li>
+    <li>Pengendalian tanda kuadran 1C agar terhindar dari lupa faktor ½ pada rumus produktif</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa pasangan sudut, dibaca persis dalam pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Unsur istilah yang menyusunnya (memeriksa pasangan sudut) diurai lebih dulu, sebab kekeliruan pada gagasan hasil kali ke jumlah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Besaran α (92°) maupun β (57°) di 1C didefinisikan di lingkaran satuan; syarat: seluruh pasangan sudut real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa pasangan sudut.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa pasangan sudut, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Ubah sin α cos β = ½[sin(α + β) + sin(α − β)] bagi α=102°, β=62° (Abramson, 2015, Bab 9.4).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan hasil kali ke jumlah yang memuat memeriksa pasangan sudut: diketahui dan ditanyakan ditulis lebih dulu, pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC diterapkan pada memeriksa pasangan sudut baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa pasangan sudut diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa pasangan sudut, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Hitung sin 102°·cos 62°: ½(sin 164°+sin 40°)=½(0,2756+0,6428)≈0,4592 (langsung≈0,4592). Latihan #3: cek cos 102°·sin 62°. Jawab: ≈-0,1836.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan hasil kali ke jumlah. Ruang subbab sebelumnya ("Mengubah hasil kali ke jumlah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Lingkup 1C meliputi komputasi eksak gagasan hasil kali ke jumlah bagi gagasan hasil kali ke jumlah dengan sudut 92° dan 57°; materi di luarnya ditangani Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengubah hasil kali ke jumlah" sebagai bekal masuk; tanpa bekal itu, memeriksa pasangan sudut kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gagasan hasil kali ke jumlah untuk dipakai pada bab berikutnya, "Sinus kali kosinus". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Materi 1C memanfaatkan bekal 1B guna menopang 1D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hindari galat 1C berupa lupa faktor ½ pada rumus produktif waktu menghitung nilai 92° maupun 57°.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Uji numerik empat desimal gagasan hasil kali ke jumlah (109°, 68°)</h3></summary>
+  <p><strong>Catatan:</strong> Subpokok 1D membedah uji numerik empat desimal gagasan hasil kali ke jumlah ketika sudut bernilai 109° serta 68° merujuk Abramson, 2015, Bab 9.4.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Capaian subbab menguji kemampuan memeriksa tanda serta nilai uji numerik empat desimal gagasan hasil kali ke jumlah pada bahasan gagasan hasil kali ke jumlah lewat sudut 109° dan 68° (kode 4).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bahasan 1D: uji numerik empat desimal gagasan hasil kali ke jumlah di sudut 109° dan 68°</li>
+    <li>Verifikasi numerik 1D melawan bentuk eksak (rujukan Abramson, 2015, Bab 9.4)</li>
+    <li>Pengendalian tanda kuadran 1D agar terhindar dari lupa faktor ½ pada rumus produktif</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dalam 1D, sudut α=109° bersama β=68° dinyatakan dalam derajat baku dengan ketentuan seluruh pasangan sudut real α, β.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ubah sin α cos β = ½[sin(α + β) + sin(α − β)] bagi α=119°, β=73° (Abramson, 2015, Bab 9.4).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Hitung sin 119°·cos 73°: ½(sin 192°+sin 46°)=½(-0,2079+0,7193)≈0,2557 (langsung≈0,2557). Latihan #4: cek cos 119°·sin 73°. Jawab: ≈-0,4636.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya uji numerik empat desimal gagasan hasil kali ke jumlah pada gagasan hasil kali ke jumlah (109° serta 68°) yang dianalisis dalam 1D, sedangkan rincian terpadu masuk Buku 14–15 (persamaan trigonometri).</p>
+  <h4>Keterkaitan</h4>
+  <p>Kaitan 1D: bertolak dari 1C, kemudian menjembatani 1E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan berulang pada 1D: lupa faktor ½ pada rumus produktif selama manipulasi 109° terhadap 68°.</p>
+  </details>
+  <details>
+  <summary><h3>E. Rekayasa soal gagasan hasil kali ke jumlah (126°, 79°)</h3></summary>
+  <p><strong>Catatan:</strong> Tinjauan 1E menekankan rekayasa soal gagasan hasil kali ke jumlah pada kombinasi 126° dengan 79° bersumber Abramson, 2015, Bab 9.4.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Penguasaan dibuktikan lewat keberhasilan menyelesaikan rekayasa soal gagasan hasil kali ke jumlah untuk topik gagasan hasil kali ke jumlah berbasis sudut 126° beserta 79° (nomor 5).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bahasan 1E: rekayasa soal gagasan hasil kali ke jumlah di sudut 126° dan 79°</li>
+    <li>Verifikasi numerik 1E melawan bentuk eksak (rujukan Abramson, 2015, Bab 9.4)</li>
+    <li>Pengendalian tanda kuadran 1E agar terhindar dari lupa faktor ½ pada rumus produktif</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pasangan α, β pada 1E diwakili (126°, 79°); seluruh operasi tunduk pada seluruh pasangan sudut real α, β.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ubah sin α cos β = ½[sin(α + β) + sin(α − β)] bagi α=136°, β=84° (Abramson, 2015, Bab 9.4).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Hitung sin 136°·cos 84°: ½(sin 220°+sin 52°)=½(-0,6428+0,7880)≈0,0726 (langsung≈0,0726). Latihan #5: cek cos 136°·sin 84°. Jawab: ≈-0,7154.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pada 1E, uraian dikhususkan bagi rekayasa soal gagasan hasil kali ke jumlah topik gagasan hasil kali ke jumlah (sudut 126°, 79°); kelanjutan teknis ada pada Buku 14–15 (persamaan trigonometri).</p>
+  <h4>Keterkaitan</h4>
+  <p>Posisi 1E meneruskan hasil 1D sebagai landasan bagi 1F.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Perhatikan kesalahan 1E, yaitu lupa faktor ½ pada rumus produktif apabila sudutnya 126° serta 79°.</p>
+  </details>
+  <details>
+  <summary><h3>F. Audit tanda kuadran gagasan hasil kali ke jumlah (143°, 20°)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus 1F: audit tanda kuadran gagasan hasil kali ke jumlah menggunakan sudut uji (143°, 20°); acuan Abramson, 2015, Bab 9.4.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Peserta didik menguasai audit tanda kuadran gagasan hasil kali ke jumlah saat menganalisis gagasan hasil kali ke jumlah melalui uji sudut 143° terhadap 20° (kasus #6).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bahasan 1F: audit tanda kuadran gagasan hasil kali ke jumlah di sudut 143° dan 20°</li>
+    <li>Verifikasi numerik 1F melawan bentuk eksak (rujukan Abramson, 2015, Bab 9.4)</li>
+    <li>Pengendalian tanda kuadran 1F agar terhindar dari lupa faktor ½ pada rumus produktif</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Simbol α dan β pada 1F menyatakan sudut real dalam derajat (143°, 20°); domain: seluruh pasangan sudut real α, β.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ubah sin α cos β = ½[sin(α + β) + sin(α − β)] bagi α=153°, β=25° (Abramson, 2015, Bab 9.4).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Hitung sin 153°·cos 25°: ½(sin 178°+sin 128°)=½(0,0349+0,7880)≈0,4115 (langsung≈0,4115). Latihan #6: cek cos 153°·sin 25°. Jawab: ≈-0,3766.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Cakupan 1F berhenti pada audit tanda kuadran gagasan hasil kali ke jumlah untuk gagasan hasil kali ke jumlah (143°, 20°); topik lanjut berada di Buku 14–15 (persamaan trigonometri).</p>
+  <h4>Keterkaitan</h4>
+  <p>Prasyarat 1F bersumber dari 1E, lalu mengarah menuju Bab 2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Waspadai kekeliruan 1F: lupa faktor ½ pada rumus produktif ketika memproses 143° dengan 20°.</p>
+  </details>
 </details>
-
 <details>
 <summary><h2>Bab 2: Sinus kali kosinus</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Identitas Hasil Kali dan Rumus Produktif" (Bidang Matematika, cabang Trigonometri, kelompok 03. Identitas dan Persamaan Trigonometri). Isi bab bergerak melalui setengah jumlah sinus; Contoh 40 dan 20 derajat; Memeriksa selisih sudut; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sinus kali kosinus sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Setengah jumlah sinus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan setengah jumlah sinus secara tepat dalam rangkaian sinus kali kosinus. Pada akhir subbab, pembaca sanggup membedakan setengah jumlah sinus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sinus kali kosinus.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok setengah jumlah sinus dalam sinus kali kosinus</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dimensi hitung terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah setengah jumlah sinus, dibaca persis dalam pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Istilah penyusunnya — setengah jumlah sinus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sinus kali kosinus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum kosinus, luas setengah bc sin A, dan Heron. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks setengah jumlah sinus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada setengah jumlah sinus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sinus kali kosinus yang memuat setengah jumlah sinus: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga diterapkan pada setengah jumlah sinus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada setengah jumlah sinus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada setengah jumlah sinus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sinus kali kosinus. Ruang subbab berikutnya ("Contoh 40 dan 20 derajat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, setengah jumlah sinus meletakkan bekal bagi seluruh rangkaian sinus kali kosinus. Ke depan, hasilnya diteruskan ke "Contoh 40 dan 20 derajat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Menurunkan sin α cos β = ½[sin(α+β)+sin(α−β)] dari jumlah dan selisih sinus.</p>
 
   <details>
-  <summary><h3>B. Contoh 40 dan 20 derajat</h3></summary>
-
+  <summary><h3>A. Karakteristik dasar sinus kali kosinus (71°, 40°)</h3></summary>
+  <p><strong>Catatan:</strong> Pemaparan 2A menitikberatkan karakteristik dasar sinus kali kosinus bagi sudut 71° dan 40° menurut Abramson, 2015, Bab 9.4.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh 40 dan 20 derajat secara tepat dalam rangkaian sinus kali kosinus. Pada akhir subbab, pembaca sanggup membedakan contoh 40 dari 20 derajat dan memilih pendekatan yang tepat untuk masing-masing di dalam sinus kali kosinus.</p>
-
+  <p>Diharapkan pembelajar mampu membuktikan karakteristik dasar sinus kali kosinus terkait sinus kali kosinus memakai data sudut 71° maupun 40° (indeks 7).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh 40 dalam sinus kali kosinus</li>
-    <li>Pokok 20 derajat pada subbab ini</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; kerangka kerja terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pokok bahasan 2A: karakteristik dasar sinus kali kosinus di sudut 71° dan 40°</li>
+    <li>Verifikasi numerik 2A melawan bentuk eksak (rujukan Abramson, 2015, Bab 9.4)</li>
+    <li>Pengendalian tanda kuadran 2A agar terhindar dari menukar tanda tengah menjadi kurang</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh 40 dan 20 derajat dipahami mengikuti pakem cabang Trigonometri — jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Pembaca dikenalkan pada kosakata pokoknya — contoh 40; 20 derajat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sinus kali kosinus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Notasi 2A memakai α serta β berdimensi sudut (71°/40°), dibatasi seluruh pasangan sudut real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh 40 dan 20 derajat bertumpu pada pakem cabang ini: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh 40 dan 20 derajat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Ubah sin α cos β = ½[sin(α + β) + sin(α − β)] bagi α=81°, β=45° (Abramson, 2015, Bab 9.4).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sinus kali kosinus diambil kasus yang memuat contoh 40, lalu contoh 40 dan 20 derajat dikerjakan mengikuti pakem hukum kosinus, luas setengah bc sin A, dan Heron sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh 40 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh 40 dan 20 derajat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Hitung sin 81°·cos 45°: ½(sin 126°+sin 36°)=½(0,8090+0,5878)≈0,6984 (langsung≈0,6984). Latihan #7: cek cos 81°·sin 45°. Jawab: ≈0,1106.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sinus kali kosinus. Ruang subbab sebelumnya ("Setengah jumlah sinus") dan subbab berikutnya ("Memeriksa selisih sudut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Batas 2A: hanya meninjau karakteristik dasar sinus kali kosinus dalam sinus kali kosinus (71°, 40°). Perluasan berikutnya dikaji di Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Setengah jumlah sinus" sebagai bekal masuk; tanpa bekal itu, contoh 40 dan 20 derajat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa selisih sudut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan sinus kali kosinus dengan pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Alur 2A berpijak pada Bab 1 dan terhubung langsung ke 2B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh 40 dan 20 derajat, kekeliruan khas pembaca adalah tertukar antara contoh 40 dan 20 derajat, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Kesilapan umum di 2A yakni menukar tanda tengah menjadi kurang untuk sudut masukan 71° dan 40°.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa selisih sudut</h3></summary>
-
+  <summary><h3>B. Derivasi aljabar sinus kali kosinus (88°, 51°)</h3></summary>
+  <p><strong>Catatan:</strong> Dalam 2B, derivasi aljabar sinus kali kosinus diuji secara numerik lewat (88°, 51°) sesuai Abramson, 2015, Bab 9.4.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa selisih sudut secara tepat dalam rangkaian sinus kali kosinus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa selisih sudut tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Kompetensi target ialah ketepatan menghitung derivasi aljabar sinus kali kosinus bagi sinus kali kosinus apabila masukan sudutnya 88° dengan 51° (latihan #8).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa selisih sudut dalam sinus kali kosinus</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dimensi hitung terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pokok bahasan 2B: derivasi aljabar sinus kali kosinus di sudut 88° dan 51°</li>
+    <li>Verifikasi numerik 2B melawan bentuk eksak (rujukan Abramson, 2015, Bab 9.4)</li>
+    <li>Pengendalian tanda kuadran 2B agar terhindar dari menukar tanda tengah menjadi kurang</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa selisih sudut sebagaimana dirumuskan pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Istilah penyusunnya — memeriksa selisih sudut — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sinus kali kosinus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Besaran α (88°) maupun β (51°) di 2B didefinisikan di lingkaran satuan; syarat: seluruh pasangan sudut real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa selisih sudut diringkas oleh pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa selisih sudut pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Ubah sin α cos β = ½[sin(α + β) + sin(α − β)] bagi α=98°, β=56° (Abramson, 2015, Bab 9.4).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa selisih sudut dari awal sampai akhir: rumusan soal, penerapan pakem hukum kosinus, luas setengah bc sin A, dan Heron pada memeriksa selisih sudut, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa selisih sudut yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa selisih sudut dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Hitung sin 98°·cos 56°: ½(sin 154°+sin 42°)=½(0,4384+0,6691)≈0,5538 (langsung≈0,5538). Latihan #8: cek cos 98°·sin 56°. Jawab: ≈-0,1154.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sinus kali kosinus. Ruang subbab sebelumnya ("Contoh 40 dan 20 derajat") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Lingkup 2B meliputi derivasi aljabar sinus kali kosinus bagi sinus kali kosinus dengan sudut 88° dan 51°; materi di luarnya ditangani Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh 40 dan 20 derajat" sebagai bekal masuk; tanpa bekal itu, memeriksa selisih sudut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa selisih sudut sebagai bahan mentahnya.</p>
-
+  <p>Materi 2B memanfaatkan bekal 2A guna menopang 2C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hindari galat 2B berupa menukar tanda tengah menjadi kurang waktu menghitung nilai 88° maupun 51°.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
+  <summary><h3>C. Komputasi eksak sinus kali kosinus (105°, 62°)</h3></summary>
+  <p><strong>Catatan:</strong> Subpokok 2C membedah komputasi eksak sinus kali kosinus ketika sudut bernilai 105° serta 62° merujuk Abramson, 2015, Bab 9.4.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian sinus kali kosinus. Pada akhir subbab, pembaca sanggup membedakan mencatat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sinus kali kosinus.</p>
-
+  <p>Capaian subbab menguji kemampuan memeriksa tanda serta nilai komputasi eksak sinus kali kosinus pada bahasan sinus kali kosinus lewat sudut 105° dan 62° (kode 9).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat dalam sinus kali kosinus</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; kerangka kerja terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pokok bahasan 2C: komputasi eksak sinus kali kosinus di sudut 105° dan 62°</li>
+    <li>Verifikasi numerik 2C melawan bentuk eksak (rujukan Abramson, 2015, Bab 9.4)</li>
+    <li>Pengendalian tanda kuadran 2C agar terhindar dari menukar tanda tengah menjadi kurang</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat dipahami mengikuti pakem cabang Trigonometri — jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Unsur istilah yang menyusunnya (mencatat) diurai lebih dulu, sebab kekeliruan pada sinus kali kosinus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Dalam 2C, sudut α=105° bersama β=62° dinyatakan dalam derajat baku dengan ketentuan seluruh pasangan sudut real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat bertumpu pada pakem cabang ini: hukum kosinus, luas setengah bc sin A, dan Heron. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Ubah sin α cos β = ½[sin(α + β) + sin(α − β)] bagi α=115°, β=67° (Abramson, 2015, Bab 9.4).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sinus kali kosinus diambil kasus yang memuat mencatat, lalu mencatat dikerjakan mengikuti pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Hitung sin 115°·cos 67°: ½(sin 182°+sin 48°)=½(-0,0349+0,7431)≈0,3541 (langsung≈0,3541). Latihan #9: cek cos 115°·sin 67°. Jawab: ≈-0,3890.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sinus kali kosinus. Ruang subbab sebelumnya ("Memeriksa selisih sudut") dan subbab berikutnya ("Memeriksa pasangan sudut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya komputasi eksak sinus kali kosinus pada sinus kali kosinus (105° serta 62°) yang dianalisis dalam 2C, sedangkan rincian terpadu masuk Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa selisih sudut" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa pasangan sudut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan sinus kali kosinus dengan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Kaitan 2C: bertolak dari 2B, kemudian menjembatani 2D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan berulang pada 2C: menukar tanda tengah menjadi kurang selama manipulasi 105° terhadap 62°.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa pasangan sudut</h3></summary>
-
+  <summary><h3>D. Uji numerik empat desimal sinus kali kosinus (122°, 73°)</h3></summary>
+  <p><strong>Catatan:</strong> Tinjauan 2D menekankan uji numerik empat desimal sinus kali kosinus pada kombinasi 122° dengan 73° bersumber Abramson, 2015, Bab 9.4.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa pasangan sudut secara tepat dalam rangkaian sinus kali kosinus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa pasangan sudut tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Penguasaan dibuktikan lewat keberhasilan menyelesaikan uji numerik empat desimal sinus kali kosinus untuk topik sinus kali kosinus berbasis sudut 122° beserta 73° (nomor 10).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa pasangan sudut dalam sinus kali kosinus</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dimensi hitung terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pokok bahasan 2D: uji numerik empat desimal sinus kali kosinus di sudut 122° dan 73°</li>
+    <li>Verifikasi numerik 2D melawan bentuk eksak (rujukan Abramson, 2015, Bab 9.4)</li>
+    <li>Pengendalian tanda kuadran 2D agar terhindar dari menukar tanda tengah menjadi kurang</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa pasangan sudut sebagaimana dirumuskan pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Unsur istilah yang menyusunnya (memeriksa pasangan sudut) diurai lebih dulu, sebab kekeliruan pada sinus kali kosinus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pasangan α, β pada 2D diwakili (122°, 73°); seluruh operasi tunduk pada seluruh pasangan sudut real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa pasangan sudut diringkas oleh pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa pasangan sudut pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Ubah sin α cos β = ½[sin(α + β) + sin(α − β)] bagi α=132°, β=78° (Abramson, 2015, Bab 9.4).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa pasangan sudut dari awal sampai akhir: rumusan soal, penerapan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC pada memeriksa pasangan sudut, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa pasangan sudut yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa pasangan sudut dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Hitung sin 132°·cos 78°: ½(sin 210°+sin 54°)=½(-0,5000+0,8090)≈0,1545 (langsung≈0,1545). Latihan #10: cek cos 132°·sin 78°. Jawab: ≈-0,6545.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sinus kali kosinus dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pada 2D, uraian dikhususkan bagi uji numerik empat desimal sinus kali kosinus topik sinus kali kosinus (sudut 122°, 73°); kelanjutan teknis ada pada Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, memeriksa pasangan sudut kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sinus kali kosinus untuk dipakai pada bab berikutnya, "Kosinus kali sinus". Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem hukum kosinus, luas setengah bc sin A, dan Heron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa pasangan sudut sebagai bahan mentahnya.</p>
-
+  <p>Posisi 2D meneruskan hasil 2C sebagai landasan bagi 2E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Perhatikan kesalahan 2D, yaitu menukar tanda tengah menjadi kurang apabila sudutnya 122° serta 73°.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Rekayasa soal sinus kali kosinus (139°, 14°)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus 2E: rekayasa soal sinus kali kosinus menggunakan sudut uji (139°, 14°); acuan Abramson, 2015, Bab 9.4.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Peserta didik menguasai rekayasa soal sinus kali kosinus saat menganalisis sinus kali kosinus melalui uji sudut 139° terhadap 14° (kasus #11).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bahasan 2E: rekayasa soal sinus kali kosinus di sudut 139° dan 14°</li>
+    <li>Verifikasi numerik 2E melawan bentuk eksak (rujukan Abramson, 2015, Bab 9.4)</li>
+    <li>Pengendalian tanda kuadran 2E agar terhindar dari menukar tanda tengah menjadi kurang</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Simbol α dan β pada 2E menyatakan sudut real dalam derajat (139°, 14°); domain: seluruh pasangan sudut real α, β.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ubah sin α cos β = ½[sin(α + β) + sin(α − β)] bagi α=149°, β=19° (Abramson, 2015, Bab 9.4).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Hitung sin 149°·cos 19°: ½(sin 168°+sin 130°)=½(0,2079+0,7660)≈0,4870 (langsung≈0,4870). Latihan #11: cek cos 149°·sin 19°. Jawab: ≈-0,2791.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Cakupan 2E berhenti pada rekayasa soal sinus kali kosinus untuk sinus kali kosinus (139°, 14°); topik lanjut berada di Buku 14–15 (persamaan trigonometri).</p>
+  <h4>Keterkaitan</h4>
+  <p>Prasyarat 2E bersumber dari 2D, lalu mengarah menuju Bab 3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Waspadai kekeliruan 2E: menukar tanda tengah menjadi kurang ketika memproses 139° dengan 14°.</p>
+  </details>
 </details>
-
 <details>
 <summary><h2>Bab 3: Kosinus kali sinus</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Identitas Hasil Kali dan Rumus Produktif" (Bidang Matematika, cabang Trigonometri, kelompok 03. Identitas dan Persamaan Trigonometri). Isi bab bergerak melalui urutan terbalik; Contoh 50 dan 10 derajat; Memeriksa tanda; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kosinus kali sinus sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Urutan terbalik</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan urutan terbalik secara tepat dalam rangkaian kosinus kali sinus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok urutan terbalik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok urutan terbalik dalam kosinus kali sinus</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; dimensi hitung terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: urutan terbalik dipahami mengikuti pakem cabang Trigonometri — jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Istilah penyusunnya — urutan terbalik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kosinus kali sinus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada urutan terbalik bertumpu pada pakem cabang ini: hukum kosinus, luas setengah bc sin A, dan Heron. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal urutan terbalik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kosinus kali sinus diambil kasus yang memuat urutan terbalik, lalu urutan terbalik dikerjakan mengikuti pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data urutan terbalik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga urutan terbalik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kosinus kali sinus dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh 50 dan 10 derajat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, urutan terbalik meletakkan bekal bagi seluruh rangkaian kosinus kali sinus. Ke depan, hasilnya diteruskan ke "Contoh 50 dan 10 derajat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan kosinus kali sinus dengan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Menurunkan cos α sin β = ½[sin(α+β)−sin(α−β)] beserta pemeriksaan urutan sudut.</p>
 
   <details>
-  <summary><h3>B. Contoh 50 dan 10 derajat</h3></summary>
-
+  <summary><h3>A. Karakteristik dasar kosinus kali sinus (64°, 50°)</h3></summary>
+  <p><strong>Catatan:</strong> Dalam 3A, karakteristik dasar kosinus kali sinus diuji secara numerik lewat (64°, 50°) sesuai Stewart et al., 2016, Bab 7.3.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh 50 dan 10 derajat secara tepat dalam rangkaian kosinus kali sinus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh 50 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Kompetensi target ialah ketepatan menghitung karakteristik dasar kosinus kali sinus bagi kosinus kali sinus apabila masukan sudutnya 64° dengan 50° (latihan #12).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh 50 dalam kosinus kali sinus</li>
-    <li>Pokok 10 derajat pada subbab ini</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; kerangka kerja terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pokok bahasan 3A: karakteristik dasar kosinus kali sinus di sudut 64° dan 50°</li>
+    <li>Verifikasi numerik 3A melawan bentuk eksak (rujukan Stewart et al., 2016, Bab 7.3)</li>
+    <li>Pengendalian tanda kuadran 3A agar terhindar dari membalik urutan sin(α−β) saat α kurang dari β</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh 50 dan 10 derajat dipahami mengikuti pakem cabang Trigonometri — hukum kosinus, luas setengah bc sin A, dan Heron. Pembaca dikenalkan pada kosakata pokoknya — contoh 50; 10 derajat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kosinus kali sinus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Besaran α (64°) maupun β (50°) di 3A didefinisikan di lingkaran satuan; syarat: seluruh α, β real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh 50 dan 10 derajat bertumpu pada pakem cabang ini: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh 50 dan 10 derajat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pakai cos α sin β = ½[sin(α + β) − sin(α − β)] dengan α=74°, β=55° (Stewart et al., 2016, Bab 7.3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kosinus kali sinus diambil kasus yang memuat contoh 50, lalu contoh 50 dan 10 derajat dikerjakan mengikuti pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh 50 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh 50 dan 10 derajat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Nilai cos 74°·sin 55°: ½(sin 129°−sin 19°)=½(0,7771−0,3256)≈0,2258. Latihan #12: verifikasi hasil kali langsungnya. Jawab: ≈0,2258.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kosinus kali sinus. Ruang subbab sebelumnya ("Urutan terbalik") dan subbab berikutnya ("Memeriksa tanda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Lingkup 3A meliputi karakteristik dasar kosinus kali sinus bagi kosinus kali sinus dengan sudut 64° dan 50°; materi di luarnya ditangani Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Urutan terbalik" sebagai bekal masuk; tanpa bekal itu, contoh 50 dan 10 derajat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa tanda", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan kosinus kali sinus dengan pakem radian = busur/jari-jari dan 360 derajat = 2 pi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Materi 3A memanfaatkan bekal Bab 2 guna menopang 3B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh 50 dan 10 derajat, kekeliruan khas pembaca adalah tertukar antara contoh 50 dan 10 derajat, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Hindari galat 3A berupa membalik urutan sin(α−β) saat α kurang dari β waktu menghitung nilai 64° maupun 50°.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa tanda</h3></summary>
-
+  <summary><h3>B. Derivasi aljabar kosinus kali sinus (81°, 61°)</h3></summary>
+  <p><strong>Catatan:</strong> Subpokok 3B membedah derivasi aljabar kosinus kali sinus ketika sudut bernilai 81° serta 61° merujuk Stewart et al., 2016, Bab 7.3.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tanda secara tepat dalam rangkaian kosinus kali sinus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa tanda dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Capaian subbab menguji kemampuan memeriksa tanda serta nilai derivasi aljabar kosinus kali sinus pada bahasan kosinus kali sinus lewat sudut 81° dan 61° (kode 13).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa tanda dalam kosinus kali sinus</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; dimensi hitung terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pokok bahasan 3B: derivasi aljabar kosinus kali sinus di sudut 81° dan 61°</li>
+    <li>Verifikasi numerik 3B melawan bentuk eksak (rujukan Stewart et al., 2016, Bab 7.3)</li>
+    <li>Pengendalian tanda kuadran 3B agar terhindar dari membalik urutan sin(α−β) saat α kurang dari β</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa tanda sebagaimana dirumuskan pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Unsur istilah yang menyusunnya (memeriksa tanda) diurai lebih dulu, sebab kekeliruan pada kosinus kali sinus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Dalam 3B, sudut α=81° bersama β=61° dinyatakan dalam derajat baku dengan ketentuan seluruh α, β real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa tanda diringkas oleh pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa tanda pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pakai cos α sin β = ½[sin(α + β) − sin(α − β)] dengan α=91°, β=66° (Stewart et al., 2016, Bab 7.3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa tanda dari awal sampai akhir: rumusan soal, penerapan pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga pada memeriksa tanda, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa tanda yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa tanda dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Nilai cos 91°·sin 66°: ½(sin 157°−sin 25°)=½(0,3907−0,4226)≈-0,0159. Latihan #13: verifikasi hasil kali langsungnya. Jawab: ≈-0,0159.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kosinus kali sinus. Ruang subbab sebelumnya ("Contoh 50 dan 10 derajat") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya derivasi aljabar kosinus kali sinus pada kosinus kali sinus (81° serta 61°) yang dianalisis dalam 3B, sedangkan rincian terpadu masuk Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh 50 dan 10 derajat" sebagai bekal masuk; tanpa bekal itu, memeriksa tanda kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem hukum kosinus, luas setengah bc sin A, dan Heron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa tanda sebagai bahan mentahnya.</p>
-
+  <p>Kaitan 3B: bertolak dari 3A, kemudian menjembatani 3C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan berulang pada 3B: membalik urutan sin(α−β) saat α kurang dari β selama manipulasi 81° terhadap 61°.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
+  <summary><h3>C. Komputasi eksak kosinus kali sinus (98°, 72°)</h3></summary>
+  <p><strong>Catatan:</strong> Tinjauan 3C menekankan komputasi eksak kosinus kali sinus pada kombinasi 98° dengan 72° bersumber Stewart et al., 2016, Bab 7.3.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian kosinus kali sinus. Pada akhir subbab, pembaca sanggup membedakan mencatat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kosinus kali sinus.</p>
-
+  <p>Penguasaan dibuktikan lewat keberhasilan menyelesaikan komputasi eksak kosinus kali sinus untuk topik kosinus kali sinus berbasis sudut 98° beserta 72° (nomor 14).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat dalam kosinus kali sinus</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; kerangka kerja terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pokok bahasan 3C: komputasi eksak kosinus kali sinus di sudut 98° dan 72°</li>
+    <li>Verifikasi numerik 3C melawan bentuk eksak (rujukan Stewart et al., 2016, Bab 7.3)</li>
+    <li>Pengendalian tanda kuadran 3C agar terhindar dari membalik urutan sin(α−β) saat α kurang dari β</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat, dibaca persis dalam pakem cabang Trigonometri: hukum kosinus, luas setengah bc sin A, dan Heron. Unsur istilah yang menyusunnya (mencatat) diurai lebih dulu, sebab kekeliruan pada kosinus kali sinus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pasangan α, β pada 3C diwakili (98°, 72°); seluruh operasi tunduk pada seluruh α, β real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pakai cos α sin β = ½[sin(α + β) − sin(α − β)] dengan α=108°, β=77° (Stewart et al., 2016, Bab 7.3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kosinus kali sinus yang memuat mencatat: diketahui dan ditanyakan ditulis lebih dulu, pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d diterapkan pada mencatat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Nilai cos 108°·sin 77°: ½(sin 185°−sin 31°)=½(-0,0872−0,5150)≈-0,3011. Latihan #14: verifikasi hasil kali langsungnya. Jawab: ≈-0,3011.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kosinus kali sinus dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa tanda") dan subbab berikutnya ("Mencatat bentuk akhir") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pada 3C, uraian dikhususkan bagi komputasi eksak kosinus kali sinus topik kosinus kali sinus (sudut 98°, 72°); kelanjutan teknis ada pada Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa tanda" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat bentuk akhir", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Posisi 3C meneruskan hasil 3B sebagai landasan bagi 3D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Perhatikan kesalahan 3C, yaitu membalik urutan sin(α−β) saat α kurang dari β apabila sudutnya 98° serta 72°.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat bentuk akhir</h3></summary>
-
+  <summary><h3>D. Uji numerik empat desimal kosinus kali sinus (115°, 13°)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus 3D: uji numerik empat desimal kosinus kali sinus menggunakan sudut uji (115°, 13°); acuan Stewart et al., 2016, Bab 7.3.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat bentuk akhir secara tepat dalam rangkaian kosinus kali sinus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat bentuk akhir tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Peserta didik menguasai uji numerik empat desimal kosinus kali sinus saat menganalisis kosinus kali sinus melalui uji sudut 115° terhadap 13° (kasus #15).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat bentuk akhir dalam kosinus kali sinus</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; dimensi hitung terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pokok bahasan 3D: uji numerik empat desimal kosinus kali sinus di sudut 115° dan 13°</li>
+    <li>Verifikasi numerik 3D melawan bentuk eksak (rujukan Stewart et al., 2016, Bab 7.3)</li>
+    <li>Pengendalian tanda kuadran 3D agar terhindar dari membalik urutan sin(α−β) saat α kurang dari β</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat bentuk akhir dipahami mengikuti pakem cabang Trigonometri — jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Unsur istilah yang menyusunnya (mencatat bentuk akhir) diurai lebih dulu, sebab kekeliruan pada kosinus kali sinus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Simbol α dan β pada 3D menyatakan sudut real dalam derajat (115°, 13°); domain: seluruh α, β real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat bentuk akhir bertumpu pada pakem cabang ini: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat bentuk akhir dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pakai cos α sin β = ½[sin(α + β) − sin(α − β)] dengan α=125°, β=18° (Stewart et al., 2016, Bab 7.3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kosinus kali sinus diambil kasus yang memuat mencatat bentuk akhir, lalu mencatat bentuk akhir dikerjakan mengikuti pakem hukum kosinus, luas setengah bc sin A, dan Heron sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat bentuk akhir dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat bentuk akhir harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Nilai cos 125°·sin 18°: ½(sin 143°−sin 107°)=½(0,6018−0,9563)≈-0,1772. Latihan #15: verifikasi hasil kali langsungnya. Jawab: ≈-0,1772.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kosinus kali sinus. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan 3D berhenti pada uji numerik empat desimal kosinus kali sinus untuk kosinus kali sinus (115°, 13°); topik lanjut berada di Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, mencatat bentuk akhir kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kosinus kali sinus untuk dipakai pada bab berikutnya, "Kosinus kali kosinus". Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan kosinus kali sinus dengan pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Prasyarat 3D bersumber dari 3C, lalu mengarah menuju 3E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Waspadai kekeliruan 3D: membalik urutan sin(α−β) saat α kurang dari β ketika memproses 115° dengan 13°.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Rekayasa soal kosinus kali sinus (132°, 24°)</h3></summary>
+  <p><strong>Catatan:</strong> Bagian 3E mengulas rekayasa soal kosinus kali sinus pada pasangan (132°, 24°) merujuk Stewart et al., 2016, Bab 7.3.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca terampil menguraikan rekayasa soal kosinus kali sinus dalam konteks kosinus kali sinus, mencakup verifikasi pasangan 132° serta 24° pada butir #16.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bahasan 3E: rekayasa soal kosinus kali sinus di sudut 132° dan 24°</li>
+    <li>Verifikasi numerik 3E melawan bentuk eksak (rujukan Stewart et al., 2016, Bab 7.3)</li>
+    <li>Pengendalian tanda kuadran 3E agar terhindar dari membalik urutan sin(α−β) saat α kurang dari β</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada 3E, α=132° dan β=24° menjadi variabel sudut uji dengan syarat domain seluruh α, β real.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pakai cos α sin β = ½[sin(α + β) − sin(α − β)] dengan α=142°, β=29° (Stewart et al., 2016, Bab 7.3).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Nilai cos 142°·sin 29°: ½(sin 171°−sin 113°)=½(0,1564−0,9205)≈-0,3820. Latihan #16: verifikasi hasil kali langsungnya. Jawab: ≈-0,3820.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan 3E dibatasi khusus rekayasa soal kosinus kali sinus dari kosinus kali sinus pada kasus 132°/24° tanpa masuk wilayah Buku 14–15 (persamaan trigonometri).</p>
+  <h4>Keterkaitan</h4>
+  <p>Bagian 3E melanjutkan konsep 3D sekaligus menyiapkan 3F.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Jebakan khas 3E meliputi membalik urutan sin(α−β) saat α kurang dari β saat menguji pasangan 132° beserta 24°.</p>
+  </details>
+  <details>
+  <summary><h3>F. Audit tanda kuadran kosinus kali sinus (149°, 35°)</h3></summary>
+  <p><strong>Catatan:</strong> Pemaparan 3F menitikberatkan audit tanda kuadran kosinus kali sinus bagi sudut 149° dan 35° menurut Stewart et al., 2016, Bab 7.3.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Diharapkan pembelajar mampu membuktikan audit tanda kuadran kosinus kali sinus terkait kosinus kali sinus memakai data sudut 149° maupun 35° (indeks 17).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bahasan 3F: audit tanda kuadran kosinus kali sinus di sudut 149° dan 35°</li>
+    <li>Verifikasi numerik 3F melawan bentuk eksak (rujukan Stewart et al., 2016, Bab 7.3)</li>
+    <li>Pengendalian tanda kuadran 3F agar terhindar dari membalik urutan sin(α−β) saat α kurang dari β</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi 3F memakai α serta β berdimensi sudut (149°/35°), dibatasi seluruh α, β real.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pakai cos α sin β = ½[sin(α + β) − sin(α − β)] dengan α=159°, β=40° (Stewart et al., 2016, Bab 7.3).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Nilai cos 159°·sin 40°: ½(sin 199°−sin 119°)=½(-0,3256−0,8746)≈-0,6001. Latihan #17: verifikasi hasil kali langsungnya. Jawab: ≈-0,6001.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Batas 3F: hanya meninjau audit tanda kuadran kosinus kali sinus dalam kosinus kali sinus (149°, 35°). Perluasan berikutnya dikaji di Buku 14–15 (persamaan trigonometri).</p>
+  <h4>Keterkaitan</h4>
+  <p>Alur 3F berpijak pada 3E dan terhubung langsung ke Bab 4.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Kesilapan umum di 3F yakni membalik urutan sin(α−β) saat α kurang dari β untuk sudut masukan 149° dan 35°.</p>
+  </details>
 </details>
-
 <details>
 <summary><h2>Bab 4: Kosinus kali kosinus</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Identitas Hasil Kali dan Rumus Produktif" (Bidang Matematika, cabang Trigonometri, kelompok 03. Identitas dan Persamaan Trigonometri). Isi bab bergerak melalui setengah jumlah dua kosinus; Contoh 50 dan 30 derajat; Memeriksa hasil; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kosinus kali kosinus sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Setengah jumlah dua kosinus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan setengah jumlah dua kosinus secara tepat dalam rangkaian kosinus kali kosinus. Pada akhir subbab, pembaca sanggup membedakan setengah jumlah dua kosinus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kosinus kali kosinus.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok setengah jumlah dua kosinus dalam kosinus kali kosinus</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti setengah jumlah dua kosinus sebagaimana dirumuskan pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Istilah penyusunnya — setengah jumlah dua kosinus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kosinus kali kosinus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur setengah jumlah dua kosinus diringkas oleh pakem cabang berikut: hukum kosinus, luas setengah bc sin A, dan Heron. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi setengah jumlah dua kosinus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus setengah jumlah dua kosinus dari awal sampai akhir: rumusan soal, penerapan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d pada setengah jumlah dua kosinus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data setengah jumlah dua kosinus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang setengah jumlah dua kosinus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kosinus kali kosinus dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh 50 dan 30 derajat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, setengah jumlah dua kosinus meletakkan bekal bagi seluruh rangkaian kosinus kali kosinus. Ke depan, hasilnya diteruskan ke "Contoh 50 dan 30 derajat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem perbandingan demi-sami-desa pada segitiga siku-siku; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil setengah jumlah dua kosinus sebagai bahan mentahnya.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Menurunkan cos α cos β = ½[cos(α−β)+cos(α+β)] untuk analisis superposisi.</p>
 
   <details>
-  <summary><h3>B. Contoh 50 dan 30 derajat</h3></summary>
-
+  <summary><h3>A. Karakteristik dasar kosinus kali kosinus (87°, 50°)</h3></summary>
+  <p><strong>Catatan:</strong> Subpokok 4A membedah karakteristik dasar kosinus kali kosinus ketika sudut bernilai 87° serta 50° merujuk Abramson, 2015, Bab 9.4.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh 50 dan 30 derajat secara tepat dalam rangkaian kosinus kali kosinus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh 50 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Capaian subbab menguji kemampuan memeriksa tanda serta nilai karakteristik dasar kosinus kali kosinus pada bahasan kosinus kali kosinus lewat sudut 87° dan 50° (kode 18).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh 50 dalam kosinus kali kosinus</li>
-    <li>Pokok 30 derajat pada subbab ini</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pokok bahasan 4A: karakteristik dasar kosinus kali kosinus di sudut 87° dan 50°</li>
+    <li>Verifikasi numerik 4A melawan bentuk eksak (rujukan Abramson, 2015, Bab 9.4)</li>
+    <li>Pengendalian tanda kuadran 4A agar terhindar dari menggunakan sinus bukan kosinus pada hasil</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh 50 dan 30 derajat sebagaimana dirumuskan pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Pembaca dikenalkan pada kosakata pokoknya — contoh 50; 30 derajat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kosinus kali kosinus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Dalam 4A, sudut α=87° bersama β=50° dinyatakan dalam derajat baku dengan ketentuan seluruh α, β real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh 50 dan 30 derajat diringkas oleh pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh 50 dan 30 derajat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Gunakan cos α cos β = ½[cos(α − β) + cos(α + β)] untuk α=97°, β=55° (Abramson, 2015, Bab 9.4).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh 50 dari awal sampai akhir: rumusan soal, penerapan pakem radian = busur/jari-jari dan 360 derajat = 2 pi pada contoh 50 dan 30 derajat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh 50 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh 50 dan 30 derajat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Uji cos 97°·cos 55°: ½(0,7431+-0,8829)≈-0,0699 (=hasil kali -0,0699). Latihan #18: evaluasi sin 97°·sin 55°. Jawab: ≈0,8130.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kosinus kali kosinus dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Setengah jumlah dua kosinus") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya karakteristik dasar kosinus kali kosinus pada kosinus kali kosinus (87° serta 50°) yang dianalisis dalam 4A, sedangkan rincian terpadu masuk Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Setengah jumlah dua kosinus" sebagai bekal masuk; tanpa bekal itu, contoh 50 dan 30 derajat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem hukum kosinus, luas setengah bc sin A, dan Heron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh 50 dan 30 derajat sebagai bahan mentahnya.</p>
-
+  <p>Kaitan 4A: bertolak dari Bab 3, kemudian menjembatani 4B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh 50 dan 30 derajat rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kosinus kali kosinus. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Kekeliruan berulang pada 4A: menggunakan sinus bukan kosinus pada hasil selama manipulasi 87° terhadap 50°.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
+  <summary><h3>B. Derivasi aljabar kosinus kali kosinus (104°, 61°)</h3></summary>
+  <p><strong>Catatan:</strong> Tinjauan 4B menekankan derivasi aljabar kosinus kali kosinus pada kombinasi 104° dengan 61° bersumber Abramson, 2015, Bab 9.4.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian kosinus kali kosinus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Penguasaan dibuktikan lewat keberhasilan menyelesaikan derivasi aljabar kosinus kali kosinus untuk topik kosinus kali kosinus berbasis sudut 104° beserta 61° (nomor 19).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam kosinus kali kosinus</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dimensi hitung terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pokok bahasan 4B: derivasi aljabar kosinus kali kosinus di sudut 104° dan 61°</li>
+    <li>Verifikasi numerik 4B melawan bentuk eksak (rujukan Abramson, 2015, Bab 9.4)</li>
+    <li>Pengendalian tanda kuadran 4B agar terhindar dari menggunakan sinus bukan kosinus pada hasil</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kosinus kali kosinus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pasangan α, β pada 4B diwakili (104°, 61°); seluruh operasi tunduk pada seluruh α, β real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Gunakan cos α cos β = ½[cos(α − β) + cos(α + β)] untuk α=114°, β=66° (Abramson, 2015, Bab 9.4).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kosinus kali kosinus yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum kosinus, luas setengah bc sin A, dan Heron diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Uji cos 114°·cos 66°: ½(0,6691+-1,0000)≈-0,1654 (=hasil kali -0,1654). Latihan #19: evaluasi sin 114°·sin 66°. Jawab: ≈0,8346.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kosinus kali kosinus. Ruang subbab sebelumnya ("Contoh 50 dan 30 derajat") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pada 4B, uraian dikhususkan bagi derivasi aljabar kosinus kali kosinus topik kosinus kali kosinus (sudut 104°, 61°); kelanjutan teknis ada pada Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh 50 dan 30 derajat" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian kosinus kali kosinus. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam kosinus kali kosinus</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; kerangka kerja terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat, dibaca persis dalam pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Pembaca dikenalkan pada kosakata pokoknya — mencatat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kosinus kali kosinus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum kosinus, luas setengah bc sin A, dan Heron. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kosinus kali kosinus yang memuat mencatat: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah diterapkan pada mencatat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kosinus kali kosinus. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mengubah hasil kali ke jumlah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mengubah hasil kali ke jumlah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Mengubah hasil kali ke jumlah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengubah hasil kali ke jumlah secara tepat dalam rangkaian kosinus kali kosinus. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mengubah hasil kali ke jumlah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mengubah hasil kali ke jumlah dalam kosinus kali kosinus</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dimensi hitung terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mengubah hasil kali ke jumlah, dibaca persis dalam pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Istilah penyusunnya — mengubah hasil kali ke jumlah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kosinus kali kosinus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mengubah hasil kali ke jumlah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mengubah hasil kali ke jumlah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kosinus kali kosinus yang memuat mengubah hasil kali ke jumlah: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum kosinus, luas setengah bc sin A, dan Heron diterapkan pada mengubah hasil kali ke jumlah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mengubah hasil kali ke jumlah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mengubah hasil kali ke jumlah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kosinus kali kosinus dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat") dan subbab berikutnya ("Memeriksa pasangan sudut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, mengubah hasil kali ke jumlah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa pasangan sudut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Posisi 4B meneruskan hasil 4A sebagai landasan bagi 4C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mengubah hasil kali ke jumlah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (vektor hasil kali titik: proyeksi dan sudut; usaha F titik d); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Perhatikan kesalahan 4B, yaitu menggunakan sinus bukan kosinus pada hasil apabila sudutnya 104° serta 61°.</p>
   </details>
-
   <details>
-  <summary><h3>F. Memeriksa pasangan sudut</h3></summary>
-
+  <summary><h3>C. Komputasi eksak kosinus kali kosinus (121°, 72°)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus 4C: komputasi eksak kosinus kali kosinus menggunakan sudut uji (121°, 72°); acuan Abramson, 2015, Bab 9.4.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa pasangan sudut secara tepat dalam rangkaian kosinus kali kosinus. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa pasangan sudut — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Peserta didik menguasai komputasi eksak kosinus kali kosinus saat menganalisis kosinus kali kosinus melalui uji sudut 121° terhadap 72° (kasus #20).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa pasangan sudut dalam kosinus kali kosinus</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; kerangka kerja terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pokok bahasan 4C: komputasi eksak kosinus kali kosinus di sudut 121° dan 72°</li>
+    <li>Verifikasi numerik 4C melawan bentuk eksak (rujukan Abramson, 2015, Bab 9.4)</li>
+    <li>Pengendalian tanda kuadran 4C agar terhindar dari menggunakan sinus bukan kosinus pada hasil</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa pasangan sudut dipahami mengikuti pakem cabang Trigonometri — jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Pembaca dikenalkan pada kosakata pokoknya — memeriksa pasangan sudut — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kosinus kali kosinus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Simbol α dan β pada 4C menyatakan sudut real dalam derajat (121°, 72°); domain: seluruh α, β real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa pasangan sudut bertumpu pada pakem cabang ini: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa pasangan sudut dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Gunakan cos α cos β = ½[cos(α − β) + cos(α + β)] untuk α=131°, β=77° (Abramson, 2015, Bab 9.4).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kosinus kali kosinus diambil kasus yang memuat memeriksa pasangan sudut, lalu memeriksa pasangan sudut dikerjakan mengikuti pakem hukum kosinus, luas setengah bc sin A, dan Heron sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa pasangan sudut dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa pasangan sudut harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Uji cos 131°·cos 77°: ½(0,5878+-0,8829)≈-0,1476 (=hasil kali -0,1476). Latihan #20: evaluasi sin 131°·sin 77°. Jawab: ≈0,7354.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kosinus kali kosinus. Ruang subbab sebelumnya ("Mengubah hasil kali ke jumlah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan 4C berhenti pada komputasi eksak kosinus kali kosinus untuk kosinus kali kosinus (121°, 72°); topik lanjut berada di Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengubah hasil kali ke jumlah" sebagai bekal masuk; tanpa bekal itu, memeriksa pasangan sudut kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kosinus kali kosinus untuk dipakai pada bab berikutnya, "Sinus kali sinus". Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan kosinus kali kosinus dengan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Prasyarat 4C bersumber dari 4B, lalu mengarah menuju 4D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Waspadai kekeliruan 4C: menggunakan sinus bukan kosinus pada hasil ketika memproses 121° dengan 72°.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Uji numerik empat desimal kosinus kali kosinus (138°, 13°)</h3></summary>
+  <p><strong>Catatan:</strong> Bagian 4D mengulas uji numerik empat desimal kosinus kali kosinus pada pasangan (138°, 13°) merujuk Abramson, 2015, Bab 9.4.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca terampil menguraikan uji numerik empat desimal kosinus kali kosinus dalam konteks kosinus kali kosinus, mencakup verifikasi pasangan 138° serta 13° pada butir #21.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bahasan 4D: uji numerik empat desimal kosinus kali kosinus di sudut 138° dan 13°</li>
+    <li>Verifikasi numerik 4D melawan bentuk eksak (rujukan Abramson, 2015, Bab 9.4)</li>
+    <li>Pengendalian tanda kuadran 4D agar terhindar dari menggunakan sinus bukan kosinus pada hasil</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada 4D, α=138° dan β=13° menjadi variabel sudut uji dengan syarat domain seluruh α, β real.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan cos α cos β = ½[cos(α − β) + cos(α + β)] untuk α=148°, β=18° (Abramson, 2015, Bab 9.4).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Uji cos 148°·cos 18°: ½(-0,6428+-0,9703)≈-0,8065 (=hasil kali -0,8065). Latihan #21: evaluasi sin 148°·sin 18°. Jawab: ≈0,1638.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan 4D dibatasi khusus uji numerik empat desimal kosinus kali kosinus dari kosinus kali kosinus pada kasus 138°/13° tanpa masuk wilayah Buku 14–15 (persamaan trigonometri).</p>
+  <h4>Keterkaitan</h4>
+  <p>Bagian 4D melanjutkan konsep 4C sekaligus menyiapkan 4E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Jebakan khas 4D meliputi menggunakan sinus bukan kosinus pada hasil saat menguji pasangan 138° beserta 13°.</p>
+  </details>
+  <details>
+  <summary><h3>E. Rekayasa soal kosinus kali kosinus (15°, 24°)</h3></summary>
+  <p><strong>Catatan:</strong> Pemaparan 4E menitikberatkan rekayasa soal kosinus kali kosinus bagi sudut 15° dan 24° menurut Abramson, 2015, Bab 9.4.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Diharapkan pembelajar mampu membuktikan rekayasa soal kosinus kali kosinus terkait kosinus kali kosinus memakai data sudut 15° maupun 24° (indeks 22).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bahasan 4E: rekayasa soal kosinus kali kosinus di sudut 15° dan 24°</li>
+    <li>Verifikasi numerik 4E melawan bentuk eksak (rujukan Abramson, 2015, Bab 9.4)</li>
+    <li>Pengendalian tanda kuadran 4E agar terhindar dari menggunakan sinus bukan kosinus pada hasil</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi 4E memakai α serta β berdimensi sudut (15°/24°), dibatasi seluruh α, β real.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan cos α cos β = ½[cos(α − β) + cos(α + β)] untuk α=25°, β=29° (Abramson, 2015, Bab 9.4).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Uji cos 25°·cos 29°: ½(0,9976+0,5878)≈0,7927 (=hasil kali 0,7927). Latihan #22: evaluasi sin 25°·sin 29°. Jawab: ≈0,2049.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Batas 4E: hanya meninjau rekayasa soal kosinus kali kosinus dalam kosinus kali kosinus (15°, 24°). Perluasan berikutnya dikaji di Buku 14–15 (persamaan trigonometri).</p>
+  <h4>Keterkaitan</h4>
+  <p>Alur 4E berpijak pada 4D dan terhubung langsung ke Bab 5.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Kesilapan umum di 4E yakni menggunakan sinus bukan kosinus pada hasil untuk sudut masukan 15° dan 24°.</p>
+  </details>
 </details>
-
 <details>
 <summary><h2>Bab 5: Sinus kali sinus</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Identitas Hasil Kali dan Rumus Produktif" (Bidang Matematika, cabang Trigonometri, kelompok 03. Identitas dan Persamaan Trigonometri). Isi bab bergerak melalui setengah selisih kosinus; Contoh 70 dan 20 derajat; Memeriksa tanda; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sinus kali sinus sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Setengah selisih kosinus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan setengah selisih kosinus secara tepat dalam rangkaian sinus kali sinus. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai setengah selisih kosinus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok setengah selisih kosinus dalam sinus kali sinus</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dimensi hitung terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: setengah selisih kosinus dipahami mengikuti pakem cabang Trigonometri — hukum kosinus, luas setengah bc sin A, dan Heron. Unsur istilah yang menyusunnya (setengah selisih kosinus) diurai lebih dulu, sebab kekeliruan pada sinus kali sinus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada setengah selisih kosinus bertumpu pada pakem cabang ini: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal setengah selisih kosinus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sinus kali sinus diambil kasus yang memuat setengah selisih kosinus, lalu setengah selisih kosinus dikerjakan mengikuti pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data setengah selisih kosinus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga setengah selisih kosinus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sinus kali sinus dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh 70 dan 20 derajat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, setengah selisih kosinus meletakkan bekal bagi seluruh rangkaian sinus kali sinus. Ke depan, hasilnya diteruskan ke "Contoh 70 dan 20 derajat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan sinus kali sinus dengan pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Menurunkan sin α sin β = ½[cos(α−β)−cos(α+β)] dengan menjaga urutan selisih.</p>
 
   <details>
-  <summary><h3>B. Contoh 70 dan 20 derajat</h3></summary>
-
+  <summary><h3>A. Karakteristik dasar sinus kali sinus (100°, 55°)</h3></summary>
+  <p><strong>Catatan:</strong> Tinjauan 5A menekankan karakteristik dasar sinus kali sinus pada kombinasi 100° dengan 55° bersumber Stewart et al., 2016, Bab 7.3.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh 70 dan 20 derajat secara tepat dalam rangkaian sinus kali sinus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh 70 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Penguasaan dibuktikan lewat keberhasilan menyelesaikan karakteristik dasar sinus kali sinus untuk topik sinus kali sinus berbasis sudut 100° beserta 55° (nomor 23).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh 70 dalam sinus kali sinus</li>
-    <li>Pokok 20 derajat pada subbab ini</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; kerangka kerja terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pokok bahasan 5A: karakteristik dasar sinus kali sinus di sudut 100° dan 55°</li>
+    <li>Verifikasi numerik 5A melawan bentuk eksak (rujukan Stewart et al., 2016, Bab 7.3)</li>
+    <li>Pengendalian tanda kuadran 5A agar terhindar dari menukar cos(α−β) dengan cos(α+β)</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh 70 dan 20 derajat sebagaimana dirumuskan pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Pembaca dikenalkan pada kosakata pokoknya — contoh 70; 20 derajat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sinus kali sinus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pasangan α, β pada 5A diwakili (100°, 55°); seluruh operasi tunduk pada semua α, β real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh 70 dan 20 derajat diringkas oleh pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh 70 dan 20 derajat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Terapkan sin α sin β = ½[cos(α − β) − cos(α + β)] pada α=110°, β=60° (Stewart et al., 2016, Bab 7.3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh 70 dari awal sampai akhir: rumusan soal, penerapan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah pada contoh 70 dan 20 derajat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh 70 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh 70 dan 20 derajat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Hitung sin 110°·sin 60°: ½(0,6428−-0,9848)≈0,8138 (verifikasi≈0,8138). Latihan #23: selisihkan dengan cos 110°·cos 60°. Jawab: ≈-0,9848.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sinus kali sinus. Ruang subbab sebelumnya ("Setengah selisih kosinus") dan subbab berikutnya ("Memeriksa tanda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pada 5A, uraian dikhususkan bagi karakteristik dasar sinus kali sinus topik sinus kali sinus (sudut 100°, 55°); kelanjutan teknis ada pada Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Setengah selisih kosinus" sebagai bekal masuk; tanpa bekal itu, contoh 70 dan 20 derajat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa tanda", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem radian = busur/jari-jari dan 360 derajat = 2 pi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh 70 dan 20 derajat sebagai bahan mentahnya.</p>
-
+  <p>Posisi 5A meneruskan hasil Bab 4 sebagai landasan bagi 5B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh 70 dan 20 derajat rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sinus kali sinus. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Perhatikan kesalahan 5A, yaitu menukar cos(α−β) dengan cos(α+β) apabila sudutnya 100° serta 55°.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa tanda</h3></summary>
-
+  <summary><h3>B. Derivasi aljabar sinus kali sinus (117°, 66°)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus 5B: derivasi aljabar sinus kali sinus menggunakan sudut uji (117°, 66°); acuan Stewart et al., 2016, Bab 7.3.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tanda secara tepat dalam rangkaian sinus kali sinus. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa tanda — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Peserta didik menguasai derivasi aljabar sinus kali sinus saat menganalisis sinus kali sinus melalui uji sudut 117° terhadap 66° (kasus #24).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa tanda dalam sinus kali sinus</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pokok bahasan 5B: derivasi aljabar sinus kali sinus di sudut 117° dan 66°</li>
+    <li>Verifikasi numerik 5B melawan bentuk eksak (rujukan Stewart et al., 2016, Bab 7.3)</li>
+    <li>Pengendalian tanda kuadran 5B agar terhindar dari menukar cos(α−β) dengan cos(α+β)</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa tanda sebagaimana dirumuskan pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Istilah penyusunnya — memeriksa tanda — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sinus kali sinus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Simbol α dan β pada 5B menyatakan sudut real dalam derajat (117°, 66°); domain: semua α, β real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa tanda diringkas oleh pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa tanda pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Terapkan sin α sin β = ½[cos(α − β) − cos(α + β)] pada α=127°, β=71° (Stewart et al., 2016, Bab 7.3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa tanda dari awal sampai akhir: rumusan soal, penerapan pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga pada memeriksa tanda, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa tanda yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa tanda dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Hitung sin 127°·sin 71°: ½(0,5592−-0,9511)≈0,7551 (verifikasi≈0,7551). Latihan #24: selisihkan dengan cos 127°·cos 71°. Jawab: ≈-0,9511.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sinus kali sinus dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh 70 dan 20 derajat") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan 5B berhenti pada derivasi aljabar sinus kali sinus untuk sinus kali sinus (117°, 66°); topik lanjut berada di Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh 70 dan 20 derajat" sebagai bekal masuk; tanpa bekal itu, memeriksa tanda kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem perbandingan demi-sami-desa pada segitiga siku-siku; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa tanda sebagai bahan mentahnya.</p>
-
+  <p>Prasyarat 5B bersumber dari 5A, lalu mengarah menuju 5C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Waspadai kekeliruan 5B: menukar cos(α−β) dengan cos(α+β) ketika memproses 117° dengan 66°.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
+  <summary><h3>C. Komputasi eksak sinus kali sinus (134°, 77°)</h3></summary>
+  <p><strong>Catatan:</strong> Bagian 5C mengulas komputasi eksak sinus kali sinus pada pasangan (134°, 77°) merujuk Stewart et al., 2016, Bab 7.3.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian sinus kali sinus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca terampil menguraikan komputasi eksak sinus kali sinus dalam konteks sinus kali sinus, mencakup verifikasi pasangan 134° serta 77° pada butir #25.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat dalam sinus kali sinus</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pokok bahasan 5C: komputasi eksak sinus kali sinus di sudut 134° dan 77°</li>
+    <li>Verifikasi numerik 5C melawan bentuk eksak (rujukan Stewart et al., 2016, Bab 7.3)</li>
+    <li>Pengendalian tanda kuadran 5C agar terhindar dari menukar cos(α−β) dengan cos(α+β)</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat, dibaca persis dalam pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Unsur istilah yang menyusunnya (mencatat) diurai lebih dulu, sebab kekeliruan pada sinus kali sinus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada 5C, α=134° dan β=77° menjadi variabel sudut uji dengan syarat domain semua α, β real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Terapkan sin α sin β = ½[cos(α − β) − cos(α + β)] pada α=144°, β=82° (Stewart et al., 2016, Bab 7.3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sinus kali sinus yang memuat mencatat: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah diterapkan pada mencatat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Hitung sin 144°·sin 82°: ½(0,4695−-0,6947)≈0,5821 (verifikasi≈0,5821). Latihan #25: selisihkan dengan cos 144°·cos 82°. Jawab: ≈-0,6947.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sinus kali sinus. Ruang subbab sebelumnya ("Memeriksa tanda") dan subbab berikutnya ("Memeriksa pasangan sudut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan 5C dibatasi khusus komputasi eksak sinus kali sinus dari sinus kali sinus pada kasus 134°/77° tanpa masuk wilayah Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa tanda" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa pasangan sudut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bagian 5C melanjutkan konsep 5B sekaligus menyiapkan 5D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Jebakan khas 5C meliputi menukar cos(α−β) dengan cos(α+β) saat menguji pasangan 134° beserta 77°.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa pasangan sudut</h3></summary>
-
+  <summary><h3>D. Uji numerik empat desimal sinus kali sinus (151°, 18°)</h3></summary>
+  <p><strong>Catatan:</strong> Pemaparan 5D menitikberatkan uji numerik empat desimal sinus kali sinus bagi sudut 151° dan 18° menurut Stewart et al., 2016, Bab 7.3.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa pasangan sudut secara tepat dalam rangkaian sinus kali sinus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa pasangan sudut dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Diharapkan pembelajar mampu membuktikan uji numerik empat desimal sinus kali sinus terkait sinus kali sinus memakai data sudut 151° maupun 18° (indeks 26).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa pasangan sudut dalam sinus kali sinus</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pokok bahasan 5D: uji numerik empat desimal sinus kali sinus di sudut 151° dan 18°</li>
+    <li>Verifikasi numerik 5D melawan bentuk eksak (rujukan Stewart et al., 2016, Bab 7.3)</li>
+    <li>Pengendalian tanda kuadran 5D agar terhindar dari menukar cos(α−β) dengan cos(α+β)</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa pasangan sudut dipahami mengikuti pakem cabang Trigonometri — jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Istilah penyusunnya — memeriksa pasangan sudut — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sinus kali sinus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Notasi 5D memakai α serta β berdimensi sudut (151°/18°), dibatasi semua α, β real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa pasangan sudut bertumpu pada pakem cabang ini: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa pasangan sudut dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Terapkan sin α sin β = ½[cos(α − β) − cos(α + β)] pada α=161°, β=23° (Stewart et al., 2016, Bab 7.3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sinus kali sinus diambil kasus yang memuat memeriksa pasangan sudut, lalu memeriksa pasangan sudut dikerjakan mengikuti pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa pasangan sudut dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa pasangan sudut harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Hitung sin 161°·sin 23°: ½(-0,7431−-0,9976)≈0,1272 (verifikasi≈0,1272). Latihan #26: selisihkan dengan cos 161°·cos 23°. Jawab: ≈-0,9976.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sinus kali sinus dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Batas 5D: hanya meninjau uji numerik empat desimal sinus kali sinus dalam sinus kali sinus (151°, 18°). Perluasan berikutnya dikaji di Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, memeriksa pasangan sudut kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sinus kali sinus untuk dipakai pada bab berikutnya, "Jumlah ke hasil kali". Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan sinus kali sinus dengan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Alur 5D berpijak pada 5C dan terhubung langsung ke 5E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Kesilapan umum di 5D yakni menukar cos(α−β) dengan cos(α+β) untuk sudut masukan 151° dan 18°.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Rekayasa soal sinus kali sinus (28°, 29°)</h3></summary>
+  <p><strong>Catatan:</strong> Dalam 5E, rekayasa soal sinus kali sinus diuji secara numerik lewat (28°, 29°) sesuai Stewart et al., 2016, Bab 7.3.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Kompetensi target ialah ketepatan menghitung rekayasa soal sinus kali sinus bagi sinus kali sinus apabila masukan sudutnya 28° dengan 29° (latihan #27).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bahasan 5E: rekayasa soal sinus kali sinus di sudut 28° dan 29°</li>
+    <li>Verifikasi numerik 5E melawan bentuk eksak (rujukan Stewart et al., 2016, Bab 7.3)</li>
+    <li>Pengendalian tanda kuadran 5E agar terhindar dari menukar cos(α−β) dengan cos(α+β)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Besaran α (28°) maupun β (29°) di 5E didefinisikan di lingkaran satuan; syarat: semua α, β real.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Terapkan sin α sin β = ½[cos(α − β) − cos(α + β)] pada α=38°, β=34° (Stewart et al., 2016, Bab 7.3).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Hitung sin 38°·sin 34°: ½(0,9976−0,3090)≈0,3443 (verifikasi≈0,3443). Latihan #27: selisihkan dengan cos 38°·cos 34°. Jawab: ≈0,3090.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Lingkup 5E meliputi rekayasa soal sinus kali sinus bagi sinus kali sinus dengan sudut 28° dan 29°; materi di luarnya ditangani Buku 14–15 (persamaan trigonometri).</p>
+  <h4>Keterkaitan</h4>
+  <p>Materi 5E memanfaatkan bekal 5D guna menopang 5F.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hindari galat 5E berupa menukar cos(α−β) dengan cos(α+β) waktu menghitung nilai 28° maupun 29°.</p>
+  </details>
+  <details>
+  <summary><h3>F. Audit tanda kuadran sinus kali sinus (45°, 40°)</h3></summary>
+  <p><strong>Catatan:</strong> Subpokok 5F membedah audit tanda kuadran sinus kali sinus ketika sudut bernilai 45° serta 40° merujuk Stewart et al., 2016, Bab 7.3.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Capaian subbab menguji kemampuan memeriksa tanda serta nilai audit tanda kuadran sinus kali sinus pada bahasan sinus kali sinus lewat sudut 45° dan 40° (kode 28).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bahasan 5F: audit tanda kuadran sinus kali sinus di sudut 45° dan 40°</li>
+    <li>Verifikasi numerik 5F melawan bentuk eksak (rujukan Stewart et al., 2016, Bab 7.3)</li>
+    <li>Pengendalian tanda kuadran 5F agar terhindar dari menukar cos(α−β) dengan cos(α+β)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dalam 5F, sudut α=45° bersama β=40° dinyatakan dalam derajat baku dengan ketentuan semua α, β real.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Terapkan sin α sin β = ½[cos(α − β) − cos(α + β)] pada α=55°, β=45° (Stewart et al., 2016, Bab 7.3).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Hitung sin 55°·sin 45°: ½(0,9848−-0,1736)≈0,5792 (verifikasi≈0,5792). Latihan #28: selisihkan dengan cos 55°·cos 45°. Jawab: ≈-0,1736.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya audit tanda kuadran sinus kali sinus pada sinus kali sinus (45° serta 40°) yang dianalisis dalam 5F, sedangkan rincian terpadu masuk Buku 14–15 (persamaan trigonometri).</p>
+  <h4>Keterkaitan</h4>
+  <p>Kaitan 5F: bertolak dari 5E, kemudian menjembatani Bab 6.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan berulang pada 5F: menukar cos(α−β) dengan cos(α+β) selama manipulasi 45° terhadap 40°.</p>
+  </details>
 </details>
-
 <details>
 <summary><h2>Bab 6: Jumlah ke hasil kali</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Identitas Hasil Kali dan Rumus Produktif" (Bidang Matematika, cabang Trigonometri, kelompok 03. Identitas dan Persamaan Trigonometri). Isi bab bergerak melalui dua sinus dijumlahkan; Contoh sinus 50 ditambah sinus 10; Memeriksa bentuk; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan jumlah ke hasil kali sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Dua sinus dijumlahkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dua sinus dijumlahkan secara tepat dalam rangkaian jumlah ke hasil kali. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok dua sinus dijumlahkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok dua sinus dijumlahkan dalam jumlah ke hasil kali</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; dimensi hitung terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah dua sinus dijumlahkan, dibaca persis dalam pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Istilah penyusunnya — dua sinus dijumlahkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam jumlah ke hasil kali. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks dua sinus dijumlahkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada dua sinus dijumlahkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang jumlah ke hasil kali yang memuat dua sinus dijumlahkan: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga diterapkan pada dua sinus dijumlahkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada dua sinus dijumlahkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada dua sinus dijumlahkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini jumlah ke hasil kali dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh sinus 50 ditambah sinus 10") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, dua sinus dijumlahkan meletakkan bekal bagi seluruh rangkaian jumlah ke hasil kali. Ke depan, hasilnya diteruskan ke "Contoh sinus 50 ditambah sinus 10", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Memperkenalkan substitusi A = α+β dan B = α−β untuk membalikkan rumus produktif.</p>
 
   <details>
-  <summary><h3>B. Contoh sinus 50 ditambah sinus 10</h3></summary>
-
+  <summary><h3>A. Karakteristik dasar jumlah ke hasil kali (83°, 70°)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus 6A: karakteristik dasar jumlah ke hasil kali menggunakan sudut uji (83°, 70°); acuan Abramson, 2015, Bab 9.4.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh sinus 50 ditambah sinus 10 secara tepat dalam rangkaian jumlah ke hasil kali. Pada akhir subbab, pembaca sanggup membedakan contoh sinus 50 ditambah sinus 10 dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam jumlah ke hasil kali.</p>
-
+  <p>Peserta didik menguasai karakteristik dasar jumlah ke hasil kali saat menganalisis jumlah ke hasil kali melalui uji sudut 83° terhadap 70° (kasus #29).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh sinus 50 ditambah sinus 10 dalam jumlah ke hasil kali</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; kerangka kerja terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pokok bahasan 6A: karakteristik dasar jumlah ke hasil kali di sudut 83° dan 70°</li>
+    <li>Verifikasi numerik 6A melawan bentuk eksak (rujukan Abramson, 2015, Bab 9.4)</li>
+    <li>Pengendalian tanda kuadran 6A agar terhindar dari lupa membagi (A+B) dan (A−B) dengan 2</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh sinus 50 ditambah sinus 10 dipahami mengikuti pakem cabang Trigonometri — jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Istilah penyusunnya — contoh sinus 50 ditambah sinus 10 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam jumlah ke hasil kali. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Simbol α dan β pada 6A menyatakan sudut real dalam derajat (83°, 70°); domain: seluruh A, B real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh sinus 50 ditambah sinus 10 bertumpu pada pakem cabang ini: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh sinus 50 ditambah sinus 10 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Faktorkan sin A + sin B = 2 sin[(A+B)/2] cos[(A−B)/2] untuk A=93°, B=75° (Abramson, 2015, Bab 9.4).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi jumlah ke hasil kali diambil kasus yang memuat contoh sinus 50 ditambah sinus 10, lalu contoh sinus 50 ditambah sinus 10 dikerjakan mengikuti pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh sinus 50 ditambah sinus 10 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh sinus 50 ditambah sinus 10 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Jumlah sin 93°+sin 75°: 2·sin 84.0°·cos 9.0°≈1,9646 (langsung≈1,9646). Latihan #29: ubah sin 93°−sin 75° ke bentuk kali. Jawab: ≈0,0327.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam jumlah ke hasil kali. Ruang subbab sebelumnya ("Dua sinus dijumlahkan") dan subbab berikutnya ("Memeriksa bentuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan 6A berhenti pada karakteristik dasar jumlah ke hasil kali untuk jumlah ke hasil kali (83°, 70°); topik lanjut berada di Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dua sinus dijumlahkan" sebagai bekal masuk; tanpa bekal itu, contoh sinus 50 ditambah sinus 10 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa bentuk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan jumlah ke hasil kali dengan pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Prasyarat 6A bersumber dari Bab 5, lalu mengarah menuju 6B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh sinus 50 ditambah sinus 10, kekeliruan khas pembaca adalah tertukar antara contoh sinus 50 ditambah sinus 10 dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Waspadai kekeliruan 6A: lupa membagi (A+B) dan (A−B) dengan 2 ketika memproses 83° dengan 70°.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa bentuk</h3></summary>
-
+  <summary><h3>B. Derivasi aljabar jumlah ke hasil kali (100°, 11°)</h3></summary>
+  <p><strong>Catatan:</strong> Bagian 6B mengulas derivasi aljabar jumlah ke hasil kali pada pasangan (100°, 11°) merujuk Abramson, 2015, Bab 9.4.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa bentuk secara tepat dalam rangkaian jumlah ke hasil kali. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa bentuk dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca terampil menguraikan derivasi aljabar jumlah ke hasil kali dalam konteks jumlah ke hasil kali, mencakup verifikasi pasangan 100° serta 11° pada butir #30.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa bentuk dalam jumlah ke hasil kali</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; dimensi hitung terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pokok bahasan 6B: derivasi aljabar jumlah ke hasil kali di sudut 100° dan 11°</li>
+    <li>Verifikasi numerik 6B melawan bentuk eksak (rujukan Abramson, 2015, Bab 9.4)</li>
+    <li>Pengendalian tanda kuadran 6B agar terhindar dari lupa membagi (A+B) dan (A−B) dengan 2</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa bentuk sebagaimana dirumuskan pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Pembaca dikenalkan pada kosakata pokoknya — memeriksa bentuk — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di jumlah ke hasil kali, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada 6B, α=100° dan β=11° menjadi variabel sudut uji dengan syarat domain seluruh A, B real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa bentuk diringkas oleh pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa bentuk pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Faktorkan sin A + sin B = 2 sin[(A+B)/2] cos[(A−B)/2] untuk A=110°, B=16° (Abramson, 2015, Bab 9.4).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa bentuk dari awal sampai akhir: rumusan soal, penerapan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC pada memeriksa bentuk, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa bentuk yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa bentuk dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Jumlah sin 110°+sin 16°: 2·sin 63.0°·cos 47.0°≈1,2153 (langsung≈1,2153). Latihan #30: ubah sin 110°−sin 16° ke bentuk kali. Jawab: ≈0,6641.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam jumlah ke hasil kali. Ruang subbab sebelumnya ("Contoh sinus 50 ditambah sinus 10") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan 6B dibatasi khusus derivasi aljabar jumlah ke hasil kali dari jumlah ke hasil kali pada kasus 100°/11° tanpa masuk wilayah Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh sinus 50 ditambah sinus 10" sebagai bekal masuk; tanpa bekal itu, memeriksa bentuk kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa bentuk sebagai bahan mentahnya.</p>
-
+  <p>Bagian 6B melanjutkan konsep 6A sekaligus menyiapkan 6C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Jebakan khas 6B meliputi lupa membagi (A+B) dan (A−B) dengan 2 saat menguji pasangan 100° beserta 11°.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
+  <summary><h3>C. Komputasi eksak jumlah ke hasil kali (117°, 22°)</h3></summary>
+  <p><strong>Catatan:</strong> Pemaparan 6C menitikberatkan komputasi eksak jumlah ke hasil kali bagi sudut 117° dan 22° menurut Abramson, 2015, Bab 9.4.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian jumlah ke hasil kali. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Diharapkan pembelajar mampu membuktikan komputasi eksak jumlah ke hasil kali terkait jumlah ke hasil kali memakai data sudut 117° maupun 22° (indeks 31).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat dalam jumlah ke hasil kali</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; kerangka kerja terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pokok bahasan 6C: komputasi eksak jumlah ke hasil kali di sudut 117° dan 22°</li>
+    <li>Verifikasi numerik 6C melawan bentuk eksak (rujukan Abramson, 2015, Bab 9.4)</li>
+    <li>Pengendalian tanda kuadran 6C agar terhindar dari lupa membagi (A+B) dan (A−B) dengan 2</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat dipahami mengikuti pakem cabang Trigonometri — jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Istilah penyusunnya — mencatat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam jumlah ke hasil kali. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Notasi 6C memakai α serta β berdimensi sudut (117°/22°), dibatasi seluruh A, B real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat bertumpu pada pakem cabang ini: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Faktorkan sin A + sin B = 2 sin[(A+B)/2] cos[(A−B)/2] untuk A=127°, B=27° (Abramson, 2015, Bab 9.4).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi jumlah ke hasil kali diambil kasus yang memuat mencatat, lalu mencatat dikerjakan mengikuti pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Jumlah sin 127°+sin 27°: 2·sin 77.0°·cos 50.0°≈1,2526 (langsung≈1,2526). Latihan #31: ubah sin 127°−sin 27° ke bentuk kali. Jawab: ≈0,3446.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam jumlah ke hasil kali. Ruang subbab sebelumnya ("Memeriksa bentuk") dan subbab berikutnya ("Mencatat bentuk akhir") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Batas 6C: hanya meninjau komputasi eksak jumlah ke hasil kali dalam jumlah ke hasil kali (117°, 22°). Perluasan berikutnya dikaji di Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa bentuk" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat bentuk akhir", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan jumlah ke hasil kali dengan pakem hukum kosinus, luas setengah bc sin A, dan Heron; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Alur 6C berpijak pada 6B dan terhubung langsung ke 6D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Kesilapan umum di 6C yakni lupa membagi (A+B) dan (A−B) dengan 2 untuk sudut masukan 117° dan 22°.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat bentuk akhir</h3></summary>
-
+  <summary><h3>D. Uji numerik empat desimal jumlah ke hasil kali (134°, 33°)</h3></summary>
+  <p><strong>Catatan:</strong> Dalam 6D, uji numerik empat desimal jumlah ke hasil kali diuji secara numerik lewat (134°, 33°) sesuai Abramson, 2015, Bab 9.4.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat bentuk akhir secara tepat dalam rangkaian jumlah ke hasil kali. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat bentuk akhir tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Kompetensi target ialah ketepatan menghitung uji numerik empat desimal jumlah ke hasil kali bagi jumlah ke hasil kali apabila masukan sudutnya 134° dengan 33° (latihan #32).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat bentuk akhir dalam jumlah ke hasil kali</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; dimensi hitung terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pokok bahasan 6D: uji numerik empat desimal jumlah ke hasil kali di sudut 134° dan 33°</li>
+    <li>Verifikasi numerik 6D melawan bentuk eksak (rujukan Abramson, 2015, Bab 9.4)</li>
+    <li>Pengendalian tanda kuadran 6D agar terhindar dari lupa membagi (A+B) dan (A−B) dengan 2</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat bentuk akhir dipahami mengikuti pakem cabang Trigonometri — jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Unsur istilah yang menyusunnya (mencatat bentuk akhir) diurai lebih dulu, sebab kekeliruan pada jumlah ke hasil kali umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Besaran α (134°) maupun β (33°) di 6D didefinisikan di lingkaran satuan; syarat: seluruh A, B real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat bentuk akhir bertumpu pada pakem cabang ini: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat bentuk akhir dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Faktorkan sin A + sin B = 2 sin[(A+B)/2] cos[(A−B)/2] untuk A=144°, B=38° (Abramson, 2015, Bab 9.4).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi jumlah ke hasil kali diambil kasus yang memuat mencatat bentuk akhir, lalu mencatat bentuk akhir dikerjakan mengikuti pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat bentuk akhir dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat bentuk akhir harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Jumlah sin 144°+sin 38°: 2·sin 91.0°·cos 53.0°≈1,2034 (langsung≈1,2034). Latihan #32: ubah sin 144°−sin 38° ke bentuk kali. Jawab: ≈-0,0279.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam jumlah ke hasil kali. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Lingkup 6D meliputi uji numerik empat desimal jumlah ke hasil kali bagi jumlah ke hasil kali dengan sudut 134° dan 33°; materi di luarnya ditangani Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, mencatat bentuk akhir kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal jumlah ke hasil kali untuk dipakai pada bab berikutnya, "Sinus jumlah dan selisih". Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan jumlah ke hasil kali dengan pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Materi 6D memanfaatkan bekal 6C guna menopang 6E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hindari galat 6D berupa lupa membagi (A+B) dan (A−B) dengan 2 waktu menghitung nilai 134° maupun 33°.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Rekayasa soal jumlah ke hasil kali (151°, 44°)</h3></summary>
+  <p><strong>Catatan:</strong> Subpokok 6E membedah rekayasa soal jumlah ke hasil kali ketika sudut bernilai 151° serta 44° merujuk Abramson, 2015, Bab 9.4.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Capaian subbab menguji kemampuan memeriksa tanda serta nilai rekayasa soal jumlah ke hasil kali pada bahasan jumlah ke hasil kali lewat sudut 151° dan 44° (kode 33).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bahasan 6E: rekayasa soal jumlah ke hasil kali di sudut 151° dan 44°</li>
+    <li>Verifikasi numerik 6E melawan bentuk eksak (rujukan Abramson, 2015, Bab 9.4)</li>
+    <li>Pengendalian tanda kuadran 6E agar terhindar dari lupa membagi (A+B) dan (A−B) dengan 2</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dalam 6E, sudut α=151° bersama β=44° dinyatakan dalam derajat baku dengan ketentuan seluruh A, B real.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Faktorkan sin A + sin B = 2 sin[(A+B)/2] cos[(A−B)/2] untuk A=161°, B=49° (Abramson, 2015, Bab 9.4).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jumlah sin 161°+sin 49°: 2·sin 105.0°·cos 56.0°≈1,0803 (langsung≈1,0803). Latihan #33: ubah sin 161°−sin 49° ke bentuk kali. Jawab: ≈-0,4291.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya rekayasa soal jumlah ke hasil kali pada jumlah ke hasil kali (151° serta 44°) yang dianalisis dalam 6E, sedangkan rincian terpadu masuk Buku 14–15 (persamaan trigonometri).</p>
+  <h4>Keterkaitan</h4>
+  <p>Kaitan 6E: bertolak dari 6D, kemudian menjembatani Bab 7.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan berulang pada 6E: lupa membagi (A+B) dan (A−B) dengan 2 selama manipulasi 151° terhadap 44°.</p>
+  </details>
 </details>
-
 <details>
 <summary><h2>Bab 7: Sinus jumlah dan selisih</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Identitas Hasil Kali dan Rumus Produktif" (Bidang Matematika, cabang Trigonometri, kelompok 03. Identitas dan Persamaan Trigonometri). Isi bab bergerak melalui rumus produktif sinus; Contoh selisih 30 derajat; Memeriksa hasil; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sinus jumlah dan selisih sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menurunkan sin A + sin B = 2 sin[(A+B)/2] cos[(A−B)/2] secara runtut.</p>
 
   <details>
-  <summary><h3>A. Rumus produktif sinus</h3></summary>
-
+  <summary><h3>A. Karakteristik dasar sinus jumlah dan selisih (106°, 55°)</h3></summary>
+  <p><strong>Catatan:</strong> Bagian 7A mengulas karakteristik dasar sinus jumlah dan selisih pada pasangan (106°, 55°) merujuk Abramson, 2015, Bab 9.4.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan rumus produktif sinus secara tepat dalam rangkaian sinus jumlah dan selisih. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil rumus produktif sinus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca terampil menguraikan karakteristik dasar sinus jumlah dan selisih dalam konteks sinus jumlah dan selisih, mencakup verifikasi pasangan 106° serta 55° pada butir #34.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok rumus produktif sinus dalam sinus jumlah dan selisih</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dimensi hitung terkait: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pokok bahasan 7A: karakteristik dasar sinus jumlah dan selisih di sudut 106° dan 55°</li>
+    <li>Verifikasi numerik 7A melawan bentuk eksak (rujukan Abramson, 2015, Bab 9.4)</li>
+    <li>Pengendalian tanda kuadran 7A agar terhindar dari menghilangkan faktor pengali 2 di depan</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah rumus produktif sinus, dibaca persis dalam pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Pembaca dikenalkan pada kosakata pokoknya — rumus produktif sinus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sinus jumlah dan selisih, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada 7A, α=106° dan β=55° menjadi variabel sudut uji dengan syarat domain seluruh A, B real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks rumus produktif sinus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada rumus produktif sinus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Faktorkan sin A + sin B = 2 sin[(A+B)/2] cos[(A−B)/2] untuk A=116°, B=60° (Abramson, 2015, Bab 9.4).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sinus jumlah dan selisih yang memuat rumus produktif sinus: diketahui dan ditanyakan ditulis lebih dulu, pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC diterapkan pada rumus produktif sinus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada rumus produktif sinus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada rumus produktif sinus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Jumlah sin 116°+sin 60°: 2·sin 88.0°·cos 28.0°≈1,7648 (langsung≈1,7648). Latihan #34: ubah sin 116°−sin 60° ke bentuk kali. Jawab: ≈0,0328.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sinus jumlah dan selisih. Ruang subbab berikutnya ("Contoh selisih 30 derajat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan 7A dibatasi khusus karakteristik dasar sinus jumlah dan selisih dari sinus jumlah dan selisih pada kasus 106°/55° tanpa masuk wilayah Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, rumus produktif sinus meletakkan bekal bagi seluruh rangkaian sinus jumlah dan selisih. Ke depan, hasilnya diteruskan ke "Contoh selisih 30 derajat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bagian 7A melanjutkan konsep Bab 6 sekaligus menyiapkan 7B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada rumus produktif sinus ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Jebakan khas 7A meliputi menghilangkan faktor pengali 2 di depan saat menguji pasangan 106° beserta 55°.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh selisih 30 derajat</h3></summary>
-
+  <summary><h3>B. Derivasi aljabar sinus jumlah dan selisih (123°, 66°)</h3></summary>
+  <p><strong>Catatan:</strong> Pemaparan 7B menitikberatkan derivasi aljabar sinus jumlah dan selisih bagi sudut 123° dan 66° menurut Abramson, 2015, Bab 9.4.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh selisih 30 derajat secara tepat dalam rangkaian sinus jumlah dan selisih. Pada akhir subbab, pembaca sanggup membedakan contoh selisih 30 derajat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sinus jumlah dan selisih.</p>
-
+  <p>Diharapkan pembelajar mampu membuktikan derivasi aljabar sinus jumlah dan selisih terkait sinus jumlah dan selisih memakai data sudut 123° maupun 66° (indeks 35).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh selisih 30 derajat dalam sinus jumlah dan selisih</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; kerangka kerja terkait: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pokok bahasan 7B: derivasi aljabar sinus jumlah dan selisih di sudut 123° dan 66°</li>
+    <li>Verifikasi numerik 7B melawan bentuk eksak (rujukan Abramson, 2015, Bab 9.4)</li>
+    <li>Pengendalian tanda kuadran 7B agar terhindar dari menghilangkan faktor pengali 2 di depan</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh selisih 30 derajat, dibaca persis dalam pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Pembaca dikenalkan pada kosakata pokoknya — contoh selisih 30 derajat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sinus jumlah dan selisih, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Notasi 7B memakai α serta β berdimensi sudut (123°/66°), dibatasi seluruh A, B real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh selisih 30 derajat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh selisih 30 derajat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Faktorkan sin A + sin B = 2 sin[(A+B)/2] cos[(A−B)/2] untuk A=133°, B=71° (Abramson, 2015, Bab 9.4).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sinus jumlah dan selisih yang memuat contoh selisih 30 derajat: diketahui dan ditanyakan ditulis lebih dulu, pakem radian = busur/jari-jari dan 360 derajat = 2 pi diterapkan pada contoh selisih 30 derajat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh selisih 30 derajat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh selisih 30 derajat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Jumlah sin 133°+sin 71°: 2·sin 102.0°·cos 31.0°≈1,6769 (langsung≈1,6769). Latihan #35: ubah sin 133°−sin 71° ke bentuk kali. Jawab: ≈-0,2142.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sinus jumlah dan selisih dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Rumus produktif sinus") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Batas 7B: hanya meninjau derivasi aljabar sinus jumlah dan selisih dalam sinus jumlah dan selisih (123°, 66°). Perluasan berikutnya dikaji di Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Rumus produktif sinus" sebagai bekal masuk; tanpa bekal itu, contoh selisih 30 derajat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem perbandingan demi-sami-desa pada segitiga siku-siku dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Alur 7B berpijak pada 7A dan terhubung langsung ke 7C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh selisih 30 derajat ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Kesilapan umum di 7B yakni menghilangkan faktor pengali 2 di depan untuk sudut masukan 123° dan 66°.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
+  <summary><h3>C. Komputasi eksak sinus jumlah dan selisih (140°, 77°)</h3></summary>
+  <p><strong>Catatan:</strong> Dalam 7C, komputasi eksak sinus jumlah dan selisih diuji secara numerik lewat (140°, 77°) sesuai Abramson, 2015, Bab 9.4.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian sinus jumlah dan selisih. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Kompetensi target ialah ketepatan menghitung komputasi eksak sinus jumlah dan selisih bagi sinus jumlah dan selisih apabila masukan sudutnya 140° dengan 77° (latihan #36).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam sinus jumlah dan selisih</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dimensi hitung terkait: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pokok bahasan 7C: komputasi eksak sinus jumlah dan selisih di sudut 140° dan 77°</li>
+    <li>Verifikasi numerik 7C melawan bentuk eksak (rujukan Abramson, 2015, Bab 9.4)</li>
+    <li>Pengendalian tanda kuadran 7C agar terhindar dari menghilangkan faktor pengali 2 di depan</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada sinus jumlah dan selisih umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Besaran α (140°) maupun β (77°) di 7C didefinisikan di lingkaran satuan; syarat: seluruh A, B real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Faktorkan sin A + sin B = 2 sin[(A+B)/2] cos[(A−B)/2] untuk A=150°, B=82° (Abramson, 2015, Bab 9.4).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sinus jumlah dan selisih yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Jumlah sin 150°+sin 82°: 2·sin 116.0°·cos 34.0°≈1,4903 (langsung≈1,4903). Latihan #36: ubah sin 150°−sin 82° ke bentuk kali. Jawab: ≈-0,4903.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sinus jumlah dan selisih. Ruang subbab sebelumnya ("Contoh selisih 30 derajat") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Lingkup 7C meliputi komputasi eksak sinus jumlah dan selisih bagi sinus jumlah dan selisih dengan sudut 140° dan 77°; materi di luarnya ditangani Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh selisih 30 derajat" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem hukum kosinus, luas setengah bc sin A, dan Heron dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian sinus jumlah dan selisih. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam sinus jumlah dan selisih</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; kerangka kerja terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat, dibaca persis dalam pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Pembaca dikenalkan pada kosakata pokoknya — mencatat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sinus jumlah dan selisih, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sinus jumlah dan selisih yang memuat mencatat: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi diterapkan pada mencatat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sinus jumlah dan selisih. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mengubah hasil kali ke jumlah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mengubah hasil kali ke jumlah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem radian = busur/jari-jari dan 360 derajat = 2 pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Mengubah hasil kali ke jumlah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengubah hasil kali ke jumlah secara tepat dalam rangkaian sinus jumlah dan selisih. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mengubah hasil kali ke jumlah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mengubah hasil kali ke jumlah dalam sinus jumlah dan selisih</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengubah hasil kali ke jumlah dipahami mengikuti pakem cabang Trigonometri — jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Istilah penyusunnya — mengubah hasil kali ke jumlah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sinus jumlah dan selisih. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengubah hasil kali ke jumlah bertumpu pada pakem cabang ini: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengubah hasil kali ke jumlah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sinus jumlah dan selisih diambil kasus yang memuat mengubah hasil kali ke jumlah, lalu mengubah hasil kali ke jumlah dikerjakan mengikuti pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengubah hasil kali ke jumlah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengubah hasil kali ke jumlah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sinus jumlah dan selisih. Ruang subbab sebelumnya ("Mencatat") dan subbab berikutnya ("Memeriksa pasangan sudut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, mengubah hasil kali ke jumlah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa pasangan sudut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan sinus jumlah dan selisih dengan pakem radian = busur/jari-jari dan 360 derajat = 2 pi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Materi 7C memanfaatkan bekal 7B guna menopang 7D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada mengubah hasil kali ke jumlah, kekeliruan khas pembaca adalah tertukar antara mengubah hasil kali ke jumlah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Hindari galat 7C berupa menghilangkan faktor pengali 2 di depan waktu menghitung nilai 140° maupun 77°.</p>
   </details>
-
   <details>
-  <summary><h3>F. Memeriksa pasangan sudut</h3></summary>
-
+  <summary><h3>D. Uji numerik empat desimal sinus jumlah dan selisih (17°, 18°)</h3></summary>
+  <p><strong>Catatan:</strong> Subpokok 7D membedah uji numerik empat desimal sinus jumlah dan selisih ketika sudut bernilai 17° serta 18° merujuk Abramson, 2015, Bab 9.4.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa pasangan sudut secara tepat dalam rangkaian sinus jumlah dan selisih. Pada akhir subbab, pembaca sanggup membedakan memeriksa pasangan sudut dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sinus jumlah dan selisih.</p>
-
+  <p>Capaian subbab menguji kemampuan memeriksa tanda serta nilai uji numerik empat desimal sinus jumlah dan selisih pada bahasan sinus jumlah dan selisih lewat sudut 17° dan 18° (kode 37).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa pasangan sudut dalam sinus jumlah dan selisih</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pokok bahasan 7D: uji numerik empat desimal sinus jumlah dan selisih di sudut 17° dan 18°</li>
+    <li>Verifikasi numerik 7D melawan bentuk eksak (rujukan Abramson, 2015, Bab 9.4)</li>
+    <li>Pengendalian tanda kuadran 7D agar terhindar dari menghilangkan faktor pengali 2 di depan</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa pasangan sudut sebagaimana dirumuskan pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Pembaca dikenalkan pada kosakata pokoknya — memeriksa pasangan sudut — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sinus jumlah dan selisih, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Dalam 7D, sudut α=17° bersama β=18° dinyatakan dalam derajat baku dengan ketentuan seluruh A, B real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa pasangan sudut diringkas oleh pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa pasangan sudut pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Faktorkan sin A + sin B = 2 sin[(A+B)/2] cos[(A−B)/2] untuk A=27°, B=23° (Abramson, 2015, Bab 9.4).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa pasangan sudut dari awal sampai akhir: rumusan soal, penerapan pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga pada memeriksa pasangan sudut, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa pasangan sudut yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa pasangan sudut dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Jumlah sin 27°+sin 23°: 2·sin 25.0°·cos 2.0°≈0,8447 (langsung≈0,8447). Latihan #37: ubah sin 27°−sin 23° ke bentuk kali. Jawab: ≈0,0633.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sinus jumlah dan selisih. Ruang subbab sebelumnya ("Mengubah hasil kali ke jumlah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya uji numerik empat desimal sinus jumlah dan selisih pada sinus jumlah dan selisih (17° serta 18°) yang dianalisis dalam 7D, sedangkan rincian terpadu masuk Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengubah hasil kali ke jumlah" sebagai bekal masuk; tanpa bekal itu, memeriksa pasangan sudut kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sinus jumlah dan selisih untuk dipakai pada bab berikutnya, "Sinus jumlah dengan tanda minus". Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa pasangan sudut sebagai bahan mentahnya.</p>
-
+  <p>Kaitan 7D: bertolak dari 7C, kemudian menjembatani 7E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa pasangan sudut rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sinus jumlah dan selisih. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Kekeliruan berulang pada 7D: menghilangkan faktor pengali 2 di depan selama manipulasi 17° terhadap 18°.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Rekayasa soal sinus jumlah dan selisih (34°, 29°)</h3></summary>
+  <p><strong>Catatan:</strong> Tinjauan 7E menekankan rekayasa soal sinus jumlah dan selisih pada kombinasi 34° dengan 29° bersumber Abramson, 2015, Bab 9.4.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Penguasaan dibuktikan lewat keberhasilan menyelesaikan rekayasa soal sinus jumlah dan selisih untuk topik sinus jumlah dan selisih berbasis sudut 34° beserta 29° (nomor 38).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bahasan 7E: rekayasa soal sinus jumlah dan selisih di sudut 34° dan 29°</li>
+    <li>Verifikasi numerik 7E melawan bentuk eksak (rujukan Abramson, 2015, Bab 9.4)</li>
+    <li>Pengendalian tanda kuadran 7E agar terhindar dari menghilangkan faktor pengali 2 di depan</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pasangan α, β pada 7E diwakili (34°, 29°); seluruh operasi tunduk pada seluruh A, B real.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Faktorkan sin A + sin B = 2 sin[(A+B)/2] cos[(A−B)/2] untuk A=44°, B=34° (Abramson, 2015, Bab 9.4).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jumlah sin 44°+sin 34°: 2·sin 39.0°·cos 5.0°≈1,2539 (langsung≈1,2539). Latihan #38: ubah sin 44°−sin 34° ke bentuk kali. Jawab: ≈0,1355.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pada 7E, uraian dikhususkan bagi rekayasa soal sinus jumlah dan selisih topik sinus jumlah dan selisih (sudut 34°, 29°); kelanjutan teknis ada pada Buku 14–15 (persamaan trigonometri).</p>
+  <h4>Keterkaitan</h4>
+  <p>Posisi 7E meneruskan hasil 7D sebagai landasan bagi Bab 8.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Perhatikan kesalahan 7E, yaitu menghilangkan faktor pengali 2 di depan apabila sudutnya 34° serta 29°.</p>
+  </details>
 </details>
-
 <details>
 <summary><h2>Bab 8: Sinus jumlah dengan tanda minus</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Identitas Hasil Kali dan Rumus Produktif" (Bidang Matematika, cabang Trigonometri, kelompok 03. Identitas dan Persamaan Trigonometri). Isi bab bergerak melalui selisih dua sinus; Contoh sinus 50 dikurangi sinus 10; Memeriksa hasil; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sinus jumlah dengan tanda minus sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Selisih dua sinus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan selisih dua sinus secara tepat dalam rangkaian sinus jumlah dengan tanda minus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil selisih dua sinus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok selisih dua sinus dalam sinus jumlah dengan tanda minus</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah selisih dua sinus, dibaca persis dalam pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Pembaca dikenalkan pada kosakata pokoknya — selisih dua sinus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sinus jumlah dengan tanda minus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks selisih dua sinus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada selisih dua sinus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sinus jumlah dengan tanda minus yang memuat selisih dua sinus: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] diterapkan pada selisih dua sinus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada selisih dua sinus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada selisih dua sinus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sinus jumlah dengan tanda minus. Ruang subbab berikutnya ("Contoh sinus 50 dikurangi sinus 10") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, selisih dua sinus meletakkan bekal bagi seluruh rangkaian sinus jumlah dengan tanda minus. Ke depan, hasilnya diteruskan ke "Contoh sinus 50 dikurangi sinus 10", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Menguraikan sin A − sin B = 2 cos[(A+B)/2] sin[(A−B)/2] dan uji pertukaran A, B.</p>
 
   <details>
-  <summary><h3>B. Contoh sinus 50 dikurangi sinus 10</h3></summary>
-
+  <summary><h3>A. Karakteristik dasar sinus jumlah dengan tanda minus (119°, 70°)</h3></summary>
+  <p><strong>Catatan:</strong> Pemaparan 8A menitikberatkan karakteristik dasar sinus jumlah dengan tanda minus bagi sudut 119° dan 70° menurut Stewart et al., 2016, Bab 7.3.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh sinus 50 dikurangi sinus 10 secara tepat dalam rangkaian sinus jumlah dengan tanda minus. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh sinus 50 dikurangi sinus 10 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Diharapkan pembelajar mampu membuktikan karakteristik dasar sinus jumlah dengan tanda minus terkait sinus jumlah dengan tanda minus memakai data sudut 119° maupun 70° (indeks 39).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh sinus 50 dikurangi sinus 10 dalam sinus jumlah dengan tanda minus</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; kerangka kerja terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pokok bahasan 8A: karakteristik dasar sinus jumlah dengan tanda minus di sudut 119° dan 70°</li>
+    <li>Verifikasi numerik 8A melawan bentuk eksak (rujukan Stewart et al., 2016, Bab 7.3)</li>
+    <li>Pengendalian tanda kuadran 8A agar terhindar dari menukar posisi sinus dan kosinus setengah selisih</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh sinus 50 dikurangi sinus 10, dibaca persis dalam pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — contoh sinus 50 dikurangi sinus 10 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sinus jumlah dengan tanda minus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Notasi 8A memakai α serta β berdimensi sudut (119°/70°), dibatasi seluruh A, B real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh sinus 50 dikurangi sinus 10.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh sinus 50 dikurangi sinus 10, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Gunakan sin A − sin B = 2 cos[(A+B)/2] sin[(A−B)/2] pada A=129°, B=75° (Stewart et al., 2016, Bab 7.3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sinus jumlah dengan tanda minus yang memuat contoh sinus 50 dikurangi sinus 10: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] diterapkan pada contoh sinus 50 dikurangi sinus 10 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh sinus 50 dikurangi sinus 10 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh sinus 50 dikurangi sinus 10, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Selisih sin 129°−sin 75°: 2·cos 102.0°·sin 27.0°≈-0,1888 (langsung≈-0,1888). Latihan #39: cek tanda saat A dan B ditukar. Jawab: ≈0,1888.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sinus jumlah dengan tanda minus. Ruang subbab sebelumnya ("Selisih dua sinus") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Batas 8A: hanya meninjau karakteristik dasar sinus jumlah dengan tanda minus dalam sinus jumlah dengan tanda minus (119°, 70°). Perluasan berikutnya dikaji di Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Selisih dua sinus" sebagai bekal masuk; tanpa bekal itu, contoh sinus 50 dikurangi sinus 10 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem hukum kosinus, luas setengah bc sin A, dan Heron dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Alur 8A berpijak pada Bab 7 dan terhubung langsung ke 8B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh sinus 50 dikurangi sinus 10 ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Kesilapan umum di 8A yakni menukar posisi sinus dan kosinus setengah selisih untuk sudut masukan 119° dan 70°.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
+  <summary><h3>B. Derivasi aljabar sinus jumlah dengan tanda minus (136°, 11°)</h3></summary>
+  <p><strong>Catatan:</strong> Dalam 8B, derivasi aljabar sinus jumlah dengan tanda minus diuji secara numerik lewat (136°, 11°) sesuai Stewart et al., 2016, Bab 7.3.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian sinus jumlah dengan tanda minus. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Kompetensi target ialah ketepatan menghitung derivasi aljabar sinus jumlah dengan tanda minus bagi sinus jumlah dengan tanda minus apabila masukan sudutnya 136° dengan 11° (latihan #40).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam sinus jumlah dengan tanda minus</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pokok bahasan 8B: derivasi aljabar sinus jumlah dengan tanda minus di sudut 136° dan 11°</li>
+    <li>Verifikasi numerik 8B melawan bentuk eksak (rujukan Stewart et al., 2016, Bab 7.3)</li>
+    <li>Pengendalian tanda kuadran 8B agar terhindar dari menukar posisi sinus dan kosinus setengah selisih</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Trigonometri — jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada sinus jumlah dengan tanda minus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Besaran α (136°) maupun β (11°) di 8B didefinisikan di lingkaran satuan; syarat: seluruh A, B real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Gunakan sin A − sin B = 2 cos[(A+B)/2] sin[(A−B)/2] pada A=146°, B=16° (Stewart et al., 2016, Bab 7.3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sinus jumlah dengan tanda minus diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Selisih sin 146°−sin 16°: 2·cos 81.0°·sin 65.0°≈0,2836 (langsung≈0,2836). Latihan #40: cek tanda saat A dan B ditukar. Jawab: ≈-0,2836.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sinus jumlah dengan tanda minus. Ruang subbab sebelumnya ("Contoh sinus 50 dikurangi sinus 10") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Lingkup 8B meliputi derivasi aljabar sinus jumlah dengan tanda minus bagi sinus jumlah dengan tanda minus dengan sudut 136° dan 11°; materi di luarnya ditangani Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh sinus 50 dikurangi sinus 10" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan sinus jumlah dengan tanda minus dengan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Materi 8B memanfaatkan bekal 8A guna menopang 8C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hindari galat 8B berupa menukar posisi sinus dan kosinus setengah selisih waktu menghitung nilai 136° maupun 11°.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
+  <summary><h3>C. Komputasi eksak sinus jumlah dengan tanda minus (153°, 22°)</h3></summary>
+  <p><strong>Catatan:</strong> Subpokok 8C membedah komputasi eksak sinus jumlah dengan tanda minus ketika sudut bernilai 153° serta 22° merujuk Stewart et al., 2016, Bab 7.3.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian sinus jumlah dengan tanda minus. Pada akhir subbab, pembaca sanggup membedakan mencatat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sinus jumlah dengan tanda minus.</p>
-
+  <p>Capaian subbab menguji kemampuan memeriksa tanda serta nilai komputasi eksak sinus jumlah dengan tanda minus pada bahasan sinus jumlah dengan tanda minus lewat sudut 153° dan 22° (kode 41).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat dalam sinus jumlah dengan tanda minus</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pokok bahasan 8C: komputasi eksak sinus jumlah dengan tanda minus di sudut 153° dan 22°</li>
+    <li>Verifikasi numerik 8C melawan bentuk eksak (rujukan Stewart et al., 2016, Bab 7.3)</li>
+    <li>Pengendalian tanda kuadran 8C agar terhindar dari menukar posisi sinus dan kosinus setengah selisih</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat sebagaimana dirumuskan pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Unsur istilah yang menyusunnya (mencatat) diurai lebih dulu, sebab kekeliruan pada sinus jumlah dengan tanda minus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Dalam 8C, sudut α=153° bersama β=22° dinyatakan dalam derajat baku dengan ketentuan seluruh A, B real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat diringkas oleh pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Gunakan sin A − sin B = 2 cos[(A+B)/2] sin[(A−B)/2] pada A=163°, B=27° (Stewart et al., 2016, Bab 7.3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat dari awal sampai akhir: rumusan soal, penerapan pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] pada mencatat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Selisih sin 163°−sin 27°: 2·cos 95.0°·sin 68.0°≈-0,1616 (langsung≈-0,1616). Latihan #41: cek tanda saat A dan B ditukar. Jawab: ≈0,1616.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sinus jumlah dengan tanda minus dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa pasangan sudut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya komputasi eksak sinus jumlah dengan tanda minus pada sinus jumlah dengan tanda minus (153° serta 22°) yang dianalisis dalam 8C, sedangkan rincian terpadu masuk Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa pasangan sudut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat sebagai bahan mentahnya.</p>
-
+  <p>Kaitan 8C: bertolak dari 8B, kemudian menjembatani 8D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan berulang pada 8C: menukar posisi sinus dan kosinus setengah selisih selama manipulasi 153° terhadap 22°.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa pasangan sudut</h3></summary>
-
+  <summary><h3>D. Uji numerik empat desimal sinus jumlah dengan tanda minus (30°, 33°)</h3></summary>
+  <p><strong>Catatan:</strong> Tinjauan 8D menekankan uji numerik empat desimal sinus jumlah dengan tanda minus pada kombinasi 30° dengan 33° bersumber Stewart et al., 2016, Bab 7.3.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa pasangan sudut secara tepat dalam rangkaian sinus jumlah dengan tanda minus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa pasangan sudut tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Penguasaan dibuktikan lewat keberhasilan menyelesaikan uji numerik empat desimal sinus jumlah dengan tanda minus untuk topik sinus jumlah dengan tanda minus berbasis sudut 30° beserta 33° (nomor 42).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa pasangan sudut dalam sinus jumlah dengan tanda minus</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dimensi hitung terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pokok bahasan 8D: uji numerik empat desimal sinus jumlah dengan tanda minus di sudut 30° dan 33°</li>
+    <li>Verifikasi numerik 8D melawan bentuk eksak (rujukan Stewart et al., 2016, Bab 7.3)</li>
+    <li>Pengendalian tanda kuadran 8D agar terhindar dari menukar posisi sinus dan kosinus setengah selisih</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa pasangan sudut, dibaca persis dalam pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Istilah penyusunnya — memeriksa pasangan sudut — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sinus jumlah dengan tanda minus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pasangan α, β pada 8D diwakili (30°, 33°); seluruh operasi tunduk pada seluruh A, B real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa pasangan sudut.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa pasangan sudut, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Gunakan sin A − sin B = 2 cos[(A+B)/2] sin[(A−B)/2] pada A=40°, B=38° (Stewart et al., 2016, Bab 7.3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sinus jumlah dengan tanda minus yang memuat memeriksa pasangan sudut: diketahui dan ditanyakan ditulis lebih dulu, pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC diterapkan pada memeriksa pasangan sudut baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa pasangan sudut diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa pasangan sudut, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Selisih sin 40°−sin 38°: 2·cos 39.0°·sin 1.0°≈0,0271 (langsung≈0,0271). Latihan #42: cek tanda saat A dan B ditukar. Jawab: ≈-0,0271.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sinus jumlah dengan tanda minus. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pada 8D, uraian dikhususkan bagi uji numerik empat desimal sinus jumlah dengan tanda minus topik sinus jumlah dengan tanda minus (sudut 30°, 33°); kelanjutan teknis ada pada Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, memeriksa pasangan sudut kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sinus jumlah dengan tanda minus untuk dipakai pada bab berikutnya, "Kosinus jumlah". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Posisi 8D meneruskan hasil 8C sebagai landasan bagi 8E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Perhatikan kesalahan 8D, yaitu menukar posisi sinus dan kosinus setengah selisih apabila sudutnya 30° serta 33°.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Rekayasa soal sinus jumlah dengan tanda minus (47°, 44°)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus 8E: rekayasa soal sinus jumlah dengan tanda minus menggunakan sudut uji (47°, 44°); acuan Stewart et al., 2016, Bab 7.3.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Peserta didik menguasai rekayasa soal sinus jumlah dengan tanda minus saat menganalisis sinus jumlah dengan tanda minus melalui uji sudut 47° terhadap 44° (kasus #43).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bahasan 8E: rekayasa soal sinus jumlah dengan tanda minus di sudut 47° dan 44°</li>
+    <li>Verifikasi numerik 8E melawan bentuk eksak (rujukan Stewart et al., 2016, Bab 7.3)</li>
+    <li>Pengendalian tanda kuadran 8E agar terhindar dari menukar posisi sinus dan kosinus setengah selisih</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Simbol α dan β pada 8E menyatakan sudut real dalam derajat (47°, 44°); domain: seluruh A, B real.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan sin A − sin B = 2 cos[(A+B)/2] sin[(A−B)/2] pada A=57°, B=49° (Stewart et al., 2016, Bab 7.3).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Selisih sin 57°−sin 49°: 2·cos 53.0°·sin 4.0°≈0,0840 (langsung≈0,0840). Latihan #43: cek tanda saat A dan B ditukar. Jawab: ≈-0,0840.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Cakupan 8E berhenti pada rekayasa soal sinus jumlah dengan tanda minus untuk sinus jumlah dengan tanda minus (47°, 44°); topik lanjut berada di Buku 14–15 (persamaan trigonometri).</p>
+  <h4>Keterkaitan</h4>
+  <p>Prasyarat 8E bersumber dari 8D, lalu mengarah menuju 8F.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Waspadai kekeliruan 8E: menukar posisi sinus dan kosinus setengah selisih ketika memproses 47° dengan 44°.</p>
+  </details>
+  <details>
+  <summary><h3>F. Audit tanda kuadran sinus jumlah dengan tanda minus (64°, 55°)</h3></summary>
+  <p><strong>Catatan:</strong> Bagian 8F mengulas audit tanda kuadran sinus jumlah dengan tanda minus pada pasangan (64°, 55°) merujuk Stewart et al., 2016, Bab 7.3.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca terampil menguraikan audit tanda kuadran sinus jumlah dengan tanda minus dalam konteks sinus jumlah dengan tanda minus, mencakup verifikasi pasangan 64° serta 55° pada butir #44.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bahasan 8F: audit tanda kuadran sinus jumlah dengan tanda minus di sudut 64° dan 55°</li>
+    <li>Verifikasi numerik 8F melawan bentuk eksak (rujukan Stewart et al., 2016, Bab 7.3)</li>
+    <li>Pengendalian tanda kuadran 8F agar terhindar dari menukar posisi sinus dan kosinus setengah selisih</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada 8F, α=64° dan β=55° menjadi variabel sudut uji dengan syarat domain seluruh A, B real.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan sin A − sin B = 2 cos[(A+B)/2] sin[(A−B)/2] pada A=74°, B=60° (Stewart et al., 2016, Bab 7.3).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Selisih sin 74°−sin 60°: 2·cos 67.0°·sin 7.0°≈0,0952 (langsung≈0,0952). Latihan #44: cek tanda saat A dan B ditukar. Jawab: ≈-0,0952.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan 8F dibatasi khusus audit tanda kuadran sinus jumlah dengan tanda minus dari sinus jumlah dengan tanda minus pada kasus 64°/55° tanpa masuk wilayah Buku 14–15 (persamaan trigonometri).</p>
+  <h4>Keterkaitan</h4>
+  <p>Bagian 8F melanjutkan konsep 8E sekaligus menyiapkan Bab 9.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Jebakan khas 8F meliputi menukar posisi sinus dan kosinus setengah selisih saat menguji pasangan 64° beserta 55°.</p>
+  </details>
 </details>
-
 <details>
 <summary><h2>Bab 9: Kosinus jumlah</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Identitas Hasil Kali dan Rumus Produktif" (Bidang Matematika, cabang Trigonometri, kelompok 03. Identitas dan Persamaan Trigonometri). Isi bab bergerak melalui jumlah dua kosinus; Contoh kosinus 50 ditambah kosinus 10; Memeriksa hasil; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kosinus jumlah sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Jumlah dua kosinus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jumlah dua kosinus secara tepat dalam rangkaian kosinus jumlah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok jumlah dua kosinus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok jumlah dua kosinus dalam kosinus jumlah</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; dimensi hitung terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: jumlah dua kosinus dipahami mengikuti pakem cabang Trigonometri — hukum kosinus, luas setengah bc sin A, dan Heron. Unsur istilah yang menyusunnya (jumlah dua kosinus) diurai lebih dulu, sebab kekeliruan pada kosinus jumlah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada jumlah dua kosinus bertumpu pada pakem cabang ini: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal jumlah dua kosinus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kosinus jumlah diambil kasus yang memuat jumlah dua kosinus, lalu jumlah dua kosinus dikerjakan mengikuti pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data jumlah dua kosinus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga jumlah dua kosinus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kosinus jumlah. Ruang subbab berikutnya ("Contoh kosinus 50 ditambah kosinus 10") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, jumlah dua kosinus meletakkan bekal bagi seluruh rangkaian kosinus jumlah. Ke depan, hasilnya diteruskan ke "Contoh kosinus 50 ditambah kosinus 10", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan kosinus jumlah dengan pakem radian = busur/jari-jari dan 360 derajat = 2 pi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Menurunkan cos A + cos B = 2 cos[(A+B)/2] cos[(A−B)/2] beserta sifat simetrisnya.</p>
 
   <details>
-  <summary><h3>B. Contoh kosinus 50 ditambah kosinus 10</h3></summary>
-
+  <summary><h3>A. Karakteristik dasar kosinus jumlah (107°, 10°)</h3></summary>
+  <p><strong>Catatan:</strong> Dalam 9A, karakteristik dasar kosinus jumlah diuji secara numerik lewat (107°, 10°) sesuai Abramson, 2015, Bab 9.4.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kosinus 50 ditambah kosinus 10 secara tepat dalam rangkaian kosinus jumlah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kosinus 50 ditambah kosinus 10 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Kompetensi target ialah ketepatan menghitung karakteristik dasar kosinus jumlah bagi kosinus jumlah apabila masukan sudutnya 107° dengan 10° (latihan #45).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kosinus 50 ditambah kosinus 10 dalam kosinus jumlah</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; kerangka kerja terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pokok bahasan 9A: karakteristik dasar kosinus jumlah di sudut 107° dan 10°</li>
+    <li>Verifikasi numerik 9A melawan bentuk eksak (rujukan Abramson, 2015, Bab 9.4)</li>
+    <li>Pengendalian tanda kuadran 9A agar terhindar dari memakai tanda negatif di depan dua kosinus</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kosinus 50 ditambah kosinus 10 dipahami mengikuti pakem cabang Trigonometri — hukum kosinus, luas setengah bc sin A, dan Heron. Unsur istilah yang menyusunnya (contoh kosinus 50 ditambah kosinus 10) diurai lebih dulu, sebab kekeliruan pada kosinus jumlah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Besaran α (107°) maupun β (10°) di 9A didefinisikan di lingkaran satuan; syarat: seluruh A, B real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kosinus 50 ditambah kosinus 10 bertumpu pada pakem cabang ini: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kosinus 50 ditambah kosinus 10 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pakai cos A + cos B = 2 cos[(A+B)/2] cos[(A−B)/2] pada A=117°, B=15° (Abramson, 2015, Bab 9.4).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kosinus jumlah diambil kasus yang memuat contoh kosinus 50 ditambah kosinus 10, lalu contoh kosinus 50 ditambah kosinus 10 dikerjakan mengikuti pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kosinus 50 ditambah kosinus 10 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kosinus 50 ditambah kosinus 10 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Jumlah cos 117°+cos 15°: 2·cos 66.0°·cos 51.0°≈0,5119 (langsung≈0,5119). Latihan #45: hitung cos 117°−cos 15°. Jawab: ≈-1,4199.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kosinus jumlah. Ruang subbab sebelumnya ("Jumlah dua kosinus") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Lingkup 9A meliputi karakteristik dasar kosinus jumlah bagi kosinus jumlah dengan sudut 107° dan 10°; materi di luarnya ditangani Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jumlah dua kosinus" sebagai bekal masuk; tanpa bekal itu, contoh kosinus 50 ditambah kosinus 10 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan kosinus jumlah dengan pakem radian = busur/jari-jari dan 360 derajat = 2 pi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Materi 9A memanfaatkan bekal Bab 8 guna menopang 9B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh kosinus 50 ditambah kosinus 10, kekeliruan khas pembaca adalah tertukar antara contoh kosinus 50 ditambah kosinus 10 dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Hindari galat 9A berupa memakai tanda negatif di depan dua kosinus waktu menghitung nilai 107° maupun 10°.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
+  <summary><h3>B. Derivasi aljabar kosinus jumlah (124°, 21°)</h3></summary>
+  <p><strong>Catatan:</strong> Subpokok 9B membedah derivasi aljabar kosinus jumlah ketika sudut bernilai 124° serta 21° merujuk Abramson, 2015, Bab 9.4.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian kosinus jumlah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Capaian subbab menguji kemampuan memeriksa tanda serta nilai derivasi aljabar kosinus jumlah pada bahasan kosinus jumlah lewat sudut 124° dan 21° (kode 46).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam kosinus jumlah</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; dimensi hitung terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pokok bahasan 9B: derivasi aljabar kosinus jumlah di sudut 124° dan 21°</li>
+    <li>Verifikasi numerik 9B melawan bentuk eksak (rujukan Abramson, 2015, Bab 9.4)</li>
+    <li>Pengendalian tanda kuadran 9B agar terhindar dari memakai tanda negatif di depan dua kosinus</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada kosinus jumlah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Dalam 9B, sudut α=124° bersama β=21° dinyatakan dalam derajat baku dengan ketentuan seluruh A, B real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum kosinus, luas setengah bc sin A, dan Heron. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pakai cos A + cos B = 2 cos[(A+B)/2] cos[(A−B)/2] pada A=134°, B=26° (Abramson, 2015, Bab 9.4).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kosinus jumlah yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Jumlah cos 134°+cos 26°: 2·cos 80.0°·cos 54.0°≈0,2041 (langsung≈0,2041). Latihan #46: hitung cos 134°−cos 26°. Jawab: ≈-1,5935.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kosinus jumlah. Ruang subbab sebelumnya ("Contoh kosinus 50 ditambah kosinus 10") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya derivasi aljabar kosinus jumlah pada kosinus jumlah (124° serta 21°) yang dianalisis dalam 9B, sedangkan rincian terpadu masuk Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kosinus 50 ditambah kosinus 10" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Kaitan 9B: bertolak dari 9A, kemudian menjembatani 9C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan berulang pada 9B: memakai tanda negatif di depan dua kosinus selama manipulasi 124° terhadap 21°.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
+  <summary><h3>C. Komputasi eksak kosinus jumlah (141°, 32°)</h3></summary>
+  <p><strong>Catatan:</strong> Tinjauan 9C menekankan komputasi eksak kosinus jumlah pada kombinasi 141° dengan 32° bersumber Abramson, 2015, Bab 9.4.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian kosinus jumlah. Pada akhir subbab, pembaca sanggup membedakan mencatat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kosinus jumlah.</p>
-
+  <p>Penguasaan dibuktikan lewat keberhasilan menyelesaikan komputasi eksak kosinus jumlah untuk topik kosinus jumlah berbasis sudut 141° beserta 32° (nomor 47).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat dalam kosinus jumlah</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; kerangka kerja terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pokok bahasan 9C: komputasi eksak kosinus jumlah di sudut 141° dan 32°</li>
+    <li>Verifikasi numerik 9C melawan bentuk eksak (rujukan Abramson, 2015, Bab 9.4)</li>
+    <li>Pengendalian tanda kuadran 9C agar terhindar dari memakai tanda negatif di depan dua kosinus</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat sebagaimana dirumuskan pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Istilah penyusunnya — mencatat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kosinus jumlah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pasangan α, β pada 9C diwakili (141°, 32°); seluruh operasi tunduk pada seluruh A, B real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat diringkas oleh pakem cabang berikut: hukum kosinus, luas setengah bc sin A, dan Heron. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pakai cos A + cos B = 2 cos[(A+B)/2] cos[(A−B)/2] pada A=151°, B=37° (Abramson, 2015, Bab 9.4).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat dari awal sampai akhir: rumusan soal, penerapan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d pada mencatat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Jumlah cos 151°+cos 37°: 2·cos 94.0°·cos 57.0°≈-0,0760 (langsung≈-0,0760). Latihan #47: hitung cos 151°−cos 37°. Jawab: ≈-1,6733.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kosinus jumlah. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat bentuk akhir") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pada 9C, uraian dikhususkan bagi komputasi eksak kosinus jumlah topik kosinus jumlah (sudut 141°, 32°); kelanjutan teknis ada pada Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat bentuk akhir", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem radian = busur/jari-jari dan 360 derajat = 2 pi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat sebagai bahan mentahnya.</p>
-
+  <p>Posisi 9C meneruskan hasil 9B sebagai landasan bagi 9D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Perhatikan kesalahan 9C, yaitu memakai tanda negatif di depan dua kosinus apabila sudutnya 141° serta 32°.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat bentuk akhir</h3></summary>
-
+  <summary><h3>D. Uji numerik empat desimal kosinus jumlah (18°, 43°)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus 9D: uji numerik empat desimal kosinus jumlah menggunakan sudut uji (18°, 43°); acuan Abramson, 2015, Bab 9.4.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat bentuk akhir secara tepat dalam rangkaian kosinus jumlah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat bentuk akhir dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Peserta didik menguasai uji numerik empat desimal kosinus jumlah saat menganalisis kosinus jumlah melalui uji sudut 18° terhadap 43° (kasus #48).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat bentuk akhir dalam kosinus jumlah</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; dimensi hitung terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pokok bahasan 9D: uji numerik empat desimal kosinus jumlah di sudut 18° dan 43°</li>
+    <li>Verifikasi numerik 9D melawan bentuk eksak (rujukan Abramson, 2015, Bab 9.4)</li>
+    <li>Pengendalian tanda kuadran 9D agar terhindar dari memakai tanda negatif di depan dua kosinus</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat bentuk akhir dipahami mengikuti pakem cabang Trigonometri — jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Istilah penyusunnya — mencatat bentuk akhir — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kosinus jumlah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Simbol α dan β pada 9D menyatakan sudut real dalam derajat (18°, 43°); domain: seluruh A, B real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat bentuk akhir bertumpu pada pakem cabang ini: hukum kosinus, luas setengah bc sin A, dan Heron. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat bentuk akhir dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pakai cos A + cos B = 2 cos[(A+B)/2] cos[(A−B)/2] pada A=28°, B=48° (Abramson, 2015, Bab 9.4).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kosinus jumlah diambil kasus yang memuat mencatat bentuk akhir, lalu mencatat bentuk akhir dikerjakan mengikuti pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat bentuk akhir dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat bentuk akhir harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Jumlah cos 28°+cos 48°: 2·cos 38.0°·cos -10.0°≈1,5521 (langsung≈1,5521). Latihan #48: hitung cos 28°−cos 48°. Jawab: ≈0,2138.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kosinus jumlah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan 9D berhenti pada uji numerik empat desimal kosinus jumlah untuk kosinus jumlah (18°, 43°); topik lanjut berada di Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, mencatat bentuk akhir kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kosinus jumlah untuk dipakai pada bab berikutnya, "Kosinus selisih". Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan kosinus jumlah dengan pakem radian = busur/jari-jari dan 360 derajat = 2 pi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Prasyarat 9D bersumber dari 9C, lalu mengarah menuju 9E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Waspadai kekeliruan 9D: memakai tanda negatif di depan dua kosinus ketika memproses 18° dengan 43°.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Rekayasa soal kosinus jumlah (35°, 54°)</h3></summary>
+  <p><strong>Catatan:</strong> Bagian 9E mengulas rekayasa soal kosinus jumlah pada pasangan (35°, 54°) merujuk Abramson, 2015, Bab 9.4.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca terampil menguraikan rekayasa soal kosinus jumlah dalam konteks kosinus jumlah, mencakup verifikasi pasangan 35° serta 54° pada butir #49.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bahasan 9E: rekayasa soal kosinus jumlah di sudut 35° dan 54°</li>
+    <li>Verifikasi numerik 9E melawan bentuk eksak (rujukan Abramson, 2015, Bab 9.4)</li>
+    <li>Pengendalian tanda kuadran 9E agar terhindar dari memakai tanda negatif di depan dua kosinus</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada 9E, α=35° dan β=54° menjadi variabel sudut uji dengan syarat domain seluruh A, B real.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pakai cos A + cos B = 2 cos[(A+B)/2] cos[(A−B)/2] pada A=45°, B=59° (Abramson, 2015, Bab 9.4).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jumlah cos 45°+cos 59°: 2·cos 52.0°·cos -7.0°≈1,2221 (langsung≈1,2221). Latihan #49: hitung cos 45°−cos 59°. Jawab: ≈0,1921.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan 9E dibatasi khusus rekayasa soal kosinus jumlah dari kosinus jumlah pada kasus 35°/54° tanpa masuk wilayah Buku 14–15 (persamaan trigonometri).</p>
+  <h4>Keterkaitan</h4>
+  <p>Bagian 9E melanjutkan konsep 9D sekaligus menyiapkan Bab 10.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Jebakan khas 9E meliputi memakai tanda negatif di depan dua kosinus saat menguji pasangan 35° beserta 54°.</p>
+  </details>
 </details>
-
 <details>
 <summary><h2>Bab 10: Kosinus selisih</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Identitas Hasil Kali dan Rumus Produktif" (Bidang Matematika, cabang Trigonometri, kelompok 03. Identitas dan Persamaan Trigonometri). Isi bab bergerak melalui selisih dua kosinus; Contoh kosinus 50 dikurangi kosinus 10; Memeriksa tanda; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kosinus selisih sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Selisih dua kosinus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan selisih dua kosinus secara tepat dalam rangkaian kosinus selisih. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok selisih dua kosinus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok selisih dua kosinus dalam kosinus selisih</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti selisih dua kosinus sebagaimana dirumuskan pakem cabang Trigonometri: hukum kosinus, luas setengah bc sin A, dan Heron. Pembaca dikenalkan pada kosakata pokoknya — selisih dua kosinus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kosinus selisih, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur selisih dua kosinus diringkas oleh pakem cabang berikut: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi selisih dua kosinus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus selisih dua kosinus dari awal sampai akhir: rumusan soal, penerapan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d pada selisih dua kosinus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data selisih dua kosinus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang selisih dua kosinus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kosinus selisih dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh kosinus 50 dikurangi kosinus 10") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, selisih dua kosinus meletakkan bekal bagi seluruh rangkaian kosinus selisih. Ke depan, hasilnya diteruskan ke "Contoh kosinus 50 dikurangi kosinus 10", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem radian = busur/jari-jari dan 360 derajat = 2 pi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil selisih dua kosinus sebagai bahan mentahnya.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Menurunkan cos A − cos B = −2 sin[(A+B)/2] sin[(A−B)/2] dan menjaga tanda minus.</p>
 
   <details>
-  <summary><h3>B. Contoh kosinus 50 dikurangi kosinus 10</h3></summary>
-
+  <summary><h3>A. Karakteristik dasar kosinus selisih (120°, 75°)</h3></summary>
+  <p><strong>Catatan:</strong> Subpokok 10A membedah karakteristik dasar kosinus selisih ketika sudut bernilai 120° serta 75° merujuk Stewart et al., 2016, Bab 7.3.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kosinus 50 dikurangi kosinus 10 secara tepat dalam rangkaian kosinus selisih. Pada akhir subbab, pembaca sanggup membedakan contoh kosinus 50 dikurangi kosinus 10 dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kosinus selisih.</p>
-
+  <p>Capaian subbab menguji kemampuan memeriksa tanda serta nilai karakteristik dasar kosinus selisih pada bahasan kosinus selisih lewat sudut 120° dan 75° (kode 50).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kosinus 50 dikurangi kosinus 10 dalam kosinus selisih</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pokok bahasan 10A: karakteristik dasar kosinus selisih di sudut 120° dan 75°</li>
+    <li>Verifikasi numerik 10A melawan bentuk eksak (rujukan Stewart et al., 2016, Bab 7.3)</li>
+    <li>Pengendalian tanda kuadran 10A agar terhindar dari melupakan tanda negatif di depan angka 2</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kosinus 50 dikurangi kosinus 10 sebagaimana dirumuskan pakem cabang Trigonometri: hukum kosinus, luas setengah bc sin A, dan Heron. Istilah penyusunnya — contoh kosinus 50 dikurangi kosinus 10 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kosinus selisih. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Dalam 10A, sudut α=120° bersama β=75° dinyatakan dalam derajat baku dengan ketentuan seluruh A, B real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kosinus 50 dikurangi kosinus 10 diringkas oleh pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kosinus 50 dikurangi kosinus 10 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Terapkan cos A − cos B = −2 sin[(A+B)/2] sin[(A−B)/2] untuk A=130°, B=80° (Stewart et al., 2016, Bab 7.3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kosinus 50 dikurangi kosinus 10 dari awal sampai akhir: rumusan soal, penerapan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC pada contoh kosinus 50 dikurangi kosinus 10, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kosinus 50 dikurangi kosinus 10 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kosinus 50 dikurangi kosinus 10 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Selisih cos 130°−cos 80°: −2·sin 105.0°·sin 25.0°≈-0,8164 (langsung≈-0,8164). Latihan #50: buktikan nilainya negatif saat A>B di Kuadran I. Jawab: sin((A+B)/2)>0 & sin((A−B)/2)>0.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kosinus selisih dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Selisih dua kosinus") dan subbab berikutnya ("Memeriksa tanda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya karakteristik dasar kosinus selisih pada kosinus selisih (120° serta 75°) yang dianalisis dalam 10A, sedangkan rincian terpadu masuk Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Selisih dua kosinus" sebagai bekal masuk; tanpa bekal itu, contoh kosinus 50 dikurangi kosinus 10 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa tanda", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kosinus 50 dikurangi kosinus 10 sebagai bahan mentahnya.</p>
-
+  <p>Kaitan 10A: bertolak dari Bab 9, kemudian menjembatani 10B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kosinus 50 dikurangi kosinus 10 rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kosinus selisih. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Kekeliruan berulang pada 10A: melupakan tanda negatif di depan angka 2 selama manipulasi 120° terhadap 75°.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa tanda</h3></summary>
-
+  <summary><h3>B. Derivasi aljabar kosinus selisih (137°, 16°)</h3></summary>
+  <p><strong>Catatan:</strong> Tinjauan 10B menekankan derivasi aljabar kosinus selisih pada kombinasi 137° dengan 16° bersumber Stewart et al., 2016, Bab 7.3.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tanda secara tepat dalam rangkaian kosinus selisih. Pada akhir subbab, pembaca sanggup membedakan memeriksa tanda dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kosinus selisih.</p>
-
+  <p>Penguasaan dibuktikan lewat keberhasilan menyelesaikan derivasi aljabar kosinus selisih untuk topik kosinus selisih berbasis sudut 137° beserta 16° (nomor 51).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa tanda dalam kosinus selisih</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pokok bahasan 10B: derivasi aljabar kosinus selisih di sudut 137° dan 16°</li>
+    <li>Verifikasi numerik 10B melawan bentuk eksak (rujukan Stewart et al., 2016, Bab 7.3)</li>
+    <li>Pengendalian tanda kuadran 10B agar terhindar dari melupakan tanda negatif di depan angka 2</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa tanda dipahami mengikuti pakem cabang Trigonometri — hukum kosinus, luas setengah bc sin A, dan Heron. Pembaca dikenalkan pada kosakata pokoknya — memeriksa tanda — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kosinus selisih, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pasangan α, β pada 10B diwakili (137°, 16°); seluruh operasi tunduk pada seluruh A, B real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa tanda bertumpu pada pakem cabang ini: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa tanda dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Terapkan cos A − cos B = −2 sin[(A+B)/2] sin[(A−B)/2] untuk A=147°, B=21° (Stewart et al., 2016, Bab 7.3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kosinus selisih diambil kasus yang memuat memeriksa tanda, lalu memeriksa tanda dikerjakan mengikuti pakem radian = busur/jari-jari dan 360 derajat = 2 pi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa tanda dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa tanda harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Selisih cos 147°−cos 21°: −2·sin 84.0°·sin 63.0°≈-1,7723 (langsung≈-1,7723). Latihan #51: buktikan nilainya negatif saat A>B di Kuadran I. Jawab: sin((A+B)/2)>0 & sin((A−B)/2)>0.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kosinus selisih. Ruang subbab sebelumnya ("Contoh kosinus 50 dikurangi kosinus 10") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pada 10B, uraian dikhususkan bagi derivasi aljabar kosinus selisih topik kosinus selisih (sudut 137°, 16°); kelanjutan teknis ada pada Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kosinus 50 dikurangi kosinus 10" sebagai bekal masuk; tanpa bekal itu, memeriksa tanda kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan kosinus selisih dengan pakem perbandingan demi-sami-desa pada segitiga siku-siku; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Posisi 10B meneruskan hasil 10A sebagai landasan bagi 10C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa tanda, kekeliruan khas pembaca adalah tertukar antara memeriksa tanda dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Perhatikan kesalahan 10B, yaitu melupakan tanda negatif di depan angka 2 apabila sudutnya 137° serta 16°.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
+  <summary><h3>C. Komputasi eksak kosinus selisih (154°, 27°)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus 10C: komputasi eksak kosinus selisih menggunakan sudut uji (154°, 27°); acuan Stewart et al., 2016, Bab 7.3.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian kosinus selisih. Pada akhir subbab, pembaca sanggup membedakan mencatat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kosinus selisih.</p>
-
+  <p>Peserta didik menguasai komputasi eksak kosinus selisih saat menganalisis kosinus selisih melalui uji sudut 154° terhadap 27° (kasus #52).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat dalam kosinus selisih</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; kerangka kerja terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pokok bahasan 10C: komputasi eksak kosinus selisih di sudut 154° dan 27°</li>
+    <li>Verifikasi numerik 10C melawan bentuk eksak (rujukan Stewart et al., 2016, Bab 7.3)</li>
+    <li>Pengendalian tanda kuadran 10C agar terhindar dari melupakan tanda negatif di depan angka 2</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat sebagaimana dirumuskan pakem cabang Trigonometri: hukum kosinus, luas setengah bc sin A, dan Heron. Pembaca dikenalkan pada kosakata pokoknya — mencatat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kosinus selisih, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Simbol α dan β pada 10C menyatakan sudut real dalam derajat (154°, 27°); domain: seluruh A, B real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat diringkas oleh pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Terapkan cos A − cos B = −2 sin[(A+B)/2] sin[(A−B)/2] untuk A=164°, B=32° (Stewart et al., 2016, Bab 7.3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat dari awal sampai akhir: rumusan soal, penerapan pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga pada mencatat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Selisih cos 164°−cos 32°: −2·sin 98.0°·sin 66.0°≈-1,8093 (langsung≈-1,8093). Latihan #52: buktikan nilainya negatif saat A>B di Kuadran I. Jawab: sin((A+B)/2)>0 & sin((A−B)/2)>0.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kosinus selisih. Ruang subbab sebelumnya ("Memeriksa tanda") dan subbab berikutnya ("Mengubah hasil kali ke jumlah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan 10C berhenti pada komputasi eksak kosinus selisih untuk kosinus selisih (154°, 27°); topik lanjut berada di Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa tanda" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mengubah hasil kali ke jumlah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem perbandingan demi-sami-desa pada segitiga siku-siku; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Mengubah hasil kali ke jumlah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengubah hasil kali ke jumlah secara tepat dalam rangkaian kosinus selisih. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mengubah hasil kali ke jumlah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mengubah hasil kali ke jumlah dalam kosinus selisih</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mengubah hasil kali ke jumlah, dibaca persis dalam pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Unsur istilah yang menyusunnya (mengubah hasil kali ke jumlah) diurai lebih dulu, sebab kekeliruan pada kosinus selisih umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mengubah hasil kali ke jumlah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mengubah hasil kali ke jumlah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kosinus selisih yang memuat mengubah hasil kali ke jumlah: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum kosinus, luas setengah bc sin A, dan Heron diterapkan pada mengubah hasil kali ke jumlah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mengubah hasil kali ke jumlah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mengubah hasil kali ke jumlah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kosinus selisih dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat") dan subbab berikutnya ("Memeriksa pasangan sudut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, mengubah hasil kali ke jumlah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa pasangan sudut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Prasyarat 10C bersumber dari 10B, lalu mengarah menuju 10D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mengubah hasil kali ke jumlah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (vektor hasil kali titik: proyeksi dan sudut; usaha F titik d); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Waspadai kekeliruan 10C: melupakan tanda negatif di depan angka 2 ketika memproses 154° dengan 27°.</p>
   </details>
-
   <details>
-  <summary><h3>F. Memeriksa pasangan sudut</h3></summary>
-
+  <summary><h3>D. Uji numerik empat desimal kosinus selisih (31°, 38°)</h3></summary>
+  <p><strong>Catatan:</strong> Bagian 10D mengulas uji numerik empat desimal kosinus selisih pada pasangan (31°, 38°) merujuk Stewart et al., 2016, Bab 7.3.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa pasangan sudut secara tepat dalam rangkaian kosinus selisih. Pada akhir subbab, pembaca sanggup membedakan memeriksa pasangan sudut dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kosinus selisih.</p>
-
+  <p>Pembaca terampil menguraikan uji numerik empat desimal kosinus selisih dalam konteks kosinus selisih, mencakup verifikasi pasangan 31° serta 38° pada butir #53.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa pasangan sudut dalam kosinus selisih</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pokok bahasan 10D: uji numerik empat desimal kosinus selisih di sudut 31° dan 38°</li>
+    <li>Verifikasi numerik 10D melawan bentuk eksak (rujukan Stewart et al., 2016, Bab 7.3)</li>
+    <li>Pengendalian tanda kuadran 10D agar terhindar dari melupakan tanda negatif di depan angka 2</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa pasangan sudut sebagaimana dirumuskan pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Istilah penyusunnya — memeriksa pasangan sudut — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kosinus selisih. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada 10D, α=31° dan β=38° menjadi variabel sudut uji dengan syarat domain seluruh A, B real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa pasangan sudut diringkas oleh pakem cabang berikut: hukum kosinus, luas setengah bc sin A, dan Heron. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa pasangan sudut pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Terapkan cos A − cos B = −2 sin[(A+B)/2] sin[(A−B)/2] untuk A=41°, B=43° (Stewart et al., 2016, Bab 7.3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa pasangan sudut dari awal sampai akhir: rumusan soal, penerapan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d pada memeriksa pasangan sudut, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa pasangan sudut yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa pasangan sudut dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Selisih cos 41°−cos 43°: −2·sin 42.0°·sin -1.0°≈0,0234 (langsung≈0,0234). Latihan #53: buktikan nilainya negatif saat A>B di Kuadran I. Jawab: sin((A+B)/2)>0 & sin((A−B)/2)>0.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kosinus selisih dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mengubah hasil kali ke jumlah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan 10D dibatasi khusus uji numerik empat desimal kosinus selisih dari kosinus selisih pada kasus 31°/38° tanpa masuk wilayah Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengubah hasil kali ke jumlah" sebagai bekal masuk; tanpa bekal itu, memeriksa pasangan sudut kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kosinus selisih untuk dipakai pada bab berikutnya, "Tabel konversi". Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa pasangan sudut sebagai bahan mentahnya.</p>
-
+  <p>Bagian 10D melanjutkan konsep 10C sekaligus menyiapkan 10E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Jebakan khas 10D meliputi melupakan tanda negatif di depan angka 2 saat menguji pasangan 31° beserta 38°.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Rekayasa soal kosinus selisih (48°, 49°)</h3></summary>
+  <p><strong>Catatan:</strong> Pemaparan 10E menitikberatkan rekayasa soal kosinus selisih bagi sudut 48° dan 49° menurut Stewart et al., 2016, Bab 7.3.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Diharapkan pembelajar mampu membuktikan rekayasa soal kosinus selisih terkait kosinus selisih memakai data sudut 48° maupun 49° (indeks 54).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bahasan 10E: rekayasa soal kosinus selisih di sudut 48° dan 49°</li>
+    <li>Verifikasi numerik 10E melawan bentuk eksak (rujukan Stewart et al., 2016, Bab 7.3)</li>
+    <li>Pengendalian tanda kuadran 10E agar terhindar dari melupakan tanda negatif di depan angka 2</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi 10E memakai α serta β berdimensi sudut (48°/49°), dibatasi seluruh A, B real.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Terapkan cos A − cos B = −2 sin[(A+B)/2] sin[(A−B)/2] untuk A=58°, B=54° (Stewart et al., 2016, Bab 7.3).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Selisih cos 58°−cos 54°: −2·sin 56.0°·sin 2.0°≈-0,0579 (langsung≈-0,0579). Latihan #54: buktikan nilainya negatif saat A>B di Kuadran I. Jawab: sin((A+B)/2)>0 & sin((A−B)/2)>0.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Batas 10E: hanya meninjau rekayasa soal kosinus selisih dalam kosinus selisih (48°, 49°). Perluasan berikutnya dikaji di Buku 14–15 (persamaan trigonometri).</p>
+  <h4>Keterkaitan</h4>
+  <p>Alur 10E berpijak pada 10D dan terhubung langsung ke Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Kesilapan umum di 10E yakni melupakan tanda negatif di depan angka 2 untuk sudut masukan 48° dan 49°.</p>
+  </details>
 </details>
-
 <details>
 <summary><h2>Bab 11: Tabel konversi</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Identitas Hasil Kali dan Rumus Produktif" (Bidang Matematika, cabang Trigonometri, kelompok 03. Identitas dan Persamaan Trigonometri). Isi bab bergerak melalui kolom bentuk asal; Kolom bentuk hasil; Contoh pengisian; Memeriksa ketelitian. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tabel konversi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Merangkum delapan rumus konversi dua arah hasil kali dan jumlah beserta syaratnya.</p>
 
   <details>
-  <summary><h3>A. Kolom bentuk asal</h3></summary>
-
+  <summary><h3>A. Karakteristik dasar tabel konversi (103°, 10°)</h3></summary>
+  <p><strong>Catatan:</strong> Tinjauan 11A menekankan karakteristik dasar tabel konversi pada kombinasi 103° dengan 10° bersumber Abramson, 2015, Bab 9.4.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom bentuk asal secara tepat dalam rangkaian tabel konversi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kolom bentuk asal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Penguasaan dibuktikan lewat keberhasilan menyelesaikan karakteristik dasar tabel konversi untuk topik tabel konversi berbasis sudut 103° beserta 10° (nomor 55).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kolom bentuk asal dalam tabel konversi</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dimensi hitung terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pokok bahasan 11A: karakteristik dasar tabel konversi di sudut 103° dan 10°</li>
+    <li>Verifikasi numerik 11A melawan bentuk eksak (rujukan Abramson, 2015, Bab 9.4)</li>
+    <li>Pengendalian tanda kuadran 11A agar terhindar dari tertukarnya faktor ½ dengan 2</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kolom bentuk asal dipahami mengikuti pakem cabang Trigonometri — identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Pembaca dikenalkan pada kosakata pokoknya — kolom bentuk asal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel konversi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pasangan α, β pada 11A diwakili (103°, 10°); seluruh operasi tunduk pada seluruh α, β real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kolom bentuk asal bertumpu pada pakem cabang ini: radian = busur/jari-jari dan 360 derajat = 2 pi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kolom bentuk asal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Gunakan cos α cos β = ½[cos(α − β) + cos(α + β)] untuk α=113°, β=15° (Abramson, 2015, Bab 9.4).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel konversi diambil kasus yang memuat kolom bentuk asal, lalu kolom bentuk asal dikerjakan mengikuti pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kolom bentuk asal dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kolom bentuk asal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Uji cos 113°·cos 15°: ½(-0,1392+-0,6157)≈-0,3774 (=hasil kali -0,3774). Latihan #55: evaluasi sin 113°·sin 15°. Jawab: ≈0,2382.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel konversi. Ruang subbab berikutnya ("Kolom bentuk hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pada 11A, uraian dikhususkan bagi karakteristik dasar tabel konversi topik tabel konversi (sudut 103°, 10°); kelanjutan teknis ada pada Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kolom bentuk asal meletakkan bekal bagi seluruh rangkaian tabel konversi. Ke depan, hasilnya diteruskan ke "Kolom bentuk hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan tabel konversi dengan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Posisi 11A meneruskan hasil Bab 10 sebagai landasan bagi 11B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada kolom bentuk asal, kekeliruan khas pembaca adalah tertukar antara kolom bentuk asal dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Perhatikan kesalahan 11A, yaitu tertukarnya faktor ½ dengan 2 apabila sudutnya 103° serta 10°.</p>
   </details>
-
   <details>
-  <summary><h3>B. Kolom bentuk hasil</h3></summary>
-
+  <summary><h3>B. Derivasi aljabar tabel konversi (120°, 21°)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus 11B: derivasi aljabar tabel konversi menggunakan sudut uji (120°, 21°); acuan Abramson, 2015, Bab 9.4.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom bentuk hasil secara tepat dalam rangkaian tabel konversi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kolom bentuk hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Peserta didik menguasai derivasi aljabar tabel konversi saat menganalisis tabel konversi melalui uji sudut 120° terhadap 21° (kasus #56).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kolom bentuk hasil dalam tabel konversi</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; kerangka kerja terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pokok bahasan 11B: derivasi aljabar tabel konversi di sudut 120° dan 21°</li>
+    <li>Verifikasi numerik 11B melawan bentuk eksak (rujukan Abramson, 2015, Bab 9.4)</li>
+    <li>Pengendalian tanda kuadran 11B agar terhindar dari tertukarnya faktor ½ dengan 2</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kolom bentuk hasil, dibaca persis dalam pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Pembaca dikenalkan pada kosakata pokoknya — kolom bentuk hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel konversi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Simbol α dan β pada 11B menyatakan sudut real dalam derajat (120°, 21°); domain: seluruh α, β real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kolom bentuk hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kolom bentuk hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Gunakan cos α cos β = ½[cos(α − β) + cos(α + β)] untuk α=130°, β=26° (Abramson, 2015, Bab 9.4).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel konversi yang memuat kolom bentuk hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem perbandingan demi-sami-desa pada segitiga siku-siku diterapkan pada kolom bentuk hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kolom bentuk hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kolom bentuk hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Uji cos 130°·cos 26°: ½(-0,2419+-0,9135)≈-0,5777 (=hasil kali -0,5777). Latihan #56: evaluasi sin 130°·sin 26°. Jawab: ≈0,3358.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini tabel konversi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kolom bentuk asal") dan subbab berikutnya ("Contoh pengisian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan 11B berhenti pada derivasi aljabar tabel konversi untuk tabel konversi (120°, 21°); topik lanjut berada di Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom bentuk asal" sebagai bekal masuk; tanpa bekal itu, kolom bentuk hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pengisian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh pengisian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pengisian secara tepat dalam rangkaian tabel konversi. Pada akhir subbab, pembaca sanggup membedakan contoh pengisian dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel konversi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pengisian dalam tabel konversi</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dimensi hitung terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh pengisian dipahami mengikuti pakem cabang Trigonometri — nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Unsur istilah yang menyusunnya (contoh pengisian) diurai lebih dulu, sebab kekeliruan pada tabel konversi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh pengisian bertumpu pada pakem cabang ini: radian = busur/jari-jari dan 360 derajat = 2 pi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh pengisian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel konversi diambil kasus yang memuat contoh pengisian, lalu contoh pengisian dikerjakan mengikuti pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh pengisian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh pengisian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel konversi. Ruang subbab sebelumnya ("Kolom bentuk hasil") dan subbab berikutnya ("Memeriksa ketelitian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom bentuk hasil" sebagai bekal masuk; tanpa bekal itu, contoh pengisian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa ketelitian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan tabel konversi dengan pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Prasyarat 11B bersumber dari 11A, lalu mengarah menuju 11C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh pengisian, kekeliruan khas pembaca adalah tertukar antara contoh pengisian dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Waspadai kekeliruan 11B: tertukarnya faktor ½ dengan 2 ketika memproses 120° dengan 21°.</p>
   </details>
-
   <details>
-  <summary><h3>D. Memeriksa ketelitian</h3></summary>
-
+  <summary><h3>C. Komputasi eksak tabel konversi (137°, 32°)</h3></summary>
+  <p><strong>Catatan:</strong> Bagian 11C mengulas komputasi eksak tabel konversi pada pasangan (137°, 32°) merujuk Abramson, 2015, Bab 9.4.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa ketelitian secara tepat dalam rangkaian tabel konversi. Pada akhir subbab, pembaca sanggup membedakan memeriksa ketelitian dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel konversi.</p>
-
+  <p>Pembaca terampil menguraikan komputasi eksak tabel konversi dalam konteks tabel konversi, mencakup verifikasi pasangan 137° serta 32° pada butir #57.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa ketelitian dalam tabel konversi</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; kerangka kerja terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pokok bahasan 11C: komputasi eksak tabel konversi di sudut 137° dan 32°</li>
+    <li>Verifikasi numerik 11C melawan bentuk eksak (rujukan Abramson, 2015, Bab 9.4)</li>
+    <li>Pengendalian tanda kuadran 11C agar terhindar dari tertukarnya faktor ½ dengan 2</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa ketelitian sebagaimana dirumuskan pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Istilah penyusunnya — memeriksa ketelitian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel konversi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada 11C, α=137° dan β=32° menjadi variabel sudut uji dengan syarat domain seluruh α, β real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa ketelitian diringkas oleh pakem cabang berikut: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa ketelitian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Gunakan cos α cos β = ½[cos(α − β) + cos(α + β)] untuk α=147°, β=37° (Abramson, 2015, Bab 9.4).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa ketelitian dari awal sampai akhir: rumusan soal, penerapan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi pada memeriksa ketelitian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa ketelitian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa ketelitian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Uji cos 147°·cos 37°: ½(-0,3420+-0,9976)≈-0,6698 (=hasil kali -0,6698). Latihan #57: evaluasi sin 147°·sin 37°. Jawab: ≈0,3278.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel konversi. Ruang subbab sebelumnya ("Contoh pengisian") dan subbab berikutnya ("Memeriksa pasangan sudut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan 11C dibatasi khusus komputasi eksak tabel konversi dari tabel konversi pada kasus 137°/32° tanpa masuk wilayah Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pengisian" sebagai bekal masuk; tanpa bekal itu, memeriksa ketelitian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa pasangan sudut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem hukum kosinus, luas setengah bc sin A, dan Heron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa ketelitian sebagai bahan mentahnya.</p>
-
+  <p>Bagian 11C melanjutkan konsep 11B sekaligus menyiapkan 11D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa ketelitian rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tabel konversi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi], dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Jebakan khas 11C meliputi tertukarnya faktor ½ dengan 2 saat menguji pasangan 137° beserta 32°.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa pasangan sudut</h3></summary>
-
+  <summary><h3>D. Uji numerik empat desimal tabel konversi (154°, 43°)</h3></summary>
+  <p><strong>Catatan:</strong> Pemaparan 11D menitikberatkan uji numerik empat desimal tabel konversi bagi sudut 154° dan 43° menurut Abramson, 2015, Bab 9.4.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa pasangan sudut secara tepat dalam rangkaian tabel konversi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa pasangan sudut dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Diharapkan pembelajar mampu membuktikan uji numerik empat desimal tabel konversi terkait tabel konversi memakai data sudut 154° maupun 43° (indeks 58).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa pasangan sudut dalam tabel konversi</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dimensi hitung terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pokok bahasan 11D: uji numerik empat desimal tabel konversi di sudut 154° dan 43°</li>
+    <li>Verifikasi numerik 11D melawan bentuk eksak (rujukan Abramson, 2015, Bab 9.4)</li>
+    <li>Pengendalian tanda kuadran 11D agar terhindar dari tertukarnya faktor ½ dengan 2</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa pasangan sudut, dibaca persis dalam pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Unsur istilah yang menyusunnya (memeriksa pasangan sudut) diurai lebih dulu, sebab kekeliruan pada tabel konversi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Notasi 11D memakai α serta β berdimensi sudut (154°/43°), dibatasi seluruh α, β real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa pasangan sudut.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa pasangan sudut, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Gunakan cos α cos β = ½[cos(α − β) + cos(α + β)] untuk α=164°, β=48° (Abramson, 2015, Bab 9.4).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel konversi yang memuat memeriksa pasangan sudut: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah diterapkan pada memeriksa pasangan sudut baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa pasangan sudut diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa pasangan sudut, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Uji cos 164°·cos 48°: ½(-0,4384+-0,8480)≈-0,6432 (=hasil kali -0,6432). Latihan #58: evaluasi sin 164°·sin 48°. Jawab: ≈0,2048.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel konversi. Ruang subbab sebelumnya ("Memeriksa ketelitian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Batas 11D: hanya meninjau uji numerik empat desimal tabel konversi dalam tabel konversi (154°, 43°). Perluasan berikutnya dikaji di Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa ketelitian" sebagai bekal masuk; tanpa bekal itu, memeriksa pasangan sudut kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tabel konversi untuk dipakai pada bab berikutnya, "Kesalahan umum rumus produktif". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem perbandingan demi-sami-desa pada segitiga siku-siku dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Alur 11D berpijak pada 11C dan terhubung langsung ke 11E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Kesilapan umum di 11D yakni tertukarnya faktor ½ dengan 2 untuk sudut masukan 154° dan 43°.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Rekayasa soal tabel konversi (31°, 54°)</h3></summary>
+  <p><strong>Catatan:</strong> Dalam 11E, rekayasa soal tabel konversi diuji secara numerik lewat (31°, 54°) sesuai Abramson, 2015, Bab 9.4.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Kompetensi target ialah ketepatan menghitung rekayasa soal tabel konversi bagi tabel konversi apabila masukan sudutnya 31° dengan 54° (latihan #59).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bahasan 11E: rekayasa soal tabel konversi di sudut 31° dan 54°</li>
+    <li>Verifikasi numerik 11E melawan bentuk eksak (rujukan Abramson, 2015, Bab 9.4)</li>
+    <li>Pengendalian tanda kuadran 11E agar terhindar dari tertukarnya faktor ½ dengan 2</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Besaran α (31°) maupun β (54°) di 11E didefinisikan di lingkaran satuan; syarat: seluruh α, β real.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan cos α cos β = ½[cos(α − β) + cos(α + β)] untuk α=41°, β=59° (Abramson, 2015, Bab 9.4).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Uji cos 41°·cos 59°: ½(0,9511+-0,1736)≈0,3887 (=hasil kali 0,3887). Latihan #59: evaluasi sin 41°·sin 59°. Jawab: ≈0,5624.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Lingkup 11E meliputi rekayasa soal tabel konversi bagi tabel konversi dengan sudut 31° dan 54°; materi di luarnya ditangani Buku 14–15 (persamaan trigonometri).</p>
+  <h4>Keterkaitan</h4>
+  <p>Materi 11E memanfaatkan bekal 11D guna menopang 11F.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hindari galat 11E berupa tertukarnya faktor ½ dengan 2 waktu menghitung nilai 31° maupun 54°.</p>
+  </details>
+  <details>
+  <summary><h3>F. Audit tanda kuadran tabel konversi (48°, 65°)</h3></summary>
+  <p><strong>Catatan:</strong> Subpokok 11F membedah audit tanda kuadran tabel konversi ketika sudut bernilai 48° serta 65° merujuk Abramson, 2015, Bab 9.4.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Capaian subbab menguji kemampuan memeriksa tanda serta nilai audit tanda kuadran tabel konversi pada bahasan tabel konversi lewat sudut 48° dan 65° (kode 60).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bahasan 11F: audit tanda kuadran tabel konversi di sudut 48° dan 65°</li>
+    <li>Verifikasi numerik 11F melawan bentuk eksak (rujukan Abramson, 2015, Bab 9.4)</li>
+    <li>Pengendalian tanda kuadran 11F agar terhindar dari tertukarnya faktor ½ dengan 2</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dalam 11F, sudut α=48° bersama β=65° dinyatakan dalam derajat baku dengan ketentuan seluruh α, β real.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan cos α cos β = ½[cos(α − β) + cos(α + β)] untuk α=58°, β=70° (Abramson, 2015, Bab 9.4).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Uji cos 58°·cos 70°: ½(0,9781+-0,6157)≈0,1812 (=hasil kali 0,1812). Latihan #60: evaluasi sin 58°·sin 70°. Jawab: ≈0,7969.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya audit tanda kuadran tabel konversi pada tabel konversi (48° serta 65°) yang dianalisis dalam 11F, sedangkan rincian terpadu masuk Buku 14–15 (persamaan trigonometri).</p>
+  <h4>Keterkaitan</h4>
+  <p>Kaitan 11F: bertolak dari 11E, kemudian menjembatani Bab 12.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan berulang pada 11F: tertukarnya faktor ½ dengan 2 selama manipulasi 48° terhadap 65°.</p>
+  </details>
 </details>
-
 <details>
 <summary><h2>Bab 12: Kesalahan umum rumus produktif</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Identitas Hasil Kali dan Rumus Produktif" (Bidang Matematika, cabang Trigonometri, kelompok 03. Identitas dan Persamaan Trigonometri). Isi bab bergerak melalui menukar tanda antar rumus; Salah setengah sudut; Lupa faktor dua; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum rumus produktif sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Mengaudit kekeliruan tanda cos−cos dan pengabaian faktor ½ atau 2.</p>
 
   <details>
-  <summary><h3>A. Menukar tanda antar rumus</h3></summary>
-
+  <summary><h3>A. Karakteristik dasar kesalahan umum rumus produktif (96°, 25°)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus 12A: karakteristik dasar kesalahan umum rumus produktif menggunakan sudut uji (96°, 25°); acuan Stewart et al., 2016, Bab 7.3.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menukar tanda antar rumus secara tepat dalam rangkaian kesalahan umum rumus produktif. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menukar tanda antar rumus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Peserta didik menguasai karakteristik dasar kesalahan umum rumus produktif saat menganalisis kesalahan umum rumus produktif melalui uji sudut 96° terhadap 25° (kasus #61).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menukar tanda antar rumus dalam kesalahan umum rumus produktif</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; dimensi hitung terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pokok bahasan 12A: karakteristik dasar kesalahan umum rumus produktif di sudut 96° dan 25°</li>
+    <li>Verifikasi numerik 12A melawan bentuk eksak (rujukan Stewart et al., 2016, Bab 7.3)</li>
+    <li>Pengendalian tanda kuadran 12A agar terhindar dari menyamakan sin A+sin B dengan sin(A+B)</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menukar tanda antar rumus, dibaca persis dalam pakem cabang Trigonometri: perbandingan demi-sami-desa pada segitiga siku-siku. Pembaca dikenalkan pada kosakata pokoknya — menukar tanda antar rumus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum rumus produktif, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Simbol α dan β pada 12A menyatakan sudut real dalam derajat (96°, 25°); domain: seluruh α, β real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: radian = busur/jari-jari dan 360 derajat = 2 pi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menukar tanda antar rumus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menukar tanda antar rumus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Pakai cos α sin β = ½[sin(α + β) − sin(α − β)] dengan α=106°, β=30° (Stewart et al., 2016, Bab 7.3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum rumus produktif yang memuat menukar tanda antar rumus: diketahui dan ditanyakan ditulis lebih dulu, pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC diterapkan pada menukar tanda antar rumus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menukar tanda antar rumus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menukar tanda antar rumus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Nilai cos 106°·sin 30°: ½(sin 136°−sin 76°)=½(0,6947−0,9703)≈-0,1378. Latihan #61: verifikasi hasil kali langsungnya. Jawab: ≈-0,1378.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum rumus produktif. Ruang subbab berikutnya ("Salah setengah sudut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan 12A berhenti pada karakteristik dasar kesalahan umum rumus produktif untuk kesalahan umum rumus produktif (96°, 25°); topik lanjut berada di Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menukar tanda antar rumus meletakkan bekal bagi seluruh rangkaian kesalahan umum rumus produktif. Ke depan, hasilnya diteruskan ke "Salah setengah sudut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Prasyarat 12A bersumber dari Bab 11, lalu mengarah menuju 12B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menukar tanda antar rumus ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (radian = busur/jari-jari dan 360 derajat = 2 pi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Waspadai kekeliruan 12A: menyamakan sin A+sin B dengan sin(A+B) ketika memproses 96° dengan 25°.</p>
   </details>
-
   <details>
-  <summary><h3>B. Salah setengah sudut</h3></summary>
-
+  <summary><h3>B. Derivasi aljabar kesalahan umum rumus produktif (113°, 36°)</h3></summary>
+  <p><strong>Catatan:</strong> Bagian 12B mengulas derivasi aljabar kesalahan umum rumus produktif pada pasangan (113°, 36°) merujuk Stewart et al., 2016, Bab 7.3.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah setengah sudut secara tepat dalam rangkaian kesalahan umum rumus produktif. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai salah setengah sudut — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca terampil menguraikan derivasi aljabar kesalahan umum rumus produktif dalam konteks kesalahan umum rumus produktif, mencakup verifikasi pasangan 113° serta 36° pada butir #62.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah setengah sudut dalam kesalahan umum rumus produktif</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; kerangka kerja terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pokok bahasan 12B: derivasi aljabar kesalahan umum rumus produktif di sudut 113° dan 36°</li>
+    <li>Verifikasi numerik 12B melawan bentuk eksak (rujukan Stewart et al., 2016, Bab 7.3)</li>
+    <li>Pengendalian tanda kuadran 12B agar terhindar dari menyamakan sin A+sin B dengan sin(A+B)</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti salah setengah sudut sebagaimana dirumuskan pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Istilah penyusunnya — salah setengah sudut — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum rumus produktif. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada 12B, α=113° dan β=36° menjadi variabel sudut uji dengan syarat domain seluruh α, β real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur salah setengah sudut diringkas oleh pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi salah setengah sudut pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Pakai cos α sin β = ½[sin(α + β) − sin(α − β)] dengan α=123°, β=41° (Stewart et al., 2016, Bab 7.3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus salah setengah sudut dari awal sampai akhir: rumusan soal, penerapan pakem hukum kosinus, luas setengah bc sin A, dan Heron pada salah setengah sudut, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data salah setengah sudut yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang salah setengah sudut dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Nilai cos 123°·sin 41°: ½(sin 164°−sin 82°)=½(0,2756−0,9903)≈-0,3573. Latihan #62: verifikasi hasil kali langsungnya. Jawab: ≈-0,3573.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum rumus produktif. Ruang subbab sebelumnya ("Menukar tanda antar rumus") dan subbab berikutnya ("Lupa faktor dua") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan 12B dibatasi khusus derivasi aljabar kesalahan umum rumus produktif dari kesalahan umum rumus produktif pada kasus 113°/36° tanpa masuk wilayah Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menukar tanda antar rumus" sebagai bekal masuk; tanpa bekal itu, salah setengah sudut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Lupa faktor dua", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil salah setengah sudut sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Lupa faktor dua</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lupa faktor dua secara tepat dalam rangkaian kesalahan umum rumus produktif. Pada akhir subbab, pembaca sanggup membedakan lupa faktor dua dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum rumus produktif.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok lupa faktor dua dalam kesalahan umum rumus produktif</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; dimensi hitung terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah lupa faktor dua, dibaca persis dalam pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Unsur istilah yang menyusunnya (lupa faktor dua) diurai lebih dulu, sebab kekeliruan pada kesalahan umum rumus produktif umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks lupa faktor dua.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada lupa faktor dua, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum rumus produktif yang memuat lupa faktor dua: diketahui dan ditanyakan ditulis lebih dulu, pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat diterapkan pada lupa faktor dua baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada lupa faktor dua diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada lupa faktor dua, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum rumus produktif. Ruang subbab sebelumnya ("Salah setengah sudut") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah setengah sudut" sebagai bekal masuk; tanpa bekal itu, lupa faktor dua kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Bagian 12B melanjutkan konsep 12A sekaligus menyiapkan 12C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada lupa faktor dua ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (persamaan sin x = a: x = (-1)^k arcsin a + k pi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Jebakan khas 12B meliputi menyamakan sin A+sin B dengan sin(A+B) saat menguji pasangan 113° beserta 36°.</p>
   </details>
-
   <details>
-  <summary><h3>D. Cara memperbaiki</h3></summary>
-
+  <summary><h3>C. Komputasi eksak kesalahan umum rumus produktif (130°, 47°)</h3></summary>
+  <p><strong>Catatan:</strong> Pemaparan 12C menitikberatkan komputasi eksak kesalahan umum rumus produktif bagi sudut 130° dan 47° menurut Stewart et al., 2016, Bab 7.3.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan umum rumus produktif. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok cara memperbaiki tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Diharapkan pembelajar mampu membuktikan komputasi eksak kesalahan umum rumus produktif terkait kesalahan umum rumus produktif memakai data sudut 130° maupun 47° (indeks 63).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan umum rumus produktif</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; kerangka kerja terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pokok bahasan 12C: komputasi eksak kesalahan umum rumus produktif di sudut 130° dan 47°</li>
+    <li>Verifikasi numerik 12C melawan bentuk eksak (rujukan Stewart et al., 2016, Bab 7.3)</li>
+    <li>Pengendalian tanda kuadran 12C agar terhindar dari menyamakan sin A+sin B dengan sin(A+B)</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cara memperbaiki dipahami mengikuti pakem cabang Trigonometri — sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Istilah penyusunnya — cara memperbaiki — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum rumus produktif. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Notasi 12C memakai α serta β berdimensi sudut (130°/47°), dibatasi seluruh α, β real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cara memperbaiki bertumpu pada pakem cabang ini: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cara memperbaiki dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Pakai cos α sin β = ½[sin(α + β) − sin(α − β)] dengan α=140°, β=52° (Stewart et al., 2016, Bab 7.3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum rumus produktif diambil kasus yang memuat cara memperbaiki, lalu cara memperbaiki dikerjakan mengikuti pakem radian = busur/jari-jari dan 360 derajat = 2 pi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cara memperbaiki dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cara memperbaiki harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Nilai cos 140°·sin 52°: ½(sin 192°−sin 88°)=½(-0,2079−0,9994)≈-0,6037. Latihan #63: verifikasi hasil kali langsungnya. Jawab: ≈-0,6037.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum rumus produktif. Ruang subbab sebelumnya ("Lupa faktor dua") dan subbab berikutnya ("Mencatat bentuk akhir") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Batas 12C: hanya meninjau komputasi eksak kesalahan umum rumus produktif dalam kesalahan umum rumus produktif (130°, 47°). Perluasan berikutnya dikaji di Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lupa faktor dua" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat bentuk akhir", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan kesalahan umum rumus produktif dengan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Mencatat bentuk akhir</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat bentuk akhir secara tepat dalam rangkaian kesalahan umum rumus produktif. Pada akhir subbab, pembaca sanggup membedakan mencatat bentuk akhir dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum rumus produktif.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat bentuk akhir dalam kesalahan umum rumus produktif</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; dimensi hitung terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat bentuk akhir dipahami mengikuti pakem cabang Trigonometri — persamaan sin x = a: x = (-1)^k arcsin a + k pi. Istilah penyusunnya — mencatat bentuk akhir — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum rumus produktif. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat bentuk akhir bertumpu pada pakem cabang ini: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat bentuk akhir dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum rumus produktif diambil kasus yang memuat mencatat bentuk akhir, lalu mencatat bentuk akhir dikerjakan mengikuti pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat bentuk akhir dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat bentuk akhir harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum rumus produktif. Ruang subbab sebelumnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, mencatat bentuk akhir kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan umum rumus produktif untuk dipakai pada bab berikutnya, "Latihan hasil kali ke jumlah". Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan kesalahan umum rumus produktif dengan pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Alur 12C berpijak pada 12B dan terhubung langsung ke 12D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada mencatat bentuk akhir, kekeliruan khas pembaca adalah tertukar antara mencatat bentuk akhir dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Kesilapan umum di 12C yakni menyamakan sin A+sin B dengan sin(A+B) untuk sudut masukan 130° dan 47°.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Uji numerik empat desimal kesalahan umum rumus produktif (147°, 58°)</h3></summary>
+  <p><strong>Catatan:</strong> Dalam 12D, uji numerik empat desimal kesalahan umum rumus produktif diuji secara numerik lewat (147°, 58°) sesuai Stewart et al., 2016, Bab 7.3.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Kompetensi target ialah ketepatan menghitung uji numerik empat desimal kesalahan umum rumus produktif bagi kesalahan umum rumus produktif apabila masukan sudutnya 147° dengan 58° (latihan #64).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bahasan 12D: uji numerik empat desimal kesalahan umum rumus produktif di sudut 147° dan 58°</li>
+    <li>Verifikasi numerik 12D melawan bentuk eksak (rujukan Stewart et al., 2016, Bab 7.3)</li>
+    <li>Pengendalian tanda kuadran 12D agar terhindar dari menyamakan sin A+sin B dengan sin(A+B)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Besaran α (147°) maupun β (58°) di 12D didefinisikan di lingkaran satuan; syarat: seluruh α, β real.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pakai cos α sin β = ½[sin(α + β) − sin(α − β)] dengan α=157°, β=63° (Stewart et al., 2016, Bab 7.3).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Nilai cos 157°·sin 63°: ½(sin 220°−sin 94°)=½(-0,6428−0,9976)≈-0,8202. Latihan #64: verifikasi hasil kali langsungnya. Jawab: ≈-0,8202.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Lingkup 12D meliputi uji numerik empat desimal kesalahan umum rumus produktif bagi kesalahan umum rumus produktif dengan sudut 147° dan 58°; materi di luarnya ditangani Buku 14–15 (persamaan trigonometri).</p>
+  <h4>Keterkaitan</h4>
+  <p>Materi 12D memanfaatkan bekal 12C guna menopang 12E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hindari galat 12D berupa menyamakan sin A+sin B dengan sin(A+B) waktu menghitung nilai 147° maupun 58°.</p>
+  </details>
+  <details>
+  <summary><h3>E. Rekayasa soal kesalahan umum rumus produktif (24°, 69°)</h3></summary>
+  <p><strong>Catatan:</strong> Subpokok 12E membedah rekayasa soal kesalahan umum rumus produktif ketika sudut bernilai 24° serta 69° merujuk Stewart et al., 2016, Bab 7.3.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Capaian subbab menguji kemampuan memeriksa tanda serta nilai rekayasa soal kesalahan umum rumus produktif pada bahasan kesalahan umum rumus produktif lewat sudut 24° dan 69° (kode 65).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bahasan 12E: rekayasa soal kesalahan umum rumus produktif di sudut 24° dan 69°</li>
+    <li>Verifikasi numerik 12E melawan bentuk eksak (rujukan Stewart et al., 2016, Bab 7.3)</li>
+    <li>Pengendalian tanda kuadran 12E agar terhindar dari menyamakan sin A+sin B dengan sin(A+B)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dalam 12E, sudut α=24° bersama β=69° dinyatakan dalam derajat baku dengan ketentuan seluruh α, β real.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pakai cos α sin β = ½[sin(α + β) − sin(α − β)] dengan α=34°, β=74° (Stewart et al., 2016, Bab 7.3).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Nilai cos 34°·sin 74°: ½(sin 108°−sin -40°)=½(0,9511−-0,6428)≈0,7969. Latihan #65: verifikasi hasil kali langsungnya. Jawab: ≈0,7969.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya rekayasa soal kesalahan umum rumus produktif pada kesalahan umum rumus produktif (24° serta 69°) yang dianalisis dalam 12E, sedangkan rincian terpadu masuk Buku 14–15 (persamaan trigonometri).</p>
+  <h4>Keterkaitan</h4>
+  <p>Kaitan 12E: bertolak dari 12D, kemudian menjembatani Bab 13.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan berulang pada 12E: menyamakan sin A+sin B dengan sin(A+B) selama manipulasi 24° terhadap 69°.</p>
+  </details>
 </details>
-
 <details>
 <summary><h2>Bab 13: Latihan hasil kali ke jumlah</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Identitas Hasil Kali dan Rumus Produktif" (Bidang Matematika, cabang Trigonometri, kelompok 03. Identitas dan Persamaan Trigonometri). Isi bab bergerak melalui soal sinus kosinus; Soal kosinus kosinus; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan hasil kali ke jumlah sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Soal sinus kosinus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal sinus kosinus secara tepat dalam rangkaian latihan hasil kali ke jumlah. Pada akhir subbab, pembaca sanggup membedakan soal sinus kosinus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan hasil kali ke jumlah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal sinus kosinus dalam latihan hasil kali ke jumlah</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal sinus kosinus dipahami mengikuti pakem cabang Trigonometri — jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Istilah penyusunnya — soal sinus kosinus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan hasil kali ke jumlah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal sinus kosinus bertumpu pada pakem cabang ini: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal sinus kosinus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan hasil kali ke jumlah diambil kasus yang memuat soal sinus kosinus, lalu soal sinus kosinus dikerjakan mengikuti pakem hukum kosinus, luas setengah bc sin A, dan Heron sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal sinus kosinus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal sinus kosinus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan hasil kali ke jumlah. Ruang subbab berikutnya ("Soal kosinus kosinus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal sinus kosinus meletakkan bekal bagi seluruh rangkaian latihan hasil kali ke jumlah. Ke depan, hasilnya diteruskan ke "Soal kosinus kosinus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan latihan hasil kali ke jumlah dengan pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Soal berjenjang untuk konversi empat bentuk perkalian fungsi trigonometri.</p>
 
   <details>
-  <summary><h3>B. Soal kosinus kosinus</h3></summary>
-
+  <summary><h3>A. Karakteristik dasar latihan hasil kali ke jumlah (102°, 23°)</h3></summary>
+  <p><strong>Catatan:</strong> Bagian 13A mengulas karakteristik dasar latihan hasil kali ke jumlah pada pasangan (102°, 23°) merujuk Abramson, 2015, Bab 9.4.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal kosinus kosinus secara tepat dalam rangkaian latihan hasil kali ke jumlah. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal kosinus kosinus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca terampil menguraikan karakteristik dasar latihan hasil kali ke jumlah dalam konteks latihan hasil kali ke jumlah, mencakup verifikasi pasangan 102° serta 23° pada butir #66.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal kosinus kosinus dalam latihan hasil kali ke jumlah</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pokok bahasan 13A: karakteristik dasar latihan hasil kali ke jumlah di sudut 102° dan 23°</li>
+    <li>Verifikasi numerik 13A melawan bentuk eksak (rujukan Abramson, 2015, Bab 9.4)</li>
+    <li>Pengendalian tanda kuadran 13A agar terhindar dari salah membaca sudut negatif pada cos(−x)</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal kosinus kosinus, dibaca persis dalam pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Pembaca dikenalkan pada kosakata pokoknya — soal kosinus kosinus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan hasil kali ke jumlah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada 13A, α=102° dan β=23° menjadi variabel sudut uji dengan syarat domain seluruh pasangan sudut real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal kosinus kosinus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal kosinus kosinus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Ubah sin α cos β = ½[sin(α + β) + sin(α − β)] bagi α=112°, β=28° (Abramson, 2015, Bab 9.4).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan hasil kali ke jumlah yang memuat soal kosinus kosinus: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum kosinus, luas setengah bc sin A, dan Heron diterapkan pada soal kosinus kosinus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal kosinus kosinus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal kosinus kosinus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Hitung sin 112°·cos 28°: ½(sin 140°+sin 84°)=½(0,6428+0,9945)≈0,8187 (langsung≈0,8187). Latihan #66: cek cos 112°·sin 28°. Jawab: ≈-0,1759.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan hasil kali ke jumlah. Ruang subbab sebelumnya ("Soal sinus kosinus") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan 13A dibatasi khusus karakteristik dasar latihan hasil kali ke jumlah dari latihan hasil kali ke jumlah pada kasus 102°/23° tanpa masuk wilayah Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal sinus kosinus" sebagai bekal masuk; tanpa bekal itu, soal kosinus kosinus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan hasil kali ke jumlah. Pada akhir subbab, pembaca sanggup membedakan soal campuran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan hasil kali ke jumlah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan hasil kali ke jumlah</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dimensi hitung terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal campuran sebagaimana dirumuskan pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Istilah penyusunnya — soal campuran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan hasil kali ke jumlah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal campuran diringkas oleh pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal campuran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal campuran dari awal sampai akhir: rumusan soal, penerapan pakem perbandingan demi-sami-desa pada segitiga siku-siku pada soal campuran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal campuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal campuran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan hasil kali ke jumlah. Ruang subbab sebelumnya ("Soal kosinus kosinus") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal kosinus kosinus" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal campuran sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan hasil kali ke jumlah. Pada akhir subbab, pembaca sanggup membedakan pembahasan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan hasil kali ke jumlah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan hasil kali ke jumlah</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; kerangka kerja terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pembahasan sebagaimana dirumuskan pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Unsur istilah yang menyusunnya (pembahasan) diurai lebih dulu, sebab kekeliruan pada latihan hasil kali ke jumlah umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pembahasan diringkas oleh pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pembahasan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pembahasan dari awal sampai akhir: rumusan soal, penerapan pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] pada pembahasan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pembahasan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pembahasan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan hasil kali ke jumlah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Mengubah hasil kali ke jumlah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mengubah hasil kali ke jumlah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pembahasan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Mengubah hasil kali ke jumlah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengubah hasil kali ke jumlah secara tepat dalam rangkaian latihan hasil kali ke jumlah. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mengubah hasil kali ke jumlah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mengubah hasil kali ke jumlah dalam latihan hasil kali ke jumlah</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dimensi hitung terkait: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengubah hasil kali ke jumlah dipahami mengikuti pakem cabang Trigonometri — jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Istilah penyusunnya — mengubah hasil kali ke jumlah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan hasil kali ke jumlah. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengubah hasil kali ke jumlah bertumpu pada pakem cabang ini: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengubah hasil kali ke jumlah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan hasil kali ke jumlah diambil kasus yang memuat mengubah hasil kali ke jumlah, lalu mengubah hasil kali ke jumlah dikerjakan mengikuti pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengubah hasil kali ke jumlah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengubah hasil kali ke jumlah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan hasil kali ke jumlah dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pembahasan") dan subbab berikutnya ("Memeriksa pasangan sudut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, mengubah hasil kali ke jumlah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa pasangan sudut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan latihan hasil kali ke jumlah dengan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bagian 13A melanjutkan konsep Bab 12 sekaligus menyiapkan 13B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada mengubah hasil kali ke jumlah, kekeliruan khas pembaca adalah tertukar antara mengubah hasil kali ke jumlah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Jebakan khas 13A meliputi salah membaca sudut negatif pada cos(−x) saat menguji pasangan 102° beserta 23°.</p>
   </details>
-
   <details>
-  <summary><h3>F. Memeriksa pasangan sudut</h3></summary>
-
+  <summary><h3>B. Derivasi aljabar latihan hasil kali ke jumlah (119°, 34°)</h3></summary>
+  <p><strong>Catatan:</strong> Pemaparan 13B menitikberatkan derivasi aljabar latihan hasil kali ke jumlah bagi sudut 119° dan 34° menurut Abramson, 2015, Bab 9.4.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa pasangan sudut secara tepat dalam rangkaian latihan hasil kali ke jumlah. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa pasangan sudut dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Diharapkan pembelajar mampu membuktikan derivasi aljabar latihan hasil kali ke jumlah terkait latihan hasil kali ke jumlah memakai data sudut 119° maupun 34° (indeks 67).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa pasangan sudut dalam latihan hasil kali ke jumlah</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; kerangka kerja terkait: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Pokok bahasan 13B: derivasi aljabar latihan hasil kali ke jumlah di sudut 119° dan 34°</li>
+    <li>Verifikasi numerik 13B melawan bentuk eksak (rujukan Abramson, 2015, Bab 9.4)</li>
+    <li>Pengendalian tanda kuadran 13B agar terhindar dari salah membaca sudut negatif pada cos(−x)</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa pasangan sudut, dibaca persis dalam pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Pembaca dikenalkan pada kosakata pokoknya — memeriksa pasangan sudut — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan hasil kali ke jumlah, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Notasi 13B memakai α serta β berdimensi sudut (119°/34°), dibatasi seluruh pasangan sudut real α, β.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa pasangan sudut.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa pasangan sudut, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Ubah sin α cos β = ½[sin(α + β) + sin(α − β)] bagi α=129°, β=39° (Abramson, 2015, Bab 9.4).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan hasil kali ke jumlah yang memuat memeriksa pasangan sudut: diketahui dan ditanyakan ditulis lebih dulu, pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC diterapkan pada memeriksa pasangan sudut baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa pasangan sudut diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa pasangan sudut, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Hitung sin 129°·cos 39°: ½(sin 168°+sin 90°)=½(0,2079+1,0000)≈0,6040 (langsung≈0,6040). Latihan #67: cek cos 129°·sin 39°. Jawab: ≈-0,3960.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan hasil kali ke jumlah. Ruang subbab sebelumnya ("Mengubah hasil kali ke jumlah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Batas 13B: hanya meninjau derivasi aljabar latihan hasil kali ke jumlah dalam latihan hasil kali ke jumlah (119°, 34°). Perluasan berikutnya dikaji di Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengubah hasil kali ke jumlah" sebagai bekal masuk; tanpa bekal itu, memeriksa pasangan sudut kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan hasil kali ke jumlah untuk dipakai pada bab berikutnya, "Latihan jumlah ke hasil kali". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Alur 13B berpijak pada 13A dan terhubung langsung ke 13C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Kesilapan umum di 13B yakni salah membaca sudut negatif pada cos(−x) untuk sudut masukan 119° dan 34°.</p>
   </details>
-
+  <details>
+  <summary><h3>C. Komputasi eksak latihan hasil kali ke jumlah (136°, 45°)</h3></summary>
+  <p><strong>Catatan:</strong> Dalam 13C, komputasi eksak latihan hasil kali ke jumlah diuji secara numerik lewat (136°, 45°) sesuai Abramson, 2015, Bab 9.4.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Kompetensi target ialah ketepatan menghitung komputasi eksak latihan hasil kali ke jumlah bagi latihan hasil kali ke jumlah apabila masukan sudutnya 136° dengan 45° (latihan #68).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bahasan 13C: komputasi eksak latihan hasil kali ke jumlah di sudut 136° dan 45°</li>
+    <li>Verifikasi numerik 13C melawan bentuk eksak (rujukan Abramson, 2015, Bab 9.4)</li>
+    <li>Pengendalian tanda kuadran 13C agar terhindar dari salah membaca sudut negatif pada cos(−x)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Besaran α (136°) maupun β (45°) di 13C didefinisikan di lingkaran satuan; syarat: seluruh pasangan sudut real α, β.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ubah sin α cos β = ½[sin(α + β) + sin(α − β)] bagi α=146°, β=50° (Abramson, 2015, Bab 9.4).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Hitung sin 146°·cos 50°: ½(sin 196°+sin 96°)=½(-0,2756+0,9945)≈0,3594 (langsung≈0,3594). Latihan #68: cek cos 146°·sin 50°. Jawab: ≈-0,6351.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Lingkup 13C meliputi komputasi eksak latihan hasil kali ke jumlah bagi latihan hasil kali ke jumlah dengan sudut 136° dan 45°; materi di luarnya ditangani Buku 14–15 (persamaan trigonometri).</p>
+  <h4>Keterkaitan</h4>
+  <p>Materi 13C memanfaatkan bekal 13B guna menopang 13D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hindari galat 13C berupa salah membaca sudut negatif pada cos(−x) waktu menghitung nilai 136° maupun 45°.</p>
+  </details>
+  <details>
+  <summary><h3>D. Uji numerik empat desimal latihan hasil kali ke jumlah (153°, 56°)</h3></summary>
+  <p><strong>Catatan:</strong> Subpokok 13D membedah uji numerik empat desimal latihan hasil kali ke jumlah ketika sudut bernilai 153° serta 56° merujuk Abramson, 2015, Bab 9.4.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Capaian subbab menguji kemampuan memeriksa tanda serta nilai uji numerik empat desimal latihan hasil kali ke jumlah pada bahasan latihan hasil kali ke jumlah lewat sudut 153° dan 56° (kode 69).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bahasan 13D: uji numerik empat desimal latihan hasil kali ke jumlah di sudut 153° dan 56°</li>
+    <li>Verifikasi numerik 13D melawan bentuk eksak (rujukan Abramson, 2015, Bab 9.4)</li>
+    <li>Pengendalian tanda kuadran 13D agar terhindar dari salah membaca sudut negatif pada cos(−x)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dalam 13D, sudut α=153° bersama β=56° dinyatakan dalam derajat baku dengan ketentuan seluruh pasangan sudut real α, β.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ubah sin α cos β = ½[sin(α + β) + sin(α − β)] bagi α=163°, β=61° (Abramson, 2015, Bab 9.4).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Hitung sin 163°·cos 61°: ½(sin 224°+sin 102°)=½(-0,6947+0,9781)≈0,1417 (langsung≈0,1417). Latihan #69: cek cos 163°·sin 61°. Jawab: ≈-0,8364.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya uji numerik empat desimal latihan hasil kali ke jumlah pada latihan hasil kali ke jumlah (153° serta 56°) yang dianalisis dalam 13D, sedangkan rincian terpadu masuk Buku 14–15 (persamaan trigonometri).</p>
+  <h4>Keterkaitan</h4>
+  <p>Kaitan 13D: bertolak dari 13C, kemudian menjembatani 13E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan berulang pada 13D: salah membaca sudut negatif pada cos(−x) selama manipulasi 153° terhadap 56°.</p>
+  </details>
+  <details>
+  <summary><h3>E. Rekayasa soal latihan hasil kali ke jumlah (30°, 67°)</h3></summary>
+  <p><strong>Catatan:</strong> Tinjauan 13E menekankan rekayasa soal latihan hasil kali ke jumlah pada kombinasi 30° dengan 67° bersumber Abramson, 2015, Bab 9.4.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Penguasaan dibuktikan lewat keberhasilan menyelesaikan rekayasa soal latihan hasil kali ke jumlah untuk topik latihan hasil kali ke jumlah berbasis sudut 30° beserta 67° (nomor 70).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bahasan 13E: rekayasa soal latihan hasil kali ke jumlah di sudut 30° dan 67°</li>
+    <li>Verifikasi numerik 13E melawan bentuk eksak (rujukan Abramson, 2015, Bab 9.4)</li>
+    <li>Pengendalian tanda kuadran 13E agar terhindar dari salah membaca sudut negatif pada cos(−x)</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pasangan α, β pada 13E diwakili (30°, 67°); seluruh operasi tunduk pada seluruh pasangan sudut real α, β.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Ubah sin α cos β = ½[sin(α + β) + sin(α − β)] bagi α=40°, β=72° (Abramson, 2015, Bab 9.4).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Hitung sin 40°·cos 72°: ½(sin 112°+sin -32°)=½(0,9272+-0,5299)≈0,1986 (langsung≈0,1986). Latihan #70: cek cos 40°·sin 72°. Jawab: ≈0,7286.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pada 13E, uraian dikhususkan bagi rekayasa soal latihan hasil kali ke jumlah topik latihan hasil kali ke jumlah (sudut 30°, 67°); kelanjutan teknis ada pada Buku 14–15 (persamaan trigonometri).</p>
+  <h4>Keterkaitan</h4>
+  <p>Posisi 13E meneruskan hasil 13D sebagai landasan bagi Bab 14.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Perhatikan kesalahan 13E, yaitu salah membaca sudut negatif pada cos(−x) apabila sudutnya 30° serta 67°.</p>
+  </details>
 </details>
-
 <details>
 <summary><h2>Bab 14: Latihan jumlah ke hasil kali</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Identitas Hasil Kali dan Rumus Produktif" (Bidang Matematika, cabang Trigonometri, kelompok 03. Identitas dan Persamaan Trigonometri). Isi bab bergerak melalui soal dua sinus; Soal dua kosinus; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan jumlah ke hasil kali sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Soal dua sinus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal dua sinus secara tepat dalam rangkaian latihan jumlah ke hasil kali. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal dua sinus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal dua sinus dalam latihan jumlah ke hasil kali</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dimensi hitung terkait: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal dua sinus, dibaca persis dalam pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Istilah penyusunnya — soal dua sinus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan jumlah ke hasil kali. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal dua sinus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal dua sinus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan jumlah ke hasil kali yang memuat soal dua sinus: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga diterapkan pada soal dua sinus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal dua sinus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal dua sinus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan jumlah ke hasil kali dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Soal dua kosinus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal dua sinus meletakkan bekal bagi seluruh rangkaian latihan jumlah ke hasil kali. Ke depan, hasilnya diteruskan ke "Soal dua kosinus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Latihan pemfaktoran jumlah dan selisih untuk penyederhanaan pecahan trigonometri.</p>
 
   <details>
-  <summary><h3>B. Soal dua kosinus</h3></summary>
-
+  <summary><h3>A. Karakteristik dasar latihan jumlah ke hasil kali (125°, 32°)</h3></summary>
+  <p><strong>Catatan:</strong> Pemaparan 14A menitikberatkan karakteristik dasar latihan jumlah ke hasil kali bagi sudut 125° dan 32° menurut Stewart et al., 2016, Bab 7.3.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal dua kosinus secara tepat dalam rangkaian latihan jumlah ke hasil kali. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal dua kosinus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Diharapkan pembelajar mampu membuktikan karakteristik dasar latihan jumlah ke hasil kali terkait latihan jumlah ke hasil kali memakai data sudut 125° maupun 32° (indeks 71).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal dua kosinus dalam latihan jumlah ke hasil kali</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; kerangka kerja terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pokok bahasan 14A: karakteristik dasar latihan jumlah ke hasil kali di sudut 125° dan 32°</li>
+    <li>Verifikasi numerik 14A melawan bentuk eksak (rujukan Stewart et al., 2016, Bab 7.3)</li>
+    <li>Pengendalian tanda kuadran 14A agar terhindar dari mencoret faktor nol tanpa syarat domain</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal dua kosinus dipahami mengikuti pakem cabang Trigonometri — jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Pembaca dikenalkan pada kosakata pokoknya — soal dua kosinus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan jumlah ke hasil kali, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Notasi 14A memakai α serta β berdimensi sudut (125°/32°), dibatasi seluruh A, B real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal dua kosinus bertumpu pada pakem cabang ini: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal dua kosinus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Faktorkan sin A + sin B = 2 sin[(A+B)/2] cos[(A−B)/2] untuk A=135°, B=37° (Stewart et al., 2016, Bab 7.3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan jumlah ke hasil kali diambil kasus yang memuat soal dua kosinus, lalu soal dua kosinus dikerjakan mengikuti pakem hukum kosinus, luas setengah bc sin A, dan Heron sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal dua kosinus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal dua kosinus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Jumlah sin 135°+sin 37°: 2·sin 86.0°·cos 49.0°≈1,3089 (langsung≈1,3089). Latihan #71: ubah sin 135°−sin 37° ke bentuk kali. Jawab: ≈0,1053.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan jumlah ke hasil kali. Ruang subbab sebelumnya ("Soal dua sinus") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Batas 14A: hanya meninjau karakteristik dasar latihan jumlah ke hasil kali dalam latihan jumlah ke hasil kali (125°, 32°). Perluasan berikutnya dikaji di Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal dua sinus" sebagai bekal masuk; tanpa bekal itu, soal dua kosinus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan latihan jumlah ke hasil kali dengan pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Alur 14A berpijak pada Bab 13 dan terhubung langsung ke 14B.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Kesilapan umum di 14A yakni mencoret faktor nol tanpa syarat domain untuk sudut masukan 125° dan 32°.</p>
   </details>
-
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
+  <summary><h3>B. Derivasi aljabar latihan jumlah ke hasil kali (142°, 43°)</h3></summary>
+  <p><strong>Catatan:</strong> Dalam 14B, derivasi aljabar latihan jumlah ke hasil kali diuji secara numerik lewat (142°, 43°) sesuai Stewart et al., 2016, Bab 7.3.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan jumlah ke hasil kali. Pada akhir subbab, pembaca sanggup membedakan soal campuran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan jumlah ke hasil kali.</p>
-
+  <p>Kompetensi target ialah ketepatan menghitung derivasi aljabar latihan jumlah ke hasil kali bagi latihan jumlah ke hasil kali apabila masukan sudutnya 142° dengan 43° (latihan #72).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal campuran dalam latihan jumlah ke hasil kali</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pokok bahasan 14B: derivasi aljabar latihan jumlah ke hasil kali di sudut 142° dan 43°</li>
+    <li>Verifikasi numerik 14B melawan bentuk eksak (rujukan Stewart et al., 2016, Bab 7.3)</li>
+    <li>Pengendalian tanda kuadran 14B agar terhindar dari mencoret faktor nol tanpa syarat domain</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal campuran, dibaca persis dalam pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Unsur istilah yang menyusunnya (soal campuran) diurai lebih dulu, sebab kekeliruan pada latihan jumlah ke hasil kali umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Besaran α (142°) maupun β (43°) di 14B didefinisikan di lingkaran satuan; syarat: seluruh A, B real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal campuran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal campuran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Faktorkan sin A + sin B = 2 sin[(A+B)/2] cos[(A−B)/2] untuk A=152°, B=48° (Stewart et al., 2016, Bab 7.3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan jumlah ke hasil kali yang memuat soal campuran: diketahui dan ditanyakan ditulis lebih dulu, pakem radian = busur/jari-jari dan 360 derajat = 2 pi diterapkan pada soal campuran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal campuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal campuran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Jumlah sin 152°+sin 48°: 2·sin 100.0°·cos 52.0°≈1,2126 (langsung≈1,2126). Latihan #72: ubah sin 152°−sin 48° ke bentuk kali. Jawab: ≈-0,2737.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan jumlah ke hasil kali. Ruang subbab sebelumnya ("Soal dua kosinus") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Lingkup 14B meliputi derivasi aljabar latihan jumlah ke hasil kali bagi latihan jumlah ke hasil kali dengan sudut 142° dan 43°; materi di luarnya ditangani Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal dua kosinus" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Materi 14B memanfaatkan bekal 14A guna menopang 14C.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hindari galat 14B berupa mencoret faktor nol tanpa syarat domain waktu menghitung nilai 142° maupun 43°.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
+  <summary><h3>C. Komputasi eksak latihan jumlah ke hasil kali (19°, 54°)</h3></summary>
+  <p><strong>Catatan:</strong> Subpokok 14C membedah komputasi eksak latihan jumlah ke hasil kali ketika sudut bernilai 19° serta 54° merujuk Stewart et al., 2016, Bab 7.3.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan jumlah ke hasil kali. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pembahasan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Capaian subbab menguji kemampuan memeriksa tanda serta nilai komputasi eksak latihan jumlah ke hasil kali pada bahasan latihan jumlah ke hasil kali lewat sudut 19° dan 54° (kode 73).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pembahasan dalam latihan jumlah ke hasil kali</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pokok bahasan 14C: komputasi eksak latihan jumlah ke hasil kali di sudut 19° dan 54°</li>
+    <li>Verifikasi numerik 14C melawan bentuk eksak (rujukan Stewart et al., 2016, Bab 7.3)</li>
+    <li>Pengendalian tanda kuadran 14C agar terhindar dari mencoret faktor nol tanpa syarat domain</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pembahasan, dibaca persis dalam pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Unsur istilah yang menyusunnya (pembahasan) diurai lebih dulu, sebab kekeliruan pada latihan jumlah ke hasil kali umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Dalam 14C, sudut α=19° bersama β=54° dinyatakan dalam derajat baku dengan ketentuan seluruh A, B real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pembahasan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pembahasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Faktorkan sin A + sin B = 2 sin[(A+B)/2] cos[(A−B)/2] untuk A=29°, B=59° (Stewart et al., 2016, Bab 7.3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan jumlah ke hasil kali yang memuat pembahasan: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi diterapkan pada pembahasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pembahasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pembahasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Jumlah sin 29°+sin 59°: 2·sin 44.0°·cos -15.0°≈1,3420 (langsung≈1,3420). Latihan #73: ubah sin 29°−sin 59° ke bentuk kali. Jawab: ≈-0,3724.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan jumlah ke hasil kali. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Memeriksa pasangan sudut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya komputasi eksak latihan jumlah ke hasil kali pada latihan jumlah ke hasil kali (19° serta 54°) yang dianalisis dalam 14C, sedangkan rincian terpadu masuk Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa pasangan sudut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Kaitan 14C: bertolak dari 14B, kemudian menjembatani 14D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan berulang pada 14C: mencoret faktor nol tanpa syarat domain selama manipulasi 19° terhadap 54°.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa pasangan sudut</h3></summary>
-
+  <summary><h3>D. Uji numerik empat desimal latihan jumlah ke hasil kali (36°, 65°)</h3></summary>
+  <p><strong>Catatan:</strong> Tinjauan 14D menekankan uji numerik empat desimal latihan jumlah ke hasil kali pada kombinasi 36° dengan 65° bersumber Stewart et al., 2016, Bab 7.3.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa pasangan sudut secara tepat dalam rangkaian latihan jumlah ke hasil kali. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa pasangan sudut dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Penguasaan dibuktikan lewat keberhasilan menyelesaikan uji numerik empat desimal latihan jumlah ke hasil kali untuk topik latihan jumlah ke hasil kali berbasis sudut 36° beserta 65° (nomor 74).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa pasangan sudut dalam latihan jumlah ke hasil kali</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pokok bahasan 14D: uji numerik empat desimal latihan jumlah ke hasil kali di sudut 36° dan 65°</li>
+    <li>Verifikasi numerik 14D melawan bentuk eksak (rujukan Stewart et al., 2016, Bab 7.3)</li>
+    <li>Pengendalian tanda kuadran 14D agar terhindar dari mencoret faktor nol tanpa syarat domain</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa pasangan sudut sebagaimana dirumuskan pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Istilah penyusunnya — memeriksa pasangan sudut — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan jumlah ke hasil kali. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pasangan α, β pada 14D diwakili (36°, 65°); seluruh operasi tunduk pada seluruh A, B real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa pasangan sudut diringkas oleh pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa pasangan sudut pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Faktorkan sin A + sin B = 2 sin[(A+B)/2] cos[(A−B)/2] untuk A=46°, B=70° (Stewart et al., 2016, Bab 7.3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa pasangan sudut dari awal sampai akhir: rumusan soal, penerapan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC pada memeriksa pasangan sudut, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa pasangan sudut yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa pasangan sudut dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Jumlah sin 46°+sin 70°: 2·sin 58.0°·cos -12.0°≈1,6590 (langsung≈1,6590). Latihan #74: ubah sin 46°−sin 70° ke bentuk kali. Jawab: ≈-0,2204.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan jumlah ke hasil kali. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pada 14D, uraian dikhususkan bagi uji numerik empat desimal latihan jumlah ke hasil kali topik latihan jumlah ke hasil kali (sudut 36°, 65°); kelanjutan teknis ada pada Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, memeriksa pasangan sudut kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan jumlah ke hasil kali untuk dipakai pada bab berikutnya, "Soal cerita penjumlahan gelombang". Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem radian = busur/jari-jari dan 360 derajat = 2 pi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa pasangan sudut sebagai bahan mentahnya.</p>
-
+  <p>Posisi 14D meneruskan hasil 14C sebagai landasan bagi 14E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Perhatikan kesalahan 14D, yaitu mencoret faktor nol tanpa syarat domain apabila sudutnya 36° serta 65°.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Rekayasa soal latihan jumlah ke hasil kali (53°, 76°)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus 14E: rekayasa soal latihan jumlah ke hasil kali menggunakan sudut uji (53°, 76°); acuan Stewart et al., 2016, Bab 7.3.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Peserta didik menguasai rekayasa soal latihan jumlah ke hasil kali saat menganalisis latihan jumlah ke hasil kali melalui uji sudut 53° terhadap 76° (kasus #75).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bahasan 14E: rekayasa soal latihan jumlah ke hasil kali di sudut 53° dan 76°</li>
+    <li>Verifikasi numerik 14E melawan bentuk eksak (rujukan Stewart et al., 2016, Bab 7.3)</li>
+    <li>Pengendalian tanda kuadran 14E agar terhindar dari mencoret faktor nol tanpa syarat domain</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Simbol α dan β pada 14E menyatakan sudut real dalam derajat (53°, 76°); domain: seluruh A, B real.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Faktorkan sin A + sin B = 2 sin[(A+B)/2] cos[(A−B)/2] untuk A=63°, B=81° (Stewart et al., 2016, Bab 7.3).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jumlah sin 63°+sin 81°: 2·sin 72.0°·cos -9.0°≈1,8787 (langsung≈1,8787). Latihan #75: ubah sin 63°−sin 81° ke bentuk kali. Jawab: ≈-0,0967.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Cakupan 14E berhenti pada rekayasa soal latihan jumlah ke hasil kali untuk latihan jumlah ke hasil kali (53°, 76°); topik lanjut berada di Buku 14–15 (persamaan trigonometri).</p>
+  <h4>Keterkaitan</h4>
+  <p>Prasyarat 14E bersumber dari 14D, lalu mengarah menuju 14F.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Waspadai kekeliruan 14E: mencoret faktor nol tanpa syarat domain ketika memproses 53° dengan 76°.</p>
+  </details>
+  <details>
+  <summary><h3>F. Audit tanda kuadran latihan jumlah ke hasil kali (70°, 17°)</h3></summary>
+  <p><strong>Catatan:</strong> Bagian 14F mengulas audit tanda kuadran latihan jumlah ke hasil kali pada pasangan (70°, 17°) merujuk Stewart et al., 2016, Bab 7.3.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca terampil menguraikan audit tanda kuadran latihan jumlah ke hasil kali dalam konteks latihan jumlah ke hasil kali, mencakup verifikasi pasangan 70° serta 17° pada butir #76.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bahasan 14F: audit tanda kuadran latihan jumlah ke hasil kali di sudut 70° dan 17°</li>
+    <li>Verifikasi numerik 14F melawan bentuk eksak (rujukan Stewart et al., 2016, Bab 7.3)</li>
+    <li>Pengendalian tanda kuadran 14F agar terhindar dari mencoret faktor nol tanpa syarat domain</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada 14F, α=70° dan β=17° menjadi variabel sudut uji dengan syarat domain seluruh A, B real.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Faktorkan sin A + sin B = 2 sin[(A+B)/2] cos[(A−B)/2] untuk A=80°, B=22° (Stewart et al., 2016, Bab 7.3).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jumlah sin 80°+sin 22°: 2·sin 51.0°·cos 29.0°≈1,3594 (langsung≈1,3594). Latihan #76: ubah sin 80°−sin 22° ke bentuk kali. Jawab: ≈0,6102.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan 14F dibatasi khusus audit tanda kuadran latihan jumlah ke hasil kali dari latihan jumlah ke hasil kali pada kasus 70°/17° tanpa masuk wilayah Buku 14–15 (persamaan trigonometri).</p>
+  <h4>Keterkaitan</h4>
+  <p>Bagian 14F melanjutkan konsep 14E sekaligus menyiapkan Bab 15.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Jebakan khas 14F meliputi mencoret faktor nol tanpa syarat domain saat menguji pasangan 70° beserta 17°.</p>
+  </details>
 </details>
-
 <details>
 <summary><h2>Bab 15: Soal cerita penjumlahan gelombang</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Identitas Hasil Kali dan Rumus Produktif" (Bidang Matematika, cabang Trigonometri, kelompok 03. Identitas dan Persamaan Trigonometri). Isi bab bergerak melalui membaca dua gelombang; Memakai rumus produktif; Memeriksa selubung; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita penjumlahan gelombang sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Membaca dua gelombang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca dua gelombang secara tepat dalam rangkaian soal cerita penjumlahan gelombang. Pada akhir subbab, pembaca sanggup membedakan membaca dua gelombang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita penjumlahan gelombang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca dua gelombang dalam soal cerita penjumlahan gelombang</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; dimensi hitung terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca dua gelombang, dibaca persis dalam pakem cabang Trigonometri: radian = busur/jari-jari dan 360 derajat = 2 pi. Unsur istilah yang menyusunnya (membaca dua gelombang) diurai lebih dulu, sebab kekeliruan pada soal cerita penjumlahan gelombang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca dua gelombang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca dua gelombang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita penjumlahan gelombang yang memuat membaca dua gelombang: diketahui dan ditanyakan ditulis lebih dulu, pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d diterapkan pada membaca dua gelombang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca dua gelombang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca dua gelombang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita penjumlahan gelombang. Ruang subbab berikutnya ("Memakai rumus produktif") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca dua gelombang meletakkan bekal bagi seluruh rangkaian soal cerita penjumlahan gelombang. Ke depan, hasilnya diteruskan ke "Memakai rumus produktif", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Menganalisis fenomena interferensi dua gelombang sinusoidal berfrekuensi dekat.</p>
 
   <details>
-  <summary><h3>B. Memakai rumus produktif</h3></summary>
-
+  <summary><h3>A. Karakteristik dasar soal cerita penjumlahan gelombang (112°, 63°)</h3></summary>
+  <p><strong>Catatan:</strong> Dalam 15A, karakteristik dasar soal cerita penjumlahan gelombang diuji secara numerik lewat (112°, 63°) sesuai Abramson, 2015, Bab 9.4.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memakai rumus produktif secara tepat dalam rangkaian soal cerita penjumlahan gelombang. Pada akhir subbab, pembaca sanggup membedakan memakai rumus produktif dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita penjumlahan gelombang.</p>
-
+  <p>Kompetensi target ialah ketepatan menghitung karakteristik dasar soal cerita penjumlahan gelombang bagi soal cerita penjumlahan gelombang apabila masukan sudutnya 112° dengan 63° (latihan #77).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memakai rumus produktif dalam soal cerita penjumlahan gelombang</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; kerangka kerja terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pokok bahasan 15A: karakteristik dasar soal cerita penjumlahan gelombang di sudut 112° dan 63°</li>
+    <li>Verifikasi numerik 15A melawan bentuk eksak (rujukan Abramson, 2015, Bab 9.4)</li>
+    <li>Pengendalian tanda kuadran 15A agar terhindar dari tertukarnya frekuensi pembawa dan selubung</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memakai rumus produktif dipahami mengikuti pakem cabang Trigonometri — lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Pembaca dikenalkan pada kosakata pokoknya — memakai rumus produktif — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita penjumlahan gelombang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Besaran α (112°) maupun β (63°) di 15A didefinisikan di lingkaran satuan; syarat: seluruh A, B real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memakai rumus produktif bertumpu pada pakem cabang ini: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memakai rumus produktif dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Faktorkan sin A + sin B = 2 sin[(A+B)/2] cos[(A−B)/2] untuk A=122°, B=68° (Abramson, 2015, Bab 9.4).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita penjumlahan gelombang diambil kasus yang memuat memakai rumus produktif, lalu memakai rumus produktif dikerjakan mengikuti pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memakai rumus produktif dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memakai rumus produktif harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Jumlah sin 122°+sin 68°: 2·sin 95.0°·cos 27.0°≈1,7752 (langsung≈1,7752). Latihan #77: ubah sin 122°−sin 68° ke bentuk kali. Jawab: ≈-0,0791.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita penjumlahan gelombang. Ruang subbab sebelumnya ("Membaca dua gelombang") dan subbab berikutnya ("Memeriksa selubung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Lingkup 15A meliputi karakteristik dasar soal cerita penjumlahan gelombang bagi soal cerita penjumlahan gelombang dengan sudut 112° dan 63°; materi di luarnya ditangani Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca dua gelombang" sebagai bekal masuk; tanpa bekal itu, memakai rumus produktif kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa selubung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan soal cerita penjumlahan gelombang dengan pakem radian = busur/jari-jari dan 360 derajat = 2 pi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Materi 15A memanfaatkan bekal Bab 14 guna menopang 15B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memakai rumus produktif, kekeliruan khas pembaca adalah tertukar antara memakai rumus produktif dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Hindari galat 15A berupa tertukarnya frekuensi pembawa dan selubung waktu menghitung nilai 112° maupun 63°.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa selubung</h3></summary>
-
+  <summary><h3>B. Derivasi aljabar soal cerita penjumlahan gelombang (129°, 74°)</h3></summary>
+  <p><strong>Catatan:</strong> Subpokok 15B membedah derivasi aljabar soal cerita penjumlahan gelombang ketika sudut bernilai 129° serta 74° merujuk Abramson, 2015, Bab 9.4.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa selubung secara tepat dalam rangkaian soal cerita penjumlahan gelombang. Pada akhir subbab, pembaca sanggup membedakan memeriksa selubung dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita penjumlahan gelombang.</p>
-
+  <p>Capaian subbab menguji kemampuan memeriksa tanda serta nilai derivasi aljabar soal cerita penjumlahan gelombang pada bahasan soal cerita penjumlahan gelombang lewat sudut 129° dan 74° (kode 78).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa selubung dalam soal cerita penjumlahan gelombang</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; dimensi hitung terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pokok bahasan 15B: derivasi aljabar soal cerita penjumlahan gelombang di sudut 129° dan 74°</li>
+    <li>Verifikasi numerik 15B melawan bentuk eksak (rujukan Abramson, 2015, Bab 9.4)</li>
+    <li>Pengendalian tanda kuadran 15B agar terhindar dari tertukarnya frekuensi pembawa dan selubung</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa selubung sebagaimana dirumuskan pakem cabang Trigonometri: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Unsur istilah yang menyusunnya (memeriksa selubung) diurai lebih dulu, sebab kekeliruan pada soal cerita penjumlahan gelombang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Dalam 15B, sudut α=129° bersama β=74° dinyatakan dalam derajat baku dengan ketentuan seluruh A, B real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa selubung diringkas oleh pakem cabang berikut: radian = busur/jari-jari dan 360 derajat = 2 pi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa selubung pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Faktorkan sin A + sin B = 2 sin[(A+B)/2] cos[(A−B)/2] untuk A=139°, B=79° (Abramson, 2015, Bab 9.4).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa selubung dari awal sampai akhir: rumusan soal, penerapan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC pada memeriksa selubung, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa selubung yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa selubung dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Jumlah sin 139°+sin 79°: 2·sin 109.0°·cos 30.0°≈1,6377 (langsung≈1,6377). Latihan #78: ubah sin 139°−sin 79° ke bentuk kali. Jawab: ≈-0,3256.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita penjumlahan gelombang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memakai rumus produktif") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya derivasi aljabar soal cerita penjumlahan gelombang pada soal cerita penjumlahan gelombang (129° serta 74°) yang dianalisis dalam 15B, sedangkan rincian terpadu masuk Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memakai rumus produktif" sebagai bekal masuk; tanpa bekal itu, memeriksa selubung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa selubung sebagai bahan mentahnya.</p>
-
+  <p>Kaitan 15B: bertolak dari 15A, kemudian menjembatani 15C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa selubung rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita penjumlahan gelombang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem radian = busur/jari-jari dan 360 derajat = 2 pi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Kekeliruan berulang pada 15B: tertukarnya frekuensi pembawa dan selubung selama manipulasi 129° terhadap 74°.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Komputasi eksak soal cerita penjumlahan gelombang (146°, 15°)</h3></summary>
+  <p><strong>Catatan:</strong> Tinjauan 15C menekankan komputasi eksak soal cerita penjumlahan gelombang pada kombinasi 146° dengan 15° bersumber Abramson, 2015, Bab 9.4.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian soal cerita penjumlahan gelombang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Penguasaan dibuktikan lewat keberhasilan menyelesaikan komputasi eksak soal cerita penjumlahan gelombang untuk topik soal cerita penjumlahan gelombang berbasis sudut 146° beserta 15° (nomor 79).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam soal cerita penjumlahan gelombang</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; kerangka kerja terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pokok bahasan 15C: komputasi eksak soal cerita penjumlahan gelombang di sudut 146° dan 15°</li>
+    <li>Verifikasi numerik 15C melawan bentuk eksak (rujukan Abramson, 2015, Bab 9.4)</li>
+    <li>Pengendalian tanda kuadran 15C agar terhindar dari tertukarnya frekuensi pembawa dan selubung</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Trigonometri — radian = busur/jari-jari dan 360 derajat = 2 pi. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita penjumlahan gelombang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pasangan α, β pada 15C diwakili (146°, 15°); seluruh operasi tunduk pada seluruh A, B real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Faktorkan sin A + sin B = 2 sin[(A+B)/2] cos[(A−B)/2] untuk A=156°, B=20° (Abramson, 2015, Bab 9.4).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita penjumlahan gelombang diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Jumlah sin 156°+sin 20°: 2·sin 88.0°·cos 68.0°≈0,7488 (langsung≈0,7488). Latihan #79: ubah sin 156°−sin 20° ke bentuk kali. Jawab: ≈0,0647.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita penjumlahan gelombang dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa selubung") dan subbab berikutnya ("Mencatat bentuk akhir") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pada 15C, uraian dikhususkan bagi komputasi eksak soal cerita penjumlahan gelombang topik soal cerita penjumlahan gelombang (sudut 146°, 15°); kelanjutan teknis ada pada Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa selubung" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat bentuk akhir", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan soal cerita penjumlahan gelombang dengan pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Posisi 15C meneruskan hasil 15B sebagai landasan bagi 15D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Perhatikan kesalahan 15C, yaitu tertukarnya frekuensi pembawa dan selubung apabila sudutnya 146° serta 15°.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat bentuk akhir</h3></summary>
-
+  <summary><h3>D. Uji numerik empat desimal soal cerita penjumlahan gelombang (23°, 26°)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus 15D: uji numerik empat desimal soal cerita penjumlahan gelombang menggunakan sudut uji (23°, 26°); acuan Abramson, 2015, Bab 9.4.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat bentuk akhir secara tepat dalam rangkaian soal cerita penjumlahan gelombang. Pada akhir subbab, pembaca sanggup membedakan mencatat bentuk akhir dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita penjumlahan gelombang.</p>
-
+  <p>Peserta didik menguasai uji numerik empat desimal soal cerita penjumlahan gelombang saat menganalisis soal cerita penjumlahan gelombang melalui uji sudut 23° terhadap 26° (kasus #80).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat bentuk akhir dalam soal cerita penjumlahan gelombang</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; dimensi hitung terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pokok bahasan 15D: uji numerik empat desimal soal cerita penjumlahan gelombang di sudut 23° dan 26°</li>
+    <li>Verifikasi numerik 15D melawan bentuk eksak (rujukan Abramson, 2015, Bab 9.4)</li>
+    <li>Pengendalian tanda kuadran 15D agar terhindar dari tertukarnya frekuensi pembawa dan selubung</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat bentuk akhir sebagaimana dirumuskan pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Istilah penyusunnya — mencatat bentuk akhir — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita penjumlahan gelombang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Simbol α dan β pada 15D menyatakan sudut real dalam derajat (23°, 26°); domain: seluruh A, B real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat bentuk akhir diringkas oleh pakem cabang berikut: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat bentuk akhir pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Faktorkan sin A + sin B = 2 sin[(A+B)/2] cos[(A−B)/2] untuk A=33°, B=31° (Abramson, 2015, Bab 9.4).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat bentuk akhir dari awal sampai akhir: rumusan soal, penerapan pakem hukum kosinus, luas setengah bc sin A, dan Heron pada mencatat bentuk akhir, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat bentuk akhir yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat bentuk akhir dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Jumlah sin 33°+sin 31°: 2·sin 32.0°·cos 1.0°≈1,0597 (langsung≈1,0597). Latihan #80: ubah sin 33°−sin 31° ke bentuk kali. Jawab: ≈0,0296.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita penjumlahan gelombang. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan 15D berhenti pada uji numerik empat desimal soal cerita penjumlahan gelombang untuk soal cerita penjumlahan gelombang (23°, 26°); topik lanjut berada di Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat bentuk akhir kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita penjumlahan gelombang untuk dipakai pada bab berikutnya, "Menaksir hasil jumlah dua sinus". Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat bentuk akhir sebagai bahan mentahnya.</p>
-
+  <p>Prasyarat 15D bersumber dari 15C, lalu mengarah menuju 15E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat bentuk akhir rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita penjumlahan gelombang. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi], dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Waspadai kekeliruan 15D: tertukarnya frekuensi pembawa dan selubung ketika memproses 23° dengan 26°.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Rekayasa soal soal cerita penjumlahan gelombang (40°, 37°)</h3></summary>
+  <p><strong>Catatan:</strong> Bagian 15E mengulas rekayasa soal soal cerita penjumlahan gelombang pada pasangan (40°, 37°) merujuk Abramson, 2015, Bab 9.4.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca terampil menguraikan rekayasa soal soal cerita penjumlahan gelombang dalam konteks soal cerita penjumlahan gelombang, mencakup verifikasi pasangan 40° serta 37° pada butir #81.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bahasan 15E: rekayasa soal soal cerita penjumlahan gelombang di sudut 40° dan 37°</li>
+    <li>Verifikasi numerik 15E melawan bentuk eksak (rujukan Abramson, 2015, Bab 9.4)</li>
+    <li>Pengendalian tanda kuadran 15E agar terhindar dari tertukarnya frekuensi pembawa dan selubung</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada 15E, α=40° dan β=37° menjadi variabel sudut uji dengan syarat domain seluruh A, B real.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Faktorkan sin A + sin B = 2 sin[(A+B)/2] cos[(A−B)/2] untuk A=50°, B=42° (Abramson, 2015, Bab 9.4).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jumlah sin 50°+sin 42°: 2·sin 46.0°·cos 4.0°≈1,4352 (langsung≈1,4352). Latihan #81: ubah sin 50°−sin 42° ke bentuk kali. Jawab: ≈0,0969.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan 15E dibatasi khusus rekayasa soal soal cerita penjumlahan gelombang dari soal cerita penjumlahan gelombang pada kasus 40°/37° tanpa masuk wilayah Buku 14–15 (persamaan trigonometri).</p>
+  <h4>Keterkaitan</h4>
+  <p>Bagian 15E melanjutkan konsep 15D sekaligus menyiapkan Bab 16.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Jebakan khas 15E meliputi tertukarnya frekuensi pembawa dan selubung saat menguji pasangan 40° beserta 37°.</p>
+  </details>
 </details>
-
 <details>
 <summary><h2>Bab 16: Menaksir hasil jumlah dua sinus</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Identitas Hasil Kali dan Rumus Produktif" (Bidang Matematika, cabang Trigonometri, kelompok 03. Identitas dan Persamaan Trigonometri). Isi bab bergerak melalui contoh dua amplitudo; Memeriksa bentuk hasil; Menyimpulkan nilai; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menaksir hasil jumlah dua sinus sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Contoh dua amplitudo</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh dua amplitudo secara tepat dalam rangkaian menaksir hasil jumlah dua sinus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh dua amplitudo tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh dua amplitudo dalam menaksir hasil jumlah dua sinus</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dimensi hitung terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh dua amplitudo, dibaca persis dalam pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Pembaca dikenalkan pada kosakata pokoknya — contoh dua amplitudo — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir hasil jumlah dua sinus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh dua amplitudo.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh dua amplitudo, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir hasil jumlah dua sinus yang memuat contoh dua amplitudo: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga diterapkan pada contoh dua amplitudo baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh dua amplitudo diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh dua amplitudo, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir hasil jumlah dua sinus dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa bentuk hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh dua amplitudo meletakkan bekal bagi seluruh rangkaian menaksir hasil jumlah dua sinus. Ke depan, hasilnya diteruskan ke "Memeriksa bentuk hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Membandingkan evaluasi langsung terhadap bentuk terfaktorisasi untuk sudut tak istimewa.</p>
 
   <details>
-  <summary><h3>B. Memeriksa bentuk hasil</h3></summary>
-
+  <summary><h3>A. Karakteristik dasar menaksir hasil jumlah dua sinus (101°, 36°)</h3></summary>
+  <p><strong>Catatan:</strong> Subpokok 16A membedah karakteristik dasar menaksir hasil jumlah dua sinus ketika sudut bernilai 101° serta 36° merujuk Gelfand & Saul, 2001, Bab 5.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa bentuk hasil secara tepat dalam rangkaian menaksir hasil jumlah dua sinus. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa bentuk hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Capaian subbab menguji kemampuan memeriksa tanda serta nilai karakteristik dasar menaksir hasil jumlah dua sinus pada bahasan menaksir hasil jumlah dua sinus lewat sudut 101° dan 36° (kode 82).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa bentuk hasil dalam menaksir hasil jumlah dua sinus</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; kerangka kerja terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pokok bahasan 16A: karakteristik dasar menaksir hasil jumlah dua sinus di sudut 101° dan 36°</li>
+    <li>Verifikasi numerik 16A melawan bentuk eksak (rujukan Gelfand & Saul, 2001, Bab 5)</li>
+    <li>Pengendalian tanda kuadran 16A agar terhindar dari pembulatan tengah sudut menggeser hasil</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa bentuk hasil sebagaimana dirumuskan pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Pembaca dikenalkan pada kosakata pokoknya — memeriksa bentuk hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir hasil jumlah dua sinus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Dalam 16A, sudut α=101° bersama β=36° dinyatakan dalam derajat baku dengan ketentuan seluruh A, B real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa bentuk hasil diringkas oleh pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa bentuk hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Faktorkan sin A + sin B = 2 sin[(A+B)/2] cos[(A−B)/2] untuk A=111°, B=41° (Gelfand & Saul, 2001, Bab 5).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa bentuk hasil dari awal sampai akhir: rumusan soal, penerapan pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga pada memeriksa bentuk hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa bentuk hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa bentuk hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Jumlah sin 111°+sin 41°: 2·sin 76.0°·cos 35.0°≈1,5896 (langsung≈1,5896). Latihan #82: ubah sin 111°−sin 41° ke bentuk kali. Jawab: ≈0,2775.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir hasil jumlah dua sinus dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh dua amplitudo") dan subbab berikutnya ("Menyimpulkan nilai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya karakteristik dasar menaksir hasil jumlah dua sinus pada menaksir hasil jumlah dua sinus (101° serta 36°) yang dianalisis dalam 16A, sedangkan rincian terpadu masuk Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh dua amplitudo" sebagai bekal masuk; tanpa bekal itu, memeriksa bentuk hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan nilai", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem hukum kosinus, luas setengah bc sin A, dan Heron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa bentuk hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan nilai</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan nilai secara tepat dalam rangkaian menaksir hasil jumlah dua sinus. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan nilai dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir hasil jumlah dua sinus.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan nilai dalam menaksir hasil jumlah dua sinus</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dimensi hitung terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan nilai dipahami mengikuti pakem cabang Trigonometri — jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Unsur istilah yang menyusunnya (menyimpulkan nilai) diurai lebih dulu, sebab kekeliruan pada menaksir hasil jumlah dua sinus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan nilai bertumpu pada pakem cabang ini: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan nilai dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir hasil jumlah dua sinus diambil kasus yang memuat menyimpulkan nilai, lalu menyimpulkan nilai dikerjakan mengikuti pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan nilai dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan nilai harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir hasil jumlah dua sinus. Ruang subbab sebelumnya ("Memeriksa bentuk hasil") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa bentuk hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan nilai kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan menaksir hasil jumlah dua sinus dengan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Kaitan 16A: bertolak dari Bab 15, kemudian menjembatani 16B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan nilai, kekeliruan khas pembaca adalah tertukar antara menyimpulkan nilai dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Kekeliruan berulang pada 16A: pembulatan tengah sudut menggeser hasil selama manipulasi 101° terhadap 36°.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
+  <summary><h3>B. Derivasi aljabar menaksir hasil jumlah dua sinus (118°, 47°)</h3></summary>
+  <p><strong>Catatan:</strong> Tinjauan 16B menekankan derivasi aljabar menaksir hasil jumlah dua sinus pada kombinasi 118° dengan 47° bersumber Gelfand & Saul, 2001, Bab 5.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian menaksir hasil jumlah dua sinus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Penguasaan dibuktikan lewat keberhasilan menyelesaikan derivasi aljabar menaksir hasil jumlah dua sinus untuk topik menaksir hasil jumlah dua sinus berbasis sudut 118° beserta 47° (nomor 83).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat dalam menaksir hasil jumlah dua sinus</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; kerangka kerja terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pokok bahasan 16B: derivasi aljabar menaksir hasil jumlah dua sinus di sudut 118° dan 47°</li>
+    <li>Verifikasi numerik 16B melawan bentuk eksak (rujukan Gelfand & Saul, 2001, Bab 5)</li>
+    <li>Pengendalian tanda kuadran 16B agar terhindar dari pembulatan tengah sudut menggeser hasil</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat sebagaimana dirumuskan pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Pembaca dikenalkan pada kosakata pokoknya — mencatat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir hasil jumlah dua sinus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pasangan α, β pada 16B diwakili (118°, 47°); seluruh operasi tunduk pada seluruh A, B real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat diringkas oleh pakem cabang berikut: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Faktorkan sin A + sin B = 2 sin[(A+B)/2] cos[(A−B)/2] untuk A=128°, B=52° (Gelfand & Saul, 2001, Bab 5).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat dari awal sampai akhir: rumusan soal, penerapan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d pada mencatat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Jumlah sin 128°+sin 52°: 2·sin 90.0°·cos 38.0°≈1,5760 (langsung≈1,5760). Latihan #83: ubah sin 128°−sin 52° ke bentuk kali. Jawab: ≈0,0000.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir hasil jumlah dua sinus. Ruang subbab sebelumnya ("Menyimpulkan nilai") dan subbab berikutnya ("Mengubah hasil kali ke jumlah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pada 16B, uraian dikhususkan bagi derivasi aljabar menaksir hasil jumlah dua sinus topik menaksir hasil jumlah dua sinus (sudut 118°, 47°); kelanjutan teknis ada pada Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan nilai" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mengubah hasil kali ke jumlah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Mengubah hasil kali ke jumlah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengubah hasil kali ke jumlah secara tepat dalam rangkaian menaksir hasil jumlah dua sinus. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mengubah hasil kali ke jumlah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mengubah hasil kali ke jumlah dalam menaksir hasil jumlah dua sinus</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengubah hasil kali ke jumlah dipahami mengikuti pakem cabang Trigonometri — jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Unsur istilah yang menyusunnya (mengubah hasil kali ke jumlah) diurai lebih dulu, sebab kekeliruan pada menaksir hasil jumlah dua sinus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengubah hasil kali ke jumlah bertumpu pada pakem cabang ini: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengubah hasil kali ke jumlah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir hasil jumlah dua sinus diambil kasus yang memuat mengubah hasil kali ke jumlah, lalu mengubah hasil kali ke jumlah dikerjakan mengikuti pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengubah hasil kali ke jumlah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengubah hasil kali ke jumlah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir hasil jumlah dua sinus. Ruang subbab sebelumnya ("Mencatat") dan subbab berikutnya ("Memeriksa pasangan sudut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, mengubah hasil kali ke jumlah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa pasangan sudut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan menaksir hasil jumlah dua sinus dengan pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Posisi 16B meneruskan hasil 16A sebagai landasan bagi 16C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada mengubah hasil kali ke jumlah, kekeliruan khas pembaca adalah tertukar antara mengubah hasil kali ke jumlah dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Perhatikan kesalahan 16B, yaitu pembulatan tengah sudut menggeser hasil apabila sudutnya 118° serta 47°.</p>
   </details>
-
   <details>
-  <summary><h3>F. Memeriksa pasangan sudut</h3></summary>
-
+  <summary><h3>C. Komputasi eksak menaksir hasil jumlah dua sinus (135°, 58°)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus 16C: komputasi eksak menaksir hasil jumlah dua sinus menggunakan sudut uji (135°, 58°); acuan Gelfand & Saul, 2001, Bab 5.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa pasangan sudut secara tepat dalam rangkaian menaksir hasil jumlah dua sinus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa pasangan sudut tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Peserta didik menguasai komputasi eksak menaksir hasil jumlah dua sinus saat menganalisis menaksir hasil jumlah dua sinus melalui uji sudut 135° terhadap 58° (kasus #84).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa pasangan sudut dalam menaksir hasil jumlah dua sinus</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pokok bahasan 16C: komputasi eksak menaksir hasil jumlah dua sinus di sudut 135° dan 58°</li>
+    <li>Verifikasi numerik 16C melawan bentuk eksak (rujukan Gelfand & Saul, 2001, Bab 5)</li>
+    <li>Pengendalian tanda kuadran 16C agar terhindar dari pembulatan tengah sudut menggeser hasil</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa pasangan sudut dipahami mengikuti pakem cabang Trigonometri — jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Pembaca dikenalkan pada kosakata pokoknya — memeriksa pasangan sudut — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir hasil jumlah dua sinus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Simbol α dan β pada 16C menyatakan sudut real dalam derajat (135°, 58°); domain: seluruh A, B real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa pasangan sudut bertumpu pada pakem cabang ini: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa pasangan sudut dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Faktorkan sin A + sin B = 2 sin[(A+B)/2] cos[(A−B)/2] untuk A=145°, B=63° (Gelfand & Saul, 2001, Bab 5).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir hasil jumlah dua sinus diambil kasus yang memuat memeriksa pasangan sudut, lalu memeriksa pasangan sudut dikerjakan mengikuti pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa pasangan sudut dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa pasangan sudut harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Jumlah sin 145°+sin 63°: 2·sin 104.0°·cos 41.0°≈1,4646 (langsung≈1,4646). Latihan #84: ubah sin 145°−sin 63° ke bentuk kali. Jawab: ≈-0,3174.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir hasil jumlah dua sinus. Ruang subbab sebelumnya ("Mengubah hasil kali ke jumlah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan 16C berhenti pada komputasi eksak menaksir hasil jumlah dua sinus untuk menaksir hasil jumlah dua sinus (135°, 58°); topik lanjut berada di Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengubah hasil kali ke jumlah" sebagai bekal masuk; tanpa bekal itu, memeriksa pasangan sudut kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menaksir hasil jumlah dua sinus untuk dipakai pada bab berikutnya, "Rumus produktif dan verifikasi". Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan menaksir hasil jumlah dua sinus dengan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Prasyarat 16C bersumber dari 16B, lalu mengarah menuju 16D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Waspadai kekeliruan 16C: pembulatan tengah sudut menggeser hasil ketika memproses 135° dengan 58°.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Uji numerik empat desimal menaksir hasil jumlah dua sinus (152°, 69°)</h3></summary>
+  <p><strong>Catatan:</strong> Bagian 16D mengulas uji numerik empat desimal menaksir hasil jumlah dua sinus pada pasangan (152°, 69°) merujuk Gelfand & Saul, 2001, Bab 5.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca terampil menguraikan uji numerik empat desimal menaksir hasil jumlah dua sinus dalam konteks menaksir hasil jumlah dua sinus, mencakup verifikasi pasangan 152° serta 69° pada butir #85.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bahasan 16D: uji numerik empat desimal menaksir hasil jumlah dua sinus di sudut 152° dan 69°</li>
+    <li>Verifikasi numerik 16D melawan bentuk eksak (rujukan Gelfand & Saul, 2001, Bab 5)</li>
+    <li>Pengendalian tanda kuadran 16D agar terhindar dari pembulatan tengah sudut menggeser hasil</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada 16D, α=152° dan β=69° menjadi variabel sudut uji dengan syarat domain seluruh A, B real.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Faktorkan sin A + sin B = 2 sin[(A+B)/2] cos[(A−B)/2] untuk A=162°, B=74° (Gelfand & Saul, 2001, Bab 5).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jumlah sin 162°+sin 74°: 2·sin 118.0°·cos 44.0°≈1,2703 (langsung≈1,2703). Latihan #85: ubah sin 162°−sin 74° ke bentuk kali. Jawab: ≈-0,6522.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan 16D dibatasi khusus uji numerik empat desimal menaksir hasil jumlah dua sinus dari menaksir hasil jumlah dua sinus pada kasus 152°/69° tanpa masuk wilayah Buku 14–15 (persamaan trigonometri).</p>
+  <h4>Keterkaitan</h4>
+  <p>Bagian 16D melanjutkan konsep 16C sekaligus menyiapkan 16E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Jebakan khas 16D meliputi pembulatan tengah sudut menggeser hasil saat menguji pasangan 152° beserta 69°.</p>
+  </details>
+  <details>
+  <summary><h3>E. Rekayasa soal menaksir hasil jumlah dua sinus (29°, 10°)</h3></summary>
+  <p><strong>Catatan:</strong> Pemaparan 16E menitikberatkan rekayasa soal menaksir hasil jumlah dua sinus bagi sudut 29° dan 10° menurut Gelfand & Saul, 2001, Bab 5.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Diharapkan pembelajar mampu membuktikan rekayasa soal menaksir hasil jumlah dua sinus terkait menaksir hasil jumlah dua sinus memakai data sudut 29° maupun 10° (indeks 86).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bahasan 16E: rekayasa soal menaksir hasil jumlah dua sinus di sudut 29° dan 10°</li>
+    <li>Verifikasi numerik 16E melawan bentuk eksak (rujukan Gelfand & Saul, 2001, Bab 5)</li>
+    <li>Pengendalian tanda kuadran 16E agar terhindar dari pembulatan tengah sudut menggeser hasil</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi 16E memakai α serta β berdimensi sudut (29°/10°), dibatasi seluruh A, B real.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Faktorkan sin A + sin B = 2 sin[(A+B)/2] cos[(A−B)/2] untuk A=39°, B=15° (Gelfand & Saul, 2001, Bab 5).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jumlah sin 39°+sin 15°: 2·sin 27.0°·cos 12.0°≈0,8881 (langsung≈0,8881). Latihan #86: ubah sin 39°−sin 15° ke bentuk kali. Jawab: ≈0,3705.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Batas 16E: hanya meninjau rekayasa soal menaksir hasil jumlah dua sinus dalam menaksir hasil jumlah dua sinus (29°, 10°). Perluasan berikutnya dikaji di Buku 14–15 (persamaan trigonometri).</p>
+  <h4>Keterkaitan</h4>
+  <p>Alur 16E berpijak pada 16D dan terhubung langsung ke Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Kesilapan umum di 16E yakni pembulatan tengah sudut menggeser hasil untuk sudut masukan 29° dan 10°.</p>
+  </details>
 </details>
-
 <details>
 <summary><h2>Bab 17: Rumus produktif dan verifikasi</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Identitas Hasil Kali dan Rumus Produktif" (Bidang Matematika, cabang Trigonometri, kelompok 03. Identitas dan Persamaan Trigonometri). Isi bab bergerak melalui membuktikan identitas bentuk jumlah; Memakai konversi; Memeriksa langkah; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan rumus produktif dan verifikasi sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Membuktikan identitas bentuk jumlah</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membuktikan identitas bentuk jumlah secara tepat dalam rangkaian rumus produktif dan verifikasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membuktikan identitas bentuk jumlah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membuktikan identitas bentuk jumlah dalam rumus produktif dan verifikasi</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membuktikan identitas bentuk jumlah sebagaimana dirumuskan pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Unsur istilah yang menyusunnya (membuktikan identitas bentuk jumlah) diurai lebih dulu, sebab kekeliruan pada rumus produktif dan verifikasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membuktikan identitas bentuk jumlah diringkas oleh pakem cabang berikut: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membuktikan identitas bentuk jumlah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membuktikan identitas bentuk jumlah dari awal sampai akhir: rumusan soal, penerapan pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier pada membuktikan identitas bentuk jumlah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membuktikan identitas bentuk jumlah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membuktikan identitas bentuk jumlah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam rumus produktif dan verifikasi. Ruang subbab berikutnya ("Memakai konversi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membuktikan identitas bentuk jumlah meletakkan bekal bagi seluruh rangkaian rumus produktif dan verifikasi. Ke depan, hasilnya diteruskan ke "Memakai konversi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membuktikan identitas bentuk jumlah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada membuktikan identitas bentuk jumlah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam rumus produktif dan verifikasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Membuktikan identitas pecahan trigonometri menggunakan pemfaktoran jumlah ke kali.</p>
 
   <details>
-  <summary><h3>B. Memakai konversi</h3></summary>
-
+  <summary><h3>A. Karakteristik dasar rumus produktif dan verifikasi (128°, 43°)</h3></summary>
+  <p><strong>Catatan:</strong> Tinjauan 17A menekankan karakteristik dasar rumus produktif dan verifikasi pada kombinasi 128° dengan 43° bersumber Abramson, 2015, Bab 9.1.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memakai konversi secara tepat dalam rangkaian rumus produktif dan verifikasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memakai konversi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Penguasaan dibuktikan lewat keberhasilan menyelesaikan karakteristik dasar rumus produktif dan verifikasi untuk topik rumus produktif dan verifikasi berbasis sudut 128° beserta 43° (nomor 87).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memakai konversi dalam rumus produktif dan verifikasi</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; kerangka kerja terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pokok bahasan 17A: karakteristik dasar rumus produktif dan verifikasi di sudut 128° dan 43°</li>
+    <li>Verifikasi numerik 17A melawan bentuk eksak (rujukan Abramson, 2015, Bab 9.1)</li>
+    <li>Pengendalian tanda kuadran 17A agar terhindar dari tidak menuliskan asumsi penyebut tak nol</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memakai konversi dipahami mengikuti pakem cabang Trigonometri — lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Unsur istilah yang menyusunnya (memakai konversi) diurai lebih dulu, sebab kekeliruan pada rumus produktif dan verifikasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pasangan α, β pada 17A diwakili (128°, 43°); seluruh operasi tunduk pada semua α, β real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memakai konversi bertumpu pada pakem cabang ini: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memakai konversi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Terapkan sin α sin β = ½[cos(α − β) − cos(α + β)] pada α=138°, β=48° (Abramson, 2015, Bab 9.1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi rumus produktif dan verifikasi diambil kasus yang memuat memakai konversi, lalu memakai konversi dikerjakan mengikuti pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memakai konversi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memakai konversi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Hitung sin 138°·sin 48°: ½(0,0000−-0,9945)≈0,4973 (verifikasi≈0,4973). Latihan #87: selisihkan dengan cos 138°·cos 48°. Jawab: ≈-0,9945.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini rumus produktif dan verifikasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membuktikan identitas bentuk jumlah") dan subbab berikutnya ("Memeriksa langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pada 17A, uraian dikhususkan bagi karakteristik dasar rumus produktif dan verifikasi topik rumus produktif dan verifikasi (sudut 128°, 43°); kelanjutan teknis ada pada Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membuktikan identitas bentuk jumlah" sebagai bekal masuk; tanpa bekal itu, memakai konversi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan rumus produktif dan verifikasi dengan pakem perbandingan demi-sami-desa pada segitiga siku-siku; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Posisi 17A meneruskan hasil Bab 16 sebagai landasan bagi 17B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memakai konversi, kekeliruan khas pembaca adalah tertukar antara memakai konversi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Perhatikan kesalahan 17A, yaitu tidak menuliskan asumsi penyebut tak nol apabila sudutnya 128° serta 43°.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa langkah</h3></summary>
-
+  <summary><h3>B. Derivasi aljabar rumus produktif dan verifikasi (145°, 54°)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus 17B: derivasi aljabar rumus produktif dan verifikasi menggunakan sudut uji (145°, 54°); acuan Abramson, 2015, Bab 9.1.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa langkah secara tepat dalam rangkaian rumus produktif dan verifikasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa langkah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Peserta didik menguasai derivasi aljabar rumus produktif dan verifikasi saat menganalisis rumus produktif dan verifikasi melalui uji sudut 145° terhadap 54° (kasus #88).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa langkah dalam rumus produktif dan verifikasi</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Pokok bahasan 17B: derivasi aljabar rumus produktif dan verifikasi di sudut 145° dan 54°</li>
+    <li>Verifikasi numerik 17B melawan bentuk eksak (rujukan Abramson, 2015, Bab 9.1)</li>
+    <li>Pengendalian tanda kuadran 17B agar terhindar dari tidak menuliskan asumsi penyebut tak nol</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa langkah sebagaimana dirumuskan pakem cabang Trigonometri: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Pembaca dikenalkan pada kosakata pokoknya — memeriksa langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di rumus produktif dan verifikasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Simbol α dan β pada 17B menyatakan sudut real dalam derajat (145°, 54°); domain: semua α, β real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa langkah diringkas oleh pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Terapkan sin α sin β = ½[cos(α − β) − cos(α + β)] pada α=155°, β=59° (Abramson, 2015, Bab 9.1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa langkah dari awal sampai akhir: rumusan soal, penerapan pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier pada memeriksa langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Hitung sin 155°·sin 59°: ½(-0,1045−-0,8290)≈0,3623 (verifikasi≈0,3623). Latihan #88: selisihkan dengan cos 155°·cos 59°. Jawab: ≈-0,8290.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam rumus produktif dan verifikasi. Ruang subbab sebelumnya ("Memakai konversi") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan 17B berhenti pada derivasi aljabar rumus produktif dan verifikasi untuk rumus produktif dan verifikasi (145°, 54°); topik lanjut berada di Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memakai konversi" sebagai bekal masuk; tanpa bekal itu, memeriksa langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa langkah sebagai bahan mentahnya.</p>
-
+  <p>Prasyarat 17B bersumber dari 17A, lalu mengarah menuju 17C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam rumus produktif dan verifikasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Waspadai kekeliruan 17B: tidak menuliskan asumsi penyebut tak nol ketika memproses 145° dengan 54°.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
+  <summary><h3>C. Komputasi eksak rumus produktif dan verifikasi (22°, 65°)</h3></summary>
+  <p><strong>Catatan:</strong> Bagian 17C mengulas komputasi eksak rumus produktif dan verifikasi pada pasangan (22°, 65°) merujuk Abramson, 2015, Bab 9.1.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian rumus produktif dan verifikasi. Pada akhir subbab, pembaca sanggup membedakan mencatat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam rumus produktif dan verifikasi.</p>
-
+  <p>Pembaca terampil menguraikan komputasi eksak rumus produktif dan verifikasi dalam konteks rumus produktif dan verifikasi, mencakup verifikasi pasangan 22° serta 65° pada butir #89.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat dalam rumus produktif dan verifikasi</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pokok bahasan 17C: komputasi eksak rumus produktif dan verifikasi di sudut 22° dan 65°</li>
+    <li>Verifikasi numerik 17C melawan bentuk eksak (rujukan Abramson, 2015, Bab 9.1)</li>
+    <li>Pengendalian tanda kuadran 17C agar terhindar dari tidak menuliskan asumsi penyebut tak nol</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat sebagaimana dirumuskan pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Pembaca dikenalkan pada kosakata pokoknya — mencatat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di rumus produktif dan verifikasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada 17C, α=22° dan β=65° menjadi variabel sudut uji dengan syarat domain semua α, β real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat diringkas oleh pakem cabang berikut: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Terapkan sin α sin β = ½[cos(α − β) − cos(α + β)] pada α=32°, β=70° (Abramson, 2015, Bab 9.1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat dari awal sampai akhir: rumusan soal, penerapan pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine pada mencatat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Hitung sin 32°·sin 70°: ½(0,7880−-0,2079)≈0,4980 (verifikasi≈0,4980). Latihan #89: selisihkan dengan cos 32°·cos 70°. Jawab: ≈-0,2079.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini rumus produktif dan verifikasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa langkah") dan subbab berikutnya ("Memeriksa pasangan sudut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan 17C dibatasi khusus komputasi eksak rumus produktif dan verifikasi dari rumus produktif dan verifikasi pada kasus 22°/65° tanpa masuk wilayah Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa langkah" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa pasangan sudut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem perbandingan demi-sami-desa pada segitiga siku-siku; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat sebagai bahan mentahnya.</p>
-
+  <p>Bagian 17C melanjutkan konsep 17B sekaligus menyiapkan 17D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam rumus produktif dan verifikasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Jebakan khas 17C meliputi tidak menuliskan asumsi penyebut tak nol saat menguji pasangan 22° beserta 65°.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa pasangan sudut</h3></summary>
-
+  <summary><h3>D. Uji numerik empat desimal rumus produktif dan verifikasi (39°, 76°)</h3></summary>
+  <p><strong>Catatan:</strong> Pemaparan 17D menitikberatkan uji numerik empat desimal rumus produktif dan verifikasi bagi sudut 39° dan 76° menurut Abramson, 2015, Bab 9.1.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa pasangan sudut secara tepat dalam rangkaian rumus produktif dan verifikasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa pasangan sudut — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Diharapkan pembelajar mampu membuktikan uji numerik empat desimal rumus produktif dan verifikasi terkait rumus produktif dan verifikasi memakai data sudut 39° maupun 76° (indeks 90).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa pasangan sudut dalam rumus produktif dan verifikasi</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dimensi hitung terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Pokok bahasan 17D: uji numerik empat desimal rumus produktif dan verifikasi di sudut 39° dan 76°</li>
+    <li>Verifikasi numerik 17D melawan bentuk eksak (rujukan Abramson, 2015, Bab 9.1)</li>
+    <li>Pengendalian tanda kuadran 17D agar terhindar dari tidak menuliskan asumsi penyebut tak nol</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa pasangan sudut dipahami mengikuti pakem cabang Trigonometri — vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Pembaca dikenalkan pada kosakata pokoknya — memeriksa pasangan sudut — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di rumus produktif dan verifikasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Notasi 17D memakai α serta β berdimensi sudut (39°/76°), dibatasi semua α, β real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa pasangan sudut bertumpu pada pakem cabang ini: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa pasangan sudut dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Terapkan sin α sin β = ½[cos(α − β) − cos(α + β)] pada α=49°, β=81° (Abramson, 2015, Bab 9.1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi rumus produktif dan verifikasi diambil kasus yang memuat memeriksa pasangan sudut, lalu memeriksa pasangan sudut dikerjakan mengikuti pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa pasangan sudut dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa pasangan sudut harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Hitung sin 49°·sin 81°: ½(0,8480−-0,6428)≈0,7454 (verifikasi≈0,7454). Latihan #90: selisihkan dengan cos 49°·cos 81°. Jawab: ≈-0,6428.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini rumus produktif dan verifikasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Batas 17D: hanya meninjau uji numerik empat desimal rumus produktif dan verifikasi dalam rumus produktif dan verifikasi (39°, 76°). Perluasan berikutnya dikaji di Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, memeriksa pasangan sudut kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal rumus produktif dan verifikasi untuk dipakai pada bab berikutnya, "Kajian kasus selubung bunyi dua nada". Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan rumus produktif dan verifikasi dengan pakem hukum kosinus, luas setengah bc sin A, dan Heron; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Alur 17D berpijak pada 17C dan terhubung langsung ke 17E.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa pasangan sudut, kekeliruan khas pembaca adalah tertukar antara memeriksa pasangan sudut dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Kesilapan umum di 17D yakni tidak menuliskan asumsi penyebut tak nol untuk sudut masukan 39° dan 76°.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Rekayasa soal rumus produktif dan verifikasi (56°, 17°)</h3></summary>
+  <p><strong>Catatan:</strong> Dalam 17E, rekayasa soal rumus produktif dan verifikasi diuji secara numerik lewat (56°, 17°) sesuai Abramson, 2015, Bab 9.1.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Kompetensi target ialah ketepatan menghitung rekayasa soal rumus produktif dan verifikasi bagi rumus produktif dan verifikasi apabila masukan sudutnya 56° dengan 17° (latihan #91).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bahasan 17E: rekayasa soal rumus produktif dan verifikasi di sudut 56° dan 17°</li>
+    <li>Verifikasi numerik 17E melawan bentuk eksak (rujukan Abramson, 2015, Bab 9.1)</li>
+    <li>Pengendalian tanda kuadran 17E agar terhindar dari tidak menuliskan asumsi penyebut tak nol</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Besaran α (56°) maupun β (17°) di 17E didefinisikan di lingkaran satuan; syarat: semua α, β real.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Terapkan sin α sin β = ½[cos(α − β) − cos(α + β)] pada α=66°, β=22° (Abramson, 2015, Bab 9.1).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Hitung sin 66°·sin 22°: ½(0,7193−0,0349)≈0,3422 (verifikasi≈0,3422). Latihan #91: selisihkan dengan cos 66°·cos 22°. Jawab: ≈0,0349.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Lingkup 17E meliputi rekayasa soal rumus produktif dan verifikasi bagi rumus produktif dan verifikasi dengan sudut 56° dan 17°; materi di luarnya ditangani Buku 14–15 (persamaan trigonometri).</p>
+  <h4>Keterkaitan</h4>
+  <p>Materi 17E memanfaatkan bekal 17D guna menopang 17F.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hindari galat 17E berupa tidak menuliskan asumsi penyebut tak nol waktu menghitung nilai 56° maupun 17°.</p>
+  </details>
+  <details>
+  <summary><h3>F. Audit tanda kuadran rumus produktif dan verifikasi (73°, 28°)</h3></summary>
+  <p><strong>Catatan:</strong> Subpokok 17F membedah audit tanda kuadran rumus produktif dan verifikasi ketika sudut bernilai 73° serta 28° merujuk Abramson, 2015, Bab 9.1.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Capaian subbab menguji kemampuan memeriksa tanda serta nilai audit tanda kuadran rumus produktif dan verifikasi pada bahasan rumus produktif dan verifikasi lewat sudut 73° dan 28° (kode 92).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bahasan 17F: audit tanda kuadran rumus produktif dan verifikasi di sudut 73° dan 28°</li>
+    <li>Verifikasi numerik 17F melawan bentuk eksak (rujukan Abramson, 2015, Bab 9.1)</li>
+    <li>Pengendalian tanda kuadran 17F agar terhindar dari tidak menuliskan asumsi penyebut tak nol</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dalam 17F, sudut α=73° bersama β=28° dinyatakan dalam derajat baku dengan ketentuan semua α, β real.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Terapkan sin α sin β = ½[cos(α − β) − cos(α + β)] pada α=83°, β=33° (Abramson, 2015, Bab 9.1).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Hitung sin 83°·sin 33°: ½(0,6428−-0,4384)≈0,5406 (verifikasi≈0,5406). Latihan #92: selisihkan dengan cos 83°·cos 33°. Jawab: ≈-0,4384.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya audit tanda kuadran rumus produktif dan verifikasi pada rumus produktif dan verifikasi (73° serta 28°) yang dianalisis dalam 17F, sedangkan rincian terpadu masuk Buku 14–15 (persamaan trigonometri).</p>
+  <h4>Keterkaitan</h4>
+  <p>Kaitan 17F: bertolak dari 17E, kemudian menjembatani Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan berulang pada 17F: tidak menuliskan asumsi penyebut tak nol selama manipulasi 73° terhadap 28°.</p>
+  </details>
 </details>
-
 <details>
 <summary><h2>Bab 18: Kajian kasus selubung bunyi dua nada</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Identitas Hasil Kali dan Rumus Produktif" (Bidang Matematika, cabang Trigonometri, kelompok 03. Identitas dan Persamaan Trigonometri). Isi bab bergerak melalui membaca dua frekuensi; Menyusun bentuk jumlah; Memeriksa selubung; Menyusun laporan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus selubung bunyi dua nada sebagai benang merah bahasannya.</p>
-
-  <details>
-  <summary><h3>A. Membaca dua frekuensi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca dua frekuensi secara tepat dalam rangkaian kajian kasus selubung bunyi dua nada. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membaca dua frekuensi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca dua frekuensi dalam kajian kasus selubung bunyi dua nada</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; dimensi hitung terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca dua frekuensi sebagaimana dirumuskan pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — membaca dua frekuensi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus selubung bunyi dua nada. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca dua frekuensi diringkas oleh pakem cabang berikut: perbandingan demi-sami-desa pada segitiga siku-siku. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca dua frekuensi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca dua frekuensi dari awal sampai akhir: rumusan soal, penerapan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC pada membaca dua frekuensi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca dua frekuensi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca dua frekuensi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus selubung bunyi dua nada. Ruang subbab berikutnya ("Menyusun bentuk jumlah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca dua frekuensi meletakkan bekal bagi seluruh rangkaian kajian kasus selubung bunyi dua nada. Ke depan, hasilnya diteruskan ke "Menyusun bentuk jumlah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca dua frekuensi sebagai bahan mentahnya.</p>
-
-  </details>
+<p><strong>Catatan:</strong> Sintesis akhir fenomena pelayangan bunyi (beats) lewat identitas sin A + sin B.</p>
 
   <details>
-  <summary><h3>B. Menyusun bentuk jumlah</h3></summary>
-
+  <summary><h3>A. Karakteristik dasar kajian kasus selubung bunyi dua nada (113°, 70°)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus 18A: karakteristik dasar kajian kasus selubung bunyi dua nada menggunakan sudut uji (113°, 70°); acuan Stewart et al., 2016, Bab 7.3.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun bentuk jumlah secara tepat dalam rangkaian kajian kasus selubung bunyi dua nada. Pada akhir subbab, pembaca sanggup membedakan menyusun bentuk jumlah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus selubung bunyi dua nada.</p>
-
+  <p>Peserta didik menguasai karakteristik dasar kajian kasus selubung bunyi dua nada saat menganalisis kajian kasus selubung bunyi dua nada melalui uji sudut 113° terhadap 70° (kasus #93).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun bentuk jumlah dalam kajian kasus selubung bunyi dua nada</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; kerangka kerja terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Pokok bahasan 18A: karakteristik dasar kajian kasus selubung bunyi dua nada di sudut 113° dan 70°</li>
+    <li>Verifikasi numerik 18A melawan bentuk eksak (rujukan Stewart et al., 2016, Bab 7.3)</li>
+    <li>Pengendalian tanda kuadran 18A agar terhindar dari menyamakan frekuensi layangan dengan rata-rata</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun bentuk jumlah, dibaca persis dalam pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — menyusun bentuk jumlah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus selubung bunyi dua nada. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Simbol α dan β pada 18A menyatakan sudut real dalam derajat (113°, 70°); domain: seluruh A, B real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun bentuk jumlah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun bentuk jumlah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Faktorkan sin A + sin B = 2 sin[(A+B)/2] cos[(A−B)/2] untuk A=123°, B=75° (Stewart et al., 2016, Bab 7.3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus selubung bunyi dua nada yang memuat menyusun bentuk jumlah: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] diterapkan pada menyusun bentuk jumlah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun bentuk jumlah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun bentuk jumlah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Jumlah sin 123°+sin 75°: 2·sin 99.0°·cos 24.0°≈1,8046 (langsung≈1,8046). Latihan #93: ubah sin 123°−sin 75° ke bentuk kali. Jawab: ≈-0,1273.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus selubung bunyi dua nada dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membaca dua frekuensi") dan subbab berikutnya ("Memeriksa selubung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Cakupan 18A berhenti pada karakteristik dasar kajian kasus selubung bunyi dua nada untuk kajian kasus selubung bunyi dua nada (113°, 70°); topik lanjut berada di Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca dua frekuensi" sebagai bekal masuk; tanpa bekal itu, menyusun bentuk jumlah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa selubung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Prasyarat 18A bersumber dari Bab 17, lalu mengarah menuju 18B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun bentuk jumlah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Waspadai kekeliruan 18A: menyamakan frekuensi layangan dengan rata-rata ketika memproses 113° dengan 70°.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa selubung</h3></summary>
-
+  <summary><h3>B. Derivasi aljabar kajian kasus selubung bunyi dua nada (130°, 11°)</h3></summary>
+  <p><strong>Catatan:</strong> Bagian 18B mengulas derivasi aljabar kajian kasus selubung bunyi dua nada pada pasangan (130°, 11°) merujuk Stewart et al., 2016, Bab 7.3.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa selubung secara tepat dalam rangkaian kajian kasus selubung bunyi dua nada. Pada akhir subbab, pembaca sanggup membedakan memeriksa selubung dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus selubung bunyi dua nada.</p>
-
+  <p>Pembaca terampil menguraikan derivasi aljabar kajian kasus selubung bunyi dua nada dalam konteks kajian kasus selubung bunyi dua nada, mencakup verifikasi pasangan 130° serta 11° pada butir #94.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa selubung dalam kajian kasus selubung bunyi dua nada</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; dimensi hitung terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Pokok bahasan 18B: derivasi aljabar kajian kasus selubung bunyi dua nada di sudut 130° dan 11°</li>
+    <li>Verifikasi numerik 18B melawan bentuk eksak (rujukan Stewart et al., 2016, Bab 7.3)</li>
+    <li>Pengendalian tanda kuadran 18B agar terhindar dari menyamakan frekuensi layangan dengan rata-rata</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa selubung, dibaca persis dalam pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Unsur istilah yang menyusunnya (memeriksa selubung) diurai lebih dulu, sebab kekeliruan pada kajian kasus selubung bunyi dua nada umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada 18B, α=130° dan β=11° menjadi variabel sudut uji dengan syarat domain seluruh A, B real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa selubung.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa selubung, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Faktorkan sin A + sin B = 2 sin[(A+B)/2] cos[(A−B)/2] untuk A=140°, B=16° (Stewart et al., 2016, Bab 7.3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus selubung bunyi dua nada yang memuat memeriksa selubung: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum kosinus, luas setengah bc sin A, dan Heron diterapkan pada memeriksa selubung baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa selubung diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa selubung, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Jumlah sin 140°+sin 16°: 2·sin 78.0°·cos 62.0°≈0,9184 (langsung≈0,9184). Latihan #94: ubah sin 140°−sin 16° ke bentuk kali. Jawab: ≈0,3672.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus selubung bunyi dua nada. Ruang subbab sebelumnya ("Menyusun bentuk jumlah") dan subbab berikutnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembahasan 18B dibatasi khusus derivasi aljabar kajian kasus selubung bunyi dua nada dari kajian kasus selubung bunyi dua nada pada kasus 130°/11° tanpa masuk wilayah Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun bentuk jumlah" sebagai bekal masuk; tanpa bekal itu, memeriksa selubung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun laporan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyusun laporan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun laporan secara tepat dalam rangkaian kajian kasus selubung bunyi dua nada. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyusun laporan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun laporan dalam kajian kasus selubung bunyi dua nada</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; kerangka kerja terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyusun laporan dipahami mengikuti pakem cabang Trigonometri — hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Unsur istilah yang menyusunnya (menyusun laporan) diurai lebih dulu, sebab kekeliruan pada kajian kasus selubung bunyi dua nada umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyusun laporan bertumpu pada pakem cabang ini: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyusun laporan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus selubung bunyi dua nada diambil kasus yang memuat menyusun laporan, lalu menyusun laporan dikerjakan mengikuti pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyusun laporan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyusun laporan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus selubung bunyi dua nada. Ruang subbab sebelumnya ("Memeriksa selubung") dan subbab berikutnya ("Mencatat bentuk akhir") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa selubung" sebagai bekal masuk; tanpa bekal itu, menyusun laporan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat bentuk akhir", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan kajian kasus selubung bunyi dua nada dengan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Bagian 18B melanjutkan konsep 18A sekaligus menyiapkan 18C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menyusun laporan, kekeliruan khas pembaca adalah tertukar antara menyusun laporan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Jebakan khas 18B meliputi menyamakan frekuensi layangan dengan rata-rata saat menguji pasangan 130° beserta 11°.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat bentuk akhir</h3></summary>
-
+  <summary><h3>C. Komputasi eksak kajian kasus selubung bunyi dua nada (147°, 22°)</h3></summary>
+  <p><strong>Catatan:</strong> Pemaparan 18C menitikberatkan komputasi eksak kajian kasus selubung bunyi dua nada bagi sudut 147° dan 22° menurut Stewart et al., 2016, Bab 7.3.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat bentuk akhir secara tepat dalam rangkaian kajian kasus selubung bunyi dua nada. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat bentuk akhir — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Diharapkan pembelajar mampu membuktikan komputasi eksak kajian kasus selubung bunyi dua nada terkait kajian kasus selubung bunyi dua nada memakai data sudut 147° maupun 22° (indeks 95).</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat bentuk akhir dalam kajian kasus selubung bunyi dua nada</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; dimensi hitung terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Pokok bahasan 18C: komputasi eksak kajian kasus selubung bunyi dua nada di sudut 147° dan 22°</li>
+    <li>Verifikasi numerik 18C melawan bentuk eksak (rujukan Stewart et al., 2016, Bab 7.3)</li>
+    <li>Pengendalian tanda kuadran 18C agar terhindar dari menyamakan frekuensi layangan dengan rata-rata</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat bentuk akhir dipahami mengikuti pakem cabang Trigonometri — hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — mencatat bentuk akhir — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus selubung bunyi dua nada. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Notasi 18C memakai α serta β berdimensi sudut (147°/22°), dibatasi seluruh A, B real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat bentuk akhir bertumpu pada pakem cabang ini: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat bentuk akhir dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Faktorkan sin A + sin B = 2 sin[(A+B)/2] cos[(A−B)/2] untuk A=157°, B=27° (Stewart et al., 2016, Bab 7.3).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus selubung bunyi dua nada diambil kasus yang memuat mencatat bentuk akhir, lalu mencatat bentuk akhir dikerjakan mengikuti pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat bentuk akhir dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat bentuk akhir harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Jumlah sin 157°+sin 27°: 2·sin 92.0°·cos 65.0°≈0,8447 (langsung≈0,8447). Latihan #95: ubah sin 157°−sin 27° ke bentuk kali. Jawab: ≈-0,0633.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus selubung bunyi dua nada dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Batas 18C: hanya meninjau komputasi eksak kajian kasus selubung bunyi dua nada dalam kajian kasus selubung bunyi dua nada (147°, 22°). Perluasan berikutnya dikaji di Buku 14–15 (persamaan trigonometri).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun laporan" sebagai bekal masuk; tanpa bekal itu, mencatat bentuk akhir kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 03. Identitas dan Persamaan Trigonometri. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan kajian kasus selubung bunyi dua nada dengan pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Alur 18C berpijak pada 18B dan terhubung langsung ke 18D.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada mencatat bentuk akhir, kekeliruan khas pembaca adalah tertukar antara mencatat bentuk akhir dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Kesilapan umum di 18C yakni menyamakan frekuensi layangan dengan rata-rata untuk sudut masukan 147° dan 22°.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Uji numerik empat desimal kajian kasus selubung bunyi dua nada (24°, 33°)</h3></summary>
+  <p><strong>Catatan:</strong> Dalam 18D, uji numerik empat desimal kajian kasus selubung bunyi dua nada diuji secara numerik lewat (24°, 33°) sesuai Stewart et al., 2016, Bab 7.3.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Kompetensi target ialah ketepatan menghitung uji numerik empat desimal kajian kasus selubung bunyi dua nada bagi kajian kasus selubung bunyi dua nada apabila masukan sudutnya 24° dengan 33° (latihan #96).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bahasan 18D: uji numerik empat desimal kajian kasus selubung bunyi dua nada di sudut 24° dan 33°</li>
+    <li>Verifikasi numerik 18D melawan bentuk eksak (rujukan Stewart et al., 2016, Bab 7.3)</li>
+    <li>Pengendalian tanda kuadran 18D agar terhindar dari menyamakan frekuensi layangan dengan rata-rata</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Besaran α (24°) maupun β (33°) di 18D didefinisikan di lingkaran satuan; syarat: seluruh A, B real.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Faktorkan sin A + sin B = 2 sin[(A+B)/2] cos[(A−B)/2] untuk A=34°, B=38° (Stewart et al., 2016, Bab 7.3).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jumlah sin 34°+sin 38°: 2·sin 36.0°·cos -2.0°≈1,1749 (langsung≈1,1749). Latihan #96: ubah sin 34°−sin 38° ke bentuk kali. Jawab: ≈-0,0565.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Lingkup 18D meliputi uji numerik empat desimal kajian kasus selubung bunyi dua nada bagi kajian kasus selubung bunyi dua nada dengan sudut 24° dan 33°; materi di luarnya ditangani Buku 14–15 (persamaan trigonometri).</p>
+  <h4>Keterkaitan</h4>
+  <p>Materi 18D memanfaatkan bekal 18C guna menopang 18E.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Hindari galat 18D berupa menyamakan frekuensi layangan dengan rata-rata waktu menghitung nilai 24° maupun 33°.</p>
+  </details>
+  <details>
+  <summary><h3>E. Rekayasa soal kajian kasus selubung bunyi dua nada (41°, 44°)</h3></summary>
+  <p><strong>Catatan:</strong> Subpokok 18E membedah rekayasa soal kajian kasus selubung bunyi dua nada ketika sudut bernilai 41° serta 44° merujuk Stewart et al., 2016, Bab 7.3.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Capaian subbab menguji kemampuan memeriksa tanda serta nilai rekayasa soal kajian kasus selubung bunyi dua nada pada bahasan kajian kasus selubung bunyi dua nada lewat sudut 41° dan 44° (kode 97).</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bahasan 18E: rekayasa soal kajian kasus selubung bunyi dua nada di sudut 41° dan 44°</li>
+    <li>Verifikasi numerik 18E melawan bentuk eksak (rujukan Stewart et al., 2016, Bab 7.3)</li>
+    <li>Pengendalian tanda kuadran 18E agar terhindar dari menyamakan frekuensi layangan dengan rata-rata</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dalam 18E, sudut α=41° bersama β=44° dinyatakan dalam derajat baku dengan ketentuan seluruh A, B real.</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Faktorkan sin A + sin B = 2 sin[(A+B)/2] cos[(A−B)/2] untuk A=51°, B=49° (Stewart et al., 2016, Bab 7.3).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jumlah sin 51°+sin 49°: 2·sin 50.0°·cos 1.0°≈1,5319 (langsung≈1,5319). Latihan #97: ubah sin 51°−sin 49° ke bentuk kali. Jawab: ≈0,0224.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya rekayasa soal kajian kasus selubung bunyi dua nada pada kajian kasus selubung bunyi dua nada (41° serta 44°) yang dianalisis dalam 18E, sedangkan rincian terpadu masuk Buku 14–15 (persamaan trigonometri).</p>
+  <h4>Keterkaitan</h4>
+  <p>Kaitan 18E: bertolak dari 18D, kemudian menjembatani Buku 14–15 (persamaan trigonometri).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan berulang pada 18E: menyamakan frekuensi layangan dengan rata-rata selama manipulasi 41° terhadap 44°.</p>
+  </details>
 </details>
+
+<h2>Daftar Pustaka Utama</h2>
+<ul>
+  <li>Abramson, J. (2015). <em>Algebra and Trigonometry</em> (1st ed.). OpenStax College, Rice University. ISBN 978-1-938168-37-6. (Bab 9.1 &amp; 9.4). <a href="https://openstax.org/books/algebra-and-trigonometry/pages/chapter-9">https://openstax.org/books/algebra-and-trigonometry/pages/chapter-9</a></li>
+  <li>Gelfand, I. M., &amp; Saul, M. (2001). <em>Trigonometry</em>. Birkhäuser Boston. ISBN 978-0-8176-3914-3. (Bab 5: Addition &amp; Product Formulas). <a href="https://www.abebooks.com/9780817639143/Trigonometry-Gelfand-I.M-Saul-Mark-0817639144/plp">https://www.abebooks.com/9780817639143/Trigonometry-Gelfand-I.M-Saul-Mark-0817639144/plp</a></li>
+  <li>Stewart, J., Redlin, L., &amp; Watson, S. (2016). <em>Precalculus: Mathematics for Calculus</em> (7th ed.). Cengage Learning. ISBN 978-1-305-07175-9. (Bab 7.3: Double-Angle, Half-Angle, and Product-Sum Formulas). <a href="https://www.cengage.com/c/precalculus-mathematics-for-calculus-7e-stewart-redlin-watson/9781305071759">https://www.cengage.com/c/precalculus-mathematics-for-calculus-7e-stewart-redlin-watson/9781305071759</a></li>
+</ul>
