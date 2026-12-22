@@ -2,4692 +2,2122 @@
 
 <h2>Daftar Bab Buku 01</h2>
 
-<p><strong>Batas Cakupan:</strong> konversi derajat-radian, ukuran busur, dan luas juring pada lingkaran; perbandingan trigonometri serta nilai lingkaran satuan menjadi milik Buku 02-03, dan geometri sudut serta bangun datar menjadi milik cabang Geometri.</p>
+<p><strong>Batas Cakupan:</strong> konversi derajat-radian, sistem seksagesimal DMS, ukuran busur, luas juring dan tembereng, sudut bertanda dan koterminal, serta aplikasi roda/gir dan piringan mesin; perbandingan trigonometri segitiga siku-siku serta nilai lingkaran satuan menjadi milik Buku 02–03, dan geometri sudut serta bangun datar menjadi milik cabang Geometri.</p>
+
+<p><strong>Daftar Pustaka Utama:</strong></p>
+<ul>
+<li>Abramson, J. (2015). <em>Algebra and Trigonometry</em> (1st ed.). OpenStax College, Rice University. ISBN 978-1-938168-37-6. https://openstax.org/books/algebra-and-trigonometry/pages/index</li>
+<li>Gelfand, I. M., &amp; Saul, M. (2001). <em>Trigonometry</em>. Birkhäuser Boston. ISBN 978-0-8176-3914-3. https://www.abebooks.com/9780817639143/Trigonometry-Gelfand-I.M-Saul-Mark-0817639144/plp</li>
+<li>Stewart, J., Redlin, L., &amp; Watson, S. (2016). <em>Precalculus: Mathematics for Calculus</em> (7th ed.). Cengage Learning. ISBN 978-1-305-07175-9. https://www.cengage.com/c/precalculus-mathematics-for-calculus-7e-stewart-redlin-watson/9781305071759</li>
+</ul>
 
 <details>
 <summary><h2>Bab 1: Gagasan sudut dan arah putar</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Sudut, Ukuran Sudut, dan Busur Lingkaran" (Bidang Matematika, cabang Trigonometri, kelompok 01. Dasar Sudut dan Nilai Trigonometri). Isi bab bergerak melalui sinar pangkal dan sinar akhir; Arah putar searah jarum; Contoh jarum jam; Mencatat besar putaran. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan sudut dan arah putar sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Membangun definisi sudut dalam posisi baku sebagai hasil rotasi sinar terhadap titik pangkal, lengkap dengan konvensi arah putar.</p>
   <details>
-  <summary><h3>A. Sinar pangkal dan sinar akhir</h3></summary>
-
+  <summary><h3>A. Pengertian sudut sebagai rotasi sinar</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan sudut terbentuk oleh sinar awal yang berputar menuju sinar akhir terhadap titik sudut.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sinar pangkal dan sinar akhir secara tepat dalam rangkaian gagasan sudut dan arah putar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sinar pangkal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Membedakan definisi sudut statis geometri dengan definisi sudut dinamis berbasis rotasi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sinar pangkal dalam gagasan sudut dan arah putar</li>
-    <li>Pokok sinar akhir pada subbab ini</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Sinar awal (initial side); sinar akhir (terminal side); titik sudut (vertex) di titik asal.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sinar pangkal dan sinar akhir dipahami mengikuti pakem cabang Trigonometri — vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Unsur istilah yang menyusunnya (sinar pangkal; sinar akhir) diurai lebih dulu, sebab kekeliruan pada gagasan sudut dan arah putar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Sudut θ adalah ukuran rotasi sinar dari sisi awal menuju sisi akhir; sudut dapat bernilai positif, negatif, atau melebihi satu putaran (Abramson, 2015, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sinar pangkal dan sinar akhir bertumpu pada pakem cabang ini: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sinar pangkal dan sinar akhir dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Tetapkan titik pangkal O. 2. Gambar sinar awal. 3. Putar sinar tersebut ke posisi akhir dan beri panah arah rotasi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan sudut dan arah putar diambil kasus yang memuat sinar pangkal, lalu sinar pangkal dan sinar akhir dikerjakan mengikuti pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sinar pangkal dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sinar pangkal dan sinar akhir harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Rotasi seperempat putaran berlawanan jarum jam dari sumbu-x positif menghasilkan sinar akhir pada sumbu-y positif (90°). Latihan: gambarkan posisi sinar akhir dari rotasi setengah putaran.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan sudut dan arah putar. Ruang subbab berikutnya ("Arah putar searah jarum") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Belum membahas nilai sinus atau kosinus dari sudut tersebut (milik Buku 02–03).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sinar pangkal dan sinar akhir meletakkan bekal bagi seluruh rangkaian gagasan sudut dan arah putar. Ke depan, hasilnya diteruskan ke "Arah putar searah jarum", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan gagasan sudut dan arah putar dengan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Arah putar searah jarum</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan arah putar searah jarum secara tepat dalam rangkaian gagasan sudut dan arah putar. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok arah putar searah jarum tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok arah putar searah jarum dalam gagasan sudut dan arah putar</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah arah putar searah jarum, dibaca persis dalam pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Unsur istilah yang menyusunnya (arah putar searah jarum) diurai lebih dulu, sebab kekeliruan pada gagasan sudut dan arah putar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks arah putar searah jarum.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada arah putar searah jarum, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan sudut dan arah putar yang memuat arah putar searah jarum: diketahui dan ditanyakan ditulis lebih dulu, pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d diterapkan pada arah putar searah jarum baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada arah putar searah jarum diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada arah putar searah jarum, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan sudut dan arah putar. Ruang subbab sebelumnya ("Sinar pangkal dan sinar akhir") dan subbab berikutnya ("Contoh jarum jam") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sinar pangkal dan sinar akhir" sebagai bekal masuk; tanpa bekal itu, arah putar searah jarum kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh jarum jam", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh jarum jam</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh jarum jam secara tepat dalam rangkaian gagasan sudut dan arah putar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh jarum jam — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh jarum jam dalam gagasan sudut dan arah putar</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh jarum jam sebagaimana dirumuskan pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Unsur istilah yang menyusunnya (contoh jarum jam) diurai lebih dulu, sebab kekeliruan pada gagasan sudut dan arah putar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh jarum jam diringkas oleh pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh jarum jam pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh jarum jam dari awal sampai akhir: rumusan soal, penerapan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC pada contoh jarum jam, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh jarum jam yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh jarum jam dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan sudut dan arah putar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Arah putar searah jarum") dan subbab berikutnya ("Mencatat besar putaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Arah putar searah jarum" sebagai bekal masuk; tanpa bekal itu, contoh jarum jam kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat besar putaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh jarum jam sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat besar putaran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat besar putaran secara tepat dalam rangkaian gagasan sudut dan arah putar. Pada akhir subbab, pembaca sanggup membedakan mencatat besar putaran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan sudut dan arah putar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat besar putaran dalam gagasan sudut dan arah putar</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; kerangka kerja terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat besar putaran, dibaca persis dalam pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Unsur istilah yang menyusunnya (mencatat besar putaran) diurai lebih dulu, sebab kekeliruan pada gagasan sudut dan arah putar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat besar putaran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat besar putaran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan sudut dan arah putar yang memuat mencatat besar putaran: diketahui dan ditanyakan ditulis lebih dulu, pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC diterapkan pada mencatat besar putaran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat besar putaran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat besar putaran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan sudut dan arah putar. Ruang subbab sebelumnya ("Contoh jarum jam") dan subbab berikutnya ("Sudut pada putaran roda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh jarum jam" sebagai bekal masuk; tanpa bekal itu, mencatat besar putaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sudut pada putaran roda", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sudut pada putaran roda</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sudut pada putaran roda secara tepat dalam rangkaian gagasan sudut dan arah putar. Pada akhir subbab, pembaca sanggup membedakan sudut pada putaran roda dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan sudut dan arah putar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sudut pada putaran roda dalam gagasan sudut dan arah putar</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sudut pada putaran roda sebagaimana dirumuskan pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Istilah penyusunnya — sudut pada putaran roda — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan sudut dan arah putar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sudut pada putaran roda diringkas oleh pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sudut pada putaran roda pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sudut pada putaran roda dari awal sampai akhir: rumusan soal, penerapan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d pada sudut pada putaran roda, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sudut pada putaran roda yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sudut pada putaran roda dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan sudut dan arah putar. Ruang subbab sebelumnya ("Mencatat besar putaran") dan subbab berikutnya ("Memeriksa panjang busur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat besar putaran" sebagai bekal masuk; tanpa bekal itu, sudut pada putaran roda kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa panjang busur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem perbandingan demi-sami-desa pada segitiga siku-siku; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sudut pada putaran roda sebagai bahan mentahnya.</p>
-
+  <p>Menjadi landasan konseptual bagi pengukuran derajat (Bab 2) dan radian (Bab 3).</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada sudut pada putaran roda rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gagasan sudut dan arah putar. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengira sudut hanya berupa bukaan dua segmen garis yang nilainya selalu antara 0° dan 180°.</p>
   </details>
-
   <details>
-  <summary><h3>F. Memeriksa panjang busur</h3></summary>
-
+  <summary><h3>B. Sudut dalam posisi baku (standard position)</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan orientasi standar sudut pada bidang koordinat Kartesius.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa panjang busur secara tepat dalam rangkaian gagasan sudut dan arah putar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa panjang busur dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menempatkan titik sudut dan sisi awal secara konsisten agar kuadran sudut dapat dibaca langsung.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa panjang busur dalam gagasan sudut dan arah putar</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Titik sudut di (0, 0); sisi awal pada sumbu-x positif; kuadran I–IV.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa panjang busur dipahami mengikuti pakem cabang Trigonometri — jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Pembaca dikenalkan pada kosakata pokoknya — memeriksa panjang busur — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan sudut dan arah putar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Suatu sudut berada dalam posisi baku bila titik sudutnya di titik asal O(0, 0) dan sisi awalnya berimpit dengan sumbu-x positif (Stewart dkk., 2016, Bab 6.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa panjang busur bertumpu pada pakem cabang ini: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa panjang busur dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Letakkan O di (0, 0). 2. Gambar sisi awal sepanjang sumbu-x positif. 3. Identifikasi kuadran tempat sisi akhir jatuh.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan sudut dan arah putar diambil kasus yang memuat memeriksa panjang busur, lalu memeriksa panjang busur dikerjakan mengikuti pakem radian = busur/jari-jari dan 360 derajat = 2 pi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa panjang busur dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa panjang busur harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Sudut 140° dalam posisi baku memiliki sisi akhir di kuadran II, sedangkan sudut 225° berada di kuadran III. Latihan: tentukan kuadran posisi baku bagi 310° dan 40°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan sudut dan arah putar. Ruang subbab sebelumnya ("Sudut pada putaran roda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulas transformasi koordinat polar maupun rotasi sumbu.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sudut pada putaran roda" sebagai bekal masuk; tanpa bekal itu, memeriksa panjang busur kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gagasan sudut dan arah putar untuk dipakai pada bab berikutnya, "Ukuran derajat menit dan detik". Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan gagasan sudut dan arah putar dengan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mempersiapkan penentuan tanda kuadran pada Buku 03 dan sudut koterminal Bab 12.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa panjang busur, kekeliruan khas pembaca adalah tertukar antara memeriksa panjang busur dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menggambar sisi awal pada sumbu-y positif saat diminta menggambar posisi baku.</p>
   </details>
-
+  <details>
+  <summary><h3>C. Konvensi arah berlawanan vs searah jarum jam</h3></summary>
+  <p><strong>Catatan:</strong> Mengaitkan arah rotasi dengan tanda aljabar sudut.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menentukan tanda positif dan negatif berdasarkan arah putar sinar akhir terhadap sinar awal.</p>
+  <h4>Poin bahasan</h4>
+  <p>Berlawanan jarum jam (CCW) = positif; searah jarum jam (CW) = negatif.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rotasi berlawanan arah jarum jam (counterclockwise) diberi tanda positif, sedangkan searah jarum jam (clockwise) diberi tanda negatif (Abramson, 2015, Bab 7.1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Perhatikan kepala panah lengkung sudut. 2. Bila mengarah dari sumbu-x positif menuju sumbu-y positif, catat tanda (+). 3. Bila menuju sumbu-y negatif, catat tanda (−).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Putaran seperempat lingkaran dari sumbu-x positif ke sumbu-y negatif adalah −90° (CW), berbeda arah dengan +270° (CCW). Latihan: nyatakan arah putar sudut −45° dan +135°.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Konvensi arah navigasi (azimut kompas searah jarum jam dari Utara) dicatat hanya sebagai pengecualian kontekstual.</p>
+  <h4>Keterkaitan</h4>
+  <p>Diterapkan kembali secara penuh pada Bab 10 (sudut positif dan negatif).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menukar tanda positif dan negatif karena terbiasa membaca arah putar jarum jam.</p>
+  </details>
+  <details>
+  <summary><h3>D. Sudut kuadrantal pada sumbu koordinat</h3></summary>
+  <p><strong>Catatan:</strong> Mengenali sudut-sudut yang sisi akhirnya tepat jatuh di sumbu-x atau sumbu-y.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membedakan sudut kuadrantal dari sudut yang terletak di dalam interior salah satu kuadran.</p>
+  <h4>Poin bahasan</h4>
+  <p>0°, 90°, 180°, 270°, 360°; posisi pada batas antar-kuadran.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sudut kuadrantal adalah sudut dalam posisi baku yang sisi akhirnya berimpit dengan salah satu sumbu koordinat (Stewart dkk., 2016, Bab 6.1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Bagi 360° menjadi 4 bagian sama besar (90°). 2. Periksa apakah sudut merupakan kelipatan bulat 90°. 3. Catat ia tidak berada di dalam kuadran mana pun.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sudut −180° dan +540° keduanya merupakan sudut kuadrantal pada sumbu-x negatif. Latihan: periksa apakah 450° dan 600° termasuk sudut kuadrantal.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Nilai fungsi trigonometri pada sudut kuadrantal dipelajari di Buku 03.</p>
+  <h4>Keterkaitan</h4>
+  <p>Penting saat memetakan batas kuadran pada Bab 11–12.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasukkan sudut 90° ke dalam kuadran I atau kuadran II.</p>
+  </details>
+  <details>
+  <summary><h3>E. Peta cakupan dan peran sudut dalam Buku 01</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan alur buku dari ukuran derajat/radian menuju busur, juring, tembereng, dan aplikasi mekanik.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengidentifikasi batas tegas antara Buku 01 (ukuran sudut & busur) dan Buku 02–03 (perbandingan trigonometri).</p>
+  <h4>Poin bahasan</h4>
+  <p>Bab 1–4: ukuran & konversi; Bab 5–9: busur, juring, tembereng; Bab 10–19: sudut umum & aplikasi.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Buku 01 membatasi diri pada geometri metrik lingkaran dan ukuran sudut tanpa mendefinisikan rasio sinus, kosinus, maupun tangen (Gelfand & Saul, 2001, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Kuasai satuan derajat dan radian (Bab 2–4). 2. Terapkan pada panjang busur dan luas irisan lingkaran (Bab 5–9). 3. Perluas ke sudut sebarang dan soal terapan (Bab 10–19).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Roda berdiameter 70 cm yang berputar 1 putaran menempuh jarak πd ≈ 219,91 cm; perhitungan ini selesai hanya dengan alat Buku 01. Latihan: sebutkan dua topik yang diserahkan ke Buku 02 dan 03.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Perbandingan sisi segitiga siku-siku menjadi cakupan Buku 02.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mengaitkan seluruh 19 bab Buku 01 sebagai satu kesatuan pra-trigonometri.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencampuradukkan panjang busur dengan nilai sinus sudut pada soal pemanasan.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 2: Ukuran derajat menit dan detik</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Sudut, Ukuran Sudut, dan Busur Lingkaran" (Bidang Matematika, cabang Trigonometri, kelompok 01. Dasar Sudut dan Nilai Trigonometri). Isi bab bergerak melalui satu putaran penuh; Pembagian menit busur; Contoh sudut 37 derajat 15 menit; Menuliskan lambang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan ukuran derajat menit dan detik sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Menguraikan sistem seksagesimal (basis 60) untuk sudut: derajat (°), menit busur (′), dan detik busur (″), beserta konversi ke derajat desimal.</p>
   <details>
-  <summary><h3>A. Satu putaran penuh</h3></summary>
-
+  <summary><h3>A. Sistem seksagesimal dalam pembagian lingkaran</h3></summary>
+  <p><strong>Catatan:</strong> Menelusuri struktur basis 60 yang membagi satu putaran penuh menjadi 360 bagian sama besar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan satu putaran penuh secara tepat dalam rangkaian ukuran derajat menit dan detik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai satu putaran penuh — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Memahami hubungan 1° = 60′ dan 1′ = 60″ beserta asal historisnya pada pengukuran astronomi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok satu putaran penuh dalam ukuran derajat menit dan detik</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dimensi hitung terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>1 putaran = 360°; 1° = 60′ (menit busur); 1′ = 60″ (detik busur); 1° = 3.600″.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti satu putaran penuh sebagaimana dirumuskan pakem cabang Trigonometri: radian = busur/jari-jari dan 360 derajat = 2 pi. Pembaca dikenalkan pada kosakata pokoknya — satu putaran penuh — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ukuran derajat menit dan detik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Dalam sistem DMS (Degrees, Minutes, Seconds), satu derajat dibagi atas 60 menit dan satu menit dibagi atas 60 detik (Abramson, 2015, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur satu putaran penuh diringkas oleh pakem cabang berikut: hukum kosinus, luas setengah bc sin A, dan Heron. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi satu putaran penuh pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Kalikan derajat dengan 60 untuk menit. 2. Kalikan menit dengan 60 untuk detik. 3. Pastikan nilai akhir menit dan detik berada dalam rentang 0 sampai kurang dari 60.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus satu putaran penuh dari awal sampai akhir: rumusan soal, penerapan pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier pada satu putaran penuh, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data satu putaran penuh yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang satu putaran penuh dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Setengah derajat sama dengan 30′, dan sepersepuluh derajat sama dengan 6′ atau 360″. Latihan: ubah 2,5′ ke dalam satuan detik busur.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam ukuran derajat menit dan detik. Ruang subbab berikutnya ("Pembagian menit busur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulas koordinat geografi lintang–bujur secara mendalam.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, satu putaran penuh meletakkan bekal bagi seluruh rangkaian ukuran derajat menit dan detik. Ke depan, hasilnya diteruskan ke "Pembagian menit busur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil satu putaran penuh sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Pembagian menit busur</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembagian menit busur secara tepat dalam rangkaian ukuran derajat menit dan detik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pembagian menit busur — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembagian menit busur dalam ukuran derajat menit dan detik</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; kerangka kerja terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pembagian menit busur sebagaimana dirumuskan pakem cabang Trigonometri: radian = busur/jari-jari dan 360 derajat = 2 pi. Pembaca dikenalkan pada kosakata pokoknya — pembagian menit busur — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ukuran derajat menit dan detik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pembagian menit busur diringkas oleh pakem cabang berikut: perbandingan demi-sami-desa pada segitiga siku-siku. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pembagian menit busur pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pembagian menit busur dari awal sampai akhir: rumusan soal, penerapan pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga pada pembagian menit busur, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pembagian menit busur yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pembagian menit busur dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam ukuran derajat menit dan detik. Ruang subbab sebelumnya ("Satu putaran penuh") dan subbab berikutnya ("Contoh sudut 37 derajat 15 menit") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Satu putaran penuh" sebagai bekal masuk; tanpa bekal itu, pembagian menit busur kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh sudut 37 derajat 15 menit", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pembagian menit busur sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh sudut 37 derajat 15 menit</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh sudut 37 derajat 15 menit secara tepat dalam rangkaian ukuran derajat menit dan detik. Pada akhir subbab, pembaca sanggup membedakan contoh sudut 37 derajat 15 menit dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam ukuran derajat menit dan detik.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh sudut 37 derajat 15 menit dalam ukuran derajat menit dan detik</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dimensi hitung terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh sudut 37 derajat 15 menit dipahami mengikuti pakem cabang Trigonometri — vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Istilah penyusunnya — contoh sudut 37 derajat 15 menit — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ukuran derajat menit dan detik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh sudut 37 derajat 15 menit bertumpu pada pakem cabang ini: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh sudut 37 derajat 15 menit dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi ukuran derajat menit dan detik diambil kasus yang memuat contoh sudut 37 derajat 15 menit, lalu contoh sudut 37 derajat 15 menit dikerjakan mengikuti pakem radian = busur/jari-jari dan 360 derajat = 2 pi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh sudut 37 derajat 15 menit dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh sudut 37 derajat 15 menit harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam ukuran derajat menit dan detik. Ruang subbab sebelumnya ("Pembagian menit busur") dan subbab berikutnya ("Menuliskan lambang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembagian menit busur" sebagai bekal masuk; tanpa bekal itu, contoh sudut 37 derajat 15 menit kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menuliskan lambang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan ukuran derajat menit dan detik dengan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Prasyarat langsung untuk konversi DMS ke derajat desimal pada Bab 2B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh sudut 37 derajat 15 menit, kekeliruan khas pembaca adalah tertukar antara contoh sudut 37 derajat 15 menit dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menggunakan basis 100 alih-alih basis 60 sehingga menulis 1,5° sebagai 1° 50′.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menuliskan lambang</h3></summary>
-
+  <summary><h3>B. Konversi DMS ke derajat desimal (DD)</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah notasi D° M′ S″ menjadi bilangan desimal derajat untuk perhitungan kalkulator.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan lambang secara tepat dalam rangkaian ukuran derajat menit dan detik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menuliskan lambang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menguasai rumus penjumlahan pecahan berpenyebut 60 dan 3.600 dengan pembulatan terkontrol.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menuliskan lambang dalam ukuran derajat menit dan detik</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; kerangka kerja terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>DD = D + M/60 + S/3.600 (untuk sudut negatif: −(D + M/60 + S/3.600)).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menuliskan lambang sebagaimana dirumuskan pakem cabang Trigonometri: radian = busur/jari-jari dan 360 derajat = 2 pi. Istilah penyusunnya — menuliskan lambang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ukuran derajat menit dan detik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk D ≥ 0, 0 ≤ M ≤ 59, dan 0 ≤ S ≤ 59,99..., derajat desimalnya adalah D + M/60 + S/3.600 (Stewart dkk., 2016, Bab 6.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menuliskan lambang diringkas oleh pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menuliskan lambang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Pisahkan komponen D, M, S. 2. Hitung M/60 dan S/3.600. 3. Jumlahkan bersama D lalu bulatkan sesuai ketelitian yang diminta.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menuliskan lambang dari awal sampai akhir: rumusan soal, penerapan pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine pada menuliskan lambang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menuliskan lambang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menuliskan lambang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>37° 15′ 36″ = 37 + 15/60 + 36/3.600 = 37 + 0,25 + 0,01 = 37,26°. Latihan: konversikan 18° 45′ 18″ ke derajat desimal eksak.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini ukuran derajat menit dan detik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh sudut 37 derajat 15 menit") dan subbab berikutnya ("Memeriksa panjang busur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Sudut negatif diproses nilai mutlaknya terlebih dahulu sebelum memberi tanda minus.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh sudut 37 derajat 15 menit" sebagai bekal masuk; tanpa bekal itu, menuliskan lambang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa panjang busur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menuliskan lambang sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa panjang busur</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa panjang busur secara tepat dalam rangkaian ukuran derajat menit dan detik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa panjang busur tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa panjang busur dalam ukuran derajat menit dan detik</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dimensi hitung terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa panjang busur sebagaimana dirumuskan pakem cabang Trigonometri: radian = busur/jari-jari dan 360 derajat = 2 pi. Pembaca dikenalkan pada kosakata pokoknya — memeriksa panjang busur — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ukuran derajat menit dan detik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa panjang busur diringkas oleh pakem cabang berikut: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa panjang busur pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa panjang busur dari awal sampai akhir: rumusan soal, penerapan pakem hukum kosinus, luas setengah bc sin A, dan Heron pada memeriksa panjang busur, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa panjang busur yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa panjang busur dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini ukuran derajat menit dan detik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menuliskan lambang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menuliskan lambang" sebagai bekal masuk; tanpa bekal itu, memeriksa panjang busur kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal ukuran derajat menit dan detik untuk dipakai pada bab berikutnya, "Ukuran radian". Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa panjang busur sebagai bahan mentahnya.</p>
-
+  <p>Digunakan sebelum mengonversi sudut DMS ke radian pada Bab 4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa panjang busur rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam ukuran derajat menit dan detik. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Membagi detik dengan 60 bukan 3.600, atau menerapkan tanda minus hanya pada komponen derajat D.</p>
   </details>
-
+  <details>
+  <summary><h3>C. Konversi derajat desimal (DD) ke DMS</h3></summary>
+  <p><strong>Catatan:</strong> Mengembalikan nilai derajat desimal ke bentuk derajat, menit, dan detik bulat.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menerapkan pemisahan bagian bulat dan bagian pecahan secara bertahap.</p>
+  <h4>Poin bahasan</h4>
+  <p>D = ⌊DD⌋; M = ⌊60·(DD − D)⌋; S = 60·(60·(DD − D) − M).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap nilai DD ≥ 0 terurai unik menjadi D° M′ S″ dengan mengambil bagian bulat pada tiap tahap perkalian 60 (Abramson, 2015, Bab 7.1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Ambil bagian bulat sebagai D. 2. Kalikan sisa desimal dengan 60; ambil bagian bulat sebagai M. 3. Kalikan sisa desimal kedua dengan 60 sebagai S.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Ubah 42,625°: D = 42°; 0,625 × 60 = 37,5 → M = 37′; 0,5 × 60 = 30″; hasilnya 42° 37′ 30″. Latihan: ubah 125,31° menjadi DMS.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembulatan detik ke 60″ wajib dinaikkan (carry) menambah 1′.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi siklus dua arah dengan Bab 2B dan tabel Bab 14.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa melakukan carry ketika hasil pembulatan detik mencapai 60″ atau menit mencapai 60′.</p>
+  </details>
+  <details>
+  <summary><h3>D. Penjumlahan dan pengurangan sudut DMS</h3></summary>
+  <p><strong>Catatan:</strong> Melakukan aritmetika kolom derajat, menit, dan detik dengan aturan simpan dan pinjam basis 60.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menyelesaikan operasi penjumlahan dengan carry 60 dan pengurangan dengan meminjam 1° = 60′ atau 1′ = 60″.</p>
+  <h4>Poin bahasan</h4>
+  <p>Carry: 60″ → 1′, 60′ → 1°; Pinjam: 1° → 60′, 1′ → 60″.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Operasi penjumlahan dan pengurangan DMS mengikuti aritmetika tempat basis 60 pada kolom menit dan detik (Stewart dkk., 2016, Bab 6.1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Sejajarkan kolom °, ′, ″. 2. Kurangkan atau jumlahkan dari kolom detik ke kiri. 3. Lakukan pinjam atau carry kelipatan 60.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>24° 48′ 35″ + 15° 22′ 40″ = 39° 70′ 75″ = 40° 11′ 15″. Latihan: hitung 90° 00′ 00″ − 38° 27′ 19″.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengulas perkalian sudut oleh pecahan kompleks di sini.</p>
+  <h4>Keterkaitan</h4>
+  <p>Berguna pada soal pembagian sudut piringan mesin Bab 19.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Meminjam 100 alih-alih 60 saat mengurangkan kolom menit atau detik.</p>
+  </details>
+  <details>
+  <summary><h3>E. Ketelitian pengukuran dan satuan busur kecil</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan seberapa kecil satu menit dan satu detik busur pada skala lingkaran nyata.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghitung panjang busur yang bersesuaian dengan 1′ dan 1″ pada jari-jari tertentu.</p>
+  <h4>Poin bahasan</h4>
+  <p>1′ ≈ 0,0002909 rad; 1″ ≈ 0,000004848 rad.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada bola bumi dengan jari-jari rata-rata 6.371 km, satu menit busur di lingkaran besar mendekati 1,853 km (mendekati satu mil laut) (Abramson, 2015, Bab 7.1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Ubah 1′ ke derajat (1/60°). 2. Konversi ke radian. 3. Kalikan dengan jari-jari R.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada jangka bidik berjari-jari 1 m, pergeseran sudut 1″ hanya menggeser titik ujung sejauh ≈ 4,85 mikrometer! Latihan: taksir jarak busur 1′ pada lingkaran berjari-jari 100 m.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya sebagai contoh skala ketelitian, bukan materi geodesi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memberi konteks praktis mengapa radian menjadi penting pada Bab 3.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap kesalahan 1° selalu sepele pada jarak pandang jauh.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 3: Ukuran radian</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Sudut, Ukuran Sudut, dan Busur Lingkaran" (Bidang Matematika, cabang Trigonometri, kelompok 01. Dasar Sudut dan Nilai Trigonometri). Isi bab bergerak melalui busur sepanjang jari-jari; Hubungan radian dan putaran; Contoh satu radian; Menuliskan nilai. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan ukuran radian sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Memperkenalkan radian sebagai ukuran sudut tanpa dimensi alami yang didefinisikan langsung dari nisbah panjang busur terhadap jari-jari.</p>
   <details>
-  <summary><h3>A. Busur sepanjang jari-jari</h3></summary>
-
+  <summary><h3>A. Definisi satu radian melalui busur dan jari-jari</h3></summary>
+  <p><strong>Catatan:</strong> Merumuskan 1 radian sebagai sudut pusat yang panjang busurnya tepat sama dengan jari-jari lingkaran.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan busur sepanjang jari-jari secara tepat dalam rangkaian ukuran radian. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok busur sepanjang jari-jari tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Memahami mengapa besar 1 radian bersifat konstan dan tidak bergantung pada ukuran jari-jari.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok busur sepanjang jari-jari dalam ukuran radian</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; dimensi hitung terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>θ (rad) = s / r; bila s = r maka θ = 1 rad.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti busur sepanjang jari-jari sebagaimana dirumuskan pakem cabang Trigonometri: radian = busur/jari-jari dan 360 derajat = 2 pi. Istilah penyusunnya — busur sepanjang jari-jari — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ukuran radian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Satu radian adalah ukuran sudut pusat lingkaran yang memotong busur sepanjang jari-jari lingkaran tersebut (Stewart dkk., 2016, Bab 6.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur busur sepanjang jari-jari diringkas oleh pakem cabang berikut: hukum kosinus, luas setengah bc sin A, dan Heron. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi busur sepanjang jari-jari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Gambar lingkaran berjari-jari r. 2. Ukur busur sepanjang r di sepanjang keliling. 3. Sudut pusat yang terbentuk tepat 1 rad.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus busur sepanjang jari-jari dari awal sampai akhir: rumusan soal, penerapan pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat pada busur sepanjang jari-jari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data busur sepanjang jari-jari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang busur sepanjang jari-jari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada lingkaran r = 5 cm, busur sepanjang 15 cm membentuk sudut pusat θ = 15/5 = 3 rad. Latihan: berapakah sudut pusat dalam radian bila r = 8 cm dan s = 12 cm?</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam ukuran radian. Ruang subbab berikutnya ("Hubungan radian dan putaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Kajian formal sudut sebagai nisbah tak berdimensi diperdalam di Bab 8.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, busur sepanjang jari-jari meletakkan bekal bagi seluruh rangkaian ukuran radian. Ke depan, hasilnya diteruskan ke "Hubungan radian dan putaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem perbandingan demi-sami-desa pada segitiga siku-siku; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil busur sepanjang jari-jari sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Hubungan radian dan putaran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan hubungan radian dan putaran secara tepat dalam rangkaian ukuran radian. Pada akhir subbab, pembaca sanggup membedakan hubungan radian dari putaran dan memilih pendekatan yang tepat untuk masing-masing di dalam ukuran radian.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok hubungan radian dalam ukuran radian</li>
-    <li>Pokok putaran pada subbab ini</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; kerangka kerja terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: hubungan radian dan putaran dipahami mengikuti pakem cabang Trigonometri — radian = busur/jari-jari dan 360 derajat = 2 pi. Istilah penyusunnya — hubungan radian; putaran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ukuran radian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada hubungan radian dan putaran bertumpu pada pakem cabang ini: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal hubungan radian dan putaran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi ukuran radian diambil kasus yang memuat hubungan radian, lalu hubungan radian dan putaran dikerjakan mengikuti pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data hubungan radian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga hubungan radian dan putaran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam ukuran radian. Ruang subbab sebelumnya ("Busur sepanjang jari-jari") dan subbab berikutnya ("Contoh satu radian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Busur sepanjang jari-jari" sebagai bekal masuk; tanpa bekal itu, hubungan radian dan putaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh satu radian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan ukuran radian dengan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Landasan langsung bagi rumus konversi Bab 4 dan panjang busur Bab 5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada hubungan radian dan putaran, kekeliruan khas pembaca adalah tertukar antara hubungan radian dan putaran, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira 1 radian bergantung pada apakah lingkaran itu kecil (r = 2 cm) atau besar (r = 2 m).</p>
   </details>
-
   <details>
-  <summary><h3>C. Contoh satu radian</h3></summary>
-
+  <summary><h3>B. Independensi ukuran lingkaran melalui kesebangunan</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bahwa untuk sudut pusat θ tetap, rasio s/r sama pada semua lingkaran konsentris.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh satu radian secara tepat dalam rangkaian ukuran radian. Pada akhir subbab, pembaca sanggup membedakan contoh satu radian dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam ukuran radian.</p>
-
+  <p>Membuktikan bahwa radian adalah ukuran sudut yang intrinsik dan bebas satuan panjang.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh satu radian dalam ukuran radian</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; dimensi hitung terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>s₁ / r₁ = s₂ / r₂ = θ.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh satu radian dipahami mengikuti pakem cabang Trigonometri — radian = busur/jari-jari dan 360 derajat = 2 pi. Pembaca dikenalkan pada kosakata pokoknya — contoh satu radian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ukuran radian, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Karena setiap dua lingkaran saling sebangun, perbandingan panjang busur terhadap jari-jari untuk sudut pusat sama adalah invarian (Gelfand & Saul, 2001, Bab 1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh satu radian bertumpu pada pakem cabang ini: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh satu radian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Pertimbangkan dua lingkaran sepusat berjari-jari r₁ dan r₂. 2. Busur berskala sebanding dengan jari-jari: s₂ = (r₂/r₁)·s₁. 3. Bagi kedua ruas dengan r₂ untuk memperoleh s₂/r₂ = s₁/r₁.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi ukuran radian diambil kasus yang memuat contoh satu radian, lalu contoh satu radian dikerjakan mengikuti pakem perbandingan demi-sami-desa pada segitiga siku-siku sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh satu radian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh satu radian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Sudut 60° memotong busur π cm pada r = 3 cm dan busur 4π cm pada r = 12 cm; keduanya memberi nisbah identik π/3 rad. Latihan: buktikan s = 2πr untuk satu putaran penuh selalu memberi 2π rad.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini ukuran radian dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Hubungan radian dan putaran") dan subbab berikutnya ("Menuliskan nilai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulang pembuktian aksiomatik kesebangunan Geometri.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Hubungan radian dan putaran" sebagai bekal masuk; tanpa bekal itu, contoh satu radian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menuliskan nilai", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan ukuran radian dengan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjelaskan mengapa radian merupakan satuan tanpa dimensi (cm/cm = 1).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh satu radian, kekeliruan khas pembaca adalah tertukar antara contoh satu radian dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menuliskan satuan panjang seperti '3 rad cm' alih-alih '3 rad'.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menuliskan nilai</h3></summary>
-
+  <summary><h3>C. Keliling lingkaran sebagai 2π radian</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan satu putaran penuh dengan 2π radian melalui definisi bilangan π.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menuliskan nilai secara tepat dalam rangkaian ukuran radian. Pada akhir subbab, pembaca sanggup membedakan menuliskan nilai dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam ukuran radian.</p>
-
+  <p>Menurunkan nilai radian untuk setengah putaran (π) dan seperempat putaran (π/2).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menuliskan nilai dalam ukuran radian</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; kerangka kerja terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>K = 2πr ⇒ θ_penuh = 2πr / r = 2π rad ≈ 6,2832 rad.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menuliskan nilai dipahami mengikuti pakem cabang Trigonometri — radian = busur/jari-jari dan 360 derajat = 2 pi. Pembaca dikenalkan pada kosakata pokoknya — menuliskan nilai — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ukuran radian, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Karena keliling lingkaran adalah 2πr, sudut pusat satu putaran penuh tepat berukuran 2π radian (Abramson, 2015, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menuliskan nilai bertumpu pada pakem cabang ini: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menuliskan nilai dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Gunakan s = 2πr. 2. Bagi dengan r → 2π rad. 3. Bagi dua untuk setengah putaran (π rad) dan bagi empat untuk siku-siku (π/2 rad).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi ukuran radian diambil kasus yang memuat menuliskan nilai, lalu menuliskan nilai dikerjakan mengikuti pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menuliskan nilai dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menuliskan nilai harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Seperenam putaran = 2π/6 = π/3 rad; seperdelapan putaran = 2π/8 = π/4 rad. Latihan: nyatakan 3/4 putaran dan 5/12 putaran dalam kelipatan π.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini ukuran radian dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh satu radian") dan subbab berikutnya ("Mencatat hasil dalam radian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Asal-usul irasionalitas π berada di luar cakupan buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh satu radian" sebagai bekal masuk; tanpa bekal itu, menuliskan nilai kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil dalam radian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan ukuran radian dengan pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Dipakai langsung untuk membentuk faktor konversi 180° = π rad pada Bab 4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menuliskan nilai, kekeliruan khas pembaca adalah tertukar antara menuliskan nilai dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menulis satu putaran penuh sebagai π rad (terlalu kecil separuh!).</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat hasil dalam radian</h3></summary>
-
+  <summary><h3>D. Taksiran numerik 1 radian terhadap derajat</h3></summary>
+  <p><strong>Catatan:</strong> Memahami posisi 1 rad ≈ 57,2958° di dalam kuadran I sebagai alat cek kewajaran.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil dalam radian secara tepat dalam rangkaian ukuran radian. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil dalam radian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menghitung nilai pendekatan 1 rad, 2 rad, dan 3 rad dalam derajat untuk estimasi cepat.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam radian dalam ukuran radian</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; dimensi hitung terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>1 rad = 180°/π ≈ 57,2958° ≈ 57° 17′ 45″.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil dalam radian sebagaimana dirumuskan pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil dalam radian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ukuran radian, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Satu radian sedikit lebih kecil daripada 60° (sudut segitiga sama sisi), dan π ≈ 3,1416 rad tepat sama dengan 180° (Stewart dkk., 2016, Bab 6.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil dalam radian diringkas oleh pakem cabang berikut: radian = busur/jari-jari dan 360 derajat = 2 pi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil dalam radian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Hitung 180 ÷ 3,14159265. 2. Kalikan dengan bilangan radian bulat (1, 2, 3, 4, 5, 6) untuk memetakan kuadran.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dalam radian dari awal sampai akhir: rumusan soal, penerapan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d pada mencatat hasil dalam radian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil dalam radian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dalam radian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Sudut 2 rad ≈ 114,6° berada di kuadran II; sudut 5 rad ≈ 286,5° berada di kuadran IV. Latihan: tentukan kuadran posisi baku bagi sudut 3 rad dan 4 rad tanpa kalkulator.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam ukuran radian. Ruang subbab sebelumnya ("Menuliskan nilai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Bukan pengganti perhitungan eksak kelipatan π.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menuliskan nilai" sebagai bekal masuk; tanpa bekal itu, mencatat hasil dalam radian kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal ukuran radian untuk dipakai pada bab berikutnya, "Konversi derajat dan radian". Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil dalam radian sebagai bahan mentahnya.</p>
-
+  <p>Membantu menghindari kesalahan penulisan satuan pada Bab 15.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat hasil dalam radian rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam ukuran radian. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem radian = busur/jari-jari dan 360 derajat = 2 pi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengira sudut '3' tanpa simbol derajat berarti 3°, padahal tanpa simbol ia adalah 3 rad ≈ 171,9°!</p>
   </details>
-
+  <details>
+  <summary><h3>E. Alasan kalkulus dan fisika memilih radian</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan secara ringkas mengapa rumus busur, kecepatan sudut, dan turunan bekerja paling sederhana dalam radian.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membandingkan kebersihan s = rθ (radian) vs s = (π/180)rθ (derajat).</p>
+  <h4>Poin bahasan</h4>
+  <p>Radian: s = rθ, A = (1/2)r²θ; Derajat: muncul faktor π/180.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemakaian radian menghilangkan faktor pengali π/180 dalam seluruh rumus geometri lingkaran dan analisis kalkulus (Gelfand & Saul, 2001, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Bandingkan dua bentuk rumus panjang busur. 2. Identifikasi konstanta ekstra π/180 pada rumus derajat. 3. Amati kesederhanaan bentuk radian.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada r = 10 cm, untuk θ = π/4 rad cukup hitung 10 × π/4 = 2,5π cm. Latihan: bandingkan jumlah langkah menghitung luas juring bila sudut diberikan dalam derajat vs radian.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Rumus turunan limit (sin θ)/θ → 1 hanya disinggung sebagai motivasi, tidak dibuktikan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan pembaca memasuki Bab 5–7 dengan satu konvensi baku.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasukkan nilai sudut dalam derajat langsung ke rumus s = rθ.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 4: Konversi derajat dan radian</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Sudut, Ukuran Sudut, dan Busur Lingkaran" (Bidang Matematika, cabang Trigonometri, kelompok 01. Dasar Sudut dan Nilai Trigonometri). Isi bab bergerak melalui faktor konversi; Contoh 150 derajat; Contoh dua pertiga pi; Memeriksa arah konversi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan konversi derajat dan radian sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Menguasai prosedur konversi dua arah secara eksak (dalam kelipatan π) maupun desimal antara derajat dan radian.</p>
   <details>
-  <summary><h3>A. Faktor konversi</h3></summary>
-
+  <summary><h3>A. Menurunkan faktor konversi dari 180° = π rad</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun dua faktor konversi bernilai 1 untuk perpindahan satuan yang aman.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan faktor konversi secara tepat dalam rangkaian konversi derajat dan radian. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok faktor konversi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menggunakan analisis satuan agar pembilang dan penyebut tidak pernah tertukar.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok faktor konversi dalam konversi derajat dan radian</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>1° = π/180 rad; 1 rad = 180°/π.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti faktor konversi sebagaimana dirumuskan pakem cabang Trigonometri: radian = busur/jari-jari dan 360 derajat = 2 pi. Unsur istilah yang menyusunnya (faktor konversi) diurai lebih dulu, sebab kekeliruan pada konversi derajat dan radian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Karena setengah putaran sama dengan 180° sekaligus π rad, kedua rasio (π rad / 180°) dan (180° / π rad) sama dengan satu (Abramson, 2015, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur faktor konversi diringkas oleh pakem cabang berikut: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi faktor konversi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Tulis sudut awal beserta satuannya. 2. Kalikan dengan rasio yang mencoret satuan lama. 3. Sederhanakan pecahan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus faktor konversi dari awal sampai akhir: rumusan soal, penerapan pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine pada faktor konversi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data faktor konversi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang faktor konversi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Untuk mengubah derajat ke radian, tempatkan 180° di penyebut agar simbol derajat saling mencoret. Latihan: tuliskan faktor konversi yang tepat untuk mengubah radian ke derajat.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam konversi derajat dan radian. Ruang subbab berikutnya ("Contoh 150 derajat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Konversi satuan gradian (400 grad = 360°) tidak dibahas sebagai fokus utama.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, faktor konversi meletakkan bekal bagi seluruh rangkaian konversi derajat dan radian. Ke depan, hasilnya diteruskan ke "Contoh 150 derajat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil faktor konversi sebagai bahan mentahnya.</p>
-
+  <p>Menjadi rumus inti untuk seluruh soal Bab 14 dan Bab 16.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada faktor konversi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam konversi derajat dan radian. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi], dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menukar letak π dan 180 sehingga menghasilkan angka ratusan untuk radian.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh 150 derajat</h3></summary>
-
+  <summary><h3>B. Mengubah derajat ke radian dalam bentuk eksak π</h3></summary>
+  <p><strong>Catatan:</strong> Menyederhanakan pecahan derajat/180 ke bentuk paling sederhana dikali π.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh 150 derajat secara tepat dalam rangkaian konversi derajat dan radian. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh 150 derajat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menghitung FPB pembilang dan penyebut sebelum menulis hasil akhir.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh 150 derajat dalam konversi derajat dan radian</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>θ_rad = (θ_deg × π) / 180.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh 150 derajat dipahami mengikuti pakem cabang Trigonometri — radian = busur/jari-jari dan 360 derajat = 2 pi. Pembaca dikenalkan pada kosakata pokoknya — contoh 150 derajat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di konversi derajat dan radian, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Bentuk eksak radian diperoleh dengan menyederhanakan pecahan θ_deg/180 menggunakan faktor persekutuan terbesar tanpa mengganti π dengan desimal (Stewart dkk., 2016, Bab 6.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh 150 derajat bertumpu pada pakem cabang ini: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh 150 derajat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Tulis θ_deg/180. 2. Bagi pembilang dan penyebut dengan FPB. 3. Kalikan hasil dengan π.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi konversi derajat dan radian diambil kasus yang memuat contoh 150 derajat, lalu contoh 150 derajat dikerjakan mengikuti pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh 150 derajat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh 150 derajat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>135° = (135/180)π = 3π/4 rad (FPB 45); 210° = (210/180)π = 7π/6 rad (FPB 30). Latihan: ubah 150°, 315°, dan −240° ke radian eksak.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam konversi derajat dan radian. Ruang subbab sebelumnya ("Faktor konversi") dan subbab berikutnya ("Contoh dua pertiga pi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Jangan membulatkan π kecuali soal secara tegas meminta desimal.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Faktor konversi" sebagai bekal masuk; tanpa bekal itu, contoh 150 derajat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh dua pertiga pi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan konversi derajat dan radian dengan pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Digunakan terus saat membaca tabel sudut istimewa di Buku 03.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh 150 derajat, kekeliruan khas pembaca adalah tertukar antara contoh 150 derajat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Membulatkan 3π/4 menjadi 2,36 rad ketika soal meminta bentuk eksak.</p>
   </details>
-
   <details>
-  <summary><h3>C. Contoh dua pertiga pi</h3></summary>
-
+  <summary><h3>C. Mengubah radian ke derajat (bentuk π dan desimal)</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah kedua jenis input radian: kelipatan rasional π maupun bilangan real desimal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh dua pertiga pi secara tepat dalam rangkaian konversi derajat dan radian. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh dua pertiga pi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Memakai substitusi cepat π = 180° untuk bentuk π dan perkalian 180/π untuk desimal.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh dua pertiga pi dalam konversi derajat dan radian</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dimensi hitung terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>aπ/b rad = (a·180/b)°; k rad = (180k/π)°.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh dua pertiga pi dipahami mengikuti pakem cabang Trigonometri — radian = busur/jari-jari dan 360 derajat = 2 pi. Istilah penyusunnya — contoh dua pertiga pi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam konversi derajat dan radian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Jika sudut tertulis sebagai kelipatan π, cukup ganti π dengan 180°; jika tertulis sebagai desimal murni, kalikan dengan 180/π ≈ 57,2958° (Abramson, 2015, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh dua pertiga pi bertumpu pada pakem cabang ini: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh dua pertiga pi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Cek apakah ada simbol π. 2. Bila ada, substitusi π = 180° dan sederhanakan. 3. Bila tidak ada, kalikan dengan 180/π.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi konversi derajat dan radian diambil kasus yang memuat contoh dua pertiga pi, lalu contoh dua pertiga pi dikerjakan mengikuti pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh dua pertiga pi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh dua pertiga pi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>5π/6 rad = 5(180°)/6 = 150°; sedangkan 1,5 rad = 1,5 × 180°/π ≈ 85,94°. Latihan: ubah 11π/4 rad dan 2,2 rad ke derajat.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam konversi derajat dan radian. Ruang subbab sebelumnya ("Contoh 150 derajat") dan subbab berikutnya ("Memeriksa arah konversi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Selalu cantumkan simbol ° pada jawaban akhir.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh 150 derajat" sebagai bekal masuk; tanpa bekal itu, contoh dua pertiga pi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa arah konversi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan konversi derajat dan radian dengan pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Melengkapi konversi dua arah sebelum Bab 14 dan 16.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh dua pertiga pi, kekeliruan khas pembaca adalah tertukar antara contoh dua pertiga pi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Membagi dengan 180/π alih-alih mengalikan saat mengubah 1,5 rad ke derajat.</p>
   </details>
-
   <details>
-  <summary><h3>D. Memeriksa arah konversi</h3></summary>
-
+  <summary><h3>D. Konversi berantai DMS ke radian</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan prosedur Bab 2B (DMS → DD) dengan Bab 4B (DD → radian).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa arah konversi secara tepat dalam rangkaian konversi derajat dan radian. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa arah konversi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menjaga ketelitian angka penting selama langkah antara agar tidak terjadi akumulasi galat pembulatan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa arah konversi dalam konversi derajat dan radian</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; kerangka kerja terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>D° M′ S″ → D + M/60 + S/3.600 → dikali π/180 rad.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa arah konversi dipahami mengikuti pakem cabang Trigonometri — radian = busur/jari-jari dan 360 derajat = 2 pi. Istilah penyusunnya — memeriksa arah konversi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam konversi derajat dan radian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Konversi DMS ke radian dilakukan melalui derajat desimal dengan mempertahankan minimal dua digit ekstra selama proses antara (Stewart dkk., 2016, Bab 6.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa arah konversi bertumpu pada pakem cabang ini: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa arah konversi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Ubah DMS ke derajat desimal. 2. Kalikan nilai penuh dengan π/180. 3. Bulatkan hanya di langkah terakhir.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi konversi derajat dan radian diambil kasus yang memuat memeriksa arah konversi, lalu memeriksa arah konversi dikerjakan mengikuti pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa arah konversi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa arah konversi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>22° 30′ = 22,5° = (22,5/180)π = π/8 rad ≈ 0,3927 rad. Latihan: ubah 12° 18′ 00″ ke radian desimal (4 angka di belakang koma).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam konversi derajat dan radian. Ruang subbab sebelumnya ("Contoh dua pertiga pi") dan subbab berikutnya ("Sudut pada putaran roda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulas pembulatan trigonometri lanjut.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh dua pertiga pi" sebagai bekal masuk; tanpa bekal itu, memeriksa arah konversi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sudut pada putaran roda", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan konversi derajat dan radian dengan pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menyatukan keterampilan Bab 2 dan Bab 4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa arah konversi, kekeliruan khas pembaca adalah tertukar antara memeriksa arah konversi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Membulatkan derajat desimal terlalu dini sebelum dikalikan π/180.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sudut pada putaran roda</h3></summary>
-
+  <summary><h3>E. Pengecekan kewajaran (sanity check) hasil konversi</h3></summary>
+  <p><strong>Catatan:</strong> Menguji hasil konversi menggunakan perbandingan kuadran dan patokan 180° = π.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sudut pada putaran roda secara tepat dalam rangkaian konversi derajat dan radian. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sudut pada putaran roda — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mendeteksi segera salah tulis faktor konversi dengan uji besar relatif terhadap π.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sudut pada putaran roda dalam konversi derajat dan radian</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dimensi hitung terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>0°–90° ↔ 0–1,57 rad; 90°–180° ↔ 1,57–3,14 rad; 180°–360° ↔ 3,14–6,28 rad.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sudut pada putaran roda sebagaimana dirumuskan pakem cabang Trigonometri: radian = busur/jari-jari dan 360 derajat = 2 pi. Pembaca dikenalkan pada kosakata pokoknya — sudut pada putaran roda — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di konversi derajat dan radian, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Rentang numerik sudut dalam radian selalu jauh lebih kecil dari nilainya dalam derajat sebesar faktor kira-kira 57,3 (Gelfand & Saul, 2001, Bab 1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sudut pada putaran roda diringkas oleh pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sudut pada putaran roda pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Pastikan sudut dalam derajat dan hasil radiannya berada di kuadran yang sama. 2. Cek rasio θ_deg / θ_rad ≈ 57,3.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sudut pada putaran roda dari awal sampai akhir: rumusan soal, penerapan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC pada sudut pada putaran roda, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sudut pada putaran roda yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sudut pada putaran roda dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Jika 60° salah dihitung menjadi 10.800π/180 atau 3.437 rad, rasio 60/3.437 jauh dari 57,3 sehingga langsung terdeteksi keliru. Latihan: cek kewajaran dua hasil konversi '45° = 0,785 rad' dan '120° = 6,87 rad'.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam konversi derajat dan radian. Ruang subbab sebelumnya ("Memeriksa arah konversi") dan subbab berikutnya ("Memeriksa panjang busur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Uji cepat tidak menggantikan perhitungan eksak.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa arah konversi" sebagai bekal masuk; tanpa bekal itu, sudut pada putaran roda kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa panjang busur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sudut pada putaran roda sebagai bahan mentahnya.</p>
-
+  <p>Menjadi filter mutu pada seluruh latihan Bab 16.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyerahkan hasil ujian tanpa mengecek kesesuaian kuadran.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa panjang busur</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa panjang busur secara tepat dalam rangkaian konversi derajat dan radian. Pada akhir subbab, pembaca sanggup membedakan memeriksa panjang busur dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam konversi derajat dan radian.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa panjang busur dalam konversi derajat dan radian</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; kerangka kerja terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa panjang busur sebagaimana dirumuskan pakem cabang Trigonometri: radian = busur/jari-jari dan 360 derajat = 2 pi. Unsur istilah yang menyusunnya (memeriksa panjang busur) diurai lebih dulu, sebab kekeliruan pada konversi derajat dan radian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa panjang busur diringkas oleh pakem cabang berikut: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa panjang busur pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa panjang busur dari awal sampai akhir: rumusan soal, penerapan pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier pada memeriksa panjang busur, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa panjang busur yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa panjang busur dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam konversi derajat dan radian. Ruang subbab sebelumnya ("Sudut pada putaran roda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sudut pada putaran roda" sebagai bekal masuk; tanpa bekal itu, memeriksa panjang busur kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal konversi derajat dan radian untuk dipakai pada bab berikutnya, "Panjang busur". Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa panjang busur sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 5: Panjang busur</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Sudut, Ukuran Sudut, dan Busur Lingkaran" (Bidang Matematika, cabang Trigonometri, kelompok 01. Dasar Sudut dan Nilai Trigonometri). Isi bab bergerak melalui rumus busur dari sudut pusat; Contoh busur 60 derajat; Memeriksa satuan radian; Menghitung panjang. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan panjang busur sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Menurunkan dan menerapkan rumus panjang busur lingkaran s = rθ untuk mencari s, jari-jari r, ataupun sudut pusat θ.</p>
   <details>
-  <summary><h3>A. Rumus busur dari sudut pusat</h3></summary>
-
+  <summary><h3>A. Penurunan rumus s = rθ dari proporsi keliling</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan proporsi panjang busur terhadap keliling dengan proporsi sudut terhadap 2π.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan rumus busur dari sudut pusat secara tepat dalam rangkaian panjang busur. Pada akhir subbab, pembaca sanggup membedakan rumus busur dari sudut pusat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam panjang busur.</p>
-
+  <p>Menyusun perbandingan s / (2πr) = θ / (2π) lalu menyederhanakannya menjadi s = rθ.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok rumus busur dari sudut pusat dalam panjang busur</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dimensi hitung terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>s / (2πr) = θ / (2π) ⇒ s = rθ (θ dalam radian).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: rumus busur dari sudut pusat dipahami mengikuti pakem cabang Trigonometri — jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Unsur istilah yang menyusunnya (rumus busur dari sudut pusat) diurai lebih dulu, sebab kekeliruan pada panjang busur umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk lingkaran berjari-jari r > 0 dan sudut pusat θ ≥ 0 dalam radian, panjang busur yang dibentuk adalah s = rθ (Abramson, 2015, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada rumus busur dari sudut pusat bertumpu pada pakem cabang ini: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal rumus busur dari sudut pusat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Pastikan θ sudah dalam radian. 2. Kalikan jari-jari r dengan θ. 3. Berikan satuan panjang yang sama dengan r.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi panjang busur diambil kasus yang memuat rumus busur dari sudut pusat, lalu rumus busur dari sudut pusat dikerjakan mengikuti pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data rumus busur dari sudut pusat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga rumus busur dari sudut pusat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada r = 10 cm dan θ = π/3 rad, panjang busur s = 10·(π/3) = 10π/3 ≈ 10,47 cm. Latihan: hitung panjang busur untuk r = 14 cm dan θ = 90°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam panjang busur. Ruang subbab berikutnya ("Contoh busur 60 derajat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Busur kurva non-lingkaran (elips, parabola) memerlukan integral kalkulus di luar buku ini.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, rumus busur dari sudut pusat meletakkan bekal bagi seluruh rangkaian panjang busur. Ke depan, hasilnya diteruskan ke "Contoh busur 60 derajat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan panjang busur dengan pakem radian = busur/jari-jari dan 360 derajat = 2 pi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi dasar bagi luas juring (Bab 6) dan jarak tempuh roda (Bab 13).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada rumus busur dari sudut pusat, kekeliruan khas pembaca adalah tertukar antara rumus busur dari sudut pusat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Memasukkan nilai 90° langsung ke rumus s = rθ sehingga memperoleh 1.260 cm!</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh busur 60 derajat</h3></summary>
-
+  <summary><h3>B. Versi derajat dan kapan memakainya</h3></summary>
+  <p><strong>Catatan:</strong> Menuliskan rumus alternatif berbasis derajat untuk situasi ketika data hanya diberikan dalam derajat bulat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh busur 60 derajat secara tepat dalam rangkaian panjang busur. Pada akhir subbab, pembaca sanggup membedakan contoh busur 60 derajat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam panjang busur.</p>
-
+  <p>Mengubah rumus proporsi s = (θ° / 360°) × 2πr dan membandingkannya dengan s = rθ.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh busur 60 derajat dalam panjang busur</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; kerangka kerja terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>s = (θ° / 360°) · 2πr = (θ° / 180°) · πr.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh busur 60 derajat dipahami mengikuti pakem cabang Trigonometri — radian = busur/jari-jari dan 360 derajat = 2 pi. Istilah penyusunnya — contoh busur 60 derajat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam panjang busur. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Jika sudut pusat diberikan dalam derajat θ°, panjang busurnya adalah s = (θ°/180°)πr (Stewart dkk., 2016, Bab 6.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh busur 60 derajat bertumpu pada pakem cabang ini: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh busur 60 derajat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Sederhanakan pecahan θ°/360°. 2. Kalikan dengan keliling 2πr. 3. Pastikan satuan hasil mengikuti r.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi panjang busur diambil kasus yang memuat contoh busur 60 derajat, lalu contoh busur 60 derajat dikerjakan mengikuti pakem hukum kosinus, luas setengah bc sin A, dan Heron sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh busur 60 derajat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh busur 60 derajat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Untuk r = 21 cm dan θ = 120°: s = (120/360)·2·(22/7)·21 = (1/3)·132 = 44 cm. Latihan: hitung panjang busur untuk r = 18 m dan θ = 40° dalam bentuk π.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam panjang busur. Ruang subbab sebelumnya ("Rumus busur dari sudut pusat") dan subbab berikutnya ("Memeriksa satuan radian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Jangan mencampur θ° ke dalam rumus radian maupun sebaliknya.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Rumus busur dari sudut pusat" sebagai bekal masuk; tanpa bekal itu, contoh busur 60 derajat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa satuan radian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan panjang busur dengan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mempermudah soal cerita sehari-hari Bab 17.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh busur 60 derajat, kekeliruan khas pembaca adalah tertukar antara contoh busur 60 derajat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menggunakan pembagi 180° tetapi tetap mengalikan 2πr (hasil menjadi dua kali lipat!).</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa satuan radian</h3></summary>
-
+  <summary><h3>C. Mencari jari-jari r dan sudut pusat θ dari busur</h3></summary>
+  <p><strong>Catatan:</strong> Membalik rumus s = rθ menjadi r = s/θ dan θ = s/r dengan kehati-hatian satuan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa satuan radian secara tepat dalam rangkaian panjang busur. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa satuan radian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menyelesaikan masalah invers dengan memastikan satuan s dan r selalu seragam.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa satuan radian dalam panjang busur</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>r = s / θ; θ = s / r (θ dalam radian).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa satuan radian sebagaimana dirumuskan pakem cabang Trigonometri: radian = busur/jari-jari dan 360 derajat = 2 pi. Unsur istilah yang menyusunnya (memeriksa satuan radian) diurai lebih dulu, sebab kekeliruan pada panjang busur umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Jika dua dari tiga besaran (s, r, θ) diketahui dengan s dan r bersatuan panjang sama, besaran ketiga ditentukan langsung oleh s = rθ (Abramson, 2015, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa satuan radian diringkas oleh pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa satuan radian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Samakan satuan panjang s dan r (misal keduanya meter). 2. Gunakan r = s/θ atau θ = s/r. 3. Konversi θ ke derajat bila diminta.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa satuan radian dari awal sampai akhir: rumusan soal, penerapan pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier pada memeriksa satuan radian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa satuan radian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa satuan radian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Busur sepanjang 1,5 m pada lingkaran berjari-jari 60 cm (0,6 m) membentuk sudut θ = 1,5/0,6 = 2,5 rad ≈ 143,24°. Latihan: cari jari-jari bila s = 18 cm dan θ = 3π/4 rad.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini panjang busur dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh busur 60 derajat") dan subbab berikutnya ("Menghitung panjang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Nilai θ dan r harus positif untuk geometri busur baku.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh busur 60 derajat" sebagai bekal masuk; tanpa bekal itu, memeriksa satuan radian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung panjang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa satuan radian sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menghitung panjang</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung panjang secara tepat dalam rangkaian panjang busur. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menghitung panjang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung panjang dalam panjang busur</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menghitung panjang dipahami mengikuti pakem cabang Trigonometri — radian = busur/jari-jari dan 360 derajat = 2 pi. Pembaca dikenalkan pada kosakata pokoknya — menghitung panjang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di panjang busur, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menghitung panjang bertumpu pada pakem cabang ini: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menghitung panjang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi panjang busur diambil kasus yang memuat menghitung panjang, lalu menghitung panjang dikerjakan mengikuti pakem hukum kosinus, luas setengah bc sin A, dan Heron sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menghitung panjang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menghitung panjang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam panjang busur. Ruang subbab sebelumnya ("Memeriksa satuan radian") dan subbab berikutnya ("Memeriksa panjang busur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa satuan radian" sebagai bekal masuk; tanpa bekal itu, menghitung panjang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa panjang busur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan panjang busur dengan pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Digunakan pada perhitungan roda gigi dan penggerak sabuk Bab 13.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menghitung panjang, kekeliruan khas pembaca adalah tertukar antara menghitung panjang dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Membagi meter langsung dengan sentimeter tanpa menyamakan satuan.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa panjang busur</h3></summary>
-
+  <summary><h3>D. Panjang busur pada sudut lebih dari satu putaran</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung jarak lintasan total benda yang mengitari tepi lingkaran berkali-kali.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa panjang busur secara tepat dalam rangkaian panjang busur. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa panjang busur dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Membedakan jarak tempuh kumulatif (memakai θ penuh) dengan posisi akhir sudut koterminal.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa panjang busur dalam panjang busur</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>s_total = r · θ_total = r · (2πk + θ_0).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa panjang busur dipahami mengikuti pakem cabang Trigonometri — radian = busur/jari-jari dan 360 derajat = 2 pi. Pembaca dikenalkan pada kosakata pokoknya — memeriksa panjang busur — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di panjang busur, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk rotasi k putaran ditambah sudut sisa θ_0, jarak tempuh sepanjang keliling memakai sudut total θ_total, bukan sudut koterminalnya (Stewart dkk., 2016, Bab 6.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa panjang busur bertumpu pada pakem cabang ini: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa panjang busur dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Hitung sudut rotasi total θ_total. 2. Kalikan dengan r. 3. Jangan mereduksi θ modulo 2π sebelum mengalikan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi panjang busur diambil kasus yang memuat memeriksa panjang busur, lalu memeriksa panjang busur dikerjakan mengikuti pakem perbandingan demi-sami-desa pada segitiga siku-siku sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa panjang busur dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa panjang busur harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Titik di tepi piringan r = 0,2 m yang berputar 5,5 putaran menempuh jarak s = 0,2 × 11π = 2,2π ≈ 6,91 m. Latihan: berapa jarak tempuh jarum menit sepanjang 12 cm selama 2 jam 15 menit?</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini panjang busur dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menghitung panjang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Analisis kecepatan linier dan sudut disinggung secara ringkas di Bab 13.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung panjang" sebagai bekal masuk; tanpa bekal itu, memeriksa panjang busur kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal panjang busur untuk dipakai pada bab berikutnya, "Luas juring". Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan panjang busur dengan pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menyiapkan pembahasan sudut lebih dari satu putaran (Bab 11) dan soal roda (Bab 18).</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa panjang busur, kekeliruan khas pembaca adalah tertukar antara memeriksa panjang busur dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mereduksi 5,5 putaran menjadi 0,5 putaran sehingga jarak tempuh tercatat terlalu pendek.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Keliling irisan juring (perimeter sektor)</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan panjang busur s dengan keliling total bangun juring yang memuat dua jari-jari penutup.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghitung K_juring = s + 2r = r(θ + 2).</p>
+  <h4>Poin bahasan</h4>
+  <p>K_juring = s + 2r = r(θ + 2) (θ dalam radian).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Keliling suatu juring lingkaran sama dengan jumlah panjang busur lengkung dan dua kali panjang jari-jari pembatasnya (Gelfand & Saul, 2001, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung panjang busur s = rθ. 2. Tambahkan 2r untuk kedua sisi lurus pembatas. 3. Faktorkan menjadi r(θ + 2) bila diperlukan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sebuah juring r = 8 cm dengan sudut 1,5 rad memiliki busur 12 cm dan keliling total 12 + 16 = 28 cm. Latihan: jika keliling juring adalah 40 cm dan r = 10 cm, tentukan sudut pusatnya dalam radian.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup luas juring (dibahas pada Bab 6).</p>
+  <h4>Keterkaitan</h4>
+  <p>Mencegah kekeliruan umum antara panjang lengkung vs keliling bangun tertutup.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan keliling juring sama dengan panjang busur s saja tanpa menambahkan 2r.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 6: Luas juring</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Sudut, Ukuran Sudut, dan Busur Lingkaran" (Bidang Matematika, cabang Trigonometri, kelompok 01. Dasar Sudut dan Nilai Trigonometri). Isi bab bergerak melalui rumus luas juring; Contoh juring seperempat lingkaran; Memeriksa perbandingan sudut; Menghitung luas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan luas juring sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Menurunkan rumus luas juring lingkaran A = (1/2)r²θ dan memanfaatkannya untuk perbandingan bagian serta masalah optimasi keliling tetap.</p>
   <details>
-  <summary><h3>A. Rumus luas juring</h3></summary>
-
+  <summary><h3>A. Penurunan rumus A = (1/2)r²θ</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan luas juring melalui proporsi terhadap luas lingkaran penuh πr².</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan rumus luas juring secara tepat dalam rangkaian luas juring. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok rumus luas juring tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menyusun A / (πr²) = θ / (2π) sehingga menghasilkan rumus ringkas (1/2)r²θ.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok rumus luas juring dalam luas juring</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; dimensi hitung terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>A = (1/2) r² θ (θ dalam radian); versi derajat: A = (θ°/360°)πr².</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti rumus luas juring sebagaimana dirumuskan pakem cabang Trigonometri: hukum kosinus, luas setengah bc sin A, dan Heron. Unsur istilah yang menyusunnya (rumus luas juring) diurai lebih dulu, sebab kekeliruan pada luas juring umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Luas juring lingkaran berjari-jari r dengan sudut pusat θ (radian, 0 ≤ θ ≤ 2π) adalah A = (1/2)r²θ (Abramson, 2015, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur rumus luas juring diringkas oleh pakem cabang berikut: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi rumus luas juring pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Pastikan sudut dalam rentang 0 hingga 2π rad. 2. Kuadratkan jari-jari r. 3. Kalikan dengan 1/2 dan θ.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus rumus luas juring dari awal sampai akhir: rumusan soal, penerapan pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga pada rumus luas juring, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data rumus luas juring yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang rumus luas juring dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada r = 12 cm dan θ = 2π/3 rad, luas juring A = (1/2)(144)(2π/3) = 48π ≈ 150,80 cm². Latihan: hitung luas juring dengan r = 7 cm dan θ = 90°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini luas juring dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh juring seperempat lingkaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Rumus luas dibatasi 0 ≤ θ ≤ 2π agar juring tidak saling tumpang tindih.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, rumus luas juring meletakkan bekal bagi seluruh rangkaian luas juring. Ke depan, hasilnya diteruskan ke "Contoh juring seperempat lingkaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil rumus luas juring sebagai bahan mentahnya.</p>
-
+  <p>Menjadi prasyarat langsung menghitung luas tembereng pada Bab 7.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada rumus luas juring rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam luas juring. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Lupa menguadratkan r atau lupa faktor 1/2 pada rumus radian.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh juring seperempat lingkaran</h3></summary>
-
+  <summary><h3>B. Hubungan langsung luas juring dan panjang busur</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan analogi luas juring terhadap luas segitiga: A = (1/2)·s·r.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh juring seperempat lingkaran secara tepat dalam rangkaian luas juring. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh juring seperempat lingkaran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mengubah (1/2)r²θ dengan substitusi s = rθ menjadi (1/2)rs.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh juring seperempat lingkaran dalam luas juring</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; kerangka kerja terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>A = (1/2) r s.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh juring seperempat lingkaran dipahami mengikuti pakem cabang Trigonometri — sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Istilah penyusunnya — contoh juring seperempat lingkaran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam luas juring. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Substitusi s = rθ ke dalam A = (1/2)r²θ memberikan A = (1/2)rs, setara dengan luas segitiga beralas lengkung s dan tinggi r (Stewart dkk., 2016, Bab 6.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh juring seperempat lingkaran bertumpu pada pakem cabang ini: hukum kosinus, luas setengah bc sin A, dan Heron. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh juring seperempat lingkaran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Gunakan rumus ini saat r dan s sudah diketahui tanpa perlu mencari θ. 2. Pastikan satuan s dan r identik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi luas juring diambil kasus yang memuat contoh juring seperempat lingkaran, lalu contoh juring seperempat lingkaran dikerjakan mengikuti pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh juring seperempat lingkaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh juring seperempat lingkaran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Jika r = 9 cm dan panjang busur s = 14 cm, luas juringnya langsung A = (1/2)(9)(14) = 63 cm². Latihan: hitung luas juring bila s = 20 cm dan r = 5 cm.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam luas juring. Ruang subbab sebelumnya ("Rumus luas juring") dan subbab berikutnya ("Memeriksa perbandingan sudut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tetap berlaku selama busur tidak melampaui keliling penuh.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Rumus luas juring" sebagai bekal masuk; tanpa bekal itu, contoh juring seperempat lingkaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa perbandingan sudut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan luas juring dengan pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa perbandingan sudut</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa perbandingan sudut secara tepat dalam rangkaian luas juring. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa perbandingan sudut tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa perbandingan sudut dalam luas juring</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; dimensi hitung terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa perbandingan sudut, dibaca persis dalam pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Unsur istilah yang menyusunnya (memeriksa perbandingan sudut) diurai lebih dulu, sebab kekeliruan pada luas juring umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa perbandingan sudut.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa perbandingan sudut, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang luas juring yang memuat memeriksa perbandingan sudut: diketahui dan ditanyakan ditulis lebih dulu, pakem perbandingan demi-sami-desa pada segitiga siku-siku diterapkan pada memeriksa perbandingan sudut baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa perbandingan sudut diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa perbandingan sudut, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini luas juring dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh juring seperempat lingkaran") dan subbab berikutnya ("Menghitung luas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh juring seperempat lingkaran" sebagai bekal masuk; tanpa bekal itu, memeriksa perbandingan sudut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung luas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem hukum kosinus, luas setengah bc sin A, dan Heron dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Mempercepat perhitungan pada latihan Bab 17.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa perbandingan sudut ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengira rumus A = (1/2)rs memerlukan sudut dalam radian lagi.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menghitung luas</h3></summary>
-
+  <summary><h3>C. Mencari jari-jari dan sudut dari luas juring</h3></summary>
+  <p><strong>Catatan:</strong> Memecahkan masalah invers ketika luas juring A diketahui bersama salah satu dari r atau θ.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung luas secara tepat dalam rangkaian luas juring. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menghitung luas dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menggunakan r = √(2A/θ) dan θ = 2A/r² dengan memeriksa satuan kuadrat.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung luas dalam luas juring</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; kerangka kerja terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>r = √(2A / θ); θ = 2A / r².</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menghitung luas dipahami mengikuti pakem cabang Trigonometri — hukum kosinus, luas setengah bc sin A, dan Heron. Unsur istilah yang menyusunnya (menghitung luas) diurai lebih dulu, sebab kekeliruan pada luas juring umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Penyelesaian invers luas juring selalu mengambil akar kuadrat positif untuk r karena jari-jari bernilai non-negatif (Abramson, 2015, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menghitung luas bertumpu pada pakem cabang ini: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menghitung luas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Kalikan A dengan 2 terlebih dahulu. 2. Bagi dengan θ untuk memperoleh r², lalu tarik akar. 3. Pastikan satuan A = (satuan r)².</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi luas juring diambil kasus yang memuat menghitung luas, lalu menghitung luas dikerjakan mengikuti pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menghitung luas dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menghitung luas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Suatu juring memiliki luas 75 cm² dan sudut pusat 1,5 rad: r² = 150/1,5 = 100 sehingga r = 10 cm. Latihan: tentukan sudut pusat (dalam derajat) bila A = 12π cm² dan r = 6 cm.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam luas juring. Ruang subbab sebelumnya ("Memeriksa perbandingan sudut") dan subbab berikutnya ("Mencatat hasil dalam radian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Periksa bahwa hasil θ tidak melebihi 2π rad.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa perbandingan sudut" sebagai bekal masuk; tanpa bekal itu, menghitung luas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil dalam radian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan luas juring dengan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Latihan aljabar praktis sebelum Bab 17.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menghitung luas, kekeliruan khas pembaca adalah tertukar antara menghitung luas dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Lupa mengalikan A dengan 2 sebelum membagi dengan θ atau r².</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat hasil dalam radian</h3></summary>
-
+  <summary><h3>D. Luas cincin-juring (annulus sector)</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung luas daerah di antara dua busur konsentris berjari-jari R dan r pada sudut θ yang sama.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil dalam radian secara tepat dalam rangkaian luas juring. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dalam radian dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam luas juring.</p>
-
+  <p>Mengurangkan luas juring dalam dari luas juring luar.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam radian dalam luas juring</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; dimensi hitung terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>A_cincin = (1/2)(R² − r²)θ.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dalam radian dipahami mengikuti pakem cabang Trigonometri — vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Istilah penyusunnya — mencatat hasil dalam radian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam luas juring. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Selisih dua juring sepusat berjari-jari luar R dan dalam r dengan sudut θ menghasilkan A = (1/2)(R² − r²)θ (Gelfand & Saul, 2001, Bab 1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil dalam radian bertumpu pada pakem cabang ini: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dalam radian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Kuadratkan R dan r secara terpisah. 2. Hitung selisih R² − r². 3. Kalikan dengan (1/2)θ.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi luas juring diambil kasus yang memuat mencatat hasil dalam radian, lalu mencatat hasil dalam radian dikerjakan mengikuti pakem hukum kosinus, luas setengah bc sin A, dan Heron sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dalam radian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil dalam radian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Kipas penghapus kaca (wiper) menyapu sudut 2 rad dengan ujung luar R = 50 cm dan pangkal karet r = 10 cm: A = (1/2)(2.500 − 100)(2) = 2.400 cm². Latihan: hitung luas sapuan bila sudutnya 120°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam luas juring. Ruang subbab sebelumnya ("Menghitung luas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulas geometri 3D kerucut terpancung.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung luas" sebagai bekal masuk; tanpa bekal itu, mencatat hasil dalam radian kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal luas juring untuk dipakai pada bab berikutnya, "Luas tembereng". Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan luas juring dengan pakem radian = busur/jari-jari dan 360 derajat = 2 pi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Mempersiapkan aplikasi sapuan lengan mesin dan kipas.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung (R − r)² alih-alih R² − r².</p>
   </details>
-
+  <details>
+  <summary><h3>E. Juring maksimum pada keliling tetap</h3></summary>
+  <p><strong>Catatan:</strong> Mengamati sifat menarik bahwa untuk keliling K = 2r + s tetap, luas juring terbesar tercapai saat θ = 2 rad.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menyatakan luas sebagai fungsi kuadrat dari r tanpa kalkulus.</p>
+  <h4>Poin bahasan</h4>
+  <p>s = K − 2r ⇒ A(r) = (1/2)r(K − 2r) = −r² + (K/2)r; puncak di r = K/4, θ = 2 rad.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dari seluruh juring berkeliling tetap K, luas maksimum A_max = K²/16 terjadi tepat ketika r = K/4 dan s = K/2, yakni θ = 2 radian (Stewart dkk., 2016, Bab 6.1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Substitusi s = K − 2r ke A = (1/2)rs. 2. Gunakan rumus titik puncak parabola r = −b/(2a). 3. Hitung kembali s dan θ = s/r.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika tersedia pagar sepanjang K = 40 m untuk kebun berbentuk juring, luas terbesar 40²/16 = 100 m² terjadi saat r = 10 m, s = 20 m, dan θ = 2 rad (≈ 114,6°). Latihan: tentukan ukuran optimal untuk keliling K = 24 m.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Menggunakan aljabar parabola tanpa turunan kalkulus.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menunjukkan keindahan tak terduga ukuran sudut 2 radian.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyangka sudut maksimum selalu setengah lingkaran (π rad) atau 90°.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 7: Luas tembereng</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Sudut, Ukuran Sudut, dan Busur Lingkaran" (Bidang Matematika, cabang Trigonometri, kelompok 01. Dasar Sudut dan Nilai Trigonometri). Isi bab bergerak melalui juring dikurangi segitiga; Contoh tembereng 90 derajat; Memeriksa selisih luas; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan luas tembereng sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Menguraikan perhitungan luas tembereng lingkaran sebagai selisih luas juring dengan luas segitiga sama kaki pembentuknya.</p>
   <details>
-  <summary><h3>A. Juring dikurangi segitiga</h3></summary>
-
+  <summary><h3>A. Definisi tembereng minor dan mayor</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan daerah yang dibatasi satu busur dan satu tali busur menjadi tembereng minor (θ ≤ π) dan mayor (θ > π).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan juring dikurangi segitiga secara tepat dalam rangkaian luas tembereng. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok juring dikurangi segitiga tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Memahami hubungan jumlah luas tembereng minor + tembereng mayor = πr².</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok juring dikurangi segitiga dalam luas tembereng</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dimensi hitung terkait: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>Tembereng minor: θ ∈ (0, π); tembereng mayor: θ ∈ (π, 2π).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti juring dikurangi segitiga sebagaimana dirumuskan pakem cabang Trigonometri: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Pembaca dikenalkan pada kosakata pokoknya — juring dikurangi segitiga — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di luas tembereng, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Tembereng lingkaran adalah daerah di antara busur lingkaran dan tali busur yang menghubungkan kedua ujung busur tersebut (Gelfand & Saul, 2001, Bab 1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur juring dikurangi segitiga diringkas oleh pakem cabang berikut: hukum kosinus, luas setengah bc sin A, dan Heron. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi juring dikurangi segitiga pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Gambar tali busur AB. 2. Identifikasi daerah lebih kecil (minor) dan lebih besar (mayor). 3. Pastikan sudut pusat sesuai daerah yang diminta.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus juring dikurangi segitiga dari awal sampai akhir: rumusan soal, penerapan pakem perbandingan demi-sami-desa pada segitiga siku-siku pada juring dikurangi segitiga, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data juring dikurangi segitiga yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang juring dikurangi segitiga dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Tali busur yang merupakan diameter membagi lingkaran menjadi dua tembereng sama besar (masing-masing setengah lingkaran, θ = π). Latihan: tentukan sudut pusat tembereng mayor bila minornya 70°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam luas tembereng. Ruang subbab berikutnya ("Contoh tembereng 90 derajat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulas segmen bola tiga dimensi.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, juring dikurangi segitiga meletakkan bekal bagi seluruh rangkaian luas tembereng. Ke depan, hasilnya diteruskan ke "Contoh tembereng 90 derajat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil juring dikurangi segitiga sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh tembereng 90 derajat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh tembereng 90 derajat secara tepat dalam rangkaian luas tembereng. Pada akhir subbab, pembaca sanggup membedakan contoh tembereng 90 derajat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam luas tembereng.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh tembereng 90 derajat dalam luas tembereng</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; kerangka kerja terkait: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh tembereng 90 derajat dipahami mengikuti pakem cabang Trigonometri — sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Pembaca dikenalkan pada kosakata pokoknya — contoh tembereng 90 derajat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di luas tembereng, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh tembereng 90 derajat bertumpu pada pakem cabang ini: hukum kosinus, luas setengah bc sin A, dan Heron. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh tembereng 90 derajat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi luas tembereng diambil kasus yang memuat contoh tembereng 90 derajat, lalu contoh tembereng 90 derajat dikerjakan mengikuti pakem radian = busur/jari-jari dan 360 derajat = 2 pi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh tembereng 90 derajat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh tembereng 90 derajat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam luas tembereng. Ruang subbab sebelumnya ("Juring dikurangi segitiga") dan subbab berikutnya ("Memeriksa selisih luas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Juring dikurangi segitiga" sebagai bekal masuk; tanpa bekal itu, contoh tembereng 90 derajat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa selisih luas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan luas tembereng dengan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Dasar pemilihan rumus pada Bab 7B dan 7C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh tembereng 90 derajat, kekeliruan khas pembaca adalah tertukar antara contoh tembereng 90 derajat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menggunakan tali busur sebagai pengganti panjang busur.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa selisih luas</h3></summary>
-
+  <summary><h3>B. Rumus luas tembereng minor lewat juring dikurangi segitiga</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun A_tembereng = A_juring − A_segitiga dengan rumus luas segitiga (1/2)r² sin θ.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa selisih luas secara tepat dalam rangkaian luas tembereng. Pada akhir subbab, pembaca sanggup membedakan memeriksa selisih luas dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam luas tembereng.</p>
-
+  <p>Menyederhanakan rumus menjadi bentuk terfaktor (1/2)r²(θ − sin θ).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa selisih luas dalam luas tembereng</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dimensi hitung terkait: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>A_minor = (1/2)r²θ − (1/2)r² sin θ = (1/2)r²(θ − sin θ).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa selisih luas sebagaimana dirumuskan pakem cabang Trigonometri: hukum kosinus, luas setengah bc sin A, dan Heron. Unsur istilah yang menyusunnya (memeriksa selisih luas) diurai lebih dulu, sebab kekeliruan pada luas tembereng umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Catatan: di sini faktor tinggi segitiga (r sin θ) digunakan sebagai hasil geometri dasar untuk melengkapi rumus tembereng (Abramson, 2015, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa selisih luas diringkas oleh pakem cabang berikut: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa selisih luas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Hitung θ dalam radian. 2. Evaluasi sin θ. 3. Kurangkan θ − sin θ lalu kalikan dengan (1/2)r².</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa selisih luas dari awal sampai akhir: rumusan soal, penerapan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah pada memeriksa selisih luas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa selisih luas yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa selisih luas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada r = 10 cm dan θ = π/2 rad: A = (1/2)(100)(π/2 − 1) = 50(0,5708) ≈ 28,54 cm². Latihan: hitung luas tembereng minor bila r = 10 cm dan θ = π/3 rad.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam luas tembereng. Ruang subbab sebelumnya ("Contoh tembereng 90 derajat") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pembuktian formal sifat umum sinus dibahas mendalam pada Buku 02.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh tembereng 90 derajat" sebagai bekal masuk; tanpa bekal itu, memeriksa selisih luas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa selisih luas sebagai bahan mentahnya.</p>
-
+  <p>Menyelesaikan perhitungan bidang datar irisan lingkaran.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa selisih luas rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam luas tembereng. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Memasukkan nilai θ dalam derajat ke dalam (θ − sin θ) tanpa mengonversinya ke radian.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
+  <summary><h3>C. Kasus sudut istimewa tanpa kalkulator (90° dan 60°)</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung luas tembereng minor secara eksak memakai bentuk akar dan π.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian luas tembereng. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Memanfaatkan fakta segitiga siku-siku sama kaki (90°) dan segitiga sama sisi (60°).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam luas tembereng</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; kerangka kerja terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>θ = π/2: r²(π/4 − 1/2); θ = π/3: r²(π/6 − √3/4).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam luas tembereng. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk sudut 90°, segitiga dalamnya berbentuk siku-siku berluas r²/2; untuk 60°, berbentuk segitiga sama sisi berluas (√3/4)r² (Gelfand & Saul, 2001, Bab 1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: hukum kosinus, luas setengah bc sin A, dan Heron. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Hitung luas juring dalam bentuk πr². 2. Hitung luas segitiga memakai geometri elementer. 3. Kurangkan keduanya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada r = 12 cm dan θ = 60°: A_juring = 24π cm², A_segitiga = 36√3 cm², maka A_tembereng = 24π − 36√3 ≈ 13,04 cm². Latihan: hitung bentuk eksak untuk r = 6 cm dan θ = 90°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam luas tembereng. Ruang subbab sebelumnya ("Memeriksa selisih luas") dan subbab berikutnya ("Sudut pada putaran roda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya sudut yang luas segitiganya mudah dihitung secara elementer.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa selisih luas" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sudut pada putaran roda", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Sudut pada putaran roda</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sudut pada putaran roda secara tepat dalam rangkaian luas tembereng. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sudut pada putaran roda — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sudut pada putaran roda dalam luas tembereng</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sudut pada putaran roda sebagaimana dirumuskan pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Pembaca dikenalkan pada kosakata pokoknya — sudut pada putaran roda — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di luas tembereng, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sudut pada putaran roda diringkas oleh pakem cabang berikut: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sudut pada putaran roda pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sudut pada putaran roda dari awal sampai akhir: rumusan soal, penerapan pakem hukum kosinus, luas setengah bc sin A, dan Heron pada sudut pada putaran roda, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sudut pada putaran roda yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sudut pada putaran roda dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam luas tembereng. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa panjang busur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, sudut pada putaran roda kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa panjang busur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sudut pada putaran roda sebagai bahan mentahnya.</p>
-
+  <p>Mempersiapkan contoh sebelum memasuki Buku 03.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada sudut pada putaran roda rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam luas tembereng. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menulis √3/2 alih-alih √3/4 pada rumus luas segitiga sama sisi.</p>
   </details>
-
   <details>
-  <summary><h3>F. Memeriksa panjang busur</h3></summary>
-
+  <summary><h3>D. Luas tembereng mayor (θ > π)</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung luas tembereng mayor dengan mengurangkan tembereng minor dari luas lingkaran penuh (atau menjumlahkan juring + segitiga).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa panjang busur secara tepat dalam rangkaian luas tembereng. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa panjang busur tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Memverifikasi mengapa untuk θ > π, suku −sin θ berubah menjadi positif secara otomatis.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa panjang busur dalam luas tembereng</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>A_mayor = πr² − A_minor = (1/2)r²(θ − sin θ) untuk π < θ < 2π.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa panjang busur sebagaimana dirumuskan pakem cabang Trigonometri: radian = busur/jari-jari dan 360 derajat = 2 pi. Pembaca dikenalkan pada kosakata pokoknya — memeriksa panjang busur — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di luas tembereng, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Rumus (1/2)r²(θ − sin θ) tetap berlaku sama untuk tembereng mayor karena untuk θ ∈ (π, 2π), nilai sin θ negatif sehingga −sin θ menambahkan luas segitiga (Stewart dkk., 2016, Bab 6.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa panjang busur diringkas oleh pakem cabang berikut: hukum kosinus, luas setengah bc sin A, dan Heron. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa panjang busur pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Cara 1: hitung A_minor untuk sudut (2π − θ) lalu hitung πr² − A_minor. 2. Cara 2: substitusi langsung θ > π ke (1/2)r²(θ − sin θ).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa panjang busur dari awal sampai akhir: rumusan soal, penerapan pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier pada memeriksa panjang busur, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa panjang busur yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa panjang busur dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Untuk r = 10 cm dan θ = 3π/2 rad: A_mayor = π(100) − 28,54 ≈ 285,62 cm² (sama dengan 75π + 50!). Latihan: buktikan kesamaan kedua cara pada θ = 3π/2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam luas tembereng. Ruang subbab sebelumnya ("Sudut pada putaran roda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pastikan 0 < θ < 2π.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sudut pada putaran roda" sebagai bekal masuk; tanpa bekal itu, memeriksa panjang busur kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal luas tembereng untuk dipakai pada bab berikutnya, "Sudut sebagai nisbah busur dan jari-jari". Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa panjang busur sebagai bahan mentahnya.</p>
-
+  <p>Menghilangkan kebingungan tanda minus pada sudut tumpul/refleks.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengurangkan luas segitiga pada tembereng mayor alih-alih menambahkannya.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Aplikasi volume air pada tangki silinder horizontal</h3></summary>
+  <p><strong>Catatan:</strong> Mengaitkan luas tembereng dengan penampang cairan di dalam pipa atau tangki silinder mendatar.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghitung volume cairan V = A_tembereng × panjang tangki L.</p>
+  <h4>Poin bahasan</h4>
+  <p>V = L · A_tembereng.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada tangki silinder horizontal sepanjang L berisi cairan sedalam h ≤ r, luas penampang basahnya adalah tembereng minor dengan V = L·A_tembereng (Abramson, 2015, Bab 7.1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tentukan kedalaman cairan h. 2. Cari sudut pusat θ yang bersesuaian (melalui r − h). 3. Hitung A_tembereng lalu kalikan L.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika penampang tangki berjari-jari 1 m terisi setengah penuh (h = 1 m), luas temberengnya π/2 ≈ 1,571 m²; untuk panjang 4 m, volumenya ≈ 6,283 m³. Latihan: bila θ = π/2 dan L = 3 m, berapa liter cairan di dalamnya?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas rumus tinggi cairan invers cos⁻¹ secara penuh.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menunjukkan relevansi teknik dari rumus Bab 7.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira volume tangki silinder horizontal berbanding lurus dengan tinggi cairan h.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 8: Sudut sebagai nisbah busur dan jari-jari</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Sudut, Ukuran Sudut, dan Busur Lingkaran" (Bidang Matematika, cabang Trigonometri, kelompok 01. Dasar Sudut dan Nilai Trigonometri). Isi bab bergerak melalui definisi lewat nisbah; Contoh busur dua kali jari-jari; Memeriksa bebas ukuran lingkaran; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sudut sebagai nisbah busur dan jari-jari sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Mengkaji sifat tak berdimensi dari ukuran sudut θ = s/r, konsistensi analisis dimensi, serta kelebihannya dalam rumus sains dan teknik.</p>
   <details>
-  <summary><h3>A. Definisi lewat nisbah</h3></summary>
-
+  <summary><h3>A. Analisis dimensi dari θ = s / r</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan bahwa radian secara fisik merupakan besaran tanpa dimensi (L/L = 1).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan definisi lewat nisbah secara tepat dalam rangkaian sudut sebagai nisbah busur dan jari-jari. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok definisi lewat nisbah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Memahami perbedaan satuan SI turunan tak berdimensi 'rad' dengan satuan dasar panjang.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok definisi lewat nisbah dalam sudut sebagai nisbah busur dan jari-jari</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>[θ] = [s] / [r] = L / L = 1.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti definisi lewat nisbah sebagaimana dirumuskan pakem cabang Trigonometri: radian = busur/jari-jari dan 360 derajat = 2 pi. Pembaca dikenalkan pada kosakata pokoknya — definisi lewat nisbah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sudut sebagai nisbah busur dan jari-jari, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Dalam Sistem Internasional (SI), radian adalah satuan tak berdimensi yang muncul sebagai nisbah dua panjang (m/m = 1) (Stewart dkk., 2016, Bab 6.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur definisi lewat nisbah diringkas oleh pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi definisi lewat nisbah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Tulis dimensi panjang [s] = m dan [r] = m. 2. Bagi keduanya → m/m = 1. 3. Perlakukan 'rad' sebagai penanda konteks sudut saja.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus definisi lewat nisbah dari awal sampai akhir: rumusan soal, penerapan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC pada definisi lewat nisbah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data definisi lewat nisbah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang definisi lewat nisbah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada rumus kecepatan linier v = ωr, satuan ω adalah rad/s dan r adalah m; perkaliannya menghasilkan m/s (bukan rad·m/s!). Latihan: cek dimensi dari percepatan sentripetal a_c = ω²r.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sudut sebagai nisbah busur dan jari-jari dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh busur dua kali jari-jari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas steradian (sudut ruang 3D).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, definisi lewat nisbah meletakkan bekal bagi seluruh rangkaian sudut sebagai nisbah busur dan jari-jari. Ke depan, hasilnya diteruskan ke "Contoh busur dua kali jari-jari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil definisi lewat nisbah sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh busur dua kali jari-jari</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh busur dua kali jari-jari secara tepat dalam rangkaian sudut sebagai nisbah busur dan jari-jari. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh busur dua kali jari-jari tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh busur dua kali jari-jari dalam sudut sebagai nisbah busur dan jari-jari</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; kerangka kerja terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh busur dua kali jari-jari, dibaca persis dalam pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Unsur istilah yang menyusunnya (contoh busur dua kali jari-jari) diurai lebih dulu, sebab kekeliruan pada sudut sebagai nisbah busur dan jari-jari umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: radian = busur/jari-jari dan 360 derajat = 2 pi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh busur dua kali jari-jari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh busur dua kali jari-jari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sudut sebagai nisbah busur dan jari-jari yang memuat contoh busur dua kali jari-jari: diketahui dan ditanyakan ditulis lebih dulu, pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d diterapkan pada contoh busur dua kali jari-jari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh busur dua kali jari-jari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh busur dua kali jari-jari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sudut sebagai nisbah busur dan jari-jari dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Definisi lewat nisbah") dan subbab berikutnya ("Memeriksa bebas ukuran lingkaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Definisi lewat nisbah" sebagai bekal masuk; tanpa bekal itu, contoh busur dua kali jari-jari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa bebas ukuran lingkaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Melengkapi Bab 3 dengan kejelasan dimensi fisika.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh busur dua kali jari-jari ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (radian = busur/jari-jari dan 360 derajat = 2 pi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menyimpan label 'rad' di dalam satuan jarak atau gaya hasil perkalian.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa bebas ukuran lingkaran</h3></summary>
-
+  <summary><h3>B. Skala seragam dan ketidaktergantungan terhadap satuan panjang</h3></summary>
+  <p><strong>Catatan:</strong> Memverifikasi bahwa mengukur s dan r dalam inci, cm, atau km selalu menghasilkan nilai θ radian yang identik.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa bebas ukuran lingkaran secara tepat dalam rangkaian sudut sebagai nisbah busur dan jari-jari. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa bebas ukuran lingkaran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Membuktikan invarian faktor konversi panjang k pada nisbah (ks)/(kr) = s/r.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa bebas ukuran lingkaran dalam sudut sebagai nisbah busur dan jari-jari</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>θ = (ks) / (kr) = s / r untuk semua k > 0.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa bebas ukuran lingkaran dipahami mengikuti pakem cabang Trigonometri — radian = busur/jari-jari dan 360 derajat = 2 pi. Pembaca dikenalkan pada kosakata pokoknya — memeriksa bebas ukuran lingkaran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sudut sebagai nisbah busur dan jari-jari, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Mengubah satuan panjang bersama-sama pada s dan r mengalikan pembilang dan penyebut dengan konstanta positif k yang saling meniadakan (Gelfand & Saul, 2001, Bab 1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa bebas ukuran lingkaran bertumpu pada pakem cabang ini: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa bebas ukuran lingkaran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Ukur s dan r dalam satuan A. 2. Konversi keduanya ke satuan B (kali k). 3. Amati hasil bagi tetap sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sudut sebagai nisbah busur dan jari-jari diambil kasus yang memuat memeriksa bebas ukuran lingkaran, lalu memeriksa bebas ukuran lingkaran dikerjakan mengikuti pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa bebas ukuran lingkaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa bebas ukuran lingkaran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Jika s = 2 inci dan r = 4 inci, θ = 0,5 rad. Dalam cm: s = 5,08 cm dan r = 10,16 cm, θ = 0,5 rad! Latihan: cek kesamaan rasio untuk s = 1 km dan r = 500 m.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sudut sebagai nisbah busur dan jari-jari. Ruang subbab sebelumnya ("Contoh busur dua kali jari-jari") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berlaku hanya bila s dan r memakai satuan panjang yang sama.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh busur dua kali jari-jari" sebagai bekal masuk; tanpa bekal itu, memeriksa bebas ukuran lingkaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan sudut sebagai nisbah busur dan jari-jari dengan pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian sudut sebagai nisbah busur dan jari-jari. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sudut sebagai nisbah busur dan jari-jari.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam sudut sebagai nisbah busur dan jari-jari</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Trigonometri: radian = busur/jari-jari dan 360 derajat = 2 pi. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sudut sebagai nisbah busur dan jari-jari, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sudut sebagai nisbah busur dan jari-jari. Ruang subbab sebelumnya ("Memeriksa bebas ukuran lingkaran") dan subbab berikutnya ("Memeriksa panjang busur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa bebas ukuran lingkaran" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa panjang busur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa panjang busur</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa panjang busur secara tepat dalam rangkaian sudut sebagai nisbah busur dan jari-jari. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa panjang busur tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa panjang busur dalam sudut sebagai nisbah busur dan jari-jari</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dimensi hitung terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa panjang busur, dibaca persis dalam pakem cabang Trigonometri: radian = busur/jari-jari dan 360 derajat = 2 pi. Unsur istilah yang menyusunnya (memeriksa panjang busur) diurai lebih dulu, sebab kekeliruan pada sudut sebagai nisbah busur dan jari-jari umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa panjang busur.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa panjang busur, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sudut sebagai nisbah busur dan jari-jari yang memuat memeriksa panjang busur: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah diterapkan pada memeriksa panjang busur baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa panjang busur diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa panjang busur, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sudut sebagai nisbah busur dan jari-jari. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa panjang busur kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sudut sebagai nisbah busur dan jari-jari untuk dipakai pada bab berikutnya, "Keliling dan putaran penuh". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menegaskan sifat universal ukuran sudut.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa panjang busur ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengukur s dalam cm dan r dalam m lalu membagi langsung.</p>
   </details>
-
+  <details>
+  <summary><h3>C. Sudut kecil: perbandingan busur vs tali busur</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan panjang busur s dengan tali busur c ketika θ sangat kecil (dalam radian).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengamati pendekatan c ≈ s = rθ untuk sudut kecil seperti 0,01 rad hingga 0,1 rad.</p>
+  <h4>Poin bahasan</h4>
+  <p>c = 2r sin(θ/2) ≈ rθ = s untuk θ kecil.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ketika θ → 0 (dalam radian), rasio panjang tali busur terhadap panjang busur mendekati 1 (Gelfand & Saul, 2001, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Bandingkan nilai θ dengan 2 sin(θ/2) pada sudut 0,1 rad, 0,05 rad, dan 0,01 rad. 2. Hitung galat relatifnya.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada r = 100 m dan θ = 0,02 rad (≈ 1,15°), panjang busur s = 2,0000 m sedangkan tali busur c = 1,9999 m (selisih hanya 0,1 mm!). Latihan: taksir lebar objek di kejauhan 1 km bila sudut pandangnya 0,005 rad.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembuktian limit formal diserahkan ke Kalkulus.</p>
+  <h4>Keterkaitan</h4>
+  <p>Dasar estimasi sudut kecil dalam astronomi dan optik.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan aproksimasi sudut kecil untuk sudut sebesar 1 rad (galat sudah besar!).</p>
+  </details>
+  <details>
+  <summary><h3>D. Peran sudut paralaks dan diameter sudut dalam astronomi</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan aplikasi nyata nisbah s/r untuk menaksir diameter bulan atau jarak bintang.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menerapkan rumus D ≈ r·θ pada pengamatan jarak jauh.</p>
+  <h4>Poin bahasan</h4>
+  <p>θ ≈ D / r (θ dalam radian, D diameter benda, r jarak pengamat).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Diameter sudut θ suatu objek langit yang berdiameter linier D pada jarak r memenuhi θ ≈ D/r bila D jauh lebih kecil dari r (Abramson, 2015, Bab 7.1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pastikan diameter sudut dalam radian. 2. Kalikan dengan jarak r untuk menaksir D (atau r ≈ D/θ).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Bulan memiliki diameter sudut sekitar 0,5° (≈ 0,00873 rad) pada jarak rata-rata 384.400 km: D ≈ 384.400 × 0,00873 ≈ 3.356 km (nilai sebenarnya ≈ 3.474 km!). Latihan: hitung diameter sudut sebuah menara setinggi 100 m dari jarak 5 km.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya aproksimasi jarak jauh (D ≪ r).</p>
+  <h4>Keterkaitan</h4>
+  <p>Memberi contoh sains autentik tanpa memerlukan tabel trigonometri.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan diameter sudut dalam derajat langsung ke rumus D = r·θ.</p>
+  </details>
+  <details>
+  <summary><h3>E. Mengapa sudut tidak pernah lebih bermakna tanpa titik acuan</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan perlunya menentukan lingkaran acuan, titik pusat, dan sisi awal saat menafsirkan θ = s/r.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membedakan sudut pusat dari sudut keliling yang memotong busur sama.</p>
+  <h4>Poin bahasan</h4>
+  <p>θ_pusat = 2 · θ_keliling pada busur lingkaran yang sama.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rumus s = rθ hanya berlaku bila θ adalah sudut pusat lingkaran berjari-jari r, bukan sudut keliling pada tepi lingkaran (Stewart dkk., 2016, Bab 6.1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pastikan titik sudut berada tepat di pusat lingkaran O. 2. Bila berada di keliling lingkaran, kalikan sudutnya dengan 2 terlebih dahulu.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sudut keliling 30° pada r = 10 cm menghadap sudut pusat 60° (π/3 rad), sehingga busurnya s = 10π/3 cm, bukan 10π/6 cm! Latihan: cari panjang busur bila sudut kelilingnya 45° dan r = 8 cm.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Bukti teorema sudut keliling merujuk ke cabang Geometri.</p>
+  <h4>Keterkaitan</h4>
+  <p>Mencegah kesalahan besar saat membaca gambar soal.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memasukkan sudut keliling langsung ke rumus s = rθ.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 9: Keliling dan putaran penuh</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Sudut, Ukuran Sudut, dan Busur Lingkaran" (Bidang Matematika, cabang Trigonometri, kelompok 01. Dasar Sudut dan Nilai Trigonometri). Isi bab bergerak melalui keliling sebagai busur penuh; Contoh roda berjari-jari 35 sentimeter; Memeriksa hasil dalam radian; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan keliling dan putaran penuh sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Menghubungkan satuan putaran (revolution / rotasi), derajat, dan radian beserta konversi kecepatan sudut rpm ke rad/s.</p>
   <details>
-  <summary><h3>A. Keliling sebagai busur penuh</h3></summary>
-
+  <summary><h3>A. Konversi antar tiga satuan: putaran, derajat, dan radian</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun segitiga konversi 1 putaran = 360° = 2π rad.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan keliling sebagai busur penuh secara tepat dalam rangkaian keliling dan putaran penuh. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil keliling sebagai busur penuh dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mengubah pecahan putaran ke derajat maupun radian secara cepat.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok keliling sebagai busur penuh dalam keliling dan putaran penuh</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; dimensi hitung terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>1 put = 360° = 2π rad; n put = 360n° = 2πn rad.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti keliling sebagai busur penuh sebagaimana dirumuskan pakem cabang Trigonometri: radian = busur/jari-jari dan 360 derajat = 2 pi. Unsur istilah yang menyusunnya (keliling sebagai busur penuh) diurai lebih dulu, sebab kekeliruan pada keliling dan putaran penuh umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Satu putaran penuh (revolution) tepat sama dengan 360° atau 2π radian (Abramson, 2015, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur keliling sebagai busur penuh diringkas oleh pakem cabang berikut: perbandingan demi-sami-desa pada segitiga siku-siku. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi keliling sebagai busur penuh pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Kalikan jumlah putaran dengan 360 untuk derajat. 2. Kalikan jumlah putaran dengan 2π untuk radian.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus keliling sebagai busur penuh dari awal sampai akhir: rumusan soal, penerapan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah pada keliling sebagai busur penuh, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data keliling sebagai busur penuh yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang keliling sebagai busur penuh dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>2,5 putaran = 900° = 5π rad; 3/8 putaran = 135° = 3π/4 rad. Latihan: ubah 7/12 putaran ke derajat dan radian eksak.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keliling dan putaran penuh. Ruang subbab berikutnya ("Contoh roda berjari-jari 35 sentimeter") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup sistem gradian.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, keliling sebagai busur penuh meletakkan bekal bagi seluruh rangkaian keliling dan putaran penuh. Ke depan, hasilnya diteruskan ke "Contoh roda berjari-jari 35 sentimeter", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil keliling sebagai busur penuh sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh roda berjari-jari 35 sentimeter</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh roda berjari-jari 35 sentimeter secara tepat dalam rangkaian keliling dan putaran penuh. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh roda berjari-jari 35 sentimeter tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh roda berjari-jari 35 sentimeter dalam keliling dan putaran penuh</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; kerangka kerja terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh roda berjari-jari 35 sentimeter, dibaca persis dalam pakem cabang Trigonometri: perbandingan demi-sami-desa pada segitiga siku-siku. Pembaca dikenalkan pada kosakata pokoknya — contoh roda berjari-jari 35 sentimeter — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keliling dan putaran penuh, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh roda berjari-jari 35 sentimeter.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh roda berjari-jari 35 sentimeter, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keliling dan putaran penuh yang memuat contoh roda berjari-jari 35 sentimeter: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga diterapkan pada contoh roda berjari-jari 35 sentimeter baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh roda berjari-jari 35 sentimeter diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh roda berjari-jari 35 sentimeter, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keliling dan putaran penuh. Ruang subbab sebelumnya ("Keliling sebagai busur penuh") dan subbab berikutnya ("Memeriksa hasil dalam radian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Keliling sebagai busur penuh" sebagai bekal masuk; tanpa bekal itu, contoh roda berjari-jari 35 sentimeter kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil dalam radian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Landasan langsung bagi Bab 11 (sudut lebih dari satu putaran) dan Bab 13 (roda).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh roda berjari-jari 35 sentimeter ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengalikan jumlah putaran dengan π saja alih-alih 2π.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa hasil dalam radian</h3></summary>
-
+  <summary><h3>B. Keliling lingkaran dari sudut satu putaran penuh</h3></summary>
+  <p><strong>Catatan:</strong> Mengaitkan K = 2πr = πd dengan perubahan sudut penuh Δθ = 2π.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil dalam radian secara tepat dalam rangkaian keliling dan putaran penuh. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dalam radian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Memakai diameter d maupun jari-jari r dengan konsisten.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam radian dalam keliling dan putaran penuh</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; dimensi hitung terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>K = 2πr = πd.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil dalam radian sebagaimana dirumuskan pakem cabang Trigonometri: radian = busur/jari-jari dan 360 derajat = 2 pi. Istilah penyusunnya — memeriksa hasil dalam radian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keliling dan putaran penuh. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Keliling suatu lingkaran tepat sama dengan panjang busur satu putaran penuh s = r(2π) = 2πr = πd (Stewart dkk., 2016, Bab 6.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil dalam radian diringkas oleh pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil dalam radian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Jika diketahui diameter d, hitung r = d/2 atau langsung K = πd. 2. Hitung jarak tempuh k putaran = k · K.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dalam radian dari awal sampai akhir: rumusan soal, penerapan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah pada memeriksa hasil dalam radian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil dalam radian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dalam radian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Ban sepeda berdiameter 66 cm memiliki keliling 66π ≈ 207,35 cm ≈ 2,07 m per putaran. Latihan: berapa putaran dibutuhkan agar ban itu menempuh jarak tepat 1 km?</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keliling dan putaran penuh. Ruang subbab sebelumnya ("Contoh roda berjari-jari 35 sentimeter") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Asumsi ban menggelinding tanpa slip.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh roda berjari-jari 35 sentimeter" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil dalam radian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil dalam radian sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian keliling dan putaran penuh. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam keliling dan putaran penuh</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; kerangka kerja terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat dipahami mengikuti pakem cabang Trigonometri — hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — mencatat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keliling dan putaran penuh. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat bertumpu pada pakem cabang ini: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keliling dan putaran penuh diambil kasus yang memuat mencatat, lalu mencatat dikerjakan mengikuti pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keliling dan putaran penuh. Ruang subbab sebelumnya ("Memeriksa hasil dalam radian") dan subbab berikutnya ("Mencatat hasil dalam radian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil dalam radian" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil dalam radian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan keliling dan putaran penuh dengan pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menghubungkan langsung ke Bab 13 dan Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada mencatat, kekeliruan khas pembaca adalah tertukar antara mencatat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Memasukkan nilai diameter d ke rumus 2πr sehingga keliling menjadi dua kali lipat.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat hasil dalam radian</h3></summary>
-
+  <summary><h3>C. Kecepatan sudut: rpm menuju rad/s</h3></summary>
+  <p><strong>Catatan:</strong> Mengonversi laju putaran industri (rpm = revolutions per minute) ke satuan SI radian per detik (rad/s).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil dalam radian secara tepat dalam rangkaian keliling dan putaran penuh. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dalam radian dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keliling dan putaran penuh.</p>
-
+  <p>Menerapkan dua faktor konversi berantai: 1 put = 2π rad dan 1 menit = 60 detik.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam radian dalam keliling dan putaran penuh</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; dimensi hitung terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>ω (rad/s) = rpm × (2π / 60) = rpm × (π / 30).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dalam radian dipahami mengikuti pakem cabang Trigonometri — vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil dalam radian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keliling dan putaran penuh, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Kecepatan sudut ω = θ/t mengubah rpm menjadi rad/s melalui faktor konversi 2π/60 = π/30 rad·menit/(put·s) (Abramson, 2015, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil dalam radian bertumpu pada pakem cabang ini: radian = busur/jari-jari dan 360 derajat = 2 pi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dalam radian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Kalikan nilai rpm dengan 2π. 2. Bagi dengan 60 (atau langsung kalikan π/30).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi keliling dan putaran penuh diambil kasus yang memuat mencatat hasil dalam radian, lalu mencatat hasil dalam radian dikerjakan mengikuti pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dalam radian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil dalam radian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Motor berputar pada 600 rpm memiliki ω = 600 × π/30 = 20π ≈ 62,83 rad/s. Latihan: ubah 1.800 rpm dan 45 rpm ke rad/s.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam keliling dan putaran penuh. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulas torsi atau daya mesin.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, mencatat hasil dalam radian kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keliling dan putaran penuh untuk dipakai pada bab berikutnya, "Sudut positif dan negatif". Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan keliling dan putaran penuh dengan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Jembatan praktis menuju soal mekanik Bab 13.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada mencatat hasil dalam radian, kekeliruan khas pembaca adalah tertukar antara mencatat hasil dalam radian dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Membagi dengan 60 tetapi lupa mengalikan 2π sehingga satuan masih put/s.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Kecepatan linier tepi lingkaran v = rω</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung kelajuan linier titik pada tepi benda yang berputar menggunakan s = rθ dibagi waktu t.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menurunkan v = s/t = r(θ/t) = rω beserta kewajiban ω dalam rad/s.</p>
+  <h4>Poin bahasan</h4>
+  <p>v = r ω = (2π r · rpm) / 60.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kelajuan tangensial titik pada jarak r dari sumbu putar adalah v = rω dengan ω wajib dalam radian per satuan waktu (Stewart dkk., 2016, Bab 6.1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Pastikan ω dalam rad/s. 2. Kalikan dengan jari-jari r (dalam meter). 3. Peroleh v dalam m/s (kalikan 3,6 untuk km/jam).</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Titik tepi cakram r = 0,1 m berputar pada ω = 20π rad/s bergerak dengan v = 0,1 × 20π = 2π ≈ 6,28 m/s. Latihan: hitung kelajuan linier ujung baling-baling r = 2 m pada 120 rpm.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Arah vektor kecepatan (tegak lurus jari-jari) dipelajari di Fisika/Vektor.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan konsep putaran dan panjang busur dalam konteks gerak.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai nilai ω dalam derajat/detik atau rpm langsung ke rumus v = rω.</p>
+  </details>
+  <details>
+  <summary><h3>E. Frekuensi dan periode satu putaran</h3></summary>
+  <p><strong>Catatan:</strong> Mengaitkan frekuensi f (Hz = put/s) dan periode T (s/put) dengan kecepatan sudut ω.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menggunakan f = 1/T dan ω = 2πf = 2π/T.</p>
+  <h4>Poin bahasan</h4>
+  <p>f = 1 / T; ω = 2π f = 2π / T.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Periode T adalah waktu yang diperlukan untuk tepat satu putaran (2π rad), sedangkan frekuensi f = 1/T adalah banyak putaran per detik (Abramson, 2015, Bab 7.1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Dari periode T, hitung f = 1/T. 2. Kalikan f dengan 2π untuk memperoleh ω.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jarum detik jam memiliki periode T = 60 s, frekuensi f = 1/60 Hz, dan ω = π/30 rad/s. Latihan: hitung periode dan ω dari gelombang listrik berfrekuensi 50 Hz.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Bentuk grafik gelombang sinus dibahas pada Buku 05–06.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menguatkan dasar periodisitas sebelum Buku 05.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan ω (rad/s) dengan f (put/s) tanpa faktor 2π.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 10: Sudut positif dan negatif</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Sudut, Ukuran Sudut, dan Busur Lingkaran" (Bidang Matematika, cabang Trigonometri, kelompok 01. Dasar Sudut dan Nilai Trigonometri). Isi bab bergerak melalui arah berlawanan jarum jam; Contoh minus 45 derajat; Memeriksa tanda; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sudut positif dan negatif sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Mempelajari sudut bertanda positif dan negatif beserta interpretasi geometris pencerminan terhadap sumbu-x.</p>
   <details>
-  <summary><h3>A. Arah berlawanan jarum jam</h3></summary>
-
+  <summary><h3>A. Representasi sudut negatif dalam posisi baku</h3></summary>
+  <p><strong>Catatan:</strong> Menggambar sudut negatif dengan memutar sisi akhir searah jarum jam dari sumbu-x positif.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan arah berlawanan jarum jam secara tepat dalam rangkaian sudut positif dan negatif. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai arah berlawanan jarum jam — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menentukan kuadran bagi sudut −α ketika α ∈ (0°, 360°).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok arah berlawanan jarum jam dalam sudut positif dan negatif</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>−90° &lt; −α &lt; 0° ⇒ kuadran IV; −180° &lt; −α &lt; −90° ⇒ kuadran III.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah arah berlawanan jarum jam, dibaca persis dalam pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Istilah penyusunnya — arah berlawanan jarum jam — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sudut positif dan negatif. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Sudut negatif diukur searah jarum jam dari sumbu-x positif; untuk 0° ≤ α ≤ 90°, sisi akhir −α berada di kuadran IV (Stewart dkk., 2016, Bab 6.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks arah berlawanan jarum jam.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada arah berlawanan jarum jam, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Mulai dari sumbu-x positif. 2. Putar searah jarum jam sebesar |θ|. 3. Tandai posisi kuadran akhir.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sudut positif dan negatif yang memuat arah berlawanan jarum jam: diketahui dan ditanyakan ditulis lebih dulu, pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d diterapkan pada arah berlawanan jarum jam baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada arah berlawanan jarum jam diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada arah berlawanan jarum jam, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Sudut −60° jatuh di kuadran IV (berimpit dengan +300°); sudut −150° jatuh di kuadran III (berimpit dengan +210°). Latihan: tentukan kuadran posisi baku bagi −200° dan −300°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sudut positif dan negatif. Ruang subbab berikutnya ("Contoh minus 45 derajat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Belum membahas sifat paritas sin(−θ) = −sin θ (milik Buku 05).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, arah berlawanan jarum jam meletakkan bekal bagi seluruh rangkaian sudut positif dan negatif. Ke depan, hasilnya diteruskan ke "Contoh minus 45 derajat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem radian = busur/jari-jari dan 360 derajat = 2 pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh minus 45 derajat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh minus 45 derajat secara tepat dalam rangkaian sudut positif dan negatif. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh minus 45 derajat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh minus 45 derajat dalam sudut positif dan negatif</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh minus 45 derajat, dibaca persis dalam pakem cabang Trigonometri: radian = busur/jari-jari dan 360 derajat = 2 pi. Pembaca dikenalkan pada kosakata pokoknya — contoh minus 45 derajat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sudut positif dan negatif, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh minus 45 derajat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh minus 45 derajat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sudut positif dan negatif yang memuat contoh minus 45 derajat: diketahui dan ditanyakan ditulis lebih dulu, pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC diterapkan pada contoh minus 45 derajat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh minus 45 derajat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh minus 45 derajat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sudut positif dan negatif. Ruang subbab sebelumnya ("Arah berlawanan jarum jam") dan subbab berikutnya ("Memeriksa tanda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Arah berlawanan jarum jam" sebagai bekal masuk; tanpa bekal itu, contoh minus 45 derajat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa tanda", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Melanjutkan Bab 1C dan mendasari sudut koterminal Bab 12.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh minus 45 derajat ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menempatkan −120° di kuadran II karena mengabaikan tanda negatif.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa tanda</h3></summary>
-
+  <summary><h3>B. Pencerminan geometris θ dan −θ terhadap sumbu-x</h3></summary>
+  <p><strong>Catatan:</strong> Melihat simetri posisi titik ujung θ dan −θ pada lingkaran berpusat di titik asal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tanda secara tepat dalam rangkaian sudut positif dan negatif. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa tanda — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mengamati bahwa absis kedua titik sama dan ordinatnya berlawanan tanda.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa tanda dalam sudut positif dan negatif</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>P(θ) = (x, y) ⇒ P(−θ) = (x, −y).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa tanda, dibaca persis dalam pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Istilah penyusunnya — memeriksa tanda — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sudut positif dan negatif. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada lingkaran berjari-jari r, rotasi berlawanan jarum jam sebesar θ dan searah jarum jam sebesar θ menghasilkan pasangan titik simetris terhadap sumbu-x (Gelfand & Saul, 2001, Bab 2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa tanda.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa tanda, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Plot titik akhir θ. 2. Cerminkan secara vertikal melewati sumbu-x. 3. Dapatkan posisi sisi akhir −θ.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sudut positif dan negatif yang memuat memeriksa tanda: diketahui dan ditanyakan ditulis lebih dulu, pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d diterapkan pada memeriksa tanda baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa tanda diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa tanda, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Jika titik akhir +45° di r = 1 berada di (√2/2, √2/2), titik akhir −45° berada di (√2/2, −√2/2). Latihan: tentukan letak cerminan titik (0, 1) pada sudut +90°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sudut positif dan negatif. Ruang subbab sebelumnya ("Contoh minus 45 derajat") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya memanfaatkan simetri koordinat dasar Kartesius.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh minus 45 derajat" sebagai bekal masuk; tanpa bekal itu, memeriksa tanda kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem perbandingan demi-sami-desa pada segitiga siku-siku dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Memberi intuisi visual awal untuk Buku 03 dan sifat genap/ganjil Buku 05.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa tanda ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mencerminkan titik terhadap sumbu-y alih-alih sumbu-x.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
+  <summary><h3>C. Konversi sudut negatif ke padanan positif terkecil</h3></summary>
+  <p><strong>Catatan:</strong> Menambahkan kelipatan 360° (atau 2π) pada sudut negatif sampai jatuh di [0°, 360°).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian sudut positif dan negatif. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menerapkan algoritma penambahan berulang +360° atau operasi modulo.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam sudut positif dan negatif</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; kerangka kerja terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>θ_pos = θ + 360°k sehingga 0° ≤ θ_pos &lt; 360°.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat sebagaimana dirumuskan pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Pembaca dikenalkan pada kosakata pokoknya — mencatat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sudut positif dan negatif, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Setiap sudut negatif memiliki tepat satu sudut positif koterminal pada interval [0°, 360°) atau [0, 2π) (Abramson, 2015, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat diringkas oleh pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Tambahkan 360° (atau 2π) bila θ negatif. 2. Ulangi hingga hasil ≥ 0. 3. Pastikan hasil kurang dari 360°.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat dari awal sampai akhir: rumusan soal, penerapan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah pada mencatat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>−120° + 360° = 240°; −π/3 + 2π = 5π/3 rad; −450° + 2(360°) = 270°. Latihan: cari padanan positif di [0, 2π) untuk −7π/6 dan −9π/4.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sudut positif dan negatif. Ruang subbab sebelumnya ("Memeriksa tanda") dan subbab berikutnya ("Sudut pada putaran roda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Detail lengkap relasi koterminal dibahas pada Bab 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa tanda" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sudut pada putaran roda", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem perbandingan demi-sami-desa pada segitiga siku-siku; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat sebagai bahan mentahnya.</p>
-
+  <p>Menghindari kesalahan kuadran pada Buku 03.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sudut positif dan negatif. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Hanya menambahkan 180° alih-alih 360° saat mencari padanan positif searah posisi.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sudut pada putaran roda</h3></summary>
-
+  <summary><h3>D. Interpretasi fisik sudut bertanda positif dan negatif</h3></summary>
+  <p><strong>Catatan:</strong> Memaknai tanda + dan − dalam navigasi kemudi, poros mesin, dan elevasi/depresi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sudut pada putaran roda secara tepat dalam rangkaian sudut positif dan negatif. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sudut pada putaran roda — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menghubungkan sudut positif (naik/CCW) dengan sudut negatif (turun/CW).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sudut pada putaran roda dalam sudut positif dan negatif</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Elevasi = +α; Depresi = −α (terhadap garis horizontal).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sudut pada putaran roda sebagaimana dirumuskan pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Istilah penyusunnya — sudut pada putaran roda — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sudut positif dan negatif. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Dalam sistem acuan teknik, tanda sudut membedakan arah belok kiri vs kanan atau rotasi maju vs mundur sebuah poros (Stewart dkk., 2016, Bab 6.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sudut pada putaran roda diringkas oleh pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sudut pada putaran roda pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Tetapkan garis acuan nol. 2. Tetapkan arah positif sesuai kesepakatan soal. 3. Beri tanda sesuai arah perubahan sudut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sudut pada putaran roda dari awal sampai akhir: rumusan soal, penerapan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d pada sudut pada putaran roda, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sudut pada putaran roda yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sudut pada putaran roda dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Sebuah kamera pengawas berputar +40° (kiri) lalu −105° (kanan), menghasilkan posisi akhir −65° dari garis tengah. Latihan: bila roda gigi berputar +2,5 rad lalu −4,2 rad, berapa perubahan bersihnya?</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sudut positif dan negatif. Ruang subbab sebelumnya ("Mencatat") dan subbab berikutnya ("Memeriksa panjang busur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Soal elevasi/depresi segitiga siku-siku dipelajari penuh di Buku 02.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, sudut pada putaran roda kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa panjang busur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sudut pada putaran roda sebagai bahan mentahnya.</p>
-
+  <p>Menguatkan makna aljabar penjumlahan sudut bertanda.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada sudut pada putaran roda rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sudut positif dan negatif. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menganggap sudut −105° pada kamera berarti kamera berputar ke kanan sebesar 105° lagi dari −105° (lupa menjumlahkan bertanda).</p>
   </details>
-
   <details>
-  <summary><h3>F. Memeriksa panjang busur</h3></summary>
-
+  <summary><h3>E. Operasi aljabar pada pasangan sudut bertanda</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung selisih sudut Δθ = θ_akhir − θ_awal dan menentukan arah gerak terpendek.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa panjang busur secara tepat dalam rangkaian sudut positif dan negatif. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa panjang busur — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Membedakan Δθ positif (CCW) dan negatif (CW) pada lingkaran.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa panjang busur dalam sudut positif dan negatif</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Δθ = θ_akhir − θ_awal.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa panjang busur dipahami mengikuti pakem cabang Trigonometri — sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Istilah penyusunnya — memeriksa panjang busur — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sudut positif dan negatif. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Perpindahan sudut Δθ = θ_2 − θ_1 menyatakan besar dan arah rotasi dari posisi θ_1 menuju θ_2 (Abramson, 2015, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa panjang busur bertumpu pada pakem cabang ini: radian = busur/jari-jari dan 360 derajat = 2 pi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa panjang busur dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Kurangkan sudut awal dari sudut akhir. 2. Perhatikan tanda hasil. 3. Jika |Δθ| > 180°, rute terpendek adalah arah sebaliknya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sudut positif dan negatif diambil kasus yang memuat memeriksa panjang busur, lalu memeriksa panjang busur dikerjakan mengikuti pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa panjang busur dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa panjang busur harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Berpindah dari 350° ke 20° memiliki Δθ = −330° (CW) atau secara terpendek +30° (CCW). Latihan: tentukan perpindahan sudut terpendek dari 15° ke 300°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sudut positif dan negatif. Ruang subbab sebelumnya ("Sudut pada putaran roda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya melibatkan perpindahan sudut 2D.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sudut pada putaran roda" sebagai bekal masuk; tanpa bekal itu, memeriksa panjang busur kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sudut positif dan negatif untuk dipakai pada bab berikutnya, "Sudut lebih dari satu putaran". Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan sudut positif dan negatif dengan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Berguna pada masalah pemrograman arah rotasi robot dan piringan mesin.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa panjang busur, kekeliruan khas pembaca adalah tertukar antara memeriksa panjang busur dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menyimpulkan perpindahan dari 350° ke 20° harus selalu berputar 330° mundur.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 11: Sudut lebih dari satu putaran</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Sudut, Ukuran Sudut, dan Busur Lingkaran" (Bidang Matematika, cabang Trigonometri, kelompok 01. Dasar Sudut dan Nilai Trigonometri). Isi bab bergerak melalui putaran ganda; Contoh 450 derajat; Menyederhanakan ke satu putaran; Mencatat sisa. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sudut lebih dari satu putaran sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Menguraikan sudut besar (θ ≥ 360° atau θ ≤ −360°) ke dalam komponen putaran penuh ditambah sudut sisa di [0°, 360°).</p>
   <details>
-  <summary><h3>A. Putaran ganda</h3></summary>
-
+  <summary><h3>A. Dekomposisi pembagian sudut besar</h3></summary>
+  <p><strong>Catatan:</strong> Menyatakan sudut sebarang θ sebagai θ = k·360° + r (atau 2πk + r) menggunakan algoritma pembagian.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan putaran ganda secara tepat dalam rangkaian sudut lebih dari satu putaran. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai putaran ganda — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menentukan nilai bilangan bulat k (jumlah putaran penuh) dan sisa r ∈ [0°, 360°).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok putaran ganda dalam sudut lebih dari satu putaran</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dimensi hitung terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
+  <p>θ = 360°k + r, k ∈ Z, 0° ≤ r &lt; 360°.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti putaran ganda sebagaimana dirumuskan pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Istilah penyusunnya — putaran ganda — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sudut lebih dari satu putaran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Setiap sudut θ dalam derajat dapat didekomposisi unik sebagai 360°k + r dengan k = ⌊θ/360°⌋ dan r ∈ [0°, 360°) (Abramson, 2015, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur putaran ganda diringkas oleh pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi putaran ganda pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Bagi θ dengan 360. 2. Ambil fungsi lantai k = ⌊θ/360⌋. 3. Hitung r = θ − 360k.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus putaran ganda dari awal sampai akhir: rumusan soal, penerapan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC pada putaran ganda, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data putaran ganda yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang putaran ganda dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>750° = 2(360°) + 30° (k = 2, r = 30°); −400° = −2(360°) + 320° (k = −2, r = 320°). Latihan: dekomposisi 1.230° dan −810°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sudut lebih dari satu putaran dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh 450 derajat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Gunakan fungsi lantai untuk sudut negatif agar r tetap non-negatif.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, putaran ganda meletakkan bekal bagi seluruh rangkaian sudut lebih dari satu putaran. Ke depan, hasilnya diteruskan ke "Contoh 450 derajat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil putaran ganda sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh 450 derajat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh 450 derajat secara tepat dalam rangkaian sudut lebih dari satu putaran. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh 450 derajat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh 450 derajat dalam sudut lebih dari satu putaran</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; kerangka kerja terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh 450 derajat sebagaimana dirumuskan pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Pembaca dikenalkan pada kosakata pokoknya — contoh 450 derajat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sudut lebih dari satu putaran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh 450 derajat diringkas oleh pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh 450 derajat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh 450 derajat dari awal sampai akhir: rumusan soal, penerapan pakem radian = busur/jari-jari dan 360 derajat = 2 pi pada contoh 450 derajat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh 450 derajat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh 450 derajat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini sudut lebih dari satu putaran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Putaran ganda") dan subbab berikutnya ("Menyederhanakan ke satu putaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Putaran ganda" sebagai bekal masuk; tanpa bekal itu, contoh 450 derajat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyederhanakan ke satu putaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh 450 derajat sebagai bahan mentahnya.</p>
-
+  <p>Prasyarat langsung bagi definisi relasi koterminal Bab 12.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh 450 derajat rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sudut lebih dari satu putaran. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengambil sisa negatif −40° untuk −400° lalu melupakan syarat r ≥ 0.</p>
   </details>
-
   <details>
-  <summary><h3>C. Menyederhanakan ke satu putaran</h3></summary>
-
+  <summary><h3>B. Dekomposisi sudut besar dalam radian</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan pembilang dan penyebut pecahan aπ/b untuk memisahkan kelipatan 2π.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyederhanakan ke satu putaran secara tepat dalam rangkaian sudut lebih dari satu putaran. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyederhanakan ke satu putaran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menulis a/b sebagai bilangan campuran 2k + sisa.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyederhanakan ke satu putaran dalam sudut lebih dari satu putaran</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dimensi hitung terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>aπ/b = 2πk + r, 0 ≤ r &lt; 2π.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyederhanakan ke satu putaran sebagaimana dirumuskan pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Istilah penyusunnya — menyederhanakan ke satu putaran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sudut lebih dari satu putaran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Untuk pecahan aπ/b, satu putaran penuh setara dengan 2bπ/b sehingga kita membagi a dengan 2b (Stewart dkk., 2016, Bab 6.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyederhanakan ke satu putaran diringkas oleh pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyederhanakan ke satu putaran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Hitung 2b (satu putaran dalam penyebut b). 2. Bagi a dengan 2b untuk memperoleh k dan sisa s. 3. Tulis sisa sebagai sπ/b.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyederhanakan ke satu putaran dari awal sampai akhir: rumusan soal, penerapan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC pada menyederhanakan ke satu putaran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyederhanakan ke satu putaran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyederhanakan ke satu putaran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>17π/4: 2b = 8; 17 = 2(8) + 1 → 2(2π) + π/4 = 4π + π/4. Latihan: dekomposisi 25π/6 dan −19π/3 ke dalam kelipatan 2π ditambah sisa di [0, 2π).</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sudut lebih dari satu putaran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh 450 derajat") dan subbab berikutnya ("Mencatat sisa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hindari desimal agar posisi sudut istimewa tetap eksak.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh 450 derajat" sebagai bekal masuk; tanpa bekal itu, menyederhanakan ke satu putaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat sisa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyederhanakan ke satu putaran sebagai bahan mentahnya.</p>
-
+  <p>Menyiapkan perhitungan nilai sudut besar di Buku 03.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyederhanakan ke satu putaran rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sudut lebih dari satu putaran. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Membagi pembilang a dengan b (kelipatan π) alih-alih 2b (kelipatan 2π)!</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat sisa</h3></summary>
-
+  <summary><h3>C. Memetakan kuadran sudut ratusan atau ribuan derajat</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan kuadran sisi akhir sudut besar secara cepat melalui sisa r.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat sisa secara tepat dalam rangkaian sudut lebih dari satu putaran. Pada akhir subbab, pembaca sanggup membedakan mencatat sisa dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sudut lebih dari satu putaran.</p>
-
+  <p>Mengenali kuadran I–IV langsung dari rentang nilai r.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat sisa dalam sudut lebih dari satu putaran</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; kerangka kerja terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>r ∈ (0, 90) I; (90, 180) II; (180, 270) III; (270, 360) IV.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat sisa sebagaimana dirumuskan pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Unsur istilah yang menyusunnya (mencatat sisa) diurai lebih dulu, sebab kekeliruan pada sudut lebih dari satu putaran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Karena setiap penambahan kelipatan penuh 360° mengembalikan sinar ke posisi semula, kuadran θ sama persis dengan kuadran sisa r (Abramson, 2015, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat sisa diringkas oleh pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat sisa pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Hitung sisa r ∈ [0°, 360°). 2. Jika r kelipatan 90°, catat sebagai sudut kuadrantal. 3. Selain itu cocokkan dengan rentang kuadran.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat sisa dari awal sampai akhir: rumusan soal, penerapan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d pada mencatat sisa, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat sisa yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat sisa dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>1.000° = 2(360°) + 280° → sisa 280° ada di kuadran IV. Latihan: tentukan kuadran untuk 1.560° dan 13π/3 rad.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sudut lebih dari satu putaran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyederhanakan ke satu putaran") dan subbab berikutnya ("Memeriksa panjang busur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Sisa 0°, 90°, 180°, 270° tidak termasuk dalam kuadran mana pun.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyederhanakan ke satu putaran" sebagai bekal masuk; tanpa bekal itu, mencatat sisa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa panjang busur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat sisa sebagai bahan mentahnya.</p>
-
+  <p>Menyiapkan latihan reduksi sudut di Buku 03.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba mengurangkan 180° alih-alih 360° saat mencari kuadran.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa panjang busur</h3></summary>
-
+  <summary><h3>D. Visualisasi spiral sudut putaran banyak</h3></summary>
+  <p><strong>Catatan:</strong> Menggambar panah spiral melingkar yang menunjukkan jumlah putaran penuh sekaligus posisi akhir.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa panjang busur secara tepat dalam rangkaian sudut lebih dari satu putaran. Pada akhir subbab, pembaca sanggup membedakan memeriksa panjang busur dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sudut lebih dari satu putaran.</p>
-
+  <p>Menunjukkan perbedaan visual antara 30°, 390°, dan 750° meski sisi akhirnya berimpit.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa panjang busur dalam sudut lebih dari satu putaran</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dimensi hitung terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>Garis spiral melingkar k kali sebelum berhenti di sisi akhir.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa panjang busur, dibaca persis dalam pakem cabang Trigonometri: radian = busur/jari-jari dan 360 derajat = 2 pi. Unsur istilah yang menyusunnya (memeriksa panjang busur) diurai lebih dulu, sebab kekeliruan pada sudut lebih dari satu putaran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Panah spiral membedakan besar rotasi aktual suatu benda yang berputar lebih dari sekali dari sekadar orientasi akhirnya (Gelfand & Saul, 2001, Bab 1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa panjang busur.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa panjang busur, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Mulai lengkungan sedikit di luar pusat pada sumbu-x positif. 2. Putar k lingkaran makin melebar. 3. Akhiri pada sudut sisa r.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sudut lebih dari satu putaran yang memuat memeriksa panjang busur: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah diterapkan pada memeriksa panjang busur baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa panjang busur diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa panjang busur, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Sudut 750° digambar melingkar penuh 2 kali lalu berhenti pada 30° di kuadran I. Latihan: sketsakan perbedaan gambar sudut 120° dan −240°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sudut lebih dari satu putaran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat sisa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Bukan grafik spiral Archimedes formal.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat sisa" sebagai bekal masuk; tanpa bekal itu, memeriksa panjang busur kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sudut lebih dari satu putaran untuk dipakai pada bab berikutnya, "Sudut koterminal". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Membantu membedakan besaran fisis rotasi (misal pada pegas/motor) dari posisi sudut.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggambar sudut 750° tanpa menunjukkan dua putaran penuh sebelumnya.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Perbedaan makna fisis putaran total vs posisi akhir</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan kapan putaran penuh dapat diabaikan (posisi) dan kapan tidak boleh diabaikan (energi, jarak, hitung putaran).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Membandingkan sudut jarum jam vs meteran odometer kendaraan.</p>
+  <h4>Poin bahasan</h4>
+  <p>Posisi: θ mod 2π; Jarak tempuh: s = r·θ_total.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dalam masalah posisi titik pada lingkaran, θ dan θ + 2πk identik; namun dalam jarak tempuh roda atau lilitan tali, nilai k wajib dipertahankan (Stewart dkk., 2016, Bab 6.1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Identifikasi pertanyaan soal: menanyakan 'di mana letaknya?' atau 'berapa jauh/banyak putar?'. 2. Gunakan reduksi mod 360° hanya untuk pertanyaan posisi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Sumbu mesin berputar 10.800° = 30 putaran penuh; posisinya kembali ke 0°, namun bantalan sudah menanggung 30 siklus gesekan penuh! Latihan: beri satu contoh masalah lain di mana θ mod 360° menyesatkan.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Pembatasan konteks mekanika dasar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghubungkan Bab 5D dan Bab 12.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mereduksi sudut sebelum menghitung panjang kabel yang tergulung pada katrol.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 12: Sudut koterminal</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Sudut, Ukuran Sudut, dan Busur Lingkaran" (Bidang Matematika, cabang Trigonometri, kelompok 01. Dasar Sudut dan Nilai Trigonometri). Isi bab bergerak melalui dua sudut berselisih putaran penuh; Contoh 30 dan 390 derajat; Memeriksa selisih; Mencatat pasangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sudut koterminal sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Mendefinisikan relasi ekuivalensi sudut koterminal (selisih kelipatan bulat 360° atau 2π) dan penggunaannya untuk normalisasi sudut.</p>
   <details>
-  <summary><h3>A. Dua sudut berselisih putaran penuh</h3></summary>
-
+  <summary><h3>A. Definisi formal dua sudut koterminal</h3></summary>
+  <p><strong>Catatan:</strong> Merumuskan syarat dua sudut berbagi sisi akhir yang sama dalam posisi baku.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dua sudut berselisih putaran penuh secara tepat dalam rangkaian sudut koterminal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai dua sudut berselisih putaran penuh — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menguji apakah θ₂ − θ₁ merupakan kelipatan bulat 360° atau 2π.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok dua sudut berselisih putaran penuh dalam sudut koterminal</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; dimensi hitung terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>θ₁ ~ θ₂ ⇔ θ₂ − θ₁ = 360°k (k ∈ Z) atau 2πk.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah dua sudut berselisih putaran penuh, dibaca persis dalam pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Pembaca dikenalkan pada kosakata pokoknya — dua sudut berselisih putaran penuh — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sudut koterminal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Dua sudut dalam posisi baku disebut koterminal bila keduanya memiliki sisi akhir yang berimpit, yaitu selisihnya merupakan kelipatan bulat satu putaran penuh (Abramson, 2015, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks dua sudut berselisih putaran penuh.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada dua sudut berselisih putaran penuh, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Hitung selisih Δ = θ₂ − θ₁. 2. Bagi Δ dengan 360° (atau 2π). 3. Bila hasilnya bilangan bulat k, maka koterminal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sudut koterminal yang memuat dua sudut berselisih putaran penuh: diketahui dan ditanyakan ditulis lebih dulu, pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC diterapkan pada dua sudut berselisih putaran penuh baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada dua sudut berselisih putaran penuh diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada dua sudut berselisih putaran penuh, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>120° dan −240° koterminal karena 120° − (−240°) = 360° = 1·360°. Sebaliknya 120° dan 300° tidak koterminal (selisih 180°). Latihan: uji apakah 5π/4 dan −3π/4 koterminal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini sudut koterminal dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh 30 dan 390 derajat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas sudut berpelurus (suplemen) atau berpenyiku (komplemen).</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, dua sudut berselisih putaran penuh meletakkan bekal bagi seluruh rangkaian sudut koterminal. Ke depan, hasilnya diteruskan ke "Contoh 30 dan 390 derajat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh 30 dan 390 derajat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh 30 dan 390 derajat secara tepat dalam rangkaian sudut koterminal. Pada akhir subbab, pembaca sanggup membedakan contoh 30 dari 390 derajat dan memilih pendekatan yang tepat untuk masing-masing di dalam sudut koterminal.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh 30 dalam sudut koterminal</li>
-    <li>Pokok 390 derajat pada subbab ini</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; kerangka kerja terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh 30 dan 390 derajat sebagaimana dirumuskan pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Pembaca dikenalkan pada kosakata pokoknya — contoh 30; 390 derajat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sudut koterminal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh 30 dan 390 derajat diringkas oleh pakem cabang berikut: radian = busur/jari-jari dan 360 derajat = 2 pi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh 30 dan 390 derajat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh 30 dari awal sampai akhir: rumusan soal, penerapan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah pada contoh 30 dan 390 derajat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh 30 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh 30 dan 390 derajat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sudut koterminal. Ruang subbab sebelumnya ("Dua sudut berselisih putaran penuh") dan subbab berikutnya ("Memeriksa selisih") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dua sudut berselisih putaran penuh" sebagai bekal masuk; tanpa bekal itu, contoh 30 dan 390 derajat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa selisih", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh 30 dan 390 derajat sebagai bahan mentahnya.</p>
-
+  <p>Merangkum hasil Bab 10–11 dalam satu relasi matematika bersih.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh 30 dan 390 derajat rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sudut koterminal. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem radian = busur/jari-jari dan 360 derajat = 2 pi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menyangka dua sudut yang selisihnya 180° (saling berlawanan garis) termasuk koterminal.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa selisih</h3></summary>
-
+  <summary><h3>B. Relasi ekuivalensi pada himpunan sudut</h3></summary>
+  <p><strong>Catatan:</strong> Memverifikasi sifat refleksif, simetris, dan transitif dari relasi koterminal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa selisih secara tepat dalam rangkaian sudut koterminal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa selisih — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Memahami setiap posisi sinar akhir mewakili satu kelas sudut tak berhingga.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa selisih dalam sudut koterminal</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; dimensi hitung terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>{θ + 360°k : k ∈ Z} = kelas koterminal θ.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa selisih, dibaca persis dalam pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Pembaca dikenalkan pada kosakata pokoknya — memeriksa selisih — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sudut koterminal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Relasi koterminal mempartisi seluruh garis bilangan real menjadi kelas-kelas ekuivalensi yang masing-masing memuat tepat satu wakil di [0, 2π) (Gelfand & Saul, 2001, Bab 2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa selisih.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa selisih, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Refleksif: θ − θ = 0·360°. 2. Simetris: balik tanda k. 3. Transitif: jumlahkan kedua kelipatan bulat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sudut koterminal yang memuat memeriksa selisih: diketahui dan ditanyakan ditulis lebih dulu, pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d diterapkan pada memeriksa selisih baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa selisih diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa selisih, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Kelas koterminal 45° memuat {..., −675°, −315°, 45°, 405°, 765°, ...}. Latihan: tuliskan 4 anggota kelas koterminal bagi π/6.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sudut koterminal. Ruang subbab sebelumnya ("Contoh 30 dan 390 derajat") dan subbab berikutnya ("Mencatat pasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Konsep kelas ekuivalensi formal merujuk ke cabang Logika/Teori Himpunan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh 30 dan 390 derajat" sebagai bekal masuk; tanpa bekal itu, memeriksa selisih kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat pasangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Landasan sifat periodik 2π fungsi sinus dan kosinus di Buku 05.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa selisih ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Hanya menuliskan k ∈ N sehingga melupakan anggota sudut negatif di dalam kelas.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat pasangan</h3></summary>
-
+  <summary><h3>C. Mencari wakil positif terkecil dan wakil negatif terbesar</h3></summary>
+  <p><strong>Catatan:</strong> Menemukan pasangan sudut koterminal terdekat dari suatu sudut diberikan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat pasangan secara tepat dalam rangkaian sudut koterminal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat pasangan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menentukan wakil di [0°, 360°) dan di [−360°, 0°).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat pasangan dalam sudut koterminal</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; kerangka kerja terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>Positif terkecil ∈ [0°, 360°); negatif terbesar ∈ [−360°, 0°).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat pasangan, dibaca persis dalam pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Unsur istilah yang menyusunnya (mencatat pasangan) diurai lebih dulu, sebab kekeliruan pada sudut koterminal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Untuk setiap sudut θ ∈ R, selalu terdapat tepat satu wakil koterminal positif di [0°, 360°) dan satu wakil negatif di [−360°, 0°) (Stewart dkk., 2016, Bab 6.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat pasangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat pasangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Cari wakil r ∈ [0°, 360°). 2. Kurangkan 360° dari r (bila r > 0) untuk mendapatkan wakil negatif terbesar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sudut koterminal yang memuat mencatat pasangan: diketahui dan ditanyakan ditulis lebih dulu, pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC diterapkan pada mencatat pasangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat pasangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat pasangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Untuk θ = 500°: wakil positif terkecil 140°, wakil negatif terbesar −220°. Latihan: tentukan keduanya untuk −5π/3 dan 19π/6.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sudut koterminal. Ruang subbab sebelumnya ("Memeriksa selisih") dan subbab berikutnya ("Mencatat hasil dalam radian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Untuk sudut tepat 0° (atau 2πk), wakil positif terkecil adalah 0° dan wakil negatif terbesar adalah −360°.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa selisih" sebagai bekal masuk; tanpa bekal itu, mencatat pasangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil dalam radian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Sering muncul pada soal identifikasi sudut Buku 01 dan Buku 03.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menjawab −580° sebagai wakil negatif terbesar bagi 500° (lupa −220° lebih besar dari −580°!).</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat hasil dalam radian</h3></summary>
-
+  <summary><h3>D. Mencari sudut koterminal dalam interval khusus</h3></summary>
+  <p><strong>Catatan:</strong> Memilih anggota kelas θ + 360°k yang jatuh pada interval seperti [−180°, 180°].</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil dalam radian secara tepat dalam rangkaian sudut koterminal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil dalam radian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Mengatur nilai k sehingga pertidaksamaan a ≤ θ + 360°k ≤ b terpenuhi.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam radian dalam sudut koterminal</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; dimensi hitung terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>−π ≤ θ_utama ≤ π (rentang prinsipal).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil dalam radian, dibaca persis dalam pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Unsur istilah yang menyusunnya (mencatat hasil dalam radian) diurai lebih dulu, sebab kekeliruan pada sudut koterminal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Dalam navigasi dan pengolahan sinyal, sudut sering dinormalisasi ke interval simetris [−180°, 180°) atau [−π, π) (Abramson, 2015, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil dalam radian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil dalam radian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Cari sisa r ∈ [0°, 360°). 2. Bila r ≥ 180°, kurangkan 360° untuk menempatkannya di [−180°, 0°).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sudut koterminal yang memuat mencatat hasil dalam radian: diketahui dan ditanyakan ditulis lebih dulu, pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC diterapkan pada mencatat hasil dalam radian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil dalam radian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil dalam radian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Sudut 250° berada di [180°, 360°), sehingga bentuk utamanya adalah 250° − 360° = −110°. Latihan: nyatakan 315° dan 7π/4 di dalam interval [−π, π).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sudut koterminal. Ruang subbab sebelumnya ("Mencatat pasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Bukan interval nilai utama fungsi invers (milik Buku 08).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat pasangan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil dalam radian kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sudut koterminal untuk dipakai pada bab berikutnya, "Busur pada roda dan gir". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem radian = busur/jari-jari dan 360 derajat = 2 pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menyiapkan dasar pembatasan sudut pada grafik dan navigasi.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira sudut −180° dan +180° keduanya masuk dalam interval setengah terbuka [−180°, 180°).</p>
   </details>
-
+  <details>
+  <summary><h3>E. Mengapa identitas koterminal memudahkan pembacaan tabel</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan bagaimana seluruh bilangan real diringkas cukup ke dalam satu putaran [0, 2π).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menjelaskan manfaat praktis mereduksi sudut sebelum mencari nilai di Buku 03.</p>
+  <h4>Poin bahasan</h4>
+  <p>θ_reduksi = θ mod 360°.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemetaan setiap sudut real ke wakil koterminalnya di [0, 2π) mereduksi masalah pencarian nilai tak terhingga menjadi satu lingkaran saja (Gelfand & Saul, 2001, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Reduksi sudut ke [0°, 360°). 2. Cocokkan posisi dengan kuadran I–IV.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk menghitung nilai yang berkaitan dengan sudut 1.110°, cukup pakai 1.110° mod 360° = 30°! Latihan: reduksi 2.295° ke [0°, 360°).</p>
+  <h4>Batas Cakupan</h4>
+  <p>Hanya mereduksi posisi sudut, bukan jarak tempuh.</p>
+  <h4>Keterkaitan</h4>
+  <p>Jembatan akhir dari teori sudut Buku 01 ke nilai sudut istimewa Buku 03.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan reduksi ini pada perhitungan jarak gulungan kabel.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 13: Busur pada roda dan gir</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Sudut, Ukuran Sudut, dan Busur Lingkaran" (Bidang Matematika, cabang Trigonometri, kelompok 01. Dasar Sudut dan Nilai Trigonometri). Isi bab bergerak melalui jari-jari roda; Contoh roda sepeda; Menghitung jarak tempuh; Memeriksa putaran gir. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan busur pada roda dan gir sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Menerapkan panjang busur, putaran, dan kecepatan sudut pada sistem mekanis dua roda/gir yang terhubung sabuk atau saling bersinggungan.</p>
   <details>
-  <summary><h3>A. Jari-jari roda</h3></summary>
-
+  <summary><h3>A. Hubungan putaran dua gir bersinggungan</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan fakta bahwa kedua gir menempuh panjang busur yang sama di titik singgung.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jari-jari roda secara tepat dalam rangkaian busur pada roda dan gir. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai jari-jari roda — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menurunkan r₁θ₁ = r₂θ₂ dan hubungan jumlah gigi N₁θ₁ = N₂θ₂.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok jari-jari roda dalam busur pada roda dan gir</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>s₁ = s₂ ⇒ r₁ θ₁ = r₂ θ₂.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti jari-jari roda sebagaimana dirumuskan pakem cabang Trigonometri: radian = busur/jari-jari dan 360 derajat = 2 pi. Unsur istilah yang menyusunnya (jari-jari roda) diurai lebih dulu, sebab kekeliruan pada busur pada roda dan gir umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada dua roda gigi atau katrol yang terhubung tanpa slip, panjang busur kontak kedua tepi sama besar sehingga r₁θ₁ = r₂θ₂ (Abramson, 2015, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur jari-jari roda diringkas oleh pakem cabang berikut: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi jari-jari roda pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Identifikasi jari-jari r₁, r₂ (atau jumlah gigi N₁, N₂). 2. Gunakan θ₂ = (r₁/r₂)θ₁. 3. Perhatikan arah putaran berlawanan untuk gir bersinggungan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus jari-jari roda dari awal sampai akhir: rumusan soal, penerapan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d pada jari-jari roda, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data jari-jari roda yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang jari-jari roda dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Gir kecil r₁ = 4 cm berputar 90° memutar gir besar r₂ = 12 cm sebesar θ₂ = (4/12)·90° = 30°! Latihan: jika gir 1 berjari-jari 6 cm berputar 5 putaran, berapa putaran gir 2 berjari-jari 15 cm?</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam busur pada roda dan gir. Ruang subbab berikutnya ("Contoh roda sepeda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Mengasumsikan tidak ada kehilangan gesekan atau slip.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, jari-jari roda meletakkan bekal bagi seluruh rangkaian busur pada roda dan gir. Ke depan, hasilnya diteruskan ke "Contoh roda sepeda", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil jari-jari roda sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh roda sepeda</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh roda sepeda secara tepat dalam rangkaian busur pada roda dan gir. Pada akhir subbab, pembaca sanggup membedakan contoh roda sepeda dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam busur pada roda dan gir.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh roda sepeda dalam busur pada roda dan gir</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh roda sepeda sebagaimana dirumuskan pakem cabang Trigonometri: radian = busur/jari-jari dan 360 derajat = 2 pi. Unsur istilah yang menyusunnya (contoh roda sepeda) diurai lebih dulu, sebab kekeliruan pada busur pada roda dan gir umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh roda sepeda diringkas oleh pakem cabang berikut: perbandingan demi-sami-desa pada segitiga siku-siku. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh roda sepeda pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh roda sepeda dari awal sampai akhir: rumusan soal, penerapan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC pada contoh roda sepeda, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh roda sepeda yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh roda sepeda dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam busur pada roda dan gir. Ruang subbab sebelumnya ("Jari-jari roda") dan subbab berikutnya ("Menghitung jarak tempuh") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jari-jari roda" sebagai bekal masuk; tanpa bekal itu, contoh roda sepeda kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung jarak tempuh", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh roda sepeda sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menghitung jarak tempuh</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung jarak tempuh secara tepat dalam rangkaian busur pada roda dan gir. Pada akhir subbab, pembaca sanggup membedakan menghitung jarak tempuh dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam busur pada roda dan gir.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung jarak tempuh dalam busur pada roda dan gir</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dimensi hitung terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menghitung jarak tempuh sebagaimana dirumuskan pakem cabang Trigonometri: radian = busur/jari-jari dan 360 derajat = 2 pi. Istilah penyusunnya — menghitung jarak tempuh — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam busur pada roda dan gir. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menghitung jarak tempuh diringkas oleh pakem cabang berikut: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menghitung jarak tempuh pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menghitung jarak tempuh dari awal sampai akhir: rumusan soal, penerapan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi pada menghitung jarak tempuh, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menghitung jarak tempuh yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menghitung jarak tempuh dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam busur pada roda dan gir. Ruang subbab sebelumnya ("Contoh roda sepeda") dan subbab berikutnya ("Memeriksa putaran gir") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh roda sepeda" sebagai bekal masuk; tanpa bekal itu, menghitung jarak tempuh kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa putaran gir", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menghitung jarak tempuh sebagai bahan mentahnya.</p>
-
+  <p>Aplikasi langsung rumus s = rθ dari Bab 5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menghitung jarak tempuh rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam busur pada roda dan gir. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menulis r₁/r₂ = θ₁/θ₂ (terbalik: gir kecil justru berputar lebih banyak!).</p>
   </details>
-
   <details>
-  <summary><h3>D. Memeriksa putaran gir</h3></summary>
-
+  <summary><h3>B. Roda penggerak bersabuk (belt & pulley)</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis dua katrol berbeda ukuran yang dihubungkan sabuk berjalan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa putaran gir secara tepat dalam rangkaian busur pada roda dan gir. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa putaran gir dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Membandingkan kecepatan linier sabuk v = r₁ω₁ = r₂ω₂ dengan arah putaran yang sama.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa putaran gir dalam busur pada roda dan gir</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; kerangka kerja terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>r₁ ω₁ = r₂ ω₂ ⇒ ω₂ / ω₁ = r₁ / r₂.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa putaran gir sebagaimana dirumuskan pakem cabang Trigonometri: radian = busur/jari-jari dan 360 derajat = 2 pi. Istilah penyusunnya — memeriksa putaran gir — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam busur pada roda dan gir. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada sistem dua katrol bersabuk terbuka tanpa slip, kecepatan linier tepi kedua katrol sama besar dan arah putarnya searah (Stewart dkk., 2016, Bab 6.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa putaran gir diringkas oleh pakem cabang berikut: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa putaran gir pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Hitung kecepatan sabuk v = r₁ω₁. 2. Bagi dengan r₂ untuk memperoleh ω₂. 3. Konversi ke rpm bila diminta.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa putaran gir dari awal sampai akhir: rumusan soal, penerapan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC pada memeriksa putaran gir, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa putaran gir yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa putaran gir dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Katrol penggerak r₁ = 5 cm berputar 1.200 rpm terhubung ke katrol r₂ = 20 cm: ω₂ = (5/20)·1.200 = 300 rpm. Latihan: bila ingin menaikkan laju dari 400 rpm ke 1.000 rpm memakai r₂ = 8 cm, berapa r₁?</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini busur pada roda dan gir dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menghitung jarak tempuh") dan subbab berikutnya ("Sudut pada putaran roda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Panjang total sabuk singgung tidak dibahas rinci di sini.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung jarak tempuh" sebagai bekal masuk; tanpa bekal itu, memeriksa putaran gir kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sudut pada putaran roda", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa putaran gir sebagai bahan mentahnya.</p>
-
+  <p>Mengembangkan Bab 9C ke sistem dua poros.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa putaran gir rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam busur pada roda dan gir. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengira arah putar dua katrol bersabuk terbuka saling berlawanan.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sudut pada putaran roda</h3></summary>
-
+  <summary><h3>C. Roda seporos (coaxial gears)</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan sistem seporos (θ₁ = θ₂, ω₁ = ω₂) dari sistem bersinggungan (r₁θ₁ = r₂θ₂).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sudut pada putaran roda secara tepat dalam rangkaian busur pada roda dan gir. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sudut pada putaran roda tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menghitung perbedaan kecepatan linier pada roda besar vs kecil di satu poros.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sudut pada putaran roda dalam busur pada roda dan gir</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dimensi hitung terkait: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>ω₁ = ω₂ ⇒ v₁ / r₁ = v₂ / r₂.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sudut pada putaran roda dipahami mengikuti pakem cabang Trigonometri — jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Pembaca dikenalkan pada kosakata pokoknya — sudut pada putaran roda — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di busur pada roda dan gir, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Dua roda yang dipasang kaku pada satu poros yang sama memiliki kecepatan sudut identik, sehingga kelajuan linier sebanding dengan jari-jarinya (Abramson, 2015, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sudut pada putaran roda bertumpu pada pakem cabang ini: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sudut pada putaran roda dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Tetapkan θ₁ = θ₂ dan ω₁ = ω₂. 2. Hitung masing-masing v_i = r_i·ω.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi busur pada roda dan gir diambil kasus yang memuat sudut pada putaran roda, lalu sudut pada putaran roda dikerjakan mengikuti pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sudut pada putaran roda dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sudut pada putaran roda harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada gir belakang sepeda r_gir = 5 cm dan roda belakang r_roda = 35 cm yang berputar 10 rad/s, titik tepi gir bergerak 0,5 m/s sedangkan tepi ban bergerak 3,5 m/s! Latihan: hitung perbandingan kecepatan linier v_roda / v_gir.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam busur pada roda dan gir. Ruang subbab sebelumnya ("Memeriksa putaran gir") dan subbab berikutnya ("Memeriksa panjang busur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Sangat penting bagi sistem transmisi sepeda dan jam mekanik.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa putaran gir" sebagai bekal masuk; tanpa bekal itu, sudut pada putaran roda kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa panjang busur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan busur pada roda dan gir dengan pakem radian = busur/jari-jari dan 360 derajat = 2 pi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menyandingkan dua mekanisme berbeda agar tidak tertukar.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada sudut pada putaran roda, kekeliruan khas pembaca adalah tertukar antara sudut pada putaran roda dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menerapkan r₁ω₁ = r₂ω₂ pada dua roda yang berada di satu poros yang sama.</p>
   </details>
-
   <details>
-  <summary><h3>F. Memeriksa panjang busur</h3></summary>
-
+  <summary><h3>D. Rangkaian tiga gir atau lebih (gear train)</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun rasio reduksi berantai dari gir input menuju gir output.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa panjang busur secara tepat dalam rangkaian busur pada roda dan gir. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa panjang busur tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menghitung rasio total menggunakan hasil kali rasio per pasangan.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa panjang busur dalam busur pada roda dan gir</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; kerangka kerja terkait: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>ω_akhir / ω_awal = (N₁/N₂) × (N₂/N₃) = N₁ / N₃.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa panjang busur, dibaca persis dalam pakem cabang Trigonometri: radian = busur/jari-jari dan 360 derajat = 2 pi. Pembaca dikenalkan pada kosakata pokoknya — memeriksa panjang busur — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di busur pada roda dan gir, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pada rangkaian gir sederhana berurutan, gir perantara (idler) membalik arah putar tetapi tidak mengubah rasio kecepatan antara gir pertama dan terakhir (Stewart dkk., 2016, Bab 6.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa panjang busur.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa panjang busur, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Pasangkan gir secara berurutan. 2. Kalikan rasio jumlah gigi. 3. Hitung paritas banyak gir untuk mengetahui arah akhir.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang busur pada roda dan gir yang memuat memeriksa panjang busur: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah diterapkan pada memeriksa panjang busur baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa panjang busur diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa panjang busur, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Gir A (10 gigi) → B (25 gigi) → C (40 gigi): rasio total = 10/40 = 1/4, dan arah C sama dengan arah A! Latihan: cari kecepatan C bila A berputar 800 rpm searah jarum jam.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam busur pada roda dan gir. Ruang subbab sebelumnya ("Sudut pada putaran roda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulas gir planetarium (epicyclic).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sudut pada putaran roda" sebagai bekal masuk; tanpa bekal itu, memeriksa panjang busur kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal busur pada roda dan gir untuk dipakai pada bab berikutnya, "Tabel konversi sudut". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Penerapan gabungan Bab 13A dan 13C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa panjang busur ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (persamaan sin x = a: x = (-1)^k arcsin a + k pi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengira gir tengah (idler) mengubah rasio kecepatan akhir.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Transmisi sepeda: kayuhan pedal ke jarak tempuh</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan gir depan bersambung rantai (s sama) dengan poros belakang (θ sama) ke jalan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghitung jarak tempuh sepeda per satu kayuhan penuh pedal.</p>
+  <h4>Poin bahasan</h4>
+  <p>s_jalan = 2π · r_roda · (N_depan / N_belakang).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rantai menghubungkan gir depan dan belakang dengan panjang busur sama, lalu gir belakang dan roda belakang berbagi sudut putar yang sama (Gelfand & Saul, 2001, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung jumlah putaran roda belakang = N_depan / N_belakang. 2. Kalikan dengan keliling ban 2πr_roda.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Gir depan 48 gigi, gir belakang 16 gigi, jari-jari ban 0,35 m: satu kayuhan memutar roda 3 kali → jarak 3 × 2π(0,35) ≈ 6,60 m! Latihan: berapa jarak per kayuhan pada gir menanjak 32/32?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Mengabaikan panjang engkol pedal.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan semua konsep mekanika busur dalam satu contoh keseharian.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira rasio gigi menanjak memiliki jarak per kayuhan lebih jauh.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 14: Tabel konversi sudut</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Sudut, Ukuran Sudut, dan Busur Lingkaran" (Bidang Matematika, cabang Trigonometri, kelompok 01. Dasar Sudut dan Nilai Trigonometri). Isi bab bergerak melalui kolom derajat; Kolom radian; Contoh pengisian; Memeriksa ketelitian. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tabel konversi sudut sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Menyediakan matriks referensi terstruktur pasangan derajat, radian eksak, radian desimal, dan pecahan putaran untuk penggunaan cepat.</p>
   <details>
-  <summary><h3>A. Kolom derajat</h3></summary>
-
+  <summary><h3>A. Tabel sudut baku kuadran I (0° sampai 90°)</h3></summary>
+  <p><strong>Catatan:</strong> Merekap sudut 0°, 15°, 30°, 45°, 60°, 75°, 90° dalam empat representasi setara.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom derajat secara tepat dalam rangkaian tabel konversi sudut. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kolom derajat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mengidentifikasi pola penambahan kelipatan π/12 pada tabel.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom derajat dalam tabel konversi sudut</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dimensi hitung terkait: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>0°, 30°=π/6, 45°=π/4, 60°=π/3, 90°=π/2.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kolom derajat, dibaca persis dalam pakem cabang Trigonometri: radian = busur/jari-jari dan 360 derajat = 2 pi. Pembaca dikenalkan pada kosakata pokoknya — kolom derajat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel konversi sudut, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Tabel standar sudut kuadran I berpusat pada kelipatan π/6 dan π/4 yang menjadi inti nilai istimewa di Buku 03 (Abramson, 2015, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kolom derajat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kolom derajat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Cek pola selisih 15° = π/12. 2. Verifikasi setiap baris dengan 180° = π. 3. Gunakan untuk membaca radian desimal 4 angka.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel konversi sudut yang memuat kolom derajat: diketahui dan ditanyakan ditulis lebih dulu, pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d diterapkan pada kolom derajat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kolom derajat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kolom derajat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>15° = π/12 ≈ 0,2618 rad; 75° = 5π/12 ≈ 1,3090 rad. Latihan: lengkapi baris 15° hingga 90° dengan nilai desimal masing-masing.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini tabel konversi sudut dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Kolom radian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Nilai sinus, kosinus, dan tangen disimpan untuk Buku 03.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kolom derajat meletakkan bekal bagi seluruh rangkaian tabel konversi sudut. Ke depan, hasilnya diteruskan ke "Kolom radian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Kolom radian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom radian secara tepat dalam rangkaian tabel konversi sudut. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kolom radian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom radian dalam tabel konversi sudut</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; kerangka kerja terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kolom radian dipahami mengikuti pakem cabang Trigonometri — sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Pembaca dikenalkan pada kosakata pokoknya — kolom radian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel konversi sudut, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kolom radian bertumpu pada pakem cabang ini: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kolom radian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel konversi sudut diambil kasus yang memuat kolom radian, lalu kolom radian dikerjakan mengikuti pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kolom radian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kolom radian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tabel konversi sudut dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kolom derajat") dan subbab berikutnya ("Contoh pengisian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom derajat" sebagai bekal masuk; tanpa bekal itu, kolom radian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pengisian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan tabel konversi sudut dengan pakem radian = busur/jari-jari dan 360 derajat = 2 pi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh pengisian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pengisian secara tepat dalam rangkaian tabel konversi sudut. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh pengisian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pengisian dalam tabel konversi sudut</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh pengisian, dibaca persis dalam pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Istilah penyusunnya — contoh pengisian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel konversi sudut. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh pengisian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh pengisian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel konversi sudut yang memuat contoh pengisian: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah diterapkan pada contoh pengisian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh pengisian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh pengisian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel konversi sudut. Ruang subbab sebelumnya ("Kolom radian") dan subbab berikutnya ("Memeriksa ketelitian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom radian" sebagai bekal masuk; tanpa bekal itu, contoh pengisian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa ketelitian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Alat rujukan utama sebelum mengerjakan latihan Bab 16.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh pengisian ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Tertukar antara π/6 (30°) dan π/3 (60°).</p>
   </details>
-
   <details>
-  <summary><h3>D. Memeriksa ketelitian</h3></summary>
-
+  <summary><h3>B. Tabel sudut baku kuadran II dan III (120° sampai 270°)</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan padanan derajat, radian eksak, dan putaran untuk sudut 120°, 135°, 150°, 180°, 210°, 225°, 240°, 270°.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa ketelitian secara tepat dalam rangkaian tabel konversi sudut. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa ketelitian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mengenali pola simetri penjumlahan π − α dan π + α.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa ketelitian dalam tabel konversi sudut</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>180° − 30° = 5π/6; 180° + 30° = 7π/6.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa ketelitian dipahami mengikuti pakem cabang Trigonometri — vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Istilah penyusunnya — memeriksa ketelitian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel konversi sudut. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Sudut istimewa di kuadran II dan III diperoleh sebagai π − θ_ref dan π + θ_ref dengan θ_ref ∈ {π/6, π/4, π/3} (Stewart dkk., 2016, Bab 6.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa ketelitian bertumpu pada pakem cabang ini: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa ketelitian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Gunakan patokan 180° = π. 2. Kurangkan sudut acuan untuk kuadran II. 3. Tambahkan sudut acuan untuk kuadran III.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel konversi sudut diambil kasus yang memuat memeriksa ketelitian, lalu memeriksa ketelitian dikerjakan mengikuti pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa ketelitian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa ketelitian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>225° = π + π/4 = 5π/4 ≈ 3,9270 rad = 5/8 putaran. Latihan: tuliskan pecahan putaran dan radian eksak bagi 150° dan 240°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini tabel konversi sudut dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh pengisian") dan subbab berikutnya ("Memeriksa panjang busur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Batas kuadran 180° dan 270° ditandai sebagai sudut kuadrantal.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pengisian" sebagai bekal masuk; tanpa bekal itu, memeriksa ketelitian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa panjang busur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan tabel konversi sudut dengan pakem hukum kosinus, luas setengah bc sin A, dan Heron; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menjadi jembatan langsung ke Buku 03 Bab 8–9.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa ketelitian, kekeliruan khas pembaca adalah tertukar antara memeriksa ketelitian dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menulis 150° sebagai 2π/3 (sebenarnya 120°!).</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa panjang busur</h3></summary>
-
+  <summary><h3>C. Tabel sudut baku kuadran IV dan satu putaran penuh</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum sudut 300°, 315°, 330°, dan 360° beserta padanan sudut negatif utamanya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa panjang busur secara tepat dalam rangkaian tabel konversi sudut. Pada akhir subbab, pembaca sanggup membedakan memeriksa panjang busur dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel konversi sudut.</p>
-
+  <p>Menunjukkan pasangan koterminal negatif (−60°, −45°, −30°).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa panjang busur dalam tabel konversi sudut</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>300° = 5π/3 (~−60°); 315° = 7π/4 (~−45°); 330° = 11π/6 (~−30°).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa panjang busur sebagaimana dirumuskan pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Pembaca dikenalkan pada kosakata pokoknya — memeriksa panjang busur — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel konversi sudut, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Setiap sudut baku kuadran IV adalah 2π − θ_ref dan berimpit dengan −θ_ref dalam posisi baku (Abramson, 2015, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa panjang busur diringkas oleh pakem cabang berikut: radian = busur/jari-jari dan 360 derajat = 2 pi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa panjang busur pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Gunakan 360° = 2π sebagai patokan atas. 2. Kurangkan sudut acuan. 3. Catat versi negatifnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa panjang busur dari awal sampai akhir: rumusan soal, penerapan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC pada memeriksa panjang busur, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa panjang busur yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa panjang busur dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>330° = 2π − π/6 = 11π/6 ≈ 5,7596 rad = 11/12 putaran. Latihan: sebutkan wakil negatif terkecil (terbesar secara aljabar) bagi 300° dan 315°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel konversi sudut. Ruang subbab sebelumnya ("Memeriksa ketelitian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak menyertakan tabel desimal untuk semua bilangan bulat.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa ketelitian" sebagai bekal masuk; tanpa bekal itu, memeriksa panjang busur kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tabel konversi sudut untuk dipakai pada bab berikutnya, "Kesalahan umum ukuran sudut". Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa panjang busur sebagai bahan mentahnya.</p>
-
+  <p>Melengkapi siklus satu putaran penuh untuk Buku 03 Bab 10.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa panjang busur rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tabel konversi sudut. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem radian = busur/jari-jari dan 360 derajat = 2 pi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menulis 330° sebagai 7π/6 (padahal 7π/6 = 210°!).</p>
   </details>
-
+  <details>
+  <summary><h3>D. Tabel kelipatan radian bulat (1 sampai 6 rad)</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan perkiraan derajat dan posisi kuadran bagi 1, 2, 3, 4, 5, dan 6 radian.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menumbuhkan intuisi lokasi numerik sudut tanpa simbol π.</p>
+  <h4>Poin bahasan</h4>
+  <p>1 ≈ 57,3° (I); 2 ≈ 114,6° (II); 3 ≈ 171,9° (II); 4 ≈ 229,2° (III); 5 ≈ 286,5° (IV); 6 ≈ 343,8° (IV).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Enam nilai radian bulat membagi empat kuadran hampir merata dan selalu digunakan dalam uji cepat lokasi sudut (Gelfand & Saul, 2001, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Kalikan 57,2958° dengan bilangan bulat 1–6. 2. Bandingkan dengan batas 90°, 180°, 270°, 360°.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Perhatikan bahwa 3 rad ≈ 171,9° masih berada di kuadran II (sedikit di bawah π ≈ 3,1416), bukan kuadran III! Latihan: sudut 4,7 rad berada di kuadran mana (ingat 3π/2 ≈ 4,7124)?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Taksiran dibulatkan ke satu desimal derajat.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menghindari kesalahan posisi kuadran pada soal radian desimal.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menempatkan 3 rad di kuadran III karena mengira 3 > π.</p>
+  </details>
+  <details>
+  <summary><h3>E. Tabel pembagian lingkaran genap (n = 2 hingga 12)</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung besar satu sudut pusat 360°/n dan 2π/n untuk pembagian lingkaran beraturan.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menyiapkan nilai praktis untuk desain poligon beraturan dan piringan mesin.</p>
+  <h4>Poin bahasan</h4>
+  <p>n = 3 (120°), 4 (90°), 5 (72°), 6 (60°), 8 (45°), 10 (36°), 12 (30°).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Membagi satu putaran penuh menjadi n sektor kongruen memberikan sudut pusat tepat 360°/n = 2π/n rad (Stewart dkk., 2016, Bab 6.1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Bagi 360° dengan n. 2. Bagi 2π dengan n dan sederhanakan pecahan. 3. Gunakan DMS bila tidak habis dibagi.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk n = 7 (heptagon): 360°/7 ≈ 51,4286° = 51° 25′ 43″ = 2π/7 rad. Latihan: hitung sudut pusat untuk pembagian n = 9 dan n = 16.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Bukan konstruksi jangka-penggaris.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan studi kasus pembagian piringan mesin Bab 19.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan 180°/n alih-alih 360°/n untuk sudut pusat pembagian lingkaran.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 15: Kesalahan umum ukuran sudut</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Sudut, Ukuran Sudut, dan Busur Lingkaran" (Bidang Matematika, cabang Trigonometri, kelompok 01. Dasar Sudut dan Nilai Trigonometri). Isi bab bergerak melalui mencampur derajat dan radian; Lupa faktor konversi; Salah memakai jari-jari; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum ukuran sudut sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Mengumpulkan lima kesalahan teknis paling sering terjadi saat mengonversi satuan sudut, menghitung busur/juring, atau menafsirkan notasi tanpa simbol.</p>
   <details>
-  <summary><h3>A. Mencampur derajat dan radian</h3></summary>
-
+  <summary><h3>A. Lupa mengubah derajat ke radian di rumus s = rθ</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan betapa besarnya galat (faktor 57,3×!) saat derajat dimasukkan langsung ke rumus radian.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencampur derajat dan radian secara tepat dalam rangkaian kesalahan umum ukuran sudut. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencampur derajat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Membandingkan hasil benar vs hasil salah pada angka nyata.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencampur derajat dalam kesalahan umum ukuran sudut</li>
-    <li>Pokok radian pada subbab ini</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; dimensi hitung terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Galat pengali = 180 / π ≈ 57,2958 kali lebih besar.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencampur derajat dan radian dipahami mengikuti pakem cabang Trigonometri — radian = busur/jari-jari dan 360 derajat = 2 pi. Pembaca dikenalkan pada kosakata pokoknya — mencampur derajat; radian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum ukuran sudut, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Rumus s = rθ dan A = (1/2)r²θ hanya sah jika θ bersatuan radian (Abramson, 2015, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencampur derajat dan radian bertumpu pada pakem cabang ini: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencampur derajat dan radian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Lingkari satuan sudut pada soal. 2. Bila tertulis °, ubah segera ke radian atau pindah ke rumus bertanda derajat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum ukuran sudut diambil kasus yang memuat mencampur derajat, lalu mencampur derajat dan radian dikerjakan mengikuti pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencampur derajat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencampur derajat dan radian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada r = 10 cm dan θ = 30°, jawaban benar s = 10(π/6) ≈ 5,24 cm; kesalahan umum menghasilkan 10(30) = 300 cm (nyaris 57 kali lebih panjang!). Latihan: deteksi kesalahan dalam perhitungan luas juring A = 0,5 × 4² × 60° = 480 cm².</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum ukuran sudut. Ruang subbab berikutnya ("Lupa faktor konversi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Gunakan uji kewajaran dibandingkan keliling penuh 2πr.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mencampur derajat dan radian meletakkan bekal bagi seluruh rangkaian kesalahan umum ukuran sudut. Ke depan, hasilnya diteruskan ke "Lupa faktor konversi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan kesalahan umum ukuran sudut dengan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Lupa faktor konversi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lupa faktor konversi secara tepat dalam rangkaian kesalahan umum ukuran sudut. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok lupa faktor konversi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok lupa faktor konversi dalam kesalahan umum ukuran sudut</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; kerangka kerja terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: lupa faktor konversi dipahami mengikuti pakem cabang Trigonometri — jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Pembaca dikenalkan pada kosakata pokoknya — lupa faktor konversi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum ukuran sudut, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada lupa faktor konversi bertumpu pada pakem cabang ini: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal lupa faktor konversi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum ukuran sudut diambil kasus yang memuat lupa faktor konversi, lalu lupa faktor konversi dikerjakan mengikuti pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data lupa faktor konversi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga lupa faktor konversi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum ukuran sudut. Ruang subbab sebelumnya ("Mencampur derajat dan radian") dan subbab berikutnya ("Salah memakai jari-jari") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencampur derajat dan radian" sebagai bekal masuk; tanpa bekal itu, lupa faktor konversi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah memakai jari-jari", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan kesalahan umum ukuran sudut dengan pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menekankan kembali disiplin satuan Bab 5–6.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada lupa faktor konversi, kekeliruan khas pembaca adalah tertukar antara lupa faktor konversi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Memasukkan angka derajat bulat langsung ke rumus radian kalkulator.</p>
   </details>
-
   <details>
-  <summary><h3>C. Salah memakai jari-jari</h3></summary>
-
+  <summary><h3>B. Salah menafsirkan angka tanpa simbol ° sebagai derajat</h3></summary>
+  <p><strong>Catatan:</strong> Meluruskan konvensi baku matematika internasional bahwa sudut tanpa simbol selalu berarti radian.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah memakai jari-jari secara tepat dalam rangkaian kesalahan umum ukuran sudut. Pada akhir subbab, pembaca sanggup membedakan salah memakai jari-jari dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum ukuran sudut.</p>
-
+  <p>Membedakan θ = 2° (≈ 0,035 rad) vs θ = 2 (rad ≈ 114,6°).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah memakai jari-jari dalam kesalahan umum ukuran sudut</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; dimensi hitung terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>2 ≠ 2°; simbol ° wajib ditulis eksplisit untuk derajat.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah salah memakai jari-jari, dibaca persis dalam pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Pembaca dikenalkan pada kosakata pokoknya — salah memakai jari-jari — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum ukuran sudut, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Dalam literatur matematika dan sains, bilangan real tanpa simbol satuan derajat selalu dimaknai dalam satuan radian (Stewart dkk., 2016, Bab 6.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks salah memakai jari-jari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada salah memakai jari-jari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Periksa keberadaan simbol °. 2. Bila tidak ada simbol, perlakukan sebagai radian.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum ukuran sudut yang memuat salah memakai jari-jari: diketahui dan ditanyakan ditulis lebih dulu, pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d diterapkan pada salah memakai jari-jari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada salah memakai jari-jari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada salah memakai jari-jari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Sudut '4' dalam posisi baku ada di kuadran III (≈ 229,2°), sangat jauh dari 4° yang ada di kuadran I! Latihan: bandingkan posisi kuadran sudut 5 vs 5°.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum ukuran sudut dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Lupa faktor konversi") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berlaku pada semua soal tingkat SMA/perguruan tinggi dan kalkulator.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lupa faktor konversi" sebagai bekal masuk; tanpa bekal itu, salah memakai jari-jari kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem radian = busur/jari-jari dan 360 derajat = 2 pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjadi peringatan krusial sebelum memasuki Buku 02–03.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membaca 'sin(1)' di buku kalkulus sebagai sinus 1 derajat.</p>
   </details>
-
   <details>
-  <summary><h3>D. Cara memperbaiki</h3></summary>
-
+  <summary><h3>C. Keliru basis 100 pada aritmetika DMS</h3></summary>
+  <p><strong>Catatan:</strong> Memperbaiki kesalahan menafsirkan 1,5° = 1° 50′ dan meminjam 100 saat mengurangkan menit/detik.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan umum ukuran sudut. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil cara memperbaiki dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mengingat 1° = 60′ (basis seksagesimal) bukan 100′.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan umum ukuran sudut</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; kerangka kerja terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>1,5° = 1° 30′; 0,25° = 15′; 0,75° = 45′.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cara memperbaiki dipahami mengikuti pakem cabang Trigonometri — sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Istilah penyusunnya — cara memperbaiki — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum ukuran sudut. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Sistem DMS bersifat basis 60, sehingga 0,1° tepat sama dengan 6′ bukan 10′ (Abramson, 2015, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cara memperbaiki bertumpu pada pakem cabang ini: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cara memperbaiki dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Kalikan bagian desimal dengan 60, bukan 100. 2. Saat mengurangkan, pinjam 60 bukan 100.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum ukuran sudut diambil kasus yang memuat cara memperbaiki, lalu cara memperbaiki dikerjakan mengikuti pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cara memperbaiki dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cara memperbaiki harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Menulis 12,4° sebagai 12° 40′ meleset sebesar 16′ (benar: 12° 24′!). Latihan: perbaiki penulisan salah '35,8° = 35° 80′'.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum ukuran sudut. Ruang subbab sebelumnya ("Salah memakai jari-jari") dan subbab berikutnya ("Mencatat hasil dalam radian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya menyangkut notasi DMS.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah memakai jari-jari" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil dalam radian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan kesalahan umum ukuran sudut dengan pakem hukum kosinus, luas setengah bc sin A, dan Heron; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menguatkan kembali ketelitian Bab 2.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai tombol kalkulator desimal secara mentah sebagai menit/detik.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat hasil dalam radian</h3></summary>
-
+  <summary><h3>D. Menukar rasio π/180 dan 180/π</h3></summary>
+  <p><strong>Catatan:</strong> Memberi trik pencoretan satuan agar pembilang dan penyebut tidak pernah tertukar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil dalam radian secara tepat dalam rangkaian kesalahan umum ukuran sudut. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil dalam radian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Uji cepat: hasil derajat harus angka besar, hasil radian biasanya angka kecil (0–6,28).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam radian dalam kesalahan umum ukuran sudut</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; dimensi hitung terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>deg → rad: kali π/180; rad → deg: kali 180/π.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil dalam radian sebagaimana dirumuskan pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil dalam radian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum ukuran sudut, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Rasio konversi selalu dipilih sehingga satuan asal berada di penyebut untuk saling meniadakan (Gelfand & Saul, 2001, Bab 1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil dalam radian diringkas oleh pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil dalam radian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Tulis satuan di pembilang dan penyebut. 2. Coret satuan lama. 3. Pastikan rasio masuk akal secara numerik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dalam radian dari awal sampai akhir: rumusan soal, penerapan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC pada mencatat hasil dalam radian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil dalam radian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dalam radian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Jika 90° dikalikan 180/π, hasilnya ≈ 5.156 rad (salah besar! Harusnya π/2 ≈ 1,57 rad). Latihan: koreksi perhitungan 'π/4 rad × (π/180) = π²/720°'.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum ukuran sudut. Ruang subbab sebelumnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Berlaku pada setiap satuan ber-rasio konstan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, mencatat hasil dalam radian kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan umum ukuran sudut untuk dipakai pada bab berikutnya, "Latihan konversi sudut". Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem radian = busur/jari-jari dan 360 derajat = 2 pi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil dalam radian sebagai bahan mentahnya.</p>
-
+  <p>Mencegah kesalahan ceroboh di seluruh latihan Bab 16.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghafal pecahan tanpa memeriksa posisi satuan asal.</p>
   </details>
-
+  <details>
+  <summary><h3>E. Mencampur diameter dengan jari-jari pada busur & juring</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan dampak galat 2× pada panjang busur dan galat 4× pada luas juring bila memakai diameter d.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Selalu bagi dua diameter d → r = d/2 di langkah pertama.</p>
+  <h4>Poin bahasan</h4>
+  <p>s = (d/2)θ; A = (1/8)d²θ.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Karena luas sebanding dengan kuadrat jari-jari, menggunakan diameter d sebagai r menghasilkan luas empat kali lebih besar dari nilai sebenarnya (Stewart dkk., 2016, Bab 6.1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Baca teliti kata 'diameter' atau 'jari-jari'. 2. Jika diameter, langsung tulis r = d/2 di baris pertama.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk roda berdiameter 60 cm (r = 30 cm) dan θ = 2 rad: benar s = 60 cm, A = 900 cm²; bila keliru memakai 60 sebagai r: s = 120 cm, A = 3.600 cm² (4× lipat!). Latihan: hitung luas juring piza berdiameter 32 cm yang dipotong menjadi 8 irisan sama besar.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Mengecek langsung dari pernyataan soal.</p>
+  <h4>Keterkaitan</h4>
+  <p>Melengkapi lima kesalahan inti sebelum masuk latihan Bab 16–17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung menyubstitusi ukuran lebar/diameter lingkaran ke rumus r.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 16: Latihan konversi sudut</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Sudut, Ukuran Sudut, dan Busur Lingkaran" (Bidang Matematika, cabang Trigonometri, kelompok 01. Dasar Sudut dan Nilai Trigonometri). Isi bab bergerak melalui soal derajat ke radian; Soal radian ke derajat; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan konversi sudut sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Paket latihan terpadu konversi derajat, DMS, radian eksak/desimal, putaran, dan identifikasi sudut koterminal.</p>
   <details>
-  <summary><h3>A. Soal derajat ke radian</h3></summary>
-
+  <summary><h3>A. Latihan derajat ke radian eksak dan desimal</h3></summary>
+  <p><strong>Catatan:</strong> Mengonversi kumpulan sudut kuadran I–IV dan sudut negatif ke radian.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal derajat ke radian secara tepat dalam rangkaian latihan konversi sudut. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal derajat ke radian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menyederhanakan pecahan π serta membulatkan desimal 4 angka.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal derajat ke radian dalam latihan konversi sudut</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dimensi hitung terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>θ_rad = θ° · π/180.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal derajat ke radian sebagaimana dirumuskan pakem cabang Trigonometri: radian = busur/jari-jari dan 360 derajat = 2 pi. Istilah penyusunnya — soal derajat ke radian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan konversi sudut. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Latihan disusun mengikuti kaidah penyederhanaan eksak FPB sebelum pendekatan desimal (Abramson, 2015, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal derajat ke radian diringkas oleh pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal derajat ke radian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Ubah masing-masing sudut. 2. Sederhanakan pecahan. 3. Cocokkan dengan kuadran asalnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal derajat ke radian dari awal sampai akhir: rumusan soal, penerapan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC pada soal derajat ke radian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal derajat ke radian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal derajat ke radian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh: 225° = 5π/4 ≈ 3,9270 rad; −315° = −7π/4 ≈ −5,4978 rad. Latihan: konversikan 72°, 165°, 288°, dan −135° ke radian eksak.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan konversi sudut. Ruang subbab berikutnya ("Soal radian ke derajat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak memerlukan nilai fungsi trigonometri.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal derajat ke radian meletakkan bekal bagi seluruh rangkaian latihan konversi sudut. Ke depan, hasilnya diteruskan ke "Soal radian ke derajat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal derajat ke radian sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Soal radian ke derajat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal radian ke derajat secara tepat dalam rangkaian latihan konversi sudut. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal radian ke derajat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal radian ke derajat dalam latihan konversi sudut</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; kerangka kerja terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal radian ke derajat sebagaimana dirumuskan pakem cabang Trigonometri: radian = busur/jari-jari dan 360 derajat = 2 pi. Pembaca dikenalkan pada kosakata pokoknya — soal radian ke derajat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan konversi sudut, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal radian ke derajat diringkas oleh pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal radian ke derajat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal radian ke derajat dari awal sampai akhir: rumusan soal, penerapan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah pada soal radian ke derajat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal radian ke derajat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal radian ke derajat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan konversi sudut dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal derajat ke radian") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal derajat ke radian" sebagai bekal masuk; tanpa bekal itu, soal radian ke derajat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal radian ke derajat sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan konversi sudut. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal campuran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan konversi sudut</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dimensi hitung terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal campuran, dibaca persis dalam pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Istilah penyusunnya — soal campuran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan konversi sudut. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal campuran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal campuran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan konversi sudut yang memuat soal campuran: diketahui dan ditanyakan ditulis lebih dulu, pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC diterapkan pada soal campuran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal campuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal campuran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan konversi sudut dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal radian ke derajat") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal radian ke derajat" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem radian = busur/jari-jari dan 360 derajat = 2 pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan konversi sudut. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pembahasan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan konversi sudut</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; kerangka kerja terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pembahasan, dibaca persis dalam pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Unsur istilah yang menyusunnya (pembahasan) diurai lebih dulu, sebab kekeliruan pada latihan konversi sudut umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pembahasan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pembahasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan konversi sudut yang memuat pembahasan: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah diterapkan pada pembahasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pembahasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pembahasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan konversi sudut dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Sudut pada putaran roda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sudut pada putaran roda", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Penerapan langsung Bab 4 dan Bab 14.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pembahasan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Meninggalkan pecahan belum sederhana seperti 120π/180.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sudut pada putaran roda</h3></summary>
-
+  <summary><h3>B. Latihan radian ke derajat (eksak dan desimal)</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah kelipatan π maupun angka desimal murni ke derajat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sudut pada putaran roda secara tepat dalam rangkaian latihan konversi sudut. Pada akhir subbab, pembaca sanggup membedakan sudut pada putaran roda dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan konversi sudut.</p>
-
+  <p>Memakai π = 180° untuk eksak dan 180/π untuk desimal.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sudut pada putaran roda dalam latihan konversi sudut</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>θ° = θ_rad · 180°/π.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sudut pada putaran roda dipahami mengikuti pakem cabang Trigonometri — vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Pembaca dikenalkan pada kosakata pokoknya — sudut pada putaran roda — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan konversi sudut, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Evaluasi dua jenis masukan melatih pembaca membedakan notasi π dan desimal tanpa simbol (Stewart dkk., 2016, Bab 6.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sudut pada putaran roda bertumpu pada pakem cabang ini: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sudut pada putaran roda dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Identifikasi ada/tidaknya simbol π. 2. Kalikan faktor sesuai jenisnya. 3. Tulis simbol ° pada hasil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan konversi sudut diambil kasus yang memuat sudut pada putaran roda, lalu sudut pada putaran roda dikerjakan mengikuti pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sudut pada putaran roda dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sudut pada putaran roda harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: 7π/12 = 105°; 2,5 rad ≈ 143,24°. Latihan: konversikan 13π/6, −5π/9, 0,75 rad, dan 4,2 rad ke derajat.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan konversi sudut. Ruang subbab sebelumnya ("Pembahasan") dan subbab berikutnya ("Memeriksa panjang busur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Bulatkan desimal derajat ke dua angka di belakang koma.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, sudut pada putaran roda kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa panjang busur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan latihan konversi sudut dengan pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Melengkapi Bab 16A.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada sudut pada putaran roda, kekeliruan khas pembaca adalah tertukar antara sudut pada putaran roda dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Membagi 2,5 dengan π lalu lupa mengalikan 180.</p>
   </details>
-
   <details>
-  <summary><h3>F. Memeriksa panjang busur</h3></summary>
-
+  <summary><h3>C. Latihan konversi dua arah DMS ↔ DD ↔ radian</h3></summary>
+  <p><strong>Catatan:</strong> Mengonversi data survei lapangan berformat DMS ke derajat desimal dan radian.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa panjang busur secara tepat dalam rangkaian latihan konversi sudut. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa panjang busur — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Melatih akurasi aritmetika basis 60 serta carry/pinjam.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa panjang busur dalam latihan konversi sudut</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>D + M/60 + S/3.600.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa panjang busur, dibaca persis dalam pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Istilah penyusunnya — memeriksa panjang busur — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan konversi sudut. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Presisi antara minimal 5 digit desimal mencegah galat pembulatan saat berpindah dari DMS ke radian (Abramson, 2015, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa panjang busur.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa panjang busur, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. DMS → DD dengan rumus bagi 60 dan 3.600. 2. DD → DMS dengan kali 60 berulang. 3. DD → rad dengan π/180.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan konversi sudut yang memuat memeriksa panjang busur: diketahui dan ditanyakan ditulis lebih dulu, pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC diterapkan pada memeriksa panjang busur baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa panjang busur diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa panjang busur, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: 53° 07′ 48″ = 53,13° ≈ 0,9273 rad. Latihan: ubah 108° 24′ 18″ ke DD dan radian; lalu ubah 64,875° ke DMS.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan konversi sudut dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sudut pada putaran roda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Gunakan pembulatan standar setengah-ke-atas.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sudut pada putaran roda" sebagai bekal masuk; tanpa bekal itu, memeriksa panjang busur kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan konversi sudut untuk dipakai pada bab berikutnya, "Latihan busur dan juring". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem radian = busur/jari-jari dan 360 derajat = 2 pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Aplikasi langsung Bab 2 dan Bab 4D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Membulatkan menit ke bilangan bulat saat masih harus menghitung detik.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Latihan menentukan sudut koterminal dan kuadran</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan wakil di [0°, 360°), [−360°, 0°), dan [−180°, 180°) untuk sudut besar/negatif.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menerapkan algoritma pembagian dengan 360° atau 2π.</p>
+  <h4>Poin bahasan</h4>
+  <p>r = θ − 360°⌊θ/360°⌋.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Identifikasi kuadran dilakukan murni dari sisa pembagian satu putaran penuh (Gelfand & Saul, 2001, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tentukan sisa r ∈ [0°, 360°). 2. Catat kuadran (atau kuadrantal). 3. Cari wakil negatif dengan mengurangkan 360°.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 945° → sisa 225° (kuadran III), wakil negatif −135°. Latihan: tentukan wakil positif, negatif, dan kuadran untuk 1.320°, −600°, dan 23π/4.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Jangan mereduksi sudut bila ditanya jarak putaran total.</p>
+  <h4>Keterkaitan</h4>
+  <p>Latihan integratif Bab 10–12.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melaporkan kuadran dari sudut mentah sebelum mereduksi.</p>
+  </details>
+  <details>
+  <summary><h3>E. Latihan konversi laju putar rpm, Hz, dan rad/s</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah spesifikasi kecepatan motor dan turbin antar satuan putaran.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengaplikasikan ω = 2πf = (π/30)·rpm.</p>
+  <h4>Poin bahasan</h4>
+  <p>1 Hz = 60 rpm = 2π rad/s.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Konversi satuan laju sudut menjadi keterampilan dasar mekanika teknik dan fisika gerak melingkar (Abramson, 2015, Bab 7.1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tentukan satuan awal. 2. Gunakan rasio 60 s/menit dan 2π rad/put. 3. Periksa kembali nilai periode T = 1/f.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: 3.000 rpm = 50 Hz = 100π rad/s (T = 0,02 s). Latihan: ubah 900 rpm ke Hz dan rad/s; lalu ubah 15π rad/s ke rpm.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas percepatan sudut.</p>
+  <h4>Keterkaitan</h4>
+  <p>Jembatan ke Bab 18 (soal cerita roda).</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengalikan rpm dengan 60 alih-alih membaginya dengan 60 untuk memperoleh Hz.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 17: Latihan busur dan juring</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Sudut, Ukuran Sudut, dan Busur Lingkaran" (Bidang Matematika, cabang Trigonometri, kelompok 01. Dasar Sudut dan Nilai Trigonometri). Isi bab bergerak melalui soal panjang busur; Soal luas juring; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan busur dan juring sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Paket latihan terpadu menghitung panjang busur, keliling juring, luas juring, cincin-juring, dan luas tembereng.</p>
   <details>
-  <summary><h3>A. Soal panjang busur</h3></summary>
-
+  <summary><h3>A. Latihan panjang busur dan inversnya</h3></summary>
+  <p><strong>Catatan:</strong> Mengerjakan soal langsung s = rθ maupun pencarian r dan θ dari data gabungan satuan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal panjang busur secara tepat dalam rangkaian latihan busur dan juring. Pada akhir subbab, pembaca sanggup membedakan soal panjang busur dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan busur dan juring.</p>
-
+  <p>Menyertakan konversi cm ↔ m dan derajat ↔ radian.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal panjang busur dalam latihan busur dan juring</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>s = rθ; r = s/θ; θ = s/r.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal panjang busur dipahami mengikuti pakem cabang Trigonometri — radian = busur/jari-jari dan 360 derajat = 2 pi. Istilah penyusunnya — soal panjang busur — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan busur dan juring. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Seluruh pasangan perhitungan mengikuti keseragaman satuan panjang antara s dan r (Stewart dkk., 2016, Bab 6.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal panjang busur bertumpu pada pakem cabang ini: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal panjang busur dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Konversi semua panjang ke satu satuan. 2. Konversi sudut ke radian. 3. Hitung variabel yang dicari.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan busur dan juring diambil kasus yang memuat soal panjang busur, lalu soal panjang busur dikerjakan mengikuti pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal panjang busur dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal panjang busur harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Contoh: s = 2,4 m dan r = 80 cm (0,8 m) ⇒ θ = 3 rad ≈ 171,89°. Latihan: hitung s bila d = 28 cm dan θ = 135°; hitung d bila s = 11π cm dan θ = 5π/6 rad.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan busur dan juring. Ruang subbab berikutnya ("Soal luas juring") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Gunakan bentuk π bila diminta eksak.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal panjang busur meletakkan bekal bagi seluruh rangkaian latihan busur dan juring. Ke depan, hasilnya diteruskan ke "Soal luas juring", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan latihan busur dan juring dengan pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Soal luas juring</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal luas juring secara tepat dalam rangkaian latihan busur dan juring. Pada akhir subbab, pembaca sanggup membedakan soal luas juring dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan busur dan juring.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal luas juring dalam latihan busur dan juring</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; kerangka kerja terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal luas juring sebagaimana dirumuskan pakem cabang Trigonometri: radian = busur/jari-jari dan 360 derajat = 2 pi. Unsur istilah yang menyusunnya (soal luas juring) diurai lebih dulu, sebab kekeliruan pada latihan busur dan juring umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal luas juring diringkas oleh pakem cabang berikut: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal luas juring pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal luas juring dari awal sampai akhir: rumusan soal, penerapan pakem hukum kosinus, luas setengah bc sin A, dan Heron pada soal luas juring, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal luas juring yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal luas juring dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan busur dan juring dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal panjang busur") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal panjang busur" sebagai bekal masuk; tanpa bekal itu, soal luas juring kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem perbandingan demi-sami-desa pada segitiga siku-siku; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal luas juring sebagai bahan mentahnya.</p>
-
+  <p>Menerapkan langsung Bab 5.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada soal luas juring rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan busur dan juring. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Lupa mengubah diameter d ke jari-jari r.</p>
   </details>
-
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
+  <summary><h3>B. Latihan luas juring dan keliling juring</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung luas dan keliling berbagai sektor lingkaran, termasuk soal invers r dari luas.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan busur dan juring. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal campuran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Memakai kedua bentuk A = (1/2)r²θ dan A = (1/2)rs.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan busur dan juring</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>A = (1/2)r²θ = (1/2)rs; K = s + 2r.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal campuran, dibaca persis dalam pakem cabang Trigonometri: radian = busur/jari-jari dan 360 derajat = 2 pi. Pembaca dikenalkan pada kosakata pokoknya — soal campuran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan busur dan juring, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Pemilihan rumus paling ringkas mencegah perhitungan sudut yang tidak diperlukan (Abramson, 2015, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal campuran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal campuran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Cek besaran yang diketahui. 2. Pilih rumus luas paling langsung. 3. Untuk keliling, selalu tambahkan 2r.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan busur dan juring yang memuat soal campuran: diketahui dan ditanyakan ditulis lebih dulu, pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC diterapkan pada soal campuran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal campuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal campuran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: r = 10 cm, s = 16 cm ⇒ A = 80 cm² dan K = 36 cm. Latihan: bila A = 18π cm² dan θ = π/4 rad, tentukan jari-jari dan keliling juring.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan busur dan juring. Ruang subbab sebelumnya ("Soal luas juring") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Pastikan satuan luas berpangkat dua.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal luas juring" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem hukum kosinus, luas setengah bc sin A, dan Heron dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan busur dan juring. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pembahasan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan busur dan juring</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pembahasan dipahami mengikuti pakem cabang Trigonometri — radian = busur/jari-jari dan 360 derajat = 2 pi. Istilah penyusunnya — pembahasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan busur dan juring. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pembahasan bertumpu pada pakem cabang ini: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pembahasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan busur dan juring diambil kasus yang memuat pembahasan, lalu pembahasan dikerjakan mengikuti pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pembahasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pembahasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan busur dan juring dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Memeriksa panjang busur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa panjang busur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan latihan busur dan juring dengan pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menerapkan langsung Bab 6.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada pembahasan, kekeliruan khas pembaca adalah tertukar antara pembahasan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menjawab keliling juring dengan nilai busur saja.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa panjang busur</h3></summary>
-
+  <summary><h3>C. Latihan luas cincin-juring (annulus sector)</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung luas sapuan kipas, lintasan pelari lengkung, dan piringan berlubang.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa panjang busur secara tepat dalam rangkaian latihan busur dan juring. Pada akhir subbab, pembaca sanggup membedakan memeriksa panjang busur dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan busur dan juring.</p>
-
+  <p>Menggunakan A = (1/2)(R² − r²)θ.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa panjang busur dalam latihan busur dan juring</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dimensi hitung terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>A = (1/2)(R² − r²)θ.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa panjang busur, dibaca persis dalam pakem cabang Trigonometri: radian = busur/jari-jari dan 360 derajat = 2 pi. Istilah penyusunnya — memeriksa panjang busur — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan busur dan juring. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Selisih kuadrat jari-jari dapat difaktorkan menjadi (R − r)(R + r) untuk mempermudah hitung mental (Gelfand & Saul, 2001, Bab 1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa panjang busur.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa panjang busur, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Pastikan R > r. 2. Hitung R² − r². 3. Kalikan dengan (1/2)θ.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan busur dan juring yang memuat memeriksa panjang busur: diketahui dan ditanyakan ditulis lebih dulu, pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat diterapkan pada memeriksa panjang busur baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa panjang busur diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa panjang busur, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh: lintasan lengkung setengah lingkaran dengan R = 40 m dan r = 30 m memiliki luas (1/2)(1.600 − 900)π = 350π m². Latihan: hitung luas wiper sudut 150° dengan R = 60 cm dan r = 15 cm.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan busur dan juring. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulas keliling lintasan stadion lurus.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, memeriksa panjang busur kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan busur dan juring untuk dipakai pada bab berikutnya, "Soal cerita jarak tempuh roda". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Memperluas variasi geometri Bab 6D.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung selisih jari-jari terlebih dahulu lalu menguadratkannya.</p>
   </details>
-
+  <details>
+  <summary><h3>D. Latihan luas tembereng minor dan mayor</h3></summary>
+  <p><strong>Catatan:</strong> Menyelesaikan soal tembereng pada sudut istimewa (60°, 90°) dan sudut umum.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Mengaplikasikan A = (1/2)r²(θ − sin θ).</p>
+  <h4>Poin bahasan</h4>
+  <p>A_minor = (1/2)r²(θ − sin θ); A_mayor = πr² − A_minor.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Hasil eksak dipertahankan dengan bentuk π dan akar bila sudut merupakan sudut istimewa (Stewart dkk., 2016, Bab 6.1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Tentukan jenis tembereng (minor atau mayor). 2. Ubah sudut ke radian. 3. Evaluasi juring dan segitiga lalu selisihkan.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: r = 8 cm, θ = π/2 ⇒ A_minor = 16π − 32 ≈ 18,27 cm². Latihan: hitung luas tembereng minor dan mayor untuk r = 10 cm dan θ = 60°.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Gunakan kalkulator mode radian saat sudut bukan istimewa.</p>
+  <h4>Keterkaitan</h4>
+  <p>Penerapan langsung Bab 7.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa mengganti mode kalkulator ke radian saat mengevaluasi sin θ.</p>
+  </details>
+  <details>
+  <summary><h3>E. Latihan masalah optimasi sederhana keliling tetap</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan dimensi juring maksimum dengan variasi konteks pagar dan lempeng logam.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menggunakan kondisi puncak θ = 2 rad dan r = K/4.</p>
+  <h4>Poin bahasan</h4>
+  <p>A_max = K² / 16 pada θ = 2 rad.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kondisi θ = 2 rad berlaku universal tanpa memandang nilai keliling K > 0 (Gelfand & Saul, 2001, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Nyatakan K = 2r + s. 2. Substitusi ke A(r). 3. Verifikasi puncak pada r = K/4.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: lempeng juring ber-keliling 32 cm memiliki luas terbesar 32²/16 = 64 cm² pada r = 8 cm dan s = 16 cm. Latihan: bila ingin luas juring 25 m², berapa keliling minimum yang diperlukan?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Jawab latihan: K_min = √(16×25) = 20 m!</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan aljabar kuadrat dan geometri lingkaran.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira bentuk setengah lingkaran (θ = π) menghasilkan luas juring lebih besar dari θ = 2 rad.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 18: Soal cerita jarak tempuh roda</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Sudut, Ukuran Sudut, dan Busur Lingkaran" (Bidang Matematika, cabang Trigonometri, kelompok 01. Dasar Sudut dan Nilai Trigonometri). Isi bab bergerak melalui membaca jari-jari; Menghitung keliling; Menghitung putaran; Menyimpulkan jarak. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita jarak tempuh roda sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Menerjemahkan persoalan nyata — odometer sepeda, mobil, katrol, dan jam dinding — menjadi model panjang busur dan rotasi.</p>
   <details>
-  <summary><h3>A. Membaca jari-jari</h3></summary>
-
+  <summary><h3>A. Jarak tempuh kendaraan dari diameter ban dan putaran</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung jarak tempuh total dari ukuran ban (cm/inci) dan jumlah putaran.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca jari-jari secara tepat dalam rangkaian soal cerita jarak tempuh roda. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membaca jari-jari tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mengonversi diameter ban menjadi keliling lalu mengalikan jumlah putaran.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca jari-jari dalam soal cerita jarak tempuh roda</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; dimensi hitung terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Jarak = n × πd.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca jari-jari sebagaimana dirumuskan pakem cabang Trigonometri: radian = busur/jari-jari dan 360 derajat = 2 pi. Pembaca dikenalkan pada kosakata pokoknya — membaca jari-jari — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita jarak tempuh roda, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Untuk roda yang menggelinding murni tanpa slip, satu putaran penuh tepat memindahkan pusat roda sejauh keliling lingkaran luarnya (Abramson, 2015, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca jari-jari diringkas oleh pakem cabang berikut: perbandingan demi-sami-desa pada segitiga siku-siku. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca jari-jari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Ubah diameter ban ke meter. 2. Hitung keliling πd. 3. Kalikan dengan banyak putaran n.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca jari-jari dari awal sampai akhir: rumusan soal, penerapan pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine pada membaca jari-jari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca jari-jari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca jari-jari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Roda berdiameter 70 cm (0,7 m) berputar 500 kali menempuh 500 × 0,7π = 350π ≈ 1.099,56 m ≈ 1,10 km. Latihan: berapa kali ban berjari-jari 30 cm harus berputar untuk menempuh 3 km?</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita jarak tempuh roda. Ruang subbab berikutnya ("Menghitung keliling") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Mengabaikan deformasi elastis ban.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca jari-jari meletakkan bekal bagi seluruh rangkaian soal cerita jarak tempuh roda. Ke depan, hasilnya diteruskan ke "Menghitung keliling", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca jari-jari sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menghitung keliling</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung keliling secara tepat dalam rangkaian soal cerita jarak tempuh roda. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menghitung keliling tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung keliling dalam soal cerita jarak tempuh roda</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; kerangka kerja terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menghitung keliling dipahami mengikuti pakem cabang Trigonometri — vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Unsur istilah yang menyusunnya (menghitung keliling) diurai lebih dulu, sebab kekeliruan pada soal cerita jarak tempuh roda umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menghitung keliling bertumpu pada pakem cabang ini: hukum kosinus, luas setengah bc sin A, dan Heron. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menghitung keliling dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita jarak tempuh roda diambil kasus yang memuat menghitung keliling, lalu menghitung keliling dikerjakan mengikuti pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menghitung keliling dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menghitung keliling harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita jarak tempuh roda dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membaca jari-jari") dan subbab berikutnya ("Menghitung putaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca jari-jari" sebagai bekal masuk; tanpa bekal itu, menghitung keliling kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung putaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan soal cerita jarak tempuh roda dengan pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Aplikasi nyata dari Bab 5 dan Bab 9.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menghitung keliling, kekeliruan khas pembaca adalah tertukar antara menghitung keliling dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengalikan jumlah putaran dengan luas lingkaran πr² alih-alih keliling.</p>
   </details>
-
   <details>
-  <summary><h3>C. Menghitung putaran</h3></summary>
-
+  <summary><h3>B. Mengukur kelajuan kendaraan dari rpm roda</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan putaran mesin/roda (rpm) ke kecepatan jalan dalam km/jam.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung putaran secara tepat dalam rangkaian soal cerita jarak tempuh roda. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menghitung putaran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menerapkan v = rω dengan konversi m/s ke km/jam (kali 3,6).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung putaran dalam soal cerita jarak tempuh roda</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; dimensi hitung terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
+  <p>v (m/s) = (π d · rpm) / 60; v (km/jam) = 3,6 · v (m/s).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menghitung putaran dipahami mengikuti pakem cabang Trigonometri — sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Pembaca dikenalkan pada kosakata pokoknya — menghitung putaran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita jarak tempuh roda, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Kelajuan translasi pusat roda yang menggelinding tanpa slip identik dengan kelajuan tangensial titik tepinya (Stewart dkk., 2016, Bab 6.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menghitung putaran bertumpu pada pakem cabang ini: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menghitung putaran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Hitung ω = π·rpm/30. 2. Hitung v = rω (m/s). 3. Kalikan 3,6 untuk km/jam.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita jarak tempuh roda diambil kasus yang memuat menghitung putaran, lalu menghitung putaran dikerjakan mengikuti pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menghitung putaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menghitung putaran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Ban berjari-jari 0,32 m berputar 600 rpm: ω = 20π rad/s → v = 6,4π ≈ 20,11 m/s ≈ 72,38 km/jam! Latihan: hitung rpm roda r = 0,35 m ketika mobil melaju 90 km/jam.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita jarak tempuh roda dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menghitung keliling") dan subbab berikutnya ("Menyimpulkan jarak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Mengasumsikan jari-jari efektif konstan.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung keliling" sebagai bekal masuk; tanpa bekal itu, menghitung putaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan jarak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan soal cerita jarak tempuh roda dengan pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Menghubungkan Bab 9C–D dengan kehidupan sehari-hari.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menghitung putaran, kekeliruan khas pembaca adalah tertukar antara menghitung putaran dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Membagi dengan 3,6 alih-alih mengalikan saat mengubah m/s ke km/jam.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyimpulkan jarak</h3></summary>
-
+  <summary><h3>C. Jarak lintas dua titik sudut berbeda pada jarum jam</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung panjang busur dan selisih jarak ujung jarum jam dan jarum menit.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan jarak secara tepat dalam rangkaian soal cerita jarak tempuh roda. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan jarak dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Menghitung sudut putar masing-masing jarum per menit dan per jam.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan jarak dalam soal cerita jarak tempuh roda</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; kerangka kerja terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>ω_menit = 6°/menit (π/30 rad/menit); ω_jam = 0,5°/menit (π/360 rad/menit).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan jarak, dibaca persis dalam pakem cabang Trigonometri: radian = busur/jari-jari dan 360 derajat = 2 pi. Istilah penyusunnya — menyimpulkan jarak — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita jarak tempuh roda. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Jarum menit menyelesaikan 1 putaran per 60 menit (6°/menit), sedangkan jarum jam memerlukan 720 menit (0,5°/menit) (Gelfand & Saul, 2001, Bab 1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan jarak.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan jarak, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Tentukan lama waktu Δt (menit). 2. Hitung Δθ = ω·Δt (dalam radian). 3. Kalikan dengan panjang jarum r.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita jarak tempuh roda yang memuat menyimpulkan jarak: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] diterapkan pada menyimpulkan jarak baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan jarak diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan jarak, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Jarum menit sepanjang 15 cm selama 20 menit menempuh sudut 2π/3 rad → busur 15 × 2π/3 = 10π ≈ 31,42 cm. Latihan: berapa cm yang ditempuh jarum jam sepanjang 10 cm selama 3 jam 30 menit?</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita jarak tempuh roda dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menghitung putaran") dan subbab berikutnya ("Mencatat hasil dalam radian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak membahas sudut terkecil di antara kedua jarum (kecuali sekilas sebagai bonus).</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung putaran" sebagai bekal masuk; tanpa bekal itu, menyimpulkan jarak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil dalam radian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Latihan favorit sudut kontinu berbasis waktu.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan jarak ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengira jarum jam diam di angka 3 pada pukul 03.30.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat hasil dalam radian</h3></summary>
-
+  <summary><h3>D. Mekanisme kerekan/katrol penarik beban vertikal</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung ketinggian angkat beban dari sudut putar drum penggulung tali.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil dalam radian secara tepat dalam rangkaian soal cerita jarak tempuh roda. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dalam radian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Mengaitkan Δh = r·θ_total (termasuk banyak putaran).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam radian dalam soal cerita jarak tempuh roda</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; dimensi hitung terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
+  <p>Δh = r · θ_total = 2π r · n.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil dalam radian, dibaca persis dalam pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil dalam radian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita jarak tempuh roda, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Setiap radian rotasi drum penggulung berjari-jari r menggulung tali sepanjang r, sehingga mengangkat beban tepat sejauh s = rθ (Abramson, 2015, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: radian = busur/jari-jari dan 360 derajat = 2 pi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil dalam radian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil dalam radian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Pastikan jari-jari efektif drum r (dalam m). 2. Hitung total radian rotasi. 3. Peroleh tinggi angkat Δh.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita jarak tempuh roda yang memuat mencatat hasil dalam radian: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah diterapkan pada mencatat hasil dalam radian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil dalam radian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil dalam radian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Drum katrol r = 0,25 m diputar 8 putaran penuh (16π rad) menarik beban naik sejauh 0,25 × 16π = 4π ≈ 12,57 m. Latihan: berapa putaran diperlukan untuk mengangkat beban 10 m memakai drum berdiameter 40 cm?</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita jarak tempuh roda dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan jarak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Mengabaikan pertambahan radius akibat lapisan tali yang bertumpuk.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan jarak" sebagai bekal masuk; tanpa bekal itu, mencatat hasil dalam radian kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita jarak tempuh roda untuk dipakai pada bab berikutnya, "Kajian kasus pembagian lingkaran pada piringan mesin". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Penerapan Bab 11E (putaran penuh tidak boleh direduksi).</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat hasil dalam radian ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (radian = busur/jari-jari dan 360 derajat = 2 pi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mereduksi 8 putaran menjadi 0° lalu menyimpulkan beban tidak berpindah!</p>
   </details>
-
+  <details>
+  <summary><h3>E. Galat odometer akibat mengganti ukuran ban</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis selisih pembacaan jarak tempuh bila ban standar diganti ban berdiameter lebih besar.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Menghitung rasio kesalahan (d_baru − d_lama) / d_lama.</p>
+  <h4>Poin bahasan</h4>
+  <p>Jarak_aktual = Jarak_terbaca × (d_baru / d_lama).</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Odometer menghitung jumlah putaran poros; bila keliling ban membesar, jarak nyata per putaran melampaui kalibrasi pabrik (Stewart dkk., 2016, Bab 6.1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Hitung rasio keliling baru terhadap lama = d_baru / d_lama. 2. Kalikan jarak terbaca dengan rasio tersebut.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Jika ban d = 60 cm diganti d = 66 cm (+10%), saat odometer membaca 100 km jarak sebenarnya sudah 110 km! Latihan: bila speedometer menunjuk 80 km/jam pada ban baru tersebut, berapa kelajuan sebenarnya?</p>
+  <h4>Batas Cakupan</h4>
+  <p>Asumsi tidak ada kalibrasi ulang komputer kendaraan.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menunjukkan kegunaan analisis perbandingan sederhana dari rumus keliling.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan ban lebih besar membuat odometer membaca terlalu jauh.</p>
+  </details>
 </details>
 
 <details>
 <summary><h2>Bab 19: Kajian kasus pembagian lingkaran pada piringan mesin</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Sudut, Ukuran Sudut, dan Busur Lingkaran" (Bidang Matematika, cabang Trigonometri, kelompok 01. Dasar Sudut dan Nilai Trigonometri). Isi bab bergerak melalui membaca ukuran piringan; Membagi sudut sama besar; Memeriksa panjang busur; Menyusun laporan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus pembagian lingkaran pada piringan mesin sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Studi kasus terpadu merancang indeks pembagian lingkaran (indexing plate) pada piringan mesin: lubang baut, toleransi sudut DMS, panjang busur antar lubang, dan jarak tali busur.</p>
   <details>
-  <summary><h3>A. Membaca ukuran piringan</h3></summary>
-
+  <summary><h3>A. Spesifikasi piringan mesin dan pembagian N sektor</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan parameter desain: piringan logam berdiameter D = 240 mm (r = 120 mm) dengan N = 12 lubang simetris pada lingkaran baut.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca ukuran piringan secara tepat dalam rangkaian kajian kasus pembagian lingkaran pada piringan mesin. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membaca ukuran piringan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menghitung sudut antar lubang Δθ = 360°/N = 2π/N.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca ukuran piringan dalam kajian kasus pembagian lingkaran pada piringan mesin</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
+  <p>D = 240 mm, r_baut = 100 mm, N = 12 ⇒ Δθ = 30° = π/6 rad.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membaca ukuran piringan dipahami mengikuti pakem cabang Trigonometri — sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Istilah penyusunnya — membaca ukuran piringan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus pembagian lingkaran pada piringan mesin. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pada piringan pembagi (bolt circle) berjari-jari r_baut dengan N lubang berjarak seragam, sudut pusat antara dua lubang berurutan adalah 2π/N radian (Stewart dkk., 2016, Bab 6.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membaca ukuran piringan bertumpu pada pakem cabang ini: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membaca ukuran piringan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Pisahkan diameter luar piringan dari diameter lingkaran baut. 2. Hitung Δθ = 360°/N dan 2π/N. 3. Daftarkan posisi sudut lubang ke-k: θ_k = k·Δθ.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus pembagian lingkaran pada piringan mesin diambil kasus yang memuat membaca ukuran piringan, lalu membaca ukuran piringan dikerjakan mengikuti pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membaca ukuran piringan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membaca ukuran piringan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Untuk N = 12 pada r_baut = 100 mm: Δθ = 30° = π/6 rad; lubang ke-0 di 0°, ke-1 di 30°, ..., ke-11 di 330°. Latihan: susun daftar sudut untuk desain N = 8 lubang.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus pembagian lingkaran pada piringan mesin dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Membagi sudut sama besar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mengulas kekuatan tarik baut atau ketebalan pelat.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca ukuran piringan meletakkan bekal bagi seluruh rangkaian kajian kasus pembagian lingkaran pada piringan mesin. Ke depan, hasilnya diteruskan ke "Membagi sudut sama besar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan kajian kasus pembagian lingkaran pada piringan mesin dengan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Membagi sudut sama besar</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membagi sudut sama besar secara tepat dalam rangkaian kajian kasus pembagian lingkaran pada piringan mesin. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membagi sudut sama besar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membagi sudut sama besar dalam kajian kasus pembagian lingkaran pada piringan mesin</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membagi sudut sama besar, dibaca persis dalam pakem cabang Trigonometri: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Pembaca dikenalkan pada kosakata pokoknya — membagi sudut sama besar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus pembagian lingkaran pada piringan mesin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membagi sudut sama besar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membagi sudut sama besar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus pembagian lingkaran pada piringan mesin yang memuat membagi sudut sama besar: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah diterapkan pada membagi sudut sama besar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membagi sudut sama besar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membagi sudut sama besar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus pembagian lingkaran pada piringan mesin. Ruang subbab sebelumnya ("Membaca ukuran piringan") dan subbab berikutnya ("Memeriksa panjang busur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca ukuran piringan" sebagai bekal masuk; tanpa bekal itu, membagi sudut sama besar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa panjang busur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Memadukan Bab 1–4 dan Bab 14E dalam satu studi kasus nyata.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada membagi sudut sama besar ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menggunakan diameter luar 240 mm sebagai jari-jari lingkaran baut.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa panjang busur</h3></summary>
-
+  <summary><h3>B. Pembagian tak habis (N = 7 dan N = 9) dalam format DMS</h3></summary>
+  <p><strong>Catatan:</strong> Menangani sudut antar lubang ketika 360° tidak habis dibagi N.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa panjang busur secara tepat dalam rangkaian kajian kasus pembagian lingkaran pada piringan mesin. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa panjang busur tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Mengubah sudut pecahan derajat ke DMS akurat dengan pembulatan terkontrol.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa panjang busur dalam kajian kasus pembagian lingkaran pada piringan mesin</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>N = 7 ⇒ Δθ = 51° 25′ 42,86″; N = 9 ⇒ Δθ = 40° 00′ 00″.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa panjang busur sebagaimana dirumuskan pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — memeriksa panjang busur — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus pembagian lingkaran pada piringan mesin. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Pengaturan kepala pembagi (dividing head) bengkel membutuhkan ketelitian DMS dan akumulasi posisi absolut agar galat tidak menumpuk (Abramson, 2015, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa panjang busur diringkas oleh pakem cabang berikut: radian = busur/jari-jari dan 360 derajat = 2 pi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa panjang busur pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>1. Hitung sudut absolut k·(360°/N) langsung dari rasio, bukan menjumlahkan nilai terbulat berulang. 2. Ubah tiap posisi ke DMS.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa panjang busur dari awal sampai akhir: rumusan soal, penerapan pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine pada memeriksa panjang busur, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa panjang busur yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa panjang busur dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada N = 7, lubang ke-1 = 51° 25′ 43″, ke-2 = 102° 51′ 26″ (bukan 2 × 43″ = 86″ yang menumpuk galat!), ..., ke-6 = 308° 34′ 17″. Latihan: hitung posisi lubang ke-3 untuk N = 7 dan N = 11.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus pembagian lingkaran pada piringan mesin. Ruang subbab sebelumnya ("Membagi sudut sama besar") dan subbab berikutnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Hanya berfokus pada aritmetika sudut indeks.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membagi sudut sama besar" sebagai bekal masuk; tanpa bekal itu, memeriksa panjang busur kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun laporan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa panjang busur sebagai bahan mentahnya.</p>
-
+  <p>Penerapan langsung Bab 2B–C dan pengendalian galat pembulatan.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa panjang busur rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kajian kasus pembagian lingkaran pada piringan mesin. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem radian = busur/jari-jari dan 360 derajat = 2 pi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menjumlahkan nilai DMS yang sudah dibulatkan sehingga lubang terakhir bergeser dari 360°.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyusun laporan</h3></summary>
-
+  <summary><h3>C. Jarak busur vs jarak lurus (tali busur) antar lubang</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung jarak sepanjang keliling lingkaran baut s serta jarak lurus c untuk pemeriksaan jangka sorong.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun laporan secara tepat dalam rangkaian kajian kasus pembagian lingkaran pada piringan mesin. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyusun laporan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Membandingkan s = r·Δθ dengan c = 2r·sin(Δθ/2).</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun laporan dalam kajian kasus pembagian lingkaran pada piringan mesin</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; kerangka kerja terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>s = r Δθ; c = 2 r sin(Δθ / 2).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun laporan, dibaca persis dalam pakem cabang Trigonometri: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Unsur istilah yang menyusunnya (menyusun laporan) diurai lebih dulu, sebab kekeliruan pada kajian kasus pembagian lingkaran pada piringan mesin umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada pengukuran bengkel, jangka sorong mengukur panjang tali busur lurus c, bukan panjang busur lengkung s (Gelfand & Saul, 2001, Bab 1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun laporan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun laporan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Hitung busur s = r_baut·(2π/N). 2. Hitung tali busur c = 2·r_baut·sin(π/N). 3. Catat selisih s − c.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus pembagian lingkaran pada piringan mesin yang memuat menyusun laporan: diketahui dan ditanyakan ditulis lebih dulu, pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier diterapkan pada menyusun laporan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun laporan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun laporan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Untuk N = 12 dan r_baut = 100 mm: s = 100(π/6) ≈ 52,36 mm, sedangkan c = 200·sin(15°) ≈ 51,76 mm (selisih 0,60 mm!). Latihan: hitung s dan c untuk desain N = 6 lubang (petunjuk: c = r_baut = 100 mm!).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus pembagian lingkaran pada piringan mesin. Ruang subbab sebelumnya ("Memeriksa panjang busur") dan subbab berikutnya ("Sudut pada putaran roda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Memperkenalkan rumus tali busur sebagai jembatan menuju Buku 02.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa panjang busur" sebagai bekal masuk; tanpa bekal itu, menyusun laporan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sudut pada putaran roda", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem radian = busur/jari-jari dan 360 derajat = 2 pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menjelaskan secara konkret pentingnya membedakan busur dan tali busur.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun laporan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Memeriksa jarak dua lubang memakai jangka sorong lalu mengharapkan angka s = 52,36 mm.</p>
   </details>
-
   <details>
-  <summary><h3>E. Sudut pada putaran roda</h3></summary>
-
+  <summary><h3>D. Luas juring pendinginan dan pengurangan material</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung luas tiap sektor piringan serta luas bersih logam setelah dibuat N lubang.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sudut pada putaran roda secara tepat dalam rangkaian kajian kasus pembagian lingkaran pada piringan mesin. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sudut pada putaran roda tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Menggabungkan luas juring A = (1/2)r²Δθ dan luas lubang kecil πr_lubang².</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sudut pada putaran roda dalam kajian kasus pembagian lingkaran pada piringan mesin</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
+  <p>A_sektor = (1/2) R² Δθ; A_bersih = π R² − N π r_l².</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sudut pada putaran roda dipahami mengikuti pakem cabang Trigonometri — lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Unsur istilah yang menyusunnya (sudut pada putaran roda) diurai lebih dulu, sebab kekeliruan pada kajian kasus pembagian lingkaran pada piringan mesin umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pembagian bidang piringan menjadi N sektor kongruen memastikan distribusi massa simetris di sekitar sumbu putar (Stewart dkk., 2016, Bab 6.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sudut pada putaran roda bertumpu pada pakem cabang ini: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sudut pada putaran roda dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>1. Hitung luas satu sektor piringan luar R = 120 mm. 2. Kurangkan luas satu lubang r_l = 8 mm di tiap sektor. 3. Kalikan N untuk total.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus pembagian lingkaran pada piringan mesin diambil kasus yang memuat sudut pada putaran roda, lalu sudut pada putaran roda dikerjakan mengikuti pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sudut pada putaran roda dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sudut pada putaran roda harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Tiap sektor N = 12: A_sektor = (1/2)(120²)(π/6) = 1.200π ≈ 3.769,91 mm²; satu lubang r_l = 8 mm berluas 64π ≈ 201,06 mm²; sisa bersih ≈ 3.568,85 mm² per sektor. Latihan: hitung persentase logam yang hilang akibat 12 lubang tersebut.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus pembagian lingkaran pada piringan mesin dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyusun laporan") dan subbab berikutnya ("Mencatat hasil dalam radian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Tidak mencakup analisis tegangan mekanis.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun laporan" sebagai bekal masuk; tanpa bekal itu, sudut pada putaran roda kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil dalam radian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan kajian kasus pembagian lingkaran pada piringan mesin dengan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Penerapan gabungan Bab 6 dan geometri lingkaran.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa mengalikan luas lubang dengan N saat menghitung luas total sisa.</p>
   </details>
-
   <details>
-  <summary><h3>F. Mencatat hasil dalam radian</h3></summary>
-
+  <summary><h3>E. Evaluasi toleransi sudut dan penutupan Buku 01</h3></summary>
+  <p><strong>Catatan:</strong> Menilai dampak toleransi sudut ±0,1° terhadap pergeseran posisi lubang di tepi piringan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil dalam radian secara tepat dalam rangkaian kajian kasus pembagian lingkaran pada piringan mesin. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil dalam radian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Menerapkan Δs = r·Δθ_tol dalam radian untuk konversi toleransi sudut ke milimeter.</p>
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam radian dalam kajian kasus pembagian lingkaran pada piringan mesin</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
+  <p>Δs = r · (0,1° × π/180) ≈ 0,001745 r.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil dalam radian, dibaca persis dalam pakem cabang Trigonometri: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Unsur istilah yang menyusunnya (mencatat hasil dalam radian) diurai lebih dulu, sebab kekeliruan pada kajian kasus pembagian lingkaran pada piringan mesin umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Pada jari-jari lingkaran baut r = 100 mm, toleransi sudut sebesar ±0,1° menghasilkan pergeseran busur ±0,175 mm (Abramson, 2015, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil dalam radian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil dalam radian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>1. Konversi batas toleransi derajat ke radian. 2. Kalikan dengan jari-jari lingkaran baut. 3. Bandingkan dengan kelonggaran lubang baut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus pembagian lingkaran pada piringan mesin yang memuat mencatat hasil dalam radian: diketahui dan ditanyakan ditulis lebih dulu, pakem radian = busur/jari-jari dan 360 derajat = 2 pi diterapkan pada mencatat hasil dalam radian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil dalam radian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil dalam radian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Jika kelonggaran baut yang diizinkan ±0,2 mm, maka toleransi sudut ±0,1° (±0,175 mm) masih aman; namun bila r diperbesar menjadi 200 mm, pergeseran menjadi ±0,349 mm (melebihi batas!). Latihan: tentukan toleransi sudut maksimum (dalam menit busur) agar Δs ≤ 0,1 mm pada r = 100 mm.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus pembagian lingkaran pada piringan mesin. Ruang subbab sebelumnya ("Sudut pada putaran roda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Batas akhir Buku 01; seluruh perbandingan trigonometri segitiga siku-siku dimulai pada Buku 02.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sudut pada putaran roda" sebagai bekal masuk; tanpa bekal itu, mencatat hasil dalam radian kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 01. Dasar Sudut dan Nilai Trigonometri. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Menutup seluruh rangkaian 19 bab Buku 01 dengan aplikasi presisi industri.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira toleransi sudut ±0,1° menghasilkan pergeseran milimeter yang sama untuk semua ukuran piringan.</p>
   </details>
-
+  <details>
+  <summary><h3>F. Daftar periksa penguasaan ukuran sudut dan busur</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum standar kesiapan pembaca sebelum melangkah ke Buku 02 (Perbandingan Trigonometri dan Segitiga Siku-Siku).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Memverifikasi kemampuan konversi, perhitungan busur/juring/tembereng, dan disiplin satuan.</p>
+  <h4>Poin bahasan</h4>
+  <p>4 pilar: DMS ↔ DD ↔ rad; s = rθ; A = (1/2)r²θ; koterminal mod 360°.</p>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kesiapan menuju Buku 02 tercapai bila pembaca bebas dari kesalahan pencampuran satuan derajat-radian dan menguasai dekomposisi kuadran (Abramson, 2015; Gelfand & Saul, 2001; Stewart dkk., 2016).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Uji ulang 1 konversi DMS → rad. 2. Uji ulang 1 soal busur/juring/tembereng. 3. Uji ulang 1 soal koterminal negatif.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Tantangan akhir: pada jam dinding dengan r_menit = 14 cm, berapa sudut (dalam radian dan derajat) dan panjang busur yang ditempuh selama 35 menit? (Jawab: 7π/6 rad = 210°, s ≈ 51,31 cm). Latihan: hitung pula luas juring yang disapu jarum tersebut.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mengulas rumus sinus/kosinus segitiga siku-siku (milik Buku 02).</p>
+  <h4>Keterkaitan</h4>
+  <p>Transisi resmi dari Buku 01 ke Buku 02.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melompat ke Buku 02 sebelum menguasai konversi derajat–radian tanpa salah.</p>
+  </details>
 </details>
