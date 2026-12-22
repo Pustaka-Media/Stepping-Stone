@@ -1,4397 +1,1367 @@
 <h1>Pertidaksamaan Trigonometri</h1>
-
 <h2>Daftar Bab Buku 15</h2>
-
-<p><strong>Batas Cakupan:</strong> pertidaksamaan trigonometri beserta interval solusinya di lingkaran satuan; persamaan trigonometri menjadi milik Buku 14, dan penerapan model periodik menjadi milik Buku 08.</p>
+<p><strong>Batas Cakupan:</strong> pertidaksamaan trigonometri beserta interval solusinya di lingkaran satuan, garis bilangan periodik, grafik fungsi, pemfaktoran kuadrat, tabel tanda, dan aplikasi selang waktu aman; penyelesaian persamaan trigonometri menjadi milik Buku 14, sedangkan pembangunan model periodik penuh menjadi milik Buku 08.</p>
+<h2>Daftar Pustaka Utama</h2>
+<ul>
+  <li>Lial, M. L., Hornsby, J., Schneider, D. I., &amp; Daniels, C. J. (2021). <em>Trigonometry</em> (ed. ke-12). Pearson. ISBN 978-0-13-592418-1.</li>
+  <li>Stewart, J., Redlin, L., &amp; Watson, S. (2016). <em>Precalculus: Mathematics for Calculus</em> (ed. ke-7). Cengage Learning. ISBN 978-1-305-07175-9.</li>
+  <li>Abramson, J. (2021). <em>Algebra and Trigonometry 2e</em>. OpenStax, Rice University. ISBN 978-1-711494-03-6.</li>
+  <li>Gelfand, I. M., &amp; Saul, M. (2001). <em>Trigonometry</em>. Birkh&#228;user. ISBN 0-8176-3914-4.</li>
+</ul>
 
 <details>
-<summary><h2>Bab 1: Gagasan pertidaksamaan trigonometri</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pertidaksamaan Trigonometri" (Bidang Matematika, cabang Trigonometri, kelompok 03. Identitas dan Persamaan Trigonometri). Isi bab bergerak melalui nilai fungsi dibandingkan; Contoh sinus lebih dari setengah; Memeriksa daerah; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan pertidaksamaan trigonometri sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 1: Konsep Dasar Pertidaksamaan Trigonometri</h2></summary>
+<p><strong>Catatan:</strong> Bab ini meletakkan fondasi makna pertidaksamaan trigonometri, notasi interval, perbedaan terhadap persamaan, serta peran domain dan batas nilai fungsi. Penyelesaian persamaan murni menjadi milik Buku 14.</p>
   <details>
-  <summary><h3>A. Nilai fungsi dibandingkan</h3></summary>
-
+  <summary><h3>A. Perbedaan pertidaksamaan trigonometri dan persamaan trigonometri</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan solusi titik diskrit pada persamaan dari himpunan interval pada pertidaksamaan. Rujukan utama: Lial dkk. (2021) §6.2; Stewart dkk. (2016) §7.4.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nilai fungsi dibandingkan secara tepat dalam rangkaian gagasan pertidaksamaan trigonometri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil nilai fungsi dibandingkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok nilai fungsi dibandingkan dalam gagasan pertidaksamaan trigonometri</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti nilai fungsi dibandingkan sebagaimana dirumuskan pakem cabang Trigonometri: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Pembaca dikenalkan pada kosakata pokoknya — nilai fungsi dibandingkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan pertidaksamaan trigonometri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur nilai fungsi dibandingkan diringkas oleh pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi nilai fungsi dibandingkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus nilai fungsi dibandingkan dari awal sampai akhir: rumusan soal, penerapan pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat pada nilai fungsi dibandingkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data nilai fungsi dibandingkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang nilai fungsi dibandingkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan pertidaksamaan trigonometri. Ruang subbab berikutnya ("Contoh sinus lebih dari setengah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, nilai fungsi dibandingkan meletakkan bekal bagi seluruh rangkaian gagasan pertidaksamaan trigonometri. Ke depan, hasilnya diteruskan ke "Contoh sinus lebih dari setengah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem hukum kosinus, luas setengah bc sin A, dan Heron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil nilai fungsi dibandingkan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan bentuk himpunan solusi persamaan versus pertidaksamaan trigonometri pada interval satu putaran [0, 2π).</p>
+  <h4>Poin bahasan</h4><p>Solusi persamaan berupa titik terisolasi; solusi pertidaksamaan berupa gabungan selang atau busur pada lingkaran satuan; peran tanda ketaksamaan ketat vs tak ketat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pertidaksamaan trigonometri memuat perbandingan fungsi trigonometri dengan konstanta atau fungsi lain melalui tanda kurang dari, lebih dari, ≤, atau ≥.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk sin x = 1/2 pada [0, 2π) diperoleh {π/6, 5π/6}; untuk sin x ≥ 1/2 diperoleh [π/6, 5π/6] dengan titik ujung termasuk.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bandingkan sin x = 0 dan sin x &gt; 0 pada [0, 2π); persamaan menghasilkan {0, π}, sedangkan pertidaksamaan menghasilkan (0, π). Latihan: nyatakan selisih solusi cos x = 0 dan cos x ≥ 0 pada [0, 2π).</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengulang teknik pencarian akar persamaan trigonometri dari Buku 14.</p>
+  <h4>Keterkaitan</h4><p>Menjembatani Buku 14 menuju analisis selang pada Bab 1B dan Bab 2. Sumber: Lial dkk. (2021) §6.2; Stewart dkk. (2016) §7.4.</p>
+  <h4>Kesalahan umum</h4><p>Menuliskan jawaban pertidaksamaan sebagai daftar titik terpisah seperti persamaan.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh sinus lebih dari setengah</h3></summary>
-
+  <summary><h3>B. Notasi interval terbuka, tertutup, dan setengah terbuka</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan penulisan baku kurung siku dan kurung biasa untuk batas interval solusi sudut. Rujukan utama: Lial dkk. (2021) §4.1; Abramson (2021).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh sinus lebih dari setengah secara tepat dalam rangkaian gagasan pertidaksamaan trigonometri. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh sinus lebih dari setengah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh sinus lebih dari setengah dalam gagasan pertidaksamaan trigonometri</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh sinus lebih dari setengah sebagaimana dirumuskan pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — contoh sinus lebih dari setengah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan pertidaksamaan trigonometri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh sinus lebih dari setengah diringkas oleh pakem cabang berikut: hukum kosinus, luas setengah bc sin A, dan Heron. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh sinus lebih dari setengah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh sinus lebih dari setengah dari awal sampai akhir: rumusan soal, penerapan pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine pada contoh sinus lebih dari setengah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh sinus lebih dari setengah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh sinus lebih dari setengah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan pertidaksamaan trigonometri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Nilai fungsi dibandingkan") dan subbab berikutnya ("Memeriksa daerah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Nilai fungsi dibandingkan" sebagai bekal masuk; tanpa bekal itu, contoh sinus lebih dari setengah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa daerah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh sinus lebih dari setengah sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menuliskan himpunan solusi pertidaksamaan trigonometri menggunakan notasi interval dan notasi pembentuk himpunan secara konsisten.</p>
+  <h4>Poin bahasan</h4><p>Konvensi [a, b] untuk ≤ atau ≥; (a, b) untuk ketaksamaan ketat; penggunaan gabungan ∪ untuk dua selang terpisah; larangan kurung siku pada titik tak terdefinisi.</p>
+  <h4>Definisi &amp; notasi</h4><p>[a, b] = {x ∈ ℝ : a ≤ x ≤ b}; (a, b) = {x ∈ ℝ : a kurang dari x kurang dari b}; himpunan kosong ditulis ∅.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah penentuan jenis kurung: periksa tanda ketaksamaan dan periksa keanggotaan titik ujung di domain fungsi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: cos x ≤ 1/2 pada [0, 2π] ditulis [π/3, 5π/3]; sedangkan cos x ≤ 1/2 untuk tan x terdefinisi pada [0, 2π] mengecualikan π/2 dan 3π/2 sehingga menjadi [π/3, π/2) ∪ (π/2, 3π/2) ∪ (3π/2, 5π/3]. Latihan: ubah 0 ≤ x ≤ π/4 ke notasi interval.</p>
+  <h4>Batas Cakupan</h4><p>Hanya membahas subset garis bilangan real ℝ; tidak membahas selang di bidang kompleks.</p>
+  <h4>Keterkaitan</h4><p>Menjadi bahasa baku bagi seluruh bab berikutnya hingga Bab 19. Sumber: Lial dkk. (2021) §4.1; Abramson (2021).</p>
+  <h4>Kesalahan umum</h4><p>Menutup kurung siku di titik ujung asimtot seperti x = π/2 pada fungsi tangen.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa daerah</h3></summary>
-
+  <summary><h3>C. Pengaruh batas daerah hasil terhadap eksistensi solusi</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan rentang nilai [-1, 1] untuk mendeteksi solusi trivial (∅ atau seluruh domain). Rujukan utama: Stewart dkk. (2016) §5.3; Lial dkk. (2021) §3.3.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa daerah secara tepat dalam rangkaian gagasan pertidaksamaan trigonometri. Pada akhir subbab, pembaca sanggup membedakan memeriksa daerah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan pertidaksamaan trigonometri.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa daerah dalam gagasan pertidaksamaan trigonometri</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa daerah, dibaca persis dalam pakem cabang Trigonometri: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Istilah penyusunnya — memeriksa daerah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan pertidaksamaan trigonometri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: perbandingan demi-sami-desa pada segitiga siku-siku. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa daerah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa daerah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan pertidaksamaan trigonometri yang memuat memeriksa daerah: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga diterapkan pada memeriksa daerah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa daerah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa daerah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan pertidaksamaan trigonometri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh sinus lebih dari setengah") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh sinus lebih dari setengah" sebagai bekal masuk; tanpa bekal itu, memeriksa daerah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu segera memutuskan kapan sebuah pertidaksamaan sinus atau kosinus memiliki solusi kosong atau mencakup seluruh domain.</p>
+  <h4>Poin bahasan</h4><p>Rentang baku -1 ≤ sin x ≤ 1 dan -1 ≤ cos x ≤ 1; kasus trivial tanpa perhitungan batas sudut; perbedaan terhadap tangen yang daerah hasilnya ℝ.</p>
+  <h4>Definisi &amp; notasi</h4><p>Solusi trivial penuh terjadi saat pernyataan benar untuk semua x di domain; solusi hampa (∅) terjadi saat pernyataan selalu salah.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika k &gt; 1: sin x &gt; k memiliki solusi ∅ dan sin x ≤ k memiliki solusi seluruh ℝ. Jika k &lt; -1: sin x &gt; k memiliki solusi ℝ dan sin x ≤ k memiliki solusi ∅.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: 2 sin x - 5 ≥ 0 setara sin x ≥ 5/2 sehingga solusi ∅; cos x ≥ -1,2 memiliki solusi seluruh ℝ. Latihan: tentukan solusi tanpa menghitung sudut invers untuk 3 cos x + 4 &gt; 0 dan 2 sin x + 3 ≤ 0.</p>
+  <h4>Batas Cakupan</h4><p>Berlaku untuk bentuk satu fungsi murni; kasus kombinasi linear a sin x + b cos x dibahas di Bab 11.</p>
+  <h4>Keterkaitan</h4><p>Memanfaatkan daerah hasil dari Buku 05 dan mempercepat penyaringan soal pada Bab 3 hingga Bab 5. Sumber: Stewart dkk. (2016) §5.3; Lial dkk. (2021) §3.3.</p>
+  <h4>Kesalahan umum</h4><p>Mencoba menghitung arcsin(1,5) saat memeriksa pertidaksamaan sin x ≤ 1,5.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>D. Peran batas domain soal (satu putaran vs seluruh garis real)</h3></summary>
+  <p><strong>Catatan:</strong> Menyelaraskan interval hasil dengan domain yang diminta agar tidak kehilangan atau menambah ujung putaran. Rujukan utama: Lial dkk. (2021) §6.2; Abramson (2021).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian gagasan pertidaksamaan trigonometri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam gagasan pertidaksamaan trigonometri</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; kerangka kerja terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Trigonometri — lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan pertidaksamaan trigonometri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: hukum kosinus, luas setengah bc sin A, dan Heron. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan pertidaksamaan trigonometri diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan pertidaksamaan trigonometri. Ruang subbab sebelumnya ("Memeriksa daerah") dan subbab berikutnya ("Menandai daerah solusi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa daerah" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menandai daerah solusi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan gagasan pertidaksamaan trigonometri dengan pakem perbandingan demi-sami-desa pada segitiga siku-siku; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membedakan penyajian solusi pada [0, 2π), [0, 2π], [-π, π], dan solusi periodik umum untuk x ∈ ℝ.</p>
+  <h4>Poin bahasan</h4><p>Efek inklusivitas titik ujung x = 0 dan x = 2π; konversi selang dari [0, 2π) ke [-π, π); penulisan keluarga selang dengan parameter k ∈ ℤ.</p>
+  <h4>Definisi &amp; notasi</h4><p>Domain dasar [0, 2π) mewakili satu siklus tanpa duplikasi; solusi umum ditulis sebagai ⋃_{k∈ℤ} [a + 2kπ, b + 2kπ].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk menggeser [a, b] ke domain [-π, π]: bila a &gt; π, kurangkan 2π dari kedua ujung selang tersebut.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sin x ≤ -1/2 pada [0, 2π) adalah [7π/6, 11π/6]; pada [-π, π] menjadi [-5π/6, -π/6]. Latihan: konversi solusi cos x ≥ 0 dari [0, 2π] ke [-π, π].</p>
+  <h4>Batas Cakupan</h4><p>Periode standar 2π untuk sinus dan kosinus; perubahan periode oleh argumen nx dibahas di Bab 6.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan transisi ke Bab 6 (periode berbeda) dan Bab 7 (gabungan interval periodik). Sumber: Lial dkk. (2021) §6.2; Abramson (2021).</p>
+  <h4>Kesalahan umum</h4><p>Menyertakan sekaligus 0 dan 2π saat domain soal tertulis setengah terbuka [0, 2π).</p>
   </details>
-
   <details>
-  <summary><h3>E. Menandai daerah solusi</h3></summary>
-
+  <summary><h3>E. Verifikasi solusi melalui titik uji dan pemeriksaan batas</h3></summary>
+  <p><strong>Catatan:</strong> Membangun kebiasaan memeriksa satu titik interior, satu titik eksterior, dan kedua ujung setiap interval. Rujukan utama: Stewart dkk. (2016) §7.4; Gelfand &amp; Saul (2001).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menandai daerah solusi secara tepat dalam rangkaian gagasan pertidaksamaan trigonometri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menandai daerah solusi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menandai daerah solusi dalam gagasan pertidaksamaan trigonometri</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menandai daerah solusi dipahami mengikuti pakem cabang Trigonometri — sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Pembaca dikenalkan pada kosakata pokoknya — menandai daerah solusi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan pertidaksamaan trigonometri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menandai daerah solusi bertumpu pada pakem cabang ini: hukum kosinus, luas setengah bc sin A, dan Heron. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menandai daerah solusi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan pertidaksamaan trigonometri diambil kasus yang memuat menandai daerah solusi, lalu menandai daerah solusi dikerjakan mengikuti pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menandai daerah solusi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menandai daerah solusi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan pertidaksamaan trigonometri. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa batas interval") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menandai daerah solusi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa batas interval", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan gagasan pertidaksamaan trigonometri dengan pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memvalidasi jawaban pertidaksamaan trigonometri menggunakan minimal tiga titik uji yang mewakili daerah benar, salah, dan batas.</p>
+  <h4>Poin bahasan</h4><p>Pemilihan sudut istimewa sebagai titik uji; pengujian terpisah untuk batas ketat vs tak ketat; pendeteksian batas terbalik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Titik uji adalah nilai xᵢ yang disubstitusikan ke pertidaksamaan awal untuk menguji kebenaran nilai logika pernyataan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Prosedur 3 titik: uji x_tengah ∈ (a, b), x_luar ∉ [a, b], serta x = a dan x = b terhadap tanda asli soal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: klaim solusi cos x ≥ 1/2 pada [0, 2π] adalah [0, π/3] ∪ [5π/3, 2π]; uji x = 0 (cos 0 = 1 ≥ 1/2, benar), x = π (cos π = -1, salah), x = π/3 (1/2 ≥ 1/2, benar). Latihan: rancang titik uji untuk sin x &lt; √2/2 pada [0, 2π].</p>
+  <h4>Batas Cakupan</h4><p>Tidak menggantikan pembuktian batas analitik; berfungsi sebagai lapis verifikasi akhir.</p>
+  <h4>Keterkaitan</h4><p>Dipakai ulang pada seluruh latihan dari Bab 3 sampai Bab 19. Sumber: Stewart dkk. (2016) §7.4; Gelfand &amp; Saul (2001).</p>
+  <h4>Kesalahan umum</h4><p>Menguji titik pada bentuk yang sudah dimodifikasi tanpa mengecek apakah operasi pembagian membalik tanda.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa batas interval</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa batas interval secara tepat dalam rangkaian gagasan pertidaksamaan trigonometri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa batas interval dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa batas interval dalam gagasan pertidaksamaan trigonometri</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa batas interval dipahami mengikuti pakem cabang Trigonometri — radian = busur/jari-jari dan 360 derajat = 2 pi. Pembaca dikenalkan pada kosakata pokoknya — memeriksa batas interval — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan pertidaksamaan trigonometri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa batas interval bertumpu pada pakem cabang ini: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa batas interval dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan pertidaksamaan trigonometri diambil kasus yang memuat memeriksa batas interval, lalu memeriksa batas interval dikerjakan mengikuti pakem hukum kosinus, luas setengah bc sin A, dan Heron sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa batas interval dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa batas interval harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan pertidaksamaan trigonometri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menandai daerah solusi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menandai daerah solusi" sebagai bekal masuk; tanpa bekal itu, memeriksa batas interval kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gagasan pertidaksamaan trigonometri untuk dipakai pada bab berikutnya, "Tanda fungsi pada lingkaran satuan". Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan gagasan pertidaksamaan trigonometri dengan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 2: Tanda fungsi pada lingkaran satuan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pertidaksamaan Trigonometri" (Bidang Matematika, cabang Trigonometri, kelompok 03. Identitas dan Persamaan Trigonometri). Isi bab bergerak melalui positif dan negatif per kuadran; Contoh sinus negatif; Memeriksa letak; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tanda fungsi pada lingkaran satuan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 2: Tanda Fungsi dan Busur Lingkaran Satuan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memetakan tanda positif-negatif keenam fungsi trigonometri pada empat kuadran dan memanfaatkan busur lingkaran satuan untuk membaca interval secara visual.</p>
   <details>
-  <summary><h3>A. Positif dan negatif per kuadran</h3></summary>
-
+  <summary><h3>A. Peta tanda sinus, kosinus, dan tangen pada empat kuadran</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan tanda ketiga fungsi utama beserta titik nol dan titik tak terdefinisinya. Rujukan utama: Lial dkk. (2021) §3.3; Stewart dkk. (2016) §5.1.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan positif dan negatif per kuadran secara tepat dalam rangkaian tanda fungsi pada lingkaran satuan. Pada akhir subbab, pembaca sanggup membedakan positif dari negatif per kuadran dan memilih pendekatan yang tepat untuk masing-masing di dalam tanda fungsi pada lingkaran satuan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok positif dalam tanda fungsi pada lingkaran satuan</li>
-    <li>Pokok negatif per kuadran pada subbab ini</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dimensi hitung terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti positif dan negatif per kuadran sebagaimana dirumuskan pakem cabang Trigonometri: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Unsur istilah yang menyusunnya (positif; negatif per kuadran) diurai lebih dulu, sebab kekeliruan pada tanda fungsi pada lingkaran satuan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur positif dan negatif per kuadran diringkas oleh pakem cabang berikut: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi positif dan negatif per kuadran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus positif dari awal sampai akhir: rumusan soal, penerapan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC pada positif dan negatif per kuadran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data positif yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang positif dan negatif per kuadran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tanda fungsi pada lingkaran satuan. Ruang subbab berikutnya ("Contoh sinus negatif") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, positif dan negatif per kuadran meletakkan bekal bagi seluruh rangkaian tanda fungsi pada lingkaran satuan. Ke depan, hasilnya diteruskan ke "Contoh sinus negatif", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil positif dan negatif per kuadran sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada positif dan negatif per kuadran rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tanda fungsi pada lingkaran satuan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan himpunan sudut dengan tanda positif, negatif, nol, atau tak terdefinisi untuk sin x, cos x, dan tan x pada [0, 2π).</p>
+  <h4>Poin bahasan</h4><p>Kuadran I (semua positif); Kuadran II (sinus positif); Kuadran III (tangen positif); Kuadran IV (kosinus positif); batas sumbu 0, π/2, π, 3π/2.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada lingkaran satuan x² + y² = 1: cos θ = x, sin θ = y, dan tan θ = y/x untuk x ≠ 0.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tanda sin θ = tanda y; tanda cos θ = tanda x; tanda tan θ = tanda(x·y) untuk x ≠ 0.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: tan θ &gt; 0 pada [0, 2π) terjadi di (0, π/2) ∪ (π, 3π/2). Latihan: tulis himpunan sudut [0, 2π) tempat sin θ &lt; 0 sekaligus cos θ &gt; 0.</p>
+  <h4>Batas Cakupan</h4><p>Membahas tanda terhadap ambang 0; ambang konstanta non-nol dibahas di Bab 3 hingga Bab 5.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar langsung bagi tabel tanda pada Bab 10. Sumber: Lial dkk. (2021) §3.3; Stewart dkk. (2016) §5.1.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan sudut sumbu seperti θ = π/2 ke dalam interval solusi tan θ &gt; 0.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh sinus negatif</h3></summary>
-
+  <summary><h3>B. Tanda fungsi kebalikan (kosekan, sekan, dan kotangen)</h3></summary>
+  <p><strong>Catatan:</strong> Menghubungkan tanda fungsi kebalikan dengan fungsi dasarnya sambil mengisolasi titik asimtot. Rujukan utama: Lial dkk. (2021) §3.3; Abramson (2021).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh sinus negatif secara tepat dalam rangkaian tanda fungsi pada lingkaran satuan. Pada akhir subbab, pembaca sanggup membedakan contoh sinus negatif dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tanda fungsi pada lingkaran satuan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh sinus negatif dalam tanda fungsi pada lingkaran satuan</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; kerangka kerja terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh sinus negatif dipahami mengikuti pakem cabang Trigonometri — lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Pembaca dikenalkan pada kosakata pokoknya — contoh sinus negatif — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tanda fungsi pada lingkaran satuan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh sinus negatif bertumpu pada pakem cabang ini: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh sinus negatif dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tanda fungsi pada lingkaran satuan diambil kasus yang memuat contoh sinus negatif, lalu contoh sinus negatif dikerjakan mengikuti pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh sinus negatif dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh sinus negatif harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tanda fungsi pada lingkaran satuan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Positif dan negatif per kuadran") dan subbab berikutnya ("Memeriksa letak") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Positif dan negatif per kuadran" sebagai bekal masuk; tanpa bekal itu, contoh sinus negatif kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa letak", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan tanda fungsi pada lingkaran satuan dengan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan tanda csc x, sec x, dan cot x dengan tetap mengecualikan titik nol penyebut.</p>
+  <h4>Poin bahasan</h4><p>Kesamaan tanda antara fungsi dan kebalikannya; domain terkecuali csc x (x ≠ kπ), sec x (x ≠ π/2 + kπ), cot x (x ≠ kπ).</p>
+  <h4>Definisi &amp; notasi</h4><p>csc x = 1/sin x (sin x ≠ 0); sec x = 1/cos x (cos x ≠ 0); cot x = cos x/sin x (sin x ≠ 0).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk setiap bilangan real r ≠ 0, tanda(1/r) = tanda(r); karena itu sec x &gt; 0 setara dengan cos x &gt; 0.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: cot x ≤ 0 pada (0, 2π) adalah [π/2, π) ∪ [3π/2, 2π). Latihan: tentukan solusi csc x &lt; 0 pada [0, 2π) dengan tanda kurung tepat.</p>
+  <h4>Batas Cakupan</h4><p>Pertidaksamaan berbentuk sec x &gt; k dengan k ≠ 0 dibahas secara penuh pada Bab 5.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 2A dan menjadi prasyarat Bab 5 dan Bab 9. Sumber: Lial dkk. (2021) §3.3; Abramson (2021).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap cot(π) = 0 padahal sin π = 0 membuat cot x tak terdefinisi di x = π.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa letak</h3></summary>
-
+  <summary><h3>C. Membaca busur solusi dengan garis mendatar y = c pada lingkaran satuan</h3></summary>
+  <p><strong>Catatan:</strong> Memvisualisasikan sin x ≥ c dan sin x ≤ c sebagai potongan busur di atas atau di bawah garis y = c. Rujukan utama: Stewart dkk. (2016) §5.1; Gelfand &amp; Saul (2001).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa letak secara tepat dalam rangkaian tanda fungsi pada lingkaran satuan. Pada akhir subbab, pembaca sanggup membedakan memeriksa letak dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tanda fungsi pada lingkaran satuan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa letak dalam tanda fungsi pada lingkaran satuan</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dimensi hitung terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa letak sebagaimana dirumuskan pakem cabang Trigonometri: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Unsur istilah yang menyusunnya (memeriksa letak) diurai lebih dulu, sebab kekeliruan pada tanda fungsi pada lingkaran satuan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa letak diringkas oleh pakem cabang berikut: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa letak pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa letak dari awal sampai akhir: rumusan soal, penerapan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah pada memeriksa letak, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa letak yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa letak dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tanda fungsi pada lingkaran satuan. Ruang subbab sebelumnya ("Contoh sinus negatif") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh sinus negatif" sebagai bekal masuk; tanpa bekal itu, memeriksa letak kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem hukum kosinus, luas setengah bc sin A, dan Heron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa letak sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa letak rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tanda fungsi pada lingkaran satuan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu melokalisasi busur solusi pertidaksamaan sinus langsung dari perpotongan garis mendatar dengan lingkaran satuan.</p>
+  <h4>Poin bahasan</h4><p>Garis y = c memotong lingkaran satuan di dua titik bila -1 &lt; c &lt; 1; pembacaan arah berlawanan jarum jam dari 0 hingga 2π; penanganan lompatan melewati sudut 0.</p>
+  <h4>Definisi &amp; notasi</h4><p>Busur solusi adalah himpunan titik (cos θ, sin θ) pada lingkaran satuan yang memenuhi syarat koordinat y terhadap konstanta c.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Irisan y = c dengan x² + y² = 1 menghasilkan dua sudut θ₁ = arcsin(c) dan θ₂ = π - arcsin(c) (dinormalisasi ke [0, 2π)).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk sin x ≤ 1/2 pada [0, 2π), busur di bawah y = 1/2 mencakup [0, π/6] ∪ [5π/6, 2π). Latihan: gambar lingkaran satuan dan arsir busur sin x ≥ -√3/2 pada [0, 2π).</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada pembacaan geometris lingkaran satuan; manipulasi aljabar dibahas pada Bab 8.</p>
+  <h4>Keterkaitan</h4><p>Mempermudah pemahaman Bab 3A–3D tanpa menghafal rumus interval. Sumber: Stewart dkk. (2016) §5.1; Gelfand &amp; Saul (2001).</p>
+  <h4>Kesalahan umum</h4><p>Membaca busur secara searah jarum jam sehingga urutan batas kiri dan kanan terbalik.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
+  <summary><h3>D. Membaca busur solusi dengan garis tegak x = c pada lingkaran satuan</h3></summary>
+  <p><strong>Catatan:</strong> Memvisualisasikan cos x ≥ c dan cos x ≤ c sebagai potongan busur di kanan atau kiri garis x = c. Rujukan utama: Stewart dkk. (2016) §5.1; Gelfand &amp; Saul (2001).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian tanda fungsi pada lingkaran satuan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam tanda fungsi pada lingkaran satuan</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; kerangka kerja terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat, dibaca persis dalam pakem cabang Trigonometri: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Pembaca dikenalkan pada kosakata pokoknya — mencatat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tanda fungsi pada lingkaran satuan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tanda fungsi pada lingkaran satuan yang memuat mencatat: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga diterapkan pada mencatat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tanda fungsi pada lingkaran satuan. Ruang subbab sebelumnya ("Memeriksa letak") dan subbab berikutnya ("Memeriksa batas interval") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa letak" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa batas interval", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan interval solusi pertidaksamaan kosinus dengan memotong lingkaran satuan memakai garis vertikal x = c.</p>
+  <h4>Poin bahasan</h4><p>Simetri atas-bawah terhadap sumbu mendatar; penggabungan busur yang melintasi sudut 0 / 2π; kasus khusus c = 0, ±1.</p>
+  <h4>Definisi &amp; notasi</h4><p>Titik potong x = c dengan lingkaran satuan adalah (c, ±√(1 - c²)) untuk -1 ≤ c ≤ 1.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Dua titik batas pada [0, 2π) adalah θ₁ = arccos(c) dan θ₂ = 2π - arccos(c).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: cos x &gt; -1/2 pada [0, 2π) berada di kanan x = -1/2, menghasilkan [0, 2π/3) ∪ (4π/3, 2π). Latihan: tentukan busur cos x ≤ √2/2 pada [-π, π].</p>
+  <h4>Batas Cakupan</h4><p>Hanya untuk sudut murni x; argumen linear ax + b ditangani di Bab 6.</p>
+  <h4>Keterkaitan</h4><p>Menjadi pasangan geometris bagi Bab 2C dan landasan Bab 4. Sumber: Stewart dkk. (2016) §5.1; Gelfand &amp; Saul (2001).</p>
+  <h4>Kesalahan umum</h4><p>Menyatukan [0, 2π/3) dan (4π/3, 2π) sebagai (4π/3, 2π/3) karena batas kiri melebihi batas kanan.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa batas interval</h3></summary>
-
+  <summary><h3>E. Interpretasi kemiringan garis untuk pertidaksamaan tangen</h3></summary>
+  <p><strong>Catatan:</strong> Memakai gradien garis sinar dari titik asal untuk membaca daerah solusi tan x &gt; m dan tan x &lt; m. Rujukan utama: Lial dkk. (2021) §4.3; Stewart dkk. (2016) §5.4.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa batas interval secara tepat dalam rangkaian tanda fungsi pada lingkaran satuan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa batas interval dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa batas interval dalam tanda fungsi pada lingkaran satuan</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dimensi hitung terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa batas interval, dibaca persis dalam pakem cabang Trigonometri: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Istilah penyusunnya — memeriksa batas interval — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tanda fungsi pada lingkaran satuan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa batas interval.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa batas interval, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tanda fungsi pada lingkaran satuan yang memuat memeriksa batas interval: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] diterapkan pada memeriksa batas interval baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa batas interval diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa batas interval, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tanda fungsi pada lingkaran satuan. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, memeriksa batas interval kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tanda fungsi pada lingkaran satuan untuk dipakai pada bab berikutnya, "Pertidaksamaan sinus lebih dari". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem perbandingan demi-sami-desa pada segitiga siku-siku dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menafsirkan tan x sebagai kemiringan garis melalui titik asal dan menentukan busur solusi pada satu periode (-π/2, π/2).</p>
+  <h4>Poin bahasan</h4><p>Sudut x memberi sinar dengan kemiringan m = tan x; garis x = 0 vertikal (asimtot); perulangan periodik setiap π radian.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk x ≠ π/2 + kπ, tan x sama dengan rasio y/x atau gradien sinar dari (0, 0) menuju (cos x, sin x).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pada periode utama (-π/2, π/2), tan x bersifat naik tegas sehingga tan x &gt; m setara dengan arctan(m) &lt; x &lt; π/2.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: tan x ≥ 1 pada (-π/2, π/2) adalah [π/4, π/2); pada [0, 2π) menjadi [π/4, π/2) ∪ [5π/4, 3π/2). Latihan: cari solusi tan x &lt; -√3 pada [0, 2π).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pertidaksamaan komposisi arctan(x) &gt; c.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar langsung bagi Bab 5. Sumber: Lial dkk. (2021) §4.3; Stewart dkk. (2016) §5.4.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan periode 2π untuk solusi umum tangen sehingga separuh selang solusi hilang.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 3: Pertidaksamaan sinus lebih dari</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pertidaksamaan Trigonometri" (Bidang Matematika, cabang Trigonometri, kelompok 03. Identitas dan Persamaan Trigonometri). Isi bab bergerak melalui dua potong busur; Contoh sinus x lebih dari setengah; Memeriksa batas; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertidaksamaan sinus lebih dari sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 3: Pertidaksamaan Dasar Sinus</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memfokuskan prosedur lengkap penyelesaian sin x &gt; c, sin x ≥ c, sin x &lt; c, dan sin x ≤ c beserta sudut istimewa maupun tak istimewa.</p>
   <details>
-  <summary><h3>A. Dua potong busur</h3></summary>
-
+  <summary><h3>A. Penyelesaian sin x &gt; c dan sin x ≥ c untuk c positif</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan interval tunggal di kuadran I dan II untuk konstanta 0 &lt; c &lt; 1. Rujukan utama: Lial dkk. (2021) §6.2; Stewart dkk. (2016) §7.4.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dua potong busur secara tepat dalam rangkaian pertidaksamaan sinus lebih dari. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil dua potong busur dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok dua potong busur dalam pertidaksamaan sinus lebih dari</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; dimensi hitung terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti dua potong busur sebagaimana dirumuskan pakem cabang Trigonometri: radian = busur/jari-jari dan 360 derajat = 2 pi. Unsur istilah yang menyusunnya (dua potong busur) diurai lebih dulu, sebab kekeliruan pada pertidaksamaan sinus lebih dari umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur dua potong busur diringkas oleh pakem cabang berikut: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi dua potong busur pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus dua potong busur dari awal sampai akhir: rumusan soal, penerapan pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat pada dua potong busur, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data dua potong busur yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang dua potong busur dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertidaksamaan sinus lebih dari. Ruang subbab berikutnya ("Contoh sinus x lebih dari setengah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, dua potong busur meletakkan bekal bagi seluruh rangkaian pertidaksamaan sinus lebih dari. Ke depan, hasilnya diteruskan ke "Contoh sinus x lebih dari setengah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil dua potong busur sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan sin x &gt; c dan sin x ≥ c pada [0, 2π) dan seluruh ℝ untuk 0 &lt; c &lt; 1.</p>
+  <h4>Poin bahasan</h4><p>Batas sudut α = arcsin(c) di kuadran I dan π - α di kuadran II; keterhubungan satu selang tunggal pada satu putaran.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk 0 &lt; c &lt; 1, himpunan solusi pada [0, 2π) berbentuk (α, π - α) untuk tanda ketat dan [α, π - α] untuk tanda tak ketat.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Solusi umum: ⋃_{k∈ℤ} (α + 2kπ, π - α + 2kπ) untuk sin x &gt; c.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sin x ≥ √3/2 pada [0, 2π) menghasilkan [π/3, 2π/3]. Latihan: selesaikan sin x &gt; √2/2 pada [0, 2π) dan tuliskan solusi umumnya.</p>
+  <h4>Batas Cakupan</h4><p>Hanya untuk 0 &lt; c &lt; 1; kasus c negatif dan c = 1 dibahas pada subbab berikutnya.</p>
+  <h4>Keterkaitan</h4><p>Mengaplikasikan visualisasi busur dari Bab 2C. Sumber: Lial dkk. (2021) §6.2; Stewart dkk. (2016) §7.4.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan kuadran III sebagai daerah solusi saat c bernilai positif.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh sinus x lebih dari setengah</h3></summary>
-
+  <summary><h3>B. Penyelesaian sin x &lt; c dan sin x ≤ c untuk c positif</h3></summary>
+  <p><strong>Catatan:</strong> Menangani pelengkap selang dari Bab 3A yang terpecah menjadi dua interval di [0, 2π). Rujukan utama: Lial dkk. (2021) §6.2; Abramson (2021).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh sinus x lebih dari setengah secara tepat dalam rangkaian pertidaksamaan sinus lebih dari. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh sinus x lebih dari setengah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh sinus x lebih dari setengah dalam pertidaksamaan sinus lebih dari</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; kerangka kerja terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh sinus x lebih dari setengah dipahami mengikuti pakem cabang Trigonometri — hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Unsur istilah yang menyusunnya (contoh sinus x lebih dari setengah) diurai lebih dulu, sebab kekeliruan pada pertidaksamaan sinus lebih dari umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh sinus x lebih dari setengah bertumpu pada pakem cabang ini: hukum kosinus, luas setengah bc sin A, dan Heron. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh sinus x lebih dari setengah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertidaksamaan sinus lebih dari diambil kasus yang memuat contoh sinus x lebih dari setengah, lalu contoh sinus x lebih dari setengah dikerjakan mengikuti pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh sinus x lebih dari setengah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh sinus x lebih dari setengah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertidaksamaan sinus lebih dari. Ruang subbab sebelumnya ("Dua potong busur") dan subbab berikutnya ("Memeriksa batas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dua potong busur" sebagai bekal masuk; tanpa bekal itu, contoh sinus x lebih dari setengah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa batas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan pertidaksamaan sinus lebih dari dengan pakem radian = busur/jari-jari dan 360 derajat = 2 pi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menuliskan dua interval terpisah di [0, 2π) serta menyatukannya menjadi satu interval kontinu pada domain [-π, π] atau solusi umum.</p>
+  <h4>Poin bahasan</h4><p>Komplemen (α, π - α) di [0, 2π) adalah [0, α] ∪ [π - α, 2π); penyatuan periodik menjadi satu selang [π - α - 2π, α] = [-π - α, α].</p>
+  <h4>Definisi &amp; notasi</h4><p>Himpunan komplemen dalam domain D ditulis D \ S.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk sin x &lt; c (0 &lt; c &lt; 1) pada [0, 2π): [0, α) ∪ (π - α, 2π). Secara umum: (π - α + 2kπ, 2π + α + 2kπ).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sin x ≤ 1/2 pada [0, 2π) adalah [0, π/6] ∪ [5π/6, 2π); dalam bentuk satu selang umum: [5π/6 + 2kπ, 13π/6 + 2kπ]. Latihan: selesaikan sin x &lt; √3/2 pada [0, 2π).</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengulas fungsi bertipe sin(ax + b) yang dibahas pada Bab 6.</p>
+  <h4>Keterkaitan</h4><p>Komplemen langsung dari Bab 3A. Sumber: Lial dkk. (2021) §6.2; Abramson (2021).</p>
+  <h4>Kesalahan umum</h4><p>Mengubah kurung siku pada titik ujung domain 0 menjadi kurung biasa padahal sin 0 = 0 memenuhi sin x &lt; 1/2.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa batas</h3></summary>
-
+  <summary><h3>C. Pertidaksamaan sinus dengan konstanta c negatif</h3></summary>
+  <p><strong>Catatan:</strong> Menangani sudut batas di kuadran III dan IV dengan sudut referensi positif. Rujukan utama: Stewart dkk. (2016) §7.4; Lial dkk. (2021) §6.2.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa batas secara tepat dalam rangkaian pertidaksamaan sinus lebih dari. Pada akhir subbab, pembaca sanggup membedakan memeriksa batas dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertidaksamaan sinus lebih dari.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa batas dalam pertidaksamaan sinus lebih dari</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; dimensi hitung terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa batas dipahami mengikuti pakem cabang Trigonometri — hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — memeriksa batas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertidaksamaan sinus lebih dari. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa batas bertumpu pada pakem cabang ini: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa batas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertidaksamaan sinus lebih dari diambil kasus yang memuat memeriksa batas, lalu memeriksa batas dikerjakan mengikuti pakem radian = busur/jari-jari dan 360 derajat = 2 pi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa batas dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa batas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertidaksamaan sinus lebih dari. Ruang subbab sebelumnya ("Contoh sinus x lebih dari setengah") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh sinus x lebih dari setengah" sebagai bekal masuk; tanpa bekal itu, memeriksa batas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan pertidaksamaan sinus lebih dari dengan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa batas, kekeliruan khas pembaca adalah tertukar antara memeriksa batas dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan batas sudut π + β dan 2π - β secara akurat saat c bernilai negatif.</p>
+  <h4>Poin bahasan</h4><p>Menggunakan β = arcsin(|c|) di kuadran I; pemetaan batas kuadran III (π + β) dan kuadran IV (2π - β); penyusunan dua selang untuk sin x &gt; c dan satu selang untuk sin x &lt; c.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk -1 &lt; c &lt; 0, letak nilai sin x = c berada di bawah sumbu mendatar yaitu kuadran III dan IV.</p>
+  <h4>Rumus &amp; prosedur</h4><p>sin x &lt; c pada [0, 2π): (π + β, 2π - β). sin x &gt; c pada [0, 2π): [0, π + β) ∪ (2π - β, 2π).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sin x ≤ -√2/2 pada [0, 2π) dengan β = π/4 menghasilkan [5π/4, 7π/4]. Latihan: tentukan solusi sin x &gt; -1/2 pada [0, 2π).</p>
+  <h4>Batas Cakupan</h4><p>Kasus sudut negatif dalam domain [-π, π] dibahas khusus pada latihan Bab 12.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 3A dan 3B untuk seluruh selang (-1, 1). Sumber: Stewart dkk. (2016) §7.4; Lial dkk. (2021) §6.2.</p>
+  <h4>Kesalahan umum</h4><p>Menulis arcsin(-1/2) = -π/6 sebagai batas kanan tanpa mengonversinya ke 11π/6 pada domain [0, 2π).</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
+  <summary><h3>D. Kasus batas c = -1, c = 0, dan c = 1</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan secara teliti ketaksamaan ketat dan tak ketat pada nilai ekstrem fungsi sinus. Rujukan utama: Stewart dkk. (2016) §5.3; Abramson (2021).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian pertidaksamaan sinus lebih dari. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam pertidaksamaan sinus lebih dari</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; kerangka kerja terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat, dibaca persis dalam pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — mencatat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertidaksamaan sinus lebih dari. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: perbandingan demi-sami-desa pada segitiga siku-siku. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertidaksamaan sinus lebih dari yang memuat mencatat: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah diterapkan pada mencatat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertidaksamaan sinus lebih dari. Ruang subbab sebelumnya ("Memeriksa batas") dan subbab berikutnya ("Mencatat tanda fungsi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa batas" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat tanda fungsi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem hukum kosinus, luas setengah bc sin A, dan Heron dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan solusi eksak ketika konstanta berada tepat di titik maksimum, nol, atau minimum sinus.</p>
+  <h4>Poin bahasan</h4><p>Perbedaan sin x ≥ 1 (hanya {π/2 + 2kπ}) vs sin x &gt; 1 (∅); perbedaan sin x &lt; 1 (ℝ kecuali π/2 + 2kπ) vs sin x ≤ 1 (seluruh ℝ).</p>
+  <h4>Definisi &amp; notasi</h4><p>Titik ekstrem tunggal: sin x = 1 di π/2 + 2kπ dan sin x = -1 di 3π/2 + 2kπ.</p>
+  <h4>Rumus &amp; prosedur</h4><p>sin x &gt; -1 pada [0, 2π) = [0, 3π/2) ∪ (3π/2, 2π); sin x ≥ -1 pada [0, 2π) = [0, 2π).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sin x ≤ -1 pada [0, 2π) hanya berisi satu titik {3π/2}, bukan himpunan kosong. Latihan: tentukan solusi sin x &lt; 1 dan sin x &gt; 0 pada [0, 2π].</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada nilai konstan tunggal c.</p>
+  <h4>Keterkaitan</h4><p>Menyelesaikan klasifikasi seluruh nilai real c untuk sin x. Sumber: Stewart dkk. (2016) §5.3; Abramson (2021).</p>
+  <h4>Kesalahan umum</h4><p>Menyatakan sin x &gt; -1 memiliki solusi seluruh ℝ dengan melupakan titik minimum x = 3π/2.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat tanda fungsi</h3></summary>
-
+  <summary><h3>E. Solusi eksak sudut tak istimewa memakai arcsin</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan batas selang dalam bentuk simbolik arcsin dan taksiran radian tiga desimal. Rujukan utama: Lial dkk. (2021) §6.2; Abramson (2021).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat tanda fungsi secara tepat dalam rangkaian pertidaksamaan sinus lebih dari. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat tanda fungsi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat tanda fungsi dalam pertidaksamaan sinus lebih dari</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; dimensi hitung terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat tanda fungsi, dibaca persis dalam pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — mencatat tanda fungsi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertidaksamaan sinus lebih dari. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum kosinus, luas setengah bc sin A, dan Heron. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat tanda fungsi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat tanda fungsi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertidaksamaan sinus lebih dari yang memuat mencatat tanda fungsi: diketahui dan ditanyakan ditulis lebih dulu, pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat diterapkan pada mencatat tanda fungsi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat tanda fungsi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat tanda fungsi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertidaksamaan sinus lebih dari dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, mencatat tanda fungsi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertidaksamaan sinus lebih dari untuk dipakai pada bab berikutnya, "Pertidaksamaan kosinus kurang dari". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menyatakan batas pertidaksamaan sinus untuk nilai tak istimewa seperti c = 0,3 atau c = -0,6 dalam bentuk eksak maupun aproksimasi.</p>
+  <h4>Poin bahasan</h4><p>Simbol baku arcsin(c) pada [-π/2, π/2]; konversi ke kuadran II menggunakan π - arcsin(c); taksiran radian dengan kalkulator mode RAD.</p>
+  <h4>Definisi &amp; notasi</h4><p>arcsin : [-1, 1] → [-π/2, π/2] adalah invers utama fungsi sinus.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika α = arcsin(0,3) ≈ 0,305 rad, maka sin x ≥ 0,3 pada [0, 2π) adalah [arcsin(0,3), π - arcsin(0,3)] ≈ [0,305; 2,837].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sin x &lt; 0,4 pada [0, 2π) dengan arcsin(0,4) ≈ 0,412 adalah [0, 0,412) ∪ (2,730; 2π). Latihan: tulis bentuk eksak dan hampiran 3 desimal bagi sin x ≤ -0,6 pada [0, 2π).</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan kalkulus galat pembulatan berada di luar cakupan buku ini.</p>
+  <h4>Keterkaitan</h4><p>Memperluas Bab 3A–3C dari sudut istimewa ke seluruh konstanta c ∈ (-1, 1). Sumber: Lial dkk. (2021) §6.2; Abramson (2021).</p>
+  <h4>Kesalahan umum</h4><p>Mencampur hasil derajat dari kalkulator dengan konstanta π dalam rumus π - arcsin(c).</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 4: Pertidaksamaan kosinus kurang dari</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pertidaksamaan Trigonometri" (Bidang Matematika, cabang Trigonometri, kelompok 03. Identitas dan Persamaan Trigonometri). Isi bab bergerak melalui busur di sekitar 180 derajat; Contoh kosinus x kurang dari setengah; Memeriksa batas; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertidaksamaan kosinus kurang dari sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 4: Pertidaksamaan Dasar Kosinus</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membedah seluruh varian cos x &gt; c, cos x ≥ c, cos x &lt; c, dan cos x ≤ c dengan memanfaatkan simetri genap kosinus terhadap sumbu vertikal.</p>
   <details>
-  <summary><h3>A. Busur di sekitar 180 derajat</h3></summary>
-
+  <summary><h3>A. Penyelesaian cos x &lt; c dan cos x ≤ c untuk c positif</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan satu interval tengah di [0, 2π) dari kuadran I sampai kuadran IV. Rujukan utama: Lial dkk. (2021) §6.2; Stewart dkk. (2016) §7.4.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan busur di sekitar 180 derajat secara tepat dalam rangkaian pertidaksamaan kosinus kurang dari. Pada akhir subbab, pembaca sanggup membedakan busur di sekitar 180 derajat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertidaksamaan kosinus kurang dari.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok busur di sekitar 180 derajat dalam pertidaksamaan kosinus kurang dari</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti busur di sekitar 180 derajat sebagaimana dirumuskan pakem cabang Trigonometri: radian = busur/jari-jari dan 360 derajat = 2 pi. Unsur istilah yang menyusunnya (busur di sekitar 180 derajat) diurai lebih dulu, sebab kekeliruan pada pertidaksamaan kosinus kurang dari umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur busur di sekitar 180 derajat diringkas oleh pakem cabang berikut: hukum kosinus, luas setengah bc sin A, dan Heron. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi busur di sekitar 180 derajat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus busur di sekitar 180 derajat dari awal sampai akhir: rumusan soal, penerapan pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] pada busur di sekitar 180 derajat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data busur di sekitar 180 derajat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang busur di sekitar 180 derajat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertidaksamaan kosinus kurang dari dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh kosinus x kurang dari setengah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, busur di sekitar 180 derajat meletakkan bekal bagi seluruh rangkaian pertidaksamaan kosinus kurang dari. Ke depan, hasilnya diteruskan ke "Contoh kosinus x kurang dari setengah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem perbandingan demi-sami-desa pada segitiga siku-siku; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil busur di sekitar 180 derajat sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada busur di sekitar 180 derajat rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertidaksamaan kosinus kurang dari. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem hukum kosinus, luas setengah bc sin A, dan Heron, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan cos x &lt; c dan cos x ≤ c pada [0, 2π) untuk 0 &lt; c &lt; 1.</p>
+  <h4>Poin bahasan</h4><p>Batas sudut α = arccos(c) di kuadran I dan 2π - α di kuadran IV; keterhubungan satu selang tunggal melewati kuadran II dan III.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk 0 &lt; c &lt; 1, arccos(c) ∈ (0, π/2) dan cos x menurun pada [0, π] lalu naik pada [π, 2π].</p>
+  <h4>Rumus &amp; prosedur</h4><p>cos x ≤ c pada [0, 2π) menghasilkan [α, 2π - α]; solusi umum: [α + 2kπ, 2π - α + 2kπ].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: cos x ≤ 1/2 pada [0, 2π) menghasilkan [π/3, 5π/3]. Latihan: selesaikan cos x &lt; √2/2 pada [0, 2π) dan pada [-π, π].</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada konstanta 0 &lt; c &lt; 1; arah tanda kebalikannya dibahas pada Bab 4B.</p>
+  <h4>Keterkaitan</h4><p>Berkontras dengan bentuk satu selang sinus di Bab 3A. Sumber: Lial dkk. (2021) §6.2; Stewart dkk. (2016) §7.4.</p>
+  <h4>Kesalahan umum</h4><p>Menuliskan batas kedua sebagai π - α (pola sinus) alih-alih 2π - α (pola kosinus).</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh kosinus x kurang dari setengah</h3></summary>
-
+  <summary><h3>B. Penyelesaian cos x &gt; c dan cos x ≥ c dengan simetri [-π, π]</h3></summary>
+  <p><strong>Catatan:</strong> Memanfaatkan sifat genap kosinus untuk meringkas dua interval di [0, 2π) menjadi satu interval [-α, α]. Rujukan utama: Stewart dkk. (2016) §5.3; Gelfand &amp; Saul (2001).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kosinus x kurang dari setengah secara tepat dalam rangkaian pertidaksamaan kosinus kurang dari. Pada akhir subbab, pembaca sanggup membedakan contoh kosinus x kurang dari setengah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertidaksamaan kosinus kurang dari.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kosinus x kurang dari setengah dalam pertidaksamaan kosinus kurang dari</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kosinus x kurang dari setengah, dibaca persis dalam pakem cabang Trigonometri: hukum kosinus, luas setengah bc sin A, dan Heron. Istilah penyusunnya — contoh kosinus x kurang dari setengah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertidaksamaan kosinus kurang dari. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kosinus x kurang dari setengah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kosinus x kurang dari setengah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertidaksamaan kosinus kurang dari yang memuat contoh kosinus x kurang dari setengah: diketahui dan ditanyakan ditulis lebih dulu, pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat diterapkan pada contoh kosinus x kurang dari setengah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kosinus x kurang dari setengah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kosinus x kurang dari setengah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertidaksamaan kosinus kurang dari. Ruang subbab sebelumnya ("Busur di sekitar 180 derajat") dan subbab berikutnya ("Memeriksa batas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Busur di sekitar 180 derajat" sebagai bekal masuk; tanpa bekal itu, contoh kosinus x kurang dari setengah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa batas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh kosinus x kurang dari setengah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menyatakan solusi cos x ≥ c dalam dua selang di [0, 2π) maupun satu selang simetris pada [-π, π] dan solusi umum.</p>
+  <h4>Poin bahasan</h4><p>Sifat genap cos(-x) = cos x; dua selang [0, α] ∪ [2π - α, 2π) pada [0, 2π); satu selang [-α, α] pada solusi umum.</p>
+  <h4>Definisi &amp; notasi</h4><p>Bentuk simetris umum untuk cos x ≥ c adalah ⋃_{k∈ℤ} [-α + 2kπ, α + 2kπ].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika α = arccos(c), maka |x - 2kπ| ≤ α setara dengan cos x ≥ c.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: cos x ≥ √3/2 pada [0, 2π) adalah [0, π/6] ∪ [11π/6, 2π); dalam solusi umum: [-π/6 + 2kπ, π/6 + 2kπ]. Latihan: selesaikan cos x &gt; 1/2 pada [-π, π] dan [0, 2π).</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada bentuk cos x murni tanpa pergeseran fase.</p>
+  <h4>Keterkaitan</h4><p>Menyederhanakan penulisan pada Bab 14 (soal rentang waktu aman). Sumber: Stewart dkk. (2016) §5.3; Gelfand &amp; Saul (2001).</p>
+  <h4>Kesalahan umum</h4><p>Menghilangkan tanda minus pada selang [-α, α] ketika merubah dari [0, 2π).</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa batas</h3></summary>
-
+  <summary><h3>C. Pertidaksamaan kosinus dengan konstanta c negatif</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan batas sudut di kuadran II dan III langsung dari nilai utama arccos(c). Rujukan utama: Lial dkk. (2021) §6.2; Abramson (2021).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa batas secara tepat dalam rangkaian pertidaksamaan kosinus kurang dari. Pada akhir subbab, pembaca sanggup membedakan memeriksa batas dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertidaksamaan kosinus kurang dari.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa batas dalam pertidaksamaan kosinus kurang dari</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dimensi hitung terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa batas dipahami mengikuti pakem cabang Trigonometri — hukum kosinus, luas setengah bc sin A, dan Heron. Unsur istilah yang menyusunnya (memeriksa batas) diurai lebih dulu, sebab kekeliruan pada pertidaksamaan kosinus kurang dari umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa batas bertumpu pada pakem cabang ini: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa batas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertidaksamaan kosinus kurang dari diambil kasus yang memuat memeriksa batas, lalu memeriksa batas dikerjakan mengikuti pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa batas dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa batas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertidaksamaan kosinus kurang dari. Ruang subbab sebelumnya ("Contoh kosinus x kurang dari setengah") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kosinus x kurang dari setengah" sebagai bekal masuk; tanpa bekal itu, memeriksa batas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan pertidaksamaan kosinus kurang dari dengan pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa batas, kekeliruan khas pembaca adalah tertukar antara memeriksa batas dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menggunakan rentang [0, π] dari arccos untuk memproses c negatif tanpa langkah tambahan yang rawan salah.</p>
+  <h4>Poin bahasan</h4><p>Untuk -1 &lt; c &lt; 0, α = arccos(c) langsung berada di kuadran II (π/2 &lt; α &lt; π); batas pasangannya 2π - α di kuadran III.</p>
+  <h4>Definisi &amp; notasi</h4><p>arccos : [-1, 1] → [0, π] memetakan nilai negatif langsung ke kuadran II.</p>
+  <h4>Rumus &amp; prosedur</h4><p>cos x &lt; c pada [0, 2π): (α, 2π - α). cos x ≥ c pada solusi umum: [-(α) + 2kπ, α + 2kπ].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: cos x ≤ -1/2 pada [0, 2π) dengan α = arccos(-1/2) = 2π/3 menghasilkan [2π/3, 4π/3]. Latihan: tentukan solusi cos x &gt; -√2/2 pada [0, 2π) dan [-π, π].</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pertidaksamaan dengan koefisien negatif sebelum normalisasi.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 4A dan 4B. Sumber: Lial dkk. (2021) §6.2; Abramson (2021).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap arccos(-1/2) bernilai negatif seperti arcsin(-1/2).</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
+  <summary><h3>D. Kasus batas c = -1, c = 0, dan c = 1 pada kosinus</h3></summary>
+  <p><strong>Catatan:</strong> Mengulas titik nol dan titik ekstrem kosinus secara cermat untuk tanda ketat maupun tak ketat. Rujukan utama: Stewart dkk. (2016) §5.3; Lial dkk. (2021) §6.2.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian pertidaksamaan kosinus kurang dari. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam pertidaksamaan kosinus kurang dari</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; kerangka kerja terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat, dibaca persis dalam pakem cabang Trigonometri: hukum kosinus, luas setengah bc sin A, dan Heron. Istilah penyusunnya — mencatat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertidaksamaan kosinus kurang dari. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertidaksamaan kosinus kurang dari yang memuat mencatat: diketahui dan ditanyakan ditulis lebih dulu, pakem radian = busur/jari-jari dan 360 derajat = 2 pi diterapkan pada mencatat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertidaksamaan kosinus kurang dari. Ruang subbab sebelumnya ("Memeriksa batas") dan subbab berikutnya ("Menandai daerah solusi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa batas" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menandai daerah solusi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menuliskan himpunan solusi eksak untuk c ∈ {-1, 0, 1} pada domain satu putaran.</p>
+  <h4>Poin bahasan</h4><p>Titik nol cos x = 0 di π/2 dan 3π/2; maksimum cos x = 1 di 0 (dan 2π bila ujung tertutup); minimum cos x = -1 di π.</p>
+  <h4>Definisi &amp; notasi</h4><p>Perbedaan himpunan satu titik {π} vs himpunan komplemen [0, π) ∪ (π, 2π).</p>
+  <h4>Rumus &amp; prosedur</h4><p>cos x &gt; -1 pada [0, 2π) = [0, π) ∪ (π, 2π); cos x &lt; 1 pada [0, 2π) = (0, 2π).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: cos x ≥ 1 pada [0, 2π] adalah {0, 2π}, sedangkan pada [0, 2π) adalah {0}. Latihan: selesaikan cos x &lt; 0 dan cos x ≤ -1 pada [0, 2π).</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada bentuk dasar cos x.</p>
+  <h4>Keterkaitan</h4><p>Menyelesaikan seluruh kasus batas untuk kosinus. Sumber: Stewart dkk. (2016) §5.3; Lial dkk. (2021) §6.2.</p>
+  <h4>Kesalahan umum</h4><p>Menambahkan 2π ke dalam solusi cos x ≥ 1 padahal domain soal [0, 2π).</p>
   </details>
-
   <details>
-  <summary><h3>E. Menandai daerah solusi</h3></summary>
-
+  <summary><h3>E. Solusi eksak sudut tak istimewa memakai arccos</h3></summary>
+  <p><strong>Catatan:</strong> Mengungkapkan selang kosinus untuk konstanta desimal atau pecahan tak istimewa dalam bentuk eksak dan numerik. Rujukan utama: Lial dkk. (2021) §6.2; Abramson (2021).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menandai daerah solusi secara tepat dalam rangkaian pertidaksamaan kosinus kurang dari. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menandai daerah solusi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menandai daerah solusi dalam pertidaksamaan kosinus kurang dari</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dimensi hitung terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menandai daerah solusi, dibaca persis dalam pakem cabang Trigonometri: hukum kosinus, luas setengah bc sin A, dan Heron. Unsur istilah yang menyusunnya (menandai daerah solusi) diurai lebih dulu, sebab kekeliruan pada pertidaksamaan kosinus kurang dari umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menandai daerah solusi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menandai daerah solusi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertidaksamaan kosinus kurang dari yang memuat menandai daerah solusi: diketahui dan ditanyakan ditulis lebih dulu, pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine diterapkan pada menandai daerah solusi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menandai daerah solusi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menandai daerah solusi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertidaksamaan kosinus kurang dari. Ruang subbab sebelumnya ("Mencatat") dan subbab berikutnya ("Memeriksa batas interval") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, menandai daerah solusi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa batas interval", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menandai daerah solusi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menyusun solusi eksak dalam simbol arccos beserta taksiran radian tiga desimal.</p>
+  <h4>Poin bahasan</h4><p>Pemanfaatan arccos(c) ∈ (0, π); pasangan sudut 2π - arccos(c); pemeriksaan ketelitian dengan nilai numerik.</p>
+  <h4>Definisi &amp; notasi</h4><p>arccos(c) adalah satu-satunya sudut dalam [0, π] yang kosinusnya bernilai c.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika c = 0,2, arccos(0,2) ≈ 1,369 rad; cos x ≥ 0,2 pada [-π, π] adalah [-arccos(0,2), arccos(0,2)] ≈ [-1,369; 1,369].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: cos x &lt; -0,3 pada [0, 2π) dengan arccos(-0,3) ≈ 1,875 adalah (1,875; 4,408). Latihan: selesaikan cos x ≤ 0,7 pada [0, 2π) dalam bentuk eksak dan taksiran.</p>
+  <h4>Batas Cakupan</h4><p>Aproksimasi tiga desimal bersifat ilustratif; analisis perambatan galat tidak dibahas.</p>
+  <h4>Keterkaitan</h4><p>Menggeneralisasi Bab 4A–4C untuk seluruh c ∈ (-1, 1). Sumber: Lial dkk. (2021) §6.2; Abramson (2021).</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan 1,369 pada kedua ujung tanpa menghitung 2π - 1,369 ≈ 4,914 untuk domain [0, 2π).</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa batas interval</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa batas interval secara tepat dalam rangkaian pertidaksamaan kosinus kurang dari. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa batas interval tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa batas interval dalam pertidaksamaan kosinus kurang dari</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; kerangka kerja terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa batas interval sebagaimana dirumuskan pakem cabang Trigonometri: hukum kosinus, luas setengah bc sin A, dan Heron. Istilah penyusunnya — memeriksa batas interval — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertidaksamaan kosinus kurang dari. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa batas interval diringkas oleh pakem cabang berikut: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa batas interval pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa batas interval dari awal sampai akhir: rumusan soal, penerapan pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine pada memeriksa batas interval, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa batas interval yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa batas interval dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertidaksamaan kosinus kurang dari. Ruang subbab sebelumnya ("Menandai daerah solusi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menandai daerah solusi" sebagai bekal masuk; tanpa bekal itu, memeriksa batas interval kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertidaksamaan kosinus kurang dari untuk dipakai pada bab berikutnya, "Pertidaksamaan tangen lebih dari". Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa batas interval sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 5: Pertidaksamaan tangen lebih dari</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pertidaksamaan Trigonometri" (Bidang Matematika, cabang Trigonometri, kelompok 03. Identitas dan Persamaan Trigonometri). Isi bab bergerak melalui dua selang terpisah; Contoh tangen x lebih dari satu; Memeriksa asimtot; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertidaksamaan tangen lebih dari sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 5: Pertidaksamaan Tangen, Kotangen, Sekan, dan Kosekan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menangani fungsi trigonometri yang memiliki asimtot vertikal sehingga titik tak terdefinisi wajib selalu dikeluarkan dari himpunan solusi.</p>
   <details>
-  <summary><h3>A. Dua selang terpisah</h3></summary>
-
+  <summary><h3>A. Pertidaksamaan tan x &gt; c dan tan x ≥ c pada periode π</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan kemonotonan naik tangen pada (-π/2, π/2) lalu mereplikasinya setiap π. Rujukan utama: Lial dkk. (2021) §4.3; Stewart dkk. (2016) §5.4.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dua selang terpisah secara tepat dalam rangkaian pertidaksamaan tangen lebih dari. Pada akhir subbab, pembaca sanggup membedakan dua selang terpisah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertidaksamaan tangen lebih dari.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok dua selang terpisah dalam pertidaksamaan tangen lebih dari</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dimensi hitung terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: dua selang terpisah dipahami mengikuti pakem cabang Trigonometri — nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Istilah penyusunnya — dua selang terpisah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertidaksamaan tangen lebih dari. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada dua selang terpisah bertumpu pada pakem cabang ini: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal dua selang terpisah dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertidaksamaan tangen lebih dari diambil kasus yang memuat dua selang terpisah, lalu dua selang terpisah dikerjakan mengikuti pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data dua selang terpisah dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga dua selang terpisah harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertidaksamaan tangen lebih dari dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh tangen x lebih dari satu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, dua selang terpisah meletakkan bekal bagi seluruh rangkaian pertidaksamaan tangen lebih dari. Ke depan, hasilnya diteruskan ke "Contoh tangen x lebih dari satu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan pertidaksamaan tangen lebih dari dengan pakem radian = busur/jari-jari dan 360 derajat = 2 pi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan tan x &gt; c dan tan x ≥ c pada satu periode utama, [0, 2π), dan seluruh ℝ.</p>
+  <h4>Poin bahasan</h4><p>Asimtot vertikal di x = π/2 + kπ; tan x naik tegas di tiap cabang; batas kiri mengikuti tanda soal, batas kanan selalu terbuka.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk setiap c ∈ ℝ, terdapat tepat satu α = arctan(c) ∈ (-π/2, π/2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>tan x ≥ c memiliki solusi umum ⋃_{k∈ℤ} [α + kπ, π/2 + kπ).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: tan x ≥ √3 memiliki solusi umum [π/3 + kπ, π/2 + kπ); pada [0, 2π) menjadi [π/3, π/2) ∪ [4π/3, 3π/2). Latihan: selesaikan tan x &gt; 1 pada [0, 2π).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas argumen linear tan(ax + b) yang menjadi bahasan Bab 6.</p>
+  <h4>Keterkaitan</h4><p>Memanfaatkan interpretasi gradien dari Bab 2E. Sumber: Lial dkk. (2021) §4.3; Stewart dkk. (2016) §5.4.</p>
+  <h4>Kesalahan umum</h4><p>Menulis [π/3, π/2] dengan kurung siku di kanan pada pertidaksamaan tan x ≥ √3.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh tangen x lebih dari satu</h3></summary>
-
+  <summary><h3>B. Pertidaksamaan tan x &lt; c dan tan x ≤ c beserta asimtotnya</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun interval terbuka di sebelah kiri dan terikat oleh c di sebelah kanan pada tiap cabang periode π. Rujukan utama: Lial dkk. (2021) §4.3; Abramson (2021).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh tangen x lebih dari satu secara tepat dalam rangkaian pertidaksamaan tangen lebih dari. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh tangen x lebih dari satu tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh tangen x lebih dari satu dalam pertidaksamaan tangen lebih dari</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; kerangka kerja terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh tangen x lebih dari satu dipahami mengikuti pakem cabang Trigonometri — perbandingan demi-sami-desa pada segitiga siku-siku. Istilah penyusunnya — contoh tangen x lebih dari satu — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertidaksamaan tangen lebih dari. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh tangen x lebih dari satu bertumpu pada pakem cabang ini: hukum kosinus, luas setengah bc sin A, dan Heron. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh tangen x lebih dari satu dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertidaksamaan tangen lebih dari diambil kasus yang memuat contoh tangen x lebih dari satu, lalu contoh tangen x lebih dari satu dikerjakan mengikuti pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh tangen x lebih dari satu dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh tangen x lebih dari satu harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertidaksamaan tangen lebih dari dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Dua selang terpisah") dan subbab berikutnya ("Memeriksa asimtot") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dua selang terpisah" sebagai bekal masuk; tanpa bekal itu, contoh tangen x lebih dari satu kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa asimtot", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan pertidaksamaan tangen lebih dari dengan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan solusi tan x &lt; c dan tan x ≤ c tanpa memasukkan titik asimtot vertikal.</p>
+  <h4>Poin bahasan</h4><p>Batas kiri selalu terbuka di -π/2 + kπ; penanganan khusus saat domain mulai di x = 0 dan berakhir di 2π.</p>
+  <h4>Definisi &amp; notasi</h4><p>Cabang utama (-π/2, π/2) membelah menjadi dua bagian ketika dipotong ke domain [0, 2π).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Solusi umum tan x ≤ c: ⋃_{k∈ℤ} (-π/2 + kπ, arctan(c) + kπ].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: tan x ≤ 1 pada [0, 2π) menjadi [0, π/4] ∪ (π/2, 5π/4] ∪ (3π/2, 2π). Latihan: selesaikan tan x &lt; -1 pada [0, 2π).</p>
+  <h4>Batas Cakupan</h4><p>Fungsi tangen tunggal tanpa faktor perkalian dengan sinus atau kosinus.</p>
+  <h4>Keterkaitan</h4><p>Pasangan komplemen dari Bab 5A. Sumber: Lial dkk. (2021) §4.3; Abramson (2021).</p>
+  <h4>Kesalahan umum</h4><p>Melupakan potongan cabang terakhir (3π/2, 2π) pada domain [0, 2π).</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa asimtot</h3></summary>
-
+  <summary><h3>C. Pertidaksamaan kotangen (cot x &gt; c dan cot x &lt; c)</h3></summary>
+  <p><strong>Catatan:</strong> Memanfaatkan sifat turun tegas kotangen pada periode utama (0, π). Rujukan utama: Lial dkk. (2021) §4.3; Stewart dkk. (2016) §5.4.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa asimtot secara tepat dalam rangkaian pertidaksamaan tangen lebih dari. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa asimtot — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa asimtot dalam pertidaksamaan tangen lebih dari</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa asimtot, dibaca persis dalam pakem cabang Trigonometri: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Unsur istilah yang menyusunnya (memeriksa asimtot) diurai lebih dulu, sebab kekeliruan pada pertidaksamaan tangen lebih dari umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa asimtot.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa asimtot, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertidaksamaan tangen lebih dari yang memuat memeriksa asimtot: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah diterapkan pada memeriksa asimtot baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa asimtot diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa asimtot, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertidaksamaan tangen lebih dari. Ruang subbab sebelumnya ("Contoh tangen x lebih dari satu") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh tangen x lebih dari satu" sebagai bekal masuk; tanpa bekal itu, memeriksa asimtot kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem hukum kosinus, luas setengah bc sin A, dan Heron dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan pertidaksamaan kotangen dengan arah interval terbalik dibanding tangen.</p>
+  <h4>Poin bahasan</h4><p>Asimtot vertikal di x = kπ; cot x turun tegas pada (0, π); konversi cot x = 1/tan x harus mengecualikan titik nol dan asimtot.</p>
+  <h4>Definisi &amp; notasi</h4><p>Domain cot x adalah ℝ \ {kπ : k ∈ ℤ} dengan periode π.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika α ∈ (0, π) memenuhi cot α = c, maka cot x ≥ c memiliki solusi (kπ, α + kπ] dan cot x ≤ c memiliki solusi [α + kπ, (k+1)π).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: cot x ≥ 1 pada (0, 2π) adalah (0, π/4] ∪ (π, 5π/4]. Latihan: selesaikan cot x &lt; -√3 pada (0, 2π).</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengulas konversi grafik kotangen dari pergeseran tangen (Buku 07).</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 5A dan 5B untuk keluarga fungsi periode π. Sumber: Lial dkk. (2021) §4.3; Stewart dkk. (2016) §5.4.</p>
+  <h4>Kesalahan umum</h4><p>Menerapkan arah naik tangen sehingga menulis [π/4, π) untuk cot x ≥ 1.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
+  <summary><h3>D. Pertidaksamaan sekan melalui konversi ke kosinus</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah sec x terhadap c menjadi pertidaksamaan cos x dengan memecah kasus positif dan negatif. Rujukan utama: Stewart dkk. (2016) §5.4; Abramson (2021).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian pertidaksamaan tangen lebih dari. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam pertidaksamaan tangen lebih dari</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat, dibaca persis dalam pakem cabang Trigonometri: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Pembaca dikenalkan pada kosakata pokoknya — mencatat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertidaksamaan tangen lebih dari, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: radian = busur/jari-jari dan 360 derajat = 2 pi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertidaksamaan tangen lebih dari yang memuat mencatat: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi diterapkan pada mencatat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertidaksamaan tangen lebih dari. Ruang subbab sebelumnya ("Memeriksa asimtot") dan subbab berikutnya ("Memeriksa batas interval") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa asimtot" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa batas interval", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (radian = busur/jari-jari dan 360 derajat = 2 pi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan sec x &gt; c, sec x ≥ c, sec x &lt; c, dan sec x ≤ c termasuk ketika |c| &lt; 1.</p>
+  <h4>Poin bahasan</h4><p>Daerah hasil sec x adalah (-∞, -1] ∪ [1, ∞); pembalikan tanda saat mengambil kebalikan dari dua bilangan bertanda sama; pengecualian cos x = 0.</p>
+  <h4>Definisi &amp; notasi</h4><p>sec x = 1/cos x terdefinisi pada ℝ \ {π/2 + kπ}.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk c ≥ 1: sec x ≥ c setara dengan 0 &lt; cos x ≤ 1/c. Untuk c ≤ -1: sec x ≤ c setara dengan -1/c ≤ cos x &lt; 0.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sec x ≥ 2 pada [0, 2π) setara 0 &lt; cos x ≤ 1/2, menghasilkan [π/3, π/2) ∪ (3π/2, 5π/3]. Latihan: selesaikan sec x ≤ -√2 pada [0, 2π).</p>
+  <h4>Batas Cakupan</h4><p>Hanya untuk konstanta c tunggal; pertidaksamaan campuran sec x + cos x dibahas di Bab 9.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 4 dengan konsep fungsi kebalikan di Bab 2B. Sumber: Stewart dkk. (2016) §5.4; Abramson (2021).</p>
+  <h4>Kesalahan umum</h4><p>Mengubah sec x ≥ 2 menjadi cos x ≥ 1/2 sehingga memasukkan selang di dekat x = 0.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa batas interval</h3></summary>
-
+  <summary><h3>E. Pertidaksamaan kosekan melalui konversi ke sinus</h3></summary>
+  <p><strong>Catatan:</strong> Menyelesaikan csc x terhadap c dengan aturan pembalikan kebalikan dan pengamanan penyebut sin x ≠ 0. Rujukan utama: Stewart dkk. (2016) §5.4; Lial dkk. (2021) §6.2.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa batas interval secara tepat dalam rangkaian pertidaksamaan tangen lebih dari. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa batas interval dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa batas interval dalam pertidaksamaan tangen lebih dari</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa batas interval, dibaca persis dalam pakem cabang Trigonometri: perbandingan demi-sami-desa pada segitiga siku-siku. Unsur istilah yang menyusunnya (memeriksa batas interval) diurai lebih dulu, sebab kekeliruan pada pertidaksamaan tangen lebih dari umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: radian = busur/jari-jari dan 360 derajat = 2 pi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa batas interval.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa batas interval, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertidaksamaan tangen lebih dari yang memuat memeriksa batas interval: diketahui dan ditanyakan ditulis lebih dulu, pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine diterapkan pada memeriksa batas interval baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa batas interval diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa batas interval, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertidaksamaan tangen lebih dari. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, memeriksa batas interval kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertidaksamaan tangen lebih dari untuk dipakai pada bab berikutnya, "Interval solusi pada satu periode". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa batas interval ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (radian = busur/jari-jari dan 360 derajat = 2 pi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan seluruh varian pertidaksamaan kosekan pada [0, 2π) tanpa kesalahan tanda di dekat titik x = 0 dan x = π.</p>
+  <h4>Poin bahasan</h4><p>Pembagian kasus c &gt; 0, c = 0, dan c &lt; 0; kasus trivial saat |c| &lt; 1 (misalnya csc x &gt; 1/2 setara sin x &gt; 0).</p>
+  <h4>Definisi &amp; notasi</h4><p>csc x = 1/sin x memiliki daerah hasil (-∞, -1] ∪ [1, ∞) dan asimtot di x = kπ.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk c ≥ 1: csc x ≥ c setara 0 &lt; sin x ≤ 1/c. Untuk c = 1/2: csc x &gt; 1/2 setara sin x &gt; 0.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: csc x ≥ √2 pada [0, 2π) setara 0 &lt; sin x ≤ √2/2, yaitu (0, π/4] ∪ [3π/4, π). Latihan: selesaikan csc x &lt; -2 pada [0, 2π).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pertidaksamaan invers csc⁻¹(x).</p>
+  <h4>Keterkaitan</h4><p>Pasangan langsung bagi Bab 5D. Sumber: Stewart dkk. (2016) §5.4; Lial dkk. (2021) §6.2.</p>
+  <h4>Kesalahan umum</h4><p>Menyatakan csc x &gt; 1/2 memiliki solusi ∅ karena menyangka csc x harus lebih dari 1.</p>
   </details>
-
+  <details>
+  <summary><h3>F. Uji perbandingan tanda untuk |sec x| dan |csc x|</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum teknik cepat menangani pertidaksamaan nilai mutlak sekan dan kosekan. Rujukan utama: Abramson (2021); Gelfand &amp; Saul (2001).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan |sec x| ≥ c dan |csc x| ≤ c dengan mengubahnya ke |cos x| atau |sin x| sambil menjaga titik asimtot.</p>
+  <h4>Poin bahasan</h4><p>Kesetaraan |sec x| ≥ c dengan 0 &lt; |cos x| ≤ 1/c untuk c ≥ 1; dampak |c| &lt; 1 terhadap seluruh domain terdefinisi.</p>
+  <h4>Definisi &amp; notasi</h4><p>|sec x| = 1/|cos x| dan |csc x| = 1/|sin x| pada domain masing-masing.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk c ≥ 1: |sec x| ≤ c setara |cos x| ≥ 1/c (tidak menyentuh asimtot); |sec x| &gt; c setara 0 &lt; |cos x| &lt; 1/c.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: |sec x| ≤ 2 pada [0, 2π) setara |cos x| ≥ 1/2, yaitu [0, π/3] ∪ [2π/3, 4π/3] ∪ [5π/3, 2π). Latihan: selesaikan |csc x| &gt; 2 pada [0, 2π).</p>
+  <h4>Batas Cakupan</h4><p>Nilai mutlak komposit berbentuk |sin x - 1/2| dibahas lebih lengkap pada Bab 16.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 5 dan menyiapkan teknik normalisasi nilai mutlak di bab lanjut. Sumber: Abramson (2021); Gelfand &amp; Saul (2001).</p>
+  <h4>Kesalahan umum</h4><p>Menulis solusi |sec x| ≥ 1/2 sebagai ℝ tanpa mengeluarkan x = π/2 + kπ.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 6: Interval solusi pada satu periode</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pertidaksamaan Trigonometri" (Bidang Matematika, cabang Trigonometri, kelompok 03. Identitas dan Persamaan Trigonometri). Isi bab bergerak melalui memotong pada satu putaran; Contoh 0 sampai 360; Memeriksa gabungan; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan interval solusi pada satu periode sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 6: Argumen Linear dan Perubahan Periode</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memperluas penyelesaian pertidaksamaan dasar ke argumen berbentuk ax + b melalui substitusi u = ax + b dan transformasi batas domain secara ketat.</p>
   <details>
-  <summary><h3>A. Memotong pada satu putaran</h3></summary>
-
+  <summary><h3>A. Metode substitusi u = ax + b dan transformasi domain</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan alur lima langkah aman agar tidak kehilangan siklus saat a &gt; 1. Rujukan utama: Lial dkk. (2021) §6.3; Stewart dkk. (2016) §7.5.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memotong pada satu putaran secara tepat dalam rangkaian interval solusi pada satu periode. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memotong pada satu putaran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memotong pada satu putaran dalam interval solusi pada satu periode</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; dimensi hitung terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memotong pada satu putaran dipahami mengikuti pakem cabang Trigonometri — jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Pembaca dikenalkan pada kosakata pokoknya — memotong pada satu putaran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di interval solusi pada satu periode, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memotong pada satu putaran bertumpu pada pakem cabang ini: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memotong pada satu putaran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi interval solusi pada satu periode diambil kasus yang memuat memotong pada satu putaran, lalu memotong pada satu putaran dikerjakan mengikuti pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memotong pada satu putaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memotong pada satu putaran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam interval solusi pada satu periode. Ruang subbab berikutnya ("Contoh 0 sampai 360") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, memotong pada satu putaran meletakkan bekal bagi seluruh rangkaian interval solusi pada satu periode. Ke depan, hasilnya diteruskan ke "Contoh 0 sampai 360", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan interval solusi pada satu periode dengan pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengubah domain x ke domain u = ax + b, menyelesaikan pertidaksamaan dalam u, lalu membalikkan interval ke x.</p>
+  <h4>Poin bahasan</h4><p>Perkalian batas domain dengan a positif vs negatif; penjumlahan b; pendataan seluruh siklus u di domain baru.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk x ∈ [p, q] dan a &gt; 0, domain variabel pengganti u = ax + b adalah [ap + b, aq + b].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah baku: (1) petakan domain x → u; (2) selesaikan dalam u; (3) bagi/kurangi balik untuk memperoleh x.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sin(2x) ≥ 1/2 pada [0, 2π). Set u = 2x ∈ [0, 4π). Solusi u: [π/6, 5π/6] ∪ [13π/6, 17π/6]. Bagi 2: x ∈ [π/12, 5π/12] ∪ [13π/12, 17π/12]. Latihan: selesaikan cos(3x) ≤ 0 pada [0, π].</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan fokus pada argumen linear; argumen kuadrat x² dibahas di luar buku dasar ini.</p>
+  <h4>Keterkaitan</h4><p>Menggunakan seluruh hasil Bab 3–5 sebagai langkah kedua substitusi. Sumber: Lial dkk. (2021) §6.3; Stewart dkk. (2016) §7.5.</p>
+  <h4>Kesalahan umum</h4><p>Mencari solusi u hanya pada [0, 2π) padahal 2x meliputi dua putaran [0, 4π).</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh 0 sampai 360</h3></summary>
-
+  <summary><h3>B. Pertidaksamaan dengan frekuensi kelipatan (sin nx, cos nx)</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung jumlah selang solusi yang muncul ketika frekuensi n diperbesar. Rujukan utama: Stewart dkk. (2016) §7.5; Lial dkk. (2021) §6.3.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh 0 sampai 360 secara tepat dalam rangkaian interval solusi pada satu periode. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh 0 sampai 360 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh 0 sampai 360 dalam interval solusi pada satu periode</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; kerangka kerja terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh 0 sampai 360 dipahami mengikuti pakem cabang Trigonometri — sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Unsur istilah yang menyusunnya (contoh 0 sampai 360) diurai lebih dulu, sebab kekeliruan pada interval solusi pada satu periode umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh 0 sampai 360 bertumpu pada pakem cabang ini: perbandingan demi-sami-desa pada segitiga siku-siku. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh 0 sampai 360 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi interval solusi pada satu periode diambil kasus yang memuat contoh 0 sampai 360, lalu contoh 0 sampai 360 dikerjakan mengikuti pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh 0 sampai 360 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh 0 sampai 360 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam interval solusi pada satu periode. Ruang subbab sebelumnya ("Memotong pada satu putaran") dan subbab berikutnya ("Memeriksa gabungan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memotong pada satu putaran" sebagai bekal masuk; tanpa bekal itu, contoh 0 sampai 360 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa gabungan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan interval solusi pada satu periode dengan pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh 0 sampai 360, kekeliruan khas pembaca adalah tertukar antara contoh 0 sampai 360 dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memprediksi jumlah interval solusi dalam [0, 2π) dan menyajikannya secara sistematis untuk n bilangan bulat positif.</p>
+  <h4>Poin bahasan</h4><p>Penyusutan lebar setiap interval sebesar faktor 1/n; penulisan ringkas menggunakan indeks m = 0, 1, ..., n-1.</p>
+  <h4>Definisi &amp; notasi</h4><p>Periode T = 2π/n untuk sin(nx) dan cos(nx) dengan n &gt; 0.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika solusi sin u ≥ c pada [0, 2π) adalah [α, π - α], maka sin(nx) ≥ c memiliki n selang [α/n + 2mπ/n, (π - α)/n + 2mπ/n].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: cos(2x) &gt; √2/2 pada [0, 2π) memiliki 2 siklus u ∈ [0, 4π), menghasilkan x ∈ [0, π/8) ∪ (7π/8, 9π/8) ∪ (15π/8, 2π). Latihan: tentukan solusi sin(3x) &lt; -1/2 pada [0, 2π).</p>
+  <h4>Batas Cakupan</h4><p>Hanya untuk n &gt; 0 rasional atau bulat; n negatif dibahas pada Bab 6D.</p>
+  <h4>Keterkaitan</h4><p>Memperluas Bab 6A dengan pola indeks teratur. Sumber: Stewart dkk. (2016) §7.5; Lial dkk. (2021) §6.3.</p>
+  <h4>Kesalahan umum</h4><p>Membagi lebar α dengan n tetapi lupa membagi periode 2π dengan n.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa gabungan</h3></summary>
-
+  <summary><h3>C. Pertidaksamaan dengan pergeseran fase f(x - c)</h3></summary>
+  <p><strong>Catatan:</strong> Menangani batas domain yang terpotong akibat pergeseran kiri atau kanan. Rujukan utama: Lial dkk. (2021) §4.2; Abramson (2021).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa gabungan secara tepat dalam rangkaian interval solusi pada satu periode. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa gabungan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa gabungan dalam interval solusi pada satu periode</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; dimensi hitung terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa gabungan dipahami mengikuti pakem cabang Trigonometri — radian = busur/jari-jari dan 360 derajat = 2 pi. Unsur istilah yang menyusunnya (memeriksa gabungan) diurai lebih dulu, sebab kekeliruan pada interval solusi pada satu periode umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa gabungan bertumpu pada pakem cabang ini: hukum kosinus, luas setengah bc sin A, dan Heron. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa gabungan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi interval solusi pada satu periode diambil kasus yang memuat memeriksa gabungan, lalu memeriksa gabungan dikerjakan mengikuti pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa gabungan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa gabungan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini interval solusi pada satu periode dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh 0 sampai 360") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh 0 sampai 360" sebagai bekal masuk; tanpa bekal itu, memeriksa gabungan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan interval solusi pada satu periode dengan pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menggeser batas domain x menjadi u = x - c, menangkap solusi di ujung kiri atau kanan, lalu mengembalikan ke x.</p>
+  <h4>Poin bahasan</h4><p>Penyelarasan interval negatif pada u = x - c saat c &gt; 0; pemeriksaan titik potong dengan ujung domain 0 dan 2π.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pergeseran fase sebesar c menggeser seluruh himpunan solusi sejauh +c pada sumbu mendatar.</p>
+  <h4>Rumus &amp; prosedur</h4><p>x ∈ [0, 2π) dengan u = x - c ⇒ u ∈ [-c, 2π - c).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sin(x - π/3) ≥ 1/2 pada [0, 2π). Set u ∈ [-π/3, 5π/3). Solusi u: [π/6, 5π/6]. Tambah π/3: x ∈ [π/2, 7π/6]. Latihan: selesaikan cos(x + π/4) ≤ -1/2 pada [0, 2π).</p>
+  <h4>Batas Cakupan</h4><p>Pergeseran fase gabungan dengan frekuensi sekaligus dirampungkan di Bab 6E.</p>
+  <h4>Keterkaitan</h4><p>Berhubungan dengan grafik pergeseran fase pada Buku 06. Sumber: Lial dkk. (2021) §4.2; Abramson (2021).</p>
+  <h4>Kesalahan umum</h4><p>Mengurangkan π/3 alih-alih menambahkan π/3 saat kembali dari u = x - π/3 ke x.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
+  <summary><h3>D. Menangani koefisien sudut negatif dengan paritas fungsi</h3></summary>
+  <p><strong>Catatan:</strong> Menyederhanakan sin(-ax + b) dan cos(-ax + b) agar koefisien x menjadi positif. Rujukan utama: Gelfand &amp; Saul (2001); Stewart dkk. (2016) §5.3.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian interval solusi pada satu periode. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam interval solusi pada satu periode</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; kerangka kerja terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat, dibaca persis dalam pakem cabang Trigonometri: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Unsur istilah yang menyusunnya (mencatat) diurai lebih dulu, sebab kekeliruan pada interval solusi pada satu periode umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang interval solusi pada satu periode yang memuat mencatat: diketahui dan ditanyakan ditulis lebih dulu, pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier diterapkan pada mencatat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini interval solusi pada satu periode dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa gabungan") dan subbab berikutnya ("Mencatat tanda fungsi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa gabungan" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat tanda fungsi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem hukum kosinus, luas setengah bc sin A, dan Heron dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menormalisasi argumen dengan koefisien negatif menggunakan sifat ganjil/genap sebelum menyelesaikan pertidaksamaan.</p>
+  <h4>Poin bahasan</h4><p>Penggunaan sin(-θ) = -sin θ (membalik tanda ketaksamaan), cos(-θ) = cos θ (tanda tetap), tan(-θ) = -tan θ (membalik tanda).</p>
+  <h4>Definisi &amp; notasi</h4><p>Normalisasi tanda koefisien x mencegah kesalahan pembalikan arah interval saat membagi dengan bilangan negatif.</p>
+  <h4>Rumus &amp; prosedur</h4><p>sin(-ax + b) ≥ c ⇔ -sin(ax - b) ≥ c ⇔ sin(ax - b) ≤ -c.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sin(-2x + π/6) ≥ 1/2 ⇔ sin(2x - π/6) ≤ -1/2. Latihan: ubah cos(-3x + π/4) &lt; √2/2 dan tan(-x + π/3) ≥ 1 ke bentuk koefisien x positif.</p>
+  <h4>Batas Cakupan</h4><p>Pembalikan tanda tetap berlaku pada ruas konstan; tidak mengubah syarat domain.</p>
+  <h4>Keterkaitan</h4><p>Menyediakan jalur aman untuk Bab 6E. Sumber: Gelfand &amp; Saul (2001); Stewart dkk. (2016) §5.3.</p>
+  <h4>Kesalahan umum</h4><p>Mengeluarkan tanda minus dari cos(-ax + b) seperti pada sinus.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat tanda fungsi</h3></summary>
-
+  <summary><h3>E. Kasus gabungan f(ax + b) terhadap konstanta dan parameter tangen</h3></summary>
+  <p><strong>Catatan:</strong> Mengintegrasikan frekuensi, fase, dan asimtot pada pertidaksamaan tan(ax + b) serta bentuk affine sinus/kosinus. Rujukan utama: Lial dkk. (2021) §6.3; Stewart dkk. (2016) §7.5.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat tanda fungsi secara tepat dalam rangkaian interval solusi pada satu periode. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat tanda fungsi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat tanda fungsi dalam interval solusi pada satu periode</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; dimensi hitung terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat tanda fungsi, dibaca persis dalam pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Pembaca dikenalkan pada kosakata pokoknya — mencatat tanda fungsi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di interval solusi pada satu periode, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: perbandingan demi-sami-desa pada segitiga siku-siku. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat tanda fungsi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat tanda fungsi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang interval solusi pada satu periode yang memuat mencatat tanda fungsi: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum kosinus, luas setengah bc sin A, dan Heron diterapkan pada mencatat tanda fungsi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat tanda fungsi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat tanda fungsi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini interval solusi pada satu periode dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, mencatat tanda fungsi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal interval solusi pada satu periode untuk dipakai pada bab berikutnya, "Gabungan interval". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem radian = busur/jari-jari dan 360 derajat = 2 pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan bentuk umum A f(ax + b) + D ≥ C dengan ketelitian penuh pada domain dan asimtot.</p>
+  <h4>Poin bahasan</h4><p>Isolasi f(ax + b) terlebih dahulu; penanganan pembagian oleh A negatif; transformasi asimtot u = π/2 + kπ ke x = (π/2 - b + kπ)/a.</p>
+  <h4>Definisi &amp; notasi</h4><p>Bentuk linear affine trigonometri adalah A f(ax + b) + D dibandingkan dengan C untuk A ≠ 0 dan a ≠ 0.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika A &lt; 0, maka A f(u) + D ≥ C setara dengan f(u) ≤ (C - D)/A.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: -2 cos(2x - π/3) + 1 ≥ 0 pada [0, π]. Isolasi: cos(2x - π/3) ≤ 1/2. Set u = 2x - π/3 ∈ [-π/3, 5π/3]. Solusi u: [π/3, 5π/3]. Balik ke x: [π/3, π]. Latihan: selesaikan tan(2x + π/4) &gt; 1 pada [0, π].</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas parameter tak tentu pada koefisien A atau a.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 6 dan menjadi modal utama bagi latihan terpadu Bab 12–13. Sumber: Lial dkk. (2021) §6.3; Stewart dkk. (2016) §7.5.</p>
+  <h4>Kesalahan umum</h4><p>Membagi dengan -2 tanpa membalik tanda pertidaksamaan.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 7: Gabungan interval</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pertidaksamaan Trigonometri" (Bidang Matematika, cabang Trigonometri, kelompok 03. Identitas dan Persamaan Trigonometri). Isi bab bergerak melalui dua selang berbeda; Contoh selang kiri dan kanan; Memeriksa iris; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gabungan interval sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 7: Gabungan dan Irisan Interval Solusi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengajarkan aljabar himpunan atas interval solusi trigonometri: operasi gabungan (∪), irisan (∩), komplemen, dan penyederhanaan interval yang saling tumpang tindih.</p>
   <details>
-  <summary><h3>A. Dua selang berbeda</h3></summary>
-
+  <summary><h3>A. Menyederhanakan gabungan interval yang bersambung atau tumpang tindih</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan selang yang bertemu di titik ujung seperti 0 dan 2π atau π/2. Rujukan utama: Abramson (2021); Lial dkk. (2021) §6.2.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dua selang berbeda secara tepat dalam rangkaian gabungan interval. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil dua selang berbeda dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok dua selang berbeda dalam gabungan interval</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dimensi hitung terkait: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah dua selang berbeda, dibaca persis dalam pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Istilah penyusunnya — dua selang berbeda — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gabungan interval. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum kosinus, luas setengah bc sin A, dan Heron. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks dua selang berbeda.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada dua selang berbeda, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gabungan interval yang memuat dua selang berbeda: diketahui dan ditanyakan ditulis lebih dulu, pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier diterapkan pada dua selang berbeda baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada dua selang berbeda diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada dua selang berbeda, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gabungan interval. Ruang subbab berikutnya ("Contoh selang kiri dan kanan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, dua selang berbeda meletakkan bekal bagi seluruh rangkaian gabungan interval. Ke depan, hasilnya diteruskan ke "Contoh selang kiri dan kanan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mendeteksi kapan dua interval hasil gabungan dapat disatukan menjadi satu interval yang lebih ringkas.</p>
+  <h4>Poin bahasan</h4><p>Uji keanggotaan titik perbatasan (tertutup + terbuka = bersambung; terbuka + terbuka = tetap berlubang); pengurutan dari kiri ke kanan.</p>
+  <h4>Definisi &amp; notasi</h4><p>[a, b] ∪ [b, c] = [a, c], sedangkan [a, b) ∪ (b, c] = [a, c] \ {b}.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk dua selang [a, b] dan [c, d] dengan a ≤ c: irisan tidak kosong bila c ≤ b, sehingga gabungannya [a, max(b, d)].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: [0, π/3] ∪ [π/3, 2π/3] = [0, 2π/3], tetapi [0, π/3) ∪ (π/3, 2π/3] tidak dapat disatukan karena π/3 tidak termasuk. Latihan: sederhanakan [0, π/4] ∪ [π/6, π/2) ∪ [π/2, 3π/4].</p>
+  <h4>Batas Cakupan</h4><p>Berlaku untuk himpunan berhingga selang pada ℝ.</p>
+  <h4>Keterkaitan</h4><p>Menyempurnakan penulisan hasil akhir dari Bab 3 hingga Bab 6. Sumber: Abramson (2021); Lial dkk. (2021) §6.2.</p>
+  <h4>Kesalahan umum</h4><p>Menghapus lubang titik ujung saat menggabungkan dua selang terbuka.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh selang kiri dan kanan</h3></summary>
-
+  <summary><h3>B. Irisan dua pertidaksamaan trigonometri sekaligus (sistem AND)</h3></summary>
+  <p><strong>Catatan:</strong> Mencari sudut yang secara serentak memenuhi dua syarat ketaksamaan berbeda. Rujukan utama: Stewart dkk. (2016) §7.4; Gelfand &amp; Saul (2001).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh selang kiri dan kanan secara tepat dalam rangkaian gabungan interval. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh selang kiri tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh selang kiri dalam gabungan interval</li>
-    <li>Pokok kanan pada subbab ini</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; kerangka kerja terkait: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh selang kiri dan kanan, dibaca persis dalam pakem cabang Trigonometri: radian = busur/jari-jari dan 360 derajat = 2 pi. Unsur istilah yang menyusunnya (contoh selang kiri; kanan) diurai lebih dulu, sebab kekeliruan pada gabungan interval umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh selang kiri dan kanan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh selang kiri dan kanan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gabungan interval yang memuat contoh selang kiri: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah diterapkan pada contoh selang kiri dan kanan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh selang kiri diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh selang kiri dan kanan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gabungan interval. Ruang subbab sebelumnya ("Dua selang berbeda") dan subbab berikutnya ("Memeriksa iris") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dua selang berbeda" sebagai bekal masuk; tanpa bekal itu, contoh selang kiri dan kanan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa iris", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan irisan S₁ ∩ S₂ dari dua pertidaksamaan trigonometri pada [0, 2π) menggunakan garis bilangan bertingkat.</p>
+  <h4>Poin bahasan</h4><p>Melukis S₁ di baris atas dan S₂ di baris bawah pada sumbu x berskala sama; pembacaan kolom tumpang tindih; evaluasi titik ujung irisan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Titik x ∈ S₁ ∩ S₂ jika dan hanya jika x memenuhi kedua pertidaksamaan sekaligus.</p>
+  <h4>Rumus &amp; prosedur</h4><p>[a, b] ∩ [c, d] = [max(a, c), min(b, d)] jika max(a, c) ≤ min(b, d), atau ∅ jika sebaliknya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sin x ≥ 1/2 dan cos x ≥ 0 pada [0, 2π). S₁ = [π/6, 5π/6], S₂ = [0, π/2] ∪ [3π/2, 2π). Irisan = [π/6, π/2]. Latihan: cari irisan cos x &gt; 0 dan tan x ≤ 1 pada [0, 2π).</p>
+  <h4>Batas Cakupan</h4><p>Sistem dua pertidaksamaan satu variabel; sistem dua variabel dibahas di luar buku ini.</p>
+  <h4>Keterkaitan</h4><p>Diperluas pada Bab 17 untuk sistem tiga syarat. Sumber: Stewart dkk. (2016) §7.4; Gelfand &amp; Saul (2001).</p>
+  <h4>Kesalahan umum</h4><p>Mengambil gabungan (∪) alih-alih irisan (∩) saat soal memakai kata 'dan'.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa iris</h3></summary>
-
+  <summary><h3>C. Gabungan dua pertidaksamaan trigonometri (sistem OR)</h3></summary>
+  <p><strong>Catatan:</strong> Menyelesaikan syarat disjungtif seperti hasil pemfaktoran A(x)B(x) ≥ 0. Rujukan utama: Abramson (2021); Stewart dkk. (2016) §7.4.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa iris secara tepat dalam rangkaian gabungan interval. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa iris tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa iris dalam gabungan interval</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dimensi hitung terkait: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa iris dipahami mengikuti pakem cabang Trigonometri — persamaan sin x = a: x = (-1)^k arcsin a + k pi. Istilah penyusunnya — memeriksa iris — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gabungan interval. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa iris bertumpu pada pakem cabang ini: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa iris dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gabungan interval diambil kasus yang memuat memeriksa iris, lalu memeriksa iris dikerjakan mengikuti pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa iris dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa iris harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gabungan interval dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh selang kiri dan kanan") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh selang kiri dan kanan" sebagai bekal masuk; tanpa bekal itu, memeriksa iris kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan gabungan interval dengan pakem hukum kosinus, luas setengah bc sin A, dan Heron; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menyatukan dua himpunan solusi dengan kata hubung 'atau' secara rapi tanpa duplikasi bagian tumpang tindih.</p>
+  <h4>Poin bahasan</h4><p>Definisi S₁ ∪ S₂; penggabungan arsiran bertingkat; kasus ketika salah satu syarat selalu benar sehingga gabungan menjadi domain penuh.</p>
+  <h4>Definisi &amp; notasi</h4><p>x ∈ S₁ ∪ S₂ jika dan hanya jika x memenuhi minimal salah satu pertidaksamaan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hukum de Morgan berguna saat mencari komplemen: (S₁ ∪ S₂)^c = S₁^c ∩ S₂^c.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sin x ≥ √3/2 atau cos x ≤ -1/2 pada [0, 2π). S₁ = [π/3, 2π/3], S₂ = [2π/3, 4π/3]. Gabungan = [π/3, 4π/3]. Latihan: tentukan gabungan sin x &gt; 1/2 atau sin x &lt; -1/2 pada [0, 2π).</p>
+  <h4>Batas Cakupan</h4><p>Hanya untuk disjungsi logika satu variabel.</p>
+  <h4>Keterkaitan</h4><p>Digunakan dalam Bab 8 saat menyelesaikan pertidaksamaan kuadrat trigonometri. Sumber: Abramson (2021); Stewart dkk. (2016) §7.4.</p>
+  <h4>Kesalahan umum</h4><p>Mengira S₁ ∪ S₂ kosong hanya karena S₁ ∩ S₂ kosong.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
+  <summary><h3>D. Menulis solusi umum periodik dengan parameter k ∈ ℤ</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun himpunan solusi pada seluruh garis bilangan real secara presisi menggunakan indeks bilangan bulat. Rujukan utama: Lial dkk. (2021) §6.2; Stewart dkk. (2016) §7.4.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian gabungan interval. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam gabungan interval</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; kerangka kerja terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat dipahami mengikuti pakem cabang Trigonometri — perbandingan demi-sami-desa pada segitiga siku-siku. Unsur istilah yang menyusunnya (mencatat) diurai lebih dulu, sebab kekeliruan pada gabungan interval umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat bertumpu pada pakem cabang ini: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gabungan interval diambil kasus yang memuat mencatat, lalu mencatat dikerjakan mengikuti pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gabungan interval. Ruang subbab sebelumnya ("Memeriksa iris") dan subbab berikutnya ("Menandai daerah solusi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa iris" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menandai daerah solusi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan gabungan interval dengan pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menuliskan himpunan solusi umum baik untuk periode 2π, π, maupun periode majemuk seperti KPK dari 2π dan π.</p>
+  <h4>Poin bahasan</h4><p>Penentuan periode bersama T_bersama = KPK(T₁, T₂); penulisan himpunan terindeks ⋃_{k∈ℤ}; penyederhanaan dua keluarga berjarak setengah periode.</p>
+  <h4>Definisi &amp; notasi</h4><p>Suatu keluarga solusi periodik memiliki periode dasar T terkecil positif sehingga S + T = S.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika x ∈ [a, b] ∪ [a + π, b + π] pada [0, 2π), maka solusi umumnya cukup ditulis [a + kπ, b + kπ] dengan k ∈ ℤ.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: solusi [π/6, π/3] ∪ [7π/6, 4π/3] pada [0, 2π) dapat diringkas menjadi [π/6 + kπ, π/3 + kπ]. Latihan: ringkas [0, π/4] ∪ [3π/4, 5π/4] ∪ [7π/4, 2π) menjadi bentuk umum paling ringkas.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada periode rasional satu terhadap lainnya agar KPK terdefinisi.</p>
+  <h4>Keterkaitan</h4><p>Menjembatani Bab 6B dan analisis batas getaran pada Bab 18. Sumber: Lial dkk. (2021) §6.2; Stewart dkk. (2016) §7.4.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan dua huruf indeks berbeda k dan m padahal keduanya tidak terikat satu sama lain tanpa menyebutkan k, m ∈ ℤ.</p>
   </details>
-
   <details>
-  <summary><h3>E. Menandai daerah solusi</h3></summary>
-
+  <summary><h3>E. Komplemen himpunan dan teknik menghitung bagian yang gagal</h3></summary>
+  <p><strong>Catatan:</strong> Mempercepat pencarian solusi saat daerah benar terpecah menjadi banyak potongan tetapi daerah salah sangat ringkas. Rujukan utama: Abramson (2021); Gelfand &amp; Saul (2001).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menandai daerah solusi secara tepat dalam rangkaian gabungan interval. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menandai daerah solusi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menandai daerah solusi dalam gabungan interval</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menandai daerah solusi sebagaimana dirumuskan pakem cabang Trigonometri: radian = busur/jari-jari dan 360 derajat = 2 pi. Unsur istilah yang menyusunnya (menandai daerah solusi) diurai lebih dulu, sebab kekeliruan pada gabungan interval umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menandai daerah solusi diringkas oleh pakem cabang berikut: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menandai daerah solusi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menandai daerah solusi dari awal sampai akhir: rumusan soal, penerapan pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat pada menandai daerah solusi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menandai daerah solusi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menandai daerah solusi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gabungan interval. Ruang subbab sebelumnya ("Mencatat") dan subbab berikutnya ("Memeriksa batas interval") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, menandai daerah solusi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa batas interval", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menandai daerah solusi sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memanfaatkan hubungan S = D \ S^c dan membalik tanda ketaksamaan secara akurat.</p>
+  <h4>Poin bahasan</h4><p>Negasi tanda: kebalikan dari ≥ adalah kurang dari; kebalikan dari lebih dari adalah ≤; penghapusan titik ujung domain tak terdefinisi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Komplemen S dalam domain D adalah D \ S = {x ∈ D : x ∉ S}.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika D adalah domain fungsi (sudah membuang asimtot), maka {x ∈ D : f(x) ≥ c} = D \ {x ∈ D : f(x) &lt; c}.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk mencari sin x ≤ 0,9 pada [0, 2π), lebih mudah mencari daerah gagal sin x &gt; 0,9 yaitu (α, π - α) lalu menulis [0, α] ∪ [π - α, 2π). Latihan: gunakan komplemen untuk menyelesaikan cos x ≠ 1/2 dan |sin x| &lt; 1 pada [0, 2π].</p>
+  <h4>Batas Cakupan</h4><p>Harus selalu mengecek titik asimtot terpisah agar tidak terambil saat mengomplemenkan.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi operasi himpunan Bab 7A–7D. Sumber: Abramson (2021); Gelfand &amp; Saul (2001).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap komplemen dari cos x &gt; 0 adalah cos x &lt; 0 dengan menghilangkan titik cos x = 0.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa batas interval</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa batas interval secara tepat dalam rangkaian gabungan interval. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa batas interval — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa batas interval dalam gabungan interval</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa batas interval dipahami mengikuti pakem cabang Trigonometri — nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Pembaca dikenalkan pada kosakata pokoknya — memeriksa batas interval — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gabungan interval, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa batas interval bertumpu pada pakem cabang ini: perbandingan demi-sami-desa pada segitiga siku-siku. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa batas interval dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gabungan interval diambil kasus yang memuat memeriksa batas interval, lalu memeriksa batas interval dikerjakan mengikuti pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa batas interval dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa batas interval harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gabungan interval dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menandai daerah solusi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menandai daerah solusi" sebagai bekal masuk; tanpa bekal itu, memeriksa batas interval kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gabungan interval untuk dipakai pada bab berikutnya, "Pertidaksamaan bentuk kuadrat". Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan gabungan interval dengan pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 8: Pertidaksamaan bentuk kuadrat</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pertidaksamaan Trigonometri" (Bidang Matematika, cabang Trigonometri, kelompok 03. Identitas dan Persamaan Trigonometri). Isi bab bergerak melalui memisalkan fungsi; Contoh dua sinus kuadrat kurang dari satu; Memeriksa akar; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertidaksamaan bentuk kuadrat sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 8: Pertidaksamaan Bentuk Kuadrat Trigonometri</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengolah pertidaksamaan polinomial derajat dua dalam satu fungsi trigonometri melalui substitusi t = f(x), pemfaktoran, irisan domain [-1, 1], dan kembalian sudut.</p>
   <details>
-  <summary><h3>A. Memisalkan fungsi</h3></summary>
-
+  <summary><h3>A. Substitusi aljabar t = sin x atau t = cos x dengan syarat [-1, 1]</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah pertidaksamaan trigonometri kuadrat menjadi pertidaksamaan kuadrat aljabar biasa yang terbatasi oleh [-1, 1]. Rujukan utama: Lial dkk. (2021) §6.3; Stewart dkk. (2016) §7.5.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memisalkan fungsi secara tepat dalam rangkaian pertidaksamaan bentuk kuadrat. Pada akhir subbab, pembaca sanggup membedakan memisalkan fungsi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertidaksamaan bentuk kuadrat.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memisalkan fungsi dalam pertidaksamaan bentuk kuadrat</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memisalkan fungsi sebagaimana dirumuskan pakem cabang Trigonometri: radian = busur/jari-jari dan 360 derajat = 2 pi. Istilah penyusunnya — memisalkan fungsi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertidaksamaan bentuk kuadrat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memisalkan fungsi diringkas oleh pakem cabang berikut: hukum kosinus, luas setengah bc sin A, dan Heron. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memisalkan fungsi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memisalkan fungsi dari awal sampai akhir: rumusan soal, penerapan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d pada memisalkan fungsi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memisalkan fungsi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memisalkan fungsi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertidaksamaan bentuk kuadrat. Ruang subbab berikutnya ("Contoh dua sinus kuadrat kurang dari satu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, memisalkan fungsi meletakkan bekal bagi seluruh rangkaian pertidaksamaan bentuk kuadrat. Ke depan, hasilnya diteruskan ke "Contoh dua sinus kuadrat kurang dari satu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memisalkan fungsi sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memfaktorkan bentuk at² + bt + c ≥ 0, menentukan selang nilai t, lalu memotongnya dengan [-1, 1].</p>
+  <h4>Poin bahasan</h4><p>Pemfaktoran kuadrat; pembacaan tanda parabola untuk t; penyaringan selang t terhadap domain [-1, 1]; terjemahan balik ke x.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk substitusi t = sin x atau t = cos x, hanya nilai t ∈ [-1, 1] yang dapat dikembalikan ke sudut real x.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(t - r₁)(t - r₂) ≤ 0 dengan r₁ &lt; r₂ ⇒ t ∈ [r₁, r₂]; selanjutnya ambil S_t = [r₁, r₂] ∩ [-1, 1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: 2 sin² x - sin x - 1 ≥ 0. Faktorkan (2t + 1)(t - 1) ≥ 0 ⇒ t ≤ -1/2 atau t ≥ 1. Potong dengan [-1, 1]: t ∈ [-1, -1/2] ∪ {1}. Kembalikan ke x pada [0, 2π): {π/2} ∪ [7π/6, 11π/6]. Latihan: selesaikan 2 cos² x - 3 cos x + 1 &lt; 0 pada [0, 2π).</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan fokus pada satu jenis fungsi sebelum pemakaian identitas Pythagoras pada Bab 8C.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar bagi Bab 8B–8E dan memanfaatkan Bab 3, 4, serta 7. Sumber: Lial dkk. (2021) §6.3; Stewart dkk. (2016) §7.5.</p>
+  <h4>Kesalahan umum</h4><p>Melupakan titik tunggal t = 1 sehingga solusi x = π/2 terbuang.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh dua sinus kuadrat kurang dari satu</h3></summary>
-
+  <summary><h3>B. Pertidaksamaan kuadrat murni (sin² x ≥ c dan cos² x ≤ c)</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan konversi nilai mutlak |sin x| ≥ √c untuk mempercepat penyelesaian kuadrat murni. Rujukan utama: Stewart dkk. (2016) §7.5; Gelfand &amp; Saul (2001).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh dua sinus kuadrat kurang dari satu secara tepat dalam rangkaian pertidaksamaan bentuk kuadrat. Pada akhir subbab, pembaca sanggup membedakan contoh dua sinus kuadrat kurang dari satu dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertidaksamaan bentuk kuadrat.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh dua sinus kuadrat kurang dari satu dalam pertidaksamaan bentuk kuadrat</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; kerangka kerja terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh dua sinus kuadrat kurang dari satu, dibaca persis dalam pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — contoh dua sinus kuadrat kurang dari satu — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertidaksamaan bentuk kuadrat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh dua sinus kuadrat kurang dari satu.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh dua sinus kuadrat kurang dari satu, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertidaksamaan bentuk kuadrat yang memuat contoh dua sinus kuadrat kurang dari satu: diketahui dan ditanyakan ditulis lebih dulu, pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d diterapkan pada contoh dua sinus kuadrat kurang dari satu baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh dua sinus kuadrat kurang dari satu diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh dua sinus kuadrat kurang dari satu, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertidaksamaan bentuk kuadrat. Ruang subbab sebelumnya ("Memisalkan fungsi") dan subbab berikutnya ("Memeriksa akar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memisalkan fungsi" sebagai bekal masuk; tanpa bekal itu, contoh dua sinus kuadrat kurang dari satu kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa akar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan bentuk sin² x ≥ c dan cos² x ≤ c tanpa terperangkap kesalahan membuang akar negatif.</p>
+  <h4>Poin bahasan</h4><p>Kesetaraan t² ≥ c dengan |t| ≥ √c (dua cabang); kasus c ≤ 0 (trivial) dan c &gt; 1 (∅ atau ℝ); pemanfaatan simetri kuadran.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk c ≥ 0, √(t²) = |t| sehingga t² ≤ c ⇔ -√c ≤ t ≤ √c.</p>
+  <h4>Rumus &amp; prosedur</h4><p>sin² x ≥ 1/4 ⇔ |sin x| ≥ 1/2 ⇔ sin x ≥ 1/2 atau sin x ≤ -1/2.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: cos² x ≤ 3/4 pada [0, 2π) ⇔ |cos x| ≤ √3/2 ⇒ x ∈ [π/6, 5π/6] ∪ [7π/6, 11π/6]. Latihan: selesaikan 4 sin² x &gt; 3 pada [0, 2π).</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengulas penurunan sudut ganda cos 2x = 1 - 2 sin² x secara panjang (Buku 12).</p>
+  <h4>Keterkaitan</h4><p>Menjadi alternatif cepat bagi Bab 8A saat koefisien linear b = 0. Sumber: Stewart dkk. (2016) §7.5; Gelfand &amp; Saul (2001).</p>
+  <h4>Kesalahan umum</h4><p>Menarik akar kedua ruas dari sin² x ≥ 1/4 menjadi sin x ≥ 1/2 saja.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa akar</h3></summary>
-
+  <summary><h3>C. Reduksi bentuk campuran menggunakan identitas Pythagoras</h3></summary>
+  <p><strong>Catatan:</strong> Menyeragamkan persamaan campuran cos² x dan sin x ke satu fungsi tunggal. Rujukan utama: Lial dkk. (2021) §5.1; Stewart dkk. (2016) §7.5.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa akar secara tepat dalam rangkaian pertidaksamaan bentuk kuadrat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa akar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa akar dalam pertidaksamaan bentuk kuadrat</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa akar sebagaimana dirumuskan pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Pembaca dikenalkan pada kosakata pokoknya — memeriksa akar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertidaksamaan bentuk kuadrat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa akar diringkas oleh pakem cabang berikut: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa akar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa akar dari awal sampai akhir: rumusan soal, penerapan pakem hukum kosinus, luas setengah bc sin A, dan Heron pada memeriksa akar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa akar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa akar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertidaksamaan bentuk kuadrat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh dua sinus kuadrat kurang dari satu") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh dua sinus kuadrat kurang dari satu" sebagai bekal masuk; tanpa bekal itu, memeriksa akar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa akar sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa akar rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertidaksamaan bentuk kuadrat. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memilih identitas sin² x = 1 - cos² x atau cos² x = 1 - sin² x untuk mereduksi bentuk kuadrat campuran.</p>
+  <h4>Poin bahasan</h4><p>Mengidentifikasi fungsi berderajat satu sebagai acuan substitusi; menjaga tanda kurung saat substitusi; memeriksa keabsahan selang akhir.</p>
+  <h4>Definisi &amp; notasi</h4><p>Identitas Pythagoras: sin² x + cos² x = 1 untuk semua x ∈ ℝ.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk 2 cos² x + sin x - 1 ≥ 0, ganti cos² x dengan 1 - sin² x sehingga diperoleh 2 - 2 sin² x + sin x - 1 ≥ 0 ⇔ 2 sin² x - sin x - 1 ≤ 0.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: lanjutan bentuk di atas menghasilkan -1/2 ≤ sin x ≤ 1 sehingga pada [0, 2π) menjadi [0, 7π/6] ∪ [11π/6, 2π). Latihan: selesaikan 2 sin² x - 3 cos x &gt; 0 pada [0, 2π).</p>
+  <h4>Batas Cakupan</h4><p>Identitas sudut ganda dan sudut paruh dipakai di Buku 12; di sini hanya memakai Pythagoras dasar.</p>
+  <h4>Keterkaitan</h4><p>Menggunakan identitas dasar dari Buku 10 untuk mendukung Bab 8A. Sumber: Lial dkk. (2021) §5.1; Stewart dkk. (2016) §7.5.</p>
+  <h4>Kesalahan umum</h4><p>Mengalikan dengan -1 saat merapikan koefisien utama tanpa membalik tanda pertidaksamaan.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
+  <summary><h3>D. Pertidaksamaan kuadrat dalam tangen, kotangen, sekan, dan kosekan</h3></summary>
+  <p><strong>Catatan:</strong> Menyelesaikan bentuk kuadrat berdomain tak terbatas seperti tan² x - 1 ≥ 0 dengan tetap menjaga asimtot. Rujukan utama: Lial dkk. (2021) §6.3; Abramson (2021).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian pertidaksamaan bentuk kuadrat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam pertidaksamaan bentuk kuadrat</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat, dibaca persis dalam pakem cabang Trigonometri: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Unsur istilah yang menyusunnya (mencatat) diurai lebih dulu, sebab kekeliruan pada pertidaksamaan bentuk kuadrat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertidaksamaan bentuk kuadrat yang memuat mencatat: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi diterapkan pada mencatat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertidaksamaan bentuk kuadrat. Ruang subbab sebelumnya ("Memeriksa akar") dan subbab berikutnya ("Memeriksa batas interval") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa akar" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa batas interval", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menangani substitusi t = tan x (t ∈ ℝ) dan t = sec x (|t| ≥ 1) pada pertidaksamaan kuadrat.</p>
+  <h4>Poin bahasan</h4><p>Perbedaan penyaringan t untuk tangen (tanpa batas [-1, 1]) vs sekan (|t| ≥ 1); identitas 1 + tan² x = sec² x; pembuangan titik asimtot.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk t = tan x, seluruh t ∈ ℝ valid; untuk t = sec x, hanya t ≤ -1 atau t ≥ 1 yang memiliki sudut real.</p>
+  <h4>Rumus &amp; prosedur</h4><p>sec² x - 2 tan x - 4 ≥ 0 diubah dengan sec² x = 1 + tan² x menjadi tan² x - 2 tan x - 3 ≥ 0 ⇔ (tan x - 3)(tan x + 1) ≥ 0.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: tan² x - 1 ≤ 0 pada [0, π) setara -1 ≤ tan x ≤ 1, menghasilkan [0, π/4] ∪ [3π/4, π). Latihan: selesaikan 2 sec² x - 5 sec x + 2 &gt; 0 pada [0, 2π).</p>
+  <h4>Batas Cakupan</h4><p>Hanya untuk bentuk yang dapat difaktorkan atau memakai rumus kuadrat standar.</p>
+  <h4>Keterkaitan</h4><p>Memadukan Bab 5 dan Bab 8A. Sumber: Lial dkk. (2021) §6.3; Abramson (2021).</p>
+  <h4>Kesalahan umum</h4><p>Memotong himpunan t = tan x terhadap [-1, 1] karena terbiasa dengan substitusi sinus.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa batas interval</h3></summary>
-
+  <summary><h3>E. Analisis diskriminan negatif dan bentuk definit positif/negatif</h3></summary>
+  <p><strong>Catatan:</strong> Mendeteksi kuadrat yang tidak memiliki akar real sehingga menghasilkan solusi seluruh domain atau kosong. Rujukan utama: Stewart dkk. (2016) §7.5; Gelfand &amp; Saul (2001).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa batas interval secara tepat dalam rangkaian pertidaksamaan bentuk kuadrat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa batas interval dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa batas interval dalam pertidaksamaan bentuk kuadrat</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dimensi hitung terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa batas interval sebagaimana dirumuskan pakem cabang Trigonometri: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Pembaca dikenalkan pada kosakata pokoknya — memeriksa batas interval — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertidaksamaan bentuk kuadrat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa batas interval diringkas oleh pakem cabang berikut: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa batas interval pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa batas interval dari awal sampai akhir: rumusan soal, penerapan pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat pada memeriksa batas interval, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa batas interval yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa batas interval dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertidaksamaan bentuk kuadrat. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, memeriksa batas interval kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertidaksamaan bentuk kuadrat untuk dipakai pada bab berikutnya, "Pertidaksamaan dengan dua fungsi". Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem hukum kosinus, luas setengah bc sin A, dan Heron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa batas interval sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan himpunan solusi bentuk kuadrat dengan diskriminan Δ &lt; 0 tanpa terjebak upaya pemfaktoran paksa.</p>
+  <h4>Poin bahasan</h4><p>Rumus diskriminan Δ = b² - 4ac; syarat definit positif (a &gt; 0, Δ &lt; 0) dan definit negatif (a &lt; 0, Δ &lt; 0); kuadrat akar irasional dengan Δ &gt; 0.</p>
+  <h4>Definisi &amp; notasi</h4><p>Polinomial P(t) = at² + bt + c definit positif jika P(t) &gt; 0 untuk seluruh t ∈ ℝ.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika Δ &lt; 0 dan a &gt; 0, maka P(sin x) &gt; 0 benar untuk semua x ∈ ℝ, sedangkan P(sin x) ≤ 0 memiliki solusi ∅.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: 2 cos² x - cos x + 1 &gt; 0 memiliki Δ = 1 - 8 = -7 &lt; 0 dan a = 2 &gt; 0, sehingga solusinya seluruh ℝ. Latihan: uji tanda sin² x + 2 sin x + 3 ≤ 0 dan tan² x + tan x + 1 &gt; 0.</p>
+  <h4>Batas Cakupan</h4><p>Untuk bentuk yang melibatkan fungsi dengan asimtot, solusi 'seluruh domain' tetap mengecualikan titik asimtot.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 8 dengan analisis kasus non-faktorable. Sumber: Stewart dkk. (2016) §7.5; Gelfand &amp; Saul (2001).</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan tan² x + 1 &gt; 0 memiliki solusi ℝ penuh padahal x = π/2 + kπ tak terdefinisi.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 9: Pertidaksamaan dengan dua fungsi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pertidaksamaan Trigonometri" (Bidang Matematika, cabang Trigonometri, kelompok 03. Identitas dan Persamaan Trigonometri). Isi bab bergerak melalui mengubah ke satu fungsi; Contoh sinus dan kosinus; Memeriksa daerah; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertidaksamaan dengan dua fungsi sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 9: Pertidaksamaan dengan Dua Fungsi Trigonometri</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membedah perbandingan langsung dua fungsi berbeda (seperti sin x &gt; cos x), teknik pemfaktoran bersama tanpa pembagian ilegal, dan bentuk rasional.</p>
   <details>
-  <summary><h3>A. Mengubah ke satu fungsi</h3></summary>
-
+  <summary><h3>A. Perbandingan langsung sin x dan cos x</h3></summary>
+  <p><strong>Catatan:</strong> Menyelesaikan sin x &gt; cos x dan sin x ≤ cos x melalui garis y = x pada lingkaran satuan serta metode tangen. Rujukan utama: Gelfand &amp; Saul (2001); Stewart dkk. (2016) §5.3.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengubah ke satu fungsi secara tepat dalam rangkaian pertidaksamaan dengan dua fungsi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mengubah ke satu fungsi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mengubah ke satu fungsi dalam pertidaksamaan dengan dua fungsi</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; dimensi hitung terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mengubah ke satu fungsi dipahami mengikuti pakem cabang Trigonometri — sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Istilah penyusunnya — mengubah ke satu fungsi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertidaksamaan dengan dua fungsi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mengubah ke satu fungsi bertumpu pada pakem cabang ini: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mengubah ke satu fungsi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pertidaksamaan dengan dua fungsi diambil kasus yang memuat mengubah ke satu fungsi, lalu mengubah ke satu fungsi dikerjakan mengikuti pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mengubah ke satu fungsi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mengubah ke satu fungsi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertidaksamaan dengan dua fungsi. Ruang subbab berikutnya ("Contoh sinus dan kosinus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mengubah ke satu fungsi meletakkan bekal bagi seluruh rangkaian pertidaksamaan dengan dua fungsi. Ke depan, hasilnya diteruskan ke "Contoh sinus dan kosinus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan pertidaksamaan dengan dua fungsi dengan pakem perbandingan demi-sami-desa pada segitiga siku-siku; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mengubah ke satu fungsi, kekeliruan khas pembaca adalah tertukar antara mengubah ke satu fungsi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan perbandingan antara sin x dan cos x secara tepat tanpa membalik tanda saat membagi oleh cos x negatif.</p>
+  <h4>Poin bahasan</h4><p>Pembacaan garis y = x memotong lingkaran satuan di π/4 dan 5π/4; larangan membagi langsung oleh cos x tanpa memecah kasus cos x &gt; 0 dan cos x &lt; 0.</p>
+  <h4>Definisi &amp; notasi</h4><p>Titik potong sin x = cos x pada [0, 2π) adalah π/4 dan 5π/4.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk cos x &gt; 0: sin x &gt; cos x ⇔ tan x &gt; 1. Untuk cos x &lt; 0: sin x &gt; cos x ⇔ tan x &lt; 1.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sin x &gt; cos x pada [0, 2π) menghasilkan (π/4, 5π/4). Cek di x = π: sin π = 0 &gt; -1 = cos π (benar). Latihan: selesaikan cos x ≥ sin x pada [-π, π].</p>
+  <h4>Batas Cakupan</h4><p>Perbandingan dengan koefisien tak sama (a sin x &gt; b cos x) dibahas pada Bab 9B.</p>
+  <h4>Keterkaitan</h4><p>Memanfaatkan kembali pemahaman lingkaran satuan dari Bab 2. Sumber: Gelfand &amp; Saul (2001); Stewart dkk. (2016) §5.3.</p>
+  <h4>Kesalahan umum</h4><p>Membagi sin x &gt; cos x dengan cos x menjadi tan x &gt; 1 sehingga kehilangan seluruh kuadran II dan III.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh sinus dan kosinus</h3></summary>
-
+  <summary><h3>B. Perbandingan homogen a sin x &gt; b cos x dengan pemecahan kasus tanda</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan interval solusi bentuk homogen linear tanpa menghilangkan daerah negatif kosinus. Rujukan utama: Lial dkk. (2021) §5.4; Abramson (2021).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh sinus dan kosinus secara tepat dalam rangkaian pertidaksamaan dengan dua fungsi. Pada akhir subbab, pembaca sanggup membedakan contoh sinus dari kosinus dan memilih pendekatan yang tepat untuk masing-masing di dalam pertidaksamaan dengan dua fungsi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh sinus dalam pertidaksamaan dengan dua fungsi</li>
-    <li>Pokok kosinus pada subbab ini</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; kerangka kerja terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh sinus dan kosinus, dibaca persis dalam pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Unsur istilah yang menyusunnya (contoh sinus; kosinus) diurai lebih dulu, sebab kekeliruan pada pertidaksamaan dengan dua fungsi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum kosinus, luas setengah bc sin A, dan Heron. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh sinus dan kosinus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh sinus dan kosinus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertidaksamaan dengan dua fungsi yang memuat contoh sinus: diketahui dan ditanyakan ditulis lebih dulu, pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat diterapkan pada contoh sinus dan kosinus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh sinus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh sinus dan kosinus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertidaksamaan dengan dua fungsi. Ruang subbab sebelumnya ("Mengubah ke satu fungsi") dan subbab berikutnya ("Memeriksa daerah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengubah ke satu fungsi" sebagai bekal masuk; tanpa bekal itu, contoh sinus dan kosinus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa daerah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan bentuk a sin x + b cos x ≥ 0 baik lewat pembagian kasus cos x maupun metode amplitudo tunggal.</p>
+  <h4>Poin bahasan</h4><p>Uji terpisah cos x = 0; pembagian kasus cos x &gt; 0 dan cos x &lt; 0; verifikasi dengan sudut uji di tiap kuadran.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pertidaksamaan homogen derajat satu berbentuk a sin x + b cos x ≥ 0 dengan a, b tidak keduanya nol.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Dengan cos φ = a/√(a²+b²) dan sin φ = b/√(a²+b²), berlaku a sin x + b cos x = √(a²+b²) sin(x + φ).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sin x - √3 cos x ≥ 0 setara 2 sin(x - π/3) ≥ 0 ⇒ x ∈ [π/3, 4π/3] pada [0, 2π). Latihan: selesaikan √3 sin x + cos x &lt; 0 pada [0, 2π).</p>
+  <h4>Batas Cakupan</h4><p>Bentuk tak homogen a sin x + b cos x ≥ c dengan c ≠ 0 diperdalam di Bab 11.</p>
+  <h4>Keterkaitan</h4><p>Menjembatani Bab 9A menuju Bab 11. Sumber: Lial dkk. (2021) §5.4; Abramson (2021).</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pengecekan x = π/2 dan 3π/2 saat memakai metode pembagian oleh cos x.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa daerah</h3></summary>
-
+  <summary><h3>C. Pemfaktoran faktor bersama (tanpa mencoret faktor variabel)</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga akar yang hilang dengan memindahkan semua suku ke satu ruas lalu memfaktorkan. Rujukan utama: Lial dkk. (2021) §6.3; Stewart dkk. (2016) §7.5.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa daerah secara tepat dalam rangkaian pertidaksamaan dengan dua fungsi. Pada akhir subbab, pembaca sanggup membedakan memeriksa daerah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertidaksamaan dengan dua fungsi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa daerah dalam pertidaksamaan dengan dua fungsi</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; dimensi hitung terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa daerah sebagaimana dirumuskan pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Istilah penyusunnya — memeriksa daerah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertidaksamaan dengan dua fungsi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa daerah diringkas oleh pakem cabang berikut: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa daerah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa daerah dari awal sampai akhir: rumusan soal, penerapan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah pada memeriksa daerah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa daerah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa daerah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertidaksamaan dengan dua fungsi. Ruang subbab sebelumnya ("Contoh sinus dan kosinus") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh sinus dan kosinus" sebagai bekal masuk; tanpa bekal itu, memeriksa daerah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa daerah sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan bentuk seperti sin x cos x &gt; sin x dengan memfaktorkan sin x(cos x - 1) &gt; 0.</p>
+  <h4>Poin bahasan</h4><p>Larangan membagi kedua ruas dengan faktor trigonometri bertanda berubah-ubah; pemindahan ke ruas kiri; tabel tanda dua faktor.</p>
+  <h4>Definisi &amp; notasi</h4><p>Faktor bersama adalah ekspresi f(x) yang muncul pada kedua ruas dan berpotensi bernilai nol, positif, atau negatif.</p>
+  <h4>Rumus &amp; prosedur</h4><p>f(x)g(x) &gt; f(x) ⇔ f(x)(g(x) - 1) &gt; 0.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sin x cos x ≥ sin x ⇔ sin x(cos x - 1) ≥ 0. Karena cos x - 1 ≤ 0 selalu, syarat ini terpenuhi bila sin x ≤ 0 atau cos x = 1. Pada [0, 2π): {0} ∪ [π, 2π). Latihan: selesaikan 2 sin x cos x &lt; cos x pada [0, 2π).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pemfaktoran polinomial derajat tiga ke atas.</p>
+  <h4>Keterkaitan</h4><p>Menjadi jembatan langsung ke tabel tanda di Bab 10. Sumber: Lial dkk. (2021) §6.3; Stewart dkk. (2016) §7.5.</p>
+  <h4>Kesalahan umum</h4><p>Mencoret sin x dari sin x cos x ≥ sin x sehingga menjadi cos x ≥ 1.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
+  <summary><h3>D. Pertidaksamaan perkalian dua fungsi berbeda</h3></summary>
+  <p><strong>Catatan:</strong> Menyelesaikan bentuk f(x)g(x) ≥ 0 dengan menentukan titik nol masing-masing faktor dan menguji tanda. Rujukan utama: Stewart dkk. (2016) §7.5; Abramson (2021).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian pertidaksamaan dengan dua fungsi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam pertidaksamaan dengan dua fungsi</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; kerangka kerja terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat, dibaca persis dalam pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Pembaca dikenalkan pada kosakata pokoknya — mencatat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertidaksamaan dengan dua fungsi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertidaksamaan dengan dua fungsi yang memuat mencatat: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] diterapkan pada mencatat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pertidaksamaan dengan dua fungsi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa daerah") dan subbab berikutnya ("Mencatat tanda fungsi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa daerah" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat tanda fungsi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan himpunan solusi perkalian dua faktor seperti (2 sin x - 1)(cos x + 1/2) ≤ 0 secara sistematis.</p>
+  <h4>Poin bahasan</h4><p>Pengurutan seluruh titik nol kedua faktor di [0, 2π); evaluasi tanda pada setiap subinterval; kehati-hatian pada titik nol ganda.</p>
+  <h4>Definisi &amp; notasi</h4><p>Hasil kali dua fungsi non-negatif/non-positif bergantung pada paritas jumlah faktor negatif.</p>
+  <h4>Rumus &amp; prosedur</h4><p>f(x)g(x) ≥ 0 ⇔ (f ≥ 0 dan g ≥ 0) atau (f ≤ 0 dan g ≤ 0).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sin x · cos x &gt; 0 pada [0, 2π) berarti kedua fungsi bertanda sama, terjadi di kuadran I dan III: (0, π/2) ∪ (π, 3π/2). Latihan: selesaikan (sin x - 1/2)(cos x) ≥ 0 pada [0, 2π).</p>
+  <h4>Batas Cakupan</h4><p>Untuk tiga faktor atau lebih, gunakan metode penuh pada Bab 10.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan transisi ke Bab 10A dan 10B. Sumber: Stewart dkk. (2016) §7.5; Abramson (2021).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap titik nol ganda mengubah tanda hasil kali seperti akar tunggal.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat tanda fungsi</h3></summary>
-
+  <summary><h3>E. Pertidaksamaan rasional berbentuk f(x)/g(x) dibandingkan dengan 0</h3></summary>
+  <p><strong>Catatan:</strong> Menangani pembagian fungsi trigonometri dengan menjaga syarat penyebut g(x) ≠ 0. Rujukan utama: Abramson (2021); Lial dkk. (2021) §6.3.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat tanda fungsi secara tepat dalam rangkaian pertidaksamaan dengan dua fungsi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat tanda fungsi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat tanda fungsi dalam pertidaksamaan dengan dua fungsi</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; dimensi hitung terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat tanda fungsi, dibaca persis dalam pakem cabang Trigonometri: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Istilah penyusunnya — mencatat tanda fungsi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertidaksamaan dengan dua fungsi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat tanda fungsi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat tanda fungsi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertidaksamaan dengan dua fungsi yang memuat mencatat tanda fungsi: diketahui dan ditanyakan ditulis lebih dulu, pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d diterapkan pada mencatat tanda fungsi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat tanda fungsi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat tanda fungsi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertidaksamaan dengan dua fungsi. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, mencatat tanda fungsi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertidaksamaan dengan dua fungsi untuk dipakai pada bab berikutnya, "Tabel tanda dan interval". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan pertidaksamaan pecahan trigonometri tanpa memindahkan penyebut secara ilegal.</p>
+  <h4>Poin bahasan</h4><p>Pemindahan ke ruas kiri menjadi satu pecahan N(x)/D(x) dibanding 0; pencatatan titik nol pembilang (boleh masuk untuk ≤/≥) dan penyebut (selalu terbuka).</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk N(x)/D(x) ≥ 0, syarat wajib adalah D(x) ≠ 0 sekaligus N(x)D(x) ≥ 0.</p>
+  <h4>Rumus &amp; prosedur</h4><p>N(x)/D(x) ≥ c ⇔ [N(x) - c·D(x)] / D(x) ≥ 0.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: (2 sin x - 1) / cos x ≥ 0 pada [0, 2π). Titik nol pembilang: π/6, 5π/6 (tertutup); penyebut: π/2, 3π/2 (terbuka). Solusi: [π/6, π/2) ∪ [5π/6, 3π/2). Latihan: selesaikan (cos x + 1/2)/sin x &lt; 0 pada (0, 2π).</p>
+  <h4>Batas Cakupan</h4><p>Bentuk rasional majemuk dengan lebih dari dua faktor dibahas pada Bab 10D.</p>
+  <h4>Keterkaitan</h4><p>Menggunakan aturan tanda Bab 9D plus kontrol domain Bab 5. Sumber: Abramson (2021); Lial dkk. (2021) §6.3.</p>
+  <h4>Kesalahan umum</h4><p>Mengalikan kedua ruas dengan cos x saat menyelesaikan (2 sin x - 1)/cos x ≥ 0.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 10: Tabel tanda dan interval</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pertidaksamaan Trigonometri" (Bidang Matematika, cabang Trigonometri, kelompok 03. Identitas dan Persamaan Trigonometri). Isi bab bergerak melalui kolom selang; Kolom tanda; Contoh pengisian; Memeriksa ketelitian. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tabel tanda dan interval sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 10: Tabel Tanda dan Analisis Interval</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membakukan metode tabel tanda terstruktur pada garis bilangan periodik untuk menyelesaikan pertidaksamaan trigonometri multifaktor, berpangkat, dan rasional.</p>
   <details>
-  <summary><h3>A. Kolom selang</h3></summary>
-
+  <summary><h3>A. Menyusun titik kritis dari pembilang, penyebut, dan asimtot</h3></summary>
+  <p><strong>Catatan:</strong> Mengumpulkan seluruh titik pemisah yang berpotensi mengubah tanda ekspresi pada satu domain. Rujukan utama: Stewart dkk. (2016) §7.5; Abramson (2021).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom selang secara tepat dalam rangkaian tabel tanda dan interval. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kolom selang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom selang dalam tabel tanda dan interval</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kolom selang sebagaimana dirumuskan pakem cabang Trigonometri: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Istilah penyusunnya — kolom selang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel tanda dan interval. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kolom selang diringkas oleh pakem cabang berikut: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kolom selang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kolom selang dari awal sampai akhir: rumusan soal, penerapan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d pada kolom selang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kolom selang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kolom selang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel tanda dan interval. Ruang subbab berikutnya ("Kolom tanda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kolom selang meletakkan bekal bagi seluruh rangkaian tabel tanda dan interval. Ke depan, hasilnya diteruskan ke "Kolom tanda", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kolom selang sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada kolom selang rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tabel tanda dan interval. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menginventarisasi, mengurutkan, dan melabeli setiap titik kritis (tertutup, terbuka, atau tak terdefinisi).</p>
+  <h4>Poin bahasan</h4><p>Titik nol faktor pembilang; titik nol faktor penyebut; titik asimtot fungsi tan/cot/sec/csc; pengurutan menaik dalam [0, 2π).</p>
+  <h4>Definisi &amp; notasi</h4><p>Titik kritis adalah nilai x di domain tempat suatu faktor bernilai nol atau tidak terdefinisi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika terdapat m titik kritis berbeda dalam (a, b), domain [a, b] terbagi menjadi m + 1 subinterval uji.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk (sin x)(2 cos x - 1)/tan x, titik kritis di [0, 2π) adalah 0, π/3, π/2, π, 3π/2, 5π/3 (semua penyebut dan asimtot diberi label terbuka). Latihan: daftar dan urutkan titik kritis dari (cos 2x) / (2 sin x + 1) pada [0, 2π).</p>
+  <h4>Batas Cakupan</h4><p>Hanya untuk fungsi kontinu sepotong-sepotong di antara titik kritisnya.</p>
+  <h4>Keterkaitan</h4><p>Menjadi langkah pertama bagi Bab 10B–10E. Sumber: Stewart dkk. (2016) §7.5; Abramson (2021).</p>
+  <h4>Kesalahan umum</h4><p>Melewatkan titik nol pembilang fungsi tangen (x = 0, π) saat menyederhanakan penyebut.</p>
   </details>
-
   <details>
-  <summary><h3>B. Kolom tanda</h3></summary>
-
+  <summary><h3>B. Konstruksi tabel tanda multifaktor pada [0, 2π)</h3></summary>
+  <p><strong>Catatan:</strong> Mengevaluasi tanda setiap baris faktor per subinterval lalu mengalikan tanda kolom ke kolom. Rujukan utama: Lial dkk. (2021) §6.3; Abramson (2021).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom tanda secara tepat dalam rangkaian tabel tanda dan interval. Pada akhir subbab, pembaca sanggup membedakan kolom tanda dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel tanda dan interval.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom tanda dalam tabel tanda dan interval</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kolom tanda, dibaca persis dalam pakem cabang Trigonometri: radian = busur/jari-jari dan 360 derajat = 2 pi. Unsur istilah yang menyusunnya (kolom tanda) diurai lebih dulu, sebab kekeliruan pada tabel tanda dan interval umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kolom tanda.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kolom tanda, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel tanda dan interval yang memuat kolom tanda: diketahui dan ditanyakan ditulis lebih dulu, pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat diterapkan pada kolom tanda baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kolom tanda diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kolom tanda, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel tanda dan interval. Ruang subbab sebelumnya ("Kolom selang") dan subbab berikutnya ("Contoh pengisian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom selang" sebagai bekal masuk; tanpa bekal itu, kolom tanda kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pengisian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kolom tanda ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membangun tabel tanda tiga faktor atau lebih dengan akurasi 100%.</p>
+  <h4>Poin bahasan</h4><p>Pemilihan satu sudut uji di tiap selang; pencatatan tanda (+) / (-) / 0 / × pada baris masing-masing faktor; aturan perkalian tanda kolom akhir.</p>
+  <h4>Definisi &amp; notasi</h4><p>Simbol 0 menandakan nilai fungsi tepat nol, sedangkan × menandakan fungsi tak terdefinisi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jumlah tanda (-) genap pada suatu kolom menghasilkan hasil akhir (+); ganjil menghasilkan (-).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: uji (sin x)(cos x)(2 sin x - 1) ≥ 0 pada [0, 2π) dengan titik kritis 0, π/6, π/2, 5π/6, π, 3π/2. Latihan: susun tabel tanda lengkap untuk (2 cos x - √3)(sin x + 1/2) ≤ 0 pada [0, 2π).</p>
+  <h4>Batas Cakupan</h4><p>Pemakaian tabel ini dibatasi satu siklus periode utama sebelum diperiodikkan.</p>
+  <h4>Keterkaitan</h4><p>Menggeneralisasi aturan dua faktor Bab 9D. Sumber: Lial dkk. (2021) §6.3; Abramson (2021).</p>
+  <h4>Kesalahan umum</h4><p>Langsung memberi tanda selang-seling padahal salah satu faktor memiliki akar genap.</p>
   </details>
-
   <details>
-  <summary><h3>C. Contoh pengisian</h3></summary>
-
+  <summary><h3>C. Pengaruh akar multiplisitas genap dan ganjil</h3></summary>
+  <p><strong>Catatan:</strong> Menangani faktor berpangkat seperti (1 - cos x) atau (2 sin x - 1)² secara aman. Rujukan utama: Stewart dkk. (2016) §7.5; Gelfand &amp; Saul (2001).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pengisian secara tepat dalam rangkaian tabel tanda dan interval. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh pengisian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pengisian dalam tabel tanda dan interval</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh pengisian dipahami mengikuti pakem cabang Trigonometri — jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Pembaca dikenalkan pada kosakata pokoknya — contoh pengisian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel tanda dan interval, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh pengisian bertumpu pada pakem cabang ini: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh pengisian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel tanda dan interval diambil kasus yang memuat contoh pengisian, lalu contoh pengisian dikerjakan mengikuti pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh pengisian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh pengisian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel tanda dan interval. Ruang subbab sebelumnya ("Kolom tanda") dan subbab berikutnya ("Memeriksa ketelitian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom tanda" sebagai bekal masuk; tanpa bekal itu, contoh pengisian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa ketelitian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan tabel tanda dan interval dengan pakem perbandingan demi-sami-desa pada segitiga siku-siku; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh pengisian, kekeliruan khas pembaca adalah tertukar antara contoh pengisian dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan apakah tanda berubah atau bertahan di sekitar titik kritis berpangkat genap maupun ganjil.</p>
+  <h4>Poin bahasan</h4><p>Faktor berpangkat genap tidak pernah negatif (bernilai ≥ 0); kasus khusus titik nol terisolasi pada tanda ≤ atau ≥; faktor definit seperti (2 + sin x).</p>
+  <h4>Definisi &amp; notasi</h4><p>Faktor f(x)^{2m} memiliki multiplisitas genap sehingga tandanya tidak berubah melintasi akar f(x) = 0.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(2 sin x - 1)² · cos x ≥ 0 setara dengan (cos x ≥ 0) atau (sin x = 1/2).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: (1 - cos x) sin x ≤ 0 pada [0, 2π). Karena 1 - cos x ≥ 0 selalu, solusi adalah {0} ∪ [π, 2π). Latihan: selesaikan (2 sin x - 1)²(cos x) &lt; 0 pada [0, 2π).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas turunan untuk menentukan orde akar.</p>
+  <h4>Keterkaitan</h4><p>Menyempurnakan ketepatan pembacaan tabel pada Bab 10B. Sumber: Stewart dkk. (2016) §7.5; Gelfand &amp; Saul (2001).</p>
+  <h4>Kesalahan umum</h4><p>Melupakan bahwa titik akar faktor pangkat genap wajib masuk untuk ≥ atau ≤, tetapi wajib keluar untuk tanda ketat.</p>
   </details>
-
   <details>
-  <summary><h3>D. Memeriksa ketelitian</h3></summary>
-
+  <summary><h3>D. Tabel tanda untuk bentuk rasional dan pengecualian lubang</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan analisis pembilang dan penyebut dalam satu tabel tunggal. Rujukan utama: Abramson (2021); Lial dkk. (2021) §6.3.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa ketelitian secara tepat dalam rangkaian tabel tanda dan interval. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa ketelitian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa ketelitian dalam tabel tanda dan interval</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; kerangka kerja terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa ketelitian, dibaca persis dalam pakem cabang Trigonometri: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Unsur istilah yang menyusunnya (memeriksa ketelitian) diurai lebih dulu, sebab kekeliruan pada tabel tanda dan interval umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: radian = busur/jari-jari dan 360 derajat = 2 pi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa ketelitian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa ketelitian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel tanda dan interval yang memuat memeriksa ketelitian: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] diterapkan pada memeriksa ketelitian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa ketelitian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa ketelitian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel tanda dan interval. Ruang subbab sebelumnya ("Contoh pengisian") dan subbab berikutnya ("Menandai daerah solusi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pengisian" sebagai bekal masuk; tanpa bekal itu, memeriksa ketelitian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menandai daerah solusi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa ketelitian ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (radian = busur/jari-jari dan 360 derajat = 2 pi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan pertidaksamaan pecahan dengan faktor ganda atau asimtot tersembunyi.</p>
+  <h4>Poin bahasan</h4><p>Pembedaan antara titik nol yang berasal dari pembilang saja versus penyebut; pemeriksaan lubang hasil pencoretan faktor identik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Titik lubang (removable discontinuity) tetap bukan anggota domain fungsi asli meskipun faktornya tampak terhapus.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk sin(2x) / sin x &gt; 1, tulis sebagai 2 cos x &gt; 1 dengan syarat tambahan sin x ≠ 0.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sin(2x)/sin x ≥ 1 pada (0, 2π) setara cos x ≥ 1/2 dengan x ≠ π, sehingga hasilnya (0, π/3] ∪ [5π/3, 2π). Latihan: selesaikan (1 - cos² x)/(sin x) ≤ 1/2 pada [0, 2π].</p>
+  <h4>Batas Cakupan</h4><p>Pembahasan limit di sekitar titik lubang menjadi milik Kalkulus.</p>
+  <h4>Keterkaitan</h4><p>Memperdalam Bab 9E dengan disiplin pencatatan domain. Sumber: Abramson (2021); Lial dkk. (2021) §6.3.</p>
+  <h4>Kesalahan umum</h4><p>Menghapus syarat sin x ≠ 0 setelah menyederhanakan sin(2x)/sin x menjadi 2 cos x.</p>
   </details>
-
   <details>
-  <summary><h3>E. Menandai daerah solusi</h3></summary>
-
+  <summary><h3>E. Checklist validasi tabel tanda terhadap grafik sketsa</h3></summary>
+  <p><strong>Catatan:</strong> Menyandingkan keluaran tabel tanda dengan perilaku visual grafik pada beberapa titik kunci. Rujukan utama: Stewart dkk. (2016) §7.5; Gelfand &amp; Saul (2001).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menandai daerah solusi secara tepat dalam rangkaian tabel tanda dan interval. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menandai daerah solusi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menandai daerah solusi dalam tabel tanda dan interval</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menandai daerah solusi dipahami mengikuti pakem cabang Trigonometri — radian = busur/jari-jari dan 360 derajat = 2 pi. Unsur istilah yang menyusunnya (menandai daerah solusi) diurai lebih dulu, sebab kekeliruan pada tabel tanda dan interval umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menandai daerah solusi bertumpu pada pakem cabang ini: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menandai daerah solusi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel tanda dan interval diambil kasus yang memuat menandai daerah solusi, lalu menandai daerah solusi dikerjakan mengikuti pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menandai daerah solusi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menandai daerah solusi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel tanda dan interval. Ruang subbab sebelumnya ("Memeriksa ketelitian") dan subbab berikutnya ("Memeriksa batas interval") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa ketelitian" sebagai bekal masuk; tanpa bekal itu, menandai daerah solusi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa batas interval", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan tabel tanda dan interval dengan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menandai daerah solusi, kekeliruan khas pembaca adalah tertukar antara menandai daerah solusi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu melakukan audit mandiri cepat untuk memastikan tidak ada kesalahan tanda pada salah satu kolom tabel.</p>
+  <h4>Poin bahasan</h4><p>Pengecekan titik batas x = 0 dan x = 2π (konsistensi periodik); uji cepat di x = π/2, π, 3π/2; kesesuaian tanda kurung dengan soal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Uji konsistensi periodik mensyaratkan f(0) dan f(2π) memiliki tanda yang sama untuk fungsi berperiode 2π.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika tanda di kolom paling kiri (dekat 0) berlawanan dengan kolom paling kanan (dekat 2π) tanpa adanya titik nol di 0, pasti terdapat galat hitung.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada (2 cos x - 1)/sin x, tanda di x = 0,1 (+) dan di x = 6,1 (-); ini wajar karena x = 0 adalah asimtot sin x = 0. Latihan: audit tabel tanda (cos x + 1/2)(sin x - 1/2) ≤ 0 menggunakan titik uji kuadran.</p>
+  <h4>Batas Cakupan</h4><p>Merupakan prosedur pemeriksaan akhir, bukan pengganti penyusunan tabel analitik.</p>
+  <h4>Keterkaitan</h4><p>Menutup bagian metode analitik inti (Bab 1–10) sebelum masuk ke bab terapan dan komparatif (Bab 11–19). Sumber: Stewart dkk. (2016) §7.5; Gelfand &amp; Saul (2001).</p>
+  <h4>Kesalahan umum</h4><p>Berhenti setelah menyusun tabel tanpa memverifikasi satu pun nilai numerik di ujung selang.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa batas interval</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa batas interval secara tepat dalam rangkaian tabel tanda dan interval. Pada akhir subbab, pembaca sanggup membedakan memeriksa batas interval dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel tanda dan interval.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa batas interval dalam tabel tanda dan interval</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa batas interval sebagaimana dirumuskan pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Pembaca dikenalkan pada kosakata pokoknya — memeriksa batas interval — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel tanda dan interval, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa batas interval diringkas oleh pakem cabang berikut: perbandingan demi-sami-desa pada segitiga siku-siku. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa batas interval pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa batas interval dari awal sampai akhir: rumusan soal, penerapan pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] pada memeriksa batas interval, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa batas interval yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa batas interval dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tabel tanda dan interval dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menandai daerah solusi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menandai daerah solusi" sebagai bekal masuk; tanpa bekal itu, memeriksa batas interval kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tabel tanda dan interval untuk dipakai pada bab berikutnya, "Kesalahan umum pertidaksamaan". Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem radian = busur/jari-jari dan 360 derajat = 2 pi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa batas interval sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 11: Kesalahan umum pertidaksamaan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pertidaksamaan Trigonometri" (Bidang Matematika, cabang Trigonometri, kelompok 03. Identitas dan Persamaan Trigonometri). Isi bab bergerak melalui memakai tanda pertidaksamaan sama dengan persamaan; Lupa asimtot; Salah menggabung selang; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum pertidaksamaan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 11: Pertidaksamaan Linear Tak Homogen (a sin x + b cos x)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengolah pertidaksamaan berbentuk a sin x + b cos x dibandingkan dengan konstanta c ≠ 0 menggunakan bentuk amplitudo tunggal R sin(x + φ) atau R cos(x - φ).</p>
   <details>
-  <summary><h3>A. Memakai tanda pertidaksamaan sama dengan persamaan</h3></summary>
-
+  <summary><h3>A. Reduksi a sin x + b cos x ke bentuk amplitudo tunggal R sin(x + φ)</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah kombinasi linear dua fungsi menjadi satu gelombang sinus agar dapat diselesaikan dengan teknik Bab 6. Rujukan utama: Lial dkk. (2021) §5.4; Stewart dkk. (2016) §5.3.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memakai tanda pertidaksamaan sama dengan persamaan secara tepat dalam rangkaian kesalahan umum pertidaksamaan. Pada akhir subbab, pembaca sanggup membedakan memakai tanda pertidaksamaan sama dengan persamaan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum pertidaksamaan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memakai tanda pertidaksamaan sama dengan persamaan dalam kesalahan umum pertidaksamaan</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dimensi hitung terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memakai tanda pertidaksamaan sama dengan persamaan, dibaca persis dalam pakem cabang Trigonometri: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Pembaca dikenalkan pada kosakata pokoknya — memakai tanda pertidaksamaan sama dengan persamaan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum pertidaksamaan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: radian = busur/jari-jari dan 360 derajat = 2 pi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memakai tanda pertidaksamaan sama dengan persamaan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memakai tanda pertidaksamaan sama dengan persamaan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum pertidaksamaan yang memuat memakai tanda pertidaksamaan sama dengan persamaan: diketahui dan ditanyakan ditulis lebih dulu, pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat diterapkan pada memakai tanda pertidaksamaan sama dengan persamaan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memakai tanda pertidaksamaan sama dengan persamaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memakai tanda pertidaksamaan sama dengan persamaan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum pertidaksamaan. Ruang subbab berikutnya ("Lupa asimtot") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, memakai tanda pertidaksamaan sama dengan persamaan meletakkan bekal bagi seluruh rangkaian kesalahan umum pertidaksamaan. Ke depan, hasilnya diteruskan ke "Lupa asimtot", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memakai tanda pertidaksamaan sama dengan persamaan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (radian = busur/jari-jari dan 360 derajat = 2 pi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan R = √(a² + b²) dan sudut fase φ dengan kuadran yang tepat.</p>
+  <h4>Poin bahasan</h4><p>Identitas penjumlahan sudut; syarat kuadran (cos φ = a/R, sin φ = b/R); uji cepat di x = 0 dan x = π/2.</p>
+  <h4>Definisi &amp; notasi</h4><p>a sin x + b cos x = R sin(x + φ) dengan R = √(a² + b²) &gt; 0.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk a = 1, b = √3: R = 2, cos φ = 1/2, sin φ = √3/2 ⇒ φ = π/3 sehingga sin x + √3 cos x = 2 sin(x + π/3).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: ubah sin x + √3 cos x ≥ 1 menjadi 2 sin(x + π/3) ≥ 1 ⇔ sin(x + π/3) ≥ 1/2. Latihan: reduksi √3 sin x - cos x ≤ √2 menjadi bentuk sinus tunggal.</p>
+  <h4>Batas Cakupan</h4><p>Penurunan penuh identitas jumlah sudut menjadi milik Buku 10.</p>
+  <h4>Keterkaitan</h4><p>Memperluas Bab 9B ke kasus konstanta c ≠ 0. Sumber: Lial dkk. (2021) §5.4; Stewart dkk. (2016) §5.3.</p>
+  <h4>Kesalahan umum</h4><p>Mengambil φ = arctan(b/a) tanpa memeriksa tanda kuadran dari a dan b.</p>
   </details>
-
   <details>
-  <summary><h3>B. Lupa asimtot</h3></summary>
-
+  <summary><h3>B. Uji eksistensi solusi melalui batas amplitudo R</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan perbandingan |c| terhadap R = √(a² + b²) untuk menyaring soal trivial. Rujukan utama: Stewart dkk. (2016) §5.3; Abramson (2021).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lupa asimtot secara tepat dalam rangkaian kesalahan umum pertidaksamaan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil lupa asimtot dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok lupa asimtot dalam kesalahan umum pertidaksamaan</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; kerangka kerja terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah lupa asimtot, dibaca persis dalam pakem cabang Trigonometri: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Pembaca dikenalkan pada kosakata pokoknya — lupa asimtot — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum pertidaksamaan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks lupa asimtot.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada lupa asimtot, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum pertidaksamaan yang memuat lupa asimtot: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi diterapkan pada lupa asimtot baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada lupa asimtot diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada lupa asimtot, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum pertidaksamaan. Ruang subbab sebelumnya ("Memakai tanda pertidaksamaan sama dengan persamaan") dan subbab berikutnya ("Salah menggabung selang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memakai tanda pertidaksamaan sama dengan persamaan" sebagai bekal masuk; tanpa bekal itu, lupa asimtot kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah menggabung selang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu langsung menentukan apakah a sin x + b cos x ≥ c memiliki solusi ∅, satu titik per periode, atau seluruh ℝ.</p>
+  <h4>Poin bahasan</h4><p>Batas mutlak -√(a²+b²) ≤ a sin x + b cos x ≤ √(a²+b²); kasus |c| &gt; R dan |c| = R.</p>
+  <h4>Definisi &amp; notasi</h4><p>Nilai maksimum ekspresi linear adalah R dan minimumnya adalah -R.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika c &gt; R, maka a sin x + b cos x ≥ c memiliki solusi ∅; jika c &lt; -R, solusinya seluruh ℝ.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: 3 sin x + 4 cos x &gt; 5 memiliki solusi ∅ karena R = 5. Sedangkan 3 sin x + 4 cos x ≥ 5 memiliki solusi tunggal per periode di sin(x + φ) = 1. Latihan: uji eksistensi 5 sin x - 12 cos x &lt; 14.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pertidaksamaan dua frekuensi berbeda seperti sin x + cos 2x.</p>
+  <h4>Keterkaitan</h4><p>Menyambungkan Bab 1C ke kombinasi dua fungsi. Sumber: Stewart dkk. (2016) §5.3; Abramson (2021).</p>
+  <h4>Kesalahan umum</h4><p>Menjumlahkan amplitudo langsung |a| + |b| (misalnya 3 + 4 = 7) alih-alih √(3² + 4²) = 5.</p>
   </details>
-
   <details>
-  <summary><h3>C. Salah menggabung selang</h3></summary>
-
+  <summary><h3>C. Penyelesaian lengkap dengan pergeseran fase φ istimewa</h3></summary>
+  <p><strong>Catatan:</strong> Menyelesaikan interval solusi dalam domain [0, 2π) ketika φ berupa sudut istimewa. Rujukan utama: Lial dkk. (2021) §6.3; Stewart dkk. (2016) §7.5.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah menggabung selang secara tepat dalam rangkaian kesalahan umum pertidaksamaan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil salah menggabung selang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah menggabung selang dalam kesalahan umum pertidaksamaan</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dimensi hitung terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah salah menggabung selang, dibaca persis dalam pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Pembaca dikenalkan pada kosakata pokoknya — salah menggabung selang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum pertidaksamaan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks salah menggabung selang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada salah menggabung selang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum pertidaksamaan yang memuat salah menggabung selang: diketahui dan ditanyakan ditulis lebih dulu, pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d diterapkan pada salah menggabung selang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada salah menggabung selang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada salah menggabung selang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum pertidaksamaan. Ruang subbab sebelumnya ("Lupa asimtot") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lupa asimtot" sebagai bekal masuk; tanpa bekal itu, salah menggabung selang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada salah menggabung selang ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (persamaan sin x = a: x = (-1)^k arcsin a + k pi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menggeser domain x ke u = x + φ, menyelesaikan sin u dibandingkan c/R, lalu membalikkan ke x.</p>
+  <h4>Poin bahasan</h4><p>Pengelolaan selang negatif saat u = x + φ atau x - φ; penyatuan dua selang apabila memotong batas 0/2π.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika x ∈ [0, 2π), maka u = x + φ ∈ [φ, 2π + φ).</p>
+  <h4>Rumus &amp; prosedur</h4><p>sin(x + π/3) ≥ 1/2 ⇒ u ∈ [π/6, 5π/6] ∪ [13π/6, 17π/6] yang berpotongan dengan [π/3, 7π/3).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: lanjutan sin x + √3 cos x ≥ 1 menghasilkan u ∈ [π/3, 5π/6] ∪ [13π/6, 7π/3), sehingga x ∈ [0, π/2] ∪ [11π/6, 2π). Latihan: selesaikan cos x - sin x ≤ 1 pada [0, 2π).</p>
+  <h4>Batas Cakupan</h4><p>Berfokus pada rasio b/a yang menghasilkan sudut istimewa.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan teknik pergeseran fase dari Bab 6C. Sumber: Lial dkk. (2021) §6.3; Stewart dkk. (2016) §7.5.</p>
+  <h4>Kesalahan umum</h4><p>Melupakan potongan interval di ujung kiri x ∈ [0, π/2] karena hanya mengambil cabang utama [π/6, 5π/6].</p>
   </details>
-
   <details>
-  <summary><h3>D. Cara memperbaiki</h3></summary>
-
+  <summary><h3>D. Menulis solusi eksak saat sudut fase φ tidak istimewa</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan simbol φ = arccos(a/R) atau arcsin(b/R) untuk menjaga ketepatan aljabar. Rujukan utama: Abramson (2021); Stewart dkk. (2016) §7.5.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan umum pertidaksamaan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil cara memperbaiki dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan umum pertidaksamaan</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; kerangka kerja terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cara memperbaiki, dibaca persis dalam pakem cabang Trigonometri: hukum kosinus, luas setengah bc sin A, dan Heron. Istilah penyusunnya — cara memperbaiki — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum pertidaksamaan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: perbandingan demi-sami-desa pada segitiga siku-siku. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cara memperbaiki.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cara memperbaiki, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum pertidaksamaan yang memuat cara memperbaiki: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi diterapkan pada cara memperbaiki baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cara memperbaiki diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cara memperbaiki, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum pertidaksamaan. Ruang subbab sebelumnya ("Salah menggabung selang") dan subbab berikutnya ("Memeriksa batas interval") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah menggabung selang" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa batas interval", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menuliskan selang solusi eksak untuk pasangan seperti 3 sin x + 4 cos x ≥ 2,5.</p>
+  <h4>Poin bahasan</h4><p>Penetapan φ ∈ (-π, π] secara jelas; simbol α = arcsin(c/R); taksiran radian untuk verifikasi titik uji.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk a = 3, b = 4, R = 5: φ = arctan(4/3) ≈ 0,927 rad di kuadran I.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Solusi umum 3 sin x + 4 cos x ≥ c (|c| &lt; 5): [α - φ + 2kπ, π - α - φ + 2kπ].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: 3 sin x + 4 cos x ≥ 2,5 memberi α = arcsin(0,5) = π/6 ≈ 0,524, φ ≈ 0,927; selang x adalah [-0,404 + 2kπ, 1,691 + 2kπ]. Latihan: tulis solusi eksak 4 sin x - 3 cos x ≤ 0.</p>
+  <h4>Batas Cakupan</h4><p>Aproksimasi angka memakai tiga tempat desimal dalam radian.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 11C dengan sudut umum. Sumber: Abramson (2021); Stewart dkk. (2016) §7.5.</p>
+  <h4>Kesalahan umum</h4><p>Membulatkan φ terlebih dahulu menjadi 0,9 lalu menyatakan hasil akhirnya eksak.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa batas interval</h3></summary>
-
+  <summary><h3>E. Pengecekan batas menggunakan garis pada lingkaran satuan (ax + by = c)</h3></summary>
+  <p><strong>Catatan:</strong> Memberikan intuisi geometris melalui garis lurus pada bidang (cos θ, sin θ). Rujukan utama: Gelfand &amp; Saul (2001); Lial dkk. (2021) §3.3.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa batas interval secara tepat dalam rangkaian kesalahan umum pertidaksamaan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa batas interval — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa batas interval dalam kesalahan umum pertidaksamaan</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dimensi hitung terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa batas interval, dibaca persis dalam pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Istilah penyusunnya — memeriksa batas interval — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum pertidaksamaan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa batas interval.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa batas interval, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum pertidaksamaan yang memuat memeriksa batas interval: diketahui dan ditanyakan ditulis lebih dulu, pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat diterapkan pada memeriksa batas interval baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa batas interval diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa batas interval, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum pertidaksamaan. Ruang subbab sebelumnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, memeriksa batas interval kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan umum pertidaksamaan untuk dipakai pada bab berikutnya, "Latihan pertidaksamaan sinus". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem hukum kosinus, luas setengah bc sin A, dan Heron dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa batas interval ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu memvisualisasikan a sin x + b cos x ≥ c sebagai setengah bidang by + ax ≥ c yang memotong lingkaran satuan.</p>
+  <h4>Poin bahasan</h4><p>Substitusi u = cos x, v = sin x dengan u² + v² = 1; jarak titik asal ke garis |c|/√(a² + b²); arti geometris |c| &gt; R.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jarak tegak lurus dari (0, 0) ke garis au + bv = c adalah d = |c|/√(a² + b²).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Garis memotong lingkaran satuan di dua titik tepat ketika d &lt; 1, bersinggungan ketika d = 1, dan terpisah ketika d &gt; 1.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sin x + cos x ≥ 1 setara dengan u + v ≥ 1; garis melalui (1, 0) dan (0, 1) sehingga busur solusi tepat di kuadran I: [0, π/2]. Latihan: gambarkan daerah u + √3 v ≤ 1 pada lingkaran satuan.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pemrograman linear umum.</p>
+  <h4>Keterkaitan</h4><p>Mengembalikan bentuk aljabar Bab 11 ke intuisi geometris Bab 2. Sumber: Gelfand &amp; Saul (2001); Lial dkk. (2021) §3.3.</p>
+  <h4>Kesalahan umum</h4><p>Salah menentukan sisi setengah bidang tanpa menguji titik asal (0, 0).</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 12: Latihan pertidaksamaan sinus</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pertidaksamaan Trigonometri" (Bidang Matematika, cabang Trigonometri, kelompok 03. Identitas dan Persamaan Trigonometri). Isi bab bergerak melalui soal batas bawah; Soal batas atas; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan pertidaksamaan sinus sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 12: Kumpulan Latihan Terstruktur Pertidaksamaan Sinus</h2></summary>
+<p><strong>Catatan:</strong> Bab ini berisi rangkaian latihan bertingkat khusus keluarga sinus, dari kasus satu langkah hingga kombinasi kuadrat, argumen linear, dan pecahan.</p>
   <details>
-  <summary><h3>A. Soal batas bawah</h3></summary>
-
+  <summary><h3>A. Latihan tingkat dasar: sin x terhadap konstanta istimewa</h3></summary>
+  <p><strong>Catatan:</strong> Memantapkan kecepatan dan ketepatan tanda kurung pada domain [0, 2π) dan [-π, π]. Rujukan utama: Lial dkk. (2021) §6.2; Stewart dkk. (2016) §7.4.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal batas bawah secara tepat dalam rangkaian latihan pertidaksamaan sinus. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal batas bawah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal batas bawah dalam latihan pertidaksamaan sinus</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; dimensi hitung terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal batas bawah sebagaimana dirumuskan pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — soal batas bawah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan pertidaksamaan sinus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal batas bawah diringkas oleh pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal batas bawah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal batas bawah dari awal sampai akhir: rumusan soal, penerapan pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine pada soal batas bawah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal batas bawah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal batas bawah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan pertidaksamaan sinus. Ruang subbab berikutnya ("Soal batas atas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal batas bawah meletakkan bekal bagi seluruh rangkaian latihan pertidaksamaan sinus. Ke depan, hasilnya diteruskan ke "Soal batas atas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal batas bawah sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada soal batas bawah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan pertidaksamaan sinus. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan enam variasi dasar pertidaksamaan sinus dengan akurasi batas penuh.</p>
+  <h4>Poin bahasan</h4><p>Variasi positif, negatif, nol, dan ekstrem; konversi antar-domain; pengujian titik ujung.</p>
+  <h4>Definisi &amp; notasi</h4><p>Domain dasar latihan adalah [0, 2π) kecuali dinyatakan berbeda.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan pasangan sudut (α, π - α) untuk c &gt; 0 dan (π + β, 2π - β) untuk c &lt; 0.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: selesaikan sin x ≥ 1/2 ([π/6, 5π/6]) dan sin x &lt; -√3/2 ((4π/3, 5π/3)). Latihan: (1) sin x ≤ √2/2; (2) sin x &gt; -1/2; (3) sin x ≥ 1; (4) sin x &lt; 0 pada [-π, π].</p>
+  <h4>Batas Cakupan</h4><p>Seluruh soal berbentuk sin x murni tanpa transformasi argumen.</p>
+  <h4>Keterkaitan</h4><p>Menguji penguasaan Bab 3 secara menyeluruh. Sumber: Lial dkk. (2021) §6.2; Stewart dkk. (2016) §7.4.</p>
+  <h4>Kesalahan umum</h4><p>Menggabungkan batas kanan 2π ke dalam interval saat domain tertulis terbuka di kanan.</p>
   </details>
-
   <details>
-  <summary><h3>B. Soal batas atas</h3></summary>
-
+  <summary><h3>B. Latihan tingkat menengah: transformasi sin(ax + b)</h3></summary>
+  <p><strong>Catatan:</strong> Melatih disiplin pemetaan domain untuk frekuensi ganda, tiga kali, dan pergeseran fase. Rujukan utama: Lial dkk. (2021) §6.3; Stewart dkk. (2016) §7.5.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal batas atas secara tepat dalam rangkaian latihan pertidaksamaan sinus. Pada akhir subbab, pembaca sanggup membedakan soal batas atas dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan pertidaksamaan sinus.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal batas atas dalam latihan pertidaksamaan sinus</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; kerangka kerja terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal batas atas dipahami mengikuti pakem cabang Trigonometri — hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Unsur istilah yang menyusunnya (soal batas atas) diurai lebih dulu, sebab kekeliruan pada latihan pertidaksamaan sinus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal batas atas bertumpu pada pakem cabang ini: perbandingan demi-sami-desa pada segitiga siku-siku. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal batas atas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan pertidaksamaan sinus diambil kasus yang memuat soal batas atas, lalu soal batas atas dikerjakan mengikuti pakem radian = busur/jari-jari dan 360 derajat = 2 pi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal batas atas dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal batas atas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan pertidaksamaan sinus. Ruang subbab sebelumnya ("Soal batas bawah") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal batas bawah" sebagai bekal masuk; tanpa bekal itu, soal batas atas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan latihan pertidaksamaan sinus dengan pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan pertidaksamaan sin(ax + b) tanpa kehilangan potongan siklus.</p>
+  <h4>Poin bahasan</h4><p>Pemetaan batas x → u; penyertaan seluruh siklus pada u; pembalikan linear dan pengecekan ujung.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jumlah interval solusi dalam [0, 2π) sebanding dengan besar koefisien |a|.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan setiap batas akhir x tetap berada di dalam domain asal soal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sin(2x + π/6) ≥ 1/2 pada [0, π] memberi u ∈ [π/6, 13π/6], sehingga x ∈ [0, π/3] ∪ {π}. Latihan: (1) sin(2x) &lt; -1/2 pada [0, 2π); (2) sin(x - π/4) ≥ √2/2 pada [0, 2π); (3) sin(3x) ≤ 0 pada [0, π].</p>
+  <h4>Batas Cakupan</h4><p>Argumen hanya linear; bentuk sin² dibahas di Bab 12C.</p>
+  <h4>Keterkaitan</h4><p>Menguji keterampilan Bab 6. Sumber: Lial dkk. (2021) §6.3; Stewart dkk. (2016) §7.5.</p>
+  <h4>Kesalahan umum</h4><p>Mencantumkan nilai x di luar [0, π] ketika batas akhir belum dipotong.</p>
   </details>
-
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
+  <summary><h3>C. Latihan bentuk kuadrat dan nilai mutlak sinus</h3></summary>
+  <p><strong>Catatan:</strong> Mengasah pemfaktoran t = sin x dan pemisahan cabang |sin x|. Rujukan utama: Stewart dkk. (2016) §7.5; Abramson (2021).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan pertidaksamaan sinus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal campuran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan pertidaksamaan sinus</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; dimensi hitung terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal campuran sebagaimana dirumuskan pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Pembaca dikenalkan pada kosakata pokoknya — soal campuran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan pertidaksamaan sinus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal campuran diringkas oleh pakem cabang berikut: radian = busur/jari-jari dan 360 derajat = 2 pi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal campuran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal campuran dari awal sampai akhir: rumusan soal, penerapan pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat pada soal campuran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal campuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal campuran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan pertidaksamaan sinus. Ruang subbab sebelumnya ("Soal batas atas") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal batas atas" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal campuran sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada soal campuran rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan pertidaksamaan sinus. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem radian = busur/jari-jari dan 360 derajat = 2 pi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan bentuk kuadrat dan nilai mutlak sinus dengan penyaringan [-1, 1] yang rapi.</p>
+  <h4>Poin bahasan</h4><p>Pemfaktoran kuadrat; penyederhanaan sin² x = |sin x|²; identifikasi solusi titik tunggal.</p>
+  <h4>Definisi &amp; notasi</h4><p>|sin x| ≤ r setara -r ≤ sin x ≤ r untuk r ≥ 0.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan tabel tanda dalam t jika kedua akar berada di dalam (-1, 1).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: 2 sin² x - 3 sin x + 1 ≤ 0 ⇔ (2t - 1)(t - 1) ≤ 0 ⇒ t ∈ [1/2, 1], memberi x ∈ [π/6, 5π/6]. Latihan: (1) 4 sin² x - 1 ≥ 0; (2) |sin x - 1/2| ≤ 1/2; (3) sin² x + sin x - 2 ≥ 0 pada [0, 2π).</p>
+  <h4>Batas Cakupan</h4><p>Tidak memasukkan faktor kosinus campuran (sudah dicakup di Bab 8C).</p>
+  <h4>Keterkaitan</h4><p>Menguji penguasaan Bab 8A dan 8B. Sumber: Stewart dkk. (2016) §7.5; Abramson (2021).</p>
+  <h4>Kesalahan umum</h4><p>Menghapus akar t = 1 pada sin² x + sin x - 2 ≥ 0 karena mengira tidak ada interval lebar.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
+  <summary><h3>D. Latihan kombinasi sinus dengan faktor aljabar atau rasional</h3></summary>
+  <p><strong>Catatan:</strong> Memadukan kontrol penyebut nol dan pemfaktoran sinus. Rujukan utama: Abramson (2021); Lial dkk. (2021) §6.3.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan pertidaksamaan sinus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pembahasan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan pertidaksamaan sinus</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; kerangka kerja terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pembahasan dipahami mengikuti pakem cabang Trigonometri — hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — pembahasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan pertidaksamaan sinus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pembahasan bertumpu pada pakem cabang ini: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pembahasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan pertidaksamaan sinus diambil kasus yang memuat pembahasan, lalu pembahasan dikerjakan mengikuti pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pembahasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pembahasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan pertidaksamaan sinus. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Mencatat tanda fungsi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat tanda fungsi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan latihan pertidaksamaan sinus dengan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan pertidaksamaan sinus berbentuk pecahan dan perkalian berpenyebut.</p>
+  <h4>Poin bahasan</h4><p>Pemindahan ke ruas kiri; pencatatan penyebut sin x ≠ 0; pemilahan kurung siku vs biasa.</p>
+  <h4>Definisi &amp; notasi</h4><p>Titik nol penyebut tidak pernah termasuk dalam himpunan solusi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(2 sin x - √3) / sin x ≤ 0 ⇔ (sin x - √3/2) / sin x ≤ 0.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: soal di atas menghasilkan x ∈ (0, π/3] ∪ [2π/3, π) pada [0, 2π). Latihan: (1) (2 sin x + 1)/sin x ≥ 0; (2) (sin x)(2 sin x - 1) &gt; 0 pada [0, 2π).</p>
+  <h4>Batas Cakupan</h4><p>Hanya memuat fungsi sinus dan konstanta.</p>
+  <h4>Keterkaitan</h4><p>Latihan praktis bagi Bab 9E dan Bab 10. Sumber: Abramson (2021); Lial dkk. (2021) §6.3.</p>
+  <h4>Kesalahan umum</h4><p>Menutup kurung siku di x = 0 atau x = π saat sin x berada di penyebut.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat tanda fungsi</h3></summary>
-
+  <summary><h3>E. Latihan soal bertipe ujian dengan domain sempit dan pembuktian singkat</h3></summary>
+  <p><strong>Catatan:</strong> Menghimpun soal sintetis pada interval non-standar seperti [π/4, 5π/4] atau [0, 3π]. Rujukan utama: Gelfand &amp; Saul (2001); Stewart dkk. (2016) §7.5.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat tanda fungsi secara tepat dalam rangkaian latihan pertidaksamaan sinus. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat tanda fungsi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat tanda fungsi dalam latihan pertidaksamaan sinus</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; dimensi hitung terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat tanda fungsi sebagaimana dirumuskan pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Unsur istilah yang menyusunnya (mencatat tanda fungsi) diurai lebih dulu, sebab kekeliruan pada latihan pertidaksamaan sinus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat tanda fungsi diringkas oleh pakem cabang berikut: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat tanda fungsi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat tanda fungsi dari awal sampai akhir: rumusan soal, penerapan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC pada mencatat tanda fungsi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat tanda fungsi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat tanda fungsi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan pertidaksamaan sinus dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, mencatat tanda fungsi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan pertidaksamaan sinus untuk dipakai pada bab berikutnya, "Latihan pertidaksamaan kosinus". Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem hukum kosinus, luas setengah bc sin A, dan Heron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat tanda fungsi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat tanda fungsi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan pertidaksamaan sinus. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menuntaskan soal pertidaksamaan sinus pada domain sempit maupun melebar lebih dari satu putaran.</p>
+  <h4>Poin bahasan</h4><p>Pemotongan himpunan solusi umum dengan domain sempit; pemeriksaan jumlah solusi; penyusunan langkah kerja yang dapat diaudit.</p>
+  <h4>Definisi &amp; notasi</h4><p>Solusi akhir selalu berupa S_umum ∩ D_soal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Selesaikan terlebih dahulu di [0, 2π) atau umum, lalu iris dengan D_soal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sin x ≥ √2/2 pada [π/3, 5π/4] menghasilkan [π/3, 3π/4]. Latihan: (1) sin(2x) &gt; 0 pada [π/4, 5π/4]; (2) sin x ≤ -1/2 pada [0, 3π].</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengulas soal pemodelan fisik (dibahas pada Bab 14).</p>
+  <h4>Keterkaitan</h4><p>Menutup latihan terpadu sinus sebelum berpindah ke kosinus di Bab 13. Sumber: Gelfand &amp; Saul (2001); Stewart dkk. (2016) §7.5.</p>
+  <h4>Kesalahan umum</h4><p>Menuliskan batas awal π/4 padahal sin(π/4) = √2/2 bukan merupakan bagian dari sin(2x) &gt; 0 jika tidak dicek pada argumen 2x.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 13: Latihan pertidaksamaan kosinus</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pertidaksamaan Trigonometri" (Bidang Matematika, cabang Trigonometri, kelompok 03. Identitas dan Persamaan Trigonometri). Isi bab bergerak melalui soal kurang dari; Soal lebih dari negatif; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan pertidaksamaan kosinus sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 13: Kumpulan Latihan Terstruktur Pertidaksamaan Kosinus</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyajikan latihan berjenjang khusus keluarga kosinus untuk mempertajam refleks simetri genap, batas kuadran II–III, dan reduksi kuadrat.</p>
   <details>
-  <summary><h3>A. Soal kurang dari</h3></summary>
-
+  <summary><h3>A. Latihan tingkat dasar: cos x terhadap konstanta istimewa</h3></summary>
+  <p><strong>Catatan:</strong> Memperkuat ketelitian pemetaan arccos dan simetri terhadap sumbu mendatar. Rujukan utama: Lial dkk. (2021) §6.2; Stewart dkk. (2016) §7.4.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal kurang dari secara tepat dalam rangkaian latihan pertidaksamaan kosinus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal kurang dari dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal kurang dari dalam latihan pertidaksamaan kosinus</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal kurang dari, dibaca persis dalam pakem cabang Trigonometri: hukum kosinus, luas setengah bc sin A, dan Heron. Unsur istilah yang menyusunnya (soal kurang dari) diurai lebih dulu, sebab kekeliruan pada latihan pertidaksamaan kosinus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal kurang dari.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal kurang dari, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan pertidaksamaan kosinus yang memuat soal kurang dari: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga diterapkan pada soal kurang dari baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal kurang dari diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal kurang dari, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan pertidaksamaan kosinus. Ruang subbab berikutnya ("Soal lebih dari negatif") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal kurang dari meletakkan bekal bagi seluruh rangkaian latihan pertidaksamaan kosinus. Ke depan, hasilnya diteruskan ke "Soal lebih dari negatif", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan enam variasi dasar kosinus pada [0, 2π) dan [-π, π] secara cepat.</p>
+  <h4>Poin bahasan</h4><p>Variasi c positif dan negatif; simetri [-α, α] untuk tanda lebih dari; kasus ekstrem ±1.</p>
+  <h4>Definisi &amp; notasi</h4><p>Fungsi cos x bernilai positif pada kuadran I dan IV, negatif pada kuadran II dan III.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan (α, 2π - α) sebagai pasangan batas utama pada [0, 2π).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: cos x ≤ -√3/2 pada [0, 2π) adalah [5π/6, 7π/6]. Latihan: (1) cos x ≥ 1/2; (2) cos x &lt; √2/2; (3) cos x &gt; -1/2 pada [-π, π]; (4) cos x ≤ -1 pada [0, 2π).</p>
+  <h4>Batas Cakupan</h4><p>Hanya untuk argumen tunggal x.</p>
+  <h4>Keterkaitan</h4><p>Menguji penguasaan Bab 4. Sumber: Lial dkk. (2021) §6.2; Stewart dkk. (2016) §7.4.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap cos x &lt; -√3/2 terletak di kuadran III dan IV.</p>
   </details>
-
   <details>
-  <summary><h3>B. Soal lebih dari negatif</h3></summary>
-
+  <summary><h3>B. Latihan tingkat menengah: transformasi cos(ax + b)</h3></summary>
+  <p><strong>Catatan:</strong> Melatih substitusi u = ax + b dengan domain terpotong dan koefisien negatif. Rujukan utama: Stewart dkk. (2016) §7.5; Lial dkk. (2021) §6.3.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal lebih dari negatif secara tepat dalam rangkaian latihan pertidaksamaan kosinus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal lebih dari negatif tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal lebih dari negatif dalam latihan pertidaksamaan kosinus</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal lebih dari negatif sebagaimana dirumuskan pakem cabang Trigonometri: hukum kosinus, luas setengah bc sin A, dan Heron. Unsur istilah yang menyusunnya (soal lebih dari negatif) diurai lebih dulu, sebab kekeliruan pada latihan pertidaksamaan kosinus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal lebih dari negatif diringkas oleh pakem cabang berikut: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal lebih dari negatif pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal lebih dari negatif dari awal sampai akhir: rumusan soal, penerapan pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine pada soal lebih dari negatif, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal lebih dari negatif yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal lebih dari negatif dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan pertidaksamaan kosinus. Ruang subbab sebelumnya ("Soal kurang dari") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal kurang dari" sebagai bekal masuk; tanpa bekal itu, soal lebih dari negatif kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem perbandingan demi-sami-desa pada segitiga siku-siku; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal lebih dari negatif sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada soal lebih dari negatif rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan pertidaksamaan kosinus. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan pertidaksamaan cos(ax + b) termasuk menormalisasi koefisien sudut negatif.</p>
+  <h4>Poin bahasan</h4><p>Penggunaan cos(-θ) = cos θ; pengindeksan multi-siklus; pemeriksaan ulang ujung domain.</p>
+  <h4>Definisi &amp; notasi</h4><p>Normalisasi tanda koefisien x pada kosinus tidak membalik tanda pertidaksamaan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>cos(-2x + π/3) = cos(2x - π/3).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: cos(2x) ≤ -1/2 pada [0, π] memberi u = 2x ∈ [0, 2π], sehingga u ∈ [2π/3, 4π/3] dan x ∈ [π/3, 2π/3]. Latihan: (1) cos(2x - π/3) &gt; 1/2 pada [0, π]; (2) cos(-3x) ≥ 0 pada [0, 2π/3].</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengulas penulisan dalam bentuk amplitudo gabungan.</p>
+  <h4>Keterkaitan</h4><p>Menguji penerapan Bab 6 untuk kosinus. Sumber: Stewart dkk. (2016) §7.5; Lial dkk. (2021) §6.3.</p>
+  <h4>Kesalahan umum</h4><p>Membalik tanda pertidaksamaan ketika menghapus tanda minus di dalam cos(-3x).</p>
   </details>
-
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
+  <summary><h3>C. Latihan bentuk kuadrat dan identitas sudut ganda dasar</h3></summary>
+  <p><strong>Catatan:</strong> Mengasah pemfaktoran cos x dan pengubahan cos 2x menjadi 2 cos² x - 1. Rujukan utama: Lial dkk. (2021) §5.5; Stewart dkk. (2016) §7.5.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan pertidaksamaan kosinus. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal campuran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan pertidaksamaan kosinus</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dimensi hitung terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal campuran sebagaimana dirumuskan pakem cabang Trigonometri: hukum kosinus, luas setengah bc sin A, dan Heron. Unsur istilah yang menyusunnya (soal campuran) diurai lebih dulu, sebab kekeliruan pada latihan pertidaksamaan kosinus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal campuran diringkas oleh pakem cabang berikut: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal campuran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal campuran dari awal sampai akhir: rumusan soal, penerapan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi pada soal campuran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal campuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal campuran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan pertidaksamaan kosinus dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal lebih dari negatif") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal lebih dari negatif" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal campuran sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada soal campuran rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan pertidaksamaan kosinus. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi], dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menyederhanakan pertidaksamaan yang memuat cos 2x bersama cos x menjadi kuadrat satu variabel.</p>
+  <h4>Poin bahasan</h4><p>Substitusi cos 2x = 2 cos² x - 1; pemfaktoran dalam t = cos x; pembuangan akar di luar [-1, 1].</p>
+  <h4>Definisi &amp; notasi</h4><p>cos 2x = 2 cos² x - 1 berlaku identik untuk seluruh x ∈ ℝ.</p>
+  <h4>Rumus &amp; prosedur</h4><p>cos 2x + cos x ≥ 0 ⇔ 2 cos² x + cos x - 1 ≥ 0 ⇔ (2 cos x - 1)(cos x + 1) ≥ 0.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: lanjutan bentuk di atas memberi t ∈ [1/2, 1] ∪ {-1}, sehingga pada [0, 2π): [0, π/3] ∪ {π} ∪ [5π/3, 2π). Latihan: (1) cos 2x - 3 cos x + 2 ≤ 0; (2) 2 cos² x - 1 &gt; 0 pada [0, 2π).</p>
+  <h4>Batas Cakupan</h4><p>Pembuktian identitas sudut ganda berada di Buku 12.</p>
+  <h4>Keterkaitan</h4><p>Memadukan Bab 8A dengan identitas transisi Buku 12. Sumber: Lial dkk. (2021) §5.5; Stewart dkk. (2016) §7.5.</p>
+  <h4>Kesalahan umum</h4><p>Melupakan titik terisolasi x = π yang berasal dari faktor (cos x + 1) = 0.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
+  <summary><h3>D. Latihan rasional kosinus dan pasangan sekan</h3></summary>
+  <p><strong>Catatan:</strong> Melatih kewaspadaan terhadap titik asimtot x = π/2 dan 3π/2 pada penyebut kosinus. Rujukan utama: Abramson (2021); Stewart dkk. (2016) §7.5.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan pertidaksamaan kosinus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pembahasan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan pertidaksamaan kosinus</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; kerangka kerja terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pembahasan dipahami mengikuti pakem cabang Trigonometri — hukum kosinus, luas setengah bc sin A, dan Heron. Pembaca dikenalkan pada kosakata pokoknya — pembahasan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan pertidaksamaan kosinus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pembahasan bertumpu pada pakem cabang ini: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pembahasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan pertidaksamaan kosinus diambil kasus yang memuat pembahasan, lalu pembahasan dikerjakan mengikuti pakem radian = busur/jari-jari dan 360 derajat = 2 pi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pembahasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pembahasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan pertidaksamaan kosinus. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Menandai daerah solusi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menandai daerah solusi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan latihan pertidaksamaan kosinus dengan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan bentuk pecahan dengan penyebut cos x atau (2 cos x - 1).</p>
+  <h4>Poin bahasan</h4><p>Pengecualian titik nol penyebut; perbandingan antara menyelesaikan cos x vs sec x.</p>
+  <h4>Definisi &amp; notasi</h4><p>Setiap nilai x dengan cos x = 0 wajib dikeluarkan dari domain.</p>
+  <h4>Rumus &amp; prosedur</h4><p>(cos x - 1/2) / cos x ≥ 0 ⇔ cos x ≥ 1/2 atau cos x &lt; 0.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada [0, 2π), (cos x - 1/2)/cos x ≥ 0 menghasilkan [0, π/3] ∪ (π/2, 3π/2) ∪ [5π/3, 2π). Latihan: (1) (2 cos x + 1)/cos x ≤ 0; (2) sec x + 2 cos x ≥ 3 pada [0, 2π) (petunjuk: selesaikan dalam cos x &gt; 0 dan cos x &lt; 0).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada domain satu putaran.</p>
+  <h4>Keterkaitan</h4><p>Menyandingkan Bab 5D dan Bab 9E. Sumber: Abramson (2021); Stewart dkk. (2016) §7.5.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap (2 cos x - 1)/cos x ≥ 0 sama dengan 2 cos x - 1 ≥ 0.</p>
   </details>
-
   <details>
-  <summary><h3>E. Menandai daerah solusi</h3></summary>
-
+  <summary><h3>E. Latihan sintetis kosinus lintas kuadran dan nilai tak istimewa</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan kasus batas arccos dengan pemotongan domain tak simetris. Rujukan utama: Lial dkk. (2021) §6.2; Abramson (2021).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menandai daerah solusi secara tepat dalam rangkaian latihan pertidaksamaan kosinus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menandai daerah solusi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menandai daerah solusi dalam latihan pertidaksamaan kosinus</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dimensi hitung terkait: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menandai daerah solusi dipahami mengikuti pakem cabang Trigonometri — hukum kosinus, luas setengah bc sin A, dan Heron. Pembaca dikenalkan pada kosakata pokoknya — menandai daerah solusi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan pertidaksamaan kosinus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menandai daerah solusi bertumpu pada pakem cabang ini: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menandai daerah solusi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan pertidaksamaan kosinus diambil kasus yang memuat menandai daerah solusi, lalu menandai daerah solusi dikerjakan mengikuti pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menandai daerah solusi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menandai daerah solusi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan pertidaksamaan kosinus. Ruang subbab sebelumnya ("Pembahasan") dan subbab berikutnya ("Memeriksa batas interval") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, menandai daerah solusi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa batas interval", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan latihan pertidaksamaan kosinus dengan pakem perbandingan demi-sami-desa pada segitiga siku-siku; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menuliskan solusi eksak dan numerik dengan pembulatan tiga desimal yang konsisten.</p>
+  <h4>Poin bahasan</h4><p>Pencatatan bentuk arccos; taksiran numerik; uji konsistensi pada titik batas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Nilai hampiran memakai standar satuan radian.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Selesaikan dalam bentuk simbolik dahulu, baru substitusi nilai desimal di langkah terakhir.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: cos x ≥ 0,6 pada [π/4, 3π/2] memberi [π/4, arccos(0,6)] ≈ [0,785; 0,927]. Latihan: (1) cos x &lt; -0,4 pada [0, 2π); (2) cos(2x) ≥ 0,5 pada [π/6, π].</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas metode numerik iteratif (Newton-Raphson).</p>
+  <h4>Keterkaitan</h4><p>Menutup blok latihan kosinus sebelum masuk ke aplikasi rentang waktu aman di Bab 14. Sumber: Lial dkk. (2021) §6.2; Abramson (2021).</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan arccos(0,6) ≈ 53,13° lalu menyandingkannya dengan π/4 dalam radian.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa batas interval</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa batas interval secara tepat dalam rangkaian latihan pertidaksamaan kosinus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa batas interval tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa batas interval dalam latihan pertidaksamaan kosinus</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; kerangka kerja terkait: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa batas interval dipahami mengikuti pakem cabang Trigonometri — hukum kosinus, luas setengah bc sin A, dan Heron. Pembaca dikenalkan pada kosakata pokoknya — memeriksa batas interval — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan pertidaksamaan kosinus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa batas interval bertumpu pada pakem cabang ini: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa batas interval dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan pertidaksamaan kosinus diambil kasus yang memuat memeriksa batas interval, lalu memeriksa batas interval dikerjakan mengikuti pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa batas interval dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa batas interval harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan pertidaksamaan kosinus. Ruang subbab sebelumnya ("Menandai daerah solusi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menandai daerah solusi" sebagai bekal masuk; tanpa bekal itu, memeriksa batas interval kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan pertidaksamaan kosinus untuk dipakai pada bab berikutnya, "Soal cerita rentang waktu aman". Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan latihan pertidaksamaan kosinus dengan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa batas interval, kekeliruan khas pembaca adalah tertukar antara memeriksa batas interval dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 14: Soal cerita rentang waktu aman</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pertidaksamaan Trigonometri" (Bidang Matematika, cabang Trigonometri, kelompok 03. Identitas dan Persamaan Trigonometri). Isi bab bergerak melalui membaca model getaran; Menyusun pertidaksamaan; Memeriksa rentang; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita rentang waktu aman sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 14: Soal Cerita Rentang Waktu Aman</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menerjemahkan masalah kontekstual (pasang surut, suhu ruangan, cahaya, dan keselamatan getaran) ke dalam pertidaksamaan trigonometri untuk menentukan selang waktu aman. Pembangunan model periodik penuh menjadi milik Buku 08.</p>
   <details>
-  <summary><h3>A. Membaca model getaran</h3></summary>
-
+  <summary><h3>A. Menerjemahkan kalimat syarat batas menjadi pertidaksamaan</h3></summary>
+  <p><strong>Catatan:</strong> Memetakan kata kunci seperti 'minimal', 'maksimal', 'tidak melebihi', dan 'aman' ke tanda ≤, ≥, atau ketat. Rujukan utama: Lial dkk. (2021) §4.5; Stewart dkk. (2016) §5.6.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca model getaran secara tepat dalam rangkaian soal cerita rentang waktu aman. Pada akhir subbab, pembaca sanggup membedakan membaca model getaran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita rentang waktu aman.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca model getaran dalam soal cerita rentang waktu aman</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dimensi hitung terkait: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca model getaran sebagaimana dirumuskan pakem cabang Trigonometri: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Pembaca dikenalkan pada kosakata pokoknya — membaca model getaran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita rentang waktu aman, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca model getaran diringkas oleh pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca model getaran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca model getaran dari awal sampai akhir: rumusan soal, penerapan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah pada membaca model getaran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca model getaran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca model getaran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita rentang waktu aman dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menyusun pertidaksamaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca model getaran meletakkan bekal bagi seluruh rangkaian soal cerita rentang waktu aman. Ke depan, hasilnya diteruskan ke "Menyusun pertidaksamaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem hukum kosinus, luas setengah bc sin A, dan Heron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca model getaran sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada membaca model getaran rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita rentang waktu aman. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu mengubah deskripsi verbal kondisi aman menjadi pertidaksamaan trigonometri dengan domain waktu t ≥ 0.</p>
+  <h4>Poin bahasan</h4><p>Kamus kata kunci: minimal (≥), maksimal (≤), di atas (lebih dari), di antara (pertidaksamaan ganda); satuan waktu (detik, menit, jam).</p>
+  <h4>Definisi &amp; notasi</h4><p>Selang waktu aman adalah himpunan nilai waktu t ∈ [0, T_operasi] yang memenuhi batas operasional sistem.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika h(t) adalah besaran yang diberikan soal dan H_min batas aman bawah, maka syaratnya h(t) ≥ H_min.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: kedalaman pelabuhan d(t) = 5 + 2 cos(πt/6) m aman bila minimal 6 m ⇒ 5 + 2 cos(πt/6) ≥ 6 ⇔ cos(πt/6) ≥ 1/2. Latihan: tuliskan model pertidaksamaan untuk suhu ruang 'di bawah 26 °C namun tidak kurang dari 20 °C'.</p>
+  <h4>Batas Cakupan</h4><p>Model h(t) diasumsikan sudah diberikan; derivasi model dari data menjadi milik Buku 08.</p>
+  <h4>Keterkaitan</h4><p>Menjadi langkah penerjemahan utama bagi Bab 14B–14E. Sumber: Lial dkk. (2021) §4.5; Stewart dkk. (2016) §5.6.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan tanda kurang dari ketat padahal kata soal menyebutkan 'tidak melebihi'.</p>
   </details>
-
   <details>
-  <summary><h3>B. Menyusun pertidaksamaan</h3></summary>
-
+  <summary><h3>B. Menentukan jendela waktu pelayaran berdasarkan pasang surut</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung rentang jam aman kapal bersandar dalam siklus pasang surut 12 jam atau 24 jam. Rujukan utama: Stewart dkk. (2016) §5.6; Abramson (2021).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun pertidaksamaan secara tepat dalam rangkaian soal cerita rentang waktu aman. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyusun pertidaksamaan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun pertidaksamaan dalam soal cerita rentang waktu aman</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; kerangka kerja terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyusun pertidaksamaan dipahami mengikuti pakem cabang Trigonometri — hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Unsur istilah yang menyusunnya (menyusun pertidaksamaan) diurai lebih dulu, sebab kekeliruan pada soal cerita rentang waktu aman umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyusun pertidaksamaan bertumpu pada pakem cabang ini: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyusun pertidaksamaan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita rentang waktu aman diambil kasus yang memuat menyusun pertidaksamaan, lalu menyusun pertidaksamaan dikerjakan mengikuti pakem radian = busur/jari-jari dan 360 derajat = 2 pi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyusun pertidaksamaan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyusun pertidaksamaan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita rentang waktu aman. Ruang subbab sebelumnya ("Membaca model getaran") dan subbab berikutnya ("Memeriksa rentang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca model getaran" sebagai bekal masuk; tanpa bekal itu, menyusun pertidaksamaan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa rentang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan soal cerita rentang waktu aman dengan pakem hukum kosinus, luas setengah bc sin A, dan Heron; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyusun pertidaksamaan, kekeliruan khas pembaca adalah tertukar antara menyusun pertidaksamaan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan model pasang surut dan menafsirkannya ke dalam jam dinding aktual.</p>
+  <h4>Poin bahasan</h4><p>Normalisasi u = πt/6; pencatatan dua jendela aman dalam 24 jam; penulisan waktu awal dan akhir.</p>
+  <h4>Definisi &amp; notasi</h4><p>Satu siklus 12 jam berkorespondensi dengan periode argumen 2π.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk 5 + 2 cos(πt/6) ≥ 6 pada t ∈ [0, 12], cos(u) ≥ 1/2 pada u ∈ [0, 2π] memberi u ∈ [0, π/3] ∪ [5π/3, 2π] ⇒ t ∈ [0, 2] ∪ [10, 12] jam.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jika t = 0 adalah pukul 00.00, maka jendela aman pertama adalah 00.00–02.00 dan berikutnya 10.00–14.00. Latihan: hitung jendela aman untuk d(t) = 4 + 3 sin(πt/6) ≥ 5,5 pada t ∈ [0, 12].</p>
+  <h4>Batas Cakupan</h4><p>Menggunakan pendekatan satu komponen harmonik tunggal (mengabaikan efek angin dan pasang ganda).</p>
+  <h4>Keterkaitan</h4><p>Mengaplikasikan Bab 6B dan Bab 4B ke konteks maritim. Sumber: Stewart dkk. (2016) §5.6; Abramson (2021).</p>
+  <h4>Kesalahan umum</h4><p>Lupa mengalikan balik u dengan 6/π sehingga satuan tetap radian alih-alih jam.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa rentang</h3></summary>
-
+  <summary><h3>C. Durasi operasi aman pada siklus termal dan pencahayaan</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung total waktu dan jendela operasi saat mesin atau tanaman berada pada suhu/intensitas ideal. Rujukan utama: Lial dkk. (2021) §4.5; Stewart dkk. (2016) §5.6.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa rentang secara tepat dalam rangkaian soal cerita rentang waktu aman. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa rentang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa rentang dalam soal cerita rentang waktu aman</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa rentang sebagaimana dirumuskan pakem cabang Trigonometri: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Unsur istilah yang menyusunnya (memeriksa rentang) diurai lebih dulu, sebab kekeliruan pada soal cerita rentang waktu aman umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa rentang diringkas oleh pakem cabang berikut: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa rentang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa rentang dari awal sampai akhir: rumusan soal, penerapan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi pada memeriksa rentang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa rentang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa rentang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita rentang waktu aman. Ruang subbab sebelumnya ("Menyusun pertidaksamaan") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun pertidaksamaan" sebagai bekal masuk; tanpa bekal itu, memeriksa rentang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa rentang sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa rentang rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita rentang waktu aman. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi], dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung panjang total selang aman dalam satu hari menggunakan model suhu sinusoidal.</p>
+  <h4>Poin bahasan</h4><p>Penyelesaian pertidaksamaan ganda T_min ≤ T(t) ≤ T_max; penjumlahan panjang subinterval aman.</p>
+  <h4>Definisi &amp; notasi</h4><p>Total durasi aman adalah Σ (bᵢ - aᵢ) untuk semua subinterval saling lepas di dalam horizon waktu.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk T(t) = 24 - 6 cos(πt/12) pada [0, 24], syarat 21 ≤ T(t) ≤ 27 setara -1/2 ≤ cos(πt/12) ≤ 1/2.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: solusi u = πt/12 ∈ [π/3, 2π/3] ∪ [4π/3, 5π/3] memberi t ∈ [4, 8] ∪ [16, 20] jam, total 8 jam/hari. Latihan: hitung durasi harian saat T(t) ≥ 27 °C.</p>
+  <h4>Batas Cakupan</h4><p>Mengabaikan fluktuasi cuaca acak di luar model periodik ideal.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan teknik pengukuran lebar interval di Bab 15. Sumber: Lial dkk. (2021) §4.5; Stewart dkk. (2016) §5.6.</p>
+  <h4>Kesalahan umum</h4><p>Mengira durasi aman selalu satu blok utuh tanpa memeriksa siklus turun di sore hari.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>D. Batas ketinggian aman pada wahana dan mekanisme putar</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan proporsi waktu penumpang atau sensor berada di atas ambang ketinggian tertentu. Rujukan utama: Stewart dkk. (2016) §5.6; Abramson (2021).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian soal cerita rentang waktu aman. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam soal cerita rentang waktu aman</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada soal cerita rentang waktu aman umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem perbandingan demi-sami-desa pada segitiga siku-siku pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita rentang waktu aman. Ruang subbab sebelumnya ("Memeriksa rentang") dan subbab berikutnya ("Memeriksa batas interval") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa rentang" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa batas interval", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem hukum kosinus, luas setengah bc sin A, dan Heron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung baik rentang waktu absolut maupun persentase waktu aman per putaran.</p>
+  <h4>Poin bahasan</h4><p>Konversi durasi aman ke persentase: (durasi / periode) × 100%; ketidakbergantungan persentase terhadap pergeseran fase.</p>
+  <h4>Definisi &amp; notasi</h4><p>Persentase waktu di atas ambang c adalah rasio lebar selang benar terhadap satu periode penuh T.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk h(t) = H_0 + R sin(2πt/T + φ) ≥ h_batas, fraksi waktu aman = [π - 2 arcsin((h_batas - H_0)/R)] / (2π).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: kincir h(t) = 16 - 14 cos(πt/30) m (T = 60 dtk) berada di atas 23 m bila -14 cos u ≥ 7 ⇔ cos u ≤ -1/2, yakni u ∈ [2π/3, 4π/3] ⇒ t ∈ [20, 40] dtk (33,3%). Latihan: hitung durasi per putaran bila ambang dinaikkan ke 30 m.</p>
+  <h4>Batas Cakupan</h4><p>Gerak putar diasumsikan berkecepatan sudut konstan.</p>
+  <h4>Keterkaitan</h4><p>Menggunakan Bab 4C untuk konteks mekanika gerak melingkar. Sumber: Stewart dkk. (2016) §5.6; Abramson (2021).</p>
+  <h4>Kesalahan umum</h4><p>Menghitung tinggi di bawah 23 m alih-alih di atas 23 m karena tanda negatif di depan kosinus.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa batas interval</h3></summary>
-
+  <summary><h3>E. Batas arus dan tegangan aman sesaat pada rangkaian AC</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan waktu dalam satu siklus ketika nilai mutlak tegangan berada di bawah ambang aman komponen. Rujukan utama: Lial dkk. (2021) §4.5; Stewart dkk. (2016) §5.6.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa batas interval secara tepat dalam rangkaian soal cerita rentang waktu aman. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa batas interval dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa batas interval dalam soal cerita rentang waktu aman</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa batas interval, dibaca persis dalam pakem cabang Trigonometri: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Unsur istilah yang menyusunnya (memeriksa batas interval) diurai lebih dulu, sebab kekeliruan pada soal cerita rentang waktu aman umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa batas interval.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa batas interval, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita rentang waktu aman yang memuat memeriksa batas interval: diketahui dan ditanyakan ditulis lebih dulu, pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine diterapkan pada memeriksa batas interval baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa batas interval diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa batas interval, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita rentang waktu aman. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa batas interval kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita rentang waktu aman untuk dipakai pada bab berikutnya, "Menaksir lebar interval". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem perbandingan demi-sami-desa pada segitiga siku-siku dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan pertidaksamaan |v(t)| ≤ V_aman dalam satu siklus frekuensi listrik.</p>
+  <h4>Poin bahasan</h4><p>Bentuk |V_m sin(ωt)| ≤ V_aman; pembedaan tegangan puncak V_m dan ambang komponen; konversi periode ke milidetik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk frekuensi f Hz, kecepatan sudut ω = 2πf rad/dtk dan periode T = 1/f detik.</p>
+  <h4>Rumus &amp; prosedur</h4><p>|V_m sin(2πft)| ≤ V_aman ⇔ |sin(2πft)| ≤ V_aman/V_m.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: v(t) = 100 sin(100πt) V (T = 20 ms). Syarat |v(t)| ≤ 50 V setara |sin u| ≤ 1/2, memberi 4×(1/6)×10 ms = 6,67 ms? Cek tepat: u ∈ [0, π/6] ∪ [5π/6, 7π/6] ∪ [11π/6, 2π], total panjang u = 2π/3, yakni 1/3 periode = 6,67 ms. Latihan: hitung durasi |v(t)| &gt; 50√2 V per siklus.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas analisis daya RMS atau impedansi kompleks (bidang Kelistrikan).</p>
+  <h4>Keterkaitan</h4><p>Menyambungkan Bab 8B dan 14D ke aplikasi teknis dasar. Sumber: Lial dkk. (2021) §4.5; Stewart dkk. (2016) §5.6.</p>
+  <h4>Kesalahan umum</h4><p>Hanya mengambil setengah siklus positif sehingga durasi aman terhitung separuh dari nilai sebenarnya.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 15: Menaksir lebar interval</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pertidaksamaan Trigonometri" (Bidang Matematika, cabang Trigonometri, kelompok 03. Identitas dan Persamaan Trigonometri). Isi bab bergerak melalui contoh selang 30 sampai 150; Memeriksa panjang; Menyimpulkan lebar; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menaksir lebar interval sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 15: Menaksir dan Menghitung Lebar Interval Solusi</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memfokuskan sifat panjang (ukuran) himpunan solusi dalam satu periode serta bagaimana lebar tersebut berubah saat ambang c atau frekuensi b diubah.</p>
   <details>
-  <summary><h3>A. Contoh selang 30 sampai 150</h3></summary>
-
+  <summary><h3>A. Rumus lebar interval solusi sin x ≥ c dan cos x ≥ c</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan ekspresi tertutup panjang selang pada satu periode 2π. Rujukan utama: Gelfand &amp; Saul (2001); Stewart dkk. (2016) §5.3.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh selang 30 sampai 150 secara tepat dalam rangkaian menaksir lebar interval. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh selang 30 sampai 150 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh selang 30 sampai 150 dalam menaksir lebar interval</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; dimensi hitung terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh selang 30 sampai 150, dibaca persis dalam pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Unsur istilah yang menyusunnya (contoh selang 30 sampai 150) diurai lebih dulu, sebab kekeliruan pada menaksir lebar interval umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh selang 30 sampai 150.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh selang 30 sampai 150, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir lebar interval yang memuat contoh selang 30 sampai 150: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] diterapkan pada contoh selang 30 sampai 150 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh selang 30 sampai 150 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh selang 30 sampai 150, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir lebar interval. Ruang subbab berikutnya ("Memeriksa panjang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh selang 30 sampai 150 meletakkan bekal bagi seluruh rangkaian menaksir lebar interval. Ke depan, hasilnya diteruskan ke "Memeriksa panjang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh selang 30 sampai 150 ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung lebar total interval solusi tanpa harus menuliskan ulang batas ujung satu per satu.</p>
+  <h4>Poin bahasan</h4><p>Lebar sin x ≥ c adalah L(c) = π - 2 arcsin(c); lebar cos x ≥ c adalah L(c) = 2 arccos(c); simetri L(-c) = 2π - L(c).</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk gabungan selang saling lepas S = ⋃ [aᵢ, bᵢ], lebar total (ukuran) adalah L(S) = Σ(bᵢ - aᵢ).</p>
+  <h4>Rumus &amp; prosedur</h4><p>L(sin x ≥ c) = π - 2 arcsin(c) untuk c ∈ [-1, 1]; berlaku juga untuk tanda ketat lebih dari.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada c = 1/2, L(sin x ≥ 1/2) = π - 2(π/6) = 2π/3. Pada c = 0, L = π. Pada c = -1/2, L = 4π/3. Latihan: hitung lebar total cos x ≤ √3/2 pada [0, 2π).</p>
+  <h4>Batas Cakupan</h4><p>Berlaku untuk satu periode penuh 2π tanpa pemotongan domain asimetris.</p>
+  <h4>Keterkaitan</h4><p>Menggeneralisasi perhitungan durasi aman Bab 14C dan 14D. Sumber: Gelfand &amp; Saul (2001); Stewart dkk. (2016) §5.3.</p>
+  <h4>Kesalahan umum</h4><p>Mengira lebar interval berubah linear terhadap c (padahal berubah mengikuti fungsi invers trigonometri).</p>
   </details>
-
   <details>
-  <summary><h3>B. Memeriksa panjang</h3></summary>
-
+  <summary><h3>B. Pengaruh penskalaan frekuensi b terhadap lebar tiap interval dan total</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan lebar satu potongan selang versus jumlah lebar seluruh potongan dalam [0, 2π). Rujukan utama: Lial dkk. (2021) §6.3; Stewart dkk. (2016) §7.5.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa panjang secara tepat dalam rangkaian menaksir lebar interval. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa panjang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa panjang dalam menaksir lebar interval</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; kerangka kerja terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa panjang, dibaca persis dalam pakem cabang Trigonometri: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Unsur istilah yang menyusunnya (memeriksa panjang) diurai lebih dulu, sebab kekeliruan pada menaksir lebar interval umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa panjang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa panjang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir lebar interval yang memuat memeriksa panjang: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum kosinus, luas setengah bc sin A, dan Heron diterapkan pada memeriksa panjang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa panjang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa panjang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir lebar interval. Ruang subbab sebelumnya ("Contoh selang 30 sampai 150") dan subbab berikutnya ("Menyimpulkan lebar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh selang 30 sampai 150" sebagai bekal masuk; tanpa bekal itu, memeriksa panjang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan lebar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem perbandingan demi-sami-desa pada segitiga siku-siku dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa panjang ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (persamaan sin x = a: x = (-1)^k arcsin a + k pi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menjelaskan mengapa lebar satu potongan mengecil sebesar 1/b tetapi total lebar dalam [0, 2π) tetap konstan untuk b bilangan bulat.</p>
+  <h4>Poin bahasan</h4><p>Penskalaan satu selang: L_satu = L_0 / b; jumlah selang dalam [0, 2π) menjadi b; invariansi proporsi total.</p>
+  <h4>Definisi &amp; notasi</h4><p>Proporsi (rasio ukur) solusi pada [0, T) adalah L(S) / T.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk sin(bx) ≥ c dengan b ∈ ℤ⁺: lebar tiap selang = (π - 2 arcsin c)/b; total lebar di [0, 2π) tetap π - 2 arcsin c.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sin(3x) ≥ 1/2 pada [0, 2π) memiliki 3 selang masing-masing selebar 2π/9, totalnya tetap 2π/3. Latihan: bandingkan lebar satu selang dan total lebar cos(4x) &gt; 0 pada [0, 2π).</p>
+  <h4>Batas Cakupan</h4><p>Untuk b bukan bilangan bulat, potongan terakhir di ujung 2π harus dihitung terpisah.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi analisis frekuensi Bab 6B. Sumber: Lial dkk. (2021) §6.3; Stewart dkk. (2016) §7.5.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan total waktu aman berkurang 3 kali lipat saat frekuensi dipercepat 3 kali lipat.</p>
   </details>
-
   <details>
-  <summary><h3>C. Menyimpulkan lebar</h3></summary>
-
+  <summary><h3>C. Lebar interval solusi untuk tangen dan kotangen</h3></summary>
+  <p><strong>Catatan:</strong> Menghitung lebar selang pada periode π dari fungsi tak terbatas. Rujukan utama: Lial dkk. (2021) §4.3; Abramson (2021).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan lebar secara tepat dalam rangkaian menaksir lebar interval. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan lebar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir lebar interval.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan lebar dalam menaksir lebar interval</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; dimensi hitung terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan lebar sebagaimana dirumuskan pakem cabang Trigonometri: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan lebar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir lebar interval, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan lebar diringkas oleh pakem cabang berikut: perbandingan demi-sami-desa pada segitiga siku-siku. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan lebar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan lebar dari awal sampai akhir: rumusan soal, penerapan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d pada menyimpulkan lebar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan lebar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan lebar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir lebar interval dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa panjang") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa panjang" sebagai bekal masuk; tanpa bekal itu, menyimpulkan lebar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan lebar sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menghitung lebar dan fraksi domain untuk tan x ≥ c dan cot x ≤ c pada satu periode π.</p>
+  <h4>Poin bahasan</h4><p>L(tan x ≥ c) = π/2 - arctan(c); batas ketika c → +∞ (lebar → 0) dan c → -∞ (lebar → π).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada satu periode penuh (-π/2, π/2) sepanjang π, lebar solusi tan x ≥ c berada di (0, π).</p>
+  <h4>Rumus &amp; prosedur</h4><p>L(tan x ≥ c) = π/2 - arctan(c); L(tan x ≤ c) = π/2 + arctan(c).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk tan x ≥ 1, L = π/2 - π/4 = π/4 (25% dari periode). Untuk tan x ≥ -1, L = π/2 - (-π/4) = 3π/4 (75%). Latihan: hitung fraksi domain tan x &gt; √3 dan cot x ≤ 1.</p>
+  <h4>Batas Cakupan</h4><p>Hanya untuk satu periode murni; tidak mencakup kasus kombinasi rasional.</p>
+  <h4>Keterkaitan</h4><p>Menyambungkan Bab 5A–5C ke konsep ukuran himpunan. Sumber: Lial dkk. (2021) §4.3; Abramson (2021).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap L(tan x ≥ c) mendekati 0 di c = 0 padahal nilainya π/2.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
+  <summary><h3>D. Menaksir perubahan lebar di dekat nilai ekstrem c ≈ ±1</h3></summary>
+  <p><strong>Catatan:</strong> Mengamati kelengkungan kurva puncak sinus/kosinus yang membuat lebar interval menyusut lambat di dekat puncak. Rujukan utama: Gelfand &amp; Saul (2001); Stewart dkk. (2016) §5.3.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian menaksir lebar interval. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam menaksir lebar interval</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; kerangka kerja terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat sebagaimana dirumuskan pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Istilah penyusunnya — mencatat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir lebar interval. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat diringkas oleh pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat dari awal sampai akhir: rumusan soal, penerapan pakem perbandingan demi-sami-desa pada segitiga siku-siku pada mencatat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir lebar interval. Ruang subbab sebelumnya ("Menyimpulkan lebar") dan subbab berikutnya ("Mencatat tanda fungsi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan lebar" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat tanda fungsi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menaksir lebar interval untuk c = 1 - ε (ε kecil) tanpa terkejut oleh skala √ε.</p>
+  <h4>Poin bahasan</h4><p>Taksiran sederhana cos x ≥ 1 - ε memakai 1 - x²/2 ≥ 1 - ε ⇒ |x| ≤ √(2ε); lebar total ≈ 2√(2ε).</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk ε &gt; 0 kecil, aproksimasi kuadratik kosinus di sekitar puncak x = 0 adalah cos x ≈ 1 - x²/2.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Lebar cos x ≥ 1 - ε kira-kira 2√(2ε); perbandingan ε = 0,01 (≈ 0,283 rad) vs ε = 0,04 (≈ 0,566 rad).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk cos x ≥ 0,98 (ε = 0,02), taksiran lebar = 2√0,04 = 0,400 rad; nilai eksak 2 arccos(0,98) ≈ 0,401 rad. Latihan: taksir lebar sin x ≥ 0,95 lalu bandingkan dengan nilai eksaknya.</p>
+  <h4>Batas Cakupan</h4><p>Taksiran ini bersifat heuristik untuk ε ≤ 0,1; pembuktian deret Taylor dibahas dalam Kalkulus.</p>
+  <h4>Keterkaitan</h4><p>Memberikan intuisi toleransi puncak bagi aplikasi teknis di Bab 14 dan 18. Sumber: Gelfand &amp; Saul (2001); Stewart dkk. (2016) §5.3.</p>
+  <h4>Kesalahan umum</h4><p>Menaksir bahwa memperkecil toleransi ε menjadi separuh akan mempersempit lebar waktu tepat separuh (sebenarnya faktor 1/√2).</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat tanda fungsi</h3></summary>
-
+  <summary><h3>E. Monotonisitas lebar interval terhadap ambang dan irisan domain</h3></summary>
+  <p><strong>Catatan:</strong> Menguji sifat tak naik lebar solusi terhadap c dan menghitung lebar himpunan hasil irisan. Rujukan utama: Gelfand &amp; Saul (2001); Abramson (2021).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat tanda fungsi secara tepat dalam rangkaian menaksir lebar interval. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat tanda fungsi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat tanda fungsi dalam menaksir lebar interval</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; dimensi hitung terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat tanda fungsi dipahami mengikuti pakem cabang Trigonometri — hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — mencatat tanda fungsi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir lebar interval. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat tanda fungsi bertumpu pada pakem cabang ini: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat tanda fungsi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir lebar interval diambil kasus yang memuat mencatat tanda fungsi, lalu mencatat tanda fungsi dikerjakan mengikuti pakem radian = busur/jari-jari dan 360 derajat = 2 pi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat tanda fungsi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat tanda fungsi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir lebar interval. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, mencatat tanda fungsi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menaksir lebar interval untuk dipakai pada bab berikutnya, "Pertidaksamaan dan grafik". Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan menaksir lebar interval dengan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mencatat tanda fungsi, kekeliruan khas pembaca adalah tertukar antara mencatat tanda fungsi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membandingkan lebar solusi tanpa menghitung batas eksak ketika satu ambang lebih ketat daripada ambang lain.</p>
+  <h4>Poin bahasan</h4><p>Jika c₁ &lt; c₂, maka {f(x) ≥ c₂} ⊆ {f(x) ≥ c₁} sehingga L₂ ≤ L₁; efek pemotongan domain terbatas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Monotonisitas inklusi: A ⊆ B ⇒ L(A) ≤ L(B).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk dua selang bebas pada satu putaran: L(S₁ ∪ S₂) = L(S₁) + L(S₂) - L(S₁ ∩ S₂).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: tanpa kalkulator, L(sin x ≥ 0,6) jelas lebih kecil daripada L(sin x ≥ 0,5) = 2π/3. Latihan: buktikan urutan lebar untuk sin x ≥ 0,8; sin x ≥ 0,5; sin x ≥ -0,2.</p>
+  <h4>Batas Cakupan</h4><p>Berlaku untuk domain terukur berhingga.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan alat komparasi cepat sebelum masuk ke analisis grafik di Bab 16. Sumber: Gelfand &amp; Saul (2001); Abramson (2021).</p>
+  <h4>Kesalahan umum</h4><p>Membalik urutan monotonisitas saat tanda soal adalah ≤ alih-alih ≥.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 16: Pertidaksamaan dan grafik</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pertidaksamaan Trigonometri" (Bidang Matematika, cabang Trigonometri, kelompok 03. Identitas dan Persamaan Trigonometri). Isi bab bergerak melalui memeriksa daerah di atas kurva; Contoh satu periode; Memeriksa perpotongan; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertidaksamaan dan grafik sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 16: Pertidaksamaan dan Interpretasi Grafik</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengaitkan seluruh hasil aljabar pertidaksamaan dengan pembacaan posisi relatif dua kurva, garis ambang mendatar, serta nilai mutlak secara grafis.</p>
   <details>
-  <summary><h3>A. Memeriksa daerah di atas kurva</h3></summary>
-
+  <summary><h3>A. Membaca f(x) ≥ c sebagai daerah grafik di atas garis y = c</h3></summary>
+  <p><strong>Catatan:</strong> Menerjemahkan posisi vertikal kurva terhadap garis mendatar menjadi interval sumbu-x. Rujukan utama: Lial dkk. (2021) §4.1; Stewart dkk. (2016) §5.3.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa daerah di atas kurva secara tepat dalam rangkaian pertidaksamaan dan grafik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa daerah di atas kurva dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa daerah di atas kurva dalam pertidaksamaan dan grafik</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dimensi hitung terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa daerah di atas kurva, dibaca persis dalam pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Pembaca dikenalkan pada kosakata pokoknya — memeriksa daerah di atas kurva — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertidaksamaan dan grafik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa daerah di atas kurva.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa daerah di atas kurva, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertidaksamaan dan grafik yang memuat memeriksa daerah di atas kurva: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah diterapkan pada memeriksa daerah di atas kurva baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa daerah di atas kurva diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa daerah di atas kurva, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertidaksamaan dan grafik. Ruang subbab berikutnya ("Contoh satu periode") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, memeriksa daerah di atas kurva meletakkan bekal bagi seluruh rangkaian pertidaksamaan dan grafik. Ke depan, hasilnya diteruskan ke "Contoh satu periode", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa daerah di atas kurva ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (persamaan sin x = a: x = (-1)^k arcsin a + k pi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu melokalisasi himpunan solusi langsung dari sketsa grafik y = a sin(b(x - c)) + d dan garis y = k.</p>
+  <h4>Poin bahasan</h4><p>Titik potong sebagai batas selang; bagian kurva di atas garis untuk ≥ dan di bawah untuk ≤; proyeksi tegak lurus ke sumbu-x.</p>
+  <h4>Definisi &amp; notasi</h4><p>Secara grafis, {x : f(x) ≥ k} adalah proyeksi ke sumbu-x dari seluruh titik kurva y = f(x) yang memenuhi y ≥ k.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ubah y = a sin(b(x - c)) + d ≥ k menjadi sin(b(x - c)) ≥ (k - d)/a (atau ≤ bila a &lt; 0).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: grafik y = 2 sin x + 1 berada di atas atau pada garis y = 2 saat 2 sin x + 1 ≥ 2 ⇔ sin x ≥ 1/2, yakni [π/6, 5π/6] pada [0, 2π). Latihan: sketsa dan tentukan selang y = 3 cos x - 1 kurang dari 0,5 pada [0, 2π).</p>
+  <h4>Batas Cakupan</h4><p>Teknik menggambar lengkap grafik sinus/kosinus telah dibahas di Buku 06.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 3–6 dengan geometri grafik Buku 06. Sumber: Lial dkk. (2021) §4.1; Stewart dkk. (2016) §5.3.</p>
+  <h4>Kesalahan umum</h4><p>Membaca nilai koordinat-y puncak sebagai bagian dari interval jawaban sumbu-x.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh satu periode</h3></summary>
-
+  <summary><h3>B. Perbandingan posisi relatif dua kurva f(x) &gt; g(x)</h3></summary>
+  <p><strong>Catatan:</strong> Menyelesaikan dua kurva berpotongan dengan mencari absis potong dan mengevaluasi kurva mana di atas. Rujukan utama: Stewart dkk. (2016) §5.3; Abramson (2021).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh satu periode secara tepat dalam rangkaian pertidaksamaan dan grafik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh satu periode — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh satu periode dalam pertidaksamaan dan grafik</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; kerangka kerja terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh satu periode, dibaca persis dalam pakem cabang Trigonometri: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Pembaca dikenalkan pada kosakata pokoknya — contoh satu periode — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertidaksamaan dan grafik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh satu periode.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh satu periode, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertidaksamaan dan grafik yang memuat contoh satu periode: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga diterapkan pada contoh satu periode baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh satu periode diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh satu periode, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertidaksamaan dan grafik. Ruang subbab sebelumnya ("Memeriksa daerah di atas kurva") dan subbab berikutnya ("Memeriksa perpotongan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa daerah di atas kurva" sebagai bekal masuk; tanpa bekal itu, contoh satu periode kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa perpotongan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan interval saat satu gelombang berada di atas gelombang lain pada [0, 2π).</p>
+  <h4>Poin bahasan</h4><p>Reduksi f(x) &gt; g(x) menjadi h(x) = f(x) - g(x) &gt; 0; identifikasi semua titik potong pada domain; pembacaan selang dominasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kurva f berada di atas kurva g di selang I jika f(x) &gt; g(x) untuk seluruh x ∈ I.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk sin x &gt; sin 2x: sin x - 2 sin x cos x &gt; 0 ⇔ sin x(1 - 2 cos x) &gt; 0.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada (0, 2π), sin x &gt; sin 2x saat sin x(1 - 2 cos x) &gt; 0 ⇒ x ∈ (π/3, π) ∪ (5π/3, 2π). Latihan: tentukan interval saat 2 sin x ≥ cos x pada [0, 2π).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada pasangan dua fungsi yang menghasilkan bentuk dapat difaktorkan atau linear.</p>
+  <h4>Keterkaitan</h4><p>Menyambungkan Bab 9C ke visualisasi dua gelombang. Sumber: Stewart dkk. (2016) §5.3; Abramson (2021).</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan kedua kurva hanya berpotongan sekali karena sketsa tangan kurang teliti.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa perpotongan</h3></summary>
-
+  <summary><h3>C. Grafik nilai mutlak |f(x)| ≤ c dan |f(x) - d| ≥ c</h3></summary>
+  <p><strong>Catatan:</strong> Memvisualisasikan pemantulan bagian negatif kurva ke atas sumbu-x sebagai pita horizontal. Rujukan utama: Lial dkk. (2021) §4.2; Gelfand &amp; Saul (2001).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa perpotongan secara tepat dalam rangkaian pertidaksamaan dan grafik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa perpotongan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa perpotongan dalam pertidaksamaan dan grafik</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dimensi hitung terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa perpotongan sebagaimana dirumuskan pakem cabang Trigonometri: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Pembaca dikenalkan pada kosakata pokoknya — memeriksa perpotongan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertidaksamaan dan grafik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa perpotongan diringkas oleh pakem cabang berikut: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa perpotongan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa perpotongan dari awal sampai akhir: rumusan soal, penerapan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah pada memeriksa perpotongan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa perpotongan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa perpotongan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertidaksamaan dan grafik. Ruang subbab sebelumnya ("Contoh satu periode") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh satu periode" sebagai bekal masuk; tanpa bekal itu, memeriksa perpotongan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa perpotongan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membaca daerah solusi pertidaksamaan nilai mutlak sebagai irisan grafik terhadap pita [-c, c] atau [d - c, d + c].</p>
+  <h4>Poin bahasan</h4><p>Pemantulan kurva negatif ke atas; pemetaan |f(x)| ≤ c ke -c ≤ f(x) ≤ c; efek c ≤ 0.</p>
+  <h4>Definisi &amp; notasi</h4><p>|f(x) - d| ≤ c ⇔ d - c ≤ f(x) ≤ d + c untuk c ≥ 0.</p>
+  <h4>Rumus &amp; prosedur</h4><p>|sin x| ≤ 1/2 ⇔ -1/2 ≤ sin x ≤ 1/2.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: |sin x| ≤ 1/2 pada [0, 2π) menghasilkan [0, π/6] ∪ [5π/6, 7π/6] ∪ [11π/6, 2π). Latihan: gambarkan dan selesaikan |cos x - 1/2| ≤ 1/2 pada [0, 2π).</p>
+  <h4>Batas Cakupan</h4><p>Nilai mutlak ganda |sin x| + |cos x| dibahas sebagai tantangan lanjutan pada Bab 17.</p>
+  <h4>Keterkaitan</h4><p>Memperluas Bab 8B dan 14E dengan sudut pandang grafis. Sumber: Lial dkk. (2021) §4.2; Gelfand &amp; Saul (2001).</p>
+  <h4>Kesalahan umum</h4><p>Melupakan bahwa untuk c = 0, |sin x| ≤ 0 tetap memiliki solusi diskrit {0, π}.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
+  <summary><h3>D. Grafik berasimtot: menandai cabang tangen dan sekan</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga pembaca agar tidak melintasi asimtot vertikal saat menarik garis lurus mendatar. Rujukan utama: Lial dkk. (2021) §4.3; Stewart dkk. (2016) §5.4.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian pertidaksamaan dan grafik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam pertidaksamaan dan grafik</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; kerangka kerja terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat sebagaimana dirumuskan pakem cabang Trigonometri: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Pembaca dikenalkan pada kosakata pokoknya — mencatat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertidaksamaan dan grafik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat diringkas oleh pakem cabang berikut: perbandingan demi-sami-desa pada segitiga siku-siku. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat dari awal sampai akhir: rumusan soal, penerapan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d pada mencatat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertidaksamaan dan grafik. Ruang subbab sebelumnya ("Memeriksa perpotongan") dan subbab berikutnya ("Menandai daerah solusi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa perpotongan" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menandai daerah solusi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem hukum kosinus, luas setengah bc sin A, dan Heron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan tan x ≥ c dan sec x ≤ c langsung dari sketsa grafik bercabang.</p>
+  <h4>Poin bahasan</h4><p>Garis putus-putus asimtot sebagai dinding pemisah; ketidakterhubungan antar-cabang; verifikasi celah di sekitar π/2 dan 3π/2.</p>
+  <h4>Definisi &amp; notasi</h4><p>Asimtot vertikal x = a memutus interval solusi menjadi bagian kiri (x &lt; a) dan kanan (x &gt; a).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk grafik sec x: daerah |sec x| &lt; 1 selalu kosong sehingga garis y = k dengan -1 &lt; k &lt; 1 tidak pernah memotong kurva.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dari grafik y = sec x pada [0, 2π), bagian yang berada di bawah garis y = 1 hanya berada di (π/2, 3π/2) tempat sec x ≤ -1. Latihan: gunakan grafik y = tan x untuk mencari daerah y ≤ -1 pada [0, 2π).</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas asimtot miring pada fungsi rasional non-trigonometri.</p>
+  <h4>Keterkaitan</h4><p>Menyajikan padanan visual bagi Bab 5. Sumber: Lial dkk. (2021) §4.3; Stewart dkk. (2016) §5.4.</p>
+  <h4>Kesalahan umum</h4><p>Menghubungkan ujung bawah cabang pertama ke ujung atas cabang kedua melintasi garis asimtot.</p>
   </details>
-
   <details>
-  <summary><h3>E. Menandai daerah solusi</h3></summary>
-
+  <summary><h3>E. Menaksir solusi secara grafis untuk pertidaksamaan transendental campuran</h3></summary>
+  <p><strong>Catatan:</strong> Menyelesaikan secara hampiran bentuk seperti sin x ≥ x/2 yang tidak memiliki solusi aljabar eksak. Rujukan utama: Stewart dkk. (2016) §5.3; Abramson (2021).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menandai daerah solusi secara tepat dalam rangkaian pertidaksamaan dan grafik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menandai daerah solusi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menandai daerah solusi dalam pertidaksamaan dan grafik</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menandai daerah solusi, dibaca persis dalam pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — menandai daerah solusi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertidaksamaan dan grafik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menandai daerah solusi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menandai daerah solusi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertidaksamaan dan grafik yang memuat menandai daerah solusi: diketahui dan ditanyakan ditulis lebih dulu, pakem perbandingan demi-sami-desa pada segitiga siku-siku diterapkan pada menandai daerah solusi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menandai daerah solusi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menandai daerah solusi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertidaksamaan dan grafik. Ruang subbab sebelumnya ("Mencatat") dan subbab berikutnya ("Memeriksa batas interval") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, menandai daerah solusi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa batas interval", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menandai daerah solusi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (persamaan sin x = a: x = (-1)^k arcsin a + k pi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menaksir interval solusi pertidaksamaan campuran trigonometri-polinomial melalui sketsa dan uji titik.</p>
+  <h4>Poin bahasan</h4><p>Plot dua kurva terpisah y = sin x dan y = x/2; pencarian titik potong memakai metode bagi dua (bisection) sederhana; penyajian batas hampiran.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pertidaksamaan transendental campuran memuat baik fungsi trigonometri maupun suku aljabar bebas seperti x.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika h(a) &gt; 0 dan h(b) &lt; 0 untuk h kontinu, terdapat akar di (a, b); persempit selang dengan titik tengah (a + b)/2.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk sin x ≥ x/2 (x ≥ 0): di x = 1,89 sin 1,89 ≈ 0,949 &gt; 0,945; di x = 1,90 sin 1,90 ≈ 0,946 &lt; 0,950. Jadi selang solusi kira-kira [0, 1,895]. Latihan: taksir selang x &gt; 0 tempat cos x ≥ x sampai dua desimal.</p>
+  <h4>Batas Cakupan</h4><p>Hanya pengenalan taksiran grafis; analisis numerik formal dibahas di cabang Metode Numerik.</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan batas metode eksak analitik dan membuka perspektif ke Bab 18. Sumber: Stewart dkk. (2016) §5.3; Abramson (2021).</p>
+  <h4>Kesalahan umum</h4><p>Mencoba menggunakan arcsin pada sin x ≥ x/2 untuk mengisolasi x secara aljabar.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa batas interval</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa batas interval secara tepat dalam rangkaian pertidaksamaan dan grafik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa batas interval — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa batas interval dalam pertidaksamaan dan grafik</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa batas interval, dibaca persis dalam pakem cabang Trigonometri: hukum kosinus, luas setengah bc sin A, dan Heron. Unsur istilah yang menyusunnya (memeriksa batas interval) diurai lebih dulu, sebab kekeliruan pada pertidaksamaan dan grafik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa batas interval.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa batas interval, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertidaksamaan dan grafik yang memuat memeriksa batas interval: diketahui dan ditanyakan ditulis lebih dulu, pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier diterapkan pada memeriksa batas interval baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa batas interval diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa batas interval, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertidaksamaan dan grafik. Ruang subbab sebelumnya ("Menandai daerah solusi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menandai daerah solusi" sebagai bekal masuk; tanpa bekal itu, memeriksa batas interval kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertidaksamaan dan grafik untuk dipakai pada bab berikutnya, "Gabungan pertidaksamaan". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa batas interval ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 17: Gabungan pertidaksamaan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pertidaksamaan Trigonometri" (Bidang Matematika, cabang Trigonometri, kelompok 03. Identitas dan Persamaan Trigonometri). Isi bab bergerak melalui dua syarat sekaligus; Contoh dua interval beririsan; Memeriksa hasil; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gabungan pertidaksamaan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 17: Gabungan dan Sistem Pertidaksamaan Majemuk</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengolah sistem tiga syarat sekaligus, pertidaksamaan ganda (a ≤ f(x) ≤ b), serta soal gabungan nilai mutlak yang menuntut ketelitian irisan dan gabungan.</p>
   <details>
-  <summary><h3>A. Dua syarat sekaligus</h3></summary>
-
+  <summary><h3>A. Pertidaksamaan ganda a ≤ f(x) ≤ b</h3></summary>
+  <p><strong>Catatan:</strong> Memecah pertidaksamaan rantai menjadi irisan {f(x) ≥ a} ∩ {f(x) ≤ b}. Rujukan utama: Lial dkk. (2021) §6.2; Abramson (2021).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dua syarat sekaligus secara tepat dalam rangkaian gabungan pertidaksamaan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai dua syarat sekaligus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok dua syarat sekaligus dalam gabungan pertidaksamaan</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: dua syarat sekaligus dipahami mengikuti pakem cabang Trigonometri — sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Unsur istilah yang menyusunnya (dua syarat sekaligus) diurai lebih dulu, sebab kekeliruan pada gabungan pertidaksamaan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada dua syarat sekaligus bertumpu pada pakem cabang ini: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal dua syarat sekaligus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gabungan pertidaksamaan diambil kasus yang memuat dua syarat sekaligus, lalu dua syarat sekaligus dikerjakan mengikuti pakem radian = busur/jari-jari dan 360 derajat = 2 pi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data dua syarat sekaligus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga dua syarat sekaligus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gabungan pertidaksamaan. Ruang subbab berikutnya ("Contoh dua interval beririsan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, dua syarat sekaligus meletakkan bekal bagi seluruh rangkaian gabungan pertidaksamaan. Ke depan, hasilnya diteruskan ke "Contoh dua interval beririsan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan gabungan pertidaksamaan dengan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada dua syarat sekaligus, kekeliruan khas pembaca adalah tertukar antara dua syarat sekaligus dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menyelesaikan bentuk rantai pada sinus, kosinus, dan tangen secara terpisah lalu mengiriskannya.</p>
+  <h4>Poin bahasan</h4><p>Pemecahan menjadi dua syarat AND; pemeriksaan konsistensi a ≤ b; kasus bila sebagian rentang melampaui [-1, 1].</p>
+  <h4>Definisi &amp; notasi</h4><p>a ≤ f(x) ≤ b setara dengan (a ≤ f(x)) dan (f(x) ≤ b).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk sin x ∈ [a, b] dengan a &lt; b: iris [a, b] dengan [-1, 1] terlebih dahulu agar batas langsung valid.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: -1/2 ≤ sin x ≤ √3/2 pada [0, 2π) menghasilkan [0, π/3] ∪ [2π/3, 7π/6] ∪ [11π/6, 2π). Latihan: selesaikan -1 ≤ tan x &lt; √3 pada [0, 2π).</p>
+  <h4>Batas Cakupan</h4><p>Kedua batas luar berupa konstanta; fungsi sebagai batas ditangani di Bab 17B.</p>
+  <h4>Keterkaitan</h4><p>Mengaplikasikan operasi irisan dari Bab 7B. Sumber: Lial dkk. (2021) §6.2; Abramson (2021).</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan bagian interval di kuadran IV saat menyelesaikan -1/2 ≤ sin x ≤ √3/2.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh dua interval beririsan</h3></summary>
-
+  <summary><h3>B. Sistem dua dan tiga pertidaksamaan trigonometri sekaligus</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan himpunan sudut bersama menggunakan diagram garis bilangan tiga lapis. Rujukan utama: Stewart dkk. (2016) §7.4; Gelfand &amp; Saul (2001).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh dua interval beririsan secara tepat dalam rangkaian gabungan pertidaksamaan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh dua interval beririsan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh dua interval beririsan dalam gabungan pertidaksamaan</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; kerangka kerja terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh dua interval beririsan, dibaca persis dalam pakem cabang Trigonometri: radian = busur/jari-jari dan 360 derajat = 2 pi. Pembaca dikenalkan pada kosakata pokoknya — contoh dua interval beririsan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gabungan pertidaksamaan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh dua interval beririsan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh dua interval beririsan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gabungan pertidaksamaan yang memuat contoh dua interval beririsan: diketahui dan ditanyakan ditulis lebih dulu, pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d diterapkan pada contoh dua interval beririsan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh dua interval beririsan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh dua interval beririsan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gabungan pertidaksamaan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Dua syarat sekaligus") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dua syarat sekaligus" sebagai bekal masuk; tanpa bekal itu, contoh dua interval beririsan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh dua interval beririsan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan irisan S₁ ∩ S₂ ∩ S₃ pada domain [0, 2π) dengan pencatatan ujung tepat.</p>
+  <h4>Poin bahasan</h4><p>Urutan kerja dari syarat paling ketat untuk mempersempit pencarian; pengecekan ulang titik ujung pada ketiga syarat asli.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sistem pertidaksamaan konsisten bila S₁ ∩ S₂ ∩ S₃ ≠ ∅.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Strategi efisien: hitung S₁ ∩ S₂ terlebih dahulu, lalu uji S₃ hanya pada selang tersisa.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sin x ≥ 0, cos x ≤ 1/2, dan tan x ≥ -1 pada [0, 2π). S₁ = [0, π]; S₂ = [π/3, 5π/3]; S₁∩S₂ = [π/3, π]. Syarat tan x ≥ -1 pada [π/3, π] memberi [π/3, π/2) ∪ [3π/4, π]. Latihan: cari irisan sin x &gt; 1/2, cos x &lt; 0, dan tan x ≥ -√3 pada [0, 2π).</p>
+  <h4>Batas Cakupan</h4><p>Hanya untuk satu variabel sudut x.</p>
+  <h4>Keterkaitan</h4><p>Perluasan langsung Bab 7B. Sumber: Stewart dkk. (2016) §7.4; Gelfand &amp; Saul (2001).</p>
+  <h4>Kesalahan umum</h4><p>Membiarkan titik asimtot x = π/2 masuk ke irisan padahal syarat ketiga memuat tan x.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
+  <summary><h3>C. Pertidaksamaan dengan parameter konstanta (diskusi kasus)</h3></summary>
+  <p><strong>Catatan:</strong> Mengklasifikasikan solusi berdasarkan nilai parameter k (misalnya sin x ≥ k atau a sin x ≥ 1). Rujukan utama: Gelfand &amp; Saul (2001); Abramson (2021).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian gabungan pertidaksamaan. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gabungan pertidaksamaan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam gabungan pertidaksamaan</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gabungan pertidaksamaan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gabungan pertidaksamaan yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gabungan pertidaksamaan. Ruang subbab sebelumnya ("Contoh dua interval beririsan") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh dua interval beririsan" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membagi domain parameter k ke dalam kasus-kasus yang saling lepas dan tuntas.</p>
+  <h4>Poin bahasan</h4><p>Pemisahan k &lt; -1, k = -1, -1 &lt; k &lt; 1, k = 1, dan k &gt; 1; kelengkapan himpunan solusi di setiap kasus.</p>
+  <h4>Definisi &amp; notasi</h4><p>Diskusi parameter menyajikan jawaban lengkap untuk setiap nilai parameter real yang mungkin.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk a sin x ≥ 1 dengan a ∈ ℝ: pisahkan kasus a &gt; 1, a = 1, 0 ≤ a &lt; 1, -1 &lt; a &lt; 0, a = -1, dan a &lt; -1.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: solusi a sin x ≥ 1 pada [0, 2π): untuk a &gt; 1 adalah [arcsin(1/a), π - arcsin(1/a)]; untuk a = 1 adalah {π/2}; untuk -1 &lt; a &lt; 1 adalah ∅; untuk a = -1 adalah {3π/2}; untuk a &lt; -1 adalah [π - arcsin(1/a), 2π + arcsin(1/a)]. Latihan: diskusikan solusi cos x &gt; k pada [0, 2π) untuk semua k ∈ ℝ.</p>
+  <h4>Batas Cakupan</h4><p>Hanya melibatkan satu parameter tunggal.</p>
+  <h4>Keterkaitan</h4><p>Menggeneralisasi seluruh klasifikasi konstanta pada Bab 3 dan 4. Sumber: Gelfand &amp; Saul (2001); Abramson (2021).</p>
+  <h4>Kesalahan umum</h4><p>Membagi kedua ruas dengan parameter a tanpa memisahkan kasus a &gt; 0, a = 0, dan a &lt; 0.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
+  <summary><h3>D. Bentuk nilai mutlak gabungan dan batas |sin x| + |cos x|</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis sifat kuadrat dari |sin x| + |cos x| untuk memperoleh batas bawah dan atas. Rujukan utama: Gelfand &amp; Saul (2001); Lial dkk. (2021) §5.5.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian gabungan pertidaksamaan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam gabungan pertidaksamaan</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat, dibaca persis dalam pakem cabang Trigonometri: perbandingan demi-sami-desa pada segitiga siku-siku. Istilah penyusunnya — mencatat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gabungan pertidaksamaan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: radian = busur/jari-jari dan 360 derajat = 2 pi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gabungan pertidaksamaan yang memuat mencatat: diketahui dan ditanyakan ditulis lebih dulu, pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC diterapkan pada mencatat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gabungan pertidaksamaan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa batas interval") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa batas interval", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (radian = busur/jari-jari dan 360 derajat = 2 pi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membuktikan 1 ≤ |sin x| + |cos x| ≤ √2 dan menyelesaikan pertidaksamaannya.</p>
+  <h4>Poin bahasan</h4><p>Penguadratan kedua ruas yang non-negatif: (|sin x| + |cos x|)² = 1 + |sin 2x|; batas nilai |sin 2x| ∈ [0, 1].</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk bilangan non-negatif A dan B, A ≤ B ⇔ A² ≤ B².</p>
+  <h4>Rumus &amp; prosedur</h4><p>|sin x| + |cos x| ≥ c (c ≥ 0) ⇔ 1 + |sin 2x| ≥ c² ⇔ |sin 2x| ≥ c² - 1.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: |sin x| + |cos x| ≥ √(3/2) ⇔ |sin 2x| ≥ 1/2 ⇒ 2x ∈ [π/6, 5π/6] ∪ ... pada [0, 4π). Latihan: tentukan solusi |sin x| + |cos x| = 1 dan |sin x| + |cos x| &gt; √2.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pertidaksamaan Jensen atau ketaksamaan segitiga abstrak.</p>
+  <h4>Keterkaitan</h4><p>Memadukan Bab 8B, 16C, dan manipulasi identitas dasar. Sumber: Gelfand &amp; Saul (2001); Lial dkk. (2021) §5.5.</p>
+  <h4>Kesalahan umum</h4><p>Menguadratkan kedua ruas ketika c bernilai negatif.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa batas interval</h3></summary>
-
+  <summary><h3>E. Pertidaksamaan bersyarat domain terpotong (logaritma dan akar)</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan domain real dari ekspresi seperti √(2 sin x - 1) dan ln(cos x). Rujukan utama: Stewart dkk. (2016) §7.4; Abramson (2021).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa batas interval secara tepat dalam rangkaian gabungan pertidaksamaan. Pada akhir subbab, pembaca sanggup membedakan memeriksa batas interval dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gabungan pertidaksamaan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa batas interval dalam gabungan pertidaksamaan</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dimensi hitung terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa batas interval sebagaimana dirumuskan pakem cabang Trigonometri: perbandingan demi-sami-desa pada segitiga siku-siku. Istilah penyusunnya — memeriksa batas interval — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gabungan pertidaksamaan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa batas interval diringkas oleh pakem cabang berikut: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa batas interval pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa batas interval dari awal sampai akhir: rumusan soal, penerapan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d pada memeriksa batas interval, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa batas interval yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa batas interval dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gabungan pertidaksamaan. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, memeriksa batas interval kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gabungan pertidaksamaan untuk dipakai pada bab berikutnya, "Kajian kasus batas getaran aman". Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa batas interval sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa batas interval rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gabungan pertidaksamaan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan domain alami fungsi komposit yang memuat ekspresi trigonometri di dalam akar genap atau logaritma.</p>
+  <h4>Poin bahasan</h4><p>Syarat akar genap: f(x) ≥ 0; syarat logaritma: f(x) &gt; 0; irisan dengan syarat penyebut tidak nol.</p>
+  <h4>Definisi &amp; notasi</h4><p>Domain alami D_f adalah himpunan terbesar x ∈ ℝ tempat f(x) terdefinisi sebagai bilangan real.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk y = √(g(x)) / ln(h(x)), syaratnya: g(x) ≥ 0, h(x) &gt; 0, dan h(x) ≠ 1.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: domain y = √(2 sin x - 1) / cos x pada [0, 2π) adalah [π/6, π/2) ∪ (π/2, 5π/6]. Latihan: tentukan domain y = √(cos 2x) + ln(sin x) pada [0, 2π).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada penentuan domain; tidak membahas penurunan fungsi komposit.</p>
+  <h4>Keterkaitan</h4><p>Menunjukkan aplikasi langsung sistem pertidaksamaan Bab 17B pada Kalkulus. Sumber: Stewart dkk. (2016) §7.4; Abramson (2021).</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan syarat ln(cos x) ≥ 0 alih-alih cos x &gt; 0.</p>
   </details>
-
+  <details>
+  <summary><h3>F. Strategi klasifikasi soal majemuk sebelum berhitung</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan pohon keputusan cepat untuk memilih metode paling hemat langkah. Rujukan utama: Lial dkk. (2021) §6.3; Stewart dkk. (2016) §7.5.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengidentifikasi metode optimal (lingkaran satuan, substitusi, amplitudo tunggal, tabel tanda, atau grafik) dalam 30 detik pertama.</p>
+  <h4>Poin bahasan</h4><p>Tipe 1 fungsi murni (Bab 3–5); tipe argumen linear (Bab 6); tipe kuadrat (Bab 8); tipe rasional/perkalian (Bab 9–10); tipe linear tak homogen (Bab 11).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pohon keputusan adalah diagram alur biner berbasis ciri struktural persamaan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cek berurutan: (1) satu fungsi? (2) linear a sin x + b cos x? (3) bisa difaktorkan ke satu ruas? (4) ada penyebut/asimtot?</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk (2 sin x - 1) cos x ≥ 0, pilih tabel tanda; untuk sin x + cos x ≥ 1, pilih amplitudo tunggal. Latihan: klasifikasikan 5 soal acak tanpa menyelesaikannya terlebih dahulu.</p>
+  <h4>Batas Cakupan</h4><p>Berfungsi sebagai panduan strategi, bukan rumus tunggal.</p>
+  <h4>Keterkaitan</h4><p>Merangkum seluruh teknik buku sebelum masuk ke kajian kasus penutup Bab 18 dan audit kesalahan Bab 19. Sumber: Lial dkk. (2021) §6.3; Stewart dkk. (2016) §7.5.</p>
+  <h4>Kesalahan umum</h4><p>Langsung memakai identitas kompleks padahal soal dapat diselesaikan dengan batas [-1, 1] dalam satu baris.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 18: Kajian kasus batas getaran aman</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pertidaksamaan Trigonometri" (Bidang Matematika, cabang Trigonometri, kelompok 03. Identitas dan Persamaan Trigonometri). Isi bab bergerak melalui membaca ambang aman; Menyusun pertidaksamaan; Memeriksa selang waktu; Menyusun laporan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus batas getaran aman sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 18: Kajian Kasus Batas Getaran Aman</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memadukan seluruh keterampilan pertidaksamaan trigonometri dalam satu studi kasus terpadu mengenai analisis selang aman pada getaran mesin sederhana.</p>
   <details>
-  <summary><h3>A. Membaca ambang aman</h3></summary>
-
+  <summary><h3>A. Spesifikasi ambang getaran dan model simpangan harmonik</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan parameter massa-pegas sederhana, frekuensi operasi, serta batas simpangan yang diizinkan. Rujukan utama: Lial dkk. (2021) §4.5; Stewart dkk. (2016) §5.6.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca ambang aman secara tepat dalam rangkaian kajian kasus batas getaran aman. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membaca ambang aman dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca ambang aman dalam kajian kasus batas getaran aman</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; dimensi hitung terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca ambang aman, dibaca persis dalam pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — membaca ambang aman — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus batas getaran aman. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum kosinus, luas setengah bc sin A, dan Heron. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca ambang aman.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca ambang aman, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus batas getaran aman yang memuat membaca ambang aman: diketahui dan ditanyakan ditulis lebih dulu, pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC diterapkan pada membaca ambang aman baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca ambang aman diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca ambang aman, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus batas getaran aman. Ruang subbab berikutnya ("Menyusun pertidaksamaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca ambang aman meletakkan bekal bagi seluruh rangkaian kajian kasus batas getaran aman. Ke depan, hasilnya diteruskan ke "Menyusun pertidaksamaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu merumuskan pertidaksamaan simpangan |y(t)| ≤ y_maks dari data parameter fisik sederhana.</p>
+  <h4>Poin bahasan</h4><p>Model ideal y(t) = A cos(ωt + φ); satuan SI (meter, detik, rad/dtk); arti batas keamanan operasional.</p>
+  <h4>Definisi &amp; notasi</h4><p>Simpangan aman terjadi saat jarak benda dari posisi kesetimbangan tidak melampaui toleransi y_maks.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Syarat keamanan: |A cos(ωt + φ)| ≤ y_maks dengan 0 &lt; y_maks &lt; A.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: sensor getaran membaca y(t) = 8 cos(4πt) mm dengan ambang aman 4 mm. Pertidaksamaan: |8 cos(4πt)| ≤ 4 ⇔ |cos(4πt)| ≤ 1/2. Latihan: susun syarat untuk y(t) = 10 sin(2πt - π/3) mm dengan batas 5√3 mm.</p>
+  <h4>Batas Cakupan</h4><p>Mengasumsikan getaran harmonik murni tanpa redaman eksponensial (getaran teredam di luar buku ini).</p>
+  <h4>Keterkaitan</h4><p>Mengintegrasikan Bab 14A dan Bab 8B dalam studi kasus. Sumber: Lial dkk. (2021) §4.5; Stewart dkk. (2016) §5.6.</p>
+  <h4>Kesalahan umum</h4><p>Mencampur satuan milimeter dan meter dalam satu pertidaksamaan.</p>
   </details>
-
   <details>
-  <summary><h3>B. Menyusun pertidaksamaan</h3></summary>
-
+  <summary><h3>B. Menghitung selang waktu aman pada satu periode operasi</h3></summary>
+  <p><strong>Catatan:</strong> Menyelesaikan |cos(4πt)| ≤ 1/2 dan memetakan seluruh interval aman dalam 0,5 detik. Rujukan utama: Stewart dkk. (2016) §5.6; Abramson (2021).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun pertidaksamaan secara tepat dalam rangkaian kajian kasus batas getaran aman. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyusun pertidaksamaan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun pertidaksamaan dalam kajian kasus batas getaran aman</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; kerangka kerja terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun pertidaksamaan, dibaca persis dalam pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Pembaca dikenalkan pada kosakata pokoknya — menyusun pertidaksamaan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus batas getaran aman, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun pertidaksamaan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun pertidaksamaan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus batas getaran aman yang memuat menyusun pertidaksamaan: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi diterapkan pada menyusun pertidaksamaan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun pertidaksamaan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun pertidaksamaan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus batas getaran aman. Ruang subbab sebelumnya ("Membaca ambang aman") dan subbab berikutnya ("Memeriksa selang waktu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca ambang aman" sebagai bekal masuk; tanpa bekal itu, menyusun pertidaksamaan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa selang waktu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun pertidaksamaan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menentukan batas awal, batas akhir, dan durasi total kondisi aman dalam satu siklus getaran.</p>
+  <h4>Poin bahasan</h4><p>Pemetaan t ∈ [0, 0,5] → u = 4πt ∈ [0, 2π]; dua jendela aman per periode; konversi radian ke milidetik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Periode T = 2π / (4π) = 0,5 detik = 500 ms.</p>
+  <h4>Rumus &amp; prosedur</h4><p>|cos u| ≤ 1/2 pada [0, 2π] memberi u ∈ [π/3, 2π/3] ∪ [4π/3, 5π/3]. Bagi 4π: t ∈ [1/12, 1/6] ∪ [1/3, 5/12] dtk.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dalam satu siklus 500 ms, selang aman adalah [83,3; 166,7] ms dan [333,3; 416,7] ms, total 166,7 ms (33,3%). Latihan: hitung selang aman untuk y(t) = 10 sin(2πt) mm dengan ambang |y| ≤ 5 mm.</p>
+  <h4>Batas Cakupan</h4><p>Perhitungan mengabaikan waktu respons keterlambatan sensor.</p>
+  <h4>Keterkaitan</h4><p>Mengaplikasikan Bab 6A, 8B, dan 15B. Sumber: Stewart dkk. (2016) §5.6; Abramson (2021).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap hanya terdapat satu jendela aman per siklus karena lupa cabang negatif kosinus.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa selang waktu</h3></summary>
-
+  <summary><h3>C. Syarat keamanan ganda: simpangan sekaligus batas kecepatan</h3></summary>
+  <p><strong>Catatan:</strong> Mengiriskan interval simpangan aman dengan syarat kecepatan |v(t)| ≤ v_maks sebagai sistem pertidaksamaan. Rujukan utama: Lial dkk. (2021) §4.5; Gelfand &amp; Saul (2001).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa selang waktu secara tepat dalam rangkaian kajian kasus batas getaran aman. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa selang waktu tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa selang waktu dalam kajian kasus batas getaran aman</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; dimensi hitung terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa selang waktu sebagaimana dirumuskan pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Unsur istilah yang menyusunnya (memeriksa selang waktu) diurai lebih dulu, sebab kekeliruan pada kajian kasus batas getaran aman umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa selang waktu diringkas oleh pakem cabang berikut: radian = busur/jari-jari dan 360 derajat = 2 pi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa selang waktu pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa selang waktu dari awal sampai akhir: rumusan soal, penerapan pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] pada memeriksa selang waktu, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa selang waktu yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa selang waktu dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus batas getaran aman. Ruang subbab sebelumnya ("Menyusun pertidaksamaan") dan subbab berikutnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun pertidaksamaan" sebagai bekal masuk; tanpa bekal itu, memeriksa selang waktu kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun laporan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa selang waktu sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa selang waktu rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kajian kasus batas getaran aman. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem radian = busur/jari-jari dan 360 derajat = 2 pi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menggabungkan dua syarat sinus dan kosinus secara serentak menggunakan irisan interval.</p>
+  <h4>Poin bahasan</h4><p>Diberikan fungsi kecepatan v(t) = -Aω sin(ωt); penurunan batas |sin(ωt)| ≤ r₂; irisan dua selang di [0, T].</p>
+  <h4>Definisi &amp; notasi</h4><p>Kondisi aman penuh mensyaratkan |cos u| ≤ r₁ dan |sin u| ≤ r₂ secara bersamaan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Perhatikan sin² u + cos² u = 1 ⇒ bila r₁² + r₂² &lt; 1, irisan pasti kosong (∅)!</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: uji |cos u| ≤ 1/2 dan |sin u| ≤ √3/2. Karena (1/2)² + (√3/2)² = 1, irisan hanya berupa 4 titik batas {π/3, 2π/3, 4π/3, 5π/3}. Jika ambang kecepatan dilonggarkan ke |sin u| ≤ 0,9, muncul 4 interval aman terbuka. Latihan: uji kelayakan |cos u| ≤ 0,6 dan |sin u| ≤ 0,6.</p>
+  <h4>Batas Cakupan</h4><p>Fungsi v(t) diberikan langsung; teknik diferensiasi tidak dibahas.</p>
+  <h4>Keterkaitan</h4><p>Menjadi aplikasi nyata bagi sistem pertidaksamaan Bab 17B. Sumber: Lial dkk. (2021) §4.5; Gelfand &amp; Saul (2001).</p>
+  <h4>Kesalahan umum</h4><p>Mencari gabungan (∪) alih-alih irisan (∩) ketika mesin harus memenuhi kedua syarat sekaligus.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyusun laporan</h3></summary>
-
+  <summary><h3>D. Analisis sensitivitas ketika ambang aman diperketat</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan durasi aman pada tiga skenario toleransi (ketat, normal, longgar). Rujukan utama: Stewart dkk. (2016) §5.6; Gelfand &amp; Saul (2001).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun laporan secara tepat dalam rangkaian kajian kasus batas getaran aman. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyusun laporan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun laporan dalam kajian kasus batas getaran aman</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; kerangka kerja terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusun laporan sebagaimana dirumuskan pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Pembaca dikenalkan pada kosakata pokoknya — menyusun laporan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus batas getaran aman, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusun laporan diringkas oleh pakem cabang berikut: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyusun laporan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusun laporan dari awal sampai akhir: rumusan soal, penerapan pakem perbandingan demi-sami-desa pada segitiga siku-siku pada menyusun laporan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusun laporan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusun laporan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus batas getaran aman dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa selang waktu") dan subbab berikutnya ("Mencatat tanda fungsi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa selang waktu" sebagai bekal masuk; tanpa bekal itu, menyusun laporan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat tanda fungsi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusun laporan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyusun laporan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kajian kasus batas getaran aman. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu membuat tabel perbandingan lebar selang dan persentase waktu aman terhadap perubahan ambang.</p>
+  <h4>Poin bahasan</h4><p>Perbandingan r = 0,25; r = 0,50; dan r = 0,75 pada |cos u| ≤ r; interpretasi non-linearitas kurva arccos.</p>
+  <h4>Definisi &amp; notasi</h4><p>Fraksi aman untuk |cos u| ≤ r adalah f(r) = 1 - (2/π) arccos(r) = (2/π) arcsin(r).</p>
+  <h4>Rumus &amp; prosedur</h4><p>r = 0,25 ⇒ 16,1%; r = 0,50 ⇒ 33,3%; r = 0,75 ⇒ 54,0%.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: menaikkan batas toleransi dari 4 mm (r = 0,50) ke 6 mm (r = 0,75) memperluas waktu aman dari 166,7 ms menjadi 270,0 ms (+62%). Latihan: hitung fraksi aman untuk r = √2/2 dan r = √3/2.</p>
+  <h4>Batas Cakupan</h4><p>Analisis bersifat deterministik untuk satu komponen harmonik.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan rumus lebar interval Bab 15A dan 15E. Sumber: Stewart dkk. (2016) §5.6; Gelfand &amp; Saul (2001).</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan r = 0,75 menghasilkan tepat 75% waktu aman.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat tanda fungsi</h3></summary>
-
+  <summary><h3>E. Verifikasi laporan akhir dan batas validitas model</h3></summary>
+  <p><strong>Catatan:</strong> Menutup kajian kasus dengan audit satuan, batas waktu, titik uji numerik, dan catatan keterbatasan asumsi. Rujukan utama: Lial dkk. (2021) §4.5; Stewart dkk. (2016) §5.6.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat tanda fungsi secara tepat dalam rangkaian kajian kasus batas getaran aman. Pada akhir subbab, pembaca sanggup membedakan mencatat tanda fungsi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus batas getaran aman.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat tanda fungsi dalam kajian kasus batas getaran aman</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; dimensi hitung terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat tanda fungsi dipahami mengikuti pakem cabang Trigonometri — hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — mencatat tanda fungsi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus batas getaran aman. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat tanda fungsi bertumpu pada pakem cabang ini: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat tanda fungsi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus batas getaran aman diambil kasus yang memuat mencatat tanda fungsi, lalu mencatat tanda fungsi dikerjakan mengikuti pakem perbandingan demi-sami-desa pada segitiga siku-siku sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat tanda fungsi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat tanda fungsi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus batas getaran aman dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun laporan" sebagai bekal masuk; tanpa bekal itu, mencatat tanda fungsi kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 03. Identitas dan Persamaan Trigonometri. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan kajian kasus batas getaran aman dengan pakem hukum kosinus, luas setengah bc sin A, dan Heron; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Pembaca mampu menyusun laporan ringkas batas getaran aman yang lengkap, dapat diverifikasi, dan jujur atas keterbatasan model.</p>
+  <h4>Poin bahasan</h4><p>Daftar cek: satuan SI konsisten, kurung interval tepat, persentase diverifikasi, serta pemaparan asumsi tanpa redaman.</p>
+  <h4>Definisi &amp; notasi</h4><p>Laporan batas aman mencantumkan himpunan interval, total durasi, fraksi siklus, dan titik uji verifikasi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Substitusikan titik tengah tiap interval aman ke y(t) asli dan pastikan |y(t_uji)| ≤ y_maks.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada siklus 500 ms dengan batas 4 mm, uji t = 125 ms ⇒ y = 8 cos(π/2) = 0 mm ≤ 4 mm (aman). Latihan: lakukan verifikasi 3 titik pada skenario r = 0,75.</p>
+  <h4>Batas Cakupan</h4><p>Hasil berlaku untuk desain konseptual dasar; sertifikasi mesin aktual membutuhkan analisis getaran spektral dan standar teknik mesin.</p>
+  <h4>Keterkaitan</h4><p>Menutup studi kasus Bab 18 sebelum masuk ke audit kesalahan akhir Bab 19. Sumber: Lial dkk. (2021) §4.5; Stewart dkk. (2016) §5.6.</p>
+  <h4>Kesalahan umum</h4><p>Menggeneralisasi hasil model harmonik murni ke kondisi resonansi tanpa analisis redaman.</p>
   </details>
-
 </details>
+
+<details>
+<summary><h2>Bab 19: Audit Kesalahan Umum dan Daftar Cek Penyelesaian</h2></summary>
+<p><strong>Catatan:</strong> Bab penutup ini merangkum seluruh kesalahan paling sering terjadi dalam pertidaksamaan trigonometri sekaligus menyediakan daftar cek sembilan poin sebelum mengakhiri pengerjaan.</p>
+  <details>
+  <summary><h3>A. Kesalahan pembalikan tanda saat mengalikan atau membagi</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis kekeliruan saat membagi dengan bilangan negatif atau dengan fungsi trigonometri bertanda berubah. Rujukan utama: Lial dkk. (2021) §6.3; Gelfand &amp; Saul (2001).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengenali dan memperbaiki langkah manipulasi ilegal seperti mencoret sin x atau membagi oleh cos x tanpa kasus.</p>
+  <h4>Poin bahasan</h4><p>Tiga kasus rawan: (1) koefisien negatif; (2) fungsi kebalikan 1/f(x); (3) pencoretan faktor variabel bersama.</p>
+  <h4>Definisi &amp; notasi</h4><p>Operasi pemelihara himpunan solusi adalah operasi ekuivalen (⇔) pada domain yang tetap.</p>
+  <h4>Rumus &amp; prosedur</h4><p>a &lt; b ⇔ ka &gt; kb untuk k &lt; 0; 0 &lt; a &lt; b ⇔ 1/a &gt; 1/b &gt; 0.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: kesalahan 'sin x cos x &gt; sin x ⇒ cos x &gt; 1 ⇒ ∅' gagal karena membuang daerah sin x &lt; 0. Solusi benar pada [0, 2π) adalah (π, 2π) (saat sin x &lt; 0 dan cos x &lt; 1). Latihan: temukan galat pada '-2 cos x ≥ 1 ⇒ cos x ≥ -1/2' lalu perbaiki.</p>
+  <h4>Batas Cakupan</h4><p>Berfokus pada kesalahan aljabar dasar pertidaksamaan satu variabel.</p>
+  <h4>Keterkaitan</h4><p>Merangkum peringatan dari Bab 5D, 6D, 9A, dan 9C. Sumber: Lial dkk. (2021) §6.3; Gelfand &amp; Saul (2001).</p>
+  <h4>Kesalahan umum</h4><p>Mengira pencoretan faktor variabel hanya menghilangkan satu titik padahal dapat membalik tanda seluruh setengah siklus.</p>
+  </details>
+  <details>
+  <summary><h3>B. Kesalahan titik ujung: asimtot, kurung siku, dan akar ganda</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga ketelitian tanda kurung pada titik kritis, nol penyebut, dan batas domain terbuka. Rujukan utama: Abramson (2021); Stewart dkk. (2016) §7.5.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu mengaudit setiap kurung siku dan biasa pada jawaban akhir.</p>
+  <h4>Poin bahasan</h4><p>Pengeluaran wajib titik asimtot; pembedaan domain [0, 2π) vs [0, 2π]; perlakuan titik terisolasi pada faktor berpangkat genap.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kurung siku [ ] menyatakan keanggotaan; kurung biasa ( ) menyatakan pengecualian.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cek wajib: apakah x_ujung ∈ Domain? Apakah f(x_ujung) memenuhi tanda ketaksamaan soal?</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk tan x ≥ 1 pada [0, 2π), jawaban [π/4, π/2] salah di π/2; bentuk benar adalah [π/4, π/2) ∪ [5π/4, 3π/2). Latihan: koreksi kurung pada jawaban sin² x ≥ 1 ⇒ [π/2, π/2] dan (sin x)(2 cos x - 1) ≥ 0 pada [0, 2π).</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada interval bilangan real.</p>
+  <h4>Keterkaitan</h4><p>Merangkum pengamanan domain dari Bab 1B, 5, dan 10C. Sumber: Abramson (2021); Stewart dkk. (2016) §7.5.</p>
+  <h4>Kesalahan umum</h4><p>Menyalin kurung siku otomatis dari tanda ≥ tanpa mengecek penyebut.</p>
+  </details>
+  <details>
+  <summary><h3>C. Kesalahan transformasi domain pada argumen ax + b</h3></summary>
+  <p><strong>Catatan:</strong> Memeriksa hilangnya siklus atau terselipnya nilai di luar domain akibat salah urutan invers. Rujukan utama: Lial dkk. (2021) §6.3; Stewart dkk. (2016) §7.5.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu mendeteksi kapan solusi u = ax + b belum lengkap mencakup seluruh domain yang diminta.</p>
+  <h4>Poin bahasan</h4><p>Menulis rentang u secara eksplisit sebelum menyelesaikan; mengecek batas terendah dan tertinggi x sesudah transformasi balik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk pemetaan linier monoton u = ax + b, citra domain [p, q] wajib dihitung dulu sebelum mencari sudut.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bila a &gt; 0: ap + b ≤ u ≤ aq + b. Bila a &lt; 0: aq + b ≤ u ≤ ap + b.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada sin(2x) &gt; 1/2 untuk x ∈ [0, 2π), mengambil hanya x ∈ (π/12, 5π/12) kehilangan siklus kedua (13π/12, 17π/12). Latihan: audit jawaban 'cos(2x - π/3) ≥ 1/2 ⇒ x ∈ [0, π/3]' pada [0, π].</p>
+  <h4>Batas Cakupan</h4><p>Berlaku untuk pemetaan argumen linear.</p>
+  <h4>Keterkaitan</h4><p>Merangkum kewaspadaan Bab 6 dan Bab 11. Sumber: Lial dkk. (2021) §6.3; Stewart dkk. (2016) §7.5.</p>
+  <h4>Kesalahan umum</h4><p>Mengubah domain di akhir saja tanpa menyusun daftar siklus penuh pada variabel u.</p>
+  </details>
+  <details>
+  <summary><h3>D. Kesalahan mencampur satuan derajat dan radian serta salah kuadran invers</h3></summary>
+  <p><strong>Catatan:</strong> Mencegah keluaran tidak bermakna akibat mode kalkulator keliru atau penggunaan nilai utama negatif. Rujukan utama: Abramson (2021); Lial dkk. (2021) §6.2.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu memastikan konsistensi radian di sepanjang perhitungan dan mengonversi nilai utama negatif ke domain positif.</p>
+  <h4>Poin bahasan</h4><p>arcsin(-c) ∈ (-π/2, 0) bukan di [0, 2π); arccos(-c) ∈ (π/2, π); tanda π/180 hanya dipakai saat diminta derajat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ekspresi seperti π - 30° tidak valid secara satuan dan harus diseragamkan ke 180° - 30° atau π - π/6.</p>
+  <h4>Rumus &amp; prosedur</h4><p>α_rad = α_deg × π/180; bila α ∈ (-π/2, 0), tambahkan 2π untuk memindahkannya ke kuadran IV pada [0, 2π).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk sin x ≤ -1/2 pada [0, 2π), menulis [-π/6, 7π/6] salah karena batas kiri negatif dan sin 0 = 0 tidak memenuhi. Benarnya adalah [7π/6, 11π/6]. Latihan: perbaiki penulisan π - arcsin(0,5) = π - 30.</p>
+  <h4>Batas Cakupan</h4><p>Standar utama buku adalah radian; derajat dipakai bila diminta eksplisit.</p>
+  <h4>Keterkaitan</h4><p>Merangkum peringatan Bab 3E, 4E, dan 13E. Sumber: Abramson (2021); Lial dkk. (2021) §6.2.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan angka hasil kalkulator mode DEG di dalam rumus selang 2π.</p>
+  </details>
+  <details>
+  <summary><h3>E. Daftar cek sembilan poin sebelum mengakhiri pengerjaan</h3></summary>
+  <p><strong>Catatan:</strong> Protokol audit cepat yang siap dipakai pembaca untuk setiap soal pertidaksamaan trigonometri. Rujukan utama: Lial dkk. (2021) §6.3; Stewart dkk. (2016) §7.5.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4><p>Pembaca mampu menjalankan sembilan langkah pemeriksaan akhir untuk meminimalkan peluang galat menjadi mendekati nol.</p>
+  <h4>Poin bahasan</h4><p>1) Domain soal dicatat; 2) Asimtot/penyebut nol ditandai; 3) Satuan konsisten; 4) Pemetaan u = ax + b lengkap; 5) Tidak ada pembagian ilegal; 6) Penyaringan [-1, 1] dilakukan; 7) Kurung siku/biasa benar; 8) Titik uji interior dan eksterior dicek; 9) Format solusi sesuai permintaan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Daftar cek mutu adalah instrumen verifikasi mandiri pasca-pengerjaan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Semua 9 butir bernilai Ya sebelum hasil dianggap final.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: jalankan 9 cek pada soal (2 sin x - 1)/cos x ≥ 0 di [0, 2π) untuk mengonfirmasi jawaban [π/6, π/2) ∪ [5π/6, 3π/2). Latihan: gunakan daftar cek ini pada satu soal campuran dari Bab 17B dan satu soal dari Bab 18B.</p>
+  <h4>Batas Cakupan</h4><p>Menjadi penutup keseluruhan Blueprint Buku 15.</p>
+  <h4>Keterkaitan</h4><p>Mengikat kembali seluruh Bab 1–18 menjadi satu prosedur baku siap pakai. Sumber: Lial dkk. (2021) §6.3; Stewart dkk. (2016) §7.5.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap jawaban sudah benar hanya karena perhitungan aljabar terlihat rapi tanpa menguji titik di domain asli.</p>
+  </details>
+</details>
+
