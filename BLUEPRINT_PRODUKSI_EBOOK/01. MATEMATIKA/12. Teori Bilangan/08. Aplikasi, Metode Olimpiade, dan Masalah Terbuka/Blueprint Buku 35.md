@@ -7,275 +7,165 @@
 <details>
 <summary><h2>Bab 1: Gagasan jadwal round-robin</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Penjadwalan Round-Robin dan Periode melalui Kongruensi" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui setiap peserta bertemu semua lain; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan jadwal round-robin sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Gagasan jadwal round-robin secara terstruktur melalui: Setiap peserta bertemu semua lawan tepat sekali, Membedakan putaran, pertandingan, dan jadwal, Konsep istirahat (bye) pada jumlah peserta ganjil, Kriteria keabsahan jadwal melalui uji balik, Mengapa aritmetik modulo menyelesaikan masalah secara otomatis. Seluruh jadwal dan angka numerik diverifikasi dengan konstruksi modular Python.</p>
 
   <details>
-  <summary><h3>A. Setiap peserta bertemu semua lain</h3></summary>
+  <summary><h3>A. Setiap peserta bertemu semua lawan tepat sekali</h3></summary>
 
+  <p><strong>Catatan:</strong> Merumuskan syarat kelengkapan dan tanpa ulangan pada turnamen sistem setengah kompetisi (SRR) dalam kerangka Gagasan jadwal round-robin.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan setiap peserta bertemu semua lain secara tepat dalam rangkaian gagasan jadwal round-robin. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai setiap peserta bertemu semua lain — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Merumuskan syarat kelengkapan dan tanpa ulangan pada turnamen sistem setengah kompetisi (SRR) serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok setiap peserta bertemu semua lain dalam gagasan jadwal round-robin</li>
-    <li>Kerangka: faktorisasi prima unik dan Euclid-Bezout substitusi mundur; dimensi hitung terkait: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Merumuskan syarat kelengkapan dan tanpa ulangan pada turnamen sistem setengah kompetisi (SRR).</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Pengantar konsep SRR; perluasan ke dua putaran (DRR) dibahas pada Bab 8.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti setiap peserta bertemu semua lain sebagaimana dirumuskan pakem cabang Teori Bilangan: pseudoprima Carmichael 561 dan uji Fermat basis a. Istilah penyusunnya — setiap peserta bertemu semua lain — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan jadwal round-robin. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pada turnamen <em>Single Round-Robin</em> (SRR) dengan $n$ peserta, setiap pasangan tak terurut $\{i, j\}$ ($i \neq j$) dijadwalkan bertanding tepat satu kali, dan tidak ada peserta bertanding dua kali dalam satu putaran.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur setiap peserta bertemu semua lain diringkas oleh pakem cabang berikut: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi setiap peserta bertemu semua lain pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Tentukan himpunan peserta $P = \{1, 2, \dots, n\}$, daftar seluruh pasangan unik $\{i, j\}$ dengan $i < j$, lalu partisi pasangan tersebut ke dalam putaran saling lepas $R_1, \dots, R_T$ sedemikian sehingga tiap $p \in P$ muncul maksimal sekali per putaran.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus setiap peserta bertemu semua lain dari awal sampai akhir: rumusan soal, penerapan pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular pada setiap peserta bertemu semua lain, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data setiap peserta bertemu semua lain yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang setiap peserta bertemu semua lain dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: untuk $n=4$ peserta ($1,2,3,4$), terdapat $6$ pasangan unik yang terbagi rapi dalam $3$ putaran: $R_1=\{1\text{-}4, 2\text{-}3\}$, $R_2=\{1\text{-}2, 3\text{-}4\}$, dan $R_3=\{1\text{-}3, 2\text{-}4\}$. Latihan: susun satu partisi serupa untuk $n=4$ dengan urutan putaran berbeda.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan jadwal round-robin dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengantar konsep SRR; perluasan ke dua putaran (DRR) dibahas pada Bab 8.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, setiap peserta bertemu semua lain meletakkan bekal bagi seluruh rangkaian gagasan jadwal round-robin. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem resiprositas kuadratik lemma Gauss dan jacobi komposit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil setiap peserta bertemu semua lain sebagai bahan mentahnya.</p>
+  <p>Subbab ini membuka fondasi seluruh buku dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Rasmussen, R. V., &amp; Trick, M. A. (2008), <em>Round robin scheduling &ndash; a survey</em>, European Journal of Operational Research 188(3), 617&ndash;636.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada setiap peserta bertemu semua lain rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gagasan jadwal round-robin. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengira setiap peserta boleh tampil dua kali dalam putaran yang sama selama tidak bertemu lawan yang sama.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
+  <summary><h3>B. Membedakan putaran, pertandingan, dan jadwal</h3></summary>
 
+  <p><strong>Catatan:</strong> Menghindari kerancuan istilah antara laga tunggal, satu hari pertandingan, dan keseluruhan turnamen dalam kerangka Gagasan jadwal round-robin.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian gagasan jadwal round-robin. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghindari kerancuan istilah antara laga tunggal, satu hari pertandingan, dan keseluruhan turnamen serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam gagasan jadwal round-robin</li>
-    <li>Kerangka: pseudoprima Carmichael 561 dan uji Fermat basis a; kerangka kerja terkait: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Menghindari kerancuan istilah antara laga tunggal, satu hari pertandingan, dan keseluruhan turnamen.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Terminologi standar penjadwalan; optimasi penempatan lapangan dibahas di Bab 9.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Teori Bilangan — fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada gagasan jadwal round-robin umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Satu <em>pertandingan</em> adalah pasangan $\{i, j\}$; satu <em>putaran</em> adalah kumpulan pertandingan simultan tanpa irisan peserta; sedangkan <em>jadwal</em> adalah barisan terurut seluruh putaran $(R_1, R_2, \dots, R_T)$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Bedakan tiga besaran: jumlah pertandingan per putaran ($\lfloor n/2 \rfloor$), jumlah putaran minimum ($n-1$ untuk $n$ genap atau $n$ untuk $n$ ganjil), dan total pertandingan turnamen ($n(n-1)/2$).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan jadwal round-robin diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: pada liga $6$ tim terdapat $3$ pertandingan per putaran, $5$ putaran, dan $15$ total pertandingan. Latihan: identifikasi ketiga besaran tersebut untuk liga $9$ tim.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan jadwal round-robin. Ruang subbab sebelumnya ("Setiap peserta bertemu semua lain") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Terminologi standar penjadwalan; optimasi penempatan lapangan dibahas di Bab 9.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Setiap peserta bertemu semua lain" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan gagasan jadwal round-robin dengan pakem pseudoprima Carmichael 561 dan uji Fermat basis a; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian gagasan jadwal round-robin. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan jadwal round-robin.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam gagasan jadwal round-robin</li>
-    <li>Kerangka: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; dimensi hitung terkait: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Teori Bilangan: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan jadwal round-robin. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: resiprositas kuadratik lemma Gauss dan jacobi komposit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan jadwal round-robin. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian gagasan jadwal round-robin. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan jadwal round-robin.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam gagasan jadwal round-robin</li>
-    <li>Kerangka: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; kerangka kerja terkait: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Teori Bilangan: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan jadwal round-robin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem resiprositas kuadratik lemma Gauss dan jacobi komposit pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan jadwal round-robin. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan menyusun pasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun pasangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem pseudoprima Carmichael 561 dan uji Fermat basis a; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Lambers, R. (2022), <em>Fairness and Flexibility in Sport Scheduling</em>, TU Eindhoven (<a href="https://pure.tue.nl/ws/files/222621908/20221111_Lambers_hf.pdf">pure.tue.nl</a>).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gagasan jadwal round-robin. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menyamakan jumlah putaran dengan jumlah pertandingan per peserta pada turnamen $n$ ganjil.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menyusun pasangan</h3></summary>
+  <summary><h3>C. Konsep istirahat (bye) pada jumlah peserta ganjil</h3></summary>
 
+  <p><strong>Catatan:</strong> Menjelaskan mengapa tepat satu peserta beristirahat tiap putaran saat $n$ ganjil dalam kerangka Gagasan jadwal round-robin.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun pasangan secara tepat dalam rangkaian gagasan jadwal round-robin. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menyusun pasangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan mengapa tepat satu peserta beristirahat tiap putaran saat $n$ ganjil serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun pasangan dalam gagasan jadwal round-robin</li>
-    <li>Kerangka: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); dimensi hitung terkait: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Menjelaskan mengapa tepat satu peserta beristirahat tiap putaran saat $n$ ganjil.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Konsep <em>bye</em> satu putaran; keseimbangan jeda istirahat dibahas di Bab 7.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menyusun pasangan sebagaimana dirumuskan pakem cabang Teori Bilangan: resiprositas kuadratik lemma Gauss dan jacobi komposit. Istilah penyusunnya — latihan menyusun pasangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan jadwal round-robin. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Ketika $n$ ganjil, pasangan maksimal dalam satu putaran hanya $(n-1)/2$ laga sehingga tepat satu peserta tidak memperoleh lawan; giliran istirahat ini disebut <em>bye</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menyusun pasangan diringkas oleh pakem cabang berikut: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menyusun pasangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Tambahkan satu peserta bayangan (<em>dummy</em>) bernomor $n+1$ sehingga jumlah peserta menjadi genap, susun jadwal SRR untuk $n+1$ tim, lalu ubah setiap laga melawan tim bayangan menjadi <em>bye</em> bagi lawannya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menyusun pasangan dari awal sampai akhir: rumusan soal, penerapan pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular pada latihan menyusun pasangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menyusun pasangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menyusun pasangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: pada $n=5$, tambahkan tim bayangan $6$ dan pakai jadwal $n=6$: pada $R_1=\{1\text{-}6, 2\text{-}5, 3\text{-}4\}$, tim $1$ mendapat <em>bye</em> sementara $2\text{-}5$ dan $3\text{-}4$ bertanding. Latihan: tentukan siapa yang mendapat <em>bye</em> di setiap putaran untuk $n=5$ memakai jadwal Bab 4.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan jadwal round-robin. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa siklus putaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Konsep <em>bye</em> satu putaran; keseimbangan jeda istirahat dibahas di Bab 7.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan menyusun pasangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa siklus putaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menyusun pasangan sebagai bahan mentahnya.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Lambers, R. (2022), <em>Fairness and Flexibility in Sport Scheduling</em>, TU Eindhoven (<a href="https://pure.tue.nl/ws/files/222621908/20221111_Lambers_hf.pdf">pure.tue.nl</a>).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menyusun pasangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gagasan jadwal round-robin. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Memberikan <em>bye</em> dua kali kepada satu peserta sementara peserta lain tidak pernah mendapat <em>bye</em>.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa siklus putaran</h3></summary>
+  <summary><h3>D. Kriteria keabsahan jadwal melalui uji balik</h3></summary>
 
+  <p><strong>Catatan:</strong> Merancang audit dua syarat: tidak ada duplikasi lawan dan tidak ada bentrok dalam satu putaran dalam kerangka Gagasan jadwal round-robin.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa siklus putaran secara tepat dalam rangkaian gagasan jadwal round-robin. Pada akhir subbab, pembaca sanggup membedakan memeriksa siklus putaran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan jadwal round-robin.</p>
+  <p>Merancang audit dua syarat: tidak ada duplikasi lawan dan tidak ada bentrok dalam satu putaran serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa siklus putaran dalam gagasan jadwal round-robin</li>
-    <li>Kerangka: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; kerangka kerja terkait: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Merancang audit dua syarat: tidak ada duplikasi lawan dan tidak ada bentrok dalam satu putaran.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Audit kelengkapan dasar; metrik keadilan kandang-tandang ditambahkan di Bab 7.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa siklus putaran dipahami mengikuti pakem cabang Teori Bilangan — parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Pembaca dikenalkan pada kosakata pokoknya — memeriksa siklus putaran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan jadwal round-robin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Jadwal dinyatakan sah (<em>feasible</em>) jika (1) tidak ada peserta muncul lebih dari sekali pada satu $R_t$, (2) tidak ada pasangan $\{i,j\}$ muncul di lebih dari satu putaran, dan (3) total pasangan unik tepat $\binom{n}{2}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa siklus putaran bertumpu pada pakem cabang ini: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa siklus putaran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Lakukan pemeriksaan tabular: hitung frekuensi tiap peserta per baris putaran (wajib $\le 1$) dan tandai setiap pasangan di matriks segitiga atas $n \times n$ (wajib terisi tepat $1$ kali).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan jadwal round-robin diambil kasus yang memuat memeriksa siklus putaran, lalu memeriksa siklus putaran dikerjakan mengikuti pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa siklus putaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa siklus putaran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: pada jadwal $n=4$, matriks segitiga atas memuat $6$ sel: $(1,2)$ di $R_2$, $(1,3)$ di $R_3$, $(1,4)$ di $R_1$, $(2,3)$ di $R_1$, $(2,4)$ di $R_3$, $(3,4)$ di $R_2$ — semua terisi tepat sekali. Latihan: uji keabsahan daftar $R_1=\{1\text{-}2,3\text{-}4\}, R_2=\{1\text{-}3,2\text{-}4\}, R_3=\{1\text{-}4,2\text{-}3\}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan jadwal round-robin. Ruang subbab sebelumnya ("Latihan menyusun pasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Audit kelengkapan dasar; metrik keadilan kandang-tandang ditambahkan di Bab 7.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun pasangan" sebagai bekal masuk; tanpa bekal itu, memeriksa siklus putaran kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gagasan jadwal round-robin untuk dipakai pada bab berikutnya, "Banyaknya pertandingan". Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan gagasan jadwal round-robin dengan pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> de Werra, D. (1981), <em>Scheduling in Sports</em>, North-Holland Mathematics Studies 59, 381&ndash;395 (DOI: 10.1016/S0304-0208(08)73478-9).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa siklus putaran, kekeliruan khas pembaca adalah tertukar antara memeriksa siklus putaran dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Hanya mengecek total pertandingan sama dengan $\binom{n}{2}$ tanpa memeriksa bentrok dalam satu putaran.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Mengapa aritmetik modulo menyelesaikan masalah secara otomatis</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghubungkan rotasi simetris metode lingkaran dengan kongruensi penjumlahan tetap dalam kerangka Gagasan jadwal round-robin.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghubungkan rotasi simetris metode lingkaran dengan kongruensi penjumlahan tetap serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Menghubungkan rotasi simetris metode lingkaran dengan kongruensi penjumlahan tetap.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Jembatan intuisi geometri ke aljabar kongruensi; bukti formalnya disajikan di Bab 5.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dalam metode lingkaran (<em>Circle Method</em>, Lucas 1883 / Walecki), rotasi geometri pada poligon beraturan $m$ titik tepat ekuivalen dengan penambahan konstanta $1 \pmod{m}$ pada setiap indeks peserta non-pusat.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Beri label $0, 1, \dots, m-1$ pada titik keliling poligon (dengan $m = n$ untuk $n$ ganjil atau $m = n-1$ untuk $n$ genap), lalu pasangkan pasangan simetris menggunakan $i + j \equiv r \pmod{m}$ untuk putaran $r = 0, \dots, m-1$.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: untuk $n=5$ ($m=5$), putaran $r=0$ memasangkan $i+j \equiv 0 \pmod{5}$ yaitu $\{1,4\}$ dan $\{2,3\}$ dengan tim $0$ mendapat <em>bye</em>. Menambah semua indeks dengan $+1 \pmod{5}$ langsung menghasilkan putaran $r=2$. Latihan: geser pasangan putaran pertama sebesar $+1 \pmod{5}$ dua kali berturut-turut.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Jembatan intuisi geometri ke aljabar kongruensi; bukti formalnya disajikan di Bab 5.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menghubungkan pembahasan ke Bab 2. <em>Sumber:</em> Lambers, R. (2022), <em>Fairness and Flexibility in Sport Scheduling</em>, TU Eindhoven (<a href="https://pure.tue.nl/ws/files/222621908/20221111_Lambers_hf.pdf">pure.tue.nl</a>).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira aturan $i+j \equiv r \pmod{n}$ juga langsung berlaku tanpa tim tetap saat $n$ genap.</p>
 
   </details>
 
@@ -284,223 +174,197 @@
 <details>
 <summary><h2>Bab 2: Banyaknya pertandingan</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Penjadwalan Round-Robin dan Periode melalui Kongruensi" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan banyaknya pertandingan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Banyaknya pertandingan secara terstruktur melalui: Rumus kombinasi $\binom{n}{2} = n(n-1)/2$, Total pertandingan Double Round-Robin (DRR), Jumlah laga per putaran dan batas bawah jumlah putaran, Menghitung jumlah laga dari selisih waktu dan kapasitas harian, Analisis pertumbuhan kuadratik $O(n^2)$ saat peserta bertambah, Variasi pembagian grup untuk menekan total laga. Seluruh jadwal dan angka numerik diverifikasi dengan konstruksi modular Python.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Rumus kombinasi $\binom{n}{2} = n(n-1)/2$</h3></summary>
 
+  <p><strong>Catatan:</strong> Menurunkan total pertandingan SRR dari prinsip berhitung jabat tangan dalam kerangka Banyaknya pertandingan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian banyaknya pertandingan. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam banyaknya pertandingan.</p>
+  <p>Menurunkan total pertandingan SRR dari prinsip berhitung jabat tangan serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam banyaknya pertandingan</li>
-    <li>Kerangka: akar primitif, indeks log diskret, dan periode desimal = ordo 10; dimensi hitung terkait: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Menurunkan total pertandingan SRR dari prinsip berhitung jabat tangan.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Perhitungan SRR; sistem kandang-tandang ganda (DRR) dibahas pada Subbab B.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Teori Bilangan — penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada banyaknya pertandingan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Setiap dari $n$ peserta harus bertemu $n-1$ lawan berbeda. Karena pertandingan $A$ melawan $B$ sama dengan $B$ melawan $A$, hasil kali $n(n-1)$ wajib dibagi $2$, menghasilkan $T_{\text{laga}} = \frac{n(n-1)}{2}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Substitusi nilai $n$ ke $\frac{n(n-1)}{2}$; perhatikan salah satu dari $n$ atau $n-1$ selalu genap sehingga hasilnya dijamin bilangan bulat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi banyaknya pertandingan diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: untuk $n=8$, $T_{\text{laga}} = 8 \times 7 / 2 = 28$; untuk $n=10$, $45$; untuk $n=12$, $66$. Latihan: hitung total pertandingan SRR untuk liga $16$ tim dan $20$ tim.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini banyaknya pertandingan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perhitungan SRR; sistem kandang-tandang ganda (DRR) dibahas pada Subbab B.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian banyaknya pertandingan. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan banyaknya pertandingan dengan pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini melanjutkan Bab 1 dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Rasmussen, R. V., &amp; Trick, M. A. (2008), <em>Round robin scheduling &ndash; a survey</em>, European Journal of Operational Research 188(3), 617&ndash;636.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh kasus, kekeliruan khas pembaca adalah tertukar antara contoh kasus dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Lupa membagi $2$ sehingga menghitung setiap pertandingan dua kali pada sistem SRR.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Total pertandingan Double Round-Robin (DRR)</h3></summary>
 
+  <p><strong>Catatan:</strong> Menghitung laga saat setiap pasangan bertemu dua kali (kandang dan tandang) dalam kerangka Banyaknya pertandingan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian banyaknya pertandingan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung laga saat setiap pasangan bertemu dua kali (kandang dan tandang) serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam banyaknya pertandingan</li>
-    <li>Kerangka: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); kerangka kerja terkait: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Menghitung laga saat setiap pasangan bertemu dua kali (kandang dan tandang).</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Rumus DRR dasar; penjadwalan bercermin antar-paruh musim dirinci di Bab 8.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Teori Bilangan: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam banyaknya pertandingan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pada turnamen <em>Double Round-Robin</em> (DRR), setiap pasangan terurut $(i, j)$ ($i \neq j$) muncul tepat sekali: $i$ sebagai tuan rumah dan $j$ sebagai tamu, sehingga $T_{\text{DRR}} = n(n-1)$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Hitung jumlah laga SRR lalu kalikan $2$, atau langsung hitung $n(n-1)$. Susun putaran kedua dengan membalik peran kandang-tandang dari setiap pasangan pada putaran pertama (jadwal bercermin / <em>mirrored</em>).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang banyaknya pertandingan yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: liga $8$ tim berformat DRR memuat $8 \times 7 = 56$ pertandingan dalam $14$ putaran; liga $20$ tim memuat $20 \times 19 = 380$ pertandingan dalam $38$ putaran. Latihan: tentukan total laga dan putaran DRR untuk $11$ peserta.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini banyaknya pertandingan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Rumus DRR dasar; penjadwalan bercermin antar-paruh musim dirinci di Bab 8.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> de Werra, D. (1981), <em>Scheduling in Sports</em>, North-Holland Mathematics Studies 59, 381&ndash;395 (DOI: 10.1016/S0304-0208(08)73478-9).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyatakan jumlah putaran DRR untuk $n$ ganjil adalah $2n-2$ alih-alih $2n$.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Jumlah laga per putaran dan batas bawah jumlah putaran</h3></summary>
 
+  <p><strong>Catatan:</strong> Membuktikan mengapa SRR selalu membutuhkan minimal $n-1$ (genap) atau $n$ (ganjil) putaran dalam kerangka Banyaknya pertandingan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian banyaknya pertandingan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membuktikan mengapa SRR selalu membutuhkan minimal $n-1$ (genap) atau $n$ (ganjil) putaran serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam banyaknya pertandingan</li>
-    <li>Kerangka: resiprositas kuadratik lemma Gauss dan jacobi komposit; dimensi hitung terkait: akar primitif, indeks log diskret, dan periode desimal = ordo 10</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>Membuktikan mengapa SRR selalu membutuhkan minimal $n-1$ (genap) atau $n$ (ganjil) putaran.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Batas bawah teoretis untuk kapasitas lapangan tak terbatas; batasan lapangan dibahas di Bab 9.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Teori Bilangan — Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam banyaknya pertandingan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Setiap putaran paling banyak menampung $\lfloor n/2 \rfloor$ pertandingan simultan. Maka batas bawah jumlah putaran adalah $\lceil \binom{n}{2} / \lfloor n/2 \rfloor \rceil$, yang tepat sama dengan $n-1$ ($n$ genap) dan $n$ ($n$ ganjil).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Bagi total laga $\frac{n(n-1)}{2}$ dengan $\lfloor n/2 \rfloor$: saat $n=2k$, hasilnya $\frac{k(2k-1)}{k} = 2k-1 = n-1$; saat $n=2k+1$, hasilnya $\frac{k(2k+1)}{k} = 2k+1 = n$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi banyaknya pertandingan diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: untuk $n=9$, tiap putaran maksimal $4$ laga dan total $36$ laga, sehingga dibutuhkan minimal $36/4 = 9$ putaran. Latihan: buktikan tidak mungkin menyelesaikan liga $8$ tim dalam $6$ putaran.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam banyaknya pertandingan. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Batas bawah teoretis untuk kapasitas lapangan tak terbatas; batasan lapangan dibahas di Bab 9.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan banyaknya pertandingan dengan pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Rasmussen, R. V., &amp; Trick, M. A. (2008), <em>Round robin scheduling &ndash; a survey</em>, European Journal of Operational Research 188(3), 617&ndash;636.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan jumlah putaran $n=9$ sama dengan $n-1=8$ karena mengabaikan pembulatan lantai $\lfloor 9/2 \rfloor = 4$.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Menghitung jumlah laga dari selisih waktu dan kapasitas harian</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengonversi total pertandingan SRR menjadi durasi turnamen dalam hari atau pekan dalam kerangka Banyaknya pertandingan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian banyaknya pertandingan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengonversi total pertandingan SRR menjadi durasi turnamen dalam hari atau pekan serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam banyaknya pertandingan</li>
-    <li>Kerangka: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; kerangka kerja terkait: akar primitif, indeks log diskret, dan periode desimal = ordo 10</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>Mengonversi total pertandingan SRR menjadi durasi turnamen dalam hari atau pekan.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Estimasi durasi makro; pengisian slot harian terperinci dikerjakan di Bab 9.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Teori Bilangan: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di banyaknya pertandingan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Jika panitia hanya menyediakan $L$ pertandingan per hari ($L \le \lfloor n/2 \rfloor$), maka hari minimum yang diperlukan adalah $\lceil n(n-1)/(2L) \rceil$ bila peserta boleh bermain bebas atau $\lceil (n-1)/\text{laga} \rceil$ bila tiap tim maksimal $1$ laga per hari.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Hitung $T = n(n-1)/2$, hitung slot harian efektif $S = \min(L, \lfloor n/2 \rfloor)$, lalu bagi $\lceil T / S \rceil$ untuk memperoleh batas bawah hari turnamen.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang banyaknya pertandingan yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: untuk $n=8$ ($T=28$) dengan hanya $2$ lapangan ($L=2$ laga/hari), waktu minimumnya $28/2 = 14$ hari (setiap putaran $4$ laga dipecah menjadi $2$ hari). Latihan: hitung durasi minimum untuk $n=10$ dengan $3$ lapangan aktif per hari.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini banyaknya pertandingan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa siklus putaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Estimasi durasi makro; pengisian slot harian terperinci dikerjakan di Bab 9.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa siklus putaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Kendall, G., Knust, S., Ribeiro, C. C., &amp; Urrutia, S. (2010), <em>Scheduling in sports: An annotated bibliography</em>, Computers &amp; Operations Research (DOI: 10.1016/j.cor.2009.05.013).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira $3$ lapangan cukup untuk menyelesaikan $1$ putaran berisi $4$ laga dalam satu slot waktu.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa siklus putaran</h3></summary>
+  <summary><h3>E. Analisis pertumbuhan kuadratik $O(n^2)$ saat peserta bertambah</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengevaluasi tambahan laga saat $n$ bertambah $1$ atau digandakan dalam kerangka Banyaknya pertandingan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa siklus putaran secara tepat dalam rangkaian banyaknya pertandingan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa siklus putaran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengevaluasi tambahan laga saat $n$ bertambah $1$ atau digandakan serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa siklus putaran dalam banyaknya pertandingan</li>
-    <li>Kerangka: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; dimensi hitung terkait: akar primitif, indeks log diskret, dan periode desimal = ordo 10</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Mengevaluasi tambahan laga saat $n$ bertambah $1$ atau digandakan.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Analisis skalabilitas format SRR dibanding sistem gugur.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa siklus putaran sebagaimana dirumuskan pakem cabang Teori Bilangan: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Pembaca dikenalkan pada kosakata pokoknya — memeriksa siklus putaran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di banyaknya pertandingan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Menambah $1$ peserta baru pada turnamen $n$ peserta menambahkan tepat $n$ pertandingan baru (karena $\binom{n+1}{2} - \binom{n}{2} = n$), sehingga pertumbuhan total pertandingan bersifat kuadratik terhadap $n$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa siklus putaran diringkas oleh pakem cabang berikut: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa siklus putaran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Gunakan selisih $\Delta T = (n+1)n/2 - n(n-1)/2 = n$. Bila $n$ digandakan dari $n$ menjadi $2n$, rasio laga menjadi $\frac{2n(2n-1)}{n(n-1)} \approx 4$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa siklus putaran dari awal sampai akhir: rumusan soal, penerapan pakem resiprositas kuadratik lemma Gauss dan jacobi komposit pada memeriksa siklus putaran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa siklus putaran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa siklus putaran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: menambah peserta dari $8$ menjadi $9$ menambah tepat $8$ laga ($28 \to 36$); menggandakan dari $8$ menjadi $16$ melesatkan laga dari $28$ menjadi $120$ (lebih dari $4$ kali lipat!). Latihan: hitung lonjakan laga dari $12$ ke $14$ peserta.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam banyaknya pertandingan. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis skalabilitas format SRR dibanding sistem gugur.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa siklus putaran kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal banyaknya pertandingan untuk dipakai pada bab berikutnya, "Menyusun jadwal peserta genap". Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem pseudoprima Carmichael 561 dan uji Fermat basis a; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa siklus putaran sebagai bahan mentahnya.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Rasmussen, R. V., &amp; Trick, M. A. (2008), <em>Round robin scheduling &ndash; a survey</em>, European Journal of Operational Research 188(3), 617&ndash;636.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira menggandakan jumlah tim hanya menggandakan jumlah total pertandingan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Variasi pembagian grup untuk menekan total laga</h3></summary>
+
+  <p><strong>Catatan:</strong> Membandingkan 1 grup besar SRR dengan $g$ grup kecil masing-masing berukuran $n/g$ dalam kerangka Banyaknya pertandingan.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membandingkan 1 grup besar SRR dengan $g$ grup kecil masing-masing berukuran $n/g$ serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Membandingkan 1 grup besar SRR dengan $g$ grup kecil masing-masing berukuran $n/g$.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Aplikasi hitung praktis sebelum merancang jadwal per grup.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika $n$ peserta dibagi rata ke dalam $g$ grup berukuran $s = n/g$, total laga penyisihan grup turun menjadi $g \cdot \binom{s}{2} = \frac{n(n/g - 1)}{2}$, menghemat hampir faktor $g$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung $T_{\text{grup}} = g \cdot \frac{s(s-1)}{2}$ dan bandingkan dengan $T_{\text{tunggal}} = \frac{n(n-1)}{2}$ untuk melihat persentase penghematan jadwal.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: $12$ tim dalam $1$ grup memerlukan $66$ laga ($11$ putaran). Jika dibagi ke $2$ grup isi $6$ tim, babak grup hanya memerlukan $2 \times 15 = 30$ laga ($5$ putaran) — hemat $54{,}5\%$. Latihan: hitung total laga bila $12$ tim dibagi ke $3$ grup isi $4$ tim.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Aplikasi hitung praktis sebelum merancang jadwal per grup.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menghubungkan pembahasan ke Bab 3. <em>Sumber:</em> Kendall, G., Knust, S., Ribeiro, C. C., &amp; Urrutia, S. (2010), <em>Scheduling in sports: An annotated bibliography</em>, Computers &amp; Operations Research (DOI: 10.1016/j.cor.2009.05.013).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa mengalikan jumlah laga satu grup dengan banyaknya grup $g$.</p>
 
   </details>
 
@@ -509,229 +373,165 @@
 <details>
 <summary><h2>Bab 3: Menyusun jadwal peserta genap</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Penjadwalan Round-Robin dan Periode melalui Kongruensi" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menyusun jadwal peserta genap sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Menyusun jadwal peserta genap secara terstruktur melalui: Menetapkan satu peserta jangkar (pivot) tetap, Memasangkan sisa peserta dengan $i + j \equiv r \pmod{n-1}$, Metode lingkaran (geser searah jarum jam), Jadwal lengkap $n=4$ dan $n=6$ sebagai templat dasar, Penetapan peran tuan rumah dan tamu secara bergantian. Seluruh jadwal dan angka numerik diverifikasi dengan konstruksi modular Python.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Menetapkan satu peserta jangkar (pivot) tetap</h3></summary>
 
+  <p><strong>Catatan:</strong> Membangun struktur $n-1$ putaran dengan mengunci satu posisi $\infty$ dalam kerangka Menyusun jadwal peserta genap.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian menyusun jadwal peserta genap. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menyusun jadwal peserta genap.</p>
+  <p>Membangun struktur $n-1$ putaran dengan mengunci satu posisi $\infty$ serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam menyusun jadwal peserta genap</li>
-    <li>Kerangka: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; dimensi hitung terkait: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Membangun struktur $n-1$ putaran dengan mengunci satu posisi $\infty$.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Setup jangkar tetap untuk seluruh $n$ genap; tidak mencakup modifikasi non-siklis.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Teori Bilangan: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada menyusun jadwal peserta genap umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Untuk $n = 2k$ genap, pilih satu peserta (misalnya tim $n$, sering diberi simbol $\infty$) sebagai jangkar tetap, sedangkan $m = n-1$ peserta lainnya $\{0, 1, \dots, m-1\}$ bergerak mengelilingi lingkaran modulo $m$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Tetapkan himpunan dinamis $Z_m = \{0, 1, \dots, n-2\}$ ($m$ selalu ganjil!). Pada setiap putaran $r \in Z_m$, pasangkan jangkar $n$ dengan satu-satunya peserta $i$ yang memenuhi $2i \equiv r \pmod{m}$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menyusun jadwal peserta genap yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: untuk $n=6$ ($m=5$), jangkar adalah tim $6$. Putaran $r=0$: $2i \equiv 0 \pmod{5} \implies i=0$ (tim $1$ melawan $6$). Putaran $r=1$: $2i \equiv 1 \pmod{5} \implies i=3$ (tim $4$ melawan $6$). Latihan: cari lawan tim $8$ pada $R_1, R_2, R_3$ untuk $n=8$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menyusun jadwal peserta genap. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Setup jangkar tetap untuk seluruh $n$ genap; tidak mencakup modifikasi non-siklis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian menyusun jadwal peserta genap. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian menyusun jadwal peserta genap. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menyusun jadwal peserta genap.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam menyusun jadwal peserta genap</li>
-    <li>Kerangka: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; kerangka kerja terkait: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Teori Bilangan — pseudoprima Carmichael 561 dan uji Fermat basis a. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menyusun jadwal peserta genap. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menyusun jadwal peserta genap diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menyusun jadwal peserta genap. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan menyusun jadwal peserta genap dengan pakem resiprositas kuadratik lemma Gauss dan jacobi komposit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menyusun jadwal peserta genap. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam menyusun jadwal peserta genap</li>
-    <li>Kerangka: faktorisasi prima unik dan Euclid-Bezout substitusi mundur; dimensi hitung terkait: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Teori Bilangan — Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menyusun jadwal peserta genap, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: pseudoprima Carmichael 561 dan uji Fermat basis a. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menyusun jadwal peserta genap diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menyusun jadwal peserta genap. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan menyusun jadwal peserta genap dengan pakem resiprositas kuadratik lemma Gauss dan jacobi komposit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini melanjutkan Bab 2 dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Lambers, R. (2022), <em>Fairness and Flexibility in Sport Scheduling</em>, TU Eindhoven (<a href="https://pure.tue.nl/ws/files/222621908/20221111_Lambers_hf.pdf">pure.tue.nl</a>).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Ikut memutar tim jangkar bersama peserta lain sehingga menghasilkan pasangan berulang.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>B. Memasangkan sisa peserta dengan $i + j \equiv r \pmod{n-1}$</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengisi $(n-2)/2$ pertandingan lainnya pada setiap putaran dalam kerangka Menyusun jadwal peserta genap.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian menyusun jadwal peserta genap. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengisi $(n-2)/2$ pertandingan lainnya pada setiap putaran serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam menyusun jadwal peserta genap</li>
-    <li>Kerangka: pseudoprima Carmichael 561 dan uji Fermat basis a; kerangka kerja terkait: resiprositas kuadratik lemma Gauss dan jacobi komposit</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>Mengisi $(n-2)/2$ pertandingan lainnya pada setiap putaran.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Konstruksi inti putaran genap dengan aturan penjumlahan modulo $m$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Teori Bilangan: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menyusun jadwal peserta genap, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Setelah satu peserta bertemu jangkar, sisa $m-1 = n-2$ peserta terbagi menjadi $(n-2)/2$ pasangan unik $\{i, j\}$ yang memenuhi $i + j \equiv r \pmod{m}$ dengan $i \neq j$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pseudoprima Carmichael 561 dan uji Fermat basis a. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Untuk tiap $i \in \{0, \dots, m-1\}$, hitung $j = (r - i) \bmod m$. Bila $j = i$, pasangkan dengan jangkar $n$; bila $i < j$, catat pertandingan $(i+1, j+1)$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menyusun jadwal peserta genap yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: pada $n=6$ ($m=5$) putaran $r=0$: pasangan $1+4=5\equiv 0$ (tim $2\text{-}5$) dan $2+3=5\equiv 0$ (tim $3\text{-}4$), ditambah $1\text{-}6$. Total: $1\text{-}6, 2\text{-}5, 3\text{-}4$. Latihan: susun putaran $r=2$ untuk $n=6$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini menyusun jadwal peserta genap dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menyusun pasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Konstruksi inti putaran genap dengan aturan penjumlahan modulo $m$.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun pasangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Wikipedia, <em>Graph factorization</em> (1-factorization of complete graphs, <a href="https://en.wikipedia.org/wiki/Graph_factorization">en.wikipedia.org</a>).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pseudoprima Carmichael 561 dan uji Fermat basis a); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Memakai $j = (r + i) \bmod m$ alih-alih $(r - i) \bmod m$, sehingga gagal menghasilkan pasangan simetris.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menyusun pasangan</h3></summary>
+  <summary><h3>C. Metode lingkaran (geser searah jarum jam)</h3></summary>
 
+  <p><strong>Catatan:</strong> Memvisualisasikan pemetaan aljabar sebagai rotasi meja persegi panjang dua baris dalam kerangka Menyusun jadwal peserta genap.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun pasangan secara tepat dalam rangkaian menyusun jadwal peserta genap. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menyusun pasangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memvisualisasikan pemetaan aljabar sebagai rotasi meja persegi panjang dua baris serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun pasangan dalam menyusun jadwal peserta genap</li>
-    <li>Kerangka: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; dimensi hitung terkait: resiprositas kuadratik lemma Gauss dan jacobi komposit</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Memvisualisasikan pemetaan aljabar sebagai rotasi meja persegi panjang dua baris.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Representasi visual yang setara dengan aturan kongruensi Subbab B.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menyusun pasangan dipahami mengikuti pakem cabang Teori Bilangan — pseudoprima Carmichael 561 dan uji Fermat basis a. Pembaca dikenalkan pada kosakata pokoknya — latihan menyusun pasangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menyusun jadwal peserta genap, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Susun $n$ tim dalam dua baris sejajar berisi $n/2$ kolom. Kunci posisi kiri atas (tim $n$ atau $1$), lalu geser seluruh $n-1$ tim sisanya satu langkah searah jarum jam pada setiap putaran berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menyusun pasangan bertumpu pada pakem cabang ini: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menyusun pasangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Pasangkan setiap tim di baris atas dengan tim tepat di bawahnya pada kolom yang sama untuk membentuk satu putaran, lalu lakukan rotasi satu langkah pada $n-1$ posisi dinamis hingga $n-1$ putaran selesai.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menyusun jadwal peserta genap diambil kasus yang memuat latihan menyusun pasangan, lalu latihan menyusun pasangan dikerjakan mengikuti pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menyusun pasangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menyusun pasangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: untuk $n=4$, baris awal $[4, 2]$ di atas $[1, 3]$ memberi $4\text{-}1, 2\text{-}3$. Geser searah jarum jam (kunci $4$): $[4, 1]$ di atas $[3, 2]$ memberi $4\text{-}3, 1\text{-}2$. Geser lagi: $[4, 3]$ di atas $[2, 1]$ memberi $4\text{-}2, 3\text{-}1$. Latihan: terapkan metode dua baris ini untuk $n=6$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini menyusun jadwal peserta genap dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Representasi visual yang setara dengan aturan kongruensi Subbab B.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menyusun pasangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menyusun jadwal peserta genap untuk dipakai pada bab berikutnya, "Menyusun jadwal peserta ganjil". Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan menyusun jadwal peserta genap dengan pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Lambers, R. (2022), <em>Fairness and Flexibility in Sport Scheduling</em>, TU Eindhoven (<a href="https://pure.tue.nl/ws/files/222621908/20221111_Lambers_hf.pdf">pure.tue.nl</a>).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada latihan menyusun pasangan, kekeliruan khas pembaca adalah tertukar antara latihan menyusun pasangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menggeser arah putaran baris atas dan bawah secara berlawanan sehingga posisi bertumpuk.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Jadwal lengkap $n=4$ dan $n=6$ sebagai templat dasar</h3></summary>
+
+  <p><strong>Catatan:</strong> Mendokumentasikan dua jadwal kecil terverifikasi untuk latihan cepat dalam kerangka Menyusun jadwal peserta genap.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mendokumentasikan dua jadwal kecil terverifikasi untuk latihan cepat serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Mendokumentasikan dua jadwal kecil terverifikasi untuk latihan cepat.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Templat kecil terverifikasi; kajian $n=8$ lengkap dibahas di Bab 18.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jadwal kanonik $n=4$ memuat $3$ putaran ($6$ laga) dan jadwal $n=6$ memuat $5$ putaran ($15$ laga). Keduanya merupakan 1-faktorisasi kanonik dari graf lengkap $K_4$ dan $K_6$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Terapkan fungsi modulo $m = n-1$ untuk $r = 0, 1, \dots, m-1$ dan tampilkan dalam bentuk baris per putaran agar mudah diaudit.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: untuk $n=6$, $R_1$: 1&ndash;6, 2&ndash;5, 3&ndash;4; $R_2$: 1&ndash;2, 3&ndash;5, 4&ndash;6; $R_5$: 1&ndash;5, 2&ndash;4, 3&ndash;6. Latihan: tuliskan lengkap $R_3$ dan $R_4$ untuk $n=6$ lalu cek semua $15$ pasangan.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Templat kecil terverifikasi; kajian $n=8$ lengkap dibahas di Bab 18.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Wikipedia, <em>Graph factorization</em> (1-factorization of complete graphs, <a href="https://en.wikipedia.org/wiki/Graph_factorization">en.wikipedia.org</a>).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyalin satu baris putaran dengan urutan terbalik tanpa memeriksa apakah pasangan berulang.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Penetapan peran tuan rumah dan tamu secara bergantian</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengubah pasangan tak terurut $\{i,j\}$ menjadi laga terarah $(i \to j)$ dalam kerangka Menyusun jadwal peserta genap.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengubah pasangan tak terurut $\{i,j\}$ menjadi laga terarah $(i \to j)$ serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Mengubah pasangan tak terurut $\{i,j\}$ menjadi laga terarah $(i \to j)$.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Aturan orientasi kandang-tandang kanonik; analisis <em>break</em> dibahas di Bab 7.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada setiap putaran $r$, pasangan yang melibatkan jangkar $n$ bergantian menjadi kandang dan tandang sesuai paritas $r$. Untuk pasangan non-jangkar $\{i, j\}$, atur agar selisih posisi $(j-i) \bmod m$ menentukan siapa tuan rumah.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan aturan klasik de Werra: untuk $i, j \in Z_m$ berbeda, jika $i + j$ genap beri kandang ke yang lebih kecil, dan jika $i + j$ ganjil beri kandang ke yang lebih besar; untuk jangkar $n$, beri kandang di putaran genap dan tandang di putaran ganjil.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada $n=6$, tim $6$ (jangkar) bermain kandang di $R_1, R_3, R_5$ dan tandang di $R_2, R_4$, sehingga total $3$ kandang dan $2$ tandang (selisih maksimum hanya $1$!). Latihan: terapkan aturan kandang-tandang ini pada $n=4$ dan hitung jumlah kandang tiap tim.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Aturan orientasi kandang-tandang kanonik; analisis <em>break</em> dibahas di Bab 7.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menghubungkan pembahasan ke Bab 4. <em>Sumber:</em> de Werra, D. (1981), <em>Scheduling in Sports</em>, North-Holland Mathematics Studies 59, 381&ndash;395 (DOI: 10.1016/S0304-0208(08)73478-9).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menetapkan semua pasangan dengan tim berlabel kecil selalu sebagai tuan rumah.</p>
 
   </details>
 
@@ -740,275 +540,165 @@
 <details>
 <summary><h2>Bab 4: Menyusun jadwal peserta ganjil</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Penjadwalan Round-Robin dan Periode melalui Kongruensi" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menyusun jadwal peserta ganjil sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Menyusun jadwal peserta ganjil secara terstruktur melalui: Menambah peserta bayangan (dummy) menjadi n+1 genap, Konstruksi langsung $i + j \equiv r \pmod{n}$ tanpa dummy, Membuktikan setiap peserta mendapat bye tepat sekali, Jadwal lengkap $n=5$ dan $n=7$ sebagai rujukan, Menjadikan jadwal $n$ ganjil berpola kandang-tandang seimbang sempurna. Seluruh jadwal dan angka numerik diverifikasi dengan konstruksi modular Python.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Menambah peserta bayangan (dummy) menjadi n+1 genap</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengonversi masalah ganjil $n$ ke masalah genap $n+1$ yang sudah dikuasai dalam kerangka Menyusun jadwal peserta ganjil.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian menyusun jadwal peserta ganjil. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengonversi masalah ganjil $n$ ke masalah genap $n+1$ yang sudah dikuasai serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam menyusun jadwal peserta ganjil</li>
-    <li>Kerangka: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; dimensi hitung terkait: resiprositas kuadratik lemma Gauss dan jacobi komposit</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Mengonversi masalah ganjil $n$ ke masalah genap $n+1$ yang sudah dikuasai.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Reduksi standar ganjil ke genap; konstruksi langsung modulo $n$ di Subbab B.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Teori Bilangan: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menyusun jadwal peserta ganjil. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Jika $n$ ganjil, definisikan $n' = n + 1$ yang genap. Jadwal SRR untuk $n'$ peserta otomatis menghasilkan $n' - 1 = n$ putaran, dengan setiap peserta asli bertemu peserta bayangan tepat satu kali.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Jalankan konstruksi genap Bab 3 pada $n' = n+1$ dengan menjadikan peserta bayangan sebagai jangkar $\infty$. Pada akhir proses, hapus seluruh laga melawan $\infty$ dan tandai lawannya sebagai penerima <em>bye</em>.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10 pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: untuk $n=5$, pakai jadwal $n=6$ dan anggap tim $6$ sebagai <em>bye</em>: di $R_1$ ($1\text{-}6, 2\text{-}5, 3\text{-}4$) maka tim $1$ istirahat; di $R_2$ ($1\text{-}2, 3\text{-}5, 4\text{-}6$) maka tim $4$ istirahat. Latihan: turunkan jadwal $n=7$ dari jadwal $n=8$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini menyusun jadwal peserta ganjil dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Reduksi standar ganjil ke genap; konstruksi langsung modulo $n$ di Subbab B.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian menyusun jadwal peserta ganjil. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
+  <p>Subbab ini melanjutkan Bab 3 dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Lambers, R. (2022), <em>Fairness and Flexibility in Sport Scheduling</em>, TU Eindhoven (<a href="https://pure.tue.nl/ws/files/222621908/20221111_Lambers_hf.pdf">pure.tue.nl</a>).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kasus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menyusun jadwal peserta ganjil. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menempatkan tim bayangan di posisi dinamis tanpa melacak siapa yang beristirahat tiap putaran.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Konstruksi langsung $i + j \equiv r \pmod{n}$ tanpa dummy</h3></summary>
 
+  <p><strong>Catatan:</strong> Memanfaatkan fakta bahwa $n$ ganjil sehingga invers $2^{-1} \bmod n$ selalu ada dalam kerangka Menyusun jadwal peserta ganjil.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian menyusun jadwal peserta ganjil. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memanfaatkan fakta bahwa $n$ ganjil sehingga invers $2^{-1} \bmod n$ selalu ada serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam menyusun jadwal peserta ganjil</li>
-    <li>Kerangka: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); kerangka kerja terkait: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>Memanfaatkan fakta bahwa $n$ ganjil sehingga invers $2^{-1} \bmod n$ selalu ada.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Metode langsung tanpa tim bayangan berbasis sifat invers $2$ modulo bilangan ganjil.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Teori Bilangan: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada menyusun jadwal peserta ganjil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Karena $n$ ganjil, $\gcd(2, n) = 1$. Untuk setiap putaran $r \in \{0, 1, \dots, n-1\}$, kongruensi $2i \equiv r \pmod{n}$ memiliki tepat satu solusi $i$, yang langsung menjadi peserta penerima <em>bye</em>!</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Untuk tiap $r = 0, \dots, n-1$: (1) tentukan penerima <em>bye</em> $b = (r \cdot (n+1)/2) \bmod n$; (2) pasangkan sisa peserta dengan $j = (r - i) \bmod n$ untuk $i \neq b$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: pada $n=7$ ($(n+1)/2 = 4$), di putaran $r=1$ (label $R_2$): $b = 1 \cdot 4 \bmod 7 = 4$ (tim $5$ <em>bye</em>), dan sisa pasangan adalah $1\text{-}2, 3\text{-}7, 4\text{-}6$. Latihan: tentukan penerima <em>bye</em> di semua $7$ putaran untuk $n=7$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menyusun jadwal peserta ganjil. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Metode langsung tanpa tim bayangan berbasis sifat invers $2$ modulo bilangan ganjil.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menyusun jadwal peserta ganjil. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam menyusun jadwal peserta ganjil</li>
-    <li>Kerangka: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; dimensi hitung terkait: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Teori Bilangan — pseudoprima Carmichael 561 dan uji Fermat basis a. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada menyusun jadwal peserta ganjil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menyusun jadwal peserta ganjil diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem resiprositas kuadratik lemma Gauss dan jacobi komposit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menyusun jadwal peserta ganjil. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan menyusun jadwal peserta ganjil dengan pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> de Werra, D. (1981), <em>Scheduling in Sports</em>, North-Holland Mathematics Studies 59, 381&ndash;395 (DOI: 10.1016/S0304-0208(08)73478-9).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menerapkan rumus $2^{-1} \equiv (n+1)/2 \pmod{n}$ saat $n$ genap (tidak terdefinisi!).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>C. Membuktikan setiap peserta mendapat bye tepat sekali</h3></summary>
 
+  <p><strong>Catatan:</strong> Menunjukkan fungsi $r \mapsto 2^{-1} r \bmod n$ merupakan bijeksi pada $Z_n$ dalam kerangka Menyusun jadwal peserta ganjil.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian menyusun jadwal peserta ganjil. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menunjukkan fungsi $r \mapsto 2^{-1} r \bmod n$ merupakan bijeksi pada $Z_n$ serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam menyusun jadwal peserta ganjil</li>
-    <li>Kerangka: akar primitif, indeks log diskret, dan periode desimal = ordo 10; kerangka kerja terkait: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Menunjukkan fungsi $r \mapsto 2^{-1} r \bmod n$ merupakan bijeksi pada $Z_n$.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Bukti formal keadilan distribusi <em>bye</em> pada metode kongruensi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Teori Bilangan — residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menyusun jadwal peserta ganjil. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Jika dua putaran berbeda $r_1, r_2$ memberi <em>bye</em> kepada peserta $b$ yang sama, maka $2b \equiv r_1 \equiv r_2 \pmod{n}$, kontradiksi. Oleh karena itu setiap peserta pasti beristirahat tepat satu kali selama turnamen.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Tulis pemetaan $b(r) = 2^{-1} r \bmod n$ dan tunjukkan bahwa untuk setiap peserta $b \in Z_n$, ia tepat beristirahat pada putaran $r = 2b \bmod n$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menyusun jadwal peserta ganjil diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: untuk $n=5$, urutan penerima <em>bye</em> (label tim $1..5$) pada $R_1..R_5$ adalah $(1, 4, 2, 5, 3)$ — permutasi sempurna dari $\{1,2,3,4,5\}$! Latihan: tulis urutan penerima <em>bye</em> untuk $n=9$ dan pastikan tidak ada pengulangan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini menyusun jadwal peserta ganjil dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menyusun pasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Bukti formal keadilan distribusi <em>bye</em> pada metode kongruensi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun pasangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan menyusun jadwal peserta ganjil dengan pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Lambers, R. (2022), <em>Fairness and Flexibility in Sport Scheduling</em>, TU Eindhoven (<a href="https://pure.tue.nl/ws/files/222621908/20221111_Lambers_hf.pdf">pure.tue.nl</a>).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada mencatat hasil, kekeliruan khas pembaca adalah tertukar antara mencatat hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengira urutan penerima <em>bye</em> selalu berurutan $1, 2, 3, 4, 5$ padahal melompat kelipatan $2^{-1}$.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menyusun pasangan</h3></summary>
+  <summary><h3>D. Jadwal lengkap $n=5$ dan $n=7$ sebagai rujukan</h3></summary>
 
+  <p><strong>Catatan:</strong> Menyediakan contoh utuh turnamen kecil ganjil yang telah diverifikasi Python dalam kerangka Menyusun jadwal peserta ganjil.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun pasangan secara tepat dalam rangkaian menyusun jadwal peserta ganjil. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menyusun pasangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyediakan contoh utuh turnamen kecil ganjil yang telah diverifikasi Python serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun pasangan dalam menyusun jadwal peserta ganjil</li>
-    <li>Kerangka: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); dimensi hitung terkait: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Menyediakan contoh utuh turnamen kecil ganjil yang telah diverifikasi Python.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Rujukan terverifikasi turnamen ganjil skala kecil.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menyusun pasangan dipahami mengikuti pakem cabang Teori Bilangan — teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Unsur istilah yang menyusunnya (latihan menyusun pasangan) diurai lebih dulu, sebab kekeliruan pada menyusun jadwal peserta ganjil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Jadwal $n=5$ memuat $5$ putaran ($10$ laga, $5$ <em>bye</em>), dan jadwal $n=7$ memuat $7$ putaran ($21$ laga, $7$ <em>bye</em>).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menyusun pasangan bertumpu pada pakem cabang ini: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menyusun pasangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Tampilkan kolom Putaran, Pasangan Bertanding, dan Tim <em>Bye</em> secara terpisah agar mudah dibaca panitia lapangan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menyusun jadwal peserta ganjil diambil kasus yang memuat latihan menyusun pasangan, lalu latihan menyusun pasangan dikerjakan mengikuti pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menyusun pasangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menyusun pasangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: $n=5$ lengkap: $R_1$: 2&ndash;5, 3&ndash;4 (<em>bye</em> 1); $R_2$: 1&ndash;2, 3&ndash;5 (<em>bye</em> 4); $R_3$: 1&ndash;3, 4&ndash;5 (<em>bye</em> 2); $R_4$: 1&ndash;4, 2&ndash;3 (<em>bye</em> 5); $R_5$: 1&ndash;5, 2&ndash;4 (<em>bye</em> 3). Latihan: lengkapi $R_3$ sampai $R_6$ untuk $n=7$ dari contoh Bab 4B.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menyusun jadwal peserta ganjil. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa siklus putaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Rujukan terverifikasi turnamen ganjil skala kecil.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menyusun pasangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa siklus putaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan menyusun jadwal peserta ganjil dengan pakem pseudoprima Carmichael 561 dan uji Fermat basis a; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Lambers, R. (2022), <em>Fairness and Flexibility in Sport Scheduling</em>, TU Eindhoven (<a href="https://pure.tue.nl/ws/files/222621908/20221111_Lambers_hf.pdf">pure.tue.nl</a>).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada latihan menyusun pasangan, kekeliruan khas pembaca adalah tertukar antara latihan menyusun pasangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Melewatkan pencatatan tim <em>bye</em> sehingga peserta bingung apakah ia libur atau salah jadwal.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa siklus putaran</h3></summary>
+  <summary><h3>E. Menjadikan jadwal $n$ ganjil berpola kandang-tandang seimbang sempurna</h3></summary>
 
+  <p><strong>Catatan:</strong> Menunjukkan bahwa untuk $n$ ganjil, setiap tim tepat bermain $(n-1)/2$ kandang dan $(n-1)/2$ tandang dalam kerangka Menyusun jadwal peserta ganjil.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa siklus putaran secara tepat dalam rangkaian menyusun jadwal peserta ganjil. Pada akhir subbab, pembaca sanggup membedakan memeriksa siklus putaran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menyusun jadwal peserta ganjil.</p>
+  <p>Menunjukkan bahwa untuk $n$ ganjil, setiap tim tepat bermain $(n-1)/2$ kandang dan $(n-1)/2$ tandang serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa siklus putaran dalam menyusun jadwal peserta ganjil</li>
-    <li>Kerangka: resiprositas kuadratik lemma Gauss dan jacobi komposit; kerangka kerja terkait: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Menunjukkan bahwa untuk $n$ ganjil, setiap tim tepat bermain $(n-1)/2$ kandang dan $(n-1)/2$ tandang.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Keseimbangan kandang-tandang sempurna untuk $n$ ganjil (de Werra, 1981).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa siklus putaran, dibaca persis dalam pakem cabang Teori Bilangan: resiprositas kuadratik lemma Gauss dan jacobi komposit. Istilah penyusunnya — memeriksa siklus putaran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menyusun jadwal peserta ganjil. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Karena setiap tim memainkan $n-1$ laga (bilangan genap!), jumlah laga kandang dan tandang bisa dibuat <em>tepat sama</em> untuk seluruh peserta tanpa satu pun selisih!</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa siklus putaran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa siklus putaran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Untuk tiap pasangan $\{i, j\}$ pada putaran $r$ ($i, j \in Z_n$), hitung selisih siklis $d = (j - i) \bmod n$. Jika $1 \le d \le (n-1)/2$, tetapkan $i$ sebagai tuan rumah; selain itu $j$ sebagai tuan rumah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menyusun jadwal peserta ganjil yang memuat memeriksa siklus putaran: diketahui dan ditanyakan ditulis lebih dulu, pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius diterapkan pada memeriksa siklus putaran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa siklus putaran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa siklus putaran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: untuk $n=5$ ($(n-1)/2 = 2$), tim $0$ menjadi tuan rumah saat melawan $d \in \{1, 2\}$ (tim $1$ dan $2$) dan bertandang saat melawan tim $3$ dan $4$ — tepat $2$ kandang dan $2$ tandang bagi setiap tim! Latihan: verifikasi keseimbangan kandang-tandang untuk $n=7$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini menyusun jadwal peserta ganjil dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menyusun pasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Keseimbangan kandang-tandang sempurna untuk $n$ ganjil (de Werra, 1981).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun pasangan" sebagai bekal masuk; tanpa bekal itu, memeriksa siklus putaran kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menyusun jadwal peserta ganjil untuk dipakai pada bab berikutnya, "Peran kongruensi pada putaran". Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem pseudoprima Carmichael 561 dan uji Fermat basis a dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menghubungkan pembahasan ke Bab 5. <em>Sumber:</em> de Werra, D. (1981), <em>Scheduling in Sports</em>, North-Holland Mathematics Studies 59, 381&ndash;395 (DOI: 10.1016/S0304-0208(08)73478-9).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira keseimbangan sempurna $50:50$ bisa tercapai pada SRR dengan jumlah tim genap.</p>
 
   </details>
 
@@ -1017,229 +707,197 @@
 <details>
 <summary><h2>Bab 5: Peran kongruensi pada putaran</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Penjadwalan Round-Robin dan Periode melalui Kongruensi" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peran kongruensi pada putaran sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Peran kongruensi pada putaran secara terstruktur melalui: Fungsi pasangan $g(r, i) \equiv r - i \pmod{m}$ sebagai involusi, Mengapa setiap tim bertemu lawan berbeda di tiap putaran, Menggeser indeks putaran dengan urutan permutasi $\sigma$, Peran syarat $\gcd(2, m) = 1$ dan kegagalan bila $m$ genap, Representasi modular alternatif melalui selisih $(j - i) \equiv d \pmod{n}$, Mengonversi indeks $0$-based ke label tim $1$-based. Seluruh jadwal dan angka numerik diverifikasi dengan konstruksi modular Python.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Fungsi pasangan $g(r, i) \equiv r - i \pmod{m}$ sebagai involusi</h3></summary>
 
+  <p><strong>Catatan:</strong> Membuktikan sifat simetris $g(r, g(r, i)) = i$ untuk setiap putaran $r$ dalam kerangka Peran kongruensi pada putaran.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian peran kongruensi pada putaran. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam peran kongruensi pada putaran.</p>
+  <p>Membuktikan sifat simetris $g(r, g(r, i)) = i$ untuk setiap putaran $r$ serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam peran kongruensi pada putaran</li>
-    <li>Kerangka: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; dimensi hitung terkait: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Membuktikan sifat simetris $g(r, g(r, i)) = i$ untuk setiap putaran $r$.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Fondasi aljabar fungsi lawan satu putaran.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Teori Bilangan: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peran kongruensi pada putaran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Untuk setiap putaran tetap $r \in Z_m$, fungsi lawan $g_r(i) = (r - i) \bmod m$ bersifat involusi: bila $i$ melawan $j$, maka $j = r - i \implies g_r(j) = r - (r - i) = i$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Substitusikan $g_r(i)$ kembali ke dalam $g_r$: $g_r(g_r(i)) \equiv r - (r - i) \equiv i \pmod{m}$. Sifat ini menjamin tidak pernah ada pasangan searah yang bertentangan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peran kongruensi pada putaran yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10 diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: pada $m=7, r=3$: $g_3(1) = 2$ dan $g_3(2) = 1$; $g_3(5) = 5$ (titik tetap, <em>bye</em> atau jangkar). Latihan: uji sifat involusi pada $m=9, r=4$ untuk seluruh $i \in Z_9$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini peran kongruensi pada putaran dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fondasi aljabar fungsi lawan satu putaran.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian peran kongruensi pada putaran. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem resiprositas kuadratik lemma Gauss dan jacobi komposit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian peran kongruensi pada putaran. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam peran kongruensi pada putaran</li>
-    <li>Kerangka: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; kerangka kerja terkait: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Teori Bilangan: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peran kongruensi pada putaran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peran kongruensi pada putaran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem resiprositas kuadratik lemma Gauss dan jacobi komposit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
+  <p>Subbab ini melanjutkan Bab 4 dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Lambers, R. (2022), <em>Fairness and Flexibility in Sport Scheduling</em>, TU Eindhoven (<a href="https://pure.tue.nl/ws/files/222621908/20221111_Lambers_hf.pdf">pure.tue.nl</a>).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peran kongruensi pada putaran. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menggunakan fungsi geser $g_r(i) = (i + r) \bmod m$ yang bukan involusi (tidak simetris!).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>B. Mengapa setiap tim bertemu lawan berbeda di tiap putaran</h3></summary>
 
+  <p><strong>Catatan:</strong> Membuktikan $g_{r_1}(i) = g_{r_2}(i) \implies r_1 = r_2$ dalam kerangka Peran kongruensi pada putaran.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian peran kongruensi pada putaran. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam peran kongruensi pada putaran.</p>
+  <p>Membuktikan $g_{r_1}(i) = g_{r_2}(i) \implies r_1 = r_2$ serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam peran kongruensi pada putaran</li>
-    <li>Kerangka: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; dimensi hitung terkait: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Membuktikan $g_{r_1}(i) = g_{r_2}(i) \implies r_1 = r_2$.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Bukti tidak adanya duplikasi lawan antarputaran.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Teori Bilangan: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada peran kongruensi pada putaran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Untuk tim tetap $i$, bila $i$ bertemu lawan yang sama pada putaran $r_1$ dan $r_2$, maka $r_1 - i \equiv r_2 - i \pmod{m}$, yang langsung menghasilkan $r_1 \equiv r_2 \pmod{m}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Gunakan pencoretan $-i$ di kedua sisi kongruensi untuk menunjukkan $r \mapsto g_r(i)$ adalah bijeksi antara putaran dan lawan (termasuk jangkar/<em>bye</em> saat $r \equiv 2i$).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peran kongruensi pada putaran yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem pseudoprima Carmichael 561 dan uji Fermat basis a diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: untuk $m=5$ dan tim $i=2$, nilai $g_r(2)$ saat $r=0,1,2,3,4$ berturut-turut adalah $(3, 4, 0, 1, 2)$ — semua $5$ nilai berbeda tepat satu kali! Latihan: tulis barisan $g_r(3)$ untuk $m=7$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam peran kongruensi pada putaran. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Bukti tidak adanya duplikasi lawan antarputaran.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem resiprositas kuadratik lemma Gauss dan jacobi komposit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> de Werra, D. (1981), <em>Scheduling in Sports</em>, North-Holland Mathematics Studies 59, 381&ndash;395 (DOI: 10.1016/S0304-0208(08)73478-9).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (akar primitif, indeks log diskret, dan periode desimal = ordo 10); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengabaikan pencocokan titik tetap $g_r(i)=i$ sebagai pertemuan dengan jangkar/<em>bye</em>.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>C. Menggeser indeks putaran dengan urutan permutasi $\sigma$</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengubah urutan hari pertandingan tanpa merusak keabsahan SRR dalam kerangka Peran kongruensi pada putaran.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian peran kongruensi pada putaran. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengubah urutan hari pertandingan tanpa merusak keabsahan SRR serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam peran kongruensi pada putaran</li>
-    <li>Kerangka: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; kerangka kerja terkait: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Mengubah urutan hari pertandingan tanpa merusak keabsahan SRR.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Manipulasi urutan putaran untuk optimasi istirahat dan siaran.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Teori Bilangan — kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peran kongruensi pada putaran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Karena setiap putaran $R_r$ independen terhadap urutan waktu dalam hal kelengkapan pasangan, sembarang permutasi $\sigma$ atas $\{0, 1, \dots, m-1\}$ menghasilkan jadwal SRR sah baru.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Definisikan jadwal baru $R'_t = R_{\sigma(t)}$ misalnya dengan menggeser putaran berjarak $s$ koprima terhadap $m$: $\sigma(t) = (s \cdot t) \bmod m$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peran kongruensi pada putaran diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: untuk $m=7$ dan langkah $s=2$ ($\gcd(2,7)=1$), urutan putaran menjadi $(0, 2, 4, 6, 1, 3, 5)$ yang sering dipakai untuk memperbaiki pola kandang-tandang. Latihan: buat permutasi putaran $m=5$ dengan langkah $s=3$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini peran kongruensi pada putaran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa siklus putaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Manipulasi urutan putaran untuk optimasi istirahat dan siaran.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa siklus putaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan peran kongruensi pada putaran dengan pakem resiprositas kuadratik lemma Gauss dan jacobi komposit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa siklus putaran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa siklus putaran secara tepat dalam rangkaian peran kongruensi pada putaran. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa siklus putaran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa siklus putaran dalam peran kongruensi pada putaran</li>
-    <li>Kerangka: faktorisasi prima unik dan Euclid-Bezout substitusi mundur; dimensi hitung terkait: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa siklus putaran dipahami mengikuti pakem cabang Teori Bilangan — kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Unsur istilah yang menyusunnya (memeriksa siklus putaran) diurai lebih dulu, sebab kekeliruan pada peran kongruensi pada putaran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa siklus putaran bertumpu pada pakem cabang ini: pseudoprima Carmichael 561 dan uji Fermat basis a. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa siklus putaran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peran kongruensi pada putaran diambil kasus yang memuat memeriksa siklus putaran, lalu memeriksa siklus putaran dikerjakan mengikuti pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa siklus putaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa siklus putaran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peran kongruensi pada putaran. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa siklus putaran kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peran kongruensi pada putaran untuk dipakai pada bab berikutnya, "Menentukan lawan pada putaran tertentu". Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan peran kongruensi pada putaran dengan pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Rasmussen, R. V., &amp; Trick, M. A. (2008), <em>Round robin scheduling &ndash; a survey</em>, European Journal of Operational Research 188(3), 617&ndash;636.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa siklus putaran, kekeliruan khas pembaca adalah tertukar antara memeriksa siklus putaran dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Memilih langkah $s$ yang tidak koprima dengan $m$ (mis. $s=3$ pada $m=6$) sehingga ada putaran hilang dan berulang.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Peran syarat $\gcd(2, m) = 1$ dan kegagalan bila $m$ genap</h3></summary>
+
+  <p><strong>Catatan:</strong> Menganalisis mengapa aturan $i+j \equiv r \pmod{m}$ rusak saat $m$ genap dalam kerangka Peran kongruensi pada putaran.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menganalisis mengapa aturan $i+j \equiv r \pmod{m}$ rusak saat $m$ genap serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Menganalisis mengapa aturan $i+j \equiv r \pmod{m}$ rusak saat $m$ genap.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Batas struktural aturan kongruensi penjumlahan.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika $m$ genap, persamaan $2i \equiv r \pmod{m}$ tidak memiliki solusi saat $r$ ganjil, dan memiliki <em>dua</em> solusi ($i$ dan $i + m/2$) saat $r$ genap. Akibatnya jadwal kehilangan sifat tunggal <em>bye</em>/jangkar.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tunjukkan pada $m=6$: untuk $r=0$, baik $i=0$ maupun $i=3$ memenuhi $2i \equiv 0 \pmod{6}$ sehingga ada dua titik tetap; untuk $r=1$, tidak ada titik tetap sama sekali.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: $m=6$ gagal menghasilkan 1-faktorisasi sempurna lewat $i+j \equiv r \pmod{6}$ karena $\gcd(2,6)=2$. Itu sebabnya untuk $n=6$ tim kita wajib memakai $m=n-1=5$ (ganjil!). Latihan: periksa solusi $2i \equiv r \pmod{8}$ untuk $r=0,1,2$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Batas struktural aturan kongruensi penjumlahan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Wikipedia, <em>Graph factorization</em> (1-factorization of complete graphs, <a href="https://en.wikipedia.org/wiki/Graph_factorization">en.wikipedia.org</a>).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba memasang $i+j \equiv r \pmod{n}$ langsung pada $n$ genap.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Representasi modular alternatif melalui selisih $(j - i) \equiv d \pmod{n}$</h3></summary>
+
+  <p><strong>Catatan:</strong> Memahami metode putaran berbasis jarak melingkar tetap (<em>difference method</em>) dalam kerangka Peran kongruensi pada putaran.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memahami metode putaran berbasis jarak melingkar tetap (<em>difference method</em>) serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Memahami metode putaran berbasis jarak melingkar tetap (<em>difference method</em>).</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Kaitan geometri poligon dengan kelas selisih kongruensi (1-faktorisasi graf).</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk putaran berbasis jarak tetap $d$, setiap selisih $d$ dipasangkan jika $2d \not\equiv 0 \pmod{m}$. Pada $n$ genap, konstruksi ini memetakan langsung ke dekomposisi tepi poligon beraturan $K_n$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Catat pasangan dengan jarak melingkar $d$ sebagai sisi-sisi sejajar dalam poligon beraturan bersisi $m = n-1$; setiap arah kemiringan sisi mewakili satu putaran berbeda.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada heptagon beraturan ($m=7$ untuk $n=8$), terdapat $7$ arah kemiringan sisi sejajar; tiap arah memuat $3$ pasang sejajar ditambah $1$ garis dari titik pusat ke simpul tunggal yang tersisa. Latihan: sebutkan jumlah garis sejajar per arah untuk $n=10$ ($m=9$).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Kaitan geometri poligon dengan kelas selisih kongruensi (1-faktorisasi graf).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Wikipedia, <em>Graph factorization</em> (1-factorization of complete graphs, <a href="https://en.wikipedia.org/wiki/Graph_factorization">en.wikipedia.org</a>).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira seluruh $m$ jarak $d=0,\dots,m-1$ masing-masing menghasilkan satu putaran lengkap.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Mengonversi indeks $0$-based ke label tim $1$-based</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghindari kesalahan <em>off-by-one</em> saat menerapkan rumus modulo ke daftar tim nyata dalam kerangka Peran kongruensi pada putaran.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghindari kesalahan <em>off-by-one</em> saat menerapkan rumus modulo ke daftar tim nyata serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Menghindari kesalahan <em>off-by-one</em> saat menerapkan rumus modulo ke daftar tim nyata.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Disiplin pengindeksan untuk mencegah bug implementasi.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Aritmetik modulo bekerja paling bersih pada $Z_m = \{0, 1, \dots, m-1\}$, sementara daftar tim nyata bernomor $\{1, 2, \dots, m\}$. Konversi bolak-balik menggunakan $i_0 = i_1 - 1$ dan $i_1 = i_0 + 1$ (dengan jangkar $n$ tetap $n$).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Selalu lakukan tiga tahap tegas: (1) geser ke $0$-based; (2) hitung $j_0 = (r_0 - i_0) \bmod m$; (3) geser kembali $+1$ ke label tim nyata.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada $n=8$ ($m=7$), tim $3$ ($i_0=2$) di Putaran ke-$5$ ($r_0=4$): $j_0 = (4 - 2) \bmod 7 = 2 = i_0$, sehingga tim $3$ melawan jangkar tim $8$! Latihan: cari lawan tim $6$ di Putaran ke-$3$ untuk $n=8$ memakai konversi $0$-based.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Disiplin pengindeksan untuk mencegah bug implementasi.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menghubungkan pembahasan ke Bab 6. <em>Sumber:</em> Lambers, R. (2022), <em>Fairness and Flexibility in Sport Scheduling</em>, TU Eindhoven (<a href="https://pure.tue.nl/ws/files/222621908/20221111_Lambers_hf.pdf">pure.tue.nl</a>).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencampur nomor putaran $1$-based dengan indeks tim $0$-based di dalam satu kongruensi.</p>
 
   </details>
 
@@ -1248,229 +906,165 @@
 <details>
 <summary><h2>Bab 6: Menentukan lawan pada putaran tertentu</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Penjadwalan Round-Robin dan Periode melalui Kongruensi" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menentukan lawan pada putaran tertentu sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Menentukan lawan pada putaran tertentu secara terstruktur melalui: Rumus cepat O(1) lawan tim $a$ di putaran $r$ ($n$ genap), Rumus cepat O(1) lawan tim $a$ di putaran $r$ ($n$ ganjil), Pertanyaan balik: di putaran mana tim $a$ bertemu tim $b$?, Menentukan jadwal lengkap satu tim saja, Verifikasi silang tiga arah (tim-putaran-lawan). Seluruh jadwal dan angka numerik diverifikasi dengan konstruksi modular Python.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Rumus cepat O(1) lawan tim $a$ di putaran $r$ ($n$ genap)</h3></summary>
 
+  <p><strong>Catatan:</strong> Menghitung langsung lawan tanpa harus menyusun seluruh tabel jadwal dalam kerangka Menentukan lawan pada putaran tertentu.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian menentukan lawan pada putaran tertentu. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghitung langsung lawan tanpa harus menyusun seluruh tabel jadwal serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam menentukan lawan pada putaran tertentu</li>
-    <li>Kerangka: pseudoprima Carmichael 561 dan uji Fermat basis a; dimensi hitung terkait: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Menghitung langsung lawan tanpa harus menyusun seluruh tabel jadwal.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Kueri langsung $O(1)$ pada jadwal kanonik genap.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Teori Bilangan — faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menentukan lawan pada putaran tertentu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Untuk $n$ genap ($m=n-1$), jangkar $n$ selalu melawan $((r_0 \cdot (n/2)) \bmod m) + 1$ (karena $2^{-1} \equiv n/2 \pmod{n-1}$). Tim non-jangkar $a_0$ melawan $b_0 = (r_0 - a_0) \bmod m$, atau melawan jangkar $n$ bila $b_0 = a_0$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Konversi $r_0 = r - 1$. Jika $a = n$, hitung $b_0 = (r_0 \cdot (n/2)) \bmod (n-1)$ lalu kembalikan $b_0 + 1$. Jika $a < n$, hitung $b_0 = (r_0 - (a-1)) \bmod (n-1)$; bila $b_0 = a-1$ kembalikan $n$, selain itu $b_0 + 1$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menentukan lawan pada putaran tertentu diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: pada $n=10$ ($m=9, n/2=5$), siapa lawan tim $10$ di Putaran $7$ ($r_0=6$)? Hitung $b_0 = 6 \cdot 5 \bmod 9 = 3$, jadi tim $10$ melawan tim $4$! Cek: $a_0=3, 2(3)=6=r_0$. Latihan: cari lawan tim $5$ di Putaran $4$ untuk $n=10$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menentukan lawan pada putaran tertentu. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kueri langsung $O(1)$ pada jadwal kanonik genap.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian menentukan lawan pada putaran tertentu. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan menentukan lawan pada putaran tertentu dengan pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian menentukan lawan pada putaran tertentu. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menentukan lawan pada putaran tertentu.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam menentukan lawan pada putaran tertentu</li>
-    <li>Kerangka: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; kerangka kerja terkait: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Teori Bilangan: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada menentukan lawan pada putaran tertentu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menentukan lawan pada putaran tertentu yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem pseudoprima Carmichael 561 dan uji Fermat basis a diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menentukan lawan pada putaran tertentu. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini melanjutkan Bab 5 dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Lambers, R. (2022), <em>Fairness and Flexibility in Sport Scheduling</em>, TU Eindhoven (<a href="https://pure.tue.nl/ws/files/222621908/20221111_Lambers_hf.pdf">pure.tue.nl</a>).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Lupa mengecek cabang $b_0 = a_0$ sehingga menyimpulkan suatu tim melawan dirinya sendiri.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>B. Rumus cepat O(1) lawan tim $a$ di putaran $r$ ($n$ ganjil)</h3></summary>
 
+  <p><strong>Catatan:</strong> Menemukan lawan langsung atau status <em>bye</em> tanpa membangun matriks dalam kerangka Menentukan lawan pada putaran tertentu.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menentukan lawan pada putaran tertentu. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menentukan lawan pada putaran tertentu.</p>
+  <p>Menemukan lawan langsung atau status <em>bye</em> tanpa membangun matriks serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam menentukan lawan pada putaran tertentu</li>
-    <li>Kerangka: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; dimensi hitung terkait: faktorisasi prima unik dan Euclid-Bezout substitusi mundur</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Menemukan lawan langsung atau status <em>bye</em> tanpa membangun matriks.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Kueri langsung $O(1)$ untuk turnamen ganjil.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Teori Bilangan: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada menentukan lawan pada putaran tertentu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Untuk $n$ ganjil, hitung $b_0 = (r_0 - a_0) \bmod n$. Jika $b_0 = a_0$, tim $a$ sedang <em>bye</em> pada putaran $r$; selain itu tim $a$ bertanding melawan $b_0 + 1$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Tetapkan $a_0 = a - 1$, $r_0 = r - 1$, lalu hitung $b_0 = (r_0 - a_0) \bmod n$. Tafsirkan $b_0 = a_0$ sebagai istirahat (<em>bye</em>).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menentukan lawan pada putaran tertentu yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: pada $n=11$, tim $4$ ($a_0=3$) di Putaran $7$ ($r_0=6$): $b_0 = (6 - 3) \bmod 11 = 3 = a_0$, jadi tim $4$ sedang <em>bye</em>! Di Putaran $8$ ($r_0=7$): $b_0 = 4$, jadi melawan tim $5$. Latihan: cari lawan tim $9$ di Putaran $5$ untuk $n=11$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menentukan lawan pada putaran tertentu. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kueri langsung $O(1)$ untuk turnamen ganjil.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> de Werra, D. (1981), <em>Scheduling in Sports</em>, North-Holland Mathematics Studies 59, 381&ndash;395 (DOI: 10.1016/S0304-0208(08)73478-9).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Melakukan pembulatan negatif yang salah saat $r_0 < a_0$ (mis. $2 - 8 \bmod 11$ harus $5$, bukan $-6$).</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>C. Pertanyaan balik: di putaran mana tim $a$ bertemu tim $b$?</h3></summary>
 
+  <p><strong>Catatan:</strong> Menyelesaikan kongruensi balik $r_0 \equiv a_0 + b_0 \pmod{m}$ dalam kerangka Menentukan lawan pada putaran tertentu.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian menentukan lawan pada putaran tertentu. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyelesaikan kongruensi balik $r_0 \equiv a_0 + b_0 \pmod{m}$ serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam menentukan lawan pada putaran tertentu</li>
-    <li>Kerangka: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); kerangka kerja terkait: faktorisasi prima unik dan Euclid-Bezout substitusi mundur</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Menyelesaikan kongruensi balik $r_0 \equiv a_0 + b_0 \pmod{m}$.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Kueri invers pasangan-ke-putaran dalam $O(1)$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Teori Bilangan: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menentukan lawan pada putaran tertentu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Mengingat aturan pasangan adalah $a_0 + b_0 \equiv r_0 \pmod{m}$, mengetahui dua tim $a$ dan $b$ langsung menentukan secara unik nomor putaran tempat mereka bertemu!</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Jika salah satu adalah jangkar $n$ (katakan $b=n$), hitung $r_0 = 2(a-1) \bmod (n-1)$ dan kembalikan $r_0 + 1$. Jika keduanya non-jangkar, hitung $r_0 = ((a-1)+(b-1)) \bmod m$ dan kembalikan $r_0 + 1$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem resiprositas kuadratik lemma Gauss dan jacobi komposit pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: pada $n=8$ ($m=7$), kapan tim $3$ ($a_0=2$) bertemu tim $6$ ($b_0=5$)? Hitung $r_0 = (2+5) \bmod 7 = 0$, sehingga mereka bertemu di **Putaran $1$**! Cek <code>r8[0]</code>: $(3,6)$ ada di $R_1$! Latihan: cari putaran pertemuan tim $4$ dan tim $8$ pada $n=8$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini menentukan lawan pada putaran tertentu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menyusun pasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kueri invers pasangan-ke-putaran dalam $O(1)$.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun pasangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menyusun pasangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun pasangan secara tepat dalam rangkaian menentukan lawan pada putaran tertentu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menyusun pasangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun pasangan dalam menentukan lawan pada putaran tertentu</li>
-    <li>Kerangka: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; dimensi hitung terkait: faktorisasi prima unik dan Euclid-Bezout substitusi mundur</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menyusun pasangan sebagaimana dirumuskan pakem cabang Teori Bilangan: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Istilah penyusunnya — latihan menyusun pasangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menentukan lawan pada putaran tertentu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menyusun pasangan diringkas oleh pakem cabang berikut: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menyusun pasangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menyusun pasangan dari awal sampai akhir: rumusan soal, penerapan pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10 pada latihan menyusun pasangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menyusun pasangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menyusun pasangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menentukan lawan pada putaran tertentu. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menyusun pasangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menentukan lawan pada putaran tertentu untuk dipakai pada bab berikutnya, "Memeriksa keadilan jadwal". Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menyusun pasangan sebagai bahan mentahnya.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Rasmussen, R. V., &amp; Trick, M. A. (2008), <em>Round robin scheduling &ndash; a survey</em>, European Journal of Operational Research 188(3), 617&ndash;636.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menyusun pasangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menentukan lawan pada putaran tertentu. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Lupa menggunakan $2a_0 \bmod m$ saat salah satu tim merupakan jangkar $n$.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Menentukan jadwal lengkap satu tim saja</h3></summary>
+
+  <p><strong>Catatan:</strong> Menyusun urutan seluruh lawan tim $a$ dari Putaran $1$ sampai selesai dalam kerangka Menentukan lawan pada putaran tertentu.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyusun urutan seluruh lawan tim $a$ dari Putaran $1$ sampai selesai serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Menyusun urutan seluruh lawan tim $a$ dari Putaran $1$ sampai selesai.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Ekstraksi kalender pribadi satu peserta secara efisien.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk satu tim tetap $a$, barisan lawannya mengikuti deret aritmetik mundur dengan beda $-1 \pmod{m}$ (diselingi jangkar $n$ atau <em>bye</em> tepat di saat $r_0 = 2a_0$).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Loop $r_0 = 0, \dots, m-1$ dan catat $b_0 = (r_0 - a_0) \bmod m$; konversi ke label $1$-based dan ganti $a$ dengan $n$ (genap) atau <em>bye</em> (ganjil).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada $n=8$ ($m=7$), urutan lawan tim $2$ ($a_0=1$) untuk $R_1..R_7$ adalah: $(7, 1, 8, 3, 4, 5, 6)$ — perhatikan tim $2$ bertemu $8$ di $R_3$ ($r_0=2=2(1)$). Latihan: tuliskan urutan lawan tim $5$ untuk $n=8$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ekstraksi kalender pribadi satu peserta secara efisien.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Lambers, R. (2022), <em>Fairness and Flexibility in Sport Scheduling</em>, TU Eindhoven (<a href="https://pure.tue.nl/ws/files/222621908/20221111_Lambers_hf.pdf">pure.tue.nl</a>).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melewatkan pergeseran modulo saat melompat dari $0$ mundur ke $m-1$.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Verifikasi silang tiga arah (tim-putaran-lawan)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjaga konsistensi dua arah dengan menguji $g_r(g_r(a)) = a$ dalam kerangka Menentukan lawan pada putaran tertentu.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjaga konsistensi dua arah dengan menguji $g_r(g_r(a)) = a$ serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Menjaga konsistensi dua arah dengan menguji $g_r(g_r(a)) = a$.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Prosedur pengecekan mandiri dalam hitungan detik.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tiga relasi wajib selalu sinkron: (1) $a$ lawan $b$ di $r$; (2) $b$ lawan $a$ di $r$; dan (3) waktu temu $(a, b)$ tepat sama dengan $r$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Setelah menjawab kueri $b = g_r(a)$, verifikasi cepat bahwa $a_0 + b_0 \equiv r_0 \pmod{m}$ (atau $2a_0 \equiv r_0$ jika $b=n$).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada $n=12$ ($m=11$), klaim tim $5$ ($a_0=4$) lawan tim $9$ ($b_0=8$) di Putaran $2$ ($r_0=1$): cek $4+8 = 12 \equiv 1 \pmod{11}$ — terverifikasi tepat! Latihan: audit klaim tim $3$ lawan tim $7$ di Putaran $6$ untuk $n=10$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Prosedur pengecekan mandiri dalam hitungan detik.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menghubungkan pembahasan ke Bab 7. <em>Sumber:</em> de Werra, D. (1981), <em>Scheduling in Sports</em>, North-Holland Mathematics Studies 59, 381&ndash;395 (DOI: 10.1016/S0304-0208(08)73478-9).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Hanya menghitung satu arah tanpa mengecek kembali penjumlahan $a_0 + b_0 \bmod m$.</p>
 
   </details>
 
@@ -1479,275 +1073,165 @@
 <details>
 <summary><h2>Bab 7: Memeriksa keadilan jadwal</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Penjadwalan Round-Robin dan Periode melalui Kongruensi" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan memeriksa keadilan jadwal sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Memeriksa keadilan jadwal secara terstruktur melalui: Menghitung jumlah laga kandang dan tandang tiap tim, Mengidentifikasi break (dua kandang atau dua tandang beruntun), Teorema batas bawah break de Werra: minimal $n - 2$ ($n$ genap), Memeriksa keadilan waktu istirahat dan jarak antar-bye, Mengukur keadilan slot waktu atau lapangan unggulan. Seluruh jadwal dan angka numerik diverifikasi dengan konstruksi modular Python.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Menghitung jumlah laga kandang dan tandang tiap tim</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengaudit keseimbangan total bermain di kandang (<em>home</em>) vs tandang (<em>away</em>) dalam kerangka Memeriksa keadilan jadwal.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian memeriksa keadilan jadwal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengaudit keseimbangan total bermain di kandang (<em>home</em>) vs tandang (<em>away</em>) serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam memeriksa keadilan jadwal</li>
-    <li>Kerangka: akar primitif, indeks log diskret, dan periode desimal = ordo 10; dimensi hitung terkait: pseudoprima Carmichael 561 dan uji Fermat basis a</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Mengaudit keseimbangan total bermain di kandang (<em>home</em>) vs tandang (<em>away</em>).</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Keadilan global kandang-tandang (de Werra, 1981).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Teori Bilangan — parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di memeriksa keadilan jadwal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Untuk $n$ ganjil, jadwal adil sempurna menuntut setiap tim tepat memiliki $(n-1)/2$ laga kandang dan $(n-1)/2$ laga tandang. Untuk $n$ genap (ganjil laga per tim), batas terbaiknya separuh tim punya $n/2$ kandang dan separuhnya punya $n/2 - 1$ kandang.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Susun tabel $n$ baris berisi dua penghitung <code>Kandang</code> dan <code>Tandang</code> dari seluruh putaran; pastikan $|K_i - T_i| \le 1$ untuk setiap tim $i$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi memeriksa keadilan jadwal diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem pseudoprima Carmichael 561 dan uji Fermat basis a sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: pada $n=8$ ($7$ laga per tim), keseimbangan terbaik membagi $4$ tim menjadi $(4K, 3T)$ dan $4$ tim menjadi $(3K, 4T)$. Latihan: hitung distribusi $(K, T)$ pada jadwal $n=4$ yang Anda rancang.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam memeriksa keadilan jadwal. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Keadilan global kandang-tandang (de Werra, 1981).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian memeriksa keadilan jadwal. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan memeriksa keadilan jadwal dengan pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian memeriksa keadilan jadwal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam memeriksa keadilan jadwal</li>
-    <li>Kerangka: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); kerangka kerja terkait: pseudoprima Carmichael 561 dan uji Fermat basis a</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Teori Bilangan — penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada memeriksa keadilan jadwal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi memeriksa keadilan jadwal diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam memeriksa keadilan jadwal. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan memeriksa keadilan jadwal dengan pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini melanjutkan Bab 6 dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> de Werra, D. (1981), <em>Scheduling in Sports</em>, North-Holland Mathematics Studies 59, 381&ndash;395 (DOI: 10.1016/S0304-0208(08)73478-9).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menganggap selisih $2$ laga kandang (mis. $5K, 2T$) masih wajar pada turnamen SRR.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>B. Mengidentifikasi break (dua kandang atau dua tandang beruntun)</h3></summary>
 
+  <p><strong>Catatan:</strong> Memahami definisi <em>break</em> sebagai gangguan pola selang-seling H-A-H-A dalam kerangka Memeriksa keadilan jadwal.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian memeriksa keadilan jadwal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memahami definisi <em>break</em> sebagai gangguan pola selang-seling H-A-H-A serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam memeriksa keadilan jadwal</li>
-    <li>Kerangka: resiprositas kuadratik lemma Gauss dan jacobi komposit; dimensi hitung terkait: pseudoprima Carmichael 561 dan uji Fermat basis a</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Memahami definisi <em>break</em> sebagai gangguan pola selang-seling H-A-H-A.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Metrik kualitas jadwal olahraga klasik.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Teori Bilangan — resiprositas kuadratik lemma Gauss dan jacobi komposit. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada memeriksa keadilan jadwal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Suatu tim mengalami <em>break</em> pada putaran $r \ge 2$ bila status kandang/tandangnya sama persis dengan putaran $r-1$ (yaitu $HH$ atau $AA$). Total <em>break</em> jadwal adalah jumlah seluruh kejadian tersebut pada semua tim.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Ubah jadwal tiap tim menjadi untaian huruf <code>H</code> dan <code>A</code> sepanjang $T$ putaran, lalu hitung berapa kali dua huruf bersebelahan identik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi memeriksa keadilan jadwal diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: untaian <code>H A H H A A H</code> memiliki tepat $2$ <em>break</em> (posisi $3\text{-}4$ <code>HH</code> dan $5\text{-}6$ <code>AA</code>). Latihan: hitung jumlah <em>break</em> pada untaian <code>A A H A H H A</code>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam memeriksa keadilan jadwal. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Metrik kualitas jadwal olahraga klasik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan memeriksa keadilan jadwal dengan pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> de Werra, D. (1981), <em>Scheduling in Sports</em>, North-Holland Mathematics Studies 59, 381&ndash;395 (DOI: 10.1016/S0304-0208(08)73478-9).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menghitung $HHH$ sebagai $1$ <em>break</em> alih-alih $2$ <em>break</em> berturut-turut.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>C. Teorema batas bawah break de Werra: minimal $n - 2$ ($n$ genap)</h3></summary>
 
+  <p><strong>Catatan:</strong> Membuktikan mengapa jadwal $n$ genap tidak pernah bisa bebas <em>break</em> ($0$ <em>break</em>) dalam kerangka Memeriksa keadilan jadwal.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian memeriksa keadilan jadwal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membuktikan mengapa jadwal $n$ genap tidak pernah bisa bebas <em>break</em> ($0$ <em>break</em>) serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam memeriksa keadilan jadwal</li>
-    <li>Kerangka: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; kerangka kerja terkait: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Membuktikan mengapa jadwal $n$ genap tidak pernah bisa bebas <em>break</em> ($0$ <em>break</em>).</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Teorema batas bawah fundamental penjadwalan liga (de Werra, 1981).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Teori Bilangan — kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam memeriksa keadilan jadwal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Menurut de Werra (1981), untuk setiap jadwal SRR dengan $n$ genap ($n \ge 4$), paling banyak dua tim yang dapat bebas <em>break</em> (satu berpola <code>HAHA...</code> dan satu <code>FAFA/AHAH...</code>). Karena $n-2$ tim sisanya minimal mengalami $1$ <em>break</em>, total <em>break</em> minimum selalu $\ge n - 2$!</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: resiprositas kuadratik lemma Gauss dan jacobi komposit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Gunakan prinsip sarang merpati: dalam satu putaran hanya boleh ada dua pola tanpa <em>break</em> yang saling bertentangan di setiap pasangan. Dengan $n$ tim, minimal $n-2$ tim harus melanggar pola bergantian setidaknya satu kali.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi memeriksa keadilan jadwal diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: untuk $n=6$, minimal $4$ <em>break</em>; untuk $n=8$, minimal $6$ <em>break</em>; untuk $n=10$, minimal $8$ <em>break</em>. Pola kanonik de Werra mencapai batas minimum ini tepat sama! Latihan: berapa <em>break</em> minimum yang mungkin dicapai untuk liga $14$ tim?</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini memeriksa keadilan jadwal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menyusun pasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Teorema batas bawah fundamental penjadwalan liga (de Werra, 1981).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun pasangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan memeriksa keadilan jadwal dengan pakem pseudoprima Carmichael 561 dan uji Fermat basis a; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menyusun pasangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun pasangan secara tepat dalam rangkaian memeriksa keadilan jadwal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menyusun pasangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun pasangan dalam memeriksa keadilan jadwal</li>
-    <li>Kerangka: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; dimensi hitung terkait: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menyusun pasangan dipahami mengikuti pakem cabang Teori Bilangan — penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Istilah penyusunnya — latihan menyusun pasangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam memeriksa keadilan jadwal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menyusun pasangan bertumpu pada pakem cabang ini: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menyusun pasangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi memeriksa keadilan jadwal diambil kasus yang memuat latihan menyusun pasangan, lalu latihan menyusun pasangan dikerjakan mengikuti pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menyusun pasangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menyusun pasangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam memeriksa keadilan jadwal. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa siklus putaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menyusun pasangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa siklus putaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan memeriksa keadilan jadwal dengan pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> de Werra, D. (1981), <em>Scheduling in Sports</em>, North-Holland Mathematics Studies 59, 381&ndash;395 (DOI: 10.1016/S0304-0208(08)73478-9).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada latihan menyusun pasangan, kekeliruan khas pembaca adalah tertukar antara latihan menyusun pasangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Membuang waktu mencoba merancang jadwal $n=8$ dengan $0$ <em>break</em>.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa siklus putaran</h3></summary>
+  <summary><h3>D. Memeriksa keadilan waktu istirahat dan jarak antar-bye</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengaudit apakah ada tim yang dirugikan oleh rangkaian laga berat beruntun dalam kerangka Memeriksa keadilan jadwal.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa siklus putaran secara tepat dalam rangkaian memeriksa keadilan jadwal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa siklus putaran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengaudit apakah ada tim yang dirugikan oleh rangkaian laga berat beruntun serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa siklus putaran dalam memeriksa keadilan jadwal</li>
-    <li>Kerangka: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; kerangka kerja terkait: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>Mengaudit apakah ada tim yang dirugikan oleh rangkaian laga berat beruntun.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Keadilan sekunder berbasis efek <em>carry-over</em> (Lambers, 2022).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa siklus putaran sebagaimana dirumuskan pakem cabang Teori Bilangan: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Unsur istilah yang menyusunnya (memeriksa siklus putaran) diurai lebih dulu, sebab kekeliruan pada memeriksa keadilan jadwal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pada turnamen dengan <em>bye</em> ($n$ ganjil), tim yang mendapat <em>bye</em> tepat sebelum menghadapi lawan yang tidak istirahat memiliki keunggulan kebugaran. Penjadwalan adil berusaha meratakan jumlah keunggulan istirahat (<em>carry-over</em>).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa siklus putaran diringkas oleh pakem cabang berikut: pseudoprima Carmichael 561 dan uji Fermat basis a. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa siklus putaran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Buat daftar perbandingan <code>Istirahat_i - Istirahat_j</code> untuk setiap laga $(i, j)$ dan hitung selisih maksimum bagi tiap tim.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa siklus putaran dari awal sampai akhir: rumusan soal, penerapan pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur pada memeriksa siklus putaran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa siklus putaran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa siklus putaran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: jika tim $A$ menghadapi $3$ lawan yang baru saja <em>bye</em> sedangkan tim $B$ tidak pernah, terjadi ketimpangan kebugaran. Dengan permutasi putaran (Bab 5C), distribusi <em>bye</em> dapat digeser agar merata. Latihan: cek siapa yang menghadapi tim pasca-<em>bye</em> pada $n=5$ ($R_2$ sampai $R_5$).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam memeriksa keadilan jadwal. Ruang subbab sebelumnya ("Latihan menyusun pasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Keadilan sekunder berbasis efek <em>carry-over</em> (Lambers, 2022).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun pasangan" sebagai bekal masuk; tanpa bekal itu, memeriksa siklus putaran kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal memeriksa keadilan jadwal untuk dipakai pada bab berikutnya, "Siklus periode kegiatan". Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa siklus putaran sebagai bahan mentahnya.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Lambers, R. (2022), <em>Fairness and Flexibility in Sport Scheduling</em>, TU Eindhoven (<a href="https://pure.tue.nl/ws/files/222621908/20221111_Lambers_hf.pdf">pure.tue.nl</a>).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa siklus putaran rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam memeriksa keadilan jadwal. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pseudoprima Carmichael 561 dan uji Fermat basis a, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Hanya memantau total jumlah <em>bye</em> tanpa melihat urutan lawan yang baru istirahat.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Mengukur keadilan slot waktu atau lapangan unggulan</h3></summary>
+
+  <p><strong>Catatan:</strong> Memastikan setiap tim mendapat jatah jam utama dan lapangan terbaik secara seimbang dalam kerangka Memeriksa keadilan jadwal.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memastikan setiap tim mendapat jatah jam utama dan lapangan terbaik secara seimbang serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Memastikan setiap tim mendapat jatah jam utama dan lapangan terbaik secara seimbang.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Pemanfaatan kongruensi untuk rotasi alokasi fasilitas.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bila ada $L$ lapangan berbeda kualitasnya (misalnya Lapangan Utama vs Lapangan Luar), jadwal adil mendistribusikan setiap tim ke Lapangan Utama kira-kira $\lfloor T_{\text{laga}} / (n \cdot L) \rfloor$ kali.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Geser urutan pasangan di dalam tiap putaran sebesar $+1 \pmod{L}$ secara siklis antarputaran (<em>cyclic shift</em>) sehingga setiap tim berputar mengunjungi semua lapangan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: untuk $n=6$ ($3$ lapangan per putaran), dengan pergeseran siklis lapangan antarputaran, setiap tim bermain hampir merata ($1$ atau $2$ kali) di Lapangan $1, 2,$ dan $3$. Latihan: susun rotasi lapangan untuk $n=4$ dengan $2$ lapangan.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pemanfaatan kongruensi untuk rotasi alokasi fasilitas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menghubungkan pembahasan ke Bab 8. <em>Sumber:</em> Kendall, G., Knust, S., Ribeiro, C. C., &amp; Urrutia, S. (2010), <em>Scheduling in sports: An annotated bibliography</em>, Computers &amp; Operations Research (DOI: 10.1016/j.cor.2009.05.013).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Selalu menaruh laga yang memuat tim $1$ di Lapangan Utama pada semua putaran.</p>
 
   </details>
 
@@ -1756,223 +1240,165 @@
 <details>
 <summary><h2>Bab 8: Siklus periode kegiatan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Penjadwalan Round-Robin dan Periode melalui Kongruensi" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan siklus periode kegiatan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Siklus periode kegiatan secara terstruktur melalui: Menggabungkan SRR dengan periode mingguan (modulo 7), Memodelkan liga DRR bercermin (mirrored schedule), Pola DRR Prancis (French scheme) untuk menghindari break sambungan, Menyelaraskan dua siklus kegiatan independen memakai KPK, Menangani jeda libur atau slot cadangan secara periodik. Seluruh jadwal dan angka numerik diverifikasi dengan konstruksi modular Python.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Menggabungkan SRR dengan periode mingguan (modulo 7)</h3></summary>
 
+  <p><strong>Catatan:</strong> Memetakan putaran $R_t$ ke hari nyata dalam siklus pekanan dalam kerangka Siklus periode kegiatan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian siklus periode kegiatan. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam siklus periode kegiatan.</p>
+  <p>Memetakan putaran $R_t$ ke hari nyata dalam siklus pekanan serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam siklus periode kegiatan</li>
-    <li>Kerangka: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; dimensi hitung terkait: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Memetakan putaran $R_t$ ke hari nyata dalam siklus pekanan.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Sinkronisasi jadwal turnamen dengan kalender mingguan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Teori Bilangan — akar primitif, indeks log diskret, dan periode desimal = ordo 10. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada siklus periode kegiatan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Jika putaran berlangsung setiap $d$ hari mulai dari hari indeks $h_0 \in Z_7$, maka putaran $R_t$ jatuh pada hari $h_t = (h_0 + d \cdot t) \bmod 7$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Hitung $h_t = (h_0 + d \cdot t) \bmod 7$ untuk $t = 0, \dots, T-1$. Apabila $\gcd(d, 7) = 1$, tujuh putaran pertama tersebar tepat merata satu kali di setiap hari Senin hingga Minggu.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi siklus periode kegiatan diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: turnamen dimulai Sabtu ($h_0=6$) tiap $d=3$ hari: putaran $1..7$ jatuh di Sabtu ($6$), Selasa ($2$), Jumat ($5$), Senin ($1$), Kamis ($4$), Minggu ($0$), Rabu ($3$) — merata sempurna! Latihan: petakan $8$ putaran bila dimulai Senin ($1$) setiap $d=2$ hari.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini siklus periode kegiatan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Sinkronisasi jadwal turnamen dengan kalender mingguan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian siklus periode kegiatan. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan siklus periode kegiatan dengan pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian siklus periode kegiatan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam siklus periode kegiatan</li>
-    <li>Kerangka: faktorisasi prima unik dan Euclid-Bezout substitusi mundur; kerangka kerja terkait: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Teori Bilangan: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di siklus periode kegiatan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam siklus periode kegiatan. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
+  <p>Subbab ini melanjutkan Bab 7 dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Rasmussen, R. V., &amp; Trick, M. A. (2008), <em>Round robin scheduling &ndash; a survey</em>, European Journal of Operational Research 188(3), 617&ndash;636.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam siklus periode kegiatan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Lupa mereduksi hasil $(h_0 + dt)$ modulo $7$ setelah melewati hari Minggu.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>B. Memodelkan liga DRR bercermin (mirrored schedule)</h3></summary>
 
+  <p><strong>Catatan:</strong> Menyusun paruh kedua musim dengan membalik tuan rumah dari paruh pertama dalam kerangka Siklus periode kegiatan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian siklus periode kegiatan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyusun paruh kedua musim dengan membalik tuan rumah dari paruh pertama serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam siklus periode kegiatan</li>
-    <li>Kerangka: pseudoprima Carmichael 561 dan uji Fermat basis a; dimensi hitung terkait: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Menyusun paruh kedua musim dengan membalik tuan rumah dari paruh pertama.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Konstruksi standar liga sepak bola/olahraga profesional (Rasmussen &amp; Trick, 2008).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Teori Bilangan: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di siklus periode kegiatan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pada DRR bercermin, jika paruh pertama berisi $(R_1, \dots, R_T)$, maka paruh kedua adalah $(R_1^{\text{rev}}, \dots, R_T^{\text{rev}})$ di mana setiap laga kandang-tandang dibalik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Untuk setiap laga $(a \to b) \in R_t$, letakkan $(b \to a)$ pada $R_{t + T}$. Dengan cara ini jarak antar-pertemuan dua tim yang sama selalu konstan tepat $T$ putaran!</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: pada liga $6$ tim ($T=5$), bila tim $1$ menjamu $6$ di Putaran $1$, maka tim $6$ menjamu $1$ di Putaran $6$. Latihan: buktikan bahwa jadwal bercermin menjaga jumlah <em>break</em> total hampir tepat dua kali lipat jadwal SRR.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini siklus periode kegiatan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Konstruksi standar liga sepak bola/olahraga profesional (Rasmussen &amp; Trick, 2008).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem pseudoprima Carmichael 561 dan uji Fermat basis a; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Rasmussen, R. V., &amp; Trick, M. A. (2008), <em>Round robin scheduling &ndash; a survey</em>, European Journal of Operational Research 188(3), 617&ndash;636.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melewatkan pembalikan kandang-tandang di paruh kedua sehingga tim yang sama menjadi tuan rumah dua kali.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>C. Pola DRR Prancis (French scheme) untuk menghindari break sambungan</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengatasi lonjakan <em>break</em> di sambungan putaran $T$ ke $T+1$ dalam kerangka Siklus periode kegiatan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian siklus periode kegiatan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengatasi lonjakan <em>break</em> di sambungan putaran $T$ ke $T+1$ serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam siklus periode kegiatan</li>
-    <li>Kerangka: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; kerangka kerja terkait: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Mengatasi lonjakan <em>break</em> di sambungan putaran $T$ ke $T+1$.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Optimasi sambungan paruh musim tanpa mengubah struktur SRR dasar.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Teori Bilangan: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di siklus periode kegiatan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Skema Prancis menaruh $R_T^{\text{rev}}$ tepat di posisi $R_{T+1}$ (lalu melanjutkan $R_1^{\text{rev}}, \dots, R_{T-1}^{\text{rev}}$), sehingga tidak ada tim yang langsung memiliki jadwal berulang sama pada transisi paruh musim.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Bentuk barisan $2T$ putaran sebagai: $(R_1, \dots, R_{T-1}, R_T, R_T^{\text{rev}}, R_1^{\text{rev}}, \dots, R_{T-1}^{\text{rev}})$ dan cek ulang status H/A di perbatasan $R_T$ dan $R_T^{\text{rev}}$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang siklus periode kegiatan yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: pada $n=4$, urutan paruh kedua dimulai dari kebalikan $R_3$ alih-alih $R_1$, sehingga tim yang menutup paruh pertama di kandang langsung membuka paruh kedua sebagai tamu! Latihan: hitung total <em>break</em> DRR bercermin biasa vs skema Prancis untuk $n=4$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam siklus periode kegiatan. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa siklus putaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Optimasi sambungan paruh musim tanpa mengubah struktur SRR dasar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa siklus putaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> de Werra, D. (1981), <em>Scheduling in Sports</em>, North-Holland Mathematics Studies 59, 381&ndash;395 (DOI: 10.1016/S0304-0208(08)73478-9).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira jarak minimal antar-dua laga pasangan sama selalu tetap $T$ pada skema Prancis.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa siklus putaran</h3></summary>
+  <summary><h3>D. Menyelaraskan dua siklus kegiatan independen memakai KPK</h3></summary>
 
+  <p><strong>Catatan:</strong> Menghitung kapan dua jadwal rutin dengan periode berbeda bertemu kembali dalam kerangka Siklus periode kegiatan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa siklus putaran secara tepat dalam rangkaian siklus periode kegiatan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa siklus putaran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung kapan dua jadwal rutin dengan periode berbeda bertemu kembali serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa siklus putaran dalam siklus periode kegiatan</li>
-    <li>Kerangka: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; dimensi hitung terkait: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Menghitung kapan dua jadwal rutin dengan periode berbeda bertemu kembali.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Transisi dari penjadwalan turnamen ke sinkronisasi periode umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa siklus putaran, dibaca persis dalam pakem cabang Teori Bilangan: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Pembaca dikenalkan pada kosakata pokoknya — memeriksa siklus putaran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di siklus periode kegiatan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Jika turnamen berperiode $P_1$ hari dan ketersediaan gedung berperiode $P_2$ hari, konfigurasi awal yang sama persis hanya berulang kembali setiap $\operatorname{kpk}(P_1, P_2)$ hari.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa siklus putaran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa siklus putaran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Hitung $g = \gcd(P_1, P_2)$ lalu $L = P_1 P_2 / g$. Bagi $L$ dengan $P_1$ untuk mengetahui berapa banyak siklus turnamen hingga jadwal kembali identik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang siklus periode kegiatan yang memuat memeriksa siklus putaran: diketahui dan ditanyakan ditulis lebih dulu, pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M diterapkan pada memeriksa siklus putaran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa siklus putaran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa siklus putaran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: turnamen berputar tiap $5$ putaran dan rotasi lapangan berputar tiap $3$ lapangan; pola lengkap <code>(putaran, lapangan)</code> berulang setiap $\operatorname{kpk}(5,3)=15$ slot! Latihan: hitung siklus ulang bila $P_1=6$ dan $P_2=4$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam siklus periode kegiatan. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Transisi dari penjadwalan turnamen ke sinkronisasi periode umum.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa siklus putaran kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal siklus periode kegiatan untuk dipakai pada bab berikutnya, "Menyusun jadwal dengan batas lapangan". Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Kendall, G., Knust, S., Ribeiro, C. C., &amp; Urrutia, S. (2010), <em>Scheduling in sports: An annotated bibliography</em>, Computers &amp; Operations Research (DOI: 10.1016/j.cor.2009.05.013).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengalikan $P_1 \cdot P_2$ padahal $\gcd(P_1, P_2) > 1$.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Menangani jeda libur atau slot cadangan secara periodik</h3></summary>
+
+  <p><strong>Catatan:</strong> Menyisipkan pekan jeda tanpa menggeser keseimbangan putaran dalam kerangka Siklus periode kegiatan.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyisipkan pekan jeda tanpa menggeser keseimbangan putaran serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Menyisipkan pekan jeda tanpa menggeser keseimbangan putaran.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Penyesuaian kalender kerja nyata atas jadwal ideal SRR.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bila setiap $k$ putaran wajib diikuti $1$ pekan libur, putaran ke-$t$ ($t \ge 0$) berada pada pekan nyata $w(t) = t + \lfloor t / k \rfloor$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan pembagian Euclid $t = qk + r$ ($0 \le r < k$): maka $w(t) = q(k+1) + r$. Total pekan termasuk seluruh jeda internal adalah $T + \lfloor (T-1)/k \rfloor$.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: turnamen $7$ putaran ($n=8$) dengan libur $1$ pekan setiap selesai $3$ putaran: putaran $1..3$ di pekan $1..3$, libur pekan $4$, putaran $4..6$ di pekan $5..7$, libur pekan $8$, putaran $7$ di pekan $9$. Latihan: hitung total pekan untuk $11$ putaran dengan libur tiap $4$ putaran.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Penyesuaian kalender kerja nyata atas jadwal ideal SRR.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menghubungkan pembahasan ke Bab 9. <em>Sumber:</em> Rasmussen, R. V., &amp; Trick, M. A. (2008), <em>Round robin scheduling &ndash; a survey</em>, European Journal of Operational Research 188(3), 617&ndash;636.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menambahkan libur ekstra di akhir turnamen karena menulis $\lfloor T/k \rfloor$ alih-alih $\lfloor (T-1)/k \rfloor$.</p>
 
   </details>
 
@@ -1981,229 +1407,165 @@
 <details>
 <summary><h2>Bab 9: Menyusun jadwal dengan batas lapangan</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Penjadwalan Round-Robin dan Periode melalui Kongruensi" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menyusun jadwal dengan batas lapangan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Menyusun jadwal dengan batas lapangan secara terstruktur melalui: Menentukan jumlah slot waktu minimum saat $L < \lfloor n/2 \rfloor$, Memecah satu putaran logis menjadi dua gelombang waktu, Menjaga keadilan alokasi jam pagi vs jam malam, Mengemas laga sisa untuk menghindari lapangan kosong, Menangani larangan lapangan tertentu (blackout constraint). Seluruh jadwal dan angka numerik diverifikasi dengan konstruksi modular Python.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Menentukan jumlah slot waktu minimum saat $L < \lfloor n/2 \rfloor$</h3></summary>
 
+  <p><strong>Catatan:</strong> Menghitung pembengkakan slot waktu akibat keterbatasan lapangan fisik dalam kerangka Menyusun jadwal dengan batas lapangan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian menyusun jadwal dengan batas lapangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menghitung pembengkakan slot waktu akibat keterbatasan lapangan fisik serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam menyusun jadwal dengan batas lapangan</li>
-    <li>Kerangka: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); dimensi hitung terkait: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Menghitung pembengkakan slot waktu akibat keterbatasan lapangan fisik.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Model penjadwalan kapasitas terbatas (tanpa melanggar aturan maksimal 1 laga/sesi per tim).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Teori Bilangan: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada menyusun jadwal dengan batas lapangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Setiap putaran logis berisi $P = \lfloor n/2 \rfloor$ pertandingan, tetapi jika hanya tersedia $L$ lapangan, satu putaran logis tidak bisa dimainkan serentak dan membutuhkan $\lceil P / L \rceil$ sesi (atau total $\lceil \binom{n}{2} / L \rceil$ sesi keseluruhan).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Bandingkan dua mode: (1) mode ketat per putaran: $S_{\text{ketat}} = T \cdot \lceil P / L \rceil$; (2) mode padat (<em>packed</em>): $S_{\text{padat}} = \lceil \binom{n}{2} / L \rceil$ dengan meminjam laga dari putaran berikutnya ke lapangan kosong.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: untuk $n=8$ ($P=4, T=7, \text{laga}=28$) dengan $L=3$ lapangan: mode ketat butuh $7 \cdot \lceil 4/3 \rceil = 14$ sesi, sedangkan mode padat hanya butuh $\lceil 28/3 \rceil = 10$ sesi! Latihan: hitung mode ketat vs mode padat untuk $n=10$ dengan $L=3$ lapangan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini menyusun jadwal dengan batas lapangan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Model penjadwalan kapasitas terbatas (tanpa melanggar aturan maksimal 1 laga/sesi per tim).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian menyusun jadwal dengan batas lapangan. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
+  <p>Subbab ini melanjutkan Bab 8 dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Kendall, G., Knust, S., Ribeiro, C. C., &amp; Urrutia, S. (2010), <em>Scheduling in sports: An annotated bibliography</em>, Computers &amp; Operations Research (DOI: 10.1016/j.cor.2009.05.013).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kasus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menyusun jadwal dengan batas lapangan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengira mode padat otomatis bebas bentrok peserta tanpa mengecek sesi pergeseran.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Memecah satu putaran logis menjadi dua gelombang waktu</h3></summary>
 
+  <p><strong>Catatan:</strong> Membuat jadwal pagi dan sore ketika $L = P/2$ atau setengah lapangan dalam kerangka Menyusun jadwal dengan batas lapangan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian menyusun jadwal dengan batas lapangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membuat jadwal pagi dan sore ketika $L = P/2$ atau setengah lapangan serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam menyusun jadwal dengan batas lapangan</li>
-    <li>Kerangka: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; kerangka kerja terkait: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Membuat jadwal pagi dan sore ketika $L = P/2$ atau setengah lapangan.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Dekomposisi sesi sederhana saat kapasitas lapangan membagi rata $P$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Teori Bilangan — algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menyusun jadwal dengan batas lapangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Saat $L$ tepat membagi $P$ (misalnya $n=8, P=4, L=2$), setiap putaran logis cukup dipecah menjadi dua gelombang (Gelombang A: $2$ laga pertama, Gelombang B: $2$ laga sisa) tanpa pernah bentrok.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Ambil daftar terurut $R_r = [m_1, m_2, \dots, m_P]$ dan kelompokkan tiap $L$ laga berurutan menjadi satu sesi waktu.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menyusun jadwal dengan batas lapangan diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: pada $n=8$ dengan $2$ lapangan, $R_1$ dipecah menjadi Sesi 1A ($1\text{-}8, 2\text{-}7$) dan Sesi 1B ($3\text{-}6, 4\text{-}5$). Seluruh $8$ tim tetap hanya bermain $1$ kali pada hari itu. Latihan: pecah $R_2$ untuk $n=8$ menjadi Sesi 2A dan 2B.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menyusun jadwal dengan batas lapangan. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Dekomposisi sesi sederhana saat kapasitas lapangan membagi rata $P$.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan menyusun jadwal dengan batas lapangan dengan pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menyusun jadwal dengan batas lapangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam menyusun jadwal dengan batas lapangan</li>
-    <li>Kerangka: akar primitif, indeks log diskret, dan periode desimal = ordo 10; dimensi hitung terkait: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Teori Bilangan: pseudoprima Carmichael 561 dan uji Fermat basis a. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada menyusun jadwal dengan batas lapangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menyusun jadwal dengan batas lapangan. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Rasmussen, R. V., &amp; Trick, M. A. (2008), <em>Round robin scheduling &ndash; a survey</em>, European Journal of Operational Research 188(3), 617&ndash;636.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menyusun jadwal dengan batas lapangan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Memindahkan tim yang sama dari Sesi 1A ke Sesi 2A tanpa memastikan jeda istirahat minimal.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>C. Menjaga keadilan alokasi jam pagi vs jam malam</h3></summary>
 
+  <p><strong>Catatan:</strong> Menggunakan pergeseran siklis indeks pasangan agar tim tidak selalu main malam dalam kerangka Menyusun jadwal dengan batas lapangan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian menyusun jadwal dengan batas lapangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menggunakan pergeseran siklis indeks pasangan agar tim tidak selalu main malam serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam menyusun jadwal dengan batas lapangan</li>
-    <li>Kerangka: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); kerangka kerja terkait: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Menggunakan pergeseran siklis indeks pasangan agar tim tidak selalu main malam.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Keadilan jam tanding pada penjadwalan bergelombang.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Teori Bilangan — algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada menyusun jadwal dengan batas lapangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Ketika satu putaran terpecah ke dalam $G$ gelombang waktu (mis. Pagi dan Sore), rotasi siklis urutan laga antarputaran mencegah tim $1$ selalu terjebak di sesi Pagi atau tim terakhir selalu di sesi Malam.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Pada putaran $r$, tempatkan laga indeks $k$ ($0 \le k < P$) ke gelombang $((k + r) \bmod G)$. Dengan rotasi ini tiap tim terbagi rata antara sesi awal dan sesi akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menyusun jadwal dengan batas lapangan diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: untuk $n=6$ ($P=3$) dengan $2$ gelombang, bila di $R_1$ laga jangkar $1\text{-}6$ di gelombang $0$, di $R_2$ laga jangkar digeser ke gelombang $1$, lalu kembali ke $0$ di $R_3$. Latihan: susun tabel rotasi jam untuk $n=8$ dengan $2$ gelombang.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini menyusun jadwal dengan batas lapangan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menyusun pasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Keadilan jam tanding pada penjadwalan bergelombang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun pasangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan menyusun jadwal dengan batas lapangan dengan pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menyusun pasangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun pasangan secara tepat dalam rangkaian menyusun jadwal dengan batas lapangan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menyusun pasangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun pasangan dalam menyusun jadwal dengan batas lapangan</li>
-    <li>Kerangka: resiprositas kuadratik lemma Gauss dan jacobi komposit; dimensi hitung terkait: akar primitif, indeks log diskret, dan periode desimal = ordo 10</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menyusun pasangan dipahami mengikuti pakem cabang Teori Bilangan — akar primitif, indeks log diskret, dan periode desimal = ordo 10. Unsur istilah yang menyusunnya (latihan menyusun pasangan) diurai lebih dulu, sebab kekeliruan pada menyusun jadwal dengan batas lapangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menyusun pasangan bertumpu pada pakem cabang ini: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menyusun pasangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menyusun jadwal dengan batas lapangan diambil kasus yang memuat latihan menyusun pasangan, lalu latihan menyusun pasangan dikerjakan mengikuti pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menyusun pasangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menyusun pasangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menyusun jadwal dengan batas lapangan. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menyusun pasangan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menyusun jadwal dengan batas lapangan untuk dipakai pada bab berikutnya, "Tafsiran hasil jadwal". Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan menyusun jadwal dengan batas lapangan dengan pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Lambers, R. (2022), <em>Fairness and Flexibility in Sport Scheduling</em>, TU Eindhoven (<a href="https://pure.tue.nl/ws/files/222621908/20221111_Lambers_hf.pdf">pure.tue.nl</a>).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada latihan menyusun pasangan, kekeliruan khas pembaca adalah tertukar antara latihan menyusun pasangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Selalu meletakkan laga jangkar di slot pertama sehingga jangkar tak pernah merasakan slot akhir.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Mengemas laga sisa untuk menghindari lapangan kosong</h3></summary>
+
+  <p><strong>Catatan:</strong> Menggunakan pewarnaan tepi/antrean bebas bentrok pada mode padat dalam kerangka Menyusun jadwal dengan batas lapangan.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menggunakan pewarnaan tepi/antrean bebas bentrok pada mode padat serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Menggunakan pewarnaan tepi/antrean bebas bentrok pada mode padat.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Penghematan sesi sewa lapangan tanpa melanggar aturan bebas bentrok.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dalam mode padat ($L=3, P=4$), tiap putaran meninggalkan $1$ laga sisa. Tujuh laga sisa dari $7$ putaran dikumpulkan ke dalam slot tambahan dengan tetap menjaga tidak ada tim muncul dua kali di satu sesi.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Kumpulkan seluruh laga berlebih $E_1, \dots, E_T$, lalu kelompokkan menjadi sesi baru ukuran maksimal $L$ dengan pemeriksaan himpunan peserta saling lepas.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada $n=8, L=3$, jika dari $R_1..R_7$ disisihkan laga terakhir masing-masing (<code>4-5, 1-2, 2-4, ...</code>), dua pasang yang saling lepas dapat disatukan menjadi Sesi 8, 9, dan 10. Latihan: gabungkan $4$ laga sisa saling lepas ke dalam sesi ukuran $2$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Penghematan sesi sewa lapangan tanpa melanggar aturan bebas bentrok.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Rasmussen, R. V., &amp; Trick, M. A. (2008), <em>Round robin scheduling &ndash; a survey</em>, European Journal of Operational Research 188(3), 617&ndash;636.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggabungkan dua laga sisa yang ternyata berbagi satu tim yang sama.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Menangani larangan lapangan tertentu (blackout constraint)</h3></summary>
+
+  <p><strong>Catatan:</strong> Memodelkan kondisi satu lapangan sedang dalam perbaikan pada putaran tertentu dalam kerangka Menyusun jadwal dengan batas lapangan.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memodelkan kondisi satu lapangan sedang dalam perbaikan pada putaran tertentu serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Memodelkan kondisi satu lapangan sedang dalam perbaikan pada putaran tertentu.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Penanganan gangguan operasional minimal tanpa merombak konstruksi kongruensi.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika lapangan $c$ tutup pada putaran $r$, kapasitas putaran tersebut turun sementara menjadi $L - 1$, yang diselesaikan dengan memindahkan $1$ laga ke sesi cadangan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tandai slot $(r, c)$ sebagai terlarang; pertahankan semua pasangan lain tetap di tempatnya agar tidak memicu efek domino ke seluruh turnamen.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: bila Lapangan $2$ tutup pada Putaran $3$ liga $8$ tim ($L=4$), cukup pindahkan $1$ laga dari $R_3$ ke sesi cadangan di akhir pekan. Latihan: tentukan slot cadangan minimum bila $1$ lapangan tutup selama $2$ putaran.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Penanganan gangguan operasional minimal tanpa merombak konstruksi kongruensi.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menghubungkan pembahasan ke Bab 10. <em>Sumber:</em> Kendall, G., Knust, S., Ribeiro, C. C., &amp; Urrutia, S. (2010), <em>Scheduling in sports: An annotated bibliography</em>, Computers &amp; Operations Research (DOI: 10.1016/j.cor.2009.05.013).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung ulang seluruh jadwal SRR dari nol hanya karena satu penutupan lapangan tunggal.</p>
 
   </details>
 
@@ -2212,272 +1574,165 @@
 <details>
 <summary><h2>Bab 10: Tafsiran hasil jadwal</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Penjadwalan Round-Robin dan Periode melalui Kongruensi" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tafsiran hasil jadwal sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Tafsiran hasil jadwal secara terstruktur melalui: Membaca baris putaran dan kolom tim secara akurat, Memetakan hasil skor kembali ke matriks silang (cross-table), Mendeteksi jadwal gagal yang terlihat benar sekilas, Menafsirkan implikasi jadwal terhadap peluang juara (home advantage), Menyajikan ringkasan eksekutif untuk panitia turnamen. Seluruh jadwal dan angka numerik diverifikasi dengan konstruksi modular Python.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Membaca baris putaran dan kolom tim secara akurat</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengonversi tabel matematis SRR ke papan pengumuman pertandingan dalam kerangka Tafsiran hasil jadwal.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian tafsiran hasil jadwal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengonversi tabel matematis SRR ke papan pengumuman pertandingan serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam tafsiran hasil jadwal</li>
-    <li>Kerangka: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; dimensi hitung terkait: akar primitif, indeks log diskret, dan periode desimal = ordo 10</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Mengonversi tabel matematis SRR ke papan pengumuman pertandingan.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Format komunikasi jadwal bagi peserta dan panitia.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Teori Bilangan: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tafsiran hasil jadwal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Jadwal dapat disajikan dalam dua bentuk ekuivalen: <em>matriks putaran</em> (baris = putaran, isi = daftar pasangan) dan <em>matriks tim</em> (baris = tim, kolom = putaran, isi = lawan dan status H/A).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: resiprositas kuadratik lemma Gauss dan jacobi komposit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Pastikan konsistensi silang kedua tampilan: jika sel <code>(tim A, putaran r)</code> berisi <code>B (H)</code>, maka sel <code>(tim B, putaran r)</code> wajib berisi <code>A (A)</code>.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tafsiran hasil jadwal yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: pada $n=4$, baris <code>Tim 1</code> berisi <code>[4(H), 2(A), 3(H)]</code> maka pada $R_1$ baris <code>Tim 4</code> wajib berisi <code>1(A)</code>. Latihan: ubah jadwal $n=5$ dari Bab 4D ke bentuk matriks tim $5 \times 5$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tafsiran hasil jadwal. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Format komunikasi jadwal bagi peserta dan panitia.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian tafsiran hasil jadwal. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian tafsiran hasil jadwal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam tafsiran hasil jadwal</li>
-    <li>Kerangka: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; kerangka kerja terkait: akar primitif, indeks log diskret, dan periode desimal = ordo 10</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Teori Bilangan: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tafsiran hasil jadwal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tafsiran hasil jadwal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian tafsiran hasil jadwal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam tafsiran hasil jadwal</li>
-    <li>Kerangka: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; dimensi hitung terkait: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Teori Bilangan: resiprositas kuadratik lemma Gauss dan jacobi komposit. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tafsiran hasil jadwal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tafsiran hasil jadwal. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem pseudoprima Carmichael 561 dan uji Fermat basis a; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
+  <p>Subbab ini melanjutkan Bab 9 dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Lambers, R. (2022), <em>Fairness and Flexibility in Sport Scheduling</em>, TU Eindhoven (<a href="https://pure.tue.nl/ws/files/222621908/20221111_Lambers_hf.pdf">pure.tue.nl</a>).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tafsiran hasil jadwal. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Salah menukar tanda <code>H</code> (tuan rumah) dan <code>A</code> (tamu) pada salah satu sisi pasangan.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>B. Memetakan hasil skor kembali ke matriks silang (cross-table)</h3></summary>
 
+  <p><strong>Catatan:</strong> Menyusun klasemen akhir dengan matriks $n \times n$ yang simetris dalam kerangka Tafsiran hasil jadwal.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian tafsiran hasil jadwal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyusun klasemen akhir dengan matriks $n \times n$ yang simetris serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam tafsiran hasil jadwal</li>
-    <li>Kerangka: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; kerangka kerja terkait: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Menyusun klasemen akhir dengan matriks $n \times n$ yang simetris.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Tafsiran pencatatan hasil kompetisi SRR.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Teori Bilangan — resiprositas kuadratik lemma Gauss dan jacobi komposit. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tafsiran hasil jadwal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Tabel silang (<em>cross-table</em>) menempatkan skor pertemuan tim $i$ melawan tim $j$ pada sel $(i, j)$ dan kebalikannya pada sel $(j, i)$, dengan diagonal utama dikosongkan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Setiap selesai satu laga di putaran $r$, isi tepat dua sel simetris $(i, j)$ dan $(j, i)$. Di akhir turnamen, seluruh $n(n-1)$ sel di luar diagonal wajib terisi lengkap.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tafsiran hasil jadwal diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: bila <code>1</code> mengalahkan <code>4</code> dengan skor <code>3-1</code> pada $R_1$, tulis <code>3-1</code> di sel $(1,4)$ dan <code>1-3</code> di sel $(4,1)$. Latihan: hitung total sel luar diagonal yang harus terisi pada tabel silang liga $8$ tim.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini tafsiran hasil jadwal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menyusun pasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tafsiran pencatatan hasil kompetisi SRR.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun pasangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan tafsiran hasil jadwal dengan pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Rasmussen, R. V., &amp; Trick, M. A. (2008), <em>Round robin scheduling &ndash; a survey</em>, European Journal of Operational Research 188(3), 617&ndash;636.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada mencatat hasil, kekeliruan khas pembaca adalah tertukar antara mencatat hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mencatat hasil hanya di satu sisi matriks segitiga sehingga total poin salah satu tim kurang.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan menyusun pasangan</h3></summary>
+  <summary><h3>C. Mendeteksi jadwal gagal yang terlihat benar sekilas</h3></summary>
 
+  <p><strong>Catatan:</strong> Menggunakan jejak frekuensi untuk membongkar jadwal dengan laga duplikat dalam kerangka Tafsiran hasil jadwal.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun pasangan secara tepat dalam rangkaian tafsiran hasil jadwal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menyusun pasangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menggunakan jejak frekuensi untuk membongkar jadwal dengan laga duplikat serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun pasangan dalam tafsiran hasil jadwal</li>
-    <li>Kerangka: faktorisasi prima unik dan Euclid-Bezout substitusi mundur; dimensi hitung terkait: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Menggunakan jejak frekuensi untuk membongkar jadwal dengan laga duplikat.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Deteksi cacat tersembunyi pada jadwal akhir.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menyusun pasangan, dibaca persis dalam pakem cabang Teori Bilangan: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Unsur istilah yang menyusunnya (latihan menyusun pasangan) diurai lebih dulu, sebab kekeliruan pada tafsiran hasil jadwal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Jadwal yang tampak rapi dengan jumlah baris dan kolom tepat masih bisa cacat apabila satu pasangan terulang dua kali sementara pasangan lain terlewat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menyusun pasangan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menyusun pasangan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Lakukan audit <code>sum_per_tim == n - 1</code> dan <code>len(set_pasangan_unik) == n*(n-1)//2</code>. Jika jumlah total pasangan sama dengan $\binom{n}{2}$ tetapi ukuran himpunan unik kurang, pasti ada duplikat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tafsiran hasil jadwal yang memuat latihan menyusun pasangan: diketahui dan ditanyakan ditulis lebih dulu, pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur diterapkan pada latihan menyusun pasangan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menyusun pasangan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menyusun pasangan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: jadwal palsu $n=4$ yang menuliskan $R_1=\{1\text{-}2,3\text{-}4\}, R_2=\{1\text{-}2,3\text{-}4\}, R_3=\{1\text{-}3,2\text{-}4\}$ punya total $6$ laga namun hanya $4$ pasangan unik ($1\text{-}4$ dan $2\text{-}3$ hilang!). Latihan: audit tabel contoh buatan Anda sendiri.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tafsiran hasil jadwal. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa siklus putaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Deteksi cacat tersembunyi pada jadwal akhir.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menyusun pasangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa siklus putaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> de Werra, D. (1981), <em>Scheduling in Sports</em>, North-Holland Mathematics Studies 59, 381&ndash;395 (DOI: 10.1016/S0304-0208(08)73478-9).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menyusun pasangan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Hanya memverifikasi bahwa setiap tim bermain $n-1$ kali tanpa mengecek keunikan lawan.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa siklus putaran</h3></summary>
+  <summary><h3>D. Menafsirkan implikasi jadwal terhadap peluang juara (home advantage)</h3></summary>
 
+  <p><strong>Catatan:</strong> Memahami dampak urutan lawan kuat dan jatah kandang pada akhir turnamen dalam kerangka Tafsiran hasil jadwal.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa siklus putaran secara tepat dalam rangkaian tafsiran hasil jadwal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa siklus putaran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memahami dampak urutan lawan kuat dan jatah kandang pada akhir turnamen serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa siklus putaran dalam tafsiran hasil jadwal</li>
-    <li>Kerangka: pseudoprima Carmichael 561 dan uji Fermat basis a; kerangka kerja terkait: resiprositas kuadratik lemma Gauss dan jacobi komposit</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Memahami dampak urutan lawan kuat dan jatah kandang pada akhir turnamen.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Penerapan pelabelan ulang untuk nilai kompetitif tanpa merusak konstruksi modulo.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa siklus putaran, dibaca persis dalam pakem cabang Teori Bilangan: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Pembaca dikenalkan pada kosakata pokoknya — memeriksa siklus putaran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tafsiran hasil jadwal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pada olahraga kompetitif, bermain kandang di putaran penutup ($R_T$) atau mendapat jadwal berturut-turut melawan tim kuat memengaruhi strategi rotasi pemain meski secara matematis jadwal sudah sah.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: resiprositas kuadratik lemma Gauss dan jacobi komposit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa siklus putaran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa siklus putaran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Tinjau urutan peringkat tim pada jadwal tiap peserta; lakukan penukaran label tim (isomorfisma pelabelan) bila ingin memisahkan laga <em>big match</em> dari putaran awal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tafsiran hasil jadwal yang memuat memeriksa siklus putaran: diketahui dan ditanyakan ditulis lebih dulu, pakem pseudoprima Carmichael 561 dan uji Fermat basis a diterapkan pada memeriksa siklus putaran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa siklus putaran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa siklus putaran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: pada $n=8$, tim unggulan $1$ dan $2$ dapat diberi label yang tidak bertemu di $R_1$ ($1\text{-}8$) melainkan di $R_7$ agar putaran akhir tetap menarik secara komersial. Latihan: gunakan rumus Bab 6C untuk memilih pasangan label $(a, b)$ yang baru bertemu tepat di $R_7$ pada $n=8$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tafsiran hasil jadwal. Ruang subbab sebelumnya ("Latihan menyusun pasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penerapan pelabelan ulang untuk nilai kompetitif tanpa merusak konstruksi modulo.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun pasangan" sebagai bekal masuk; tanpa bekal itu, memeriksa siklus putaran kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tafsiran hasil jadwal untuk dipakai pada bab berikutnya, "Tabel putaran dan pasangan". Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Rasmussen, R. V., &amp; Trick, M. A. (2008), <em>Round robin scheduling &ndash; a survey</em>, European Journal of Operational Research 188(3), 617&ndash;636.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Merusak pasangan yang sudah benar dengan menukar satu laga saja secara manual.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Menyajikan ringkasan eksekutif untuk panitia turnamen</h3></summary>
+
+  <p><strong>Catatan:</strong> Merangkum 5 angka kunci: $n$, total laga, putaran, lapangan, dan <em>break</em> dalam kerangka Tafsiran hasil jadwal.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Merangkum 5 angka kunci: $n$, total laga, putaran, lapangan, dan <em>break</em> serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Merangkum 5 angka kunci: $n$, total laga, putaran, lapangan, dan <em>break</em>.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Standar penyerahan hasil jadwal ke pengguna akhir.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ringkasan akhir jadwal wajib menyajikan parameter kunci secara padat agar panitia dapat segera memverifikasi kebutuhan wasit, sewa tempat, dan durasi hari.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Lampirkan blok ringkasan: jumlah peserta $n$, format (SRR/DRR), total laga, jumlah putaran, <em>bye</em> per tim ($0$ atau $1$), kapasitas lapangan $L$, dan total <em>break</em> terhitung.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: untuk liga $8$ tim SRR: $n=8$, $28$ laga, $7$ putaran, $0$ <em>bye</em>, $4$ lapangan simultan, $6$ <em>break</em> total (optimal de Werra). Latihan: tulis ringkasan eksekutif serupa untuk liga $9$ tim.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Standar penyerahan hasil jadwal ke pengguna akhir.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menghubungkan pembahasan ke Bab 11. <em>Sumber:</em> Kendall, G., Knust, S., Ribeiro, C. C., &amp; Urrutia, S. (2010), <em>Scheduling in sports: An annotated bibliography</em>, Computers &amp; Operations Research (DOI: 10.1016/j.cor.2009.05.013).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyerahkan daftar pasangan mentah tanpa mencantumkan ringkasan parameter maupun bukti audit.</p>
 
   </details>
 
@@ -2486,229 +1741,165 @@
 <details>
 <summary><h2>Bab 11: Tabel putaran dan pasangan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Penjadwalan Round-Robin dan Periode melalui Kongruensi" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui kolom putaran; Kolom pasangan bertanding; Contoh pengisian; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tabel putaran dan pasangan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Tabel putaran dan pasangan secara terstruktur melalui: Format tabel putaran standar (Putaran | Laga 1..P | Bye), Format matriks lawan (baris tim vs kolom putaran), Matriks segitiga penanda putaran pertemuan, Tabel verifikasi H/A dan penghitung break per tim, Format daftar kronologis terintegrasi lapangan dan jam. Seluruh jadwal dan angka numerik diverifikasi dengan konstruksi modular Python.</p>
 
   <details>
-  <summary><h3>A. Kolom putaran</h3></summary>
+  <summary><h3>A. Format tabel putaran standar (Putaran | Laga 1..P | Bye)</h3></summary>
 
+  <p><strong>Catatan:</strong> Menyusun tata letak tabel yang kompak dan siap cetak dalam kerangka Tabel putaran dan pasangan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom putaran secara tepat dalam rangkaian tabel putaran dan pasangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kolom putaran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyusun tata letak tabel yang kompak dan siap cetak serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom putaran dalam tabel putaran dan pasangan</li>
-    <li>Kerangka: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; dimensi hitung terkait: resiprositas kuadratik lemma Gauss dan jacobi komposit</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Menyusun tata letak tabel yang kompak dan siap cetak.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Standardisasi tabel jadwal berbasis putaran.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kolom putaran sebagaimana dirumuskan pakem cabang Teori Bilangan: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Pembaca dikenalkan pada kosakata pokoknya — kolom putaran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel putaran dan pasangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Setiap baris mewakili satu putaran $R_r$, kolom berikutnya berisi pasangan <code>a - b</code>, dan kolom paling kanan memuat <code>Bye</code> bila $n$ ganjil.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kolom putaran diringkas oleh pakem cabang berikut: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kolom putaran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Susun tepat $m$ baris data ($n-1$ genap atau $n$ ganjil), dengan $P = \lfloor n/2 \rfloor$ kolom pasangan yang diurutkan menaik berdasarkan nomor tim tuan rumah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kolom putaran dari awal sampai akhir: rumusan soal, penerapan pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M pada kolom putaran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kolom putaran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kolom putaran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: baris pertama $n=6$ ditulis <code>R1 | 1-6 | 2-5 | 3-4 | -</code>; baris pertama $n=5$ ditulis <code>R1 | 2-5 | 3-4 | 1</code>. Latihan: tata ulang seluruh $5$ baris jadwal $n=5$ dalam format siap cetak tersebut.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini tabel putaran dan pasangan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Kolom pasangan bertanding") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Standardisasi tabel jadwal berbasis putaran.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kolom putaran meletakkan bekal bagi seluruh rangkaian tabel putaran dan pasangan. Ke depan, hasilnya diteruskan ke "Kolom pasangan bertanding", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem pseudoprima Carmichael 561 dan uji Fermat basis a; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kolom putaran sebagai bahan mentahnya.</p>
+  <p>Subbab ini melanjutkan Bab 10 dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Lambers, R. (2022), <em>Fairness and Flexibility in Sport Scheduling</em>, TU Eindhoven (<a href="https://pure.tue.nl/ws/files/222621908/20221111_Lambers_hf.pdf">pure.tue.nl</a>).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada kolom putaran rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tabel putaran dan pasangan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menggabungkan laga berbeda putaran dalam satu baris tanpa pemisah sesi yang jelas.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Kolom pasangan bertanding</h3></summary>
+  <summary><h3>B. Format matriks lawan (baris tim vs kolom putaran)</h3></summary>
 
+  <p><strong>Catatan:</strong> Menyediakan tampilan yang paling mudah dibaca masing-masing peserta dalam kerangka Tabel putaran dan pasangan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom pasangan bertanding secara tepat dalam rangkaian tabel putaran dan pasangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kolom pasangan bertanding dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyediakan tampilan yang paling mudah dibaca masing-masing peserta serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom pasangan bertanding dalam tabel putaran dan pasangan</li>
-    <li>Kerangka: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; kerangka kerja terkait: resiprositas kuadratik lemma Gauss dan jacobi komposit</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Menyediakan tampilan yang paling mudah dibaca masing-masing peserta.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Format matriks peserta untuk distribusi ke kapten tim.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kolom pasangan bertanding dipahami mengikuti pakem cabang Teori Bilangan — kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Pembaca dikenalkan pada kosakata pokoknya — kolom pasangan bertanding — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel putaran dan pasangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Matriks $n \times T$ menampilkan nomor lawan dan indikator <code>(H)</code>/<code>(A)</code> atau <code>BYE</code> bagi setiap tim pada setiap putaran.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kolom pasangan bertanding bertumpu pada pakem cabang ini: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kolom pasangan bertanding dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Isi sel <code>(a, r)</code> langsung menggunakan fungsi $g_r(a)$ dari Bab 6 sehingga tidak perlu menyalin manual secara rawan salah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel putaran dan pasangan diambil kasus yang memuat kolom pasangan bertanding, lalu kolom pasangan bertanding dikerjakan mengikuti pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kolom pasangan bertanding dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kolom pasangan bertanding harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: pada $n=4$, baris <code>Tim 2</code>: <code>[3(H), 1(H), 4(A)]</code>; baris <code>Tim 3</code>: <code>[2(A), 4(H), 1(A)]</code>. Latihan: lengkapi baris <code>Tim 1</code> dan <code>Tim 4</code>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel putaran dan pasangan. Ruang subbab sebelumnya ("Kolom putaran") dan subbab berikutnya ("Contoh pengisian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Format matriks peserta untuk distribusi ke kapten tim.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom putaran" sebagai bekal masuk; tanpa bekal itu, kolom pasangan bertanding kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pengisian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan tabel putaran dan pasangan dengan pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh pengisian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pengisian secara tepat dalam rangkaian tabel putaran dan pasangan. Pada akhir subbab, pembaca sanggup membedakan contoh pengisian dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel putaran dan pasangan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pengisian dalam tabel putaran dan pasangan</li>
-    <li>Kerangka: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); dimensi hitung terkait: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh pengisian sebagaimana dirumuskan pakem cabang Teori Bilangan: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Istilah penyusunnya — contoh pengisian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel putaran dan pasangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh pengisian diringkas oleh pakem cabang berikut: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pengisian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh pengisian dari awal sampai akhir: rumusan soal, penerapan pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular pada contoh pengisian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh pengisian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh pengisian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tabel putaran dan pasangan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kolom pasangan bertanding") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom pasangan bertanding" sebagai bekal masuk; tanpa bekal itu, contoh pengisian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh pengisian sebagai bahan mentahnya.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Lambers, R. (2022), <em>Fairness and Flexibility in Sport Scheduling</em>, TU Eindhoven (<a href="https://pure.tue.nl/ws/files/222621908/20221111_Lambers_hf.pdf">pure.tue.nl</a>).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh pengisian rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tabel putaran dan pasangan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengisi matriks secara tidak simetris sehingga <code>Tim 2</code> tertulis melawan <code>3</code> namun <code>Tim 3</code> tertulis melawan <code>4</code>.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Matriks segitiga penanda putaran pertemuan</h3></summary>
 
+  <p><strong>Catatan:</strong> Menggunakan matriks $n \times n$ untuk verifikasi visual instan seluruh pasangan dalam kerangka Tabel putaran dan pasangan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian tabel putaran dan pasangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menggunakan matriks $n \times n$ untuk verifikasi visual instan seluruh pasangan serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam tabel putaran dan pasangan</li>
-    <li>Kerangka: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; kerangka kerja terkait: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Menggunakan matriks $n \times n$ untuk verifikasi visual instan seluruh pasangan.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Alat audit visual paling kuat untuk mendeteksi duplikasi maupun pasangan hilang.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Teori Bilangan: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada tabel putaran dan pasangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Untuk tiap pasangan $a < b$, tuliskan nomor putaran $r$ tepat saat mereka bertemu di sel $(a, b)$. Satu matriks terisi lengkap tanpa sel kosong membuktikan kelengkapan SRR.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Hitung $r$ menggunakan rumus Bab 6C dan isikan ke segitiga atas matriks $n \times n$. Periksa bahwa setiap baris digabung kolomnya memuat seluruh angka $1, \dots, T$ tepat sekali.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: pada $n=4$, baris $1$: <code>(1,2)=R2, (1,3)=R3, (1,4)=R1</code>; baris $2$: <code>(2,3)=R1, (2,4)=R3</code>; baris $3$: <code>(3,4)=R2</code>. Latihan: susun matriks segitiga penanda putaran untuk $n=5$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini tabel putaran dan pasangan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh pengisian") dan subbab berikutnya ("Memeriksa siklus putaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Alat audit visual paling kuat untuk mendeteksi duplikasi maupun pasangan hilang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pengisian" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa siklus putaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem resiprositas kuadratik lemma Gauss dan jacobi komposit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa siklus putaran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa siklus putaran secara tepat dalam rangkaian tabel putaran dan pasangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa siklus putaran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa siklus putaran dalam tabel putaran dan pasangan</li>
-    <li>Kerangka: akar primitif, indeks log diskret, dan periode desimal = ordo 10; dimensi hitung terkait: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa siklus putaran sebagaimana dirumuskan pakem cabang Teori Bilangan: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Istilah penyusunnya — memeriksa siklus putaran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel putaran dan pasangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa siklus putaran diringkas oleh pakem cabang berikut: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa siklus putaran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa siklus putaran dari awal sampai akhir: rumusan soal, penerapan pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 pada memeriksa siklus putaran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa siklus putaran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa siklus putaran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tabel putaran dan pasangan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa siklus putaran kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tabel putaran dan pasangan untuk dipakai pada bab berikutnya, "Kesalahan umum round-robin". Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa siklus putaran sebagai bahan mentahnya.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Wikipedia, <em>Graph factorization</em> (1-factorization of complete graphs, <a href="https://en.wikipedia.org/wiki/Graph_factorization">en.wikipedia.org</a>).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa siklus putaran rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tabel putaran dan pasangan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Lupa mengecek setiap angka putaran muncul tepat $\lfloor n/2 \rfloor$ kali di seluruh matriks.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Tabel verifikasi H/A dan penghitung break per tim</h3></summary>
+
+  <p><strong>Catatan:</strong> Menambahkan kolom audit <code>Kandang</code>, <code>Tandang</code>, dan <code>Break</code> di ujung kanan matriks tim dalam kerangka Tabel putaran dan pasangan.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menambahkan kolom audit <code>Kandang</code>, <code>Tandang</code>, dan <code>Break</code> di ujung kanan matriks tim serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Menambahkan kolom audit <code>Kandang</code>, <code>Tandang</code>, dan <code>Break</code> di ujung kanan matriks tim.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Kontrol mutu keadilan kandang-tandang dalam satu lembar.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Menambahkan tiga kolom ringkasan langsung di sisi kanan matriks lawan mengubah jadwal biasa menjadi jadwal yang dapat diaudit secara instan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung <code>Kandang = count('H')</code>, <code>Tandang = count('A')</code>, dan <code>Break = count('HH') + count('AA')</code> pada setiap baris tim, lalu jumlahkan kolom <code>Break</code> di baris total paling bawah.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada jadwal optimal $n=6$, baris total wajib menunjukkan <code>Kandang = 15</code>, <code>Tandang = 15</code>, dan <code>Total Break = 4</code> (batas minimum de Werra!). Latihan: tambahkan ketiga kolom audit ini pada matriks tim $n=4$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Kontrol mutu keadilan kandang-tandang dalam satu lembar.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> de Werra, D. (1981), <em>Scheduling in Sports</em>, North-Holland Mathematics Studies 59, 381&ndash;395 (DOI: 10.1016/S0304-0208(08)73478-9).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa memvalidasi syarat <code>sum(Kandang) == sum(Tandang) == n(n-1)/2</code>.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Format daftar kronologis terintegrasi lapangan dan jam</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghasilkan tabel operasional final <code>Hari | Jam | Lapangan | Tim Home | Tim Away</code> dalam kerangka Tabel putaran dan pasangan.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghasilkan tabel operasional final <code>Hari | Jam | Lapangan | Tim Home | Tim Away</code> serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Menghasilkan tabel operasional final <code>Hari | Jam | Lapangan | Tim Home | Tim Away</code>.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Output produksi akhir untuk kebutuhan operasional.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Format CSV/spreadsheet linear memudahkan impor langsung ke aplikasi papan skor maupun publikasi situs web.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Lakukan iterasi <code>for r in range(T): for k, (h, a) in enumerate(R[r]):</code> lalu cetak <code>(tanggal(r), jam(k), lapangan(k), h, a)</code>.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: baris pertama $n=8$ di lapangan penuh: <code>Sabtu | 08.00 | Lap 1 | Tim 1 | Tim 8</code>. Latihan: tuliskan $4$ baris pertama daftar kronologis untuk $n=6$ dengan $2$ lapangan.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Output produksi akhir untuk kebutuhan operasional.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menghubungkan pembahasan ke Bab 12. <em>Sumber:</em> Kendall, G., Knust, S., Ribeiro, C. C., &amp; Urrutia, S. (2010), <em>Scheduling in sports: An annotated bibliography</em>, Computers &amp; Operations Research (DOI: 10.1016/j.cor.2009.05.013).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghilangkan nomor putaran logis dari tabel operasional sehingga sulit melacak <em>bye</em> atau jadwal ulang.</p>
 
   </details>
 
@@ -2717,226 +1908,165 @@
 <details>
 <summary><h2>Bab 12: Kesalahan umum round-robin</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Penjadwalan Round-Robin dan Periode melalui Kongruensi" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui melewatkan satu pasangan; Menyusun peserta ganjil tanpa bye; Salah menghitung putaran; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum round-robin sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Kesalahan umum round-robin secara terstruktur melalui: Menggunakan $i + j \equiv r \pmod{n}$ pada $n$ genap, Mengira peserta jangkar ikut berotasi, Salah konversi antara label 0-based dan 1-based, Lupa membalik peran H/A pada putaran kedua DRR, Mengabaikan verifikasi matriks segitiga sebelum publikasi. Seluruh jadwal dan angka numerik diverifikasi dengan konstruksi modular Python.</p>
 
   <details>
-  <summary><h3>A. Melewatkan satu pasangan</h3></summary>
+  <summary><h3>A. Menggunakan $i + j \equiv r \pmod{n}$ pada $n$ genap</h3></summary>
 
+  <p><strong>Catatan:</strong> Mendiagnosis kegagalan fatal ketika modulus tidak bernilai ganjil dalam kerangka Kesalahan umum round-robin.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu melewatkan satu pasangan secara tepat dalam rangkaian kesalahan umum round-robin. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil melewatkan satu pasangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mendiagnosis kegagalan fatal ketika modulus tidak bernilai ganjil serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok melewatkan satu pasangan dalam kesalahan umum round-robin</li>
-    <li>Kerangka: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); dimensi hitung terkait: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Mendiagnosis kegagalan fatal ketika modulus tidak bernilai ganjil.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Kesalahan matematis paling umum dalam penjadwalan berbasis kongruensi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti melewatkan satu pasangan sebagaimana dirumuskan pakem cabang Teori Bilangan: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Pembaca dikenalkan pada kosakata pokoknya — melewatkan satu pasangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum round-robin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Ketika $n$ genap, $2i \equiv r \pmod{n}$ tidak punya tepat satu akar: untuk $r$ genap ada $2$ akar, untuk $r$ ganjil tidak ada akar sama sekali, merusak keseimbangan putaran.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur melewatkan satu pasangan diringkas oleh pakem cabang berikut: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi melewatkan satu pasangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Selalu periksa paritas $n$ terlebih dahulu: bila $n$ genap, kurangi modulus menjadi $m = n - 1$ (ganjil!) dan kunci satu tim sebagai jangkar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus melewatkan satu pasangan dari awal sampai akhir: rumusan soal, penerapan pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) pada melewatkan satu pasangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data melewatkan satu pasangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang melewatkan satu pasangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: pada $n=6$, memakai mod $6$ untuk $r=0$ memaksa baik tim $0$ maupun tim $3$ tanpa lawan — langsung gagal! Pakai mod $5$ dengan tim $6$ sebagai jangkar. Latihan: perbaiki potongan algoritma yang menulis <code>j = (r - i) % n</code> untuk $n=8$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum round-robin. Ruang subbab berikutnya ("Menyusun peserta ganjil tanpa bye") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kesalahan matematis paling umum dalam penjadwalan berbasis kongruensi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, melewatkan satu pasangan meletakkan bekal bagi seluruh rangkaian kesalahan umum round-robin. Ke depan, hasilnya diteruskan ke "Menyusun peserta ganjil tanpa bye", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil melewatkan satu pasangan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menyusun peserta ganjil tanpa bye</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun peserta ganjil tanpa bye secara tepat dalam rangkaian kesalahan umum round-robin. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyusun peserta ganjil tanpa bye — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun peserta ganjil tanpa bye dalam kesalahan umum round-robin</li>
-    <li>Kerangka: resiprositas kuadratik lemma Gauss dan jacobi komposit; kerangka kerja terkait: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun peserta ganjil tanpa bye, dibaca persis dalam pakem cabang Teori Bilangan: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Pembaca dikenalkan pada kosakata pokoknya — menyusun peserta ganjil tanpa bye — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum round-robin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun peserta ganjil tanpa bye.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun peserta ganjil tanpa bye, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum round-robin yang memuat menyusun peserta ganjil tanpa bye: diketahui dan ditanyakan ditulis lebih dulu, pakem resiprositas kuadratik lemma Gauss dan jacobi komposit diterapkan pada menyusun peserta ganjil tanpa bye baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun peserta ganjil tanpa bye diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun peserta ganjil tanpa bye, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum round-robin dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Melewatkan satu pasangan") dan subbab berikutnya ("Salah menghitung putaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Melewatkan satu pasangan" sebagai bekal masuk; tanpa bekal itu, menyusun peserta ganjil tanpa bye kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah menghitung putaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem pseudoprima Carmichael 561 dan uji Fermat basis a dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini melanjutkan Bab 11 dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Wikipedia, <em>Graph factorization</em> (1-factorization of complete graphs, <a href="https://en.wikipedia.org/wiki/Graph_factorization">en.wikipedia.org</a>).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun peserta ganjil tanpa bye ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (akar primitif, indeks log diskret, dan periode desimal = ordo 10); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Memaksa memakai modulus $n$ genap lalu tambal sulam manual.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Salah menghitung putaran</h3></summary>
+  <summary><h3>B. Mengira peserta jangkar ikut berotasi</h3></summary>
 
+  <p><strong>Catatan:</strong> Mencegah duplikasi laga dan kekosongan pasangan akibat jangkar bergerak dalam kerangka Kesalahan umum round-robin.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah menghitung putaran secara tepat dalam rangkaian kesalahan umum round-robin. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil salah menghitung putaran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mencegah duplikasi laga dan kekosongan pasangan akibat jangkar bergerak serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah menghitung putaran dalam kesalahan umum round-robin</li>
-    <li>Kerangka: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; dimensi hitung terkait: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Mencegah duplikasi laga dan kekosongan pasangan akibat jangkar bergerak.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Kesalahan mekanisme rotasi metode lingkaran.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: salah menghitung putaran dipahami mengikuti pakem cabang Teori Bilangan — Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Istilah penyusunnya — salah menghitung putaran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum round-robin. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pada metode lingkaran maupun rumus modulo $m=n-1$, peserta jangkar $n$ wajib diam di luar himpunan $Z_m$. Jika ikut digeser, dua peserta lain akan bertemu ulang sementara pasangan lain hilang.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada salah menghitung putaran bertumpu pada pakem cabang ini: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal salah menghitung putaran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Pisahkan himpunan jangkar $\{n\}$ dari himpunan dinamis $Z_{n-1}$ dalam seluruh loop konstruksi jadwal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum round-robin diambil kasus yang memuat salah menghitung putaran, lalu salah menghitung putaran dikerjakan mengikuti pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data salah menghitung putaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga salah menghitung putaran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: jika pada $n=4$ seluruh $4$ tim diputar dalam baris melingkar, $R_2$ dapat mengulang pasangan $1\text{-}3$ yang sudah muncul di $R_1$. Latihan: identifikasi pasangan duplikat ketika jangkar tidak dikunci.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum round-robin dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyusun peserta ganjil tanpa bye") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kesalahan mekanisme rotasi metode lingkaran.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun peserta ganjil tanpa bye" sebagai bekal masuk; tanpa bekal itu, salah menghitung putaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan kesalahan umum round-robin dengan pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Lambers, R. (2022), <em>Fairness and Flexibility in Sport Scheduling</em>, TU Eindhoven (<a href="https://pure.tue.nl/ws/files/222621908/20221111_Lambers_hf.pdf">pure.tue.nl</a>).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada salah menghitung putaran, kekeliruan khas pembaca adalah tertukar antara salah menghitung putaran dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Tidak menandai secara visual tim mana yang sedang dikunci di atas tabel putaran.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Cara memperbaiki</h3></summary>
+  <summary><h3>C. Salah konversi antara label 0-based dan 1-based</h3></summary>
 
+  <p><strong>Catatan:</strong> Menghindari bug <code>Tim 0</code> yang tidak ada atau <code>Tim n</code> yang tertukar dengan <code>bye</code> dalam kerangka Kesalahan umum round-robin.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan umum round-robin. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok cara memperbaiki tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghindari bug <code>Tim 0</code> yang tidak ada atau <code>Tim n</code> yang tertukar dengan <code>bye</code> serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan umum round-robin</li>
-    <li>Kerangka: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; kerangka kerja terkait: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>Menghindari bug <code>Tim 0</code> yang tidak ada atau <code>Tim n</code> yang tertukar dengan <code>bye</code>.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Kesalahan pengindeksan paling sering saat berpindah dari teori ke tabel nyata.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cara memperbaiki, dibaca persis dalam pakem cabang Teori Bilangan: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Istilah penyusunnya — cara memperbaiki — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum round-robin. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Banyak kesalahan penulisan jadwal manual terjadi karena mencampurkan rumus $(r-i) \bmod m$ pada $i=1..m$ sehingga $0$ berubah menjadi angka salah.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cara memperbaiki.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cara memperbaiki, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Gunakan aturan baku: saat menghitung modulo, ubah semua ke $\{0, \dots, m-1\}$, lalu gunakan <code>((r - 1) - (a - 1)) % m + 1</code> untuk mengembalikan ke $1$-based.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum round-robin yang memuat cara memperbaiki: diketahui dan ditanyakan ditulis lebih dulu, pakem pseudoprima Carmichael 561 dan uji Fermat basis a diterapkan pada cara memperbaiki baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cara memperbaiki diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cara memperbaiki, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: pada $m=5$, menghitung <code>(1 - 1) % 5 = 0</code> tanpa menambah $+1$ memunculkan label tim <code>0</code> yang tidak ada di formulir pendaftaran! Latihan: perbaiki rumus $(r - a) \bmod 7$ untuk label tim $1..7$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum round-robin. Ruang subbab sebelumnya ("Salah menghitung putaran") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kesalahan pengindeksan paling sering saat berpindah dari teori ke tabel nyata.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah menghitung putaran" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> de Werra, D. (1981), <em>Scheduling in Sports</em>, North-Holland Mathematics Studies 59, 381&ndash;395 (DOI: 10.1016/S0304-0208(08)73478-9).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengganti sisa <code>0</code> menjadi <code>m</code> pada sebagian baris tetapi membiarkannya <code>0</code> pada baris lain.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
+  <summary><h3>D. Lupa membalik peran H/A pada putaran kedua DRR</h3></summary>
 
+  <p><strong>Catatan:</strong> Menjamin tidak ada tim yang bermain kandang dua kali melawan lawan sama dalam kerangka Kesalahan umum round-robin.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kesalahan umum round-robin. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjamin tidak ada tim yang bermain kandang dua kali melawan lawan sama serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam kesalahan umum round-robin</li>
-    <li>Kerangka: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; dimensi hitung terkait: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Menjamin tidak ada tim yang bermain kandang dua kali melawan lawan sama.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Kesalahan implementasi paling mahal pada liga DRR.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Teori Bilangan — resiprositas kuadratik lemma Gauss dan jacobi komposit. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum round-robin. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Menyalin jadwal SRR mentah-mentah ke paruh kedua tanpa menukar posisi <code>(home, away)</code> menghasilkan ketidakadilan mutlak (ada tim yang seluruh laganya melawan $B$ selalu di kandang $B$).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Bangun paruh kedua secara terprogram: <code>[(away, home) for (home, away) in round_r]</code>.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum round-robin diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: bila di $R_1$ tercatat <code>Tim 1 (H) vs Tim 6 (A)</code>, maka di $R_6$ wajib tertulis <code>Tim 6 (H) vs Tim 1 (A)</code>. Latihan: audit cuplikan $4$ laga paruh kedua DRR untuk mendeteksi laga yang lupa dibalik.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum round-robin. Ruang subbab sebelumnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kesalahan implementasi paling mahal pada liga DRR.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan umum round-robin untuk dipakai pada bab berikutnya, "Latihan peserta genap". Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan kesalahan umum round-robin dengan pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Rasmussen, R. V., &amp; Trick, M. A. (2008), <em>Round robin scheduling &ndash; a survey</em>, European Journal of Operational Research 188(3), 617&ndash;636.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira menukar urutan kolom tanggal sudah cukup tanpa menukar urutan tim tuan rumah dan tamu.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Mengabaikan verifikasi matriks segitiga sebelum publikasi</h3></summary>
+
+  <p><strong>Catatan:</strong> Menjadikan audit keunikan pasangan sebagai gerbang wajib sebelum jadwal dikirim dalam kerangka Kesalahan umum round-robin.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menjadikan audit keunikan pasangan sebagai gerbang wajib sebelum jadwal dikirim serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Menjadikan audit keunikan pasangan sebagai gerbang wajib sebelum jadwal dikirim.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Disiplin QA sebelum jadwal diserahkan ke panitia.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Sebuah kesalahan satu digit pada satu putaran dapat merusak integritas satu musim turnamen. Audit matriks segitiga memakan kurang dari $1$ menit dan menjamin $100\%$ bebas cacat.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Selalu jalankan dua cek otomatis atau manual: <code>count_per_team_per_round <= 1</code> dan <code>unique_pairs == n*(n-1)/2</code>.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada jadwal $n=8$ ($28$ laga), temukan satu salah tulis <code>4-5</code> menjadi <code>4-6</code>: frekuensi <code>tim 5</code> turun menjadi $6$ dan <code>tim 6</code> naik menjadi $8$, langsung tertangkap! Latihan: audit satu jadwal $n=6$ yang sengaja disisipi satu salah tulis.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Disiplin QA sebelum jadwal diserahkan ke panitia.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menghubungkan pembahasan ke Bab 13. <em>Sumber:</em> de Werra, D. (1981), <em>Scheduling in Sports</em>, North-Holland Mathematics Studies 59, 381&ndash;395 (DOI: 10.1016/S0304-0208(08)73478-9).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Langsung mencetak dan membagikan jadwal tanpa sekali pun menghitung frekuensi pasangan unik.</p>
 
   </details>
 
@@ -2945,275 +2075,197 @@
 <details>
 <summary><h2>Bab 13: Latihan peserta genap</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Penjadwalan Round-Robin dan Periode melalui Kongruensi" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui soal empat peserta; Soal enam peserta; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan peserta genap sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Latihan peserta genap secara terstruktur melalui: Menyusun jadwal lengkap $n=4$ dengan dua cara, Menyusun jadwal lengkap $n=6$ dan audit 15 laga, Menambahkan aturan kandang-tandang optimal pada $n=6$, Latihan kueri cepat pada liga $n=10$ dan $n=12$, Latihan jadwal DRR untuk $n=6$ (10 putaran, 30 laga), Latihan merancang jadwal $n=8$ dengan $2$ lapangan. Seluruh jadwal dan angka numerik diverifikasi dengan konstruksi modular Python.</p>
 
   <details>
-  <summary><h3>A. Soal empat peserta</h3></summary>
+  <summary><h3>A. Menyusun jadwal lengkap $n=4$ dengan dua cara</h3></summary>
 
+  <p><strong>Catatan:</strong> Membandingkan metode lingkaran visual dan rumus $i+j \equiv r \pmod{3}$ dalam kerangka Latihan peserta genap.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal empat peserta secara tepat dalam rangkaian latihan peserta genap. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal empat peserta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membandingkan metode lingkaran visual dan rumus $i+j \equiv r \pmod{3}$ serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal empat peserta dalam latihan peserta genap</li>
-    <li>Kerangka: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; dimensi hitung terkait: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Membandingkan metode lingkaran visual dan rumus $i+j \equiv r \pmod{3}$.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Latihan dasar ganda untuk $n=4$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal empat peserta, dibaca persis dalam pakem cabang Teori Bilangan: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Unsur istilah yang menyusunnya (soal empat peserta) diurai lebih dulu, sebab kekeliruan pada latihan peserta genap umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Mengerjakan $n=4$ melalui dua sudut pandang berbeda memastikan pembaca melihat ekuivalensi penuh antara rotasi geometri dan aritmetik modulo.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal empat peserta.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal empat peserta, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Susun putaran $1..3$ menggunakan metode dua baris terkunci lalu cocokkan tiap pasangan dengan hasil $j = (r - i) \bmod 3$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan peserta genap yang memuat soal empat peserta: diketahui dan ditanyakan ditulis lebih dulu, pakem resiprositas kuadratik lemma Gauss dan jacobi komposit diterapkan pada soal empat peserta baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal empat peserta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal empat peserta, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: $R_1$: <code>1-4, 2-3</code>; $R_2$: <code>1-2, 3-4</code>; $R_3$: <code>1-3, 2-4</code> (total $6$ laga, semua unik). Latihan: geser tim $1$ sebagai jangkar dan verifikasi jadwal yang dihasilkan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan peserta genap. Ruang subbab berikutnya ("Soal enam peserta") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Latihan dasar ganda untuk $n=4$.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal empat peserta meletakkan bekal bagi seluruh rangkaian latihan peserta genap. Ke depan, hasilnya diteruskan ke "Soal enam peserta", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini melanjutkan Bab 12 dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Lambers, R. (2022), <em>Fairness and Flexibility in Sport Scheduling</em>, TU Eindhoven (<a href="https://pure.tue.nl/ws/files/222621908/20221111_Lambers_hf.pdf">pure.tue.nl</a>).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada soal empat peserta ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Salah memutar $3$ tim sisanya sehingga menghasilkan pasangan sama di $R_2$ dan $R_3$.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Soal enam peserta</h3></summary>
+  <summary><h3>B. Menyusun jadwal lengkap $n=6$ dan audit 15 laga</h3></summary>
 
+  <p><strong>Catatan:</strong> Melatih konstruksi $m=5$ dengan jangkar tim $6$ secara lengkap dalam kerangka Latihan peserta genap.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal enam peserta secara tepat dalam rangkaian latihan peserta genap. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal enam peserta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Melatih konstruksi $m=5$ dengan jangkar tim $6$ secara lengkap serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal enam peserta dalam latihan peserta genap</li>
-    <li>Kerangka: faktorisasi prima unik dan Euclid-Bezout substitusi mundur; kerangka kerja terkait: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Melatih konstruksi $m=5$ dengan jangkar tim $6$ secara lengkap.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Latihan inti skala kecil genap.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal enam peserta, dibaca persis dalam pakem cabang Teori Bilangan: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Istilah penyusunnya — soal enam peserta — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan peserta genap. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Dengan $n=6$, terdapat $5$ putaran dan $3$ laga per putaran ($15$ laga total).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal enam peserta.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal enam peserta, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Isi putaran $r=0..4$ menggunakan $i+j \equiv r \pmod{5}$ lalu lengkapi matriks segitiga $6 \times 6$ sebagai bukti verifikasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan peserta genap yang memuat soal enam peserta: diketahui dan ditanyakan ditulis lebih dulu, pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) diterapkan pada soal enam peserta baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal enam peserta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal enam peserta, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: $R_1$: 1&ndash;6, 2&ndash;5, 3&ndash;4; $R_2$: 1&ndash;2, 3&ndash;5, 4&ndash;6; $R_5$: 1&ndash;5, 2&ndash;4, 3&ndash;6. Latihan: hitung $R_3$ dan $R_4$, lalu pastikan semua $15$ sel segitiga atas terisi tepat sekali.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan peserta genap dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal empat peserta") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Latihan inti skala kecil genap.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal empat peserta" sebagai bekal masuk; tanpa bekal itu, soal enam peserta kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Wikipedia, <em>Graph factorization</em> (1-factorization of complete graphs, <a href="https://en.wikipedia.org/wiki/Graph_factorization">en.wikipedia.org</a>).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada soal enam peserta ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Tertukar ketika menghitung <code>1 + 4 = 5 ≡ 0 mod 5</code> dengan label $1$-based.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
+  <summary><h3>C. Menambahkan aturan kandang-tandang optimal pada $n=6$</h3></summary>
 
+  <p><strong>Catatan:</strong> Mencapai batas minimum $n-2 = 4$ <em>break</em> de Werra dalam kerangka Latihan peserta genap.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan peserta genap. Pada akhir subbab, pembaca sanggup membedakan soal campuran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan peserta genap.</p>
+  <p>Mencapai batas minimum $n-2 = 4$ <em>break</em> de Werra serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan peserta genap</li>
-    <li>Kerangka: pseudoprima Carmichael 561 dan uji Fermat basis a; dimensi hitung terkait: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Mencapai batas minimum $n-2 = 4$ <em>break</em> de Werra.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Latihan optimasi keadilan kandang-tandang.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal campuran, dibaca persis dalam pakem cabang Teori Bilangan: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Unsur istilah yang menyusunnya (soal campuran) diurai lebih dulu, sebab kekeliruan pada latihan peserta genap umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pada $n=6$, batas minimum teoritis <em>break</em> adalah $4$. Dengan orientasi selisih siklis dan pergantian jangkar, batas ini langsung tercapai.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal campuran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal campuran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Beri tanda H/A pada jangkar $6$ bergantian <code>H, A, H, A, H</code>, lalu atur pasangan non-jangkar menurut aturan de Werra dan hitung total <em>break</em> seluruh $6$ tim.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan peserta genap yang memuat soal campuran: diketahui dan ditanyakan ditulis lebih dulu, pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) diterapkan pada soal campuran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal campuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal campuran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: tim jangkar $6$ memiliki <code>0 break</code> (<code>H-A-H-A-H</code>), satu tim pasangan memiliki <code>0 break</code>, dan $4$ tim sisanya masing-masing <code>1 break</code> (total tepat $4$!). Latihan: verifikasi untaian H/A setiap tim $1..5$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan peserta genap dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal enam peserta") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Latihan optimasi keadilan kandang-tandang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal enam peserta" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> de Werra, D. (1981), <em>Scheduling in Sports</em>, North-Holland Mathematics Studies 59, 381&ndash;395 (DOI: 10.1016/S0304-0208(08)73478-9).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada soal campuran ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Memberi label H/A secara acak sehingga total <em>break</em> membengkak di atas $8$.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
+  <summary><h3>D. Latihan kueri cepat pada liga $n=10$ dan $n=12$</h3></summary>
 
+  <p><strong>Catatan:</strong> Menghindari penulisan tabel raksasa saat soal hanya menanyakan satu laga dalam kerangka Latihan peserta genap.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan peserta genap. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pembahasan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghindari penulisan tabel raksasa saat soal hanya menanyakan satu laga serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan peserta genap</li>
-    <li>Kerangka: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; kerangka kerja terkait: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Menghindari penulisan tabel raksasa saat soal hanya menanyakan satu laga.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Latihan kueri skala menengah tanpa membangun tabel penuh.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pembahasan dipahami mengikuti pakem cabang Teori Bilangan — algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Unsur istilah yang menyusunnya (pembahasan) diurai lebih dulu, sebab kekeliruan pada latihan peserta genap umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pada $n=10$ ($45$ laga) dan $n=12$ ($66$ laga), kueri $O(1)$ dari Bab 6 jauh lebih efisien dan minim kesalahan salin.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pembahasan bertumpu pada pakem cabang ini: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pembahasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Gunakan <code>b0 = (r0 - a0) % m</code> untuk mencari lawan, dan <code>r0 = (a0 + b0) % m</code> untuk mencari nomor putaran pertemuan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan peserta genap diambil kasus yang memuat pembahasan, lalu pembahasan dikerjakan mengikuti pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pembahasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pembahasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: pada $n=10$ ($m=9$), Putaran $1$ memuat: 1&ndash;10, 2&ndash;9, 3&ndash;8, 4&ndash;7, 5&ndash;6. Pada $n=12$ ($m=11$), Putaran $1$ memuat: 1&ndash;12, 2&ndash;11, 3&ndash;10, 4&ndash;9, 5&ndash;8, 6&ndash;7. Latihan: cari kapan tim $4$ dan tim $9$ bertemu pada $n=12$, lalu cek lawan tim $12$ di Putaran $8$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan peserta genap. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Latihan menyusun pasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Latihan kueri skala menengah tanpa membangun tabel penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun pasangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan latihan peserta genap dengan pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menyusun pasangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun pasangan secara tepat dalam rangkaian latihan peserta genap. Pada akhir subbab, pembaca sanggup membedakan latihan menyusun pasangan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan peserta genap.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun pasangan dalam latihan peserta genap</li>
-    <li>Kerangka: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; dimensi hitung terkait: faktorisasi prima unik dan Euclid-Bezout substitusi mundur</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menyusun pasangan dipahami mengikuti pakem cabang Teori Bilangan — resiprositas kuadratik lemma Gauss dan jacobi komposit. Pembaca dikenalkan pada kosakata pokoknya — latihan menyusun pasangan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan peserta genap, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menyusun pasangan bertumpu pada pakem cabang ini: pseudoprima Carmichael 561 dan uji Fermat basis a. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menyusun pasangan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan peserta genap diambil kasus yang memuat latihan menyusun pasangan, lalu latihan menyusun pasangan dikerjakan mengikuti pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menyusun pasangan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menyusun pasangan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan peserta genap dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pembahasan") dan subbab berikutnya ("Memeriksa siklus putaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, latihan menyusun pasangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa siklus putaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan latihan peserta genap dengan pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Rasmussen, R. V., &amp; Trick, M. A. (2008), <em>Round robin scheduling &ndash; a survey</em>, European Journal of Operational Research 188(3), 617&ndash;636.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada latihan menyusun pasangan, kekeliruan khas pembaca adalah tertukar antara latihan menyusun pasangan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Lupa membedakan $m=9$ (untuk $n=10$) dari $m=11$ (untuk $n=12$).</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa siklus putaran</h3></summary>
+  <summary><h3>E. Latihan jadwal DRR untuk $n=6$ (10 putaran, 30 laga)</h3></summary>
 
+  <p><strong>Catatan:</strong> Membangun musim penuh kandang-tandang dengan membalik paruh pertama dalam kerangka Latihan peserta genap.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa siklus putaran secara tepat dalam rangkaian latihan peserta genap. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa siklus putaran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membangun musim penuh kandang-tandang dengan membalik paruh pertama serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa siklus putaran dalam latihan peserta genap</li>
-    <li>Kerangka: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); kerangka kerja terkait: faktorisasi prima unik dan Euclid-Bezout substitusi mundur</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Membangun musim penuh kandang-tandang dengan membalik paruh pertama.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Latihan konstruksi liga DRR penuh.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa siklus putaran sebagaimana dirumuskan pakem cabang Teori Bilangan: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Istilah penyusunnya — memeriksa siklus putaran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan peserta genap. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>DRR untuk $n=6$ terdiri atas $10$ putaran, $3$ laga per putaran, dan setiap tim tepat memainkan $5$ laga kandang serta $5$ laga tandang.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa siklus putaran diringkas oleh pakem cabang berikut: resiprositas kuadratik lemma Gauss dan jacobi komposit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa siklus putaran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Ambil jadwal SRR $n=6$ teraudit dari Subbab B–C, lalu bentuk $R_6..R_{10}$ dengan membalik seluruh pasangan <code>(H, A)</code> pada $R_1..R_5$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa siklus putaran dari awal sampai akhir: rumusan soal, penerapan pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M pada memeriksa siklus putaran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa siklus putaran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa siklus putaran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: jika $R_1$ memuat <code>1(H)-6(A), 2(H)-5(A), 3(A)-4(H)</code>, maka $R_6$ memuat <code>6(H)-1(A), 5(H)-2(A), 4(H)-3(A)</code>. Latihan: audit total <code>Kandang == Tandang == 5</code> untuk seluruh $6$ tim.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan peserta genap dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menyusun pasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Latihan konstruksi liga DRR penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun pasangan" sebagai bekal masuk; tanpa bekal itu, memeriksa siklus putaran kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan peserta genap untuk dipakai pada bab berikutnya, "Latihan peserta ganjil". Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa siklus putaran sebagai bahan mentahnya.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Rasmussen, R. V., &amp; Trick, M. A. (2008), <em>Round robin scheduling &ndash; a survey</em>, European Journal of Operational Research 188(3), 617&ndash;636.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membuat urutan paruh kedua acak sehingga jarak dua laga antar-tim yang sama tidak lagi seragam.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Latihan merancang jadwal $n=8$ dengan $2$ lapangan</h3></summary>
+
+  <p><strong>Catatan:</strong> Menggabungkan konstruksi SRR genap dengan pemecahan gelombang Bab 9 dalam kerangka Latihan peserta genap.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menggabungkan konstruksi SRR genap dengan pemecahan gelombang Bab 9 serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Menggabungkan konstruksi SRR genap dengan pemecahan gelombang Bab 9.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Integrasi jadwal genap dengan batasan lapangan.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Liga $n=8$ ($28$ laga, $7$ putaran) dengan $2$ lapangan membutuhkan $14$ sesi waktu terbagi rapi menjadi $2$ gelombang per putaran.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pecah setiap putaran $R_r$ ($4$ laga) menjadi Sesi $r$A ($2$ laga) dan Sesi $r$B ($2$ laga), lalu terapkan rotasi gelombang agar tiap tim merata di sesi awal dan akhir.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada $R_1$, Sesi 1A: <code>1-8, 2-7</code> dan Sesi 1B: <code>3-6, 4-5</code>. Pada $R_2$, geser urutan laga: Sesi 2A: <code>3-7, 4-6</code> dan Sesi 2B: <code>1-2, 5-8</code>. Latihan: susun pembagian gelombang untuk $R_3$ dan $R_4$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Integrasi jadwal genap dengan batasan lapangan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menghubungkan pembahasan ke Bab 14. <em>Sumber:</em> Kendall, G., Knust, S., Ribeiro, C. C., &amp; Urrutia, S. (2010), <em>Scheduling in sports: An annotated bibliography</em>, Computers &amp; Operations Research (DOI: 10.1016/j.cor.2009.05.013).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menaruh tim yang sama di Sesi 1A dan Sesi 1B pada putaran yang sama.</p>
 
   </details>
 
@@ -3222,226 +2274,165 @@
 <details>
 <summary><h2>Bab 14: Latihan peserta ganjil</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Penjadwalan Round-Robin dan Periode melalui Kongruensi" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui soal lima peserta; Soal tujuh peserta; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan peserta ganjil sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Latihan peserta ganjil secara terstruktur melalui: Menyusun jadwal lengkap $n=5$ dengan rumus langsung mod $5$, Menyusun jadwal lengkap $n=7$ dan audit 21 laga, Membuktikan keseimbangan sempurna $3$ kandang / $3$ tandang di $n=7$, Latihan kueri cepat pada turnamen $n=9$ dan $n=11$, Latihan mengubah jadwal $n=8$ menjadi $n=7$ (drop-out satu tim). Seluruh jadwal dan angka numerik diverifikasi dengan konstruksi modular Python.</p>
 
   <details>
-  <summary><h3>A. Soal lima peserta</h3></summary>
+  <summary><h3>A. Menyusun jadwal lengkap $n=5$ dengan rumus langsung mod $5$</h3></summary>
 
+  <p><strong>Catatan:</strong> Melatih konstruksi tanpa tim bayangan menggunakan invers $2^{-1} \equiv 3 \pmod{5}$ dalam kerangka Latihan peserta ganjil.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal lima peserta secara tepat dalam rangkaian latihan peserta ganjil. Pada akhir subbab, pembaca sanggup membedakan soal lima peserta dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan peserta ganjil.</p>
+  <p>Melatih konstruksi tanpa tim bayangan menggunakan invers $2^{-1} \equiv 3 \pmod{5}$ serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal lima peserta dalam latihan peserta ganjil</li>
-    <li>Kerangka: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; dimensi hitung terkait: faktorisasi prima unik dan Euclid-Bezout substitusi mundur</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Melatih konstruksi tanpa tim bayangan menggunakan invers $2^{-1} \equiv 3 \pmod{5}$.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Latihan dasar ganjil.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal lima peserta dipahami mengikuti pakem cabang Teori Bilangan — penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Istilah penyusunnya — soal lima peserta — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan peserta ganjil. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Untuk $n=5$, setiap putaran memiliki $2$ pertandingan dan tepat $1$ <em>bye</em> dengan total $10$ laga.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal lima peserta bertumpu pada pakem cabang ini: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal lima peserta dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Hitung $b_0 = 3 r_0 \bmod 5$ untuk penerima <em>bye</em> dan pasangkan sisanya dengan $i_0 + j_0 \equiv r_0 \pmod{5}$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan peserta ganjil diambil kasus yang memuat soal lima peserta, lalu soal lima peserta dikerjakan mengikuti pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal lima peserta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal lima peserta harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: urutan <em>bye</em> $R_1..R_5$ adalah <code>1, 4, 2, 5, 3</code>, dan seluruh $10$ laga sesuai daftar Bab 4D. Latihan: gambar $5$ segitiga/ruas pada segilima beraturan untuk memvisualisasikan setiap putaran.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan peserta ganjil. Ruang subbab berikutnya ("Soal tujuh peserta") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Latihan dasar ganjil.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal lima peserta meletakkan bekal bagi seluruh rangkaian latihan peserta ganjil. Ke depan, hasilnya diteruskan ke "Soal tujuh peserta", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan latihan peserta ganjil dengan pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini melanjutkan Bab 13 dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> de Werra, D. (1981), <em>Scheduling in Sports</em>, North-Holland Mathematics Studies 59, 381&ndash;395 (DOI: 10.1016/S0304-0208(08)73478-9).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada soal lima peserta, kekeliruan khas pembaca adalah tertukar antara soal lima peserta dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Salah menghitung $2^{-1} \bmod 5$ sebagai $2$ alih-alih $3$ ($2 \cdot 3 = 6 \equiv 1$).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Soal tujuh peserta</h3></summary>
+  <summary><h3>B. Menyusun jadwal lengkap $n=7$ dan audit 21 laga</h3></summary>
 
+  <p><strong>Catatan:</strong> Melatih konstruksi $7$ putaran dengan $3$ laga dan $1$ <em>bye</em> per putaran dalam kerangka Latihan peserta ganjil.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal tujuh peserta secara tepat dalam rangkaian latihan peserta ganjil. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal tujuh peserta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Melatih konstruksi $7$ putaran dengan $3$ laga dan $1$ <em>bye</em> per putaran serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal tujuh peserta dalam latihan peserta ganjil</li>
-    <li>Kerangka: akar primitif, indeks log diskret, dan periode desimal = ordo 10; kerangka kerja terkait: pseudoprima Carmichael 561 dan uji Fermat basis a</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Melatih konstruksi $7$ putaran dengan $3$ laga dan $1$ <em>bye</em> per putaran.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Latihan skala kecil-menengah ganjil.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal tujuh peserta, dibaca persis dalam pakem cabang Teori Bilangan: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Pembaca dikenalkan pada kosakata pokoknya — soal tujuh peserta — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan peserta ganjil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Untuk $n=7$, gunakan $2^{-1} \equiv 4 \pmod{7}$. Total pertandingan adalah $21$ dan setiap tim tepat istirahat $1$ kali.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal tujuh peserta.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal tujuh peserta, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Tentukan penerima <em>bye</em> tiap putaran lewat $b_0 = 4 r_0 \bmod 7$, lalu isi $3$ pasangan non-<em>bye</em> yang memenuhi $i_0 + j_0 \equiv r_0 \pmod{7}$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan peserta ganjil yang memuat soal tujuh peserta: diketahui dan ditanyakan ditulis lebih dulu, pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski diterapkan pada soal tujuh peserta baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal tujuh peserta diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal tujuh peserta, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: $R_1$: 2&ndash;7, 3&ndash;6, 4&ndash;5 (<em>bye</em> 1); $R_2$: 1&ndash;2, 3&ndash;7, 4&ndash;6 (<em>bye</em> 5); $R_7$: 1&ndash;7, 2&ndash;6, 3&ndash;5 (<em>bye</em> 4). Latihan: lengkapi $R_3, R_4, R_5, R_6$ dan cek matriks segitiga $7 \times 7$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan peserta ganjil dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal lima peserta") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Latihan skala kecil-menengah ganjil.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal lima peserta" sebagai bekal masuk; tanpa bekal itu, soal tujuh peserta kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan peserta ganjil. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal campuran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan peserta ganjil</li>
-    <li>Kerangka: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); dimensi hitung terkait: pseudoprima Carmichael 561 dan uji Fermat basis a</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal campuran, dibaca persis dalam pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Pembaca dikenalkan pada kosakata pokoknya — soal campuran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan peserta ganjil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: resiprositas kuadratik lemma Gauss dan jacobi komposit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal campuran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal campuran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan peserta ganjil yang memuat soal campuran: diketahui dan ditanyakan ditulis lebih dulu, pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell diterapkan pada soal campuran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal campuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal campuran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan peserta ganjil. Ruang subbab sebelumnya ("Soal tujuh peserta") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal tujuh peserta" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan peserta ganjil. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pembahasan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan peserta ganjil</li>
-    <li>Kerangka: resiprositas kuadratik lemma Gauss dan jacobi komposit; kerangka kerja terkait: pseudoprima Carmichael 561 dan uji Fermat basis a</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pembahasan dipahami mengikuti pakem cabang Teori Bilangan — kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Istilah penyusunnya — pembahasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan peserta ganjil. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pembahasan bertumpu pada pakem cabang ini: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pembahasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan peserta ganjil diambil kasus yang memuat pembahasan, lalu pembahasan dikerjakan mengikuti pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pembahasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pembahasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan peserta ganjil. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Memeriksa siklus putaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa siklus putaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan latihan peserta ganjil dengan pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Lambers, R. (2022), <em>Fairness and Flexibility in Sport Scheduling</em>, TU Eindhoven (<a href="https://pure.tue.nl/ws/files/222621908/20221111_Lambers_hf.pdf">pure.tue.nl</a>).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada pembahasan, kekeliruan khas pembaca adalah tertukar antara pembahasan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Melewatkan satu pasangan atau mengulangi satu <em>bye</em> di putaran berbeda.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa siklus putaran</h3></summary>
+  <summary><h3>C. Membuktikan keseimbangan sempurna $3$ kandang / $3$ tandang di $n=7$</h3></summary>
 
+  <p><strong>Catatan:</strong> Menerapkan aturan selisih siklis $1 \le (j-i) \bmod 7 \le 3$ dalam kerangka Latihan peserta ganjil.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa siklus putaran secara tepat dalam rangkaian latihan peserta ganjil. Pada akhir subbab, pembaca sanggup membedakan memeriksa siklus putaran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan peserta ganjil.</p>
+  <p>Menerapkan aturan selisih siklis $1 \le (j-i) \bmod 7 \le 3$ serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa siklus putaran dalam latihan peserta ganjil</li>
-    <li>Kerangka: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; dimensi hitung terkait: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>Menerapkan aturan selisih siklis $1 \le (j-i) \bmod 7 \le 3$.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Latihan orientasi kandang-tandang sempurna untuk $n$ ganjil.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa siklus putaran dipahami mengikuti pakem cabang Teori Bilangan — parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Unsur istilah yang menyusunnya (memeriksa siklus putaran) diurai lebih dulu, sebab kekeliruan pada latihan peserta ganjil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pada $n=7$, setiap tim bertanding $6$ kali. Aturan selisih siklis menjamin setiap tim tepat memperoleh $3$ laga kandang dan $3$ laga tandang tanpa pengecualian.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa siklus putaran bertumpu pada pakem cabang ini: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa siklus putaran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Untuk tiap pasangan $\{i_0, j_0\}$, hitung $d = (j_0 - i_0) \bmod 7$. Tetapkan <code>i</code> sebagai tuan rumah bila $d \in \{1, 2, 3\}$, dan <code>j</code> bila $d \in \{4, 5, 6\}$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan peserta ganjil diambil kasus yang memuat memeriksa siklus putaran, lalu memeriksa siklus putaran dikerjakan mengikuti pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa siklus putaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa siklus putaran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: tim <code>1</code> ($i_0=0$) menjadi tuan rumah melawan tim <code>2, 3, 4</code> ($d=1,2,3$) dan bertandang melawan tim <code>5, 6, 7</code> ($d=4,5,6$). Latihan: verifikasi jumlah <code>Kandang</code> dan <code>Tandang</code> tim <code>4</code>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan peserta ganjil dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Latihan orientasi kandang-tandang sempurna untuk $n$ ganjil.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, memeriksa siklus putaran kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan peserta ganjil untuk dipakai pada bab berikutnya, "Soal cerita jadwal liga kecil". Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan latihan peserta ganjil dengan pakem resiprositas kuadratik lemma Gauss dan jacobi komposit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> de Werra, D. (1981), <em>Scheduling in Sports</em>, North-Holland Mathematics Studies 59, 381&ndash;395 (DOI: 10.1016/S0304-0208(08)73478-9).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan aturan <code>tim kecil selalu kandang</code> yang justru merusak keadilan menjadi $(6K, 0T)$ untuk tim $1$.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Latihan kueri cepat pada turnamen $n=9$ dan $n=11$</h3></summary>
+
+  <p><strong>Catatan:</strong> Menentukan penerima <em>bye</em> dan pasangan laga tertentu dalam $O(1)$ dalam kerangka Latihan peserta ganjil.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menentukan penerima <em>bye</em> dan pasangan laga tertentu dalam $O(1)$ serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Menentukan penerima <em>bye</em> dan pasangan laga tertentu dalam $O(1)$.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Kueri cepat turnamen ganjil menengah.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk $n=9$, $2^{-1} \equiv 5 \pmod{9}$ dan total $36$ laga. Untuk $n=11$, $2^{-1} \equiv 6 \pmod{11}$ dan total $55$ laga.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan <code>bye = (r0 * ((n+1)//2)) % n + 1</code> dan <code>lawan = (r0 - (a-1)) % n + 1</code>.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada $n=9$, Putaran $4$ ($r_0=3$): tim <em>bye</em> adalah <code>(3 * 5) % 9 + 1 = 7</code>! Cek <code>r9[3]</code>: benar, tim <code>7</code> <em>bye</em>! Latihan: cari tim <em>bye</em> di Putaran $6$ dan lawan tim $3$ di Putaran $8$ untuk $n=11$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Kueri cepat turnamen ganjil menengah.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Rasmussen, R. V., &amp; Trick, M. A. (2008), <em>Round robin scheduling &ndash; a survey</em>, European Journal of Operational Research 188(3), 617&ndash;636.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa menambah <code>+1</code> setelah mengambil sisa modulo saat melapor ke panitia.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Latihan mengubah jadwal $n=8$ menjadi $n=7$ (drop-out satu tim)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menangani kasus darurat ketika satu peserta mengundurkan diri sebelum liga dimulai dalam kerangka Latihan peserta ganjil.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menangani kasus darurat ketika satu peserta mengundurkan diri sebelum liga dimulai serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Menangani kasus darurat ketika satu peserta mengundurkan diri sebelum liga dimulai.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Fleksibilitas operasional menghadapi pembatalan mendadak.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Karena jadwal $n=7$ isomorfis dengan jadwal $n=8$ dikurangi satu tim, panitia tidak perlu membangun ulang jadwal dari nol bila satu peserta mundur: cukup ganti tim yang mundur menjadi <em>bye</em>!</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tandai tim yang mengundurkan diri sebagai <code>BYE</code>, lalu tukar labelnya dengan tim jangkar $n$ jika ingin struktur putaran tetap kanonik.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: dalam liga $8$ tim yang sudah siap cetak, bila tim $8$ mundur, cukup ubah seluruh baris <code>vs 8</code> menjadi <code>BYE</code>; seluruh sisa $21$ laga langsung sah untuk $n=7$! Latihan: jelaskan dampaknya jika dua tim ($7$ dan $8$) sekaligus mundur.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Fleksibilitas operasional menghadapi pembatalan mendadak.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menghubungkan pembahasan ke Bab 15. <em>Sumber:</em> Lambers, R. (2022), <em>Fairness and Flexibility in Sport Scheduling</em>, TU Eindhoven (<a href="https://pure.tue.nl/ws/files/222621908/20221111_Lambers_hf.pdf">pure.tue.nl</a>).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira pengunduran diri $1$ tim mewajibkan panitia merancang ulang jadwal dari awal.</p>
 
   </details>
 
@@ -3450,226 +2441,165 @@
 <details>
 <summary><h2>Bab 15: Soal cerita jadwal liga kecil</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Penjadwalan Round-Robin dan Periode melalui Kongruensi" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui membaca data; Menyusun jadwal; Memeriksa; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita jadwal liga kecil sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Soal cerita jadwal liga kecil secara terstruktur melalui: Turnamen catur antar-kelas ($n=6$, 1 meja per sesi vs 3 meja), Liga futsal akhir pekan ($n=8$, 2 lapangan, 2 hari), Pertukaran jadwal rapat tim kerja ($n=5$ divisi), Turnamen sekolah dengan $n=10$ peserta dan batas $1$ laga/hari, Analisis kasus jumlah peserta ganjil yang ditambah tim undangan. Seluruh jadwal dan angka numerik diverifikasi dengan konstruksi modular Python.</p>
 
   <details>
-  <summary><h3>A. Membaca data</h3></summary>
+  <summary><h3>A. Turnamen catur antar-kelas ($n=6$, 1 meja per sesi vs 3 meja)</h3></summary>
 
+  <p><strong>Catatan:</strong> Menghitung total waktu dan menyusun daftar laga sesuai jumlah papan catur dalam kerangka Soal cerita jadwal liga kecil.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data secara tepat dalam rangkaian soal cerita jadwal liga kecil. Pada akhir subbab, pembaca sanggup membedakan membaca data dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita jadwal liga kecil.</p>
+  <p>Menghitung total waktu dan menyusun daftar laga sesuai jumlah papan catur serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca data dalam soal cerita jadwal liga kecil</li>
-    <li>Kerangka: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; dimensi hitung terkait: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Menghitung total waktu dan menyusun daftar laga sesuai jumlah papan catur.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Penerapan praktis pada turnamen papan/meja.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca data, dibaca persis dalam pakem cabang Teori Bilangan: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Unsur istilah yang menyusunnya (membaca data) diurai lebih dulu, sebab kekeliruan pada soal cerita jadwal liga kecil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Enam tim kelas memainkan $15$ laga SRR; jumlah sesi sangat bergantung pada banyaknya papan catur $L$ yang tersedia serentak.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca data.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca data, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Hitung $T_{\text{laga}} = 15$, tentukan sesi per putaran $\lceil 3 / L \rceil$, dan tetapkan jadwal dari templat $n=6$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita jadwal liga kecil yang memuat membaca data: diketahui dan ditanyakan ditulis lebih dulu, pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell diterapkan pada membaca data baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca data diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca data, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: dengan $3$ papan catur, turnamen tuntas dalam $5$ sesi ($5 \times 30$ menit = $2{,}5$ jam). Bila hanya $2$ papan, mode padat menuntaskannya dalam $\lceil 15/2 \rceil = 8$ sesi ($4$ jam). Latihan: hitung durasi jika tiap laga $20$ menit dengan $3$ papan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita jadwal liga kecil dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menyusun jadwal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penerapan praktis pada turnamen papan/meja.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data meletakkan bekal bagi seluruh rangkaian soal cerita jadwal liga kecil. Ke depan, hasilnya diteruskan ke "Menyusun jadwal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menyusun jadwal</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun jadwal secara tepat dalam rangkaian soal cerita jadwal liga kecil. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyusun jadwal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun jadwal dalam soal cerita jadwal liga kecil</li>
-    <li>Kerangka: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; kerangka kerja terkait: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyusun jadwal dipahami mengikuti pakem cabang Teori Bilangan — Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Unsur istilah yang menyusunnya (menyusun jadwal) diurai lebih dulu, sebab kekeliruan pada soal cerita jadwal liga kecil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyusun jadwal bertumpu pada pakem cabang ini: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyusun jadwal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita jadwal liga kecil diambil kasus yang memuat menyusun jadwal, lalu menyusun jadwal dikerjakan mengikuti pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyusun jadwal dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyusun jadwal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita jadwal liga kecil. Ruang subbab sebelumnya ("Membaca data") dan subbab berikutnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data" sebagai bekal masuk; tanpa bekal itu, menyusun jadwal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan soal cerita jadwal liga kecil dengan pakem pseudoprima Carmichael 561 dan uji Fermat basis a; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini melanjutkan Bab 14 dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Kendall, G., Knust, S., Ribeiro, C. C., &amp; Urrutia, S. (2010), <em>Scheduling in sports: An annotated bibliography</em>, Computers &amp; Operations Research (DOI: 10.1016/j.cor.2009.05.013).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada menyusun jadwal, kekeliruan khas pembaca adalah tertukar antara menyusun jadwal dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Lupa menyertakan waktu istirahat jeda antar-babak saat memperkirakan total durasi riil.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa</h3></summary>
+  <summary><h3>B. Liga futsal akhir pekan ($n=8$, 2 lapangan, 2 hari)</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengalokasikan $28$ pertandingan dalam $4$ slot pagi-sore per hari dalam kerangka Soal cerita jadwal liga kecil.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa secara tepat dalam rangkaian soal cerita jadwal liga kecil. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengalokasikan $28$ pertandingan dalam $4$ slot pagi-sore per hari serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa dalam soal cerita jadwal liga kecil</li>
-    <li>Kerangka: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; dimensi hitung terkait: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Mengalokasikan $28$ pertandingan dalam $4$ slot pagi-sore per hari.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Perencanaan kapasitas waktu turnamen olahraga amatir.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa sebagaimana dirumuskan pakem cabang Teori Bilangan: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Istilah penyusunnya — memeriksa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita jadwal liga kecil. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Dua lapangan selama dua hari memberi kapasitas maksimal $L \times \text{sesi/hari} \times 2$ laga. Pastikan kapasitas $\ge 28$ dan tiap tim punya jeda antar-laga.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa diringkas oleh pakem cabang berikut: resiprositas kuadratik lemma Gauss dan jacobi komposit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Hitung slot minimal $\lceil 28/2 \rceil = 14$ sesi ($7$ sesi per hari). Susun $R_1..R_7$ masing-masing menjadi $2$ gelombang berurutan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa dari awal sampai akhir: rumusan soal, penerapan pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M pada memeriksa, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: bila setiap laga berdurasi $30$ menit, $7$ sesi per lapangan membutuhkan $3{,}5$ jam bersih per hari (cukup dalam satu pagi hingga siang!). Latihan: sesuaikan jadwal bila hari pertama hanya tersedia $2$ jam ($4$ sesi).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita jadwal liga kecil dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyusun jadwal") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perencanaan kapasitas waktu turnamen olahraga amatir.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun jadwal" sebagai bekal masuk; tanpa bekal itu, memeriksa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian soal cerita jadwal liga kecil. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam soal cerita jadwal liga kecil</li>
-    <li>Kerangka: faktorisasi prima unik dan Euclid-Bezout substitusi mundur; kerangka kerja terkait: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Teori Bilangan — Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada soal cerita jadwal liga kecil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: resiprositas kuadratik lemma Gauss dan jacobi komposit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita jadwal liga kecil diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita jadwal liga kecil dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan soal cerita jadwal liga kecil dengan pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian soal cerita jadwal liga kecil. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam soal cerita jadwal liga kecil</li>
-    <li>Kerangka: pseudoprima Carmichael 561 dan uji Fermat basis a; dimensi hitung terkait: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Teori Bilangan — Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita jadwal liga kecil. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita jadwal liga kecil diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita jadwal liga kecil dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita jadwal liga kecil untuk dipakai pada bab berikutnya, "Menaksir jumlah putaran". Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan soal cerita jadwal liga kecil dengan pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Kendall, G., Knust, S., Ribeiro, C. C., &amp; Urrutia, S. (2010), <em>Scheduling in sports: An annotated bibliography</em>, Computers &amp; Operations Research (DOI: 10.1016/j.cor.2009.05.013).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada mencatat hasil, kekeliruan khas pembaca adalah tertukar antara mencatat hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menjadwalkan satu tim tampil di dua lapangan berbeda pada slot jam yang sama.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Pertukaran jadwal rapat tim kerja ($n=5$ divisi)</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengadaptasi model <em>bye</em> menjadi slot tugas pencatat atau moderator dalam kerangka Soal cerita jadwal liga kecil.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengadaptasi model <em>bye</em> menjadi slot tugas pencatat atau moderator serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Mengadaptasi model <em>bye</em> menjadi slot tugas pencatat atau moderator.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Penerapan non-olahraga SRR pada manajemen organisasi.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dalam pertemuan bilateral $5$ divisi, <code>bye</code> pada tiap putaran dapat diberi peran produktif sebagai divisi moderator/evaluator atau istirahat bergilir.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pakai jadwal $n=5$ ($5$ putaran, $2$ pasang rapat per putaran) dan alokasikan divisi penerima <em>bye</em> sebagai penyusun notulen putaran tersebut.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: di $R_1$, Divisi <code>2-5</code> dan <code>3-4</code> berdiskusi sementara Divisi <code>1</code> menjadi moderator. Dalam $5$ hari kerja (Senin–Jumat), setiap divisi tepat berdiskusi $4$ kali dan memoderatori $1$ kali! Latihan: susun agenda serupa untuk $7$ divisi.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Penerapan non-olahraga SRR pada manajemen organisasi.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Rasmussen, R. V., &amp; Trick, M. A. (2008), <em>Round robin scheduling &ndash; a survey</em>, European Journal of Operational Research 188(3), 617&ndash;636.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membiarkan peserta penerima <em>bye</em> tanpa kejelasan peran saat waktu kerjanya tetap dihitung aktif.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Turnamen sekolah dengan $n=10$ peserta dan batas $1$ laga/hari</h3></summary>
+
+  <p><strong>Catatan:</strong> Menggunakan batasan minimal $9$ hari tanding dengan rotasi akhir pekan dalam kerangka Soal cerita jadwal liga kecil.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menggunakan batasan minimal $9$ hari tanding dengan rotasi akhir pekan serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Menggunakan batasan minimal $9$ hari tanding dengan rotasi akhir pekan.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Pemetaan jadwal SRR ke hari kerja sekolah.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika tiap tim hanya diizinkan bermain maksimal $1$ kali sehari, jumlah hari minimum otomatis sama dengan jumlah putaran logis ($n-1 = 9$ hari untuk $n=10$).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Petakan $R_1..R_9$ ke tanggal kalender menggunakan aturan hari aktif (mis. Senin–Jumat, lewati Sabtu–Minggu) sehingga total rentang kalender terukur jelas.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: mulai Senin pekan $1$, $R_1..R_5$ selesai Jumat pekan $1$, dan $R_6..R_9$ selesai Kamis pekan $2$ (total $11$ hari kalender, $9$ hari tanding, $45$ laga). Latihan: hitung tanggal selesai bila hanya digelar Sabtu dan Minggu.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pemetaan jadwal SRR ke hari kerja sekolah.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Kendall, G., Knust, S., Ribeiro, C. C., &amp; Urrutia, S. (2010), <em>Scheduling in sports: An annotated bibliography</em>, Computers &amp; Operations Research (DOI: 10.1016/j.cor.2009.05.013).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menumpuk $2$ putaran logis ke satu hari sehingga melanggar batas kelelahan maksimal $1$ laga/hari.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Analisis kasus jumlah peserta ganjil yang ditambah tim undangan</h3></summary>
+
+  <p><strong>Catatan:</strong> Membandingkan dampak biaya dan waktu menambah $1$ tim dari $n=7$ ke $n=8$ dalam kerangka Soal cerita jadwal liga kecil.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membandingkan dampak biaya dan waktu menambah $1$ tim dari $n=7$ ke $n=8$ serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Membandingkan dampak biaya dan waktu menambah $1$ tim dari $n=7$ ke $n=8$.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Wawasan strategis unik dari perbandingan $n$ ganjil vs $n+1$ genap.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Menambah $1$ tim undangan pada turnamen ganjil $n=7$ mengubahnya menjadi genap $n=8$: <strong>jumlah putaran sama sekali tidak bertambah</strong> (tetap $7$ putaran!), dan seluruh <em>bye</em> hilang!</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bandingkan $(n=7, T=7, \text{laga}=21, \text{bye}=7)$ dengan $(n=8, T=7, \text{laga}=28, \text{bye}=0)$: tambahan tepat $7$ laga untuk mengisi slot yang sebelumnya kosong.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: panitia turnamen $7$ tim sering mengundang tim ke-$8$ agar tidak ada tim yang menganggur di pinggir lapangan setiap putaran dan pendapatan tiket meningkat $33\%$ tanpa memperpanjang jumlah hari! Latihan: bandingkan $n=9$ vs $n=10$ dengan analisis yang sama.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Wawasan strategis unik dari perbandingan $n$ ganjil vs $n+1$ genap.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menghubungkan pembahasan ke Bab 16. <em>Sumber:</em> Lambers, R. (2022), <em>Fairness and Flexibility in Sport Scheduling</em>, TU Eindhoven (<a href="https://pure.tue.nl/ws/files/222621908/20221111_Lambers_hf.pdf">pure.tue.nl</a>).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira menambah $1$ tim selalu menambah $1$ putaran tambahan pada jadwal.</p>
 
   </details>
 
@@ -3678,272 +2608,165 @@
 <details>
 <summary><h2>Bab 16: Menaksir jumlah putaran</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Penjadwalan Round-Robin dan Periode melalui Kongruensi" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui contoh pembanding; Memeriksa kewajaran; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menaksir jumlah putaran sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Menaksir jumlah putaran secara terstruktur melalui: Aturan praktis kilat: $n-1$ (genap) vs $n$ (ganjil), Menaksir putaran efektif dengan batasan $k$ laga per tim per hari, Menaksir total waktu sewa lapangan dari rumus $n(n-1) \cdot d / (2L)$, Perbandingan SRR vs sistem gugur (knockout) dalam jumlah laga, Menaksir kebutuhan jumlah wasit simultan per putaran. Seluruh jadwal dan angka numerik diverifikasi dengan konstruksi modular Python.</p>
 
   <details>
-  <summary><h3>A. Contoh pembanding</h3></summary>
+  <summary><h3>A. Aturan praktis kilat: $n-1$ (genap) vs $n$ (ganjil)</h3></summary>
 
+  <p><strong>Catatan:</strong> Menjawab pertanyaan jumlah putaran minimum dalam 1 detik untuk sembarang $n$ dalam kerangka Menaksir jumlah putaran.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pembanding secara tepat dalam rangkaian menaksir jumlah putaran. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh pembanding tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjawab pertanyaan jumlah putaran minimum dalam 1 detik untuk sembarang $n$ serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pembanding dalam menaksir jumlah putaran</li>
-    <li>Kerangka: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; dimensi hitung terkait: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Menjawab pertanyaan jumlah putaran minimum dalam 1 detik untuk sembarang $n$.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Taksiran cepat tanpa menghitung kombinasi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh pembanding, dibaca persis dalam pakem cabang Teori Bilangan: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Istilah penyusunnya — contoh pembanding — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir jumlah putaran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Untuk kapasitas lapangan tak terbatas ($\ge \lfloor n/2 \rfloor$), jumlah putaran minimum adalah $T = n - 1$ jika $n$ genap, dan $T = n$ jika $n$ ganjil — dapat ditulis tunggal sebagai $T = 2\lceil n/2 \rceil - 1$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pseudoprima Carmichael 561 dan uji Fermat basis a. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh pembanding.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh pembanding, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Periksa digit satuan $n$: jika genap (<code>0,2,4,6,8</code>) kurangi $1$; jika ganjil (<code>1,3,5,7,9</code>) biarkan tetap $n$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir jumlah putaran yang memuat contoh pembanding: diketahui dan ditanyakan ditulis lebih dulu, pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius diterapkan pada contoh pembanding baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh pembanding diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh pembanding, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: $n=14 \to 13$ putaran; $n=15 \to 15$ putaran; $n=20 \to 19$ putaran; $n=21 \to 21$ putaran. Latihan: tentukan jumlah putaran SRR dan DRR untuk $n = 11, 12, 18, 19$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir jumlah putaran dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa kewajaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Taksiran cepat tanpa menghitung kombinasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh pembanding meletakkan bekal bagi seluruh rangkaian menaksir jumlah putaran. Ke depan, hasilnya diteruskan ke "Memeriksa kewajaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini melanjutkan Bab 15 dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Rasmussen, R. V., &amp; Trick, M. A. (2008), <em>Round robin scheduling &ndash; a survey</em>, European Journal of Operational Research 188(3), 617&ndash;636.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh pembanding ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pseudoprima Carmichael 561 dan uji Fermat basis a); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menulis $n-1$ untuk $n$ ganjil karena lupa memperhitungkan giliran <em>bye</em>.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa kewajaran</h3></summary>
+  <summary><h3>B. Menaksir putaran efektif dengan batasan $k$ laga per tim per hari</h3></summary>
 
+  <p><strong>Catatan:</strong> Menggabungkan beberapa putaran logis dalam satu hari jika fisik mengizinkan dalam kerangka Menaksir jumlah putaran.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kewajaran secara tepat dalam rangkaian menaksir jumlah putaran. Pada akhir subbab, pembaca sanggup membedakan memeriksa kewajaran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir jumlah putaran.</p>
+  <p>Menggabungkan beberapa putaran logis dalam satu hari jika fisik mengizinkan serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kewajaran dalam menaksir jumlah putaran</li>
-    <li>Kerangka: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; kerangka kerja terkait: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Menggabungkan beberapa putaran logis dalam satu hari jika fisik mengizinkan.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Optimasi kompresi hari pada turnamen singkat akhir pekan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa kewajaran dipahami mengikuti pakem cabang Teori Bilangan — teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Istilah penyusunnya — memeriksa kewajaran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir jumlah putaran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Jika setiap tim boleh bertanding maksimal $k$ kali per hari dan lapangan mencukupi, jumlah hari minimum turun menjadi $\lceil T / k \rceil$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa kewajaran bertumpu pada pakem cabang ini: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa kewajaran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Hitung $T$ dari Subbab A, lalu bagi dengan $k$ dan bulatkan ke atas: $H = \lceil T / k \rceil$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir jumlah putaran diambil kasus yang memuat memeriksa kewajaran, lalu memeriksa kewajaran dikerjakan mengikuti pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa kewajaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa kewajaran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: liga $8$ tim ($T=7$) dengan aturan maksimal $2$ laga per tim per hari cukup berlangsung $\lceil 7/2 \rceil = 4$ hari (bila $4$ lapangan tersedia). Latihan: hitung hari minimum untuk $n=12$ dengan $k=3$ laga/hari.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir jumlah putaran. Ruang subbab sebelumnya ("Contoh pembanding") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Optimasi kompresi hari pada turnamen singkat akhir pekan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pembanding" sebagai bekal masuk; tanpa bekal itu, memeriksa kewajaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan menaksir jumlah putaran dengan pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menaksir jumlah putaran. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam menaksir jumlah putaran</li>
-    <li>Kerangka: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); dimensi hitung terkait: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir jumlah putaran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10 pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir jumlah putaran. Ruang subbab sebelumnya ("Memeriksa kewajaran") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa kewajaran" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Kendall, G., Knust, S., Ribeiro, C. C., &amp; Urrutia, S. (2010), <em>Scheduling in sports: An annotated bibliography</em>, Computers &amp; Operations Research (DOI: 10.1016/j.cor.2009.05.013).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menaksir jumlah putaran. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengabaikan batas kapasitas lapangan $L$ saat memampatkan beberapa putaran dalam satu hari.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>C. Menaksir total waktu sewa lapangan dari rumus $n(n-1) \cdot d / (2L)$</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengonversi parameter $n$, durasi laga $d$, dan jumlah lapangan $L$ ke jam sewa dalam kerangka Menaksir jumlah putaran.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian menaksir jumlah putaran. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir jumlah putaran.</p>
+  <p>Mengonversi parameter $n$, durasi laga $d$, dan jumlah lapangan $L$ ke jam sewa serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam menaksir jumlah putaran</li>
-    <li>Kerangka: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; kerangka kerja terkait: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Mengonversi parameter $n$, durasi laga $d$, dan jumlah lapangan $L$ ke jam sewa.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Perkiraan anggaran dan logistik sebelum jadwal rinci disusun.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Teori Bilangan — kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir jumlah putaran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Estimasi kasar total jam sewa per lapangan adalah $\frac{n(n-1) \cdot d}{2L}$ (dibulatkan ke kelipatan $d$ terdekat di atasnya).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Masukkan $n$, durasi satu laga termasuk jeda pergantian tim ($d$ jam), dan jumlah lapangan $L$ ke rumus, lalu tambahkan margin $10\%$ untuk risiko cuaca atau perpanjangan waktu.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir jumlah putaran diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem pseudoprima Carmichael 561 dan uji Fermat basis a sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: $n=10$ ($45$ laga), $d=1$ jam/laga, $L=3$ lapangan $\implies 45 / 3 = 15$ jam operasional per lapangan. Latihan: taksir jam sewa untuk $n=12, d=45$ menit, $L=4$ lapangan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir jumlah putaran. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menyusun pasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perkiraan anggaran dan logistik sebelum jadwal rinci disusun.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun pasangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan menaksir jumlah putaran dengan pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menyusun pasangan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun pasangan secara tepat dalam rangkaian menaksir jumlah putaran. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menyusun pasangan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun pasangan dalam menaksir jumlah putaran</li>
-    <li>Kerangka: akar primitif, indeks log diskret, dan periode desimal = ordo 10; dimensi hitung terkait: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menyusun pasangan sebagaimana dirumuskan pakem cabang Teori Bilangan: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Istilah penyusunnya — latihan menyusun pasangan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir jumlah putaran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menyusun pasangan diringkas oleh pakem cabang berikut: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menyusun pasangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menyusun pasangan dari awal sampai akhir: rumusan soal, penerapan pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular pada latihan menyusun pasangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menyusun pasangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menyusun pasangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir jumlah putaran. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa siklus putaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menyusun pasangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa siklus putaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menyusun pasangan sebagai bahan mentahnya.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Kendall, G., Knust, S., Ribeiro, C. C., &amp; Urrutia, S. (2010), <em>Scheduling in sports: An annotated bibliography</em>, Computers &amp; Operations Research (DOI: 10.1016/j.cor.2009.05.013).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menyusun pasangan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menaksir jumlah putaran. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menggunakan durasi pertandingan bersih tanpa menambahkan waktu pemanasan atau pergantian tim.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa siklus putaran</h3></summary>
+  <summary><h3>D. Perbandingan SRR vs sistem gugur (knockout) dalam jumlah laga</h3></summary>
 
+  <p><strong>Catatan:</strong> Memilih format kompetisi yang paling realistis untuk tenggat waktu terbatas dalam kerangka Menaksir jumlah putaran.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa siklus putaran secara tepat dalam rangkaian menaksir jumlah putaran. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa siklus putaran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memilih format kompetisi yang paling realistis untuk tenggat waktu terbatas serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa siklus putaran dalam menaksir jumlah putaran</li>
-    <li>Kerangka: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); kerangka kerja terkait: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Memilih format kompetisi yang paling realistis untuk tenggat waktu terbatas.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Analisis pemilihan format berdasarkan batas waktu.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa siklus putaran sebagaimana dirumuskan pakem cabang Teori Bilangan: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Unsur istilah yang menyusunnya (memeriksa siklus putaran) diurai lebih dulu, sebab kekeliruan pada menaksir jumlah putaran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>SRR membutuhkan $n(n-1)/2$ laga (kuadratik), sementara sistem gugur tunggal hanya membutuhkan $n - 1$ laga (linier). Rasio bebannya tepat $n/2$!</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa siklus putaran diringkas oleh pakem cabang berikut: resiprositas kuadratik lemma Gauss dan jacobi komposit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa siklus putaran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Hitung rasio $\frac{n(n-1)/2}{n-1} = \frac{n}{2}$ untuk melihat berapa kali lipat lebih berat format SRR dibanding sistem gugur.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa siklus putaran dari awal sampai akhir: rumusan soal, penerapan pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 pada memeriksa siklus putaran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa siklus putaran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa siklus putaran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: pada $n=16$ tim, sistem gugur hanya $15$ laga ($4$ putaran), sedangkan SRR menuntut $120$ laga ($15$ putaran) — tepat $8$ kali lipat! Latihan: hitung rasio SRR vs gugur untuk $n=32$ tim.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir jumlah putaran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menyusun pasangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis pemilihan format berdasarkan batas waktu.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun pasangan" sebagai bekal masuk; tanpa bekal itu, memeriksa siklus putaran kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menaksir jumlah putaran untuk dipakai pada bab berikutnya, "Round-robin dan kongruensi sisa". Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa siklus putaran sebagai bahan mentahnya.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Rasmussen, R. V., &amp; Trick, M. A. (2008), <em>Round robin scheduling &ndash; a survey</em>, European Journal of Operational Research 188(3), 617&ndash;636.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memilih SRR penuh untuk turnamen $32$ tim dalam satu hari tanpa menghitung lonjakan $496$ laga.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Menaksir kebutuhan jumlah wasit simultan per putaran</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghubungkan batas $\lfloor n/2 \rfloor$ dengan anggaran tenaga pelaksana dalam kerangka Menaksir jumlah putaran.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghubungkan batas $\lfloor n/2 \rfloor$ dengan anggaran tenaga pelaksana serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Menghubungkan batas $\lfloor n/2 \rfloor$ dengan anggaran tenaga pelaksana.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Aplikasi penaksiran sumber daya operasional.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jumlah wasit aktif maksimum yang dibutuhkan secara bersamaan adalah $W = \min(L, \lfloor n/2 \rfloor) \times w_0$, di mana $w_0$ adalah jumlah wasit per laga.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung laga simultan efektif $S = \min(L, \lfloor n/2 \rfloor)$ dan kalikan dengan kebutuhan wasit per lapangan ($w_0$).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada liga $9$ tim ($\lfloor 9/2 \rfloor = 4$) dengan $4$ lapangan dan $2$ wasit per laga, dibutuhkan minimal $8$ wasit bertugas serentak (atau $10$ dengan rotasi istirahat). Latihan: hitung kebutuhan wasit untuk $n=12$ dengan $5$ lapangan dan $w_0=3$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Aplikasi penaksiran sumber daya operasional.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menghubungkan pembahasan ke Bab 17. <em>Sumber:</em> Kendall, G., Knust, S., Ribeiro, C. C., &amp; Urrutia, S. (2010), <em>Scheduling in sports: An annotated bibliography</em>, Computers &amp; Operations Research (DOI: 10.1016/j.cor.2009.05.013).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung jumlah wasit dari $n/2$ tanpa membatasi dengan jumlah lapangan $L$.</p>
 
   </details>
 
@@ -3952,235 +2775,166 @@
 <details>
 <summary><h2>Bab 17: Round-robin dan kongruensi sisa</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Penjadwalan Round-Robin dan Periode melalui Kongruensi" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan round-robin dan kongruensi sisa sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Round-robin dan kongruensi sisa secara terstruktur melalui: Dekomposisi 1-faktorisasi graf lengkap $K_{2k}$, Pewarnaan tepi $K_{2k+1}$ dengan $2k+1$ warna, Kelas kongruensi selisih dan invarian jarak melingkar, Struktur siklus sempurna (perfect 1-factorization) untuk $p+1$, Generalisasi penjadwalan ke lapangan hingga dan tabel berpasangan. Seluruh jadwal dan angka numerik diverifikasi dengan konstruksi modular Python.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Dekomposisi 1-faktorisasi graf lengkap $K_{2k}$</h3></summary>
 
+  <p><strong>Catatan:</strong> Memahami jadwal SRR sebagai partisi sisi $K_{2k}$ menjadi $2k-1$ pencocokan sempurna dalam kerangka Round-robin dan kongruensi sisa.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian round-robin dan kongruensi sisa. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam round-robin dan kongruensi sisa.</p>
+  <p>Memahami jadwal SRR sebagai partisi sisi $K_{2k}$ menjadi $2k-1$ pencocokan sempurna serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam round-robin dan kongruensi sisa</li>
-    <li>Kerangka: resiprositas kuadratik lemma Gauss dan jacobi komposit; dimensi hitung terkait: akar primitif, indeks log diskret, dan periode desimal = ordo 10</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Memahami jadwal SRR sebagai partisi sisi $K_{2k}$ menjadi $2k-1$ pencocokan sempurna.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Kaitan konseptual singkat ke teori graf; bukti lanjutannya berada di cabang Matematika Diskrit.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Teori Bilangan: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di round-robin dan kongruensi sisa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Dalam teori graf, tiap putaran SRR genap adalah satu <em>1-faktor</em> (pencocokan sempurna), dan keseluruhan jadwal $n-1$ putaran adalah sebuah <em>1-faktorisasi</em> dari graf lengkap $K_{2k}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Nyatakan tiap tim sebagai simpul $K_{2k}$, tiap pertandingan sebagai sisi, dan tiap putaran kongruensi $i+j \equiv r \pmod{2k-1}$ sebagai satu kelas warna sisi ($2k-1$ warna).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: $K_6$ memiliki $15$ sisi yang diwarnai $5$ warna (masing-masing $3$ sisi lepas) sesuai jadwal $n=6$ Bab 3D. Untuk $K_8$, terdapat tepat $6.240$ 1-faktorisasi non-isomorfik (OEIS A000438)! Latihan: sebutkan jumlah simpul, sisi, dan warna sisi untuk $K_{10}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam round-robin dan kongruensi sisa. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kaitan konseptual singkat ke teori graf; bukti lanjutannya berada di cabang Matematika Diskrit.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian round-robin dan kongruensi sisa. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
+  <p>Subbab ini melanjutkan Bab 16 dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Wikipedia, <em>Graph factorization</em> (1-factorization of complete graphs, <a href="https://en.wikipedia.org/wiki/Graph_factorization">en.wikipedia.org</a>).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kasus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam round-robin dan kongruensi sisa. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengira hanya ada satu jadwal SRR unik untuk $n=8$ (padahal ada ribuan kelas non-isomorfik).</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Pewarnaan tepi $K_{2k+1}$ dengan $2k+1$ warna</h3></summary>
 
+  <p><strong>Catatan:</strong> Menafsirkan jadwal ganjil sebagai pewarnaan sisi optimal indeks kromatik $2k+1$ dalam kerangka Round-robin dan kongruensi sisa.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian round-robin dan kongruensi sisa. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menafsirkan jadwal ganjil sebagai pewarnaan sisi optimal indeks kromatik $2k+1$ serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam round-robin dan kongruensi sisa</li>
-    <li>Kerangka: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; kerangka kerja terkait: akar primitif, indeks log diskret, dan periode desimal = ordo 10</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Menafsirkan jadwal ganjil sebagai pewarnaan sisi optimal indeks kromatik $2k+1$.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Perspektif pewarnaan tepi pada jumlah peserta ganjil.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Teori Bilangan: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam round-robin dan kongruensi sisa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Karena setiap warna pada $K_{2k+1}$ paling banyak menutupi $k$ sisi saling lepas, seluruh $\binom{2k+1}{2} = k(2k+1)$ sisi wajib membutuhkan tepat $2k+1$ warna (satu simpul tak terliput per warna = <em>bye</em>).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Hapus satu simpul jangkar $\infty$ dari 1-faktorisasi $K_{2k+2}$; seluruh $2k+1$ kelas warna yang tersisa otomatis membentuk pewarnaan sisi optimal dari $K_{2k+1}$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: menghapus tim <code>6</code> dari jadwal $K_6$ langsung menghasilkan pewarnaan sisi optimal $5$ warna pada $K_5$, dengan $2$ sisi per warna dan $1$ simpul istirahat. Latihan: turunkan pewarnaan $K_7$ dari $K_8$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini round-robin dan kongruensi sisa dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perspektif pewarnaan tepi pada jumlah peserta ganjil.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Wikipedia, <em>Graph factorization</em> (1-factorization of complete graphs, <a href="https://en.wikipedia.org/wiki/Graph_factorization">en.wikipedia.org</a>).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam round-robin dan kongruensi sisa. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengira indeks kromatik graf lengkap $K_n$ selalu sama dengan $n-1$ untuk semua $n$.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Kelas kongruensi selisih dan invarian jarak melingkar</h3></summary>
 
+  <p><strong>Catatan:</strong> Menganalisis kelas residu $\pm d \pmod{m}$ sebagai pasangan tepi kongruen dalam kerangka Round-robin dan kongruensi sisa.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian round-robin dan kongruensi sisa. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menganalisis kelas residu $\pm d \pmod{m}$ sebagai pasangan tepi kongruen serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam round-robin dan kongruensi sisa</li>
-    <li>Kerangka: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; dimensi hitung terkait: akar primitif, indeks log diskret, dan periode desimal = ordo 10</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Menganalisis kelas residu $\pm d \pmod{m}$ sebagai pasangan tepi kongruen.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Struktur simetri siklis yang mendasari konstruksi kongruensi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Teori Bilangan — teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam round-robin dan kongruensi sisa. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Dua tim $i, j \in Z_m$ terhubung dengan jarak siklis $\min((j-i)\bmod m, (i-j)\bmod m) \in \{1, 2, \dots, (m-1)/2\}$. Rotasi putaran mempertahankan jarak ini tanpa berubah.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Kelompokkan semua $\binom{m}{2}$ sisi $K_m$ ke dalam $(m-1)/2$ orbit jarak $d$; setiap orbit berisi tepat $m$ sisi (satu per putaran!).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi round-robin dan kongruensi sisa diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: pada $m=7$, terdapat $3$ orbit jarak ($d=1, 2, 3$), masing-masing berisi $7$ sisi ($3 \times 7 = 21$ sisi $K_7$). Setiap putaran memilih tepat $1$ sisi dari tiap orbit! Latihan: hitung ukuran dan banyaknya orbit jarak untuk $m=9$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam round-robin dan kongruensi sisa. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Struktur simetri siklis yang mendasari konstruksi kongruensi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan round-robin dan kongruensi sisa dengan pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Lambers, R. (2022), <em>Fairness and Flexibility in Sport Scheduling</em>, TU Eindhoven (<a href="https://pure.tue.nl/ws/files/222621908/20221111_Lambers_hf.pdf">pure.tue.nl</a>).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mencampur jarak berarah $(j-i)$ dengan jarak tak berarah $\pm d$ saat menghitung banyaknya orbit.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Struktur siklus sempurna (perfect 1-factorization) untuk $p+1$</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengenal sifat istimewa ketika gabungan dua putaran membentuk satu siklus Hamiltonian dalam kerangka Round-robin dan kongruensi sisa.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian round-robin dan kongruensi sisa. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengenal sifat istimewa ketika gabungan dua putaran membentuk satu siklus Hamiltonian serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam round-robin dan kongruensi sisa</li>
-    <li>Kerangka: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; kerangka kerja terkait: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Mengenal sifat istimewa ketika gabungan dua putaran membentuk satu siklus Hamiltonian.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Wawasan lanjutan struktur graf lengkap pada prima ganjil; kajian penuh di Matematika Diskrit.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Teori Bilangan: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada round-robin dan kongruensi sisa umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Suatu 1-faktorisasi disebut <em>sempurna</em> (Kotzig) bila gabungan sembarang dua putaran $R_a \cup R_b$ membentuk tepat satu siklus panjang $n$. Ini diketahui selalu ada saat $n = p+1$ untuk $p$ prima ganjil!</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Uji gabungan dua putaran berurutan $R_1 \cup R_2$: telusuri rantai <code>a -> lawan di R1 -> lawan di R2 -> ...</code> dan hitung apakah seluruh $n$ tim terkunjungi dalam satu lingkaran tunggal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: pada $n=6 = 5+1$, gabungkan $R_1$ (<code>1-6, 2-5, 3-4</code>) dan $R_2$ (<code>1-2, 3-5, 4-6</code>): rantai <code>1-6-4-3-5-2-1</code> mengunjungi seluruh $6$ tim dalam satu siklus tunggal! Latihan: uji $R_1 \cup R_2$ pada $n=8 = 7+1$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam round-robin dan kongruensi sisa. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa siklus putaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Wawasan lanjutan struktur graf lengkap pada prima ganjil; kajian penuh di Matematika Diskrit.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa siklus putaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Wikipedia, <em>Graph factorization</em> (1-factorization of complete graphs, <a href="https://en.wikipedia.org/wiki/Graph_factorization">en.wikipedia.org</a>).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam round-robin dan kongruensi sisa. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menganggap setiap jadwal SRR untuk $n$ genap otomatis menghasilkan siklus tunggal saat dua putaran digabung.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa siklus putaran</h3></summary>
+  <summary><h3>E. Generalisasi penjadwalan ke lapangan hingga dan tabel berpasangan</h3></summary>
 
+  <p><strong>Catatan:</strong> Menghubungkan sistem putaran dengan Latin Square simetris idempoten dalam kerangka Round-robin dan kongruensi sisa.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa siklus putaran secara tepat dalam rangkaian round-robin dan kongruensi sisa. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa siklus putaran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghubungkan sistem putaran dengan Latin Square simetris idempoten serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa siklus putaran dalam round-robin dan kongruensi sisa</li>
-    <li>Kerangka: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; dimensi hitung terkait: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>Menghubungkan sistem putaran dengan Latin Square simetris idempoten.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Koneksi ke struktur aljabar tabel kuasigrup / Latin Square.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa siklus putaran dipahami mengikuti pakem cabang Teori Bilangan — kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Pembaca dikenalkan pada kosakata pokoknya — memeriksa siklus putaran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di round-robin dan kongruensi sisa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Jadwal SRR ganjil ekuivalen dengan <em>Latin Square</em> simetris berorde $n$ di mana entri $(i, j)$ menyatakan nomor putaran pertemuan dan diagonal $(i, i)$ menyatakan putaran <em>bye</em> tim $i$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa siklus putaran bertumpu pada pakem cabang ini: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa siklus putaran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Tulis entri $L(i, j) = (i + j) \bmod n$ untuk seluruh $i, j \in Z_n$. Karena $L$ simetris dan tiap baris/kolom memuat seluruh $\{0, \dots, n-1\}$, tabel ini secara otomatis valid!</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi round-robin dan kongruensi sisa diambil kasus yang memuat memeriksa siklus putaran, lalu memeriksa siklus putaran dikerjakan mengikuti pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa siklus putaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa siklus putaran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: untuk $n=5$, tabel penjumlahan modulo $5$ langsung menjadi tabel jadwal penuh (baris $i$, kolom $j$, isi = putaran $0..4$; diagonal = <em>bye</em>). Latihan: tulis tabel penjumlahan modulo $3$ dan tafsirkan sebagai jadwal $3$ tim.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam round-robin dan kongruensi sisa. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Koneksi ke struktur aljabar tabel kuasigrup / Latin Square.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa siklus putaran kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal round-robin dan kongruensi sisa untuk dipakai pada bab berikutnya, "Kajian kasus jadwal delapan peserta". Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan round-robin dan kongruensi sisa dengan pakem resiprositas kuadratik lemma Gauss dan jacobi komposit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menghubungkan pembahasan ke Bab 18. <em>Sumber:</em> Wikipedia, <em>Graph factorization</em> (1-factorization of complete graphs, <a href="https://en.wikipedia.org/wiki/Graph_factorization">en.wikipedia.org</a>).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa siklus putaran, kekeliruan khas pembaca adalah tertukar antara memeriksa siklus putaran dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menulis $L(i, j) = (i - j) \bmod n$ yang tidak simetris ($L(i,j) 
+eq L(j,i)$).</p>
 
   </details>
 
@@ -4189,233 +2943,207 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus jadwal delapan peserta</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Penjadwalan Round-Robin dan Periode melalui Kongruensi" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui membaca data; Menyusun jadwal; Menyimpulkan; Menyusun laporan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus jadwal delapan peserta sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Kajian kasus jadwal delapan peserta secara terstruktur melalui: Profil parameter turnamen $n=8$, Konstruksi lengkap seluruh 7 putaran menggunakan modulo 7, Audit matriks segitiga 28 pasangan unik, Penetapan kandang-tandang optimal (6 break de Werra), Adaptasi $n=8$ ke format 2 lapangan (14 sesi) dan kalender 2 pekan, Laporan audit final dan perluasan ke skala lebih besar. Seluruh jadwal dan angka numerik diverifikasi dengan konstruksi modular Python.</p>
 
   <details>
-  <summary><h3>A. Membaca data</h3></summary>
+  <summary><h3>A. Profil parameter turnamen $n=8$</h3></summary>
 
+  <p><strong>Catatan:</strong> Menetapkan seluruh angka target untuk kajian kasus liga $8$ tim dalam kerangka Kajian kasus jadwal delapan peserta.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data secara tepat dalam rangkaian kajian kasus jadwal delapan peserta. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membaca data dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menetapkan seluruh angka target untuk kajian kasus liga $8$ tim serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca data dalam kajian kasus jadwal delapan peserta</li>
-    <li>Kerangka: faktorisasi prima unik dan Euclid-Bezout substitusi mundur; dimensi hitung terkait: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Menetapkan seluruh angka target untuk kajian kasus liga $8$ tim.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Spesifikasi lengkap kajian kasus penutup.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca data sebagaimana dirumuskan pakem cabang Teori Bilangan: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Pembaca dikenalkan pada kosakata pokoknya — membaca data — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus jadwal delapan peserta, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Liga $n=8$ adalah ukuran standar perempat final/grup besar: $m = 7$ (prima ganjil!), $7$ putaran, $4$ laga per putaran, $28$ total pertandingan SRR, dan $0$ <em>bye</em>.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca data diringkas oleh pakem cabang berikut: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca data pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Catat spesifikasi target: <code>n=8</code>, <code>m=7</code>, <code>jangkar=8</code>, <code>total laga=28</code>, <code>putaran=7</code>, <code>batas break de Werra=6</code>, serta distribusi kandang-tandang <code>(4K, 3T)</code> untuk $4$ tim dan <code>(3K, 4T)</code> untuk $4$ tim.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca data dari awal sampai akhir: rumusan soal, penerapan pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange pada membaca data, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca data yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca data dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: seluruh parameter diverifikasi sebelum tabel dibuat: $8 \times 7 / 2 = 28$ laga dan $28 / 4 = 7$ putaran tepat. Latihan: bandingkan profil ini dengan turnamen $n=8$ format DRR.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus jadwal delapan peserta. Ruang subbab berikutnya ("Menyusun jadwal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Spesifikasi lengkap kajian kasus penutup.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data meletakkan bekal bagi seluruh rangkaian kajian kasus jadwal delapan peserta. Ke depan, hasilnya diteruskan ke "Menyusun jadwal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca data sebagai bahan mentahnya.</p>
+  <p>Subbab ini melanjutkan Bab 17 dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> de Werra, D. (1981), <em>Scheduling in Sports</em>, North-Holland Mathematics Studies 59, 381&ndash;395 (DOI: 10.1016/S0304-0208(08)73478-9).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggunakan modulus $m=8$ alih-alih $m=7$ pada tahap awal kajian.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Menyusun jadwal</h3></summary>
+  <summary><h3>B. Konstruksi lengkap seluruh 7 putaran menggunakan modulo 7</h3></summary>
 
+  <p><strong>Catatan:</strong> Menampilkan tabel $R_1$ hingga $R_7$ yang seluruhnya diverifikasi Python dalam kerangka Kajian kasus jadwal delapan peserta.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun jadwal secara tepat dalam rangkaian kajian kasus jadwal delapan peserta. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyusun jadwal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menampilkan tabel $R_1$ hingga $R_7$ yang seluruhnya diverifikasi Python serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun jadwal dalam kajian kasus jadwal delapan peserta</li>
-    <li>Kerangka: pseudoprima Carmichael 561 dan uji Fermat basis a; kerangka kerja terkait: resiprositas kuadratik lemma Gauss dan jacobi komposit</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Menampilkan tabel $R_1$ hingga $R_7$ yang seluruhnya diverifikasi Python.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Tabel inti kajian kasus $n=8$ terverifikasi penuh.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyusun jadwal dipahami mengikuti pakem cabang Teori Bilangan — parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Pembaca dikenalkan pada kosakata pokoknya — menyusun jadwal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus jadwal delapan peserta, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Dengan jangkar <code>8</code> dan $Z_7 = \{0, 1, 2, 3, 4, 5, 6\}$, setiap putaran $r_0$ memasangkan jangkar <code>8</code> dengan tim $((4 r_0) \bmod 7) + 1$ dan tiga pasang lain dengan $i_0 + j_0 \equiv r_0 \pmod{7}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyusun jadwal bertumpu pada pakem cabang ini: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyusun jadwal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Hitung seluruh $7$ baris $R_1..R_7$ secara berurutan dan cetak dalam format 4 kolom pertandingan per baris.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus jadwal delapan peserta diambil kasus yang memuat menyusun jadwal, lalu menyusun jadwal dikerjakan mengikuti pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyusun jadwal dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyusun jadwal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: jadwal lengkap terverifikasi Python: $R_1$: 1&ndash;8, 2&ndash;7, 3&ndash;6, 4&ndash;5; $R_2$: 1&ndash;2, 3&ndash;7, 4&ndash;6, 5&ndash;8; $R_3$: 1&ndash;3, 2&ndash;8, 4&ndash;7, 5&ndash;6; $R_4$: 1&ndash;4, 2&ndash;3, 5&ndash;7, 6&ndash;8; $R_5$: 1&ndash;5, 2&ndash;4, 3&ndash;8, 6&ndash;7; $R_6$: 1&ndash;6, 2&ndash;5, 3&ndash;4, 7&ndash;8; $R_7$: 1&ndash;7, 2&ndash;6, 3&ndash;5, 4&ndash;8. Latihan: pilih $2$ putaran acak dan cek tidak ada tim berulang.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus jadwal delapan peserta. Ruang subbab sebelumnya ("Membaca data") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tabel inti kajian kasus $n=8$ terverifikasi penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data" sebagai bekal masuk; tanpa bekal itu, menyusun jadwal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan kajian kasus jadwal delapan peserta dengan pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Lambers, R. (2022), <em>Fairness and Flexibility in Sport Scheduling</em>, TU Eindhoven (<a href="https://pure.tue.nl/ws/files/222621908/20221111_Lambers_hf.pdf">pure.tue.nl</a>).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada menyusun jadwal, kekeliruan khas pembaca adalah tertukar antara menyusun jadwal dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Salah menghitung lawan jangkar <code>8</code> di $R_4$ ($r_0=3$): $4 \cdot 3 = 12 \equiv 5 \pmod{7} \implies$ tim <code>6</code>, bukan tim <code>5</code>.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Audit matriks segitiga 28 pasangan unik</h3></summary>
 
+  <p><strong>Catatan:</strong> Membuktikan secara menyeluruh bahwa setiap pasangan $\{a, b\}$ muncul tepat sekali dalam kerangka Kajian kasus jadwal delapan peserta.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kajian kasus jadwal delapan peserta. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membuktikan secara menyeluruh bahwa setiap pasangan $\{a, b\}$ muncul tepat sekali serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam kajian kasus jadwal delapan peserta</li>
-    <li>Kerangka: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; dimensi hitung terkait: resiprositas kuadratik lemma Gauss dan jacobi komposit</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Membuktikan secara menyeluruh bahwa setiap pasangan $\{a, b\}$ muncul tepat sekali.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Bukti kelengkapan tanpa cacat atas kajian kasus.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Teori Bilangan — residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus jadwal delapan peserta. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Matriks segitiga atas $8 \times 8$ memiliki $\binom{8}{2} = 28$ sel yang wajib terisi tepat satu nomor putaran dari $\{1, \dots, 7\}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Masukkan tiap laga dari $R_1..R_7$ ke dalam sel <code>(min, max)</code> matriks dan hitung <code>len(sel_terisi)</code> serta <code>len(set_sel)</code>. Keduanya wajib tepat $28$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus jadwal delapan peserta diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: cek sampel baris <code>Tim 1</code>: lawan <code>8</code> di $R_1$, <code>2</code> di $R_2$, <code>3</code> di $R_3$, <code>4</code> di $R_4$, <code>5</code> di $R_5$, <code>6</code> di $R_6$, <code>7</code> di $R_7$ — sempurna! Latihan: tulis seluruh $7$ nomor putaran untuk baris <code>Tim 3</code>.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus jadwal delapan peserta. Ruang subbab sebelumnya ("Menyusun jadwal") dan subbab berikutnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Bukti kelengkapan tanpa cacat atas kajian kasus.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun jadwal" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun laporan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan kajian kasus jadwal delapan peserta dengan pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> de Werra, D. (1981), <em>Scheduling in Sports</em>, North-Holland Mathematics Studies 59, 381&ndash;395 (DOI: 10.1016/S0304-0208(08)73478-9).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Hanya memverifikasi baris <code>Tim 1</code> dan menganggap seluruh baris lainnya otomatis valid.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyusun laporan</h3></summary>
+  <summary><h3>D. Penetapan kandang-tandang optimal (6 break de Werra)</h3></summary>
 
+  <p><strong>Catatan:</strong> Menerapkan aturan orientasi de Werra pada seluruh $7$ putaran $n=8$ dalam kerangka Kajian kasus jadwal delapan peserta.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun laporan secara tepat dalam rangkaian kajian kasus jadwal delapan peserta. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyusun laporan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menerapkan aturan orientasi de Werra pada seluruh $7$ putaran $n=8$ serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun laporan dalam kajian kasus jadwal delapan peserta</li>
-    <li>Kerangka: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; kerangka kerja terkait: resiprositas kuadratik lemma Gauss dan jacobi komposit</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Menerapkan aturan orientasi de Werra pada seluruh $7$ putaran $n=8$.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Optimasi kandang-tandang penuh untuk $n=8$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusun laporan sebagaimana dirumuskan pakem cabang Teori Bilangan: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Pembaca dikenalkan pada kosakata pokoknya — menyusun laporan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus jadwal delapan peserta, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pada $n=8$, jadwal optimal mencapai batas bawah <code>6 break</code> total (2 tim tanpa <em>break</em> dan 6 tim masing-masing tepat <code>1 break</code>).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusun laporan diringkas oleh pakem cabang berikut: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyusun laporan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Tetapkan jangkar <code>8</code> bergantian <code>H-A-H-A-H-A-H</code> ($4K, 3T$, $0$ <em>break</em>), lalu terapkan aturan selisih siklis modulo $7$ pada $6$ pasang non-jangkar tiap putaran.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusun laporan dari awal sampai akhir: rumusan soal, penerapan pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski pada menyusun laporan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusun laporan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusun laporan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: pada $R_1$ (<code>1-8, 2-7, 3-6, 4-5</code>), <code>Tim 8</code> bermain kandang (<code>8H-1A</code>), sehingga <code>Tim 1</code> memulai sebagai tamu dan di seluruh liga $28$ laga berlaku <code>sum(Kandang) = 28</code> dan <code>sum(Tandang) = 28</code>. Latihan: cek distribusi <code>H/A</code> untuk <code>Tim 8</code> sepanjang $7$ putaran.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus jadwal delapan peserta. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Optimasi kandang-tandang penuh untuk $n=8$.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menyusun laporan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusun laporan sebagai bahan mentahnya.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> de Werra, D. (1981), <em>Scheduling in Sports</em>, North-Holland Mathematics Studies 59, 381&ndash;395 (DOI: 10.1016/S0304-0208(08)73478-9).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyusun laporan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kajian kasus jadwal delapan peserta. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Salah menulis jumlah total kandang liga sebagai $14$ (setengah dari $28$) padahal tiap laga punya tepat $1$ tuan rumah sehingga totalnya $28$.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
+  <summary><h3>E. Adaptasi $n=8$ ke format 2 lapangan (14 sesi) dan kalender 2 pekan</h3></summary>
 
+  <p><strong>Catatan:</strong> Menerjemahkan jadwal ideal ke skenario nyata akhir pekan terbatas dalam kerangka Kajian kasus jadwal delapan peserta.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kajian kasus jadwal delapan peserta. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus jadwal delapan peserta.</p>
+  <p>Menerjemahkan jadwal ideal ke skenario nyata akhir pekan terbatas serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam kajian kasus jadwal delapan peserta</li>
-    <li>Kerangka: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); dimensi hitung terkait: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Menerjemahkan jadwal ideal ke skenario nyata akhir pekan terbatas.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Jembatan antara teori kongruensi dan logistik lapangan nyata.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Teori Bilangan: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus jadwal delapan peserta, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Jika hanya tersedia $2$ lapangan, setiap putaran $4$ laga dipecah menjadi $2$ gelombang ($14$ sesi total). Bila akhir pekan menyediakan $4$ sesi per hari ($2$ pagi, $2$ sore), $2$ akhir pekan ($4$ hari = $16$ sesi) cukup memuat seluruh turnamen dengan $2$ sesi cadangan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Alokasikan Sesi 1A–4B ke Akhir Pekan $1$ dan Sesi 5A–7B ke Akhir Pekan $2$, dengan menyisakan $2$ sesi terakhir sebagai cadangan cuaca atau babak final.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: Akhir Pekan $1$ Hari $1$ memuat $R_1$ (Pagi: <code>1-8, 2-7</code>; Siang: <code>3-6, 4-5</code>) dan $R_2$ (Sore: gelombang A dan B) — tiap tim maksimal $2$ laga per hari. Latihan: sesuaikan jadwal jika satu lapangan hanya boleh dipakai sampai pukul $15.00$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus jadwal delapan peserta dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Jembatan antara teori kongruensi dan logistik lapangan nyata.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun laporan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Kendall, G., Knust, S., Ribeiro, C. C., &amp; Urrutia, S. (2010), <em>Scheduling in sports: An annotated bibliography</em>, Computers &amp; Operations Research (DOI: 10.1016/j.cor.2009.05.013).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kajian kasus jadwal delapan peserta. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menghabiskan seluruh slot tanpa menyisakan satu pun sesi cadangan untuk kendala cuaca atau teknis.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Laporan audit final dan perluasan ke skala lebih besar</h3></summary>
+
+  <p><strong>Catatan:</strong> Menyimpulkan templat kajian kasus $n=8$ agar langsung dapat direplikasi untuk $n=10, 12, 16$ dalam kerangka Kajian kasus jadwal delapan peserta.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyimpulkan templat kajian kasus $n=8$ agar langsung dapat direplikasi untuk $n=10, 12, 16$ serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Menyimpulkan templat kajian kasus $n=8$ agar langsung dapat direplikasi untuk $n=10, 12, 16$.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Penutup buku sekaligus penghubung ke Buku 36–37 (aplikasi kongruensi dan soal olimpiade).</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Seluruh rangkaian langkah di Buku 35 — dari penentuan $m$, konstruksi modulo, kueri $O(1)$, audit matriks segitiga, optimasi <em>break</em> de Werra, hingga adaptasi lapangan — bersifat umum dan berlaku untuk setiap $n \ge 3$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk sembarang liga baru berukuran $n$, jalankan protokol 5 langkah: (1) hitung $T_{\text{laga}}, T, m$; (2) bangun jadwal modulo $m$; (3) audit $n(n-1)/2$ pasangan unik; (4) terapkan orientasi kandang-tandang; (5) petakan ke lapangan dan kalender.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: mereplikasi protokol $n=8$ langsung ke $n=16$ ($m=15$) menghasilkan $15$ putaran, $8$ laga per putaran, $120$ laga total, dan batas minimal $14$ <em>break</em> de Werra! Latihan: tulis ringkasan protokol 5 langkah untuk turnamen $14$ tim.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Penutup buku sekaligus penghubung ke Buku 36–37 (aplikasi kongruensi dan soal olimpiade).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menutup seluruh sintesis buku. <em>Sumber:</em> Rasmussen, R. V., &amp; Trick, M. A. (2008), <em>Round robin scheduling &ndash; a survey</em>, European Journal of Operational Research 188(3), 617&ndash;636.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira metode hanya berfungsi pada bilangan prima $m=7$ padahal bekerja untuk seluruh bilangan ganjil $m$.</p>
 
   </details>
 
 </details>
+
+<h2>Daftar Pustaka</h2>
+<ul>
+  <li>de Werra, D. (1981). Scheduling in Sports. <em>North-Holland Mathematics Studies</em>, 59, 381&ndash;395. DOI: <a href="https://doi.org/10.1016/S0304-0208(08)73478-9">10.1016/S0304-0208(08)73478-9</a>.</li>
+  <li>Rasmussen, R. V., &amp; Trick, M. A. (2008). Round robin scheduling &ndash; a survey. <em>European Journal of Operational Research</em>, 188(3), 617&ndash;636. DOI: <a href="https://doi.org/10.1016/j.ejor.2007.05.046">10.1016/j.ejor.2007.05.046</a>.</li>
+  <li>Lambers, R. (2022). <em>Fairness and Flexibility in Sport Scheduling</em>. TU Eindhoven. <a href="https://pure.tue.nl/ws/files/222621908/20221111_Lambers_hf.pdf">pure.tue.nl</a>.</li>
+  <li>Kendall, G., Knust, S., Ribeiro, C. C., &amp; Urrutia, S. (2010). Scheduling in sports: An annotated bibliography. <em>Computers &amp; Operations Research</em>. DOI: <a href="https://doi.org/10.1016/j.cor.2009.05.013">10.1016/j.cor.2009.05.013</a>.</li>
+  <li>Wikipedia. <em>Graph factorization</em> (1-factorization of complete graphs). <a href="https://en.wikipedia.org/wiki/Graph_factorization">en.wikipedia.org</a>.</li>
+</ul>
