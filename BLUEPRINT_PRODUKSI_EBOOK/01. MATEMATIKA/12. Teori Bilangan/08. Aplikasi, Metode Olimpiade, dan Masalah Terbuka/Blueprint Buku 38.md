@@ -185,7 +185,7 @@
 </details>
 
 <details>
-<summary><h2>Bab 2: Prima Kembar dan Konstellasi Pasangan Dekat</h2></summary>
+<summary><h2>Bab 2: Prima Kembar dan Konstelasi Pasangan Dekat</h2></summary>
 
 <p><strong>Catatan:</strong> Bab ini mengulas pasangan prima berselisih 2, 4, dan 6 serta pola penyaringan lokal modulo 6 dan 30.</p>
 
@@ -337,7 +337,7 @@
   <p>Konstanta prima kembar ialah C₂ ≈ 0,6601618. Taksiran sederhana untuk cacah pasangan dengan p ≤ x adalah 2C₂x / (ln x)²; perbandingan dengan data dapat dinyatakan sebagai π₂(x) / [2C₂Li₂(x)], dengan Li₂(x) = ∫₂ˣ dt / (ln t)².</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada x = 1000, pi_2(1000) = 35 dibandingkan taksiran 2 C_2 x / (ln x)^2 ~ 27,7; rasio mendekati 1 seiring x membesar melewati 10^6. Latihan: gunakan π₂(1000) = 35 dan C₂ ≈ 0,6601618 untuk menghitung rasio 35 / [2C₂ · 1000 / (ln 1000)²].</p>
+  <p>Untuk x = 10000, ln(10000) ≈ 9,2103 sehingga x / (ln x)^2 ≈ 117,88; dikalikan 2 C_2 ≈ 1,3203 diperoleh taksiran Hardy-Littlewood ≈ 155,64 sedangkan cacah aktual pi_2(10000) = 205 (rasio aktual/taksiran ≈ 1.317). Latihan: gunakan π₂(1000) = 35 dan C₂ ≈ 0,6601618 untuk menghitung rasio 35 / [2C₂ · 1000 / (ln 1000)²].</p>
 
   <h4>Batas Cakupan</h4>
   <p>Data rekor numerik hanya memaparkan kecenderungan empiris dan bukan bukti infinitude.</p>
@@ -495,7 +495,7 @@
   <p>Pembaca mampu membedakan pernyataan p' − p = 2m untuk prima sembarang dari p_{n+1} − p_n = 2m untuk prima berurutan.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Dua prima berselisih 4 seperti (13, 17) bersifat berurutan, sedangkan (7, 11) berurutan namun (19, 23) juga berurutan; untuk selisih besar seperti 12 sering ada prima perantara (Hardy &amp; Wright, 2008).</p>
+  <p>Dua prima berselisih 4 seperti (13, 17) bersifat berurutan, sebagai contoh (7, 11) dan (19, 23) keduanya merupakan pasangan prima berurutan berselisih 4, sedangkan pasangan (13, 17) juga berselisih 4 namun tidak berurutan bila mempertimbangkan lompatan seperti (11, 17) yang memuat prima perantara 13 (Hardy &amp; Wright, 2008).</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pasangan (p, p+2m) dengan p_{n+1} = p+2m menuntut p+2, p+4, ..., p+2m-2 semuanya komposit, yang menambah faktor peluruhan eksponensial sekitar exp(-2m / ln x).</p>
@@ -530,7 +530,7 @@
   <p>Teorema Zhang dan Maynard bersifat eksistensial pada himpunan k-tupel admissible: paling sedikit dua elemen prima, tanpa memastikan pasangan indeks mana yang selalu prima (Polymath, 2014).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Jika H memiliki k eleman, teorema hanya menjamin max_{i ≠ j} |h_i - h_j| ≥ jarak ≥ min |h_i - h_j|, sehingga himpunan selisih mungkin terbagi pada beberapa nilai genap.</p>
+  <p>Jika H memiliki k elemen, teorema hanya menjamin max_{i ≠ j} |h_i - h_j| ≥ jarak ≥ min |h_i - h_j|, sehingga himpunan selisih mungkin terbagi pada beberapa nilai genap.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk H = {0, 2, 6}, selisih antarelemen adalah 2, 4, dan 6. Jaminan adanya dua prima pada translasi H hanya menentukan bahwa salah satu selisih tersebut muncul, bukan menetapkan satu selisih tertentu.</p>
@@ -572,7 +572,7 @@
   <p>Divergensi B_2 akan langsung membuktikan infinitude prima kembar, namun konvergensinya menyisakan dua kemungkinan: pasangan kembar berhingga atau tak hingga namun jarang.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Konstanta Brun adalah B₂ = ∑_{p prima, p+2 prima} 1/p, dengan setiap pasangan dihitung sekali menggunakan prima yang lebih kecil. Teorema Brun menyatakan B₂ bernilai hingga.</p>
+  <p>Konstanta Brun adalah B₂ = ∑_{p anggota pasangan prima kembar} 1/p, dengan setiap bilangan prima unik (seperti 5 yang muncul pada (3, 5) dan (5, 7)) dihitung tepat satu kali. Teorema Brun menyatakan B₂ bernilai hingga.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Jumlah parsial hingga p ≤ 100 adalah 1,130990; hingga p ≤ 1000 adalah 1,318032; hingga p ≤ 10000 adalah 1,416894. Latihan: hitung jumlah 1/p untuk prima kembar (p, p+2) dengan p ≤ 30.</p>
@@ -1840,7 +1840,7 @@
   <p>(1) Gunakan estimasi busur minor berbasis identitas Vaughan; (2) perbaiki estimasi busur mayor dengan informasi nol fungsi-L Dirichlet yang terverifikasi; (3) tutup rentang di bawah ambang analitik dengan verifikasi Goldbach biner dan konstruksi tangga prima.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Tangga komputasi (prime ladder): karena Goldbach biner sudah teruji hingga 4 x 10^{18} (Oliveira e Silva dkk., 2014), dengan jarak prima kecil maka setiap ganjil hingga 8,875 x 10^{30} dapat ditulis n = p + (genap ≤ 4 x 10^{18}). Latihan: untuk n = 101, gunakan representasi 101 = 3 + 7 + 91 untuk menguji langkah tangga, lalu jelaskan mengapa langkah tersebut gagal dan berikan representasi tiga prima yang benar.</p>
+  <p>Tangga komputasi (prime ladder): karena Goldbach biner sudah teruji hingga 4 x 10^{18} (Oliveira e Silva dkk., 2014), dengan jarak prima kecil maka setiap ganjil hingga 8,875 x 10^{30} dapat ditulis n = p + (genap ≤ 4 x 10^{18}). Latihan: periksa apakah 123 = 3 + 7 + 113 memenuhi syarat tiga prima dan cari satu representasi tiga prima ganjil lain untuk n = 123.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Dokumen lengkap Helfgott setebal 317+ halaman menyajikan detail verifikasi numerik interval arithmetic yang terpisah.</p>
@@ -2110,7 +2110,7 @@
   <p>Rasio Cramér: c_n = g_n / (ln p_n)². Konjektur kuat menyatakan lim sup c_n = 1, sedangkan bentuk lemahnya menyatakan c_n = O(1).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada jarak maksimal awal: p = 113 → g = 14 → c = 0,6264; p = 523 → g = 18 → c = 0,4594; p = 1327 → g = 34 → c = 0,6576. Latihan: untuk p_n = 1327 dan g_n = 34, hitung c_n = g_n / (ln p_n)² hingga empat angka di belakang koma.</p>
+  <p>Pada jarak maksimal awal: p = 113 → g = 14 → c = 0,6264; p = 523 → g = 18 → c = 0,4594; p = 1327 → g = 34 → c = 0,6576. Latihan: untuk p_n = 523 dan p_{n+1} = 541 (g_n = 18), hitung merit c_n = g_n / ln(p_n) hingga tiga angka di belakang koma.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Untuk n = 1 (p=2, g=1), c = 2,0814 terlalu kecil untuk mencerminkan perilaku asimtotik.</p>
@@ -2142,7 +2142,7 @@
   <p>Batas bawah Granville: lim sup c_n ≥ 2e^(−γ), dengan γ ≈ 0,57721566 dan 2e^(−γ) ≈ 1,12291897. Selisih terhadap prediksi 1 adalah sekitar 0,1229.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Bandingkan batas bawah Granville ~ 1,1229 dengan prediksi naif Cramér = 1,0000; selisih sekitar 12,3% mencerminkan bias kongruensi lokal. Latihan: gunakan γ ≈ 0,57721566 untuk menghitung 2e^(−γ) hingga empat angka di belakang koma, lalu tentukan selisihnya dari 1.</p>
+  <p>Bandingkan batas bawah Granville ~ 1,1229 dengan prediksi naif Cramér = 1,0000; selisih sekitar 12,3% mencerminkan bias kongruensi lokal. Latihan: hitung taksiran 2 e^(−γ) ln(10^6) ≈ 1,1229 × ln(10^6) dan bandingkan nilainya dengan skala jarak rata-rata ln(10^6).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Apakah batas atas sejati tepat 2 e^{-gamma} atau lebih besar masih terbuka.</p>
@@ -2341,7 +2341,7 @@
   <p>Zhang memperoleh θ = 1/2 + 1/1168 dengan membatasi modulus pada bilangan yang x^δ-halus, yaitu setiap faktor prima d tidak lebih dari x^δ. Jika x = 10⁶ dan δ = 0,1, ambang x^δ ≈ 3,98; karena itu 12 halus, sedangkan 35 tidak.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Angka 1/1168 memang sangat kecil, tetapi syarat GPY hanya menuntut delta positif apa saja; nilai k_0 = 3,5 x 10^6 muncul akibat kecilnya 1/1168. Latihan: untuk x = 10⁶ dan δ = 0,1, tentukan apakah d = 12 dan d = 35 memenuhi syarat x^δ-halus dengan memeriksa faktor prima masing-masing.</p>
+  <p>Angka 1/1168 memang sangat kecil, tetapi syarat GPY hanya menuntut delta positif apa saja; nilai k_0 = 3,5 x 10^6 muncul akibat kecilnya 1/1168. Latihan: faktorkan d = 24 dan d = 26, lalu tentukan apakah masing-masing tergolong 5-halus.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pembuktian rinci Tipe I, Tipe II, dan Tipe III memakai teorema Deligne berada di luar level buku ini.</p>
@@ -2508,7 +2508,7 @@
   <p>H(2) = 2; H(3) = 6; H(4) = 8; H(5) = 12. H(50) ≤ 246 memberi batas tanpa syarat, sedangkan hasil Maynard memberi batas tanpa syarat H₁ ≤ 600.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Tupel H(5) = 12: {0, 2, 6, 8, 12}. Cek: mod 2 → {0}; mod 3 → {0, 2}; mod 5 → {0, 2, 1, 3} (4 kurang dari 5). Semua lolos!. Latihan: hitung diameter (0, 2, 6, 8, 12) dan periksa kelas residunya modulo 2, 3, dan 5.</p>
+  <p>Tupel H(5) = 12: {0, 2, 6, 8, 12}. Cek: mod 2 → {0}; mod 3 → {0, 2}; mod 5 → {0, 2, 1, 3} (4 kurang dari 5). Semua lolos!. Latihan: periksa kelas sisa modulo 2, 3, dan 5 bagi himpunan (0, 4, 6, 10, 12) dan tentukan apakah himpunan itu admissible.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Himpunan eksplisit 50 elemen berdiameter 246 disimpan sebagai referensi katalog pada makalah Polymath8b.</p>
@@ -2675,7 +2675,7 @@
   <p>H_m = lim inf_{n→∞}(p_{n+m} − p_n) kurang dari ∞ untuk setiap bilangan bulat m ≥ 1. Syarat variasional yang digunakan adalah (θ / 2)M_k lebih dari m.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk m = 2 (3 prima dalam satu selang terbatas), Maynard mencatat batas eksplisit awal H_2 ≤ 398130 pada optimasi Polymath8b, serta H_2 ≤ 600 bila mengasumsikan Elliott-Halberstam. Latihan: untuk m = 2 dan θ = 1/2, tuliskan syarat pada M_k agar dapat disimpulkan bahwa ada tak hingga banyak selang terbatas yang memuat sedikitnya tiga prima.</p>
+  <p>Untuk m = 2 (3 prima dalam satu selang terbatas), Untuk m = 2 (3 prima dalam satu selang terbatas), Polymath8b (2014) memperoleh batas eksplisit tanpa syarat H₂ ≤ 398.130, serta H₂ ≤ 600 bila mengasumsikan Elliott-Halberstam. Latihan: untuk m = 2 dan θ = 1/2, tuliskan syarat pada M_k agar dapat disimpulkan bahwa ada tak hingga banyak selang terbatas yang memuat sedikitnya tiga prima.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pertumbuhan eksponensial terhadap m masih sangat jauh dari dugaan Hardy-Littlewood H_m ~ m ln m.</p>
@@ -3112,7 +3112,7 @@
   <p>Bentuk k-AP ialah a, a + d, a + 2d, …, a + (k − 1)d, dengan d bilangan bulat positif. Teorema Green–Tao menyatakan bahwa untuk setiap k ≥ 1 terdapat k-AP yang seluruh sukunya prima.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terverifikasi: 4-AP (5,11,17,23) d=6; 5-AP (5,11,17,23,29) d=6; 6-AP (7,37,67,97,127,157) d=30 (habis dibagi 2, 3, 5). Latihan: verifikasi bahwa 7, 37, 67, 97, 127, 157 membentuk 6-AP prima dengan beda 30.</p>
+  <p>Contoh terverifikasi: 4-AP (5,11,17,23) d=6; 5-AP (5,11,17,23,29) d=6; 6-AP (7,37,67,97,127,157) d=30 (habis dibagi 2, 3, 5). Latihan: uji apakah (5, 11, 17, 23, 29) membentuk 5-AP prima dan jelaskan mengapa (17, 23, 29, 35) gagal menjadi 4-AP prima.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Teorema hanya menjamin eksistensi k-AP berhingga panjang k, bukan AP tak hingga.</p>
