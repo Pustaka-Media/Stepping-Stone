@@ -235,7 +235,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Hitung sisa biasa $r = a \bmod b$. 2) Jika $r \gt  b/2$, kurangi $b$ agar $|r'|$ kecil. 3) Gunakan $|r'|$ pada langkah berikutnya dan jaga tanda untuk Bézout.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada $(89, 55)$: biasa $89=1\cdot 55+34$, varian sisa terkecil $89=2\cdot 55-21$, mempercepat terminasi dari 9 ke sekitar 6 langkah. Latihan: Jalankan varian ini untuk $(252, 198)$.</p>
+  <p>Pada $(89, 55)$: biasa $89=1\cdot 55+34$, varian sisa terkecil $89=2\cdot 55-21$, mempercepat terminasi dari 9 ke tepat 5 langkah. Latihan: Jalankan varian ini untuk $(252, 198)$.</p>
   <h4>Batas Cakupan</h4>
   <p>Menghemat sekitar 30% langkah, tetapi tidak mengubah orde asimtotik $O(\log b)$.</p>
   <h4>Keterkaitan</h4>
@@ -1003,7 +1003,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Tarik semua faktor persekutuan 2 ke dalam penghitung $k$. 2) Hapus faktor 2 tersisa dari $a$ dan $b$ sehingga keduanya ganjil. 3) Ganti yang lebih besar dengan selisih dibagi 2 hingga salah satu nol. 4) Kalikan hasil dengan $2^k$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk $(48, 18)$: tarik $2^1 \to (24,9)$; buang 2 pada 24 $\to (3,9)$; selisih genap $(6,9) \to (3,9)$; $(3,6)\to(3,3)\to(0,3)$; hasil $2^1 \cdot 3 = 6$. Latihan: Jalankan Stein pada $(108, 72)$.</p>
+  <p>Untuk $(48, 18)$: tarik $2^1 \to (24,9)$; buang faktor 2 pada $24$ ($24=2^3\cdot 3$) $\to (3,9)$; selisih $|9-3|/2 = 3 \to (3,3)$; selisih $|3-3|/2 = 0 \to (0,3)$; hasil $2^1 \cdot 3 = 6$. Latihan: Jalankan Stein pada $(108, 72)$.</p>
   <h4>Batas Cakupan</h4>
   <p>Sangat cepat pada CPU yang tidak memiliki instruksi pembagian murah.</p>
   <h4>Keterkaitan</h4>
@@ -2135,7 +2135,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Selesaikan versi integer memakai tabel maju. 2) Selesaikan versi polinomial dengan normalisasi monik. 3) Selesaikan versi Gauss dengan pembulatan kisi terdekat dan cek penurunan norma.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Integer: $37x+100y=1 \implies x=-27, y=10$. Polinomial: $\gcd(x^4+x+1, x^2+1)$ di $\mathbb{F}_2[x]$. Gauss: $\gcd(7+i, 3+i)$. Latihan: Kerjakan dan verifikasi ketiga domain dengan substitusi balik.</p>
+  <p>Integer: $37x+100y=1 \implies x=-27, y=10$. Polinomial: $\gcd(x^4+x+1, x^2+1) = 1$ di $\mathbb{F}_2[x]$. Gauss: $\gcd(7+i, 3+i) = 1-i$ (atau asosiasinya $1+i$) di $\mathbb{Z}[i]$. Latihan: Kerjakan dan verifikasi ketiga domain dengan substitusi balik.</p>
   <h4>Batas Cakupan</h4>
   <p>Disarankan dikerjakan tanpa kalkulator simbolik terlebih dahulu.</p>
   <h4>Keterkaitan</h4>
