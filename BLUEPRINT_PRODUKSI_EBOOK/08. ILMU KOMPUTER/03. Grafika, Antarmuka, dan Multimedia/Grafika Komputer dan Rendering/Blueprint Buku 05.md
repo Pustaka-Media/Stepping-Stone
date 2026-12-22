@@ -16,7 +16,7 @@
   <h4>Poin bahasan</h4><p>Titik asal sinar, vektor arah ternormalisasi, serta interval parameter valid untuk uji perpotongan.</p>
   <h4>Definisi &amp; notasi</h4><p>Sinar $\mathbf{r}(t) = \mathbf{o} + t\mathbf{d}$ dengan $\mathbf{o} \in \mathbb{R}^3$, $\|\mathbf{d}\|=1$, dan $t \in [t_{\min}, t_{\max}]$ ($t_{\min} = \epsilon > 0$).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah 1: normalisasi arah $\mathbf{d} = \mathrm{normalize}(\mathbf{d}_0)$. Langkah 2: evaluasi titik pada jarak $t$ via $\mathbf{p} = \mathbf{o} + t\mathbf{d}$. Langkah 3: terima hit hanya jika $t_{\min} \le t \le t_{\max}$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dengan $\mathbf{o}=(0,1,0)$, $\mathbf{d}=(0,0,-1)$, dan $t=5$, titik hit adalah $\mathbf{p}=(0,1,-5)$. Latihan: hitung $\mathbf{p}$ bila $\mathbf{o}=(1,2,3)$, $\mathbf{d}=(0,6,0,0,8)$, dan $t=10$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan $\mathbf{o}=(0,1,0)$, $\mathbf{d}=(0,0,-1)$, dan $t=5$, titik hit adalah $\mathbf{p}=(0,1,-5)$. Latihan: hitung $\mathbf{p}$ bila $\mathbf{o}=(1,2,3)$, $\mathbf{d}=(0,6;\, 0;\, 0,8)$, dan $t=10$.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas transformasi matriks klip dan NDC pada pipeline rasterisasi (Buku 02).</p>
   <h4>Keterkaitan</h4><p>Menjadi dasar seluruh uji perpotongan Bab 2 dan penelusuran jalur Bab 6. Rujukan: Pharr, Jakob, &amp; Humphreys (2023), Bab 2.</p>
   <h4>Kesalahan umum</h4><p>Menggunakan $t_{\min} = 0$ sehingga sinar pantulan memotong kembali segitiga asalnya (<em>shadow acne</em>).</p>
@@ -823,9 +823,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi $(s, t)$ sebagai jumlah simpul dari lampu ($s$) dan dari kamera ($t$).</p>
   <h4>Poin bahasan</h4><p>Sub-lintasan lampu $y_0, \dots, y_{s-1}$; sub-lintasan kamera $z_0, \dots, z_{t-1}$; bobot MIS antar $(s, t)$.</p>
-  <h4>Definisi &amp; notasi</h4><p>Total strategi untuk lintasan panjang $k$ simpul adalah $k + 2$ kombinasi $(s, t)$ dengan $s + t = k + 2$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Definisikan $k$ sebagai jumlah segmen (edge) lintasan sehingga total simpul memenuhi $s + t = k + 1$, dengan $k + 2$ kombinasi strategi $(s, t)$ untuk $s \in \{0, \dots, k+1\}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Bangun sub-lintasan cahaya dan kamera; hubungkan setiap pasangan $(y_{s-1}, z_{t-1})$ yang tidak bersifat delta dengan sinar bayangan; bobotkan dengan MIS power heuristic.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk lintasan 1 pantulan (total $k+2 = 4$ simpul), strategi yang tersedia adalah $(0,4), (1,3), (2,2), (3,1)$ dan $(4,0)$. Strategi $(1,3)$ setara dengan NEE standar, sedangkan $(3,1)$ sangat efektif saat lampu berada di balik kaca. Latihan: berapa banyak strategi BDPT untuk lintasan dengan 2 pantulan ($s+t=5$)?</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk lintasan 1 pantulan tidak langsung (kamera $\to p_1 \to p_2 \to$ lampu, yaitu $k = 3$ segmen dan $s+t = 4$ simpul), tersedia $k+2 = 5$ strategi: $(0,4), (1,3), (2,2), (3,1)$ dan $(4,0)$. Strategi $(1,3)$ setara dengan NEE standar, sedangkan $(3,1)$ sangat efektif saat lampu berada di balik kaca. Latihan: berapa banyak strategi BDPT untuk lintasan dengan 2 pantulan ($s+t=5$)?</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas implementasi efisiensi GPU waveform untuk BDPT.</p>
   <h4>Keterkaitan</h4><p>Merupakan integrator referensi utama pada PBRT v4. Rujukan: Lafortune &amp; Willems (1993); Veach &amp; Guibas (1995).</p>
   <h4>Kesalahan umum</h4><p>Menyambungkan dua simpul permukaan yang masing-masing bertipe specular delta sempurna sehingga kontribusinya selalu nol.</p>
@@ -934,7 +934,7 @@
   <h4>Poin bahasan</h4><p>Ubin tekstur (tile cache, mis. $64\times 64$ px), kebijakan eviksi LRU, serta transfer PCIe.</p>
   <h4>Definisi &amp; notasi</h4><p>Total memori geometri instanced $\approx M_{\text{unik}} + N_{\text{inst}} \cdot 64\text{ B}$ (hanya matriks transformasi $4\times 4$).</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan mipmap otomatis dan ray differentials (Subbab 1.E) untuk memuat hanya level resolusi ubin tekstur yang benar-benar dibutuhkan sinar.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sebuah hutan berisi $50.000$ pohon identik ($100.000$ segitiga/pohon) akan memakan ratusan gigabita jika digandakan mentah, tetapi dengan TLAS/BLAS instancing hanya memerlukan 1 mesh BLAS + $50.000 \times 64\text{ B} \approx 3,2\text{ MiB}$ matriks transformasi. Latihan: hitung penghematan bila setiap pohon aslinya berukuran $5\text{ MiB}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah hutan berisi $50.000$ pohon identik ($100.000$ segitiga/pohon) akan memakan ratusan gigabita jika digandakan mentah, tetapi dengan TLAS/BLAS instancing hanya memerlukan 1 mesh BLAS + $50.000 \times 64\text{ B} = 3.200.000\text{ B} = 3,2\text{ MB}$ ($\approx 3,05\text{ MiB}$) matriks transformasi. Latihan: hitung penghematan bila setiap pohon aslinya berukuran $5\text{ MiB}$.</p>
   <h4>Batas Cakupan</h4><p>Rincian format kompresi tekstur BCn telah dibahas di Buku 04.</p>
   <h4>Keterkaitan</h4><p>Menjaga efisiensi memori pada mesin produksi Bab 17. Rujukan: Pharr, Jakob, &amp; Humphreys (2023), Bab 10.</p>
   <h4>Kesalahan umum</h4><p>Mematikan kompresi atau mipmapping saat mengekspor adegan arsitektur besar sehingga VRAM langsung penuh (<em>out-of-memory</em>).</p>
