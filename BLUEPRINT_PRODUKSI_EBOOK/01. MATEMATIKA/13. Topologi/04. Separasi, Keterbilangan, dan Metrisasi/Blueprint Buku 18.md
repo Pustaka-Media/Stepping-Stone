@@ -109,7 +109,7 @@
   <h4>Poin bahasan</h4><p>Lingkungan terbuka U di tiap x; himpunan {A ∈ 𝒜 : A ∩ U ≠ ∅} berhingga; lokal hingga ⇒ titik hingga.</p>
   <h4>Definisi &amp; notasi</h4><p>Koleksi 𝒜 subhimpunan X disebut lokal hingga bila setiap x ∈ X memiliki lingkungan terbuka U yang hanya memotong berhingga banyak anggota 𝒜 (Munkres, 2000, Bab 6, §39).</p>
   <h4>Rumus &amp; prosedur</h4><p>Untuk menguji 𝒜 lokal hingga: ambil sembarang x ∈ X, konstruksikan satu lingkungan terbuka U_x, lalu hitung banyaknya A ∈ 𝒜 dengan A ∩ U_x ≠ ∅.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada ℝ baku, 𝒜 = {(n, n + 2) : n ∈ ℤ} lokal hingga karena lingkungan (x − 0,5; x + 0,5) memotong paling banyak 2 selang! Sebaliknya ℬ = {(0, 1/n) : n ≥ 1} tidak lokal hingga sebab setiap (−ε, ε) memotong tak hingga banyak anggota. Latihan: Cek apakah 𝒞 = {[n, n + 1] : n ∈ ℤ} lokal hingga di ℝ.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada ℝ baku, 𝒜 = {(n, n + 2) : n ∈ ℤ} lokal hingga karena lingkungan (x − 0,5; x + 0,5) memotong paling banyak 3 selang! Sebaliknya ℬ = {(0, 1/n) : n ≥ 1} tidak lokal hingga sebab setiap (−ε, ε) memotong tak hingga banyak anggota. Latihan: Cek apakah 𝒞 = {[n, n + 1] : n ∈ ℤ} lokal hingga di ℝ.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas metrik Riemannian atau liputan pada manifold (Buku 14).</p>
   <h4>Keterkaitan</h4><p>Menjadi definisi paling mendasar untuk Bab 3, Bab 5, dan Bab 6.</p>
   <h4>Kesalahan umum</h4><p>Mengira koleksi lokal hingga berarti setiap titik hanya berada di berhingga banyak anggota (itu point-finite, lebih lemah!).</p>
@@ -215,7 +215,7 @@
   <p><strong>Catatan:</strong> Unit 3.4 — D. Garis Sorgenfrey ℝ_l: parakompak tetapi bukan metrisabel.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Melihat contoh penting bahwa parakompak + Hausdorff tetap tidak menjamin sebuah ruang bersifat metrisabel.</p>
-  <h4>Poin bahasan</h4><p>ℝ_l parakompak; ℝ_l tidak second-countable dan tak metrisabel; produk ℝ_l × ℝ_l gagal normal (hence gagal parakompak!).</p>
+  <h4>Poin bahasan</h4><p>ℝ_l parakompak; ℝ_l tidak second-countable dan tak metrisabel; produk ℝ_l × ℝ_l gagal normal (sehingga gagal parakompak!).</p>
   <h4>Definisi &amp; notasi</h4><p>Garis Sorgenfrey ℝ_l bersifat parakompak dan Hausdorff namun tidak metrisabel, sedangkan bidang Sorgenfrey ℝ_l × ℝ_l bahkan gagal normal sehingga gagal parakompak (Steen dan Seebach, 1995, Bagian II, Contoh 51 dan 84).</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan dua ruang berdekatan: catat bahwa sifat parakompak tidak lestari di bawah operasi produk dua ruang!</p>
   <h4>Contoh &amp; latihan</h4><p>Karena ℝ_l × ℝ_l tidak normal (dua himpunan tertutup { (x, −x) : x ∈ ℚ } dan { (x, −x) : x ∉ ℚ } tak terpisah oleh terbuka lepas), maka akibat Bab 4.A, ℝ_l × ℝ_l mustahil parakompak! Latihan: Mengapa contoh ini membuktikan parakompak tidak lestari terhadap produk berhingga?</p>
@@ -272,8 +272,8 @@
   <p><strong>Catatan:</strong> Unit 4.3 — C. Ruang parakompak tidak diwariskan ke subruang terbuka sembarang.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengamati contoh klasik papan Tychonoff [0, ω₁] × [0, ω] minus titik sudut (ω₁, ω).</p>
-  <h4>Poin bahasan</h4><p>X = [0, ω₁] × [0, ω] kompak hence parakompak; subruang terbuka A = X \ {(ω₁, ω)} gagal normal hence gagal parakompak.</p>
-  <h4>Definisi &amp; notasi</h4><p>Subruang terbuka dari ruang parakompak tidak selalu parakompak, seperti papan Tychonoff yang terpotong sudutnya (Steen dan Seebach, 1995, Bagian II, Contoh 82).</p>
+  <h4>Poin bahasan</h4><p>X = [0, ω₁] × [0, ω] kompak sehingga parakompak; subruang terbuka A = X \ {(ω₁, ω)} gagal normal sehingga gagal parakompak.</p>
+  <h4>Definisi &amp; notasi</h4><p>Subruang terbuka dari ruang parakompak tidak selalu parakompak, seperti papan Tychonoff yang terpotong sudutnya (Steen dan Seebach, 1995, Bagian II, Contoh 86).</p>
   <h4>Rumus &amp; prosedur</h4><p>Mulai dari ruang kompak Hausdorff X (otomatis parakompak), buang satu titik kritis untuk memperoleh subruang terbuka A, lalu tunjukkan A gagal normal sehingga gagal parakompak.</p>
   <h4>Contoh &amp; latihan</h4><p>Papan Tychonoff [0, ω₁] × [0, ω] adalah produk dua kompak sehingga kompak dan parakompak; namun saat titik sudut (ω₁, ω) dibuang, dua sisi tepi tak lagi dapat dipisahkan oleh himpunan terbuka lepas! Latihan: Mengapa pada ruang metrisabel, subruang terbuka justru tetap parakompak?</p>
   <h4>Batas Cakupan</h4><p>Disajikan secara struktural untuk memperjelas batas teorema pewarisan.</p>
@@ -345,7 +345,7 @@
   <h4>Poin bahasan</h4><p>Normalitas dari regular + basis σ-lokal-hingga; fungsi Urysohn f_{n,m,B}; penanaman ke ruang metrik.</p>
   <h4>Definisi &amp; notasi</h4><p>Dengan mengaitkan pasangan tingkat indeks (n, m) dan anggota basis B ∈ ℬ_n melalui lemma Urysohn, dibangun keluarga fungsi kontinu pemisah titik dan tertutup yang menginduksi metrik (Munkres, 2000, Bab 6, Teorema 40.3).</p>
   <h4>Rumus &amp; prosedur</h4><p>Susun metrik d(x, y) = sup_n min(1/n, d_n(x, y)) di mana tiap d_n memisahkan himpunan tertutup dan terbuka menggunakan fungsi Urysohn pada koleksi lokal hingga ℬ_n.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk dua titik berbeda x ≠ y, karena X regular dan ℬ basis, ada B ∈ ℬ_n dan V ∈ ℬ_m yang mengapit x di dalam B sehingga fungsi pemisah bernilai f(x) lebih besar dari 0 dan f(y) = 0, menjamin d(x, y) positif! Latihan: Mengapa penjumlahan 1/n (bukan 1) penting untuk menjaga kekonvergenan metrik?</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk dua titik berbeda x ≠ y, karena X regular dan ℬ basis, ada B ∈ ℬ_n dan V ∈ ℬ_m yang mengapit x di dalam B sehingga fungsi pemisah bernilai f(x) lebih besar dari 0 dan f(y) = 0, menjamin d(x, y) positif! Latihan: Mengapa faktor 1/n → 0 pada sup_n min(1/n, d_n(x, y)) penting agar metrik d menginduksi topologi yang sama dengan τ?</p>
   <h4>Batas Cakupan</h4><p>Ringkasan arsitektur bukti.</p>
   <h4>Keterkaitan</h4><p>Berbeda dari Urysohn yang hanya memetakan ke kubus Hilbert [0, 1]^ω.</p>
   <h4>Kesalahan umum</h4><p>Mengira jumlah anggota basis yang tak terhitung merusak pembentukan metrik terdefinisi baik.</p>
@@ -529,7 +529,7 @@
   <h4>Poin bahasan</h4><p>T₃ = regular + T₁; contoh penyangkal: garis Sorgenfrey ℝ_l; apa yang hilang dari T₃.</p>
   <h4>Definisi &amp; notasi</h4><p>Setiap ruang metrisabel memenuhi T₃ dan T₄, namun bahkan sifat normal (T₄) tidak cukup menjamin metrisabilitas (Munkres, 2000, Bab 4, §31–§32).</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan saksi standar untuk memutus implikasi terbalik: tunjukkan ℝ_l lulus T₃ dan T₄ tetapi gagal mempunyai basis σ-lokal-hingga.</p>
-  <h4>Contoh &amp; latihan</h4><p>Ruang ℝ_l memenuhi T₁, T₂, T₃, dan T₄ secara penuh, tetapi gagal metrisabel karena tak memiliki basis terhitung walau separabel. Latihan: Mengapa ruang {0, 1}^ℝ yang kompak Hausdorff (hence T₄!) juga tetap gagal metrisabel?</p>
+  <h4>Contoh &amp; latihan</h4><p>Ruang ℝ_l memenuhi T₁, T₂, T₃, dan T₄ secara penuh, tetapi gagal metrisabel karena tak memiliki basis terhitung walau separabel. Latihan: Mengapa ruang {0, 1}^ℝ yang kompak Hausdorff (sehingga T₄!) juga tetap gagal metrisabel?</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas regularitas mutlak lanjut (Urysohn lengkap).</p>
   <h4>Keterkaitan</h4><p>Menguatkan Bab 1.B dan Bab 5.A.</p>
   <h4>Kesalahan umum</h4><p>Menulis &#x27;T₄ sudah cukup untuk metrisasi&#x27; (tercampur dengan Urysohn yang butuh second-countable!).</p>
@@ -566,7 +566,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menegaskan mengapa syarat Hausdorff pada Teorema Smirnov tak boleh dihilangkan.</p>
   <h4>Poin bahasan</h4><p>Ruang tak-T₂ bisa lokal metrisabel dan parakompak; contoh garis dengan dua titik asal.</p>
-  <h4>Definisi &amp; notasi</h4><p>Garis real dengan dua titik asal bersifat lokal Euclidean (hence lokal metrisabel) dan mempunyai basis terhitung, tetapi gagal Hausdorff sehingga gagal metrisabel (Munkres, 2000, Bab 5, §36).</p>
+  <h4>Definisi &amp; notasi</h4><p>Garis real dengan dua titik asal bersifat lokal Euclidean (sehingga lokal metrisabel) dan mempunyai basis terhitung, tetapi gagal Hausdorff sehingga gagal metrisabel (Munkres, 2000, Bab 5, §36).</p>
   <h4>Rumus &amp; prosedur</h4><p>Untuk tiap titik pada ruang lokal Euclidean, cek apakah dua titik berbeda tetap terpisah oleh terbuka lepas; jika ada sepasang titik kembar tak terpisah, tolak metrisabilitas.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada garis dengan dua titik asal 0_a dan 0_b, setiap lingkungan terbuka 0_a selalu beririsan dengan setiap lingkungan terbuka 0_b di sekitar titik positif/negatif kecil; jadi T₂ dan metrisasi gagal! Latihan: Mengapa ruang ini tetap memenuhi syarat T₁ meskipun gagal T₂?</p>
   <h4>Batas Cakupan</h4><p>Penekanan khusus pada syarat T₂ di Smirnov.</p>
@@ -636,7 +636,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan dua kesimpulan kuat dari sifat Lindelöf + regular (menghasilkan parakompak) vs second-countable + regular (menghasilkan metrisabel).</p>
   <h4>Poin bahasan</h4><p>Lindelöf + regular ⇒ parakompak (belum tentu metrisabel); contoh ℝ_l.</p>
-  <h4>Definisi &amp; notasi</h4><p>Garis Sorgenfrey ℝ_l bersifat regular dan Lindelöf (hence parakompak), namun tetap tidak metrisabel karena gagal second-countable (Steen dan Seebach, 1995, Bagian II, Contoh 51).</p>
+  <h4>Definisi &amp; notasi</h4><p>Garis Sorgenfrey ℝ_l bersifat regular dan Lindelöf (sehingga parakompak), namun tetap tidak metrisabel karena gagal second-countable (Steen dan Seebach, 1995, Bagian II, Contoh 51).</p>
   <h4>Rumus &amp; prosedur</h4><p>Cek apakah ruang memiliki basis terhitung (kuat → metrisabel) atau hanya sifat subliputan terhitung (lebih lemah → parakompak saja).</p>
   <h4>Contoh &amp; latihan</h4><p>Garis real ℝ_baku memenuhi keduanya; ℝ_l hanya memenuhi Lindelöf tanpa second-countable, sehingga berhenti di tingkat parakompak saja. Latihan: Tentukan status (Lindelöf, second-countable, metrisabel) bagi ruang ℝ dengan topologi kofinit.</p>
   <h4>Batas Cakupan</h4><p>Menjelaskan batas halus antara Lindelöf dan second-countable.</p>
@@ -719,7 +719,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Melatih perhitungan eksplisit dua atau tiga fungsi segitiga/trapesium yang membentuk partisi kesatuan pada selang atau garis ℝ.</p>
   <h4>Poin bahasan</h4><p>Liputan {(−∞, 2), (0, ∞)}; rumus fungsi φ₁, φ₂; cek dukungan dan jumlah = 1.</p>
-  <h4>Definisi &amp; notasi</h4><p>Untuk dua himpunan terbuka U₁, U₂ yang meliput [a, b], konstruksi φ₁(x) = d(x, U₁ᶜ) / (d(x, U₁ᶜ) + d(x, U₂ᶜ)) selalu menghasilkan partisi kesatuan kontinu (Munkres, 2000, Bab 6, §36).</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk dua himpunan terbuka U₁, U₂ yang meliput [a, b], konstruksi φ₁(x) = d(x, U₁ᶜ) / (d(x, U₁ᶜ) + d(x, U₂ᶜ)) selalu menghasilkan partisi kesatuan kontinu (Munkres, 2000, Bab 6, §41).</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung jarak ke masing-masing komplemen U₁ᶜ dan U₂ᶜ, jumlahkan di penyebut, lalu verifikasi nilai di batas dan di tengah daerah tumpang tindih.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk U₁ = (−∞, 2) dan U₂ = (0, ∞), pada [0, 2] diperoleh φ₁(x) = (2 − x)/2 dan φ₂(x) = x/2; di x = 0,5 bernilai 0,75 dan 0,25 (jumlah 1!). Latihan: Susun partisi kesatuan tiga fungsi untuk liputan {(−∞, 1), (0, 2), (1, ∞)} di ℝ.</p>
   <h4>Batas Cakupan</h4><p>Contoh berhitung sederhana satu dimensi.</p>
@@ -820,7 +820,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memisahkan perilaku parakompak yang kuat (subruang tertutup, produk dengan kompak) dari yang gagal (subruang terbuka, produk umum).</p>
   <h4>Poin bahasan</h4><p>Saksi gagal produk: ℝ_l × ℝ_l; saksi gagal subruang terbuka: papan Tychonoff terpotong.</p>
-  <h4>Definisi &amp; notasi</h4><p>Berbeda dari kekompakan dan metrisabilitas, sifat parakompak gagal bertahan pada hasil kali dua ruang parakompak maupun pada subruang terbuka umum (Steen dan Seebach, 1995, Bagian II, Contoh 82 dan 84).</p>
+  <h4>Definisi &amp; notasi</h4><p>Berbeda dari kekompakan dan metrisabilitas, sifat parakompak gagal bertahan pada hasil kali dua ruang parakompak maupun pada subruang terbuka umum (Steen dan Seebach, 1995, Bagian II, Contoh 84 dan 86).</p>
   <h4>Rumus &amp; prosedur</h4><p>Sebelum mewariskan status parakompak, cek selalu apakah subruangnya tertutup atau faktor produknya kompak.</p>
   <h4>Contoh &amp; latihan</h4><p>Bidang Sorgenfrey ℝ_l × ℝ_l dibangun dari dua garis parakompak namun tidak lagi parakompak karena gagal normal. Latihan: Sebutkan satu perubahan kecil pada faktor kedua agar produk bersama ℝ_l kembali parakompak.</p>
   <h4>Batas Cakupan</h4><p>Penekanan khusus pada batasan pewarisan.</p>
@@ -1045,7 +1045,7 @@
   <h4>Poin bahasan</h4><p>Model f: I → ℝ dengan I tak terhitung; gagal first-countable; solusi: ganti topologi seragam/metrik norma.</p>
   <h4>Definisi &amp; notasi</h4><p>Ruang semua fungsi ℝ^I untuk indeks tak terhitung I tidak metrisabel dalam topologi produk, sehingga pemodelan praktis biasanya membatasi domain atau memakai norma supremum/L² (Willard, 2004, Bab 5, §16).</p>
   <h4>Rumus &amp; prosedur</h4><p>Identifikasi ukuran indeks parameter; jika tak terhitung dan memakai kedekatan titik-demi-titik, nyatakan gagal metrisabel lalu sarankan beralih ke norma terbatas atau fungsi kontinu kompak.</p>
-  <h4>Contoh &amp; latihan</h4><p>Sinyal kontinyu f(t) pada [0, 1]: bila diberi topologi titik-demi-titik (ℝ^[0,1]), gagal first-countable dan tak metrisabel; bila dibatasi ke C[0, 1] dengan norma supremum, langsung menjadi ruang metrik! Latihan: Mengapa sistem dengan hanya ℕ (terbilang) sensor diskrit tetap metrisabel di topologi titik-demi-titik?</p>
+  <h4>Contoh &amp; latihan</h4><p>Sinyal kontinu f(t) pada [0, 1]: bila diberi topologi titik-demi-titik (ℝ^[0,1]), gagal first-countable dan tak metrisabel; bila dibatasi ke C[0, 1] dengan norma supremum, langsung menjadi ruang metrik! Latihan: Mengapa sistem dengan hanya ℕ (terbilang) sensor diskrit tetap metrisabel di topologi titik-demi-titik?</p>
   <h4>Batas Cakupan</h4><p>Jembatan kuat menuju Buku 19 (ruang fungsi).</p>
   <h4>Keterkaitan</h4><p>Menghubungkan Bab 7.B dan Buku 19.</p>
   <h4>Kesalahan umum</h4><p>Tetap memaksa mendefinisikan galat metrik ε–δ tunggal pada topologi titik-demi-titik di ℝ^[0,1].</p>
@@ -1089,7 +1089,7 @@
   <h4>Poin bahasan</h4><p>Saringan negatif murah; eliminasi instan kofinit, Sierpiński, ℝ^ℝ, garis dua titik asal.</p>
   <h4>Definisi &amp; notasi</h4><p>Pemeriksaan berurutan T₁ ⇒ T₂ ⇒ first-countable langsung mengeliminasi sebagian besar ruang non-metrisabel tanpa perlu analisis basis yang berat (Munkres, 2000, Bab 4, §30).</p>
   <h4>Rumus &amp; prosedur</h4><p>Cek (1) singleton tertutup? (2) dua titik terpisah terbuka lepas? (3) setiap titik punya basis lokal terhitung? Begitu satu gagal, hentikan uji dan nyatakan tak metrisabel.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada ℝ dengan topologi koterbilang τ_cc: T₁ lulus, namun dua terbuka tak kosong selalu beririsan sehingga T₂ langsung gagal di tahap pertama! Latihan: Jalankan penyaring tahap 1 pada ruang [0, 1] with topologi kolom τ₀.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada ℝ dengan topologi koterbilang τ_cc: T₁ lulus, namun dua terbuka tak kosong selalu beririsan sehingga T₂ langsung gagal di tahap pertama! Latihan: Jalankan penyaring tahap 1 pada ruang [0, 1] dengan topologi kofinit.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada efisiensi diagnostik awal.</p>
   <h4>Keterkaitan</h4><p>Menyiapkan tahap 2 dan 3 di Bab 16.B–16.C.</p>
   <h4>Kesalahan umum</h4><p>Langsung mencoba membangun basis σ-lokal-hingga sebelum mengecek sifat T₂.</p>
