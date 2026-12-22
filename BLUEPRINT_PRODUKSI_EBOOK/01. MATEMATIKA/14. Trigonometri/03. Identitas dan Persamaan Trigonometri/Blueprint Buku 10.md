@@ -1,4708 +1,3127 @@
-<h1>Identitas Fundamenal dan Teknik Verifikasi</h1>
+<h1>Identitas Fundamental dan Teknik Verifikasi</h1>
+
+<p><strong>Identitas Berkas:</strong> Bidang 01. Matematika &mdash; Cabang 14. Trigonometri &mdash; Kelompok 03. Identitas dan Persamaan Trigonometri &mdash; Buku 10</p>
+<p><strong>Batas Cakupan:</strong> Blueprint ini membahas identitas trigonometri dasar (kebalikan, hasil bagi, Pythagoras, sudut negatif/paritas, dan kofungsi/sudut komplementer), syarat domain sahih setiap identitas, teknik penyederhanaan ekspresi, serta strategi verifikasi identitas satu ruas dan dua ruas secara logis. Identitas jumlah dan selisih sudut dibahas pada Buku 11; sudut ganda, setengah sudut, dan turun pangkat pada Buku 12; rumus perkalian-penjumlahan pada Buku 13; persamaan trigonometri umum pada Buku 14&ndash;15; serta manipulasi aljabar umum (pemfaktoran polinomial dan pecahan dasar) berada pada cabang Aljabar.</p>
+<p><strong>Pembaca Sasaran &amp; Prasyarat:</strong> Pembelajar matematika sekolah menengah atas tingkat lanjut, mahasiswa tahun pertama sains dan teknik, serta pengajar pra-kalkulus. Prasyarat meliputi definisi enam fungsi trigonometri pada lingkaran satuan (Rumpun 01), sifat dasar grafik dan domain empat fungsi non-sinusoidal (Buku 06&ndash;07), serta keterampilan pecahan aljabar dan pemfaktoran dasar.</p>
+
+<h2>Daftar Pustaka Terverifikasi</h2>
+<ul>
+  <li><strong>[S1]</strong> Stewart, J., Redlin, L., &amp; Watson, S. (2016). <em>Precalculus: Mathematics for Calculus</em> (ed. 7). Cengage Learning. ISBN <code>978-1-305-07175-9</code>.</li>
+  <li><strong>[S2]</strong> Lial, M. L., Hornsby, J., Schneider, D. I., &amp; Daniels, C. J. (2021). <em>Trigonometry</em> (ed. 12). Pearson. ISBN <code>978-0-13-592418-1</code> (rujukan khusus Bab 5).</li>
+  <li><strong>[S3]</strong> Sullivan, M. (2019). <em>Algebra and Trigonometry</em> (ed. 11). Pearson. ISBN <code>978-0-13-516307-8</code> (rujukan khusus Bagian 8.4).</li>
+  <li><strong>[S4]</strong> Abramson, J., Falduto, V., Gross, R., Lippman, D., Rasmussen, M., dkk. (2021). <em>Precalculus</em> (ed. 2). OpenStax, Rice University. ISBN <code>978-1-71149-400-5</code> (rujukan khusus Bab 7.1).</li>
+  <li><strong>[S5]</strong> Gelfand, I. M., &amp; Saul, M. (2001). <em>Trigonometry</em> (Gelfand Mathematical Seminar). Birkh&auml;user Boston. ISBN <code>978-0-8176-3914-3</code>.</li>
+  <li><strong>[S6]</strong> Axler, S. (2016). <em>Precalculus: A Prelude to Calculus</em> (ed. 3). John Wiley &amp; Sons. ISBN <code>978-1-119-32151-4</code>.</li>
+</ul>
 
 <h2>Daftar Bab Buku 10</h2>
 
-<p><strong>Batas Cakupan:</strong> identitas dasar, kongruensi, dan teknik verifikasi identitas; identitas jumlah serta selisih sudut menjadi milik Buku 11, dan tinjauan manipulasi aljabar menjadi milik cabang Aljabar.</p>
-
 <details>
-<summary><h2>Bab 1: Gagasan identitas trigonometri</h2></summary>
+<summary><h2>Bab 1: Gagasan Identitas Trigonometri dan Syarat Domain</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Identitas Fundamenal dan Teknik Verifikasi" (Bidang Matematika, cabang Trigonometri, kelompok 03. Identitas dan Persamaan Trigonometri). Isi bab bergerak melalui kesamaan berlaku untuk semua sudut; Contoh sinus kuadrat ditambah kosinus kuadrat; Memeriksa satu sudut; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan identitas trigonometri sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membedakan secara tegas identitas dari persamaan bersyarat, menegaskan peran domain bersama tempat kedua ruas terdefinisi, serta memperkenalkan metode contoh tandingan untuk menolak klaim identitas palsu [S1][S4].</p>
 
   <details>
-  <summary><h3>A. Kesamaan berlaku untuk semua sudut</h3></summary>
+  <summary><h3>A. Membedakan identitas dari persamaan bersyarat</h3></summary>
 
+  <p><strong>Catatan:</strong> Menjelaskan bahwa identitas benar untuk seluruh nilai variabel dalam domainnya, sedangkan persamaan bersyarat hanya benar untuk nilai tertentu.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kesamaan berlaku untuk semua sudut secara tepat dalam rangkaian gagasan identitas trigonometri. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok kesamaan berlaku untuk semua sudut tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan bahwa identitas benar untuk seluruh nilai variabel dalam domainnya, sedangkan persamaan bersyarat hanya benar untuk nilai tertentu.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kesamaan berlaku untuk semua sudut dalam gagasan identitas trigonometri</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Membandingkan $\sin^2 x + \cos^2 x = 1$ (selalu benar) dengan $\sin x = 1/2$ (hanya benar di $x = \pi/6 + 2k\pi$ atau $5\pi/6 + 2k\pi$) serta memperjelas notasi tanda sama dengan ekuivalen $\equiv$ [S1][S4].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kesamaan berlaku untuk semua sudut sebagaimana dirumuskan pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Pembaca dikenalkan pada kosakata pokoknya — kesamaan berlaku untuk semua sudut — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan identitas trigonometri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Identitas: $f(x) = g(x)$ untuk setiap $x \in D_f \cap D_g$. Persamaan bersyarat: $f(x) = g(x)$ hanya pada himpunan bagian sejati dari $D_f \cap D_g$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kesamaan berlaku untuk semua sudut diringkas oleh pakem cabang berikut: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kesamaan berlaku untuk semua sudut pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Langkah klasifikasi: (1) uji dua sudut istimewa berbeda; (2) bila satu saja menghasilkan ruas kiri $\neq$ ruas kanan, langsung nyatakan bukan identitas; (3) bila keduanya cocok, lanjutkan pembuktian aljabar umum.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kesamaan berlaku untuk semua sudut dari awal sampai akhir: rumusan soal, penerapan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d pada kesamaan berlaku untuk semua sudut, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kesamaan berlaku untuk semua sudut yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kesamaan berlaku untuk semua sudut dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: pada $x = \pi/4$, $\sin x = \cos x = \sqrt{2}/2$, tetapi pada $x = 0$, $\sin 0 = 0 \neq 1 = \cos 0$; jadi $\sin x = \cos x$ adalah persamaan bersyarat. Sebaliknya, $\sin^2 x = 1 - \cos^2 x$ benar di semua $x \in \mathbb{R}$. Latihan: klasifikasikan tiga pernyataan: (a) $\tan x = \sin x / \cos x$, (b) $\cos x = 1$, (c) $\sec x = 1/\cos x$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan identitas trigonometri dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh sinus kuadrat ditambah kosinus kuadrat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan metode penyelesaian persamaan bersyarat secara menyeluruh dialihkan ke Buku 14&ndash;15; di sini fokusnya hanya pembedaan konseptual.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kesamaan berlaku untuk semua sudut meletakkan bekal bagi seluruh rangkaian gagasan identitas trigonometri. Ke depan, hasilnya diteruskan ke "Contoh sinus kuadrat ditambah kosinus kuadrat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kesamaan berlaku untuk semua sudut sebagai bahan mentahnya.</p>
+  <p>Membuka seluruh kerangka logika Buku 10 dan mencegah pembaca 'menyelesaikan $x$' ketika diminta membuktikan identitas.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada kesamaan berlaku untuk semua sudut rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gagasan identitas trigonometri. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menganggap menguji tiga nilai sudut yang kebetulan cocok sudah cukup untuk membuktikan sebuah pernyataan adalah identitas.</p>
   </details>
 
   <details>
-  <summary><h3>B. Contoh sinus kuadrat ditambah kosinus kuadrat</h3></summary>
+  <summary><h3>B. Domain kesahihan sebuah identitas trigonometri</h3></summary>
 
+  <p><strong>Catatan:</strong> Menetapkan himpunan nilai variabel yang diizinkan agar tidak terjadi pembagian nol tersembunyi di salah satu ruas identitas.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh sinus kuadrat ditambah kosinus kuadrat secara tepat dalam rangkaian gagasan identitas trigonometri. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh sinus kuadrat ditambah kosinus kuadrat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menetapkan himpunan nilai variabel yang diizinkan agar tidak terjadi pembagian nol tersembunyi di salah satu ruas identitas.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh sinus kuadrat ditambah kosinus kuadrat dalam gagasan identitas trigonometri</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Menjelaskan irisan domain $D_f \cap D_g$ dan menunjukkan contoh identitas yang benar secara simbolik tetapi mengecualikan titik tertentu seperti $x = \pi/2 + k\pi$ [S2][S3].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh sinus kuadrat ditambah kosinus kuadrat sebagaimana dirumuskan pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — contoh sinus kuadrat ditambah kosinus kuadrat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan identitas trigonometri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Domain identitas $f(x) = g(x)$: $D_{\text{id}} = D_f \cap D_g = \{x \in \mathbb{R} \mid f(x) \text{ dan } g(x) \text{ sama-sama terdefinisi}\}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh sinus kuadrat ditambah kosinus kuadrat diringkas oleh pakem cabang berikut: hukum kosinus, luas setengah bc sin A, dan Heron. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh sinus kuadrat ditambah kosinus kuadrat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Langkah menentukan domain: (1) cari semua pembuat nol penyebut di ruas kiri; (2) cari semua pembuat nol penyebut di ruas kanan; (3) gabungkan seluruh titik pengecualian.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh sinus kuadrat ditambah kosinus kuadrat dari awal sampai akhir: rumusan soal, penerapan pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat pada contoh sinus kuadrat ditambah kosinus kuadrat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh sinus kuadrat ditambah kosinus kuadrat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh sinus kuadrat ditambah kosinus kuadrat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: identitas $\tan x \cdot \cot x = 1$ tidak berlaku di $x = k\pi/2$ karena $\tan$ tak terdefinisi di $(2k+1)\pi/2$ dan $\cot$ tak terdefinisi di $k\pi$. Latihan: tuliskan domain sahih dari identitas $\sec^2 x - \tan^2 x = 1$ dan $\cos x \cdot \tan x = \sin x$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan identitas trigonometri. Ruang subbab sebelumnya ("Kesamaan berlaku untuk semua sudut") dan subbab berikutnya ("Memeriksa satu sudut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan lubang domain pada grafik fungsi dikupas di Buku 07 Bab 11; di sini fokus pada pernyataan syarat aljabar identitas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kesamaan berlaku untuk semua sudut" sebagai bekal masuk; tanpa bekal itu, contoh sinus kuadrat ditambah kosinus kuadrat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa satu sudut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh sinus kuadrat ditambah kosinus kuadrat sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa satu sudut</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa satu sudut secara tepat dalam rangkaian gagasan identitas trigonometri. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa satu sudut — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa satu sudut dalam gagasan identitas trigonometri</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa satu sudut, dibaca persis dalam pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Unsur istilah yang menyusunnya (memeriksa satu sudut) diurai lebih dulu, sebab kekeliruan pada gagasan identitas trigonometri umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa satu sudut.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa satu sudut, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan identitas trigonometri yang memuat memeriksa satu sudut: diketahui dan ditanyakan ditulis lebih dulu, pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat diterapkan pada memeriksa satu sudut baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa satu sudut diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa satu sudut, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan identitas trigonometri. Ruang subbab sebelumnya ("Contoh sinus kuadrat ditambah kosinus kuadrat") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh sinus kuadrat ditambah kosinus kuadrat" sebagai bekal masuk; tanpa bekal itu, memeriksa satu sudut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi prinsip ketelitian yang wajib diterapkan setiap kali mencoret faktor pada Bab 6&ndash;11.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa satu sudut ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mencoret $\cos x$ pada $\cos x \cdot \tan x = \sin x$ lalu menyimpulkan identitas berlaku untuk seluruh $x \in \mathbb{R}$, termasuk $x = \pi/2$.</p>
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>C. Uji penyangkalan dengan contoh tandingan numerik</h3></summary>
 
+  <p><strong>Catatan:</strong> Melatih penggunaan satu nilai sudut istimewa untuk membongkar klaim identitas yang keliru secara cepat dan sahih.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian gagasan identitas trigonometri. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan identitas trigonometri.</p>
+  <p>Melatih penggunaan satu nilai sudut istimewa untuk membongkar klaim identitas yang keliru secara cepat dan sahih.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam gagasan identitas trigonometri</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; kerangka kerja terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Menunjukkan bahwa untuk menyangkal klaim 'untuk semua $x$, $P(x)$ benar', secara logika cukup menemukan satu $x_0 \in D_{\text{id}}$ sehingga $P(x_0)$ bernilai salah [S4][S6].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Trigonometri: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan identitas trigonometri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Kriteria penyangkalan: terdapat $x_0 \in D_f \cap D_g$ dengan $f(x_0) \neq g(x_0)$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: radian = busur/jari-jari dan 360 derajat = 2 pi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Prosedur cepat: pilih sudut mudah yang berada dalam domain bersama (seperti $0, \pi/6, \pi/4, \pi/3$, hindari $0$ bila menguji bentuk linearitas karena $0$ sering menyamarkan galat), evaluasi kedua ruas terpisah, lalu bandingkan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan identitas trigonometri yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: uji klaim palsu $\sin(2x) = 2\sin x$. Pilih $x = \pi/2$: ruas kiri $\sin(\pi) = 0$, ruas kanan $2\sin(\pi/2) = 2$; karena $0 \neq 2$, klaim gugur. (Perhatikan $x=0$ gagal membongkar klaim ini karena keduanya $0$.) Latihan: cari satu contoh tandingan untuk menyangkal $\sqrt{\sin^2 x + \cos^2 x} = \sin x + \cos x$ dan $\tan(2x) = 2\tan x$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan identitas trigonometri. Ruang subbab sebelumnya ("Memeriksa satu sudut") dan subbab berikutnya ("Menyederhanakan kedua ruas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Contoh tandingan hanya dapat **menolak** identitas palsu, tidak pernah dapat **membuktikan** identitas benar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa satu sudut" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyederhanakan kedua ruas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem perbandingan demi-sami-desa pada segitiga siku-siku dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi saringan awal praktis sebelum menghabiskan waktu mencoba membuktikan soal salah di Bab 15.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (radian = busur/jari-jari dan 360 derajat = 2 pi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menggunakan $x = 0$ sebagai satu-satunya titik uji untuk $\sin(2x) = 2\sin x$ sehingga tertipu menyangka klaim tersebut benar.</p>
   </details>
 
   <details>
-  <summary><h3>E. Menyederhanakan kedua ruas</h3></summary>
+  <summary><h3>D. Perbedaan manipulasi satu ruas dan penyamaan dua ruas</h3></summary>
 
+  <p><strong>Catatan:</strong> Memperkenalkan etika pembuktian logika agar tidak terjadi argumen melingkar (*begging the question*).</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyederhanakan kedua ruas secara tepat dalam rangkaian gagasan identitas trigonometri. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyederhanakan kedua ruas tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Memperkenalkan etika pembuktian logika agar tidak terjadi argumen melingkar (*begging the question*).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyederhanakan kedua ruas dalam gagasan identitas trigonometri</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Menjelaskan bahwa memperlakukan persamaan yang ingin dibuktikan sebagai sudah benar (mengalikan silang atau mengkuadratkan kedua ruas) rentan menyisipkan solusi atau langkah tak reversibel [S2][S4].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyederhanakan kedua ruas sebagaimana dirumuskan pakem cabang Trigonometri: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Pembaca dikenalkan pada kosakata pokoknya — menyederhanakan kedua ruas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan identitas trigonometri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Skema sahih satu ruas: $L = E_1 = E_2 = \dots = R$, di mana setiap tanda '$=$' adalah ekuivalensi yang tidak bergantung pada kebenaran klaim awal.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyederhanakan kedua ruas diringkas oleh pakem cabang berikut: perbandingan demi-sami-desa pada segitiga siku-siku. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyederhanakan kedua ruas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Aturan emas verifikasi: ubah satu ruas secara berurutan menggunakan identitas yang sudah terbukti sebelumnya sampai tepat sama dengan ruas lain; jangan memindahkan suku menyeberangi tanda '$=$' yang belum terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyederhanakan kedua ruas dari awal sampai akhir: rumusan soal, penerapan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi pada menyederhanakan kedua ruas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyederhanakan kedua ruas yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyederhanakan kedua ruas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh kontras: untuk membuktikan $\sin^2 x = (1 - \cos x)(1 + \cos x)$, mulai dari ruas kanan $(1 - \cos x)(1 + \cos x) = 1 - \cos^2 x = \sin^2 x = \text{ruas kiri}$. Latihan: susun kritik logika mengapa mengkuadratkan klaim palsu $\sin x = -\sin x$ memberi hasil benar palsu $\sin^2 x = \sin^2 x$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan identitas trigonometri. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa kesetaraan bentuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Detail teknis pembuktian satu ruas dan dua ruas terpisah diuraikan penuh di Bab 7 dan Bab 8.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menyederhanakan kedua ruas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kesetaraan bentuk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyederhanakan kedua ruas sebagai bahan mentahnya.</p>
+  <p>Menetapkan standar pembuktian ketat yang berlaku di seluruh sisa buku.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyederhanakan kedua ruas rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gagasan identitas trigonometri. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem perbandingan demi-sami-desa pada segitiga siku-siku, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menganggap mengkuadratkan kedua ruas klaim $\sqrt{1 - \cos^2 x} = \sin x$ sudah membuktikan kebenarannya di kuadran III dan IV (padahal di sana $\sin x \lt 0$ sedangkan akar utama selalu $\ge 0$).</p>
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa kesetaraan bentuk</h3></summary>
+  <summary><h3>E. Peta keluarga identitas fundamental Buku 10</h3></summary>
 
+  <p><strong>Catatan:</strong> Menyajikan ikhtisar hubungan antarkelima kelompok identitas dasar yang menjadi perangkat kerja utama di seluruh cabang Trigonometri.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kesetaraan bentuk secara tepat dalam rangkaian gagasan identitas trigonometri. Pada akhir subbab, pembaca sanggup membedakan memeriksa kesetaraan bentuk dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan identitas trigonometri.</p>
+  <p>Menyajikan ikhtisar hubungan antarkelima kelompok identitas dasar yang menjadi perangkat kerja utama di seluruh cabang Trigonometri.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kesetaraan bentuk dalam gagasan identitas trigonometri</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Mengelompokkan identitas kebalikan, hasil bagi, Pythagoras, sudut negatif (paritas), dan kofungsi (sudut komplementer) ke dalam satu peta alur penalaran [S1][S3].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa kesetaraan bentuk, dibaca persis dalam pakem cabang Trigonometri: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Istilah penyusunnya — memeriksa kesetaraan bentuk — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan identitas trigonometri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Lima pilar: (1) Kebalikan ($\csc, \sec, \cot$); (2) Hasil bagi ($\tan, \cot$); (3) Pythagoras (3 bentuk); (4) Paritas ($-x$); (5) Kofungsi ($\pi/2 - x$).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa kesetaraan bentuk.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa kesetaraan bentuk, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Langkah penggunaan peta: setiap kali menghadapi ekspresi trigonometri baru, periksa berurutan: apakah ada fungsi kebalikan/hasil bagi yang bisa diubah ke $\sin/\cos$? Apakah ada bentuk kuadrat? Apakah ada sudut negatif $-x$?</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan identitas trigonometri yang memuat memeriksa kesetaraan bentuk: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga diterapkan pada memeriksa kesetaraan bentuk baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa kesetaraan bentuk diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa kesetaraan bentuk, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: ekspresi $\sec(-x)\cot(x)\sin(x)$ diselesaikan memakai tiga pilar sekaligus: paritas ($\sec(-x)=\sec x$), kebalikan ($\sec x = 1/\cos x$), dan hasil bagi ($\cot x = \cos x/\sin x$), menghasilkan $1$. Latihan: sebutkan pilar identitas yang menghubungkan $\sin(\pi/2 - x)$ dengan $1/\sec x$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan identitas trigonometri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyederhanakan kedua ruas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Peta ini membatasi diri pada lima pilar dasar Buku 10; identitas penjumlahan sudut mulai masuk di Buku 11.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyederhanakan kedua ruas" sebagai bekal masuk; tanpa bekal itu, memeriksa kesetaraan bentuk kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gagasan identitas trigonometri untuk dipakai pada bab berikutnya, "Identitas Pythagoras". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi daftar isi konseptual bagi Bab 2&ndash;5 yang akan mengulas tiap pilar secara mendalam.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menghafalkan semua turunan bentuk identitas secara terpisah alih-alih memahami bahwa puluhan variasi diturunkan dari lima pilar inti.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Identitas Pythagoras</h2></summary>
+<summary><h2>Bab 2: Identitas Pythagoras dan Variasi Bentuknya</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Identitas Fundamenal dan Teknik Verifikasi" (Bidang Matematika, cabang Trigonometri, kelompok 03. Identitas dan Persamaan Trigonometri). Isi bab bergerak melalui jumlah dua kuadrat; Contoh sudut 30 derajat; Memeriksa hasil satu; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan identitas Pythagoras sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menurunkan tiga identitas Pythagoras utama dari persamaan lingkaran satuan $X^2 + Y^2 = 1$, membongkar setiap bentuk penataan ulang serta syarat tanda akar kuadratnya [S1][S5].</p>
 
   <details>
-  <summary><h3>A. Jumlah dua kuadrat</h3></summary>
+  <summary><h3>A. Penurunan identitas sinus kuadrat tambah kosinus kuadrat</h3></summary>
 
+  <p><strong>Catatan:</strong> Membuktikan secara geometris dan aljabar bahwa $\sin^2 x + \cos^2 x = 1$ berlaku untuk setiap bilangan riil $x$.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jumlah dua kuadrat secara tepat dalam rangkaian identitas Pythagoras. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil jumlah dua kuadrat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membuktikan secara geometris dan aljabar bahwa $\sin^2 x + \cos^2 x = 1$ berlaku untuk setiap bilangan riil $x$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok jumlah dua kuadrat dalam identitas Pythagoras</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dimensi hitung terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Menggunakan koordinat titik $(\cos x, \sin x)$ pada lingkaran satuan $X^2 + Y^2 = 1$ serta menegaskan konvensi notasi $\sin^2 x = (\sin x)^2$ [S1][S6].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah jumlah dua kuadrat, dibaca persis dalam pakem cabang Trigonometri: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Unsur istilah yang menyusunnya (jumlah dua kuadrat) diurai lebih dulu, sebab kekeliruan pada identitas Pythagoras umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Identitas Pythagoras utama: $\sin^2 x + \cos^2 x = 1$ untuk seluruh $x \in \mathbb{R}$. Penataan ulang: $\sin^2 x = 1 - \cos^2 x$ dan $\cos^2 x = 1 - \sin^2 x$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks jumlah dua kuadrat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada jumlah dua kuadrat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Langkah pemakaian: (1) kenali pola $1 - \sin^2 u$ atau $1 - \cos^2 u$; (2) ganti dengan bentuk kuadrat pasangannya; (3) periksa apakah tanda minus di depan memerlukan pemfaktoran $(-1)$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang identitas Pythagoras yang memuat jumlah dua kuadrat: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi diterapkan pada jumlah dua kuadrat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada jumlah dua kuadrat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada jumlah dua kuadrat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: uji di $x = \pi/6$: $(1/2)^2 + (\sqrt{3}/2)^2 = 1/4 + 3/4 = 1$. Pada penyederhanaan $\cos^2 x - 1 = -(1 - \cos^2 x) = -\sin^2 x$. Latihan: sederhanakan $(1 - \sin x)(1 + \sin x)$ dan $\cos^2(3\theta) + \sin^2(3\theta)$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam identitas Pythagoras. Ruang subbab berikutnya ("Contoh sudut 30 derajat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Memakai definisi lingkaran satuan sehingga berlaku untuk seluruh sudut riil (bukan hanya segitiga lancip).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, jumlah dua kuadrat meletakkan bekal bagi seluruh rangkaian identitas Pythagoras. Ke depan, hasilnya diteruskan ke "Contoh sudut 30 derajat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh sudut 30 derajat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh sudut 30 derajat secara tepat dalam rangkaian identitas Pythagoras. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh sudut 30 derajat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh sudut 30 derajat dalam identitas Pythagoras</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; kerangka kerja terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh sudut 30 derajat sebagaimana dirumuskan pakem cabang Trigonometri: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Pembaca dikenalkan pada kosakata pokoknya — contoh sudut 30 derajat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di identitas Pythagoras, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh sudut 30 derajat diringkas oleh pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh sudut 30 derajat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh sudut 30 derajat dari awal sampai akhir: rumusan soal, penerapan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC pada contoh sudut 30 derajat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh sudut 30 derajat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh sudut 30 derajat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam identitas Pythagoras. Ruang subbab sebelumnya ("Jumlah dua kuadrat") dan subbab berikutnya ("Memeriksa hasil satu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jumlah dua kuadrat" sebagai bekal masuk; tanpa bekal itu, contoh sudut 30 derajat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil satu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem radian = busur/jari-jari dan 360 derajat = 2 pi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh sudut 30 derajat sebagai bahan mentahnya.</p>
+  <p>Menjadi induk bagi penurunan dua identitas Pythagoras lainnya di subbab 2.B dan 2.C.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh sudut 30 derajat rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam identitas Pythagoras. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menulis $\sin(x^2)$ sebagai arti dari $\sin^2 x$, atau menulis $\sin x + \cos x = 1$ akibat mencabut akar tiap suku secara ilegal.</p>
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil satu</h3></summary>
+  <summary><h3>B. Identitas satu tambah tangen kuadrat sama dengan sekan kuadrat</h3></summary>
 
+  <p><strong>Catatan:</strong> Menurunkan dan memverifikasi domain identitas $1 + \tan^2 x = \sec^2 x$ dari identitas Pythagoras utama.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil satu secara tepat dalam rangkaian identitas Pythagoras. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil satu — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menurunkan dan memverifikasi domain identitas $1 + \tan^2 x = \sec^2 x$ dari identitas Pythagoras utama.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil satu dalam identitas Pythagoras</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dimensi hitung terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Membagi kedua ruas $\sin^2 x + \cos^2 x = 1$ oleh $\cos^2 x$ dengan syarat eksplisit $\cos x \neq 0$, lalu menuliskan bentuk selisihnya $\sec^2 x - \tan^2 x = 1$ [S2][S4].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil satu dipahami mengikuti pakem cabang Trigonometri — identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Istilah penyusunnya — memeriksa hasil satu — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam identitas Pythagoras. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Identitas: $1 + \tan^2 x = \sec^2 x$, domain $x \neq \pi/2 + k\pi$. Penataan ulang: $\tan^2 x = \sec^2 x - 1$ dan $\sec^2 x - \tan^2 x = 1$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil satu bertumpu pada pakem cabang ini: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil satu dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Langkah penurunan: (1) mulai dari $\sin^2 x + \cos^2 x = 1$; (2) bagi setiap suku oleh $\cos^2 x$ ($\cos x \neq 0$); (3) terapkan $\sin x/\cos x = \tan x$ dan $1/\cos x = \sec x$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi identitas Pythagoras diambil kasus yang memuat memeriksa hasil satu, lalu memeriksa hasil satu dikerjakan mengikuti pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil satu dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil satu harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: pada $x = \pi/3$, $1 + (\sqrt{3})^2 = 1 + 3 = 4 = 2^2 = \sec^2(\pi/3)$. Pemfaktoran: $\sec^2 x - \tan^2 x = (\sec x - \tan x)(\sec x + \tan x) = 1$. Latihan: sederhanakan $\dfrac{\sec^2 x - 1}{\tan x}$ untuk $\tan x \neq 0$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam identitas Pythagoras. Ruang subbab sebelumnya ("Contoh sudut 30 derajat") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Selalu cantumkan pengecualian $\cos x \neq 0$ karena baik $\tan$ maupun $\sec$ tak terdefinisi di sana.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh sudut 30 derajat" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil satu kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan identitas Pythagoras dengan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian identitas Pythagoras. Pada akhir subbab, pembaca sanggup membedakan mencatat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam identitas Pythagoras.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam identitas Pythagoras</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; kerangka kerja terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat, dibaca persis dalam pakem cabang Trigonometri: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Unsur istilah yang menyusunnya (mencatat) diurai lebih dulu, sebab kekeliruan pada identitas Pythagoras umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang identitas Pythagoras yang memuat mencatat: diketahui dan ditanyakan ditulis lebih dulu, pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC diterapkan pada mencatat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini identitas Pythagoras dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil satu") dan subbab berikutnya ("Memeriksa kesetaraan bentuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil satu" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kesetaraan bentuk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Banyak dipakai langsung pada penyederhanaan ekspresi sekan di Bab 9.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Tertukar tanda sehingga menulis $\tan^2 x - \sec^2 x = 1$ atau $\tan^2 x = 1 - \sec^2 x$.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa kesetaraan bentuk</h3></summary>
+  <summary><h3>C. Identitas satu tambah kotangen kuadrat sama dengan kosekan kuadrat</h3></summary>
 
+  <p><strong>Catatan:</strong> Menurunkan dan menerapkan identitas $1 + \cot^2 x = \csc^2 x$ beserta syarat domain $\sin x \neq 0$.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kesetaraan bentuk secara tepat dalam rangkaian identitas Pythagoras. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa kesetaraan bentuk tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menurunkan dan menerapkan identitas $1 + \cot^2 x = \csc^2 x$ beserta syarat domain $\sin x \neq 0$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kesetaraan bentuk dalam identitas Pythagoras</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dimensi hitung terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Membagi kedua ruas $\sin^2 x + \cos^2 x = 1$ oleh $\sin^2 x$ dan menampilkan variasi $\csc^2 x - \cot^2 x = 1$ serta $\cot^2 x = \csc^2 x - 1$ [S2][S3].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa kesetaraan bentuk sebagaimana dirumuskan pakem cabang Trigonometri: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Istilah penyusunnya — memeriksa kesetaraan bentuk — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam identitas Pythagoras. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Identitas: $1 + \cot^2 x = \csc^2 x$, domain $x \neq k\pi$. Penataan ulang: $\cot^2 x = \csc^2 x - 1$ dan $\csc^2 x - \cot^2 x = 1$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa kesetaraan bentuk diringkas oleh pakem cabang berikut: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa kesetaraan bentuk pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Langkah menghafal berbasis turunan: ingat hanya $\sin^2 + \cos^2 = 1$; bila perlu pasangan 'ko-' ($\cot, \csc$), bagi dengan $\sin^2 x$; bila perlu pasangan non-'ko-' ($\tan, \sec$), bagi dengan $\cos^2 x$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa kesetaraan bentuk dari awal sampai akhir: rumusan soal, penerapan pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine pada memeriksa kesetaraan bentuk, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa kesetaraan bentuk yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa kesetaraan bentuk dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: pada $x = \pi/6$, $1 + (\sqrt{3})^2 = 4 = 2^2 = \csc^2(\pi/6)$. Latihan: buktikan bahwa $\csc^4 x - \cot^4 x = \csc^2 x + \cot^2 x$ dengan pemfaktoran selisih kuadrat.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam identitas Pythagoras. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas substitusi trigonometri integral ($x = a\csc u$); itu merupakan materi Kalkulus lanjut.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, memeriksa kesetaraan bentuk kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal identitas Pythagoras untuk dipakai pada bab berikutnya, "Identitas kebalikan". Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa kesetaraan bentuk sebagai bahan mentahnya.</p>
+  <p>Melengkapi tiga identitas Pythagoras fundamental untuk enam fungsi trigonometri.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa kesetaraan bentuk rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam identitas Pythagoras. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Membagi dengan $\sin x$ (bukan $\sin^2 x$) atau melupakan tanda $+$ dan tertukar menjadi $\cot^2 x - 1 = \csc^2 x$.</p>
+  </details>
 
+  <details>
+  <summary><h3>D. Menentukan nilai fungsi lain dengan menjaga tanda kuadran</h3></summary>
+
+  <p><strong>Catatan:</strong> Menggunakan ketiga identitas Pythagoras untuk menghitung nilai eksak lima fungsi lainnya dari satu nilai fungsi dan informasi kuadran.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menggunakan ketiga identitas Pythagoras untuk menghitung nilai eksak lima fungsi lainnya dari satu nilai fungsi dan informasi kuadran.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Menjelaskan bahwa pengambilan akar kuadrat selalu memunculkan $\pm$, dan hanya informasi kuadran yang menentukan apakah tanda positif atau negatif yang dipilih [S1][S2].</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Aturan tanda: $\sin x = \pm\sqrt{1 - \cos^2 x}$, dengan tanda $+$ di kuadran I/II dan $-$ di kuadran III/IV.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur empat langkah: (1) identifikasi kuadran dan kunci tanda semua fungsi target; (2) pakai identitas Pythagoras yang relevan untuk mencari besar kuadrat; (3) cabut akar kuadrat dan sematkan tanda sesuai kuadran; (4) hitung fungsi sisa dari rasio/resiprokal.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: diketahui $\cos x = -3/5$ dengan $x$ di kuadran III. Maka $\sin x = -\sqrt{1 - 9/25} = -4/5$ (tanda minus wajib karena kuadran III!). Sehingga $\tan x = (-4/5)/(-3/5) = +4/3$, $\sec x = -5/3$, $\csc x = -5/4$, dan $\cot x = 3/4$. Latihan: cari nilai kelima fungsi lainnya jika $\tan x = -5/12$ dan $\sin x \gt 0$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya digunakan untuk nilai tunggal pada kuadran yang ditentukan; tidak membahas solusi umum sudut $\theta$ (Buku 14).</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menunjukkan kegunaan praktis identitas Pythagoras tanpa menggambar segitiga siku-siku manual.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Otomatis mengambil akar positif $\sqrt{1 - \cos^2 x}$ walaupun soal secara tegas menyebut sudut berada di kuadran III atau IV.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Pemfaktoran selisih kuadrat dari bentuk Pythagoras</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengubah ekspresi kuadrat maupun pangkat empat menjadi hasil kali faktor-faktor sederhana yang mudah dicoret.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengubah ekspresi kuadrat maupun pangkat empat menjadi hasil kali faktor-faktor sederhana yang mudah dicoret.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Menerapkan pola aljabar $A^2 - B^2 = (A - B)(A + B)$ pada $1 - \sin^2 x$, $1 - \cos^2 x$, $\sec^2 x - 1$, serta $\sin^4 x - \cos^4 x$ [S3][S5].</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Contoh pola: $\sin^4 x - \cos^4 x = (\sin^2 x - \cos^2 x)(\sin^2 x + \cos^2 x) = \sin^2 x - \cos^2 x$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah kerja: (1) kenali bentuk pangkat genap ($2$ atau $4$) yang dipisahkan tanda kurang; (2) faktorkan sebagai selisih kuadrat; (3) ganti faktor $\sin^2 + \cos^2$, $\sec^2 - \tan^2$, atau $\csc^2 - \cot^2$ dengan angka $1$.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sederhanakan $\dfrac{1 - \cos^2 x}{1 + \cos x} = \dfrac{(1 - \cos x)(1 + \cos x)}{1 + \cos x} = 1 - \cos x$ (syarat $\cos x \neq -1$). Latihan: sederhanakan $\dfrac{\sec^4 x - \tan^4 x}{\sec^2 x + \tan^2 x}$ dan nyatakan domainnya.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pemfaktoran polinomial berderajat tinggi umum berada di cabang Aljabar; di sini difokuskan pada interaksi langsung dengan identitas Pythagoras.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi teknik penyederhanaan inti yang terus dipakai di Bab 6, 7, 9, dan 11.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengubah $1 - \cos x$ menjadi $\sin x$ karena lupa bahwa identitas Pythagoras hanya berlaku pada bentuk **kuadrat** $1 - \cos^2 x$.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Identitas kebalikan</h2></summary>
+<summary><h2>Bab 3: Identitas Kebalikan dan Syarat Penyebut</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Identitas Fundamenal dan Teknik Verifikasi" (Bidang Matematika, cabang Trigonometri, kelompok 03. Identitas dan Persamaan Trigonometri). Isi bab bergerak melalui sekan kosekan kotangen; Contoh sekan 60 derajat; Memeriksa hubungan kosinus; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan identitas kebalikan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini meresmikan enam hubungan kebalikan antarfungsi trigonometri, memantau kehilangan titik domain saat perkalian resiprokal dilakukan, serta menyederhanakan pecahan bersusun [S1][S2].</p>
 
   <details>
-  <summary><h3>A. Sekan kosekan kotangen</h3></summary>
+  <summary><h3>A. Enam pasangan identitas kebalikan dasar</h3></summary>
 
+  <p><strong>Catatan:</strong> Menuliskan keenam bentuk identitas resiprokal secara berpasangan beserta domain pengecualian masing-masing.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sekan kosekan kotangen secara tepat dalam rangkaian identitas kebalikan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sekan kosekan kotangen dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menuliskan keenam bentuk identitas resiprokal secara berpasangan beserta domain pengecualian masing-masing.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sekan kosekan kotangen dalam identitas kebalikan</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; dimensi hitung terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Memastikan pasangan $\sin \leftrightarrow \csc$, $\cos \leftrightarrow \sec$, dan $\tan \leftrightarrow \cot$ ditulis lengkap dengan syarat tak nol pada penyebut [S1][S4].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah sekan kosekan kotangen, dibaca persis dalam pakem cabang Trigonometri: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Unsur istilah yang menyusunnya (sekan kosekan kotangen) diurai lebih dulu, sebab kekeliruan pada identitas kebalikan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pasangan: $\csc x = \frac{1}{\sin x}$ ($\sin x \neq 0$), $\sec x = \frac{1}{\cos x}$ ($\cos x \neq 0$), $\cot x = \frac{1}{\tan x}$ ($\sin x, \cos x \neq 0$), serta bentuk kebalikannya $\sin x = \frac{1}{\csc x}$, $\cos x = \frac{1}{\sec x}$, $\tan x = \frac{1}{\cot x}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sekan kosekan kotangen.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada sekan kosekan kotangen, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Langkah pemeriksaan: sebelum mengganti suatu fungsi dengan bentuk kebalikannya, pastikan penyebut baru tidak bernilai nol pada nilai $x$ yang sedang ditinjau.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang identitas kebalikan yang memuat sekan kosekan kotangen: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum kosinus, luas setengah bc sin A, dan Heron diterapkan pada sekan kosekan kotangen baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sekan kosekan kotangen diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada sekan kosekan kotangen, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: $\sec(\pi/3) = 2 \iff \cos(\pi/3) = 1/2$. Pada $x = \pi/2$, $\cot(\pi/2) = 0$ sahih, tetapi $1/\tan(\pi/2)$ tidak terdefinisi. Latihan: tuliskan domain sahih dari identitas $\sin x = 1/\csc x$ dan $\tan x = 1/\cot x$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini identitas kebalikan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh sekan 60 derajat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penekanan pada perbedaan domain $\cot x = \cos x / \sin x$ dan $1/\tan x$ dirujuk singkat ke Buku 07 Bab 5.A tanpa mengulang plot grafiknya.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sekan kosekan kotangen meletakkan bekal bagi seluruh rangkaian identitas kebalikan. Ke depan, hasilnya diteruskan ke "Contoh sekan 60 derajat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem perbandingan demi-sami-desa pada segitiga siku-siku dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi alat dasar mengubah semua fungsi ke basis sinus-kosinus pada Bab 6&ndash;7.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada sekan kosekan kotangen ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menghubungkan $\sin$ dengan $\sec$ dan $\cos$ dengan $\csc$ karena mengira awalan yang sama berarti pasangan resiprokal.</p>
   </details>
 
   <details>
-  <summary><h3>B. Contoh sekan 60 derajat</h3></summary>
+  <summary><h3>B. Perkalian pasangan resiprokal sama dengan satu</h3></summary>
 
+  <p><strong>Catatan:</strong> Menggunakan hasil kali pasangan kebalikan untuk mereduksi ekspresi perkalian panjang secara instan dengan tetap mencatat domainnya.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh sekan 60 derajat secara tepat dalam rangkaian identitas kebalikan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh sekan 60 derajat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menggunakan hasil kali pasangan kebalikan untuk mereduksi ekspresi perkalian panjang secara instan dengan tetap mencatat domainnya.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh sekan 60 derajat dalam identitas kebalikan</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; kerangka kerja terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Menganalisis bentuk $\sin x \cdot \csc x = 1$, $\cos x \cdot \sec x = 1$, dan $\tan x \cdot \cot x = 1$ beserta lubang domain yang ditimbulkannya [S2][S3].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh sekan 60 derajat, dibaca persis dalam pakem cabang Trigonometri: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Pembaca dikenalkan pada kosakata pokoknya — contoh sekan 60 derajat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di identitas kebalikan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Identitas perkalian: $\sin x \csc x = 1$ ($x \neq k\pi$); $\cos x \sec x = 1$ ($x \neq \pi/2 + k\pi$); $\tan x \cot x = 1$ ($x \neq k\pi/2$).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: radian = busur/jari-jari dan 360 derajat = 2 pi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh sekan 60 derajat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh sekan 60 derajat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Langkah penyederhanaan: kelompokkan faktor-faktor yang saling berkebalikan terlebih dahulu menggunakan sifat komutatif dan asosiatif perkalian, lalu ganti tiap pasangan dengan $1$ sambil mencatat syarat pengecualian.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang identitas kebalikan yang memuat contoh sekan 60 derajat: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum kosinus, luas setengah bc sin A, dan Heron diterapkan pada contoh sekan 60 derajat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh sekan 60 derajat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh sekan 60 derajat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: sederhanakan $\tan(2x)\cdot\sin(x)\cdot\cot(2x)\cdot\csc(x) = (\tan 2x \cot 2x)(\sin x \csc x) = 1 \cdot 1 = 1$, dengan syarat $2x \neq k\pi/2$ (yakni $x \neq k\pi/4$, yang otomatis mencakup $x \neq k\pi$). Latihan: sederhanakan $\cos^2 x \cdot \sec x \cdot \csc x$ beserta syarat domainnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini identitas kebalikan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sekan kosekan kotangen") dan subbab berikutnya ("Memeriksa hubungan kosinus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas manipulasi limit bentuk $0 \cdot \infty$ (seperti $\lim_{x \to 0} \sin x \csc x$ secara formal); cukup nilai fungsi pada domain sahih.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sekan kosekan kotangen" sebagai bekal masuk; tanpa bekal itu, contoh sekan 60 derajat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hubungan kosinus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mempercepat verifikasi berantai pada Bab 11 dan Bab 19.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh sekan 60 derajat ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (radian = busur/jari-jari dan 360 derajat = 2 pi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menyederhanakan $\sin x \cdot \csc x$ menjadi $1$ dan melupakan bahwa pada $x = 0$ hasil kali tersebut berbentuk $0 \cdot \text{tak terdefinisi}$.</p>
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hubungan kosinus</h3></summary>
+  <summary><h3>C. Mengubah ekspresi fungsi ke basis sinus dan kosinus</h3></summary>
 
+  <p><strong>Catatan:</strong> Menggunakan identitas kebalikan untuk menstandarkan ekspresi campuran $\sec, \csc, \tan, \cot$ ke dalam dua fungsi utama $\sin$ dan $\cos$.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hubungan kosinus secara tepat dalam rangkaian identitas kebalikan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hubungan kosinus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menggunakan identitas kebalikan untuk menstandarkan ekspresi campuran $\sec, \csc, \tan, \cot$ ke dalam dua fungsi utama $\sin$ dan $\cos$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hubungan kosinus dalam identitas kebalikan</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; dimensi hitung terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Menunjukkan bahwa konversi ke $\sin$ dan $\cos$ mengurangi jumlah simbol berbeda dari enam menjadi hanya dua, sehingga struktur pembilang dan penyebut mudah disederhanakan [S1][S4].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hubungan kosinus, dibaca persis dalam pakem cabang Trigonometri: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Unsur istilah yang menyusunnya (memeriksa hubungan kosinus) diurai lebih dulu, sebab kekeliruan pada identitas kebalikan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Peta konversi: $\sec \to 1/\cos$, $\csc \to 1/\sin$, $\tan \to \sin/\cos$, $\cot \to \cos/\sin$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum kosinus, luas setengah bc sin A, dan Heron. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hubungan kosinus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hubungan kosinus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Langkah standar: (1) ganti seluruh $\sec, \csc, \tan, \cot$ dengan pecahan $\sin/\cos$; (2) samakan penyebut bila ada penjumlahan/pengurangan; (3) kalikan pembilang dan penyebut oleh penyebut sekutu terkecil (KPK).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang identitas kebalikan yang memuat memeriksa hubungan kosinus: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] diterapkan pada memeriksa hubungan kosinus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hubungan kosinus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hubungan kosinus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: $\dfrac{\sec x}{\csc x} = \dfrac{1/\cos x}{1/\sin x} = \dfrac{\sin x}{\cos x} = \tan x$ (syarat $\sin x \neq 0$ dan $\cos x \neq 0$). Latihan: ubah $\sec x \cdot \cot x$ dan $\dfrac{\csc x}{\tan x + \cot x}$ ke bentuk $\sin/\cos$ lalu sederhanakan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini identitas kebalikan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh sekan 60 derajat") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Metode ini sangat andal sebagai strategi cadangan, meski pada beberapa soal kuadrat justru lebih cepat memakai identitas Pythagoras $\sec^2/\csc^2$ langsung (Bab 9).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh sekan 60 derajat" sebagai bekal masuk; tanpa bekal itu, memeriksa hubungan kosinus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian identitas kebalikan. Pada akhir subbab, pembaca sanggup membedakan mencatat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam identitas kebalikan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam identitas kebalikan</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; kerangka kerja terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat, dibaca persis dalam pakem cabang Trigonometri: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Unsur istilah yang menyusunnya (mencatat) diurai lebih dulu, sebab kekeliruan pada identitas kebalikan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum kosinus, luas setengah bc sin A, dan Heron. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang identitas kebalikan yang memuat mencatat: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah diterapkan pada mencatat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam identitas kebalikan. Ruang subbab sebelumnya ("Memeriksa hubungan kosinus") dan subbab berikutnya ("Mencatat langkah bukti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hubungan kosinus" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat langkah bukti", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Mencatat langkah bukti</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat langkah bukti secara tepat dalam rangkaian identitas kebalikan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat langkah bukti dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat langkah bukti dalam identitas kebalikan</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; dimensi hitung terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat langkah bukti sebagaimana dirumuskan pakem cabang Trigonometri: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Pembaca dikenalkan pada kosakata pokoknya — mencatat langkah bukti — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di identitas kebalikan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat langkah bukti diringkas oleh pakem cabang berikut: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat langkah bukti pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat langkah bukti dari awal sampai akhir: rumusan soal, penerapan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah pada mencatat langkah bukti, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat langkah bukti yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat langkah bukti dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam identitas kebalikan. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, mencatat langkah bukti kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal identitas kebalikan untuk dipakai pada bab berikutnya, "Identitas hasil bagi". Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat langkah bukti sebagai bahan mentahnya.</p>
+  <p>Menjadi strategi nomor satu pada verifikasi satu ruas di Bab 7.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat langkah bukti rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam identitas kebalikan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menjumlahkan $\sec x + \csc x$ menjadi $\frac{1}{\cos x + \sin x}$ (kesalahan fatal menjumlahkan penyebut pecahan).</p>
+  </details>
 
+  <details>
+  <summary><h3>D. Menyederhanakan pecahan bersusun dengan resiprokal</h3></summary>
+
+  <p><strong>Catatan:</strong> Menghindari kekeliruan urutan pembagian pada pecahan kompleks yang memuat kombinasi $\sec, \csc, \tan, \cot$.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menghindari kekeliruan urutan pembagian pada pecahan kompleks yang memuat kombinasi $\sec, \csc, \tan, \cot$.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Menerapkan aturan $\dfrac{a/b}{c/d} = \dfrac{ad}{bc}$ serta teknik mengalikan pembilang dan penyebut oleh $\sin x \cos x$ secara seragam [S3][S6].</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Faktor pembersih umum: kalikan pembilang dan penyebut pecahan bersusun oleh KPK seluruh penyebut kecil (sering kali $\sin x$, $\cos x$, atau $\sin x \cos x$).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur cepat: (1) kenali semua penyebut internal; (2) kalikan seluruh pembilang utama dan seluruh penyebut utama dengan faktor pembersih yang sama; (3) periksa apakah hasilnya dapat difaktorkan atau memakai Pythagoras.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sederhanakan $\dfrac{\sec x + \csc x}{\tan x + \cot x}$. Kalikan pembilang dan penyebut oleh $\sin x \cos x$: pembilang menjadi $\sin x + \cos x$, penyebut menjadi $\sin^2 x + \cos^2 x = 1$. Hasil akhir: $\sin x + \cos x$ (dengan $\sin x \cos x \neq 0$). Latihan: gunakan metode faktor pembersih untuk $\dfrac{1 - \sec x}{1 - \cos x}$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya berlaku bila faktor pengali tidak bernilai nol pada domain yang diuji.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Meningkatkan efisiensi aljabar untuk Bab 6 dan Bab 11.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengalikan hanya salah satu suku di pembilang oleh faktor pembersih ketika pembilang terdiri atas dua suku yang dijumlahkan.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Latihan singkat membedakan resiprokal dan invers fungsi</h3></summary>
+
+  <p><strong>Catatan:</strong> Mempertegas perbedaan notasi agar pembaca tidak pernah tertukar antara $1/\sin x$ ($\csc x$) dan $\arcsin x$ ($\sin^{-1} x$).</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mempertegas perbedaan notasi agar pembaca tidak pernah tertukar antara $1/\sin x$ ($\csc x$) dan $\arcsin x$ ($\sin^{-1} x$).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Membandingkan nilai numerik pada $x = \pi/6$: $(\sin(\pi/6))^{-1} = 1/(1/2) = 2$, sedangkan $\sin^{-1}(1/2) = \pi/6 \approx 0{,}524$ [S1][S2].</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi baku: resiprokal $= (\sin x)^{-1} = \dfrac{1}{\sin x} = \csc x$; fungsi invers $= \arcsin x$ atau $\sin^{-1} x$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Uji kewajaran cepat: masukkan sebuah bilangan $y = 1/2$ ke dalam dua ekspresi berbeda dan bandingkan apakah keluarannya berupa rasio bilangan ($\ge 1$ atau $\le -1$) atau berupa sudut dalam radian.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: $(\cos(\pi/3))^{-1} = (1/2)^{-1} = 2 = \sec(\pi/3)$, sedangkan $\cos^{-1}(1/2) = \pi/3 \approx 1{,}047$ rad. Latihan: evaluasi dan bandingkan $(\tan(\pi/4))^{-1}$ dengan $\tan^{-1}(\pi/4)$ (cukup jelaskan jenis keluarannya).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan sifat dan grafik fungsi invers merupakan hak penuh Buku 09.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjaga keakuratan simbol yang ditekankan sejak Bab 1 dan berlanjut ke Bab 18.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis $\sec x = \cos^{-1} x$ sebagai identitas kebalikan padahal kedua fungsi tersebut memiliki domain dan kisaran yang sama sekali berbeda.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Identitas hasil bagi</h2></summary>
+<summary><h2>Bab 4: Identitas Hasil Bagi dan Keterkaitannya</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Identitas Fundamenal dan Teknik Verifikasi" (Bidang Matematika, cabang Trigonometri, kelompok 03. Identitas dan Persamaan Trigonometri). Isi bab bergerak melalui tangen sebagai sinus per kosinus; Contoh tangen 45 derajat; Memeriksa nisbah; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan identitas hasil bagi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memformalkan identitas hasil bagi $\tan x = \sin x/\cos x$ dan $\cot x = \cos x/\sin x$ beserta variasi perkalian, pembagian silang, dan kombinasi langsung dengan identitas Pythagoras [S1][S4].</p>
 
   <details>
-  <summary><h3>A. Tangen sebagai sinus per kosinus</h3></summary>
+  <summary><h3>A. Identitas hasil bagi tangen dan kotangen</h3></summary>
 
+  <p><strong>Catatan:</strong> Menetapkan dua identitas hasil bagi beserta domain masing-masing sebagai alat pengubah utama antara fungsi linear dan rasio.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan tangen sebagai sinus per kosinus secara tepat dalam rangkaian identitas hasil bagi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok tangen sebagai sinus per kosinus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menetapkan dua identitas hasil bagi beserta domain masing-masing sebagai alat pengubah utama antara fungsi linear dan rasio.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok tangen sebagai sinus per kosinus dalam identitas hasil bagi</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Menunjukkan $\tan x = \dfrac{\sin x}{\cos x}$ ($\cos x \neq 0$) dan $\cot x = \dfrac{\cos x}{\sin x}$ ($\sin x \neq 0$) serta menurunkan identitas hasil bagi resiprokal $\tan x = \dfrac{\sec x}{\csc x}$ [S1][S2].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: tangen sebagai sinus per kosinus dipahami mengikuti pakem cabang Trigonometri — hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — tangen sebagai sinus per kosinus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam identitas hasil bagi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Identitas hasil bagi utama: $\tan x = \dfrac{\sin x}{\cos x}$; $\cot x = \dfrac{\cos x}{\sin x}$. Bentuk turunan resiprokal: $\tan x = \dfrac{\sec x}{\csc x}$, $\cot x = \dfrac{\csc x}{\sec x}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada tangen sebagai sinus per kosinus bertumpu pada pakem cabang ini: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal tangen sebagai sinus per kosinus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Langkah verifikasi bentuk turunan: ganti $\sec x / \csc x = (1/\cos x)/(1/\sin x) = \sin x / \cos x = \tan x$ (syarat tambahan $\sin x \neq 0$).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi identitas hasil bagi diambil kasus yang memuat tangen sebagai sinus per kosinus, lalu tangen sebagai sinus per kosinus dikerjakan mengikuti pakem hukum kosinus, luas setengah bc sin A, dan Heron sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data tangen sebagai sinus per kosinus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga tangen sebagai sinus per kosinus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: pada $x = \pi/3$, $\sec(\pi/3)/\csc(\pi/3) = 2 / (2\sqrt{3}/3) = 3/\sqrt{3} = \sqrt{3} = \tan(\pi/3)$. Latihan: buktikan $\sin x \cdot \cot x = \cos x$ beserta syarat domainnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam identitas hasil bagi. Ruang subbab berikutnya ("Contoh tangen 45 derajat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas derivasi identitas hasil bagi sudut ganda $\tan(2x)$ (cakupan Buku 12).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, tangen sebagai sinus per kosinus meletakkan bekal bagi seluruh rangkaian identitas hasil bagi. Ke depan, hasilnya diteruskan ke "Contoh tangen 45 derajat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan identitas hasil bagi dengan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melengkapi identitas kebalikan dari Bab 3 menjadi perangkat konversi penuh.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada tangen sebagai sinus per kosinus, kekeliruan khas pembaca adalah tertukar antara tangen sebagai sinus per kosinus dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menulis $\tan x = \cos x / \sin x$ (rumus kotangen) atau menganggap domain $\sec x/\csc x$ identik dengan domain $\tan x$ tanpa mengecualikan $x = k\pi$.</p>
   </details>
 
   <details>
-  <summary><h3>B. Contoh tangen 45 derajat</h3></summary>
+  <summary><h3>B. Penataan ulang perkalian untuk mengeliminasi penyebut</h3></summary>
 
+  <p><strong>Catatan:</strong> Menggunakan bentuk $\sin x = \tan x \cos x$ dan $\cos x = \cot x \sin x$ untuk menghapus pecahan dalam penyederhanaan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh tangen 45 derajat secara tepat dalam rangkaian identitas hasil bagi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh tangen 45 derajat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menggunakan bentuk $\sin x = \tan x \cos x$ dan $\cos x = \cot x \sin x$ untuk menghapus pecahan dalam penyederhanaan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh tangen 45 derajat dalam identitas hasil bagi</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Menunjukkan kapan mengganti $\sin x$ menjadi $\tan x \cos x$ membantu memfaktorkan ekspresi yang bercampur antara $\tan$ dan $\sin$ [S2][S3].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh tangen 45 derajat dipahami mengikuti pakem cabang Trigonometri — identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Istilah penyusunnya — contoh tangen 45 derajat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam identitas hasil bagi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Bentuk bebas pecahan: $\sin x = \tan x \cos x$ ($\cos x \neq 0$); $\cos x = \cot x \sin x$ ($\sin x \neq 0$).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh tangen 45 derajat bertumpu pada pakem cabang ini: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh tangen 45 derajat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Langkah pakai: bila sebuah suku memuat $\tan x$ dan suku lain memuat $\sin x$, ubah $\tan x$ ke $\sin x/\cos x$ atau tulis $\sin x = \tan x \cos x$ lalu keluarkan faktor sekutu.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi identitas hasil bagi diambil kasus yang memuat contoh tangen 45 derajat, lalu contoh tangen 45 derajat dikerjakan mengikuti pakem radian = busur/jari-jari dan 360 derajat = 2 pi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh tangen 45 derajat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh tangen 45 derajat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: faktorkan $\sin x + \tan x = \tan x \cos x + \tan x = \tan x (\cos x + 1)$ (syarat $\cos x \neq 0$). Latihan: faktorkan $\cos x - \cot x$ dengan cara serupa dan tuliskan syarat domainnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam identitas hasil bagi. Ruang subbab sebelumnya ("Tangen sebagai sinus per kosinus") dan subbab berikutnya ("Memeriksa nisbah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Catatan penting: bentuk akhir tetap wajib memuat pengecualian $\cos x \neq 0$ walaupun tidak tampak penyebutnya secara kasat mata.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Tangen sebagai sinus per kosinus" sebagai bekal masuk; tanpa bekal itu, contoh tangen 45 derajat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa nisbah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan identitas hasil bagi dengan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi jembatan menuju teknik pemfaktoran pada Bab 6.C.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh tangen 45 derajat, kekeliruan khas pembaca adalah tertukar antara contoh tangen 45 derajat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Membagi dua suku berbeda dengan $\cos x$ tanpa mengalikannya kembali atau tanpa menyeimbangkan penyebut.</p>
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa nisbah</h3></summary>
+  <summary><h3>C. Penjumlahan tangen dan kotangen menjadi hasil kali sekan-kosekan</h3></summary>
 
+  <p><strong>Catatan:</strong> Membuktikan salah satu identitas hasil bagi gabungan paling sering muncul: $\tan x + \cot x = \sec x \csc x$.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa nisbah secara tepat dalam rangkaian identitas hasil bagi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa nisbah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membuktikan salah satu identitas hasil bagi gabungan paling sering muncul: $\tan x + \cot x = \sec x \csc x$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa nisbah dalam identitas hasil bagi</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dimensi hitung terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Menyamakan penyebut $\dfrac{\sin x}{\cos x} + \dfrac{\cos x}{\sin x} = \dfrac{\sin^2 x + \cos^2 x}{\sin x \cos x} = \dfrac{1}{\sin x \cos x} = \sec x \csc x$ [S3][S4].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa nisbah, dibaca persis dalam pakem cabang Trigonometri: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Unsur istilah yang menyusunnya (memeriksa nisbah) diurai lebih dulu, sebab kekeliruan pada identitas hasil bagi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Identitas klasik: $\tan x + \cot x = \sec x \csc x$ untuk seluruh $x \neq k\pi/2$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa nisbah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa nisbah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Langkah pembuktian: (1) ubah $\tan$ dan $\cot$ ke rasio $\sin/\cos$; (2) samakan penyebut menjadi $\sin x \cos x$; (3) pakai identitas Pythagoras $\sin^2 x + \cos^2 x = 1$; (4) pecah $1/(\sin x \cos x) = (1/\cos x)(1/\sin x) = \sec x \csc x$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang identitas hasil bagi yang memuat memeriksa nisbah: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah diterapkan pada memeriksa nisbah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa nisbah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa nisbah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: uji pada $x = \pi/6$: $\tan(\pi/6) + \cot(\pi/6) = \frac{\sqrt{3}}{3} + \sqrt{3} = \frac{4\sqrt{3}}{3}$. Sementara $\sec(\pi/6)\csc(\pi/6) = \frac{2\sqrt{3}}{3} \cdot 2 = \frac{4\sqrt{3}}{3}$. Cocok! Latihan: sederhanakan bentuk selisihnya $\tan x - \cot x$ menjadi satu pecahan tunggal dalam $\sin x$ dan $\cos x$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam identitas hasil bagi. Ruang subbab sebelumnya ("Contoh tangen 45 derajat") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menggunakan rumus sudut rangkap $\sin(2x) = 2\sin x\cos x$ karena materi tersebut milik Buku 12.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh tangen 45 derajat" sebagai bekal masuk; tanpa bekal itu, memeriksa nisbah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian identitas hasil bagi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam identitas hasil bagi</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; kerangka kerja terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat, dibaca persis dalam pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Istilah penyusunnya — mencatat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam identitas hasil bagi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang identitas hasil bagi yang memuat mencatat: diketahui dan ditanyakan ditulis lebih dulu, pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat diterapkan pada mencatat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini identitas hasil bagi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa nisbah") dan subbab berikutnya ("Menyederhanakan kedua ruas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa nisbah" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyederhanakan kedua ruas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menyederhanakan kedua ruas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyederhanakan kedua ruas secara tepat dalam rangkaian identitas hasil bagi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyederhanakan kedua ruas tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyederhanakan kedua ruas dalam identitas hasil bagi</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dimensi hitung terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyederhanakan kedua ruas dipahami mengikuti pakem cabang Trigonometri — jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Pembaca dikenalkan pada kosakata pokoknya — menyederhanakan kedua ruas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di identitas hasil bagi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyederhanakan kedua ruas bertumpu pada pakem cabang ini: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyederhanakan kedua ruas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi identitas hasil bagi diambil kasus yang memuat menyederhanakan kedua ruas, lalu menyederhanakan kedua ruas dikerjakan mengikuti pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyederhanakan kedua ruas dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyederhanakan kedua ruas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam identitas hasil bagi. Ruang subbab sebelumnya ("Mencatat") dan subbab berikutnya ("Memeriksa kesetaraan bentuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, menyederhanakan kedua ruas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kesetaraan bentuk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan identitas hasil bagi dengan pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menunjukkan kolaborasi langsung identitas hasil bagi (Bab 4), Pythagoras (Bab 2), dan kebalikan (Bab 3).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada menyederhanakan kedua ruas, kekeliruan khas pembaca adalah tertukar antara menyederhanakan kedua ruas dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menyederhanakan $\tan x + \cot x$ menjadi $1$ karena tertukar dengan identitas perkalian $\tan x \cdot \cot x = 1$.</p>
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa kesetaraan bentuk</h3></summary>
+  <summary><h3>D. Bentuk kuadrat hasil bagi dan hubungannya dengan sekan</h3></summary>
 
+  <p><strong>Catatan:</strong> Menunjukkan manipulasi cepat $\tan^2 x = \dfrac{\sin^2 x}{\cos^2 x} = \dfrac{1 - \cos^2 x}{\cos^2 x} = \sec^2 x - 1$.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kesetaraan bentuk secara tepat dalam rangkaian identitas hasil bagi. Pada akhir subbab, pembaca sanggup membedakan memeriksa kesetaraan bentuk dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam identitas hasil bagi.</p>
+  <p>Menunjukkan manipulasi cepat $\tan^2 x = \dfrac{\sin^2 x}{\cos^2 x} = \dfrac{1 - \cos^2 x}{\cos^2 x} = \sec^2 x - 1$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kesetaraan bentuk dalam identitas hasil bagi</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; kerangka kerja terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Memperlihatkan keterkaitan melingkar yang konsisten antara identitas hasil bagi dan dua identitas Pythagoras sekunder [S1][S5].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa kesetaraan bentuk, dibaca persis dalam pakem cabang Trigonometri: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Unsur istilah yang menyusunnya (memeriksa kesetaraan bentuk) diurai lebih dulu, sebab kekeliruan pada identitas hasil bagi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Identitas kuadrat hasil bagi: $\tan^2 x = \dfrac{\sin^2 x}{\cos^2 x}$ dan $\cot^2 x = \dfrac{\cos^2 x}{\sin^2 x}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa kesetaraan bentuk.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa kesetaraan bentuk, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Langkah konversi: pecah pecahan $\dfrac{1 - \cos^2 x}{\cos^2 x}$ menjadi $\dfrac{1}{\cos^2 x} - \dfrac{\cos^2 x}{\cos^2 x} = \sec^2 x - 1$ untuk memperlihatkan asal mula identitas Pythagoras Bab 2.B.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang identitas hasil bagi yang memuat memeriksa kesetaraan bentuk: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah diterapkan pada memeriksa kesetaraan bentuk baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa kesetaraan bentuk diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa kesetaraan bentuk, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: sederhanakan $\tan^2 x \cdot \cos^2 x = \frac{\sin^2 x}{\cos^2 x}\cdot\cos^2 x = \sin^2 x$ (syarat $\cos x \neq 0$). Latihan: sederhanakan $(\tan^2 x + 1)\cos^2 x$ dengan dua cara berbeda (langsung ke Pythagoras dan lewat hasil bagi).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam identitas hasil bagi. Ruang subbab sebelumnya ("Menyederhanakan kedua ruas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada manipulasi aljabar pangkat dua; bentuk turun pangkat (mengubah $\sin^2 x$ ke $\cos(2x)$) milik Buku 12.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyederhanakan kedua ruas" sebagai bekal masuk; tanpa bekal itu, memeriksa kesetaraan bentuk kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal identitas hasil bagi untuk dipakai pada bab berikutnya, "Identitas negatif". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menguatkan kohesi antara Bab 2, 3, dan 4 sebelum masuk ke paritas sudut negatif Bab 5.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap $\dfrac{1 - \cos^2 x}{\cos^2 x}$ dapat dicoret $\cos^2 x$-nya sehingga salah menghasilkan $1 - 1 = 0$.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Latihan cepat konversi hasil bagi pada ekspresi bersarang</h3></summary>
+
+  <p><strong>Catatan:</strong> Melatih kecepatan mengubah kombinasi $\tan, \cot, \sin, \cos$ bertingkat menjadi satu fungsi tunggal.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Melatih kecepatan mengubah kombinasi $\tan, \cot, \sin, \cos$ bertingkat menjadi satu fungsi tunggal.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Menyajikan variasi ekspresi bertipe soal ujian pra-kalkulus yang menguji ketelitian pembagian pecahan dan syarat penyebut [S2][S4].</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pola uji: $\dfrac{\tan x}{1 + \tan^2 x} = \sin x \cos x$ (dengan $\cos x \neq 0$).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah kerja: ganti penyebut $1 + \tan^2 x$ dengan $\sec^2 x = 1/\cos^2 x$, ganti $\tan x$ dengan $\sin x / \cos x$, lalu kalikan pembilang dengan kebalikan penyebut.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: $\dfrac{\tan x}{1 + \tan^2 x} = \dfrac{\sin x / \cos x}{1 / \cos^2 x} = \dfrac{\sin x}{\cos x} \cdot \cos^2 x = \sin x \cos x$. Uji $x = \pi/4$: $\frac{1}{1+1} = \frac{1}{2}$ dan $\frac{\sqrt{2}}{2}\cdot\frac{\sqrt{2}}{2} = \frac{1}{2}$. Latihan: sederhanakan $\dfrac{\cot x}{1 + \cot^2 x}$ dan $\dfrac{\tan x - \sin x}{\tan x}$ menjadi ekspresi paling sederhana.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Setiap soal latihan mensyaratkan penulisan domain yang hilang akibat pencoretan faktor.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup pilar hasil bagi dan menyiapkan transisi menuju identitas sudut negatif di Bab 5.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Langsung memakai bentuk sudut rangkap $\frac{1}{2}\sin(2x)$ padahal batas buku ini masih pada fungsi sudut tunggal $x$.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: Identitas negatif</h2></summary>
+<summary><h2>Bab 5: Identitas Sudut Negatif dan Paritas Fungsi</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Identitas Fundamenal dan Teknik Verifikasi" (Bidang Matematika, cabang Trigonometri, kelompok 03. Identitas dan Persamaan Trigonometri). Isi bab bergerak melalui sinus dan kosinus sudut negatif; Contoh sinus minus 30 derajat; Memeriksa tanda; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan identitas negatif sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merumuskan keenam identitas genap-ganjil untuk argumen $-x$ dan menunjukkannya secara konsisten pada lingkaran satuan, lengkap dengan cara menormalkan bentuk $b - a$ atau $-x$ dalam pembuktian identitas [S1][S2].</p>
 
   <details>
-  <summary><h3>A. Sinus dan kosinus sudut negatif</h3></summary>
+  <summary><h3>A. Pembuktian identitas genap-ganjil pada lingkaran satuan</h3></summary>
 
+  <p><strong>Catatan:</strong> Menurunkan tanda keluaran seluruh enam fungsi trigonometri ketika sudut $x$ diganti dengan $-x$.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sinus dan kosinus sudut negatif secara tepat dalam rangkaian identitas negatif. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sinus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menurunkan tanda keluaran seluruh enam fungsi trigonometri ketika sudut $x$ diganti dengan $-x$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sinus dalam identitas negatif</li>
-    <li>Pokok kosinus sudut negatif pada subbab ini</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dimensi hitung terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Membandingkan titik $(\cos x, \sin x)$ dengan titik pantulnya terhadap sumbu-$x$, yaitu $(\cos(-x), \sin(-x)) = (\cos x, -\sin x)$, lalu menurunkan keempat fungsi lainnya [S1][S5].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sinus dan kosinus sudut negatif dipahami mengikuti pakem cabang Trigonometri — hukum kosinus, luas setengah bc sin A, dan Heron. Istilah penyusunnya — sinus; kosinus sudut negatif — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam identitas negatif. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Fungsi genap: $\cos(-x) = \cos x$, $\sec(-x) = \sec x$. Fungsi ganjil: $\sin(-x) = -\sin x$, $\csc(-x) = -\csc x$, $\tan(-x) = -\tan x$, $\cot(-x) = -\cot x$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sinus dan kosinus sudut negatif bertumpu pada pakem cabang ini: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sinus dan kosinus sudut negatif dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Langkah penurunan: (1) pastikan $\cos(-x) = \cos x$ dan $\sin(-x) = -\sin x$ dari simetri sumbu-$x$; (2) hitung $\tan(-x) = \sin(-x)/\cos(-x) = -\tan x$; (3) terapkan kebalikan untuk $\sec, \csc, \cot$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi identitas negatif diambil kasus yang memuat sinus, lalu sinus dan kosinus sudut negatif dikerjakan mengikuti pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sinus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sinus dan kosinus sudut negatif harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: $\cos(-\pi/3) = 1/2 = \cos(\pi/3)$, sedangkan $\sin(-\pi/3) = -\sqrt{3}/2 = -\sin(\pi/3)$. Pada fungsi tangen, $\tan(-\pi/4) = -1 = -\tan(\pi/4)$. Latihan: buktikan secara aljabar bahwa $\cot(-x) = -\cot x$ dan $\sec(-x) = \sec x$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini identitas negatif dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh sinus minus 30 derajat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan sifat simetri kurva secara visual sudah dibahas pada Buku 06&ndash;07; di sini fokusnya adalah manipulasi aljabar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sinus dan kosinus sudut negatif meletakkan bekal bagi seluruh rangkaian identitas negatif. Ke depan, hasilnya diteruskan ke "Contoh sinus minus 30 derajat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan identitas negatif dengan pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh sinus minus 30 derajat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh sinus minus 30 derajat secara tepat dalam rangkaian identitas negatif. Pada akhir subbab, pembaca sanggup membedakan contoh sinus minus 30 derajat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam identitas negatif.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh sinus minus 30 derajat dalam identitas negatif</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; kerangka kerja terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh sinus minus 30 derajat dipahami mengikuti pakem cabang Trigonometri — radian = busur/jari-jari dan 360 derajat = 2 pi. Istilah penyusunnya — contoh sinus minus 30 derajat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam identitas negatif. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh sinus minus 30 derajat bertumpu pada pakem cabang ini: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh sinus minus 30 derajat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi identitas negatif diambil kasus yang memuat contoh sinus minus 30 derajat, lalu contoh sinus minus 30 derajat dikerjakan mengikuti pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh sinus minus 30 derajat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh sinus minus 30 derajat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini identitas negatif dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sinus dan kosinus sudut negatif") dan subbab berikutnya ("Memeriksa tanda") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sinus dan kosinus sudut negatif" sebagai bekal masuk; tanpa bekal itu, contoh sinus minus 30 derajat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa tanda", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan identitas negatif dengan pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi alat wajib sebelum memulai penyederhanaan ekspresi campuran pada Bab 6.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh sinus minus 30 derajat, kekeliruan khas pembaca adalah tertukar antara contoh sinus minus 30 derajat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menarik tanda minus keluar dari $\cos(-x)$ menjadi $-\cos x$ karena menganggap semua fungsi trigonometri bersifat ganjil.</p>
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa tanda</h3></summary>
+  <summary><h3>B. Menangani argumen negatif dalam bentuk pangkat genap</h3></summary>
 
+  <p><strong>Catatan:</strong> Menunjukkan bagaimana kuadrat atau pangkat genap menghapus tanda negatif hasil identitas ganjil secara otomatis.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tanda secara tepat dalam rangkaian identitas negatif. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa tanda — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menunjukkan bagaimana kuadrat atau pangkat genap menghapus tanda negatif hasil identitas ganjil secara otomatis.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa tanda dalam identitas negatif</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Membandingkan $\sin^2(-x) = (-\sin x)^2 = \sin^2 x$ dengan $\sin^3(-x) = (-\sin x)^3 = -\sin^3 x$ agar pembaca berhati-hati pada eksponen [S2][S4].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa tanda, dibaca persis dalam pakem cabang Trigonometri: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Istilah penyusunnya — memeriksa tanda — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam identitas negatif. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Aturan pangkat: untuk bilangan bulat $n$, $\sin^{2n}(-x) = \sin^{2n} x$ dan $\sin^{2n+1}(-x) = -\sin^{2n+1} x$. Demikian pula untuk $\tan, \cot, \csc$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa tanda.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa tanda, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Langkah kerja: selalu tulis $\sin^k(-x) = (\sin(-x))^k = (-\sin x)^k$, lalu terapkan aturan tanda $(-1)^k$ sebelum menyederhanakan suku lain.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang identitas negatif yang memuat memeriksa tanda: diketahui dan ditanyakan ditulis lebih dulu, pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d diterapkan pada memeriksa tanda baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa tanda diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa tanda, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: sederhanakan $\sin^2(-x) + \cos^2(-x) = (-\sin x)^2 + (\cos x)^2 = \sin^2 x + \cos^2 x = 1$. Pada pangkat ganjil, $\tan^3(-x) + \tan^3(x) = -\tan^3 x + \tan^3 x = 0$. Latihan: sederhanakan $\tan^2(-x) - \sec^2(-x)$ dan $\sin(-x)\cos(-x) + \sin x \cos x$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam identitas negatif. Ruang subbab sebelumnya ("Contoh sinus minus 30 derajat") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berlaku untuk pangkat bilangan bulat positif; pangkat pecahan dibatasi oleh domain akar riil.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh sinus minus 30 derajat" sebagai bekal masuk; tanpa bekal itu, memeriksa tanda kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian identitas negatif. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam identitas negatif</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat sebagaimana dirumuskan pakem cabang Trigonometri: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Pembaca dikenalkan pada kosakata pokoknya — mencatat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di identitas negatif, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat diringkas oleh pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat dari awal sampai akhir: rumusan soal, penerapan pakem perbandingan demi-sami-desa pada segitiga siku-siku pada mencatat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam identitas negatif. Ruang subbab sebelumnya ("Memeriksa tanda") dan subbab berikutnya ("Memeriksa kesetaraan bentuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa tanda" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kesetaraan bentuk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa kesetaraan bentuk</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kesetaraan bentuk secara tepat dalam rangkaian identitas negatif. Pada akhir subbab, pembaca sanggup membedakan memeriksa kesetaraan bentuk dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam identitas negatif.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kesetaraan bentuk dalam identitas negatif</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa kesetaraan bentuk dipahami mengikuti pakem cabang Trigonometri — identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Unsur istilah yang menyusunnya (memeriksa kesetaraan bentuk) diurai lebih dulu, sebab kekeliruan pada identitas negatif umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa kesetaraan bentuk bertumpu pada pakem cabang ini: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa kesetaraan bentuk dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi identitas negatif diambil kasus yang memuat memeriksa kesetaraan bentuk, lalu memeriksa kesetaraan bentuk dikerjakan mengikuti pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa kesetaraan bentuk dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa kesetaraan bentuk harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam identitas negatif. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, memeriksa kesetaraan bentuk kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal identitas negatif untuk dipakai pada bab berikutnya, "Menyederhanakan bentuk". Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan identitas negatif dengan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghindari jebakan tanda saat membuktikan identitas berderajat genap dan ganjil di Bab 11.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa kesetaraan bentuk, kekeliruan khas pembaca adalah tertukar antara memeriksa kesetaraan bentuk dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menulis $\tan^2(-x) = -\tan^2 x$ akibat mengeluarkan tanda minus melewati tanda pangkat kuadrat.</p>
+  </details>
 
+  <details>
+  <summary><h3>C. Pembalikan selisih sudut di dalam argumen</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengubah argumen seperti $(-\theta)$ atau $(a - b)$ menjadi bentuk standar $(b - a)$ memakai paritas.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengubah argumen seperti $(-\theta)$ atau $(a - b)$ menjadi bentuk standar $(b - a)$ memakai paritas.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Menunjukkan bahwa $\cos(a - b) = \cos(b - a)$ sementara $\sin(a - b) = -\sin(b - a)$ dan $\tan(a - b) = -\tan(b - a)$ [S3][S6].</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Aturan pembalikan: karena $a - b = -(b - a)$, maka $\cos(a - b) = \cos(b - a)$ dan $\sin(a - b) = -\sin(b - a)$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah normalisasi: (1) faktorkan $-1$ dari dalam argumen menjadi $-(b - a)$; (2) terapkan identitas genap-ganjil untuk mengurus tanda minus tersebut.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: buktikan bahwa $\dfrac{\sin(\theta - \pi/2)}{\cos(\theta - \pi/2)} = -\dfrac{\sin(\pi/2 - \theta)}{\cos(\pi/2 - \theta)} = -\tan(\pi/2 - \theta) = -\cot\theta$. Latihan: sederhanakan $\sec(b - a)\cos(a - b)$ dan $\sin(u - v) + \sin(v - u)$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menguraikan rumus selisih sudut $\sin(a-b) = \sin a\cos b - \cos a\sin b$ karena ekspansi tersebut milik Buku 11.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Sangat membantu pada verifikasi identitas sudut komplementer di Bab 10.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap $\sin(a - b) = \sin(b - a)$ atau menuliskan $\sin(\pi/2 - x) = -\sin(x - \pi/2)$ lalu lupa membuang minus di kosinus.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Menormalkan ekspresi campuran sudut positif dan negatif</h3></summary>
+
+  <p><strong>Catatan:</strong> Menetapkan aturan praktis: sebelum melakukan pemfaktoran atau Pythagoras, ubah seluruh argumen $-x$ menjadi $+x$.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menetapkan aturan praktis: sebelum melakukan pemfaktoran atau Pythagoras, ubah seluruh argumen $-x$ menjadi $+x$.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Menunjukkan bahwa langkah normalisasi paritas di baris pertama pembuktian sering kali langsung membuat suku-suku saling meniadakan [S2][S4].</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Urutan baku: (1) Normalkan semua $-x \to x$ via paritas; (2) Terapkan kebalikan/hasil bagi; (3) Terapkan Pythagoras dan aljabar.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah kerja: pindai ekspresi dari kiri ke kanan, tandai setiap kemunculan $-x$, ganti satu per satu dengan fungsi dari $+x$, lalu periksa penyederhanaan yang muncul.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sederhanakan $\dfrac{\sin(-x)\cos(-x)}{\tan(-x)} = \dfrac{(-\sin x)(\cos x)}{-\tan x} = \dfrac{\sin x \cos x}{\sin x / \cos x} = \cos^2 x$ (syarat $\sin x \neq 0, \cos x \neq 0$). Latihan: sederhanakan $\dfrac{1 + \cot(-x)}{1 + \tan(-x)}$ dan $\csc(-x) + \sec(-x)$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Bila semua suku dalam ekspresi sudah memakai sudut $-x$ yang seragam, terkadang tidak perlu diubah sampai akhir; normalisasi paling wajib saat $+x$ dan $-x$ tercampur.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi prosedur pembuka standar pada Bab 6&ndash;8.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Langsung mencoba menggabungkan $\sin(-x)$ dan $\sin x$ tanpa mengubah $\sin(-x)$ menjadi $-\sin x$ terlebih dahulu.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Uji paritas fungsi komposit dan kombinasi trigonometri</h3></summary>
+
+  <p><strong>Catatan:</strong> Menggunakan identitas sudut negatif untuk mengklasifikasikan apakah ekspresi gabungan bersifat genap, ganjil, atau bukan keduanya.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menggunakan identitas sudut negatif untuk mengklasifikasikan apakah ekspresi gabungan bersifat genap, ganjil, atau bukan keduanya.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Menguji $f(-x)$ terhadap $f(x)$ dan $-f(x)$ pada ekspresi seperti $x\sin x$, $\tan x / x$, dan $\sin x + \cos x$ [S5][S6].</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Uji paritas: genap bila $f(-x) = f(x)$; ganjil bila $f(-x) = -f(x)$; bukan keduanya bila tidak memenuhi keduanya.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah uji: (1) substitusi seluruh $x$ dengan $-x$; (2) sederhanakan dengan identitas genap-ganjil; (3) bandingkan hasil akhir secara utuh terhadap $f(x)$ dan $-f(x)$.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: uji $f(x) = \sec x \cdot \tan x$: $f(-x) = \sec(-x)\tan(-x) = (\sec x)(-\tan x) = -f(x)$ (ganjil). Uji $g(x) = \sin x + \cos x$: $g(-x) = -\sin x + \cos x$ (bukan genap maupun ganjil). Latihan: tentukan paritas dari (a) $\cos x + \sec x$, (b) $\sin x \cdot \cot x$, (c) $\sin^3 x \cdot \csc x$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Penentuan paritas ini hanya secara aljabar; visualisasi sumbu simetri telah dibahas pada Buku 06&ndash;07.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup lima pilar dasar identitas sebelum masuk ke teknik manipulasi ekspresi di Bab 6.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan bahwa jumlah dua fungsi ganjil-genap ($\sin x + \cos x$) selalu bersifat ganjil.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Menyederhanakan bentuk</h2></summary>
+<summary><h2>Bab 6: Menyederhanakan Bentuk Trigonometri</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Identitas Fundamenal dan Teknik Verifikasi" (Bidang Matematika, cabang Trigonometri, kelompok 03. Identitas dan Persamaan Trigonometri). Isi bab bergerak melalui memilih identitas yang cocok; Contoh bentuk pecahan sinus; Memeriksa hasil sederhana; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menyederhanakan bentuk sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini melatih empat teknik aljabar utama khusus konteks trigonometri: menyamakan penyebut, pemfaktoran, konversi ke sinus-kosinus, dan pengalian dengan bentuk sekawan [S1][S3][S4].</p>
 
   <details>
-  <summary><h3>A. Memilih identitas yang cocok</h3></summary>
+  <summary><h3>A. Menyamakan penyebut pecahan trigonometri</h3></summary>
 
+  <p><strong>Catatan:</strong> Menggabungkan dua pecahan atau lebih yang memiliki penyebut fungsi trigonometri berbeda menjadi satu pecahan tunggal.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih identitas yang cocok secara tepat dalam rangkaian menyederhanakan bentuk. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memilih identitas yang cocok tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menggabungkan dua pecahan atau lebih yang memiliki penyebut fungsi trigonometri berbeda menjadi satu pecahan tunggal.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memilih identitas yang cocok dalam menyederhanakan bentuk</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; dimensi hitung terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Menerapkan pola $\dfrac{A}{B} \pm \dfrac{C}{D} = \dfrac{AD \pm BC}{BD}$ dan langsung memantau munculnya identitas Pythagoras pada pembilang [S1][S4].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memilih identitas yang cocok, dibaca persis dalam pakem cabang Trigonometri: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Istilah penyusunnya — memilih identitas yang cocok — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menyederhanakan bentuk. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Contoh pola: $\dfrac{1}{1 - \sin x} + \dfrac{1}{1 + \sin x} = \dfrac{(1 + \sin x) + (1 - \sin x)}{(1 - \sin x)(1 + \sin x)} = \dfrac{2}{1 - \sin^2 x} = \dfrac{2}{\cos^2 x} = 2\sec^2 x$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memilih identitas yang cocok.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memilih identitas yang cocok, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Langkah kerja: (1) pastikan tidak ada faktor persekutuan yang terlewat; (2) kalikan pembilang secara silang dengan tetap menjaga tanda kurung di sekitar suku negatif; (3) sederhanakan pembilang dan penyebut memakai Pythagoras.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menyederhanakan bentuk yang memuat memilih identitas yang cocok: diketahui dan ditanyakan ditulis lebih dulu, pakem radian = busur/jari-jari dan 360 derajat = 2 pi diterapkan pada memilih identitas yang cocok baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memilih identitas yang cocok diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memilih identitas yang cocok, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: sederhanakan $\dfrac{\cos x}{1 + \sin x} + \dfrac{1 + \sin x}{\cos x}$. KPK adalah $\cos x(1+\sin x)$. Pembilang menjadi $\cos^2 x + (1 + 2\sin x + \sin^2 x) = 2 + 2\sin x = 2(1 + \sin x)$. Coret $(1+\sin x)$ memberi $2/\cos x = 2\sec x$ (syarat $\cos x \neq 0$, otomatis $1+\sin x \neq 0$). Latihan: sederhanakan $\dfrac{1}{\sec x - 1} - \dfrac{1}{\sec x + 1}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menyederhanakan bentuk. Ruang subbab berikutnya ("Contoh bentuk pecahan sinus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya memanfaatkan pecahan aljabar berpenyebut fungsi dasar; dekomposisi pecahan parsial berada di cabang Aljabar/Kalkulus.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, memilih identitas yang cocok meletakkan bekal bagi seluruh rangkaian menyederhanakan bentuk. Ke depan, hasilnya diteruskan ke "Contoh bentuk pecahan sinus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi keterampilan taktis yang langsung dipakai dalam pembuktian satu ruas Bab 7.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memilih identitas yang cocok ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Lupa mendistribusikan tanda kurang pada seluruh pembilang pecahan kedua saat menyamakan penyebut.</p>
   </details>
 
   <details>
-  <summary><h3>B. Contoh bentuk pecahan sinus</h3></summary>
+  <summary><h3>B. Mengalikan dengan bentuk sekawan (konjugat)</h3></summary>
 
+  <p><strong>Catatan:</strong> Memanfaatkan bentuk sekawan $1 \pm \sin x$, $1 \pm \cos x$, atau $\sec x \pm \tan x$ untuk menciptakan selisih kuadrat Pythagoras.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh bentuk pecahan sinus secara tepat dalam rangkaian menyederhanakan bentuk. Pada akhir subbab, pembaca sanggup membedakan contoh bentuk pecahan sinus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menyederhanakan bentuk.</p>
+  <p>Memanfaatkan bentuk sekawan $1 \pm \sin x$, $1 \pm \cos x$, atau $\sec x \pm \tan x$ untuk menciptakan selisih kuadrat Pythagoras.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh bentuk pecahan sinus dalam menyederhanakan bentuk</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; kerangka kerja terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Menunjukkan bahwa perkalian pembilang dan penyebut dengan sekawan $1 + \cos x$ mengubah penyebut menjadi $1 - \cos^2 x = \sin^2 x$ [S2][S3].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh bentuk pecahan sinus sebagaimana dirumuskan pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — contoh bentuk pecahan sinus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menyederhanakan bentuk. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pasangan sekawan populer: $(1 - \sin x)(1 + \sin x) = \cos^2 x$; $(1 - \cos x)(1 + \cos x) = \sin^2 x$; $(\sec x - \tan x)(\sec x + \tan x) = 1$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh bentuk pecahan sinus diringkas oleh pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh bentuk pecahan sinus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Langkah aplikasi: (1) identifikasi suku binomial $1 \pm \sin x$ atau $1 \pm \cos x$ di penyebut atau pembilang; (2) kalikan pembilang dan penyebut oleh sekawannya; (3) **jangan langsung kembangkan** faktor yang bukan pasangan sekawan agar faktor dapat dicoret.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh bentuk pecahan sinus dari awal sampai akhir: rumusan soal, penerapan pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] pada contoh bentuk pecahan sinus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh bentuk pecahan sinus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh bentuk pecahan sinus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: ubah $\dfrac{\sin x}{1 - \cos x}$ dengan mengalikan $\dfrac{1 + \cos x}{1 + \cos x}$: hasil $= \dfrac{\sin x (1 + \cos x)}{1 - \cos^2 x} = \dfrac{\sin x(1 + \cos x)}{\sin^2 x} = \dfrac{1 + \cos x}{\sin x} = \csc x + \cot x$ (syarat $\sin x \neq 0$). Latihan: terapkan teknik sekawan pada $\dfrac{\cos x}{1 + \sin x}$ dan $\dfrac{1}{\csc x - \cot x}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menyederhanakan bentuk. Ruang subbab sebelumnya ("Memilih identitas yang cocok") dan subbab berikutnya ("Memeriksa hasil sederhana") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Catatan domain: sekawan yang dikalikan tidak boleh bernilai nol pada nilai $x$ yang ditinjau.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih identitas yang cocok" sebagai bekal masuk; tanpa bekal itu, contoh bentuk pecahan sinus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil sederhana", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh bentuk pecahan sinus sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa hasil sederhana</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil sederhana secara tepat dalam rangkaian menyederhanakan bentuk. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil sederhana dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menyederhanakan bentuk.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil sederhana dalam menyederhanakan bentuk</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; dimensi hitung terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil sederhana dipahami mengikuti pakem cabang Trigonometri — vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Unsur istilah yang menyusunnya (memeriksa hasil sederhana) diurai lebih dulu, sebab kekeliruan pada menyederhanakan bentuk umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil sederhana bertumpu pada pakem cabang ini: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil sederhana dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menyederhanakan bentuk diambil kasus yang memuat memeriksa hasil sederhana, lalu memeriksa hasil sederhana dikerjakan mengikuti pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil sederhana dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil sederhana harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menyederhanakan bentuk dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh bentuk pecahan sinus") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh bentuk pecahan sinus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil sederhana kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan menyederhanakan bentuk dengan pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian menyederhanakan bentuk. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam menyederhanakan bentuk</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; kerangka kerja terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat, dibaca persis dalam pakem cabang Trigonometri: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Pembaca dikenalkan pada kosakata pokoknya — mencatat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menyederhanakan bentuk, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menyederhanakan bentuk yang memuat mencatat: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] diterapkan pada mencatat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menyederhanakan bentuk dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil sederhana") dan subbab berikutnya ("Mencatat langkah bukti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil sederhana" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat langkah bukti", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Salah satu trik paling kuat untuk mengubah penyebut binomial menjadi monomial tunggal.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengembangkan pembilang $\sin x(1 + \cos x)$ terlalu dini sehingga tidak melihat bahwa $\sin x$ dapat langsung dicoret terhadap $\sin^2 x$.</p>
   </details>
 
   <details>
-  <summary><h3>E. Mencatat langkah bukti</h3></summary>
+  <summary><h3>C. Pemfaktoran faktor sekutu dan bentuk kuadratik</h3></summary>
 
+  <p><strong>Catatan:</strong> Menangani ekspresi trigonometri sebagai polinomial dalam variabel substitusi $u = \sin x$, $u = \cos x$, atau $u = \tan x$.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat langkah bukti secara tepat dalam rangkaian menyederhanakan bentuk. Pada akhir subbab, pembaca sanggup membedakan mencatat langkah bukti dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menyederhanakan bentuk.</p>
+  <p>Menangani ekspresi trigonometri sebagai polinomial dalam variabel substitusi $u = \sin x$, $u = \cos x$, atau $u = \tan x$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat langkah bukti dalam menyederhanakan bentuk</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; dimensi hitung terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Melatih pengenalan pola $u^2 + bu + c$, selisih kuadrat, dan penarikan faktor sekutu (FPB) tanpa terintimidasi simbol fungsi trigonometri [S1][S2].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat langkah bukti, dibaca persis dalam pakem cabang Trigonometri: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Istilah penyusunnya — mencatat langkah bukti — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menyederhanakan bentuk. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Substitusi mental: $\cos^2 x - 5\cos x + 6 = (\cos x - 2)(\cos x - 3)$ dengan $u = \cos x$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat langkah bukti.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat langkah bukti, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Langkah pemfaktoran: (1) pastikan ekspresi dinyatakan dalam satu jenis fungsi yang sama (ubah memakai Pythagoras bila perlu); (2) lakukan substitusi $u$ di kertas buram; (3) faktorkan aljabar seperti biasa; (4) kembalikan $u$ ke fungsi aslinya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menyederhanakan bentuk yang memuat mencatat langkah bukti: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga diterapkan pada mencatat langkah bukti baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat langkah bukti diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat langkah bukti, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: sederhanakan $\dfrac{\sin^2 x - 2\sin x + 1}{\sin x - 1} = \dfrac{(\sin x - 1)^2}{\sin x - 1} = \sin x - 1$ (syarat $\sin x \neq 1$). Pada kasus campuran, ubah $2\sin^2 x + \cos x - 1 = 2(1 - \cos^2 x) + \cos x - 1 = -2\cos^2 x + \cos x + 1 = (1 - \cos x)(2\cos x + 1)$. Latihan: faktorkan $\tan^2 x + 3\tan x + 2$ dan $\sec^2 x - \sec x - 2$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menyederhanakan bentuk. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mencari akar atau penyelesaian $= 0$; pencarian solusi sudutnya menjadi tugas Buku 14.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, mencatat langkah bukti kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menyederhanakan bentuk untuk dipakai pada bab berikutnya, "Teknik verifikasi dari ruas kiri". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memperlihatkan keterkaitan erat keterampilan pemfaktoran cabang Aljabar dengan efisiensi identitas trigonometri.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat langkah bukti ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mencoret suku pada $\dfrac{\sin^2 x - 1}{\sin x - 1}$ secara serampangan menjadi $\sin x - 1$ alih-alih hasil yang benar $\sin x + 1$.</p>
+  </details>
 
+  <details>
+  <summary><h3>D. Strategi memilih substitusi antara Pythagoras dan sinus-kosinus</h3></summary>
+
+  <p><strong>Catatan:</strong> Membangun intuisi cepat untuk memilih jalur penyederhanaan terpendek dari beberapa opsi yang sama benarnya.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membangun intuisi cepat untuk memilih jalur penyederhanaan terpendek dari beberapa opsi yang sama benarnya.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Membandingkan dua jalur untuk $\sec^2 x \cot^2 x - \cot^2 x$: jalur pemfaktoran+Pythagoras (2 langkah) vs jalur ubah semua ke $\sin/\cos$ (4 langkah) [S3][S4].</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Heuristik pilihan: bila muncul pangkat genap bersama ($\sin^2/\cos^2$ atau $\sec^2/\tan^2$), prioritaskan faktor+Pythagoras; bila muncul campuran lebih dari dua fungsi berpangkat satu, prioritaskan ubah ke $\sin/\cos$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah evaluasi jalur: sebelum menulis baris pertama, amati apakah ada faktor bersama atau identitas Pythagoras langsung; pilih jalur yang paling cepat menurunkan jumlah jenis fungsi.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada $\sec^2 x \cot^2 x - \cot^2 x$: tarik $\cot^2 x(\sec^2 x - 1) = \cot^2 x \cdot \tan^2 x = 1$ (domain $\sin x \cos x \neq 0$). Hanya dua langkah! Latihan: selesaikan $\csc^2 x \tan^2 x - \tan^2 x$ dengan jalur terpendek lalu konfirmasi dengan konversi $\sin/\cos$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Kedua jalur tetap sahih secara matematis; heuristik hanya membantu efisiensi waktu pengerjaan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melatih pengambilan keputusan yang sangat berguna pada soal kompleks Bab 11 dan Bab 19.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Langsung mengubah setiap soal ke $\sin/\cos$ secara mekanis sehingga terjebak dalam pecahan bersusun panjang yang mudah salah hitung.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Latihan integrasi menyederhanakan hingga bentuk paling ringkas</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengukur penguasaan pembaca dengan kriteria bahwa hasil akhir tidak memuat penyebut bila dapat dihilangkan dan memakai sesedikit mungkin jenis fungsi.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengukur penguasaan pembaca dengan kriteria bahwa hasil akhir tidak memuat penyebut bila dapat dihilangkan dan memakai sesedikit mungkin jenis fungsi.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Menyajikan paket soal berjenjang dengan kunci pemeriksaan domain dan uji numerik pada $x = \pi/6$ atau $\pi/4$ [S1][S4].</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kriteria 'bentuk paling sederhana': sedikit suku, sedikit fungsi berbeda, tanpa pecahan bersusun, serta bebas akar tak perlu.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah kerja: (1) sederhanakan ekspresi; (2) catat seluruh syarat domain dari setiap langkah yang mengandung pembagian; (3) uji ekspresi awal dan ekspresi akhir pada satu sudut aman seperti $x = \pi/3$.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sederhanakan $\dfrac{1 - \cos^2 x}{\sin x} + \cos x \tan x = \dfrac{\sin^2 x}{\sin x} + \sin x = 2\sin x$ (syarat $\sin x \neq 0, \cos x \neq 0$). Uji $x = \pi/6$: $1 - \cos^2(\pi/6) = 1 - 3/4 = 1/4$, sehingga ruas awal bernilai $\frac{1/4}{1/2} + \frac{\sqrt{3}}{2}\cdot\frac{\sqrt{3}}{3} = \frac{1}{2} + \frac{1}{2} = 1$, sama persis dengan $2\sin(\pi/6) = 1$. Latihan: sederhanakan (a) $(\sec x - \cos x)\cot x$, (b) $\dfrac{\tan^2 x}{\sec x - 1} - 1$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Catatan verifikasi mandiri seperti di contoh menegaskan pentingnya uji numerik sebagai jaring pengaman terhadap salah hitung aritmetika.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup bab teknik penyederhanaan sebelum beralih ke teknik pembuktian identitas penuh di Bab 7&ndash;8.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Berhenti di bentuk pecahan bersusun yang sebenarnya masih bisa dipangkas menjadi satu fungsi tunggal.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 7: Teknik verifikasi dari ruas kiri</h2></summary>
+<summary><h2>Bab 7: Teknik Verifikasi Identitas dari Satu Ruas</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Identitas Fundamenal dan Teknik Verifikasi" (Bidang Matematika, cabang Trigonometri, kelompok 03. Identitas dan Persamaan Trigonometri). Isi bab bergerak melalui mengubah ruas sulit; Contoh ruas kiri berisi tangen; Memeriksa kesetaraan; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik verifikasi dari ruas kiri sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memformalkan strategi pembuktian paling bersih dan standar dalam buku teks akademik: memulai dari ruas yang lebih rumit dan menurunkannya langkah demi langkah sampai identik persis dengan ruas yang lebih sederhana [S1][S2][S4].</p>
 
   <details>
-  <summary><h3>A. Mengubah ruas sulit</h3></summary>
+  <summary><h3>A. Memilih ruas yang lebih rumit sebagai titik awal</h3></summary>
 
+  <p><strong>Catatan:</strong> Menjelaskan alasan logis mengapa jauh lebih mudah menyederhanakan ekspresi kompleks menjadi ekspresi ringkas daripada memperumit ekspresi ringkas.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengubah ruas sulit secara tepat dalam rangkaian teknik verifikasi dari ruas kiri. Pada akhir subbab, pembaca sanggup membedakan mengubah ruas sulit dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik verifikasi dari ruas kiri.</p>
+  <p>Menjelaskan alasan logis mengapa jauh lebih mudah menyederhanakan ekspresi kompleks menjadi ekspresi ringkas daripada memperumit ekspresi ringkas.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mengubah ruas sulit dalam teknik verifikasi dari ruas kiri</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dimensi hitung terkait: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Membandingkan dua arah pembuktian untuk identitas $\sec x - \cos x = \sin x \tan x$: mulai dari kiri (mengurangi dua suku menjadi pecahan) vs mulai dari kanan [S1][S4].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mengubah ruas sulit sebagaimana dirumuskan pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — mengubah ruas sulit — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik verifikasi dari ruas kiri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Prinsip pemilihan: pilih ruas yang memiliki lebih banyak suku, pecahan, fungsi campuran ($\sec, \csc, \tan, \cot$), atau tanda kurung.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mengubah ruas sulit diringkas oleh pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mengubah ruas sulit pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Langkah persiapan: tulis `Ruas Kiri = ...` (atau `Ruas Kanan = ...`), lalu identifikasi elemen target pada ruas tujuan (misal targetnya hanya memuat $\sin x$).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mengubah ruas sulit dari awal sampai akhir: rumusan soal, penerapan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah pada mengubah ruas sulit, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mengubah ruas sulit yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mengubah ruas sulit dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: pada $\dfrac{\cos x}{1 - \sin x} - \tan x = \sec x$, ruas kiri jauh lebih rumit. Ubah $\tan x$ menjadi $\sin x/\cos x$, samakan penyebut $\cos x(1-\sin x)$: pembilang $\cos^2 x - \sin x + \sin^2 x = 1 - \sin x$, coret $(1-\sin x)$ memberi $1/\cos x = \sec x = \text{Ruas Kanan}$. Latihan: tentukan ruas awal terbaik untuk tiga identitas berbeda tanpa menyelesaikannya terlebih dahulu.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik verifikasi dari ruas kiri. Ruang subbab berikutnya ("Contoh ruas kiri berisi tangen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak ada larangan memulai dari ruas kanan jika memang ruas kanan yang lebih kompleks.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mengubah ruas sulit meletakkan bekal bagi seluruh rangkaian teknik verifikasi dari ruas kiri. Ke depan, hasilnya diteruskan ke "Contoh ruas kiri berisi tangen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mengubah ruas sulit sebagai bahan mentahnya.</p>
+  <p>Menjadi kebiasaan pembuka wajib bagi seluruh bukti Bab 7 dan Bab 15.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mengubah ruas sulit rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik verifikasi dari ruas kiri. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Memulai dari ruas sederhana seperti `1` atau `\sec x` lalu kebingungan menebak faktor manipulasi apa yang harus dimunculkan.</p>
   </details>
 
   <details>
-  <summary><h3>B. Contoh ruas kiri berisi tangen</h3></summary>
+  <summary><h3>B. Menulis rantai kesamaan dengan alasan tiap langkah</h3></summary>
 
+  <p><strong>Catatan:</strong> Menerapkan disiplin dokumentasi pembuktian dua kolom atau beranotasi agar setiap transisi dapat diverifikasi pembaca lain.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh ruas kiri berisi tangen secara tepat dalam rangkaian teknik verifikasi dari ruas kiri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh ruas kiri berisi tangen dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menerapkan disiplin dokumentasi pembuktian dua kolom atau beranotasi agar setiap transisi dapat diverifikasi pembaca lain.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh ruas kiri berisi tangen dalam teknik verifikasi dari ruas kiri</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; kerangka kerja terkait: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Menampilkan format standar di mana setiap baris hanya menerapkan satu aturan identitas atau aljabar yang jelas (misal 'kebalikan', 'Pythagoras', 'samakan penyebut') [S2][S3].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh ruas kiri berisi tangen dipahami mengikuti pakem cabang Trigonometri — persamaan sin x = a: x = (-1)^k arcsin a + k pi. Istilah penyusunnya — contoh ruas kiri berisi tangen — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik verifikasi dari ruas kiri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Format rantai: $\text{LHS} = E_1 \quad [\text{alasan 1}] = E_2 \quad [\text{alasan 2}] = \text{RHS}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh ruas kiri berisi tangen bertumpu pada pakem cabang ini: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh ruas kiri berisi tangen dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Langkah dokumentasi: (1) tulis satu langkah per baris; (2) beri label singkat nama identitas di kanan baris; (3) akhiri dengan penegasan `= Ruas Kanan` dan syarat domain yang relevan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik verifikasi dari ruas kiri diambil kasus yang memuat contoh ruas kiri berisi tangen, lalu contoh ruas kiri berisi tangen dikerjakan mengikuti pakem hukum kosinus, luas setengah bc sin A, dan Heron sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh ruas kiri berisi tangen dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh ruas kiri berisi tangen harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh bukti rapi untuk $\cot x + \tan x = \sec x \csc x$: baris 1 `= cos x/sin x + sin x/cos x` [hasil bagi]; baris 2 `= (cos^2 x + sin^2 x)/(sin x cos x)` [samakan penyebut]; baris 3 `= 1/(sin x cos x)` [Pythagoras]; baris 4 `= sec x csc x` [kebalikan]. Domain $x \neq k\pi/2$. Latihan: tulis bukti beranotasi lengkap untuk $(1 - \cos^2 x)(1 + \cot^2 x) = 1$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik verifikasi dari ruas kiri. Ruang subbab sebelumnya ("Mengubah ruas sulit") dan subbab berikutnya ("Memeriksa kesetaraan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penulisan bukti formal beraksioma bukan target di sini; anotasi alasan ringkas sudah mencukupi standar matematika universitas tingkat awal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengubah ruas sulit" sebagai bekal masuk; tanpa bekal itu, contoh ruas kiri berisi tangen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kesetaraan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan teknik verifikasi dari ruas kiri dengan pakem perbandingan demi-sami-desa pada segitiga siku-siku; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mencegah langkah melompat yang menyembunyikan kekeliruan tanda pada Bab 11.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh ruas kiri berisi tangen, kekeliruan khas pembaca adalah tertukar antara contoh ruas kiri berisi tangen dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menggabungkan tiga identitas sekaligus dalam satu baris tanpa penjelasan sehingga pembaca atau korektor tidak bisa melacak galat.</p>
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa kesetaraan</h3></summary>
+  <summary><h3>C. Mengubah semua fungsi ke sinus dan kosinus dalam pembuktian</h3></summary>
 
+  <p><strong>Catatan:</strong> Menggunakan konversi penuh $\sin/\cos$ sebagai metode pamungkas ketika strategi langsung tidak tampak jelas.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kesetaraan secara tepat dalam rangkaian teknik verifikasi dari ruas kiri. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa kesetaraan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menggunakan konversi penuh $\sin/\cos$ sebagai metode pamungkas ketika strategi langsung tidak tampak jelas.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kesetaraan dalam teknik verifikasi dari ruas kiri</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dimensi hitung terkait: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Menunjukkan bahwa hampir seluruh identitas fundamental tereduksi menjadi manipulasi polinomial/pecahan dua variabel $(s, c)$ dengan kendala tunggal $s^2 + c^2 = 1$ [S1][S6].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa kesetaraan dipahami mengikuti pakem cabang Trigonometri — radian = busur/jari-jari dan 360 derajat = 2 pi. Pembaca dikenalkan pada kosakata pokoknya — memeriksa kesetaraan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik verifikasi dari ruas kiri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Substitusi mental: misalkan $s = \sin x$ dan $c = \cos x$ sehingga identitas menjadi pernyataan aljabar pada $(s, c)$ di atas lingkaran $s^2 + c^2 = 1$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa kesetaraan bertumpu pada pakem cabang ini: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa kesetaraan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Langkah kerja: (1) ganti seluruh $\tan, \cot, \sec, \csc$ ke $s, c$; (2) sederhanakan pecahan bersusun; (3) gunakan $s^2 + c^2 = 1$ bila perlu; (4) ubah kembali ke bentuk ruas target.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik verifikasi dari ruas kiri diambil kasus yang memuat memeriksa kesetaraan, lalu memeriksa kesetaraan dikerjakan mengikuti pakem hukum kosinus, luas setengah bc sin A, dan Heron sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa kesetaraan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa kesetaraan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: buktikan $\dfrac{\csc x - \cot x}{\sec x - 1} = \cot x$. Ubah ke $s, c$: $\dfrac{(1/s) - (c/s)}{(1/c) - 1} = \dfrac{(1 - c)/s}{(1 - c)/c} = \dfrac{c}{s} = \cot x$ (syarat $s \neq 0, c \neq 0, c \neq 1$). Latihan: gunakan metode $s, c$ untuk membuktikan $\dfrac{\tan x + \sec x}{\cot x + \cos x} = \tan x \sec x$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik verifikasi dari ruas kiri. Ruang subbab sebelumnya ("Contoh ruas kiri berisi tangen") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berhati-hati untuk selalu mencatat syarat bahwa faktor yang dicoret (seperti $1 - c$) tidak bernilai nol.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh ruas kiri berisi tangen" sebagai bekal masuk; tanpa bekal itu, memeriksa kesetaraan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan teknik verifikasi dari ruas kiri dengan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menyediakan jaring pengaman yang sangat konsisten bagi Bab 15.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa kesetaraan, kekeliruan khas pembaca adalah tertukar antara memeriksa kesetaraan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mencoret $(1 - \cos x)$ di pembilang dan penyebut tanpa menyadari bahwa $\cos x = 1$ ($x = 2k\pi$) membuat ekspresi awal tak terdefinisi.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
+  <summary><h3>D. Memisahkan satu pecahan menjadi beberapa suku</h3></summary>
 
+  <p><strong>Catatan:</strong> Memecah pecahan berpenyebut tunggal (monomial) menjadi jumlah/selisih suku yang langsung cocok dengan ruas tujuan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian teknik verifikasi dari ruas kiri. Pada akhir subbab, pembaca sanggup membedakan mencatat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik verifikasi dari ruas kiri.</p>
+  <p>Memecah pecahan berpenyebut tunggal (monomial) menjadi jumlah/selisih suku yang langsung cocok dengan ruas tujuan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam teknik verifikasi dari ruas kiri</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; kerangka kerja terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Menerapkan sifat distributif $\dfrac{A \pm B}{C} = \dfrac{A}{C} \pm \dfrac{B}{C}$ yang sering menghasilkan bentuk $\sec x \pm \tan x$ atau $\csc x \pm \cot x$ [S3][S4].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat, dibaca persis dalam pakem cabang Trigonometri: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Pembaca dikenalkan pada kosakata pokoknya — mencatat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik verifikasi dari ruas kiri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Aturan pecah pecahan: $\dfrac{A + B}{C} = \dfrac{A}{C} + \dfrac{B}{C}$, namun $\dfrac{C}{A + B} \neq \dfrac{C}{A} + \dfrac{C}{B}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum kosinus, luas setengah bc sin A, dan Heron. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Langkah pakai: bila ruas kiri berbentuk pecahan berpenyebut satu suku dan ruas kanan berbentuk jumlah/selisih dua suku, segera pecah pembilangnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik verifikasi dari ruas kiri yang memuat mencatat: diketahui dan ditanyakan ditulis lebih dulu, pakem perbandingan demi-sami-desa pada segitiga siku-siku diterapkan pada mencatat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: buktikan $\dfrac{1 + \sin x}{\cos x} = \sec x + \tan x$. Pecah ruas kiri menjadi $\dfrac{1}{\cos x} + \dfrac{\sin x}{\cos x} = \sec x + \tan x$ (syarat $\cos x \neq 0$). Latihan: buktikan $\dfrac{\cos x - 1}{\sin x} = \cot x - \csc x$ dan $\dfrac{\sin^2 x + \cos x}{\sin x} = \sin x + \cot x$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik verifikasi dari ruas kiri. Ruang subbab sebelumnya ("Memeriksa kesetaraan") dan subbab berikutnya ("Menyederhanakan kedua ruas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Jangan pernah mencoba memecah penyebut yang terdiri atas dua suku yang dijumlahkan atau dikurangkan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa kesetaraan" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyederhanakan kedua ruas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menyederhanakan kedua ruas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyederhanakan kedua ruas secara tepat dalam rangkaian teknik verifikasi dari ruas kiri. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyederhanakan kedua ruas — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyederhanakan kedua ruas dalam teknik verifikasi dari ruas kiri</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyederhanakan kedua ruas, dibaca persis dalam pakem cabang Trigonometri: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Pembaca dikenalkan pada kosakata pokoknya — menyederhanakan kedua ruas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik verifikasi dari ruas kiri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyederhanakan kedua ruas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyederhanakan kedua ruas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik verifikasi dari ruas kiri yang memuat menyederhanakan kedua ruas: diketahui dan ditanyakan ditulis lebih dulu, pakem perbandingan demi-sami-desa pada segitiga siku-siku diterapkan pada menyederhanakan kedua ruas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyederhanakan kedua ruas diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyederhanakan kedua ruas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik verifikasi dari ruas kiri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat") dan subbab berikutnya ("Memeriksa kesetaraan bentuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, menyederhanakan kedua ruas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kesetaraan bentuk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem hukum kosinus, luas setengah bc sin A, dan Heron dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi teknik pelengkap bagi metode penyamaan penyebut (Bab 6.A).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyederhanakan kedua ruas ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Memecah penyebut secara ilegal seperti menulis $\dfrac{\cos x}{1 + \sin x} = \dfrac{\cos x}{1} + \dfrac{\cos x}{\sin x}$.</p>
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa kesetaraan bentuk</h3></summary>
+  <summary><h3>E. Verifikasi identitas yang memuat bentuk akar kuadrat</h3></summary>
 
+  <p><strong>Catatan:</strong> Menangani pembuktian yang melibatkan $\sqrt{\dots}$ dengan sangat berhati-hati agar nilai mutlak $|u|$ tidak hilang.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kesetaraan bentuk secara tepat dalam rangkaian teknik verifikasi dari ruas kiri. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa kesetaraan bentuk tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menangani pembuktian yang melibatkan $\sqrt{\dots}$ dengan sangat berhati-hati agar nilai mutlak $|u|$ tidak hilang.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kesetaraan bentuk dalam teknik verifikasi dari ruas kiri</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Menunjukkan bahwa $\sqrt{u^2} = |u|$ dan bukan $u$, sehingga identitas seperti $\sqrt{\dfrac{1 - \sin x}{1 + \sin x}} = \dfrac{|1 - \sin x|}{|\cos x|} = \dfrac{1 - \sin x}{|\cos x|}$ memerlukan pemeriksaan tanda kuadran [S1][S5].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa kesetaraan bentuk, dibaca persis dalam pakem cabang Trigonometri: hukum kosinus, luas setengah bc sin A, dan Heron. Unsur istilah yang menyusunnya (memeriksa kesetaraan bentuk) diurai lebih dulu, sebab kekeliruan pada teknik verifikasi dari ruas kiri umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Identitas akar sejati: $\sqrt{\cos^2 x} = |\cos x|$. Karena $-1 \le \sin x \le 1$, maka $1 - \sin x \ge 0$ selalu berlaku sehingga $|1 - \sin x| = 1 - \sin x$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa kesetaraan bentuk.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa kesetaraan bentuk, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Langkah kerja: (1) kalikan isi akar dengan bentuk sekawan penyebut; (2) cabut akar sebagai nilai mutlak $|\dots|$; (3) buang tanda mutlak hanya bila faktornya dijamin tak negatif pada domain yang ditetapkan soal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik verifikasi dari ruas kiri yang memuat memeriksa kesetaraan bentuk: diketahui dan ditanyakan ditulis lebih dulu, pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d diterapkan pada memeriksa kesetaraan bentuk baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa kesetaraan bentuk diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa kesetaraan bentuk, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: buktikan $\sqrt{\dfrac{1 - \cos x}{1 + \cos x}} = \dfrac{1 - \cos x}{|\sin x|} = |\csc x - \cot x|$ (syarat $\sin x \neq 0$). Uji di kuadran III ($x = 7\pi/6$): $\sin x = -1/2$, $\cos x = -\sqrt{3}/2$. Karena $\sin x \lt 0$, $|\sin x| = -\sin x = 1/2$, cocok dengan tanda positif akar utama! Latihan: buktikan $\sqrt{\dfrac{1 + \cos x}{1 - \cos x}} = \csc x + \cot x$ dengan syarat domain $\sin x \gt 0$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik verifikasi dari ruas kiri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyederhanakan kedua ruas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Identitas akar tanpa nilai mutlak hanya berlaku pada kuadran terbatas yang wajib disebutkan eksplisit oleh soal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyederhanakan kedua ruas" sebagai bekal masuk; tanpa bekal itu, memeriksa kesetaraan bentuk kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik verifikasi dari ruas kiri untuk dipakai pada bab berikutnya, "Teknik verifikasi dari dua ruas". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mencegah cacat logika paling halus yang sering luput pada bukti pra-kalkulus (Bab 13).</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menulis $\sqrt{\cos^2 x} = \cos x$ untuk semua $x$, yang jelas salah saat $x = \pi$ karena $\sqrt{(-1)^2} = +1 \neq -1$.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Teknik verifikasi dari dua ruas</h2></summary>
+<summary><h2>Bab 8: Teknik Verifikasi Identitas dari Dua Ruas</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Identitas Fundamenal dan Teknik Verifikasi" (Bidang Matematika, cabang Trigonometri, kelompok 03. Identitas dan Persamaan Trigonometri). Isi bab bergerak melalui mengubah keduanya menuju bentuk sama; Contoh bentuk campuran; Memeriksa titik temu; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik verifikasi dari dua ruas sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memformalkan strategi 'bekerja terpisah pada kedua ruas menuju bentuk perantara yang sama' (metode Jembatan), sekaligus menjelaskan syarat logika reversibilitas agar bukti tetap 100% sahih [S2][S4].</p>
 
   <details>
-  <summary><h3>A. Mengubah keduanya menuju bentuk sama</h3></summary>
+  <summary><h3>A. Prinsip bekerja terpisah menuju bentuk perantara yang sama</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengajarkan metode dua jalur independen ketika baik ruas kiri maupun ruas kanan sama-sama rumit dan tidak jelas mana yang harus diutamakan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengubah keduanya menuju bentuk sama secara tepat dalam rangkaian teknik verifikasi dari dua ruas. Pada akhir subbab, pembaca sanggup membedakan mengubah keduanya menuju bentuk sama dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik verifikasi dari dua ruas.</p>
+  <p>Mengajarkan metode dua jalur independen ketika baik ruas kiri maupun ruas kanan sama-sama rumit dan tidak jelas mana yang harus diutamakan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mengubah keduanya menuju bentuk sama dalam teknik verifikasi dari dua ruas</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Menunjukkan diagram `LHS -> M` dan `RHS -> M`, lalu menyimpulkan `LHS = RHS` melalui sifat transitif kesamaan [S2][S4].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mengubah keduanya menuju bentuk sama, dibaca persis dalam pakem cabang Trigonometri: hukum kosinus, luas setengah bc sin A, dan Heron. Pembaca dikenalkan pada kosakata pokoknya — mengubah keduanya menuju bentuk sama — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik verifikasi dari dua ruas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Sifat transitif: jika $\text{LHS} = M$ (valid) dan $\text{RHS} = M$ (valid), maka $\text{LHS} = \text{RHS}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mengubah keduanya menuju bentuk sama.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mengubah keduanya menuju bentuk sama, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Prosedur dua kolom: buat garis vertikal pemisah; kerjakan **hanya** ruas kiri di sisi kiri sampai sederhana ($M$); lalu kerjakan **hanya** ruas kanan di sisi kanan sampai persis sama dengan $M$. Tidak boleh ada suku menyeberangi garis pemisah!</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik verifikasi dari dua ruas yang memuat mengubah keduanya menuju bentuk sama: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga diterapkan pada mengubah keduanya menuju bentuk sama baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mengubah keduanya menuju bentuk sama diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mengubah keduanya menuju bentuk sama, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: buktikan $\dfrac{\sec x - 1}{\tan x} = \dfrac{\tan x}{\sec x + 1}$. Jalur alternatif dua ruas menuju bentuk sinus-kosinus: Ruas kiri $= \dfrac{(1 - \cos x)/\cos x}{\sin x/\cos x} = \dfrac{1 - \cos x}{\sin x}$. Ruas kanan $= \dfrac{\sin x/\cos x}{(1 + \cos x)/\cos x} = \dfrac{\sin x}{1 + \cos x} = \dfrac{\sin x(1-\cos x)}{1-\cos^2 x} = \dfrac{1 - \cos x}{\sin x}$. Keduanya bertemu di $M = \dfrac{1 - \cos x}{\sin x}$! Latihan: gunakan dua jalur terpisah untuk membuktikan $\dfrac{1 - \tan^2 x}{1 + \tan^2 x} = \cos^2 x - \sin^2 x$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik verifikasi dari dua ruas. Ruang subbab berikutnya ("Contoh bentuk campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Setiap langkah di kedua sisi tetap tidak boleh memindahkan suku melintasi tanda sama dengan utama.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mengubah keduanya menuju bentuk sama meletakkan bekal bagi seluruh rangkaian teknik verifikasi dari dua ruas. Ke depan, hasilnya diteruskan ke "Contoh bentuk campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjadi opsi pelengkap dari metode satu ruas Bab 7 saat kedua sisi terlihat sama kompleksnya.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mengubah keduanya menuju bentuk sama ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mencampuradukkan metode dua ruas dengan perkalian silang antar-ruas seolah-olah klaim awal sudah terbukti.</p>
   </details>
 
   <details>
-  <summary><h3>B. Contoh bentuk campuran</h3></summary>
+  <summary><h3>B. Menyusun ulang bukti dua ruas menjadi satu rantai lurus</h3></summary>
 
+  <p><strong>Catatan:</strong> Menjelaskan cara merangkai bukti dua ruas `LHS -> M <- RHS` menjadi satu rantai satu arah `LHS -> ... -> M -> ... -> RHS` agar diterima di semua rubrik penilaian ketat.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh bentuk campuran secara tepat dalam rangkaian teknik verifikasi dari dua ruas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh bentuk campuran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menjelaskan cara merangkai bukti dua ruas `LHS -> M <- RHS` menjadi satu rantai satu arah `LHS -> ... -> M -> ... -> RHS` agar diterima di semua rubrik penilaian ketat.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh bentuk campuran dalam teknik verifikasi dari dua ruas</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; kerangka kerja terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Membalik urutan langkah pada jalur kedua (dari $M$ naik kembali ke $\text{RHS}$) dan memeriksa bahwa setiap langkah dapat dibalik secara sah [S3][S6].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh bentuk campuran, dibaca persis dalam pakem cabang Trigonometri: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Istilah penyusunnya — contoh bentuk campuran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik verifikasi dari dua ruas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Konversi: bila $\text{LHS} = E_1 = M$ dan $\text{RHS} = F_1 = M$, maka $\text{LHS} = E_1 = M = F_1 = \text{RHS}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh bentuk campuran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh bentuk campuran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Langkah konversi: (1) temukan bentuk perantara $M$ memakai draf dua jalur; (2) tulis jalur kiri turun ke $M$; (3) sambung dengan jalur kanan yang dibaca dari bawah ke atas; (4) pastikan tiap langkah reversibel tanpa pembagian nol.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik verifikasi dari dua ruas yang memuat contoh bentuk campuran: diketahui dan ditanyakan ditulis lebih dulu, pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC diterapkan pada contoh bentuk campuran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh bentuk campuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh bentuk campuran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: pada pembuktian $\dfrac{\sin x}{1 - \cos x} = \csc x + \cot x$, jika draf kiri berakhir di $M = \frac{1 + \cos x}{\sin x}$ dan draf kanan berakhir di $M = \frac{1 + \cos x}{\sin x}$, maka rantai lurusnya adalah $\frac{\sin x}{1-\cos x} = \frac{1+\cos x}{\sin x} = \frac{1}{\sin x} + \frac{\cos x}{\sin x} = \csc x + \cot x$. Latihan: susun ulang draf dua ruas dari soal $\frac{1}{1-\sin x} - \frac{1}{1+\sin x} = 2\tan x\sec x$ menjadi satu rantai lurus.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik verifikasi dari dua ruas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mengubah keduanya menuju bentuk sama") dan subbab berikutnya ("Memeriksa titik temu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Sangat direkomendasikan ketika dosen atau instruktur mewajibkan bukti murni satu arah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengubah keduanya menuju bentuk sama" sebagai bekal masuk; tanpa bekal itu, contoh bentuk campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa titik temu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem perbandingan demi-sami-desa pada segitiga siku-siku dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa titik temu</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa titik temu secara tepat dalam rangkaian teknik verifikasi dari dua ruas. Pada akhir subbab, pembaca sanggup membedakan memeriksa titik temu dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik verifikasi dari dua ruas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa titik temu dalam teknik verifikasi dari dua ruas</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa titik temu dipahami mengikuti pakem cabang Trigonometri — vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Pembaca dikenalkan pada kosakata pokoknya — memeriksa titik temu — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik verifikasi dari dua ruas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa titik temu bertumpu pada pakem cabang ini: radian = busur/jari-jari dan 360 derajat = 2 pi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa titik temu dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik verifikasi dari dua ruas diambil kasus yang memuat memeriksa titik temu, lalu memeriksa titik temu dikerjakan mengikuti pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa titik temu dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa titik temu harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik verifikasi dari dua ruas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh bentuk campuran") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh bentuk campuran" sebagai bekal masuk; tanpa bekal itu, memeriksa titik temu kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan teknik verifikasi dari dua ruas dengan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menggabungkan kemudahan eksplorasi Bab 8.A dengan kerapian logika Bab 7.B.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa titik temu, kekeliruan khas pembaca adalah tertukar antara memeriksa titik temu dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Memasukkan langkah mengkuadratkan di salah satu sisi sehingga jalur tidak dapat dibalik secara sah.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
+  <summary><h3>C. Kapan metode dua ruas paling tepat digunakan</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengidentifikasi ciri-ciri soal yang paling cocok ditangani lewat metode dua ruas daripada memaksa satu ruas.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian teknik verifikasi dari dua ruas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengidentifikasi ciri-ciri soal yang paling cocok ditangani lewat metode dua ruas daripada memaksa satu ruas.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam teknik verifikasi dari dua ruas</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Membandingkan ciri visual: kedua ruas memuat pecahan berbeda, kedua ruas memuat pasangan fungsi komplementer yang berbeda ($\sec/\tan$ di kiri vs $\csc/\cot$ di kanan), atau keduanya memiliki struktur simetris [S2][S4].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat sebagaimana dirumuskan pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Istilah penyusunnya — mencatat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik verifikasi dari dua ruas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Tanda cocok dua ruas: LHS dan RHS memiliki kompleksitas seimbang (selisih jumlah suku $\le 1$) dan himpunan fungsi yang berbeda total.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat diringkas oleh pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Langkah pemilihan: beri waktu 15 detik mengamati kedua sisi; jika menyederhanakan satu sisi ke basis $\sin/\cos$ belum terlihat jelas bagaimana membentuk sisi lain, segera beralih ke metode dua ruas menuju $\sin/\cos$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat dari awal sampai akhir: rumusan soal, penerapan pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga pada mencatat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: pada $\dfrac{\sec x + 1}{\tan x} = \dfrac{\tan x}{\sec x - 1}$ atau $\tan^2 x - \sin^2 x = \tan^2 x \sin^2 x$, kedua ruas cukup terpisah sehingga menyederhanakan masing-masing ke $M = \dfrac{\sin^4 x}{\cos^2 x}$ sangat cepat dan transparan. Latihan: klasifikasikan lima soal identitas campuran apakah lebih efisien memakai satu ruas atau dua ruas.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik verifikasi dari dua ruas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa titik temu") dan subbab berikutnya ("Memeriksa kesetaraan bentuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak berarti metode satu ruas gagal pada soal tersebut; ini murni panduan strategi efisiensi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa titik temu" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kesetaraan bentuk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem hukum kosinus, luas setengah bc sin A, dan Heron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa kesetaraan bentuk</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kesetaraan bentuk secara tepat dalam rangkaian teknik verifikasi dari dua ruas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa kesetaraan bentuk — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kesetaraan bentuk dalam teknik verifikasi dari dua ruas</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dimensi hitung terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa kesetaraan bentuk dipahami mengikuti pakem cabang Trigonometri — perbandingan demi-sami-desa pada segitiga siku-siku. Unsur istilah yang menyusunnya (memeriksa kesetaraan bentuk) diurai lebih dulu, sebab kekeliruan pada teknik verifikasi dari dua ruas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa kesetaraan bentuk bertumpu pada pakem cabang ini: radian = busur/jari-jari dan 360 derajat = 2 pi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa kesetaraan bentuk dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik verifikasi dari dua ruas diambil kasus yang memuat memeriksa kesetaraan bentuk, lalu memeriksa kesetaraan bentuk dikerjakan mengikuti pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa kesetaraan bentuk dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa kesetaraan bentuk harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik verifikasi dari dua ruas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, memeriksa kesetaraan bentuk kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik verifikasi dari dua ruas untuk dipakai pada bab berikutnya, "Identitas yang melibatkan sekan". Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan teknik verifikasi dari dua ruas dengan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Membantu manajemen waktu pengerjaan pada paket latihan Bab 15.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa kesetaraan bentuk, kekeliruan khas pembaca adalah tertukar antara memeriksa kesetaraan bentuk dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menghabiskan waktu lama memaksakan satu ruas padahal mengubah keduanya ke basis $\sin/\cos$ langsung bertemu di tengah.</p>
+  </details>
 
+  <details>
+  <summary><h3>D. Menghindari jebakan asumsi awal dan langkah tak reversibel</h3></summary>
+
+  <p><strong>Catatan:</strong> Membedah bahaya spesifik mengalikan silang `LHS = RHS` atau mencoret faktor yang bisa bernilai nol di kedua ruas.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membedah bahaya spesifik mengalikan silang `LHS = RHS` atau mencoret faktor yang bisa bernilai nol di kedua ruas.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Menganalisis bukti cacat yang menghasilkan kesimpulan palsu seperti $1 = -1$ akibat pembagian nol atau mengkuadratkan pernyataan salah [S4][S6].</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Daftar larangan saat membuktikan `LHS = RHS`: (1) dilarang mengali silang; (2) dilarang menjumlahkan suku yang sama ke kedua ruas; (3) dilarang mengkuadratkan kedua ruas; (4) dilarang membagi kedua ruas oleh fungsi variabel.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Uji deteksi cacat bukti: jika sebuah baris bukti menulis dua ruas berdampingan dipisahkan `$=$` lalu mengubah keduanya secara serentak (seperti 'kali silang' atau 'pindah ruas'), tandai sebagai bukti tidak sahih.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh klasik: klaim palsu $\cos x = -\cos x$. Bila seseorang mengkuadratkannya secara ilegal, diperoleh $\cos^2 x = \cos^2 x$ (benar!). Ini menunjukkan bahwa menurunkan kebenaran dari klaim awal sama sekali **tidak membuktikan** klaim awal. Latihan: perbaiki bukti perkalian silang pada $\dfrac{1 - \cos x}{\sin x} = \dfrac{\sin x}{1 + \cos x}$ menjadi bukti satu ruas yang sahih.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Catatan: untuk menyelesaikan *persamaan* (mencari nilai $x$), mengali kedua ruas diperbolehkan asal memeriksa solusi asing; untuk *membuktikan identitas*, hal itu dilarang tanpa pembuktian ekuivalensi dua arah.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mengokohkan disiplin Bab 1.D sebelum melangkah ke kasus lanjutan Bab 9&ndash;11.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menerima bukti yang diakhiri dengan pernyataan `0 = 0` atau `1 = 1` sebagai bukti sahih padahal dicapai lewat manipulasi ilegal kedua ruas.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Latihan terbimbing verifikasi dua ruas menuju bentuk tengah</h3></summary>
+
+  <p><strong>Catatan:</strong> Memberikan paket latihan terstruktur untuk mengasah penglihatan mengenali bentuk perantara $M$ pada kedua ruas.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memberikan paket latihan terstruktur untuk mengasah penglihatan mengenali bentuk perantara $M$ pada kedua ruas.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Menyajikan tiga soal identitas simetris dengan petunjuk awal pemilihan $M$, lalu dua soal mandiri tanpa petunjuk [S1][S3].</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bentuk perantara ideal $M$: ekspresi murni dalam $\sin x$ dan $\cos x$ (tanpa $\sec, \csc, \tan, \cot$).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah kerja: (1) turunkan ruas kiri sampai murni dalam $\sin, \cos$ ($M_1$); (2) turunkan ruas kanan sampai murni dalam $\sin, \cos$ ($M_2$); (3) periksa kesamaan aljabar $M_1 = M_2$; (4) tulis rangkuman kesimpulan beserta domainnya.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: buktikan $\dfrac{\sec x}{\tan x + \cot x} = \sin x$. Ruas kiri: $\dfrac{1/\cos x}{(\sin^2 x + \cos^2 x)/(\sin x\cos x)} = \dfrac{1/\cos x}{1/(\sin x\cos x)} = \sin x = \text{Ruas Kanan}$. Latihan: buktikan secara dua ruas: (a) $\sec x(1 - \sin^2 x) = \cos x$, (b) $\dfrac{\cot x - 1}{\cot x + 1} = \dfrac{1 - \tan x}{1 + \tan x}$, (c) $\tan^2 x \cos^2 x + \cot^2 x \sin^2 x = 1$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Selalu cantumkan domain irisan kedua ruas pada penutup pembuktian.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup kelompok teknik umum Bab 7&ndash;8 sebelum masuk ke studi kasus khusus identitas sekan (Bab 9) dan kofungsi (Bab 10).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghentikan jalur kanan pada bentuk yang hampir sama dengan jalur kiri (misal $1 - \sin^2 x$ vs $\cos^2 x$) tanpa menulis langkah akhir yang menyamakannya.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Identitas yang melibatkan sekan</h2></summary>
+<summary><h2>Bab 9: Identitas yang Melibatkan Sekan dan Tangen</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Identitas Fundamenal dan Teknik Verifikasi" (Bidang Matematika, cabang Trigonometri, kelompok 03. Identitas dan Persamaan Trigonometri). Isi bab bergerak melalui mengubah sekan menjadi kosinus; Contoh sekan kuadrat; Memeriksa hasil; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan identitas yang melibatkan sekan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memfokuskan latihan khusus pada pasangan sekawan $\sec x$ dan $\tan x$ yang sangat sering muncul bersama dalam soal identitas maupun pengantar Kalkulus (substitusi dan integral) [S1][S2].</p>
 
   <details>
-  <summary><h3>A. Mengubah sekan menjadi kosinus</h3></summary>
+  <summary><h3>A. Pasangan sekawan sekan-tangen dan hasil kali sama dengan satu</h3></summary>
 
+  <p><strong>Catatan:</strong> Menggunakan identitas $(\sec x - \tan x)(\sec x + \tan x) = 1$ untuk menukar posisi pembilang dan penyebut dengan cepat.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengubah sekan menjadi kosinus secara tepat dalam rangkaian identitas yang melibatkan sekan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mengubah sekan menjadi kosinus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menggunakan identitas $(\sec x - \tan x)(\sec x + \tan x) = 1$ untuk menukar posisi pembilang dan penyebut dengan cepat.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mengubah sekan menjadi kosinus dalam identitas yang melibatkan sekan</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; dimensi hitung terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Menurunkan dari $\sec^2 x - \tan^2 x = 1$ bahwa $\sec x - \tan x = \dfrac{1}{\sec x + \tan x}$ untuk seluruh $x \neq \pi/2 + k\pi$ [S2][S5].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mengubah sekan menjadi kosinus sebagaimana dirumuskan pakem cabang Trigonometri: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Pembaca dikenalkan pada kosakata pokoknya — mengubah sekan menjadi kosinus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di identitas yang melibatkan sekan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Identitas resiprokal sekawan: $\sec x + \tan x = \dfrac{1}{\sec x - \tan x}$ (perhatikan $\sec x \pm \tan x \neq 0$ selalu berlaku karena keduanya tak mungkin bernilai sama atau berlawanan pada $x$ riil!).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mengubah sekan menjadi kosinus diringkas oleh pakem cabang berikut: hukum kosinus, luas setengah bc sin A, dan Heron. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mengubah sekan menjadi kosinus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Pembuktian singkat bahwa $\sec x \pm \tan x \neq 0$: andaikan $\sec x = \pm \tan x$, maka $1/\cos x = \pm\sin x/\cos x \Rightarrow \sin x = \pm 1$, padahal saat itu $\cos x = 0$ (di luar domain!).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mengubah sekan menjadi kosinus dari awal sampai akhir: rumusan soal, penerapan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah pada mengubah sekan menjadi kosinus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mengubah sekan menjadi kosinus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mengubah sekan menjadi kosinus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: sederhanakan $\dfrac{1}{\sec x - \tan x} - \tan x = (\sec x + \tan x) - \tan x = \sec x$. Uji pada $x = \pi/3$: $\frac{1}{2 - \sqrt{3}} - \sqrt{3} = (2 + \sqrt{3}) - \sqrt{3} = 2 = \sec(\pi/3)$! Latihan: buktikan bahwa $\dfrac{\sec x + \tan x}{\sec x - \tan x} = (\sec x + \tan x)^2$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam identitas yang melibatkan sekan. Ruang subbab berikutnya ("Contoh sekan kuadrat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Berlaku pada seluruh domain alami $x \neq \pi/2 + k\pi$.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mengubah sekan menjadi kosinus meletakkan bekal bagi seluruh rangkaian identitas yang melibatkan sekan. Ke depan, hasilnya diteruskan ke "Contoh sekan kuadrat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem perbandingan demi-sami-desa pada segitiga siku-siku; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mengubah sekan menjadi kosinus sebagai bahan mentahnya.</p>
+  <p>Memperdalam identitas Pythagoras Bab 2.B ke dalam pola sekawan aljabar Bab 6.B.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mengubah sekan menjadi kosinus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam identitas yang melibatkan sekan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem hukum kosinus, luas setengah bc sin A, dan Heron, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menyangka $\sec x - \tan x$ bernilai nol pada suatu sudut sehingga ragu atau salah saat membagi oleh bentuk tersebut.</p>
   </details>
 
   <details>
-  <summary><h3>B. Contoh sekan kuadrat</h3></summary>
+  <summary><h3>B. Substitusi cepat sekan kuadrat dan tangen kuadrat</h3></summary>
 
+  <p><strong>Catatan:</strong> Melatih perubahan timbal balik $\sec^2 x = 1 + \tan^2 x$ dan $\tan^2 x = \sec^2 x - 1$ tanpa perlu turun ke sinus-kosinus.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh sekan kuadrat secara tepat dalam rangkaian identitas yang melibatkan sekan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh sekan kuadrat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Melatih perubahan timbal balik $\sec^2 x = 1 + \tan^2 x$ dan $\tan^2 x = \sec^2 x - 1$ tanpa perlu turun ke sinus-kosinus.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh sekan kuadrat dalam identitas yang melibatkan sekan</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; kerangka kerja terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Menunjukkan efisiensi tinggi saat ekspresi hanya memuat pangkat genap dari sekan dan tangen [S1][S3].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh sekan kuadrat, dibaca persis dalam pakem cabang Trigonometri: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Unsur istilah yang menyusunnya (contoh sekan kuadrat) diurai lebih dulu, sebab kekeliruan pada identitas yang melibatkan sekan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Rumus tukar langsung: $\sec^2 x - 1 = \tan^2 x$, $1 + \tan^2 x = \sec^2 x$, $\sec^2 x - \tan^2 x = 1$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh sekan kuadrat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh sekan kuadrat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Langkah kerja: periksa apakah semua fungsi dalam soal berjenis $\sec$ dan $\tan$ dengan pangkat genap; jika iya, ubah salah satu agar seluruh ekspresi hanya memuat satu fungsi tunggal (misal hanya $\tan x$ atau hanya $\sec x$).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang identitas yang melibatkan sekan yang memuat contoh sekan kuadrat: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga diterapkan pada contoh sekan kuadrat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh sekan kuadrat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh sekan kuadrat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: buktikan $\sec^4 x - \sec^2 x = \tan^4 x + \tan^2 x$. Mulai dari kiri: $\sec^2 x(\sec^2 x - 1) = (1 + \tan^2 x)(\tan^2 x) = \tan^2 x + \tan^4 x$. Hanya dua langkah! Latihan: buktikan $\sec^4 x - \tan^4 x = 2\tan^2 x + 1$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam identitas yang melibatkan sekan. Ruang subbab sebelumnya ("Mengubah sekan menjadi kosinus") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas integral $\int \sec^3 x\,dx$ atau $\int \tan^n x\,dx$ yang merupakan ranah Kalkulus Integral.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengubah sekan menjadi kosinus" sebagai bekal masuk; tanpa bekal itu, contoh sekan kuadrat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mewujudkan heuristik efisiensi Bab 6.D secara nyata pada keluarga $\sec/\tan$.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh sekan kuadrat ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (persamaan sin x = a: x = (-1)^k arcsin a + k pi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mencoba mengubah $\sec^4 x - \sec^2 x$ langsung ke pecahan sinus-kosinus yang memunculkan penyebut $\cos^4 x$.</p>
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Mengubah kombinasi sekan-tangen ke satu pecahan sinus-kosinus</h3></summary>
 
+  <p><strong>Catatan:</strong> Membuktikan bahwa $\sec x + \tan x = \dfrac{1 + \sin x}{\cos x} = \dfrac{\cos x}{1 - \sin x}$ beserta variasi tandanya.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian identitas yang melibatkan sekan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membuktikan bahwa $\sec x + \tan x = \dfrac{1 + \sin x}{\cos x} = \dfrac{\cos x}{1 - \sin x}$ beserta variasi tandanya.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam identitas yang melibatkan sekan</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; dimensi hitung terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Menampilkan jembatan langsung yang menghubungkan keluarga $(\sec, \tan)$ ke keluarga $(1 \pm \sin x, \cos x)$ [S3][S4].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Trigonometri — vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di identitas yang melibatkan sekan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Identitas jembatan: $\sec x + \tan x = \dfrac{1 + \sin x}{\cos x} = \dfrac{\cos x}{1 - \sin x}$; $\sec x - \tan x = \dfrac{1 - \sin x}{\cos x} = \dfrac{\cos x}{1 + \sin x}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Langkah verifikasi jembatan: gabungkan $\frac{1}{\cos x} + \frac{\sin x}{\cos x} = \frac{1 + \sin x}{\cos x}$, lalu kalikan pembilang dan penyebut oleh sekawan $1 - \sin x$ untuk memperoleh $\frac{\cos^2 x}{\cos x(1 - \sin x)} = \frac{\cos x}{1 - \sin x}$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi identitas yang melibatkan sekan diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: buktikan $\dfrac{\cos x}{1 - \sin x} - \sec x = \tan x$: langsung ganti $\frac{\cos x}{1 - \sin x} = \sec x + \tan x$, kurangi $\sec x$, tersisa $\tan x$! Latihan: buktikan $\dfrac{\sec x - \tan x}{\cos x} = \dfrac{1}{1 + \sin x}$ untuk $\cos x \neq 0$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam identitas yang melibatkan sekan. Ruang subbab sebelumnya ("Contoh sekan kuadrat") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Domain tetap mengecualikan $\cos x = 0$ (yakni $x = \pi/2 + k\pi$).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh sekan kuadrat" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan identitas yang melibatkan sekan dengan pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mempermudah soal-soal campuran $\sec/\tan$ dengan $\sin/\cos$ pada Bab 15.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Tertukar tanda sehingga menulis $\sec x + \tan x = \dfrac{1 - \sin x}{\cos x}$.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
+  <summary><h3>D. Menangani ekspresi sekan bersama kosekan dan kotangen</h3></summary>
 
+  <p><strong>Catatan:</strong> Menerapkan pola paralel yang sama untuk pasangan $(\csc x, \cot x)$ beserta interaksi silangnya dengan $(\sec x, \tan x)$.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian identitas yang melibatkan sekan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menerapkan pola paralel yang sama untuk pasangan $(\csc x, \cot x)$ beserta interaksi silangnya dengan $(\sec x, \tan x)$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam identitas yang melibatkan sekan</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; kerangka kerja terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Menurunkan $\csc x - \cot x = \dfrac{1}{\csc x + \cot x}$ serta identitas campuran $\dfrac{\sec x - \tan x}{\csc x - \cot x} = \dots$ melalui konversi terstruktur [S2][S4].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat, dibaca persis dalam pakem cabang Trigonometri: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Pembaca dikenalkan pada kosakata pokoknya — mencatat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di identitas yang melibatkan sekan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pasangan paralel: $(\csc x - \cot x)(\csc x + \cot x) = 1$ (domain $x \neq k\pi$), $\csc x + \cot x = \dfrac{1 + \cos x}{\sin x} = \dfrac{\sin x}{1 - \cos x}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Langkah silang: ketika $(\sec, \tan)$ bertemu $(\csc, \cot)$, periksa terlebih dahulu apakah bentuk $(\sec^2 - \tan^2)$ atau $(\csc^2 - \cot^2)$ muncul; jika tidak, turunkan keduanya ke basis $\sin/\cos$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang identitas yang melibatkan sekan yang memuat mencatat: diketahui dan ditanyakan ditulis lebih dulu, pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier diterapkan pada mencatat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: sederhanakan $\dfrac{1}{\csc x + \cot x} + \cot x = (\csc x - \cot x) + \cot x = \csc x$ (syarat $x \neq k\pi$). Latihan: buktikan $\csc^4 x - \csc^2 x = \cot^4 x + \cot^2 x$ dan $\dfrac{\sec x + \tan x}{\csc x + \cot x}$ dalam bentuk $\sin x$ dan $\cos x$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini identitas yang melibatkan sekan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat langkah bukti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada identitas rasional sudut tunggal; rumus penjumlahan sudut tidak digunakan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat langkah bukti", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memastikan pasangan 'ko-' mendapat perlakuan setara dengan pasangan $(\sec, \tan)$.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menganggap $\csc x \pm \cot x$ memiliki penyebut $\cos x$ karena menyalin mentah rumus $\sec x \pm \tan x$.</p>
   </details>
 
   <details>
-  <summary><h3>E. Mencatat langkah bukti</h3></summary>
+  <summary><h3>E. Latihan terfokus verifikasi keluarga sekan-tangen</h3></summary>
 
+  <p><strong>Catatan:</strong> Menguji ketajaman pengenalan pola sekawan, substitusi kuadrat, dan jembatan sinus-kosinus pada empat soal variatif.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat langkah bukti secara tepat dalam rangkaian identitas yang melibatkan sekan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat langkah bukti tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menguji ketajaman pengenalan pola sekawan, substitusi kuadrat, dan jembatan sinus-kosinus pada empat soal variatif.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat langkah bukti dalam identitas yang melibatkan sekan</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; dimensi hitung terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Menggabungkan semua trik Bab 9.A&ndash;D agar pembaca mampu menyelesaikan soal bertingkat tanpa ragu [S1][S2].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat langkah bukti, dibaca persis dalam pakem cabang Trigonometri: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Pembaca dikenalkan pada kosakata pokoknya — mencatat langkah bukti — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di identitas yang melibatkan sekan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Target waktu konseptual: mengenali pola kunci (sekawan / kuadrat / jembatan) dalam satu menit pertama.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat langkah bukti.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat langkah bukti, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Langkah kerja: tandai pola kunci di samping soal sebelum menulis baris bukti pertama; tulis minimal 1 alasan tiap baris dan verifikasi syarat domain.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang identitas yang melibatkan sekan yang memuat mencatat langkah bukti: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga diterapkan pada mencatat langkah bukti baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat langkah bukti diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat langkah bukti, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh soal: buktikan $\dfrac{\tan x}{\sec x - 1} + \dfrac{\tan x}{\sec x + 1} = 2\csc x$. Bukti: samakan penyebut $\sec^2 x - 1 = \tan^2 x$; pembilang $\tan x((\sec x + 1) + (\sec x - 1)) = 2\tan x \sec x$; hasil $= \dfrac{2\tan x \sec x}{\tan^2 x} = \dfrac{2\sec x}{\tan x} = \dfrac{2(1/\cos x)}{\sin x/\cos x} = 2\csc x$ (syarat $\sin x \cos x \neq 0$). Latihan: buktikan (a) $\dfrac{\sec x - 1}{\sec x + 1} = \left(\dfrac{1 - \cos x}{\sin x}\right)^2$, (b) $\tan^2 x - \sin^2 x = \tan^2 x \sin^2 x$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam identitas yang melibatkan sekan. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pastikan faktor $\sec x - 1$ dan $\sec x + 1$ tak nol ($\cos x 
+eq \pm 1$) tercantum pada domain soal contoh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, mencatat langkah bukti kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal identitas yang melibatkan sekan untuk dipakai pada bab berikutnya, "Identitas sekutu sudut". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menutup pendalaman keluarga sekan sebelum membahas kofungsi dan sudut sekutu di Bab 10.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat langkah bukti ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengabaikan tanda kurung pada pembilang saat menjumlahkan dua pecahan berpenyebut $\sec x - 1$ dan $\sec x + 1$.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Identitas sekutu sudut</h2></summary>
+<summary><h2>Bab 10: Identitas Sekutu Sudut dan Kofungsi Komplementer</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Identitas Fundamenal dan Teknik Verifikasi" (Bidang Matematika, cabang Trigonometri, kelompok 03. Identitas dan Persamaan Trigonometri). Isi bab bergerak melalui sudut 90 kurang theta; Contoh kosinus 90 kurang theta; Memeriksa pertukaran; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan identitas sekutu sudut sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas hubungan antarfungsi dari dua sudut yang saling berpenyiku ($\pi/2 - x$) serta kaitannya dengan pergeseran sudut $\pi$ dan $2\pi$ (sudut koterminal/pelurus) tanpa memasuki rumus jumlah/selisih sudut umum milik Buku 11 [S1][S5].</p>
 
   <details>
-  <summary><h3>A. Sudut 90 kurang theta</h3></summary>
+  <summary><h3>A. Enam identitas kofungsi untuk sudut berpenyiku</h3></summary>
 
+  <p><strong>Catatan:</strong> Menurunkan enam identitas kofungsi dari geometri segitiga siku-siku dan memperluasnya ke lingkaran satuan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sudut 90 kurang theta secara tepat dalam rangkaian identitas sekutu sudut. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sudut 90 kurang theta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menurunkan enam identitas kofungsi dari geometri segitiga siku-siku dan memperluasnya ke lingkaran satuan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sudut 90 kurang theta dalam identitas sekutu sudut</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Menunjukkan pasangan kofungsi $\sin \leftrightarrow \cos$, $\tan \leftrightarrow \cot$, dan $\sec \leftrightarrow \csc$ pada sudut $x$ dan $\pi/2 - x$ [S1][S2].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sudut 90 kurang theta dipahami mengikuti pakem cabang Trigonometri — sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Unsur istilah yang menyusunnya (sudut 90 kurang theta) diurai lebih dulu, sebab kekeliruan pada identitas sekutu sudut umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Identitas kofungsi: $\sin(\frac{\pi}{2} - x) = \cos x$, $\cos(\frac{\pi}{2} - x) = \sin x$, $\tan(\frac{\pi}{2} - x) = \cot x$, $\cot(\frac{\pi}{2} - x) = \tan x$, $\sec(\frac{\pi}{2} - x) = \csc x$, $\csc(\frac{\pi}{2} - x) = \sec x$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sudut 90 kurang theta bertumpu pada pakem cabang ini: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sudut 90 kurang theta dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Langkah pemakaian: setiap kali muncul ungkapan $(\pi/2 - x)$ atau $(90^\circ - \theta)$, langsung tukar fungsi ke pasangan kofungsinya dan ganti argumennya menjadi $x$ atau $\theta$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi identitas sekutu sudut diambil kasus yang memuat sudut 90 kurang theta, lalu sudut 90 kurang theta dikerjakan mengikuti pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sudut 90 kurang theta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sudut 90 kurang theta harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: $\cos(20^\circ) = \sin(70^\circ)$ dan $\tan(\pi/6) = \cot(\pi/3) = \sqrt{3}/3$. Dalam ekspresi aljabar, $\sin^2(\pi/2 - x) + \sin^2 x = \cos^2 x + \sin^2 x = 1$. Latihan: sederhanakan $\sec(\pi/2 - x)\sin(\pi/2 - x) - \cot x$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam identitas sekutu sudut. Ruang subbab berikutnya ("Contoh kosinus 90 kurang theta") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembuktian kofungsi untuk seluruh $x \in \mathbb{R}$ di sini merujuk pada pencerminan terhadap garis $y = x$ pada lingkaran satuan; bukti analitik lewat $\cos(a-b)$ berada di Buku 11.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sudut 90 kurang theta meletakkan bekal bagi seluruh rangkaian identitas sekutu sudut. Ke depan, hasilnya diteruskan ke "Contoh kosinus 90 kurang theta", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan identitas sekutu sudut dengan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melengkapi empat pilar identitas sebelumnya (Bab 2&ndash;5) menjadi lima pilar lengkap.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada sudut 90 kurang theta, kekeliruan khas pembaca adalah tertukar antara sudut 90 kurang theta dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Tertukar pasangan kofungsi dengan pasangan resiprokal sehingga menulis $\sin(\pi/2 - x) = \csc x$ alih-alih $\cos x$.</p>
   </details>
 
   <details>
-  <summary><h3>B. Contoh kosinus 90 kurang theta</h3></summary>
+  <summary><h3>B. Kombinasi kofungsi dengan paritas sudut negatif</h3></summary>
 
+  <p><strong>Catatan:</strong> Menurunkan nilai fungsi pada argumen $(x - \pi/2)$ tanpa perlu menghafal rumus tambahan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kosinus 90 kurang theta secara tepat dalam rangkaian identitas sekutu sudut. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kosinus 90 kurang theta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menurunkan nilai fungsi pada argumen $(x - \pi/2)$ tanpa perlu menghafal rumus tambahan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kosinus 90 kurang theta dalam identitas sekutu sudut</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Menggabungkan identitas paritas Bab 5.C dengan kofungsi Bab 10.A: misalnya $\sin(x - \pi/2) = -\sin(\pi/2 - x) = -\cos x$, sedangkan $\cos(x - \pi/2) = \cos(\pi/2 - x) = \sin x$ [S2][S5].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kosinus 90 kurang theta dipahami mengikuti pakem cabang Trigonometri — identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Pembaca dikenalkan pada kosakata pokoknya — contoh kosinus 90 kurang theta — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di identitas sekutu sudut, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Rumus turunan: $\cos(x - \frac{\pi}{2}) = \sin x$; $\sin(x - \frac{\pi}{2}) = -\cos x$; $\tan(x - \frac{\pi}{2}) = -\cot x$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kosinus 90 kurang theta bertumpu pada pakem cabang ini: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kosinus 90 kurang theta dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Langkah dua tahap: (1) balik urutan menjadi $-(\pi/2 - x)$ dan terapkan aturan genap/ganjil; (2) ubah fungsi pada $(\pi/2 - x)$ menjadi kofungsinya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi identitas sekutu sudut diambil kasus yang memuat contoh kosinus 90 kurang theta, lalu contoh kosinus 90 kurang theta dikerjakan mengikuti pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kosinus 90 kurang theta dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kosinus 90 kurang theta harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: uji pada $x = \pi$: $\sin(\pi - \pi/2) = \sin(\pi/2) = 1$, sementara $-\cos(\pi) = -(-1) = 1$. Cocok! Latihan: turunkan dengan dua tahap yang sama hasil dari $\sec(x - \pi/2)$, $\csc(x - \pi/2)$, dan $\cot(x - \pi/2)$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini identitas sekutu sudut dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sudut 90 kurang theta") dan subbab berikutnya ("Memeriksa pertukaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada pola pergeseran $\pi/2$; pergeseran sebarang sudut $\alpha$ adalah ranah Buku 11.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sudut 90 kurang theta" sebagai bekal masuk; tanpa bekal itu, contoh kosinus 90 kurang theta kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa pertukaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan identitas sekutu sudut dengan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mengokohkan alasan di balik relasi fase grafik Buku 07 Bab 6.C dan Bab 10.C.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh kosinus 90 kurang theta, kekeliruan khas pembaca adalah tertukar antara contoh kosinus 90 kurang theta dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Langsung mengganti $\sin(x - \pi/2)$ dengan $+\cos x$ karena lupa bahwa sinus adalah fungsi ganjil.</p>
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa pertukaran</h3></summary>
+  <summary><h3>C. Identitas sudut sekutu setengah putaran dan pelurus</h3></summary>
 
+  <p><strong>Catatan:</strong> Merumuskan efek penambahan atau pengurangan sudut $\pi$ ($180^\circ$) dari simetri titik pusat lingkaran satuan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa pertukaran secara tepat dalam rangkaian identitas sekutu sudut. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa pertukaran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Merumuskan efek penambahan atau pengurangan sudut $\pi$ ($180^\circ$) dari simetri titik pusat lingkaran satuan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa pertukaran dalam identitas sekutu sudut</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Menggunakan rotasi setengah putaran $(\cos(x+\pi), \sin(x+\pi)) = (-\cos x, -\sin x)$ serta pencerminan sumbu-$y$ untuk sudut pelurus $\pi - x$ [S1][S5].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa pertukaran dipahami mengikuti pakem cabang Trigonometri — vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Unsur istilah yang menyusunnya (memeriksa pertukaran) diurai lebih dulu, sebab kekeliruan pada identitas sekutu sudut umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pelurus: $\sin(\pi - x) = \sin x$, $\cos(\pi - x) = -\cos x$, $\tan(\pi - x) = -\tan x$. Setengah putaran: $\sin(x + \pi) = -\sin x$, $\cos(x + \pi) = -\cos x$, $\tan(x + \pi) = \tan x$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa pertukaran bertumpu pada pakem cabang ini: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa pertukaran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Langkah cek cepat: ingat tanda kuadran sudut uji $x$ kecil positif di kuadran I: $\pi - x$ ada di kuadran II (hanya $\sin, \csc$ positif); $\pi + x$ ada di kuadran III (hanya $\tan, \cot$ positif).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi identitas sekutu sudut diambil kasus yang memuat memeriksa pertukaran, lalu memeriksa pertukaran dikerjakan mengikuti pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa pertukaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa pertukaran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: sederhanakan $\dfrac{\sin(\pi - x)\cos(\pi + x)}{\tan(\pi + x)} = \dfrac{(\sin x)(-\cos x)}{\tan x} = -\cos^2 x$. Latihan: sederhanakan $\sin(\pi + x) + \sin(\pi - x)$ dan $\cos(2\pi - x)\sec(-x)$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam identitas sekutu sudut. Ruang subbab sebelumnya ("Contoh kosinus 90 kurang theta") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak memakai rumus ekspansi $\sin(\pi \pm x)$ dari Buku 11; semua diperoleh murni dari simetri lingkaran satuan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kosinus 90 kurang theta" sebagai bekal masuk; tanpa bekal itu, memeriksa pertukaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan identitas sekutu sudut dengan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian identitas sekutu sudut. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam identitas sekutu sudut</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; kerangka kerja terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat dipahami mengikuti pakem cabang Trigonometri — identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Istilah penyusunnya — mencatat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam identitas sekutu sudut. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat bertumpu pada pakem cabang ini: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi identitas sekutu sudut diambil kasus yang memuat mencatat, lalu mencatat dikerjakan mengikuti pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam identitas sekutu sudut. Ruang subbab sebelumnya ("Memeriksa pertukaran") dan subbab berikutnya ("Menyederhanakan kedua ruas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa pertukaran" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyederhanakan kedua ruas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan identitas sekutu sudut dengan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menyederhanakan kedua ruas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyederhanakan kedua ruas secara tepat dalam rangkaian identitas sekutu sudut. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyederhanakan kedua ruas tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyederhanakan kedua ruas dalam identitas sekutu sudut</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyederhanakan kedua ruas dipahami mengikuti pakem cabang Trigonometri — jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Unsur istilah yang menyusunnya (menyederhanakan kedua ruas) diurai lebih dulu, sebab kekeliruan pada identitas sekutu sudut umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyederhanakan kedua ruas bertumpu pada pakem cabang ini: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyederhanakan kedua ruas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi identitas sekutu sudut diambil kasus yang memuat menyederhanakan kedua ruas, lalu menyederhanakan kedua ruas dikerjakan mengikuti pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyederhanakan kedua ruas dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyederhanakan kedua ruas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam identitas sekutu sudut. Ruang subbab sebelumnya ("Mencatat") dan subbab berikutnya ("Memeriksa kesetaraan bentuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, menyederhanakan kedua ruas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kesetaraan bentuk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan identitas sekutu sudut dengan pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memperluas daftar identitas sudut sekutu agar soal verifikasi Bab 11 lebih variatif.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada menyederhanakan kedua ruas, kekeliruan khas pembaca adalah tertukar antara menyederhanakan kedua ruas dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengira $\cos(\pi - x) = +\cos x$ akibat menyamakan aturan pelurus kosinus dengan sinus.</p>
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa kesetaraan bentuk</h3></summary>
+  <summary><h3>D. Menyederhanakan penjumlahan berpasangan sudut berpenyiku</h3></summary>
 
+  <p><strong>Catatan:</strong> Menerapkan identitas kofungsi untuk mereduksi deret jumlah kuadrat sudut seperti $\sin^2(1^\circ) + \sin^2(2^\circ) + \dots + \sin^2(89^\circ)$.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kesetaraan bentuk secara tepat dalam rangkaian identitas sekutu sudut. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa kesetaraan bentuk dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menerapkan identitas kofungsi untuk mereduksi deret jumlah kuadrat sudut seperti $\sin^2(1^\circ) + \sin^2(2^\circ) + \dots + \sin^2(89^\circ)$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kesetaraan bentuk dalam identitas sekutu sudut</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Memasangkan suku pertama dengan suku terakhir ($\sin^2(89^\circ) = \cos^2(1^\circ)$) sehingga tiap pasang berjumlah tepat $1$ [S5][S6].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa kesetaraan bentuk, dibaca persis dalam pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Pembaca dikenalkan pada kosakata pokoknya — memeriksa kesetaraan bentuk — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di identitas sekutu sudut, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pola pasangan: $\sin^2(\theta) + \sin^2(90^\circ - \theta) = \sin^2(\theta) + \cos^2(\theta) = 1$, dan $\tan(\theta)\tan(90^\circ - \theta) = \tan(\theta)\cot(\theta) = 1$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa kesetaraan bentuk.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa kesetaraan bentuk, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Langkah penjumlahan: (1) hitung total suku $n$; (2) pasangkan $(k)$ dengan $(n+1-k)$; (3) identifikasi apakah ada satu suku tengah yang tidak memiliki pasangan (seperti $45^\circ$); (4) jumlahkan semua angka $1$ plus nilai suku tengah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang identitas sekutu sudut yang memuat memeriksa kesetaraan bentuk: diketahui dan ditanyakan ditulis lebih dulu, pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d diterapkan pada memeriksa kesetaraan bentuk baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa kesetaraan bentuk diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa kesetaraan bentuk, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: hitung $S = \sin^2(10^\circ) + \sin^2(20^\circ) + \dots + \sin^2(80^\circ)$ (8 suku). Terbentuk 4 pasang: $(10,80), (20,70), (30,60), (40,50)$, masing-masing bernilai $1$. Jadi $S = 4$. Bila termasuk $\sin^2(45^\circ) = 1/2$, total untuk kelipatan $5^\circ$ dari $5^\circ$ sampai $85^\circ$ (17 suku = 8 pasang + tengah $45^\circ$) adalah $8{,}5$. Latihan: hitung hasil kali $\tan(10^\circ)\tan(20^\circ)\tan(45^\circ)\tan(70^\circ)\tan(80^\circ)$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam identitas sekutu sudut. Ruang subbab sebelumnya ("Menyederhanakan kedua ruas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membahas rumus jumlah deret trigonometri umum (teleskopik / Dirichlet); hanya pasangan sudut berpenyiku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyederhanakan kedua ruas" sebagai bekal masuk; tanpa bekal itu, memeriksa kesetaraan bentuk kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal identitas sekutu sudut untuk dipakai pada bab berikutnya, "Menyusun bukti bertahap". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menunjukkan keindahan aplikasi identitas kofungsi dan Pythagoras dalam satu perhitungan eksak.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa kesetaraan bentuk ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Salah menghitung suku tengah $45^\circ$ sebagai bagian dari pasangan utuh bernilai $1$, padahal $\sin^2(45^\circ) = 1/2$.</p>
+  </details>
 
+  <details>
+  <summary><h3>E. Verifikasi identitas yang memuat kofungsi dan pelurus</h3></summary>
+
+  <p><strong>Catatan:</strong> Menggabungkan penyederhanaan sudut $(\pi/2 - x)$, $(\pi - x)$, dan $(-x)$ ke dalam bukti identitas lengkap.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menggabungkan penyederhanaan sudut $(\pi/2 - x)$, $(\pi - x)$, dan $(-x)$ ke dalam bukti identitas lengkap.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Menyajikan contoh pembuktian berantai yang menguji ketelitian mengubah semua sudut ke argumen tunggal $x$ di baris pertama [S2][S4].</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Aturan normalisasi sudut: ubah semua argumen sekutu menjadi $x$ terlebih dahulu sebelum menerapkan kebalikan, hasil bagi, atau Pythagoras.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah kerja: (1) tandai semua fungsi dengan argumen bukan $x$; (2) konversi memakai kofungsi, pelurus, dan paritas; (3) sederhanakan seperti soal sudut tunggal biasa.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: buktikan $\dfrac{\cos(\pi/2 - x)}{\csc x} + \dfrac{\cos(\pi - x)}{-\sec x} = 1$. Bukti: $\frac{\sin x}{1/\sin x} + \frac{-\cos x}{-1/\cos x} = \sin^2 x + \cos^2 x = 1$ (syarat $\sin x \cos x \neq 0$). Latihan: buktikan $\tan(\pi/2 - x)\sin(\pi - x) - \cos(-x) = 0$ beserta domainnya.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hanya melibatkan sudut kelipatan $\pi/2$ dan $\pi$; sudut seperti $\pi/3 - x$ dibahas pada Buku 11.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup seluruh materi lima pilar identitas dasar sebelum memasuki strategi bukti bertahap di Bab 11.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa mengubah fungsi ke kofungsinya ketika mencoret faktor $(\pi/2 - x)$, sehingga salah mempertahankan fungsi semula.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Menyusun bukti bertahap</h2></summary>
+<summary><h2>Bab 11: Menyusun Bukti Bertahap untuk Identitas Kompleks</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Identitas Fundamenal dan Teknik Verifikasi" (Bidang Matematika, cabang Trigonometri, kelompok 03. Identitas dan Persamaan Trigonometri). Isi bab bergerak melalui menulis langkah bernomor; Contoh bukti tiga langkah; Memeriksa alasan tiap langkah; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menyusun bukti bertahap sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini melatih penguraian identitas panjang menjadi rangkaian subtujuan kecil yang terkelola, termasuk ekspansi binomial, manipulasi faktor berantai, dan verifikasi syarat domain penuh di setiap langkah [S1][S2][S4].</p>
 
   <details>
-  <summary><h3>A. Menulis langkah bernomor</h3></summary>
+  <summary><h3>A. Memecah ekspresi kompleks menjadi blok subtujuan</h3></summary>
 
+  <p><strong>Catatan:</strong> Menerapkan strategi dekomposisi agar identitas lima langkah ke atas tetap terbaca jernih dan bebas salah salin.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menulis langkah bernomor secara tepat dalam rangkaian menyusun bukti bertahap. Pada akhir subbab, pembaca sanggup membedakan menulis langkah bernomor dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menyusun bukti bertahap.</p>
+  <p>Menerapkan strategi dekomposisi agar identitas lima langkah ke atas tetap terbaca jernih dan bebas salah salin.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menulis langkah bernomor dalam menyusun bukti bertahap</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dimensi hitung terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Menjelaskan cara memberi nama sementara pada blok pembilang dan penyebut sebelum menggabungkannya kembali ke hasil akhir [S1][S4].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menulis langkah bernomor sebagaimana dirumuskan pakem cabang Trigonometri: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Istilah penyusunnya — menulis langkah bernomor — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menyusun bukti bertahap. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Dekomposisi modular: misalkan $N$ = pembilang yang disederhanakan dan $D$ = penyebut yang disederhanakan; selesaikan $N$ dan $D$ terpisah lalu gabungkan $N/D$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menulis langkah bernomor diringkas oleh pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menulis langkah bernomor pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Langkah kerja: (1) identifikasi batas blok (pembilang/penyebut atau suku 1/suku 2); (2) sederhanakan tiap blok secara mandiri; (3) gabungkan kembali seluruh blok; (4) lakukan pencoretan akhir dan catat domain.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menulis langkah bernomor dari awal sampai akhir: rumusan soal, penerapan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d pada menulis langkah bernomor, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menulis langkah bernomor yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menulis langkah bernomor dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: pada $\dfrac{\tan x + \cot x}{\sec x \csc x}$, tulis blok $N = \frac{\sin x}{\cos x} + \frac{\cos x}{\sin x} = \frac{1}{\sin x \cos x}$ dan blok $D = \frac{1}{\cos x}\cdot\frac{1}{\sin x} = \frac{1}{\sin x \cos x}$. Maka $N/D = 1$ (syarat $x \neq k\pi/2$). Latihan: pecah dan buktikan $\dfrac{(\sec x - \tan x)(\sec x + \tan x)}{1 + \cot^2 x} = \sin^2 x$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini menyusun bukti bertahap dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh bukti tiga langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak membutuhkan notasi lema formal; pemisahan blok sementara sudah memadai untuk pra-kalkulus.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menulis langkah bernomor meletakkan bekal bagi seluruh rangkaian menyusun bukti bertahap. Ke depan, hasilnya diteruskan ke "Contoh bukti tiga langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem perbandingan demi-sami-desa pada segitiga siku-siku; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menulis langkah bernomor sebagai bahan mentahnya.</p>
+  <p>Menjadi panduan organisasi bagi seluruh bukti bertingkat di Bab 15 dan Bab 19.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menulis langkah bernomor rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menyusun bukti bertahap. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menyalin ulang ekspresi raksasa berkali-kali dalam satu baris sehingga rentan kehilangan tanda negatif atau pangkat.</p>
   </details>
 
   <details>
-  <summary><h3>B. Contoh bukti tiga langkah</h3></summary>
+  <summary><h3>B. Ekspansi binomial dan pangkat tiga pada fungsi trigonometri</h3></summary>
 
+  <p><strong>Catatan:</strong> Menggunakan rumus aljabar $(a \pm b)^2$, $(a \pm b)^3$, dan $a^3 \pm b^3$ yang digabungkan dengan Pythagoras untuk meringkas identitas berderajat tinggi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh bukti tiga langkah secara tepat dalam rangkaian menyusun bukti bertahap. Pada akhir subbab, pembaca sanggup membedakan contoh bukti tiga langkah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menyusun bukti bertahap.</p>
+  <p>Menggunakan rumus aljabar $(a \pm b)^2$, $(a \pm b)^3$, dan $a^3 \pm b^3$ yang digabungkan dengan Pythagoras untuk meringkas identitas berderajat tinggi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh bukti tiga langkah dalam menyusun bukti bertahap</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; kerangka kerja terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Menunjukkan penyederhanaan instan $(\sin x + \cos x)^2 = 1 + 2\sin x \cos x$ serta pemfaktoran jumlah/selisih kubik $\sin^3 x + \cos^3 x$ [S2][S3].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh bukti tiga langkah sebagaimana dirumuskan pakem cabang Trigonometri: radian = busur/jari-jari dan 360 derajat = 2 pi. Pembaca dikenalkan pada kosakata pokoknya — contoh bukti tiga langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menyusun bukti bertahap, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pola utama: $(\sin x \pm \cos x)^2 = 1 \pm 2\sin x \cos x$; $\sin^3 x + \cos^3 x = (\sin x + \cos x)(1 - \sin x \cos x)$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh bukti tiga langkah diringkas oleh pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh bukti tiga langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Langkah kerja: (1) kembangkan kuadrat binomial dengan tidak melupakan suku silang $2ab$; (2) segera pasangkan $\sin^2 x + \cos^2 x = 1$; (3) pada pangkat tiga, gunakan $a^3 \pm b^3 = (a \pm b)(a^2 \mp ab + b^2)$ lalu ganti $a^2 + b^2 = 1$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh bukti tiga langkah dari awal sampai akhir: rumusan soal, penerapan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah pada contoh bukti tiga langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh bukti tiga langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh bukti tiga langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: buktikan $\dfrac{\sin^3 x + \cos^3 x}{\sin x + \cos x} = 1 - \sin x \cos x$ (syarat $\sin x + \cos x \neq 0$). Pembilang difaktorkan menjadi $(\sin x + \cos x)(\sin^2 x - \sin x\cos x + \cos^2 x) = (\sin x + \cos x)(1 - \sin x\cos x)$. Coret faktor $(\sin x + \cos x)$. Latihan: buktikan $(\sin x + \cos x)^2 + (\sin x - \cos x)^2 = 2$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini menyusun bukti bertahap dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menulis langkah bernomor") dan subbab berikutnya ("Memeriksa alasan tiap langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak menggunakan rumus sudut rangkap $\sin(2x)$ untuk mengganti $2\sin x \cos x$ (materi Buku 12).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menulis langkah bernomor" sebagai bekal masuk; tanpa bekal itu, contoh bukti tiga langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa alasan tiap langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh bukti tiga langkah sebagai bahan mentahnya.</p>
+  <p>Memperluas keterampilan pemfaktoran Bab 2.E dan Bab 6.C ke pangkat tiga dan ekspansi binomial.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh bukti tiga langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menyusun bukti bertahap. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menulis $(\sin x + \cos x)^2 = \sin^2 x + \cos^2 x = 1$ dengan menghilangkan suku silang $2\sin x \cos x$.</p>
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa alasan tiap langkah</h3></summary>
+  <summary><h3>C. Mengenali identitas tersembunyi melalui penambahan nol kreatif</h3></summary>
 
+  <p><strong>Catatan:</strong> Menjelaskan teknik menambahkan dan mengurangkan suku yang sama ($+1 - 1$ atau $+\sin^2 x - \sin^2 x$) untuk memicu pemfaktoran Pythagoras.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa alasan tiap langkah secara tepat dalam rangkaian menyusun bukti bertahap. Pada akhir subbab, pembaca sanggup membedakan memeriksa alasan tiap langkah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menyusun bukti bertahap.</p>
+  <p>Menjelaskan teknik menambahkan dan mengurangkan suku yang sama ($+1 - 1$ atau $+\sin^2 x - \sin^2 x$) untuk memicu pemfaktoran Pythagoras.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa alasan tiap langkah dalam menyusun bukti bertahap</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dimensi hitung terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Menerapkan trik aljabar melengkapi kuadrat atau menata ulang pembilang agar memuat faktor penyebut secara persis [S3][S5].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa alasan tiap langkah sebagaimana dirumuskan pakem cabang Trigonometri: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Unsur istilah yang menyusunnya (memeriksa alasan tiap langkah) diurai lebih dulu, sebab kekeliruan pada menyusun bukti bertahap umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Contoh pola: $\sin^4 x + \cos^4 x = (\sin^2 x + \cos^2 x)^2 - 2\sin^2 x \cos^2 x = 1 - 2\sin^2 x \cos^2 x$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa alasan tiap langkah diringkas oleh pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa alasan tiap langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Langkah kerja: (1) identifikasi suku kuadrat ganda tanpa suku silang; (2) tambahkan dan kurangkan $2\sin^2 x \cos^2 x$; (3) bentuk kuadrat sempurna $(\sin^2 x + \cos^2 x)^2 = 1$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa alasan tiap langkah dari awal sampai akhir: rumusan soal, penerapan pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] pada memeriksa alasan tiap langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa alasan tiap langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa alasan tiap langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: buktikan $\sin^6 x + \cos^6 x = 1 - 3\sin^2 x \cos^2 x$. Gunakan $a^3 + b^3 = (a+b)(a^2 - ab + b^2)$ dengan $a=\sin^2 x, b=\cos^2 x$: diperoleh $1 \cdot (\sin^4 x - \sin^2 x \cos^2 x + \cos^4 x) = 1 \cdot (1 - 2\sin^2 x\cos^2 x - \sin^2 x\cos^2 x) = 1 - 3\sin^2 x\cos^2 x$! Uji $x=\pi/4$: $(1/2)^3 + (1/2)^3 = 1/4$ dan $1 - 3(1/4) = 1/4$. Latihan: buktikan $\sec^4 x - 2\sec^2 x \tan^2 x + \tan^4 x = 1$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menyusun bukti bertahap. Ruang subbab sebelumnya ("Contoh bukti tiga langkah") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Trik ini khusus untuk pangkat simetris tinggi; bukan alat wajib bagi identitas dasar satu langkah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh bukti tiga langkah" sebagai bekal masuk; tanpa bekal itu, memeriksa alasan tiap langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa alasan tiap langkah sebagai bahan mentahnya.</p>
+  <p>Menunjukkan kedalaman manipulasi identitas Pythagoras murni sebelum masuk ke tabel rangkuman Bab 12.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa alasan tiap langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menyusun bukti bertahap. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengalikan salah satu suku saja dengan $-1$ tanpa mengimbanginya sehingga mengubah nilai ekspresi.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
+  <summary><h3>D. Melacak syarat domain yang berubah di setiap baris bukti</h3></summary>
 
+  <p><strong>Catatan:</strong> Menanamkan kebiasaan mencatat setiap titik terlarang baru yang muncul akibat konversi fungsi atau pencoretan faktor.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian menyusun bukti bertahap. Pada akhir subbab, pembaca sanggup membedakan mencatat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menyusun bukti bertahap.</p>
+  <p>Menanamkan kebiasaan mencatat setiap titik terlarang baru yang muncul akibat konversi fungsi atau pencoretan faktor.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam menyusun bukti bertahap</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; kerangka kerja terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Menunjukkan bagaimana mengganti $\sin x / \cos x$ menjadi $\tan x$ tidak mengubah domain, tetapi mencoret $(\cos x - 1)$ di pembilang dan penyebut menyembunyikan syarat $\cos x \neq 1$ [S2][S4].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat, dibaca persis dalam pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Pembaca dikenalkan pada kosakata pokoknya — mencatat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menyusun bukti bertahap, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Himpunan pengecualian kumulatif: $E = E_{\text{awal}} \cup E_{\text{tengah}} \cup E_{\text{akhir}}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Langkah audit domain: periksa tiap baris bukti satu per satu dan tanyakan: 'Apakah baris ini membagi dengan ekspresi variabel atau memperkenalkan penyebut baru?' Bila ya, catat pembuat nolnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menyusun bukti bertahap yang memuat mencatat: diketahui dan ditanyakan ditulis lebih dulu, pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier diterapkan pada mencatat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: dalam bukti $\dfrac{\sin^2 x}{1 - \cos x} = 1 + \cos x$, penyebut awal mengharuskan $1 - \cos x \neq 0 \iff x \neq 2k\pi$. Meskipun ruas kanan terdefinisi di $x = 0$, identitasnya hanya sahih untuk $x \neq 2k\pi$. Latihan: lacak seluruh syarat pengecualian pada setiap baris bukti $\dfrac{\tan x - \sin x}{\sin^3 x} = \dfrac{\sec x}{1 + \cos x}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini menyusun bukti bertahap dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa alasan tiap langkah") dan subbab berikutnya ("Memeriksa kesetaraan bentuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya mengecek domain riil; nilai kompleks tidak dibahas di Buku 10.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa alasan tiap langkah" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kesetaraan bentuk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem perbandingan demi-sami-desa pada segitiga siku-siku dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyambung langsung prinsip domain Bab 1.B ke dalam bukti bertingkat panjang.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menghapus syarat penyebut dari laporan akhir hanya karena penyebut tersebut sudah berhasil dicoret di tengah jalan.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa kesetaraan bentuk</h3></summary>
+  <summary><h3>E. Daftar periksa validasi akhir sebelum menyimpulkan terbukti</h3></summary>
 
+  <p><strong>Catatan:</strong> Menetapkan protokol empat langkah penutup yang selalu dijalankan setelah rantai bukti selesai ditulis.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kesetaraan bentuk secara tepat dalam rangkaian menyusun bukti bertahap. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa kesetaraan bentuk — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menetapkan protokol empat langkah penutup yang selalu dijalankan setelah rantai bukti selesai ditulis.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kesetaraan bentuk dalam menyusun bukti bertahap</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dimensi hitung terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Memastikan tidak ada langkah melompat, tidak ada manipulasi dua ruas terlarang, syarat domain tercatat, dan lolos satu uji numerik sudut acak [S4][S6].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa kesetaraan bentuk dipahami mengikuti pakem cabang Trigonometri — radian = busur/jari-jari dan 360 derajat = 2 pi. Istilah penyusunnya — memeriksa kesetaraan bentuk — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menyusun bukti bertahap. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Empat cek akhir: (1) satu arah / dua jalur sahih; (2) alasan identitas di tiap baris; (3) domain pengecualian lengkap; (4) uji nilai di $x = \pi/6$ atau $\pi/3$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa kesetaraan bentuk bertumpu pada pakem cabang ini: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa kesetaraan bentuk dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Langkah kerja: baca ulang bukti dari bawah ke atas secara singkat untuk menguji apakah setiap persamaan benar-benar reversibel tanpa lompatan tersembunyi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menyusun bukti bertahap diambil kasus yang memuat memeriksa kesetaraan bentuk, lalu memeriksa kesetaraan bentuk dikerjakan mengikuti pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa kesetaraan bentuk dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa kesetaraan bentuk harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: untuk bukti $(\sec x - \cos x)\cot x = \sin x$, baris 1 $= (\frac{1}{\cos x} - \cos x)\frac{\cos x}{\sin x}$, baris 2 $= \frac{1 - \cos^2 x}{\sin x}$, baris 3 $= \frac{\sin^2 x}{\sin x} = \sin x$. Cek domain: $\sin x \cos x \neq 0$. Uji $x = \pi/3$: $(2 - 1/2)\frac{\sqrt{3}}{3} = \frac{3}{2}\cdot\frac{\sqrt{3}}{3} = \frac{\sqrt{3}}{2} = \sin(\pi/3)$. Valid! Latihan: audit sebuah bukti buatan sendiri untuk $\dfrac{1 + \tan^2 x}{1 + \cot^2 x} = \tan^2 x$ memakai keempat cek akhir.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menyusun bukti bertahap. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Uji numerik tetap hanya sebagai detektor galat hitung akhir, bukan pengganti bukti simbolik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, memeriksa kesetaraan bentuk kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menyusun bukti bertahap untuk dipakai pada bab berikutnya, "Tabel identitas dasar". Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan menyusun bukti bertahap dengan pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi standar kerja baku untuk seluruh latihan Bab 14&ndash;15 dan kajian kasus Bab 19.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa kesetaraan bentuk, kekeliruan khas pembaca adalah tertukar antara memeriksa kesetaraan bentuk dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Langsung menulis kata 'terbukti' segera setelah kedua ruas tampak mirip tanpa memeriksa ulang tanda minus di baris pertengahan.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 12: Tabel identitas dasar</h2></summary>
+<summary><h2>Bab 12: Tabel Identitas Dasar dan Lembar Rujukan Terpadu</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Identitas Fundamenal dan Teknik Verifikasi" (Bidang Matematika, cabang Trigonometri, kelompok 03. Identitas dan Persamaan Trigonometri). Isi bab bergerak melalui kolom nama identitas; Kolom bentuk; Contoh pengisian; Memeriksa ketelitian. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tabel identitas dasar sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini merangkum seluruh identitas fundamental Buku 10 dalam satu katalog sistematis lengkap dengan domain, versi alternatif, dan penanda hubungan antaridentitas sebagai rujukan cepat [S1][S2][S3].</p>
 
   <details>
-  <summary><h3>A. Kolom nama identitas</h3></summary>
+  <summary><h3>A. Matriks identitas kebalikan, hasil bagi, dan Pythagoras</h3></summary>
 
+  <p><strong>Catatan:</strong> Menyatukan sebelas identitas inti ke dalam satu tabel rujukan ringkas bebas duplikasi beserta syarat domainnya.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom nama identitas secara tepat dalam rangkaian tabel identitas dasar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kolom nama identitas dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyatukan sebelas identitas inti ke dalam satu tabel rujukan ringkas bebas duplikasi beserta syarat domainnya.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom nama identitas dalam tabel identitas dasar</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; dimensi hitung terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Mengelompokkan 6 identitas kebalikan, 2 hasil bagi, dan 3 Pythagoras bersama bentuk penataan ulang yang paling sering dipakai [S1][S4].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kolom nama identitas dipahami mengikuti pakem cabang Trigonometri — identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Unsur istilah yang menyusunnya (kolom nama identitas) diurai lebih dulu, sebab kekeliruan pada tabel identitas dasar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Domain ringkas: $\sin^2+\cos^2=1$ ($\mathbb{R}$); $1+\tan^2=\sec^2$ ($x\neq \pi/2+k\pi$); $1+\cot^2=\csc^2$ ($x\neq k\pi$).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kolom nama identitas bertumpu pada pakem cabang ini: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kolom nama identitas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Langkah penggunaan lembar rujukan: gunakan sebagai kamus verifikasi ketika menulis label alasan di kanan setiap baris bukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel identitas dasar diambil kasus yang memuat kolom nama identitas, lalu kolom nama identitas dikerjakan mengikuti pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kolom nama identitas dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kolom nama identitas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh pemetaan cepat: bila menemui $1 - \sin^2 x$ (ruas kiri) segera rujuk baris Pythagoras ke-1 $\to \cos^2 x$. Bila menemui $\sec^2 x - 1$ segera rujuk baris Pythagoras ke-2 $\to \tan^2 x$. Latihan: lengkapi tabel dua kolom berisi 'Bentuk Ditemui' dan 'Pengganti Pythagoras Setara' untuk 6 penataan ulang.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel identitas dasar. Ruang subbab berikutnya ("Kolom bentuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak memasukkan rumus sudut ganda, setengah sudut, atau penjumlahan sudut agar batas rujukan Buku 10 tetap murni.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kolom nama identitas meletakkan bekal bagi seluruh rangkaian tabel identitas dasar. Ke depan, hasilnya diteruskan ke "Kolom bentuk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan tabel identitas dasar dengan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi pusat referensi cepat bagi seluruh soal Bab 14&ndash;16.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada kolom nama identitas, kekeliruan khas pembaca adalah tertukar antara kolom nama identitas dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Menyalin rumus Pythagoras dari lembar rujukan sambil membuang kolom syarat domainnya.</p>
   </details>
 
   <details>
-  <summary><h3>B. Kolom bentuk</h3></summary>
+  <summary><h3>B. Matriks identitas paritas, kofungsi, dan sudut sekutu</h3></summary>
 
+  <p><strong>Catatan:</strong> Menyusun tabel ringkas perilaku keenam fungsi terhadap $-x$, $\pi/2 - x$, $\pi - x$, dan $\pi + x$.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom bentuk secara tepat dalam rangkaian tabel identitas dasar. Pada akhir subbab, pembaca sanggup membedakan kolom bentuk dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel identitas dasar.</p>
+  <p>Menyusun tabel ringkas perilaku keenam fungsi terhadap $-x$, $\pi/2 - x$, $\pi - x$, dan $\pi + x$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom bentuk dalam tabel identitas dasar</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; kerangka kerja terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Memperlihatkan pola keteraturan tanda positif/negatif dan perubahan nama fungsi secara berdampingan sehingga mudah dibandingkan [S2][S5].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kolom bentuk sebagaimana dirumuskan pakem cabang Trigonometri: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Pembaca dikenalkan pada kosakata pokoknya — kolom bentuk — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel identitas dasar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Ringkasan tanda: $\cos, \sec$ genap pada $-x$; $\sin, \csc$ tetap positif pada $\pi - x$; $\tan, \cot$ tetap positif pada $\pi + x$; seluruhnya berubah menjadi kofungsi pada $\pi/2 - x$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kolom bentuk diringkas oleh pakem cabang berikut: hukum kosinus, luas setengah bc sin A, dan Heron. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kolom bentuk pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Langkah pakai: tentukan terlebih dahulu jenis pergeseran argumen, lalu baca apakah fungsi berganti ke kofungsinya dan apakah tanda minus muncul di depan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kolom bentuk dari awal sampai akhir: rumusan soal, penerapan pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] pada kolom bentuk, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kolom bentuk yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kolom bentuk dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: pada satu baris fungsi $\tan$: $\tan(-x) = -\tan x$, $\tan(\pi/2 - x) = \cot x$, $\tan(\pi - x) = -\tan x$, $\tan(\pi + x) = \tan x$. Latihan: susun baris lengkap serupa untuk fungsi $\sec x$ dan $\csc x$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini tabel identitas dasar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kolom nama identitas") dan subbab berikutnya ("Contoh pengisian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Terbatas pada kelipatan bulat $\pi/2$ dan $\pi$ sesuai cakupan Buku 10.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom nama identitas" sebagai bekal masuk; tanpa bekal itu, kolom bentuk kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pengisian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kolom bentuk sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh pengisian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pengisian secara tepat dalam rangkaian tabel identitas dasar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh pengisian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pengisian dalam tabel identitas dasar</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; dimensi hitung terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh pengisian sebagaimana dirumuskan pakem cabang Trigonometri: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Istilah penyusunnya — contoh pengisian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel identitas dasar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh pengisian diringkas oleh pakem cabang berikut: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pengisian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh pengisian dari awal sampai akhir: rumusan soal, penerapan pakem hukum kosinus, luas setengah bc sin A, dan Heron pada contoh pengisian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh pengisian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh pengisian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel identitas dasar. Ruang subbab sebelumnya ("Kolom bentuk") dan subbab berikutnya ("Memeriksa ketelitian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom bentuk" sebagai bekal masuk; tanpa bekal itu, contoh pengisian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa ketelitian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh pengisian sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa ketelitian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa ketelitian secara tepat dalam rangkaian tabel identitas dasar. Pada akhir subbab, pembaca sanggup membedakan memeriksa ketelitian dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel identitas dasar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa ketelitian dalam tabel identitas dasar</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; kerangka kerja terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa ketelitian dipahami mengikuti pakem cabang Trigonometri — identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Istilah penyusunnya — memeriksa ketelitian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel identitas dasar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa ketelitian bertumpu pada pakem cabang ini: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa ketelitian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel identitas dasar diambil kasus yang memuat memeriksa ketelitian, lalu memeriksa ketelitian dikerjakan mengikuti pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa ketelitian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa ketelitian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel identitas dasar. Ruang subbab sebelumnya ("Contoh pengisian") dan subbab berikutnya ("Mencatat langkah bukti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pengisian" sebagai bekal masuk; tanpa bekal itu, memeriksa ketelitian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat langkah bukti", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan tabel identitas dasar dengan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Mencatat langkah bukti</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat langkah bukti secara tepat dalam rangkaian tabel identitas dasar. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat langkah bukti — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat langkah bukti dalam tabel identitas dasar</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; dimensi hitung terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat langkah bukti dipahami mengikuti pakem cabang Trigonometri — identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Unsur istilah yang menyusunnya (mencatat langkah bukti) diurai lebih dulu, sebab kekeliruan pada tabel identitas dasar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat langkah bukti bertumpu pada pakem cabang ini: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat langkah bukti dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel identitas dasar diambil kasus yang memuat mencatat langkah bukti, lalu mencatat langkah bukti dikerjakan mengikuti pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat langkah bukti dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat langkah bukti harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel identitas dasar. Ruang subbab sebelumnya ("Memeriksa ketelitian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa ketelitian" sebagai bekal masuk; tanpa bekal itu, mencatat langkah bukti kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tabel identitas dasar untuk dipakai pada bab berikutnya, "Kesalahan umum verifikasi". Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan tabel identitas dasar dengan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Memadatkan hasil Bab 5 dan Bab 10 dalam format tabel komparatif satu pandang.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada mencatat langkah bukti, kekeliruan khas pembaca adalah tertukar antara mencatat langkah bukti dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Tertukar baris $\tan(\pi + x)$ (tetap positif) dengan baris $\sin(\pi + x)$ (berubah negatif).</p>
+  </details>
 
+  <details>
+  <summary><h3>C. Mengenali identitas turunan populer tanpa menghafal</h3></summary>
+
+  <p><strong>Catatan:</strong> Menunjukkan cara menurunkan ulang lima identitas turunan terkenal dari tabel dasar dalam kurang dari 20 detik.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menunjukkan cara menurunkan ulang lima identitas turunan terkenal dari tabel dasar dalam kurang dari 20 detik.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Membahas $\tan x + \cot x = \sec x \csc x$, $\sec x + \tan x = \frac{\cos x}{1 - \sin x}$, $\sec^4 x - \tan^4 x = \sec^2 x + \tan^2 x$, $\sin^4 x - \cos^4 x = \sin^2 x - \cos^2 x$, dan $\frac{1}{1-\sin x} + \frac{1}{1+\sin x} = 2\sec^2 x$ [S3][S4].</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Prinsip hafalan minimal: hafal hanya lima pilar inti; identitas turunan cukup dipahami jalur pembentukannya.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah penurunan kilat: identifikasi operasi utama di ruas kiri (samakan penyebut / pemfaktoran / sekawan), lalu terapkan satu identitas inti.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: untuk $\frac{1}{1-\cos x} + \frac{1}{1+\cos x}$, samakan penyebut memberi $\frac{2}{1-\cos^2 x} = \frac{2}{\sin^2 x} = 2\csc^2 x$. Latihan: turunkan ulang tanpa melihat catatan kelima identitas turunan di atas dalam waktu 5 menit.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Daftar ini bersifat pilihan representatif, bukan ensiklopedia seluruh identitas trigonometri.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mengurangi beban hafalan dan mendorong pemahaman struktural menuju Buku 11&ndash;13.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghafalkan identitas turunan sebagai rumus terpisah lalu salah menulis satu tanda ketika lupa di ujian.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Tabel konversi ekspresi antar enam fungsi dalam satu putaran</h3></summary>
+
+  <p><strong>Catatan:</strong> Menunjukkan secara ilustratif bagaimana setiap fungsi dapat ditulis dalam bentuk fungsi lain (dengan catatan tanda $\pm$ kuadran).</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menunjukkan secara ilustratif bagaimana setiap fungsi dapat ditulis dalam bentuk fungsi lain (dengan catatan tanda $\pm$ kuadran).</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Menjelaskan bahwa seluruh enam fungsi saling terhubung: misalnya menyatakan $\sin x, \cos x, \cot x, \sec x, \csc x$ dalam bentuk $\tan x$ pada kuadran I [S2][S5].</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Contoh konversi kuadran I ($\tan x = t \gt 0$): $\sec x = \sqrt{1 + t^2}$, $\cos x = \frac{1}{\sqrt{1 + t^2}}$, $\sin x = \frac{t}{\sqrt{1 + t^2}}$, $\csc x = \frac{\sqrt{1+t^2}}{t}$, $\cot x = \frac{1}{t}$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah pembentukan: (1) tetapkan segitiga siku-siku bantu dengan sisi depan $t$, samping $1$, miring $\sqrt{1+t^2}$; (2) baca seluruh lima fungsi lainnya dari segitiga; (3) tambahkan tanda $\pm$ bila diperluas keluar kuadran I.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: bila $\tan x = 3/4$ di kuadran I, segitiga $3$-$4$-$5$ memberi $\sin x = 3/5$, $\cos x = 4/5$, $\sec x = 5/4$, $\csc x = 5/3$, $\cot x = 4/3$. Latihan: nyatakan seluruh lima fungsi lainnya dalam $s = \sin x$ pada kuadran II ($s \gt 0$, $\cos x \lt 0$).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Konversi memakai akar kuadrat hanya tunggal tanda di kuadran yang dinyatakan eksplisit; secara umum wajib disertai $\pm$.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Memperlihatkan keterkaitan menyeluruh antarfungsi yang mendasari substitusi trigonometri di Kalkulus.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan tanda minus pada $\cos x = -\sqrt{1 - s^2}$ saat mengekspresikan fungsi di kuadran II atau III.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Panduan memilih identitas tepat berdasarkan bentuk soal</h3></summary>
+
+  <p><strong>Catatan:</strong> Menyusun pohon keputusan singkat untuk mengarahkan pembaca dari 'bentuk visual soal' ke 'baris tabel yang relevan'.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyusun pohon keputusan singkat untuk mengarahkan pembaca dari 'bentuk visual soal' ke 'baris tabel yang relevan'.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Memetakan enam pemicu visual: ada $1 \pm \sin/\cos$ $\to$ sekawan; ada pangkat 2 $\to$ Pythagoras; ada $-x$ $\to$ paritas; ada $\pi/2 - x$ $\to$ kofungsi; ada pecahan campuran $\to$ konversi $\sin/\cos$; ada dua suku terfaktor $\to$ FPB [S1][S4].</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Enam pemicu keputusan cepat (alur 10 detik sebelum memulai bukti).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah pemakaian: pindai soal dengan daftar enam pemicu dari urutan paling khas (paritas/kofungsi $\to$ Pythagoras/sekawan $\to$ FPB $\to$ konversi penuh $\sin/\cos$).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada $\dfrac{\cos(-x)}{1 + \sin(\pi/2 - x)}$: pemicu 1 ($-x$) memberi $\cos x$; pemicu 2 ($\pi/2 - x$) memberi $\cos x$ di penyebut; hasil $\dfrac{\cos x}{1 + \cos x}$. Latihan: cocokkan empat soal baru dengan pemicu pertama yang paling efisien tanpa menyelesaikan penuh.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pohon keputusan ini merupakan panduan heuristik umum yang dapat beririsan pada soal kompleks.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup bagian rujukan terpadu sebelum membedah katalog kesalahan umum verifikasi di Bab 13.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Langsung memulai manipulasi sebelum memindai apakah ada penyederhanaan paritas atau kofungsi yang langsung menghilangkan separuh pekerjaan.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Kesalahan umum verifikasi</h2></summary>
+<summary><h2>Bab 13: Kesalahan Umum dalam Verifikasi Identitas</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Identitas Fundamenal dan Teknik Verifikasi" (Bidang Matematika, cabang Trigonometri, kelompok 03. Identitas dan Persamaan Trigonometri). Isi bab bergerak melalui mengerjakan kedua ruas tanpa aturan; Memindahkan suku antar ruas; Menganggap contoh sebagai bukti; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum verifikasi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membedah secara khusus lima jenis kesalahan logika dan aljabar yang paling sering merusak pembuktian identitas trigonometri, lengkap dengan contoh tandingan dan cara perbaikannya [S2][S4][S6].</p>
 
   <details>
-  <summary><h3>A. Mengerjakan kedua ruas tanpa aturan</h3></summary>
+  <summary><h3>A. Pembuktian melingkar dengan mengasumsikan klaim awal</h3></summary>
 
+  <p><strong>Catatan:</strong> Menyadarkan bahwa menulis klaim awal lalu mengutak-atik kedua ruas hingga didapat `1 = 1` adalah kesalahan logika paling fatal.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mengerjakan kedua ruas tanpa aturan secara tepat dalam rangkaian kesalahan umum verifikasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mengerjakan kedua ruas tanpa aturan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyadarkan bahwa menulis klaim awal lalu mengutak-atik kedua ruas hingga didapat `1 = 1` adalah kesalahan logika paling fatal.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mengerjakan kedua ruas tanpa aturan dalam kesalahan umum verifikasi</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Membedah bagaimana klaim salah pun dapat direduksi menjadi `0 = 0` jika langkah tak reversibel seperti mengkuadratkan atau mengalikan $0$ dipakai [S4][S6].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mengerjakan kedua ruas tanpa aturan, dibaca persis dalam pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Istilah penyusunnya — mengerjakan kedua ruas tanpa aturan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum verifikasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Ciri pembuktian melingkar: baris pertama sudah menulis `LHS = RHS` yang belum terbukti, diikuti tanda `$\implies$` menuju pernyataan benar.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mengerjakan kedua ruas tanpa aturan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mengerjakan kedua ruas tanpa aturan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Prosedur koreksi: hapus seluruh baris yang memindahkan suku antar-ruas; mulai ulang dari satu ruas saja (`LHS = ...`) dan berhenti tepat saat tiba di `RHS`.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum verifikasi yang memuat mengerjakan kedua ruas tanpa aturan: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi diterapkan pada mengerjakan kedua ruas tanpa aturan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mengerjakan kedua ruas tanpa aturan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mengerjakan kedua ruas tanpa aturan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh cacat: 'Buktikan $\sin x + \cos x = 1$. Kuadratkan: $\sin^2 x + 2\sin x\cos x + \cos^2 x = 1$, coba $x=0$: $1=1$, terbukti!' Ini jelas salah karena di $x = \pi/4$, $\sqrt{2} \neq 1$. Perbaikan: uji contoh tandingan di awal bila ragu, dan gunakan manipulasi satu ruas bila benar. Latihan: perbaiki sebuah bukti dua ruas ilegal untuk $\sec x - \tan x \sin x = \cos x$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum verifikasi. Ruang subbab berikutnya ("Memindahkan suku antar ruas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada kesalahan logika verifikasi; bukan kesalahan penyelesaian persamaan bersyarat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mengerjakan kedua ruas tanpa aturan meletakkan bekal bagi seluruh rangkaian kesalahan umum verifikasi. Ke depan, hasilnya diteruskan ke "Memindahkan suku antar ruas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memindahkan suku antar ruas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memindahkan suku antar ruas secara tepat dalam rangkaian kesalahan umum verifikasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memindahkan suku antar ruas dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memindahkan suku antar ruas dalam kesalahan umum verifikasi</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memindahkan suku antar ruas sebagaimana dirumuskan pakem cabang Trigonometri: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Istilah penyusunnya — memindahkan suku antar ruas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum verifikasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memindahkan suku antar ruas diringkas oleh pakem cabang berikut: hukum kosinus, luas setengah bc sin A, dan Heron. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memindahkan suku antar ruas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memindahkan suku antar ruas dari awal sampai akhir: rumusan soal, penerapan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d pada memindahkan suku antar ruas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memindahkan suku antar ruas yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memindahkan suku antar ruas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum verifikasi. Ruang subbab sebelumnya ("Mengerjakan kedua ruas tanpa aturan") dan subbab berikutnya ("Menganggap contoh sebagai bukti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mengerjakan kedua ruas tanpa aturan" sebagai bekal masuk; tanpa bekal itu, memindahkan suku antar ruas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menganggap contoh sebagai bukti", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memindahkan suku antar ruas sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menganggap contoh sebagai bukti</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menganggap contoh sebagai bukti secara tepat dalam rangkaian kesalahan umum verifikasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menganggap contoh sebagai bukti tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menganggap contoh sebagai bukti dalam kesalahan umum verifikasi</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dimensi hitung terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menganggap contoh sebagai bukti, dibaca persis dalam pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Unsur istilah yang menyusunnya (menganggap contoh sebagai bukti) diurai lebih dulu, sebab kekeliruan pada kesalahan umum verifikasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menganggap contoh sebagai bukti.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menganggap contoh sebagai bukti, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum verifikasi yang memuat menganggap contoh sebagai bukti: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga diterapkan pada menganggap contoh sebagai bukti baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menganggap contoh sebagai bukti diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menganggap contoh sebagai bukti, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum verifikasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memindahkan suku antar ruas") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memindahkan suku antar ruas" sebagai bekal masuk; tanpa bekal itu, menganggap contoh sebagai bukti kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Cara memperbaiki</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan umum verifikasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai cara memperbaiki — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan umum verifikasi</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; kerangka kerja terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cara memperbaiki dipahami mengikuti pakem cabang Trigonometri — persamaan sin x = a: x = (-1)^k arcsin a + k pi. Unsur istilah yang menyusunnya (cara memperbaiki) diurai lebih dulu, sebab kekeliruan pada kesalahan umum verifikasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cara memperbaiki bertumpu pada pakem cabang ini: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cara memperbaiki dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum verifikasi diambil kasus yang memuat cara memperbaiki, lalu cara memperbaiki dikerjakan mengikuti pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cara memperbaiki dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cara memperbaiki harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum verifikasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menganggap contoh sebagai bukti") dan subbab berikutnya ("Menyederhanakan kedua ruas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menganggap contoh sebagai bukti" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyederhanakan kedua ruas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan kesalahan umum verifikasi dengan pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Menyederhanakan kedua ruas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyederhanakan kedua ruas secara tepat dalam rangkaian kesalahan umum verifikasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyederhanakan kedua ruas tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyederhanakan kedua ruas dalam kesalahan umum verifikasi</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dimensi hitung terkait: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyederhanakan kedua ruas dipahami mengikuti pakem cabang Trigonometri — lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Istilah penyusunnya — menyederhanakan kedua ruas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum verifikasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyederhanakan kedua ruas bertumpu pada pakem cabang ini: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyederhanakan kedua ruas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum verifikasi diambil kasus yang memuat menyederhanakan kedua ruas, lalu menyederhanakan kedua ruas dikerjakan mengikuti pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyederhanakan kedua ruas dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyederhanakan kedua ruas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum verifikasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Cara memperbaiki") dan subbab berikutnya ("Memeriksa kesetaraan bentuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, menyederhanakan kedua ruas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kesetaraan bentuk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan kesalahan umum verifikasi dengan pakem perbandingan demi-sami-desa pada segitiga siku-siku; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menegakkan aturan emas Bab 1.D dan Bab 8.D melalui kasus nyata.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada menyederhanakan kedua ruas, kekeliruan khas pembaca adalah tertukar antara menyederhanakan kedua ruas dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Membenarkan langkah mengalikan silang kedua ruas dengan alasan 'sama seperti menyelesaikan persamaan aljabar'.</p>
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa kesetaraan bentuk</h3></summary>
+  <summary><h3>B. Mencoret suku penjumlahan secara ilegal</h3></summary>
 
+  <p><strong>Catatan:</strong> Meluruskan kebiasaan aljabar keliru yang mencoret bagian dari suatu penjumlahan atau pengurangan pada pecahan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kesetaraan bentuk secara tepat dalam rangkaian kesalahan umum verifikasi. Pada akhir subbab, pembaca sanggup membedakan memeriksa kesetaraan bentuk dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum verifikasi.</p>
+  <p>Meluruskan kebiasaan aljabar keliru yang mencoret bagian dari suatu penjumlahan atau pengurangan pada pecahan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kesetaraan bentuk dalam kesalahan umum verifikasi</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; kerangka kerja terkait: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Membandingkan $\dfrac{\sin x + \cos x}{\sin x} = 1 + \cot x$ (benar) dengan pencoretan salah $\sin x$ menjadi $\cos x$ [S1][S2].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa kesetaraan bentuk sebagaimana dirumuskan pakem cabang Trigonometri: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Unsur istilah yang menyusunnya (memeriksa kesetaraan bentuk) diurai lebih dulu, sebab kekeliruan pada kesalahan umum verifikasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Aturan pencoretan sahih: hanya **faktor pengali bersama** seluruh pembilang dan seluruh penyebut yang boleh dicoret ($\dfrac{AB}{AC} = \dfrac{B}{C}$, $A \neq 0$).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa kesetaraan bentuk diringkas oleh pakem cabang berikut: radian = busur/jari-jari dan 360 derajat = 2 pi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa kesetaraan bentuk pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Langkah cek cepat: sebelum mencoret simbol apa pun, pastikan simbol tersebut terhubung dengan tanda kali di luar kurung pada seluruh pembilang dan penyebut.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa kesetaraan bentuk dari awal sampai akhir: rumusan soal, penerapan pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine pada memeriksa kesetaraan bentuk, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa kesetaraan bentuk yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa kesetaraan bentuk dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh salah: $\dfrac{1 - \cos^2 x}{1 - \cos x} \stackrel{\text{salah}}{=} 1 - \cos x$ atau $\dfrac{\tan x + 1}{\tan x} \stackrel{\text{salah}}{=} 1$. Perbaikan benar: $\dfrac{1 - \cos^2 x}{1 - \cos x} = \dfrac{(1 - \cos x)(1 + \cos x)}{1 - \cos x} = 1 + \cos x$ ($\cos x \neq 1$). Latihan: temukan dan perbaiki tiga pencoretan ilegal pada lembar kerja simulasi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum verifikasi. Ruang subbab sebelumnya ("Menyederhanakan kedua ruas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pencoretan faktor juga wajib menyertakan syarat bahwa faktor yang dicoret tidak bernilai nol.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyederhanakan kedua ruas" sebagai bekal masuk; tanpa bekal itu, memeriksa kesetaraan bentuk kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan umum verifikasi untuk dipakai pada bab berikutnya, "Latihan menyederhanakan". Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa kesetaraan bentuk sebagai bahan mentahnya.</p>
+  <p>Mencegah kesalahan manipulasi dasar yang dapat menggugurkan seluruh rantai bukti di Bab 15.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa kesetaraan bentuk rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan umum verifikasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem radian = busur/jari-jari dan 360 derajat = 2 pi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mencoret $\sin x$ dari $\dfrac{\sin x + 1}{\sin x}$ dan menganggap sisanya adalah $1$ karena lupa sisa suku $\frac{\sin x}{\sin x} = 1$.</p>
+  </details>
 
+  <details>
+  <summary><h3>C. Mengira fungsi trigonometri bersifat linear atau distributif</h3></summary>
+
+  <p><strong>Catatan:</strong> Membongkar kesalahan klasik menganggap $\sin(a + b) = \sin a + \sin b$, $\cos(2x) = 2\cos x$, atau $\tan(x + y) = \tan x + \tan y$.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membongkar kesalahan klasik menganggap $\sin(a + b) = \sin a + \sin b$, $\cos(2x) = 2\cos x$, atau $\tan(x + y) = \tan x + \tan y$.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Menjelaskan bahwa simbol $\sin(u)$ adalah nama fungsi (bukan pengali variabel '$\sin$' dikali '$u$'), lalu memvalidasi kegagalannya memakai contoh tandingan [S1][S5].</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Contoh tandingan ringkas: $\sin(\pi/2 + \pi/2) = \sin(\pi) = 0 \neq 1 + 1 = \sin(\pi/2) + \sin(\pi/2)$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah uji: bila ragu apakah sebuah konstanta atau penjumlahan boleh ditarik keluar dari argumen fungsi trigonometri, segera substitusi $x = \pi/2$ atau $x = \pi/4$.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh lain: klaim palsu $\cos(x/2) = \frac{1}{2}\cos x$. Pada $x = \pi$, ruas kiri $\cos(\pi/2) = 0$ sementara ruas kanan $\frac{1}{2}(-1) = -1/2$. Gugur! Latihan: cari masing-masing satu contoh tandingan untuk menolak $\sec(2x) = 2\sec x$ dan $\sin(x^2) = \sin^2 x$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan rumus asli $\sin(a+b)$ dan $\cos(2x)$ ada di Buku 11 dan Buku 12.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mengaitkan kembali metode contoh tandingan Bab 1.C terhadap kesalahan notasi paling populer.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memperlakukan tanda kurung pada $\cos(x + \pi/4)$ sebagai perkalian distributif seperti $a(b + c)$.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Menghilangkan tanda nilai mutlak saat menarik akar</h3></summary>
+
+  <p><strong>Catatan:</strong> Memperbaiki klaim keliru seperti $\sqrt{1 - \sin^2 x} = \cos x$ tanpa pembatasan kuadran.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memperbaiki klaim keliru seperti $\sqrt{1 - \sin^2 x} = \cos x$ tanpa pembatasan kuadran.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Menunjukkan bahwa $\sqrt{\cos^2 x} = |\cos x|$, yang bernilai $-\cos x$ di kuadran II dan III [S2][S5].</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kaidah baku: $\sqrt{u^2} = |u| = \begin{cases} u & u \ge 0 \\ -u & u \lt 0 \end{cases}$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah pemeriksaan: setiap kali mencabut akar kuadrat di dalam identitas, periksa dulu apakah domain soal membatasi fungsi hasil akar agar selalu tak negatif.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada $x = \pi$, $\sqrt{1 - \sin^2 \pi} = \sqrt{1} = +1$, sedangkan $\cos(\pi) = -1$. Maka klaim tanpa mutlak gugur! Penulisan benar: $\sqrt{1 - \sin^2 x} = |\cos x|$. Latihan: tentukan bentuk sederhana tanpa tanda mutlak dari $\sqrt{\sec^2 x - 1}$ untuk $x$ di kuadran II ($\pi/2 \lt x \lt \pi$).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pada soal yang tidak menyebut kuadran, mempertahankan tanda nilai mutlak adalah satu-satunya jawaban sahih.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menindaklanjuti disiplin Bab 7.E ke dalam daftar audit kesalahan umum.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis $\sqrt{\tan^2 x} = \tan x$ di kuadran IV padahal di sana $\tan x \lt 0$.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Mengabaikan tanda minus dan salah menulis notasi pangkat</h3></summary>
+
+  <p><strong>Catatan:</strong> Menertibkan dua jebakan tipografi yang sering mengubah arti identitas: perbedaan $\sin^2 x$ vs $\sin(x^2)$ vs $\sin^{-1} x$, serta hilangnya argumen $x$ saat menulis cepat.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menertibkan dua jebakan tipografi yang sering mengubah arti identitas: perbedaan $\sin^2 x$ vs $\sin(x^2)$ vs $\sin^{-1} x$, serta hilangnya argumen $x$ saat menulis cepat.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Menunjukkan bahwa menulis `$\sin^2 + \cos^2 = 1$` tanpa variabel $x$ atau mencampuradukkan `$\sin$` dengan `$\cos$` menghilangkan makna matematis ekspresi [S4][S6].</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi baku: $(\sin x)^2 = \sin^2 x \neq \sin(x^2)$; $\frac{1}{\sin x} = (\sin x)^{-1} = \csc x \neq \sin^{-1} x$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah pemeriksaan simbol: pastikan setiap fungsi trigonometri selalu diikuti argumen yang konsisten ($x$ atau $\theta$), dan pangkat negatif $-1$ di luar fungsi ditulis sebagai pecahan atau nama resiprokal agar tak rancu dengan invers.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: menulis $\cos^2 x - 1$ berbeda dari $1 - \cos^2 x$ (tanda berlawanan!). Menulis $\sin + \tan = \sin(1 + \sec)$ salah karena fungsi tanpa argumen tidak bermakna aljabar. Latihan: perbaiki lima baris bukti yang kehilangan variabel atau salah penempatan pangkat.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pembahasan ketelitian simbol lanjutan diperluas secara khusus pada Bab 18.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menjadi jaring pengaman sebelum pembaca mengerjakan latihan intensif di Bab 14 dan Bab 15.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis `$\sin^2 x$` untuk maksud `$\sin(x^2)$` atau sebaliknya saat menyalin soal berantai.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 14: Latihan menyederhanakan</h2></summary>
+<summary><h2>Bab 14: Latihan Terstruktur Menyederhanakan Bentuk</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Identitas Fundamenal dan Teknik Verifikasi" (Bidang Matematika, cabang Trigonometri, kelompok 03. Identitas dan Persamaan Trigonometri). Isi bab bergerak melalui soal bentuk tunggal; Soal bentuk pecahan; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan menyederhanakan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini menyajikan tiga tingkat kesulitan latihan penyederhanaan ekspresi trigonometri yang mencakup seluruh identitas dasar Bab 2&ndash;5 tanpa memasuki identitas jumlah sudut [S1][S2][S4].</p>
 
   <details>
-  <summary><h3>A. Soal bentuk tunggal</h3></summary>
+  <summary><h3>A. Latihan tingkat dasar: kebalikan dan hasil bagi</h3></summary>
 
+  <p><strong>Catatan:</strong> Melatih kecepatan mengubah ekspresi pendek satu atau dua langkah ke satu fungsi tunggal.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal bentuk tunggal secara tepat dalam rangkaian latihan menyederhanakan. Pada akhir subbab, pembaca sanggup membedakan soal bentuk tunggal dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan menyederhanakan.</p>
+  <p>Melatih kecepatan mengubah ekspresi pendek satu atau dua langkah ke satu fungsi tunggal.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal bentuk tunggal dalam latihan menyederhanakan</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dimensi hitung terkait: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Menyajikan 6 soal fokus pada pembatalan faktor pasangan resiprokal dan pengubahan rasio $\sin/\cos$ beserta penulisan domain [S1][S2].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal bentuk tunggal, dibaca persis dalam pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Istilah penyusunnya — soal bentuk tunggal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan menyederhanakan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Target keluaran: bentuk monomial tunggal tanpa pecahan bila memungkinkan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal bentuk tunggal.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal bentuk tunggal, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Langkah kerja: ubah $\sec, \csc, \tan, \cot$ ke basis $\sin/\cos$, coret faktor sama sambil mencatat syarat tak nol, lalu tulis hasil akhir.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan menyederhanakan yang memuat soal bentuk tunggal: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga diterapkan pada soal bentuk tunggal baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal bentuk tunggal diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal bentuk tunggal, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh soal: sederhanakan $\tan x \cdot \cos x \cdot \csc x$. Jawab: $\frac{\sin x}{\cos x}\cdot\cos x\cdot\frac{1}{\sin x} = 1$ (syarat $\sin x \cos x \neq 0$). Latihan: sederhanakan (a) $\cot x \sin x$, (b) $\sec x \cot x$, (c) $\cos x \tan x \csc x$, (d) $\dfrac{\csc x}{\cot x}$, (e) $\dfrac{\tan x}{\sec x}$, (f) $\sin x \cos x \sec x \csc x$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan menyederhanakan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Soal bentuk pecahan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Seluruh soal tetap pada satu argumen sudut $x$ tanpa sudut rangkap.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal bentuk tunggal meletakkan bekal bagi seluruh rangkaian latihan menyederhanakan. Ke depan, hasilnya diteruskan ke "Soal bentuk pecahan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menguji kembali penguasaan Bab 3 dan Bab 4 secara terpadu.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada soal bentuk tunggal ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (persamaan sin x = a: x = (-1)^k arcsin a + k pi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Lupa menuliskan syarat domain awal setelah seluruh simbol berhasil dicoret menjadi angka $1$.</p>
   </details>
 
   <details>
-  <summary><h3>B. Soal bentuk pecahan</h3></summary>
+  <summary><h3>B. Latihan tingkat menengah: kombinasi Pythagoras dan paritas</h3></summary>
 
+  <p><strong>Catatan:</strong> Menguji pengenalan tiga bentuk identitas Pythagoras yang tercampur dengan argumen $-x$ dan kofungsi $\pi/2 - x$.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal bentuk pecahan secara tepat dalam rangkaian latihan menyederhanakan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal bentuk pecahan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menguji pengenalan tiga bentuk identitas Pythagoras yang tercampur dengan argumen $-x$ dan kofungsi $\pi/2 - x$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal bentuk pecahan dalam latihan menyederhanakan</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; kerangka kerja terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Menyajikan paket soal yang memadukan normalisasi argumen dengan pemfaktoran atau penggantian kuadrat [S2][S3].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal bentuk pecahan, dibaca persis dalam pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Unsur istilah yang menyusunnya (soal bentuk pecahan) diurai lebih dulu, sebab kekeliruan pada latihan menyederhanakan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Urutan kerja: paritas/kofungsi $\to$ Pythagoras $\to$ penyederhanaan akhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum kosinus, luas setengah bc sin A, dan Heron. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal bentuk pecahan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal bentuk pecahan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Petunjuk pengerjaan: normalkan semua sudut $-x$ dan $\pi/2 - x$ terlebih dahulu pada baris 1 sebelum menggunakan identitas Pythagoras.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan menyederhanakan yang memuat soal bentuk pecahan: diketahui dan ditanyakan ditulis lebih dulu, pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat diterapkan pada soal bentuk pecahan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal bentuk pecahan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal bentuk pecahan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh soal: sederhanakan $\sec^2(-x) - \tan^2(\pi - x)$. Jawab: $\sec^2 x - (-\tan x)^2 = \sec^2 x - \tan^2 x = 1$ (syarat $\cos x \neq 0$). Latihan: sederhanakan (a) $1 - \sin^2(-x)$, (b) $\cos(\pi/2 - x)\csc x$, (c) $(\sin x + \cos x)^2 - 2\sin x \cos x$, (d) $\dfrac{\csc^2 x - 1}{\cot^2 x}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan menyederhanakan. Ruang subbab sebelumnya ("Soal bentuk tunggal") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Untuk soal (d), catat syarat tambahan $\cot x \neq 0$ selain $\sin x \neq 0$.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal bentuk tunggal" sebagai bekal masuk; tanpa bekal itu, soal bentuk pecahan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan menyederhanakan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal campuran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan menyederhanakan</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal campuran, dibaca persis dalam pakem cabang Trigonometri: hukum kosinus, luas setengah bc sin A, dan Heron. Istilah penyusunnya — soal campuran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan menyederhanakan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal campuran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal campuran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan menyederhanakan yang memuat soal campuran: diketahui dan ditanyakan ditulis lebih dulu, pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d diterapkan pada soal campuran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal campuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal campuran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan menyederhanakan. Ruang subbab sebelumnya ("Soal bentuk pecahan") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal bentuk pecahan" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menguji sinergi Bab 2, Bab 5, dan Bab 10.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada soal campuran ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Membuang tanda minus pada $\tan^2(\pi - x)$ secara keliru sebelum mengkuadratkannya.</p>
   </details>
 
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
+  <summary><h3>C. Latihan tingkat lanjut: pecahan bersusun dan sekawan</h3></summary>
 
+  <p><strong>Catatan:</strong> Melatih penyederhanaan pecahan kompleks yang memuat penjumlahan binomial $1 \pm \sin x$, $1 \pm \cos x$, atau $\sec x \pm \tan x$.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan menyederhanakan. Pada akhir subbab, pembaca sanggup membedakan pembahasan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan menyederhanakan.</p>
+  <p>Melatih penyederhanaan pecahan kompleks yang memuat penjumlahan binomial $1 \pm \sin x$, $1 \pm \cos x$, atau $\sec x \pm \tan x$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan menyederhanakan</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Menyajikan variasi soal yang membutuhkan penyamaan penyebut atau perkalian bentuk sekawan untuk menghasilkan bentuk bebas pecahan [S3][S4].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pembahasan sebagaimana dirumuskan pakem cabang Trigonometri: hukum kosinus, luas setengah bc sin A, dan Heron. Istilah penyusunnya — pembahasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan menyederhanakan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Target keluaran: ekspresi bebas pecahan kompleks, disarankan menyertakan satu uji angka di $x = \pi/6$ atau $\pi/3$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pembahasan diringkas oleh pakem cabang berikut: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pembahasan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Langkah kerja: pilih KPK penyebut internal atau bentuk sekawan yang langsung memunculkan $1 - \sin^2 x$ atau $\sec^2 x - 1$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pembahasan dari awal sampai akhir: rumusan soal, penerapan pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga pada pembahasan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pembahasan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pembahasan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh soal: sederhanakan $\dfrac{1}{\sec x - \tan x} - \dfrac{1}{\sec x + \tan x}$. Jawab: $(\sec x + \tan x) - (\sec x - \tan x) = 2\tan x$ ($\cos x \neq 0$). Latihan: sederhanakan (a) $\dfrac{\sin x}{1 + \cos x} + \dfrac{1 + \cos x}{\sin x}$, (b) $\dfrac{\sec x - 1}{1 - \cos x}$, (c) $\dfrac{\csc x + \cot x}{\sin x + \tan x}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan menyederhanakan. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Memeriksa kesetaraan bentuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pastikan pembilang dan penyebut dikalikan faktor pembersih yang sama persis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kesetaraan bentuk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem radian = busur/jari-jari dan 360 derajat = 2 pi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pembahasan sebagai bahan mentahnya.</p>
+  <p>Menguji keterampilan taktis Bab 6 dan Bab 9.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada pembahasan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan menyederhanakan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi], dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Lupa membuka tanda kurung negatif pada $-(\sec x - \tan x)$ sehingga menghasilkan $0$ alih-alih $2\tan x$.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa kesetaraan bentuk</h3></summary>
+  <summary><h3>D. Latihan menyatakan ekspresi dalam satu fungsi target saja</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengubah ekspresi campuran menjadi pernyataan murni hanya dalam $\sin x$, hanya dalam $\cos x$, atau hanya dalam $\tan x$.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kesetaraan bentuk secara tepat dalam rangkaian latihan menyederhanakan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa kesetaraan bentuk dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengubah ekspresi campuran menjadi pernyataan murni hanya dalam $\sin x$, hanya dalam $\cos x$, atau hanya dalam $\tan x$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kesetaraan bentuk dalam latihan menyederhanakan</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Melatih fleksibilitas manipulasi yang sangat penting untuk substitusi aljabar dan penyelesaian persamaan di Buku 14 [S1][S5].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa kesetaraan bentuk, dibaca persis dalam pakem cabang Trigonometri: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Pembaca dikenalkan pada kosakata pokoknya — memeriksa kesetaraan bentuk — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan menyederhanakan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Contoh target: ubah $2\sin^2 x - 3\cos x + 1$ murni ke dalam $\cos x$: $2(1 - \cos^2 x) - 3\cos x + 1 = -2\cos^2 x - 3\cos x + 3$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa kesetaraan bentuk.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa kesetaraan bentuk, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Langkah kerja: identifikasi fungsi target; ganti setiap fungsi non-target memakai hasil bagi/kebalikan/Pythagoras (tambahkan $\pm$ bila mencabut akar).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan menyederhanakan yang memuat memeriksa kesetaraan bentuk: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi diterapkan pada memeriksa kesetaraan bentuk baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa kesetaraan bentuk diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa kesetaraan bentuk, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh lain: nyatakan $\dfrac{\sec^2 x - 2\tan x}{1 + \tan^2 x}$ dalam $\tan x$. Penyebut $1 + \tan^2 x = \sec^2 x$, pembilang $1 + \tan^2 x - 2\tan x = (1 - \tan x)^2$, hasil $= \dfrac{(1 - \tan x)^2}{1 + \tan^2 x}$. Latihan: nyatakan (a) $\sin^2 x + \cos^4 x$ hanya dalam $\cos x$, (b) $\tan x + \sec^2 x$ hanya dalam $\tan x$, (c) $\cot x \cdot \csc^2 x$ hanya dalam $\cot x$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan menyederhanakan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Jika diminta dalam $\sin x$ untuk $\cos x$ tanpa kuadran, wajib tulis $\pm\sqrt{1 - \sin^2 x}$.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, memeriksa kesetaraan bentuk kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan menyederhanakan untuk dipakai pada bab berikutnya, "Latihan verifikasi". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mempersiapkan alur berpikir manipulasi satu variabel yang dibutuhkan langsung pada Buku 14 (Persamaan Trigonometri).</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Mengganti $\cos x$ dengan $1 - \sin x$ alih-alih $\pm\sqrt{1 - \sin^2 x}$.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Latihan diagnostik menilai penyederhanaan teman</h3></summary>
+
+  <p><strong>Catatan:</strong> Meningkatkan ketelitian membaca langkah aljabar dengan mencari kesalahan tersembunyi di dalam solusi yang tampak rapi.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Meningkatkan ketelitian membaca langkah aljabar dengan mencari kesalahan tersembunyi di dalam solusi yang tampak rapi.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Menyajikan tiga contoh solusi beranotasi cacat (satu galat domain, satu galat tanda, satu galat pencoretan) untuk dikoreksi [S4][S6].</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Rubrik evaluasi: (1) validitas tiap baris; (2) kelengkapan domain; (3) apakah bentuk akhir benar-benar paling sederhana.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah kerja: periksa tiap transisi `$=$` secara terpisah dan uji ekspresi awal vs ekspresi akhir pada satu sudut kuadran II ($x = 2\pi/3$ atau $3\pi/4$).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh audit: seorang siswa menyederhanakan $\dfrac{\cos^2 x - 1}{1 - \cos x} = \dfrac{(1 - \cos x)(1 + \cos x)}{1 - \cos x} = 1 + \cos x$. Koreksi: **salah tanda!** $\cos^2 x - 1 = -(1 - \cos^2 x) = -(1 - \cos x)(1 + \cos x)$, sehingga hasil benar adalah $-(1 + \cos x) = -1 - \cos x$ (syarat $\cos x \neq 1$). Uji $x = \pi/2$: awal $= -1/1 = -1$, akhir $= -1 - 0 = -1$. Latihan: audit tiga contoh solusi serupa yang disiapkan dengan satu kesalahan spesifik masing-masing.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Berfokus pada penyederhanaan ekspresi; pembuktian klaim salah dibahas khusus pada Bab 15.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup latihan penyederhanaan sebelum beralih ke paket lengkap verifikasi identitas di Bab 15.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Hanya melihat apakah langkah terlihat lancar secara visual tanpa menguji satu titik angka.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Latihan verifikasi</h2></summary>
+<summary><h2>Bab 15: Latihan Terstruktur Verifikasi Identitas</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Identitas Fundamenal dan Teknik Verifikasi" (Bidang Matematika, cabang Trigonometri, kelompok 03. Identitas dan Persamaan Trigonometri). Isi bab bergerak melalui soal dua langkah; Soal tiga langkah; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan verifikasi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memuat bank latihan pembuktian identitas penuh — termasuk latihan memilah mana pernyataan yang benar-benar identitas dan mana pernyataan palsu yang wajib ditolak dengan contoh tandingan [S1][S2][S4].</p>
 
   <details>
-  <summary><h3>A. Soal dua langkah</h3></summary>
+  <summary><h3>A. Paket verifikasi satu ruas dasar dan menengah</h3></summary>
 
+  <p><strong>Catatan:</strong> Melatih disiplin pembuktian lurus beranotasi mulai dari ruas yang lebih kompleks.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal dua langkah secara tepat dalam rangkaian latihan verifikasi. Pada akhir subbab, pembaca sanggup membedakan soal dua langkah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan verifikasi.</p>
+  <p>Melatih disiplin pembuktian lurus beranotasi mulai dari ruas yang lebih kompleks.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal dua langkah dalam latihan verifikasi</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; dimensi hitung terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Menyediakan 5 soal satu ruas yang menguji kebalikan, hasil bagi, Pythagoras, dan pecah pecahan [S1][S2].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal dua langkah sebagaimana dirumuskan pakem cabang Trigonometri: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Istilah penyusunnya — soal dua langkah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan verifikasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Format wajib: satu baris satu langkah, anotasi aturan di sisi kanan, dan domain irisan di akhir bukti.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal dua langkah diringkas oleh pakem cabang berikut: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal dua langkah pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Langkah kerja: pilih ruas paling rumit, arahkan manipulasi ke himpunan fungsi ruas tujuan, dan tutup dengan `= Ruas Kanan`.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal dua langkah dari awal sampai akhir: rumusan soal, penerapan pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] pada soal dua langkah, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal dua langkah yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal dua langkah dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh soal: buktikan $\dfrac{1 - \sin^2 x}{\cos x} = \cos x$ (domain $\cos x \neq 0$). Bukti: $\frac{\cos^2 x}{\cos x}$ [Pythagoras] $= \cos x$ [pencoretan]. Latihan: buktikan (a) $\sec x \cos x - \cos^2 x = \sin^2 x$, (b) $\tan x (\csc x - \sin x) = \cos x$, (c) $\dfrac{\sec x}{\tan x} = \csc x$, (d) $\dfrac{1 + \cot^2 x}{\csc x} = \csc x$, (e) $\sin x \tan x + \cos x = \sec x$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan verifikasi. Ruang subbab berikutnya ("Soal tiga langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Seluruh latihan tidak memerlukan rumus jumlah sudut atau sudut ganda.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal dua langkah meletakkan bekal bagi seluruh rangkaian latihan verifikasi. Ke depan, hasilnya diteruskan ke "Soal tiga langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem perbandingan demi-sami-desa pada segitiga siku-siku; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal dua langkah sebagai bahan mentahnya.</p>
+  <p>Menguji penguasaan penuh Bab 7 dalam format soal bertahap.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada soal dua langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan verifikasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menyisipkan langkah memindahkan suku melintasi tanda '$=$' yang belum terbukti.</p>
   </details>
 
   <details>
-  <summary><h3>B. Soal tiga langkah</h3></summary>
+  <summary><h3>B. Paket verifikasi dua ruas dan bentuk sekawan</h3></summary>
 
+  <p><strong>Catatan:</strong> Melatih kemampuan menangani identitas simetris yang melibatkan pasangan sekawan $1 \pm \sin x$, $1 \pm \cos x$, dan $\sec x \pm 1$.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal tiga langkah secara tepat dalam rangkaian latihan verifikasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal tiga langkah tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Melatih kemampuan menangani identitas simetris yang melibatkan pasangan sekawan $1 \pm \sin x$, $1 \pm \cos x$, dan $\sec x \pm 1$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal tiga langkah dalam latihan verifikasi</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; kerangka kerja terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Menyajikan 4 soal verifikasi yang sangat cocok menggunakan metode dua ruas menuju bentuk perantara $M$ maupun pengalian sekawan [S2][S4].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal tiga langkah, dibaca persis dalam pakem cabang Trigonometri: perbandingan demi-sami-desa pada segitiga siku-siku. Pembaca dikenalkan pada kosakata pokoknya — soal tiga langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan verifikasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Target: temukan bentuk tengah $M$ murni dalam $\sin x$ dan $\cos x$, lalu susun ulang menjadi satu rantai lurus.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal tiga langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal tiga langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Langkah kerja: buat draf dua kolom terpisah untuk LHS dan RHS; pastikan keduanya berakhir pada bentuk aljabar identik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan verifikasi yang memuat soal tiga langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC diterapkan pada soal tiga langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal tiga langkah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal tiga langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh soal: buktikan $\dfrac{\csc x - 1}{\cot x} = \dfrac{\cot x}{\csc x + 1}$. Draf kiri: $\frac{(1 - \sin x)/\sin x}{\cos x/\sin x} = \frac{1 - \sin x}{\cos x}$. Draf kanan: $\frac{\cos x}{1 + \sin x} = \frac{\cos x(1 - \sin x)}{1 - \sin^2 x} = \frac{1 - \sin x}{\cos x}$. Sama di $M = \frac{1 - \sin x}{\cos x}$! Latihan: buktikan (a) $\dfrac{1}{1 - \cos x} + \dfrac{1}{1 + \cos x} = 2\csc^2 x$, (b) $\dfrac{\tan x + \sin x}{\tan x - \sin x} = \dfrac{\sec x + 1}{\sec x - 1}$, (c) $\dfrac{\sec x - \cos x}{\tan x} = \sin x$, (d) $\dfrac{\cot x - \tan x}{\cot x + \tan x} = \cos^2 x - \sin^2 x$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan verifikasi. Ruang subbab sebelumnya ("Soal dua langkah") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Sertakan pengecualian $\sin x = 0, \cos x = 0$, dan $\sin x = \pm 1$ pada contoh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal dua langkah" sebagai bekal masuk; tanpa bekal itu, soal tiga langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menguji integrasi Bab 6.B, Bab 8, dan Bab 9.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada soal tiga langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (persamaan sin x = a: x = (-1)^k arcsin a + k pi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menganggap selesai padahal ruas kiri berakhir di $\frac{1 - \sin x}{\cos x}$ dan ruas kanan berakhir di $\frac{\cos x}{1 + \sin x}$ tanpa langkah penyamaan.</p>
   </details>
 
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
+  <summary><h3>C. Paket verifikasi identitas kofungsi dan paritas</h3></summary>
 
+  <p><strong>Catatan:</strong> Menguji penggabungan transformasi sudut $(\pi/2 - x)$, $(-x)$, dan $(\pi - x)$ ke dalam bukti lengkap.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan verifikasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal campuran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menguji penggabungan transformasi sudut $(\pi/2 - x)$, $(-x)$, dan $(\pi - x)$ ke dalam bukti lengkap.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan verifikasi</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; dimensi hitung terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Menyajikan 4 soal yang menuntut ketelitian normalisasi sudut sebelum langkah aljabar utama [S1][S5].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal campuran, dibaca persis dalam pakem cabang Trigonometri: hukum kosinus, luas setengah bc sin A, dan Heron. Pembaca dikenalkan pada kosakata pokoknya — soal campuran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan verifikasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Langkah pertama wajib: ubah semua argumen menjadi $x$ menggunakan tabel Bab 12.B.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal campuran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal campuran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Langkah kerja: tandai sudut bukan-$x$, konversi fungsi dan tanda secara akurat, lalu lanjutkan pembuktian satu ruas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan verifikasi yang memuat soal campuran: diketahui dan ditanyakan ditulis lebih dulu, pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine diterapkan pada soal campuran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal campuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal campuran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh soal: buktikan $\sin(\pi/2 - x)\tan(-x) = -\sin x$. Bukti: $(\cos x)(-\tan x) = -\cos x \cdot \frac{\sin x}{\cos x} = -\sin x$ ($\cos x \neq 0$). Latihan: buktikan (a) $\cos(-x)\csc(\pi/2 - x) = 1$, (b) $\dfrac{\tan(\pi - x)}{\cot(\pi/2 - x)} = -1$, (c) $\sin^2(\pi/2 - x) + \cos^2(\pi - x) = 2\cos^2 x$, (d) $\sec(\pi/2 - x)\sin(-x) = -1$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan verifikasi. Ruang subbab sebelumnya ("Soal tiga langkah") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Semua sudut berada pada kelipatan $\pi/2$ dan $\pi$; sudut campuran seperti $\pi/3 + x$ berada di Buku 11.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal tiga langkah" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menguji penguasaan Bab 5 dan Bab 10.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada soal campuran ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengubah $\sin(\pi/2 - x)$ ke $\cos x$ namun lupa membalik tanda pada fungsi ganjil $\tan(-x)$.</p>
   </details>
 
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
+  <summary><h3>D. Soal memilah: identitas benar atau klaim palsu?</h3></summary>
 
+  <p><strong>Catatan:</strong> Melatih kewaspadaan kritis agar tidak menghabiskan waktu mencoba membuktikan pernyataan yang sebenarnya salah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan verifikasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pembahasan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Melatih kewaspadaan kritis agar tidak menghabiskan waktu mencoba membuktikan pernyataan yang sebenarnya salah.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan verifikasi</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; kerangka kerja terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Menyajikan campuran 6 pernyataan: 3 identitas sahih (wajib dibuktikan) dan 3 klaim palsu (wajib ditolak dengan satu contoh tandingan) [S4][S6].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pembahasan sebagaimana dirumuskan pakem cabang Trigonometri: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Pembaca dikenalkan pada kosakata pokoknya — pembahasan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan verifikasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Aturan keputusan: uji $x = \pi/6$ atau $\pi/3$ terlebih dahulu bila klaim terlihat mencurigakan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pembahasan diringkas oleh pakem cabang berikut: perbandingan demi-sami-desa pada segitiga siku-siku. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pembahasan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Langkah kerja: (1) uji satu sudut istimewa bukan nol; (2) bila tidak sama, langsung tulis 'Bukan identitas' dan sajikan hitung kedua ruasnya; (3) bila sama, lanjutkan bukti aljabar umum.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pembahasan dari awal sampai akhir: rumusan soal, penerapan pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat pada pembahasan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pembahasan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pembahasan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: uji $\tan^2 x + \cot^2 x = 2$. Pilih $x = \pi/6$: $(\frac{\sqrt{3}}{3})^2 + (\sqrt{3})^2 = \frac{1}{3} + 3 = \frac{10}{3} \neq 2$. Jadi **bukan identitas** (meski cocok di $x = \pi/4$!). Latihan: pilah dan tindak lanjuti: (a) $\sin x \sec x = \tan x$, (b) $\cos^2 x - \sin^2 x = 1$, (c) $\sec x + \csc x = \frac{1}{\cos x + \sin x}$, (d) $\csc^2 x - \cot^2 x = 1$, (e) $\tan(-x) = \tan x$, (f) $\frac{1 - \cos^2 x}{\sin x} = \sin x$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan verifikasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Mencatat langkah bukti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pernyataan (b) adalah persamaan bersyarat yang benar hanya di $x = k\pi$; untuk menolaknya sebagai identitas cukup satu titik seperti $x = \pi/2$.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat langkah bukti", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem radian = busur/jari-jari dan 360 derajat = 2 pi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pembahasan sebagai bahan mentahnya.</p>
+  <p>Menerapkan logika kritis Bab 1.A dan Bab 1.C dalam skenario nyata.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Memilih $x = \pi/4$ sebagai satu-satunya uji untuk $\tan^2 x + \cot^2 x = 2$ lalu menyimpulkan secara keliru bahwa itu identitas.</p>
   </details>
 
   <details>
-  <summary><h3>E. Mencatat langkah bukti</h3></summary>
+  <summary><h3>E. Latihan verifikasi berderajat empat dan enam</h3></summary>
 
+  <p><strong>Catatan:</strong> Menguji daya tahan aljabar dan kreativitas pemfaktoran pada identitas pangkat genap tinggi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat langkah bukti secara tepat dalam rangkaian latihan verifikasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat langkah bukti dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menguji daya tahan aljabar dan kreativitas pemfaktoran pada identitas pangkat genap tinggi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat langkah bukti dalam latihan verifikasi</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; dimensi hitung terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Menyajikan 3 soal penutup yang memadukan pemfaktoran selisih kuadrat, binomial, dan penambahan nol kreatif [S3][S5].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat langkah bukti sebagaimana dirumuskan pakem cabang Trigonometri: hukum kosinus, luas setengah bc sin A, dan Heron. Pembaca dikenalkan pada kosakata pokoknya — mencatat langkah bukti — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan verifikasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pola kunci: $\sec^4 x - \tan^4 x$, $\sin^4 x + \cos^4 x$, dan $\sin^6 x + \cos^6 x$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat langkah bukti diringkas oleh pakem cabang berikut: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat langkah bukti pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Langkah kerja: substitusi sementara $u = \sin^2 x, v = \cos^2 x$ (dengan $u + v = 1$) agar struktur aljabar mudah terlihat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat langkah bukti dari awal sampai akhir: rumusan soal, penerapan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah pada mencatat langkah bukti, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat langkah bukti yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat langkah bukti dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh soal: buktikan $\sin^4 x + 2\sin^2 x \cos^2 x + \cos^4 x = 1$. Bukti: faktorkan sebagai $(\sin^2 x + \cos^2 x)^2 = 1^2 = 1$. Latihan: buktikan (a) $\csc^4 x - \cot^4 x = 2\cot^2 x + 1$, (b) $\cos^4 x - \sin^4 x = 1 - 2\sin^2 x$, (c) $\tan^4 x + \tan^2 x = \sec^4 x - \sec^2 x$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan verifikasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak mengubah hasil ke bentuk sudut rangkap $\cos(2x)$ karena itu milik Buku 12.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, mencatat langkah bukti kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan verifikasi untuk dipakai pada bab berikutnya, "Soal cerita pembuktian klaim". Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat langkah bukti sebagai bahan mentahnya.</p>
+  <p>Menutup latihan murni pembuktian sebelum melangkah ke soal cerita dan aplikasi di Bab 16&ndash;17.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat langkah bukti rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan verifikasi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Langsung mengubah seluruh pangkat empat ke dalam $\sin x$ dan $\cos x$ tanpa mengenali faktor selisih kuadrat terlebih dahulu.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Soal cerita pembuktian klaim</h2></summary>
+<summary><h2>Bab 16: Soal Cerita Pembuktian Klaim Geometris dan Fisika Dasar</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Identitas Fundamenal dan Teknik Verifikasi" (Bidang Matematika, cabang Trigonometri, kelompok 03. Identitas dan Persamaan Trigonometri). Isi bab bergerak melalui membaca klaim; Memilih identitas; Memeriksa langkah; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita pembuktian klaim sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memperlihatkan bagaimana identitas fundamental digunakan untuk membuktikan klaim hubungan rumus dalam geometri bidang, kemiringan, dan fisika dasar tanpa bergantung pada angka tertentu [S1][S2][S5].</p>
 
   <details>
-  <summary><h3>A. Membaca klaim</h3></summary>
+  <summary><h3>A. Membuktikan konsistensi rumus proyeksi dan kemiringan</h3></summary>
 
+  <p><strong>Catatan:</strong> Menunjukkan bahwa dua rumus perhitungan tinggi atau kemiringan yang ditulis dengan fungsi berbeda sebenarnya identik secara matematis.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca klaim secara tepat dalam rangkaian soal cerita pembuktian klaim. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membaca klaim dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menunjukkan bahwa dua rumus perhitungan tinggi atau kemiringan yang ditulis dengan fungsi berbeda sebenarnya identik secara matematis.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca klaim dalam soal cerita pembuktian klaim</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dimensi hitung terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Membandingkan rumus tinggi menara $h_1 = r\sin\theta$ dan $h_2 = d\tan\theta$ dengan hubungan jarak mendatar $d = r\cos\theta$ melalui identitas hasil bagi [S1][S2].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membaca klaim dipahami mengikuti pakem cabang Trigonometri — lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Unsur istilah yang menyusunnya (membaca klaim) diurai lebih dulu, sebab kekeliruan pada soal cerita pembuktian klaim umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Hubungan geometris: $d = r\cos\theta$, $h = r\sin\theta$, sehingga $h/d = \tan\theta$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membaca klaim bertumpu pada pakem cabang ini: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membaca klaim dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Langkah pembuktian klaim: (1) definisikan besaran fisik konstan dan sudut $\theta \in (0, \pi/2)$; (2) substitusi satu rumus ke rumus lain; (3) terapkan identitas dasar sampai keduanya bertemu persis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita pembuktian klaim diambil kasus yang memuat membaca klaim, lalu membaca klaim dikerjakan mengikuti pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membaca klaim dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membaca klaim harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: seorang surveyor memakai $h = \dfrac{d}{\cot\theta}$ sementara surveyor kedua memakai $h = d\tan\theta$. Keduanya menghasilkan nilai identik untuk $\theta \in (0, \pi/2)$ karena $1/\cot\theta = \tan\theta$ (identitas kebalikan). Latihan: buktikan bahwa rumus panjang tali miring $L_1 = H\csc\theta$ dan $L_2 = \sqrt{H^2 + (H\cot\theta)^2}$ identik untuk $\theta \in (0, \pi/2)$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita pembuktian klaim dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memilih identitas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Membatasi sudut pada kuadran I sesuai konteks panjang fisik positif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca klaim meletakkan bekal bagi seluruh rangkaian soal cerita pembuktian klaim. Ke depan, hasilnya diteruskan ke "Memilih identitas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan soal cerita pembuktian klaim dengan pakem radian = busur/jari-jari dan 360 derajat = 2 pi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menghubungkan geometri terapan Buku 07 Bab 18 dengan pembuktian identitas Buku 10.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menguji dua atau tiga angka sudut lalu langsung mengklaim kedua rumus surveyor pasti selalu identik.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memilih identitas</h3></summary>
+  <summary><h3>B. Membuktikan kesetaraan dua rumus luas dan keliling segitiga</h3></summary>
 
+  <p><strong>Catatan:</strong> Menggunakan identitas hasil bagi dan Pythagoras untuk membuktikan bahwa beberapa variasi rumus luas segitiga siku-siku ekuivalen.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih identitas secara tepat dalam rangkaian soal cerita pembuktian klaim. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memilih identitas tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menggunakan identitas hasil bagi dan Pythagoras untuk membuktikan bahwa beberapa variasi rumus luas segitiga siku-siku ekuivalen.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memilih identitas dalam soal cerita pembuktian klaim</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; kerangka kerja terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Menurunkan kesetaraan $L = \frac{1}{2}a^2\tan\theta = \frac{1}{2}b^2\cot\theta = \frac{1}{2}c^2\sin\theta\cos\theta$ dari sisi alas $a = c\cos\theta$ dan tinggi $b = c\sin\theta$ [S2][S5].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memilih identitas, dibaca persis dalam pakem cabang Trigonometri: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Istilah penyusunnya — memilih identitas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita pembuktian klaim. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Tiga rumus luas ekuivalen pada segitiga siku-siku (hipotenusa $c$, sudut lancip $\theta$): $\frac{1}{2}a^2\tan\theta$, $\frac{1}{2}b^2\cot\theta$, dan $\frac{1}{2}c^2\sin\theta\cos\theta$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: radian = busur/jari-jari dan 360 derajat = 2 pi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memilih identitas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memilih identitas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Langkah bukti: substitusi $a = c\cos\theta$ dan $b = c\sin\theta$ ke masing-masing rumus lalu sederhanakan memakai $\tan\theta = \sin\theta/\cos\theta$ dan $\cot\theta = \cos\theta/\sin\theta$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita pembuktian klaim yang memuat memilih identitas: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi diterapkan pada memilih identitas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memilih identitas diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memilih identitas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: $\frac{1}{2}a^2\tan\theta = \frac{1}{2}(c^2\cos^2\theta)\frac{\sin\theta}{\cos\theta} = \frac{1}{2}c^2\sin\theta\cos\theta$. Uji segitiga $3$-$4$-$5$ ($a=4, b=3, c=5, \sin\theta=3/5, \cos\theta=4/5$): ketiga rumus memberi tepat $L = 6$. Latihan: buktikan kesetaraan rumus keliling $K = c(1 + \sin\theta + \cos\theta) = a(\sec\theta + \tan\theta + 1)$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita pembuktian klaim. Ruang subbab sebelumnya ("Membaca klaim") dan subbab berikutnya ("Memeriksa langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Khusus untuk segitiga siku-siku; aturan sinus dan kosinus untuk segitiga sembarang berada di Rumpun 04.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca klaim" sebagai bekal masuk; tanpa bekal itu, memilih identitas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memperlihatkan kegunaan identitas untuk mengonfirmasi konsistensi rumus rekayasa.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memilih identitas ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (radian = busur/jari-jari dan 360 derajat = 2 pi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menganggap $\frac{1}{2}c^2\sin\theta\cos\theta$ memerlukan sudut ganda padahal cukup dibiarkan dalam bentuk hasil kali.</p>
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa langkah</h3></summary>
+  <summary><h3>C. Klaim energi dan komponen vektor pada bidang miring</h3></summary>
 
+  <p><strong>Catatan:</strong> Membuktikan bahwa jumlah kuadrat komponen normal dan komponen sejajar gaya berat pada bidang miring selalu sama dengan kuadrat gaya berat total.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa langkah secara tepat dalam rangkaian soal cerita pembuktian klaim. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa langkah — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membuktikan bahwa jumlah kuadrat komponen normal dan komponen sejajar gaya berat pada bidang miring selalu sama dengan kuadrat gaya berat total.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa langkah dalam soal cerita pembuktian klaim</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dimensi hitung terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Menggunakan $\sin^2\theta + \cos^2\theta = 1$ untuk menunjukkan $(mg\sin\theta)^2 + (mg\cos\theta)^2 = (mg)^2$ tanpa bergantung pada sudut kemiringan $\theta$ [S1][S5].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa langkah, dibaca persis dalam pakem cabang Trigonometri: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Pembaca dikenalkan pada kosakata pokoknya — memeriksa langkah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita pembuktian klaim, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Komponen gaya: $W_{\parallel} = W\sin\theta$, $W_{\perp} = W\cos\theta$. Invarian: $W_{\parallel}^2 + W_{\perp}^2 = W^2$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum kosinus, luas setengah bc sin A, dan Heron. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa langkah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa langkah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Langkah pembuktian: (1) kuadratkan kedua komponen; (2) tarik faktor sekutu $W^2$; (3) terapkan $\sin^2\theta + \cos^2\theta = 1$; (4) tarik kesimpulan independensi terhadap sudut $\theta$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita pembuktian klaim yang memuat memeriksa langkah: diketahui dan ditanyakan ditulis lebih dulu, pakem perbandingan demi-sami-desa pada segitiga siku-siku diterapkan pada memeriksa langkah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa langkah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa langkah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: untuk balok $W = 50\text{ N}$ pada bidang miring $\theta = 30^\circ$, $W_{\parallel} = 25\text{ N}$ dan $W_{\perp} = 25\sqrt{3}\text{ N}$. Jumlah kuadrat: $625 + 1875 = 2500 = 50^2$. Pada $\theta = 60^\circ$, hasilnya tetap $2500$. Latihan: buktikan bahwa rasio gaya sejajar terhadap gaya normal hanya bergantung pada $\tan\theta$ dan bebas dari massa $m$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita pembuktian klaim. Ruang subbab sebelumnya ("Memilih identitas") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Hanya memanfaatkan aljabar vektor komponen ortogonal; dinamika gesekan lanjutan dibahas pada Bidang 03 (Fisika).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih identitas" sebagai bekal masuk; tanpa bekal itu, memeriksa langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memberikan contoh fisik paling konkret mengapa identitas Pythagoras melambangkan kekekalan magnitudo.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa langkah ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hukum kosinus, luas setengah bc sin A, dan Heron); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menjumlahkan langsung $W\sin\theta + W\cos\theta$ dan menyamakannya dengan $W$.</p>
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Membantah klaim penyederhanaan keliru dalam laporan teknis</h3></summary>
 
+  <p><strong>Catatan:</strong> Melatih posisi sebagai pemeriksa yang menguji dan menyanggah rumus pintas yang keliru memakai contoh tandingan numerik.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian soal cerita pembuktian klaim. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Melatih posisi sebagai pemeriksa yang menguji dan menyanggah rumus pintas yang keliru memakai contoh tandingan numerik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam soal cerita pembuktian klaim</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; kerangka kerja terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Menunjukkan kasus klaim palsu seperti mengira faktor daya total $\sqrt{\cos^2\phi + \sin^2\phi} = \cos\phi + \sin\phi$ yang melebihi $100\%$ [S4][S6].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita pembuktian klaim. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pengecekan batas fisik: untuk setiap $\phi \in (0, \pi/2)$, $\cos\phi + \sin\phi \gt 1$ (misal di $\phi = \pi/4$ bernilai $\sqrt{2} \approx 1{,}414$).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Langkah bantahan: (1) pilih satu sudut operasi wajar seperti $\phi = 45^\circ$ atau $30^\circ$; (2) hitung rumus asli vs rumus klaim; (3) tunjukkan kontradiksi angkanya beserta alasan matematisnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita pembuktian klaim yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem perbandingan demi-sami-desa pada segitiga siku-siku diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: jika seorang analis mengganti faktor koreksi $\sqrt{1 - \cos^2\phi}$ dengan $1 - \cos\phi$ pada $\phi = 60^\circ$: nilai benar $\sin(60^\circ) = \sqrt{3}/2 \approx 0{,}866$, sedangkan rumus pintas memberi $1 - 0{,}5 = 0{,}500$ (galat $-42{,}3\%$!). Latihan: bantah klaim bahwa $\sec\theta - \tan\theta = 1 - \sin\theta$ dengan memilih satu sudut uji yang jelas.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita pembuktian klaim. Ruang subbab sebelumnya ("Memeriksa langkah") dan subbab berikutnya ("Menyederhanakan kedua ruas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tidak masuk ke teori rangkaian listrik arus bolak-balik; fokus pada pembuktian/bantahan rumus trigonometri.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa langkah" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyederhanakan kedua ruas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Mengubah teknik contoh tandingan Bab 1.C menjadi keterampilan audit dokumen teknis.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Memakai sudut ekstrem $0^\circ$ yang membuat kedua rumus kebetulan sama ($0 = 0$) sehingga galat lolos.</p>
   </details>
 
   <details>
-  <summary><h3>E. Menyederhanakan kedua ruas</h3></summary>
+  <summary><h3>E. Menyederhanakan rumus jarak tempuh berparameter sudut</h3></summary>
 
+  <p><strong>Catatan:</strong> Merampingkan formula teknis yang memuat banyak rasio resiprokal menjadi satu fungsi tunggal sebelum evaluasi angka.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyederhanakan kedua ruas secara tepat dalam rangkaian soal cerita pembuktian klaim. Pada akhir subbab, pembaca sanggup membedakan menyederhanakan kedua ruas dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita pembuktian klaim.</p>
+  <p>Merampingkan formula teknis yang memuat banyak rasio resiprokal menjadi satu fungsi tunggal sebelum evaluasi angka.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyederhanakan kedua ruas dalam soal cerita pembuktian klaim</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <p>Memperlihatkan bagaimana penyederhanaan analitik mengurangi operasi pembagian dan memperkecil kesalahan pembulatan numerik [S3][S4].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyederhanakan kedua ruas dipahami mengikuti pakem cabang Trigonometri — persamaan sin x = a: x = (-1)^k arcsin a + k pi. Unsur istilah yang menyusunnya (menyederhanakan kedua ruas) diurai lebih dulu, sebab kekeliruan pada soal cerita pembuktian klaim umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Contoh rumus: $d(\theta) = L\left(\dfrac{1 + \tan^2\theta}{\sec\theta}\right)$ direduksi menjadi $L\sec\theta$ untuk $\theta \in (0, \pi/2)$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyederhanakan kedua ruas bertumpu pada pakem cabang ini: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyederhanakan kedua ruas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Langkah kerja: (1) sederhanakan faktor trigonometri menggunakan identitas dasar; (2) nyatakan syarat sudut; (3) bandingkan jumlah operasi aritmetika sebelum dan sesudah penyederhanaan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita pembuktian klaim diambil kasus yang memuat menyederhanakan kedua ruas, lalu menyederhanakan kedua ruas dikerjakan mengikuti pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyederhanakan kedua ruas dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyederhanakan kedua ruas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: rumus awal $L\frac{1+\tan^2\theta}{\sec\theta}$ membutuhkan 5 operasi ($\tan$, kuadrat, tambah 1, $\sec$, bagi). Dengan identitas $1 + \tan^2\theta = \sec^2\theta$, rumus turun menjadi $L\sec\theta$ (hanya 2 operasi). Pada $\theta = 60^\circ, L = 10$, keduanya memberi tepat $20$. Latihan: sederhanakan rumus waktu tempuh $t(\theta) = \dfrac{H}{v}\left(\csc\theta - \cot\theta\cos\theta\right)$ menjadi satu suku tunggal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita pembuktian klaim. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa kesetaraan bentuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembahasan turunan untuk mencari sudut minimum berada di mata kuliah Kalkulus.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menyederhanakan kedua ruas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kesetaraan bentuk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan soal cerita pembuktian klaim dengan pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menunjukkan manfaat komputasi langsung dari keterampilan Bab 6 dan Bab 9.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada menyederhanakan kedua ruas, kekeliruan khas pembaca adalah tertukar antara menyederhanakan kedua ruas dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa kesetaraan bentuk</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kesetaraan bentuk secara tepat dalam rangkaian soal cerita pembuktian klaim. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa kesetaraan bentuk dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kesetaraan bentuk dalam soal cerita pembuktian klaim</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa kesetaraan bentuk dipahami mengikuti pakem cabang Trigonometri — vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Istilah penyusunnya — memeriksa kesetaraan bentuk — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita pembuktian klaim. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa kesetaraan bentuk bertumpu pada pakem cabang ini: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa kesetaraan bentuk dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita pembuktian klaim diambil kasus yang memuat memeriksa kesetaraan bentuk, lalu memeriksa kesetaraan bentuk dikerjakan mengikuti pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa kesetaraan bentuk dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa kesetaraan bentuk harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita pembuktian klaim. Ruang subbab sebelumnya ("Menyederhanakan kedua ruas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyederhanakan kedua ruas" sebagai bekal masuk; tanpa bekal itu, memeriksa kesetaraan bentuk kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita pembuktian klaim untuk dipakai pada bab berikutnya, "Menaksir kesetaraan bentuk". Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan soal cerita pembuktian klaim dengan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa kesetaraan bentuk, kekeliruan khas pembaca adalah tertukar antara memeriksa kesetaraan bentuk dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Langsung memasukkan angka desimal ke rumus mentah yang belum disederhanakan sehingga terjadi penumpukan pembulatan.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: Menaksir kesetaraan bentuk</h2></summary>
+<summary><h2>Bab 17: Menaksir Kesetaraan Bentuk Secara Numerik dan Grafik</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Identitas Fundamenal dan Teknik Verifikasi" (Bidang Matematika, cabang Trigonometri, kelompok 03. Identitas dan Persamaan Trigonometri). Isi bab bergerak melalui dua bentuk berbeda tampilan; Contoh uji satu sudut; Memeriksa hasil sama; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menaksir kesetaraan bentuk sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini melatih cara memanfaatkan tabel nilai numerik serta tumpang-tindih grafik sebagai uji kewajaran awal (*sanity check*) sebelum dan sesudah pembuktian simbolik dilakukan [S1][S4][S6].</p>
 
   <details>
-  <summary><h3>A. Dua bentuk berbeda tampilan</h3></summary>
+  <summary><h3>A. Uji tabel tiga sudut acak di kuadran berbeda</h3></summary>
 
+  <p><strong>Catatan:</strong> Menyusun protokol pengujian numerik cepat pada tiga sudut tidak istimewa dan lintas kuadran guna menghindari kebetulan titik tunggal.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dua bentuk berbeda tampilan secara tepat dalam rangkaian menaksir kesetaraan bentuk. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok dua bentuk berbeda tampilan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyusun protokol pengujian numerik cepat pada tiga sudut tidak istimewa dan lintas kuadran guna menghindari kebetulan titik tunggal.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok dua bentuk berbeda tampilan dalam menaksir kesetaraan bentuk</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Memilih sudut uji seperti $x = 0{,}5;\; 2{,}1;\; 4{,}0$ rad (kuadran I, II, III) untuk membandingkan nilai ruas kiri dan ruas kanan hingga empat desimal [S4][S6].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: dua bentuk berbeda tampilan dipahami mengikuti pakem cabang Trigonometri — persamaan sin x = a: x = (-1)^k arcsin a + k pi. Istilah penyusunnya — dua bentuk berbeda tampilan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir kesetaraan bentuk. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Kriteria konsistensi numerik: $|f(x_i) - g(x_i)| \lt 10^{-4}$ pada seluruh titik uji di dalam domain.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada dua bentuk berbeda tampilan bertumpu pada pakem cabang ini: radian = busur/jari-jari dan 360 derajat = 2 pi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal dua bentuk berbeda tampilan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Langkah kerja: (1) pastikan kalkulator/skrip dalam mode radian; (2) hindari sudut $0, \pi/4, \pi/2, \pi$; (3) evaluasi $f(x_i)$ dan $g(x_i)$ secara terpisah lalu catat selisih mutlaknya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir kesetaraan bentuk diambil kasus yang memuat dua bentuk berbeda tampilan, lalu dua bentuk berbeda tampilan dikerjakan mengikuti pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data dua bentuk berbeda tampilan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga dua bentuk berbeda tampilan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: uji apakah $\sqrt{1 - \cos^2 x}$ setara dengan $\sin x$. Pada $x = 0{,}5$ rad (kuadran I): keduanya $+0{,}4794$. Pada $x = 4{,}0$ rad (kuadran III): $\sqrt{1 - \cos^2(4)} \approx +0{,}7568$, sedangkan $\sin(4) \approx -0{,}7568$ (selisih $1{,}5136$!). Kuadran III langsung membongkar kesalahan hilangnya tanda mutlak! Latihan: jalankan uji tiga sudut untuk memeriksa klaim $\dfrac{1}{\sec x - \tan x} = \sec x + \tan x$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir kesetaraan bentuk. Ruang subbab berikutnya ("Contoh uji satu sudut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Uji tiga sudut tetap bukan bukti matematis formal; ia berfungsi sebagai alat deteksi awal yang sangat kuat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, dua bentuk berbeda tampilan meletakkan bekal bagi seluruh rangkaian menaksir kesetaraan bentuk. Ke depan, hasilnya diteruskan ke "Contoh uji satu sudut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan menaksir kesetaraan bentuk dengan pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Mengembangkan uji contoh tandingan tunggal (Bab 1.C) menjadi protokol kuadran lengkap.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada dua bentuk berbeda tampilan, kekeliruan khas pembaca adalah tertukar antara dua bentuk berbeda tampilan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Hanya memilih sudut kuadran I sehingga gagal mendeteksi kesalahan tanda di kuadran II, III, atau IV.</p>
   </details>
 
   <details>
-  <summary><h3>B. Contoh uji satu sudut</h3></summary>
+  <summary><h3>B. Overlay grafik dua ruas untuk mendeteksi ketidaksetaraan</h3></summary>
 
+  <p><strong>Catatan:</strong> Menggunakan perangkat grafik (Desmos/GeoGebra/Python) untuk memplot ruas kiri dan ruas kanan secara bersamaan dan memeriksa apakah keduanya berimpit sempurna.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh uji satu sudut secara tepat dalam rangkaian menaksir kesetaraan bentuk. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh uji satu sudut dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menggunakan perangkat grafik (Desmos/GeoGebra/Python) untuk memplot ruas kiri dan ruas kanan secara bersamaan dan memeriksa apakah keduanya berimpit sempurna.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh uji satu sudut dalam menaksir kesetaraan bentuk</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; kerangka kerja terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Menjelaskan bahwa bila ada selisih kecil yang terlihat sebagai dua kurva terpisah, klaim pasti bukan identitas; namun bila berimpit sempurna tetap wajib dibuktikan aljabar [S1][S4].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh uji satu sudut, dibaca persis dalam pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Istilah penyusunnya — contoh uji satu sudut — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir kesetaraan bentuk. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Metode selisih: plot $h(x) = f(x) - g(x)$. Untuk identitas sahih, grafik $h(x)$ berupa garis mendatar $y = 0$ (berlubang di titik pengecualian domain).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh uji satu sudut.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh uji satu sudut, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Langkah overlay: (1) plot $y_1 = \text{LHS}$ dengan garis tebal dan $y_2 = \text{RHS}$ dengan garis putus-putus warna kontras; (2) atau plot $y_3 = \text{LHS} - \text{RHS}$ dan perbesar skala $y$ ke $[-0{,}1, 0{,}1]$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir kesetaraan bentuk yang memuat contoh uji satu sudut: diketahui dan ditanyakan ditulis lebih dulu, pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d diterapkan pada contoh uji satu sudut baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh uji satu sudut diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh uji satu sudut, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: memplot $y = \tan x \cot x - 1$ menghasilkan garis datar tepat di $y = 0$ dengan lubang tak terdefinisi di setiap kelipatan $\pi/2$. Sebaliknya, memplot $y = \sin(2x) - 2\sin x$ langsung menampilkan gelombang berosilasi hingga $\pm 3{,}5$, membuktikan bukan identitas. Latihan: prediksi tampilan grafik selisih $h(x) = \sec^2 x - \tan^2 x - 1$ beserta lubang domainnya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir kesetaraan bentuk dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Dua bentuk berbeda tampilan") dan subbab berikutnya ("Memeriksa hasil sama") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kesalahan pembulatan perangkat lunak dapat menampilkan derau mikro ($\sim 10^{-15}$) di sekitar $y = 0$; itu bukan kegagalan identitas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dua bentuk berbeda tampilan" sebagai bekal masuk; tanpa bekal itu, contoh uji satu sudut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil sama", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem perbandingan demi-sami-desa pada segitiga siku-siku dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menghubungkan keterampilan membaca grafik Buku 06&ndash;07 dengan verifikasi identitas Buku 10.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh uji satu sudut ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mempercayai plot beresolusi rendah pada jendela besar sebagai bukti sahih padahal ada selisih $0{,}01$ yang tak tampak.</p>
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil sama</h3></summary>
+  <summary><h3>C. Mengenali identitas hampir sama yang menipu secara visual</h3></summary>
 
+  <p><strong>Catatan:</strong> Menganalisis pasangan ekspresi yang nilainya berdekatan untuk sudut kecil ($x \approx 0$), namun sebenarnya bukan identitas.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil sama secara tepat dalam rangkaian menaksir kesetaraan bentuk. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil sama dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir kesetaraan bentuk.</p>
+  <p>Menganalisis pasangan ekspresi yang nilainya berdekatan untuk sudut kecil ($x \approx 0$), namun sebenarnya bukan identitas.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil sama dalam menaksir kesetaraan bentuk</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Membandingkan $\tan x$ vs $\sin x$ (sama-sama $\approx x$ di dekat $0$) dan $1 - \cos x$ vs $\frac{1}{2}x^2$ agar pembaca tidak tertipu kesamaan lokal [S5][S6].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil sama, dibaca persis dalam pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Unsur istilah yang menyusunnya (memeriksa hasil sama) diurai lebih dulu, sebab kekeliruan pada menaksir kesetaraan bentuk umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Contoh selisih sudut kecil: pada $x = 0{,}1$ rad, $\sin(0{,}1) \approx 0{,}0998$ dan $\tan(0{,}1) \approx 0{,}1003$ (selisih hanya $0{,}0005$!). Pada $x = 1{,}0$ rad, $\sin(1) \approx 0{,}8415$ sedangkan $\tan(1) \approx 1{,}5574$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil sama.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil sama, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Langkah antisipasi: selalu masukkan minimal satu sudut besar (misal $x \in [1{,}0, 2{,}5]$ rad) saat melakukan uji numerik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir kesetaraan bentuk yang memuat memeriksa hasil sama: diketahui dan ditanyakan ditulis lebih dulu, pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat diterapkan pada memeriksa hasil sama baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil sama diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil sama, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: membandingkan $\sin x$ dan $\tan x$ hanya pada jendela $[-0{,}2, 0{,}2]$ membuatnya tampak identik. Memperlebar jendela ke $[-1{,}4, 1{,}4]$ langsung menampakkan perbedaan mencolok. Latihan: uji numerik $\cos x$ vs $1 - x^2/2$ pada $x = 0{,}1$ dan $x = 1{,}2$ rad.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir kesetaraan bentuk. Ruang subbab sebelumnya ("Contoh uji satu sudut") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Aproksimasi Taylor/Maclaurin berada di ranah Kalkulus; di sini cukup ditunjukkan sebagai peringatan terhadap kesamaan lokal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh uji satu sudut" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil sama kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem radian = busur/jari-jari dan 360 derajat = 2 pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melindungi pembaca dari kesimpulan prematur saat menggunakan kalkulator pada sudut kecil.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menarik kesimpulan dua fungsi identik hanya karena plot di $[-0{,}5, 0{,}5]$ tampak berimpit.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
+  <summary><h3>D. Menaksir galat pembulatan kalkulator dalam verifikasi numerik</h3></summary>
 
+  <p><strong>Catatan:</strong> Membedakan selisih nyata akibat identitas salah dari derau *floating-point* bernilai sangat kecil ($10^{-16}$ hingga $10^{-14}$).</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian menaksir kesetaraan bentuk. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membedakan selisih nyata akibat identitas salah dari derau *floating-point* bernilai sangat kecil ($10^{-16}$ hingga $10^{-14}$).</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam menaksir kesetaraan bentuk</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Menunjukkan mengapa evaluasi $\sin^2(1{,}2) + \cos^2(1{,}2) - 1$ di komputer bisa bernilai `1.11e-16` namun tetap merupakan identitas sejati [S4][S6].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat, dibaca persis dalam pakem cabang Trigonometri: radian = busur/jari-jari dan 360 derajat = 2 pi. Istilah penyusunnya — mencatat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir kesetaraan bentuk. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Ambang toleransi praktis: selisih $|f(x) - g(x)| \le 10^{-12}$ biasanya berasal dari presisi biner; selisih $\ge 10^{-6}$ wajib dicurigai sebagai galat identitas atau salah ketik tanda.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Langkah pemeriksaan: jika selisih berada di kisaran $10^{-15}$, ulangi dengan bentuk eksak pecahan/akar sudut istimewa (misal $x = \pi/6$) untuk konfirmasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir kesetaraan bentuk yang memuat mencatat: diketahui dan ditanyakan ditulis lebih dulu, pakem perbandingan demi-sami-desa pada segitiga siku-siku diterapkan pada mencatat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: di IEEE 754 presisi ganda, $\tan(\pi/4) - 1 = -1{,}11 \times 10^{-16}$ karena nilai $\pi/4$ biner terpotong di bit ke-53. Sebaliknya, pada klaim salah $\sec(1) - 1/\sin(1) \approx 0{,}6624$, selisihnya ratusan triliun kali lebih besar dari derau mesin! Latihan: tafsirkan dua keluaran selisih numerik: `2.22e-16` vs `0.0045`.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir kesetaraan bentuk. Ruang subbab sebelumnya ("Memeriksa hasil sama") dan subbab berikutnya ("Memeriksa kesetaraan bentuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada literasi numerik pengguna kalkulator/Python; tidak membahas struktur internal IEEE 754 secara mendalam.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil sama" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kesetaraan bentuk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menyelaraskan peringatan presisi komputasi Buku 07 Bab 11.D ke dalam pengujian identitas.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Menolak identitas sahih hanya karena komputer menampilkan `1.11e-16` alih-alih angka `0` murni.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa kesetaraan bentuk</h3></summary>
+  <summary><h3>E. Alur kerja terpadu: taksir, buktikan, lalu uji balik</h3></summary>
 
+  <p><strong>Catatan:</strong> Menyatukan uji numerik/grafik dengan pembuktian aljabar dalam satu siklus verifikasi yang cepat dan tahan kesalahan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kesetaraan bentuk secara tepat dalam rangkaian menaksir kesetaraan bentuk. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa kesetaraan bentuk tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menyatukan uji numerik/grafik dengan pembuktian aljabar dalam satu siklus verifikasi yang cepat dan tahan kesalahan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kesetaraan bentuk dalam menaksir kesetaraan bentuk</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dimensi hitung terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Menetapkan alur 3 tahap: (1) Taksir numerik di 2&ndash;3 sudut kuadran berbeda; (2) Buktikan secara aljabar ketat bila lolos taksiran; (3) Uji satu titik akhir serta domain pengecualian [S1][S4].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa kesetaraan bentuk dipahami mengikuti pakem cabang Trigonometri — radian = busur/jari-jari dan 360 derajat = 2 pi. Pembaca dikenalkan pada kosakata pokoknya — memeriksa kesetaraan bentuk — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir kesetaraan bentuk, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Siklus 3 tahap: Taksir $\to$ Buktikan (atau Sanggah) $\to$ Verifikasi Domain.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa kesetaraan bentuk bertumpu pada pakem cabang ini: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa kesetaraan bentuk dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Langkah kerja: jangan langsung membuktikan klaim asing tanpa taksiran; jangan berhenti di taksiran tanpa pembuktian aljabar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir kesetaraan bentuk diambil kasus yang memuat memeriksa kesetaraan bentuk, lalu memeriksa kesetaraan bentuk dikerjakan mengikuti pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa kesetaraan bentuk dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa kesetaraan bentuk harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: dihadapi klaim $\dfrac{1 - \tan^2 x}{1 + \tan^2 x} = 1 - 2\sin^2 x$. Tahap 1 (taksir di $x = \pi/6$): LHS $= (1 - 1/3)/(1 + 1/3) = (2/3)/(4/3) = 1/2$; RHS $= 1 - 2(1/4) = 1/2$ (lolos!). Tahap 2 (bukti): ubah $\tan^2 x$ ke $\sin^2 x/\cos^2 x$, kalikan $\cos^2 x$ atas-bawah memberi $\cos^2 x - \sin^2 x = (1 - \sin^2 x) - \sin^2 x = 1 - 2\sin^2 x$. Tahap 3 (domain): $x \neq \pi/2 + k\pi$. Latihan: terapkan siklus 3 tahap pada klaim $\dfrac{\cot^2 x - 1}{\cot^2 x + 1} = 2\cos^2 x - 1$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir kesetaraan bentuk dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tetap menjaga batas buku: tidak mengubah $1 - 2\sin^2 x$ menjadi $\cos(2x)$ (ranah Buku 12).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, memeriksa kesetaraan bentuk kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menaksir kesetaraan bentuk untuk dipakai pada bab berikutnya, "Identitas dan ketelitian simbol". Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan menaksir kesetaraan bentuk dengan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Menjadi jembatan menuju pembahasan disiplin simbol pada Bab 18.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Langsung mengerjakan pembuktian 10 baris pada soal salah ketik yang sebenarnya bisa gugur dalam 5 detik uji numerik.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Identitas dan ketelitian simbol</h2></summary>
+<summary><h2>Bab 18: Identitas dan Ketelitian Simbol Matematis</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Identitas Fundamenal dan Teknik Verifikasi" (Bidang Matematika, cabang Trigonometri, kelompok 03. Identitas dan Persamaan Trigonometri). Isi bab bergerak melalui penulisan tanda kurung; Contoh pangkat pada fungsi; Memeriksa salah tafsir; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan identitas dan ketelitian simbol sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini memusatkan perhatian pada kualitas penulisan bukti: kejelasan notasi, penghematan kurung yang tepat, keterbacaan domain pada setiap transisi, serta pemeliharaan presisi eksak tanpa pembulatan dini [S1][S2][S6].</p>
 
   <details>
-  <summary><h3>A. Penulisan tanda kurung</h3></summary>
+  <summary><h3>A. Disiplin tanda kurung dan prioritas operasi trigonometri</h3></summary>
 
+  <p><strong>Catatan:</strong> Mencegah ambiguitas penulisan antara $\sin(x) + 1$ dan $\sin(x + 1)$, atau $-\cos^2 x$ dan $(-\cos x)^2$.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penulisan tanda kurung secara tepat dalam rangkaian identitas dan ketelitian simbol. Pada akhir subbab, pembaca sanggup membedakan penulisan tanda kurung dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam identitas dan ketelitian simbol.</p>
+  <p>Mencegah ambiguitas penulisan antara $\sin(x) + 1$ dan $\sin(x + 1)$, atau $-\cos^2 x$ dan $(-\cos x)^2$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok penulisan tanda kurung dalam identitas dan ketelitian simbol</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; dimensi hitung terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Menjelaskan bahwa $-\cos^2 x = -(\cos x)^2$ (selalu $\le 0$), sedangkan $(-\cos x)^2 = \cos^2 x$ (selalu $\ge 0$) [S1][S6].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah penulisan tanda kurung, dibaca persis dalam pakem cabang Trigonometri: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Istilah penyusunnya — penulisan tanda kurung — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam identitas dan ketelitian simbol. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Prioritas standar: (1) Argumen dalam kurung; (2) Pangkat fungsi $\sin^2 x$; (3) Perkalian/pembagian; (4) Tanda minus depan dan penjumlahan/pengurangan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks penulisan tanda kurung.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada penulisan tanda kurung, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Langkah pemeriksaan: gunakan tanda kurung eksplisit setiap kali argumen memiliki dua suku atau setiap kali suku negatif dipangkatkan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang identitas dan ketelitian simbol yang memuat penulisan tanda kurung: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] diterapkan pada penulisan tanda kurung baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada penulisan tanda kurung diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada penulisan tanda kurung, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: pada $x = 0$, $-\cos^2(0) = -(1)^2 = -1$, sedangkan $(-\cos 0)^2 = (-1)^2 = +1$. Pada $\sin x + 1$, tanpa kurung berarti $(\sin x) + 1$, bukan $\sin(x + 1)$. Latihan: sisipkan tanda kurung yang memperjelas urutan operasi pada lima ekspresi campuran tanpa mengubah nilainya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini identitas dan ketelitian simbol dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh pangkat pada fungsi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada notasi cetak dan tulisan tangan matematika standar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, penulisan tanda kurung meletakkan bekal bagi seluruh rangkaian identitas dan ketelitian simbol. Ke depan, hasilnya diteruskan ke "Contoh pangkat pada fungsi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melengkapi pencegahan salah notasi Bab 13.E dengan kaidah positif penulisan rapi.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada penulisan tanda kurung ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (persamaan sin x = a: x = (-1)^k arcsin a + k pi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Menulis `-sin^2 x` ketika yang dimaksud adalah `(-sin x)^2`, sehingga salah mengganti tanda negatif.</p>
   </details>
 
   <details>
-  <summary><h3>B. Contoh pangkat pada fungsi</h3></summary>
+  <summary><h3>B. Menjaga variabel argumen yang seragam sepanjang bukti</h3></summary>
 
+  <p><strong>Catatan:</strong> Menghindari kesalahan menghilangkan variabel (`sin`, `cos`) atau mencampur dua nama variabel berbeda (`x` dan `$\theta$`) dalam satu rantai bukti.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pangkat pada fungsi secara tepat dalam rangkaian identitas dan ketelitian simbol. Pada akhir subbab, pembaca sanggup membedakan contoh pangkat pada fungsi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam identitas dan ketelitian simbol.</p>
+  <p>Menghindari kesalahan menghilangkan variabel (`sin`, `cos`) atau mencampur dua nama variabel berbeda (`x` dan `$\theta$`) dalam satu rantai bukti.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pangkat pada fungsi dalam identitas dan ketelitian simbol</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; kerangka kerja terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <p>Menjelaskan mengapa setiap baris yang mengganti $\sin x$ menjadi sekadar `s` hanya boleh dilakukan di kertas buram atau setelah mendeklarasikan substitusi eksplisit `Misalkan s = sin x` [S2][S4].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh pangkat pada fungsi, dibaca persis dalam pakem cabang Trigonometri: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Unsur istilah yang menyusunnya (contoh pangkat pada fungsi) diurai lebih dulu, sebab kekeliruan pada identitas dan ketelitian simbol umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Konvensi penulisan bersih: deklarasikan simbol singkatan secara eksplisit di awal bukti jika ingin menggunakannya, lalu kembalikan ke simbol asli di baris kesimpulan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh pangkat pada fungsi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh pangkat pada fungsi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Langkah audit tulisan: baca seluruh baris bukti dan pastikan tidak ada kata `sin`, `cos`, `tan` yang berdiri tanpa argumen sudut di belakangnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang identitas dan ketelitian simbol yang memuat contoh pangkat pada fungsi: diketahui dan ditanyakan ditulis lebih dulu, pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC diterapkan pada contoh pangkat pada fungsi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh pangkat pada fungsi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh pangkat pada fungsi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: menulis `Misalkan s = sin x dan c = cos x. Maka (1 - c^2)/s = s^2/s = s = sin x (syarat sin x != 0)` jauh lebih sahih dan rapi daripada menulis `(1 - cos^2)/sin = sin`. Latihan: rapikan sebuah bukti singkat yang kehilangan argumen variabel di tiga baris pertengahan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam identitas dan ketelitian simbol. Ruang subbab sebelumnya ("Penulisan tanda kurung") dan subbab berikutnya ("Memeriksa salah tafsir") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penggunaan variabel sudut Yunani ($\alpha, \beta, \theta$) sepenuhnya setara selama konsisten dalam satu bukti.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Penulisan tanda kurung" sebagai bekal masuk; tanpa bekal itu, contoh pangkat pada fungsi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa salah tafsir", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem hukum kosinus, luas setengah bc sin A, dan Heron dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Menjaga kualitas komunikasi matematis yang memenuhi standar buku teks dan jurnal.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh pangkat pada fungsi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mencampur `x` di ruas kiri dan `$\theta$` di ruas kanan dalam satu pernyataan identitas.</p>
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa salah tafsir</h3></summary>
+  <summary><h3>C. Ketelitian penulisan notasi kuadrat, invers, dan kebalikan</h3></summary>
 
+  <p><strong>Catatan:</strong> Membedakan secara tegas tiga arti penulisan eksponen pada nama fungsi trigonometri.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa salah tafsir secara tepat dalam rangkaian identitas dan ketelitian simbol. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa salah tafsir — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membedakan secara tegas tiga arti penulisan eksponen pada nama fungsi trigonometri.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa salah tafsir dalam identitas dan ketelitian simbol</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; dimensi hitung terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <p>Menampilkan perbandingan langsung $\cos^2 x = (\cos x)^2$, $\cos(x^2)$, $\cos^{-1} x = \arccos x$, dan $(\cos x)^{-1} = \frac{1}{\cos x} = \sec x$ [S1][S2].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa salah tafsir, dibaca persis dalam pakem cabang Trigonometri: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Istilah penyusunnya — memeriksa salah tafsir — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam identitas dan ketelitian simbol. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pengecualian konvensi historis: untuk $n \ge 2$, $\sin^n x = (\sin x)^n$; khusus untuk $n = -1$, $\sin^{-1} x$ umumnya dibaca sebagai **fungsi invers** $\arcsin x$, bukan $1/\sin x$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa salah tafsir.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa salah tafsir, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Aturan aman penulis: bila bermaksud kebalikan, selalu tulis `1/sin x` atau `csc x`; hindari menulis `sin^{-1} x` untuk resiprokal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang identitas dan ketelitian simbol yang memuat memeriksa salah tafsir: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah diterapkan pada memeriksa salah tafsir baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa salah tafsir diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa salah tafsir, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: pada $x = \pi/2$, $\sin^{-1}(\sin(\pi/2)) = \sin^{-1}(1) = \pi/2$, sementara $(\sin(\pi/2))^{-1} = 1^{-1} = 1$. Dua hasil yang sama sekali berbeda! Latihan: tulis ulang empat ekspresi berpangkat negatif agar bebas ambiguitas antara invers dan resiprokal.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam identitas dan ketelitian simbol. Ruang subbab sebelumnya ("Contoh pangkat pada fungsi") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada tata tulis notasi; grafik dan sifat fungsi invers tetap milik Buku 09.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pangkat pada fungsi" sebagai bekal masuk; tanpa bekal itu, memeriksa salah tafsir kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian identitas dan ketelitian simbol. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam identitas dan ketelitian simbol</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; kerangka kerja terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat dipahami mengikuti pakem cabang Trigonometri — identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Istilah penyusunnya — mencatat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam identitas dan ketelitian simbol. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat bertumpu pada pakem cabang ini: perbandingan demi-sami-desa pada segitiga siku-siku. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi identitas dan ketelitian simbol diambil kasus yang memuat mencatat, lalu mencatat dikerjakan mengikuti pakem radian = busur/jari-jari dan 360 derajat = 2 pi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini identitas dan ketelitian simbol dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa salah tafsir") dan subbab berikutnya ("Mencatat langkah bukti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa salah tafsir" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat langkah bukti", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan identitas dan ketelitian simbol dengan pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Mencatat langkah bukti</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat langkah bukti secara tepat dalam rangkaian identitas dan ketelitian simbol. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat langkah bukti tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat langkah bukti dalam identitas dan ketelitian simbol</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; dimensi hitung terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat langkah bukti, dibaca persis dalam pakem cabang Trigonometri: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Unsur istilah yang menyusunnya (mencatat langkah bukti) diurai lebih dulu, sebab kekeliruan pada identitas dan ketelitian simbol umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: perbandingan demi-sami-desa pada segitiga siku-siku. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat langkah bukti.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat langkah bukti, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang identitas dan ketelitian simbol yang memuat mencatat langkah bukti: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] diterapkan pada mencatat langkah bukti baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat langkah bukti diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat langkah bukti, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini identitas dan ketelitian simbol dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, mencatat langkah bukti kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal identitas dan ketelitian simbol untuk dipakai pada bab berikutnya, "Kajian kasus verifikasi berantai". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem radian = busur/jari-jari dan 360 derajat = 2 pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Memperkuat pembedaan Bab 3.E dan Bab 13.E sebagai standar editorial.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat langkah bukti ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (perbandingan demi-sami-desa pada segitiga siku-siku); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menulis `tan^{-1} x = cot x` dalam bukti identitas yang justru membingungkan pembaca yang mengenal `tan^{-1}` sebagai `arctan`.</p>
+  </details>
 
+  <details>
+  <summary><h3>D. Menulis pernyataan domain dan kesimpulan bukti yang lengkap</h3></summary>
+
+  <p><strong>Catatan:</strong> Membakukan kalimat penutup pembuktian sehingga mencakup batas keabsahan domain secara eksplisit dan sopan.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membakukan kalimat penutup pembuktian sehingga mencakup batas keabsahan domain secara eksplisit dan sopan.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Menampilkan tiga pola penutup standar: `untuk semua x in R`, `untuk x != pi/2 + k*pi, k in Z`, dan `untuk x in (0, pi/2)` [S2][S4].</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Template penutup: `Dengan demikian, [LHS] = [RHS] terbukti untuk semua x in R dengan [syarat pengecualian].`</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah akhir: kumpulkan seluruh syarat pengecualian dari baris pertama sampai baris terakhir, sederhanakan gabungannya (misal `cos x != 0` dan `sin x != 0` dapat digabung menjadi `x != k*pi/2, k in Z`), lalu tulis di kalimat kesimpulan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada bukti $\tan x + \cot x = \sec x \csc x$, syarat $\cos x \neq 0$ dan $\sin x \neq 0$ digabung rapi menjadi `$x \neq \frac{k\pi}{2},\; k \in \mathbb{Z}$`. Latihan: gabungkan syarat pengecualian untuk tiga identitas campuran menjadi satu ekspresi indeks $k \in \mathbb{Z}$ paling ringkas.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas notasi interval topologis rumit; himpunan bilangan bulat $k \in \mathbb{Z}$ sudah mencukupi.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mengokohkan ketelitian akademis di seluruh contoh Buku 10.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis `x != pi/2` saja tanpa menyertakan perulangan periodik `+ k*pi` untuk seluruh bilangan bulat $k$.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Presisi eksak dalam verifikasi dibanding pembulatan desimal</h3></summary>
+
+  <p><strong>Catatan:</strong> Menegaskan mengapa bukti dan uji utama selalu mengutamakan bentuk akar/pecahan eksak daripada angka desimal terpotong.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menegaskan mengapa bukti dan uji utama selalu mengutamakan bentuk akar/pecahan eksak daripada angka desimal terpotong.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Membandingkan pengujian $\sec^2(\pi/6) - \tan^2(\pi/6)$ memakai bentuk eksak ($4/3 - 1/3 = 1$) vs pembulatan terlalu dini ($1{,}15^2 - 0{,}58^2 = 1{,}3225 - 0{,}3364 = 0{,}9861$) [S5][S6].</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Aturan presisi: tahan seluruh pecahan dan tanda akar hingga langkah paling akhir; bila desimal diperlukan, gunakan minimal 4&ndash;5 angka bermakna.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah kerja: evaluasi sudut istimewa memakai nilai tabel eksak ($\sqrt{3}/3, \sqrt{2}/2, 2\sqrt{3}/3$) dan rasionalkan penyebut sebelum menjumlahkan pecahan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada $x = \pi/3$, uji eksak $\tan(\pi/3)\cot(\pi/3) = (\sqrt{3})(\sqrt{3}/3) = 3/3 = 1$ (tepat!). Bila dibulatkan dua desimal menjadi $1{,}73 \times 0{,}58 = 1{,}0034$ (melenceng!). Latihan: buktikan kesesuaian eksak $\sin(\pi/3)\sec(\pi/3) = \tan(\pi/3)$ dan bandingkan dengan galat bila memakai pembulatan 2 desimal.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membahas analisis perambatan galat numerik tingkat lanjut.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan transisi mulus menuju kajian kasus verifikasi berantai di Bab 19.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membulatkan $\sqrt{3} \approx 1{,}7$ di baris pertama lalu terkejut ketika hasil akhirnya tidak tepat sama dengan $1$.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 19: Kajian kasus verifikasi berantai</h2></summary>
+<summary><h2>Bab 19: Kajian Kasus Verifikasi Berantai dan Jembatan Buku Lanjutan</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Identitas Fundamenal dan Teknik Verifikasi" (Bidang Matematika, cabang Trigonometri, kelompok 03. Identitas dan Persamaan Trigonometri). Isi bab bergerak melalui membaca soal majemuk; Menyusun rantai identitas; Memeriksa tiap mata rantai; Menyusun laporan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus verifikasi berantai sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab penutup ini menyajikan enam kajian kasus komprehensif yang menggabungkan seluruh pilar identitas dasar, strategi dekomposisi, audit bukti bermasalah, pemeriksaan numerik Python, dan peta transisi menuju Buku 11&ndash;15 [S1][S2][S4][S6].</p>
 
   <details>
-  <summary><h3>A. Membaca soal majemuk</h3></summary>
+  <summary><h3>A. Kajian kasus 1: pembuktian berantai keluarga sekan-tangen</h3></summary>
 
+  <p><strong>Catatan:</strong> Membuktikan satu rantai kesamaan tiga ruas bertingkat yang seluruhnya bertumpu pada pasangan sekawan dan Pythagoras.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca soal majemuk secara tepat dalam rangkaian kajian kasus verifikasi berantai. Pada akhir subbab, pembaca sanggup membedakan membaca soal majemuk dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus verifikasi berantai.</p>
+  <p>Membuktikan satu rantai kesamaan tiga ruas bertingkat yang seluruhnya bertumpu pada pasangan sekawan dan Pythagoras.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca soal majemuk dalam kajian kasus verifikasi berantai</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <p>Menguraikan langkah pembuktian $\dfrac{1}{\sec x - \tan x} - \dfrac{1}{\cos x} = \dfrac{\sin x}{\cos x} = \tan x$ lalu memperluasnya ke bentuk kuadrat [S1][S2].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca soal majemuk, dibaca persis dalam pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Pembaca dikenalkan pada kosakata pokoknya — membaca soal majemuk — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus verifikasi berantai, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Rantai target: $\dfrac{\cos x}{1 - \sin x} - \dfrac{1}{\cos x} = \dfrac{1}{\sec x - \tan x} - \sec x = \tan x$, domain $x \neq \pi/2 + k\pi$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca soal majemuk.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca soal majemuk, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Langkah kerja: (1) buktikan tautan pertama lewat pembagian atas-bawah oleh $\cos x$; (2) buktikan tautan kedua lewat identitas sekawan $(\sec x - \tan x)(\sec x + \tan x) = 1$; (3) gabungkan seluruh syarat domain.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus verifikasi berantai yang memuat membaca soal majemuk: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi diterapkan pada membaca soal majemuk baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca soal majemuk diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca soal majemuk, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: pada tautan kedua, $\frac{1}{\sec x - \tan x} - \sec x = (\sec x + \tan x) - \sec x = \tan x$. Uji $x = \pi/6$: $\frac{\sqrt{3}/2}{1 - 1/2} - \frac{2\sqrt{3}}{3} = \sqrt{3} - \frac{2\sqrt{3}}{3} = \frac{\sqrt{3}}{3} = \tan(\pi/6)$! Latihan: susun rantai kesamaan tiga ruas paralel untuk keluarga $\csc x$ dan $\cot x$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus verifikasi berantai. Ruang subbab berikutnya ("Menyusun rantai identitas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada identitas rasional sudut tunggal; rumus penjumlahan sudut tidak dilibatkan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca soal majemuk meletakkan bekal bagi seluruh rangkaian kajian kasus verifikasi berantai. Ke depan, hasilnya diteruskan ke "Menyusun rantai identitas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem hukum kosinus, luas setengah bc sin A, dan Heron dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menyusun rantai identitas</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun rantai identitas secara tepat dalam rangkaian kajian kasus verifikasi berantai. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyusun rantai identitas tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun rantai identitas dalam kajian kasus verifikasi berantai</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun rantai identitas, dibaca persis dalam pakem cabang Trigonometri: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Istilah penyusunnya — menyusun rantai identitas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus verifikasi berantai. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun rantai identitas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun rantai identitas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus verifikasi berantai yang memuat menyusun rantai identitas: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum kosinus, luas setengah bc sin A, dan Heron diterapkan pada menyusun rantai identitas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun rantai identitas diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun rantai identitas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus verifikasi berantai. Ruang subbab sebelumnya ("Membaca soal majemuk") dan subbab berikutnya ("Memeriksa tiap mata rantai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca soal majemuk" sebagai bekal masuk; tanpa bekal itu, menyusun rantai identitas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa tiap mata rantai", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Merangkum penerapan penuh Bab 2.B, Bab 6.B, dan Bab 9.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun rantai identitas ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Lupa membuktikan bahwa $\sec x - \tan x \neq 0$ pada seluruh domain $\cos x \neq 0$ sebelum menggunakannya sebagai penyebut.</p>
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa tiap mata rantai</h3></summary>
+  <summary><h3>B. Kajian kasus 2: identitas berantai berbasis kofungsi dan pelurus</h3></summary>
 
+  <p><strong>Catatan:</strong> Memverifikasi satu ekspresi panjang yang memadukan sudut $(-x)$, $(\pi/2 - x)$, $(\pi - x)$, dan $(\pi + x)$ sekaligus.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tiap mata rantai secara tepat dalam rangkaian kajian kasus verifikasi berantai. Pada akhir subbab, pembaca sanggup membedakan memeriksa tiap mata rantai dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus verifikasi berantai.</p>
+  <p>Memverifikasi satu ekspresi panjang yang memadukan sudut $(-x)$, $(\pi/2 - x)$, $(\pi - x)$, dan $(\pi + x)$ sekaligus.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa tiap mata rantai dalam kajian kasus verifikasi berantai</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <p>Menunjukkan bagaimana seluruh ekspresi panjang mereduksi menjadi angka konstanta sederhana berkat normalisasi teratur di baris pertama [S2][S5].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa tiap mata rantai sebagaimana dirumuskan pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Unsur istilah yang menyusunnya (memeriksa tiap mata rantai) diurai lebih dulu, sebab kekeliruan pada kajian kasus verifikasi berantai umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Target kasus: buktikan $\dfrac{\sin(\pi - x)\cos(\pi/2 - x)}{\tan(\pi + x)} + \dfrac{\cos(-x)\sin(\pi/2 - x)}{\cot(\pi/2 - x)\tan(\pi/2 - x)} = \sin x \cos x + \cos^2 x$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa tiap mata rantai diringkas oleh pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa tiap mata rantai pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Langkah normalisasi: konversi setiap sudut bukan-$x$ satu per satu dalam tabel mini sebelum menuliskannya ke pecahan utama.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa tiap mata rantai dari awal sampai akhir: rumusan soal, penerapan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi pada memeriksa tiap mata rantai, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa tiap mata rantai yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa tiap mata rantai dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh terhitung: $\sin(\pi - x) = \sin x$, $\cos(\pi/2 - x) = \sin x$, $\tan(\pi + x) = \tan x$. Suku pertama $= \frac{\sin^2 x}{\sin x / \cos x} = \sin x \cos x$. Suku kedua: $\cos(-x) = \cos x$, $\sin(\pi/2 - x) = \cos x$, penyebut $\tan x \cot x = 1$, sehingga suku kedua $= \cos^2 x$. Total $= \sin x \cos x + \cos^2 x$ (syarat $x \neq k\pi/2$). Uji $x = \pi/6$: $\frac{\sqrt{3}}{4} + \frac{3}{4}$. Latihan: ubah hasil akhir menjadi bentuk terfaktor $\cos x(\sin x + \cos x)$ dan verifikasi pada $x = 2\pi/3$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus verifikasi berantai dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyusun rantai identitas") dan subbab berikutnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Tetap terbatas pada kelipatan sudut $\pi/2$ dan $\pi$.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun rantai identitas" sebagai bekal masuk; tanpa bekal itu, memeriksa tiap mata rantai kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun laporan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem radian = busur/jari-jari dan 360 derajat = 2 pi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa tiap mata rantai sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyusun laporan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun laporan secara tepat dalam rangkaian kajian kasus verifikasi berantai. Pada akhir subbab, pembaca sanggup membedakan menyusun laporan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus verifikasi berantai.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun laporan dalam kajian kasus verifikasi berantai</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; kerangka kerja terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusun laporan sebagaimana dirumuskan pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Unsur istilah yang menyusunnya (menyusun laporan) diurai lebih dulu, sebab kekeliruan pada kajian kasus verifikasi berantai umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusun laporan diringkas oleh pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyusun laporan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusun laporan dari awal sampai akhir: rumusan soal, penerapan pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat pada menyusun laporan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusun laporan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusun laporan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus verifikasi berantai. Ruang subbab sebelumnya ("Memeriksa tiap mata rantai") dan subbab berikutnya ("Menyederhanakan kedua ruas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa tiap mata rantai" sebagai bekal masuk; tanpa bekal itu, menyusun laporan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyederhanakan kedua ruas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusun laporan sebagai bahan mentahnya.</p>
+  <p>Menggabungkan Bab 5, Bab 10, dan Bab 11.D dalam satu studi kasus utuh.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyusun laporan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kajian kasus verifikasi berantai. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Salah mengubah tanda pada salah satu dari enam sudut sekutu sehingga seluruh penjumlahan akhir gagal.</p>
   </details>
 
   <details>
-  <summary><h3>E. Menyederhanakan kedua ruas</h3></summary>
+  <summary><h3>C. Kajian kasus 3: audit dan perbaikan bukti identitas bermasalah</h3></summary>
 
+  <p><strong>Catatan:</strong> Melakukan bedah menyeluruh terhadap sebuah lembar bukti 8 baris yang sengaja disisipi tiga cacat logika dan aljabar.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyederhanakan kedua ruas secara tepat dalam rangkaian kajian kasus verifikasi berantai. Pada akhir subbab, pembaca sanggup membedakan menyederhanakan kedua ruas dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus verifikasi berantai.</p>
+  <p>Melakukan bedah menyeluruh terhadap sebuah lembar bukti 8 baris yang sengaja disisipi tiga cacat logika dan aljabar.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyederhanakan kedua ruas dalam kajian kasus verifikasi berantai</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Menemukan galat (1) perkalian silang ilegal, (2) pencoretan faktor nol tanpa catatan domain, dan (3) penghilangan tanda nilai mutlak akar, lalu menulis ulang versi bersihnya [S4][S6].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyederhanakan kedua ruas sebagaimana dirumuskan pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — menyederhanakan kedua ruas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus verifikasi berantai. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Kriteria audit: setiap baris diberi label `SAHIH` atau `CACAT` beserta jenis kesalahannya (logika / aljabar / domain).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyederhanakan kedua ruas diringkas oleh pakem cabang berikut: radian = busur/jari-jari dan 360 derajat = 2 pi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyederhanakan kedua ruas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Langkah perbaikan: pertahankan ide matematis yang benar, buang langkah ilegal dua ruas, perbaiki tanda mutlak, dan susun ulang menjadi satu rantai lurus.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyederhanakan kedua ruas dari awal sampai akhir: rumusan soal, penerapan pakem hukum kosinus, luas setengah bc sin A, dan Heron pada menyederhanakan kedua ruas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyederhanakan kedua ruas yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyederhanakan kedua ruas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh audit pada klaim $\sqrt{\frac{1 - \cos x}{1 + \cos x}} = \csc x - \cot x$: cacat paling kritis adalah melupakan nilai mutlak pada $|\sin x|$ sehingga identitas hanya sahih saat $\sin x \gt 0$ (kuadran I dan II). Perbaikan resmi: tambahkan syarat eksplisit `$\sin x \gt 0$` (atau tulis `$|\csc x - \cot x|$` untuk seluruh `$x \neq k\pi$`). Latihan: audit lengkap empat baris bukti yang menggunakan pembagian oleh $(1 - \cos x)$ tanpa syarat $x \neq 2k\pi$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus verifikasi berantai. Ruang subbab sebelumnya ("Menyusun laporan") dan subbab berikutnya ("Memeriksa kesetaraan bentuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fokus pada pembuktian identitas mahasiswa/buku ajar; bukan koreksi bahasa umum.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun laporan" sebagai bekal masuk; tanpa bekal itu, menyederhanakan kedua ruas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kesetaraan bentuk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem perbandingan demi-sami-desa pada segitiga siku-siku; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyederhanakan kedua ruas sebagai bahan mentahnya.</p>
+  <p>Menyatukan semua keterampilan Bab 13 dan Bab 18 ke dalam tugas penelaahan kritis.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyederhanakan kedua ruas rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kajian kasus verifikasi berantai. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem radian = busur/jari-jari dan 360 derajat = 2 pi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Menerima kesimpulan yang kebetulan benar di kuadran I sebagai bukti sahih bagi seluruh garis bilangan riil.</p>
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa kesetaraan bentuk</h3></summary>
+  <summary><h3>D. Kajian kasus 4: mereduksi identitas berderajat tinggi dengan substitusi</h3></summary>
 
+  <p><strong>Catatan:</strong> Memanfaatkan substitusi aljabar $s = \sin x, c = \cos x$ dengan kendala $s^2 + c^2 = 1$ untuk membuktikan identitas pangkat enam yang menantang.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kesetaraan bentuk secara tepat dalam rangkaian kajian kasus verifikasi berantai. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa kesetaraan bentuk dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memanfaatkan substitusi aljabar $s = \sin x, c = \cos x$ dengan kendala $s^2 + c^2 = 1$ untuk membuktikan identitas pangkat enam yang menantang.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kesetaraan bentuk dalam kajian kasus verifikasi berantai</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <p>Menunjukkan bahwa $\sin^6 x + \cos^6 x + 3\sin^2 x \cos^2 x = 1$ dapat dibuktikan bersih dalam empat baris dengan pola kubik $(s^2 + c^2)^3$ [S3][S5].</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa kesetaraan bentuk sebagaimana dirumuskan pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Unsur istilah yang menyusunnya (memeriksa kesetaraan bentuk) diurai lebih dulu, sebab kekeliruan pada kajian kasus verifikasi berantai umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Identitas kubik: $(s^2 + c^2)^3 = s^6 + 3s^4 c^2 + 3s^2 c^4 + c^6 = s^6 + c^6 + 3s^2 c^2(s^2 + c^2)$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa kesetaraan bentuk diringkas oleh pakem cabang berikut: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa kesetaraan bentuk pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Langkah kerja: substitusi $s^2 + c^2 = 1$ pada ruas kiri dan di dalam tanda kurung kanan sekaligus, sehingga diperoleh $1 = s^6 + c^6 + 3s^2 c^2$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa kesetaraan bentuk dari awal sampai akhir: rumusan soal, penerapan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi pada memeriksa kesetaraan bentuk, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa kesetaraan bentuk yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa kesetaraan bentuk dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh uji numerik: pada $x = \pi/6$, $s^2 = 1/4, c^2 = 3/4$. Maka $s^6 + c^6 + 3s^2 c^2 = \frac{1}{64} + \frac{27}{64} + 3\cdot\frac{3}{16} = \frac{28}{64} + \frac{36}{64} = \frac{64}{64} = 1$! Latihan: gunakan ekspansi serupa $(s^2 + c^2)^2$ untuk membuktikan $\sin^4 x + \cos^4 x + 2\sin^2 x \cos^2 x = 1$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus verifikasi berantai. Ruang subbab sebelumnya ("Menyederhanakan kedua ruas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Metode substitusi ini berlaku untuk seluruh identitas polinomial simetris dalam $\sin^2 x$ dan $\cos^2 x$.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyederhanakan kedua ruas" sebagai bekal masuk; tanpa bekal itu, memeriksa kesetaraan bentuk kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 03. Identitas dan Persamaan Trigonometri. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa kesetaraan bentuk sebagai bahan mentahnya.</p>
+  <p>Mengangkat teknik Bab 11.B&ndash;C ke bentuk ekspansi elegan tanpa perhitungan panjang.</p>
 
+  <h4>Kesalahan umum</h4>
+  <p>Lupa mengalikan koefisien binomial $3$ pada suku tengah $(a + b)^3 = a^3 + 3a^2 b + 3ab^2 + b^3$.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Kajian kasus 5: skrip verifikasi numerik Python lintas kuadran</h3></summary>
+
+  <p><strong>Catatan:</strong> Menyusun kerangka skrip pemeriksaan sederhana menggunakan NumPy untuk menguji sebuah klaim identitas pada ratusan titik acak di dalam domain.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyusun kerangka skrip pemeriksaan sederhana menggunakan NumPy untuk menguji sebuah klaim identitas pada ratusan titik acak di dalam domain.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Menjelaskan cara mengecualikan titik dekat asimtot (`|cos x| > 1e-6`, `|sin x| > 1e-6`) dan menghitung selisih maksimum `np.max(np.abs(lhs - rhs))` [S4][S6].</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ambang lulus skrip numerik: `max_err < 1e-11` pada minimal 1000 titik sampel valid di $[-2\pi, 2\pi]$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah audit komputasi: (1) bangkitkan `x = np.linspace(-2*np.pi, 2*np.pi, 2000)`; (2) saring `mask` domain agar penyebut tidak terlalu dekat nol; (3) hitung `lhs` dan `rhs`; (4) cetak `max_err` beserta lokasi `x` terjadinya selisih terbesar jika gagal.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh hasil: untuk $\frac{\sec x - 1}{\tan x} - \frac{\tan x}{\sec x + 1}$, pada titik valid didapat `max_err ~ 1e-14` (konsisten!). Untuk klaim palsu $\sqrt{1 - \cos^2 x} - \sin x$, skrip langsung mencetak `max_err = 2.000` di dekat $x = -\pi/2$! Latihan: tuliskan syarat `mask` filter domain yang tepat untuk menguji $\tan x + \cot x = \sec x \csc x$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Skrip berfungsi sebagai alat bantu uji cepat, **bukan** bukti matematis formal.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Mengotomatiskan protokol uji tiga sudut dan derau *floating-point* dari Bab 17.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Tidak memasang filter `mask` sehingga pembagian nol di dekat asimtot menghasilkan `nan` atau `inf` yang merusak laporan `max_err`.</p>
+  </details>
+
+  <details>
+  <summary><h3>F. Sintesis lintas buku menuju Buku 11 sampai Buku 15</h3></summary>
+
+  <p><strong>Catatan:</strong> Memetakan bagaimana lima pilar identitas fundamental Buku 10 menjadi pondasi mutlak bagi seluruh sisa Rumpun 03.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memetakan bagaimana lima pilar identitas fundamental Buku 10 menjadi pondasi mutlak bagi seluruh sisa Rumpun 03.</p>
+
+  <h4>Poin bahasan</h4>
+  <p>Menjelaskan urutan ketergantungan: identitas jumlah/selisih sudut (Buku 11) memakai Pythagoras dan paritas; sudut ganda/turun pangkat (Buku 12) menurunkan rumus dari Buku 11 dan Pythagoras; perkalian-penjumlahan (Buku 13) memadukan Buku 11; sedangkan penyelesaian persamaan trigonometri (Buku 14&ndash;15) mengandalkan penyederhanaan satu fungsi target Buku 10 [S1][S2][S4].</p>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Peta Rumpun 03: Buku 10 (Fundamental &amp; Verifikasi) $\to$ Buku 11 (Jumlah/Selisih) $\to$ Buku 12 (Sudut Ganda/Setengah) $\to$ Buku 13 (Perkalian-Penjumlahan) $\to$ Buku 14&ndash;15 (Persamaan Trigonometri).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Prosedur transisi: pastikan lima pilar inti (tabel Bab 12.A&ndash;B), pemfaktoran Pythagoras, dan pemeriksaan domain sudah otomatis sebelum melangkah ke pembuktian rumus baru di Buku 11.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh prasyarat lintas buku: pada Buku 12, rumus $\cos(2x) = \cos^2 x - \sin^2 x$ langsung dipecah menjadi $1 - 2\sin^2 x$ atau $2\cos^2 x - 1$ memakai identitas Pythagoras Bab 2.A. Pada Buku 14, persamaan $2\sin^2 x + \cos x - 1 = 0$ langsung diubah ke fungsi tunggal $\cos x$ memakai Bab 14.D. Latihan: pilih dua identitas dari Buku 10 yang menurut Anda paling sering menjadi langkah kunci di bab lanjutan dan tuliskan alasannya.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menurunkan rumus jumlah/selisih sudut, sudut ganda, maupun solusi persamaan umum di Buku 10.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Menutup seluruh isi Buku 10 secara utuh dan mengarahkan estafet ke Buku 11.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melompat langsung menghafal rumus Buku 11&ndash;14 tanpa menguasai alasan domain dan teknik manipulasi dasar Buku 10.</p>
   </details>
 
 </details>
