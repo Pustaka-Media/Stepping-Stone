@@ -2,1762 +2,1065 @@
 
 <h2>Daftar Bab Buku 36</h2>
 
-<p><strong>Batas Cakupan:</strong> teknik kenaikan pangkat (LTE), ordo bilangan, serta eksponensial tingkat olimpiade; dasar ordo serta akar primitifnya menjadi milik Buku 13, persamaan Diophantine dasarnya menjadi milik Buku 20-23, kumpulan soal olimpiade resmi menjadi milik cabang Aritmatika Buku 42.</p>
+<p><strong>Batas Cakupan:</strong> teknik kenaikan pangkat (Lifting The Exponent / LTE), ordo multiplikatif, valuasi p-adik, rumus Legendre, serta penurunan eksponen tingkat olimpiade; dasar ordo dan akar primitif menjadi milik Buku 13, persamaan Diophantine dasar menjadi milik Buku 20–23, dan kumpulan soal resmi menjadi milik cabang Aritmatika.</p>
+
+<h2>Daftar Rujukan</h2>
+
+<ul>
+  <li>Burton, D. M. (2011). <em>Elementary Number Theory</em> (Edisi ke-7). McGraw-Hill.</li>
+  <li>Niven, I., Zuckerman, H. S., &amp; Montgomery, H. L. (1991). <em>An Introduction to the Theory of Numbers</em> (Edisi ke-5). Wiley.</li>
+  <li>Hardy, G. H., &amp; Wright, E. M. (2008). <em>An Introduction to the Theory of Numbers</em> (Edisi ke-6). Oxford University Press.</li>
+  <li>Andreescu, T., Andrica, D., &amp; Cucurezeanu, I. (2010). <em>An Introduction to Diophantine Equations</em>. Birkhäuser.</li>
+  <li>Parvardi, A. H. (2011). <em>Lifting The Exponent Lemma (LTE)</em>. Monograf Olimpiade Teori Bilangan.</li>
+</ul>
 
 <details>
 <summary><h2>Bab 1: Gagasan teknik kenaikan pangkat</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Teknik Olimpiade Bilangan: LTE, Ordo, dan Pangkat" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui menghitung pangkat prima pada selisih pangkat; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan teknik kenaikan pangkat sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Memperkenalkan valuasi p-adik serta intuisi mengapa faktor prima bertambah teratur pada selisih dan jumlah pangkat.</p>
+
+<p><strong>Ringkasan Cakupan Bab:</strong> Bab ini memuat 6 subbab terstruktur mengenai gagasan teknik kenaikan pangkat.</p>
 
   <details>
-  <summary><h3>A. Menghitung pangkat prima pada selisih pangkat</h3></summary>
-
+  <summary><h3>A. Notasi valuasi p-adik dan sifat dasar</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas notasi valuasi p-adik dan sifat dasar dalam konteks bab 1: gagasan teknik kenaikan pangkat dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung pangkat prima pada selisih pangkat secara tepat dalam rangkaian gagasan teknik kenaikan pangkat. Pada akhir subbab, pembaca sanggup membedakan menghitung pangkat prima pada selisih pangkat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan teknik kenaikan pangkat.</p>
-
+  <p>Pembaca mampu menerapkan konsep v_p(n) pada notasi valuasi p-adik dan sifat dasar secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menghitung pangkat prima pada selisih pangkat dalam gagasan teknik kenaikan pangkat</li>
-    <li>Kerangka: faktorisasi prima unik dan Euclid-Bezout substitusi mundur; dimensi hitung terkait: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Perumusan syarat dan ruang lingkup v_p(n) dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menghitung pangkat prima pada selisih pangkat dipahami mengikuti pakem cabang Teori Bilangan — faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Unsur istilah yang menyusunnya (menghitung pangkat prima pada selisih pangkat) diurai lebih dulu, sebab kekeliruan pada gagasan teknik kenaikan pangkat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Notasi pokok v_p(n) merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Parvardi, 2011).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menghitung pangkat prima pada selisih pangkat bertumpu pada pakem cabang ini: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menghitung pangkat prima pada selisih pangkat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (v_p(n)) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan teknik kenaikan pangkat diambil kasus yang memuat menghitung pangkat prima pada selisih pangkat, lalu menghitung pangkat prima pada selisih pangkat dikerjakan mengikuti pakem pseudoprima Carmichael 561 dan uji Fermat basis a sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menghitung pangkat prima pada selisih pangkat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menghitung pangkat prima pada selisih pangkat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Hitung $v_3(5^9-2^9)=3$ lewat pemfaktoran bertingkat dan bandingkan dengan $v_3(5-2)+v_3(9)=1+2=3$. <strong>Latihan pembaca:</strong> Tentukan $v_5(750)$ dan $v_2(192)$, lalu periksa sifat aditif $v_p(ab)=v_p(a)+v_p(b)$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan teknik kenaikan pangkat. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada notasi valuasi p-adik dan sifat dasar; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menghitung pangkat prima pada selisih pangkat meletakkan bekal bagi seluruh rangkaian gagasan teknik kenaikan pangkat. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan gagasan teknik kenaikan pangkat dengan pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 1: gagasan teknik kenaikan pangkat serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menghitung pangkat prima pada selisih pangkat, kekeliruan khas pembaca adalah tertukar antara menghitung pangkat prima pada selisih pangkat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (v_p(n)) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
-
+  <summary><h3>B. Sifat ultrametrik pada penjumlahan dan pengurangan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas sifat ultrametrik pada penjumlahan dan pengurangan dalam konteks bab 1: gagasan teknik kenaikan pangkat dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian gagasan teknik kenaikan pangkat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menerapkan konsep v_p(a+b) pada sifat ultrametrik pada penjumlahan dan pengurangan secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam gagasan teknik kenaikan pangkat</li>
-    <li>Kerangka: pseudoprima Carmichael 561 dan uji Fermat basis a; kerangka kerja terkait: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Perumusan syarat dan ruang lingkup v_p(a+b) dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Teori Bilangan: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan teknik kenaikan pangkat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Notasi pokok v_p(a+b) merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Hardy &amp; Wright, 2008).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (v_p(a+b)) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Untuk $a=18$ ($v_3=2$) dan $b=24$ ($v_3=1$), diperoleh $v_3(a+b)=v_3(42)=1=\min(2,1)$ karena kedua valuasi berbeda. <strong>Latihan pembaca:</strong> Diberikan $v_2(a)=3$ dan $v_2(b)=3$, berikan contoh sehingga $v_2(a+b)=5$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan teknik kenaikan pangkat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menghitung pangkat prima pada selisih pangkat") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada sifat ultrametrik pada penjumlahan dan pengurangan; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung pangkat prima pada selisih pangkat" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian gagasan teknik kenaikan pangkat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam gagasan teknik kenaikan pangkat</li>
-    <li>Kerangka: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; dimensi hitung terkait: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Teori Bilangan: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan teknik kenaikan pangkat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan teknik kenaikan pangkat yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem pseudoprima Carmichael 561 dan uji Fermat basis a diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan teknik kenaikan pangkat. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian gagasan teknik kenaikan pangkat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam gagasan teknik kenaikan pangkat</li>
-    <li>Kerangka: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; kerangka kerja terkait: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Teori Bilangan — teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan teknik kenaikan pangkat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan teknik kenaikan pangkat diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan teknik kenaikan pangkat. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan menerapkan kenaikan pangkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menerapkan kenaikan pangkat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan gagasan teknik kenaikan pangkat dengan pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 1: gagasan teknik kenaikan pangkat serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (v_p(a+b)) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan menerapkan kenaikan pangkat</h3></summary>
-
+  <summary><h3>C. Pemfaktoran selisih pangkat n dan suku siklik</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas pemfaktoran selisih pangkat n dan suku siklik dalam konteks bab 1: gagasan teknik kenaikan pangkat dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menerapkan kenaikan pangkat secara tepat dalam rangkaian gagasan teknik kenaikan pangkat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan menerapkan kenaikan pangkat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menerapkan konsep x^n-y^n pada pemfaktoran selisih pangkat n dan suku siklik secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menerapkan kenaikan pangkat dalam gagasan teknik kenaikan pangkat</li>
-    <li>Kerangka: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); dimensi hitung terkait: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Perumusan syarat dan ruang lingkup x^n-y^n dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menerapkan kenaikan pangkat sebagaimana dirumuskan pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Unsur istilah yang menyusunnya (latihan menerapkan kenaikan pangkat) diurai lebih dulu, sebab kekeliruan pada gagasan teknik kenaikan pangkat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Notasi pokok x^n-y^n merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Burton, 2011).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menerapkan kenaikan pangkat diringkas oleh pakem cabang berikut: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menerapkan kenaikan pangkat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (x^n-y^n) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menerapkan kenaikan pangkat dari awal sampai akhir: rumusan soal, penerapan pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10 pada latihan menerapkan kenaikan pangkat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menerapkan kenaikan pangkat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menerapkan kenaikan pangkat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Faktorisasi $5^3-2^3=(5-2)(25+10+4)=3\times 39$, dengan $v_3(39)=1$, sehingga total $v_3(5^3-2^3)=2$. <strong>Latihan pembaca:</strong> Uraikan $7^3-4^3$ dan periksa berapa kali faktor 3 muncul di setiap faktor.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan teknik kenaikan pangkat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa syarat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada pemfaktoran selisih pangkat n dan suku siklik; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan menerapkan kenaikan pangkat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa syarat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menerapkan kenaikan pangkat sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 1: gagasan teknik kenaikan pangkat serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menerapkan kenaikan pangkat rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gagasan teknik kenaikan pangkat. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (x^n-y^n) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa syarat</h3></summary>
-
+  <summary><h3>D. Mengapa faktor p bertambah tepat satu per langkah prima</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas mengapa faktor p bertambah tepat satu per langkah prima dalam konteks bab 1: gagasan teknik kenaikan pangkat dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa syarat secara tepat dalam rangkaian gagasan teknik kenaikan pangkat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa syarat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menerapkan konsep p-1+1 pada mengapa faktor p bertambah tepat satu per langkah prima secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa syarat dalam gagasan teknik kenaikan pangkat</li>
-    <li>Kerangka: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; kerangka kerja terkait: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Perumusan syarat dan ruang lingkup p-1+1 dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa syarat dipahami mengikuti pakem cabang Teori Bilangan — Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Istilah penyusunnya — memeriksa syarat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan teknik kenaikan pangkat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Notasi pokok p-1+1 merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Parvardi, 2011).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa syarat bertumpu pada pakem cabang ini: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa syarat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (p-1+1) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan teknik kenaikan pangkat diambil kasus yang memuat memeriksa syarat, lalu memeriksa syarat dikerjakan mengikuti pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa syarat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa syarat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada $x=5, y=2, p=3$, jumlah $x^2+xy+y^2=39\equiv 3\pmod 9$, sehingga menambah tepat satu faktor 3 ($v_3=1$). <strong>Latihan pembaca:</strong> Uji jumlah $\sum_{k=0}^{4} 7^k 2^{4-k}$ modulo 25 untuk melihat sisa 5.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan teknik kenaikan pangkat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menerapkan kenaikan pangkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada mengapa faktor p bertambah tepat satu per langkah prima; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menerapkan kenaikan pangkat" sebagai bekal masuk; tanpa bekal itu, memeriksa syarat kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gagasan teknik kenaikan pangkat untuk dipakai pada bab berikutnya, "Syarat pemakaian teknik". Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan gagasan teknik kenaikan pangkat dengan pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 1: gagasan teknik kenaikan pangkat serta terhubung langsung dengan teknik pada Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (p-1+1) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
+  </details>
 
+  <details>
+  <summary><h3>E. Induksi pangkat p untuk membentuk pola LTE</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas induksi pangkat p untuk membentuk pola lte dalam konteks bab 1: gagasan teknik kenaikan pangkat dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan konsep v_p(x^{p^k}-y^{p^k}) pada induksi pangkat p untuk membentuk pola lte secara akurat tanpa melanggar syarat berlakunya lemma.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perumusan syarat dan ruang lingkup v_p(x^{p^k}-y^{p^k}) dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi pokok v_p(x^{p^k}-y^{p^k}) merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Niven dkk., 1991).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (v_p(x^{p^k}-y^{p^k})) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dengan $x=5, y=2, p=3$, valuasi naik satu per langkah: $k=0\to 1$, $k=1\to 2$, $k=2\to 3$. <strong>Latihan pembaca:</strong> Verifikasi pola yang sama untuk $x=7, y=2, p=5$ pada $k=0,1,2$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini berfokus pada induksi pangkat p untuk membentuk pola lte; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 1: gagasan teknik kenaikan pangkat serta terhubung langsung dengan teknik pada Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (v_p(x^{p^k}-y^{p^k})) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
+  </details>
+
+  <details>
+  <summary><h3>F. Peta keputusan awal: valuasi langsung versus LTE</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas peta keputusan awal: valuasi langsung versus lte dalam konteks bab 1: gagasan teknik kenaikan pangkat dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan konsep strategi pada peta keputusan awal: valuasi langsung versus lte secara akurat tanpa melanggar syarat berlakunya lemma.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perumusan syarat dan ruang lingkup strategi dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi pokok strategi merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Andreescu dkk., 2010).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (strategi) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada $v_3(5^9-2^9)=3$, pemfaktoran langsung sudah panjang, sedangkan LTE langsung memberi $1+2=3$. <strong>Latihan pembaca:</strong> Tentukan apakah $v_7(11^{14}-4^{14})$ lebih cepat dihitung dengan ekspansi atau LTE, lalu hitung nilainya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini berfokus pada peta keputusan awal: valuasi langsung versus lte; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 1: gagasan teknik kenaikan pangkat serta terhubung langsung dengan teknik pada Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (strategi) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Syarat pemakaian teknik</h2></summary>
+<summary><h2>Bab 2: Syarat pemakaian teknik LTE</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Teknik Olimpiade Bilangan: LTE, Ordo, dan Pangkat" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan syarat pemakaian teknik sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Mengunci syarat mutlak sebelum menerapkan LTE untuk prima ganjil maupun prima p = 2.</p>
+
+<p><strong>Ringkasan Cakupan Bab:</strong> Bab ini memuat 5 subbab terstruktur mengenai syarat pemakaian teknik lte.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
+  <summary><h3>A. Syarat keterbagian dasar p membagi x dikurang y</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas syarat keterbagian dasar p membagi x dikurang y dalam konteks bab 2: syarat pemakaian teknik lte dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian syarat pemakaian teknik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menerapkan konsep p|(x-y) pada syarat keterbagian dasar p membagi x dikurang y secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam syarat pemakaian teknik</li>
-    <li>Kerangka: akar primitif, indeks log diskret, dan periode desimal = ordo 10; dimensi hitung terkait: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Perumusan syarat dan ruang lingkup p|(x-y) dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Teori Bilangan: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam syarat pemakaian teknik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Notasi pokok p|(x-y) merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Parvardi, 2011).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pseudoprima Carmichael 561 dan uji Fermat basis a. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (p|(x-y)) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang syarat pemakaian teknik yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Untuk $5^6-2^6$, syarat $3\mid(5-2)$ terpenuhi sehingga LTE memberi $v_3=2$; sebaliknya untuk $5^6-1$, $3\nmid 4$. <strong>Latihan pembaca:</strong> Periksa apakah LTE berlaku untuk $v_5(8^5-3^5)$ dan $v_5(8^5-2^5)$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini syarat pemakaian teknik dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada syarat keterbagian dasar p membagi x dikurang y; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian syarat pemakaian teknik. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 2: syarat pemakaian teknik lte serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh kasus ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pseudoprima Carmichael 561 dan uji Fermat basis a); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (p|(x-y)) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>B. Syarat koprima p tidak membagi x dan y</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas syarat koprima p tidak membagi x dan y dalam konteks bab 2: syarat pemakaian teknik lte dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian syarat pemakaian teknik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menerapkan konsep p∤x, p∤y pada syarat koprima p tidak membagi x dan y secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam syarat pemakaian teknik</li>
-    <li>Kerangka: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); kerangka kerja terkait: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Perumusan syarat dan ruang lingkup p∤x, p∤y dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Teori Bilangan: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di syarat pemakaian teknik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Notasi pokok p∤x, p∤y merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Parvardi, 2011).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (p∤x, p∤y) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Jika $x=6, y=3, p=3$, rumus naif gagal karena $v_3(6^2-3^2)=v_3(27)=3$, bukan $v_3(3)+v_3(2)=1$. <strong>Latihan pembaca:</strong> Keluarkan faktor 3 terlebih dahulu untuk menghitung $v_3(6^5-3^5)$ secara benar.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam syarat pemakaian teknik. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada syarat koprima p tidak membagi x dan y; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 2: syarat pemakaian teknik lte serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam syarat pemakaian teknik. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (p∤x, p∤y) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Kasus p ganjil versus p sama dengan 2</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas kasus p ganjil versus p sama dengan 2 dalam konteks bab 2: syarat pemakaian teknik lte dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian syarat pemakaian teknik. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam syarat pemakaian teknik.</p>
-
+  <p>Pembaca mampu menerapkan konsep p=2 pada kasus p ganjil versus p sama dengan 2 secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam syarat pemakaian teknik</li>
-    <li>Kerangka: resiprositas kuadratik lemma Gauss dan jacobi komposit; dimensi hitung terkait: akar primitif, indeks log diskret, dan periode desimal = ordo 10</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Perumusan syarat dan ruang lingkup p=2 dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Teori Bilangan: pseudoprima Carmichael 561 dan uji Fermat basis a. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di syarat pemakaian teknik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Notasi pokok p=2 merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Parvardi, 2011).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (p=2) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Untuk $p=2$ dan $n=12$ genap, $v_2(5^{12}-3^{12})=5=v_2(2)+v_2(8)+v_2(12)-1=1+3+2-1=5$. <strong>Latihan pembaca:</strong> Hitung $v_2(7^8-1)$ memakai rumus genap lalu bandingkan dengan $v_2(7^5-1)$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini syarat pemakaian teknik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada kasus p ganjil versus p sama dengan 2; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 2: syarat pemakaian teknik lte serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam syarat pemakaian teknik. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (p=2) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
+  <summary><h3>D. Bentuk jumlah x^n ditambah y^n untuk n ganjil</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas bentuk jumlah x^n ditambah y^n untuk n ganjil dalam konteks bab 2: syarat pemakaian teknik lte dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian syarat pemakaian teknik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menerapkan konsep n ganjil pada bentuk jumlah x^n ditambah y^n untuk n ganjil secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam syarat pemakaian teknik</li>
-    <li>Kerangka: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; kerangka kerja terkait: akar primitif, indeks log diskret, dan periode desimal = ordo 10</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Perumusan syarat dan ruang lingkup n ganjil dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Teori Bilangan — pseudoprima Carmichael 561 dan uji Fermat basis a. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada syarat pemakaian teknik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Notasi pokok n ganjil merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Parvardi, 2011).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (n ganjil) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi syarat pemakaian teknik diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Karena $n=15$ ganjil dan $3\mid(5+4)$, diperoleh $v_3(5^{15}+4^{15})=3=v_3(9)+v_3(15)=2+1=3$. <strong>Latihan pembaca:</strong> Buktikan mengapa substitusi $y\mapsto -y$ gagal untuk $n$ genap pada $x^n+y^n$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam syarat pemakaian teknik. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa syarat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada bentuk jumlah x^n ditambah y^n untuk n ganjil; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa syarat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan syarat pemakaian teknik dengan pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 2: syarat pemakaian teknik lte serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada mencatat hasil, kekeliruan khas pembaca adalah tertukar antara mencatat hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (n ganjil) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa syarat</h3></summary>
-
+  <summary><h3>E. Daftar periksa pra-LTE untuk menghindari salah pakai</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas daftar periksa pra-lte untuk menghindari salah pakai dalam konteks bab 2: syarat pemakaian teknik lte dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa syarat secara tepat dalam rangkaian syarat pemakaian teknik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa syarat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menerapkan konsep audit syarat pada daftar periksa pra-lte untuk menghindari salah pakai secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa syarat dalam syarat pemakaian teknik</li>
-    <li>Kerangka: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; dimensi hitung terkait: akar primitif, indeks log diskret, dan periode desimal = ordo 10</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Perumusan syarat dan ruang lingkup audit syarat dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa syarat sebagaimana dirumuskan pakem cabang Teori Bilangan: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Unsur istilah yang menyusunnya (memeriksa syarat) diurai lebih dulu, sebab kekeliruan pada syarat pemakaian teknik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Notasi pokok audit syarat merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Andreescu dkk., 2010).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa syarat diringkas oleh pakem cabang berikut: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa syarat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (audit syarat) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa syarat dari awal sampai akhir: rumusan soal, penerapan pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski pada memeriksa syarat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa syarat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa syarat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Sebelum menghitung $v_5(8^{25}+7^{25})$, cek tiga syarat: $p=5$ ganjil, $5\mid 15$, $5\nmid 8$, $n=25$ ganjil; hasilnya $1+2=3$. <strong>Latihan pembaca:</strong> Uji kelayakan syarat LTE pada tiga ekspresi: $v_3(4^6+1)$, $v_5(10^5-5^5)$, dan $v_7(11^{14}-4^{14})$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam syarat pemakaian teknik. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada daftar periksa pra-lte untuk menghindari salah pakai; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa syarat kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal syarat pemakaian teknik untuk dipakai pada bab berikutnya, "Menerapkan pada selisih kuadrat". Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa syarat sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 2: syarat pemakaian teknik lte serta terhubung langsung dengan teknik pada Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (audit syarat) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Menerapkan pada selisih kuadrat</h2></summary>
+<summary><h2>Bab 3: Menerapkan LTE pada selisih kuadrat dan kasus p = 2</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Teknik Olimpiade Bilangan: LTE, Ordo, dan Pangkat" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menerapkan pada selisih kuadrat sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Membahas teknik khusus prima p = 2 pada selisih pangkat genap, ganjil, dan kongruensi modulo 4.</p>
 
-  <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian menerapkan pada selisih kuadrat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam menerapkan pada selisih kuadrat</li>
-    <li>Kerangka: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; dimensi hitung terkait: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Teori Bilangan: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menerapkan pada selisih kuadrat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem resiprositas kuadratik lemma Gauss dan jacobi komposit pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menerapkan pada selisih kuadrat. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian menerapkan pada selisih kuadrat. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
-  </details>
+<p><strong>Ringkasan Cakupan Bab:</strong> Bab ini memuat 5 subbab terstruktur mengenai menerapkan lte pada selisih kuadrat dan kasus p = 2.</p>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>A. Selisih kuadrat bilangan ganjil dan keterbagian 8</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas selisih kuadrat bilangan ganjil dan keterbagian 8 dalam konteks bab 3: menerapkan lte pada selisih kuadrat dan kasus p = 2 dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian menerapkan pada selisih kuadrat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menerapkan konsep 8|(x^2-y^2) pada selisih kuadrat bilangan ganjil dan keterbagian 8 secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam menerapkan pada selisih kuadrat</li>
-    <li>Kerangka: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; kerangka kerja terkait: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Perumusan syarat dan ruang lingkup 8|(x^2-y^2) dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Teori Bilangan: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menerapkan pada selisih kuadrat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Notasi pokok 8|(x^2-y^2) merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Burton, 2011).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (8|(x^2-y^2)) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menerapkan pada selisih kuadrat yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Untuk $x=5, y=3$, diperoleh $x^2-y^2=16$ ($v_2=4$); untuk $x=7, y=1$, diperoleh $x^2-y^2=48$ ($v_2=4$). <strong>Latihan pembaca:</strong> Tunjukkan bahwa untuk setiap bilangan ganjil $x$, $v_2(x^2-1)\ge 3$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menerapkan pada selisih kuadrat. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada selisih kuadrat bilangan ganjil dan keterbagian 8; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 3: menerapkan lte pada selisih kuadrat dan kasus p = 2 serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (8|(x^2-y^2)) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>B. Rumus LTE p = 2 untuk eksponen genap</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas rumus lte p = 2 untuk eksponen genap dalam konteks bab 3: menerapkan lte pada selisih kuadrat dan kasus p = 2 dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menerapkan pada selisih kuadrat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menerapkan konsep v_2(x^n-y^n) pada rumus lte p = 2 untuk eksponen genap secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam menerapkan pada selisih kuadrat</li>
-    <li>Kerangka: faktorisasi prima unik dan Euclid-Bezout substitusi mundur; dimensi hitung terkait: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Perumusan syarat dan ruang lingkup v_2(x^n-y^n) dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Teori Bilangan: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menerapkan pada selisih kuadrat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Notasi pokok v_2(x^n-y^n) merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Parvardi, 2011).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (v_2(x^n-y^n)) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menerapkan pada selisih kuadrat yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Dengan $x=7, y=1, n=8$, didapat $v_2(7^8-1)=v_2(6)+v_2(8)+v_2(8)-1=1+3+3-1=6$. <strong>Latihan pembaca:</strong> Hitung $v_2(5^4-3^4)$ dan $v_2(11^6-5^6)$ dengan rumus LTE genap.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menerapkan pada selisih kuadrat. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada rumus lte p = 2 untuk eksponen genap; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian menerapkan pada selisih kuadrat. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam menerapkan pada selisih kuadrat</li>
-    <li>Kerangka: pseudoprima Carmichael 561 dan uji Fermat basis a; kerangka kerja terkait: resiprositas kuadratik lemma Gauss dan jacobi komposit</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Teori Bilangan: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menerapkan pada selisih kuadrat. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menerapkan pada selisih kuadrat yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menerapkan pada selisih kuadrat. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menerapkan kenaikan pangkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menerapkan kenaikan pangkat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 3: menerapkan lte pada selisih kuadrat dan kasus p = 2 serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (v_2(x^n-y^n)) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan menerapkan kenaikan pangkat</h3></summary>
-
+  <summary><h3>C. Kasus p = 2 bila x kongruen y modulo 4</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas kasus p = 2 bila x kongruen y modulo 4 dalam konteks bab 3: menerapkan lte pada selisih kuadrat dan kasus p = 2 dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menerapkan kenaikan pangkat secara tepat dalam rangkaian menerapkan pada selisih kuadrat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menerapkan kenaikan pangkat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menerapkan konsep 4|(x-y) pada kasus p = 2 bila x kongruen y modulo 4 secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menerapkan kenaikan pangkat dalam menerapkan pada selisih kuadrat</li>
-    <li>Kerangka: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; dimensi hitung terkait: resiprositas kuadratik lemma Gauss dan jacobi komposit</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Perumusan syarat dan ruang lingkup 4|(x-y) dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menerapkan kenaikan pangkat dipahami mengikuti pakem cabang Teori Bilangan — algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Pembaca dikenalkan pada kosakata pokoknya — latihan menerapkan kenaikan pangkat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menerapkan pada selisih kuadrat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Notasi pokok 4|(x-y) merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Parvardi, 2011).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menerapkan kenaikan pangkat bertumpu pada pakem cabang ini: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menerapkan kenaikan pangkat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (4|(x-y)) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menerapkan pada selisih kuadrat diambil kasus yang memuat latihan menerapkan kenaikan pangkat, lalu latihan menerapkan kenaikan pangkat dikerjakan mengikuti pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menerapkan kenaikan pangkat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menerapkan kenaikan pangkat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Untuk $x=9, y=5$ ($9\equiv 5\pmod 4$) dan $n=6$, $v_2(9^6-5^6)=v_2(4)+v_2(6)=2+1=3$. <strong>Latihan pembaca:</strong> Hitung $v_2(13^{12}-5^{12})$ memakai penyederhanaan $4\mid(x-y)$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menerapkan pada selisih kuadrat dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada kasus p = 2 bila x kongruen y modulo 4; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menerapkan kenaikan pangkat kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menerapkan pada selisih kuadrat untuk dipakai pada bab berikutnya, "Menerapkan pada selisih pangkat tinggi". Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan menerapkan pada selisih kuadrat dengan pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 3: menerapkan lte pada selisih kuadrat dan kasus p = 2 serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada latihan menerapkan kenaikan pangkat, kekeliruan khas pembaca adalah tertukar antara latihan menerapkan kenaikan pangkat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (4|(x-y)) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
+  </details>
 
+  <details>
+  <summary><h3>D. Kasus p = 2 untuk eksponen n ganjil</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas kasus p = 2 untuk eksponen n ganjil dalam konteks bab 3: menerapkan lte pada selisih kuadrat dan kasus p = 2 dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan konsep n ganjil pada kasus p = 2 untuk eksponen n ganjil secara akurat tanpa melanggar syarat berlakunya lemma.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perumusan syarat dan ruang lingkup n ganjil dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi pokok n ganjil merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Niven dkk., 1991).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (n ganjil) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk $n=7$ ganjil, faktor kuadratik hilang: $v_2(5^7-1)=v_2(4)=2$ dan $v_2(5^7+3^7)=v_2(8)=3$. <strong>Latihan pembaca:</strong> Tentukan $v_2(9^9-1)$ dan $v_2(7^5+5^5)$ tanpa ekspansi penuh.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini berfokus pada kasus p = 2 untuk eksponen n ganjil; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 3: menerapkan lte pada selisih kuadrat dan kasus p = 2 serta terhubung langsung dengan teknik pada Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (n ganjil) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Tabel evaluasi v_2(3^n - 1) dan implikasi paritas</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas tabel evaluasi v_2(3^n - 1) dan implikasi paritas dalam konteks bab 3: menerapkan lte pada selisih kuadrat dan kasus p = 2 dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan konsep pola 3^n-1 pada tabel evaluasi v_2(3^n - 1) dan implikasi paritas secara akurat tanpa melanggar syarat berlakunya lemma.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perumusan syarat dan ruang lingkup pola 3^n-1 dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi pokok pola 3^n-1 merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Hardy &amp; Wright, 2008).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (pola 3^n-1) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk $n=1..8$, nilai $v_2(3^n-1)$ berturut-turut ialah $1, 3, 1, 4, 1, 3, 1, 5$; melonjak saat $n$ genap. <strong>Latihan pembaca:</strong> Tentukan semua $n$ bulat positif sehingga $2^6\mid(3^n-1)$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini berfokus pada tabel evaluasi v_2(3^n - 1) dan implikasi paritas; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 3: menerapkan lte pada selisih kuadrat dan kasus p = 2 serta terhubung langsung dengan teknik pada Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (pola 3^n-1) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Menerapkan pada selisih pangkat tinggi</h2></summary>
+<summary><h2>Bab 4: Menerapkan LTE pada selisih pangkat tinggi</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Teknik Olimpiade Bilangan: LTE, Ordo, dan Pangkat" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menerapkan pada selisih pangkat tinggi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menggunakan LTE prima ganjil pada berbagai bentuk pangkat tinggi, faktorisasi bertahap, dan persamaan eksponensial.</p>
 
-  <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian menerapkan pada selisih pangkat tinggi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam menerapkan pada selisih pangkat tinggi</li>
-    <li>Kerangka: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; dimensi hitung terkait: resiprositas kuadratik lemma Gauss dan jacobi komposit</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Teori Bilangan — algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menerapkan pada selisih pangkat tinggi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menerapkan pada selisih pangkat tinggi diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menerapkan pada selisih pangkat tinggi dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian menerapkan pada selisih pangkat tinggi. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan menerapkan pada selisih pangkat tinggi dengan pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
+<p><strong>Ringkasan Cakupan Bab:</strong> Bab ini memuat 6 subbab terstruktur mengenai menerapkan lte pada selisih pangkat tinggi.</p>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>A. Valuasi selisih pangkat prima ganjil p = 3</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas valuasi selisih pangkat prima ganjil p = 3 dalam konteks bab 4: menerapkan lte pada selisih pangkat tinggi dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian menerapkan pada selisih pangkat tinggi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menerapkan konsep p=3 pada valuasi selisih pangkat prima ganjil p = 3 secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam menerapkan pada selisih pangkat tinggi</li>
-    <li>Kerangka: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); kerangka kerja terkait: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Perumusan syarat dan ruang lingkup p=3 dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Teori Bilangan: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada menerapkan pada selisih pangkat tinggi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Notasi pokok p=3 merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Parvardi, 2011).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (p=3) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Hitung $v_3(5^9-2^9)=v_3(3)+v_3(9)=1+2=3$. <strong>Latihan pembaca:</strong> Tentukan $v_3(7^{18}-1)$ dengan memecah terlebih dahulu $(7^2)^9-1$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menerapkan pada selisih pangkat tinggi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada valuasi selisih pangkat prima ganjil p = 3; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 4: menerapkan lte pada selisih pangkat tinggi serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menerapkan pada selisih pangkat tinggi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (p=3) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>B. Valuasi selisih pangkat prima ganjil p = 5 dan p = 7</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas valuasi selisih pangkat prima ganjil p = 5 dan p = 7 dalam konteks bab 4: menerapkan lte pada selisih pangkat tinggi dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menerapkan pada selisih pangkat tinggi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menerapkan konsep p=5,7 pada valuasi selisih pangkat prima ganjil p = 5 dan p = 7 secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam menerapkan pada selisih pangkat tinggi</li>
-    <li>Kerangka: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; dimensi hitung terkait: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Perumusan syarat dan ruang lingkup p=5,7 dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Teori Bilangan: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menerapkan pada selisih pangkat tinggi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Notasi pokok p=5,7 merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Parvardi, 2011).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (p=5,7) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Untuk $p=5$: $v_5(7^{25}-2^{25})=1+2=3$; untuk $p=7$: $v_7(11^{14}-4^{14})=1+1=2$. <strong>Latihan pembaca:</strong> Hitung $v_5(11^{10}-1)$ dan $v_7(15^{21}-8^{21})$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menerapkan pada selisih pangkat tinggi. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada valuasi selisih pangkat prima ganjil p = 5 dan p = 7; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 4: menerapkan lte pada selisih pangkat tinggi serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menerapkan pada selisih pangkat tinggi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (p=5,7) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
+  <summary><h3>C. Mengubah basis melalui pangkat k supaya p membagi selisih</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas mengubah basis melalui pangkat k supaya p membagi selisih dalam konteks bab 4: menerapkan lte pada selisih pangkat tinggi dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian menerapkan pada selisih pangkat tinggi. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menerapkan pada selisih pangkat tinggi.</p>
-
+  <p>Pembaca mampu menerapkan konsep a^n-1 pada mengubah basis melalui pangkat k supaya p membagi selisih secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam menerapkan pada selisih pangkat tinggi</li>
-    <li>Kerangka: akar primitif, indeks log diskret, dan periode desimal = ordo 10; kerangka kerja terkait: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Perumusan syarat dan ruang lingkup a^n-1 dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Teori Bilangan: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada menerapkan pada selisih pangkat tinggi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Notasi pokok a^n-1 merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Andreescu dkk., 2010).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (a^n-1) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menerapkan pada selisih pangkat tinggi yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Untuk $v_5(2^n-1)$: $2^4\equiv 1\pmod 5$, sehingga untuk $n=20=4\cdot 5$, $v_5(2^{20}-1)=v_5(16-1)+v_5(5)=1+1=2$. <strong>Latihan pembaca:</strong> Hitung $v_7(3^{18}-1)$ dengan memanfaatkan $3^6\equiv 1\pmod 7$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menerapkan pada selisih pangkat tinggi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menerapkan kenaikan pangkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada mengubah basis melalui pangkat k supaya p membagi selisih; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menerapkan kenaikan pangkat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 4: menerapkan lte pada selisih pangkat tinggi serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (akar primitif, indeks log diskret, dan periode desimal = ordo 10); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (a^n-1) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan menerapkan kenaikan pangkat</h3></summary>
-
+  <summary><h3>D. Memisahkan bagian eksponen yang koprima dengan p</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas memisahkan bagian eksponen yang koprima dengan p dalam konteks bab 4: menerapkan lte pada selisih pangkat tinggi dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menerapkan kenaikan pangkat secara tepat dalam rangkaian menerapkan pada selisih pangkat tinggi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menerapkan kenaikan pangkat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menerapkan konsep n=p^k m pada memisahkan bagian eksponen yang koprima dengan p secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menerapkan kenaikan pangkat dalam menerapkan pada selisih pangkat tinggi</li>
-    <li>Kerangka: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); dimensi hitung terkait: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Perumusan syarat dan ruang lingkup n=p^k m dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menerapkan kenaikan pangkat dipahami mengikuti pakem cabang Teori Bilangan — akar primitif, indeks log diskret, dan periode desimal = ordo 10. Pembaca dikenalkan pada kosakata pokoknya — latihan menerapkan kenaikan pangkat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menerapkan pada selisih pangkat tinggi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Notasi pokok n=p^k m merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Niven dkk., 1991).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menerapkan kenaikan pangkat bertumpu pada pakem cabang ini: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menerapkan kenaikan pangkat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (n=p^k m) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menerapkan pada selisih pangkat tinggi diambil kasus yang memuat latihan menerapkan kenaikan pangkat, lalu latihan menerapkan kenaikan pangkat dikerjakan mengikuti pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menerapkan kenaikan pangkat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menerapkan kenaikan pangkat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Pada $v_3(5^{15}-2^{15})$, karena $15=3\cdot 5$ dan $v_3(5)=0$, maka $v_3(5^{15}-2^{15})=1+1=2$. <strong>Latihan pembaca:</strong> Buktikan bahwa $v_5(6^{35}-1)=v_5(6^5-1)$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menerapkan pada selisih pangkat tinggi. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa syarat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada memisahkan bagian eksponen yang koprima dengan p; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menerapkan kenaikan pangkat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa syarat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan menerapkan pada selisih pangkat tinggi dengan pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 4: menerapkan lte pada selisih pangkat tinggi serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada latihan menerapkan kenaikan pangkat, kekeliruan khas pembaca adalah tertukar antara latihan menerapkan kenaikan pangkat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (n=p^k m) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa syarat</h3></summary>
-
+  <summary><h3>E. Jumlah pangkat ganjil dengan prima ganjil</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas jumlah pangkat ganjil dengan prima ganjil dalam konteks bab 4: menerapkan lte pada selisih pangkat tinggi dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa syarat secara tepat dalam rangkaian menerapkan pada selisih pangkat tinggi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa syarat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menerapkan konsep x^n+y^n pada jumlah pangkat ganjil dengan prima ganjil secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa syarat dalam menerapkan pada selisih pangkat tinggi</li>
-    <li>Kerangka: resiprositas kuadratik lemma Gauss dan jacobi komposit; kerangka kerja terkait: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Perumusan syarat dan ruang lingkup x^n+y^n dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa syarat sebagaimana dirumuskan pakem cabang Teori Bilangan: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Unsur istilah yang menyusunnya (memeriksa syarat) diurai lebih dulu, sebab kekeliruan pada menerapkan pada selisih pangkat tinggi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Notasi pokok x^n+y^n merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Parvardi, 2011).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa syarat diringkas oleh pakem cabang berikut: resiprositas kuadratik lemma Gauss dan jacobi komposit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa syarat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (x^n+y^n) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa syarat dari awal sampai akhir: rumusan soal, penerapan pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) pada memeriksa syarat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa syarat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa syarat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Untuk $n=9$ ganjil, $v_3(2^9+1)=v_3(3)+v_3(9)=1+2=3$. <strong>Latihan pembaca:</strong> Hitung $v_5(8^{25}+7^{25})$ dan periksa nilai $v_3(2^{27}+1)$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menerapkan pada selisih pangkat tinggi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menerapkan kenaikan pangkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada jumlah pangkat ganjil dengan prima ganjil; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menerapkan kenaikan pangkat" sebagai bekal masuk; tanpa bekal itu, memeriksa syarat kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menerapkan pada selisih pangkat tinggi untuk dipakai pada bab berikutnya, "Teknik ordo bilangan". Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa syarat sebagai bahan mentahnya.</p>
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 4: menerapkan lte pada selisih pangkat tinggi serta terhubung langsung dengan teknik pada Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (x^n+y^n) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
+  </details>
 
+  <details>
+  <summary><h3>F. Latihan campuran eliminasi basis dan pemecahan faktorial</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas latihan campuran eliminasi basis dan pemecahan faktorial dalam konteks bab 4: menerapkan lte pada selisih pangkat tinggi dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan konsep kombinasi pada latihan campuran eliminasi basis dan pemecahan faktorial secara akurat tanpa melanggar syarat berlakunya lemma.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perumusan syarat dan ruang lingkup kombinasi dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi pokok kombinasi merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Burton, 2011).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (kombinasi) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Bandingkan $v_3(2^n+1)$ untuk $n=1,3,5,7,9$: hasilnya $1, 2, 1, 1, 3$ — meningkat saat $3\mid n$. <strong>Latihan pembaca:</strong> Tentukan bilangan bulat positif terkecil $n$ ganjil sehingga $3^4\mid(2^n+1)$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini berfokus pada latihan campuran eliminasi basis dan pemecahan faktorial; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 4: menerapkan lte pada selisih pangkat tinggi serta terhubung langsung dengan teknik pada Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (kombinasi) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: Teknik ordo bilangan</h2></summary>
+<summary><h2>Bab 5: Teknik ordo multiplikatif bilangan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Teknik Olimpiade Bilangan: LTE, Ordo, dan Pangkat" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik ordo bilangan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Mendefinisikan ordo multiplikatif ord_m(a) serta teorema keterbagian eksponen dasarnya.</p>
 
-  <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian teknik ordo bilangan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam teknik ordo bilangan</li>
-    <li>Kerangka: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; dimensi hitung terkait: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Teori Bilangan: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik ordo bilangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik ordo bilangan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian teknik ordo bilangan. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
-  </details>
+<p><strong>Ringkasan Cakupan Bab:</strong> Bab ini memuat 5 subbab terstruktur mengenai teknik ordo multiplikatif bilangan.</p>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>A. Definisi ordo multiplikatif dan eksistensinya</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas definisi ordo multiplikatif dan eksistensinya dalam konteks bab 5: teknik ordo multiplikatif bilangan dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian teknik ordo bilangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menerapkan konsep ord_m(a) pada definisi ordo multiplikatif dan eksistensinya secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam teknik ordo bilangan</li>
-    <li>Kerangka: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; kerangka kerja terkait: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Perumusan syarat dan ruang lingkup ord_m(a) dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Teori Bilangan — akar primitif, indeks log diskret, dan periode desimal = ordo 10. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada teknik ordo bilangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Notasi pokok ord_m(a) merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Burton, 2011).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (ord_m(a)) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik ordo bilangan diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem resiprositas kuadratik lemma Gauss dan jacobi komposit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Karena $\gcd(2,7)=1$, $2^1\equiv 2$, $2^2\equiv 4$, $2^3\equiv 1\pmod 7$, sehingga $\operatorname{ord}_7(2)=3$. <strong>Latihan pembaca:</strong> Hitung $\operatorname{ord}_{11}(2)$ dan $\operatorname{ord}_{13}(2)$ secara berurutan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik ordo bilangan. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada definisi ordo multiplikatif dan eksistensinya; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan teknik ordo bilangan dengan pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian teknik ordo bilangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam teknik ordo bilangan</li>
-    <li>Kerangka: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; dimensi hitung terkait: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Teori Bilangan — akar primitif, indeks log diskret, dan periode desimal = ordo 10. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada teknik ordo bilangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik ordo bilangan diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik ordo bilangan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan teknik ordo bilangan dengan pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian teknik ordo bilangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam teknik ordo bilangan</li>
-    <li>Kerangka: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; kerangka kerja terkait: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Teori Bilangan — fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada teknik ordo bilangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik ordo bilangan diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem resiprositas kuadratik lemma Gauss dan jacobi komposit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik ordo bilangan. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa syarat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa syarat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan teknik ordo bilangan dengan pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 5: teknik ordo multiplikatif bilangan serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada mencatat hasil, kekeliruan khas pembaca adalah tertukar antara mencatat hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (ord_m(a)) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa syarat</h3></summary>
-
+  <summary><h3>B. Sifat dasar ordo membagi setiap eksponen kongruen satu</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas sifat dasar ordo membagi setiap eksponen kongruen satu dalam konteks bab 5: teknik ordo multiplikatif bilangan dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa syarat secara tepat dalam rangkaian teknik ordo bilangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa syarat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menerapkan konsep ord|n pada sifat dasar ordo membagi setiap eksponen kongruen satu secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa syarat dalam teknik ordo bilangan</li>
-    <li>Kerangka: faktorisasi prima unik dan Euclid-Bezout substitusi mundur; dimensi hitung terkait: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Perumusan syarat dan ruang lingkup ord|n dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa syarat dipahami mengikuti pakem cabang Teori Bilangan — fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Istilah penyusunnya — memeriksa syarat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik ordo bilangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Notasi pokok ord|n merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Niven dkk., 1991).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa syarat bertumpu pada pakem cabang ini: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa syarat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (ord|n) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik ordo bilangan diambil kasus yang memuat memeriksa syarat, lalu memeriksa syarat dikerjakan mengikuti pakem pseudoprima Carmichael 561 dan uji Fermat basis a sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa syarat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa syarat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Karena $\operatorname{ord}_{13}(2)=12$, maka $13\mid(2^n-1)$ jika dan hanya jika $12\mid n$. <strong>Latihan pembaca:</strong> Tentukan semua $n\le 50$ sehingga $31\mid(2^n-1)$ (gunakan $\operatorname{ord}_{31}(2)=5$).</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik ordo bilangan. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada sifat dasar ordo membagi setiap eksponen kongruen satu; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa syarat kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik ordo bilangan untuk dipakai pada bab berikutnya, "Memakai ordo membatasi kemungkinan". Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan teknik ordo bilangan dengan pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 5: teknik ordo multiplikatif bilangan serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa syarat, kekeliruan khas pembaca adalah tertukar antara memeriksa syarat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (ord|n) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
+  </details>
 
+  <details>
+  <summary><h3>C. Hubungan ordo dengan teorema Euler dan Fermat</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas hubungan ordo dengan teorema euler dan fermat dalam konteks bab 5: teknik ordo multiplikatif bilangan dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan konsep ord|phi(m) pada hubungan ordo dengan teorema euler dan fermat secara akurat tanpa melanggar syarat berlakunya lemma.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perumusan syarat dan ruang lingkup ord|phi(m) dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi pokok ord|phi(m) merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Hardy &amp; Wright, 2008).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (ord|phi(m)) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Nilai $\operatorname{ord}_{17}(3)=16=\varphi(17)$ sehingga 3 merupakan akar primitif modulo 17. <strong>Latihan pembaca:</strong> Periksa pembagi $\varphi(19)=18$ untuk menentukan $\operatorname{ord}_{19}(2)$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini berfokus pada hubungan ordo dengan teorema euler dan fermat; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 5: teknik ordo multiplikatif bilangan serta terhubung langsung dengan teknik pada Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (ord|phi(m)) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Ordo dari pangkat a^k dan invers a^{-1}</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas ordo dari pangkat a^k dan invers a^{-1} dalam konteks bab 5: teknik ordo multiplikatif bilangan dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan konsep ord(a^k) pada ordo dari pangkat a^k dan invers a^{-1} secara akurat tanpa melanggar syarat berlakunya lemma.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perumusan syarat dan ruang lingkup ord(a^k) dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi pokok ord(a^k) merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Niven dkk., 1991).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (ord(a^k)) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dengan $\operatorname{ord}_{13}(2)=12$, maka $\operatorname{ord}_{13}(2^4)=12/\gcd(12,4)=3$ (yakni $16\equiv 3$). <strong>Latihan pembaca:</strong> Hitung $\operatorname{ord}_{19}(4)$ dan $\operatorname{ord}_{19}(2^{-1})$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini berfokus pada ordo dari pangkat a^k dan invers a^{-1}; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 5: teknik ordo multiplikatif bilangan serta terhubung langsung dengan teknik pada Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (ord(a^k)) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Ordo terhadap modulus komposit dengan KPK</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas ordo terhadap modulus komposit dengan kpk dalam konteks bab 5: teknik ordo multiplikatif bilangan dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan konsep lcm(ord) pada ordo terhadap modulus komposit dengan kpk secara akurat tanpa melanggar syarat berlakunya lemma.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perumusan syarat dan ruang lingkup lcm(ord) dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi pokok lcm(ord) merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Burton, 2011).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (lcm(ord)) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk $m=21=3\times 7$, $\operatorname{ord}_3(2)=2$ dan $\operatorname{ord}_7(2)=3$, sehingga $\operatorname{ord}_{21}(2)=\operatorname{kpk}(2,3)=6$. <strong>Latihan pembaca:</strong> Hitung $\operatorname{ord}_{35}(2)$ dari faktorisasi $35=5\times 7$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini berfokus pada ordo terhadap modulus komposit dengan kpk; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 5: teknik ordo multiplikatif bilangan serta terhubung langsung dengan teknik pada Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (lcm(ord)) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Memakai ordo membatasi kemungkinan</h2></summary>
+<summary><h2>Bab 6: Memakai ordo untuk membatasi kemungkinan</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Teknik Olimpiade Bilangan: LTE, Ordo, dan Pangkat" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan memakai ordo membatasi kemungkinan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Memanfaatkan kendala ordo dan pembagi prima dari a^n - 1 untuk menyaring kandidat bilangan.</p>
+
+<p><strong>Ringkasan Cakupan Bab:</strong> Bab ini memuat 5 subbab terstruktur mengenai memakai ordo untuk membatasi kemungkinan.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
+  <summary><h3>A. Pembagi prima dari bilangan Mersenne 2^p - 1</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas pembagi prima dari bilangan mersenne 2^p - 1 dalam konteks bab 6: memakai ordo untuk membatasi kemungkinan dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian memakai ordo membatasi kemungkinan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menerapkan konsep q=2kp+1 pada pembagi prima dari bilangan mersenne 2^p - 1 secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam memakai ordo membatasi kemungkinan</li>
-    <li>Kerangka: pseudoprima Carmichael 561 dan uji Fermat basis a; dimensi hitung terkait: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Perumusan syarat dan ruang lingkup q=2kp+1 dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Teori Bilangan: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada memakai ordo membatasi kemungkinan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Notasi pokok q=2kp+1 merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Burton, 2011).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (q=2kp+1) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem pseudoprima Carmichael 561 dan uji Fermat basis a pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Untuk $p=11$, $2^{11}-1=2047=23\times 89$; benar bahwa $\operatorname{ord}_{23}(2)=11=11$ dan $23=2(11)+1$. <strong>Latihan pembaca:</strong> Uji kandidat pembagi prima $q$ berbentuk $2k(7)+1$ untuk memeriksa keprimaan $2^7-1=127$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam memakai ordo membatasi kemungkinan. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada pembagi prima dari bilangan mersenne 2^p - 1; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian memakai ordo membatasi kemungkinan. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 6: memakai ordo untuk membatasi kemungkinan serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kasus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam memakai ordo membatasi kemungkinan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (q=2kp+1) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>B. Pembagi prima dari a^n + 1 lewat ordo genap</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas pembagi prima dari a^n + 1 lewat ordo genap dalam konteks bab 6: memakai ordo untuk membatasi kemungkinan dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian memakai ordo membatasi kemungkinan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menerapkan konsep ord=2n pada pembagi prima dari a^n + 1 lewat ordo genap secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam memakai ordo membatasi kemungkinan</li>
-    <li>Kerangka: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; kerangka kerja terkait: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Perumusan syarat dan ruang lingkup ord=2n dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Teori Bilangan: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada memakai ordo membatasi kemungkinan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Notasi pokok ord=2n merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Andreescu dkk., 2010).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (ord=2n) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang memakai ordo membatasi kemungkinan yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Jika $p\mid(2^4+1)=17$, maka $\operatorname{ord}_{17}(2)=8$, sehingga $8\mid(17-1)=16$. <strong>Latihan pembaca:</strong> Buktikan setiap pembagi prima ganjil dari $a^{2^k}+1$ kongruen $1\pmod{2^{k+1}}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam memakai ordo membatasi kemungkinan. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada pembagi prima dari a^n + 1 lewat ordo genap; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 6: memakai ordo untuk membatasi kemungkinan serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (ord=2n) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Bukti ketakterhinggaan prima kongruen 1 mod n</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas bukti ketakterhinggaan prima kongruen 1 mod n dalam konteks bab 6: memakai ordo untuk membatasi kemungkinan dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian memakai ordo membatasi kemungkinan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menerapkan konsep p≡1(mod n) pada bukti ketakterhinggaan prima kongruen 1 mod n secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam memakai ordo membatasi kemungkinan</li>
-    <li>Kerangka: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; dimensi hitung terkait: faktorisasi prima unik dan Euclid-Bezout substitusi mundur</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Perumusan syarat dan ruang lingkup p≡1(mod n) dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Teori Bilangan: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di memakai ordo membatasi kemungkinan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Notasi pokok p≡1(mod n) merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Hardy &amp; Wright, 2008).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: pseudoprima Carmichael 561 dan uji Fermat basis a. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (p≡1(mod n)) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang memakai ordo membatasi kemungkinan yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Dengan mempertimbangkan pembagi prima dari $2^{11}-1$ atau polinomial siklotomik $\Phi_n(x)$, selalu lahir prima baru $\equiv 1\pmod n$. <strong>Latihan pembaca:</strong> Tentukan dua prima berbeda yang membagi $3^5-1=242$ dan cek sisanya modulo 5.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam memakai ordo membatasi kemungkinan. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada bukti ketakterhinggaan prima kongruen 1 mod n; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 6: memakai ordo untuk membatasi kemungkinan serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pseudoprima Carmichael 561 dan uji Fermat basis a); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (p≡1(mod n)) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
+  <summary><h3>D. Membatasi n pada keterbagian n membagi a^n - 1</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas membatasi n pada keterbagian n membagi a^n - 1 dalam konteks bab 6: memakai ordo untuk membatasi kemungkinan dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian memakai ordo membatasi kemungkinan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menerapkan konsep prima terkecil pada membatasi n pada keterbagian n membagi a^n - 1 secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam memakai ordo membatasi kemungkinan</li>
-    <li>Kerangka: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); kerangka kerja terkait: faktorisasi prima unik dan Euclid-Bezout substitusi mundur</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Perumusan syarat dan ruang lingkup prima terkecil dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Teori Bilangan: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di memakai ordo membatasi kemungkinan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Notasi pokok prima terkecil merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Andreescu dkk., 2010).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (prima terkecil) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Untuk $n>1$ dengan $n\mid(2^n-1)$, misalkan $p$ prima terkecil pembagi $n$; maka $\operatorname{ord}_p(2)\mid\gcd(n,p-1)=1$, kontradiksi. <strong>Latihan pembaca:</strong> Tunjukkan tidak ada $n>1$ ganjil sehingga $n\mid(3^n-1)$ bila $p=2$ tidak terlibat.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam memakai ordo membatasi kemungkinan. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menerapkan kenaikan pangkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada membatasi n pada keterbagian n membagi a^n - 1; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menerapkan kenaikan pangkat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 6: memakai ordo untuk membatasi kemungkinan serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam memakai ordo membatasi kemungkinan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (prima terkecil) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan menerapkan kenaikan pangkat</h3></summary>
-
+  <summary><h3>E. Kombinasi ordo dengan faktorisasi siklotomik</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas kombinasi ordo dengan faktorisasi siklotomik dalam konteks bab 6: memakai ordo untuk membatasi kemungkinan dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menerapkan kenaikan pangkat secara tepat dalam rangkaian memakai ordo membatasi kemungkinan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menerapkan kenaikan pangkat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menerapkan konsep gcd(a^m-1,a^n-1) pada kombinasi ordo dengan faktorisasi siklotomik secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menerapkan kenaikan pangkat dalam memakai ordo membatasi kemungkinan</li>
-    <li>Kerangka: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; dimensi hitung terkait: faktorisasi prima unik dan Euclid-Bezout substitusi mundur</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Perumusan syarat dan ruang lingkup gcd(a^m-1,a^n-1) dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menerapkan kenaikan pangkat, dibaca persis dalam pakem cabang Teori Bilangan: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Pembaca dikenalkan pada kosakata pokoknya — latihan menerapkan kenaikan pangkat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di memakai ordo membatasi kemungkinan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Notasi pokok gcd(a^m-1,a^n-1) merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Niven dkk., 1991).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menerapkan kenaikan pangkat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menerapkan kenaikan pangkat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (gcd(a^m-1,a^n-1)) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang memakai ordo membatasi kemungkinan yang memuat latihan menerapkan kenaikan pangkat: diketahui dan ditanyakan ditulis lebih dulu, pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski diterapkan pada latihan menerapkan kenaikan pangkat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menerapkan kenaikan pangkat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menerapkan kenaikan pangkat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Identitas $\gcd(2^{12}-1,2^{18}-1)=2^{\gcd(12,18)}-1=2^6-1=63$ sangat memangkas pencarian faktor bersama. <strong>Latihan pembaca:</strong> Hitung $\gcd(3^{15}-1,3^{21}-1)$ tanpa menghitung nilai penuh.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam memakai ordo membatasi kemungkinan. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada kombinasi ordo dengan faktorisasi siklotomik; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menerapkan kenaikan pangkat kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal memakai ordo membatasi kemungkinan untuk dipakai pada bab berikutnya, "Teknik eksponen menurun". Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 6: memakai ordo untuk membatasi kemungkinan serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menerapkan kenaikan pangkat ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (gcd(a^m-1,a^n-1)) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 7: Teknik eksponen menurun</h2></summary>
+<summary><h2>Bab 7: Teknik eksponen menurun dan batas pertumbuhan</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Teknik Olimpiade Bilangan: LTE, Ordo, dan Pangkat" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik eksponen menurun sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menggabungkan penurunan tak hingga (infinite descent) dengan valuasi p-adik dan ketidaksamaan pertumbuhan.</p>
 
-  <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian teknik eksponen menurun. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam teknik eksponen menurun</li>
-    <li>Kerangka: akar primitif, indeks log diskret, dan periode desimal = ordo 10; dimensi hitung terkait: pseudoprima Carmichael 561 dan uji Fermat basis a</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Teori Bilangan: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada teknik eksponen menurun umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik eksponen menurun yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik eksponen menurun. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian teknik eksponen menurun. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
+<p><strong>Ringkasan Cakupan Bab:</strong> Bab ini memuat 6 subbab terstruktur mengenai teknik eksponen menurun dan batas pertumbuhan.</p>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>A. Gagasan penurunan valuasi pada persamaan pangkat</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas gagasan penurunan valuasi pada persamaan pangkat dalam konteks bab 7: teknik eksponen menurun dan batas pertumbuhan dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian teknik eksponen menurun. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menerapkan konsep v_p turun pada gagasan penurunan valuasi pada persamaan pangkat secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam teknik eksponen menurun</li>
-    <li>Kerangka: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); kerangka kerja terkait: pseudoprima Carmichael 561 dan uji Fermat basis a</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Perumusan syarat dan ruang lingkup v_p turun dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Teori Bilangan — teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik eksponen menurun, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Notasi pokok v_p turun merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Andreescu dkk., 2010).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (v_p turun) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik eksponen menurun diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem pseudoprima Carmichael 561 dan uji Fermat basis a sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Bila $x^2+y^2=3z^2$ di bilangan bulat, pengujian mod 3 memaksa $3\mid x, 3\mid y$, lalu $3\mid z$, sehingga solusi tak nol mustahil. <strong>Latihan pembaca:</strong> Terapkan argumen serupa untuk $x^2+y^2=7z^2$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik eksponen menurun. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada gagasan penurunan valuasi pada persamaan pangkat; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan teknik eksponen menurun dengan pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 7: teknik eksponen menurun dan batas pertumbuhan serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (v_p turun) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>B. Penurunan eksponen menggunakan LTE pada a^n - b^n</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas penurunan eksponen menggunakan lte pada a^n - b^n dalam konteks bab 7: teknik eksponen menurun dan batas pertumbuhan dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian teknik eksponen menurun. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menerapkan konsep v_p(n) pada penurunan eksponen menggunakan lte pada a^n - b^n secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam teknik eksponen menurun</li>
-    <li>Kerangka: resiprositas kuadratik lemma Gauss dan jacobi komposit; dimensi hitung terkait: pseudoprima Carmichael 561 dan uji Fermat basis a</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Perumusan syarat dan ruang lingkup v_p(n) dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Teori Bilangan — parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik eksponen menurun, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Notasi pokok v_p(n) merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Parvardi, 2011).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (v_p(n)) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik eksponen menurun diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Jika $p$ ganjil dan $p^n\mid(a^n-b^n)$ dengan $p\mid(a-b)$, maka $v_p(a-b)+v_p(n)\ge n$, yang mustahil untuk $n$ besar. <strong>Latihan pembaca:</strong> Tentukan batas atas $n$ sehingga $3^n\mid(4^n-1)$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik eksponen menurun. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada penurunan eksponen menggunakan lte pada a^n - b^n; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan teknik eksponen menurun dengan pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 7: teknik eksponen menurun dan batas pertumbuhan serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (v_p(n)) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
+  <summary><h3>C. Ketidaksamaan pertumbuhan linier versus eksponensial</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas ketidaksamaan pertumbuhan linier versus eksponensial dalam konteks bab 7: teknik eksponen menurun dan batas pertumbuhan dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian teknik eksponen menurun. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik eksponen menurun.</p>
-
+  <p>Pembaca mampu menerapkan konsep v_p(n) < n pada ketidaksamaan pertumbuhan linier versus eksponensial secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam teknik eksponen menurun</li>
-    <li>Kerangka: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; kerangka kerja terkait: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Perumusan syarat dan ruang lingkup v_p(n) < n dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Teori Bilangan: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik eksponen menurun, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Notasi pokok v_p(n) < n merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Andreescu dkk., 2010).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (v_p(n) < n) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Karena $v_p(n)\le \log_p(n)$, pertumbuhan $v_p(a^n-1)$ jauh lebih lambat dari $n$ ketika $a$ tetap. <strong>Latihan pembaca:</strong> Verifikasi bahwa $3^{v_3(n)}\le n$ selalu berlaku untuk setiap $n\ge 1$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik eksponen menurun. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menerapkan kenaikan pangkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada ketidaksamaan pertumbuhan linier versus eksponensial; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menerapkan kenaikan pangkat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 7: teknik eksponen menurun dan batas pertumbuhan serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik eksponen menurun. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (v_p(n) < n) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan menerapkan kenaikan pangkat</h3></summary>
-
+  <summary><h3>D. Membatasi solusi persamaan p^x + 1 = y^z</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas membatasi solusi persamaan p^x + 1 = y^z dalam konteks bab 7: teknik eksponen menurun dan batas pertumbuhan dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menerapkan kenaikan pangkat secara tepat dalam rangkaian teknik eksponen menurun. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan menerapkan kenaikan pangkat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menerapkan konsep batas x pada membatasi solusi persamaan p^x + 1 = y^z secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menerapkan kenaikan pangkat dalam teknik eksponen menurun</li>
-    <li>Kerangka: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; dimensi hitung terkait: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Perumusan syarat dan ruang lingkup batas x dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menerapkan kenaikan pangkat dipahami mengikuti pakem cabang Teori Bilangan — faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Pembaca dikenalkan pada kosakata pokoknya — latihan menerapkan kenaikan pangkat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik eksponen menurun, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Notasi pokok batas x merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Andreescu dkk., 2010).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menerapkan kenaikan pangkat bertumpu pada pakem cabang ini: pseudoprima Carmichael 561 dan uji Fermat basis a. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menerapkan kenaikan pangkat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (batas x) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik eksponen menurun diambil kasus yang memuat latihan menerapkan kenaikan pangkat, lalu latihan menerapkan kenaikan pangkat dikerjakan mengikuti pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menerapkan kenaikan pangkat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menerapkan kenaikan pangkat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Dengan LTE pada $v_2(3^x+1)$, bila $x$ ganjil maka $v_2(3^x+1)=2$ sehingga $3^x+1=y^2$ mustahil untuk $x>1$. <strong>Latihan pembaca:</strong> Analisis $2^x+1=y^2$ dengan memfaktorkan $2^x=(y-1)(y+1)$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik eksponen menurun. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa syarat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada membatasi solusi persamaan p^x + 1 = y^z; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menerapkan kenaikan pangkat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa syarat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan teknik eksponen menurun dengan pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 7: teknik eksponen menurun dan batas pertumbuhan serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada latihan menerapkan kenaikan pangkat, kekeliruan khas pembaca adalah tertukar antara latihan menerapkan kenaikan pangkat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (batas x) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa syarat</h3></summary>
-
+  <summary><h3>E. Membatasi pangkat prima pembagi faktorial (Legendre)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas membatasi pangkat prima pembagi faktorial (legendre) dalam konteks bab 7: teknik eksponen menurun dan batas pertumbuhan dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa syarat secara tepat dalam rangkaian teknik eksponen menurun. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa syarat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menerapkan konsep v_p(n!) pada membatasi pangkat prima pembagi faktorial (legendre) secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa syarat dalam teknik eksponen menurun</li>
-    <li>Kerangka: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; kerangka kerja terkait: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Perumusan syarat dan ruang lingkup v_p(n!) dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa syarat, dibaca persis dalam pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Istilah penyusunnya — memeriksa syarat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam teknik eksponen menurun. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Notasi pokok v_p(n!) merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Burton, 2011).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa syarat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa syarat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (v_p(n!)) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik eksponen menurun yang memuat memeriksa syarat: diketahui dan ditanyakan ditulis lebih dulu, pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski diterapkan pada memeriksa syarat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa syarat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa syarat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Rumus Legendre memberi $v_2(20!)=18$, $v_5(100!)=24$, dan $v_3(27!)=13$. <strong>Latihan pembaca:</strong> Hitung $v_2(32!)$ dan bandingkan dengan $32-s_2(32)$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik eksponen menurun. Ruang subbab sebelumnya ("Latihan menerapkan kenaikan pangkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada membatasi pangkat prima pembagi faktorial (legendre); dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menerapkan kenaikan pangkat" sebagai bekal masuk; tanpa bekal itu, memeriksa syarat kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik eksponen menurun untuk dipakai pada bab berikutnya, "Memilih teknik yang tepat". Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 7: teknik eksponen menurun dan batas pertumbuhan serta terhubung langsung dengan teknik pada Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (v_p(n!)) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
+  </details>
 
+  <details>
+  <summary><h3>F. Pertidaksamaan v_p(n!) terhadap n/(p-1)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas pertidaksamaan v_p(n!) terhadap n/(p-1) dalam konteks bab 7: teknik eksponen menurun dan batas pertumbuhan dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan konsep s_p(n) pada pertidaksamaan v_p(n!) terhadap n/(p-1) secara akurat tanpa melanggar syarat berlakunya lemma.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perumusan syarat dan ruang lingkup s_p(n) dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi pokok s_p(n) merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Hardy &amp; Wright, 2008).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (s_p(n)) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Menggunakan $v_p(n!)=\frac{n-s_p(n)}{p-1}$, diperoleh $v_p(n!)<\frac{n}{p-1}$ selalu ketat untuk $n\ge 1$. <strong>Latihan pembaca:</strong> Gunakan identitas tersebut untuk membuktikan $v_2(n!)=n-1$ jika dan hanya jika $n$ pangkat dua.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini berfokus pada pertidaksamaan v_p(n!) terhadap n/(p-1); dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 7: teknik eksponen menurun dan batas pertumbuhan serta terhubung langsung dengan teknik pada Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (s_p(n)) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
 </details>
@@ -1765,230 +1068,138 @@
 <details>
 <summary><h2>Bab 8: Memilih teknik yang tepat</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Teknik Olimpiade Bilangan: LTE, Ordo, dan Pangkat" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui contoh pembanding; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan memilih teknik yang tepat sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menyusun matriks pemilihan cepat antara kongruensi, ordo, LTE, Legendre, dan penurunan.</p>
+
+<p><strong>Ringkasan Cakupan Bab:</strong> Bab ini memuat 5 subbab terstruktur mengenai memilih teknik yang tepat.</p>
 
   <details>
-  <summary><h3>A. Contoh pembanding</h3></summary>
-
+  <summary><h3>A. Kapan cukup memakai kongruensi modulo kecil</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas kapan cukup memakai kongruensi modulo kecil dalam konteks bab 8: memilih teknik yang tepat dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pembanding secara tepat dalam rangkaian memilih teknik yang tepat. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh pembanding — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menerapkan konsep mod 3,4,8 pada kapan cukup memakai kongruensi modulo kecil secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh pembanding dalam memilih teknik yang tepat</li>
-    <li>Kerangka: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; dimensi hitung terkait: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Perumusan syarat dan ruang lingkup mod 3,4,8 dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh pembanding dipahami mengikuti pakem cabang Teori Bilangan — faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Unsur istilah yang menyusunnya (contoh pembanding) diurai lebih dulu, sebab kekeliruan pada memilih teknik yang tepat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Notasi pokok mod 3,4,8 merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Burton, 2011).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh pembanding bertumpu pada pakem cabang ini: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh pembanding dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (mod 3,4,8) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi memilih teknik yang tepat diambil kasus yang memuat contoh pembanding, lalu contoh pembanding dikerjakan mengikuti pakem resiprositas kuadratik lemma Gauss dan jacobi komposit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh pembanding dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh pembanding harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Persamaan $x^2+y^2=4z+3$ langsung gugur modulo 4 tanpa perlu LTE atau ordo. <strong>Latihan pembaca:</strong> Tentukan modulus terkecil untuk menggugurkan $x^3+y^3=9z+4$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam memilih teknik yang tepat. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada kapan cukup memakai kongruensi modulo kecil; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh pembanding meletakkan bekal bagi seluruh rangkaian memilih teknik yang tepat. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan memilih teknik yang tepat dengan pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian memilih teknik yang tepat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam memilih teknik yang tepat</li>
-    <li>Kerangka: faktorisasi prima unik dan Euclid-Bezout substitusi mundur; kerangka kerja terkait: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Teori Bilangan: resiprositas kuadratik lemma Gauss dan jacobi komposit. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di memilih teknik yang tepat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam memilih teknik yang tepat. Ruang subbab sebelumnya ("Contoh pembanding") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pembanding" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian memilih teknik yang tepat. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam memilih teknik yang tepat.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam memilih teknik yang tepat</li>
-    <li>Kerangka: pseudoprima Carmichael 561 dan uji Fermat basis a; dimensi hitung terkait: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Teori Bilangan: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada memilih teknik yang tepat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam memilih teknik yang tepat. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 8: memilih teknik yang tepat serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyimpulkan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam memilih teknik yang tepat. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (mod 3,4,8) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
+  <summary><h3>B. Kapan berpindah ke ordo multiplikatif</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas kapan berpindah ke ordo multiplikatif dalam konteks bab 8: memilih teknik yang tepat dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian memilih teknik yang tepat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menerapkan konsep a^n≡1(mod p) pada kapan berpindah ke ordo multiplikatif secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam memilih teknik yang tepat</li>
-    <li>Kerangka: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; kerangka kerja terkait: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Perumusan syarat dan ruang lingkup a^n≡1(mod p) dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Teori Bilangan: pseudoprima Carmichael 561 dan uji Fermat basis a. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di memilih teknik yang tepat, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Notasi pokok a^n≡1(mod p) merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Niven dkk., 1991).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (a^n≡1(mod p)) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang memilih teknik yang tepat yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Bila soal berbentuk $p\mid(2^n-1)$, ordo langsung menyempitkan $n$ menjadi kelipatan $\operatorname{ord}_p(2)$. <strong>Latihan pembaca:</strong> Saring $n$ pada $13\mid(2^n+1)$ memakai ordo modulo 13.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam memilih teknik yang tepat. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa syarat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada kapan berpindah ke ordo multiplikatif; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa syarat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 8: memilih teknik yang tepat serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (a^n≡1(mod p)) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa syarat</h3></summary>
-
+  <summary><h3>C. Kapan LTE menjadi senjata utama</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas kapan lte menjadi senjata utama dalam konteks bab 8: memilih teknik yang tepat dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa syarat secara tepat dalam rangkaian memilih teknik yang tepat. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa syarat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menerapkan konsep p^k|(x^n±y^n) pada kapan lte menjadi senjata utama secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa syarat dalam memilih teknik yang tepat</li>
-    <li>Kerangka: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; dimensi hitung terkait: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Perumusan syarat dan ruang lingkup p^k|(x^n±y^n) dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa syarat sebagaimana dirumuskan pakem cabang Teori Bilangan: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Unsur istilah yang menyusunnya (memeriksa syarat) diurai lebih dulu, sebab kekeliruan pada memilih teknik yang tepat umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Notasi pokok p^k|(x^n±y^n) merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Parvardi, 2011).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa syarat diringkas oleh pakem cabang berikut: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa syarat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (p^k|(x^n±y^n)) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa syarat dari awal sampai akhir: rumusan soal, penerapan pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski pada memeriksa syarat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa syarat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa syarat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Setiap kali eksponen tinggi $p^k$ membagi selisih atau jumlah pangkat, LTE mereduksi pangkat eksponen menjadi $v_p(n)$. <strong>Latihan pembaca:</strong> Uji apakah soal $5^k\mid(6^{50}-1)$ cocok diselesaikan langsung dengan LTE.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam memilih teknik yang tepat. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada kapan lte menjadi senjata utama; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa syarat kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal memilih teknik yang tepat untuk dipakai pada bab berikutnya, "Soal pangkat dengan sisa tetap". Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa syarat sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 8: memilih teknik yang tepat serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa syarat rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam memilih teknik yang tepat. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (p^k|(x^n±y^n)) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
+  </details>
 
+  <details>
+  <summary><h3>D. Kapan rumus Legendre mendominasi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas kapan rumus legendre mendominasi dalam konteks bab 8: memilih teknik yang tepat dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan konsep n! dan C(n,k) pada kapan rumus legendre mendominasi secara akurat tanpa melanggar syarat berlakunya lemma.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perumusan syarat dan ruang lingkup n! dan C(n,k) dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi pokok n! dan C(n,k) merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Hardy &amp; Wright, 2008).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (n! dan C(n,k)) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Soal nol di ujung $100!$ cukup memakai $v_5(100!)=24$ daripada menghitung hasil kali. <strong>Latihan pembaca:</strong> Hitung banyaknya nol di akhir $50!$ menggunakan $v_5(50!)$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini berfokus pada kapan rumus legendre mendominasi; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 8: memilih teknik yang tepat serta terhubung langsung dengan teknik pada Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (n! dan C(n,k)) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Alur penyaringan 4 langkah pada soal olimpiade baru</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas alur penyaringan 4 langkah pada soal olimpiade baru dalam konteks bab 8: memilih teknik yang tepat dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan konsep checklist pada alur penyaringan 4 langkah pada soal olimpiade baru secara akurat tanpa melanggar syarat berlakunya lemma.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perumusan syarat dan ruang lingkup checklist dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi pokok checklist merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Andreescu dkk., 2010).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (checklist) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Urutan aman: (1) uji kasus kecil &amp; paritas, (2) faktorisasi &amp; GCD, (3) ordo/prima terkecil, (4) LTE atau penurunan. <strong>Latihan pembaca:</strong> Terapkan 4 langkah tersebut untuk menyusun strategi awal soal $2^n+3^n=z^2$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini berfokus pada alur penyaringan 4 langkah pada soal olimpiade baru; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 8: memilih teknik yang tepat serta terhubung langsung dengan teknik pada Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (checklist) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
 </details>
@@ -1996,741 +1207,442 @@
 <details>
 <summary><h2>Bab 9: Soal pangkat dengan sisa tetap</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Teknik Olimpiade Bilangan: LTE, Ordo, dan Pangkat" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal pangkat dengan sisa tetap sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menangani persamaan eksponensial dan kongruensi pangkat yang mempertahankan sisa tetap modulo p^k.</p>
+
+<p><strong>Ringkasan Cakupan Bab:</strong> Bab ini memuat 5 subbab terstruktur mengenai soal pangkat dengan sisa tetap.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
+  <summary><h3>A. Memecah p^k membagi a^n - 1 lewat ordo dan LTE</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas memecah p^k membagi a^n - 1 lewat ordo dan lte dalam konteks bab 9: soal pangkat dengan sisa tetap dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian soal pangkat dengan sisa tetap. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menerapkan konsep ord lalu LTE pada memecah p^k membagi a^n - 1 lewat ordo dan lte secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam soal pangkat dengan sisa tetap</li>
-    <li>Kerangka: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); dimensi hitung terkait: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Perumusan syarat dan ruang lingkup ord lalu LTE dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Teori Bilangan — teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal pangkat dengan sisa tetap, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Notasi pokok ord lalu LTE merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Parvardi, 2011).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (ord lalu LTE) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal pangkat dengan sisa tetap diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem pseudoprima Carmichael 561 dan uji Fermat basis a sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Untuk mencari $n$ sehingga $5^2\mid(2^n-1)$, pertama $5\mid(2^n-1)\implies 4\mid n$; tulis $n=4m$, lalu LTE memberi $v_5(2^{4m}-1)=1+v_5(m)$, sehingga $20\mid n$. <strong>Latihan pembaca:</strong> Tentukan syarat $n$ sehingga $3^3\mid(2^n-1)$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal pangkat dengan sisa tetap dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada memecah p^k membagi a^n - 1 lewat ordo dan lte; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian soal pangkat dengan sisa tetap. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan soal pangkat dengan sisa tetap dengan pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 9: soal pangkat dengan sisa tetap serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada contoh kasus, kekeliruan khas pembaca adalah tertukar antara contoh kasus dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (ord lalu LTE) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>B. Solusi bilangan bulat a^n ≡ b (mod p^k)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas solusi bilangan bulat a^n ≡ b (mod p^k) dalam konteks bab 9: soal pangkat dengan sisa tetap dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian soal pangkat dengan sisa tetap. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal pangkat dengan sisa tetap.</p>
-
+  <p>Pembaca mampu menerapkan konsep lifting akar pada solusi bilangan bulat a^n ≡ b (mod p^k) secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam soal pangkat dengan sisa tetap</li>
-    <li>Kerangka: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; kerangka kerja terkait: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Perumusan syarat dan ruang lingkup lifting akar dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Teori Bilangan: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal pangkat dengan sisa tetap. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Notasi pokok lifting akar merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Niven dkk., 1991).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (lifting akar) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal pangkat dengan sisa tetap yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Bila $2^n\equiv 1\pmod 7$ ($3\mid n$), periksa sisa $2^{3m}\equiv 8^m\pmod{49}$ untuk menentukan kelipatan $m$. <strong>Latihan pembaca:</strong> Hitung $\operatorname{ord}_{49}(2)$ menggunakan $\operatorname{ord}_7(2)=3$ dan LTE.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal pangkat dengan sisa tetap dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada solusi bilangan bulat a^n ≡ b (mod p^k); dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 9: soal pangkat dengan sisa tetap serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (lifting akar) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Menentukan periode digit akhir dari a^n</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas menentukan periode digit akhir dari a^n dalam konteks bab 9: soal pangkat dengan sisa tetap dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian soal pangkat dengan sisa tetap. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menerapkan konsep mod 10^k pada menentukan periode digit akhir dari a^n secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam soal pangkat dengan sisa tetap</li>
-    <li>Kerangka: akar primitif, indeks log diskret, dan periode desimal = ordo 10; dimensi hitung terkait: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Perumusan syarat dan ruang lingkup mod 10^k dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Teori Bilangan: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada soal pangkat dengan sisa tetap umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Notasi pokok mod 10^k merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Burton, 2011).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (mod 10^k) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal pangkat dengan sisa tetap yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem resiprositas kuadratik lemma Gauss dan jacobi komposit diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Dua digit terakhir $7^n$ berulang setiap 4 langkah karena $7^4=2401\equiv 1\pmod{100}$. <strong>Latihan pembaca:</strong> Hitung dua digit terakhir $3^{2026}$ memakai $\operatorname{ord}_{25}(3)=20$ dan mod 4.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal pangkat dengan sisa tetap. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada menentukan periode digit akhir dari a^n; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian soal pangkat dengan sisa tetap. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam soal pangkat dengan sisa tetap</li>
-    <li>Kerangka: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); kerangka kerja terkait: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Teori Bilangan: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada soal pangkat dengan sisa tetap umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal pangkat dengan sisa tetap yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal pangkat dengan sisa tetap. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menerapkan kenaikan pangkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menerapkan kenaikan pangkat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10 dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menerapkan kenaikan pangkat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menerapkan kenaikan pangkat secara tepat dalam rangkaian soal pangkat dengan sisa tetap. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menerapkan kenaikan pangkat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menerapkan kenaikan pangkat dalam soal pangkat dengan sisa tetap</li>
-    <li>Kerangka: resiprositas kuadratik lemma Gauss dan jacobi komposit; dimensi hitung terkait: akar primitif, indeks log diskret, dan periode desimal = ordo 10</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menerapkan kenaikan pangkat, dibaca persis dalam pakem cabang Teori Bilangan: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Pembaca dikenalkan pada kosakata pokoknya — latihan menerapkan kenaikan pangkat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal pangkat dengan sisa tetap, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menerapkan kenaikan pangkat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menerapkan kenaikan pangkat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal pangkat dengan sisa tetap yang memuat latihan menerapkan kenaikan pangkat: diketahui dan ditanyakan ditulis lebih dulu, pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell diterapkan pada latihan menerapkan kenaikan pangkat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menerapkan kenaikan pangkat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menerapkan kenaikan pangkat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal pangkat dengan sisa tetap. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menerapkan kenaikan pangkat kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal pangkat dengan sisa tetap untuk dipakai pada bab berikutnya, "Menyusun pembuktian rapi". Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 9: soal pangkat dengan sisa tetap serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menerapkan kenaikan pangkat ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (mod 10^k) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
+  </details>
 
+  <details>
+  <summary><h3>D. Persamaan eksponensial dengan sisa tetap modulo 8 dan 16</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas persamaan eksponensial dengan sisa tetap modulo 8 dan 16 dalam konteks bab 9: soal pangkat dengan sisa tetap dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan konsep mod 2^k pada persamaan eksponensial dengan sisa tetap modulo 8 dan 16 secara akurat tanpa melanggar syarat berlakunya lemma.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perumusan syarat dan ruang lingkup mod 2^k dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi pokok mod 2^k merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Hardy &amp; Wright, 2008).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (mod 2^k) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pada $3^x+4^y=z^2$, uji mod 3 dan mod 4 cepat memisahkan paritas $x$ dan $y$. <strong>Latihan pembaca:</strong> Selesaikan $2^x+5^y=z^2$ untuk bilangan bulat tak negatif $x,y,z$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini berfokus pada persamaan eksponensial dengan sisa tetap modulo 8 dan 16; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 9: soal pangkat dengan sisa tetap serta terhubung langsung dengan teknik pada Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (mod 2^k) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Memeriksa keperiodikan v_p(a^n - 1) secara analitik</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas memeriksa keperiodikan v_p(a^n - 1) secara analitik dalam konteks bab 9: soal pangkat dengan sisa tetap dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan konsep lonjakan p-adik pada memeriksa keperiodikan v_p(a^n - 1) secara analitik secara akurat tanpa melanggar syarat berlakunya lemma.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perumusan syarat dan ruang lingkup lonjakan p-adik dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi pokok lonjakan p-adik merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Parvardi, 2011).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (lonjakan p-adik) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Nilai $v_5(2^n-1)$ tetap 1 untuk setiap $n=4m$ dengan $5\nmid m$, lalu melompat ke $1+v_5(m)$ begitu $5\mid m$. <strong>Latihan pembaca:</strong> Buat tabel $v_3(4^n-1)$ untuk $n=1,2,3,6,9,12$ dan jelaskan polanya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini berfokus pada memeriksa keperiodikan v_p(a^n - 1) secara analitik; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 9: soal pangkat dengan sisa tetap serta terhubung langsung dengan teknik pada Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (lonjakan p-adik) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Menyusun pembuktian rapi</h2></summary>
+<summary><h2>Bab 10: Menyusun pembuktian olimpiade yang rapi</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Teknik Olimpiade Bilangan: LTE, Ordo, dan Pangkat" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menyusun pembuktian rapi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Melatih struktur penulisan bukti lengkap agar bebas celah kasus khusus dan kesalahan logika.</p>
+
+<p><strong>Ringkasan Cakupan Bab:</strong> Bab ini memuat 6 subbab terstruktur mengenai menyusun pembuktian olimpiade yang rapi.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
+  <summary><h3>A. Menuliskan verifikasi syarat lemma secara eksplisit</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas menuliskan verifikasi syarat lemma secara eksplisit dalam konteks bab 10: menyusun pembuktian olimpiade yang rapi dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian menyusun pembuktian rapi. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menyusun pembuktian rapi.</p>
-
+  <p>Pembaca mampu menerapkan konsep pra-bukti pada menuliskan verifikasi syarat lemma secara eksplisit secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam menyusun pembuktian rapi</li>
-    <li>Kerangka: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; dimensi hitung terkait: akar primitif, indeks log diskret, dan periode desimal = ordo 10</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Perumusan syarat dan ruang lingkup pra-bukti dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Teori Bilangan: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada menyusun pembuktian rapi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Notasi pokok pra-bukti merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Andreescu dkk., 2010).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (pra-bukti) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Setiap pemakaian LTE wajib mencantumkan kalimat: prima $p$ ganjil, $p\mid(x-y)$, serta $p\nmid x$ dan $p\nmid y$. <strong>Latihan pembaca:</strong> Lengkapi paragraf bukti untuk $v_5(7^{25}-2^{25})=3$ dengan seluruh syaratnya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menyusun pembuktian rapi. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada menuliskan verifikasi syarat lemma secara eksplisit; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian menyusun pembuktian rapi. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 10: menyusun pembuktian olimpiade yang rapi serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh kasus rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menyusun pembuktian rapi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (pra-bukti) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
+  <summary><h3>B. Memisahkan kasus kecil n = 1, 2 dan prima p = 2</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas memisahkan kasus kecil n = 1, 2 dan prima p = 2 dalam konteks bab 10: menyusun pembuktian olimpiade yang rapi dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian menyusun pembuktian rapi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menerapkan konsep uji tepi pada memisahkan kasus kecil n = 1, 2 dan prima p = 2 secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam menyusun pembuktian rapi</li>
-    <li>Kerangka: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; kerangka kerja terkait: akar primitif, indeks log diskret, dan periode desimal = ordo 10</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Perumusan syarat dan ruang lingkup uji tepi dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Teori Bilangan — parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menyusun pembuktian rapi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Notasi pokok uji tepi merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Parvardi, 2011).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: resiprositas kuadratik lemma Gauss dan jacobi komposit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (uji tepi) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menyusun pembuktian rapi diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Banyak klaim keterbagian gagal hanya pada $p=2$ atau $n=1$; pisahkan sejak awal agar bukti tidak bolong. <strong>Latihan pembaca:</strong> Tulis pemisahan kasus untuk klaim $v_2(x^n-y^n)$ saat $x,y$ ganjil.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menyusun pembuktian rapi. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada memisahkan kasus kecil n = 1, 2 dan prima p = 2; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan menyusun pembuktian rapi dengan pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menyusun pembuktian rapi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam menyusun pembuktian rapi</li>
-    <li>Kerangka: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; dimensi hitung terkait: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Teori Bilangan: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menyusun pembuktian rapi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menyusun pembuktian rapi yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menyusun pembuktian rapi. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 10: menyusun pembuktian olimpiade yang rapi serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (uji tepi) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
+  <summary><h3>C. Menggunakan kontradiksi prima terkecil secara bersih</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas menggunakan kontradiksi prima terkecil secara bersih dalam konteks bab 10: menyusun pembuktian olimpiade yang rapi dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian menyusun pembuktian rapi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menerapkan konsep min p pada menggunakan kontradiksi prima terkecil secara bersih secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam menyusun pembuktian rapi</li>
-    <li>Kerangka: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; kerangka kerja terkait: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Perumusan syarat dan ruang lingkup min p dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Teori Bilangan: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada menyusun pembuktian rapi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Notasi pokok min p merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Burton, 2011).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (min p) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Saat mengandaikan solusi minimum, nyatakan secara tepat himpunan terurut baik yang dipilih (misalnya $n$ positif terkecil). <strong>Latihan pembaca:</strong> Susun kerangka kontradiksi prima terkecil untuk membuktikan tidak ada $n>1$ dengan $n\mid(2^n-1)$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menyusun pembuktian rapi. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menerapkan kenaikan pangkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada menggunakan kontradiksi prima terkecil secara bersih; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menerapkan kenaikan pangkat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem pseudoprima Carmichael 561 dan uji Fermat basis a; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menerapkan kenaikan pangkat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menerapkan kenaikan pangkat secara tepat dalam rangkaian menyusun pembuktian rapi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menerapkan kenaikan pangkat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menerapkan kenaikan pangkat dalam menyusun pembuktian rapi</li>
-    <li>Kerangka: faktorisasi prima unik dan Euclid-Bezout substitusi mundur; dimensi hitung terkait: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menerapkan kenaikan pangkat, dibaca persis dalam pakem cabang Teori Bilangan: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Istilah penyusunnya — latihan menerapkan kenaikan pangkat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menyusun pembuktian rapi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menerapkan kenaikan pangkat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menerapkan kenaikan pangkat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menyusun pembuktian rapi yang memuat latihan menerapkan kenaikan pangkat: diketahui dan ditanyakan ditulis lebih dulu, pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius diterapkan pada latihan menerapkan kenaikan pangkat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menerapkan kenaikan pangkat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menerapkan kenaikan pangkat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menyusun pembuktian rapi. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa syarat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menerapkan kenaikan pangkat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa syarat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 10: menyusun pembuktian olimpiade yang rapi serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menerapkan kenaikan pangkat ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (min p) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa syarat</h3></summary>
-
+  <summary><h3>D. Menghindari langkah tersembunyi pada aljabar valuasi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas menghindari langkah tersembunyi pada aljabar valuasi dalam konteks bab 10: menyusun pembuktian olimpiade yang rapi dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa syarat secara tepat dalam rangkaian menyusun pembuktian rapi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa syarat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menerapkan konsep rinci v_p pada menghindari langkah tersembunyi pada aljabar valuasi secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa syarat dalam menyusun pembuktian rapi</li>
-    <li>Kerangka: pseudoprima Carmichael 561 dan uji Fermat basis a; kerangka kerja terkait: resiprositas kuadratik lemma Gauss dan jacobi komposit</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Perumusan syarat dan ruang lingkup rinci v_p dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa syarat, dibaca persis dalam pakem cabang Teori Bilangan: resiprositas kuadratik lemma Gauss dan jacobi komposit. Istilah penyusunnya — memeriksa syarat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menyusun pembuktian rapi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Notasi pokok rinci v_p merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Niven dkk., 1991).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa syarat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa syarat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (rinci v_p) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menyusun pembuktian rapi yang memuat memeriksa syarat: diketahui dan ditanyakan ditulis lebih dulu, pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur diterapkan pada memeriksa syarat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa syarat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa syarat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Jangan melompat dari $a\mid b$ ke $v_p(a)=v_p(b)$; tulis secara jujur $v_p(a)\le v_p(b)$. <strong>Latihan pembaca:</strong> Perbaiki langkah keliru: dari $2^k\mid(3^n-1)$ tidak boleh langsung ditulis $v_2(3^n-1)=k$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menyusun pembuktian rapi. Ruang subbab sebelumnya ("Latihan menerapkan kenaikan pangkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada menghindari langkah tersembunyi pada aljabar valuasi; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menerapkan kenaikan pangkat" sebagai bekal masuk; tanpa bekal itu, memeriksa syarat kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menyusun pembuktian rapi untuk dipakai pada bab berikutnya, "Tabel syarat dan teknik". Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 10: menyusun pembuktian olimpiade yang rapi serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa syarat ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (rinci v_p) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
+  </details>
 
+  <details>
+  <summary><h3>E. Merangkum klaim pendukung sebagai lemma internal</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas merangkum klaim pendukung sebagai lemma internal dalam konteks bab 10: menyusun pembuktian olimpiade yang rapi dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan konsep modularitas pada merangkum klaim pendukung sebagai lemma internal secara akurat tanpa melanggar syarat berlakunya lemma.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perumusan syarat dan ruang lingkup modularitas dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi pokok modularitas merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Hardy &amp; Wright, 2008).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (modularitas) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pisahkan bukti $\operatorname{ord}_p(2)\mid d$ sebagai Lemma 1 sebelum memakainya dalam penurunan utama. <strong>Latihan pembaca:</strong> Rancang dua lemma singkat untuk membuktikan $v_3(2^{2^k}+1)=1$ bagi semua $k\ge 1$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini berfokus pada merangkum klaim pendukung sebagai lemma internal; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 10: menyusun pembuktian olimpiade yang rapi serta terhubung langsung dengan teknik pada Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (modularitas) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
+  </details>
+
+  <details>
+  <summary><h3>F. Rubrik swa-audit sebelum mengumpulkan solusi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas rubrik swa-audit sebelum mengumpulkan solusi dalam konteks bab 10: menyusun pembuktian olimpiade yang rapi dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan konsep audit bukti pada rubrik swa-audit sebelum mengumpulkan solusi secara akurat tanpa melanggar syarat berlakunya lemma.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perumusan syarat dan ruang lingkup audit bukti dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi pokok audit bukti merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Andreescu dkk., 2010).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (audit bukti) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Periksa empat butir: syarat lemma, kasus $p=2$, tanda $\le$ vs $=$, dan verifikasi numerik kasus kecil. <strong>Latihan pembaca:</strong> Audit sebuah bukti singkat tentang $v_2(3^n-1)$ untuk mencari kemungkinan celah.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini berfokus pada rubrik swa-audit sebelum mengumpulkan solusi; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 10: menyusun pembuktian olimpiade yang rapi serta terhubung langsung dengan teknik pada Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (audit bukti) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Tabel syarat dan teknik</h2></summary>
+<summary><h2>Bab 11: Tabel syarat dan perbandingan teknik</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Teknik Olimpiade Bilangan: LTE, Ordo, dan Pangkat" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui kolom bentuk soal; Kolom teknik yang dipakai; Contoh pengisian; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tabel syarat dan teknik sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menyediakan ringkasan komparatif syarat, rumus, dan jebakan antara LTE, ordo, dan Legendre.</p>
+
+<p><strong>Ringkasan Cakupan Bab:</strong> Bab ini memuat 5 subbab terstruktur mengenai tabel syarat dan perbandingan teknik.</p>
 
   <details>
-  <summary><h3>A. Kolom bentuk soal</h3></summary>
-
+  <summary><h3>A. Ringkasan seluruh varian LTE dalam satu tabel</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas ringkasan seluruh varian lte dalam satu tabel dalam konteks bab 11: tabel syarat dan perbandingan teknik dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom bentuk soal secara tepat dalam rangkaian tabel syarat dan teknik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kolom bentuk soal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menerapkan konsep matriks LTE pada ringkasan seluruh varian lte dalam satu tabel secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kolom bentuk soal dalam tabel syarat dan teknik</li>
-    <li>Kerangka: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; dimensi hitung terkait: resiprositas kuadratik lemma Gauss dan jacobi komposit</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Perumusan syarat dan ruang lingkup matriks LTE dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kolom bentuk soal dipahami mengikuti pakem cabang Teori Bilangan — resiprositas kuadratik lemma Gauss dan jacobi komposit. Pembaca dikenalkan pada kosakata pokoknya — kolom bentuk soal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel syarat dan teknik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Notasi pokok matriks LTE merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Parvardi, 2011).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kolom bentuk soal bertumpu pada pakem cabang ini: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kolom bentuk soal dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (matriks LTE) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel syarat dan teknik diambil kasus yang memuat kolom bentuk soal, lalu kolom bentuk soal dikerjakan mengikuti pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kolom bentuk soal dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kolom bentuk soal harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Bandingkan empat kasus: (1) $p$ ganjil selisih, (2) $p$ ganjil jumlah $n$ ganjil, (3) $p=2$ $n$ genap, (4) $p=2$ $n$ ganjil. <strong>Latihan pembaca:</strong> Gunakan matriks untuk mencocokkan $v_2(5^8-3^8)=4$ dan $v_2(5^7-3^7)=1$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini tabel syarat dan teknik dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Kolom teknik yang dipakai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada ringkasan seluruh varian lte dalam satu tabel; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kolom bentuk soal meletakkan bekal bagi seluruh rangkaian tabel syarat dan teknik. Ke depan, hasilnya diteruskan ke "Kolom teknik yang dipakai", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan tabel syarat dan teknik dengan pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 11: tabel syarat dan perbandingan teknik serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada kolom bentuk soal, kekeliruan khas pembaca adalah tertukar antara kolom bentuk soal dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (matriks LTE) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
   <details>
-  <summary><h3>B. Kolom teknik yang dipakai</h3></summary>
-
+  <summary><h3>B. Perbandingan Fermat, Euler, dan ordo multiplikatif</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas perbandingan fermat, euler, dan ordo multiplikatif dalam konteks bab 11: tabel syarat dan perbandingan teknik dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom teknik yang dipakai secara tepat dalam rangkaian tabel syarat dan teknik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kolom teknik yang dipakai — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menerapkan konsep tiga teorema pada perbandingan fermat, euler, dan ordo multiplikatif secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok kolom teknik yang dipakai dalam tabel syarat dan teknik</li>
-    <li>Kerangka: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; kerangka kerja terkait: resiprositas kuadratik lemma Gauss dan jacobi komposit</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Perumusan syarat dan ruang lingkup tiga teorema dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kolom teknik yang dipakai dipahami mengikuti pakem cabang Teori Bilangan — akar primitif, indeks log diskret, dan periode desimal = ordo 10. Unsur istilah yang menyusunnya (kolom teknik yang dipakai) diurai lebih dulu, sebab kekeliruan pada tabel syarat dan teknik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Notasi pokok tiga teorema merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Burton, 2011).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kolom teknik yang dipakai bertumpu pada pakem cabang ini: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kolom teknik yang dipakai dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (tiga teorema) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel syarat dan teknik diambil kasus yang memuat kolom teknik yang dipakai, lalu kolom teknik yang dipakai dikerjakan mengikuti pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kolom teknik yang dipakai dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kolom teknik yang dipakai harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Fermat memberi eksponen $p-1$, Euler memberi $\varphi(m)$, sedangkan ordo memberi eksponen positif terkecil yang membagi keduanya. <strong>Latihan pembaca:</strong> Bandingkan hasil ketiga teorema untuk $a=2, m=31$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini tabel syarat dan teknik dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Kolom bentuk soal") dan subbab berikutnya ("Contoh pengisian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada perbandingan fermat, euler, dan ordo multiplikatif; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom bentuk soal" sebagai bekal masuk; tanpa bekal itu, kolom teknik yang dipakai kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pengisian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan tabel syarat dan teknik dengan pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 11: tabel syarat dan perbandingan teknik serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada kolom teknik yang dipakai, kekeliruan khas pembaca adalah tertukar antara kolom teknik yang dipakai dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (tiga teorema) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
   <details>
-  <summary><h3>C. Contoh pengisian</h3></summary>
-
+  <summary><h3>C. Matriks kaitan faktorisasi dengan valuasi p-adik</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas matriks kaitan faktorisasi dengan valuasi p-adik dalam konteks bab 11: tabel syarat dan perbandingan teknik dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pengisian secara tepat dalam rangkaian tabel syarat dan teknik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh pengisian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menerapkan konsep faktorisasi pada matriks kaitan faktorisasi dengan valuasi p-adik secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh pengisian dalam tabel syarat dan teknik</li>
-    <li>Kerangka: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); dimensi hitung terkait: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Perumusan syarat dan ruang lingkup faktorisasi dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh pengisian sebagaimana dirumuskan pakem cabang Teori Bilangan: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Istilah penyusunnya — contoh pengisian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel syarat dan teknik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Notasi pokok faktorisasi merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Niven dkk., 1991).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh pengisian diringkas oleh pakem cabang berikut: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pengisian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (faktorisasi) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh pengisian dari awal sampai akhir: rumusan soal, penerapan pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange pada contoh pengisian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh pengisian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh pengisian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Tampilkan kapan faktorisasi selisih kuadrat, Sophie Germain, atau siklotomik harus mendahului LTE. <strong>Latihan pembaca:</strong> Tentukan teknik pembuka terbaik untuk $4^{10}+1$ (identitas Sophie Germain).</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel syarat dan teknik. Ruang subbab sebelumnya ("Kolom teknik yang dipakai") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada matriks kaitan faktorisasi dengan valuasi p-adik; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom teknik yang dipakai" sebagai bekal masuk; tanpa bekal itu, contoh pengisian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem resiprositas kuadratik lemma Gauss dan jacobi komposit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh pengisian sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 11: tabel syarat dan perbandingan teknik serta terhubung langsung dengan teknik pada Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (faktorisasi) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
+  <summary><h3>D. Peta tanda keterbagian pangkat dua hingga pangkat tinggi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas peta tanda keterbagian pangkat dua hingga pangkat tinggi dalam konteks bab 11: tabel syarat dan perbandingan teknik dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian tabel syarat dan teknik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menerapkan konsep 2^k, p^k pada peta tanda keterbagian pangkat dua hingga pangkat tinggi secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa hasil dalam tabel syarat dan teknik</li>
-    <li>Kerangka: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; kerangka kerja terkait: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Perumusan syarat dan ruang lingkup 2^k, p^k dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Teori Bilangan — penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada tabel syarat dan teknik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Notasi pokok 2^k, p^k merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Hardy &amp; Wright, 2008).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (2^k, p^k) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel syarat dan teknik diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Bandingkan batas $v_2(n!)=n-s_2(n)$ terhadap $v_2(a^n-1)$ untuk melihat mana yang mendominasi saat $n$ besar. <strong>Latihan pembaca:</strong> Tentukan apakah $v_2(16!)=15$ lebih besar dari $v_2(3^{16}-1)=6$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel syarat dan teknik. Ruang subbab sebelumnya ("Contoh pengisian") dan subbab berikutnya ("Memeriksa syarat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada peta tanda keterbagian pangkat dua hingga pangkat tinggi; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pengisian" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa syarat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan tabel syarat dan teknik dengan pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 11: tabel syarat dan perbandingan teknik serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa hasil, kekeliruan khas pembaca adalah tertukar antara memeriksa hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (2^k, p^k) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa syarat</h3></summary>
-
+  <summary><h3>E. Panduan cepat memilih rumus pada tekanan waktu ujian</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas panduan cepat memilih rumus pada tekanan waktu ujian dalam konteks bab 11: tabel syarat dan perbandingan teknik dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa syarat secara tepat dalam rangkaian tabel syarat dan teknik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa syarat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menerapkan konsep heuristik pada panduan cepat memilih rumus pada tekanan waktu ujian secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa syarat dalam tabel syarat dan teknik</li>
-    <li>Kerangka: akar primitif, indeks log diskret, dan periode desimal = ordo 10; dimensi hitung terkait: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Perumusan syarat dan ruang lingkup heuristik dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa syarat sebagaimana dirumuskan pakem cabang Teori Bilangan: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Unsur istilah yang menyusunnya (memeriksa syarat) diurai lebih dulu, sebab kekeliruan pada tabel syarat dan teknik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Notasi pokok heuristik merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Andreescu dkk., 2010).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa syarat diringkas oleh pakem cabang berikut: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa syarat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (heuristik) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa syarat dari awal sampai akhir: rumusan soal, penerapan pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10 pada memeriksa syarat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa syarat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa syarat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Untuk 2 menit pertama, kenali apakah prima pembagi tetap (LTE), berubah (ordo), atau ada faktorial (Legendre). <strong>Latihan pembaca:</strong> Klasifikasikan tiga soal pendek ke dalam LTE, ordo, atau Legendre.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel syarat dan teknik. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada panduan cepat memilih rumus pada tekanan waktu ujian; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa syarat kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tabel syarat dan teknik untuk dipakai pada bab berikutnya, "Kesalahan umum teknik olimpiade". Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem pseudoprima Carmichael 561 dan uji Fermat basis a; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa syarat sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 11: tabel syarat dan perbandingan teknik serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa syarat rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tabel syarat dan teknik. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (heuristik) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
 </details>
@@ -2738,741 +1650,442 @@
 <details>
 <summary><h2>Bab 12: Kesalahan umum teknik olimpiade</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Teknik Olimpiade Bilangan: LTE, Ordo, dan Pangkat" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui memakai LTE tanpa syarat prima ganjil; Salah menghitung ordo; Melompati kasus kecil; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum teknik olimpiade sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Mengulas kekeliruan paling sering peserta saat menerapkan LTE, ordo, dan manipulasi pangkat.</p>
+
+<p><strong>Ringkasan Cakupan Bab:</strong> Bab ini memuat 5 subbab terstruktur mengenai kesalahan umum teknik olimpiade.</p>
 
   <details>
-  <summary><h3>A. Memakai LTE tanpa syarat prima ganjil</h3></summary>
-
+  <summary><h3>A. Memakai LTE saat p membagi x atau y</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas memakai lte saat p membagi x atau y dalam konteks bab 12: kesalahan umum teknik olimpiade dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memakai LTE tanpa syarat prima ganjil secara tepat dalam rangkaian kesalahan umum teknik olimpiade. Pada akhir subbab, pembaca sanggup membedakan memakai LTE tanpa syarat prima ganjil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum teknik olimpiade.</p>
-
+  <p>Pembaca mampu menerapkan konsep jebakan koprima pada memakai lte saat p membagi x atau y secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memakai LTE tanpa syarat prima ganjil dalam kesalahan umum teknik olimpiade</li>
-    <li>Kerangka: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); dimensi hitung terkait: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Perumusan syarat dan ruang lingkup jebakan koprima dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memakai LTE tanpa syarat prima ganjil dipahami mengikuti pakem cabang Teori Bilangan — faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Istilah penyusunnya — memakai LTE tanpa syarat prima ganjil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum teknik olimpiade. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Notasi pokok jebakan koprima merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Parvardi, 2011).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memakai LTE tanpa syarat prima ganjil bertumpu pada pakem cabang ini: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memakai LTE tanpa syarat prima ganjil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (jebakan koprima) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum teknik olimpiade diambil kasus yang memuat memakai LTE tanpa syarat prima ganjil, lalu memakai LTE tanpa syarat prima ganjil dikerjakan mengikuti pakem pseudoprima Carmichael 561 dan uji Fermat basis a sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memakai LTE tanpa syarat prima ganjil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memakai LTE tanpa syarat prima ganjil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Klaim keliru: $v_3(9^5-6^5)=v_3(3)+v_3(5)=1$. Benar: keluarkan $3^5$, jadi $v_3=5+v_3(3^5-2^5)=5+0=5$. <strong>Latihan pembaca:</strong> Tentukan $v_2(6^4-2^4)$ dengan benar setelah memfaktorkan $2^4$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum teknik olimpiade. Ruang subbab berikutnya ("Salah menghitung ordo") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada memakai lte saat p membagi x atau y; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, memakai LTE tanpa syarat prima ganjil meletakkan bekal bagi seluruh rangkaian kesalahan umum teknik olimpiade. Ke depan, hasilnya diteruskan ke "Salah menghitung ordo", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan kesalahan umum teknik olimpiade dengan pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 12: kesalahan umum teknik olimpiade serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memakai LTE tanpa syarat prima ganjil, kekeliruan khas pembaca adalah tertukar antara memakai LTE tanpa syarat prima ganjil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (jebakan koprima) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
   <details>
-  <summary><h3>B. Salah menghitung ordo</h3></summary>
-
+  <summary><h3>B. Menerapkan LTE ganjil pada p = 2 tanpa koreksi</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas menerapkan lte ganjil pada p = 2 tanpa koreksi dalam konteks bab 12: kesalahan umum teknik olimpiade dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah menghitung ordo secara tepat dalam rangkaian kesalahan umum teknik olimpiade. Pada akhir subbab, pembaca sanggup membedakan salah menghitung ordo dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum teknik olimpiade.</p>
-
+  <p>Pembaca mampu menerapkan konsep jebakan p=2 pada menerapkan lte ganjil pada p = 2 tanpa koreksi secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok salah menghitung ordo dalam kesalahan umum teknik olimpiade</li>
-    <li>Kerangka: resiprositas kuadratik lemma Gauss dan jacobi komposit; kerangka kerja terkait: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Perumusan syarat dan ruang lingkup jebakan p=2 dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti salah menghitung ordo sebagaimana dirumuskan pakem cabang Teori Bilangan: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Pembaca dikenalkan pada kosakata pokoknya — salah menghitung ordo — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum teknik olimpiade, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Notasi pokok jebakan p=2 merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Parvardi, 2011).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur salah menghitung ordo diringkas oleh pakem cabang berikut: pseudoprima Carmichael 561 dan uji Fermat basis a. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi salah menghitung ordo pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (jebakan p=2) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus salah menghitung ordo dari awal sampai akhir: rumusan soal, penerapan pakem resiprositas kuadratik lemma Gauss dan jacobi komposit pada salah menghitung ordo, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data salah menghitung ordo yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang salah menghitung ordo dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Rumus ganjil memberi $v_2(5^4-3^4)=1+2=3$, padahal nilai sebenarnya $v_2(544)=5=5$ karena suku $v_2(5+3)-1=2$. <strong>Latihan pembaca:</strong> Hitung selisih galat antara rumus ganjil dan rumus benar untuk $v_2(7^8-1)$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum teknik olimpiade dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memakai LTE tanpa syarat prima ganjil") dan subbab berikutnya ("Melompati kasus kecil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada menerapkan lte ganjil pada p = 2 tanpa koreksi; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memakai LTE tanpa syarat prima ganjil" sebagai bekal masuk; tanpa bekal itu, salah menghitung ordo kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Melompati kasus kecil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil salah menghitung ordo sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 12: kesalahan umum teknik olimpiade serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada salah menghitung ordo rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kesalahan umum teknik olimpiade. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pseudoprima Carmichael 561 dan uji Fermat basis a, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (jebakan p=2) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
   <details>
-  <summary><h3>C. Melompati kasus kecil</h3></summary>
-
+  <summary><h3>C. Mengabaikan syarat n ganjil pada x^n + y^n</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas mengabaikan syarat n ganjil pada x^n + y^n dalam konteks bab 12: kesalahan umum teknik olimpiade dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu melompati kasus kecil secara tepat dalam rangkaian kesalahan umum teknik olimpiade. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok melompati kasus kecil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menerapkan konsep jebakan n genap pada mengabaikan syarat n ganjil pada x^n + y^n secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok melompati kasus kecil dalam kesalahan umum teknik olimpiade</li>
-    <li>Kerangka: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; dimensi hitung terkait: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Perumusan syarat dan ruang lingkup jebakan n genap dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah melompati kasus kecil, dibaca persis dalam pakem cabang Teori Bilangan: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Pembaca dikenalkan pada kosakata pokoknya — melompati kasus kecil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum teknik olimpiade, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Notasi pokok jebakan n genap merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Parvardi, 2011).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks melompati kasus kecil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada melompati kasus kecil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (jebakan n genap) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum teknik olimpiade yang memuat melompati kasus kecil: diketahui dan ditanyakan ditulis lebih dulu, pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell diterapkan pada melompati kasus kecil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada melompati kasus kecil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada melompati kasus kecil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Pada $v_3(2^2+1)=v_3(5)=0$, LTE tidak berlaku meski $n$ genap; untuk $v_3(2^4+1)=v_3(17)=0$ juga gagal. <strong>Latihan pembaca:</strong> Jelaskan mengapa $x^2+y^2$ tidak pernah habis dibagi 3 jika $3\nmid x$ dan $3\nmid y$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum teknik olimpiade. Ruang subbab sebelumnya ("Salah menghitung ordo") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada mengabaikan syarat n ganjil pada x^n + y^n; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah menghitung ordo" sebagai bekal masuk; tanpa bekal itu, melompati kasus kecil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Cara memperbaiki</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan umum teknik olimpiade. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok cara memperbaiki tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan umum teknik olimpiade</li>
-    <li>Kerangka: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; kerangka kerja terkait: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cara memperbaiki, dibaca persis dalam pakem cabang Teori Bilangan: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Pembaca dikenalkan pada kosakata pokoknya — cara memperbaiki — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum teknik olimpiade, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cara memperbaiki.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cara memperbaiki, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum teknik olimpiade yang memuat cara memperbaiki: diketahui dan ditanyakan ditulis lebih dulu, pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell diterapkan pada cara memperbaiki baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cara memperbaiki diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cara memperbaiki, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum teknik olimpiade. Ruang subbab sebelumnya ("Melompati kasus kecil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Melompati kasus kecil" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem pseudoprima Carmichael 561 dan uji Fermat basis a dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kesalahan umum teknik olimpiade. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum teknik olimpiade.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam kesalahan umum teknik olimpiade</li>
-    <li>Kerangka: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; dimensi hitung terkait: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Teori Bilangan — teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada kesalahan umum teknik olimpiade umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum teknik olimpiade diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum teknik olimpiade. Ruang subbab sebelumnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan umum teknik olimpiade untuk dipakai pada bab berikutnya, "Latihan LTE". Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan kesalahan umum teknik olimpiade dengan pakem resiprositas kuadratik lemma Gauss dan jacobi komposit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 12: kesalahan umum teknik olimpiade serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada mencatat hasil, kekeliruan khas pembaca adalah tertukar antara mencatat hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (jebakan n genap) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
+  </details>
 
+  <details>
+  <summary><h3>D. Menganggap ord_p(a) selalu sama dengan p - 1</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas menganggap ord_p(a) selalu sama dengan p - 1 dalam konteks bab 12: kesalahan umum teknik olimpiade dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan konsep jebakan ordo pada menganggap ord_p(a) selalu sama dengan p - 1 secara akurat tanpa melanggar syarat berlakunya lemma.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perumusan syarat dan ruang lingkup jebakan ordo dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi pokok jebakan ordo merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Burton, 2011).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (jebakan ordo) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk $p=7, a=2$, $\operatorname{ord}_7(2)=3\neq 6$; menyimpulkan $6\mid n$ dari $7\mid(2^n-1)$ adalah keliru. <strong>Latihan pembaca:</strong> Berikan contoh lain dengan $p=11$ atau $p=13$ di mana $\operatorname{ord}_p(a)<p-1$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini berfokus pada menganggap ord_p(a) selalu sama dengan p - 1; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 12: kesalahan umum teknik olimpiade serta terhubung langsung dengan teknik pada Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (jebakan ordo) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Salah memperlakukan pembulatan atau tanda sama dengan pada v_p</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas salah memperlakukan pembulatan atau tanda sama dengan pada v_p dalam konteks bab 12: kesalahan umum teknik olimpiade dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan konsep v_p(a+b) pada salah memperlakukan pembulatan atau tanda sama dengan pada v_p secara akurat tanpa melanggar syarat berlakunya lemma.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perumusan syarat dan ruang lingkup v_p(a+b) dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi pokok v_p(a+b) merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Niven dkk., 1991).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (v_p(a+b)) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Menulis $v_p(a+b)=\min(v_p(a),v_p(b))$ tanpa memeriksa apakah $v_p(a)\neq v_p(b)$ dapat menghilangkan lonjakan p-adik. <strong>Latihan pembaca:</strong> Uji $a=5, b=3$ pada $p=2$: keduanya $v_2=0$, tetapi $v_2(a+b)=3$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini berfokus pada salah memperlakukan pembulatan atau tanda sama dengan pada v_p; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 12: kesalahan umum teknik olimpiade serta terhubung langsung dengan teknik pada Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (v_p(a+b)) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Latihan LTE</h2></summary>
+<summary><h2>Bab 13: Latihan terarah LTE</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Teknik Olimpiade Bilangan: LTE, Ordo, dan Pangkat" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui soal selisih pangkat; Soal pangkat prima besar; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan LTE sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Kumpulan latihan berjenjang dari verifikasi dasar hingga kombinasi eksponensial dan divisibilitas.</p>
 
-  <details>
-  <summary><h3>A. Soal selisih pangkat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal selisih pangkat secara tepat dalam rangkaian latihan LTE. Pada akhir subbab, pembaca sanggup membedakan soal selisih pangkat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan LTE.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal selisih pangkat dalam latihan LTE</li>
-    <li>Kerangka: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; dimensi hitung terkait: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal selisih pangkat sebagaimana dirumuskan pakem cabang Teori Bilangan: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Unsur istilah yang menyusunnya (soal selisih pangkat) diurai lebih dulu, sebab kekeliruan pada latihan LTE umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal selisih pangkat diringkas oleh pakem cabang berikut: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal selisih pangkat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal selisih pangkat dari awal sampai akhir: rumusan soal, penerapan pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski pada soal selisih pangkat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal selisih pangkat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal selisih pangkat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan LTE. Ruang subbab berikutnya ("Soal pangkat prima besar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal selisih pangkat meletakkan bekal bagi seluruh rangkaian latihan LTE. Ke depan, hasilnya diteruskan ke "Soal pangkat prima besar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal selisih pangkat sebagai bahan mentahnya.</p>
-
-  </details>
+<p><strong>Ringkasan Cakupan Bab:</strong> Bab ini memuat 6 subbab terstruktur mengenai latihan terarah lte.</p>
 
   <details>
-  <summary><h3>B. Soal pangkat prima besar</h3></summary>
-
+  <summary><h3>A. Latihan dasar LTE prima ganjil</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas latihan dasar lte prima ganjil dalam konteks bab 13: latihan terarah lte dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal pangkat prima besar secara tepat dalam rangkaian latihan LTE. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal pangkat prima besar tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menerapkan konsep tingkat 1 pada latihan dasar lte prima ganjil secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal pangkat prima besar dalam latihan LTE</li>
-    <li>Kerangka: faktorisasi prima unik dan Euclid-Bezout substitusi mundur; kerangka kerja terkait: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Perumusan syarat dan ruang lingkup tingkat 1 dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal pangkat prima besar sebagaimana dirumuskan pakem cabang Teori Bilangan: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Unsur istilah yang menyusunnya (soal pangkat prima besar) diurai lebih dulu, sebab kekeliruan pada latihan LTE umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Notasi pokok tingkat 1 merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Parvardi, 2011).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal pangkat prima besar diringkas oleh pakem cabang berikut: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal pangkat prima besar pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (tingkat 1) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal pangkat prima besar dari awal sampai akhir: rumusan soal, penerapan pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) pada soal pangkat prima besar, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal pangkat prima besar yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal pangkat prima besar dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh terhitung: $v_3(4^9-1)=v_3(3)+v_3(9)=1+2=3$. <strong>Latihan pembaca:</strong> Hitung $v_5(6^{25}-1)$ dan $v_7(8^{49}-1)$ menggunakan LTE.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan LTE. Ruang subbab sebelumnya ("Soal selisih pangkat") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada latihan dasar lte prima ganjil; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal selisih pangkat" sebagai bekal masuk; tanpa bekal itu, soal pangkat prima besar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal pangkat prima besar sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan LTE. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal campuran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan LTE</li>
-    <li>Kerangka: pseudoprima Carmichael 561 dan uji Fermat basis a; dimensi hitung terkait: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal campuran sebagaimana dirumuskan pakem cabang Teori Bilangan: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Pembaca dikenalkan pada kosakata pokoknya — soal campuran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan LTE, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal campuran diringkas oleh pakem cabang berikut: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal campuran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal campuran dari awal sampai akhir: rumusan soal, penerapan pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) pada soal campuran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal campuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal campuran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan LTE. Ruang subbab sebelumnya ("Soal pangkat prima besar") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal pangkat prima besar" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal campuran sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 13: latihan terarah lte serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada soal campuran rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan LTE. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (tingkat 1) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
+  <summary><h3>B. Latihan LTE jumlah pangkat ganjil</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas latihan lte jumlah pangkat ganjil dalam konteks bab 13: latihan terarah lte dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan LTE. Pada akhir subbab, pembaca sanggup membedakan pembahasan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan LTE.</p>
-
+  <p>Pembaca mampu menerapkan konsep tingkat 1 pada latihan lte jumlah pangkat ganjil secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pembahasan dalam latihan LTE</li>
-    <li>Kerangka: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; kerangka kerja terkait: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Perumusan syarat dan ruang lingkup tingkat 1 dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pembahasan, dibaca persis dalam pakem cabang Teori Bilangan: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Pembaca dikenalkan pada kosakata pokoknya — pembahasan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan LTE, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Notasi pokok tingkat 1 merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Parvardi, 2011).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pembahasan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pembahasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (tingkat 1) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan LTE yang memuat pembahasan: diketahui dan ditanyakan ditulis lebih dulu, pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) diterapkan pada pembahasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pembahasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pembahasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh terhitung: $v_3(2^{27}+1)=v_3(3)+v_3(27)=1+3=4$. <strong>Latihan pembaca:</strong> Hitung $v_5(4^{15}+1)$ dan $v_7(6^{21}+1)$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan LTE. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Latihan menerapkan kenaikan pangkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada latihan lte jumlah pangkat ganjil; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menerapkan kenaikan pangkat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 13: latihan terarah lte serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada pembahasan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (tingkat 1) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan menerapkan kenaikan pangkat</h3></summary>
-
+  <summary><h3>C. Latihan LTE prima p = 2 genap dan ganjil</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas latihan lte prima p = 2 genap dan ganjil dalam konteks bab 13: latihan terarah lte dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menerapkan kenaikan pangkat secara tepat dalam rangkaian latihan LTE. Pada akhir subbab, pembaca sanggup membedakan latihan menerapkan kenaikan pangkat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan LTE.</p>
-
+  <p>Pembaca mampu menerapkan konsep tingkat 2 pada latihan lte prima p = 2 genap dan ganjil secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok latihan menerapkan kenaikan pangkat dalam latihan LTE</li>
-    <li>Kerangka: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; dimensi hitung terkait: faktorisasi prima unik dan Euclid-Bezout substitusi mundur</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Perumusan syarat dan ruang lingkup tingkat 2 dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menerapkan kenaikan pangkat, dibaca persis dalam pakem cabang Teori Bilangan: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Istilah penyusunnya — latihan menerapkan kenaikan pangkat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan LTE. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Notasi pokok tingkat 2 merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Parvardi, 2011).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menerapkan kenaikan pangkat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menerapkan kenaikan pangkat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (tingkat 2) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan LTE yang memuat latihan menerapkan kenaikan pangkat: diketahui dan ditanyakan ditulis lebih dulu, pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 diterapkan pada latihan menerapkan kenaikan pangkat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menerapkan kenaikan pangkat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menerapkan kenaikan pangkat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Contoh terhitung: $v_2(3^{16}-1)=v_2(2)+v_2(4)+v_2(16)-1=1+2+4-1=6$. <strong>Latihan pembaca:</strong> Hitung $v_2(5^{12}-1)$ dan $v_2(5^{11}-1)$ lalu jelaskan bedanya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan LTE. Ruang subbab sebelumnya ("Pembahasan") dan subbab berikutnya ("Memeriksa syarat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada latihan lte prima p = 2 genap dan ganjil; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, latihan menerapkan kenaikan pangkat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa syarat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 13: latihan terarah lte serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menerapkan kenaikan pangkat ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (penurunan tak berhingga, pecahan lanjut konvergen, dan Pell); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (tingkat 2) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa syarat</h3></summary>
-
+  <summary><h3>D. Latihan mencari pangkat tertinggi pembagi ekspresi majemuk</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas latihan mencari pangkat tertinggi pembagi ekspresi majemuk dalam konteks bab 13: latihan terarah lte dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa syarat secara tepat dalam rangkaian latihan LTE. Pada akhir subbab, pembaca sanggup membedakan memeriksa syarat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan LTE.</p>
-
+  <p>Pembaca mampu menerapkan konsep tingkat 2 pada latihan mencari pangkat tertinggi pembagi ekspresi majemuk secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa syarat dalam latihan LTE</li>
-    <li>Kerangka: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); kerangka kerja terkait: faktorisasi prima unik dan Euclid-Bezout substitusi mundur</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Perumusan syarat dan ruang lingkup tingkat 2 dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa syarat dipahami mengikuti pakem cabang Teori Bilangan — residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Unsur istilah yang menyusunnya (memeriksa syarat) diurai lebih dulu, sebab kekeliruan pada latihan LTE umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Notasi pokok tingkat 2 merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Burton, 2011).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa syarat bertumpu pada pakem cabang ini: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa syarat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (tingkat 2) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan LTE diambil kasus yang memuat memeriksa syarat, lalu memeriksa syarat dikerjakan mengikuti pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa syarat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa syarat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Untuk $v_3((4^6-1)(5^9-2^9))$, jumlahkan valuasi tiap faktor: $(1+1)+(1+2)=5$. <strong>Latihan pembaca:</strong> Hitung $v_5((6^{10}-1)(4^{15}+1))$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan LTE. Ruang subbab sebelumnya ("Latihan menerapkan kenaikan pangkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada latihan mencari pangkat tertinggi pembagi ekspresi majemuk; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menerapkan kenaikan pangkat" sebagai bekal masuk; tanpa bekal itu, memeriksa syarat kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan LTE untuk dipakai pada bab berikutnya, "Latihan ordo". Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan latihan LTE dengan pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 13: latihan terarah lte serta terhubung langsung dengan teknik pada Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (tingkat 2) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
+  </details>
 
+  <details>
+  <summary><h3>E. Latihan pembuktian keterbagian bertingkat</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas latihan pembuktian keterbagian bertingkat dalam konteks bab 13: latihan terarah lte dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan konsep tingkat 3 pada latihan pembuktian keterbagian bertingkat secara akurat tanpa melanggar syarat berlakunya lemma.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perumusan syarat dan ruang lingkup tingkat 3 dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi pokok tingkat 3 merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Andreescu dkk., 2010).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (tingkat 3) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Dengan induksi pada $k$, buktikan $3^{k+1}\mid(2^{2\cdot 3^k}-1)$ memakai $2^2-1=3$ dan LTE. <strong>Latihan pembaca:</strong> Buktikan $5^{k+1}\mid(2^{4\cdot 5^k}-1)$ untuk setiap $k\ge 0$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini berfokus pada latihan pembuktian keterbagian bertingkat; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 13: latihan terarah lte serta terhubung langsung dengan teknik pada Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (tingkat 3) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
+  </details>
+
+  <details>
+  <summary><h3>F. Latihan soal gabungan ordo dan LTE</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas latihan soal gabungan ordo dan lte dalam konteks bab 13: latihan terarah lte dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan konsep tingkat 3 pada latihan soal gabungan ordo dan lte secara akurat tanpa melanggar syarat berlakunya lemma.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perumusan syarat dan ruang lingkup tingkat 3 dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi pokok tingkat 3 merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Niven dkk., 1991).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (tingkat 3) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Untuk $3^3\mid(2^n-1)$, ordo memberi $2\mid n$ dan LTE memberi $v_3(n)\ge 2$, sehingga $18\mid n$. <strong>Latihan pembaca:</strong> Tentukan bilangan bulat positif terkecil $n$ sehingga $5^3\mid(2^n-1)$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini berfokus pada latihan soal gabungan ordo dan lte; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 13: latihan terarah lte serta terhubung langsung dengan teknik pada Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (tingkat 3) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 14: Latihan ordo</h2></summary>
+<summary><h2>Bab 14: Latihan terarah ordo multiplikatif</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Teknik Olimpiade Bilangan: LTE, Ordo, dan Pangkat" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui soal pembatasan kemungkinan; Soal penentuan nilai; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan ordo sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Latihan terfokus pada perhitungan ordo, pencarian prima pembagi, dan pembatasan eksponen.</p>
+
+<p><strong>Ringkasan Cakupan Bab:</strong> Bab ini memuat 5 subbab terstruktur mengenai latihan terarah ordo multiplikatif.</p>
 
   <details>
-  <summary><h3>A. Soal pembatasan kemungkinan</h3></summary>
-
+  <summary><h3>A. Latihan menghitung ordo modulo prima kecil</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas latihan menghitung ordo modulo prima kecil dalam konteks bab 14: latihan terarah ordo multiplikatif dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal pembatasan kemungkinan secara tepat dalam rangkaian latihan ordo. Pada akhir subbab, pembaca sanggup membedakan soal pembatasan kemungkinan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan ordo.</p>
-
+  <p>Pembaca mampu menerapkan konsep ord_p(a) pada latihan menghitung ordo modulo prima kecil secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal pembatasan kemungkinan dalam latihan ordo</li>
-    <li>Kerangka: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; dimensi hitung terkait: faktorisasi prima unik dan Euclid-Bezout substitusi mundur</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Perumusan syarat dan ruang lingkup ord_p(a) dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal pembatasan kemungkinan sebagaimana dirumuskan pakem cabang Teori Bilangan: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Unsur istilah yang menyusunnya (soal pembatasan kemungkinan) diurai lebih dulu, sebab kekeliruan pada latihan ordo umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Notasi pokok ord_p(a) merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Burton, 2011).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal pembatasan kemungkinan diringkas oleh pakem cabang berikut: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal pembatasan kemungkinan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (ord_p(a)) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal pembatasan kemungkinan dari awal sampai akhir: rumusan soal, penerapan pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius pada soal pembatasan kemungkinan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal pembatasan kemungkinan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal pembatasan kemungkinan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Contoh terhitung: $\operatorname{ord}_{11}(2)=10$ dan $\operatorname{ord}_{31}(2)=5$. <strong>Latihan pembaca:</strong> Tentukan $\operatorname{ord}_{17}(2)$ dan $\operatorname{ord}_{23}(2)$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan ordo dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Soal penentuan nilai") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada latihan menghitung ordo modulo prima kecil; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal pembatasan kemungkinan meletakkan bekal bagi seluruh rangkaian latihan ordo. Ke depan, hasilnya diteruskan ke "Soal penentuan nilai", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal pembatasan kemungkinan sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 14: latihan terarah ordo multiplikatif serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada soal pembatasan kemungkinan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan ordo. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (ord_p(a)) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
   <details>
-  <summary><h3>B. Soal penentuan nilai</h3></summary>
-
+  <summary><h3>B. Latihan menyaring pembagi prima dari a^p - 1</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas latihan menyaring pembagi prima dari a^p - 1 dalam konteks bab 14: latihan terarah ordo multiplikatif dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal penentuan nilai secara tepat dalam rangkaian latihan ordo. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal penentuan nilai tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menerapkan konsep q≡1(mod p) pada latihan menyaring pembagi prima dari a^p - 1 secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal penentuan nilai dalam latihan ordo</li>
-    <li>Kerangka: akar primitif, indeks log diskret, dan periode desimal = ordo 10; kerangka kerja terkait: pseudoprima Carmichael 561 dan uji Fermat basis a</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Perumusan syarat dan ruang lingkup q≡1(mod p) dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal penentuan nilai dipahami mengikuti pakem cabang Teori Bilangan — akar primitif, indeks log diskret, dan periode desimal = ordo 10. Istilah penyusunnya — soal penentuan nilai — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan ordo. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Notasi pokok q≡1(mod p) merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Hardy &amp; Wright, 2008).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal penentuan nilai bertumpu pada pakem cabang ini: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal penentuan nilai dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (q≡1(mod p)) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan ordo diambil kasus yang memuat soal penentuan nilai, lalu soal penentuan nilai dikerjakan mengikuti pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal penentuan nilai dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal penentuan nilai harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Semua pembagi prima dari $2^{11}-1=2047$ harus kongruen $1\pmod{22}$, yaitu 23 dan 89. <strong>Latihan pembaca:</strong> Periksa kandidat prima pembagi $2^5-1$ dan $3^3-1$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan ordo. Ruang subbab sebelumnya ("Soal pembatasan kemungkinan") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada latihan menyaring pembagi prima dari a^p - 1; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal pembatasan kemungkinan" sebagai bekal masuk; tanpa bekal itu, soal penentuan nilai kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan latihan ordo dengan pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 14: latihan terarah ordo multiplikatif serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada soal penentuan nilai, kekeliruan khas pembaca adalah tertukar antara soal penentuan nilai dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (q≡1(mod p)) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
+  <summary><h3>C. Latihan memakai ordo untuk persamaan pangkat sama dengan satu</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas latihan memakai ordo untuk persamaan pangkat sama dengan satu dalam konteks bab 14: latihan terarah ordo multiplikatif dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan ordo. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal campuran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menerapkan konsep a^n≡1 pada latihan memakai ordo untuk persamaan pangkat sama dengan satu secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok soal campuran dalam latihan ordo</li>
-    <li>Kerangka: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); dimensi hitung terkait: pseudoprima Carmichael 561 dan uji Fermat basis a</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Perumusan syarat dan ruang lingkup a^n≡1 dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal campuran, dibaca persis dalam pakem cabang Teori Bilangan: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Unsur istilah yang menyusunnya (soal campuran) diurai lebih dulu, sebab kekeliruan pada latihan ordo umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Notasi pokok a^n≡1 merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Niven dkk., 1991).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal campuran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal campuran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (a^n≡1) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan ordo yang memuat soal campuran: diketahui dan ditanyakan ditulis lebih dulu, pakem pseudoprima Carmichael 561 dan uji Fermat basis a diterapkan pada soal campuran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal campuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal campuran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Jika $13\mid(2^n+1)$, maka $2^{2n}\equiv 1\pmod{13}$ tetapi $2^n\not\equiv 1$, sehingga $n\equiv 6\pmod{12}$. <strong>Latihan pembaca:</strong> Tentukan semua $n$ bulat positif sehingga $17\mid(2^n+1)$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan ordo dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal penentuan nilai") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada latihan memakai ordo untuk persamaan pangkat sama dengan satu; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal penentuan nilai" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem resiprositas kuadratik lemma Gauss dan jacobi komposit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 14: latihan terarah ordo multiplikatif serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada soal campuran ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (a^n≡1) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
+  <summary><h3>D. Latihan ordo pada modulus p^k</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas latihan ordo pada modulus p^k dalam konteks bab 14: latihan terarah ordo multiplikatif dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan ordo. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pembahasan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menerapkan konsep lifting ordo pada latihan ordo pada modulus p^k secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok pembahasan dalam latihan ordo</li>
-    <li>Kerangka: resiprositas kuadratik lemma Gauss dan jacobi komposit; kerangka kerja terkait: pseudoprima Carmichael 561 dan uji Fermat basis a</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Perumusan syarat dan ruang lingkup lifting ordo dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pembahasan sebagaimana dirumuskan pakem cabang Teori Bilangan: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Pembaca dikenalkan pada kosakata pokoknya — pembahasan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan ordo, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Notasi pokok lifting ordo merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Niven dkk., 1991).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pembahasan diringkas oleh pakem cabang berikut: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pembahasan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (lifting ordo) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pembahasan dari awal sampai akhir: rumusan soal, penerapan pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular pada pembahasan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pembahasan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pembahasan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Karena $\operatorname{ord}_5(2)=4$ dan $v_5(2^4-1)=1$, maka $\operatorname{ord}_{25}(2)=4\cdot 5=20$. <strong>Latihan pembaca:</strong> Hitung $\operatorname{ord}_{27}(2)$ dari $\operatorname{ord}_3(2)=2$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan ordo. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Memeriksa syarat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada latihan ordo pada modulus p^k; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa syarat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pembahasan sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 14: latihan terarah ordo multiplikatif serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada pembahasan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan ordo. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (lifting ordo) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa syarat</h3></summary>
-
+  <summary><h3>E. Latihan pembatasan GCD dua ekspresi eksponensial</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas latihan pembatasan gcd dua ekspresi eksponensial dalam konteks bab 14: latihan terarah ordo multiplikatif dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa syarat secara tepat dalam rangkaian latihan ordo. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa syarat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menerapkan konsep gcd pada latihan pembatasan gcd dua ekspresi eksponensial secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa syarat dalam latihan ordo</li>
-    <li>Kerangka: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; dimensi hitung terkait: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Perumusan syarat dan ruang lingkup gcd dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa syarat dipahami mengikuti pakem cabang Teori Bilangan — akar primitif, indeks log diskret, dan periode desimal = ordo 10. Istilah penyusunnya — memeriksa syarat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan ordo. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Notasi pokok gcd merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Burton, 2011).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa syarat bertumpu pada pakem cabang ini: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa syarat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (gcd) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan ordo diambil kasus yang memuat memeriksa syarat, lalu memeriksa syarat dikerjakan mengikuti pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa syarat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa syarat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Untuk $a=2$, $\gcd(2^{10}-1,2^{15}-1)=2^5-1=31$. <strong>Latihan pembaca:</strong> Tentukan $\gcd(5^{12}-1,5^{18}-1)$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan ordo. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada latihan pembatasan gcd dua ekspresi eksponensial; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, memeriksa syarat kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan ordo untuk dipakai pada bab berikutnya, "Soal cerita menentukan pangkat tertinggi". Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan latihan ordo dengan pakem resiprositas kuadratik lemma Gauss dan jacobi komposit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 14: latihan terarah ordo multiplikatif serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa syarat, kekeliruan khas pembaca adalah tertukar antara memeriksa syarat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (gcd) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
 </details>
@@ -3480,230 +2093,138 @@
 <details>
 <summary><h2>Bab 15: Soal cerita menentukan pangkat tertinggi</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Teknik Olimpiade Bilangan: LTE, Ordo, dan Pangkat" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui membaca soal; Memilih teknik; Menghitung; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita menentukan pangkat tertinggi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menerjemahkan masalah kontekstual pembagian berulang, siklus mesin, dan digit akhir ke model p-adik.</p>
+
+<p><strong>Ringkasan Cakupan Bab:</strong> Bab ini memuat 5 subbab terstruktur mengenai soal cerita menentukan pangkat tertinggi.</p>
 
   <details>
-  <summary><h3>A. Membaca soal</h3></summary>
-
+  <summary><h3>A. Banyaknya pembagian habis berturut-turut oleh p</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas banyaknya pembagian habis berturut-turut oleh p dalam konteks bab 15: soal cerita menentukan pangkat tertinggi dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca soal secara tepat dalam rangkaian soal cerita menentukan pangkat tertinggi. Pada akhir subbab, pembaca sanggup membedakan membaca soal dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita menentukan pangkat tertinggi.</p>
-
+  <p>Pembaca mampu menerapkan konsep v_p(N) pada banyaknya pembagian habis berturut-turut oleh p secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca soal dalam soal cerita menentukan pangkat tertinggi</li>
-    <li>Kerangka: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; dimensi hitung terkait: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+    <li>Perumusan syarat dan ruang lingkup v_p(N) dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca soal sebagaimana dirumuskan pakem cabang Teori Bilangan: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Istilah penyusunnya — membaca soal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita menentukan pangkat tertinggi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Notasi pokok v_p(N) merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Burton, 2011).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca soal diringkas oleh pakem cabang berikut: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca soal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (v_p(N)) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca soal dari awal sampai akhir: rumusan soal, penerapan pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell pada membaca soal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca soal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca soal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Jika sebuah bilangan $N=7^{25}-2^{25}$ dibagi 5 berulang kali sampai tak habis dibagi 5, tepat 3 kali pembagian terjadi. <strong>Latihan pembaca:</strong> Berapa kali berturut-turut $3^{16}-1$ habis dibagi 2?</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita menentukan pangkat tertinggi. Ruang subbab berikutnya ("Memilih teknik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada banyaknya pembagian habis berturut-turut oleh p; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca soal meletakkan bekal bagi seluruh rangkaian soal cerita menentukan pangkat tertinggi. Ke depan, hasilnya diteruskan ke "Memilih teknik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca soal sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 15: soal cerita menentukan pangkat tertinggi serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada membaca soal rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita menentukan pangkat tertinggi. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (v_p(N)) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memilih teknik</h3></summary>
-
+  <summary><h3>B. Menghitung nol di ujung faktorial dan hasil kali</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas menghitung nol di ujung faktorial dan hasil kali dalam konteks bab 15: soal cerita menentukan pangkat tertinggi dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memilih teknik secara tepat dalam rangkaian soal cerita menentukan pangkat tertinggi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memilih teknik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menerapkan konsep v_5 dan v_2 pada menghitung nol di ujung faktorial dan hasil kali secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memilih teknik dalam soal cerita menentukan pangkat tertinggi</li>
-    <li>Kerangka: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; kerangka kerja terkait: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Perumusan syarat dan ruang lingkup v_5 dan v_2 dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memilih teknik sebagaimana dirumuskan pakem cabang Teori Bilangan: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p). Pembaca dikenalkan pada kosakata pokoknya — memilih teknik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita menentukan pangkat tertinggi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Notasi pokok v_5 dan v_2 merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Hardy &amp; Wright, 2008).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memilih teknik diringkas oleh pakem cabang berikut: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memilih teknik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (v_5 dan v_2) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memilih teknik dari awal sampai akhir: rumusan soal, penerapan pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4 pada memilih teknik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memilih teknik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memilih teknik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Pada $100!$, $v_5(100!)=24$ dan $v_2(100!)=97$, sehingga tepat ada 24 angka nol di ujung kanan. <strong>Latihan pembaca:</strong> Hitung banyaknya nol di ujung kanan $125!$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita menentukan pangkat tertinggi. Ruang subbab sebelumnya ("Membaca soal") dan subbab berikutnya ("Menghitung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada menghitung nol di ujung faktorial dan hasil kali; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca soal" sebagai bekal masuk; tanpa bekal itu, memilih teknik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memilih teknik sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menghitung</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung secara tepat dalam rangkaian soal cerita menentukan pangkat tertinggi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menghitung tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung dalam soal cerita menentukan pangkat tertinggi</li>
-    <li>Kerangka: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; dimensi hitung terkait: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menghitung dipahami mengikuti pakem cabang Teori Bilangan — pseudoprima Carmichael 561 dan uji Fermat basis a. Pembaca dikenalkan pada kosakata pokoknya — menghitung — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita menentukan pangkat tertinggi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menghitung bertumpu pada pakem cabang ini: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menghitung dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita menentukan pangkat tertinggi diambil kasus yang memuat menghitung, lalu menghitung dikerjakan mengikuti pakem resiprositas kuadratik lemma Gauss dan jacobi komposit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menghitung dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menghitung harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita menentukan pangkat tertinggi. Ruang subbab sebelumnya ("Memilih teknik") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memilih teknik" sebagai bekal masuk; tanpa bekal itu, menghitung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan soal cerita menentukan pangkat tertinggi dengan pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 15: soal cerita menentukan pangkat tertinggi serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menghitung, kekeliruan khas pembaca adalah tertukar antara menghitung dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (v_5 dan v_2) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>C. Siklus sinkronisasi sinyal dan ordo modular</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas siklus sinkronisasi sinyal dan ordo modular dalam konteks bab 15: soal cerita menentukan pangkat tertinggi dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian soal cerita menentukan pangkat tertinggi. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita menentukan pangkat tertinggi.</p>
-
+  <p>Pembaca mampu menerapkan konsep periode pada siklus sinkronisasi sinyal dan ordo modular secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam soal cerita menentukan pangkat tertinggi</li>
-    <li>Kerangka: faktorisasi prima unik dan Euclid-Bezout substitusi mundur; kerangka kerja terkait: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+    <li>Perumusan syarat dan ruang lingkup periode dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Teori Bilangan — kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada soal cerita menentukan pangkat tertinggi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Notasi pokok periode merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Niven dkk., 1991).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (periode) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita menentukan pangkat tertinggi diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Jika sinyal berlipat ganda tiap langkah modulo 31, sinyal kembali ke posisi awal setiap $\operatorname{ord}_{31}(2)=5$ langkah. <strong>Latihan pembaca:</strong> Tentukan periode kembali jika modulus diubah menjadi 35.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita menentukan pangkat tertinggi. Ruang subbab sebelumnya ("Menghitung") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada siklus sinkronisasi sinyal dan ordo modular; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan soal cerita menentukan pangkat tertinggi dengan pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 15: soal cerita menentukan pangkat tertinggi serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (periode) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>D. Memperkirakan ukuran pangkat terbesar dalam rancangan uji</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas memperkirakan ukuran pangkat terbesar dalam rancangan uji dalam konteks bab 15: soal cerita menentukan pangkat tertinggi dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian soal cerita menentukan pangkat tertinggi. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita menentukan pangkat tertinggi.</p>
-
+  <p>Pembaca mampu menerapkan konsep k_max pada memperkirakan ukuran pangkat terbesar dalam rancangan uji secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam soal cerita menentukan pangkat tertinggi</li>
-    <li>Kerangka: pseudoprima Carmichael 561 dan uji Fermat basis a; dimensi hitung terkait: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+    <li>Perumusan syarat dan ruang lingkup k_max dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Teori Bilangan: pseudoprima Carmichael 561 dan uji Fermat basis a. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita menentukan pangkat tertinggi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Notasi pokok k_max merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Andreescu dkk., 2010).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (k_max) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita menentukan pangkat tertinggi yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem resiprositas kuadratik lemma Gauss dan jacobi komposit diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Menentukan $k$ maksimum sehingga $3^k\mid(4^9-1)$ menghasilkan $k=3$ secara instan tanpa menghitung nilai $262.143$. <strong>Latihan pembaca:</strong> Tentukan $k$ maksimum sehingga $2^k\mid(5^{12}-3^{12})$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita menentukan pangkat tertinggi. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada memperkirakan ukuran pangkat terbesar dalam rancangan uji; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita menentukan pangkat tertinggi untuk dipakai pada bab berikutnya, "Menaksir hasil sebelum hitung penuh". Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 15: soal cerita menentukan pangkat tertinggi serta terhubung langsung dengan teknik pada Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (k_max) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
+  </details>
 
+  <details>
+  <summary><h3>E. Menerjemahkan soal kata ke bentuk LTE atau Legendre</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas menerjemahkan soal kata ke bentuk lte atau legendre dalam konteks bab 15: soal cerita menentukan pangkat tertinggi dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan konsep pemodelan pada menerjemahkan soal kata ke bentuk lte atau legendre secara akurat tanpa melanggar syarat berlakunya lemma.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perumusan syarat dan ruang lingkup pemodelan dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi pokok pemodelan merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Parvardi, 2011).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (pemodelan) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Ubah frasa 'kelipatan terbesar dari 25 yang membagi...' menjadi perhitungan $\lfloor v_5(\cdot)/2\rfloor$. <strong>Latihan pembaca:</strong> Tentukan $k$ maksimum sehingga $9^k\mid(5^9-2^9)$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini berfokus pada menerjemahkan soal kata ke bentuk lte atau legendre; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 15: soal cerita menentukan pangkat tertinggi serta terhubung langsung dengan teknik pada Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (pemodelan) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
 </details>
@@ -3711,276 +2232,164 @@
 <details>
 <summary><h2>Bab 16: Menaksir hasil sebelum hitung penuh</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Teknik Olimpiade Bilangan: LTE, Ordo, dan Pangkat" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui contoh pembanding; Memeriksa kewajaran; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menaksir hasil sebelum hitung penuh sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Melatih estimasi cepat besar valuasi p-adik dan pemeriksaan kewajaran jawaban.</p>
+
+<p><strong>Ringkasan Cakupan Bab:</strong> Bab ini memuat 6 subbab terstruktur mengenai menaksir hasil sebelum hitung penuh.</p>
 
   <details>
-  <summary><h3>A. Contoh pembanding</h3></summary>
-
+  <summary><h3>A. Batas atas logaritmik untuk v_p(n)</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas batas atas logaritmik untuk v_p(n) dalam konteks bab 16: menaksir hasil sebelum hitung penuh dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pembanding secara tepat dalam rangkaian menaksir hasil sebelum hitung penuh. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh pembanding — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menerapkan konsep log_p(n) pada batas atas logaritmik untuk v_p(n) secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh pembanding dalam menaksir hasil sebelum hitung penuh</li>
-    <li>Kerangka: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; dimensi hitung terkait: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Perumusan syarat dan ruang lingkup log_p(n) dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh pembanding dipahami mengikuti pakem cabang Teori Bilangan — Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p). Pembaca dikenalkan pada kosakata pokoknya — contoh pembanding — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir hasil sebelum hitung penuh, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Notasi pokok log_p(n) merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Hardy &amp; Wright, 2008).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh pembanding bertumpu pada pakem cabang ini: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh pembanding dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (log_p(n)) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir hasil sebelum hitung penuh diambil kasus yang memuat contoh pembanding, lalu contoh pembanding dikerjakan mengikuti pakem pseudoprima Carmichael 561 dan uji Fermat basis a sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh pembanding dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh pembanding harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Untuk $n=1000$ dan $p=3$, karena $3^6=729\le 1000<2187=3^7$, pasti $v_3(n)\le 6$. <strong>Latihan pembaca:</strong> Tentukan batas atas $v_5(n)$ untuk setiap $n\le 10^6$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir hasil sebelum hitung penuh dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa kewajaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada batas atas logaritmik untuk v_p(n); dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh pembanding meletakkan bekal bagi seluruh rangkaian menaksir hasil sebelum hitung penuh. Ke depan, hasilnya diteruskan ke "Memeriksa kewajaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan menaksir hasil sebelum hitung penuh dengan pakem resiprositas kuadratik lemma Gauss dan jacobi komposit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa kewajaran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kewajaran secara tepat dalam rangkaian menaksir hasil sebelum hitung penuh. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa kewajaran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kewajaran dalam menaksir hasil sebelum hitung penuh</li>
-    <li>Kerangka: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; kerangka kerja terkait: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa kewajaran dipahami mengikuti pakem cabang Teori Bilangan — resiprositas kuadratik lemma Gauss dan jacobi komposit. Unsur istilah yang menyusunnya (memeriksa kewajaran) diurai lebih dulu, sebab kekeliruan pada menaksir hasil sebelum hitung penuh umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa kewajaran bertumpu pada pakem cabang ini: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa kewajaran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir hasil sebelum hitung penuh diambil kasus yang memuat memeriksa kewajaran, lalu memeriksa kewajaran dikerjakan mengikuti pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10 sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa kewajaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa kewajaran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir hasil sebelum hitung penuh dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh pembanding") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pembanding" sebagai bekal masuk; tanpa bekal itu, memeriksa kewajaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan menaksir hasil sebelum hitung penuh dengan pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 16: menaksir hasil sebelum hitung penuh serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa kewajaran, kekeliruan khas pembaca adalah tertukar antara memeriksa kewajaran dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (log_p(n)) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>B. Menaksir orde besar v_p(a^n - 1) dari eksponen</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas menaksir orde besar v_p(a^n - 1) dari eksponen dalam konteks bab 16: menaksir hasil sebelum hitung penuh dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menaksir hasil sebelum hitung penuh. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menerapkan konsep v_p(n) pada menaksir orde besar v_p(a^n - 1) dari eksponen secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam menaksir hasil sebelum hitung penuh</li>
-    <li>Kerangka: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); dimensi hitung terkait: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p)</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Perumusan syarat dan ruang lingkup v_p(n) dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Teori Bilangan: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada menaksir hasil sebelum hitung penuh umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Notasi pokok v_p(n) merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Parvardi, 2011).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (v_p(n)) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir hasil sebelum hitung penuh yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Pada $v_5(6^{250}-1)=1+v_5(250)=1+3=4$, nilai ini wajar karena $250=2\cdot 5^3$. <strong>Latihan pembaca:</strong> Perkirakan $v_3(4^{243}-1)$ dan periksa dengan rumus LTE.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir hasil sebelum hitung penuh dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa kewajaran") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada menaksir orde besar v_p(a^n - 1) dari eksponen; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa kewajaran" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 16: menaksir hasil sebelum hitung penuh serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyimpulkan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (v_p(n)) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
+  <summary><h3>C. Memeriksa kewajaran hasil dengan nilai kasus kecil</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas memeriksa kewajaran hasil dengan nilai kasus kecil dalam konteks bab 16: menaksir hasil sebelum hitung penuh dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian menaksir hasil sebelum hitung penuh. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir hasil sebelum hitung penuh.</p>
-
+  <p>Pembaca mampu menerapkan konsep uji n=1,2 pada memeriksa kewajaran hasil dengan nilai kasus kecil secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam menaksir hasil sebelum hitung penuh</li>
-    <li>Kerangka: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; kerangka kerja terkait: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Perumusan syarat dan ruang lingkup uji n=1,2 dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Teori Bilangan: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir hasil sebelum hitung penuh, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Notasi pokok uji n=1,2 merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Andreescu dkk., 2010).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (uji n=1,2) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Sebelum mempercayai $v_2(3^{2k}-1)=k+2$? Uji $k=1$: $v_2(8)=3$, $k=2$: $v_2(80)=4$, $k=3$: $v_2(728)=3$ — pola dugaan gugur. <strong>Latihan pembaca:</strong> Uji dugaan $v_2(3^n-1)=v_2(n)+2$ untuk $n$ genap pada $n=2,4,6,8$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir hasil sebelum hitung penuh. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menerapkan kenaikan pangkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada memeriksa kewajaran hasil dengan nilai kasus kecil; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menerapkan kenaikan pangkat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menerapkan kenaikan pangkat</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menerapkan kenaikan pangkat secara tepat dalam rangkaian menaksir hasil sebelum hitung penuh. Pada akhir subbab, pembaca sanggup membedakan latihan menerapkan kenaikan pangkat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir hasil sebelum hitung penuh.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menerapkan kenaikan pangkat dalam menaksir hasil sebelum hitung penuh</li>
-    <li>Kerangka: akar primitif, indeks log diskret, dan periode desimal = ordo 10; dimensi hitung terkait: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menerapkan kenaikan pangkat, dibaca persis dalam pakem cabang Teori Bilangan: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Istilah penyusunnya — latihan menerapkan kenaikan pangkat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir hasil sebelum hitung penuh. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menerapkan kenaikan pangkat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menerapkan kenaikan pangkat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir hasil sebelum hitung penuh yang memuat latihan menerapkan kenaikan pangkat: diketahui dan ditanyakan ditulis lebih dulu, pakem pseudoprima Carmichael 561 dan uji Fermat basis a diterapkan pada latihan menerapkan kenaikan pangkat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menerapkan kenaikan pangkat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menerapkan kenaikan pangkat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir hasil sebelum hitung penuh dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa syarat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menerapkan kenaikan pangkat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa syarat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 16: menaksir hasil sebelum hitung penuh serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menerapkan kenaikan pangkat ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (faktorisasi prima unik dan Euclid-Bezout substitusi mundur); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (uji n=1,2) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa syarat</h3></summary>
-
+  <summary><h3>D. Membandingkan laju pertumbuhan faktorial vs eksponensial</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas membandingkan laju pertumbuhan faktorial vs eksponensial dalam konteks bab 16: menaksir hasil sebelum hitung penuh dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa syarat secara tepat dalam rangkaian menaksir hasil sebelum hitung penuh. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa syarat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menerapkan konsep n/(p-1) vs log_p pada membandingkan laju pertumbuhan faktorial vs eksponensial secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa syarat dalam menaksir hasil sebelum hitung penuh</li>
-    <li>Kerangka: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); kerangka kerja terkait: fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Perumusan syarat dan ruang lingkup n/(p-1) vs log_p dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa syarat dipahami mengikuti pakem cabang Teori Bilangan — penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Unsur istilah yang menyusunnya (memeriksa syarat) diurai lebih dulu, sebab kekeliruan pada menaksir hasil sebelum hitung penuh umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Notasi pokok n/(p-1) vs log_p merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Niven dkk., 1991).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa syarat bertumpu pada pakem cabang ini: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa syarat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (n/(p-1) vs log_p) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir hasil sebelum hitung penuh diambil kasus yang memuat memeriksa syarat, lalu memeriksa syarat dikerjakan mengikuti pakem resiprositas kuadratik lemma Gauss dan jacobi komposit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa syarat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa syarat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Untuk $n=100$, $v_2(100!)=97$ jauh melampaui $v_2(3^{100}-1)=2+2=4$. <strong>Latihan pembaca:</strong> Bandingkan $v_5(25!)$ dengan $v_5(6^{25}-1)$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir hasil sebelum hitung penuh. Ruang subbab sebelumnya ("Latihan menerapkan kenaikan pangkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada membandingkan laju pertumbuhan faktorial vs eksponensial; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menerapkan kenaikan pangkat" sebagai bekal masuk; tanpa bekal itu, memeriksa syarat kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menaksir hasil sebelum hitung penuh untuk dipakai pada bab berikutnya, "Teknik olimpiade dan struktur sisa". Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan menaksir hasil sebelum hitung penuh dengan pakem Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 16: menaksir hasil sebelum hitung penuh serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa syarat, kekeliruan khas pembaca adalah tertukar antara memeriksa syarat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (n/(p-1) vs log_p) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
+  </details>
 
+  <details>
+  <summary><h3>E. Deteksi cepat salah hitung lewat paritas dan sisa mod 4</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas deteksi cepat salah hitung lewat paritas dan sisa mod 4 dalam konteks bab 16: menaksir hasil sebelum hitung penuh dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan konsep sanity check pada deteksi cepat salah hitung lewat paritas dan sisa mod 4 secara akurat tanpa melanggar syarat berlakunya lemma.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perumusan syarat dan ruang lingkup sanity check dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi pokok sanity check merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Burton, 2011).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (sanity check) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Hasil $v_2(5^7-1)=5$ langsung terlihat mustahil karena $5^7-1\equiv 5-1\equiv 4\pmod 8$. <strong>Latihan pembaca:</strong> Tolak klaim $v_2(7^5+5^5)=2$ hanya dengan mengecek modulo 8.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini berfokus pada deteksi cepat salah hitung lewat paritas dan sisa mod 4; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 16: menaksir hasil sebelum hitung penuh serta terhubung langsung dengan teknik pada Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (sanity check) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
+  </details>
+
+  <details>
+  <summary><h3>F. Latihan estimasi cepat 30 detik</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas latihan estimasi cepat 30 detik dalam konteks bab 16: menaksir hasil sebelum hitung penuh dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan konsep drill pada latihan estimasi cepat 30 detik secara akurat tanpa melanggar syarat berlakunya lemma.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perumusan syarat dan ruang lingkup drill dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi pokok drill merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Parvardi, 2011).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (drill) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Urutkan dari kecil ke besar: $v_3(4^6-1)=2$, $v_3(5^9-2^9)=3$, $v_3(2^{27}+1)=4$. <strong>Latihan pembaca:</strong> Urutkan $v_2(5^7-1)$, $v_2(5^{12}-3^{12})$, dan $v_2(7^8-1)$ tanpa menulis faktorisasi penuh.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini berfokus pada latihan estimasi cepat 30 detik; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 16: menaksir hasil sebelum hitung penuh serta terhubung langsung dengan teknik pada Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (drill) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
 </details>
@@ -3988,224 +2397,138 @@
 <details>
 <summary><h2>Bab 17: Teknik olimpiade dan struktur sisa</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Teknik Olimpiade Bilangan: LTE, Ordo, dan Pangkat" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan teknik olimpiade dan struktur sisa sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Menghubungkan LTE dan ordo dengan struktur kelas sisa, Z/p^k Z, dan pembagi prima dari polinomial.</p>
+
+<p><strong>Ringkasan Cakupan Bab:</strong> Bab ini memuat 5 subbab terstruktur mengenai teknik olimpiade dan struktur sisa.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-
+  <summary><h3>A. Pangkat prima sebagai jembatan dari mod p ke mod p^k</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas pangkat prima sebagai jembatan dari mod p ke mod p^k dalam konteks bab 17: teknik olimpiade dan struktur sisa dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian teknik olimpiade dan struktur sisa. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menerapkan konsep lifting pada pangkat prima sebagai jembatan dari mod p ke mod p^k secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok contoh kasus dalam teknik olimpiade dan struktur sisa</li>
-    <li>Kerangka: resiprositas kuadratik lemma Gauss dan jacobi komposit; dimensi hitung terkait: akar primitif, indeks log diskret, dan periode desimal = ordo 10</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Perumusan syarat dan ruang lingkup lifting dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Teori Bilangan: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik olimpiade dan struktur sisa, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Notasi pokok lifting merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Niven dkk., 1991).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (lifting) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik olimpiade dan struktur sisa yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Mengetahui $x\equiv y\pmod p$ dan menaikkan ke $\pmod{p^k}$ adalah inti baik LTE maupun Lemma Hensel. <strong>Latihan pembaca:</strong> Tunjukkan bagaimana $2^4\equiv 1\pmod 5$ terangkat ke $2^{20}\equiv 1\pmod{25}$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik olimpiade dan struktur sisa. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada pangkat prima sebagai jembatan dari mod p ke mod p^k; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian teknik olimpiade dan struktur sisa. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem pseudoprima Carmichael 561 dan uji Fermat basis a dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian teknik olimpiade dan struktur sisa. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam teknik olimpiade dan struktur sisa</li>
-    <li>Kerangka: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; kerangka kerja terkait: akar primitif, indeks log diskret, dan periode desimal = ordo 10</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Teori Bilangan: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada teknik olimpiade dan struktur sisa umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik olimpiade dan struktur sisa dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian teknik olimpiade dan struktur sisa. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam teknik olimpiade dan struktur sisa</li>
-    <li>Kerangka: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; dimensi hitung terkait: akar primitif, indeks log diskret, dan periode desimal = ordo 10</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Teori Bilangan: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada teknik olimpiade dan struktur sisa umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik olimpiade dan struktur sisa dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian teknik olimpiade dan struktur sisa. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik olimpiade dan struktur sisa.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam teknik olimpiade dan struktur sisa</li>
-    <li>Kerangka: Z[i] norma a^2+b^2; Z[akar -5] gagal faktorisasi unik; Minkowski; kerangka kerja terkait: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Teori Bilangan: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada teknik olimpiade dan struktur sisa umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini teknik olimpiade dan struktur sisa dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa syarat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa syarat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 17: teknik olimpiade dan struktur sisa serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada mencatat hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam teknik olimpiade dan struktur sisa. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (lifting) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa syarat</h3></summary>
-
+  <summary><h3>B. Struktur akar satuan di grup perkalian mod p^k</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas struktur akar satuan di grup perkalian mod p^k dalam konteks bab 17: teknik olimpiade dan struktur sisa dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa syarat secara tepat dalam rangkaian teknik olimpiade dan struktur sisa. Pada akhir subbab, pembaca sanggup membedakan memeriksa syarat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik olimpiade dan struktur sisa.</p>
-
+  <p>Pembaca mampu menerapkan konsep siklik pada struktur akar satuan di grup perkalian mod p^k secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok memeriksa syarat dalam teknik olimpiade dan struktur sisa</li>
-    <li>Kerangka: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4; dimensi hitung terkait: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Perumusan syarat dan ruang lingkup siklik dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa syarat sebagaimana dirumuskan pakem cabang Teori Bilangan: algoritma pembagian: sisa 0 &lt;= r &lt; b tunggal; kuadrat sisa 0 atau 1 mod 4. Unsur istilah yang menyusunnya (memeriksa syarat) diurai lebih dulu, sebab kekeliruan pada teknik olimpiade dan struktur sisa umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
+  <p>Notasi pokok siklik merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Hardy &amp; Wright, 2008).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa syarat diringkas oleh pakem cabang berikut: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa syarat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (siklik) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa syarat dari awal sampai akhir: rumusan soal, penerapan pakem faktorisasi prima unik dan Euclid-Bezout substitusi mundur pada memeriksa syarat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa syarat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa syarat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Untuk prima ganjil $p$, grup $(Z/p^k Z)^\times$ siklik berorde $p^{k-1}(p-1)$, menjelaskan keteraturan kenaikan ordo. <strong>Latihan pembaca:</strong> Hitung orde grup $(Z/25Z)^\times$ dan periksa pembaginya yang mungkin untuk $\operatorname{ord}_{25}(a)$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini teknik olimpiade dan struktur sisa dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada struktur akar satuan di grup perkalian mod p^k; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa syarat kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik olimpiade dan struktur sisa untuk dipakai pada bab berikutnya, "Kajian kasus dua soal olimpiade terselesaikan". Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem fungsi tau-sigma, bilangan sempurna-Mersenne, dan inversi Möbius; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa syarat sebagai bahan mentahnya.</p>
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 17: teknik olimpiade dan struktur sisa serta terhubung langsung dengan teknik pada Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (siklik) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
+  </details>
 
+  <details>
+  <summary><h3>C. Ketak-siklisan mod 2^k dan mengapa p = 2 istimewa</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas ketak-siklisan mod 2^k dan mengapa p = 2 istimewa dalam konteks bab 17: teknik olimpiade dan struktur sisa dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan konsep 2^k pada ketak-siklisan mod 2^k dan mengapa p = 2 istimewa secara akurat tanpa melanggar syarat berlakunya lemma.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perumusan syarat dan ruang lingkup 2^k dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi pokok 2^k merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Niven dkk., 1991).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (2^k) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Karena $(Z/2^k Z)^\times$ untuk $k\ge 3$ tak siklik (terpecah menjadi $\pm 5^j$), LTE untuk $p=2$ butuh syarat tambahan $n$ genap atau $4\mid(x-y)$. <strong>Latihan pembaca:</strong> Bandingkan $\operatorname{ord}_8(3)=2$, $\operatorname{ord}_8(5)=2$, dan $\operatorname{ord}_8(7)=2$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini berfokus pada ketak-siklisan mod 2^k dan mengapa p = 2 istimewa; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 17: teknik olimpiade dan struktur sisa serta terhubung langsung dengan teknik pada Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (2^k) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
+  </details>
+
+  <details>
+  <summary><h3>D. Menghubungkan polinomial siklotomik dengan pembagi primitif</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas menghubungkan polinomial siklotomik dengan pembagi primitif dalam konteks bab 17: teknik olimpiade dan struktur sisa dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan konsep Phi_n pada menghubungkan polinomial siklotomik dengan pembagi primitif secara akurat tanpa melanggar syarat berlakunya lemma.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perumusan syarat dan ruang lingkup Phi_n dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi pokok Phi_n merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Burton, 2011).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (Phi_n) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Pembagi prima dari $\Phi_n(a)$ biasanya memiliki $\operatorname{ord}_p(a)=n$, kecuali pembagi khusus $p\mid n$. <strong>Latihan pembaca:</strong> Faktorkan $\Phi_6(5)=5^2-5+1=21$ dan periksa $\operatorname{ord}_7(5)=6$.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini berfokus pada menghubungkan polinomial siklotomik dengan pembagi primitif; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 17: teknik olimpiade dan struktur sisa serta terhubung langsung dengan teknik pada Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (Phi_n) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
+  </details>
+
+  <details>
+  <summary><h3>E. Batas cakupan menuju Buku 13 dan Buku 20–23</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas batas cakupan menuju buku 13 dan buku 20–23 dalam konteks bab 17: teknik olimpiade dan struktur sisa dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan konsep jembatan pada batas cakupan menuju buku 13 dan buku 20–23 secara akurat tanpa melanggar syarat berlakunya lemma.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perumusan syarat dan ruang lingkup jembatan dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi pokok jembatan merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Andreescu dkk., 2010).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (jembatan) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Buku ini menekankan manipulasi eksponen dan valuasi tingkat kompetisi, sementara teori akar primitif penuh dibahas di Buku 13. <strong>Latihan pembaca:</strong> Petakan satu soal pilihan Anda ke prasyarat ordo Buku 13 dan lanjutan LTE di buku ini.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini berfokus pada batas cakupan menuju buku 13 dan buku 20–23; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 17: teknik olimpiade dan struktur sisa serta terhubung langsung dengan teknik pada Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (jembatan) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
 </details>
@@ -4213,230 +2536,138 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus dua soal olimpiade terselesaikan</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Teknik Olimpiade Bilangan: LTE, Ordo, dan Pangkat" (Bidang Matematika, cabang Teori Bilangan, kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka). Isi bab bergerak melalui membaca soal; Menyelesaikan; Menyimpulkan; Menyusun laporan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus dua soal olimpiade terselesaikan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Mendemonstrasikan alur pemecahan lengkap dua soal tipe olimpiade menggunakan LTE, ordo, dan penurunan.</p>
+
+<p><strong>Ringkasan Cakupan Bab:</strong> Bab ini memuat 5 subbab terstruktur mengenai kajian kasus dua soal olimpiade terselesaikan.</p>
 
   <details>
-  <summary><h3>A. Membaca soal</h3></summary>
-
+  <summary><h3>A. Kasus 1 — Merumuskan ulang soal keterbagian pangkat</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas kasus 1 — merumuskan ulang soal keterbagian pangkat dalam konteks bab 18: kajian kasus dua soal olimpiade terselesaikan dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca soal secara tepat dalam rangkaian kajian kasus dua soal olimpiade terselesaikan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membaca soal tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
+  <p>Pembaca mampu menerapkan konsep analisis pada kasus 1 — merumuskan ulang soal keterbagian pangkat secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok membaca soal dalam kajian kasus dua soal olimpiade terselesaikan</li>
-    <li>Kerangka: faktorisasi prima unik dan Euclid-Bezout substitusi mundur; dimensi hitung terkait: residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p)</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+    <li>Perumusan syarat dan ruang lingkup analisis dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah membaca soal, dibaca persis dalam pakem cabang Teori Bilangan: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Pembaca dikenalkan pada kosakata pokoknya — membaca soal — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus dua soal olimpiade terselesaikan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Notasi pokok analisis merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Andreescu dkk., 2010).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: resiprositas kuadratik lemma Gauss dan jacobi komposit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks membaca soal.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada membaca soal, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (analisis) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus dua soal olimpiade terselesaikan yang memuat membaca soal: diketahui dan ditanyakan ditulis lebih dulu, pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange diterapkan pada membaca soal baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada membaca soal diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada membaca soal, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Soal model: Tentukan semua bilangan bulat positif $n$ sehingga $n\mid(2^n-1)$. <strong>Latihan pembaca:</strong> Tuliskan uji awal untuk $n=1,2,3,4,5$ dan catat pola yang muncul.</p>
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus dua soal olimpiade terselesaikan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menyelesaikan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada kasus 1 — merumuskan ulang soal keterbagian pangkat; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca soal meletakkan bekal bagi seluruh rangkaian kajian kasus dua soal olimpiade terselesaikan. Ke depan, hasilnya diteruskan ke "Menyelesaikan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem pseudoprima Carmichael 561 dan uji Fermat basis a dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menyelesaikan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyelesaikan secara tepat dalam rangkaian kajian kasus dua soal olimpiade terselesaikan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyelesaikan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyelesaikan dalam kajian kasus dua soal olimpiade terselesaikan</li>
-    <li>Kerangka: pseudoprima Carmichael 561 dan uji Fermat basis a; kerangka kerja terkait: resiprositas kuadratik lemma Gauss dan jacobi komposit</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyelesaikan, dibaca persis dalam pakem cabang Teori Bilangan: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Pembaca dikenalkan pada kosakata pokoknya — menyelesaikan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus dua soal olimpiade terselesaikan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: penurunan tak berhingga, pecahan lanjut konvergen, dan Pell. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyelesaikan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyelesaikan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus dua soal olimpiade terselesaikan yang memuat menyelesaikan: diketahui dan ditanyakan ditulis lebih dulu, pakem akar primitif, indeks log diskret, dan periode desimal = ordo 10 diterapkan pada menyelesaikan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyelesaikan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyelesaikan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus dua soal olimpiade terselesaikan. Ruang subbab sebelumnya ("Membaca soal") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca soal" sebagai bekal masuk; tanpa bekal itu, menyelesaikan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem resiprositas kuadratik lemma Gauss dan jacobi komposit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 18: kajian kasus dua soal olimpiade terselesaikan serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyelesaikan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (penurunan tak berhingga, pecahan lanjut konvergen, dan Pell); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (analisis) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
+  <summary><h3>B. Kasus 1 — Bukti lengkap dengan ordo dan prima terkecil</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas kasus 1 — bukti lengkap dengan ordo dan prima terkecil dalam konteks bab 18: kajian kasus dua soal olimpiade terselesaikan dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kajian kasus dua soal olimpiade terselesaikan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menerapkan konsep solusi pada kasus 1 — bukti lengkap dengan ordo dan prima terkecil secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyimpulkan dalam kajian kasus dua soal olimpiade terselesaikan</li>
-    <li>Kerangka: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular; dimensi hitung terkait: resiprositas kuadratik lemma Gauss dan jacobi komposit</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Perumusan syarat dan ruang lingkup solusi dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Teori Bilangan — resiprositas kuadratik lemma Gauss dan jacobi komposit. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus dua soal olimpiade terselesaikan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
+  <p>Notasi pokok solusi merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Burton, 2011).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: kongruensi linier ax=b: solusi tunggal bila gcd(a,n)=1; invers modular. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (solusi) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus dua soal olimpiade terselesaikan diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
+  <p>Untuk $n>1$, ambil prima terkecil $p\mid n$. Jelas $p$ ganjil. Karena $p\mid(2^n-1)$, maka $d=\operatorname{ord}_p(2)$ membagi $n$ sekaligus $p-1$, sehingga $d\le p-1<p$ memaksa $d=1$ dan $p\mid 1$, kontradiksi. Jadi $n=1$. <strong>Latihan pembaca:</strong> Adaptasi argumen ini untuk soal: tentukan semua $n$ sehingga $n\mid(3^n-1)$ bila $n$ ganjil.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus dua soal olimpiade terselesaikan. Ruang subbab sebelumnya ("Menyelesaikan") dan subbab berikutnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada kasus 1 — bukti lengkap dengan ordo dan prima terkecil; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyelesaikan" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun laporan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Teori Bilangan, subbab ini menempati simpul yang menghubungkan kajian kasus dua soal olimpiade terselesaikan dengan pakem parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 18: kajian kasus dua soal olimpiade terselesaikan serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (solusi) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
   <details>
-  <summary><h3>D. Menyusun laporan</h3></summary>
-
+  <summary><h3>C. Kasus 2 — Merumuskan ulang soal valuasi p-adik</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas kasus 2 — merumuskan ulang soal valuasi p-adik dalam konteks bab 18: kajian kasus dua soal olimpiade terselesaikan dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun laporan secara tepat dalam rangkaian kajian kasus dua soal olimpiade terselesaikan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyusun laporan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
+  <p>Pembaca mampu menerapkan konsep analisis pada kasus 2 — merumuskan ulang soal valuasi p-adik secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok menyusun laporan dalam kajian kasus dua soal olimpiade terselesaikan</li>
-    <li>Kerangka: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M; kerangka kerja terkait: resiprositas kuadratik lemma Gauss dan jacobi komposit</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+    <li>Perumusan syarat dan ruang lingkup analisis dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun laporan, dibaca persis dalam pakem cabang Teori Bilangan: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange. Istilah penyusunnya — menyusun laporan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus dua soal olimpiade terselesaikan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Notasi pokok analisis merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Parvardi, 2011).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun laporan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun laporan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (analisis) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus dua soal olimpiade terselesaikan yang memuat menyusun laporan: diketahui dan ditanyakan ditulis lebih dulu, pakem penurunan tak berhingga, pecahan lanjut konvergen, dan Pell diterapkan pada menyusun laporan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun laporan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun laporan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
+  <p>Soal model: Tentukan semua pasangan bilangan bulat positif $(n,k)$ sehingga $3^k=2^n+1$. <strong>Latihan pembaca:</strong> Uji nilai kecil $n=1,2,3,4,5$ dan identifikasi solusi $(1,1)$ serta $(3,2)$.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus dua soal olimpiade terselesaikan. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada kasus 2 — merumuskan ulang soal valuasi p-adik; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menyusun laporan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Teori Bilangan, pokok ini bertumpu pada pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 18: kajian kasus dua soal olimpiade terselesaikan serta terhubung langsung dengan teknik pada Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun laporan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (teorema sisa Tiongkok: modulus koprima berpasangan, solusi tunggal mod M); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (analisis) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>D. Kasus 2 — Bukti lengkap dengan LTE untuk p = 3</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas kasus 2 — bukti lengkap dengan lte untuk p = 3 dalam konteks bab 18: kajian kasus dua soal olimpiade terselesaikan dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kajian kasus dua soal olimpiade terselesaikan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
+  <p>Pembaca mampu menerapkan konsep solusi pada kasus 2 — bukti lengkap dengan lte untuk p = 3 secara akurat tanpa melanggar syarat berlakunya lemma.</p>
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Pokok mencatat hasil dalam kajian kasus dua soal olimpiade terselesaikan</li>
-    <li>Kerangka: Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p); dimensi hitung terkait: parametrik Diophantine, tripel Pythagoras, dan empat kuadrat Lagrange</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+    <li>Perumusan syarat dan ruang lingkup solusi dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
   </ul>
-
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Teori Bilangan: akar primitif, indeks log diskret, dan periode desimal = ordo 10. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus dua soal olimpiade terselesaikan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
+  <p>Notasi pokok solusi merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Parvardi, 2011).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: faktorisasi prima unik dan Euclid-Bezout substitusi mundur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (solusi) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem Fermat kecil, Wilson, Euler phi multiplikatif phi(n)=n produk (1-1/p) pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
+  <p>Jika $n$ genap, $2^n+1\equiv 2\pmod 3$ gagal. Jadi $n$ ganjil; LTE memberi $k=v_3(2^n+1)=v_3(3)+v_3(n)=1+v_3(n)$. Karena $3^k\le 3n$ sementara $2^n+1>3n$ untuk semua $n\ge 4$, hanya $n=1$ ($k=1$) dan $n=3$ ($k=2$) yang memenuhi. <strong>Latihan pembaca:</strong> Tunjukkan bahwa untuk $n\ge 4$, $2^n+1>3n$ menggunakan induksi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus dua soal olimpiade terselesaikan. Ruang subbab sebelumnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
+  <p>Subbab ini berfokus pada kasus 2 — bukti lengkap dengan lte untuk p = 3; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun laporan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka. Kedudukan subbab ini pada cabang Teori Bilangan ditopang oleh pakem residu kuadratik kriteria Euler dan Legendre (-1/p), (2/p); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 18: kajian kasus dua soal olimpiade terselesaikan serta terhubung langsung dengan teknik pada Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (solusi) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
+  </details>
 
+  <details>
+  <summary><h3>E. Refleksi lintas kasus dan peta latihan lanjutan</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini membahas refleksi lintas kasus dan peta latihan lanjutan dalam konteks bab 18: kajian kasus dua soal olimpiade terselesaikan dengan penekanan pada verifikasi syarat dan ketepatan valuasi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menerapkan konsep sintesis pada refleksi lintas kasus dan peta latihan lanjutan secara akurat tanpa melanggar syarat berlakunya lemma.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Perumusan syarat dan ruang lingkup sintesis dalam pemecahan soal.</li>
+    <li>Alur perhitungan bertahap serta verifikasi dengan contoh numerik terhitung.</li>
+    <li>Batas pemakaian dan pembedaan terhadap teknik tetangga pada bab terkait.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Notasi pokok sintesis merujuk pada definisi baku valuasi p-adik $v_p(n)$ sebagai pangkat tertinggi prima $p$ yang membagi $n$ tak nol serta ordo multiplikatif $\operatorname{ord}_m(a)$ sebagai bilangan bulat positif terkecil $d$ dengan $a^d\equiv 1\pmod m$ (Hardy &amp; Wright, 2008).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah 1: Pastikan seluruh syarat pra-kondisi (sintesis) terpenuhi dan keluarkan faktor persekutuan bila ada. Langkah 2: Pilih varian rumus yang tepat sesuai paritas eksponen serta prima $p$. Langkah 3: Lakukan reduksi bertahap dan periksa ulang hasil terhadap kongruensi modulus kecil.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Kedua kasus menunjukkan pola utama buku ini: saring dengan modulo kecil/paritas, kunci lewat ordo atau LTE, lalu tutup dengan ketidaksamaan pertumbuhan. <strong>Latihan pembaca:</strong> Rancang satu variasi soal serupa dengan basis 5 dan selesaikan langkah demi langkah.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini berfokus pada refleksi lintas kasus dan peta latihan lanjutan; dasar kongruensi umum berada di Buku 06–09, akar primitif penuh di Buku 13, dan Diophantine dasar di Buku 20–23.</p>
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini membangun fondasi untuk subbab lanjutan dalam bab 18: kajian kasus dua soal olimpiade terselesaikan serta terhubung langsung dengan teknik pada Bab 18.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan pemeriksaan syarat pra-kondisi (sintesis) atau langsung menarik kesimpulan kesamaan pada valuasi tanpa menguji kasus tepi.</p>
   </details>
 
 </details>
