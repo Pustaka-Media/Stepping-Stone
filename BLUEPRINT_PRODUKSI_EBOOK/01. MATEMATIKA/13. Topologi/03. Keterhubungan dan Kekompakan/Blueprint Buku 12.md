@@ -305,7 +305,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah bukti: ambil penutup terbuka tak kosong 𝒞. Pilih satu U_0 ∈ 𝒞 yang tak kosong. Maka X \ U_0 = {x_1, …, x_k} berhingga. Untuk tiap x_j, pilih U_j ∈ 𝒞 dengan x_j ∈ U_j. Maka {U_0, U_1, …, U_k} menutup seluruh X.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada (ℝ, T_cof), setiap himpunan bagian tak hingga seperti ℚ atau (0, 1) juga kompak. Latihan: buktikan bahwa pada (ℕ, T_cof) terdapat barisan yang tidak memiliki subbarisan konvergen? (Periksa: sebenarnya setiap barisan di (ℕ, T_cof) yang tak berulang konvergen ke semua titik!).</p>
+  <p>Contoh: pada (ℝ, T_cof), setiap himpunan bagian tak hingga seperti ℚ atau (0, 1) juga kompak. Latihan: buktikan bahwa pada (ℕ, T_cof), barisan x_n = n konvergen ke setiap titik k ∈ ℕ secara bersamaan, dan periksa apakah (ℝ, T_cof) memiliki subruang tak kompak.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas sifat separasi lanjutan (T_1 vs T_2) secara mendalam selain relevansinya pada sifat subruang kompak.</p>
   <h4>Keterkaitan</h4>
@@ -1578,7 +1578,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah bukti: (1) andaikan penutup terbuka 𝒞 tak punya bilangan Lebesgue; untuk tiap n ∈ ℕ ada titik x_n sehingga B(x_n, 1/n) tidak termuat di anggota 𝒞 mana pun; (2) ekstrak subbarisan x_{n_k} → x*; (3) pilih U ∈ 𝒞 memuat x* dan ε &gt; 0 dengan B(x*, ε) ⊆ U; (4) untuk k besar, d(x_{n_k}, x*) &lt; ε/2 dan 1/n_k &lt; ε/2 ⇒ B(x_{n_k}, 1/n_k) ⊆ B(x*, ε) ⊆ U, kontradiksi! (5) gunakan terbatas total dengan jari-jari δ untuk menghasilkan subpenutup berhingga.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada [0, 1] dengan 𝒞 = {[0, 2/3), (1/3, 1]}, bilangan Lebesgue maksimumnya adalah δ = 1/6 (karena bola berjari-jari 1/6 berpusat di 1/2 termuat penuh di (1/3, 1)). Latihan: tunjukkan mengapa langkah (5) wajib ada setelah bilangan Lebesgue δ ditemukan.</p>
+  <p>Contoh: pada [0, 1] dengan 𝒞 = {[0, 2/3), (1/3, 1]}, bilangan Lebesgue versi jari-jari bola maksimumnya adalah δ_r = 1/6 (karena bola berjari-jari 1/6 berpusat di 1/2 termuat penuh di (1/3, 1)); versi diameter pada Bab 15.A setara hingga faktor dua (δ = 2·δ_r = 1/3). Latihan: tunjukkan mengapa langkah (5) wajib ada setelah bilangan Lebesgue δ ditemukan.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan penuh aplikasi seragam bilangan Lebesgue diuraikan pada Bab 15.</p>
   <h4>Keterkaitan</h4>
@@ -1667,7 +1667,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Langkah penaksiran: untuk penutup dua selang bertumpang tindih [a, c) dan (b, d] pada [a, d] (b &lt; c), lebar tumpang tindih adalah c − b, maka bilangan Lebesgue optimalnya adalah δ = c − b.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada [0, 1] dengan penutup 𝒞 = {[0, 2/3), (1/3, 1]}, lebar irisan adalah 2/3 − 1/3 = 1/3, sehingga setiap A dengan diam(A) &lt; 1/3 pasti termuat penuh di salah satu anggota 𝒞. Latihan: hitung bilangan Lebesgue terbesar untuk penutup {(0, 2/3), (1/4, 3/4), (1/2, 1)} pada (0, 1), apakah tetap ada?</p>
+  <p>Contoh: pada [0, 1] dengan penutup 𝒞 = {[0, 2/3), (1/3, 1]}, lebar irisan adalah 2/3 − 1/3 = 1/3, sehingga setiap A dengan diam(A) &lt; 1/3 pasti termuat penuh di salah satu anggota 𝒞 (setara dengan versi jari-jari bola δ_r = δ/2 = 1/6 pada Bab 14.B). Latihan: hitung bilangan Lebesgue terbesar untuk penutup {(0, 2/3), (1/4, 3/4), (1/2, 1)} pada (0, 1), apakah tetap ada?</p>
   <h4>Batas Cakupan</h4>
   <p>Bilangan Lebesgue bersifat metrik (bergantung pada d) dan tidak otomatis ada pada ruang tak kompak.</p>
   <h4>Keterkaitan</h4>
@@ -2191,7 +2191,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Uji sangkalan topologi kotak: setiap titik di ({0, 1}^ℕ, T_kotak) bersifat terbuka ({f} = ∏ {f(n)}), sehingga ruang menjadi diskrit tak terhitung dan langsung gagal kompak oleh Subbab 4.A.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bahkan untuk dua nilai {0, 1}, produk tak terhitung {0, 1}^ℕ pada topologi kotak memuat 2^{ℵ_0} titik terisolasi; pada topologi produk ia menjadi ruang Cantor yang kompak. Latihan: jelaskan mengapa bukti Lemma Tube Bab 9.A tidak bisa dipakai untuk memperlihatkan ∏_{n=1}^∞ [0, 1] kompak tanpa bantuan Lemma Zorn atau Teorema Subbasis Alexander.</p>
+  <p>Contoh: bahkan untuk dua nilai {0, 1}, produk terhitung {0, 1}^ℕ pada topologi kotak memuat 2^{ℵ_0} titik terisolasi; pada topologi produk ia menjadi ruang Cantor yang kompak. Latihan: jelaskan mengapa bukti Lemma Tube Bab 9.A tidak bisa dipakai untuk memperlihatkan ∏_{n=1}^∞ [0, 1] kompak tanpa bantuan Lemma Zorn atau Teorema Subbasis Alexander.</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya menjelaskan motivasi batas Buku 12; pembuktian Teorema Subbasis Alexander dan Tychonoff diserahkan penuh ke Buku 13.</p>
   <h4>Keterkaitan</h4>
