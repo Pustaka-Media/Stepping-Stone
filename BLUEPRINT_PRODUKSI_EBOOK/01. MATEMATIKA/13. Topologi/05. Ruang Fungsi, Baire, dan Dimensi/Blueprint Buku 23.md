@@ -19,7 +19,7 @@
   <p>Memahami intuisi Poincaré: dimensi ditentukan batas pemisah minimal.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Menurut Poincaré (1912), ruang berdimensi $n$ bila pemisah dua bagiannya membutuhkan objek berdimensi $n-1$.</li><li>Mulai dari ruang kosong ($\dim=-1$): batas kosong ($\dim=0$), titik diskrit ($\dim=1$), kurva ($\dim=2$).</li><li>Batasan: Intuisi pemisahan; tanpa dimensi Hausdorff.</li></ul>
+  <ul><li>Menurut Poincaré (1912), ruang berdimensi $n$ bila pemisah dua bagiannya membutuhkan objek berdimensi $n-1$.</li><li>Mulai dari ruang kosong ($\dim=-1$): batas kosong ($\dim=0$), titik diskrit ($\dim=1$), kurva ($\dim=2$).</li><li>$\mathbb{R}$ terpisah oleh $1$ titik ($\dim=1$); $\mathbb{R}^2$ terpisah oleh $S^1$ ($\dim=2$).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Menurut Poincaré (1912), ruang berdimensi $n$ bila pemisah dua bagiannya membutuhkan objek berdimensi $n-1$.</p>
@@ -51,7 +51,7 @@
   <p>Memahami definisi rekursif $\operatorname{ind}(X)$ lewat batas lingkungan buka.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Pada ruang reguler $X$: $\operatorname{ind}(\emptyset)=-1$; $\operatorname{ind}(X)\le n$ bila tiap $x\in V$.</li><li>Bentuk basis lingkungan buka $U$ di sekitar $x$ lalu evaluasi batas tertutup $\partial U =.</li><li>Batasan: Definisi Menger-Urysohn pada ruang reguler.</li></ul>
+  <ul><li>Pada ruang reguler $X$: $\operatorname{ind}(\emptyset)=-1$; $\operatorname{ind}(X)\le n$ bila tiap $x\in V$ buka memuat $U$ buka dengan $\operatorname{ind}(\partial U)\le n-1$.</li><li>Bentuk basis lingkungan buka $U$ di sekitar $x$ lalu evaluasi batas tertutup $\partial U = \overline{U}\setminus U$.</li><li>Di $\mathbb{R}$, batas $(x-\varepsilon,x+\varepsilon)$ berupa $2$ titik diskrit ($\operatorname{ind}=0$), jadi $\operatorname{ind}(\mathbb{R})\le 1$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada ruang reguler $X$: $\operatorname{ind}(\emptyset)=-1$; $\operatorname{ind}(X)\le n$ bila tiap $x\in V$ buka memuat $U$ buka dengan $\operatorname{ind}(\partial U)\le n-1$.</p>
@@ -80,10 +80,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memahami definisi $\dim(X)$ via penghalusan liputan buka berhingga dan memverifikasinya pada contoh ruang maupun contoh penyangkal klasik.</p>
+  <p>Memahami definisi $\dim(X)$ via penghalusan liputan buka berhingga.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>$\dim(X)\le n$ bila tiap liputan buka berhingga punya penghalusan buka berhingga berorde $\le n$ (irisan.</li><li>Ambil liputan $\mathcal{U}$, bentuk penghalusan $\mathcal{V}$ di mana tiap titik tercakup paling banyak $n+1$.</li><li>Batasan: Definisi peliputan Lebesgue.</li></ul>
+  <ul><li>$\dim(X)\le n$ bila tiap liputan buka berhingga punya penghalusan buka berhingga berorde $\le n$ (irisan $n+2$ anggota selalu kosong).</li><li>Ambil liputan $\mathcal{U}$, bentuk penghalusan $\mathcal{V}$ di mana tiap titik tercakup paling banyak $n+1$ anggota.</li><li>$[0,1]$ diliput rantai interval beririsan hanya dengan tetangga (orde $1$).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>$\dim(X)\le n$ bila tiap liputan buka berhingga punya penghalusan buka berhingga berorde $\le n$ (irisan $n+2$ anggota selalu kosong).</p>
@@ -115,7 +115,7 @@
   <p>Memahami teorema Hurewicz-Wallman tentang kesamaan tiga definisi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Untuk setiap ruang metrik separabel $X$, berlaku tepat $\operatorname{ind}(X)=\operatorname{Ind}(X)=\dim(X)$.</li><li>Verifikasi sifat metrisabel dan separabel sebelum memilih definisi termudah untuk perhitungan.</li><li>Batasan: Kelas metrik separabel; tak separabel di luar inti.</li></ul>
+  <ul><li>Untuk setiap ruang metrik separabel $X$, berlaku tepat $\operatorname{ind}(X)=\operatorname{Ind}(X)=\dim(X)$.</li><li>Verifikasi sifat metrisabel dan separabel sebelum memilih definisi termudah untuk perhitungan.</li><li>$\mathbb{R}^n, S^n, C, \mathbb{Q}$ semuanya metrik separabel sehingga ketiga definisi identik.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk setiap ruang metrik separabel $X$, berlaku tepat $\operatorname{ind}(X)=\operatorname{Ind}(X)=\dim(X)$.</p>
@@ -144,10 +144,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memahami bukti dua ruang homeomorfis wajib berdimensi sama dengan argumentasi topologi titik-himpunan yang runtut dan bebas celah.</p>
+  <p>Memahami bukti dua ruang homeomorfis wajib berdimensi sama.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Jika $h:X\to Y$ homeomorfisma, maka $h$ mempertahankan batas $\partial U$ dan orde liputan sehingga.</li><li>Induksi pada $n$: tarik $V\ni h(x)$ lewat $h^{-1}$, pilih $U$ berbatas $\le n-1$, dorong ke $h(U)$.</li><li>Batasan: Invariansi homeomorfisma.</li></ul>
+  <ul><li>Jika $h:X\to Y$ homeomorfisma, maka $h$ mempertahankan batas $\partial U$ dan orde liputan sehingga $\dim(X)=\dim(Y)$.</li><li>Induksi pada $n$: tarik $V\ni h(x)$ lewat $h^{-1}$, pilih $U$ berbatas $\le n-1$, dorong ke $h(U)$.</li><li>$(0,1)\cong\mathbb{R}$ lewat $x\mapsto\tan(\pi(x-1/2))$, sehingga $\dim=1$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Jika $h:X\to Y$ homeomorfisma, maka $h$ mempertahankan batas $\partial U$ dan orde liputan sehingga $\dim(X)=\dim(Y)$.</p>
@@ -183,10 +183,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memahami karakterisasi $\operatorname{ind}(X)=0$ lewat basis clopen serta menghindari kesalahpahaman antara dimensi intrinsik dan ruang ambient.</p>
+  <p>Memahami karakterisasi $\operatorname{ind}(X)=0$ lewat basis clopen.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang reguler tak kosong $X$ berdimensi $0$ tepat bila tiap $x\in V$ buka memuat $U$ yang sekaligus buka dan.</li><li>Pastikan $\partial U = \emptyset$ sehingga $\operatorname{ind}(\partial U) = -1$ untuk semua lingkungan basis.</li><li>Batasan: Karakterisasi ruang berdimensi nol.</li></ul>
+  <ul><li>Ruang reguler tak kosong $X$ berdimensi $0$ tepat bila tiap $x\in V$ buka memuat $U$ yang sekaligus buka dan tutup.</li><li>Pastikan $\partial U = \emptyset$ sehingga $\operatorname{ind}(\partial U) = -1$ untuk semua lingkungan basis.</li><li>Setiap ruang diskrit dan setiap ruang hingga $T_1$ berdimensi $0$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Ruang reguler tak kosong $X$ berdimensi $0$ tepat bila tiap $x\in V$ buka memuat $U$ yang sekaligus buka dan tutup.</p>
@@ -218,7 +218,7 @@
   <p>Memahami bukti $\dim(\mathbb{Q})=\dim(\mathbb{R}\setminus\mathbb{Q})=0$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Interval $(\alpha,\beta)\cap\mathbb{Q}$ dengan ujung irasional bersifat clopen di $\mathbb{Q}$.</li><li>Pilih dua titik di komplemen ruang sebagai ujung kiri dan kanan lingkungan kecil.</li><li>Batasan: Ruang padat tak diskrit berdimensi $0$.</li></ul>
+  <ul><li>Interval $(\alpha,\beta)\cap\mathbb{Q}$ dengan ujung irasional bersifat clopen di $\mathbb{Q}$.</li><li>Pilih dua titik di komplemen ruang sebagai ujung kiri dan kanan lingkungan kecil.</li><li>$(\sqrt{2}-1,\sqrt{2}+1)\cap\mathbb{Q}$ clopen di $\mathbb{Q}$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Interval $(\alpha,\beta)\cap\mathbb{Q}$ dengan ujung irasional bersifat clopen di $\mathbb{Q}$.</p>
@@ -250,7 +250,7 @@
   <p>Memahami bukti ruang kompak sempurna tak terhitung tetap berdimensi nol.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>$C\cong\{0,2\}^{\mathbb{N}}$ memiliki basis silinder prefix hingga yang clopen.</li><li>Pilih langkah $k$ dengan $3^{-k}<\varepsilon$; irisan $C\cap I_k$ bersifat clopen dan berdiameter.</li><li>Batasan: Kontras dimensi dan kardinalitas.</li></ul>
+  <ul><li>$C\cong\{0,2\}^{\mathbb{N}}$ memiliki basis silinder prefix hingga yang clopen.</li><li>Pilih langkah $k$ dengan $3^{-k}<\varepsilon$; irisan $C\cap I_k$ bersifat clopen dan berdiameter $<\varepsilon$.</li><li>$C\cap[0,1/3]$ dan $C\cap[2/3,1]$ mempartisi $C$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>$C\cong\{0,2\}^{\mathbb{N}}$ memiliki basis silinder prefix hingga yang clopen.</p>
@@ -279,10 +279,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Membedakan ind(X)=0 dari totally disconnected dan memverifikasinya pada contoh ruang maupun contoh penyangkal klasik.</p>
+  <p>Membedakan ind(X)=0 dari totally disconnected.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>$\dim(X)=0$ selalu mengimplikasikan terputus total; kebalikannya berlaku pada ruang kompak Hausdorff.</li><li>Untuk $x\neq y$, pilih $U$ clopen berisi $x$ tanpa $y$ agar $\{x,y\}$ terpisah oleh $U$ dan $X\setminus U$.</li><li>Batasan: Distingsi halus keterputusan total.</li></ul>
+  <ul><li>$\dim(X)=0$ selalu mengimplikasikan terputus total; kebalikannya berlaku pada ruang kompak Hausdorff.</li><li>Untuk $x\neq y$, pilih $U$ clopen berisi $x$ tanpa $y$ agar $\{x,y\}$ terpisah oleh $U$ dan $X\setminus U$.</li><li>$\mathbb{Q}$ dan $C$ keduanya terputus total; ruang Erdős adalah contoh terputus total berdimensi $1$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>$\dim(X)=0$ selalu mengimplikasikan terputus total; kebalikannya berlaku pada ruang kompak Hausdorff.</p>
@@ -314,7 +314,7 @@
   <p>Memahami gabungan terhitung subruang tertutup berdimensi nol.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Jika $X=\bigcup_{k=1}^\infty F_k$ metrik separabel dengan $F_k$ tertutup dan $\dim(F_k)=0$, maka $\dim(X)=0$.</li><li>Pisahkan titik dan tutup secara bertahap sepanjang barisan $F_k$ memakai normalitas ruang.</li><li>Batasan: Teorema penjumlahan $n=0$.</li></ul>
+  <ul><li>Jika $X=\bigcup_{k=1}^\infty F_k$ metrik separabel dengan $F_k$ tertutup dan $\dim(F_k)=0$, maka $\dim(X)=0$.</li><li>Pisahkan titik dan tutup secara bertahap sepanjang barisan $F_k$ memakai normalitas ruang.</li><li>$\mathbb{Q}=\bigcup_{q\in\mathbb{Q}}\{q\}$ berdimensi $0$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Jika $X=\bigcup_{k=1}^\infty F_k$ metrik separabel dengan $F_k$ tertutup dan $\dim(F_k)=0$, maka $\dim(X)=0$.</p>
@@ -343,10 +343,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memahami universalitas himpunan Cantor untuk ruang metrik separabel 0-dimensi dengan argumentasi topologi titik-himpunan yang runtut dan bebas celah.</p>
+  <p>Memahami universalitas himpunan Cantor untuk ruang metrik separabel 0-dimensi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Basis clopen terhitung $\{U_k\}$ mendefinisikan pembenaman.</li><li>Uji kontinuitas tiap koordinat indikator (dari clopen) dan injektivitas (dari basis pemisah).</li><li>Batasan: Pembenaman kasus $n=0$.</li></ul>
+  <ul><li>Basis clopen terhitung $\{U_k\}$ mendefinisikan pembenaman $x\mapsto(\mathbf{1}_{U_k}(x))\in\{0,1\}^{\mathbb{N}}\cong C$.</li><li>Uji kontinuitas tiap koordinat indikator (dari clopen) dan injektivitas (dari basis pemisah).</li><li>$\mathbb{Q}$ dan $\mathbb{R}\setminus\mathbb{Q}$ keduanya terbenam di $C\subset[0,1]$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Basis clopen terhitung $\{U_k\}$ mendefinisikan pembenaman $x\mapsto(\mathbf{1}_{U_k}(x))\in\{0,1\}^{\mathbb{N}}\cong C$.</p>
@@ -382,10 +382,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memahami bukti batas atas dan bawah untuk ruang 1-dimensi dasar serta menghindari kesalahpahaman antara dimensi intrinsik dan ruang ambient.</p>
+  <p>Memahami bukti batas atas dan bawah untuk ruang 1-dimensi dasar.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Terhubung tak trivial memberi $\dim\ge 1$; batas interval/busur berisi $2$ titik diskrit memberi $\dim\le 1$.</li><li>Berikan dua bukti terpisah: batas atas via lingkungan berbatas diskrit dan batas bawah via keterhubungan.</li><li>Batasan: Bukti lengkap prototipe kurva.</li></ul>
+  <ul><li>Terhubung tak trivial memberi $\dim\ge 1$; batas interval/busur berisi $2$ titik diskrit memberi $\dim\le 1$.</li><li>Berikan dua bukti terpisah: batas atas via lingkungan berbatas diskrit dan batas bawah via keterhubungan.</li><li>Busur buka di $S^1$ berbatas $2$ titik ($\dim=0$), sehingga $\dim(S^1)=1$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Terhubung tak trivial memberi $\dim\ge 1$; batas interval/busur berisi $2$ titik diskrit memberi $\dim\le 1$.</p>
@@ -417,7 +417,7 @@
   <p>Memahami dimensi huruf T, Y, angka 8, dan graf terhubung.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Di simpul berderajat $d$, batas bola kecil terdiri tepat dari $d$ titik diskrit ($\dim=0$).</li><li>Ambil jari-jari $\varepsilon$ lebih kecil dari setengah panjang rusuk terpendek.</li><li>Batasan: Dimensi graf 1-dimensi.</li></ul>
+  <ul><li>Di simpul berderajat $d$, batas bola kecil terdiri tepat dari $d$ titik diskrit ($\dim=0$).</li><li>Ambil jari-jari $\varepsilon$ lebih kecil dari setengah panjang rusuk terpendek.</li><li>Huruf Y memiliki batas $3$ titik di pusat sehingga $\dim(Y)=1$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Di simpul berderajat $d$, batas bola kecil terdiri tepat dari $d$ titik diskrit ($\dim=0$).</p>
@@ -449,7 +449,7 @@
   <p>Memahami pembeda dim(X)=1 dari 1-manifold.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Graf bercabang dan kurva sinus topolog berdimensi $1$ namun gagal lokal Euklides.</li><li>Gunakan uji penghapusan satu titik atau uji keterhubungan lokal di titik singular.</li><li>Batasan: Pembeda awal 1-manifold.</li></ul>
+  <ul><li>Graf bercabang dan kurva sinus topolog berdimensi $1$ namun gagal lokal Euklides.</li><li>Gunakan uji penghapusan satu titik atau uji keterhubungan lokal di titik singular.</li><li>Kurva sinus topolog $\dim=1$ tetapi gagal terhubung lokal di $\{0\}\times[-1,1]$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Graf bercabang dan kurva sinus topolog berdimensi $1$ namun gagal lokal Euklides.</p>
@@ -478,10 +478,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memahami bukti $\dim([0,1])\le 1$ lewat Lebesgue dan memverifikasinya pada contoh ruang maupun contoh penyangkal klasik.</p>
+  <p>Memahami bukti $\dim([0,1])\le 1$ lewat Lebesgue.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Bagi $[0,1]$ memakai bilangan Lebesgue $\delta>0$ lalu perlebar $\eta<\frac{1}{4N}$ agar tak ada $3$ interval.</li><li>Pilih $N>2/\delta$, bentuk $V_k=(\frac{k-1}{N}-\eta,\frac{k}{N}+\eta)$ dan cek $V_i\cap V_j\cap V_k=\emptyset$.</li><li>Batasan: Bukti eksplisit definisi Lebesgue.</li></ul>
+  <ul><li>Bagi $[0,1]$ memakai bilangan Lebesgue $\delta>0$ lalu perlebar $\eta<\frac{1}{4N}$ agar tak ada $3$ interval beririsan.</li><li>Pilih $N>2/\delta$, bentuk $V_k=(\frac{k-1}{N}-\eta,\frac{k}{N}+\eta)$ dan cek $V_i\cap V_j\cap V_k=\emptyset$.</li><li>Untuk $\delta=0{,}3$, $N=10,\eta=0{,}01$ memberi interval panjang $0{,}12$ berorde $1$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Bagi $[0,1]$ memakai bilangan Lebesgue $\delta>0$ lalu perlebar $\eta<\frac{1}{4N}$ agar tak ada $3$ interval beririsan.</p>
@@ -513,7 +513,7 @@
   <p>Memahami batas universal $2(1)+1=3$ untuk ruang 1-dimensi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Setiap ruang metrik separabel berdimensi $1$ terbenam di $\mathbb{R}^3$; graf non-planar gagal di.</li><li>Gunakan teorema Kuratowski ($K_5, K_{3,3}$) untuk menolak pembenaman planar.</li><li>Batasan: Pembenaman kasus $n=1$.</li></ul>
+  <ul><li>Setiap ruang metrik separabel berdimensi $1$ terbenam di $\mathbb{R}^3$; graf non-planar gagal di $\mathbb{R}^2$.</li><li>Gunakan teorema Kuratowski ($K_5, K_{3,3}$) untuk menolak pembenaman planar.</li><li>$K_5$ berdimensi $1$ namun wajib ditanam minimal di $\mathbb{R}^3$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Setiap ruang metrik separabel berdimensi $1$ terbenam di $\mathbb{R}^3$; graf non-planar gagal di $\mathbb{R}^2$.</p>
@@ -549,10 +549,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memahami bukti batas atas $\dim\le 2$ lewat liputan bata bergeser dengan argumentasi topologi titik-himpunan yang runtut dan bebas celah.</p>
+  <p>Memahami bukti batas atas $\dim\le 2$ lewat liputan bata bergeser.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Tiap cakram buka di $\mathbb{R}^2$ berbatas $S^1$ ($\dim=1$); kisi bata bergeser menjamin maksimal $3$ bata.</li><li>Susun persegi baris genap bergeser setengah lebar agar tidak ada pertemuan $4$ sudut.</li><li>Batasan: Batas atas ruang 2-dimensi.</li></ul>
+  <ul><li>Tiap cakram buka di $\mathbb{R}^2$ berbatas $S^1$ ($\dim=1$); kisi bata bergeser menjamin maksimal $3$ bata bertemu.</li><li>Susun persegi baris genap bergeser setengah lebar agar tidak ada pertemuan $4$ sudut.</li><li>Papan catur punya pertemuan $4$ persegi (orde $3$), tembok bata hanya $3$ (orde $2\implies\dim\le 2$).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Tiap cakram buka di $\mathbb{R}^2$ berbatas $S^1$ ($\dim=1$); kisi bata bergeser menjamin maksimal $3$ bata bertemu.</p>
@@ -581,10 +581,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memahami mengapa argumen batas bawah 2-dimensi tidak sepele serta menghindari kesalahpahaman antara dimensi intrinsik dan ruang ambient.</p>
+  <p>Memahami mengapa argumen batas bawah 2-dimensi tidak sepele.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Mustahil menghaluskan liputan kecil $[0,1]^2$ ke orde $1$ karena setara dengan tidak adanya retraksi $D^2\to.</li><li>Gunakan kontradiksi Lema Sperner atau Teorema Titik Tetap Brouwer.</li><li>Batasan: Batas bawah non-elementer.</li></ul>
+  <ul><li>Mustahil menghaluskan liputan kecil $[0,1]^2$ ke orde $1$ karena setara dengan tidak adanya retraksi $D^2\to S^1$.</li><li>Gunakan kontradiksi Lema Sperner atau Teorema Titik Tetap Brouwer.</li><li>Kurva Peano $[0,1]\twoheadrightarrow[0,1]^2$ kontinu surjektif namun tak injektif sehingga tak menurunkan dimensi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Mustahil menghaluskan liputan kecil $[0,1]^2$ ke orde $1$ karena setara dengan tidak adanya retraksi $D^2\to S^1$.</p>
@@ -616,7 +616,7 @@
   <p>Memahami dimensi permukaan kompak, tak kompak, dan tak berorientasi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Semua permukaan memiliki titik interior $\sim\mathbb{R}^2$ dan tepi $\sim\mathbb{H}^2$, sehingga $\dim=2$.</li><li>Periksa lingkungan lokal titik interior dan titik tepi secara terpisah.</li><li>Batasan: Klasifikasi dimensi permukaan.</li></ul>
+  <ul><li>Semua permukaan memiliki titik interior $\sim\mathbb{R}^2$ dan tepi $\sim\mathbb{H}^2$, sehingga $\dim=2$.</li><li>Periksa lingkungan lokal titik interior dan titik tepi secara terpisah.</li><li>Pita Möbius dan botol Klein tetap berdimensi $2$ meski tak berorientasi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Semua permukaan memiliki titik interior $\sim\mathbb{R}^2$ dan tepi $\sim\mathbb{H}^2$, sehingga $\dim=2$.</p>
@@ -648,7 +648,7 @@
   <p>Memahami perbandingan $\mathbb{Q}^2$, $(\mathbb{R}\setminus\mathbb{Q})^2$, dan $\mathbb{R}^2\setminus\mathbb{Q}^2$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>$\dim(\mathbb{Q}^2)=0$, $\dim((\mathbb{R}\setminus\mathbb{Q})^2)=0$, namun.</li><li>Uji keberadaan garis vertikal/horizontal utuh serta basis persegi berbatas di komplemen.</li><li>Batasan: Subruang rapat berdimensi lebih rendah.</li></ul>
+  <ul><li>$\dim(\mathbb{Q}^2)=0$, $\dim((\mathbb{R}\setminus\mathbb{Q})^2)=0$, namun $\dim(\mathbb{R}^2\setminus\mathbb{Q}^2)=1$.</li><li>Uji keberadaan garis vertikal/horizontal utuh serta basis persegi berbatas di komplemen.</li><li>$\mathbb{R}^2\setminus\mathbb{Q}^2$ masih memuat garis irasional sehingga $\dim=1$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>$\dim(\mathbb{Q}^2)=0$, $\dim((\mathbb{R}\setminus\mathbb{Q})^2)=0$, namun $\dim(\mathbb{R}^2\setminus\mathbb{Q}^2)=1$.</p>
@@ -677,10 +677,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memahami teorema: subruang $A\subset\mathbb{R}^2$ berdimensi $2$ tepat bila berinterior tak kosong dan memverifikasinya pada contoh ruang maupun contoh penyangkal klasik.</p>
+  <p>Memahami teorema: subruang $A\subset\mathbb{R}^2$ berdimensi $2$ tepat bila berinterior tak kosong.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Untuk $A\subset\mathbb{R}^n$, $\dim(A)=n\iff\operatorname{int}_{\mathbb{R}^n}(A)\neq\emptyset$.</li><li>Cari satu bola buka di $A$ untuk $\dim=2$, atau buktikan interior kosong untuk $\dim\le 1$.</li><li>Batasan: Karakterisasi dimensi penuh.</li></ul>
+  <ul><li>Untuk $A\subset\mathbb{R}^n$, $\dim(A)=n\iff\operatorname{int}_{\mathbb{R}^n}(A)\neq\emptyset$.</li><li>Cari satu bola buka di $A$ untuk $\dim=2$, atau buktikan interior kosong untuk $\dim\le 1$.</li><li>$\mathbb{R}^2\setminus(\text{garis})$ berinterior tak kosong ($\dim=2$).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk $A\subset\mathbb{R}^n$, $\dim(A)=n\iff\operatorname{int}_{\mathbb{R}^n}(A)\neq\emptyset$.</p>
@@ -719,7 +719,7 @@
   <p>Memahami dua bagian bukti untuk setiap bilangan asli $n$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Untuk semua $n\ge 1$, $\operatorname{ind}(\mathbb{R}^n)=\operatorname{Ind}(\mathbb{R}^n)=\dim(\mathbb{R}^n)=n$.</li><li>Batas atas lewat liputan bata $n$-dimensi (orde $n$); batas bawah lewat pemisahan muka berlawanan kubus $I^n$.</li><li>Batasan: Teorema fundamental teori dimensi.</li></ul>
+  <ul><li>Untuk semua $n\ge 1$, $\operatorname{ind}(\mathbb{R}^n)=\operatorname{Ind}(\mathbb{R}^n)=\dim(\mathbb{R}^n)=n$.</li><li>Batas atas lewat liputan bata $n$-dimensi (orde $n$); batas bawah lewat pemisahan muka berlawanan kubus $I^n$.</li><li>Pada $n=3$, liputan bata 3D maksimal $4$ balok bertemu (orde $3$).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk semua $n\ge 1$, $\operatorname{ind}(\mathbb{R}^n)=\operatorname{Ind}(\mathbb{R}^n)=\dim(\mathbb{R}^n)=n$.</p>
@@ -748,10 +748,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memahami injeksi kontinu dari buka $U\subset\mathbb{R}^n$ ke $\mathbb{R}^n$ adalah peta buka dengan argumentasi topologi titik-himpunan yang runtut dan bebas celah.</p>
+  <p>Memahami injeksi kontinu dari buka $U\subset\mathbb{R}^n$ ke $\mathbb{R}^n$ adalah peta buka.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Jika $U\subset\mathbb{R}^n$ terbuka dan $f:U\to\mathbb{R}^n$ kontinu injektif, maka $f(U)$ terbuka dan.</li><li>Cek empat syarat: $U$ terbuka, $f$ kontinu, $f$ injektif, dan dimensi domain = kodomain.</li><li>Batasan: Teorema inti Brouwer.</li></ul>
+  <ul><li>Jika $U\subset\mathbb{R}^n$ terbuka dan $f:U\to\mathbb{R}^n$ kontinu injektif, maka $f(U)$ terbuka dan $f:U\to f(U)$ homeomorfisma.</li><li>Cek empat syarat: $U$ terbuka, $f$ kontinu, $f$ injektif, dan dimensi domain = kodomain.</li><li>$f:(0,1)\to\mathbb{R}^2$, $t\mapsto(t,0)$ tak terbuka karena dimensi berbeda.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Jika $U\subset\mathbb{R}^n$ terbuka dan $f:U\to\mathbb{R}^n$ kontinu injektif, maka $f(U)$ terbuka dan $f:U\to f(U)$ homeomorfisma.</p>
@@ -766,7 +766,7 @@
   <p>Teorema inti Brouwer.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Teorema fundamental dim(R^n)=dim(I^n)=n</em>, subbab ini membangun landasan langsung menuju <em>Akibat R^n homeomorfis R^m tepat bila n=m</em>. <em>Sumber:</em> Hatcher, A. (2002). Algebraic Topology, Thm. 2B.3; Lee, J. M. (2011). Introduction to Topological Manifolds<em>Invariance of domain</em> (Brouwer, 1912; <a href="https://en.wikipedia.org/wiki/Invariance_of_domain">en.wikipedia.org</a>).</p>
+  <p>Melanjutkan kerangka dari <em>Teorema fundamental dim(R^n)=dim(I^n)=n</em>, subbab ini membangun landasan langsung menuju <em>Akibat R^n homeomorfis R^m tepat bila n=m</em>. <em>Sumber:</em> Hatcher, A. (2002). Algebraic Topology, Thm. 2B.3; Lee, J. M. (2011). Introduction to Topological Manifolds. <em>Invariance of domain</em>.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menerapkan Brouwer pada ruang Banach tak hingga seperti $\ell^\infty$.</p>
@@ -780,10 +780,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memahami ketidakmungkinan homeomorfisma beda dimensi serta menghindari kesalahpahaman antara dimensi intrinsik dan ruang ambient.</p>
+  <p>Memahami ketidakmungkinan homeomorfisma beda dimensi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Bila $n>m$ dan $f:U\subset\mathbb{R}^n\to\mathbb{R}^m$ injeksi kontinu, inklusi $\iota\circ.</li><li>Gunakan kontradiksi komposisi dengan inklusi standar $\mathbb{R}^m\hookrightarrow\mathbb{R}^n$.</li><li>Batasan: Invariansi dimensi ruang Euklides.</li></ul>
+  <ul><li>Bila $n>m$ dan $f:U\subset\mathbb{R}^n\to\mathbb{R}^m$ injeksi kontinu, inklusi $\iota\circ f:U\to\mathbb{R}^n$ berinterior kosong (melanggar Brouwer).</li><li>Gunakan kontradiksi komposisi dengan inklusi standar $\mathbb{R}^m\hookrightarrow\mathbb{R}^n$.</li><li>$\mathbb{R}^2\not\cong\mathbb{R}^3$ dan $B^4\not\cong B^5$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Bila $n>m$ dan $f:U\subset\mathbb{R}^n\to\mathbb{R}^m$ injeksi kontinu, inklusi $\iota\circ f:U\to\mathbb{R}^n$ berinterior kosong (melanggar Brouwer).</p>
@@ -815,7 +815,7 @@
   <p>Memahami pembeda dimensi Hamel/vektor vs dimensi topologis.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Homeomorfisma tidak wajib linear sehingga dimensi ruang vektor tidak membuktikan invariansi topologis.</li><li>Bandingkan homeomorfisma tak linear $(x,y)\mapsto(x^3,y+x^2)$ dengan dimensi Hamel $\mathbb{R}$ atas.</li><li>Batasan: Klarifikasi aljabar vs topologi.</li></ul>
+  <ul><li>Homeomorfisma tidak wajib linear sehingga dimensi ruang vektor tidak membuktikan invariansi topologis.</li><li>Bandingkan homeomorfisma tak linear $(x,y)\mapsto(x^3,y+x^2)$ dengan dimensi Hamel $\mathbb{R}$ atas $\mathbb{Q}$.</li><li>$\mathbb{Q}$ berdimensi vektor $1$ atas $\mathbb{Q}$ tetapi berdimensi topologis $0$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Homeomorfisma tidak wajib linear sehingga dimensi ruang vektor tidak membuktikan invariansi topologis.</p>
@@ -847,7 +847,7 @@
   <p>Memahami rantai implikasi Brouwer -> stabilitas nol -> invariansi domain.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Tao (2011) merangkai bukti Brouwer dari tidak adanya retraksi $D^n\to S^{n-1}$.</li><li>Komposisikan retraksi hipotetis $r:D^n\to S^{n-1}$ dengan $x\mapsto -x$ untuk mendapat peta tanpa titik tetap.</li><li>Batasan: Rantai konseptual Brouwer.</li></ul>
+  <ul><li>Tao (2011) merangkai bukti Brouwer dari tidak adanya retraksi $D^n\to S^{n-1}$.</li><li>Komposisikan retraksi hipotetis $r:D^n\to S^{n-1}$ dengan $x\mapsto -x$ untuk mendapat peta tanpa titik tetap.</li><li>Pada $n=1$, $[-1,1]\to\{-1,1\}$ mustahil karena Teorema Nilai Antara.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Tao (2011) merangkai bukti Brouwer dari tidak adanya retraksi $D^n\to S^{n-1}$.</p>
@@ -876,10 +876,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memahami generalisasi Poincaré untuk komplemen himpunan tertutup dan memverifikasinya pada contoh ruang maupun contoh penyangkal klasik.</p>
+  <p>Memahami generalisasi Poincaré untuk komplemen himpunan tertutup.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Himpunan tertutup $F\subset\mathbb{R}^n$ dengan $\dim(F)\le n-2$ tidak pernah memisahkan $\mathbb{R}^n$.</li><li>Bandingkan dimensi penghalang dengan ambang $n-2$ sebelum menyimpulkan keterhubungan komplemen.</li><li>Batasan: Teorema pemisahan Engelking.</li></ul>
+  <ul><li>Himpunan tertutup $F\subset\mathbb{R}^n$ dengan $\dim(F)\le n-2$ tidak pernah memisahkan $\mathbb{R}^n$.</li><li>Bandingkan dimensi penghalang dengan ambang $n-2$ sebelum menyimpulkan keterhubungan komplemen.</li><li>$\mathbb{R}^3\setminus(\text{sumbu } z)$ tetap terhubung karena $1\le 3-2$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Himpunan tertutup $F\subset\mathbb{R}^n$ dengan $\dim(F)\le n-2$ tidak pernah memisahkan $\mathbb{R}^n$.</p>
@@ -918,7 +918,7 @@
   <p>Memahami $Y\subset X\implies\dim(Y)\le\dim(X)$ tanpa syarat tertutup.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Pada ruang metrik separabel, setiap subruang $Y\subset X$ memenuhi $\dim(Y)\le\dim(X)$.</li><li>Induksi via inklusi batas relatif $\partial_Y(Y\cap U)\subset Y\cap\partial_X U$.</li><li>Batasan: Pewarisan ke bawah mutlak.</li></ul>
+  <ul><li>Pada ruang metrik separabel, setiap subruang $Y\subset X$ memenuhi $\dim(Y)\le\dim(X)$.</li><li>Induksi via inklusi batas relatif $\partial_Y(Y\cap U)\subset Y\cap\partial_X U$.</li><li>Seluruh subruang $\mathbb{R}^2$ berdimensi $\le 2$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada ruang metrik separabel, setiap subruang $Y\subset X$ memenuhi $\dim(Y)\le\dim(X)$.</p>
@@ -947,10 +947,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memahami gabungan terhitung $F_k$ tertutup berdimensi $\le n$ dengan argumentasi topologi titik-himpunan yang runtut dan bebas celah.</p>
+  <p>Memahami gabungan terhitung $F_k$ tertutup berdimensi $\le n$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Jika $X=\bigcup_{k=1}^\infty F_k$ metrik separabel dengan $F_k$ tertutup dan $\dim(F_k)\le n$, maka.</li><li>Pecah ruang menjadi potongan tertutup sederhana lalu ambil maksimum dimensinya.</li><li>Batasan: Teorema penjumlahan klasik.</li></ul>
+  <ul><li>Jika $X=\bigcup_{k=1}^\infty F_k$ metrik separabel dengan $F_k$ tertutup dan $\dim(F_k)\le n$, maka $\dim(X)\le n$.</li><li>Pecah ruang menjadi potongan tertutup sederhana lalu ambil maksimum dimensinya.</li><li>$\bigcup_{k\in\mathbb{Z}}(\{k\}\times\mathbb{R})$ berdimensi $1$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Jika $X=\bigcup_{k=1}^\infty F_k$ metrik separabel dengan $F_k$ tertutup dan $\dim(F_k)\le n$, maka $\dim(X)\le n$.</p>
@@ -979,10 +979,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memahami $\dim(A\cup B)\le\dim A+\dim B+1$ untuk subruang sembarang serta menghindari kesalahpahaman antara dimensi intrinsik dan ruang ambient.</p>
+  <p>Memahami $\dim(A\cup B)\le\dim A+\dim B+1$ untuk subruang sembarang.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Untuk sembarang dua subruang metrik separabel, $\dim(A\cup B)\le\dim(A)+\dim(B)+1$.</li><li>Gunakan batas $+1$ saat salah satu himpunan gagal tertutup di gabungannya.</li><li>Batasan: Teorema dekomposisi Urysohn.</li></ul>
+  <ul><li>Untuk sembarang dua subruang metrik separabel, $\dim(A\cup B)\le\dim(A)+\dim(B)+1$.</li><li>Gunakan batas $+1$ saat salah satu himpunan gagal tertutup di gabungannya.</li><li>$\mathbb{R}=\mathbb{Q}\cup(\mathbb{R}\setminus\mathbb{Q})$ mencapai tepat $0+0+1=1$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk sembarang dua subruang metrik separabel, $\dim(A\cup B)\le\dim(A)+\dim(B)+1$.</p>
@@ -1014,7 +1014,7 @@
   <p>Memahami setiap open set tak kosong di $\mathbb{R}^n$ tepat berdimensi $n$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Bola buka $B(x,\varepsilon)\subset U\subset\mathbb{R}^n$ memberi jepitan $n\le\dim(U)\le n$.</li><li>Tampilkan satu bola buka di dalam $U$ untuk batas bawah langsung.</li><li>Batasan: Jepitan himpunan buka.</li></ul>
+  <ul><li>Bola buka $B(x,\varepsilon)\subset U\subset\mathbb{R}^n$ memberi jepitan $n\le\dim(U)\le n$.</li><li>Tampilkan satu bola buka di dalam $U$ untuk batas bawah langsung.</li><li>$\mathrm{GL}_n(\mathbb{R})$ terbuka di $\mathbb{R}^{n^2}$ sehingga $\dim=n^2$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Bola buka $B(x,\varepsilon)\subset U\subset\mathbb{R}^n$ memberi jepitan $n\le\dim(U)\le n$.</p>
@@ -1046,7 +1046,7 @@
   <p>Memahami $\dim(A\cap B)\le\min(\dim A,\dim B)$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Dari monotonisitas pada $A\cap B\subset A$ dan $A\cap B\subset B$, diperoleh $\dim(A\cap B)\le\min(\dim.</li><li>Gunakan nilai minimum sebagai batas atas mutlak sebelum analisis transversal khusus.</li><li>Batasan: Batas atas irisan umum.</li></ul>
+  <ul><li>Dari monotonisitas pada $A\cap B\subset A$ dan $A\cap B\subset B$, diperoleh $\dim(A\cap B)\le\min(\dim A,\dim B)$.</li><li>Gunakan nilai minimum sebagai batas atas mutlak sebelum analisis transversal khusus.</li><li>Irisan dua bidang di $\mathbb{R}^3$ berdimensi $-1, 1,$ atau $2$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Dari monotonisitas pada $A\cap B\subset A$ dan $A\cap B\subset B$, diperoleh $\dim(A\cap B)\le\min(\dim A,\dim B)$.</p>
@@ -1082,10 +1082,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memahami $\dim(X\times Y)\le\dim X+\dim Y$ untuk ruang tak kosong dan memverifikasinya pada contoh ruang maupun contoh penyangkal klasik.</p>
+  <p>Memahami $\dim(X\times Y)\le\dim X+\dim Y$ untuk ruang tak kosong.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Untuk ruang metrik separabel tak kosong $X,Y$, berlaku $\dim(X\times Y)\le\dim(X)+\dim(Y)$.</li><li>Induksi memakai $\partial(U\times V)=(\partial U\times\overline{V})\cup(\overline{U}\times\partial V)$.</li><li>Batasan: Subaditivitas produk berhingga.</li></ul>
+  <ul><li>Untuk ruang metrik separabel tak kosong $X,Y$, berlaku $\dim(X\times Y)\le\dim(X)+\dim(Y)$.</li><li>Induksi memakai $\partial(U\times V)=(\partial U\times\overline{V})\cup(\overline{U}\times\partial V)$.</li><li>$\dim(S^1\times\mathbb{R})\le 2$ dan $\dim(T^2)\le 2$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk ruang metrik separabel tak kosong $X,Y$, berlaku $\dim(X\times Y)\le\dim(X)+\dim(Y)$.</p>
@@ -1117,7 +1117,7 @@
   <p>Memahami kapan $\dim(X\times Y)=\dim X+\dim Y$ berlaku.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Kesamaan selalu berlaku bila salah satu faktor adalah $[0,1], \mathbb{R}, S^k$, atau manifold.</li><li>Pastikan satu faktor adalah ruang interval/bola/manifold sebelum mengganti $\le$ dengan $=$.</li><li>Batasan: Kondisi cukup kesamaan.</li></ul>
+  <ul><li>Kesamaan selalu berlaku bila salah satu faktor adalah $[0,1], \mathbb{R}, S^k$, atau manifold.</li><li>Pastikan satu faktor adalah ruang interval/bola/manifold sebelum mengganti $\le$ dengan $=$.</li><li>$\dim(C\times[0,1])=1$ dan $\dim(S^2\times S^1)=3$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Kesamaan selalu berlaku bila salah satu faktor adalah $[0,1], \mathbb{R}, S^k$, atau manifold.</p>
@@ -1146,10 +1146,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memahami dua ruang kompak $2$-dimensi berproduk $3$-dimensi dengan argumentasi topologi titik-himpunan yang runtut dan bebas celah.</p>
+  <p>Memahami dua ruang kompak $2$-dimensi berproduk $3$-dimensi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Pontryagin membangun $P_2, P_3$ kompak dengan $\dim P_2=\dim P_3=2$ namun $\dim(P_2\times P_3)=3$.</li><li>Gunakan selalu tanda $\le$ pada pembuktian umum tanpa hipotesis faktor.</li><li>Batasan: Batas tajam teorema produk.</li></ul>
+  <ul><li>Pontryagin membangun $P_2, P_3$ kompak dengan $\dim P_2=\dim P_3=2$ namun $\dim(P_2\times P_3)=3$.</li><li>Gunakan selalu tanda $\le$ pada pembuktian umum tanpa hipotesis faktor.</li><li>Interaksi torsi mod $2$ dan mod $3$ menurunkan dimensi produk dari $4$ ke $3$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pontryagin membangun $P_2, P_3$ kompak dengan $\dim P_2=\dim P_3=2$ namun $\dim(P_2\times P_3)=3$.</p>
@@ -1178,10 +1178,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memahami $\dim(X\times Z)=\dim X$ bila $Z\neq\emptyset, \dim Z=0$ serta menghindari kesalahpahaman antara dimensi intrinsik dan ruang ambient.</p>
+  <p>Memahami $\dim(X\times Z)=\dim X$ bila $Z\neq\emptyset, \dim Z=0$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Jepitan $\dim(X)=\dim(X\times\{z\})\le\dim(X\times Z)\le\dim X+0$ memberi kesamaan tepat.</li><li>Pakai monotonisitas dari bawah dan subaditivitas dari atas.</li><li>Batasan: Produk dengan faktor nol.</li></ul>
+  <ul><li>Jepitan $\dim(X)=\dim(X\times\{z\})\le\dim(X\times Z)\le\dim X+0$ memberi kesamaan tepat.</li><li>Pakai monotonisitas dari bawah dan subaditivitas dari atas.</li><li>$\dim(\mathbb{R}\times C)=1$ dan $\dim(S^2\times\mathbb{Q})=2$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Jepitan $\dim(X)=\dim(X\times\{z\})\le\dim(X\times Z)\le\dim X+0$ memberi kesamaan tepat.</p>
@@ -1213,7 +1213,7 @@
   <p>Memahami $\dim([0,1]^\mathbb{N})=\dim(\ell^2)=\infty$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Kubus Hilbert $Q=[0,1]^{\mathbb{N}}$ memuat salinan $[0,1]^n$ untuk semua $n$, sehingga $\dim(Q)=\infty$.</li><li>Benamkan $[0,1]^n$ untuk sembarang $n$ lalu terapkan monotonisitas.</li><li>Batasan: Dimensi tak hingga.</li></ul>
+  <ul><li>Kubus Hilbert $Q=[0,1]^{\mathbb{N}}$ memuat salinan $[0,1]^n$ untuk semua $n$, sehingga $\dim(Q)=\infty$.</li><li>Benamkan $[0,1]^n$ untuk sembarang $n$ lalu terapkan monotonisitas.</li><li>$C([0,1])$ memuat ruang polinom derajat $<n$ ($\cong\mathbb{R}^n$), jadi $\dim=\infty$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Kubus Hilbert $Q=[0,1]^{\mathbb{N}}$ memuat salinan $[0,1]^n$ untuk semua $n$, sehingga $\dim(Q)=\infty$.</p>
@@ -1252,7 +1252,7 @@
   <p>Memahami setiap titik punya lingkungan buka homeomorfis $\mathbb{R}^n$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>$X$ lokal-Euklides $n$-dimensi bila tiap $x\in X$ punya $U$ buka dengan $\varphi:U\to V\subset\mathbb{R}^n$.</li><li>Persempit $V$ menjadi bola buka $B(x,\varepsilon)\cong\mathbb{R}^n$ bila diperlukan.</li><li>Batasan: Definisi murni lokal-Euklides.</li></ul>
+  <ul><li>$X$ lokal-Euklides $n$-dimensi bila tiap $x\in X$ punya $U$ buka dengan $\varphi:U\to V\subset\mathbb{R}^n$ homeomorfisma.</li><li>Persempit $V$ menjadi bola buka $B(x,\varepsilon)\cong\mathbb{R}^n$ bila diperlukan.</li><li>$S^1$ lokal-Euklides $1$-dimensi via busur buka.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>$X$ lokal-Euklides $n$-dimensi bila tiap $x\in X$ punya $U$ buka dengan $\varphi:U\to V\subset\mathbb{R}^n$ homeomorfisma.</p>
@@ -1281,10 +1281,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memahami keluarga peta peliput beserta peta transisi dan memverifikasinya pada contoh ruang maupun contoh penyangkal klasik.</p>
+  <p>Memahami keluarga peta peliput beserta peta transisi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Atlas topologis $\{(U_\alpha,\varphi_\alpha)\}$ memenuhi $\bigcup U_\alpha=X$ dengan transisi.</li><li>Cek liputan penuh, homeomorfisma tiap peta, dan kontinuitas peta transisi serta inversnya.</li><li>Batasan: Bahasa atlas topologis.</li></ul>
+  <ul><li>Atlas topologis $\{(U_\alpha,\varphi_\alpha)\}$ memenuhi $\bigcup U_\alpha=X$ dengan transisi $\varphi_\beta\circ\varphi_\alpha^{-1}$ homeomorfisma.</li><li>Cek liputan penuh, homeomorfisma tiap peta, dan kontinuitas peta transisi serta inversnya.</li><li>Dua proyeksi stereografis meliput penuh $S^n$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Atlas topologis $\{(U_\alpha,\varphi_\alpha)\}$ memenuhi $\bigcup U_\alpha=X$ dengan transisi $\varphi_\beta\circ\varphi_\alpha^{-1}$ homeomorfisma.</p>
@@ -1316,7 +1316,7 @@
   <p>Memahami bukti via invariansi domain Brouwer.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Jika satu titik berada di peta ke $\mathbb{R}^n$ dan $\mathbb{R}^m$, transisi memaksa $n=m$ lewat Brouwer.</li><li>Pada $X$ terhubung, himpunan titik berdimensi lokal $n$ bersifat buka dan saling lepas sehingga hanya satu.</li><li>Batasan: Keunikan dimensi ruang lokal-Euklides.</li></ul>
+  <ul><li>Jika satu titik berada di peta ke $\mathbb{R}^n$ dan $\mathbb{R}^m$, transisi memaksa $n=m$ lewat Brouwer (Bab 5C).</li><li>Pada $X$ terhubung, himpunan titik berdimensi lokal $n$ bersifat buka dan saling lepas sehingga hanya satu $n$ tak kosong.</li><li>$\mathbb{R}\sqcup\mathbb{R}^2$ punya dua komponen berbeda dimensi; manifold menuntut $n$ seragam.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Jika satu titik berada di peta ke $\mathbb{R}^n$ dan $\mathbb{R}^m$, transisi memaksa $n=m$ lewat Brouwer (Bab 5C).</p>
@@ -1331,7 +1331,7 @@
   <p>Keunikan dimensi ruang lokal-Euklides.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Peta lokal (chart) dan atlas topologis</em>, subbab ini membangun landasan langsung menuju <em>Syarat Hausdorff dan basis terhitung</em>. <em>Sumber:</em> Hatcher, A. (2002). Algebraic Topology, Thm. 2B.3; Lee, J. M. (2011). Introduction to Topological Manifolds<em>Invariance of domain</em> (Brouwer, 1912; <a href="https://en.wikipedia.org/wiki/Invariance_of_domain">en.wikipedia.org</a>).</p>
+  <p>Melanjutkan kerangka dari <em>Peta lokal (chart) dan atlas topologis</em>, subbab ini membangun landasan langsung menuju <em>Syarat Hausdorff dan basis terhitung</em>. <em>Sumber:</em> Hatcher, A. (2002). Algebraic Topology, Thm. 2B.3; Lee, J. M. (2011). Introduction to Topological Manifolds. <em>Invariance of domain</em>.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menganggap keunikan otomatis tanpa Brouwer.</p>
@@ -1345,10 +1345,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memahami menutup celah patologi menuju manifold topologis dengan argumentasi topologi titik-himpunan yang runtut dan bebas celah.</p>
+  <p>Memahami menutup celah patologi menuju manifold topologis.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Menambahkan Hausdorff dan basis terhitung mencegah garis dua asal dan garis panjang.</li><li>Uji ketiga aksioma terpisah: lokal-Euklides, Hausdorff, dan basis terhitung.</li><li>Batasan: Transisi ke definisi manifold Buku 34.</li></ul>
+  <ul><li>Menambahkan Hausdorff dan basis terhitung mencegah garis dua asal dan garis panjang.</li><li>Uji ketiga aksioma terpisah: lokal-Euklides, Hausdorff, dan basis terhitung.</li><li>Garis dengan dua asal lokal-Euklides namun gagal Hausdorff.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Menambahkan Hausdorff dan basis terhitung mencegah garis dua asal dan garis panjang.</p>
@@ -1377,10 +1377,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memahami peta ke setengah-ruang $\mathbb{H}^n=\{x_n\ge 0\}$ serta menghindari kesalahpahaman antara dimensi intrinsik dan ruang ambient.</p>
+  <p>Memahami peta ke setengah-ruang $\mathbb{H}^n=\{x_n\ge 0\}$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Akibat Brouwer, titik interior ($\{x_n>0\}$) tak pernah dipetakan homeomorfis ke titik batas ($\{x_n=0\}$).</li><li>Klasifikasikan tiap titik melalui citra petanya di $\mathbb{H}^n$.</li><li>Batasan: Pengantar ruang berbatas.</li></ul>
+  <ul><li>Akibat Brouwer, titik interior ($\{x_n>0\}$) tak pernah dipetakan homeomorfis ke titik batas ($\{x_n=0\}$).</li><li>Klasifikasikan tiap titik melalui citra petanya di $\mathbb{H}^n$.</li><li>$D^2$ memiliki interior $B^2$ dan batas $S^1$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Akibat Brouwer, titik interior ($\{x_n>0\}$) tak pernah dipetakan homeomorfis ke titik batas ($\{x_n=0\}$).</p>
@@ -1419,7 +1419,7 @@
   <p>Memahami atlas eksplisit proyeksi stereografis.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>$\varphi_N(x_1,\dots,x_{n+1})=\frac{1}{1-x_{n+1}}(x_1,\dots,x_n)$ memetakan.</li><li>Gunakan dua peta dari kutub utara $N$ dan kutub selatan $S$ untuk meliputi seluruh $S^n$.</li><li>Batasan: Atlas bola $S^n$.</li></ul>
+  <ul><li>$\varphi_N(x_1,\dots,x_{n+1})=\frac{1}{1-x_{n+1}}(x_1,\dots,x_n)$ memetakan $S^n\setminus\{N\}\xrightarrow{\sim}\mathbb{R}^n$.</li><li>Gunakan dua peta dari kutub utara $N$ dan kutub selatan $S$ untuk meliputi seluruh $S^n$.</li><li>Pada $S^1$, $(-1,0)\mapsto -1$ dan $(0,-1)\mapsto 0$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>$\varphi_N(x_1,\dots,x_{n+1})=\frac{1}{1-x_{n+1}}(x_1,\dots,x_n)$ memetakan $S^n\setminus\{N\}\xrightarrow{\sim}\mathbb{R}^n$.</p>
@@ -1451,7 +1451,7 @@
   <p>Memahami hasil kali peta lokal tetap peta lokal.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Produk peta $(U\times V,\varphi\times\psi)$ mendarat di $\mathbb{R}^{m+n}$.</li><li>Kalikan seluruh peta dari atlas faktor pertama dan kedua.</li><li>Batasan: Produk ruang lokal-Euklides.</li></ul>
+  <ul><li>Produk peta $(U\times V,\varphi\times\psi)$ mendarat di $\mathbb{R}^{m+n}$.</li><li>Kalikan seluruh peta dari atlas faktor pertama dan kedua.</li><li>$T^2=S^1\times S^1$ diliput $4$ peta produk ($\dim=2$).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Produk peta $(U\times V,\varphi\times\psi)$ mendarat di $\mathbb{R}^{m+n}$.</p>
@@ -1480,10 +1480,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memahami atlas koordinat homogen standar dan memverifikasinya pada contoh ruang maupun contoh penyangkal klasik.</p>
+  <p>Memahami atlas koordinat homogen standar.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>$U_i=\{[x_0:\dots:x_n]:x_i\neq 0\}$ dengan peta membagi oleh $x_i$ mendarat di $\mathbb{R}^n$.</li><li>Tunjukkan $\bigcup U_i=\mathbb{R}P^n$ dan invers $\varphi_i^{-1}$ kontinu.</li><li>Batasan: Contoh kuotien klasik.</li></ul>
+  <ul><li>$U_i=\{[x_0:\dots:x_n]:x_i\neq 0\}$ dengan peta membagi oleh $x_i$ mendarat di $\mathbb{R}^n$.</li><li>Tunjukkan $\bigcup U_i=\mathbb{R}P^n$ dan invers $\varphi_i^{-1}$ kontinu.</li><li>$\mathbb{R}P^1\cong S^1$ dan $\mathbb{R}P^2$ diliput $3$ peta ($\dim=2$).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>$U_i=\{[x_0:\dots:x_n]:x_i\neq 0\}$ dengan peta membagi oleh $x_i$ mendarat di $\mathbb{R}^n$.</p>
@@ -1515,7 +1515,7 @@
   <p>Memahami himpunan matriks sebagai lokal-Euklides.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>$\mathrm{GL}_n(\mathbb{R})=\det^{-1}(\mathbb{R}\setminus\{0\})$ buka di $\mathbb{R}^{n^2}$, sehingga.</li><li>Gunakan kontinuitas determinan untuk $\mathrm{GL}_n$ dan sudut $(\cos\theta,\sin\theta)$ untuk.</li><li>Batasan: Pengantar grup matriks Lie.</li></ul>
+  <ul><li>$\mathrm{GL}_n(\mathbb{R})=\det^{-1}(\mathbb{R}\setminus\{0\})$ buka di $\mathbb{R}^{n^2}$, sehingga lokal-Euklides berdimensi $n^2$.</li><li>Gunakan kontinuitas determinan untuk $\mathrm{GL}_n$ dan sudut $(\cos\theta,\sin\theta)$ untuk $\mathrm{SO}(2)$.</li><li>$\mathrm{GL}_2(\mathbb{R})$ berdimensi $4$ dan $\mathrm{SO}(2)\cong S^1$ berdimensi $1$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>$\mathrm{GL}_n(\mathbb{R})=\det^{-1}(\mathbb{R}\setminus\{0\})$ buka di $\mathbb{R}^{n^2}$, sehingga lokal-Euklides berdimensi $n^2$.</p>
@@ -1544,10 +1544,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memahami homeomorfisma proyeksi vertikal untuk grafik kontinu dengan argumentasi topologi titik-himpunan yang runtut dan bebas celah.</p>
+  <p>Memahami homeomorfisma proyeksi vertikal untuk grafik kontinu.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>$\Gamma_f=\{(x,f(x)):x\in U\}\cong U$ via $\pi(x,f(x))=x$ dengan invers kontinu $x\mapsto(x,f(x))$.</li><li>Tidak mensyaratkan turunan; cukup kontinuitas $f$.</li><li>Batasan: Grafik kontinu vs diferensial.</li></ul>
+  <ul><li>$\Gamma_f=\{(x,f(x)):x\in U\}\cong U$ via $\pi(x,f(x))=x$ dengan invers kontinu $x\mapsto(x,f(x))$.</li><li>Tidak mensyaratkan turunan; cukup kontinuitas $f$.</li><li>$y=|x|$ di $\mathbb{R}^2$ tetap lokal-Euklides $1$-dimensi meski tajam di $0$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>$\Gamma_f=\{(x,f(x)):x\in U\}\cong U$ via $\pi(x,f(x))=x$ dengan invers kontinu $x\mapsto(x,f(x))$.</p>
@@ -1583,10 +1583,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memahami uji penghapusan titik (cut-point) serta menghindari kesalahpahaman antara dimensi intrinsik dan ruang ambient.</p>
+  <p>Memahami uji penghapusan titik (cut-point).</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Pada $\mathbb{R}^n\setminus\{0\}$, ada $2$ komponen ($n=1$) atau $1$ komponen ($n\ge 2$).</li><li>Hapus titik $x$ dari lingkungan kecil $U$: jika komponen $>2$ (atau $2$ pada $n=2$), gagal lokal-Euklides.</li><li>Batasan: Uji penyangkal cut-point.</li></ul>
+  <ul><li>Pada $\mathbb{R}^n\setminus\{0\}$, ada $2$ komponen ($n=1$) atau $1$ komponen ($n\ge 2$).</li><li>Hapus titik $x$ dari lingkungan kecil $U$: jika komponen $>2$ (atau $2$ pada $n=2$), gagal lokal-Euklides.</li><li>Pusat huruf T memberi $3$ komponen; puncak kerucut ganda memberi $2$ komponen.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada $\mathbb{R}^n\setminus\{0\}$, ada $2$ komponen ($n=1$) atau $1$ komponen ($n\ge 2$).</p>
@@ -1618,7 +1618,7 @@
   <p>Memahami keterhubungan lokal wajib untuk n>=1.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Setiap ruang lokal-Euklides ($n\ge 1$) terhubung lokal; $\mathbb{Q}$ dan $C$ terputus total.</li><li>Buktikan tiada lingkungan buka terhubung berisi $>1$ titik.</li><li>Batasan: Kegagalan ruang 0-dimensi rapat.</li></ul>
+  <ul><li>Setiap ruang lokal-Euklides ($n\ge 1$) terhubung lokal; $\mathbb{Q}$ dan $C$ terputus total.</li><li>Buktikan tiada lingkungan buka terhubung berisi $>1$ titik.</li><li>$(a,b)\cap\mathbb{Q}$ terputus oleh bilangan irasional.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Setiap ruang lokal-Euklides ($n\ge 1$) terhubung lokal; $\mathbb{Q}$ dan $C$ terputus total.</p>
@@ -1650,7 +1650,7 @@
   <p>Memahami kurva sinus topolog dan ruang sisir.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Pada kurva sinus topolog, setiap bola di sekitar $(0,0)$ memuat tak hingga cabang terpisah.</li><li>Tunjukkan tidak adanya basis lingkungan buka terhubung lintasan.</li><li>Batasan: Terhubung global vs lokal.</li></ul>
+  <ul><li>Pada kurva sinus topolog, setiap bola di sekitar $(0,0)$ memuat tak hingga cabang terpisah.</li><li>Tunjukkan tidak adanya basis lingkungan buka terhubung lintasan.</li><li>Kurva sinus topolog terhubung dan $\dim=1$, namun bukan 1-manifold.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada kurva sinus topolog, setiap bola di sekitar $(0,0)$ memuat tak hingga cabang terpisah.</p>
@@ -1679,10 +1679,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memahami cakram ditempeli antena ruas garis dan memverifikasinya pada contoh ruang maupun contoh penyangkal klasik.</p>
+  <p>Memahami cakram ditempeli antena ruas garis.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Titik sambung memiliki potongan 2D sekaligus 1D sehingga tidak homeomorfis $\mathbb{R}^1$ maupun.</li><li>Uji penghapusan titik di dekat titik sambung pada kedua cabang.</li><li>Batasan: Kegagalan akibat dimensi tak seragam.</li></ul>
+  <ul><li>Titik sambung memiliki potongan 2D sekaligus 1D sehingga tidak homeomorfis $\mathbb{R}^1$ maupun $\mathbb{R}^2$.</li><li>Uji penghapusan titik di dekat titik sambung pada kedua cabang.</li><li>$D^2\cup(\{0\}\times[0,1])$ berdimensi $2$ namun gagal lokal-Euklides di $(0,0)$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Titik sambung memiliki potongan 2D sekaligus 1D sehingga tidak homeomorfis $\mathbb{R}^1$ maupun $\mathbb{R}^2$.</p>
@@ -1714,7 +1714,7 @@
   <p>Memahami ketidakkompakan lokal bola satuan (teorema Riesz).</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang lokal-Euklides wajib lokal kompak; bola tertutup satuan di $\ell^2$ tidak kompak.</li><li>Gunakan barisan ortonormal $\{e_k\}$ berjarak $\sqrt{2}$ tanpa subbarisan konvergen.</li><li>Batasan: Batas ruang berdimensi tak hingga.</li></ul>
+  <ul><li>Ruang lokal-Euklides wajib lokal kompak; bola tertutup satuan di $\ell^2$ tidak kompak.</li><li>Gunakan barisan ortonormal $\{e_k\}$ berjarak $\sqrt{2}$ tanpa subbarisan konvergen.</li><li>$\ell^2$ dan $C([0,1])$ gagal lokal-Euklides untuk semua $n$ hingga.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Ruang lokal-Euklides wajib lokal kompak; bola tertutup satuan di $\ell^2$ tidak kompak.</p>
@@ -1750,10 +1750,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memahami tabel ringkas sifat kunci ruang dimensi rendah dengan argumentasi topologi titik-himpunan yang runtut dan bebas celah.</p>
+  <p>Memahami tabel ringkas sifat kunci ruang dimensi rendah.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Kolom baku: Ruang, $\dim$, Kompak?, Lokal-Euklides?, dan ciri utama.</li><li>Sajikan sejajar dari $\emptyset$, diskrit, $\mathbb{Q}$, Cantor, hingga $[0,1], \mathbb{R}, S^1$, graf Y.</li><li>Batasan: Rujukan cepat 0D/1D.</li></ul>
+  <ul><li>Kolom baku: Ruang, $\dim$, Kompak?, Lokal-Euklides?, dan ciri utama.</li><li>Sajikan sejajar dari $\emptyset$, diskrit, $\mathbb{Q}$, Cantor, hingga $[0,1], \mathbb{R}, S^1$, graf Y.</li><li>Cantor ($0$, kompak, bukan lokal-Euklides); $S^1$ ($1$, kompak, 1-mfd).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Kolom baku: Ruang, $\dim$, Kompak?, Lokal-Euklides?, dan ciri utama.</p>
@@ -1782,10 +1782,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memahami tabel permukaan dan 3-manifold dasar serta menghindari kesalahpahaman antara dimensi intrinsik dan ruang ambient.</p>
+  <p>Memahami tabel permukaan dan 3-manifold dasar.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Kolom mencakup orientabilitas dan ruang pembenaman minimal $\mathbb{R}^k$.</li><li>Bandingkan $S^2, T^2, \mathbb{R}P^2$, botol Klein, $S^3, T^3$, dan $\mathrm{SO}(3)$.</li><li>Batasan: Rujukan cepat 2D/3D.</li></ul>
+  <ul><li>Kolom mencakup orientabilitas dan ruang pembenaman minimal $\mathbb{R}^k$.</li><li>Bandingkan $S^2, T^2, \mathbb{R}P^2$, botol Klein, $S^3, T^3$, dan $\mathrm{SO}(3)$.</li><li>Botol Klein ($2$, tak orientabel, $\mathbb{R}^4$); $\mathrm{SO}(3)$ ($3$, orientabel, $\mathbb{R}^5$).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Kolom mencakup orientabilitas dan ruang pembenaman minimal $\mathbb{R}^k$.</p>
@@ -1817,7 +1817,7 @@
   <p>Memahami kelas kesetaraan vs perbedaan ketiga fungsi dimensi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Metrik separabel: $\operatorname{ind}=\operatorname{Ind}=\dim$; metrik non-separabel bisa berbeda.</li><li>Catat hipotesis masing-masing definisi (reguler, normal, metrik separabel).</li><li>Batasan: Batas ketiga definisi.</li></ul>
+  <ul><li>Metrik separabel: $\operatorname{ind}=\operatorname{Ind}=\dim$; metrik non-separabel bisa berbeda.</li><li>Catat hipotesis masing-masing definisi (reguler, normal, metrik separabel).</li><li>Ruang Roy memiliki $\operatorname{ind}=0<\operatorname{Ind}=\dim=1$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Metrik separabel: $\operatorname{ind}=\operatorname{Ind}=\dim$; metrik non-separabel bisa berbeda.</p>
@@ -1849,7 +1849,7 @@
   <p>Memahami ringkasan diagnostik subruang rapat, buka, tutup.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Kardinalitas dan kerapatan bukan penentu dimensi topologis.</li><li>Kelompokkan menurut ruang induk beserta alasan satu baris.</li><li>Batasan: Rujukan diagnostik subruang.</li></ul>
+  <ul><li>Kardinalitas dan kerapatan bukan penentu dimensi topologis.</li><li>Kelompokkan menurut ruang induk beserta alasan satu baris.</li><li>$\mathbb{Q}^2$ ($0$); $(\mathbb{R}\setminus\mathbb{Q})^2$ ($0$); $\mathbb{R}^2\setminus\mathbb{Q}^2$ ($1$); $\mathbb{R}^2\setminus S^1$ ($2$).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Kardinalitas dan kerapatan bukan penentu dimensi topologis.</p>
@@ -1878,10 +1878,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memahami alur 4 uji dari termurah hingga konstruksi peta dan memverifikasinya pada contoh ruang maupun contoh penyangkal klasik.</p>
+  <p>Memahami alur 4 uji dari termurah hingga konstruksi peta.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Urutan: keterhubungan lokal -> kekompakan lokal -> cut-point -> peta eksplisit.</li><li>Hentikan di uji pertama yang gagal untuk membuktikan bukan lokal-Euklides.</li><li>Batasan: Panduan identifikasi cepat.</li></ul>
+  <ul><li>Urutan: keterhubungan lokal -> kekompakan lokal -> cut-point -> peta eksplisit.</li><li>Hentikan di uji pertama yang gagal untuk membuktikan bukan lokal-Euklides.</li><li>$\ell^2$ gugur di uji 2; huruf T gugur di uji 3.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Urutan: keterhubungan lokal -> kekompakan lokal -> cut-point -> peta eksplisit.</p>
@@ -1920,7 +1920,7 @@
   <p>Memahami perbandingan bilangan bulat vs fraktal desimal.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Aturan Szpilrajn: $\dim_{\text{top}}(X)\le\dim_H(X)$ untuk ruang metrik separabel.</li><li>Selalu nyatakan apakah yang diminta dimensi topologis (bulat) atau Hausdorff (bisa pecahan).</li><li>Batasan: Pembeda fraktal vs topologi.</li></ul>
+  <ul><li>Aturan Szpilrajn: $\dim_{\text{top}}(X)\le\dim_H(X)$ untuk ruang metrik separabel.</li><li>Selalu nyatakan apakah yang diminta dimensi topologis (bulat) atau Hausdorff (bisa pecahan).</li><li>Kurva Koch $\dim_{\text{top}}=1$ namun $\dim_H=\ln 4/\ln 3\approx 1{,}26$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Aturan Szpilrajn: $\dim_{\text{top}}(X)\le\dim_H(X)$ untuk ruang metrik separabel.</p>
@@ -1949,10 +1949,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memahami contoh penyangkal kurva Peano dengan argumentasi topologi titik-himpunan yang runtut dan bebas celah.</p>
+  <p>Memahami contoh penyangkal kurva Peano.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Kurva Peano $f:[0,1]\twoheadrightarrow[0,1]^2$ kontinu surjektif tetapi gagal injektif.</li><li>Wajib periksa injektivitas dan kontinuitas invers.</li><li>Batasan: Batas peta kontinu biasa.</li></ul>
+  <ul><li>Kurva Peano $f:[0,1]\twoheadrightarrow[0,1]^2$ kontinu surjektif tetapi gagal injektif.</li><li>Wajib periksa injektivitas dan kontinuitas invers.</li><li>$\dim([0,1])=1<2=\dim([0,1]^2)$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Kurva Peano $f:[0,1]\twoheadrightarrow[0,1]^2$ kontinu surjektif tetapi gagal injektif.</p>
@@ -1981,10 +1981,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memahami kegagalan max dim untuk gabungan tak tertutup serta menghindari kesalahpahaman antara dimensi intrinsik dan ruang ambient.</p>
+  <p>Memahami kegagalan max dim untuk gabungan tak tertutup.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Teorema penjumlahan menuntut $F_k$ tertutup relatif; selain itu pakai batas Urysohn.</li><li>Uji ketertutupan setiap potongan sebelum mengambil $\max$.</li><li>Batasan: Syarat ketertutupan penjumlahan.</li></ul>
+  <ul><li>Teorema penjumlahan menuntut $F_k$ tertutup relatif; selain itu pakai batas Urysohn.</li><li>Uji ketertutupan setiap potongan sebelum mengambil $\max$.</li><li>$\mathbb{R}=\mathbb{Q}\cup(\mathbb{R}\setminus\mathbb{Q})$ melonjak $0\to 1$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Teorema penjumlahan menuntut $F_k$ tertutup relatif; selain itu pakai batas Urysohn.</p>
@@ -2016,7 +2016,7 @@
   <p>Memahami tidak tergantung ruang tempat menggambar.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Dimensi topologis bersifat intrinsik, tidak berubah oleh ruang pembenaman $\mathbb{R}^k$.</li><li>Cari batas atau peta relatif di dalam ruang $X$ itu sendiri.</li><li>Batasan: Koreksi dimensi ambient.</li></ul>
+  <ul><li>Dimensi topologis bersifat intrinsik, tidak berubah oleh ruang pembenaman $\mathbb{R}^k$.</li><li>Cari batas atau peta relatif di dalam ruang $X$ itu sendiri.</li><li>$S^2\subset\mathbb{R}^3$ tetap berdimensi $2$; helix di $\mathbb{R}^3$ tetap $1$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Dimensi topologis bersifat intrinsik, tidak berubah oleh ruang pembenaman $\mathbb{R}^k$.</p>
@@ -2048,7 +2048,7 @@
   <p>Memahami sifat lokal tidak menuntut homeomorfisma global.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>$S^n$ kompak tidak mungkin homeomorfis dengan $\mathbb{R}^n$ tak kompak, namun tetap lokal-Euklides.</li><li>Pisahkan uji atlas lokal dari uji sifat global (kekompakan, $\pi_1$).</li><li>Batasan: Pemisahan lokal vs global.</li></ul>
+  <ul><li>$S^n$ kompak tidak mungkin homeomorfis dengan $\mathbb{R}^n$ tak kompak, namun tetap lokal-Euklides.</li><li>Pisahkan uji atlas lokal dari uji sifat global (kekompakan, $\pi_1$).</li><li>$S^1\not\cong\mathbb{R}$ namun keduanya lokal-Euklides $1$-dimensi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>$S^n$ kompak tidak mungkin homeomorfis dengan $\mathbb{R}^n$ tak kompak, namun tetap lokal-Euklides.</p>
@@ -2084,10 +2084,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memahami basis clopen pada ruang dengan titik limit dan memverifikasinya pada contoh ruang maupun contoh penyangkal klasik.</p>
+  <p>Memahami basis clopen pada ruang dengan titik limit.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>$K=\{0\}\cup\{1/n:n\ge 1\}$ memiliki basis clopen $(-\alpha,\alpha)\cap K$ ($\alpha$ irasional).</li><li>Gunakan singleton untuk titik terisolasi dan ujung irasional di sekitar $0$.</li><li>Batasan: Latihan 0D tak diskrit.</li></ul>
+  <ul><li>$K=\{0\}\cup\{1/n:n\ge 1\}$ memiliki basis clopen $(-\alpha,\alpha)\cap K$ ($\alpha$ irasional).</li><li>Gunakan singleton untuk titik terisolasi dan ujung irasional di sekitar $0$.</li><li>$(-0{,}15,0{,}15)\cap K=\{0\}\cup\{1/n:n\ge 7\}$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>$K=\{0\}\cup\{1/n:n\ge 1\}$ memiliki basis clopen $(-\alpha,\alpha)\cap K$ ($\alpha$ irasional).</p>
@@ -2119,7 +2119,7 @@
   <p>Memahami bukti $\operatorname{ind}(\mathbb{R}_l)=0$ tanpa basis terhitung.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Interval $[a,b)$ terbuka sekaligus tertutup di $\mathbb{R}_l$.</li><li>Tunjukkan $\partial[a,b)=\emptyset$ dan catat ketiadaan basis terhitung.</li><li>Batasan: Perubahan topologi mengubah dimensi.</li></ul>
+  <ul><li>Interval $[a,b)$ terbuka sekaligus tertutup di $\mathbb{R}_l$.</li><li>Tunjukkan $\partial[a,b)=\emptyset$ dan catat ketiadaan basis terhitung.</li><li>$[0,1)$ clopen di $\mathbb{R}_l$, berbeda dari $\mathbb{R}$ baku.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Interval $[a,b)$ terbuka sekaligus tertutup di $\mathbb{R}_l$.</p>
@@ -2148,10 +2148,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memahami teorema penjumlahan pada gabungan terhitung garis dengan argumentasi topologi titik-himpunan yang runtut dan bebas celah.</p>
+  <p>Memahami teorema penjumlahan pada gabungan terhitung garis.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>$X=\bigcup_{q\in\mathbb{Q}\cap[0,1]}((\{q\}\times I)\cup(I\times\{q\}))$.</li><li>Tunjukkan tiap potongan tertutup berdimensi $1$ lalu pakai teorema penjumlahan.</li><li>Batasan: Latihan penjumlahan terhitung.</li></ul>
+  <ul><li>$X=\bigcup_{q\in\mathbb{Q}\cap[0,1]}((\{q\}\times I)\cup(I\times\{q\}))$.</li><li>Tunjukkan tiap potongan tertutup berdimensi $1$ lalu pakai teorema penjumlahan.</li><li>Rapat di $I^2$ tetapi tepat berdimensi $1$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>$X=\bigcup_{q\in\mathbb{Q}\cap[0,1]}((\{q\}\times I)\cup(I\times\{q\}))$.</p>
@@ -2180,10 +2180,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memahami dimensi 1-skeleton polihedron serta menghindari kesalahpahaman antara dimensi intrinsik dan ruang ambient.</p>
+  <p>Memahami dimensi 1-skeleton polihedron.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Batas $B(v,\varepsilon)$ di simpul derajat $d$ berupa $d$ titik diskrit.</li><li>Pilih $\varepsilon$ lebih kecil dari setengah panjang rusuk terpendek.</li><li>Batasan: Latihan 1-skeleton.</li></ul>
+  <ul><li>Batas $B(v,\varepsilon)$ di simpul derajat $d$ berupa $d$ titik diskrit.</li><li>Pilih $\varepsilon$ lebih kecil dari setengah panjang rusuk terpendek.</li><li>Tiap simpul $Q_3$ berderajat $3$ ($\dim=1$).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Batas $B(v,\varepsilon)$ di simpul derajat $d$ berupa $d$ titik diskrit.</p>
@@ -2215,7 +2215,7 @@
   <p>Memahami praktik kebalikan pertidaksamaan Urysohn.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Partisi $S^1$ menjadi sudut rasional dan irasional terhadap $2\pi$.</li><li>Uji tiga syarat: lepas, gabungan penuh, dan masing-masing $\dim=0$.</li><li>Batasan: Latihan dekomposisi.</li></ul>
+  <ul><li>Partisi $S^1$ menjadi sudut rasional dan irasional terhadap $2\pi$.</li><li>Uji tiga syarat: lepas, gabungan penuh, dan masing-masing $\dim=0$.</li><li>$A=\{e^{2\pi iq}:q\in\mathbb{Q}\}$ terhitung ($\dim=0$).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Partisi $S^1$ menjadi sudut rasional dan irasional terhadap $2\pi$.</p>
@@ -2247,7 +2247,7 @@
   <p>Memahami status tertutup relatif di dalam ruang Y.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>$Y=(\bigcup_{k=1}^\infty I\times\{1/k\})\cup\{(0,0)\}$: tiap potongan tertutup relatif di $Y$.</li><li>Terapkan teorema penjumlahan terhitung tertutup untuk $\dim(Y)=1$.</li><li>Batasan: Latihan ketertutupan relatif.</li></ul>
+  <ul><li>$Y=(\bigcup_{k=1}^\infty I\times\{1/k\})\cup\{(0,0)\}$: tiap potongan tertutup relatif di $Y$.</li><li>Terapkan teorema penjumlahan terhitung tertutup untuk $\dim(Y)=1$.</li><li>Tak tertutup di $\mathbb{R}^2$ namun tiap bagian tertutup di $Y$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>$Y=(\bigcup_{k=1}^\infty I\times\{1/k\})\cup\{(0,0)\}$: tiap potongan tertutup relatif di $Y$.</p>
@@ -2283,10 +2283,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memahami perhitungan lengkap dua peta lingkaran dan memverifikasinya pada contoh ruang maupun contoh penyangkal klasik.</p>
+  <p>Memahami perhitungan lengkap dua peta lingkaran.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>$\varphi_N(x,y)=x/(1-y)$ dan $\varphi_S(x,y)=x/(1+y)$.</li><li>Hitung invers $\varphi_N^{-1}(t)$ lalu evaluasi $\varphi_S\circ\varphi_N^{-1}(t)$.</li><li>Batasan: Latihan atlas eksplisit.</li></ul>
+  <ul><li>$\varphi_N(x,y)=x/(1-y)$ dan $\varphi_S(x,y)=x/(1+y)$.</li><li>Hitung invers $\varphi_N^{-1}(t)$ lalu evaluasi $\varphi_S\circ\varphi_N^{-1}(t)$.</li><li>Transisinya $t\mapsto 1/t$ pada $\mathbb{R}\setminus\{0\}$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>$\varphi_N(x,y)=x/(1-y)$ dan $\varphi_S(x,y)=x/(1+y)$.</p>
@@ -2318,7 +2318,7 @@
   <p>Memahami koordinat Kartesius bebas lompatan sudut.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>$h(x,y)=(x/r, y/r, \ln r)$ dengan $r=\sqrt{x^2+y^2}$.</li><li>Tunjukkan $h$ dan $h^{-1}((u,v),z)=e^z(u,v)$ keduanya kontinu.</li><li>Batasan: Latihan homeomorfisma silinder.</li></ul>
+  <ul><li>$h(x,y)=(x/r, y/r, \ln r)$ dengan $r=\sqrt{x^2+y^2}$.</li><li>Tunjukkan $h$ dan $h^{-1}((u,v),z)=e^z(u,v)$ keduanya kontinu.</li><li>Lingkaran jari-jari $e^z$ dipetakan ke ketinggian $z$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>$h(x,y)=(x/r, y/r, \ln r)$ dengan $r=\sqrt{x^2+y^2}$.</p>
@@ -2347,10 +2347,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memahami bukti formal gagal Hausdorff dengan argumentasi topologi titik-himpunan yang runtut dan bebas celah.</p>
+  <p>Memahami bukti formal gagal Hausdorff.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Tiap lingkungan $U\ni 0_A$ dan $V\ni 0_B$ memuat $(-\varepsilon,\varepsilon)\setminus\{0\}$.</li><li>Pilih titik $x=\varepsilon/2$ untuk menunjukkan $U\cap V\neq\emptyset$.</li><li>Batasan: Penyangkal Hausdorff.</li></ul>
+  <ul><li>Tiap lingkungan $U\ni 0_A$ dan $V\ni 0_B$ memuat $(-\varepsilon,\varepsilon)\setminus\{0\}$.</li><li>Pilih titik $x=\varepsilon/2$ untuk menunjukkan $U\cap V\neq\emptyset$.</li><li>Memiliki dua peta $\mathbb{R}$ namun bukan Hausdorff.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Tiap lingkungan $U\ni 0_A$ dan $V\ni 0_B$ memuat $(-\varepsilon,\varepsilon)\setminus\{0\}$.</p>
@@ -2379,10 +2379,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memahami grafik kontinu vs singularitas sejati serta menghindari kesalahpahaman antara dimensi intrinsik dan ruang ambient.</p>
+  <p>Memahami grafik kontinu vs singularitas sejati.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>$z=\sqrt{x^2+y^2}$ adalah grafik kontinu atas $\mathbb{R}^2$; $z^2=x^2+y^2$ gagal cut-point.</li><li>Gunakan proyeksi vertikal untuk satu sisi dan penghapusan puncak untuk dua sisi.</li><li>Batasan: Latihan sudut tajam topologis.</li></ul>
+  <ul><li>$z=\sqrt{x^2+y^2}$ adalah grafik kontinu atas $\mathbb{R}^2$; $z^2=x^2+y^2$ gagal cut-point.</li><li>Gunakan proyeksi vertikal untuk satu sisi dan penghapusan puncak untuk dua sisi.</li><li>Puncak $z=\sqrt{x^2+y^2}$ tetap lokal-Euklides $2$-dimensi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>$z=\sqrt{x^2+y^2}$ adalah grafik kontinu atas $\mathbb{R}^2$; $z^2=x^2+y^2$ gagal cut-point.</p>
@@ -2414,7 +2414,7 @@
   <p>Memahami pemeriksaan interior, tepi, dan empat sudut.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Pada $[0,1]^2/\sim$, empat seperempat-cakram sudut menyatu menjadi satu cakram penuh.</li><li>Uji ketiga kelas titik melalui translasi lokal di $\mathbb{R}^2/\mathbb{Z}^2$.</li><li>Batasan: Latihan peta kuotien.</li></ul>
+  <ul><li>Pada $[0,1]^2/\sim$, empat seperempat-cakram sudut menyatu menjadi satu cakram penuh.</li><li>Uji ketiga kelas titik melalui translasi lokal di $\mathbb{R}^2/\mathbb{Z}^2$.</li><li>Sudut $[(0,0)]$ berlingkungan $(-\varepsilon,\varepsilon)^2$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada $[0,1]^2/\sim$, empat seperempat-cakram sudut menyatu menjadi satu cakram penuh.</p>
@@ -2453,7 +2453,7 @@
   <p>Memahami ruang konfigurasi pita Mobius buka.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>$(S^1\times S^1\setminus\Delta)/\mathbb{Z}_2$ lokal-Euklides $2$-dimensi dan tak berorientasi.</li><li>Parametrisasi lewat titik tengah busur dan jarak $0<d<\pi$.</li><li>Batasan: Aplikasi ruang konfigurasi.</li></ul>
+  <ul><li>$(S^1\times S^1\setminus\Delta)/\mathbb{Z}_2$ lokal-Euklides $2$-dimensi dan tak berorientasi.</li><li>Parametrisasi lewat titik tengah busur dan jarak $0<d<\pi$.</li><li>Dua satelit pada satu orbit lingkaran tanpa tabrakan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>$(S^1\times S^1\setminus\Delta)/\mathbb{Z}_2$ lokal-Euklides $2$-dimensi dan tak berorientasi.</p>
@@ -2482,10 +2482,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memahami ruang konfigurasi sudut adalah torus T^2 dan memverifikasinya pada contoh ruang maupun contoh penyangkal klasik.</p>
+  <p>Memahami ruang konfigurasi sudut adalah torus T^2.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>$(\theta_1,\theta_2)\in S^1\times S^1=T^2$ ($\dim=2$, kompak).</li><li>Pisahkan ruang konfigurasi sendi dari daerah jangkauan ujung lengan di $\mathbb{R}^2$.</li><li>Batasan: Pemodelan robotika.</li></ul>
+  <ul><li>$(\theta_1,\theta_2)\in S^1\times S^1=T^2$ ($\dim=2$, kompak).</li><li>Pisahkan ruang konfigurasi sendi dari daerah jangkauan ujung lengan di $\mathbb{R}^2$.</li><li>$L_1=L_2=1$ punya ruang ujung cakram $D^2$ berjari-jari $2$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>$(\theta_1,\theta_2)\in S^1\times S^1=T^2$ ($\dim=2$, kompak).</p>
@@ -2517,7 +2517,7 @@
   <p>Memahami model 1-dimensi vs gagal lokal-Euklides.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Simpul berderajat $\ge 3$ menghancurkan sifat lokal-Euklides jaringan.</li><li>Hitung derajat simpul untuk membedakan $S^1$ dari graf bercabang.</li><li>Batasan: Aplikasi jaringan fisik.</li></ul>
+  <ul><li>Simpul berderajat $\ge 3$ menghancurkan sifat lokal-Euklides jaringan.</li><li>Hitung derajat simpul untuk membedakan $S^1$ dari graf bercabang.</li><li>Jalan lingkar adalah $S^1$; pertigaan adalah huruf T.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Simpul berderajat $\ge 3$ menghancurkan sifat lokal-Euklides jaringan.</p>
@@ -2546,10 +2546,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memahami identifikasi SO(3) dengan RP^3 (3-manifold) dengan argumentasi topologi titik-himpunan yang runtut dan bebas celah.</p>
+  <p>Memahami identifikasi SO(3) dengan RP^3 (3-manifold).</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sumbu $S^2$ dan sudut $[0,\pi]$ dengan identifikasi antipodal di $\pi$ memberi $\mathbb{R}P^3$.</li><li>Kaitkan gimbal lock sudut Euler dengan kebutuhan atlas lebih dari satu peta.</li><li>Batasan: Aplikasi kedirgantaraan.</li></ul>
+  <ul><li>Sumbu $S^2$ dan sudut $[0,\pi]$ dengan identifikasi antipodal di $\pi$ memberi $\mathbb{R}P^3$.</li><li>Kaitkan gimbal lock sudut Euler dengan kebutuhan atlas lebih dari satu peta.</li><li>$\mathrm{SO}(3)$ berdimensi $3$, bukan $9$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Sumbu $S^2$ dan sudut $[0,\pi]$ dengan identifikasi antipodal di $\pi$ memberi $\mathbb{R}P^3$.</p>
@@ -2578,10 +2578,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memahami visualisasi torus datar T^2 serta menghindari kesalahpahaman antara dimensi intrinsik dan ruang ambient.</p>
+  <p>Memahami visualisasi torus datar T^2.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Menyambung tepi kanan-kiri dan atas-bawah membentuk kuotien $[0,1]^2/\sim=T^2$.</li><li>Uji jarak lokal lintas tepi: $(0{,}99,0{,}5)$ dekat dengan $(0{,}01,0{,}5)$.</li><li>Batasan: Visualisasi kuotien sehari-hari.</li></ul>
+  <ul><li>Menyambung tepi kanan-kiri dan atas-bawah membentuk kuotien $[0,1]^2/\sim=T^2$.</li><li>Uji jarak lokal lintas tepi: $(0{,}99,0{,}5)$ dekat dengan $(0{,}01,0{,}5)$.</li><li>Seluruh sudut layar bersifat halus seperti interior.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Menyambung tepi kanan-kiri dan atas-bawah membentuk kuotien $[0,1]^2/\sim=T^2$.</p>
@@ -2620,7 +2620,7 @@
   <p>Memahami heuristik n ≈ k - r.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Kurangkan jumlah kendala independen $r$ dari jumlah koordinat ambient $k$.</li><li>Pastikan persamaan kendala bebas secara fungsional.</li><li>Batasan: Heuristik parameter bebas.</li></ul>
+  <ul><li>Kurangkan jumlah kendala independen $r$ dari jumlah koordinat ambient $k$.</li><li>Pastikan persamaan kendala bebas secara fungsional.</li><li>$S^2\subset\mathbb{R}^3$ punya $3-1=2$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Kurangkan jumlah kendala independen $r$ dari jumlah koordinat ambient $k$.</p>
@@ -2652,7 +2652,7 @@
   <p>Memahami estimasi cepat dari objek pemisah.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Kosong ($0$), titik ($1$), kurva ($2$), permukaan ($3$).</li><li>Bayangkan pemisah terkecil bagi bola kecil di sekitar $x$.</li><li>Batasan: Intuisi batas pemisah.</li></ul>
+  <ul><li>Kosong ($0$), titik ($1$), kurva ($2$), permukaan ($3$).</li><li>Bayangkan pemisah terkecil bagi bola kecil di sekitar $x$.</li><li>Tiang 1D gagal memisahkan kamar 3D; dinding 2D berhasil.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Kosong ($0$), titik ($1$), kurva ($2$), permukaan ($3$).</p>
@@ -2681,10 +2681,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memahami taksiran batas bawah via tumpang tindih dan memverifikasinya pada contoh ruang maupun contoh penyangkal klasik.</p>
+  <p>Memahami taksiran batas bawah via tumpang tindih.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Jumlah maksimal bercak beririsan dikurangi $1$ memberi taksiran dimensi.</li><li>Gunakan susunan bata untuk meminimalkan pertemuan sudut.</li><li>Batasan: Intuisi Lebesgue.</li></ul>
+  <ul><li>Jumlah maksimal bercak beririsan dikurangi $1$ memberi taksiran dimensi.</li><li>Gunakan susunan bata untuk meminimalkan pertemuan sudut.</li><li>$3$ koin menutup celah segitiga di meja 2D ($\dim\ge 2$).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Jumlah maksimal bercak beririsan dikurangi $1$ memberi taksiran dimensi.</p>
@@ -2716,7 +2716,7 @@
   <p>Memahami $\dim_x(X)$ dan $\dim(X)=\sup_x\dim_x(X)$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang heterogen seperti lollipop punya $\dim_x=1$ di antena dan $\dim_x=2$ di cakram.</li><li>Evaluasi $\dim_x$ pada tiap kelas titik lalu ambil supremum.</li><li>Batasan: Dimensi lokal vs global.</li></ul>
+  <ul><li>Ruang heterogen seperti lollipop punya $\dim_x=1$ di antena dan $\dim_x=2$ di cakram.</li><li>Evaluasi $\dim_x$ pada tiap kelas titik lalu ambil supremum.</li><li>Dimensi global lollipop adalah $2$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Ruang heterogen seperti lollipop punya $\dim_x=1$ di antena dan $\dim_x=2$ di cakram.</p>
@@ -2745,10 +2745,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memahami rumus $\mathrm{GL}_n, \mathrm{SL}_n, \mathrm{SO}(n)$ dengan argumentasi topologi titik-himpunan yang runtut dan bebas celah.</p>
+  <p>Memahami rumus $\mathrm{GL}_n, \mathrm{SL}_n, \mathrm{SO}(n)$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>$\mathrm{GL}_n: n^2$; $\mathrm{SL}_n: n^2-1$; $\mathrm{O}(n), \mathrm{SO}(n): n(n-1)/2$.</li><li>Hitung dimensi matriks simetris/miring-simetris pada ruang singgung identitas.</li><li>Batasan: Taksiran grup klasik.</li></ul>
+  <ul><li>$\mathrm{GL}_n: n^2$; $\mathrm{SL}_n: n^2-1$; $\mathrm{O}(n), \mathrm{SO}(n): n(n-1)/2$.</li><li>Hitung dimensi matriks simetris/miring-simetris pada ruang singgung identitas.</li><li>$\mathrm{SO}(3)\to 3$, $\mathrm{SL}_3\to 8$, $\mathrm{GL}_3\to 9$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>$\mathrm{GL}_n: n^2$; $\mathrm{SL}_n: n^2-1$; $\mathrm{O}(n), \mathrm{SO}(n): n(n-1)/2$.</p>
@@ -2784,10 +2784,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memahami bukti lewat basis terhitung bola tutup serta menghindari kesalahpahaman antara dimensi intrinsik dan ruang ambient.</p>
+  <p>Memahami bukti lewat basis terhitung bola tutup.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Setiap $n$-manifold metrisabel separabel; liputan terhitung $\overline{B_k}\cong D^n$ memberi $\dim(M)=n$.</li><li>Gabungkan teorema penjumlahan terhitung tertutup dan monotonisitas satu peta.</li><li>Batasan: Jembatan ke Buku 34.</li></ul>
+  <ul><li>Setiap $n$-manifold metrisabel separabel; liputan terhitung $\overline{B_k}\cong D^n$ memberi $\dim(M)=n$.</li><li>Gabungkan teorema penjumlahan terhitung tertutup dan monotonisitas satu peta.</li><li>Seluruh permukaan kompak bergenus $g$ berdimensi $2$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Setiap $n$-manifold metrisabel separabel; liputan terhitung $\overline{B_k}\cong D^n$ memberi $\dim(M)=n$.</p>
@@ -2819,7 +2819,7 @@
   <p>Memahami hasil Munkres §50 untuk manifold tertutup.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Setiap $n$-manifold terbenam sebagai subruang tertutup dari $\mathbb{R}^{2n+1}$.</li><li>Verifikasi lokal kompak, Hausdorff, basis terhitung, dan dimensi $\le n$.</li><li>Batasan: Akibat pembenaman manifold.</li></ul>
+  <ul><li>Setiap $n$-manifold terbenam sebagai subruang tertutup dari $\mathbb{R}^{2n+1}$.</li><li>Verifikasi lokal kompak, Hausdorff, basis terhitung, dan dimensi $\le n$.</li><li>Semua 2-manifold terbenam tertutup di $\mathbb{R}^5$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Setiap $n$-manifold terbenam sebagai subruang tertutup dari $\mathbb{R}^{2n+1}$.</p>
@@ -2851,7 +2851,7 @@
   <p>Memahami bebas anomali Pontryagin.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Produk peta $\varphi\times\psi$ memberi $(m+n)$-manifold langsung tanpa penurunan dimensi.</li><li>Kalikan seluruh peta dari atlas $M$ dan atlas $N$.</li><li>Batasan: Kestabilan produk manifold.</li></ul>
+  <ul><li>Produk peta $\varphi\times\psi$ memberi $(m+n)$-manifold langsung tanpa penurunan dimensi.</li><li>Kalikan seluruh peta dari atlas $M$ dan atlas $N$.</li><li>$S^2\times S^1$ adalah 3-manifold.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Produk peta $\varphi\times\psi$ memberi $(m+n)$-manifold langsung tanpa penurunan dimensi.</p>
@@ -2880,10 +2880,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memahami $\dim(\partial M)=n-1$ untuk $\partial M\neq\emptyset$ dan memverifikasinya pada contoh ruang maupun contoh penyangkal klasik.</p>
+  <p>Memahami $\dim(\partial M)=n-1$ untuk $\partial M\neq\emptyset$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Batas $n$-manifold berbatas selalu $(n-1)$-manifold tanpa batas.</li><li>Cek citra peta di $\{x_n=0\}\subset\mathbb{H}^n$.</li><li>Batasan: Struktur dimensi batas.</li></ul>
+  <ul><li>Batas $n$-manifold berbatas selalu $(n-1)$-manifold tanpa batas.</li><li>Cek citra peta di $\{x_n=0\}\subset\mathbb{H}^n$.</li><li>$\partial D^3=S^2$ ($\dim=2$).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Batas $n$-manifold berbatas selalu $(n-1)$-manifold tanpa batas.</p>
@@ -2915,7 +2915,7 @@
   <p>Memahami peran Buku 23 dalam peta cabang Topologi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Klasifikasi manifold dan atlas halus ada di Buku 34–38; kelengkungan Riemann di Geometri.</li><li>Selesaikan soal Buku 23 dengan topologi titik-himpunan dan Brouwer saja.</li><li>Batasan: Penegasan batas antar-buku.</li></ul>
+  <ul><li>Klasifikasi manifold dan atlas halus ada di Buku 34–38; kelengkungan Riemann di Geometri.</li><li>Selesaikan soal Buku 23 dengan topologi titik-himpunan dan Brouwer saja.</li><li>$S^2\not\cong S^3$ cukup via $\dim=2\neq 3$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Klasifikasi manifold dan atlas halus ada di Buku 34–38; kelengkungan Riemann di Geometri.</p>
@@ -3143,6 +3143,6 @@
   <li>Hurewicz, W., &amp; Wallman, H. (1948). <em>Dimension Theory</em>. Princeton University Press.</li>
   <li>Engelking, R. (1978). <em>Dimension Theory</em>. North-Holland. <a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>.</li>
   <li>Munkres, J. R. (2000). <em>Topology</em> (2nd ed., &sect;50). Prentice Hall.</li>
-  <li>Hatcher, A. (2002). Algebraic Topology, Thm. 2B.3; Lee, J. M. (2011). Introduction to Topological Manifolds. <em>Invariance of domain</em> (Brouwer, 1912). <a href="https://en.wikipedia.org/wiki/Invariance_of_domain">en.wikipedia.org</a>.</li>
+  <li>Hatcher, A. (2002). Algebraic Topology, Thm. 2B.3; Lee, J. M. (2011). Introduction to Topological Manifolds. <em>Invariance of domain</em> (Brouwer, 1912). .</li>
   <li>Tao, T. (2011). <em>Brouwer&rsquo;s fixed point and invariance of domain theorems, and Hilbert&rsquo;s fifth problem</em>. <a href="https://terrytao.wordpress.com/2011/06/13/brouwers-fixed-point-and-invariance-of-domain-theorems-and-hilberts-fifth-problem/">terrytao.wordpress.com</a>.</li>
 </ul>
