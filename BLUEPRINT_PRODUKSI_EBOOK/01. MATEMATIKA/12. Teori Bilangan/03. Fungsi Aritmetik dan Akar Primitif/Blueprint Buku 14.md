@@ -452,7 +452,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Evaluasi: 6/24 = 1/4 (berhenti, 2 digit); 5/14 (campuran, s = 1); 4/33 (periodik murni); 15/75 = 1/5 (berhenti, 1 digit); 7/18 (campuran, s = 2). Latihan: klasifikasikan 14/35, 9/22, 11/28, 12/27, dan 18/45.</p>
+  <p>Evaluasi: 6/24 = 1/4 (berhenti, 2 digit); 5/14 (campuran, s = 1); 4/33 (periodik murni); 15/75 = 1/5 (berhenti, 1 digit); 7/18 (campuran, s = 1). Latihan: klasifikasikan 14/35, 9/22, 11/28, 12/27, dan 18/45.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Latihan sintesis Bab 2; pengantar langsung ke Bab 3.</p>
@@ -1002,7 +1002,7 @@
   <ul>
     <li>Kaitan 10^{(p-1)/2} ≡ −1 (mod p) dengan 10 non-residu kuadratik mod p</li>
     <li>Pengamatan pada p ≡ 7, 11, 17, 19, 21, 23, 29, 33 (mod 40)</li>
-    <li>Kasus gagal pada p = 11, 37, 41 (10 residu kuadratik → periode tidak pernah maksimum)</li>
+    <li>Kasus gagal pada p = 37, 41 (10 residu kuadratik → periode tidak pernah maksimum) serta p = 11 (10 non-residu kuadratik, tetapi gagal di faktor ganjil karena 10^2 ≡ 1 mod 11)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
