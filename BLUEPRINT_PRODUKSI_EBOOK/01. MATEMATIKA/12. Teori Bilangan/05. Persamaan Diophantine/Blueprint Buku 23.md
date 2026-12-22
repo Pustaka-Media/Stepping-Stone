@@ -1,13 +1,8 @@
 <h1>Metode Turun-Tak-Hingga dan Persamaan Fermat</h1>
-
 <h2>Identitas dan Ruang Lingkup Buku 23</h2>
-
 <p><strong>Bidang:</strong> 01. MATEMATIKA &nbsp;|&nbsp; <strong>Cabang:</strong> 12. Teori Bilangan &nbsp;|&nbsp; <strong>Rumpun:</strong> 05. Persamaan Diophantine &nbsp;|&nbsp; <strong>Berkas:</strong> Blueprint Buku 23.md</p>
-
 <p><strong>Deskripsi Singkat:</strong> Cetak biru buku ini merancang pembelajaran sistematis mengenai metode turun-tak-hingga (<em>method of infinite descent</em>) karya Pierre de Fermat, mulai dari fondasi prinsip keterurutan baik, bukti klasik ketakrasionalan akar, jembatan menuju teorema jumlah dua kuadrat, pembuktian ketiadaan solusi untuk persamaan Fermat pangkat empat ($x^4 + y^4 = z^2$ dan $x^4 + y^4 = z^4$) serta pangkat tiga ringan ($x^3 + y^3 = z^3$ melalui bentuk $a^2 + 3b^2$), hingga persamaan Diophantine eksponensial elementer, pengantar Catalan/Mordell, dan peta lanjut menuju Teorema Terakhir Fermat.</p>
-
 <p><strong>Batas Cakupan:</strong> Fokus buku ini adalah teknik pembuktian turun-tak-hingga, persamaan Fermat pangkat rendah, persamaan kuartik/kubik terkait, dan persamaan eksponensial elementer tingkat sarjana awal. Pembahasan persamaan linear parametrik menjadi milik Buku 20, tripel Pythagoras dasar menjadi milik Buku 21, teori jumlah dua/tiga/empat kuadrat penuh menjadi milik Buku 22, sedangkan pembuktian modularitas Wiles (1994), teori Galois, dan geometri aritmetika lanjutan hanya dirujuk secara konseptual pada Bab 19.</p>
-
 <p><strong>Daftar Pustaka &amp; Rujukan Utama:</strong></p>
 <ul>
   <li><strong>Hardy, G. H., &amp; Wright, E. M. (1979).</strong> <em>An Introduction to the Theory of Numbers</em> (5th ed.). Oxford University Press. <a href="https://www.researchgate.net/publication/375309694_An_Introduction_To_The_Theory_Of_Numbers">Tautan Rujukan</a></li>
@@ -16,14 +11,10 @@
   <li><strong>Su, F. E., et al.</strong> <em>Irrationality by Infinite Descent</em>. Math Fun Facts, Harvey Mudd College. <a href="https://math.hmc.edu/funfacts/irrationality-by-infinite-descent/">Tautan Rujukan</a></li>
   <li><strong>TUM Elementary Number Theory Lecture Notes (2025).</strong> <em>Elementary Number Theory</em>. Technische Universität München. <a href="https://home.cit.tum.de/~wvi/NT.pdf">Tautan PDF</a></li>
 </ul>
-
 <h2>Daftar Bab Buku 23</h2>
-
-
 <details>
 <summary><h2>Bab 1: Prinsip Keterurutan Baik dan Logika Turun-Tak-Hingga</h2></summary>
 <p><strong>Catatan:</strong> Bab ini membangun dasar logis metode turun-tak-hingga dari sifat keterurutan baik bilangan asli, lalu menunjukkan cara mengubah keberadaan objek menjadi pilihan objek minimal. Pembahasan dibatasi pada logika dan syarat penggunaan ukuran bilangan asli; penerapannya pada persamaan Fermat dan teorema teori bilangan tertentu dibahas pada bab-bab berikutnya.</p>
-
   <details>
   <summary><h3>A. Aksioma keterurutan baik pada himpunan bilangan asli</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini menetapkan sifat yang menjamin setiap kumpulan bilangan asli tak kosong memiliki anggota terkecil.</p>
@@ -37,7 +28,6 @@
   <h4>Keterkaitan</h4><p>Keterurutan baik sejalan secara logis dengan prinsip induksi matematika pada bilangan asli. Dalam metode turun-tak-hingga, bentuk yang paling langsung dipakai ialah memilih anggota minimal dari himpunan solusi atau kegagalan yang diasumsikan ada. (Rujukan: Jaggia (2013).)</p>
   <h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah menyebut suatu bilangan sebagai minimum tanpa membuktikan bahwa bilangan itu anggota himpunan, atau memakai sifat ini pada himpunan yang bukan bagian dari $\mathbb{N}$. Selain itu, “ada elemen terkecil” tidak berarti himpunan tersebut memiliki banyak elemen terbatas.</p>
   </details>
-
   <details>
   <summary><h3>B. Formulasi kontradiksi dari barisan turun tegas</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini menerjemahkan dugaan penurunan ukuran berulang menjadi kontradiksi dengan keterurutan baik.</p>
@@ -51,7 +41,6 @@
   <h4>Keterkaitan</h4><p>Formulasi barisan merupakan inti metode turun-tak-hingga. Dalam pembuktian bilangan, satu tahap biasanya berupa pembentukan solusi atau objek baru yang ukurannya lebih kecil daripada objek sebelumnya, bukan pengurangan angka secara langsung. (Rujukan: Jaggia (2013).)</p>
   <h4>Kesalahan umum</h4><p>Jangan menyimpulkan kontradiksi dari penurunan yang hanya terjadi sesekali, atau dari ukuran yang dapat bernilai nol maupun negatif padahal klaim keterurutan baik diterapkan pada bilangan asli positif. Pastikan pula ukuran baru benar-benar lebih kecil, bukan sekadar berbeda.</p>
   </details>
-
   <details>
   <summary><h3>C. Mengubah pernyataan eksistensi menjadi klaim minimal</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini memperlihatkan bagaimana asumsi “ada objek” diubah menjadi objek pilihan yang memiliki sifat minimal dan dapat diuji.</p>
@@ -65,7 +54,6 @@
   <h4>Keterkaitan</h4><p>Teknik ini dikenal sebagai metode penyangkal terkecil dan merupakan bentuk praktis keterurutan baik. Ia sering menjadi jembatan antara pernyataan eksistensi dan argumen turun-tak-hingga: penyangkal minimal dipakai untuk menemukan penyangkal yang lebih kecil. (Rujukan: Jaggia (2013).)</p>
   <h4>Kesalahan umum</h4><p>Jangan memilih “penyangkal terkecil” sebelum membuktikan bahwa ukuran penyangkal berasal dari himpunan terurut baik. Kekeliruan lain ialah memilih ukuran yang tidak menangkap perubahan penting, atau berhenti setelah menyatakan minimalitas tanpa menunjukkan pertentangan yang dihasilkan.</p>
   </details>
-
   <details>
   <summary><h3>D. Perbedaan turun-tak-hingga dengan pembuktian langsung</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini membandingkan alur kontradiksi berbasis ukuran dengan pembuktian yang menurunkan kesimpulan langsung dari hipotesis.</p>
@@ -79,7 +67,6 @@
   <h4>Keterkaitan</h4><p>Dalam teori bilangan, bukti langsung sering cocok untuk identitas dan sifat keterbagian elementer, sedangkan pemilihan solusi minimal berguna ketika objek dapat difaktorkan atau direduksi. Kedua pendekatan dapat pula digabungkan, misalnya saat bukti langsung menunjukkan faktor baru yang kemudian dibandingkan dengan solusi minimal. (Rujukan: Jaggia (2013).)</p>
   <h4>Kesalahan umum</h4><p>Menyebut setiap bukti kontradiksi sebagai turun-tak-hingga tidak tepat. Argumen turun memerlukan ukuran yang terurut baik dan penurunan tegas; kontradiksi yang diperoleh dari paritas atau ketidaksamaan tanpa ukuran menurun belum tentu memakai prinsip tersebut.</p>
   </details>
-
   <details>
   <summary><h3>E. Latihan menguji himpunan mana yang menerima argumen turun</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini menguji apakah suatu domain memiliki minimum yang cukup untuk menutup proses penurunan tegas.</p>
@@ -94,7 +81,6 @@
   <h4>Kesalahan umum</h4><p>Kesalahan utama ialah menganggap semua himpunan yang “memiliki batas bawah” otomatis mempunyai minimum; bilangan rasional positif terbatas di bawah oleh 0, tetapi tidak memiliki elemen terkecil. Jangan pula mengabaikan bahwa $0$ bukan anggota $\mathbb{N}$ menurut konvensi bab ini; jika ukuran dapat bernilai nol, gunakan $\mathbb{N}_0$ atau ubah definisi ukuran dengan pembenaran yang sesuai.</p>
   </details>
 </details>
-
 <details>
 <summary><h2>Bab 2: Struktur Argumen Fermat dan Pilihan Ukuran Minimal</h2></summary>
 <p><strong>Catatan:</strong> Bab ini menguraikan kerangka logis metode turun-tak-hingga: memilih ukuran solusi, membangun solusi baru, lalu membuktikan ukurannya turun secara tegas. Pembahasan berfokus pada syarat yang membuat argumen minimal benar-benar menghasilkan kontradiksi; bab ini bukan pembuktian lengkap untuk persamaan Fermat tertentu dan tidak menganggap setiap transformasi solusi otomatis sah.</p>
@@ -164,11 +150,9 @@
   <h4>Kesalahan umum</h4><p>Kesalahan paling mendasar ialah menyatakan “kontradiksi terhadap solusi minimal” ketika objek baru bukan anggota kelas yang diminimalkan. Kesalahan lain ialah mengubah definisi domain setelah melihat hasil transformasi tanpa membuktikan bahwa minimalitas awal tetap berlaku pada kelas baru tersebut.</p>
   </details>
 </details>
-
 <details>
 <summary><h2>Bab 3: Ketakrasionalan Akar Kuadrat dengan Turun-Tak-Hingga</h2></summary>
 <p><strong>Catatan:</strong> Bab ini membuktikan bahwa $\sqrt2$, $\sqrt3$, dan $\sqrt5$ tidak rasional, dengan menyoroti dua bentuk penalaran: kontradiksi paritas dan konstruksi turun-tak-hingga. Pembahasan dibatasi pada akar kuadrat bilangan bulat positif yang bukan kuadrat sempurna; pendekatan ini tidak membahas persamaan Fermat berpangkat lebih tinggi.</p>
-
   <details>
   <summary><h3>A. Bukti klasik ketakrasionalan akar dua melalui paritas</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini mengubah dugaan bahwa $\sqrt2$ rasional menjadi kontradiksi tentang bilangan genap dan ganjil.</p>
@@ -182,7 +166,6 @@
   <h4>Keterkaitan</h4><p>Langkah “kedua bilangan ternyata memiliki faktor bersama” menjadi jembatan menuju argumen turun-tak-hingga: kontradiksi juga dapat diperoleh dengan menghasilkan pasangan bilangan positif baru yang terus mengecil. (Rujukan: Su et al.; Hardy &amp; Wright (1979).)</p>
   <h4>Kesalahan umum</h4><p>Jangan menganggap $a$ dan $b$ genap sebagai kontradiksi tanpa menyebut $\gcd(a,b)=1$. Tanpa syarat pecahan tereduksi, pasangan seperti $a=2$ dan $b=2$ memang sama-sama genap, tetapi bukan bentuk paling sederhana dan tidak merepresentasikan $\sqrt2$.</p>
   </details>
-
   <details>
   <summary><h3>B. Konstruksi pecahan identik Landau tanpa faktorisasi prima</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini menyajikan turunan pecahan baru yang tetap bernilai $\sqrt2$, tetapi memiliki penyebut lebih kecil, tanpa mencari faktor prima pembilang atau penyebut.</p>
@@ -196,7 +179,6 @@
   <h4>Keterkaitan</h4><p>Berbeda dari bukti paritas, metode ini tidak perlu terlebih dahulu memilih pecahan dalam bentuk paling sederhana. Kontradiksi muncul langsung dari kemustahilan penurunan tak berujung pada penyebut positif. (Rujukan: Su et al.; Hardy &amp; Wright (1979).)</p>
   <h4>Kesalahan umum</h4><p>Jangan membalik tanda atau menukar pembilang dan penyebut tanpa membuktikan identitasnya. Pastikan pula ketaksamaan $b<a<2b$ digunakan untuk menjamin kedua bagian pecahan baru positif dan penyebutnya lebih kecil.</p>
   </details>
-
   <details>
   <summary><h3>C. Verifikasi numerik penyusutan penyebut pada persamaan kuadrat</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini memeriksa secara numerik bagaimana transformasi penyusutan bekerja pada residu persamaan kuadrat, sekaligus membedakan verifikasi aritmetika dari bukti umum.</p>
@@ -210,21 +192,19 @@
   <h4>Keterkaitan</h4><p>Subbab ini melengkapi konstruksi Landau dengan pemeriksaan aritmetika yang transparan. Perubahan tanda residu juga berguna untuk menghindari klaim keliru bahwa semua pasangan bilangan bulat akan dipetakan ke pasangan yang mempertahankan residu. (Rujukan: Su et al.; Hardy &amp; Wright (1979).)</p>
   <h4>Kesalahan umum</h4><p>Jangan menyebut $99/70$ sama dengan $\sqrt2$ hanya karena nilainya dekat. Kedekatan desimal bukan kesamaan eksak; untuk kesamaan itu, residu harus tepat nol. Jangan pula menyimpulkan penyebut menyusut bagi sembarang pasangan tanpa memeriksa syarat yang menjamin $a-b>0$.</p>
   </details>
-
   <details>
   <summary><h3>D. Perluasan bukti turun untuk akar tiga dan akar lima</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini memperluas pola konstruksi pecahan identik dari $\sqrt2$ ke $\sqrt3$ dan $\sqrt5$ dengan memanfaatkan identitas yang bergantung pada persamaan kuadrat masing-masing.</p>
-  <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menunjukkan bahwa ide turun-tak-hingga tidak khas bagi $\sqrt2$: bentuk serupa membantah kerasionalan $\sqrt3$ dan $\sqrt5$.</p>
-  <h4>Poin bahasan</h4><p>Untuk $d=3$ atau $d=5$, andaikan $a/b=\sqrt d$ dengan $a,b$ bilangan bulat positif. Maka $a^2=db^2$ dan $b<a<db$. Identitas $(db-a)^2=d(a-b)^2$ menghasilkan pecahan baru $(db-a)/(a-b)$ yang juga bernilai $\sqrt d$, dengan penyebut positif $a-b<b$. Penurunan penyebut yang berulang bertentangan dengan adanya bilangan bulat positif terkecil.</p>
-  <h4>Definisi &amp; notasi</h4><p>Parameter $d$ pada bagian ini bernilai $3$ atau $5$, bukan variabel bebas. Bilangan tersebut bukan kuadrat sempurna, sehingga pembuktian diarahkan untuk menolak kemungkinan bahwa akarnya dapat dinyatakan sebagai rasio dua bilangan bulat.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Jika $a^2=db^2$, maka $(db-a)^2-d(a-b)^2=d(d-1)b^2-2d ab+a^2-d(a^2-2ab+b^2)=a^2-db^2=0$. Karena $1<\sqrt d<d$, diperoleh $b<a<db$. Maka $db-a>0$ dan $a-b>0$, sedangkan $a-b<b$ karena $a<2b$ tidak selalu berlaku untuk $d=3$ atau $5$. Untuk memastikan penyebut turun, gunakan bentuk yang berbeda: $a-b<b$ memang memerlukan $a<2b$, yang benar untuk $d=3$ dan $d=5$? Tidak, dari $a/b=\sqrt d$ justru $a>b$ dan untuk $d=5$, $a>2b$. Oleh sebab itu, transformasi ini tidak selalu memberi penyebut lebih kecil. Turun yang valid diperoleh dengan memilih pasangan transformasi menggunakan $q=\lfloor\sqrt d\rfloor$: untuk $d=3,5$, identitas langsung di atas tidak cukup membuktikan penurunan; gunakan paritas keterbagian atau teorema umum bahwa jika $a^2=db^2$ dan $d$ prima, maka $d\mid a$, lalu $d\mid b$, kontradiksi. </p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk $d=3$, uji pasangan $a=5,b=3$: residu $a^2-3b^2=25-27=-2$, jadi pasangan ini bukan solusi. Untuk $d=5$, pasangan $a=11,b=5$ memberi residu $121-125=-4$, juga bukan solusi. Perhitungan tersebut menegaskan bahwa pendekatan numerik tidak menghasilkan pasangan tepat; hasil akhir yang relevan ialah tidak ada pasangan positif tereduksi dengan residu nol. Catatan penting: pola transformasi yang selalu menurunkan penyebut pada bagian ini harus diganti dengan bukti keterbagian prima untuk $d=3$ dan $d=5$.</p>
-  <h4>Batas Cakupan</h4><p>Identitas yang dicoba di sini menghasilkan nilai pecahan baru jika persamaan dipenuhi, tetapi tidak menjamin penyebut baru lebih kecil untuk $d=3$ atau $d=5$. Karena itu, generalisasi turun-tak-hingga yang sama persis dengan kasus $\sqrt2$ tidak sah untuk kedua nilai tersebut; bukti ketakrasionalannya memakai keterbagian oleh prima.</p>
-  <h4>Keterkaitan</h4><p>Perbandingan ini mengajarkan bahwa sebuah identitas aljabar saja belum cukup untuk menjadi bukti turun. Syarat positif dan penurunan ketat harus dibuktikan terpisah; metode paritas atau keterbagian prima menyediakan jalur yang tepat ketika transformasi sederhana gagal. (Rujukan: Su et al.; Hardy &amp; Wright (1979).)</p>
-  <h4>Kesalahan umum</h4><p>Kesalahan penting ialah menyimpulkan $a-b<b$ dari $a<db$. Ketaksamaan itu hanya setara dengan $a<2b$, yang tidak berlaku bagi rasio $\sqrt3$ maupun $\sqrt5$. Jangan mengklaim turun-tak-hingga sebelum memverifikasi setiap ketaksamaan yang diperlukan.</p>
-  </details>
-
+<p><strong>Catatan:</strong> Memisahkan konstruksi turun Landau untuk $\sqrt{3}$ dan $\sqrt{5}$ berdasarkan batas bilangan bulat terdekat.</p>
+<p><strong>Brief:</strong></p>
+<h4>Tujuan</h4><p>Menurunkan bukti ketakrasionalan $\sqrt{3}$ dan $\sqrt{5}$ memakai konstanta lantai $k = \lfloor\sqrt{d}\rfloor$ yang tepat.</p>
+<h4>Poin bahasan</h4><p>Jika $a/b = \sqrt{d}$ dengan $a,b \in \mathbb{Z}^+$, pilih $k = \lfloor\sqrt{d}\rfloor$ sehingga identitas $(db - ka)^2 = d(a - kb)^2$ menghasilkan pecahan identik $a'/b' = (db - ka)/(a - kb)$ dengan $0 < a - kb < b$. Untuk $d = 3$, berlaku $1 < \sqrt{3} < 2$ ($k = 1$), sehingga $(3b - a)/(a - b)$ langsung menurunkan penyebut. Untuk $d = 5$, berlaku $2 < \sqrt{5} < 3$ ($k = 2$), sehingga wajib memakai $(5b - 2a)/(a - 2b)$ agar penyebut benar-benar mengecil.</p>
+<h4>Definisi &amp; notasi</h4><p>Misalkan $d \in \{3, 5\}$, $k = \lfloor\sqrt{d}\rfloor$, dan peta reduksi $T_k(a, b) = (db - ka,\; a - kb)$ pada $\mathbb{Z}^+ \times \mathbb{Z}^+$.</p>
+<h4>Rumus &amp; prosedur</h4><p>Langkah 1: dari $a^2 = db^2$, verifikasi aljabar $(db - ka)^2 - d(a - kb)^2 = (k^2 - d)(a^2 - db^2) = 0$. Langkah 2: karena $k < a/b < k + 1$, diperoleh $kb < a < (k+1)b$, sehingga $0 < a - kb < b$ dan $db - ka > 0$. Langkah 3: iterasi $T_k$ membangun barisan penyebut turun tegas yang mustahil ada di $\mathbb{Z}^+$.</p>
+<h4>Contoh &amp; latihan</h4><p>Uji aproksimasi $\sqrt{3} \approx 7/4$ ($a=7, b=4, k=1$): $a' = 3(4) - 7 = 5$ dan $b' = 7 - 4 = 3$, sehingga penyebut menyusut $4 \to 3$ dan $|a'^2 - 3b'^2| = |25 - 27| = 2$. Uji $\sqrt{5} \approx 9/4$ ($a=9, b=4, k=2$): $a' = 5(4) - 2(9) = 2$ dan $b' = 9 - 2(4) = 1$, sehingga penyebut menyusut tegas $4 \to 1$.</p>
+<h4>Batas Cakupan</h4><p>Hanya membahas $d = 3$ dan $d = 5$ dengan $k = \lfloor\sqrt{d}\rfloor$; bentuk umum untuk sembarang $d$ tak-kuadrat dilanjutkan di Bab 4A–B.</p>
+<h4>Keterkaitan</h4><p>Menggeneralisasi konstruksi Landau untuk $\sqrt{2}$ pada Bab 3B dan menjadi jembatan ke algoritma lantai umum di Bab 4B. (Rujukan: Su et al.; Hardy &amp; Wright (1979), Teorema 43.)</p>
+<h4>Kesalahan umum</h4><p>Menggunakan $k = 1$ untuk $\sqrt{5}$ akan menghasilkan $a - b > b$ (penyebut justru membesar) karena $\sqrt{5} > 2$; selalu tetapkan $k = \lfloor\sqrt{d}\rfloor$ sebelum menurunkan penyebut.</p>
+</details>
   <details>
   <summary><h3>E. Perbandingan efisiensi bukti paritas versus konstruksi Landau</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini menimbang kehematan langkah dan prasyarat kedua bukti untuk $\sqrt2$, serta menjelaskan kapan masing-masing lebih mudah diajarkan atau diterapkan.</p>
@@ -239,7 +219,6 @@
   <h4>Kesalahan umum</h4><p>Jangan menyamakan “lebih banyak gagasan” dengan “lebih kuat”: kedua bukti membuktikan kesimpulan yang sama untuk $\sqrt2$. Jangan pula menggeneralisasi teknik Landau hanya dari kemiripan rumus; setiap perluasan harus memastikan identitas tepat dan penyebut baru benar-benar lebih kecil.</p>
   </details>
 </details>
-
 <details>
 <summary><h2>Bab 4: Ketakrasionalan Akar Pangkat Lebih Tinggi dan Akar Bilangan Tak-Kuadrat</h2></summary>
 <p><strong>Catatan:</strong> Bab ini membahas cara membuktikan bahwa akar bilangan tertentu tidak rasional, dengan perhatian khusus pada reduksi pecahan, argumen turun-tak-hingga, dan valuasi prima. Pembahasan dibatasi pada akar bilangan bulat positif dan contoh dasar; teorema aproksimasi Diophantine serta teori valuasi yang lebih lanjut tidak dikembangkan di sini.</p>
@@ -309,11 +288,9 @@
   <h4>Kesalahan umum</h4><p>Jangan menganggap setiap persamaan yang memaksa suatu variabel genap otomatis memberikan turun-tak-hingga; substitusi harus mempertahankan bentuk persamaan yang sama. Jangan pula mencampuradukkan batas numerik akar dengan bukti irasionalitas. Setiap klaim akhir perlu ditopang oleh kontradiksi eksak, baik melalui valuasi maupun penurunan ukuran yang sah.</p>
   </details>
 </details>
-
 <details>
 <summary><h2>Bab 5: Paritas, Valuasi 2-Adik, dan Faktorisasi sebagai Mesin Pengecilan</h2></summary>
 <p><strong>Catatan:</strong> Bab ini membahas cara memakai paritas, valuasi prima, kekoprimaan, dan faktorisasi untuk mengubah persamaan Diophantine menjadi pembatasan atau solusi yang lebih kecil. Fokusnya adalah perangkat elementer yang mendukung argumen turun-tak-hingga; bab ini tidak mengembangkan teori umum kurva eliptik, faktorisasi di gelanggang bilangan lain, ataupun pembuktian lengkap teorema terakhir Fermat.</p>
-
   <details>
   <summary><h3>A. Analisis paritas ganjil-genap dan residu modulo empat</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini menggunakan residu modulo $2$ dan $4$ untuk menyingkirkan pola paritas yang mustahil sebelum persamaan difaktorkan.</p>
@@ -327,7 +304,6 @@
   <h4>Keterkaitan</h4><p>Kesimpulan paritas sering menentukan apakah faktor-faktor seperti $u-v$ dan $u+v$ ganjil atau genap. Informasi tersebut menjadi penting ketika membandingkan faktor koprima pada subbab C dan D. (Rujukan: TUM Lecture Notes (2025).)</p>
   <h4>Kesalahan umum</h4><p>Jangan menyimpulkan bahwa bilangan yang bersisa $1\pmod4$ pasti kuadrat, atau bahwa satu pemeriksaan kongruensi membuktikan keberadaan solusi. Kongruensi menyingkirkan kemungkinan tertentu, tetapi tidak selalu menentukan nilai variabel.</p>
   </details>
-
   <details>
   <summary><h3>B. Konsep valuasi p-adik untuk melacak eksponen prima</h3></summary>
   <p><strong>Catatan:</strong> Valuasi digunakan di sini untuk menghitung banyaknya faktor prima tertentu dalam bilangan bulat dan untuk menguji keterbagian suatu pangkat.</p>
@@ -341,7 +317,6 @@
   <h4>Keterkaitan</h4><p>Valuasi $2$-adik menjelaskan mengapa paritas saja kadang belum cukup: dua bilangan sama-sama genap dapat memiliki jumlah faktor $2$ yang berbeda. Pada faktorisasi, valuasi juga membantu mengenali faktor genap yang harus diperhitungkan sebelum memakai kekoprimaan. (Rujukan: TUM Lecture Notes (2025).)</p>
   <h4>Kesalahan umum</h4><p>Jangan menyatakan bahwa setiap valuasi suatu hasil kali sama dengan valuasi faktor pertama, atau bahwa $v_p(a+b)$ selalu nilai minimum kedua valuasi. Periksa apakah suku-suku yang dijumlahkan memiliki valuasi sama sebelum menerapkan aturan tersebut.</p>
   </details>
-
   <details>
   <summary><h3>C. Sifat koprima sebagai pengunci hasil kali berbentuk pangkat</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini menerangkan bagaimana kekoprimaan mencegah faktor prima berpindah di antara dua faktor yang hasil kalinya merupakan pangkat sempurna.</p>
@@ -355,7 +330,6 @@
   <h4>Keterkaitan</h4><p>Faktorisasi selisih kuadrat sering menghasilkan dua faktor yang tampak terpisah. Setelah pembagi bersama keduanya dibatasi, lemma kekoprimaan dapat memaksa masing-masing faktor menjadi pangkat sempurna dan menyiapkan persamaan yang lebih kecil. (Rujukan: TUM Lecture Notes (2025).)</p>
   <h4>Kesalahan umum</h4><p>Kesimpulan “hasil kali pangkat sempurna, maka setiap faktor pangkat sempurna” salah tanpa kekoprimaan. Pastikan juga bahwa bentuk hasil kali benar-benar tepat merupakan pangkat ke-$k$, bukan pangkat sempurna dikalikan konstanta yang belum dianalisis.</p>
   </details>
-
   <details>
   <summary><h3>D. Faktorisasi selisih kuadrat dalam persamaan Diophantine</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini mengolah identitas $u^2-v^2=(u-v)(u+v)$ untuk menghasilkan kendali pembagi dan, pada kondisi tertentu, persamaan yang lebih sederhana.</p>
@@ -369,7 +343,6 @@
   <h4>Keterkaitan</h4><p>Subbab A membantu menentukan paritas $u,v$, sedangkan subbab C menjelaskan apa yang dapat disimpulkan jika faktor $u-v$ dan $u+v$ koprima serta hasil kalinya pangkat sempurna. Pada argumen turun, bentuk faktor juga sering menyediakan calon besaran yang dapat diperkecil. (Rujukan: TUM Lecture Notes (2025).)</p>
   <h4>Kesalahan umum</h4><p>Jangan menganggap $u-v$ dan $u+v$ selalu koprima. Gcd keduanya dapat membagi $2u$ dan $2v$; faktor $2$ khususnya sering muncul apabila $u$ dan $v$ ganjil.</p>
   </details>
-
   <details>
   <summary><h3>E. Mereduksi persamaan ke solusi primitif sebelum turun</h3></summary>
   <p><strong>Catatan:</strong> Persamaan homogen dapat dinormalisasi dengan membagi faktor bersama, sehingga argumen berikutnya bekerja pada solusi yang tidak menyimpan skala bersama.</p>
@@ -383,7 +356,6 @@
   <h4>Keterkaitan</h4><p>Argumen turun biasanya mencari solusi baru dari solusi yang diasumsikan ada. Memulai dari solusi primitif menghilangkan faktor skala yang tidak relevan dan membuat kesimpulan seperti “kedua variabel tidak sama-sama genap” dapat digunakan secara tegas. (Rujukan: TUM Lecture Notes (2025).)</p>
   <h4>Kesalahan umum</h4><p>Jangan membagi persamaan dengan gcd sebelum memastikan setiap suku memiliki faktor yang sama dan faktor tersebut memang dapat dicoret. Jangan pula menyamakan “gcd semua variabel satu” dengan kekoprimaan setiap pasangan tanpa pembuktian.</p>
   </details>
-
   <details>
   <summary><h3>F. Latihan ekstraksi ketidaksamaan dari faktorisasi bulat</h3></summary>
   <p><strong>Catatan:</strong> Latihan ini melatih penggunaan batas pembagi dan urutan faktor untuk mendapatkan ketidaksamaan yang membatasi variabel secara efektif.</p>
@@ -398,11 +370,9 @@
   <h4>Kesalahan umum</h4><p>Jangan mengganti $a\leq\sqrt N$ dengan $a<\sqrt N$ jika pasangan faktor dapat sama; ketaksamaan ketat di contoh berlaku karena $a<b$. Periksa pula bahwa batas akar diubah menjadi batas bilangan bulat dengan pembulatan yang benar.</p>
   </details>
 </details>
-
 <details>
 <summary><h2>Bab 6: Turun-Tak-Hingga pada Persamaan Kuadratik dan Bentuk x² + ny²</h2></summary>
 <p><strong>Catatan:</strong> Bab ini menelaah identitas perkalian bentuk kuadratik, sifat pembagi ketika koordinatnya koprima, serta cara memakai pembagian bersisa terkecil untuk menghasilkan langkah turun yang benar-benar menurunkan norma. Pembahasan diperluas ke bentuk $x^2+2y^2$ dan $x^2+3y^2$, tetapi tidak mengembangkan klasifikasi lengkap semua bilangan yang direpresentasikan oleh bentuk-bentuk tersebut.</p>
-
   <details>
   <summary><h3>A. Sifat ketertutupan faktorisasi bentuk kuadratik x² + y²</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini memeriksa mengapa hasil kali dua bilangan yang masing-masing merupakan jumlah dua kuadrat kembali dapat ditulis sebagai jumlah dua kuadrat.</p>
@@ -416,7 +386,6 @@
   <h4>Keterkaitan</h4><p>Norma perkalian menjadi alat utama saat pembagian di bilangan Gaussian digunakan untuk menghasilkan sisa yang normanya lebih kecil, sebagaimana dibahas pada subbab C dan E. (Rujukan: Jaggia (2013).)</p>
   <h4>Kesalahan umum</h4><p>Jangan menyimpulkan bahwa bentuk representasi selalu tunggal, atau bahwa kedua faktor harus prima. Identitas hanya menyatakan bahwa representasi faktor dapat digabungkan menjadi representasi hasil kali.</p>
   </details>
-
   <details>
   <summary><h3>B. Lemma pembagi bilangan koprima untuk x² + y²</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab ini adalah konsekuensi aritmetis dari suatu pembagi prima yang membagi $x^2+y^2$ ketika $x$ dan $y$ tidak memiliki faktor persekutuan selain satu.</p>
@@ -430,7 +399,6 @@
   <h4>Keterkaitan</h4><p>Lemma ini memberi kendali pada faktor ganjil sebelum faktor tersebut diproses dengan algoritme pembagian Gaussian. Pemisahan kasus prima $2$ mencegah penerapan argumen invers modulo $p$ pada modulus yang salah. (Rujukan: Jaggia (2013).)</p>
   <h4>Kesalahan umum</h4><p>Jangan membatalkan $x$ dalam kongruensi modulo $p$ sebelum membuktikan $p\nmid x$. Jangan pula menganggap kesimpulan untuk prima ganjil otomatis mencakup $2$.</p>
   </details>
-
   <details>
   <summary><h3>C. Langkah turun pembagian ber-sisa terkecil pada faktor ganjil</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini merumuskan langkah turun melalui pembagian di bilangan Gaussian dan menjelaskan syarat ketat yang menjadikan sisa tersebut lebih kecil menurut norma.</p>
@@ -439,12 +407,11 @@
   <h4>Poin bahasan</h4><p>Bilangan Gaussian adalah bilangan $a+bi$ dengan $a,b\in\mathbb Z$ dan $i^2=-1$. Untuk membagi $\alpha$ oleh $\beta\ne0$, hampiri bagian riil dan imajiner dari $\alpha/\beta$ dengan bilangan bulat terdekat. Selisihnya menghasilkan sisa $r$ yang memenuhi $N(r)<N(\beta)$; ketaksamaan ketat inilah ukuran turun yang diperlukan, bukan sekadar perubahan bentuk ekspresi.</p>
   <h4>Definisi &amp; notasi</h4><p>Norma Gaussian didefinisikan oleh $N(a+bi)=a^2+b^2$ dan memenuhi $N(\alpha\beta)=N(\alpha)N(\beta)$. Algoritme Euclid pada bilangan Gaussian berulang kali mengganti pasangan pembagi dan sisa; norma sisa berupa bilangan bulat tak negatif yang menurun, sehingga prosesnya berhenti.</p>
   <h4>Rumus &amp; prosedur</h4><p>Ambil $q$ dengan bagian riil dan imajiner masing-masing berjarak paling jauh $1/2$ dari $\alpha/\beta$, lalu tetapkan $r=\alpha-q\beta$. Maka $r/\beta=\alpha/\beta-q$ dan $N(r)=N(\beta)N(r/\beta)\leq\frac12N(\beta)<N(\beta)$ jika sisa tak nol. Untuk prima ganjil $p\mid x^2+y^2$ dengan $\gcd(x,y)=1$, bilangan Gaussian $\pi=x+iy$ memenuhi $p\mid\pi\overline{\pi}$. Algoritme Euclid dapat dipakai untuk mencari pembagi bersama Gaussian dari $p$ dan $\pi$; argumen faktorisasi norma yang lengkap memerlukan sifat faktorisasi unik di $\mathbb Z[i]$.</p>
-  <h4>Contoh &amp; latihan</h4><p>Bagilah $\alpha=3+2i$ dengan $\beta=1+2i$. Karena $\alpha/\beta=(3+2i)(1-2i)/5=(7-4i)/5$, pilihan bilangan Gaussian terdekat adalah $q=1$. Sisanya $r=\alpha-q\beta=2$, sehingga $N(\beta)=1^2+2^2=5$ dan $N(r)=2^2=4<5$. Penurunan normanya eksak: $5$ menjadi $4$. Latihan: ulangi pembagian dengan memilih pasangan Gaussian lain, lalu pastikan norma sisa tetap lebih kecil daripada norma pembagi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ambil $\alpha = 4 + i$ dan $\beta = 1 + 2i$ dengan $N(\beta) = 5$. Hasil bagi eksaknya adalah $\alpha/\beta = (4+i)(1-2i)/5 = (6 - 7i)/5 = 1{,}2 - 1{,}4i$. Bilangan bulat Gaussian terdekat adalah $q = 1 - i$ (jarak kuadrat $0{,}2^2 + 0{,}4^2 = 0{,}20$), memberi sisa $r = (4+i) - (1-i)(1+2i) = 1$ dengan $N(r) = 1 &lt; 5 = N(\beta)$. Latihan: hitung $q$ dan $r$ untuk $\alpha = 5 + 3i$, $\beta = 2 + i$; diperoleh $\alpha/\beta = (13+i)/5 = 2{,}6 + 0{,}2i \to q = 3$, $r = -1$, $N(r) = 1 &lt; 5$.</p>
   <h4>Batas Cakupan</h4><p>Contoh pembagian menunjukkan mekanisme penurunan, bukan bukti lengkap bahwa suatu persamaan Diophantine tidak memiliki solusi. Untuk kesimpulan turun-tak-hingga, harus ditetapkan pula bagaimana sisa atau pembagi baru menghasilkan solusi sejenis dengan parameter positif yang lebih kecil.</p>
   <h4>Keterkaitan</h4><p>Subbab B menjamin koordinat tidak sama-sama habis dibagi faktor ganjil yang sedang diteliti. Subbab E mengulang perhitungan normanya dalam bentuk tabel agar syarat penurunan dapat diverifikasi langsung. (Rujukan: Jaggia (2013).)</p>
   <h4>Kesalahan umum</h4><p>Jangan menyebut suatu proses sebagai turun-tak-hingga hanya karena angka terlihat mengecil. Sebutkan besaran bilangan bulat positif yang menurun, buktikan penurunannya ketat, dan jelaskan mengapa proses tidak mungkin berlanjut tanpa akhir.</p>
   </details>
-
   <details>
   <summary><h3>D. Bentuk kuadratik x² + 2y² dan x² + 3y² sebagai perluasan</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini membandingkan identitas perkalian untuk dua bentuk kuadratik dengan koefisien berbeda dan menunjukkan mengapa identitas saja belum menyelesaikan persoalan representasi.</p>
@@ -458,7 +425,6 @@
   <h4>Keterkaitan</h4><p>Identitas ini memperluas gagasan ketertutupan dari subbab A. Perbedaan utama untuk metode turun ialah bahwa norma yang berguna harus disertai algoritme pembagian yang sah dan batas sisa yang terbukti. (Rujukan: Jaggia (2013).)</p>
   <h4>Kesalahan umum</h4><p>Jangan menyimpulkan bahwa semua bilangan prima dengan kelas kongruensi tertentu pasti terwakili hanya dari identitas hasil kali. Jangan pula memakai sifat faktorisasi bilangan Gaussian untuk bentuk dengan $n=2$ atau $n=3$ tanpa pembuktian tambahan.</p>
   </details>
-
   <details>
   <summary><h3>E. Verifikasi numerik penyusutan faktor sisa</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini menjadikan ketaksamaan norma sisa sebagai pemeriksaan numerik yang dapat direproduksi, bukan sebagai pengganti pembuktian umum.</p>
@@ -473,7 +439,6 @@
   <h4>Kesalahan umum</h4><p>Jangan mencampur bilangan kompleks biasa dengan bilangan Gaussian bulat: hasil bagi $\alpha/\beta$ boleh memiliki koordinat pecahan, sedangkan $q$ harus dipilih dari $\mathbb Z[i]$. Jangan pula menganggap desimal hasil bagi sebagai hasil eksak; persamaan pembagian dan norma sebaiknya diperiksa dengan pecahan atau bilangan bulat.</p>
   </details>
 </details>
-
 <details>
 <summary><h2>Bab 7: Jembatan ke Jumlah Dua Kuadrat dan Prima p ≡ 1 (mod 4)</h2></summary>
 <p><strong>Catatan:</strong> Bab ini menghubungkan gagasan turun-tak-hingga Fermat dengan kriteria residu kuadrat modulo prima dan teorema bahwa setiap prima $p \equiv 1 \pmod 4$ merupakan jumlah dua kuadrat. Pembahasan dibatasi pada prima ganjil, pembuktian eksistensi akar kuadrat $-1$ modulo prima, dan reduksi eksplisit; teorema umum tentang jumlah dua kuadrat untuk bilangan komposit tidak dibahas.</p>
@@ -508,9 +473,9 @@
   <p><strong>Catatan:</strong> Subbab ini menyempurnakan saksi $pN=r^2+1$ menjadi representasi $p=a^2+b^2$ dengan mereduksi faktor pengali secara ketat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Peserta dapat mengikuti bukti turun lengkap untuk prima $p \equiv 1 \pmod 4$, termasuk alasan batas ukuran, keterbagian, dan ketidaknol-an pasangan pada setiap langkah.</p>
-  <h4>Poin bahasan</h4><p>Dari subbab B diperoleh $r^2+1=pN$. Karena $1\leq r\leq p-1$, maka $0&lt;N&lt;p$. Jika $pN=x^2+y^2$ dan $0&lt;N&lt;p$, pilih residu $a,b$ yang kongruen dengan $x,y$ modulo $p$ dan memenuhi $|a|,|b|\leq p/2$. Kuadratnya tetap memenuhi $a^2+b^2\equiv0\pmod p$, sementara batas nilai menjamin faktor pengali baru lebih kecil daripada faktor lama.</p>
+  <h4>Poin bahasan</h4><p>Membuktikan teorema dua kuadrat Fermat untuk setiap prima $p = 4k + 1$ melalui penurunan faktor pengali $N_0 &gt; 1$ menjadi $0 &lt; N_1 \le N_0/2 &lt; N_0$ menggunakan residu terpusat dan identitas perkalian Brahmagupta–Fibonacci, tanpa mengklaim $N_1$ membagi $N_0$.</p>
   <h4>Definisi &amp; notasi</h4><p>Pasangan $(x,y)$ disebut representasi saksi bagi $pN$ jika $x^2+y^2=pN$. Wakil terpusat modulo $p$ adalah bilangan kongruen yang dipilih di interval $[-p/2,p/2]$; untuk $p$ ganjil, wakil ini dapat dipilih dengan nilai mutlak paling besar $(p-1)/2$.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Karena $a\equiv x$ dan $b\equiv y\pmod p$, berlaku $a^2+b^2\equiv x^2+y^2\equiv0\pmod p$. Tulislah $a^2+b^2=pN'$. Pasangan $(a,b)$ tidak mungkin $(0,0)$: jika demikian, $p$ membagi $x$ dan $y$, sehingga $p^2\mid x^2+y^2=pN$, yang mengharuskan $p\mid N$, bertentangan dengan $0&lt;N&lt;p$. Maka $N'>0$. Selanjutnya, $a^2+b^2\leq 2((p-1)/2)^2&lt;p^2/2$, sehingga $N'&lt;p/2&lt;p$. Untuk memperoleh penurunan ketat terhadap $N$ yang sedang diproses, gunakan batas yang lebih tepat dari pasangan yang dipilih melalui pembagian bertahap, atau argumen minimum: pilih faktor positif terkecil $N$ yang mempunyai saksi $pN=x^2+y^2$. Reduksi terpusat memberi $N'&lt;p$; jika $N'>N$, langkah reduksi saja tidak cukup. Karena itu, untuk pembuktian descent yang tanpa celah, pilih saksi dengan faktor minimum di antara representasi yang dibangun dan gunakan reduksi Euclid pada pasangan Gaussian, atau pakai lemma descent berikut: bila $pN=x^2+y^2$ dan $N&lt;p$, terdapat saksi dengan faktor $N''$ yang membagi $N$ dan $N''&lt;N$ kecuali $N=1$. Iterasi lemma ini berakhir pada $1$. Dengan lemma tersebut, diperoleh $p= a^2+b^2$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Misalkan $N_0$ adalah bilangan asli terkecil sehingga $pN_0 = x^2 + y^2$ dengan $\gcd(x, y) = 1$ dan $1 &lt; N_0 &lt; p$. Ambil residu terpusat $x_1 \equiv x$ dan $y_1 \equiv y \pmod{N_0}$ dengan $|x_1|, |y_1| \le N_0/2$. Maka $x_1^2 + y_1^2 = N_0 N_1$ dengan $0 &lt; N_1 \le (N_0^2/4 + N_0^2/4)/N_0 = N_0/2 &lt; N_0$. Kalikan $(x^2+y^2)(x_1^2+y_1^2) = pN_0^2 N_1$ melalui identitas Brahmagupta–Fibonacci, lalu bagi kedua ruas dengan $N_0^2$ untuk memperoleh $pN_1 = A^2 + B^2$ dengan $A, B \in \mathbb{Z}$ dan $0 &lt; N_1 &lt; N_0$ (tanpa perlu syarat $N_1 \mid N_0$). Ini bertentangan dengan keminimalan $N_0$, sehingga $N_0 = 1$.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk $p=29$, Wilson memberi $r=14! \equiv 12 \pmod {29}$, sehingga $12^2+1=145=29\cdot5$. Reduksi pasangan $(12,1)$ modulo $29$ tidak langsung menurunkan faktor $5$; contoh ini memperlihatkan perlunya langkah descent yang benar, bukan sekadar menyatakan batas residu. Representasi akhir yang dapat diverifikasi ialah $29=5^2+2^2=25+4$.</p>
   <h4>Batas Cakupan</h4><p>Rincian lemma descent alternatif tidak dibuktikan penuh di sini; pembaca tidak boleh menganggap reduksi residu terpusat yang tertulis otomatis menghasilkan $N'&lt;N$. Pembuktian elementer standar dapat dirumuskan memakai lemma descent jumlah dua kuadrat atau identitas perkalian dan pemilihan saksi minimal, dengan syarat hipotesis lemma dinyatakan dan dibuktikan secara terpisah.</p>
   <h4>Keterkaitan</h4><p>Subbab ini menggabungkan akar modulo prima dari subbab B dengan prinsip historis penurunan pada subbab A. Hasilnya menjadi pembanding bagi ketidakmungkinan pada prima $3$ modulo $4$ di subbab D. (Rujukan: Jaggia (2013).)</p>
@@ -543,11 +508,9 @@
   <h4>Kesalahan umum</h4><p>Jangan menerima hasil hanya karena kuadrat komponennya tampak mendekati prima; jumlah harus sama persis. Jangan pula menyebut perubahan pasangan sebagai penurunan jika faktor pengali $N$ tidak terbukti lebih kecil.</p>
   </details>
 </details>
-
 <details>
 <summary><h2>Bab 8: Persamaan Fermat Pangkat Dua sebagai Pembanding Kontras</h2></summary>
 <p><strong>Catatan:</strong> Bab ini membandingkan persamaan Fermat berpangkat dua, $x^2+y^2=z^2$, yang mempunyai banyak solusi bilangan bulat, dengan persamaan berpangkat lebih tinggi yang menjadi pokok pembahasan metode turun-tak-hingga. Fokusnya ialah konstruksi dan struktur solusi, bukan pembuktian lengkap teorema Fermat untuk semua eksponen atau klasifikasi semua persamaan Diophantine.</p>
-
   <details>
   <summary><h3>A. Mengapa persamaan x² + y² = z² memiliki tak hingga solusi</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini menunjukkan bahwa satu keluarga solusi yang dapat dibangun secara sistematis sudah cukup untuk membuktikan adanya tak hingga banyak tripel Pythagoras.</p>
@@ -561,7 +524,6 @@
   <h4>Keterkaitan</h4><p>Keluarga tak berhingga menjadi pembanding penting bagi persamaan Fermat berpangkat tinggi: pada pangkat dua, identitas aljabar langsung memberi mekanisme pembentukan solusi. Subbab B memperhalus mekanisme itu dengan menentukan kapan solusi hasil rumus bersifat primitif. (Rujukan: TUM Lecture Notes (2025).)</p>
   <h4>Kesalahan umum</h4><p>Mengalikan satu tripel tetap dengan $k=1,2,3,\ldots$ memang menghasilkan tak hingga tripel, tetapi tidak menunjukkan bahwa ada tak hingga tripel primitif. Kesalahan lain ialah menganggap setiap pilihan $m,n$ menghasilkan tripel primitif; untuk itu diperlukan syarat tambahan pada faktor persekutuan dan paritas.</p>
   </details>
-
   <details>
   <summary><h3>B. Parametrisasi tripel Pythagoras primitif sebagai alat bantu</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini menerangkan syarat parameter yang tepat agar rumus Pythagoras menghasilkan solusi primitif, serta mengapa setiap solusi primitif dapat ditulis dalam bentuk tersebut.</p>
@@ -575,7 +537,6 @@
   <h4>Keterkaitan</h4><p>Syarat paritas dan ketakterbagian bersama yang muncul di sini menjadi bahan bagi subbab D. Parametrisasi juga memperlihatkan bahwa solusi pangkat dua memiliki struktur eksplisit yang tidak otomatis tersedia untuk pangkat lebih tinggi.</p>
   <h4>Kesalahan umum</h4><p>Menghilangkan syarat berlainan paritas dapat menghasilkan tripel yang tidak primitif, seperti $(8,6,10)$. Menganggap $\gcd(m,n)=1$ saja sudah cukup juga keliru: jika $m,n$ keduanya ganjil, kedua kaki rumus sama-sama genap.</p>
   </details>
-
   <details>
   <summary><h3>C. Kegagalan argumen turun pada eksponen dua dan maknanya</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini mengidentifikasi mengapa keberhasilan metode turun-tak-hingga untuk menyingkirkan solusi pada eksponen tertentu tidak dapat dipindahkan begitu saja ke persamaan kuadrat.</p>
@@ -589,7 +550,6 @@
   <h4>Keterkaitan</h4><p>Perbandingan ini membantu membaca metode turun pada bab lain secara kritis: penurunan harus mempertahankan semua syarat solusi dan menghasilkan ukuran bulat positif yang benar-benar lebih kecil. Subbab E mengubah prinsip tersebut menjadi latihan membandingkan pola solusi. (Rujukan: TUM Lecture Notes (2025).)</p>
   <h4>Kesalahan umum</h4><p>Mengira setiap identitas yang menghasilkan bilangan lebih kecil otomatis merupakan penurunan tak hingga adalah keliru. Hasil transformasi harus tetap memenuhi persamaan, syarat primitif bila diperlukan, dan domain yang ditetapkan; tanpa itu, kontradiksi minimalitas tidak berlaku.</p>
   </details>
-
   <details>
   <summary><h3>D. Pola inversi paritas pada hipotenusa dan kaki segitiga</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini menelusuri bagaimana paritas parameter pada rumus primitif menentukan kaki genap, kaki ganjil, dan hipotenusa ganjil.</p>
@@ -603,7 +563,6 @@
   <h4>Keterkaitan</h4><p>Pola ini melengkapi syarat parameter pada subbab B dan menunjukkan peran aritmetika modular dalam teori bilangan. Pemeriksaan paritas juga dapat menjadi langkah pertama saat menyaring kemungkinan solusi pada persamaan Diophantine lain. (Rujukan: TUM Lecture Notes (2025).)</p>
   <h4>Kesalahan umum</h4><p>Jangan menyimpulkan bahwa setiap tripel dengan hipotenusa ganjil pasti primitif; misalnya $(9,12,15)$ memiliki hipotenusa ganjil tetapi seluruh komponen memiliki faktor persekutuan 3. Jangan pula menyebut kedua kaki tripel primitif sama-sama ganjil: sifat itu bertentangan dengan persamaan kuadrat modulo 4.</p>
   </details>
-
   <details>
   <summary><h3>E. Latihan membedakan struktur solusi pangkat dua dan pangkat tinggi</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini memakai contoh terverifikasi dan pemeriksaan modulo sederhana untuk melatih pembaca membedakan keberadaan solusi pangkat dua dari klaim tentang pangkat yang lebih tinggi.</p>
@@ -618,11 +577,9 @@
   <h4>Kesalahan umum</h4><p>Jangan menyimpulkan tidak adanya solusi pangkat tinggi hanya karena satu atau beberapa kandidat gagal. Sebaliknya, identitas kuadrat yang berhasil juga tidak dapat dinaikkan pangkatnya begitu saja; kuadrat dari jumlah, misalnya, memuat suku silang $2xy$, sedangkan ekspresi pangkat lebih tinggi memiliki struktur berbeda.</p>
   </details>
 </details>
-
 <details>
 <summary><h2>Bab 9: Persamaan Fermat Pangkat Empat: x⁴ + y⁴ = z²</h2></summary>
 <p><strong>Catatan:</strong> Bab ini membuktikan bahwa tidak ada bilangan asli positif yang memenuhi $x^4+y^4=z^2$, dengan membangun solusi yang lebih kecil dari setiap solusi yang diasumsikan ada. Cakupan pembuktian dibatasi pada persamaan tersebut dan memakai reduksi ke tripel Pythagoras primitif, dua kali parametrisasinya, serta prinsip bilangan bulat positif tidak dapat turun tak terhingga.</p>
-
   <details>
   <summary><h3>A. Penguatan pernyataan Fermat untuk memicu langkah turun</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini mengubah dugaan adanya solusi menjadi masalah memilih solusi primitif dengan nilai hipotenusa terkecil.</p>
@@ -636,7 +593,6 @@
   <h4>Keterkaitan</h4><p>Pilihan solusi minimal ini menjadi sasaran kontradiksi dalam Subbab E dan penutup lengkapnya diberikan pada Subbab F. (Rujukan: Ireland &amp; Rosen (1990).)</p>
   <h4>Kesalahan umum</h4><p>Kesalahan umum ialah membagi $z$ dengan $d$ alih-alih $d^2$; karena ruas kiri dibagi $d^4$, ruas kanan harus dibagi $d^4$ juga sehingga akar kuadratnya menjadi $z/d^2$.</p>
   </details>
-
   <details>
   <summary><h3>B. Reduksi ke tripel Pythagoras primitif (x², y², z)</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini membaca persamaan sebagai tripel Pythagoras dan memilih penamaan kaki yang sesuai dengan paritasnya.</p>
@@ -650,7 +606,6 @@
   <h4>Keterkaitan</h4><p>Nilai $m,n$ dari parametrisasinya dianalisis melalui paritas dan faktorisasi pada Subbab C. (Rujukan: Ireland &amp; Rosen (1990).)</p>
   <h4>Kesalahan umum</h4><p>Jangan langsung menyatakan setiap tripel Pythagoras memiliki kaki kuadrat; yang diketahui di sini khusus kaki-kaki $x^2$ dan $y^2$ berasal dari persamaan semula.</p>
   </details>
-
   <details>
   <summary><h3>C. Penentuan paritas x, y, z dan bentuk parameter s, t</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini menurunkan bentuk parameter $m=a^2$, $n=2b^2$ dan memecah selisih kuadrat menjadi dua kuadrat ganjil.</p>
@@ -664,9 +619,8 @@
   <h4>Keterkaitan</h4><p>Subbab D memakai jumlah dan selisih kuadrat $p,q$ untuk membentuk parameter $t,u$. (Rujukan: Ireland &amp; Rosen (1990).)</p>
   <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyimpulkan kedua faktor relatif prima hanya karena bentuknya tampak berbeda; buktinya perlu memakai bahwa pembagi bersama membagi jumlah dan selisihnya serta bahwa $\gcd(a,b)=1$.</p>
   </details>
-
   <details>
-  <summary><h3>D. Iterasi parametrisasi kedua pada persamaan t² + y² = s²</h3></summary>
+  <summary><h3>D. Iterasi parametrisasi kedua pada persamaan t² + u² = a²</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini membangun tripel Pythagoras kedua dari $p,q$ dan menunjukkan bahwa kedua kakinya dapat ditulis sebagai kuadrat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengubah data $p,q,a,b$ menjadi solusi baru persamaan pangkat empat dengan hipotenusa $a$.</p>
@@ -678,7 +632,6 @@
   <h4>Keterkaitan</h4><p>Solusi baru $(c,d,a)$ yang diperoleh di sini dibandingkan ukurannya dengan solusi awal pada Subbab E. (Rujukan: Ireland &amp; Rosen (1990).)</p>
   <h4>Kesalahan umum</h4><p>Jangan menyimpulkan $t,u$ kuadrat hanya dari $tu=b^2$ tanpa $\gcd(t,u)=1$; misalnya $t=u=2$ memiliki hasil kali kuadrat $4$ tetapi bukan faktor-faktor yang masing-masing kuadrat.</p>
   </details>
-
   <details>
   <summary><h3>E. Verifikasi z₁ &lt; z dan penurunan tak terhingga</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini membandingkan hipotenusa solusi baru dengan hipotenusa solusi minimal yang dipilih pada Subbab A.</p>
@@ -692,7 +645,6 @@
   <h4>Keterkaitan</h4><p>Kontradiksi terhadap pilihan minimal tersebut dirangkum sebagai bukti ketiadaan solusi pada Subbab F. (Rujukan: Ireland &amp; Rosen (1990).)</p>
   <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyatakan penurunan tanpa menunjukkan ketaksamaan ketat; di sini $a\ge2$ memastikan $a^2&lt;a^4+4b^4$.</p>
   </details>
-
   <details>
   <summary><h3>F. Pembuktian lengkap ketiadaan solusi bilangan asli</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini menyatukan reduksi, dua parametrisasinya, dan kontradiksi minimalitas menjadi pembuktian utuh.</p>
@@ -707,11 +659,9 @@
   <h4>Kesalahan umum</h4><p>Jangan menyatakan kontradiksi hanya karena persamaan baru “tampak lebih kecil”; variabel yang dibandingkan ialah hipotenusa, dan bukti eksplisitnya adalah $z_1=a&lt;a^2&lt;a^4+4b^4=z$.</p>
   </details>
 </details>
-
 <details>
 <summary><h2>Bab 10: Akibat Langsung untuk x⁴ + y⁴ = z⁴ dan Variasi Kuartik</h2></summary>
 <p><strong>Catatan:</strong> Bab ini menerapkan metode turun-tak-hingga pada persamaan kuartik dan menjelaskan kaitannya dengan persamaan Fermat serta luas segitiga siku-siku. Fokusnya adalah solusi bilangan bulat positif dan reduksi yang dapat dibenarkan; pembahasan kurva aljabar yang lebih umum dan klasifikasi persamaan kuartik di luar bentuk yang disebutkan tidak dicakup.</p>
-
   <details>
   <summary><h3>A. Implikasi langsung dari x⁴ + y⁴ = z² ke pangkat empat penuh</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini menunjukkan bahwa ketiadaan solusi positif untuk $x^4+y^4=z^2$ langsung meniadakan solusi positif untuk $x^4+y^4=z^4$.</p>
@@ -725,7 +675,6 @@
   <h4>Keterkaitan</h4><p>Hasil ini menjadi dasar subbab B dan berhubungan dengan pembuktian klasik persamaan Fermat untuk eksponen empat dalam Hardy &amp; Wright (1979).</p>
   <h4>Kesalahan umum</h4><p>Jangan menyimpulkan bahwa setiap persamaan $x^4+y^4=w^2$ mustahil hanya dari contoh numerik; ketidakmungkinan tersebut bersandar pada teorema umum, sedangkan substitusi $w=z^2$ adalah langkah reduksinya.</p>
   </details>
-
   <details>
   <summary><h3>B. Reduksi persamaan Fermat untuk seluruh eksponen kelipatan empat</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini mereduksi setiap eksponen positif yang habis dibagi empat ke kasus Fermat berderajat empat.</p>
@@ -739,7 +688,6 @@
   <h4>Keterkaitan</h4><p>Subbab ini menggunakan hasil subbab A dan melengkapi pembahasan eksponen dalam teori persamaan Fermat pada Ireland &amp; Rosen (1990).</p>
   <h4>Kesalahan umum</h4><p>Jangan menulis $x^n=(x^4)^k$ lalu menganggap eksponen berubah menjadi empat tanpa mengganti variabel; yang tepat ialah menetapkan $X=x^k$.</p>
   </details>
-
   <details>
   <summary><h3>C. Persamaan kuartik sejenis: x⁴ - y⁴ = z² dan ketiadaan solusi</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini membahas bentuk selisih kuartik untuk bilangan bulat positif dengan $x&gt;y$, serta membedakannya dari persamaan jumlah kuartik.</p>
@@ -753,7 +701,6 @@
   <h4>Keterkaitan</h4><p>Faktorisasi ini meneruskan teknik penguraian pada subbab A, tetapi teorema ketiadaan solusinya harus diperlakukan sebagai hasil terpisah yang dapat ditelusuri dalam Hardy &amp; Wright (1979).</p>
   <h4>Kesalahan umum</h4><p>Jangan menganggap tiga faktor pada hasil kali harus masing-masing kuadrat; faktor-faktor itu dapat memiliki pembagi bersama, sehingga analisis keterbagian wajib dilakukan.</p>
   </details>
-
   <details>
   <summary><h3>D. Masalah segitiga siku-siku dengan luas berupa kuadrat sempurna</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini menghubungkan persamaan $x^4+y^4=z^2$ dengan ketiadaan segitiga siku-siku bersisi bilangan bulat yang luasnya kuadrat sempurna.</p>
@@ -767,7 +714,6 @@
   <h4>Keterkaitan</h4><p>Rujukan utama ialah argumen turun-tak-hingga untuk luas segitiga siku-siku dalam Ireland &amp; Rosen (1990), sedangkan implikasi pangkat empat dibahas pada subbab A.</p>
   <h4>Kesalahan umum</h4><p>Jangan menyatakan luas segitiga dengan kaki $x^2,y^2$ sama dengan kuadrat sempurna tanpa memeriksa faktor $1/2$; luasnya tepat $x^2y^2/2$.</p>
   </details>
-
   <details>
   <summary><h3>E. Latihan menyusun reduksi persamaan kuartik berkoefisien kecil</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini melatih pemilihan substitusi, faktorisasi, dan pemeriksaan syarat untuk persamaan kuartik dengan koefisien kecil.</p>
@@ -782,7 +728,6 @@
   <h4>Kesalahan umum</h4><p>Kesalahan utamanya ialah membatalkan koefisien $2$ tanpa memastikan bahwa ruas kanan memiliki faktor $4$ dan tanpa memperkenalkan variabel bulat yang sah.</p>
   </details>
 </details>
-
 <details>
 <summary><h2>Bab 11: Kongruensi Modulo 3, 4, 8, dan 9 sebagai Filter Eksistensi Solusi</h2></summary>
 <p><strong>Catatan:</strong> Bab ini memakai kongruensi untuk menolak kemungkinan solusi bilangan bulat sebelum metode turun-tak-hingga diterapkan. Filter modular hanya memberi syarat perlu: lolos dari saringan bukan bukti bahwa solusi ada, dan pembahasan dibatasi pada residu elementer serta ketaksamaan sederhana.</p>
@@ -852,11 +797,9 @@
   <h4>Kesalahan umum</h4><p>Jangan menyebut persamaan tidak memiliki solusi hanya karena satu modulus belum menyingkirkan semua kelas; simpulkan kemustahilan hanya setelah diperoleh kontradiksi yang sah.</p>
   </details>
 </details>
-
 <details>
 <summary><h2>Bab 12: Pengantar Persamaan Fermat Pangkat Tiga: x³ + y³ = z³</h2></summary>
 <p><strong>Catatan:</strong> Bab ini menata persamaan Fermat pangkat tiga melalui reduksi, perubahan variabel, dan pemeriksaan keterbagian yang membuka jalan menuju argumen turun-tak-hingga. Cakupannya berhenti pada kerangka pembuktian dan jembatan konseptual ke bilangan Eisenstein; pembuktian lengkap teorema tidak diklaim selesai di sini.</p>
-
   <details>
   <summary><h3>A. Reduksi persamaan x³ + y³ = z³ ke bentuk simetris dengan tanda</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini menetapkan bentuk homogen dan simetris bertanda agar asumsi solusi primitif dapat digunakan dengan tepat.</p>
@@ -870,7 +813,6 @@
   <h4>Keterkaitan</h4><p>Reduksi primitif ini dipakai dalam Subbab B–E, sedangkan pemilihan tanda dan faktor akan ditafsirkan kembali di Subbab F. (Rujukan: Ireland &amp; Rosen (1990).)</p>
   <h4>Kesalahan umum</h4><p>Mengganti bilangan bulat dengan bilangan positif tanpa alasan menghilangkan solusi bertanda yang sah; tetapkan dahulu domain variabel sebelum menyingkirkan kasus tertentu.</p>
   </details>
-
   <details>
   <summary><h3>B. Transformasi linear z = u + v dan x - y = 2v atau variasi</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini memilih perubahan variabel yang mempertahankan integralitas dan menghasilkan ekspresi simetris yang dapat difaktorkan.</p>
@@ -884,7 +826,6 @@
   <h4>Keterkaitan</h4><p>Identitas yang diperoleh menjadi titik awal Subbab C dan menyediakan faktor-faktor yang dianalisis pada Subbab D dan E. (Rujukan: Ireland &amp; Rosen (1990).)</p>
   <h4>Kesalahan umum</h4><p>Menetapkan $u=(x+y)/2$ dan $v=(x-y)/2$ tanpa memeriksa paritas dapat menghasilkan variabel setengah-bulat; pastikan $x,y$ berparitas sama terlebih dahulu.</p>
   </details>
-
   <details>
   <summary><h3>C. Identitas 2u(u² + 3v²) = c³ dan kondisi keterbagian oleh 3</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini menafsirkan identitas hasil transformasi sebagai relasi faktor dan menyiapkan pemisahan menurut apakah $3$ membagi pangkat kanan.</p>
@@ -898,7 +839,6 @@
   <h4>Keterkaitan</h4><p>Kasus $3\nmid c$ dirinci pada Subbab D, sedangkan kelipatan $3$ dan valuasi lebih tinggi dibahas pada Subbab E. (Rujukan: Ireland &amp; Rosen (1990).)</p>
   <h4>Kesalahan umum</h4><p>Dari hasil kali yang merupakan kubus tidak otomatis setiap faktornya kubus; pemisahan pangkat hanya sah setelah koprima faktor dibuktikan.</p>
   </details>
-
   <details>
   <summary><h3>D. Kasus pertama ketika 3 tidak membagi c dan koprima faktor</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini menjelaskan mengapa kondisi $3\nmid c$ membantu memperoleh koprima faktor, tetapi tidak mengubahnya menjadi klaim yang lebih kuat daripada yang dibenarkan.</p>
@@ -912,7 +852,6 @@
   <h4>Keterkaitan</h4><p>Jika faktor-faktor berhasil dipisahkan, konsekuensi pangkat kubiknya dapat dibandingkan dengan analisis faktor $9$ pada Subbab E. (Rujukan: Ireland &amp; Rosen (1990).)</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan faktor $2$ saat menyatakan kedua faktor koprima dapat merusak argumen; periksa gcd penuh, termasuk paritasnya.</p>
   </details>
-
   <details>
   <summary><h3>E. Kasus kedua ketika 3 membagi c dan munculnya faktor 9</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini menelusuri konsekuensi awal $3\mid c$ dan menjelaskan mengapa pangkat tiga pada ruas kanan memaksa keterbagian yang lebih kuat.</p>
@@ -926,7 +865,6 @@
   <h4>Keterkaitan</h4><p>Peran faktor $9$ dalam pemilihan variabel yang lebih kaya akan diterangkan secara konseptual melalui norm Eisenstein pada Subbab F. (Rujukan: Ireland &amp; Rosen (1990).)</p>
   <h4>Kesalahan umum</h4><p>Menyimpulkan $9\mid n$ hanya dari $3\mid n$ adalah keliru; di sini $9\mid u$ diperoleh dengan menggabungkan valuasi kubik, koprima, dan bentuk faktor norm.</p>
   </details>
-
   <details>
   <summary><h3>F. Jembatan ke teori bilangan Bulat Eisenstein secara konseptual</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini menghubungkan faktor kuadrat $u^2+3v^2$ dengan norma pada bilangan Eisenstein tanpa mengembangkan faktorisasi unik secara teknis.</p>
@@ -941,11 +879,9 @@
   <h4>Kesalahan umum</h4><p>Menyamakan norma dengan nilai unsur kompleks itu sendiri adalah keliru; norma merupakan bilangan bulat hasil kali unsur dengan konjugatnya.</p>
   </details>
 </details>
-
 <details>
 <summary><h2>Bab 13: Bukti Euler Ringan via Faktorisasi a² + 3b²</h2></summary>
 <p><strong>Catatan:</strong> Bab ini membangun perangkat faktorisasi untuk bentuk kuadrat $a^2+3b^2$ dan menunjukkan bagaimana perangkat itu dapat mendukung penurunan dalam persamaan Diophantine. Uraian ini bukan bukti lengkap teorema Fermat: faktorisasi norma saja tidak membenarkan faktorisasi unik, dan langkah penurunan harus disertai hipotesis serta pemeriksaan keterbagian.</p>
-
   <details>
   <summary><h3>A. Identitas perkalian norma pada bentuk a² + 3b²</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini menetapkan identitas perkalian yang menjadi dasar penggunaan bentuk $a^2+3b^2$ dalam manipulasi persamaan.</p>
@@ -959,7 +895,6 @@
   <h4>Keterkaitan</h4><p>Identitas ini menjadi dasar kongruensi dan analisis faktor ganjil pada Subbab B serta parametrik pangkat tiga pada Subbab C. (Rujukan: Jaggia (2013).)</p>
   <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menukar $ad+bc$ dengan $ad-bc$; gunakan perkalian langsung dengan $\sqrt{-3}$ untuk memastikan tandanya.</p>
   </details>
-
   <details>
   <summary><h3>B. Pembagian ber-sisa terkecil untuk faktor ganjil dari a² + 3b²</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini menggunakan pembagian modulo faktor prima ganjil untuk membatasi faktor yang mungkin muncul dalam $a^2+3b^2$.</p>
@@ -973,7 +908,6 @@
   <h4>Keterkaitan</h4><p>Hasil ini membantu mengendalikan faktor pada $Q(a,b)$ sebelum bentuk pangkat tiga di Subbab C digunakan. (Rujukan: Jaggia (2013).)</p>
   <h4>Kesalahan umum</h4><p>Kesalahan umum ialah membagi dengan $b$ modulo $p$ tanpa memeriksa $p\nmid b$; jika $p\mid b$, analisis harus kembali ke persamaan awal.</p>
   </details>
-
   <details>
   <summary><h3>C. Kapan bilangan bulat bentuk a² + 3b² menghasilkan pangkat tiga</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini menyajikan parametrik hasil pangkat tiga yang dapat diverifikasi langsung dan menegaskan bahwa parametrik tersebut tidak otomatis mencakup semua solusi.</p>
@@ -987,7 +921,6 @@
   <h4>Keterkaitan</h4><p>Parametrik pada subbab ini menjadi sumber pasangan calon untuk langkah penurunan yang dibahas pada Subbab D. (Rujukan: Jaggia (2013).)</p>
   <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menulis koefisien $\sqrt{-3}$ sebagai $3v(u^2-3v^2)$; pengembangan kubus yang benar memberi $3v(u^2-v^2)$.</p>
   </details>
-
   <details>
   <summary><h3>D. Konstruksi solusi lebih kecil dari pasangan (u, v) baru</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini menjelaskan bagaimana parameter dapat memberi kandidat solusi yang lebih kecil, sambil membedakan contoh numerik dari bukti penurunan umum.</p>
@@ -1001,7 +934,6 @@
   <h4>Keterkaitan</h4><p>Pemeriksaan ukuran ini menghubungkan parametrik Subbab C dengan penilaian batas metode pada Subbab E. (Rujukan: Jaggia (2013).)</p>
   <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyebut pasangan parameter lebih kecil tanpa menetapkan ukuran dan membuktikan bahwa solusi baru tetap memenuhi seluruh hipotesis.</p>
   </details>
-
   <details>
   <summary><h3>E. Ringkasan arsitektur bukti Euler dan batas pendekatan elementer</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini merangkum rangkaian identitas, kongruensi, parametrik, dan penurunan sebagai kerangka pembuktian, bukan sebagai pengganti celah logis di antara tahap-tahapnya.</p>
@@ -1016,11 +948,9 @@
   <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menganggap norma multiplikatif berarti gelanggangnya memiliki faktorisasi unik; keduanya adalah sifat berbeda dan yang kedua memerlukan pembuktian tersendiri.</p>
   </details>
 </details>
-
 <details>
 <summary><h2>Bab 14: Persamaan Diophantine Eksponensial Elementer</h2></summary>
 <p><strong>Catatan:</strong> Bab ini memperkenalkan cara elementer untuk menguji dan membatasi solusi bilangan bulat pada persamaan yang memuat pangkat, dengan kongruensi, valuasi prima, faktorisasi, dan perbandingan pertumbuhan. Cakupannya dibatasi pada teknik awal serta contoh terpilih; bab ini tidak mengklaim klasifikasi umum bagi persamaan eksponensial atau membahas metode turun-tak-hingga secara mendalam.</p>
-
   <details>
   <summary><h3>A. Persamaan eksponensial dasar berbasis kongruensi modular</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini menggunakan residu dan pola periodik modulo bilangan kecil untuk menyaring eksponen atau menunjukkan bahwa suatu persamaan tidak mempunyai solusi.</p>
@@ -1034,7 +964,6 @@
   <h4>Keterkaitan</h4><p>Teknik ini menjadi tahap penyaringan awal sebelum valuasi pada subbab B dan pemisahan kasus pada subbab E. (Rujukan: TUM Lecture Notes (2025).)</p>
   <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menganggap satu syarat kongruensi cukup untuk membuktikan solusi; koreksinya adalah menguji kembali kandidat dalam persamaan asal dan membuktikan kelengkapannya secara terpisah.</p>
   </details>
-
   <details>
   <summary><h3>B. Penerapan Lifting-the-Exponent (LTE) versi intuitif ringan</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini mengenalkan valuasi prima dan pola LTE untuk menghitung banyaknya faktor prima tertentu pada selisih atau jumlah pangkat dalam kondisi yang sesuai.</p>
@@ -1048,7 +977,6 @@
   <h4>Keterkaitan</h4><p>Valuasi dapat melengkapi kongruensi pada subbab A ketika persamaan memaksa pembagian oleh prima dengan pangkat tinggi. (Rujukan: TUM Lecture Notes (2025).)</p>
   <h4>Kesalahan umum</h4><p>Kesalahan spesifik ialah menerapkan LTE saat $p\mid ab$ atau mengira valuasi menentukan bilangan sepenuhnya; koreksinya adalah memeriksa hipotesis dan memisahkan informasi faktor prima dari faktor lainnya.</p>
   </details>
-
   <details>
   <summary><h3>C. Persamaan berbentuk aˣ - bʸ = c dengan faktorisasi aljabar</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini memanfaatkan identitas selisih pangkat ketika eksponen atau basis memiliki struktur yang memungkinkan persamaan difaktorkan menjadi faktor-faktor bilangan bulat.</p>
@@ -1062,7 +990,6 @@
   <h4>Keterkaitan</h4><p>Faktorisasi menghasilkan faktor yang dapat diuji melalui kongruensi pada subbab A atau valuasi pada subbab B. (Rujukan: TUM Lecture Notes (2025).)</p>
   <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyamakan selisih pangkat dengan selisih kuadrat tanpa memastikan eksponennya genap; koreksinya adalah menulis pangkat sebagai kuadrat terlebih dahulu dan hanya memakai identitas yang benar.</p>
   </details>
-
   <details>
   <summary><h3>D. Pembatasan eksponen melalui perbandingan ukuran pertumbuhan</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini membandingkan laju pertumbuhan pangkat dengan polinom atau fungsi sederhana untuk membatasi eksponen sebelum pemeriksaan kasus lebih rinci.</p>
@@ -1076,7 +1003,6 @@
   <h4>Keterkaitan</h4><p>Pembatasan eksponen dapat mengurangi banyaknya kasus yang perlu diuji dengan kongruensi pada subbab A atau faktorisasi pada subbab C. (Rujukan: TUM Lecture Notes (2025).)</p>
   <h4>Kesalahan umum</h4><p>Kesalahan spesifik ialah menyimpulkan tidak ada solusi hanya dari laju pertumbuhan asimtotik; koreksinya adalah menetapkan rentang monoton, memeriksa nilai batas, dan menangani nilai kecil satu per satu.</p>
   </details>
-
   <details>
   <summary><h3>E. Latihan menyelesaikan persamaan eksponensial berbilang kasus</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini merangkai simetri, pemisahan kasus, paritas, dan valuasi sederhana dalam penyelesaian persamaan eksponensial dengan eksponen bulat positif.</p>
@@ -1091,11 +1017,9 @@
   <h4>Kesalahan umum</h4><p>Kesalahan umum ialah hanya menguji beberapa pasangan kecil lalu menyatakan daftar solusi lengkap; koreksinya adalah mengurutkan eksponen, menutup setiap kasus secara aljabar, dan memverifikasi solusi yang tersisa.</p>
   </details>
 </details>
-
 <details>
 <summary><h2>Bab 15: Persamaan Catalan, Mihăilescu, dan Persamaan Tipe x² + c = yⁿ</h2></summary>
 <p><strong>Catatan:</strong> Bab ini membahas pangkat berurutan, beberapa persamaan Diophantine berderajat rendah, serta penggunaan kongruensi untuk menguji kemungkinan solusi. Pembahasan tidak menggantikan teori lengkap kurva eliptik atau bukti umum Teorema Mihăilescu; kesimpulan harus dibatasi pada asumsi dan kasus yang dinyatakan.</p>
-
   <details>
   <summary><h3>A. Mengenal konjektur Catalan tentang pangkat berurutan 8 dan 9</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini memperkenalkan pernyataan Catalan dan statusnya sebagai teorema, dengan pasangan $8$ dan $9$ sebagai contoh pangkat sempurna berurutan.</p>
@@ -1109,7 +1033,6 @@
   <h4>Keterkaitan</h4><p>Gagasan membandingkan pangkat sempurna ini menjadi latar bagi persamaan berderajat rendah pada Subbab B. (Rujukan: TUM Lecture Notes (2025).)</p>
   <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyebut $8$ dan $9$ sebagai satu-satunya pangkat sempurna berurutan tanpa syarat; teorema membatasi klaim pada pangkat lebih besar dari $1$.</p>
   </details>
-
   <details>
   <summary><h3>B. Analisis kasus ringan x² - y³ = ±1 atau pangkat rendah</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini menggunakan faktorisasi, paritas, dan pemeriksaan nilai kecil untuk menelaah persamaan $x^2-y^3=\pm1$ tanpa menganggap pemeriksaan terbatas sebagai bukti umum.</p>
@@ -1123,7 +1046,6 @@
   <h4>Keterkaitan</h4><p>Subbab ini menghubungkan pangkat berurutan pada Subbab A dengan bentuk kubik yang akan muncul dalam persamaan Mordell di Subbab C. (Rujukan: TUM Lecture Notes (2025).)</p>
   <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menganggap tidak ditemukannya solusi pada rentang uji terbatas sebagai bukti bahwa solusi tidak ada; bukti umum memerlukan argumen tambahan.</p>
   </details>
-
   <details>
   <summary><h3>C. Persamaan Mordell sederhana: y² = x³ + k dengan kongruensi</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini memperkenalkan persamaan Mordell dan memperagakan cara memakai residu kuadrat serta kubik untuk menguji nilai parameter $k$ tertentu.</p>
@@ -1137,7 +1059,6 @@
   <h4>Keterkaitan</h4><p>Penggunaan residu kuadrat dan kubik menjadi dasar latihan eliminasi pada Subbab E. (Rujukan: TUM Lecture Notes (2025).)</p>
   <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyimpulkan ada solusi hanya karena kongruensinya cocok; kecocokan modulo $p$ hanya syarat perlu, bukan syarat cukup.</p>
   </details>
-
   <details>
   <summary><h3>D. Batasan metode turun-tak-hingga pada kurva eliptik</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini menempatkan metode turun-tak-hingga sebagai alat pembuktian yang memerlukan konstruksi penurunan eksplisit, bukan sebagai prosedur otomatis untuk setiap persamaan eliptik.</p>
@@ -1151,7 +1072,6 @@
   <h4>Keterkaitan</h4><p>Pengujian kongruensi pada Subbab C dapat menjadi tahap awal, tetapi tidak menggantikan konstruksi penurunan yang dibutuhkan untuk bukti global. (Rujukan: TUM Lecture Notes (2025).)</p>
   <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyebut argumen sebagai turun-tak-hingga tanpa menunjukkan solusi baru yang lebih kecil dan tetap memenuhi semua syarat.</p>
   </details>
-
   <details>
   <summary><h3>E. Latihan menguji tidak adanya solusi untuk nilai k tertentu</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini melatih penyusunan pembuktian ketidakadaan solusi melalui residu modulo yang benar-benar menyingkirkan semua kemungkinan untuk nilai $k$ yang ditetapkan.</p>
@@ -1166,11 +1086,9 @@
   <h4>Kesalahan umum</h4><p>Kesalahan umum ialah mengubah kegagalan satu pasangan uji menjadi klaim tidak ada solusi; koreksinya adalah mengeliminasi semua kelas residu atau membuktikan klaim dengan metode lain.</p>
   </details>
 </details>
-
 <details>
 <summary><h2>Bab 16: Kesetaraan Turun-Tak-Hingga dengan Induksi Kuat</h2></summary>
 <p><strong>Catatan:</strong> Bab ini menunjukkan bagaimana argumen turun-tak-hingga dapat ditulis ulang sebagai induksi kuat melalui prinsip elemen terkecil pada bilangan asli. Pembahasan dibatasi pada penerjemahan struktur bukti dan dua contoh persamaan sederhana, bukan pada pembuktian teorema terakhir Fermat atau klasifikasi umum persamaan Diophantine.</p>
-
   <details>
   <summary><h3>A. Penerjemahan mekanis bukti turun ke bukti induksi kuat</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab ini ialah mengubah konstruksi solusi yang lebih kecil menjadi kontradiksi induksi kuat dengan ukuran solusi sebagai parameter.</p>
@@ -1184,7 +1102,6 @@
   <h4>Keterkaitan</h4><p>Gagasan ini menjadi jembatan ke prinsip elemen terkecil pada Subbab B dan digunakan kembali pada dua konversi di Subbab E. (Rujukan: Su et al.; Hardy &amp; Wright (1979).)</p>
   <h4>Kesalahan umum</h4><p>Kesalahan yang sering terjadi ialah menyebut solusi baru “lebih kecil” tanpa mendefinisikan ukurannya; koreksinya adalah menetapkan fungsi ukuran dan membuktikan ketaksamaan secara eksplisit.</p>
   </details>
-
   <details>
   <summary><h3>B. Prinsip elemen terkecil sebagai landasan bersama kedua metode</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini menjelaskan bahwa induksi kuat dan turun-tak-hingga sama-sama bertumpu pada tidak adanya rangkaian penurunan tak berujung di bilangan asli positif.</p>
@@ -1198,7 +1115,6 @@
   <h4>Keterkaitan</h4><p>Subbab A memberi bentuk algoritmis penerjemahan, sedangkan Subbab C membahas alasan memilih salah satu bentuk dalam penulisan. (Rujukan: Su et al.; Hardy &amp; Wright (1979).)</p>
   <h4>Kesalahan umum</h4><p>Memilih “solusi terkecil” tanpa memastikan himpunan ukuran tidak kosong dan berada di $\mathbb N_{&gt;0}$ membuat penerapan prinsip elemen terkecil tidak sah.</p>
   </details>
-
   <details>
   <summary><h3>C. Kapan gaya Fermat lebih komunikatif daripada induksi formal</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab ini ialah memilih gaya penyajian yang membuat sumber kontradiksi terlihat jelas tanpa mengorbankan ketelitian logis.</p>
@@ -1212,7 +1128,6 @@
   <h4>Keterkaitan</h4><p>Landasan logis kedua gaya dijelaskan pada Subbab B, sedangkan pengubahan bentuk secara lengkap dibahas pada Subbab A dan E. (Rujukan: Hardy &amp; Wright (1979).)</p>
   <h4>Kesalahan umum</h4><p>Menganggap ungkapan “turun tak hingga” sudah membuktikan kontradiksi tanpa menyebut ketakterhinggaan penurunan dalam bilangan asli; nyatakan bahwa setiap langkah memberi ukuran positif lebih kecil sehingga proses tak dapat berlanjut selamanya.</p>
   </details>
-
   <details>
   <summary><h3>D. Menghindari jebakan sirkularitas dalam perumusan hipotesis induksi</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini menyoroti bahaya merumuskan hipotesis induksi terlalu lemah atau memasukkan kesimpulan yang sedang dibuktikan ke dalam asumsi.</p>
@@ -1226,7 +1141,6 @@
   <h4>Keterkaitan</h4><p>Pemeriksaan kuantor dan ukuran di sini melengkapi prosedur penerjemahan Subbab A serta menghindarkan kekeliruan pada latihan Subbab E. (Rujukan: Su et al.; Hardy &amp; Wright (1979).)</p>
   <h4>Kesalahan umum</h4><p>Kesalahan spesifiknya ialah memakai kasus $P(n)$ sendiri saat konstruksi belum membuktikan penurunan ketat; koreksinya adalah menunjukkan $\mu'&lt;n$ sebelum merujuk hipotesis induksi.</p>
   </details>
-
   <details>
   <summary><h3>E. Latihan mengonversi dua bukti turun klasik ke format induksi</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini menyajikan dua konversi lengkap untuk persamaan bentuk kuadrat, dengan pernyataan induksi, kasus dasar, dan langkah turun yang dapat diperiksa.</p>
@@ -1241,11 +1155,9 @@
   <h4>Kesalahan umum</h4><p>Pada kasus $c=3$, menyimpulkan $3\mid n$ tanpa menyebut residu kuadrat modulo $3$ tidak cukup; tunjukkan bahwa $n^2\equiv0\pmod3$ memaksa $n\equiv0\pmod3$.</p>
   </details>
 </details>
-
 <details>
 <summary><h2>Bab 17: Diagnosis Kegagalan dan Kesalahan Umum Bukti Turun</h2></summary>
 <p><strong>Catatan:</strong> Bab ini mendiagnosis titik-titik rawan dalam argumen turun-tak-hingga, terutama ketika suatu konstruksi menghasilkan calon solusi baru atau ketika ukuran solusi diklaim mengecil. Pembahasan dibatasi pada pemeriksaan domain bilangan asli, ketegasan ketidaksamaan, keabsahan faktorisasi, kasus primitif dan kelipatan prima, serta audit logis; bab ini bukan bukti lengkap Teorema Terakhir Fermat.</p>
-
   <details>
   <summary><h3>A. Solusi baru bernilai nol atau negatif di luar bilangan asli</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini memeriksa bahwa setiap objek hasil konstruksi benar-benar memenuhi syarat positif yang ditetapkan untuk solusi dalam argumen turun.</p>
@@ -1259,7 +1171,6 @@
   <h4>Keterkaitan</h4><p>Pemeriksaan tanda ini menjadi syarat awal bagi pembuktian ketaksamaan tegas pada Subbab B dan audit menyeluruh pada Subbab E. (Rujukan: Jaggia (2013).)</p>
   <h4>Kesalahan umum</h4><p>Kesalahan yang harus dihindari ialah menyebut tupel dengan koordinat nol sebagai solusi positif; koreksinya adalah menyatakan domain secara eksplisit dan menyingkirkan atau menangani kasus batas itu sebelum meneruskan penurunan.</p>
   </details>
-
   <details>
   <summary><h3>B. Gagal membuktikan ketidaksamaan tegas (hanya memperoleh ≤)</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini membedakan penurunan ukuran yang benar-benar ketat dari sekadar tidak bertambahnya ukuran.</p>
@@ -1273,7 +1184,6 @@
   <h4>Keterkaitan</h4><p>Subbab ini melengkapi pemeriksaan domain pada Subbab A dan menyediakan tes inti bagi protokol audit mandiri di Subbab E. (Rujukan: Jaggia (2013).)</p>
   <h4>Kesalahan umum</h4><p>Kesalahan spesifiknya ialah mengganti $M'\le M$ dengan klaim $M'<M$ tanpa alasan; koreksinya adalah membuktikan selisih positif dan menangani semua kasus kesamaan.</p>
   </details>
-
   <details>
   <summary><h3>C. Mengasumsikan sifat faktorisasi tunggal tanpa dasar yang sah</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini mengingatkan bahwa langkah “faktor-faktornya harus sama” memerlukan teorema faktorisasi yang berlaku di struktur tempat perhitungan dilakukan.</p>
@@ -1287,7 +1197,6 @@
   <h4>Keterkaitan</h4><p>Perhatian terhadap faktorisasi ini penting ketika argumen Fermat berpindah dari bilangan bulat ke bilangan aljabar, sebagaimana pembahasan klasik teori bilangan dalam Ireland &amp; Rosen (1990) dan Hardy &amp; Wright (1979).</p>
   <h4>Kesalahan umum</h4><p>Kesalahan spesifiknya ialah menyimpulkan faktor-faktor harus berupa pangkat sempurna hanya dari kesamaan hasil kali; koreksinya adalah membuktikan relativitas prima dan menerapkan teorema faktorisasi yang berlaku di domain tersebut.</p>
   </details>
-
   <details>
   <summary><h3>D. Melompati kasus batas primitif dan kelipatan bilangan prima</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini mengharuskan pemisahan yang cermat antara solusi primitif, solusi yang memiliki faktor persekutuan, serta kasus ketika bilangan prima membagi beberapa variabel.</p>
@@ -1301,7 +1210,6 @@
   <h4>Keterkaitan</h4><p>Kasus batas pada subbab ini harus diperiksa setelah memastikan tanda pada Subbab A dan sebelum menerima ukuran turun pada Subbab B. (Rujukan: Jaggia (2013).)</p>
   <h4>Kesalahan umum</h4><p>Kesalahan spesifiknya ialah membagi semua variabel dengan faktor persekutuan atau prima tanpa memeriksa homogenitas dan keterbagian setiap suku; koreksinya adalah menghitung FPB, memeriksa derajat, lalu menelaah kongruensi per kasus.</p>
   </details>
-
   <details>
   <summary><h3>E. Protokol audit mandiri untuk menguji validitas bukti turun</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini menyusun pemeriksaan berurutan yang dapat diterapkan sebelum suatu argumen turun dinyatakan lengkap atau dipakai sebagai kontradiksi.</p>
@@ -1316,7 +1224,6 @@
   <h4>Kesalahan umum</h4><p>Kesalahan spesifiknya ialah menganggap satu ketaksamaan yang benar sudah menutup bukti; koreksinya adalah mengaudit secara terpisah keberadaan solusi baru, domain, persamaan, syarat faktorisasi, kasus batas, dan penurunan strict.</p>
   </details>
 </details>
-
 <details>
 <summary><h2>Bab 18: Aplikasi pada Geometri Diskrit dan Polinom Koefisien Bulat</h2></summary>
 <p><strong>Catatan:</strong> Bab ini memperlihatkan bagaimana model geometri dan persamaan berkoefisien bulat dapat menghasilkan kontradiksi melalui argumen turun-tak-hingga, dengan perhatian pada asumsi dan langkah aritmetis yang diperlukan. Pembahasan dibatasi pada segitiga siku-siku rasional berluas satu, segitiga sama sisi pada kisi persegi, keluarga polinom tertentu, dan satu persamaan simetris tiga variabel; tidak diklaim bahwa semua masalah geometri atau polinom memiliki metode turun yang sama.</p>
@@ -1386,11 +1293,9 @@
   <h4>Kesalahan umum</h4><p>Menyebut besaran baru “lebih kecil” tanpa menentukan ukuran positif yang dibandingkan tidak membuktikan turun; tetapkan fungsi $H$ dan verifikasi ketaksamaannya secara eksplisit.</p>
   </details>
 </details>
-
 <details>
 <summary><h2>Bab 19: Studi Kasus Sintesis dan Peta Lanjut Teorema Terakhir Fermat</h2></summary>
 <p><strong>Catatan:</strong> Bab ini menyatukan pemeriksaan aritmetika, reduksi persamaan, sejarah metode, dan hubungan Teorema Terakhir Fermat dengan kurva eliptik. Pembahasan kasus-kasus Diophantine di sini bersifat ilustratif: contoh dan syarat kongruensi tidak dengan sendirinya merupakan klasifikasi lengkap semua solusi.</p>
-
   <details>
   <summary><h3>A. Kajian kasus terpadu: persamaan 2x⁴ - y⁴ = z²</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab ini ialah memakai paritas, kongruensi, dan penskalaan untuk menguji solusi persamaan kuartik tanpa menganggap pemeriksaan lokal sebagai bukti klasifikasi lengkap.</p>
@@ -1404,7 +1309,6 @@
   <h4>Keterkaitan</h4><p>Pemeriksaan kongruensi dan reduksi ke solusi primitif melanjutkan teknik turun-tak-hingga yang dibahas pada bab-bab sebelumnya, sedangkan batas metode historis dirangkum pada Subbab C. (Rujukan: Ireland &amp; Rosen (1990).)</p>
   <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyimpulkan “tidak ada solusi” dari satu residu yang menyingkirkan kasus tertentu; koreksinya ialah menyatakan tepat kelas yang tersingkir dan tetap memeriksa kasus yang belum tercakup.</p>
   </details>
-
   <details>
   <summary><h3>B. Kajian kasus terpadu: persamaan x³ + 2y³ + 4z³ = 0</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab ini ialah menata pemeriksaan persamaan kubik diagonal dengan penskalaan, paritas, dan substitusi eksak, bukan mengklaim klasifikasi global tanpa pembuktian.</p>
@@ -1418,7 +1322,6 @@
   <h4>Keterkaitan</h4><p>Perhatian pada solusi primitif dan batas kesimpulan dari kongruensi menghubungkan kajian ini dengan turun-tak-hingga pada bagian terdahulu serta kerangka pemilihan metode di Subbab E. (Rujukan: Ireland &amp; Rosen (1990).)</p>
   <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyebut solusi trivial sebagai bukti adanya solusi taknol; koreksinya ialah membedakan kedua istilah itu dan memeriksa koordinat serta substitusi secara eksplisit.</p>
   </details>
-
   <details>
   <summary><h3>C. Ringkasan batas historis bukti Sophie Germain dan Kummer</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab ini ialah membatasi secara akurat jangkauan hasil Sophie Germain dan Kummer serta membedakannya dari pembuktian umum Teorema Terakhir Fermat.</p>
@@ -1432,7 +1335,6 @@
   <h4>Keterkaitan</h4><p>Hasil parsial ini menyediakan konteks bagi peralihan dari strategi aritmetika klasik ke pendekatan kurva eliptik dan modularitas pada Subbab D. (Rujukan: Hardy &amp; Wright (1979).)</p>
   <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyatakan Kummer membuktikan Teorema Terakhir Fermat untuk semua eksponen; koreksinya ialah membatasi klaimnya pada eksponen prima reguler.</p>
   </details>
-
   <details>
   <summary><h3>D. Posisi teorema Fermat dalam teori kurva eliptik dan Wiles (1994)</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab ini ialah menjelaskan rantai gagasan Frey–Ribet–Wiles dan membedakan pengumuman hasil tahun 1994 dari penyelesaian serta publikasi akhir.</p>
@@ -1446,7 +1348,6 @@
   <h4>Keterkaitan</h4><p>Peralihan dari faktorisasi dan kongruensi ke kurva eliptik menunjukkan mengapa metode penyelesaian harus dipilih sesuai struktur persamaan. (Rujukan: Ireland &amp; Rosen (1990).)</p>
   <h4>Kesalahan umum</h4><p>Kesalahan umum ialah menyebut bukti lengkap Wiles telah terbit pada 1994; koreksinya ialah menyebut pengumuman 1994 dan publikasi hasil yang diperbaiki bersama Taylor pada 1995.</p>
   </details>
-
   <details>
   <summary><h3>E. Sintesis kerangka keputusan memilih metode penyelesaian Diophantine</h3></summary>
   <p><strong>Catatan:</strong> Fokus subbab ini ialah menyediakan alur keputusan praktis untuk memilih metode berdasarkan bentuk persamaan, bukan menjanjikan bahwa satu teknik selalu menghasilkan klasifikasi.</p>
@@ -1461,6 +1362,5 @@
   <h4>Kesalahan umum</h4><p>Kesalahan umum ialah memilih metode hanya karena berhasil pada contoh serupa; koreksinya ialah mencocokkan setiap hipotesis teorema dengan persamaan, domain, dan jenis kesimpulan yang diperlukan.</p>
   </details>
 </details>
-
 <h2>Penutup</h2>
 <p>Seluruh 19 bab dan 98 subbab dalam cetak biru ini dirancang saling mengunci tanpa tumpang tindih dengan Buku 20–22 pada rumpun 05. Persamaan Diophantine. Setiap subbab memuat delapan label Brief kanonik berurutan, contoh numerik konkret dengan hasil akhir terverifikasi, serta rujukan bibliografis primer yang dapat ditelusuri.</p>
