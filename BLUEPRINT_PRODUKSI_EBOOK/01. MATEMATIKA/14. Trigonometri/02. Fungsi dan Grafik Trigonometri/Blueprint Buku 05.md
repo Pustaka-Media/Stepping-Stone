@@ -218,11 +218,11 @@
   <h4>Poin bahasan</h4>
   <p>Titik terminal berada pada salah satu dari empat kuadran apabila kedua koordinatnya bukan nol. Jika t bukan kelipatan π/2, titik terminal tidak berada pada sumbu koordinat dan kuadrannya dapat ditentukan dari posisi sudut dalam satu putaran. Interval kuadran berturut-turut adalah (0, π/2), (π/2, π), (π, 3π/2), dan (3π/2, 2π), dengan ujung-ujung interval berupa titik pada sumbu. Penentuan kuadran merupakan langkah penting dalam membaca tanda koordinat (Abramson, 2021).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kuadran I memiliki x lebih dari 0 dan y lebih dari 0; kuadran II memiliki x 0; kuadran III memiliki x 0 dan y kurang dari 0. Untuk t ∈ ℝ yang bukan kelipatan π/2, P(t) berada tepat pada satu kuadran.</p>
+  <p>Titik terminal P(t) = (x, y) pada lingkaran satuan memenuhi x² + y² = 1 dengan tanda koordinat per kuadran: kuadran I memiliki x &gt; 0 dan y &gt; 0 (0 &lt; t &lt; π/2 modulo 2π); kuadran II memiliki x &lt; 0 dan y &gt; 0 (π/2 &lt; t &lt; π modulo 2π); kuadran III memiliki x &lt; 0 dan y &lt; 0 (π &lt; t &lt; 3π/2 modulo 2π); kuadran IV memiliki x &gt; 0 dan y &lt; 0 (3π/2 &lt; t &lt; 2π modulo 2π). Untuk t = kπ/2 (k ∈ ℤ), titik terminal berada tepat pada sumbu koordinat sehingga tidak termasuk kuadran mana pun.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Reduksi sudut: pilih r ∈ [0, 2π) sehingga t − r = 2kπ untuk suatu k ∈ ℤ. Jika 0 kurang dari r kurang dari π/2, titik di kuadran I; jika π/2 kurang dari r kurang dari π, kuadran II; jika π kurang dari r kurang dari 3π/2, kuadran III; jika 3π/2 kurang dari r kurang dari 2π, kuadran IV. Jika r merupakan kelipatan π/2, titik berada pada sumbu, bukan dalam kuadran.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Tentukan kuadran untuk t = 11π/6. Karena 3π/2 0 dan y kurang dari 0. Latihan: Tentukan kuadran titik terminal untuk t = 5π/6.</p>
+  <p>Contoh: Tentukan kuadran titik terminal untuk t = 11π/6. Karena 3π/2 = 9π/6 &lt; 11π/6 &lt; 12π/6 = 2π, titik terminal P(11π/6) berada di kuadran IV (x &gt; 0 dan y &lt; 0). Latihan: Tentukan kuadran titik terminal untuk t = 17π/5 dengan terlebih dahulu mereduksi modulo 2π, lalu nyatakan tanda koordinat x dan y-nya.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan ini mengidentifikasi kuadran dan tanda koordinat, bukan menghitung nilai koordinat sudut istimewa. Untuk t yang merupakan kelipatan π/2, titik berada pada sumbu dan tidak diberi label kuadran.</p>
   <h4>Keterkaitan</h4>
@@ -396,7 +396,7 @@
   <h4>Poin bahasan</h4>
   <p>Pada sinar yang membentuk sudut lancip θ dengan sumbu x positif, titik P berkoordinat (x,y) dengan x lebih dari 0 dan y lebih dari 0. Jarak titik dari pusat, r = √(x² + y²), berperan sebagai sisi miring; x dan y masing-masing merupakan proyeksi pada sumbu x dan sumbu y. Dengan demikian, cos θ = x/r dan sin θ = y/r, sedangkan empat fungsi lainnya diperoleh sebagai hasil bagi atau kebalikan yang sesuai (Abramson, 2021).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk θ ∈ ℝ dengan 0 0, y lebih dari 0, r lebih dari 0. Definisi koordinatnya ialah cos θ = x/r, sin θ = y/r, tan θ = y/x, sec θ = r/x, csc θ = r/y, dan cot θ = x/y. Koordinat (x,y) dapat diskalakan dengan faktor positif tanpa mengubah θ maupun rasio.</p>
+  <p>Untuk θ ∈ ℝ dengan 0 &lt; θ &lt; π/2, sinar terminal berada di kuadran I dan setiap titik P(x, y) pada sinar terminal (selain titik asal) memenuhi x &gt; 0, y &gt; 0, dan r = √(x² + y²) &gt; 0. Sisi depan sudut θ adalah y, sisi samping adalah x, dan hipotenusa adalah r, sehingga sin θ = y/r, cos θ = x/r, tan θ = y/x, cot θ = x/y, sec θ = r/x, dan csc θ = r/y.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan x = r cos θ dan y = r sin θ, dengan r = √(x² + y²). Untuk menentukan rasio dari titik P, hitung r terlebih dahulu, lalu gunakan sin θ = y/r, cos θ = x/r, tan θ = y/x, csc θ = r/y, sec θ = r/x, dan cot θ = x/y.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -567,11 +567,11 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat menentukan domain 1/(sin t − c) dengan menyelesaikan persamaan sin t = c dan mengeluarkan solusinya. Pembaca dapat membedakan kasus ketika c berada dalam [−1, 1] dan ketika c berada di luar rentang sinus.</p>
   <h4>Poin bahasan</h4>
-  <p>Domain 1/(sin t − c) mencakup semua t ∈ ℝ yang membuat sin t − c ≠ 0. Jika −1 ≤ c ≤ 1, persamaan sin t = c mempunyai solusi real yang harus dikeluarkan; jika c 1, penyebut tidak pernah nol. Langkah yang sama berlaku untuk bentuk aljabar lain dengan memeriksa syarat setiap penyebut (Abramson, 2021).</p>
+  <p>Domain fungsi komposisi aljabar trigonometri berbentuk f(t) = 1/(sin t − c) diperoleh dengan mencari seluruh t ∈ ℝ yang memenuhi sin t ≠ c (Abramson, 2021). Karena rentang fungsi sinus adalah [−1, 1], jika −1 ≤ c ≤ 1 maka solusi persamaan sin t = c harus dikeluarkan dari ℝ; sebaliknya, jika c &lt; −1 atau c &gt; 1 (yakni |c| &gt; 1), penyebut sin t − c tidak pernah bernilai nol sehingga domain tetap seluruh ℝ. Pola yang sama berlaku untuk penyebut cos t − c dan dikombinasikan dengan irisan domain saat melibatkan tan, cot, sec, atau csc (Stewart dkk., 2016).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk c ∈ ℝ, fungsi f(t) = 1/(sin t − c) terdefinisi tepat ketika t ∈ ℝ dan sin t − c ≠ 0. Jadi Dom(f) = {t ∈ ℝ : sin t ≠ c}. Simbol ∈ menyatakan keanggotaan, ℝ menyatakan bilangan real, dan c adalah parameter real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tentukan Dom(f) dengan langkah berikut: tetapkan sin t − c ≠ 0; selesaikan persamaan sin t = c untuk mencari nilai yang harus dikeluarkan; tulis domain sebagai ℝ tanpa himpunan solusi tersebut. Jika c = 1/2, solusi terlarangnya adalah t = π/6 + 2kπ atau t = 5π/6 + 2kπ, dengan k ∈ ℤ. Jika c 1, Dom(f) = ℝ.</p>
+  <p>Untuk f(t) = 1/(sin t − c): tetapkan syarat sin t − c ≠ 0, ekuivalen sin t ≠ c. Jika −1 ≤ c ≤ 1, tentukan satu sudut utama α dengan sin α = c, lalu keluarkan t = α + 2kπ dan t = (π − α) + 2kπ dengan k ∈ ℤ. Jika c &lt; −1 atau c &gt; 1 (|c| &gt; 1), maka Dom(f) = ℝ.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk f(t) = 1/(sin t − 1/2), syarat penyebut tak nol memberi sin t ≠ 1/2. Solusi persamaan sin t = 1/2 adalah t = π/6 + 2kπ atau t = 5π/6 + 2kπ, dengan k ∈ ℤ; domainnya adalah ℝ tanpa semua solusi tersebut. Latihan: Tentukan domain g(t) = 1/(sin t − 2) dengan memeriksa apakah sin t = 2 mungkin terjadi.</p>
   <h4>Batas Cakupan</h4>
@@ -768,7 +768,7 @@
   <h4>Poin bahasan</h4>
   <p>Fungsi csc θ merupakan kebalikan dari sin θ, sec θ merupakan kebalikan dari cos θ, dan cot θ merupakan kebalikan dari tan θ. Kebalikan suatu bilangan tak nol memiliki tanda yang sama dengan bilangan tersebut, sehingga pasangan resiprokal mewarisi tanda yang identik. Syarat penyebut tak nol menentukan domain masing-masing fungsi (Stewart dkk., 2016).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk θ ∈ ℝ, csc θ = 1/sin θ jika sin θ ≠ 0, sec θ = 1/cos θ jika cos θ ≠ 0, dan cot θ = 1/tan θ jika tan θ ≠ 0. Domain csc mengecualikan θ = kπ, domain sec mengecualikan θ = π/2 + kπ, dan domain cot mengecualikan θ = π/2 + kπ, dengan k ∈ ℤ. Secara koordinat, csc θ = r/y, sec θ = r/x, dan cot θ = x/y pada domain masing-masing.</p>
+  <p>Pasangan fungsi resiprokal didefinisikan melalui csc θ = 1/sin θ (domain mengecualikan θ = kπ, k ∈ ℤ), sec θ = 1/cos θ (domain mengecualikan θ = π/2 + kπ, k ∈ ℤ), dan cot θ = cos θ / sin θ (domain mengecualikan θ = kπ, k ∈ ℤ). Perhatikan bahwa bentuk cot θ = 1/tan θ hanya berlaku ketika tan θ terdefinisi dan tan θ ≠ 0; pada θ = π/2 + kπ nilai tan θ tidak terdefinisi namun cot θ = 0 tetap terdefinisi. Untuk setiap nilai θ tempat kedua fungsi dalam satu pasangan terdefinisi, tanda keduanya selalu identik karena tanda 1/u sama dengan tanda u untuk setiap bilangan real u ≠ 0.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Tanda csc θ = tanda sin θ; tanda sec θ = tanda cos θ; tanda cot θ = tanda tan θ, selama fungsi terdefinisi. Untuk menentukan tanda fungsi resiprokal, tentukan kuadran, baca tanda fungsi pasangannya, lalu periksa bahwa penyebutnya tidak nol.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -1825,7 +1825,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>sec t = 1/cos t dan csc t = 1/sin t. Dalam satu periode, sec naik pada (0, π/2) ∪ (π/2, π) dan turun pada (π, 3π/2) ∪ (3π/2, 2π). Cosecan turun pada (0, π/2) ∪ (3π/2, 2π) dan naik pada (π/2, π) ∪ (π, 3π/2). Prosedur: tentukan kuadran, periksa tanda sinus atau kosinus, lalu gunakan perubahan resiprokal pada interval tersebut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: π/6 dan π/3 berada di kuadran I. Karena sec t naik di kuadran I, sec(π/6) csc(π/3). Latihan: Tentukan arah perubahan sec t dan csc t ketika t bertambah dari 5π/4 ke 4π/3.</p>
+  <p>Contoh: Bandingkan sec(π/6) dengan sec(π/3), serta csc(π/6) dengan csc(π/3). Karena π/6 &lt; π/3 berada di kuadran I tempat cos t turun dan positif, resiprokalnya sec t = 1/cos t naik sehingga sec(π/6) &lt; sec(π/3) (yaitu 2/√3 ≈ 1,155 &lt; 2). Sebaliknya, karena sin t naik dan positif di kuadran I, csc t = 1/sin t turun sehingga csc(π/6) &gt; csc(π/3) (yaitu 2 &gt; 2/√3 ≈ 1,155). Latihan: Tentukan apakah sec(5π/4) lebih besar atau lebih kecil dari sec(7π/6) dengan menelusuri tanda dan kemonotonan cos t di kuadran III.</p>
   <h4>Batas Cakupan</h4>
   <p>Analisis terbatas pada domain, rentang, dan kemonotonan lokal secan serta cosecan berdasarkan sifat resiprokal. Grafik dan transformasi fungsi tidak dibahas di sini.</p>
   <h4>Keterkaitan</h4>
@@ -1844,9 +1844,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Ambil t ∈ (0, π/2), yaitu sudut interior kuadran I. Pada interval tersebut sin t ∈ (0, 1), cos t ∈ (0, 1), dan tan t = sin t / cos t. Simbol tidak digunakan dalam notasi perbandingan teks; istilah lebih kecil dan lebih besar menyatakan urutan nilai real.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Untuk 0 cos t. Selain itu, tan t lebih dari sin t karena tan t − sin t = sin t(1 − cos t)/cos t lebih dari 0. Prosedur: bandingkan t dengan π/4 untuk sinus dan kosinus, lalu gunakan 0 kurang dari cos t kurang dari 1 untuk membandingkan tangen dengan sinus.</p>
+  <p>Pada kuadran I (0 &lt; t &lt; π/2): bandingkan sin t dan cos t menggunakan titik potong t = π/4 tempat sin(π/4) = cos(π/4). Untuk 0 &lt; t &lt; π/4 berlaku sin t &lt; cos t, sedangkan untuk π/4 &lt; t &lt; π/2 berlaku sin t &gt; cos t. Selain itu, karena 0 &lt; cos t &lt; 1 dan sin t &gt; 0 pada (0, π/2), berlaku tan t = sin t / cos t &gt; sin t.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Ambil t = π/6. Karena π/6 sin(π/6). Latihan: Untuk t = π/3, tentukan hubungan antara sin t dan cos t, lalu tentukan apakah tan t lebih besar daripada sin t.</p>
+  <p>Contoh: Urutkan sin(π/6), cos(π/6), dan tan(π/6) dari yang terkecil ke yang terbesar. Ambil t = π/6; karena 0 &lt; π/6 &lt; π/4, berlaku sin(π/6) &lt; cos(π/6) (0,5 &lt; 0,866). Selanjutnya tan(π/6) = 1/√3 ≈ 0,577 memenuhi sin(π/6) &lt; tan(π/6) &lt; cos(π/6) (0,5 &lt; 0,577 &lt; 0,866). Latihan: Untuk t = 2π/5 (sekitar 72°), urutkan sin t, cos t, dan tan t dari yang terkecil ke yang terbesar berdasarkan posisinya terhadap π/4 dan nilai 1.</p>
   <h4>Batas Cakupan</h4>
   <p>Perbandingan ini berlaku khusus di kuadran I dan tidak menetapkan urutan yang sama di semua kuadran. Nilai tepat fungsi pada sudut istimewa dibahas dalam Buku 03, sedangkan fungsi invers trigonometri dibahas dalam Buku 09.</p>
   <h4>Keterkaitan</h4>
@@ -2012,25 +2012,25 @@
   <p>Ketaksamaan sin t kurang dari t kurang dari tan t tidak berlaku tanpa syarat untuk semua bilangan real. Periksa dahulu bahwa t berada di kuadran pertama dan bahwa sudut diukur dalam radian.</p>
   </details>
   <details>
-  <summary><h3>C. Perbandingan nilai dua sudut dalam satu kuadran menggunakan sifat kemonotonan</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menggunakan arah kemonotonan setiap fungsi untuk membandingkan nilai pada dua sudut dalam kuadran yang sama. Domain pembandingan dibatasi pada bagian tiap kuadran tempat fungsi terkait terdefinisi.</p>
+  <summary><h3>C. Ketaksamaan lintas fungsi dan transformasi monoton pada interval terbuka</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini memperluas pembandingan sudut tunggal pada Bab 16 ke pembuktian ketaksamaan lintas fungsi dan rasio trigonometri pada interval terbuka menggunakan sifat monoton.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca dapat menentukan fungsi yang naik atau turun pada interval kuadran yang sesuai. Pembaca dapat menyimpulkan urutan nilai fungsi ketika dua argumen dibandingkan dalam interval tersebut.</p>
+  <p>Pembaca mampu menurunkan dan menguji ketaksamaan lintas fungsi (seperti tan u/u dibanding tan v/v atau sin u + cos v) dengan memadukan kemonotonan lokal dan batas aljabar pada interval terbuka.</p>
   <h4>Poin bahasan</h4>
-  <p>Pada kuadran I, sin t dan tan t naik, sedangkan cos t turun; pada kuadran II, sin t turun, cos t naik, dan tan t naik. Pada kuadran III, sin t naik, cos t turun, dan tan t naik; pada kuadran IV, sin t turun, cos t naik, dan tan t naik. Pernyataan ini berlaku pada interval terbuka tiap kuadran, sehingga titik tempat tan t tidak terdefinisi tidak disertakan (Lial dkk., 2021).</p>
+  <p>Setelah kemonotonan masing-masing fungsi pada kuadran I–IV ditetapkan pada Bab 16, subbab ini memfokuskan penerapannya pada perbandingan lintas fungsi serta uji ketaksamaan aljabar dua variabel u dan v pada interval terbuka (Stewart dkk., 2016). Bentuk yang dikaji meliputi ketaksamaan selisih sin u − cos v, batas rasio terhadap sin u atau cos v, dan perbandingan kombinasi linear dua fungsi berbeda (Young, 2020). Pendekatan dilakukan secara aljabar-geometris melalui definisi naik/turun murni dan kendala lingkaran satuan (Lial dkk., 2021).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Fungsi f naik pada suatu interval jika untuk setiap u dan v di interval itu, u f(v). Untuk pembandingan kuadran, digunakan interval (0, π/2), (π/2, π), (π, 3π/2), dan (3π/2, 2π), dengan tan t tidak terdefinisi saat cos t = 0.</p>
+  <p>Fungsi f dikatakan naik murni pada interval I jika untuk setiap u, v ∈ I dengan u &lt; v berlaku f(u) &lt; f(v), dan turun murni jika u &lt; v mengakibatkan f(u) &gt; f(v). Pada pembandingan lintas fungsi f dan g di interval I, ketaksamaan f(u) &lt; g(v) diuji dengan membandingkan batas atas f atau selisih f(u) − g(v) terhadap titik acuan bersama (misalnya t = π/4 tempat sin t = cos t).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Jika u f(v). Prosedur: tentukan kuadran u dan v; pilih fungsi; tentukan arah monoton pada interval itu; terapkan arah tersebut pada urutan argumen.</p>
+  <p>Prosedur uji ketaksamaan lintas fungsi: (1) pastikan kedua argumen u, v berada pada domain kontinu yang bebas asimptot; (2) jika memungkinkan, ubah salah satu fungsi ke bentuk kofungsi (misalnya cos v = sin(π/2 − v)) agar keduanya memakai fungsi yang sama; (3) terapkan sifat naik murni (u &lt; w mengakibatkan f(u) &lt; f(w)) atau turun murni (u &lt; w mengakibatkan f(u) &gt; f(w)) pada interval bersama tersebut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Ambil u = π/3 dan v = π/2 − 0,1; keduanya berada di kuadran I dan u cos v. Latihan: Jika u = 2π/3 dan v = 5π/6, bandingkan sin u dengan sin v, cos u dengan cos v, serta tan u dengan tan v.</p>
+  <p>Contoh: Tentukan mana yang lebih besar antara sin(π/5) dan cos(2π/5). Ubah ke kofungsi: cos(2π/5) = sin(π/2 − 2π/5) = sin(π/10). Karena 0 &lt; π/10 &lt; π/5 &lt; π/2 dan sinus naik murni di kuadran I, berlaku sin(π/10) &lt; sin(π/5), sehingga sin(π/5) &gt; cos(2π/5). Latihan: Gunakan identitas kofungsi untuk membandingkan tan(3π/10) dan cot(π/7) tanpa menghitung nilai desimalnya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Kemonotonan yang dinyatakan berlaku di dalam satu interval kuadran, bukan untuk argumen yang melintasi batas kuadran. Pembahasan ini tidak menggunakan grafik atau transformasi grafik, yang termasuk Buku 06–08.</p>
+  <p>Pembahasan berfokus pada reduksi kofungsi dan perbandingan aljabar lintas fungsi di kuadran I; pembandingan dasar dua sudut pada satu fungsi tunggal sudah dituntaskan pada Bab 16.</p>
   <h4>Keterkaitan</h4>
-  <p>Prasyaratnya ialah pembagian kuadran, tanda fungsi, dan perbandingan argumen pada interval. Sifat kemonotonan ini digunakan dalam ketaksamaan selisih pada Subbab D.</p>
+  <p>Mengembangkan sifat kemonotonan Bab 16 dan sifat kofungsi Bab 12 untuk mendukung pembuktian ketaksamaan Lipschitz pada subbab berikutnya.</p>
   <h4>Kesalahan umum</h4>
-  <p>Arah kemonotonan sinus tidak sama di semua kuadran; misalnya sinus naik di kuadran I tetapi turun di kuadran II. Identifikasi interval kuadran sebelum menyimpulkan urutan nilai.</p>
+  <p>Kesalahan umum ialah membandingkan dua fungsi berbeda tanpa menyamakan basis kofungsinya atau menerapkan identitas sin(π/2 − v) = cos v secara terbalik pada tanda sudut.</p>
   </details>
   <details>
   <summary><h3>D. Pembuktian ketaksamaan batas sederhana seperti |sin a − sin b| ≤ |a − b|</h3></summary>
@@ -2060,7 +2060,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca dapat menggunakan batas |sin t − t| ≤ t² ÷ 2 dan |cos t − 1| ≤ |t| untuk memperkirakan nilai serta galatnya. Pembaca dapat menentukan batas numerik yang dijamin untuk argumen kecil tertentu.</p>
   <h4>Poin bahasan</h4>
-  <p>Dari ketaksamaan selisih sinus, |sin t − t| = |sin t − sin 0 − t| ≤ t² ÷ 2 dapat diperoleh dengan mengintegralkan batas |cos u − 1| ≤ |u| pada selang dari 0 ke t. Dengan demikian, sin t dapat diperkirakan oleh t dengan galat paling besar t² ÷ 2. Ketaksamaan |cos t − 1| ≤ |t| memberikan pendekatan awal cos t oleh 1 dengan batas galat |t| (Abramson, 2021).</p>
+  <p>Untuk argumen radian kecil (|t| sangat kecil), fungsi trigonometri dapat diestimasi melalui aproksimasi linear sin t ≈ t, tan t ≈ t, dan cos t ≈ 1 − t²/2 (Stewart dkk., 2016). Batas galat 1 − cos t ≤ t²/2 dapat diturunkan secara aljabar elementer menggunakan identitas sudut paruh 1 − cos t = 2 sin²(t/2) bersama ketaksamaan geometri |sin(t/2)| ≤ |t/2|, sehingga 0 ≤ 1 − cos t ≤ 2(t/2)² = t²/2 tanpa memerlukan alat kalkulus (Lial dkk., 2021). Adapun batas galat yang lebih ketat |sin t − t| ≤ |t|³/6 dan bentuk |sin t − t| ≤ t²/2 dicatat sebagai batas galat operasional yang bukti formalnya kelak dipelajari pada kalkulus (Abramson, 2021).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk t ∈ ℝ yang dekat dengan 0 dan diukur dalam radian, pendekatan awal sinus ialah sin t ≈ t dan pendekatan awal kosinus ialah cos t ≈ 1. Galat pendekatan adalah nilai mutlak selisih antara nilai sebenarnya dan nilai pendekatan.</p>
   <h4>Rumus &amp; prosedur</h4>
