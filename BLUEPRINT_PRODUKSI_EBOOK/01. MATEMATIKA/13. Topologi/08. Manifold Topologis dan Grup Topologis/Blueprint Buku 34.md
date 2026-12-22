@@ -1,4319 +1,1291 @@
 <h1>Pengantar Manifold Topologis: Definisi, Manifold dengan Batas, dan Klasifikasi Satu-Dimensi</h1>
 
-<h2>Daftar Bab Buku 34</h2>
+<p><strong>Identitas Buku:</strong> Bidang 01. Matematika — Cabang 13. Topologi — Kelompok 08. Manifold Topologis dan Grup Topologis — Blueprint Buku 34 (18 bab, 91 subbab).</p>
 
-<p><strong>Batas Cakupan:</strong> definisi manifold topologis, manifold berbatas, klasifikasi satu-dimensi, dan sifat dasarnya; klasifikasi permukaan kompak dua-dimensi menjadi milik Buku 29, dan kelengkungan beserta geometri Riemann menjadi milik cabang Geometri Buku 22.</p>
+<p><strong>Batas Cakupan:</strong> definisi manifold topologis, manifold berbatas, klasifikasi satu-dimensi, dan sifat dasarnya; klasifikasi permukaan kompak dua-dimensi menjadi milik Buku 29, dan kelengkungan beserta geometri Riemann menjadi milik cabang Geometri.</p>
+
+<h2>Daftar Pustaka Utama</h2>
+<ul>
+<li>Gale, D. (1987). The classification of 1-manifolds: A take-home exam. <em>American Mathematical Monthly</em>, 94(2), 170–175.</li>
+<li>Guillemin, V., &amp; Pollack, A. (1974). <em>Differential Topology</em>. Prentice-Hall.</li>
+<li>Lee, J. M. (2011). <em>Introduction to Topological Manifolds</em> (Ed. 2). Springer.</li>
+<li>Milnor, J. W. (1965). <em>Topology from the Differentiable Viewpoint</em>. University Press of Virginia.</li>
+<li>Munkres, J. R. (1984). <em>Elements of Algebraic Topology</em>. Addison-Wesley.</li>
+<li>Steen, L. A., &amp; Seebach, J. A. (1995). <em>Counterexamples in Topology</em>. Dover Publications.</li>
+<li>Munkres, J. R. (2000). <em>Topology</em> (Ed. 2). Prentice Hall.</li>
+</ul>
+
+<h2>Daftar Bab Buku 34</h2>
 
 <details>
 <summary><h2>Bab 1: Gagasan manifold topologis</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pengantar Manifold Topologis: Definisi, Manifold dengan Batas, dan Klasifikasi Satu-Dimensi" (Bidang Matematika, cabang Topologi, kelompok 08. Manifold Topologis dan Grup Topologis). Isi bab bergerak melalui ruang yang lokal mirip ruang Euklides; Menyigi bagan persekitaran tiap titik; Menandai titik yang mirip cakram; Menakar keseragaman ukuran lokal. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan manifold topologis sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini memperkenalkan manifold topologis berdimensi n sebagai ruang yang di sekitar setiap titiknya tampak persis seperti ruang Euclidean ℝⁿ, ditambah dua syarat global (Hausdorff dan second-countable).</p>
   <details>
-  <summary><h3>A. Ruang yang lokal mirip ruang Euklides</h3></summary>
-
+  <summary><h3>A. Intuisi &#x27;lokal datar, global melengkung&#x27;</h3></summary>
+  <p><strong>Catatan:</strong> Unit 1.1 — A. Intuisi &#x27;lokal datar, global melengkung&#x27;.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ruang yang lokal mirip ruang Euklides secara tepat dalam rangkaian gagasan manifold topologis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok ruang yang lokal mirip ruang Euklides tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok ruang yang lokal mirip ruang Euklides dalam gagasan manifold topologis</li>
-    <li>Kerangka: himpunan terbuka-tertutup, interior, closure, dan titik limit; dimensi hitung terkait: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah ruang yang lokal mirip ruang Euklides, dibaca persis dalam pakem cabang Topologi: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Pembaca dikenalkan pada kosakata pokoknya — ruang yang lokal mirip ruang Euklides — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan manifold topologis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks ruang yang lokal mirip ruang Euklides.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada ruang yang lokal mirip ruang Euklides, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan manifold topologis yang memuat ruang yang lokal mirip ruang Euklides: diketahui dan ditanyakan ditulis lebih dulu, pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga diterapkan pada ruang yang lokal mirip ruang Euklides baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada ruang yang lokal mirip ruang Euklides diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada ruang yang lokal mirip ruang Euklides, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan manifold topologis dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menyigi bagan persekitaran tiap titik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ruang yang lokal mirip ruang Euklides meletakkan bekal bagi seluruh rangkaian gagasan manifold topologis. Ke depan, hasilnya diteruskan ke "Menyigi bagan persekitaran tiap titik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem metrik ekuivalen kuat lawan ekuivalen topologis dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memahami mengapa bumi (bola S²) terasa seperti bidang datar di sekitar pengamat meskipun bentuk globalnya melengkung tertutup.</p>
+  <h4>Poin bahasan</h4><p>Analogi bola bumi dan peta atlas; perbedaan sifat lokal vs global.</p>
+  <h4>Definisi &amp; notasi</h4><p>Manifold topologis berdimensi n adalah ruang topologi Hausdorff, terhitung kedua (second-countable), dan bersifat lokal Euclidean berdimensi n (Lee, 2011, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa selalu dua lapis: (1) lokal — apakah setiap titik punya lingkungan terbuka homeomorfik ke bola terbuka ℝⁿ; (2) global — apakah T₂ dan second-countable.</p>
+  <h4>Contoh &amp; latihan</h4><p>Lingkaran S¹ secara lokal mirip garis ℝ (bukan melingkar!), dan torus T² secara lokal mirip bidang ℝ² (seperti peta permainan layar menyambung!), namun global keduanya bukan ℝ maupun ℝ². Latihan: Sebutkan satu sifat global yang membedakan S¹ dari ℝ meskipun keduanya lokal 1-dimensi.</p>
+  <h4>Batas Cakupan</h4><p>Klasifikasi permukaan kompak 2D menjadi milik Buku 29, dan geometri Riemann menjadi milik cabang Geometri.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan sifat lokal-metrisabel dan homologi lokal dari Buku 18 dan Buku 32–33.</p>
+  <h4>Kesalahan umum</h4><p>Mengira ruang yang lokal Euclidean harus berwujud halus tanpa sudut (kubus berongga tetap manifold topologis!).</p>
   </details>
-
   <details>
-  <summary><h3>B. Menyigi bagan persekitaran tiap titik</h3></summary>
-
+  <summary><h3>B. Definisi resmi sifat lokal Euclidean berdimensi n</h3></summary>
+  <p><strong>Catatan:</strong> Unit 1.2 — B. Definisi resmi sifat lokal Euclidean berdimensi n.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyigi bagan persekitaran tiap titik secara tepat dalam rangkaian gagasan manifold topologis. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyigi bagan persekitaran tiap titik dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyigi bagan persekitaran tiap titik dalam gagasan manifold topologis</li>
-    <li>Kerangka: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen; kerangka kerja terkait: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyigi bagan persekitaran tiap titik, dibaca persis dalam pakem cabang Topologi: himpunan terbuka-tertutup, interior, closure, dan titik limit. Pembaca dikenalkan pada kosakata pokoknya — menyigi bagan persekitaran tiap titik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan manifold topologis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Banach kontraksi titik tetap dan Baire kategori. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyigi bagan persekitaran tiap titik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyigi bagan persekitaran tiap titik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan manifold topologis yang memuat menyigi bagan persekitaran tiap titik: diketahui dan ditanyakan ditulis lebih dulu, pakem metrik ekuivalen kuat lawan ekuivalen topologis diterapkan pada menyigi bagan persekitaran tiap titik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyigi bagan persekitaran tiap titik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyigi bagan persekitaran tiap titik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan manifold topologis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Ruang yang lokal mirip ruang Euklides") dan subbab berikutnya ("Menandai titik yang mirip cakram") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ruang yang lokal mirip ruang Euklides" sebagai bekal masuk; tanpa bekal itu, menyigi bagan persekitaran tiap titik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menandai titik yang mirip cakram", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menyatakan secara presisi bahwa setiap titik p ∈ M memiliki lingkungan terbuka U yang homeomorfik terhadap himpunan terbuka V ⊆ ℝⁿ (atau bola terbuka Bⁿ).</p>
+  <h4>Poin bahasan</h4><p>Homeomorfisma φ: U → V ⊆ ℝⁿ; ekuivalensi V terbuka di ℝⁿ vs bola terbuka Bⁿ vs seluruh ℝⁿ.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ruang topologi M bersifat lokal Euclidean berdimensi n jika setiap p ∈ M mempunyai lingkungan terbuka U yang homeomorfik ke suatu subhimpunan terbuka V di ℝⁿ (Lee, 2011, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk tiap p ∈ M, tunjukkan (1) U terbuka memuat p; (2) φ: U → V bijektif kontinu dengan invers kontinu; (3) V terbuka di ℝⁿ (dengan satu dimensi n tetap).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada lingkaran S¹ ⊂ ℝ², titik kutub utara (0, 1) mempunyai lingkungan U = {(x, y) ∈ S¹ : y positif} yang homeomorfik ke (−1, 1) ⊂ ℝ lewat proyeksi (x, y) ↦ x! Latihan: Tuliskan rumus homeomorfisma invers φ⁻¹: (−1, 1) → U tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Berlaku pada topologi sembarang tanpa struktur diferensial.</p>
+  <h4>Keterkaitan</h4><p>Menjadi syarat pertama dan paling ikonik dalam definisi manifold.</p>
+  <h4>Kesalahan umum</h4><p>Menulis φ: U → ℝⁿ tanpa mensyaratkan bahwa citra V terbuka (atau lupa mengecek kekontinuan invers φ⁻¹).</p>
   </details>
-
   <details>
-  <summary><h3>C. Menandai titik yang mirip cakram</h3></summary>
-
+  <summary><h3>C. Mengapa satu dimensi n harus sama di seluruh komponen</h3></summary>
+  <p><strong>Catatan:</strong> Unit 1.3 — C. Mengapa satu dimensi n harus sama di seluruh komponen.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menandai titik yang mirip cakram secara tepat dalam rangkaian gagasan manifold topologis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menandai titik yang mirip cakram tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menandai titik yang mirip cakram dalam gagasan manifold topologis</li>
-    <li>Kerangka: metrik ekuivalen kuat lawan ekuivalen topologis; dimensi hitung terkait: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menandai titik yang mirip cakram sebagaimana dirumuskan pakem cabang Topologi: Banach kontraksi titik tetap dan Baire kategori. Istilah penyusunnya — menandai titik yang mirip cakram — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan manifold topologis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menandai titik yang mirip cakram diringkas oleh pakem cabang berikut: metrik ekuivalen kuat lawan ekuivalen topologis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menandai titik yang mirip cakram pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menandai titik yang mirip cakram dari awal sampai akhir: rumusan soal, penerapan pakem himpunan terbuka-tertutup, interior, closure, dan titik limit pada menandai titik yang mirip cakram, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menandai titik yang mirip cakram yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menandai titik yang mirip cakram dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan manifold topologis. Ruang subbab sebelumnya ("Menyigi bagan persekitaran tiap titik") dan subbab berikutnya ("Menakar keseragaman ukuran lokal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyigi bagan persekitaran tiap titik" sebagai bekal masuk; tanpa bekal itu, menandai titik yang mirip cakram kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menakar keseragaman ukuran lokal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem homologi singular rantai-batas-siklus dan karakteristik Euler; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menandai titik yang mirip cakram sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mengetahui bahwa jika ruang bersifat lokal ℝⁿ pada satu bagian dan lokal ℝᵐ (m ≠ n) pada bagian lain, ia bukan manifold murni.</p>
+  <h4>Poin bahasan</h4><p>Dimensi tetap n; contoh gagal: bola S² menempel satu segmen 1D; invariansi dimensi dari Buku 32.</p>
+  <h4>Definisi &amp; notasi</h4><p>Berdasarkan invariansi dimensi (H_k(ℝⁿ, ℝⁿ \ {0}) = ℤ hanya di k = n), sebuah manifold terhubung memiliki satu bilangan bulat tunggal n sebagai dimensinya (Munkres, 2000, Bab 5, §36).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ambil satu titik di tiap bagian ruang; pastikan seluruh titik memiliki lingkungan homeomorfik ke ℝⁿ dengan angka n yang sama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Gabungan bola S² yang ditempeli sebuah antena garis [0, 1] bukan manifold karena titik pada bola punya lingkungan ℝ², sedangkan titik pada antena punya lingkungan ℝ¹! Latihan: Bagaimana status gabungan lepas S¹ ⊔ S² (tak terhubung, dimensi berbeda)?</p>
+  <h4>Batas Cakupan</h4><p>Beberapa penulis mengizinkan komponen berbeda berdimensi berbeda, namun standar Lee/Munkres menuntut satu n tetap.</p>
+  <h4>Keterkaitan</h4><p>Menggunakan langsung hasil invariansi dimensi Buku 32 Bab 6.B.</p>
+  <h4>Kesalahan umum</h4><p>Mengira gabungan S² ∪ [0, 1] bisa disebut manifold 2-dimensi karena bagian terbesarnya 2-dimensi.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menakar keseragaman ukuran lokal</h3></summary>
-
+  <summary><h3>D. Peran singkat dua syarat global: Hausdorff dan second-countable</h3></summary>
+  <p><strong>Catatan:</strong> Unit 1.4 — D. Peran singkat dua syarat global: Hausdorff dan second-countable.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menakar keseragaman ukuran lokal secara tepat dalam rangkaian gagasan manifold topologis. Pada akhir subbab, pembaca sanggup membedakan menakar keseragaman ukuran lokal dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan manifold topologis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menakar keseragaman ukuran lokal dalam gagasan manifold topologis</li>
-    <li>Kerangka: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; kerangka kerja terkait: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menakar keseragaman ukuran lokal, dibaca persis dalam pakem cabang Topologi: metrik ekuivalen kuat lawan ekuivalen topologis. Istilah penyusunnya — menakar keseragaman ukuran lokal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan manifold topologis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menakar keseragaman ukuran lokal.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menakar keseragaman ukuran lokal, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan manifold topologis yang memuat menakar keseragaman ukuran lokal: diketahui dan ditanyakan ditulis lebih dulu, pakem Banach kontraksi titik tetap dan Baire kategori diterapkan pada menakar keseragaman ukuran lokal baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menakar keseragaman ukuran lokal diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menakar keseragaman ukuran lokal, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan manifold topologis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menandai titik yang mirip cakram") dan subbab berikutnya ("Menyimpulkan syarat dasar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menandai titik yang mirip cakram" sebagai bekal masuk; tanpa bekal itu, menakar keseragaman ukuran lokal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan syarat dasar", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem homologi singular rantai-batas-siklus dan karakteristik Euler dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mengingat mengapa definisi manifold tidak cukup hanya dengan lokal Euclidean (mencegah garis dua titik asal dan garis panjang).</p>
+  <h4>Poin bahasan</h4><p>T₂ menolak garis dua titik asal; second-countable menolak garis panjang; akibat metrisabel &amp; parakompak.</p>
+  <h4>Definisi &amp; notasi</h4><p>Penambahan syarat Hausdorff dan second-countable menjamin setiap manifold topologis bersifat metrisabel dan parakompak menurut teorema Urysohn maupun Smirnov (Lee, 2011, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tandai dua pos jaga: cek T₂ (cegah percabangan limit ganda) dan cek basis terhitung (cegah ukuran ruang terlalu raksasa seperti garis panjang).</p>
+  <h4>Contoh &amp; latihan</h4><p>Garis dengan dua titik asal memenuhi lokal ℝ¹ dan second-countable tetapi gagal T₂; garis panjang memenuhi lokal ℝ¹ dan T₂ tetapi gagal second-countable! Latihan: Sebutkan satu sifat bagus yang otomatis dimiliki manifold berkat gabungan lokal Euclidean + T₂ + second-countable.</p>
+  <h4>Batas Cakupan</h4><p>Detail penuh sifat T₂ dan second-countable dibahas pada Bab 9 dan Bab 10.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Buku 18 (metrisasi) langsung ke Buku 34.</p>
+  <h4>Kesalahan umum</h4><p>Menghapus syarat Hausdorff atau second-countable ketika menyatakan definisi manifold.</p>
   </details>
-
   <details>
-  <summary><h3>E. Menyimpulkan syarat dasar</h3></summary>
-
+  <summary><h3>E. Latihan mengenali apakah empat ruang sederhana adalah manifold</h3></summary>
+  <p><strong>Catatan:</strong> Unit 1.5 — E. Latihan mengenali apakah empat ruang sederhana adalah manifold.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan syarat dasar secara tepat dalam rangkaian gagasan manifold topologis. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan syarat dasar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan manifold topologis.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan syarat dasar dalam gagasan manifold topologis</li>
-    <li>Kerangka: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding; dimensi hitung terkait: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan syarat dasar, dibaca persis dalam pakem cabang Topologi: metrik ekuivalen kuat lawan ekuivalen topologis. Istilah penyusunnya — menyimpulkan syarat dasar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan manifold topologis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan syarat dasar.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan syarat dasar, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan manifold topologis yang memuat menyimpulkan syarat dasar: diketahui dan ditanyakan ditulis lebih dulu, pakem Banach kontraksi titik tetap dan Baire kategori diterapkan pada menyimpulkan syarat dasar baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan syarat dasar diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan syarat dasar, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan manifold topologis. Ruang subbab sebelumnya ("Menakar keseragaman ukuran lokal") dan subbab berikutnya ("Menakar lipatan di tepi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menakar keseragaman ukuran lokal" sebagai bekal masuk; tanpa bekal itu, menyimpulkan syarat dasar kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menakar lipatan di tepi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menguji cepat empat objek geometris akrab: parabola y = x², huruf T, bola pejal D² (tanpa tepi vs bertutup), dan kubus berongga.</p>
+  <h4>Poin bahasan</h4><p>Parabola (Ya, 1D); huruf T (Tidak, titik cabang); cakram terbuka (Ya, 2D); kubus berongga (Ya, 2D).</p>
+  <h4>Definisi &amp; notasi</h4><p>Sifat manifold topologis adalah invarian homeomorfisma, sehingga kubus berongga yang homeomorfik ke bola S² tetap merupakan manifold 2-dimensi (Lee, 2011, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk tiap objek, cari apakah ada titik &#x27;mencurigakan&#x27; (persimpangan, sudut, atau tepi), lalu uji apakah lingkungannya homeomorfik ke bola terbuka ℝⁿ.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada kubus berongga, titik sudut sekalipun memiliki lingkungan yang dapat diratakan secara homeomorfik menjadi bidang terbuka ℝ²! Sebaliknya pada huruf T, titik tengah bercabang tiga tidak homeomorfik ke ℝ¹. Latihan: Tentukan status manifold bagi grafik huruf V (y = |x|) di ℝ².</p>
+  <h4>Batas Cakupan</h4><p>Latihan intuisi visual pembuka.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan latihan lokal Euclidean Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Menolak grafik y = |x| atau kubus berongga sebagai manifold topologis hanya karena memiliki titik sudut tajam.</p>
   </details>
-
   <details>
-  <summary><h3>F. Menakar lipatan di tepi</h3></summary>
-
+  <summary><h3>F. Batas cakupan terhadap Buku 29 dan Geometri Riemann</h3></summary>
+  <p><strong>Catatan:</strong> Unit 1.6 — F. Batas cakupan terhadap Buku 29 dan Geometri Riemann.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menakar lipatan di tepi secara tepat dalam rangkaian gagasan manifold topologis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menakar lipatan di tepi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menakar lipatan di tepi dalam gagasan manifold topologis</li>
-    <li>Kerangka: terhubung lawan terhubung jalur: kurva sinus topolog pemisah; kerangka kerja terkait: terhubung lawan terhubung jalur: kurva sinus topolog pemisah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menakar lipatan di tepi, dibaca persis dalam pakem cabang Topologi: metrik ekuivalen kuat lawan ekuivalen topologis. Unsur istilah yang menyusunnya (menakar lipatan di tepi) diurai lebih dulu, sebab kekeliruan pada gagasan manifold topologis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: terhubung lawan terhubung jalur: kurva sinus topolog pemisah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menakar lipatan di tepi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menakar lipatan di tepi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan manifold topologis yang memuat menakar lipatan di tepi: diketahui dan ditanyakan ditulis lebih dulu, pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga diterapkan pada menakar lipatan di tepi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menakar lipatan di tepi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menakar lipatan di tepi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan manifold topologis. Ruang subbab sebelumnya ("Menyimpulkan syarat dasar") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan syarat dasar" sebagai bekal masuk; tanpa bekal itu, menakar lipatan di tepi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gagasan manifold topologis untuk dipakai pada bab berikutnya, "Peta lokal dan atlas". Pada peta cabang Topologi, pokok ini bertumpu pada pakem Banach kontraksi titik tetap dan Baire kategori dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menegaskan batas peran Buku 34 (definisi manifold, batas, klasifikasi 1D) terhadap Buku 29 (klasifikasi permukaan 2D) dan geometri diferensial/Riemann.</p>
+  <h4>Poin bahasan</h4><p>Buku 34: manifold topologis, batas, atlas, klasifikasi 1D; Buku 29: klasifikasi permukaan 2D; Geometri: kelengkungan Riemann.</p>
+  <h4>Definisi &amp; notasi</h4><p>Manifold topologis hanya membutuhkan peta transisi kontinu (homeomorfisma); syarat keterdiferensialan (smooth) dan kelengkungan berada di geometri diferensial (Lee, 2011, Bab 1–2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika soal hanya menanyakan apakah ruang lokal Euclidean / berbatas / 1D → Buku 34; bila menanyakan genus dan klasifikasi permukaan kompak → Buku 29; bila menanyakan metrik tensor/kelengkungan → Geometri.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: membuktikan lingkaran S¹ dan garis ℝ adalah satu-satunya 1-manifold terhubung tanpa batas masuk Buku 34; menghitung kelengkungan Gauss bola S² masuk Geometri diferensial. Latihan: Klasifikasikan mana yang termasuk Buku 34: (a) definisi atlas kontinu, (b) pembuktian bahwa Σ_g mengklasifikasi semua permukaan orientabel kompak.</p>
+  <h4>Batas Cakupan</h4><p>Penjaga batas cakupan lintas buku.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 1 menautkan Buku 33 → 34.</p>
+  <h4>Kesalahan umum</h4><p>Menambahkan syarat &#x27;peta transisi harus C^∞&#x27; ke dalam definisi manifold topologis.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 2: Peta lokal dan atlas</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pengantar Manifold Topologis: Definisi, Manifold dengan Batas, dan Klasifikasi Satu-Dimensi" (Bidang Matematika, cabang Topologi, kelompok 08. Manifold Topologis dan Grup Topologis). Isi bab bergerak melalui menyigi satu bagan koordinat; Menandai daerah berlaku bagan; Memeriksa kesesuaian dua bagan yang menumpuk; Menyusun berkas atlas. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta lokal dan atlas sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini memformalkan konsep peta koordinat lokal (chart), fungsi transisi antar dua peta yang tumpang tindih, serta atlas yang meliputi seluruh manifold.</p>
   <details>
-  <summary><h3>A. Menyigi satu bagan koordinat</h3></summary>
-
+  <summary><h3>A. Definisi peta koordinat (chart) (U, φ)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 2.1 — A. Definisi peta koordinat (chart) (U, φ).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyigi satu bagan koordinat secara tepat dalam rangkaian peta lokal dan atlas. Pada akhir subbab, pembaca sanggup membedakan menyigi satu bagan koordinat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam peta lokal dan atlas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyigi satu bagan koordinat dalam peta lokal dan atlas</li>
-    <li>Kerangka: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan; dimensi hitung terkait: terhubung lawan terhubung jalur: kurva sinus topolog pemisah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyigi satu bagan koordinat dipahami mengikuti pakem cabang Topologi — basis-subbasis, diskrit-kofinit, subruang-produk-kuosien. Istilah penyusunnya — menyigi satu bagan koordinat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta lokal dan atlas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyigi satu bagan koordinat bertumpu pada pakem cabang ini: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyigi satu bagan koordinat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta lokal dan atlas diambil kasus yang memuat menyigi satu bagan koordinat, lalu menyigi satu bagan koordinat dikerjakan mengikuti pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyigi satu bagan koordinat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyigi satu bagan koordinat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta lokal dan atlas. Ruang subbab berikutnya ("Menandai daerah berlaku bagan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menyigi satu bagan koordinat meletakkan bekal bagi seluruh rangkaian peta lokal dan atlas. Ke depan, hasilnya diteruskan ke "Menandai daerah berlaku bagan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan peta lokal dan atlas dengan pakem homologi singular rantai-batas-siklus dan karakteristik Euler; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyigi satu bagan koordinat, kekeliruan khas pembaca adalah tertukar antara menyigi satu bagan koordinat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memahami pasangan (U, φ) sebagai &#x27;lembar peta&#x27; yang memberi koordinat (x₁, ..., x_n) ∈ ℝⁿ pada setiap titik p ∈ U.</p>
+  <h4>Poin bahasan</h4><p>Domain peta U terbuka di M; citra φ(U) terbuka di ℝⁿ; fungsi koordinat x_i = π_i ∘ φ.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sebuah peta koordinat (coordinate chart) pada M adalah pasangan (U, φ) di mana U ⊆ M terbuka dan φ: U → φ(U) ⊆ ℝⁿ adalah homeomorfisma onto himpunan terbuka di ℝⁿ (Lee, 2011, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk membangun satu peta: pilih subruang terbuka U ⊆ M, tuliskan rumus koordinat φ(p) = (x₁(p), ..., x_n(p)), buktikan φ kontinu, bijektif ke V terbuka, dan tulis invers φ⁻¹ yang kontinu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada S¹, peta belahan atas U_N = {(x, y) ∈ S¹ : y positif} memakai φ_N(x, y) = x ∈ (−1, 1) dengan invers φ_N⁻¹(x) = (x, √(1 − x²)) yang jelas kontinu! Latihan: Tuliskan tiga peta terbuka lain (U_S, U_E, U_W) yang melengkapi liputan S¹.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menuntut keterdiferensialan φ.</p>
+  <h4>Keterkaitan</h4><p>Bahan baku langsung untuk atlas (Bab 2.C).</p>
+  <h4>Kesalahan umum</h4><p>Memilih U berupa himpunan tertutup (seperti belahan bola tertutup termasuk ekuator) sebagai domain peta koordinat.</p>
   </details>
-
   <details>
-  <summary><h3>B. Menandai daerah berlaku bagan</h3></summary>
-
+  <summary><h3>B. Peta transisi φ_β ∘ φ_α⁻¹ pada daerah tumpang tindih</h3></summary>
+  <p><strong>Catatan:</strong> Unit 2.2 — B. Peta transisi φ_β ∘ φ_α⁻¹ pada daerah tumpang tindih.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menandai daerah berlaku bagan secara tepat dalam rangkaian peta lokal dan atlas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menandai daerah berlaku bagan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menandai daerah berlaku bagan dalam peta lokal dan atlas</li>
-    <li>Kerangka: separasi T0-T4, Urysohn, dan pemanjangan Tietze; kerangka kerja terkait: terhubung lawan terhubung jalur: kurva sinus topolog pemisah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menandai daerah berlaku bagan sebagaimana dirumuskan pakem cabang Topologi: terhubung lawan terhubung jalur: kurva sinus topolog pemisah. Unsur istilah yang menyusunnya (menandai daerah berlaku bagan) diurai lebih dulu, sebab kekeliruan pada peta lokal dan atlas umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menandai daerah berlaku bagan diringkas oleh pakem cabang berikut: homologi singular rantai-batas-siklus dan karakteristik Euler. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menandai daerah berlaku bagan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menandai daerah berlaku bagan dari awal sampai akhir: rumusan soal, penerapan pakem himpunan terbuka-tertutup, interior, closure, dan titik limit pada menandai daerah berlaku bagan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menandai daerah berlaku bagan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menandai daerah berlaku bagan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta lokal dan atlas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyigi satu bagan koordinat") dan subbab berikutnya ("Memeriksa kesesuaian dua bagan yang menumpuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyigi satu bagan koordinat" sebagai bekal masuk; tanpa bekal itu, menandai daerah berlaku bagan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kesesuaian dua bagan yang menumpuk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menandai daerah berlaku bagan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menghitung rumus perubahan koordinat saat dua lembar peta (U_α, φ_α) dan (U_β, φ_β) saling bertumpang tindih di U_α ∩ U_β.</p>
+  <h4>Poin bahasan</h4><p>Domain φ_α(U_α ∩ U_β) terbuka di ℝⁿ; citra φ_β(U_α ∩ U_β); homeomorfisma transisi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada dua peta yang tumpang tindih, fungsi transisi τ_{βα} = φ_β ∘ φ_α⁻¹: φ_α(U_α ∩ U_β) → φ_β(U_α ∩ U_β) merupakan homeomorfisma antar dua himpunan terbuka di ℝⁿ (Lee, 2011, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: Cari irisan U_α ∩ U_β. Langkah 2: Tentukan citra φ_α(U_α ∩ U_β). Langkah 3: Substitusikan φ_α⁻¹ ke dalam rumus φ_β.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada S¹ dengan U_N (y positif, φ_N(x, y) = x) dan U_E (x positif, φ_E(x, y) = y): irisannya adalah kuadran I; φ_N(U_N ∩ U_E) = (0, 1); dan peta transisinya adalah τ(x) = φ_E(x, √(1 − x²)) = √(1 − x²) dari (0, 1) ke (0, 1)! Latihan: Hitung peta transisi antara dua proyeksi stereografis S² (utara dan selatan).</p>
+  <h4>Batas Cakupan</h4><p>Pada manifold topologis, peta transisi cukup kontinu (homeomorfisma).</p>
+  <h4>Keterkaitan</h4><p>Menjadi fondasi bagi definisi manifold diferensial di jenjang lanjut.</p>
+  <h4>Kesalahan umum</h4><p>Salah menulis urutan komposisi peta transisi atau salah menentukan domainnya di M alih-alih di ℝⁿ.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa kesesuaian dua bagan yang menumpuk</h3></summary>
-
+  <summary><h3>C. Definisi atlas sebagai koleksi peta yang meliput M</h3></summary>
+  <p><strong>Catatan:</strong> Unit 2.3 — C. Definisi atlas sebagai koleksi peta yang meliput M.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kesesuaian dua bagan yang menumpuk secara tepat dalam rangkaian peta lokal dan atlas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa kesesuaian dua bagan yang menumpuk — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kesesuaian dua bagan yang menumpuk dalam peta lokal dan atlas</li>
-    <li>Kerangka: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; dimensi hitung terkait: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa kesesuaian dua bagan yang menumpuk sebagaimana dirumuskan pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Pembaca dikenalkan pada kosakata pokoknya — memeriksa kesesuaian dua bagan yang menumpuk — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta lokal dan atlas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa kesesuaian dua bagan yang menumpuk diringkas oleh pakem cabang berikut: separasi T0-T4, Urysohn, dan pemanjangan Tietze. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa kesesuaian dua bagan yang menumpuk pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa kesesuaian dua bagan yang menumpuk dari awal sampai akhir: rumusan soal, penerapan pakem himpunan terbuka-tertutup, interior, closure, dan titik limit pada memeriksa kesesuaian dua bagan yang menumpuk, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa kesesuaian dua bagan yang menumpuk yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa kesesuaian dua bagan yang menumpuk dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini peta lokal dan atlas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menandai daerah berlaku bagan") dan subbab berikutnya ("Menyusun berkas atlas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menandai daerah berlaku bagan" sebagai bekal masuk; tanpa bekal itu, memeriksa kesesuaian dua bagan yang menumpuk kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun berkas atlas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa kesesuaian dua bagan yang menumpuk sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menyusun koleksi {(U_α, φ_α)} sehingga ⋃_α U_α = M, serta memahami atlas minimal pada Sⁿ.</p>
+  <h4>Poin bahasan</h4><p>Liputan penuh M = ⋃ U_α; atlas 2 peta stereografis untuk Sⁿ vs atlas 2n + 2 proyeksi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sebuah atlas pada manifold M adalah koleksi peta koordinat 𝒜 = {(U_α, φ_α)} sedemikian sehingga gabungan seluruh domain U_α menutupi M sepenuhnya (Lee, 2011, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk membuktikan M memiliki atlas: tampilkan satu daftar eksplisit {(U_α, φ_α)} lalu periksa bahwa tidak ada satu pun titik M yang terlewat dari ⋃ U_α.</p>
+  <h4>Contoh &amp; latihan</h4><p>Proyeksi stereografis dari kutub utara N dan kutub selatan S memberi atlas super ringkas hanya 2 peta untuk seluruh Sⁿ (U₁ = Sⁿ \ {N} dan U₂ = Sⁿ \ {S})! Bandingkan dengan proyeksi koordinat yang butuh 2n + 2 peta! Latihan: Mengapa lingkaran S¹ tidak mungkin ditutupi hanya oleh satu peta tunggal (atlas beranggota 1)?</p>
+  <h4>Batas Cakupan</h4><p>Berlaku pada sembarang dimensi n ≥ 1.</p>
+  <h4>Keterkaitan</h4><p>Diterapkan pada contoh Bab 4 dan Bab 5.</p>
+  <h4>Kesalahan umum</h4><p>Mengira sebuah manifold kompak boleh memiliki atlas beranggota 1 (sebenarnya citra terbuka ℝⁿ tidak pernah kompak!).</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyusun berkas atlas</h3></summary>
-
+  <summary><h3>D. Mengapa peta transisi stereografis pada S¹ berbentuk x ↦ 1/x</h3></summary>
+  <p><strong>Catatan:</strong> Unit 2.4 — D. Mengapa peta transisi stereografis pada S¹ berbentuk x ↦ 1/x.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun berkas atlas secara tepat dalam rangkaian peta lokal dan atlas. Pada akhir subbab, pembaca sanggup membedakan menyusun berkas atlas dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam peta lokal dan atlas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun berkas atlas dalam peta lokal dan atlas</li>
-    <li>Kerangka: Banach kontraksi titik tetap dan Baire kategori; kerangka kerja terkait: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyusun berkas atlas dipahami mengikuti pakem cabang Topologi — grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Istilah penyusunnya — menyusun berkas atlas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta lokal dan atlas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyusun berkas atlas bertumpu pada pakem cabang ini: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyusun berkas atlas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi peta lokal dan atlas diambil kasus yang memuat menyusun berkas atlas, lalu menyusun berkas atlas dikerjakan mengikuti pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyusun berkas atlas dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyusun berkas atlas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta lokal dan atlas. Ruang subbab sebelumnya ("Memeriksa kesesuaian dua bagan yang menumpuk") dan subbab berikutnya ("Mencatat bekas lipatan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa kesesuaian dua bagan yang menumpuk" sebagai bekal masuk; tanpa bekal itu, menyusun berkas atlas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat bekas lipatan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan peta lokal dan atlas dengan pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyusun berkas atlas, kekeliruan khas pembaca adalah tertukar antara menyusun berkas atlas dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menghitung secara eksplisit rumus proyeksi stereografis S¹ → ℝ dari utara dan selatan lalu memverifikasi sifat inversnya.</p>
+  <h4>Poin bahasan</h4><p>φ_N(x, y) = x/(1 − y); φ_S(x, y) = x/(1 + y); komposisi φ_S ∘ φ_N⁻¹(u) = 1/u.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada lingkaran S¹ dengan proyeksi stereografis dari kutub utara dan selatan, peta transisi pada ℝ \ {0} tepat berupa invers u ↦ 1/u (Guillemin dan Pollack, 1974, Bab 1, §1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan persamaan garis melalui (0, 1) dan (x, y) memotong sumbu y = 0 untuk φ_N(x, y) = x/(1 − y), lalu kalikan φ_N · φ_S = x²/(1 − y²) = 1!</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari x² + y² = 1 diperoleh x² = 1 − y², sehingga φ_N(x, y) · φ_S(x, y) = x²/(1 − y²) = 1 → langsung menghasilkan φ_S ∘ φ_N⁻¹(u) = 1/u untuk semua u ∈ ℝ \ {0}! Latihan: Buktikan bahwa pada bola S², peta transisi stereografis adalah u ↦ u / ‖u‖² pada ℝ² \ {0}.</p>
+  <h4>Batas Cakupan</h4><p>Salah satu perhitungan transisi paling indah dan penting dalam matematika.</p>
+  <h4>Keterkaitan</h4><p>Menjadi standar acuan pada Bab 4 dan Bab 5.</p>
+  <h4>Kesalahan umum</h4><p>Lupa membuang titik u = 0 dari domain peta transisi u ↦ 1/u.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat bekas lipatan</h3></summary>
-
+  <summary><h3>E. Latihan membangun atlas minimal pada silinder dan torus</h3></summary>
+  <p><strong>Catatan:</strong> Unit 2.5 — E. Latihan membangun atlas minimal pada silinder dan torus.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat bekas lipatan secara tepat dalam rangkaian peta lokal dan atlas. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat bekas lipatan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat bekas lipatan dalam peta lokal dan atlas</li>
-    <li>Kerangka: Peano pengisi ruang dan Weierstrass tak-terdiferensial; dimensi hitung terkait: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat bekas lipatan, dibaca persis dalam pakem cabang Topologi: homologi singular rantai-batas-siklus dan karakteristik Euler. Istilah penyusunnya — mencatat bekas lipatan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta lokal dan atlas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Banach kontraksi titik tetap dan Baire kategori. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat bekas lipatan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat bekas lipatan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta lokal dan atlas yang memuat mencatat bekas lipatan: diketahui dan ditanyakan ditulis lebih dulu, pakem metrik ekuivalen kuat lawan ekuivalen topologis diterapkan pada mencatat bekas lipatan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat bekas lipatan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat bekas lipatan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta lokal dan atlas. Ruang subbab sebelumnya ("Menyusun berkas atlas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun berkas atlas" sebagai bekal masuk; tanpa bekal itu, mencatat bekas lipatan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta lokal dan atlas untuk dipakai pada bab berikutnya, "Manifold dengan batas". Pada peta cabang Topologi, pokok ini bertumpu pada pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menyusun atlas eksplisit beranggota 2 peta untuk silinder S¹ × ℝ dan 4 peta untuk torus T² = S¹ × S¹.</p>
+  <h4>Poin bahasan</h4><p>Produk peta (U_α × V_β, φ_α × ψ_β); jumlah peta produk = |𝒜₁| × |𝒜₂|.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika 𝒜₁ atlas pada M₁ dan 𝒜₂ atlas pada M₂, maka koleksi peta produk {(U × V, φ × ψ)} membentuk atlas bagi manifold produk M₁ × M₂ (Lee, 2011, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ambil atlas 2 peta stereografis pada tiap faktor S¹ lalu bentuk pasangan produk Cartesiannya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Silinder S¹ × ℝ cukup 2 peta: (U_N × ℝ, φ_N × id) dan (U_S × ℝ, φ_S × id). Torus T² = S¹ × S¹ cukup 2 × 2 = 4 peta! Latihan: Tuliskan jumlah peta produk minimal untuk membangun atlas pada T³ = S¹ × S¹ × S¹ dan S² × S¹.</p>
+  <h4>Batas Cakupan</h4><p>Teknik konstruksi atlas cepat untuk manifold produk.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan Bab 5 (contoh manifold 2D).</p>
+  <h4>Kesalahan umum</h4><p>Mengira torus T² bisa ditutupi hanya dengan 2 peta produk.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 3: Manifold dengan batas</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pengantar Manifold Topologis: Definisi, Manifold dengan Batas, dan Klasifikasi Satu-Dimensi" (Bidang Matematika, cabang Topologi, kelompok 08. Manifold Topologis dan Grup Topologis). Isi bab bergerak melalui menandai titik tepi; Memisahkan titik dalam dan titik tepi; Menyigi bagan setengah cakram; Menakar perilaku di tepi. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan manifold dengan batas sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini memperluas definisi manifold agar mencakup ruang yang memiliki tepi rapi seperti selang tertutup [0, 1], cakram tertutup D², dan pita Möbius menggunakan setengah ruang tertutup ℍⁿ.</p>
   <details>
-  <summary><h3>A. Menandai titik tepi</h3></summary>
-
+  <summary><h3>A. Mengenal setengah ruang tertutup ℍⁿ = {x ∈ ℝⁿ : x_n ≥ 0}</h3></summary>
+  <p><strong>Catatan:</strong> Unit 3.1 — A. Mengenal setengah ruang tertutup ℍⁿ = {x ∈ ℝⁿ : x_n ≥ 0}.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menandai titik tepi secara tepat dalam rangkaian manifold dengan batas. Pada akhir subbab, pembaca sanggup membedakan menandai titik tepi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam manifold dengan batas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menandai titik tepi dalam manifold dengan batas</li>
-    <li>Kerangka: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen; dimensi hitung terkait: separasi T0-T4, Urysohn, dan pemanjangan Tietze</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menandai titik tepi dipahami mengikuti pakem cabang Topologi — himpunan terbuka-tertutup, interior, closure, dan titik limit. Pembaca dikenalkan pada kosakata pokoknya — menandai titik tepi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di manifold dengan batas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menandai titik tepi bertumpu pada pakem cabang ini: Banach kontraksi titik tetap dan Baire kategori. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menandai titik tepi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi manifold dengan batas diambil kasus yang memuat menandai titik tepi, lalu menandai titik tepi dikerjakan mengikuti pakem homologi singular rantai-batas-siklus dan karakteristik Euler sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menandai titik tepi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menandai titik tepi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini manifold dengan batas dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memisahkan titik dalam dan titik tepi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menandai titik tepi meletakkan bekal bagi seluruh rangkaian manifold dengan batas. Ke depan, hasilnya diteruskan ke "Memisahkan titik dalam dan titik tepi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan manifold dengan batas dengan pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mendefinisikan setengah ruang atas tertutup ℍⁿ dan topologi subruangnya sebagai model lokal baru bagi titik-titik batas.</p>
+  <h4>Poin bahasan</h4><p>ℍⁿ; titik dalam (x_n positif); titik batas ∂ℍⁿ (x_n = 0); lingkungan terbuka relatif.</p>
+  <h4>Definisi &amp; notasi</h4><p>Setengah ruang tertutup berdimensi n adalah ℍⁿ = {(x₁, ..., x_n) ∈ ℝⁿ : x_n ≥ 0} dengan topologi subruang dari ℝⁿ; batasnya adalah ∂ℍⁿ = {x ∈ ℍⁿ : x_n = 0} (Lee, 2011, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bedakan dua jenis lingkungan terbuka di ℍⁿ: bola terbuka penuh (untuk titik x_n positif) dan setengah bola terbuka yang menyertakan alas datarnya (untuk titik x_n = 0).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada ℍ¹ = [0, ∞), himpunan [0, 1) adalah lingkungan terbuka relatif dari titik batas 0; pada ℍ², setengah cakram {(x, y) : x² + y² kurang dari 1, y ≥ 0} adalah lingkungan terbuka relatif dari titik (0, 0). Latihan: Jelaskan mengapa ℍⁿ bukan subhimpunan terbuka di dalam ℝⁿ.</p>
+  <h4>Batas Cakupan</h4><p>Dasar dari seluruh teori manifold berbatas.</p>
+  <h4>Keterkaitan</h4><p>Memungkinkan ruang seperti [0, 1] dan D² masuk dalam kategori manifold berbatas.</p>
+  <h4>Kesalahan umum</h4><p>Menyebut [0, 1) tertutup di ℍ¹ karena ujung kirinya memakai tanda siku.</p>
   </details>
-
   <details>
-  <summary><h3>B. Memisahkan titik dalam dan titik tepi</h3></summary>
-
+  <summary><h3>B. Definisi manifold berbatas (interior dan batas ∂M)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 3.2 — B. Definisi manifold berbatas (interior dan batas ∂M).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memisahkan titik dalam dan titik tepi secara tepat dalam rangkaian manifold dengan batas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memisahkan titik dalam tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memisahkan titik dalam dalam manifold dengan batas</li>
-    <li>Pokok titik tepi pada subbab ini</li>
-    <li>Kerangka: homologi singular rantai-batas-siklus dan karakteristik Euler; kerangka kerja terkait: separasi T0-T4, Urysohn, dan pemanjangan Tietze</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memisahkan titik dalam dan titik tepi sebagaimana dirumuskan pakem cabang Topologi: himpunan terbuka-tertutup, interior, closure, dan titik limit. Istilah penyusunnya — memisahkan titik dalam; titik tepi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam manifold dengan batas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memisahkan titik dalam dan titik tepi diringkas oleh pakem cabang berikut: Banach kontraksi titik tetap dan Baire kategori. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memisahkan titik dalam dan titik tepi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memisahkan titik dalam dari awal sampai akhir: rumusan soal, penerapan pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze pada memisahkan titik dalam dan titik tepi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memisahkan titik dalam yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memisahkan titik dalam dan titik tepi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini manifold dengan batas dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menandai titik tepi") dan subbab berikutnya ("Menyigi bagan setengah cakram") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menandai titik tepi" sebagai bekal masuk; tanpa bekal itu, memisahkan titik dalam dan titik tepi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyigi bagan setengah cakram", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem metrik ekuivalen kuat lawan ekuivalen topologis; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memisahkan titik dalam dan titik tepi sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Membedakan secara tegas titik interior (peta ke terbuka di ℝⁿ) dari titik batas (peta ke terbuka di ℍⁿ dengan φ(p) ∈ ∂ℍⁿ).</p>
+  <h4>Poin bahasan</h4><p>Titik interior vs titik batas; notasi ∂M; sifat Invariansi Batas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Manifold topologis berbatas berdimensi n adalah ruang Hausdorff second-countable di mana setiap titik punya lingkungan terbuka homeomorfik ke terbuka di ℝⁿ atau terbuka di ℍⁿ (Lee, 2011, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Klasifikasikan setiap titik p ∈ M: bila ada peta dengan φ(p) di int(ℍⁿ) maka p ∈ int(M); bila φ(p) ∈ ∂ℍⁿ maka p ∈ ∂M.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada cakram tertutup D² = {x² + y² ≤ 1}: setiap titik dengan x² + y² kurang dari 1 adalah titik interior; setiap titik pada lingkaran tepi x² + y² = 1 adalah titik batas sehingga ∂D² = S¹! Latihan: Tentukan int(M) dan ∂M bagi silinder tertutup S¹ × [0, 1].</p>
+  <h4>Batas Cakupan</h4><p>Tidak ada satu titik pun yang dapat menjadi titik interior sekaligus titik batas (Invariansi Batas).</p>
+  <h4>Keterkaitan</h4><p>Menggunakan hasil homologi lokal Buku 32 Bab 6.E.</p>
+  <h4>Kesalahan umum</h4><p>Mengira batas manifold ∂M sama dengan batas topologis ruang M di dalam ruang ambient ℝᵏ.</p>
   </details>
-
   <details>
-  <summary><h3>C. Menyigi bagan setengah cakram</h3></summary>
-
+  <summary><h3>C. Mengapa batas ∂M tidak mungkin bertemu int(M) (Invariansi Batas)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 3.3 — C. Mengapa batas ∂M tidak mungkin bertemu int(M) (Invariansi Batas).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyigi bagan setengah cakram secara tepat dalam rangkaian manifold dengan batas. Pada akhir subbab, pembaca sanggup membedakan menyigi bagan setengah cakram dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam manifold dengan batas.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyigi bagan setengah cakram dalam manifold dengan batas</li>
-    <li>Kerangka: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga; dimensi hitung terkait: separasi T0-T4, Urysohn, dan pemanjangan Tietze</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyigi bagan setengah cakram, dibaca persis dalam pakem cabang Topologi: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Pembaca dikenalkan pada kosakata pokoknya — menyigi bagan setengah cakram — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di manifold dengan batas, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyigi bagan setengah cakram.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyigi bagan setengah cakram, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang manifold dengan batas yang memuat menyigi bagan setengah cakram: diketahui dan ditanyakan ditulis lebih dulu, pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah diterapkan pada menyigi bagan setengah cakram baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyigi bagan setengah cakram diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyigi bagan setengah cakram, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam manifold dengan batas. Ruang subbab sebelumnya ("Memisahkan titik dalam dan titik tepi") dan subbab berikutnya ("Menakar perilaku di tepi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memisahkan titik dalam dan titik tepi" sebagai bekal masuk; tanpa bekal itu, menyigi bagan setengah cakram kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menakar perilaku di tepi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem homologi singular rantai-batas-siklus dan karakteristik Euler dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan secara singkat mengapa sebuah titik tidak bisa dipetakan ke int(ℍⁿ) oleh satu peta dan ke ∂ℍⁿ oleh peta lain.</p>
+  <h4>Poin bahasan</h4><p>H_k(ℝⁿ, ℝⁿ \ {0}) = ℤ (k = n) vs H_k(ℍⁿ, ℍⁿ \ {0}) = 0 (semua k); peran homologi lokal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Berdasarkan homologi lokal dari Buku 32, himpunan titik interior dan titik batas pada manifold berbatas selalu saling lepas (int(M) ∩ ∂M = ∅) (Lee, 2011, Bab 2; Munkres, 1984, Bab 3, §31).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Andaikan ada p yang punya peta ke 0 ∈ ℝⁿ sekaligus peta ke 0 ∈ ∂ℍⁿ; ini menginduksi isomorfisma ℤ = H_n(ℝⁿ, ℝⁿ \ {0}) ≅ H_n(ℍⁿ, ℍⁿ \ {0}) = 0 — kontradiksi!</p>
+  <h4>Contoh &amp; latihan</h4><p>Sifat ini memastikan lingkaran tepi ∂D² = S¹ bersifat intrinsik dan pasti dipetakan ke tepi oleh setiap homeomorfisma D² → D²! Latihan: Jelaskan mengapa pada n = 1, hal yang sama dapat dibuktikan tanpa homologi (memakai keterhubungan saat titik p dibuang!).</p>
+  <h4>Batas Cakupan</h4><p>Memperlihatkan mengapa homologi lokal sangat berguna bagi manifold.</p>
+  <h4>Keterkaitan</h4><p>Mengikat erat Buku 32 Bab 6.E ke Buku 34.</p>
+  <h4>Kesalahan umum</h4><p>Mengira titik batas ditentukan oleh pilihan peta koordinat tertentu (bukan sifat intrinsik ruang).</p>
   </details>
-
   <details>
-  <summary><h3>D. Menakar perilaku di tepi</h3></summary>
-
+  <summary><h3>D. Sifat penting: batas ∂M adalah manifold tanpa batas berdimensi n − 1</h3></summary>
+  <p><strong>Catatan:</strong> Unit 3.4 — D. Sifat penting: batas ∂M adalah manifold tanpa batas berdimensi n − 1.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menakar perilaku di tepi secara tepat dalam rangkaian manifold dengan batas. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menakar perilaku di tepi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menakar perilaku di tepi dalam manifold dengan batas</li>
-    <li>Kerangka: himpunan terbuka-tertutup, interior, closure, dan titik limit; kerangka kerja terkait: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menakar perilaku di tepi sebagaimana dirumuskan pakem cabang Topologi: homologi singular rantai-batas-siklus dan karakteristik Euler. Istilah penyusunnya — menakar perilaku di tepi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam manifold dengan batas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menakar perilaku di tepi diringkas oleh pakem cabang berikut: metrik ekuivalen kuat lawan ekuivalen topologis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menakar perilaku di tepi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menakar perilaku di tepi dari awal sampai akhir: rumusan soal, penerapan pakem grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen pada menakar perilaku di tepi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menakar perilaku di tepi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menakar perilaku di tepi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam manifold dengan batas. Ruang subbab sebelumnya ("Menyigi bagan setengah cakram") dan subbab berikutnya ("Menyimpulkan status berbatas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyigi bagan setengah cakram" sebagai bekal masuk; tanpa bekal itu, menakar perilaku di tepi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan status berbatas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menakar perilaku di tepi sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Melihat bahwa membatasi peta batas ke ∂ℍⁿ ≅ ℝ^{n−1} otomatis menjadikan ∂M sebuah manifold tanpa batas berdimensi n − 1.</p>
+  <h4>Poin bahasan</h4><p>∂(∂M) = ∅; ∂D² = S¹ (1D tanpa batas); ∂(S¹ × [0, 1]) = S¹ ⊔ S¹.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika M adalah manifold berbatas berdimensi n, maka batasnya ∂M merupakan manifold (tanpa batas) berdimensi n − 1 tertutup di dalam M (Lee, 2011, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ambil setiap peta batas (U, φ) pada M, batasi domainnya ke U ∩ ∂M dan citranya ke φ(U) ∩ ∂ℍⁿ ≅ terbuka di ℝ^{n−1}.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada pita Möbius M (manifold 2D berbatas): batasnya ∂M adalah tepat satu lingkaran S¹ (manifold 1D tanpa batas!). Pada bola pejal D³ (3D berbatas): batasnya ∂D³ = S² (2D tanpa batas!). Latihan: Tentukan batas dari ruang produk [0, 1] × [0, 1] (persegi tertutup) dan periksa status sudutnya.</p>
+  <h4>Batas Cakupan</h4><p>Sifat dasar yang digunakan juga pada Teorema Stokes di kalkulus manifold.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan contoh 2D di Bab 5 dengan klasifikasi 1D di Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Menulis ∂D² = [0, 1] atau lupa bahwa ∂(∂M) selalu kosong.</p>
   </details>
-
   <details>
-  <summary><h3>E. Menyimpulkan status berbatas</h3></summary>
-
+  <summary><h3>E. Latihan menentukan ∂M pada empat ruang berbatas</h3></summary>
+  <p><strong>Catatan:</strong> Unit 3.5 — E. Latihan menentukan ∂M pada empat ruang berbatas.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan status berbatas secara tepat dalam rangkaian manifold dengan batas. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan status berbatas dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan status berbatas dalam manifold dengan batas</li>
-    <li>Kerangka: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen; dimensi hitung terkait: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan status berbatas dipahami mengikuti pakem cabang Topologi — terhubung lawan terhubung jalur: kurva sinus topolog pemisah. Istilah penyusunnya — menyimpulkan status berbatas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam manifold dengan batas. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan status berbatas bertumpu pada pakem cabang ini: metrik ekuivalen kuat lawan ekuivalen topologis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan status berbatas dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi manifold dengan batas diambil kasus yang memuat menyimpulkan status berbatas, lalu menyimpulkan status berbatas dikerjakan mengikuti pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan status berbatas dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan status berbatas harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam manifold dengan batas. Ruang subbab sebelumnya ("Menakar perilaku di tepi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menakar perilaku di tepi" sebagai bekal masuk; tanpa bekal itu, menyimpulkan status berbatas kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal manifold dengan batas untuk dipakai pada bab berikutnya, "Contoh manifold dimensi satu". Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan manifold dengan batas dengan pakem Banach kontraksi titik tetap dan Baire kategori; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengidentifikasi dimensi, int(M), dan ∂M untuk [0, 1), S¹ × [0, 1], setengah bola utara tertutup, dan kubus pejal [0, 1]³.</p>
+  <h4>Poin bahasan</h4><p>Cek titik tepi; cek titik sudut kubus pejal (tetap homeomorfik ke ℍ³!).</p>
+  <h4>Definisi &amp; notasi</h4><p>Sebuah kubus pejal [0, 1]³ homeomorfik terhadap bola pejal D³ sehingga merupakan manifold topologis 3-dimensi berbatas dengan batas homeomorfik ke S² (Lee, 2011, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk tiap ruang, sebut (1) dimensi n; (2) apakah punya batas; (3) ruang yang homeomorfik ke ∂M.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kunci: [0, 1) → n=1, ∂={0}; S¹ × [0, 1] → n=2, ∂=S¹ ⊔ S¹; setengah bola tertutup → n=2, ∂=S¹; kubus pejal [0, 1]³ → n=3, ∂≅S²! Latihan: Tentukan ∂M untuk manifold 1D yang merupakan gabungan lepas [0, 1] ⊔ [0, ∞) ⊔ S¹.</p>
+  <h4>Batas Cakupan</h4><p>Latihan pengenalan batas manifold.</p>
+  <h4>Keterkaitan</h4><p>Mempersiapkan Bab 4–6.</p>
+  <h4>Kesalahan umum</h4><p>Menolak persegi tertutup [0, 1]² sebagai manifold berbatas 2D karena adanya 4 titik sudut.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 4: Contoh manifold dimensi satu</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pengantar Manifold Topologis: Definisi, Manifold dengan Batas, dan Klasifikasi Satu-Dimensi" (Bidang Matematika, cabang Topologi, kelompok 08. Manifold Topologis dan Grup Topologis). Isi bab bergerak melalui menyigi lingkaran sebagai bagan; Menyigi selang terbuka sebagai bagan; Menandai ujung selang; Menakar lipatan tiap titik. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh manifold dimensi satu sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini mendaftarkan seluruh contoh utama 1-manifold topologis — tanpa batas maupun dengan batas — sebagai persiapan langsung menuju klasifikasi penuh Bab 6.</p>
   <details>
-  <summary><h3>A. Menyigi lingkaran sebagai bagan</h3></summary>
-
+  <summary><h3>A. Garis real ℝ dan selang terbuka (a, b)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 4.1 — A. Garis real ℝ dan selang terbuka (a, b).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyigi lingkaran sebagai bagan secara tepat dalam rangkaian contoh manifold dimensi satu. Pada akhir subbab, pembaca sanggup membedakan menyigi lingkaran sebagai bagan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh manifold dimensi satu.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyigi lingkaran sebagai bagan dalam contoh manifold dimensi satu</li>
-    <li>Kerangka: metrik ekuivalen kuat lawan ekuivalen topologis; dimensi hitung terkait: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyigi lingkaran sebagai bagan, dibaca persis dalam pakem cabang Topologi: himpunan terbuka-tertutup, interior, closure, dan titik limit. Unsur istilah yang menyusunnya (menyigi lingkaran sebagai bagan) diurai lebih dulu, sebab kekeliruan pada contoh manifold dimensi satu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyigi lingkaran sebagai bagan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyigi lingkaran sebagai bagan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh manifold dimensi satu yang memuat menyigi lingkaran sebagai bagan: diketahui dan ditanyakan ditulis lebih dulu, pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen diterapkan pada menyigi lingkaran sebagai bagan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyigi lingkaran sebagai bagan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyigi lingkaran sebagai bagan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh manifold dimensi satu. Ruang subbab berikutnya ("Menyigi selang terbuka sebagai bagan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menyigi lingkaran sebagai bagan meletakkan bekal bagi seluruh rangkaian contoh manifold dimensi satu. Ke depan, hasilnya diteruskan ke "Menyigi selang terbuka sebagai bagan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem metrik ekuivalen kuat lawan ekuivalen topologis dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyigi lingkaran sebagai bagan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Memastikan bahwa seluruh selang terbuka (a, b) homeomorfik ke ℝ dan menjadi model baku 1-manifold tak kompak tanpa batas.</p>
+  <h4>Poin bahasan</h4><p>Homeomorfisma tan: (−π/2, π/2) → ℝ; selang terbuka (a, ∞) via ln.</p>
+  <h4>Definisi &amp; notasi</h4><p>Setiap selang terbuka tak kosong (a, b) ⊆ ℝ (terbatas maupun tak terbatas) homeomorfik terhadap ℝ (Lee, 2011, Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan fungsi garis linear untuk mengubah (a, b) ke (−π/2, π/2), lalu terapkan fungsi tan(x) untuk memetakannya ke seluruh ℝ.</p>
+  <h4>Contoh &amp; latihan</h4><p>Homeomorfisma eksplisit φ: (0, 1) → ℝ diberikan oleh φ(t) = tan(π(t − 0,5)), dengan invers φ⁻¹(y) = 0,5 + (1/π)arctan(y)! Latihan: Tuliskan homeomorfisma eksplisit dari (0, ∞) ke ℝ.</p>
+  <h4>Batas Cakupan</h4><p>Model tunggal bagi semua 1-manifold terhubung tak kompak tanpa batas.</p>
+  <h4>Keterkaitan</h4><p>Digunakan dalam bukti klasifikasi Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Mengira selang terbatas (0, 1) berbeda secara topologis dari garis tak terbatas ℝ.</p>
   </details>
-
   <details>
-  <summary><h3>B. Menyigi selang terbuka sebagai bagan</h3></summary>
-
+  <summary><h3>B. Lingkaran S¹ sebagai satu-satunya 1-manifold kompak terhubung tanpa batas</h3></summary>
+  <p><strong>Catatan:</strong> Unit 4.2 — B. Lingkaran S¹ sebagai satu-satunya 1-manifold kompak terhubung tanpa batas.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyigi selang terbuka sebagai bagan secara tepat dalam rangkaian contoh manifold dimensi satu. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyigi selang terbuka sebagai bagan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyigi selang terbuka sebagai bagan dalam contoh manifold dimensi satu</li>
-    <li>Kerangka: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; kerangka kerja terkait: Banach kontraksi titik tetap dan Baire kategori</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyigi selang terbuka sebagai bagan dipahami mengikuti pakem cabang Topologi — ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Unsur istilah yang menyusunnya (menyigi selang terbuka sebagai bagan) diurai lebih dulu, sebab kekeliruan pada contoh manifold dimensi satu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyigi selang terbuka sebagai bagan bertumpu pada pakem cabang ini: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyigi selang terbuka sebagai bagan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh manifold dimensi satu diambil kasus yang memuat menyigi selang terbuka sebagai bagan, lalu menyigi selang terbuka sebagai bagan dikerjakan mengikuti pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyigi selang terbuka sebagai bagan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyigi selang terbuka sebagai bagan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh manifold dimensi satu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyigi lingkaran sebagai bagan") dan subbab berikutnya ("Menandai ujung selang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyigi lingkaran sebagai bagan" sebagai bekal masuk; tanpa bekal itu, menyigi selang terbuka sebagai bagan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menandai ujung selang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan contoh manifold dimensi satu dengan pakem metrik ekuivalen kuat lawan ekuivalen topologis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyigi selang terbuka sebagai bagan, kekeliruan khas pembaca adalah tertukar antara menyigi selang terbuka sebagai bagan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mengamati sifat kekompakan S¹, atlas dua peta stereografis, serta ketidakmungkinannya homeomorfik dengan ℝ.</p>
+  <h4>Poin bahasan</h4><p>S¹ kompak, ℝ tidak kompak; S¹ \ {p} terhubung, ℝ \ {p} terputus.</p>
+  <h4>Definisi &amp; notasi</h4><p>Lingkaran S¹ bukan hanya tidak homeomorfik dengan ℝ (karena kompak vs tak kompak), tetapi keduanya juga dibedakan oleh titik potong: S¹ \ {p} tetap terhubung sementara ℝ \ {p} terputus (Lee, 2011, Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan sifat invarian topologis: (1) kekompakan; (2) keterhubungan setelah membuang satu titik p.</p>
+  <h4>Contoh &amp; latihan</h4><p>Selain itu, setiap busur terbuka di S¹ (bila tidak seluruh S¹) homeomorfik ke ℝ, sehingga S¹ jelas merupakan manifold 1D tanpa batas! Latihan: Mengapa kurva elips x²/4 + y²/9 = 1 juga homeomorfik dengan S¹?</p>
+  <h4>Batas Cakupan</h4><p>Satu-satunya bentuk kompak tanpa batas di dimensi 1.</p>
+  <h4>Keterkaitan</h4><p>Dibuktikan penuh pada Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Mengira kelengkungan elips yang tidak konstan mengubah kelas homeomorfisma 1-manifold topologisnya.</p>
   </details>
-
   <details>
-  <summary><h3>C. Menandai ujung selang</h3></summary>
-
+  <summary><h3>C. Selang tertutup [0, 1] dan sinar setengah tertutup [0, ∞)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 4.3 — C. Selang tertutup [0, 1] dan sinar setengah tertutup [0, ∞).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menandai ujung selang secara tepat dalam rangkaian contoh manifold dimensi satu. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menandai ujung selang tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menandai ujung selang dalam contoh manifold dimensi satu</li>
-    <li>Kerangka: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding; dimensi hitung terkait: Banach kontraksi titik tetap dan Baire kategori</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menandai ujung selang, dibaca persis dalam pakem cabang Topologi: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Pembaca dikenalkan pada kosakata pokoknya — menandai ujung selang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh manifold dimensi satu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: homologi singular rantai-batas-siklus dan karakteristik Euler. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menandai ujung selang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menandai ujung selang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh manifold dimensi satu yang memuat menandai ujung selang: diketahui dan ditanyakan ditulis lebih dulu, pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan diterapkan pada menandai ujung selang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menandai ujung selang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menandai ujung selang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh manifold dimensi satu. Ruang subbab sebelumnya ("Menyigi selang terbuka sebagai bagan") dan subbab berikutnya ("Menakar lipatan tiap titik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyigi selang terbuka sebagai bagan" sebagai bekal masuk; tanpa bekal itu, menandai ujung selang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menakar lipatan tiap titik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Membedakan dua model baku 1-manifold terhubung berbatas: [0, 1] (dua titik batas, kompak) dan [0, ∞) (satu titik batas, tak kompak).</p>
+  <h4>Poin bahasan</h4><p>∂[0, 1] = {0, 1} (2 titik); ∂[0, ∞) = {0} (1 titik); [0, 1) ≅ [0, ∞).</p>
+  <h4>Definisi &amp; notasi</h4><p>Selang tertutup [0, 1] memiliki tepat dua titik batas dan bersifat kompak, sedangkan [0, ∞) memiliki tepat satu titik batas dan tidak kompak (Lee, 2011, Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan Invariansi Batas: hitung kardinalitas |∂M| (0, 1, atau 2) untuk langsung memisahkan keempat jenis 1-manifold terhubung!</p>
+  <h4>Contoh &amp; latihan</h4><p>Keempat tipe 1-manifold terhubung dibedakan tuntas hanya oleh |∂M|: 0 (kompak → S¹, tak kompak → ℝ); 1 (→ [0, ∞)); 2 (→ [0, 1])! Latihan: Berikan homeomorfisma eksplisit yang menunjukkan [0, 1) ≅ [0, ∞).</p>
+  <h4>Batas Cakupan</h4><p>Daftar lengkap seluruh 1-manifold terhubung!</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan klasifikasi Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Mengira [0, 1) dan [0, ∞) adalah dua kelas homeomorfisma yang berbeda.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menakar lipatan tiap titik</h3></summary>
-
+  <summary><h3>D. Contoh 1-manifold tak terhubung (gabungan lepas)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 4.4 — D. Contoh 1-manifold tak terhubung (gabungan lepas).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menakar lipatan tiap titik secara tepat dalam rangkaian contoh manifold dimensi satu. Pada akhir subbab, pembaca sanggup membedakan menakar lipatan tiap titik dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh manifold dimensi satu.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menakar lipatan tiap titik dalam contoh manifold dimensi satu</li>
-    <li>Kerangka: terhubung lawan terhubung jalur: kurva sinus topolog pemisah; kerangka kerja terkait: Banach kontraksi titik tetap dan Baire kategori</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menakar lipatan tiap titik, dibaca persis dalam pakem cabang Topologi: Banach kontraksi titik tetap dan Baire kategori. Istilah penyusunnya — menakar lipatan tiap titik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh manifold dimensi satu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: himpunan terbuka-tertutup, interior, closure, dan titik limit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menakar lipatan tiap titik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menakar lipatan tiap titik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh manifold dimensi satu yang memuat menakar lipatan tiap titik: diketahui dan ditanyakan ditulis lebih dulu, pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze diterapkan pada menakar lipatan tiap titik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menakar lipatan tiap titik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menakar lipatan tiap titik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh manifold dimensi satu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menandai ujung selang") dan subbab berikutnya ("Menyusun kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menandai ujung selang" sebagai bekal masuk; tanpa bekal itu, menakar lipatan tiap titik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun kesimpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Melihat bagaimana menggabungkan secara lepas koleksi terhitung salinan ℝ, S¹, [0, 1], dan [0, ∞) tetap membentuk 1-manifold yang sah.</p>
+  <h4>Poin bahasan</h4><p>Syarat terhitung dari second-countable; contoh ℝ \ {0} ≅ ℝ ⊔ ℝ.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sebuah 1-manifold yang tak terhubung dapat memiliki paling banyak terhitung banyak komponen karena syarat second-countable (Lee, 2011, Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa apakah banyaknya komponen terhubung terhitung (berhingga atau ℕ) dan apakah masing-masing komponen sendiri adalah 1-manifold.</p>
+  <h4>Contoh &amp; latihan</h4><p>Himpunan ℝ \ {0} adalah 1-manifold tanpa batas dengan 2 komponen (keduanya ≅ ℝ); himpunan ⋃_{n=1}^∞ (n, n + 0,5) adalah 1-manifold dengan terhitung banyak komponen! Latihan: Mengapa gabungan lepas tak terhitung salinan garis ℝ bukan manifold topologis menurut definisi standar?</p>
+  <h4>Batas Cakupan</h4><p>Menekankan peran second-countable pada ruang tak terhubung.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan Bab 10 (keterbilangan).</p>
+  <h4>Kesalahan umum</h4><p>Mengira himpunan ℝ \ {0} gagal menjadi manifold karena tidak terhubung.</p>
   </details>
-
   <details>
-  <summary><h3>E. Menyusun kesimpulan</h3></summary>
-
+  <summary><h3>E. Contoh bukan manifold 1D (simpul T, angka 8, sisir)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 4.5 — E. Contoh bukan manifold 1D (simpul T, angka 8, sisir).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun kesimpulan secara tepat dalam rangkaian contoh manifold dimensi satu. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyusun kesimpulan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun kesimpulan dalam contoh manifold dimensi satu</li>
-    <li>Kerangka: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan; dimensi hitung terkait: Peano pengisi ruang dan Weierstrass tak-terdiferensial</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun kesimpulan, dibaca persis dalam pakem cabang Topologi: separasi T0-T4, Urysohn, dan pemanjangan Tietze. Pembaca dikenalkan pada kosakata pokoknya — menyusun kesimpulan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh manifold dimensi satu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun kesimpulan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun kesimpulan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh manifold dimensi satu yang memuat menyusun kesimpulan: diketahui dan ditanyakan ditulis lebih dulu, pakem himpunan terbuka-tertutup, interior, closure, dan titik limit diterapkan pada menyusun kesimpulan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun kesimpulan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun kesimpulan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh manifold dimensi satu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menakar lipatan tiap titik") dan subbab berikutnya ("Menyigi bagan kedua") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menakar lipatan tiap titik" sebagai bekal masuk; tanpa bekal itu, menyusun kesimpulan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyigi bagan kedua", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun kesimpulan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Peano pengisi ruang dan Weierstrass tak-terdiferensial); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menolak ruang-ruang mirip kurva yang melanggar sifat lokal Euclidean di satu titik cabang atau titik limit.</p>
+  <h4>Poin bahasan</h4><p>Grafik huruf T, X, figur delapan S¹ ∨ S¹; uji pemotongan titik cabang (≥ 3 komponen!).</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika membuang satu titik p dari lingkungan terbuka terhubung U di ruang 1D menghasilkan tiga atau lebih komponen terhubung, maka U tidak mungkin homeomorfik ke ℝ maupun [0, ∞) (Munkres, 2000, Bab 5, §36).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Buang titik cabang p dari sembarang lingkungan terbuka kecil U sekitar p, lalu hitung banyaknya komponen terhubung pada U \ {p} (pada ℝ hanya 2, pada [0, ∞) hanya 1!).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada figur delapan S¹ ∨ S¹, membuang titik persimpangan pusat p memecah lingkungan silang kecilnya menjadi 4 komponen terhubung (4 ≠ 1, 2) → BUKAN 1-manifold! Latihan: Tentukan banyaknya komponen lokal U \ {p} di titik tengah huruf Y dan di titik puncak sudut huruf V.</p>
+  <h4>Batas Cakupan</h4><p>Alat penolakan paling cepat untuk kurva bercabang.</p>
+  <h4>Keterkaitan</h4><p>Digunakan intensif pada Bab 7 dan kajian kasus Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Mengira figur delapan S¹ ∨ S¹ adalah manifold 1D karena merupakan gabungan dua lingkaran.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Menyigi bagan kedua</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyigi bagan kedua secara tepat dalam rangkaian contoh manifold dimensi satu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyigi bagan kedua dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyigi bagan kedua dalam contoh manifold dimensi satu</li>
-    <li>Kerangka: separasi T0-T4, Urysohn, dan pemanjangan Tietze; kerangka kerja terkait: Peano pengisi ruang dan Weierstrass tak-terdiferensial</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyigi bagan kedua dipahami mengikuti pakem cabang Topologi — barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Pembaca dikenalkan pada kosakata pokoknya — menyigi bagan kedua — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh manifold dimensi satu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyigi bagan kedua bertumpu pada pakem cabang ini: separasi T0-T4, Urysohn, dan pemanjangan Tietze. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyigi bagan kedua dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh manifold dimensi satu diambil kasus yang memuat menyigi bagan kedua, lalu menyigi bagan kedua dikerjakan mengikuti pakem grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyigi bagan kedua dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyigi bagan kedua harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh manifold dimensi satu. Ruang subbab sebelumnya ("Menyusun kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun kesimpulan" sebagai bekal masuk; tanpa bekal itu, menyigi bagan kedua kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh manifold dimensi satu untuk dipakai pada bab berikutnya, "Contoh manifold dimensi dua". Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan contoh manifold dimensi satu dengan pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 5: Contoh manifold dimensi dua</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pengantar Manifold Topologis: Definisi, Manifold dengan Batas, dan Klasifikasi Satu-Dimensi" (Bidang Matematika, cabang Topologi, kelompok 08. Manifold Topologis dan Grup Topologis). Isi bab bergerak melalui menyigi bagan pada bola; Menyigi bagan pada torus; Menandai garis lekat; Menakar ukuran lokal keduanya. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh manifold dimensi dua sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini mengenalkan ragam contoh manifold topologis 2-dimensi (permukaan) baik tanpa batas maupun berbatas, tanpa masuk pembuktian klasifikasi penuh Buku 29.</p>
   <details>
-  <summary><h3>A. Menyigi bagan pada bola</h3></summary>
-
+  <summary><h3>A. Bidang ℝ², bola S², dan silinder S¹ × ℝ</h3></summary>
+  <p><strong>Catatan:</strong> Unit 5.1 — A. Bidang ℝ², bola S², dan silinder S¹ × ℝ.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyigi bagan pada bola secara tepat dalam rangkaian contoh manifold dimensi dua. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyigi bagan pada bola dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyigi bagan pada bola dalam contoh manifold dimensi dua</li>
-    <li>Kerangka: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; dimensi hitung terkait: Peano pengisi ruang dan Weierstrass tak-terdiferensial</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyigi bagan pada bola dipahami mengikuti pakem cabang Topologi — ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Pembaca dikenalkan pada kosakata pokoknya — menyigi bagan pada bola — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh manifold dimensi dua, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyigi bagan pada bola bertumpu pada pakem cabang ini: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyigi bagan pada bola dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh manifold dimensi dua diambil kasus yang memuat menyigi bagan pada bola, lalu menyigi bagan pada bola dikerjakan mengikuti pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyigi bagan pada bola dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyigi bagan pada bola harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh manifold dimensi dua. Ruang subbab berikutnya ("Menyigi bagan pada torus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menyigi bagan pada bola meletakkan bekal bagi seluruh rangkaian contoh manifold dimensi dua. Ke depan, hasilnya diteruskan ke "Menyigi bagan pada torus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan contoh manifold dimensi dua dengan pakem grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyigi bagan pada bola, kekeliruan khas pembaca adalah tertukar antara menyigi bagan pada bola dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mengamati tiga permukaan dasar yang sudah akrab beserta sifat kekompakan dan orientabilitasnya.</p>
+  <h4>Poin bahasan</h4><p>ℝ² (tak kompak, 1 peta); S² (kompak, 2 peta); S¹ × ℝ (tak kompak, 2 peta).</p>
+  <h4>Definisi &amp; notasi</h4><p>Bidang ℝ², bola S², dan silinder S¹ × ℝ seluruhnya merupakan 2-manifold tanpa batas yang Hausdorff dan second-countable (Lee, 2011, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cek liputan peta: ℝ² memakai id; S² memakai dua proyeksi stereografis; S¹ × ℝ memakai dua peta produk (Bab 2.E).</p>
+  <h4>Contoh &amp; latihan</h4><p>Bola S² bersifat kompak sementara silinder S¹ × ℝ tidak kompak (misal tidak ada batas bawah/atas bagi koordinat z). Latihan: Sebutkan apakah ruang ℝ² \ {0} homeomorfik dengan silinder S¹ × ℝ (petunjuk: gunakan koordinat polar!).</p>
+  <h4>Batas Cakupan</h4><p>Pintu masuk ke permukaan 2D.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut ke permukaan non-orientabel di 5.C.</p>
+  <h4>Kesalahan umum</h4><p>Mengira silinder tak terbatas S¹ × ℝ homeomorfik ke bidang ℝ² penuh (gagal: H₁ = ℤ ≠ 0!).</p>
   </details>
-
   <details>
-  <summary><h3>B. Menyigi bagan pada torus</h3></summary>
-
+  <summary><h3>B. Torus T² dan torus berlubang g (Σ_g)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 5.2 — B. Torus T² dan torus berlubang g (Σ_g).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyigi bagan pada torus secara tepat dalam rangkaian contoh manifold dimensi dua. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyigi bagan pada torus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyigi bagan pada torus dalam contoh manifold dimensi dua</li>
-    <li>Kerangka: Banach kontraksi titik tetap dan Baire kategori; kerangka kerja terkait: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyigi bagan pada torus, dibaca persis dalam pakem cabang Topologi: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan. Istilah penyusunnya — menyigi bagan pada torus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh manifold dimensi dua. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: separasi T0-T4, Urysohn, dan pemanjangan Tietze. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyigi bagan pada torus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyigi bagan pada torus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh manifold dimensi dua yang memuat menyigi bagan pada torus: diketahui dan ditanyakan ditulis lebih dulu, pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial diterapkan pada menyigi bagan pada torus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyigi bagan pada torus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyigi bagan pada torus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh manifold dimensi dua. Ruang subbab sebelumnya ("Menyigi bagan pada bola") dan subbab berikutnya ("Menandai garis lekat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyigi bagan pada bola" sebagai bekal masuk; tanpa bekal itu, menyigi bagan pada torus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menandai garis lekat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Meninjau torus sebagai produk S¹ × S¹ serta permukaan genus g sebagai jumlah terhubung g buah torus.</p>
+  <h4>Poin bahasan</h4><p>T² = S¹ × S¹ (4 peta produk); jumlah terhubung M₁ # M₂ mempertahankan sifat manifold.</p>
+  <h4>Definisi &amp; notasi</h4><p>Hasil jumlah terhubung dari dua n-manifold terhubung tanpa batas selalu merupakan n-manifold terhubung tanpa batas (Lee, 2011, Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Buang satu cakram terbuka dari tiap permukaan, lalu tempelkan sepanjang pita anulus terbuka di sekitar tepi kedua lubang untuk menjaga sifat lokal ℝ².</p>
+  <h4>Contoh &amp; latihan</h4><p>Torus ganda Σ₂ = T² # T² adalah manifold 2D kompak tanpa batas dengan H₁ = ℤ⁴ dan χ = −2! Latihan: Mengapa jumlah terhubung dua bola S² # S² kembali homeomorfik dengan S²?</p>
+  <h4>Batas Cakupan</h4><p>Klasifikasi penuh permukaan kompak berada di Buku 29.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan hasil homologi Buku 32–33 dengan manifold.</p>
+  <h4>Kesalahan umum</h4><p>Menempelkan dua torus hanya di satu titik (baji T² ∨ T²) lalu mengiranya tetap 2-manifold (bukan!).</p>
   </details>
-
   <details>
-  <summary><h3>C. Menandai garis lekat</h3></summary>
-
+  <summary><h3>C. Pita Möbius (berbatas) dan botol Klein K (tanpa batas)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 5.3 — C. Pita Möbius (berbatas) dan botol Klein K (tanpa batas).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menandai garis lekat secara tepat dalam rangkaian contoh manifold dimensi dua. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menandai garis lekat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menandai garis lekat dalam contoh manifold dimensi dua</li>
-    <li>Kerangka: Peano pengisi ruang dan Weierstrass tak-terdiferensial; dimensi hitung terkait: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menandai garis lekat dipahami mengikuti pakem cabang Topologi — Banach kontraksi titik tetap dan Baire kategori. Istilah penyusunnya — menandai garis lekat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh manifold dimensi dua. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menandai garis lekat bertumpu pada pakem cabang ini: himpunan terbuka-tertutup, interior, closure, dan titik limit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menandai garis lekat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh manifold dimensi dua diambil kasus yang memuat menandai garis lekat, lalu menandai garis lekat dikerjakan mengikuti pakem metrik ekuivalen kuat lawan ekuivalen topologis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menandai garis lekat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menandai garis lekat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh manifold dimensi dua. Ruang subbab sebelumnya ("Menyigi bagan pada torus") dan subbab berikutnya ("Menakar ukuran lokal keduanya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyigi bagan pada torus" sebagai bekal masuk; tanpa bekal itu, menandai garis lekat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menakar ukuran lokal keduanya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan contoh manifold dimensi dua dengan pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memastikan bahwa pita Möbius tetap merupakan 2-manifold berbatas meskipun non-orientabel, dan botol Klein merupakan 2-manifold tanpa batas.</p>
+  <h4>Poin bahasan</h4><p>Pita Möbius: ∂M ≅ S¹; botol Klein: hasil bagi persegi, tanpa batas, tak terbenam di ℝ³.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pita Möbius adalah 2-manifold berbatas non-orientabel, sedangkan botol Klein adalah 2-manifold kompak tanpa batas yang tidak dapat dibenamkan di ℝ³ tanpa perpotongan diri (Lee, 2011, Bab 2 dan 6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa lingkungan di sekitar garis tempel berpelintiran: dua setengah cakram di ujung kanan dan kiri menyatu membentuk satu cakram terbuka penuh di pita Möbius!</p>
+  <h4>Contoh &amp; latihan</h4><p>Meskipun representasi visual botol Klein di ℝ³ tampak saling memotong diri, sebagai ruang topologi abstrak (hasil bagi persegi), setiap titiknya mempunyai lingkungan homeomorfik ke cakram terbuka ℝ² → sah sebagai 2-manifold! Latihan: Mengapa model botol Klein yang berpotongan diri di ℝ³ bukanlah subruang yang homeomorfik ke botol Klein sejati?</p>
+  <h4>Batas Cakupan</h4><p>Memisahkan konsep manifold abstrak dari pembenaman di ℝ³.</p>
+  <h4>Keterkaitan</h4><p>Menguatkan Bab 1.B.</p>
+  <h4>Kesalahan umum</h4><p>Menolak botol Klein sebagai manifold hanya karena gambarnya di ℝ³ tampak menembus dirinya sendiri.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menakar ukuran lokal keduanya</h3></summary>
-
+  <summary><h3>D. Bidang proyektif nyata ℝP² sebagai hasil bagi S² / {x ∼ −x}</h3></summary>
+  <p><strong>Catatan:</strong> Unit 5.4 — D. Bidang proyektif nyata ℝP² sebagai hasil bagi S² / {x ∼ −x}.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menakar ukuran lokal keduanya secara tepat dalam rangkaian contoh manifold dimensi dua. Pada akhir subbab, pembaca sanggup membedakan menakar ukuran lokal keduanya dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh manifold dimensi dua.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menakar ukuran lokal keduanya dalam contoh manifold dimensi dua</li>
-    <li>Kerangka: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen; kerangka kerja terkait: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menakar ukuran lokal keduanya dipahami mengikuti pakem cabang Topologi — separasi T0-T4, Urysohn, dan pemanjangan Tietze. Istilah penyusunnya — menakar ukuran lokal keduanya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh manifold dimensi dua. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menakar ukuran lokal keduanya bertumpu pada pakem cabang ini: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menakar ukuran lokal keduanya dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh manifold dimensi dua diambil kasus yang memuat menakar ukuran lokal keduanya, lalu menakar ukuran lokal keduanya dikerjakan mengikuti pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menakar ukuran lokal keduanya dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menakar ukuran lokal keduanya harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh manifold dimensi dua dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menandai garis lekat") dan subbab berikutnya ("Menyusun kesimpulan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menandai garis lekat" sebagai bekal masuk; tanpa bekal itu, menakar ukuran lokal keduanya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun kesimpulan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan contoh manifold dimensi dua dengan pakem Banach kontraksi titik tetap dan Baire kategori; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menakar ukuran lokal keduanya, kekeliruan khas pembaca adalah tertukar antara menakar ukuran lokal keduanya dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Membuktikan sifat lokal ℝ² pada ℝP² menggunakan dua proyeksi lokal atau bola belahan terbuka yang tak memuat pasangan antipodal.</p>
+  <h4>Poin bahasan</h4><p>Peta kuotient q: S² → ℝP² adalah homeomorfisma lokal; ℝP² kompak, non-orientabel, tanpa batas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Karena aksi antipodal x ↦ −x pada S² bebas dan berhingga, peta kuotient q: S² → ℝP² merupakan homeomorfisma lokal sehingga ℝP² adalah 2-manifold kompak tanpa batas (Lee, 2011, Bab 4).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk setiap titik q(x) ∈ ℝP², ambil bola terbuka kecil U ⊂ S² di sekitar x yang lepas dari −U; pembatasan q|_U adalah homeomorfisma ke lingkungan terbuka q(U) ≅ ℝ²!</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada bola S², bola terbuka berjari-jari 1 (jarak sudut kurang dari π/2) di sekitar x selalu lepas dari bayangan antipodalnya −U, sehingga langsung memetakan secara homeomorfik ke ℝP²! Latihan: Tunjukkan bahwa argumen yang sama membuktikan ℝPⁿ adalah n-manifold kompak untuk setiap n ≥ 1.</p>
+  <h4>Batas Cakupan</h4><p>Cara paling bersih membuktikan hasil bagi antipodal adalah manifold.</p>
+  <h4>Keterkaitan</h4><p>Diterapkan kembali di Bab 8–10.</p>
+  <h4>Kesalahan umum</h4><p>Mengira ℝP² memiliki batas karena sering digambar dari cakram D² yang tepinya beridentifikasi.</p>
   </details>
-
   <details>
-  <summary><h3>E. Menyusun kesimpulan</h3></summary>
-
+  <summary><h3>E. Contoh bukan manifold 2D (kerucut ganda dan baji bola)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 5.5 — E. Contoh bukan manifold 2D (kerucut ganda dan baji bola).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun kesimpulan secara tepat dalam rangkaian contoh manifold dimensi dua. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyusun kesimpulan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun kesimpulan dalam contoh manifold dimensi dua</li>
-    <li>Kerangka: homologi singular rantai-batas-siklus dan karakteristik Euler; dimensi hitung terkait: homologi singular rantai-batas-siklus dan karakteristik Euler</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyusun kesimpulan dipahami mengikuti pakem cabang Topologi — basis-subbasis, diskrit-kofinit, subruang-produk-kuosien. Istilah penyusunnya — menyusun kesimpulan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh manifold dimensi dua. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyusun kesimpulan bertumpu pada pakem cabang ini: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyusun kesimpulan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh manifold dimensi dua diambil kasus yang memuat menyusun kesimpulan, lalu menyusun kesimpulan dikerjakan mengikuti pakem metrik ekuivalen kuat lawan ekuivalen topologis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyusun kesimpulan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyusun kesimpulan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini contoh manifold dimensi dua dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menakar ukuran lokal keduanya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menakar ukuran lokal keduanya" sebagai bekal masuk; tanpa bekal itu, menyusun kesimpulan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh manifold dimensi dua untuk dipakai pada bab berikutnya, "Klasifikasi manifold dimensi satu terkompak". Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan contoh manifold dimensi dua dengan pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyusun kesimpulan, kekeliruan khas pembaca adalah tertukar antara menyusun kesimpulan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menolak dua bola S² ∨ S² yang menempel di satu titik p memakai pembuangan titik p (memecah lingkungan lokal jadi 2 komponen!).</p>
+  <h4>Poin bahasan</h4><p>S² ∨ S²; dua bidang berpotongan di garis; bola menempel antena garis.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada ruang S² ∨ S², membuang titik tempel p dari lingkungan kecil U memecah U \ {p} menjadi dua komponen terpisah, padahal di ℝ² \ {0} tetap terhubung (Munkres, 2000, Bab 5, §36).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ambil lingkungan kecil U di sekitar titik tempel p, buang p, lalu uji keterhubungan U \ {p} dibandingkan ℝ² \ {0} (terhubung!).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada kerucut ganda {(x, y, z) : x² + y² = z²} di titik puncak (0, 0, 0), membuang (0, 0, 0) langsung memisahkan bagian atas (z positif) dan bagian bawah (z negatif) menjadi 2 komponen → BUKAN 2-manifold! Latihan: Tentukan mengapa gabungan dua bidang xy dan xz di ℝ³ bukan 2-manifold di sepanjang sumbu-x.</p>
+  <h4>Batas Cakupan</h4><p>Penerapan elegan uji keterhubungan lokal di dimensi 2.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi uji titik cabang 1D di Bab 4.E.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan kerucut ganda (gagal di puncak!) dengan kerucut tunggal z = √(x² + y²) (sah, homeomorfik ke ℝ²!).</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 6: Klasifikasi manifold dimensi satu terkompak</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pengantar Manifold Topologis: Definisi, Manifold dengan Batas, dan Klasifikasi Satu-Dimensi" (Bidang Matematika, cabang Topologi, kelompok 08. Manifold Topologis dan Grup Topologis). Isi bab bergerak melalui menyigi daftar kemungkinan bentuk; Menandai ujung bebas; Menakar banyak komponen; Menyimpulkan dua kelas bentuk. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan klasifikasi manifold dimensi satu terkompak sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini menyajikan mahakarya Buku 34: Teorema Klasifikasi 1-Manifold — setiap 1-manifold terhubung (dengan atau tanpa batas) pasti homeomorfik ke tepat satu dari ℝ, S¹, [0, ∞), atau [0, 1].</p>
   <details>
-  <summary><h3>A. Menyigi daftar kemungkinan bentuk</h3></summary>
-
+  <summary><h3>A. Pernyataan resmi Teorema Klasifikasi 1-Manifold</h3></summary>
+  <p><strong>Catatan:</strong> Unit 6.1 — A. Pernyataan resmi Teorema Klasifikasi 1-Manifold.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyigi daftar kemungkinan bentuk secara tepat dalam rangkaian klasifikasi manifold dimensi satu terkompak. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyigi daftar kemungkinan bentuk — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyigi daftar kemungkinan bentuk dalam klasifikasi manifold dimensi satu terkompak</li>
-    <li>Kerangka: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga; dimensi hitung terkait: homologi singular rantai-batas-siklus dan karakteristik Euler</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyigi daftar kemungkinan bentuk, dibaca persis dalam pakem cabang Topologi: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien. Unsur istilah yang menyusunnya (menyigi daftar kemungkinan bentuk) diurai lebih dulu, sebab kekeliruan pada klasifikasi manifold dimensi satu terkompak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: metrik ekuivalen kuat lawan ekuivalen topologis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyigi daftar kemungkinan bentuk.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyigi daftar kemungkinan bentuk, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang klasifikasi manifold dimensi satu terkompak yang memuat menyigi daftar kemungkinan bentuk: diketahui dan ditanyakan ditulis lebih dulu, pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial diterapkan pada menyigi daftar kemungkinan bentuk baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyigi daftar kemungkinan bentuk diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyigi daftar kemungkinan bentuk, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini klasifikasi manifold dimensi satu terkompak dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menandai ujung bebas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menyigi daftar kemungkinan bentuk meletakkan bekal bagi seluruh rangkaian klasifikasi manifold dimensi satu terkompak. Ke depan, hasilnya diteruskan ke "Menandai ujung bebas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menyatakan keempat kelas homeomorfisma 1-manifold terhubung secara lengkap dan saling lepas.</p>
+  <h4>Poin bahasan</h4><p>Tanpa batas: ℝ (tak kompak), S¹ (kompak); dengan batas: [0, ∞) (tak kompak), [0, 1] (kompak).</p>
+  <h4>Definisi &amp; notasi</h4><p>Teorema Klasifikasi 1-Manifold: Setiap manifold topologis 1-dimensi terhubung (mungkin berbatas) homeomorfik terhadap tepat salah satu dari ℝ, S¹, [0, ∞), atau [0, 1] (Lee, 2011, Bab 5, Teorema 5.27; Gale, 1987).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan dua pertanyaan pembeda: (1) apakah ruang kompak? (2) berapa banyaknya titik batas (0, 1, atau 2)?</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika M kompak tanpa batas → pasti S¹! Jika M kompak berbatas → pasti [0, 1]! Jika tak kompak tanpa batas → pasti ℝ! Jika tak kompak berbatas → pasti [0, ∞)! Latihan: Mengapa keempat ruang ini tidak ada satu pun yang saling homeomorfik?</p>
+  <h4>Batas Cakupan</h4><p>Teorema puncak Buku 34.</p>
+  <h4>Keterkaitan</h4><p>Menjadi analog dimensi-1 bagi klasifikasi permukaan kompak Buku 29.</p>
+  <h4>Kesalahan umum</h4><p>Menyebut [0, 1) sebagai kelas ke-5 (padahal [0, 1) ≅ [0, ∞)!).</p>
   </details>
-
   <details>
-  <summary><h3>B. Menandai ujung bebas</h3></summary>
-
+  <summary><h3>B. Gagasan utama bukti: menyambung peta selang (parametrasi panjang)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 6.2 — B. Gagasan utama bukti: menyambung peta selang (parametrasi panjang).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menandai ujung bebas secara tepat dalam rangkaian klasifikasi manifold dimensi satu terkompak. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menandai ujung bebas tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menandai ujung bebas dalam klasifikasi manifold dimensi satu terkompak</li>
-    <li>Kerangka: himpunan terbuka-tertutup, interior, closure, dan titik limit; kerangka kerja terkait: homologi singular rantai-batas-siklus dan karakteristik Euler</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menandai ujung bebas sebagaimana dirumuskan pakem cabang Topologi: metrik ekuivalen kuat lawan ekuivalen topologis. Istilah penyusunnya — menandai ujung bebas — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam klasifikasi manifold dimensi satu terkompak. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menandai ujung bebas diringkas oleh pakem cabang berikut: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menandai ujung bebas pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menandai ujung bebas dari awal sampai akhir: rumusan soal, penerapan pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial pada menandai ujung bebas, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menandai ujung bebas yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menandai ujung bebas dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam klasifikasi manifold dimensi satu terkompak. Ruang subbab sebelumnya ("Menyigi daftar kemungkinan bentuk") dan subbab berikutnya ("Menakar banyak komponen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyigi daftar kemungkinan bentuk" sebagai bekal masuk; tanpa bekal itu, menandai ujung bebas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menakar banyak komponen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menandai ujung bebas sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Memahami alur bukti Gale (1987) yang menempelkan peta-peta selang terbuka berurutan hingga mencapai maksimal secara Zorn/induksi terhitung.</p>
+  <h4>Poin bahasan</h4><p>Liputan terhitung selang terbuka; pemanjangan peta selang; sifat maksimal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dengan mengurutkan peta terbuka terhitung dan memperluas pemetaan selang secara bertahap (menggunakan sifat Hausdorff dan second-countable), diperoleh parametrasi global oleh selang atau lingkaran (Gale, 1987; Lee, 2011, Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: Bentuk koleksi terhitung peta ke selang terbuka (pakai second-countable). Langkah 2: Susun parametrasi φ: I → M pada domain selang I sebesar mungkin. Langkah 3: Jika φ(I) ≠ M, cek ujung I apakah bertemu titik batas baru (menuju S¹ atau [0, 1]) atau bertabrakan dengan sifat Hausdorff.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada lingkaran S¹, saat selang parametrasi φ: (0, 2π) → S¹ diperpanjang mendekati ujung 2π, ia menyentuh kembali titik awal φ(0) tanpa berhenti → membentuk pemetaan kuotient S¹! Latihan: Mengapa pada bukti ini kita memerlukan syarat second-countable untuk memastikan tidak perlu perpanjangan tak terhitung (menghindari garis panjang)?</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada arsitektur bukti yang jernih tanpa teknis bertele-tele.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan seluruh syarat definisi (lokal ℝ, T₂, second-countable) ke satu bukti besar.</p>
+  <h4>Kesalahan umum</h4><p>Mengira setiap 1-manifold lokal ℝ + T₂ otomatis masuk dalam daftar empat ruang (salah: garis panjang!).</p>
   </details>
-
   <details>
-  <summary><h3>C. Menakar banyak komponen</h3></summary>
-
+  <summary><h3>C. Bagaimana syarat Hausdorff dipakai saat dua selang bertemu</h3></summary>
+  <p><strong>Catatan:</strong> Unit 6.3 — C. Bagaimana syarat Hausdorff dipakai saat dua selang bertemu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menakar banyak komponen secara tepat dalam rangkaian klasifikasi manifold dimensi satu terkompak. Pada akhir subbab, pembaca sanggup membedakan menakar banyak komponen dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam klasifikasi manifold dimensi satu terkompak.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menakar banyak komponen dalam klasifikasi manifold dimensi satu terkompak</li>
-    <li>Kerangka: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen; dimensi hitung terkait: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menakar banyak komponen, dibaca persis dalam pakem cabang Topologi: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu. Unsur istilah yang menyusunnya (menakar banyak komponen) diurai lebih dulu, sebab kekeliruan pada klasifikasi manifold dimensi satu terkompak umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: himpunan terbuka-tertutup, interior, closure, dan titik limit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menakar banyak komponen.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menakar banyak komponen, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang klasifikasi manifold dimensi satu terkompak yang memuat menakar banyak komponen: diketahui dan ditanyakan ditulis lebih dulu, pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen diterapkan pada menakar banyak komponen baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menakar banyak komponen diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menakar banyak komponen, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini klasifikasi manifold dimensi satu terkompak dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menandai ujung bebas") dan subbab berikutnya ("Menyimpulkan dua kelas bentuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menandai ujung bebas" sebagai bekal masuk; tanpa bekal itu, menakar banyak komponen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan dua kelas bentuk", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memahami fenomena dua ujung peta selang yang harus bertemu secara bersih (membentuk S¹) atau terpisah — tanpa bercabang ganda seperti garis dua titik asal.</p>
+  <h4>Poin bahasan</h4><p>Cek batas limit lim_{t→b⁻} φ(t); ketunggalan limit dari Hausdorff.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sifat Hausdorff memastikan bahwa bila dua barisan parameter mendekati titik batas yang sama di M, keduanya tidak mungkin membelah menjadi dua titik berbeda sekaligus (Gale, 1987).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tunjukkan bahwa irisan dua peta selang yang tumpang tindih hanya memiliki 1 atau 2 komponen terhubung; bila ada titik batas kembar, langsung melanggar T₂.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada garis dengan dua titik asal, kedua cabang 0_a dan 0_b sama-sama menjadi limit dari barisan 1/n sehingga membongkar asumsi tunggalnya batas ujung selang! Latihan: Jelaskan secara singkat mengapa garis bercabang dua (huruf Y) pun gagal diuji di tahap lokal ℝ.</p>
+  <h4>Batas Cakupan</h4><p>Memperjelas peran spesifik T₂ dalam bukti klasifikasi.</p>
+  <h4>Keterkaitan</h4><p>Menguatkan Bab 1.D dan Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Mengira sifat T₂ hanya dipakai untuk menjaga limit barisan biasa tanpa hubungannya dengan pemanjangan selang.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyimpulkan dua kelas bentuk</h3></summary>
-
+  <summary><h3>D. Kasus khusus kompak: membuktikan hanya S¹ dan [0, 1]</h3></summary>
+  <p><strong>Catatan:</strong> Unit 6.4 — D. Kasus khusus kompak: membuktikan hanya S¹ dan [0, 1].</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan dua kelas bentuk secara tepat dalam rangkaian klasifikasi manifold dimensi satu terkompak. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dua kelas bentuk dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dua kelas bentuk dalam klasifikasi manifold dimensi satu terkompak</li>
-    <li>Kerangka: metrik ekuivalen kuat lawan ekuivalen topologis; kerangka kerja terkait: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan dua kelas bentuk sebagaimana dirumuskan pakem cabang Topologi: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan dua kelas bentuk — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di klasifikasi manifold dimensi satu terkompak, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan dua kelas bentuk diringkas oleh pakem cabang berikut: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan dua kelas bentuk pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dua kelas bentuk dari awal sampai akhir: rumusan soal, penerapan pakem himpunan terbuka-tertutup, interior, closure, dan titik limit pada menyimpulkan dua kelas bentuk, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan dua kelas bentuk yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dua kelas bentuk dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini klasifikasi manifold dimensi satu terkompak dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menakar banyak komponen") dan subbab berikutnya ("Mencatat bukti") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menakar banyak komponen" sebagai bekal masuk; tanpa bekal itu, menyimpulkan dua kelas bentuk kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat bukti", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem homologi singular rantai-batas-siklus dan karakteristik Euler; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan dua kelas bentuk sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Memperlihatkan mengapa ketika M kompak dan terhubung, dua kemungkinan tak kompak (ℝ dan [0, ∞)) langsung tersingkir.</p>
+  <h4>Poin bahasan</h4><p>M kompak ⇒ liputan berhingga selang; ujung terbuka tak mungkin berhenti menggantung di dalam ruang kompak.</p>
+  <h4>Definisi &amp; notasi</h4><p>Setiap 1-manifold terhubung yang kompak tidak mungkin homeomorfik terhadap ℝ atau [0, ∞) sehingga tepat terbagi menjadi S¹ (bila ∂M = ∅) dan [0, 1] (bila ∂M ≠ ∅) (Milnor, 1965, Appendix).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cek apakah M punya titik batas: bila ada titik batas, selang parametrasi pasti membentur titik batas kedua di ujung lainnya (membentuk [0, 1]); bila tak ada, kedua ujung menyatu membentuk S¹.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kurva tertutup sederhana (Jordan curve) di ℝ² adalah ruang kompak terhubung yang lokal 1D sehingga menurut teorema ini pasti homeomorfik dengan S¹! Latihan: Mengapa kurva lissajous tanpa perpotongan diri di bidang datar selalu homeomorfik ke S¹?</p>
+  <h4>Batas Cakupan</h4><p>Hasil yang paling sering dipakai dalam aplikasi geometri.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan latihan klasifikasi Bab 14 dan kajian kasus Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Lupa menyertakan syarat &#x27;terhubung&#x27; (bila kompak tak terhubung, bisa berupa S¹ ⊔ S¹ ⊔ [0, 1]!).</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat bukti</h3></summary>
-
+  <summary><h3>E. Latihan mengklasifikasikan lima kurva 1-manifold terhubung</h3></summary>
+  <p><strong>Catatan:</strong> Unit 6.5 — E. Latihan mengklasifikasikan lima kurva 1-manifold terhubung.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat bukti secara tepat dalam rangkaian klasifikasi manifold dimensi satu terkompak. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat bukti — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat bukti dalam klasifikasi manifold dimensi satu terkompak</li>
-    <li>Kerangka: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; dimensi hitung terkait: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat bukti sebagaimana dirumuskan pakem cabang Topologi: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Pembaca dikenalkan pada kosakata pokoknya — mencatat bukti — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di klasifikasi manifold dimensi satu terkompak, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat bukti diringkas oleh pakem cabang berikut: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat bukti pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat bukti dari awal sampai akhir: rumusan soal, penerapan pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial pada mencatat bukti, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat bukti yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat bukti dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini klasifikasi manifold dimensi satu terkompak dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan dua kelas bentuk") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan dua kelas bentuk" sebagai bekal masuk; tanpa bekal itu, mencatat bukti kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal klasifikasi manifold dimensi satu terkompak untuk dipakai pada bab berikutnya, "Mengenali manifold dari grafik". Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat bukti sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menentukan kelas homeomorfisma (ℝ, S¹, [0, ∞), atau [0, 1]) dari lima kurva eksplisit tanpa menggambar rinci.</p>
+  <h4>Poin bahasan</h4><p>Parabola y = x²; hiperbola satu cabang; spiral logaritmik e^{iθ}r(θ) (θ ∈ ℝ); busur setengah lingkaran tertutup; kurva cos(θ), sin(θ) pada [0, 2π).</p>
+  <h4>Definisi &amp; notasi</h4><p>Klasifikasi 1-manifold terhubung cukup memeriksa kekompakan dan jumlah titik batas |∂M| (Lee, 2011, Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa (1) apakah himpunan tertutup &amp; terbatas di ℝⁿ (kompak?); (2) berapa banyaknya titik batas di ujung kurva?</p>
+  <h4>Contoh &amp; latihan</h4><p>Kunci: parabola y = x² → tak kompak tanpa batas → ℝ! Satu cabang hiperbola → ℝ! Busur setengah lingkaran tertutup → kompak dengan 2 ujung → [0, 1]! Latihan: Klasifikasikan kurva {(t, sin(1/t)) : t ∈ (0, 1]} dan himpunan {(x, y) : x² + y² = 1, y ≥ 0}.</p>
+  <h4>Batas Cakupan</h4><p>Latihan cepat penutup Bab 6.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan latihan Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Menyebut kurva {(t, sin(1/t)) : t ∈ (0, 1]} gagal manifold (ia tetap homeomorfik ke [0, ∞) karena proyeksi ke t!).</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 7: Mengenali manifold dari grafik</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pengantar Manifold Topologis: Definisi, Manifold dengan Batas, dan Klasifikasi Satu-Dimensi" (Bidang Matematika, cabang Topologi, kelompok 08. Manifold Topologis dan Grup Topologis). Isi bab bergerak melalui menyigi titik cabang graf; Menandai titik berderajat dua; Menakar ketetanggaan tiap titik; Menyimpulkan titik mana yang lolos. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mengenali manifold dari grafik sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membahas kriteria praktis mengenali apakah himpunan level F(x, y) = c atau grafik fungsi kontinu merupakan manifold topologis (atau gagal di titik singular).</p>
   <details>
-  <summary><h3>A. Menyigi titik cabang graf</h3></summary>
-
+  <summary><h3>A. Grafik fungsi kontinu selalu homeomorfik ke domainnya</h3></summary>
+  <p><strong>Catatan:</strong> Unit 7.1 — A. Grafik fungsi kontinu selalu homeomorfik ke domainnya.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyigi titik cabang graf secara tepat dalam rangkaian mengenali manifold dari grafik. Pada akhir subbab, pembaca sanggup membedakan menyigi titik cabang graf dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mengenali manifold dari grafik.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyigi titik cabang graf dalam mengenali manifold dari grafik</li>
-    <li>Kerangka: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding; dimensi hitung terkait: himpunan terbuka-tertutup, interior, closure, dan titik limit</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyigi titik cabang graf, dibaca persis dalam pakem cabang Topologi: Banach kontraksi titik tetap dan Baire kategori. Pembaca dikenalkan pada kosakata pokoknya — menyigi titik cabang graf — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mengenali manifold dari grafik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: himpunan terbuka-tertutup, interior, closure, dan titik limit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyigi titik cabang graf.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyigi titik cabang graf, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mengenali manifold dari grafik yang memuat menyigi titik cabang graf: diketahui dan ditanyakan ditulis lebih dulu, pakem metrik ekuivalen kuat lawan ekuivalen topologis diterapkan pada menyigi titik cabang graf baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyigi titik cabang graf diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyigi titik cabang graf, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mengenali manifold dari grafik. Ruang subbab berikutnya ("Menandai titik berderajat dua") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menyigi titik cabang graf meletakkan bekal bagi seluruh rangkaian mengenali manifold dari grafik. Ke depan, hasilnya diteruskan ke "Menandai titik berderajat dua", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Membuktikan bahwa untuk sembarang fungsi kontinu f: U → ℝ (U terbuka di ℝⁿ), grafik Γ_f = {(x, f(x)) : x ∈ U} selalu merupakan n-manifold!</p>
+  <h4>Poin bahasan</h4><p>Proyeksi π(x, f(x)) = x; invers kontinu x ↦ (x, f(x)); bebas syarat turunan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Grafik Γ_f dari sembarang fungsi kontinu f: U → ℝⁿ pada himpunan terbuka U ⊆ ℝᵐ selalu homeomorfik terhadap U sehingga merupakan m-manifold topologis (Lee, 2011, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan peta proyeksi tunggal φ(x, y) = x dari Γ_f ke U dan inversnya φ⁻¹(x) = (x, f(x)); keduanya otomatis kontinu tanpa memerlukan turunan!</p>
+  <h4>Contoh &amp; latihan</h4><p>Grafik fungsi Weierstrass (kontinu namun tak terdiferensial di mana pun!) tetap merupakan 1-manifold topologis yang homeomorfik ke ℝ! Latihan: Tunjukkan bahwa grafik z = √(x² + y²) (kerucut tunggal) merupakan 2-manifold topologis meski runcing di titik asal.</p>
+  <h4>Batas Cakupan</h4><p>Fakta mengejutkan: titik tajam pada grafik fungsi kontinu tidak merusak sifat manifold topologis!</p>
+  <h4>Keterkaitan</h4><p>Menjelaskan kembali mengapa y = |x| lulus di Bab 1.E.</p>
+  <h4>Kesalahan umum</h4><p>Mengira fungsi kontinu harus terdiferensial agar grafiknya menjadi manifold topologis.</p>
   </details>
-
   <details>
-  <summary><h3>B. Menandai titik berderajat dua</h3></summary>
-
+  <summary><h3>B. Himpunan level reguler F(x, y) = c (uji gradien tak nol)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 7.2 — B. Himpunan level reguler F(x, y) = c (uji gradien tak nol).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menandai titik berderajat dua secara tepat dalam rangkaian mengenali manifold dari grafik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menandai titik berderajat dua — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menandai titik berderajat dua dalam mengenali manifold dari grafik</li>
-    <li>Kerangka: terhubung lawan terhubung jalur: kurva sinus topolog pemisah; kerangka kerja terkait: himpunan terbuka-tertutup, interior, closure, dan titik limit</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menandai titik berderajat dua dipahami mengikuti pakem cabang Topologi — Banach kontraksi titik tetap dan Baire kategori. Istilah penyusunnya — menandai titik berderajat dua — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mengenali manifold dari grafik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menandai titik berderajat dua bertumpu pada pakem cabang ini: himpunan terbuka-tertutup, interior, closure, dan titik limit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menandai titik berderajat dua dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi mengenali manifold dari grafik diambil kasus yang memuat menandai titik berderajat dua, lalu menandai titik berderajat dua dikerjakan mengikuti pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menandai titik berderajat dua dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menandai titik berderajat dua harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mengenali manifold dari grafik. Ruang subbab sebelumnya ("Menyigi titik cabang graf") dan subbab berikutnya ("Menakar ketetanggaan tiap titik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyigi titik cabang graf" sebagai bekal masuk; tanpa bekal itu, menandai titik berderajat dua kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menakar ketetanggaan tiap titik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan mengenali manifold dari grafik dengan pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memakai Teorema Fungsi Implisit secara praktis: bila ∇F ≠ 0 di setiap titik pada kurva F(x, y) = c, maka kurva tersebut pasti 1-manifold!</p>
+  <h4>Poin bahasan</h4><p>Syarat ∇F = (F_x, F_y) ≠ (0, 0); lokal menjadi grafik y = g(x) atau x = h(y).</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika F: U ⊆ ℝⁿ → ℝ^k terdiferensial kontinu (C¹) dan matriks Jacobian DF(p) ber-rank penuh k pada setiap p ∈ F⁻¹(c), maka F⁻¹(c) adalah manifold berdimensi n − k (Guillemin dan Pollack, 1974, Bab 1, §4).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung gradien ∇F(x, y), cari solusi sistem ∇F(x, y) = (0, 0) bersamaan dengan F(x, y) = c; bila tak ada solusi (nilai reguler), langsung simpulkan manifold!</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk lingkaran x² + y² = 1: ∇F = (2x, 2y) hanya bernilai (0, 0) di (0, 0) yang tidak memenuhi x² + y² = 1! Maka S¹ langsung terbukti 1-manifold! Latihan: Gunakan uji gradien untuk memeriksa permukaan bola x² + y² + z² = 4 dan torus ((√(x²+y²) − 2)² + z² = 1).</p>
+  <h4>Batas Cakupan</h4><p>Alat diagnostik tercepat untuk kurva dan permukaan implisit.</p>
+  <h4>Keterkaitan</h4><p>Sangat berguna pada soal Bab 13 dan Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Lupa memeriksa apakah titik kritis ∇F = 0 benar-benar berada di atas kurva F = c atau tidak.</p>
   </details>
-
   <details>
-  <summary><h3>C. Menakar ketetanggaan tiap titik</h3></summary>
-
+  <summary><h3>C. Mengenali titik singular pada kurva aljabar (x² = y³ dan xy = 0)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 7.3 — C. Mengenali titik singular pada kurva aljabar (x² = y³ dan xy = 0).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menakar ketetanggaan tiap titik secara tepat dalam rangkaian mengenali manifold dari grafik. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menakar ketetanggaan tiap titik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menakar ketetanggaan tiap titik dalam mengenali manifold dari grafik</li>
-    <li>Kerangka: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan; dimensi hitung terkait: himpunan terbuka-tertutup, interior, closure, dan titik limit</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menakar ketetanggaan tiap titik, dibaca persis dalam pakem cabang Topologi: himpunan terbuka-tertutup, interior, closure, dan titik limit. Pembaca dikenalkan pada kosakata pokoknya — menakar ketetanggaan tiap titik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mengenali manifold dari grafik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Banach kontraksi titik tetap dan Baire kategori. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menakar ketetanggaan tiap titik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menakar ketetanggaan tiap titik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mengenali manifold dari grafik yang memuat menakar ketetanggaan tiap titik: diketahui dan ditanyakan ditulis lebih dulu, pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien diterapkan pada menakar ketetanggaan tiap titik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menakar ketetanggaan tiap titik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menakar ketetanggaan tiap titik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mengenali manifold dari grafik. Ruang subbab sebelumnya ("Menandai titik berderajat dua") dan subbab berikutnya ("Menyimpulkan titik mana yang lolos") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menandai titik berderajat dua" sebagai bekal masuk; tanpa bekal itu, menakar ketetanggaan tiap titik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan titik mana yang lolos", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mengamati dua perilaku berbeda saat ∇F = 0 di atas kurva: titik persimpangan (xy = 0, gagal manifold!) vs titik lancip/cusp (y² = x³, tetap manifold topologis!).</p>
+  <h4>Poin bahasan</h4><p>xy = 0 di (0, 0) → 4 cabang (bukan 1-manifold!); y² = x³ di (0, 0) → homeomorfik ke ℝ (tetap 1-manifold!).</p>
+  <h4>Definisi &amp; notasi</h4><p>Uji gradien hanya syarat cukup bagi manifold mulus; kurva dengan titik lancip seperti y² = x³ gagal uji gradien namun tetap homeomorfik ke ℝ melalui parametrasi t ↦ (t², t³) (Lee, 2011, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Saat menemukan titik kritis p dengan ∇F(p) = 0, jangan langsung menolak manifold topologis — periksa apakah p adalah persimpangan (gagal lokal ℝ) atau sekadar lancip (bisa tetap 1-manifold!).</p>
+  <h4>Contoh &amp; latihan</h4><p>Kurva xy = 0 gagal di (0, 0) karena membuang (0, 0) memisahkan 4 lengan; sebaliknya kurva y² = x³ diparametrasi secara bijektif-kontinu oleh φ⁻¹(t) = (t², t³) dari ℝ dengan invers kontinu φ(x, y) = y/x (diperluas 0 di (0, 0)) → tetap 1-manifold topologis! Latihan: Tentukan status manifold topologis bagi kurva x² − y² = 0 di ℝ².</p>
+  <h4>Batas Cakupan</h4><p>Pembedaan sangat halus antara manifold topologis vs manifold diferensial.</p>
+  <h4>Keterkaitan</h4><p>Melindungi pembaca dari jebakan penolakan palsu pada kurva cusp.</p>
+  <h4>Kesalahan umum</h4><p>Langsung menyimpulkan F⁻¹(c) bukan manifold topologis begitu menemukan satu titik dengan ∇F = 0.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyimpulkan titik mana yang lolos</h3></summary>
-
+  <summary><h3>D. Mengenali permukaan berbatas dari pertidaksamaan F(x, y) ≤ c</h3></summary>
+  <p><strong>Catatan:</strong> Unit 7.4 — D. Mengenali permukaan berbatas dari pertidaksamaan F(x, y) ≤ c.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan titik mana yang lolos secara tepat dalam rangkaian mengenali manifold dari grafik. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan titik mana yang lolos dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan titik mana yang lolos dalam mengenali manifold dari grafik</li>
-    <li>Kerangka: separasi T0-T4, Urysohn, dan pemanjangan Tietze; kerangka kerja terkait: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan titik mana yang lolos, dibaca persis dalam pakem cabang Topologi: himpunan terbuka-tertutup, interior, closure, dan titik limit. Istilah penyusunnya — menyimpulkan titik mana yang lolos — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mengenali manifold dari grafik. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Banach kontraksi titik tetap dan Baire kategori. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan titik mana yang lolos.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan titik mana yang lolos, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mengenali manifold dari grafik yang memuat menyimpulkan titik mana yang lolos: diketahui dan ditanyakan ditulis lebih dulu, pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu diterapkan pada menyimpulkan titik mana yang lolos baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan titik mana yang lolos diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan titik mana yang lolos, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mengenali manifold dari grafik. Ruang subbab sebelumnya ("Menakar ketetanggaan tiap titik") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menakar ketetanggaan tiap titik" sebagai bekal masuk; tanpa bekal itu, menyimpulkan titik mana yang lolos kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memeriksa kapan daerah tertutup yang dibatasi kurva reguler menjadi manifold berbatas.</p>
+  <h4>Poin bahasan</h4><p>Cakram x² + y² ≤ 1 (2-manifold berbatas); persegi [0, 1]² (2-manifold berbatas).</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika c nilai reguler dari F: ℝⁿ → ℝ, maka himpunan sublevel {x : F(x) ≤ c} merupakan n-manifold berbatas dengan batas tepat {x : F(x) = c} (Lee, 2011, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cek ∇F ≠ 0 pada tepi F(x) = c: bila terpenuhi, daerah {F(x) ≤ c} otomatis memiliki lingkungan ℍⁿ di setiap titik tepinya!</p>
+  <h4>Contoh &amp; latihan</h4><p>Bola pejal x² + y² + z² ≤ 9 memiliki ∇F = (2x, 2y, 2z) ≠ 0 di permukaan r = 3 sehingga otomatis 3-manifold berbatas dengan batas bola S²! Latihan: Uji apakah daerah {(x, y) : x² + y² ≤ 1 dan y ≥ 0} (setengah cakram tertutup) adalah 2-manifold berbatas.</p>
+  <h4>Batas Cakupan</h4><p>Kriteria cepat untuk manifold berbatas implisit.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi Bab 3 dan Bab 7.B.</p>
+  <h4>Kesalahan umum</h4><p>Menulis himpunan {F(x) ≤ c} sebagai manifold tanpa batas.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>E. Latihan menguji empat grafik dan kurva implisit</h3></summary>
+  <p><strong>Catatan:</strong> Unit 7.5 — E. Latihan menguji empat grafik dan kurva implisit.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian mengenali manifold dari grafik. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam mengenali manifold dari grafik</li>
-    <li>Kerangka: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; dimensi hitung terkait: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada mengenali manifold dari grafik umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: separasi T0-T4, Urysohn, dan pemanjangan Tietze. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mengenali manifold dari grafik yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem himpunan terbuka-tertutup, interior, closure, dan titik limit diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam mengenali manifold dari grafik. Ruang subbab sebelumnya ("Menyimpulkan titik mana yang lolos") dan subbab berikutnya ("Menakar lipatan di tepi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan titik mana yang lolos" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menakar lipatan di tepi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menentukan status manifold topologis dan dimensinya untuk z = x² − y², x² + y² − z² = 0, x² + y² − z² = 1, dan y² = x²(x + 1).</p>
+  <h4>Poin bahasan</h4><p>Pelana (2D); kerucut ganda (gagal di 0); hiperboloid lembar 1 (2D); kurva nodal (gagal di 0).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemeriksaan kombinasi uji gradien dan uji pemotongan titik kritis mengklasifikasikan seluruh kurva dan permukaan kuadrik secara akurat (Guillemin dan Pollack, 1974, Bab 1, §4).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jalankan uji gradien dulu; bila ada titik kritis di atas ruang, periksa keterhubungan/cabang di sekitar titik tersebut.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kunci cepat: z = x² − y² → grafik → 2-manifold! x² + y² − z² = 1 → ∇F ≠ 0 di seluruh permukaan → 2-manifold! x² + y² − z² = 0 → gagal di (0, 0, 0) (kerucut ganda!). Latihan: Jelaskan mengapa kurva y² = x²(x + 1) gagal menjadi 1-manifold di (0, 0).</p>
+  <h4>Batas Cakupan</h4><p>Latihan diagnostik praktis.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan latihan Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Mencampur hiperboloid lembar 1 (x² + y² − z² = 1, sah) dengan kerucut ganda (x² + y² − z² = 0, gagal).</p>
   </details>
-
-  <details>
-  <summary><h3>F. Menakar lipatan di tepi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menakar lipatan di tepi secara tepat dalam rangkaian mengenali manifold dari grafik. Pada akhir subbab, pembaca sanggup membedakan menakar lipatan di tepi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mengenali manifold dari grafik.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menakar lipatan di tepi dalam mengenali manifold dari grafik</li>
-    <li>Kerangka: Banach kontraksi titik tetap dan Baire kategori; kerangka kerja terkait: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menakar lipatan di tepi sebagaimana dirumuskan pakem cabang Topologi: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding. Pembaca dikenalkan pada kosakata pokoknya — menakar lipatan di tepi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mengenali manifold dari grafik, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menakar lipatan di tepi diringkas oleh pakem cabang berikut: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menakar lipatan di tepi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menakar lipatan di tepi dari awal sampai akhir: rumusan soal, penerapan pakem metrik ekuivalen kuat lawan ekuivalen topologis pada menakar lipatan di tepi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menakar lipatan di tepi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menakar lipatan di tepi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mengenali manifold dari grafik. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, menakar lipatan di tepi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mengenali manifold dari grafik untuk dipakai pada bab berikutnya, "Manifold dan kekompakan lokal". Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menakar lipatan di tepi sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 8: Manifold dan kekompakan lokal</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pengantar Manifold Topologis: Definisi, Manifold dengan Batas, dan Klasifikasi Satu-Dimensi" (Bidang Matematika, cabang Topologi, kelompok 08. Manifold Topologis dan Grup Topologis). Isi bab bergerak melalui menyigi persekitaran kecil tiap titik; Menandai persekitaran yang tertutup rapat; Menakar batas persekitaran; Menghubungkan dengan kelengkapan lokal. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan manifold dan kekompakan lokal sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membuktikan bahwa setiap manifold topologis otomatis bersifat lokal kompak (dan akibatnya ruang Baire), serta melihat bagaimana kekompakan lokal bekerja pada manifold berbatas.</p>
   <details>
-  <summary><h3>A. Menyigi persekitaran kecil tiap titik</h3></summary>
-
+  <summary><h3>A. Mengapa setiap manifold bersifat lokal kompak</h3></summary>
+  <p><strong>Catatan:</strong> Unit 8.1 — A. Mengapa setiap manifold bersifat lokal kompak.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyigi persekitaran kecil tiap titik secara tepat dalam rangkaian manifold dan kekompakan lokal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyigi persekitaran kecil tiap titik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyigi persekitaran kecil tiap titik dalam manifold dan kekompakan lokal</li>
-    <li>Kerangka: Peano pengisi ruang dan Weierstrass tak-terdiferensial; dimensi hitung terkait: metrik ekuivalen kuat lawan ekuivalen topologis</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyigi persekitaran kecil tiap titik sebagaimana dirumuskan pakem cabang Topologi: himpunan terbuka-tertutup, interior, closure, dan titik limit. Istilah penyusunnya — menyigi persekitaran kecil tiap titik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam manifold dan kekompakan lokal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyigi persekitaran kecil tiap titik diringkas oleh pakem cabang berikut: Banach kontraksi titik tetap dan Baire kategori. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyigi persekitaran kecil tiap titik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyigi persekitaran kecil tiap titik dari awal sampai akhir: rumusan soal, penerapan pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga pada menyigi persekitaran kecil tiap titik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyigi persekitaran kecil tiap titik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyigi persekitaran kecil tiap titik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam manifold dan kekompakan lokal. Ruang subbab berikutnya ("Menandai persekitaran yang tertutup rapat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menyigi persekitaran kecil tiap titik meletakkan bekal bagi seluruh rangkaian manifold dan kekompakan lokal. Ke depan, hasilnya diteruskan ke "Menandai persekitaran yang tertutup rapat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyigi persekitaran kecil tiap titik sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Membuktikan bahwa tiap titik p ∈ M mempunyai lingkungan terbuka U dengan penutup kompak cl(U) yang termuat di dalam satu peta koordinat.</p>
+  <h4>Poin bahasan</h4><p>Ambil bola tertutup B̄(φ(p), r) ⊆ φ(U); tarik kembali lewat φ⁻¹; sifat Hausdorff menjamin tertutup di M.</p>
+  <h4>Definisi &amp; notasi</h4><p>Setiap manifold topologis (dengan atau tanpa batas) bersifat lokal kompak Hausdorff karena setiap titik mempunyai lingkungan pra-kompak yang homeomorfik ke bola tertutup ℝⁿ atau ℍⁿ (Lee, 2011, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ambil peta (U, φ) di sekitar p, pilih r kecil sehingga B̄(φ(p), r) ⊆ φ(U), lalu tetapkan K = φ⁻¹(B̄(φ(p), r)); K kompak di U sehingga di M, dan tertutup di M sebab M Hausdorff!</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada lingkaran S¹, meski memakai peta terbuka φ(U) = (−1, 1), kita cukup mengambil bola tertutup [−0,5; 0,5] ⊂ (−1, 1) dan menariknya kembali menjadi busur tertutup kompak di S¹! Latihan: Mengapa syarat Hausdorff penting agar himpunan kompak K dipastikan tertutup di M?</p>
+  <h4>Batas Cakupan</h4><p>Sifat otomatis yang selalu dimiliki manifold.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan sifat parakompak dan metrisabel di Bab 9–10.</p>
+  <h4>Kesalahan umum</h4><p>Mengira domain peta terbuka U itu sendiri harus memiliki penutup kompak di dalam U.</p>
   </details>
-
   <details>
-  <summary><h3>B. Menandai persekitaran yang tertutup rapat</h3></summary>
-
+  <summary><h3>B. Mengapa setiap manifold bersifat lokal terhubung dan lokal terhubung-lintasan</h3></summary>
+  <p><strong>Catatan:</strong> Unit 8.2 — B. Mengapa setiap manifold bersifat lokal terhubung dan lokal terhubung-lintasan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menandai persekitaran yang tertutup rapat secara tepat dalam rangkaian manifold dan kekompakan lokal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menandai persekitaran yang tertutup rapat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menandai persekitaran yang tertutup rapat dalam manifold dan kekompakan lokal</li>
-    <li>Kerangka: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen; kerangka kerja terkait: metrik ekuivalen kuat lawan ekuivalen topologis</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menandai persekitaran yang tertutup rapat, dibaca persis dalam pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Istilah penyusunnya — menandai persekitaran yang tertutup rapat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam manifold dan kekompakan lokal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menandai persekitaran yang tertutup rapat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menandai persekitaran yang tertutup rapat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang manifold dan kekompakan lokal yang memuat menandai persekitaran yang tertutup rapat: diketahui dan ditanyakan ditulis lebih dulu, pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze diterapkan pada menandai persekitaran yang tertutup rapat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menandai persekitaran yang tertutup rapat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menandai persekitaran yang tertutup rapat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam manifold dan kekompakan lokal. Ruang subbab sebelumnya ("Menyigi persekitaran kecil tiap titik") dan subbab berikutnya ("Menakar batas persekitaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyigi persekitaran kecil tiap titik" sebagai bekal masuk; tanpa bekal itu, menandai persekitaran yang tertutup rapat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menakar batas persekitaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menunjukkan bahwa lingkungan bola terbuka di tiap titik terhubung-lintasan, sehingga komponen terhubung manifold tepat sama dengan komponen terhubung-lintasan.</p>
+  <h4>Poin bahasan</h4><p>Bola terbuka Bⁿ terhubung-lintasan; akibat komponen terhubung terbuka dan juga merupakan manifold.</p>
+  <h4>Definisi &amp; notasi</h4><p>Karena setiap titik manifold memiliki basis lingkungan bola terbuka yang terhubung-lintasan, maka sebuah manifold terhubung jika dan hanya jika terhubung-lintasan (Lee, 2011, Bab 4).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan sifat bahwa tiap bola B(φ(p), r) ⊆ φ(U) bersifat cembung sehingga terhubung-lintasan, lalu tarik balik lewat φ⁻¹.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ruang &#x27;kurva sinus topologis&#x27; {(x, sin(1/x)) : x positif} ∪ ({0} × [−1, 1]) bersifat terhubung namun tidak terhubung-lintasan — akibatnya ia langsung MUSTAHIL berupa manifold topologis! Latihan: Jelaskan mengapa pada setiap manifold, komponen terhubungnya pasti berupa himpunan terbuka sekaligus tertutup.</p>
+  <h4>Batas Cakupan</h4><p>Sangat berguna untuk membedakan ruang patologis dari manifold.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi pemahaman Bab 4.D.</p>
+  <h4>Kesalahan umum</h4><p>Mengira setiap ruang lokal kompak pasti bersifat lokal terhubung-lintasan (salah: himpunan Cantor!).</p>
   </details>
-
   <details>
-  <summary><h3>C. Menakar batas persekitaran</h3></summary>
-
+  <summary><h3>C. Ruang tak lokal kompak yang gagal menjadi manifold (ℚ dan C[0, 1])</h3></summary>
+  <p><strong>Catatan:</strong> Unit 8.3 — C. Ruang tak lokal kompak yang gagal menjadi manifold (ℚ dan C[0, 1]).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menakar batas persekitaran secara tepat dalam rangkaian manifold dan kekompakan lokal. Pada akhir subbab, pembaca sanggup membedakan menakar batas persekitaran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam manifold dan kekompakan lokal.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menakar batas persekitaran dalam manifold dan kekompakan lokal</li>
-    <li>Kerangka: homologi singular rantai-batas-siklus dan karakteristik Euler; dimensi hitung terkait: metrik ekuivalen kuat lawan ekuivalen topologis</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menakar batas persekitaran, dibaca persis dalam pakem cabang Topologi: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Istilah penyusunnya — menakar batas persekitaran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam manifold dan kekompakan lokal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menakar batas persekitaran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menakar batas persekitaran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang manifold dan kekompakan lokal yang memuat menakar batas persekitaran: diketahui dan ditanyakan ditulis lebih dulu, pakem Banach kontraksi titik tetap dan Baire kategori diterapkan pada menakar batas persekitaran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menakar batas persekitaran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menakar batas persekitaran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam manifold dan kekompakan lokal. Ruang subbab sebelumnya ("Menandai persekitaran yang tertutup rapat") dan subbab berikutnya ("Menghubungkan dengan kelengkapan lokal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menandai persekitaran yang tertutup rapat" sebagai bekal masuk; tanpa bekal itu, menakar batas persekitaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghubungkan dengan kelengkapan lokal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem homologi singular rantai-batas-siklus dan karakteristik Euler dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menolak ruang bilangan rasional ℚ dan ruang fungsi berdimensi tak hingga C[0, 1] sebagai manifold berdimensi berhingga.</p>
+  <h4>Poin bahasan</h4><p>ℚ tidak lokal kompak; C[0, 1] tidak lokal kompak (dari Buku 19 Bab 17.B).</p>
+  <h4>Definisi &amp; notasi</h4><p>Karena setiap manifold berdimensi berhingga bersifat lokal kompak, baik ℚ maupun ruang Banach berdimensi tak hingga seperti C[0, 1] tidak mungkin menjadi manifold berdimensi berhingga (Munkres, 2000, Bab 3, §29).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji apakah ada bola tertutup kecil yang kompak di sekitar satu titik; bila gagal, langsung tolak status manifold berdimensi berhingga.</p>
+  <h4>Contoh &amp; latihan</h4><p>Di dalam ℚ, setiap lingkungan terbuka (−ε, ε) ∩ ℚ mengandung barisan rasional yang konvergen ke bilangan irasional √2/k ∉ ℚ, sehingga tak ada lingkungan berpenutup kompak! Latihan: Jelaskan hubungan kegagalan lokal kompak C[0, 1] (Buku 19) dengan statusnya terhadap manifold berdimensi berhingga.</p>
+  <h4>Batas Cakupan</h4><p>Menghubungkan kembali ke Buku 19 Bab 17.B.</p>
+  <h4>Keterkaitan</h4><p>Memperkuat daftar uji cepat Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Mengira ruang ℚ yang tampak &#x27;padat di sepanjang garis&#x27; bersifat lokal Euclidean berdimensi 1.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menghubungkan dengan kelengkapan lokal</h3></summary>
-
+  <summary><h3>D. Akibat σ-kompak dan sifat Baire pada manifold</h3></summary>
+  <p><strong>Catatan:</strong> Unit 8.4 — D. Akibat σ-kompak dan sifat Baire pada manifold.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghubungkan dengan kelengkapan lokal secara tepat dalam rangkaian manifold dan kekompakan lokal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menghubungkan dengan kelengkapan lokal dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghubungkan dengan kelengkapan lokal dalam manifold dan kekompakan lokal</li>
-    <li>Kerangka: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga; kerangka kerja terkait: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menghubungkan dengan kelengkapan lokal sebagaimana dirumuskan pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Istilah penyusunnya — menghubungkan dengan kelengkapan lokal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam manifold dan kekompakan lokal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menghubungkan dengan kelengkapan lokal diringkas oleh pakem cabang berikut: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menghubungkan dengan kelengkapan lokal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menghubungkan dengan kelengkapan lokal dari awal sampai akhir: rumusan soal, penerapan pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial pada menghubungkan dengan kelengkapan lokal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menghubungkan dengan kelengkapan lokal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menghubungkan dengan kelengkapan lokal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini manifold dan kekompakan lokal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menakar batas persekitaran") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menakar batas persekitaran" sebagai bekal masuk; tanpa bekal itu, menghubungkan dengan kelengkapan lokal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menghubungkan dengan kelengkapan lokal sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Melihat bahwa manifold (lokal kompak + second-countable) otomatis σ-kompak, sehingga menjadi gabungan terhitung himpunan kompak.</p>
+  <h4>Poin bahasan</h4><p>Liputan terhitung bola pra-kompak; M = ⋃_{k=1}^∞ K_k dengan K_k ⊆ int(K_{k+1}); sifat Baire.</p>
+  <h4>Definisi &amp; notasi</h4><p>Setiap manifold topologis bersifat σ-kompak dan memiliki exhausti oleh himpunan kompak K₁ ⊆ int(K₂) ⊆ K₂ ⊆ ... (Lee, 2011, Bab 4).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ambil basis terhitung berisi himpunan terbuka pra-kompak (dari second-countable + lokal kompak), lalu bentuk K_k sebagai gabungan berhingga penutupnya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada bidang ℝ², exhausti kompak standar adalah cakram tertutup K_k = {x² + y² ≤ k²} untuk k = 1, 2, 3, ...! Pada silinder S¹ × ℝ: K_k = S¹ × [−k, k]! Latihan: Tuliskan satu exhausti kompak serupa bagi manifold terbuka (0, 1).</p>
+  <h4>Batas Cakupan</h4><p>Alat penting untuk membangun partisi kesatuan dan sifat parakompak.</p>
+  <h4>Keterkaitan</h4><p>Mengaitkan kembali ke Buku 18 (parakompak).</p>
+  <h4>Kesalahan umum</h4><p>Menulis exhausti kompak untuk (0, 1) memakai [0, 1 − 1/k] (gagal karena 0 ∉ (0, 1)!).</p>
   </details>
-
   <details>
-  <summary><h3>E. Menyimpulkan</h3></summary>
-
+  <summary><h3>E. Latihan membangun exhausti kompak untuk tiga manifold terbuka</h3></summary>
+  <p><strong>Catatan:</strong> Unit 8.5 — E. Latihan membangun exhausti kompak untuk tiga manifold terbuka.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian manifold dan kekompakan lokal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam manifold dan kekompakan lokal</li>
-    <li>Kerangka: himpunan terbuka-tertutup, interior, closure, dan titik limit; dimensi hitung terkait: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Topologi — Banach kontraksi titik tetap dan Baire kategori. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam manifold dan kekompakan lokal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: separasi T0-T4, Urysohn, dan pemanjangan Tietze. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi manifold dan kekompakan lokal diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini manifold dan kekompakan lokal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menghubungkan dengan kelengkapan lokal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghubungkan dengan kelengkapan lokal" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal manifold dan kekompakan lokal untuk dipakai pada bab berikutnya, "Manifold dan sifat separasi". Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan manifold dan kekompakan lokal dengan pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menyusun barisan himpunan kompak K_k yang meliput penuh (0, 1), ℝ² \ {0}, dan S¹ × (0, ∞).</p>
+  <h4>Poin bahasan</h4><p>K_k ⊆ int(K_{k+1}); ⋃ K_k = M; K_k kompak di dalam M.</p>
+  <h4>Definisi &amp; notasi</h4><p>Konstruksi exhausti kompak menunjukkan secara nyata bagaimana manifold tak kompak tetap dapat didekati dari dalam oleh bagian-bagian kompak (Lee, 2011, Bab 4).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jauhi setiap titik batas atau lubang yang hilang sebesar jarak 1/k, dan batasi jauhnya titik dari asal oleh k.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada ℝ² \ {0}: gunakan anulus tertutup K_k = {1/k ≤ ‖x‖ ≤ k}! Setiap titik x ≠ 0 jatuh di int(K_k) untuk k cukup besar! Latihan: Tuliskan exhausti kompak eksplisit bagi ruang terbuka S¹ × (0, ∞) dan ℝ \ {−1, 1}.</p>
+  <h4>Batas Cakupan</h4><p>Latihan konkret aplikasi sifat lokal kompak.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan Bab 9 dan Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Memilih K_k yang menyentuh lubang terbuang (misal {0 ≤ ‖x‖ ≤ k}) sehingga K_k bukan subhimpunan M.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 9: Manifold dan sifat separasi</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Pengantar Manifold Topologis: Definisi, Manifold dengan Batas, dan Klasifikasi Satu-Dimensi" (Bidang Matematika, cabang Topologi, kelompok 08. Manifold Topologis dan Grup Topologis). Isi bab bergerak melalui menyigi dua titik berdekatan; Memisahkan dengan dua bagan; Menakar keluasan bagan; Menyimpulkan sifat Hausdorff. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan manifold dan sifat separasi sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini menjelaskan peran khusus syarat Hausdorff (T₂) pada manifold dan memperlihatkan bahwa manifold otomatis bersifat regular, normal, dan metrisabel.</p>
   <details>
-  <summary><h3>A. Menyigi dua titik berdekatan</h3></summary>
-
+  <summary><h3>A. Mengapa lokal Euclidean saja sudah menjamin T₁ tetapi belum T₂</h3></summary>
+  <p><strong>Catatan:</strong> Unit 9.1 — A. Mengapa lokal Euclidean saja sudah menjamin T₁ tetapi belum T₂.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyigi dua titik berdekatan secara tepat dalam rangkaian manifold dan sifat separasi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyigi dua titik berdekatan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyigi dua titik berdekatan dalam manifold dan sifat separasi</li>
-    <li>Kerangka: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen; dimensi hitung terkait: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyigi dua titik berdekatan sebagaimana dirumuskan pakem cabang Topologi: himpunan terbuka-tertutup, interior, closure, dan titik limit. Unsur istilah yang menyusunnya (menyigi dua titik berdekatan) diurai lebih dulu, sebab kekeliruan pada manifold dan sifat separasi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyigi dua titik berdekatan diringkas oleh pakem cabang berikut: Banach kontraksi titik tetap dan Baire kategori. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyigi dua titik berdekatan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyigi dua titik berdekatan dari awal sampai akhir: rumusan soal, penerapan pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze pada menyigi dua titik berdekatan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyigi dua titik berdekatan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyigi dua titik berdekatan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam manifold dan sifat separasi. Ruang subbab berikutnya ("Memisahkan dengan dua bagan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menyigi dua titik berdekatan meletakkan bekal bagi seluruh rangkaian manifold dan sifat separasi. Ke depan, hasilnya diteruskan ke "Memisahkan dengan dua bagan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyigi dua titik berdekatan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Memahami bahwa tiap singleton {x} tertutup di ruang lokal Euclidean, namun memisahkan dua titik berbeda tetap butuh aksioma T₂.</p>
+  <h4>Poin bahasan</h4><p>T₁ otomatis dari bola lokal; gagal T₂ pada garis dengan dua titik asal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Garis real dengan dua titik asal bersifat lokal Euclidean berdimensi 1 dan second-countable (serta T₁), tetapi gagal menjadi manifold karena gagal Hausdorff (Lee, 2011, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk menolak T₂ pada ruang lokal Euclidean, cari dua titik kembar (0_a dan 0_b) yang seluruh lingkungannya bertumpuk di titik-titik positif/negatif di dekat nol.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada garis dengan dua titik asal, titik 0_a tertutup (komplemennya terbuka) dan 0_b tertutup, namun tidak ada dua himpunan terbuka saling lepas yang memuat 0_a dan 0_b masing-masing! Latihan: Jelaskan mengapa sifat &#x27;semua ruang lokal Euclidean otomatis T₁&#x27; benar.</p>
+  <h4>Batas Cakupan</h4><p>Menjawab secara tajam mengapa T₂ wajib ditulis di dalam definisi manifold.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Buku 18 Bab 8.D dengan Buku 34.</p>
+  <h4>Kesalahan umum</h4><p>Mengira cukup memeriksa sifat T₁ (singleton tertutup) pada ruang lokal Euclidean agar otomatis Hausdorff.</p>
   </details>
-
   <details>
-  <summary><h3>B. Memisahkan dengan dua bagan</h3></summary>
-
+  <summary><h3>B. Contoh lain non-Hausdorff: branching line (garis bercabang)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 9.2 — B. Contoh lain non-Hausdorff: branching line (garis bercabang).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memisahkan dengan dua bagan secara tepat dalam rangkaian manifold dan sifat separasi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memisahkan dengan dua bagan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memisahkan dengan dua bagan dalam manifold dan sifat separasi</li>
-    <li>Kerangka: metrik ekuivalen kuat lawan ekuivalen topologis; kerangka kerja terkait: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memisahkan dengan dua bagan dipahami mengikuti pakem cabang Topologi — separasi T0-T4, Urysohn, dan pemanjangan Tietze. Istilah penyusunnya — memisahkan dengan dua bagan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam manifold dan sifat separasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memisahkan dengan dua bagan bertumpu pada pakem cabang ini: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memisahkan dengan dua bagan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi manifold dan sifat separasi diambil kasus yang memuat memisahkan dengan dua bagan, lalu memisahkan dengan dua bagan dikerjakan mengikuti pakem grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memisahkan dengan dua bagan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memisahkan dengan dua bagan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam manifold dan sifat separasi. Ruang subbab sebelumnya ("Menyigi dua titik berdekatan") dan subbab berikutnya ("Menakar keluasan bagan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyigi dua titik berdekatan" sebagai bekal masuk; tanpa bekal itu, memisahkan dengan dua bagan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menakar keluasan bagan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan manifold dan sifat separasi dengan pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengamati ruang yang berbentuk satu sinar (−∞, 0) yang terbelah dua di t = 0 menjadi dua sinar paralel [0, ∞)_a dan [0, ∞)_b.</p>
+  <h4>Poin bahasan</h4><p>Kedua titik cabang 0_a dan 0_b tak terpisahkan oleh terbuka lepas; muncul pada foliations/ruang daun.</p>
+  <h4>Definisi &amp; notasi</h4><p>Garis bercabang (branching line) bersifat lokal Euclidean berdimensi 1 dan second-countable namun gagal Hausdorff di sepasang titik asal 0_a dan 0_b (Lee, 2011, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bentuk dua peta terbuka: (−∞, 0) ∪ [0, ∞)_a ≅ ℝ dan (−∞, 0) ∪ [0, ∞)_b ≅ ℝ; tunjukkan setiap lingkungan terbuka 0_a dan 0_b selalu beririsan di (−ε, 0).</p>
+  <h4>Contoh &amp; latihan</h4><p>Meskipun seluruh ruang tampak mulus seperti huruf Y yang tidak menempel di satu titik melainkan terbelah menjadi dua titik batas terpisah, ketidakterpisahan 0_a vs 0_b membuatnya gagal menjadi manifold! Latihan: Bandingkan sifat lokal titik cabang pada huruf Y (gagal lokal ℝ) vs garis bercabang (lulus lokal ℝ tapi gagal T₂).</p>
+  <h4>Batas Cakupan</h4><p>Contoh klasik kedua setelah garis dua titik asal.</p>
+  <h4>Keterkaitan</h4><p>Menegaskan alasan mengapa sifat T₂ melindungi ketunggalan limit.</p>
+  <h4>Kesalahan umum</h4><p>Mencampuradukkan garis bercabang (lulus lokal ℝ, gagal T₂) dengan huruf Y (gagal lokal ℝ, lulus T₂).</p>
   </details>
-
   <details>
-  <summary><h3>C. Menakar keluasan bagan</h3></summary>
-
+  <summary><h3>C. Bagaimana T₂ + lokal kompak langsung menghasilkan sifat regular (T₃) dan normal (T₄)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 9.3 — C. Bagaimana T₂ + lokal kompak langsung menghasilkan sifat regular (T₃) dan normal (T₄).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menakar keluasan bagan secara tepat dalam rangkaian manifold dan sifat separasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menakar keluasan bagan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menakar keluasan bagan dalam manifold dan sifat separasi</li>
-    <li>Kerangka: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; dimensi hitung terkait: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menakar keluasan bagan, dibaca persis dalam pakem cabang Topologi: separasi T0-T4, Urysohn, dan pemanjangan Tietze. Istilah penyusunnya — menakar keluasan bagan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam manifold dan sifat separasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menakar keluasan bagan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menakar keluasan bagan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang manifold dan sifat separasi yang memuat menakar keluasan bagan: diketahui dan ditanyakan ditulis lebih dulu, pakem Banach kontraksi titik tetap dan Baire kategori diterapkan pada menakar keluasan bagan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menakar keluasan bagan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menakar keluasan bagan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini manifold dan sifat separasi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memisahkan dengan dua bagan") dan subbab berikutnya ("Menyimpulkan sifat Hausdorff") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memisahkan dengan dua bagan" sebagai bekal masuk; tanpa bekal itu, menakar keluasan bagan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan sifat Hausdorff", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menakar keluasan bagan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Melihat rantai peningkatan separasi: lokal kompak + T₂ ⇒ regular; + second-countable ⇒ normal dan metrisabel.</p>
+  <h4>Poin bahasan</h4><p>Teorema Urysohn; setiap manifold otomatis T₃, T₄, parakompak, dan metrisabel.</p>
+  <h4>Definisi &amp; notasi</h4><p>Setiap manifold topologis bersifat regular (T₃), normal (T₄), parakompak, dan metrisabel sebagai akibat langsung dari lokal kompak + Hausdorff + second-countable (Lee, 2011, Bab 4).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun rantai implikasi: (lokal ℝⁿ) ⇒ lokal kompak; (+ T₂) ⇒ T₃; (+ second-countable) ⇒ Lindelöf ⇒ T₄ + parakompak + metrisabel (Urysohn).</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebagai contoh, tidak ada satu pun manifold topologis yang dapat menjadi ruang non-normal seperti bidang Sorgenfrey ℝ_l² atau bidang Nemytskii! Latihan: Gunakan sifat normal T₄ manifold untuk menjelaskan mengapa setiap dua titik berbeda dapat dipisahkan oleh fungsi kontinu bernilai [0, 1].</p>
+  <h4>Batas Cakupan</h4><p>Menghubungkan secara utuh seluruh teori Buku 17–18 ke Buku 34.</p>
+  <h4>Keterkaitan</h4><p>Menguatkan Bab 1.D dan Bab 8.A.</p>
+  <h4>Kesalahan umum</h4><p>Mengira syarat normalitas (T₄) harus ditambahkan secara manual ke definisi manifold.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyimpulkan sifat Hausdorff</h3></summary>
-
+  <summary><h3>D. Akibat limit barisan tunggal pada manifold</h3></summary>
+  <p><strong>Catatan:</strong> Unit 9.4 — D. Akibat limit barisan tunggal pada manifold.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan sifat Hausdorff secara tepat dalam rangkaian manifold dan sifat separasi. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan sifat Hausdorff dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam manifold dan sifat separasi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan sifat Hausdorff dalam manifold dan sifat separasi</li>
-    <li>Kerangka: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding; kerangka kerja terkait: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan sifat Hausdorff, dibaca persis dalam pakem cabang Topologi: separasi T0-T4, Urysohn, dan pemanjangan Tietze. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan sifat Hausdorff — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di manifold dan sifat separasi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan sifat Hausdorff.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan sifat Hausdorff, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang manifold dan sifat separasi yang memuat menyimpulkan sifat Hausdorff: diketahui dan ditanyakan ditulis lebih dulu, pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding diterapkan pada menyimpulkan sifat Hausdorff baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan sifat Hausdorff diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan sifat Hausdorff, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam manifold dan sifat separasi. Ruang subbab sebelumnya ("Menakar keluasan bagan") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menakar keluasan bagan" sebagai bekal masuk; tanpa bekal itu, menyimpulkan sifat Hausdorff kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menegaskan bahwa pada setiap manifold, setiap barisan yang konvergen pasti mempunyai tepat satu titik limit.</p>
+  <h4>Poin bahasan</h4><p>T₂ ⇒ ketunggalan limit; pentingnya bagi definisi kecepatan kurva dan kekontinuan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Berkat sifat Hausdorff, setiap barisan titik di dalam sebuah manifold topologis hanya dapat konvergen ke paling banyak satu titik limit (Munkres, 2000, Bab 2, §17).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Saat memeriksa kekonvergenan lintasan γ(t_n) → p di dalam M, cukup tunjukkan ia konvergen di dalam satu peta lokal (U, φ) yang memuat p.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada garis dengan dua titik asal, barisan 1/n konvergen ke 0_a sekaligus 0_b — hal ini mustahil terjadi pada manifold sejati seperti ℝ maupun S¹! Latihan: Mengapa ketunggalan limit sangat penting bila kelak kita ingin mendefinisikan turunan kurva di sebuah manifold?</p>
+  <h4>Batas Cakupan</h4><p>Penekanan manfaat praktis dari sifat T₂.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan jembatan menuju manifold diferensial.</p>
+  <h4>Kesalahan umum</h4><p>Mengira barisan di S¹ dapat memiliki dua titik limit berbeda karena bentuknya melingkar.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>E. Latihan menguji sifat T₂ pada tiga ruang kuotient lokal Euclidean</h3></summary>
+  <p><strong>Catatan:</strong> Unit 9.5 — E. Latihan menguji sifat T₂ pada tiga ruang kuotient lokal Euclidean.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian manifold dan sifat separasi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam manifold dan sifat separasi</li>
-    <li>Kerangka: terhubung lawan terhubung jalur: kurva sinus topolog pemisah; dimensi hitung terkait: terhubung lawan terhubung jalur: kurva sinus topolog pemisah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Topologi: separasi T0-T4, Urysohn, dan pemanjangan Tietze. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam manifold dan sifat separasi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: homologi singular rantai-batas-siklus dan karakteristik Euler. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang manifold dan sifat separasi yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Banach kontraksi titik tetap dan Baire kategori diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam manifold dan sifat separasi. Ruang subbab sebelumnya ("Menyimpulkan sifat Hausdorff") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan sifat Hausdorff" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal manifold dan sifat separasi untuk dipakai pada bab berikutnya, "Manifold dan keterbilangan". Pada peta cabang Topologi, pokok ini bertumpu pada pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menentukan apakah tiga ruang hasil bagi (ℝ/ℤ, ℝ/ℚ, dan garis dua titik asal) lulus syarat T₂ dan sah disebut manifold.</p>
+  <h4>Poin bahasan</h4><p>ℝ/ℤ ≅ S¹ (Ya); ℝ/ℚ (tak diskrit, Tidak); garis dua titik asal (Tidak).</p>
+  <h4>Definisi &amp; notasi</h4><p>Ruang kuotient dari sebuah manifold belum tentu Hausdorff; hanya kelas ekuivalensi yang tertutup dan rapi yang mempertahankan sifat T₂ (Lee, 2011, Bab 4).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji apakah dua titik berbeda p ≠ q pada ruang hasil bagi dapat dipisahkan dua himpunan terbuka saling lepas.</p>
+  <h4>Contoh &amp; latihan</h4><p>ℝ/ℤ ≅ S¹ lulus T₂ sehingga sah menjadi 1-manifold! Sebaliknya ℝ/ℚ memiliki topologi tak diskrit (setiap terbuka tak kosong memuat seluruh ℝ/ℚ!) sehingga langsung gagal T₂! Latihan: Uji apakah ruang kuotient ℝ² / {x ∼ 2x} (untuk x ≠ 0, biarkan 0 sendiri) bersifat Hausdorff.</p>
+  <h4>Batas Cakupan</h4><p>Latihan kritis terhadap operasi hasil bagi.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan Bab 10 (keterbilangan).</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan hasil bagi dari manifold ℝ selalu otomatis kembali menjadi manifold.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 10: Manifold dan keterbilangan</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pengantar Manifold Topologis: Definisi, Manifold dengan Batas, dan Klasifikasi Satu-Dimensi" (Bidang Matematika, cabang Topologi, kelompok 08. Manifold Topologis dan Grup Topologis). Isi bab bergerak melalui menyusun basis bagan terhitung; Menandai bagan yang benar-benar perlu; Menakar besarnya himpunan padat; Menyimpulkan keterbilangan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan manifold dan keterbilangan sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membahas peran syarat second-countable pada manifold, meninjau contoh penolaknya (garis panjang), dan merangkum hubungan antara manifold dengan ruang metrisabel.</p>
   <details>
-  <summary><h3>A. Menyusun basis bagan terhitung</h3></summary>
-
+  <summary><h3>A. Mengapa garis panjang (long line) bukan manifold</h3></summary>
+  <p><strong>Catatan:</strong> Unit 10.1 — A. Mengapa garis panjang (long line) bukan manifold.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun basis bagan terhitung secara tepat dalam rangkaian manifold dan keterbilangan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyusun basis bagan terhitung dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun basis bagan terhitung dalam manifold dan keterbilangan</li>
-    <li>Kerangka: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan; dimensi hitung terkait: terhubung lawan terhubung jalur: kurva sinus topolog pemisah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun basis bagan terhitung, dibaca persis dalam pakem cabang Topologi: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Unsur istilah yang menyusunnya (menyusun basis bagan terhitung) diurai lebih dulu, sebab kekeliruan pada manifold dan keterbilangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun basis bagan terhitung.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun basis bagan terhitung, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang manifold dan keterbilangan yang memuat menyusun basis bagan terhitung: diketahui dan ditanyakan ditulis lebih dulu, pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan diterapkan pada menyusun basis bagan terhitung baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun basis bagan terhitung diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun basis bagan terhitung, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam manifold dan keterbilangan. Ruang subbab berikutnya ("Menandai bagan yang benar-benar perlu") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menyusun basis bagan terhitung meletakkan bekal bagi seluruh rangkaian manifold dan keterbilangan. Ke depan, hasilnya diteruskan ke "Menandai bagan yang benar-benar perlu", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun basis bagan terhitung ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (basis-subbasis, diskrit-kofinit, subruang-produk-kuosien); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Mengamati konstruksi garis panjang L = [0, ω₁) × [0, 1) dengan urutan leksikografis yang lokal ℝ¹ dan T₂ namun gagal second-countable.</p>
+  <h4>Poin bahasan</h4><p>Ordinal pertama tak terhitung ω₁; sifat lokal ℝ¹ dan T₂; gagal basis terhitung dan gagal metrisabel.</p>
+  <h4>Definisi &amp; notasi</h4><p>Garis panjang (long line) bersifat lokal Euclidean berdimensi 1, Hausdorff, dan normal, tetapi bukan manifold karena gagal memenuhi syarat second-countable (Steen dan Seebach, 1995, Bagian II, Contoh 45; Lee, 2011, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tunjukkan tiap titik punya lingkungan terbuka homeomorfik ke (−1, 1), lalu tunjukkan setiap keluarga selang terbuka terhitung selalu berhenti di bawah suatu ordinal β lebih awal dari ω₁ sehingga gagal meliput seluruh ruang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Meskipun di sekitar setiap titik garis panjang tampak persis seperti garis real biasa, panjangnya melampaui seluruh gabungan terhitung selang panjang-1! Latihan: Mengapa garis panjang tidak dapat diberi fungsi jarak metrik global yang menginduksi topologinya?</p>
+  <h4>Batas Cakupan</h4><p>Contoh penyangkal paling terkenal bagi syarat second-countable.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan kembali Buku 18 Bab 3.C dan Bab 6.B dengan Buku 34.</p>
+  <h4>Kesalahan umum</h4><p>Mengira setiap ruang lokal ℝ¹ yang Hausdorff dan terhubung pasti homeomorfik ke ℝ atau S¹.</p>
   </details>
-
   <details>
-  <summary><h3>B. Menandai bagan yang benar-benar perlu</h3></summary>
-
+  <summary><h3>B. Mengapa ruang diskrit tak terhitung gagal menjadi 0-manifold</h3></summary>
+  <p><strong>Catatan:</strong> Unit 10.2 — B. Mengapa ruang diskrit tak terhitung gagal menjadi 0-manifold.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menandai bagan yang benar-benar perlu secara tepat dalam rangkaian manifold dan keterbilangan. Pada akhir subbab, pembaca sanggup membedakan menandai bagan yang benar-benar perlu dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam manifold dan keterbilangan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menandai bagan yang benar-benar perlu dalam manifold dan keterbilangan</li>
-    <li>Kerangka: separasi T0-T4, Urysohn, dan pemanjangan Tietze; kerangka kerja terkait: terhubung lawan terhubung jalur: kurva sinus topolog pemisah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menandai bagan yang benar-benar perlu dipahami mengikuti pakem cabang Topologi — Banach kontraksi titik tetap dan Baire kategori. Unsur istilah yang menyusunnya (menandai bagan yang benar-benar perlu) diurai lebih dulu, sebab kekeliruan pada manifold dan keterbilangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menandai bagan yang benar-benar perlu bertumpu pada pakem cabang ini: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menandai bagan yang benar-benar perlu dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi manifold dan keterbilangan diambil kasus yang memuat menandai bagan yang benar-benar perlu, lalu menandai bagan yang benar-benar perlu dikerjakan mengikuti pakem metrik ekuivalen kuat lawan ekuivalen topologis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menandai bagan yang benar-benar perlu dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menandai bagan yang benar-benar perlu harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini manifold dan keterbilangan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyusun basis bagan terhitung") dan subbab berikutnya ("Menakar besarnya himpunan padat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun basis bagan terhitung" sebagai bekal masuk; tanpa bekal itu, menandai bagan yang benar-benar perlu kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menakar besarnya himpunan padat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan manifold dan keterbilangan dengan pakem himpunan terbuka-tertutup, interior, closure, dan titik limit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Melihat bahwa pada dimensi 0 (di mana bola terbuka ℝ⁰ hanyalah satu titik {0}), syarat second-countable membatasi 0-manifold hanya berukuran terhitung.</p>
+  <h4>Poin bahasan</h4><p>0-manifold: topologi diskrit; second-countable ⇔ himpunan terhitung.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sebuah 0-manifold topologis adalah ruang diskrit beranggotakan paling banyak terhitung banyak titik karena setiap singleton wajib termuat dalam basis (Lee, 2011, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa apakah seluruh singleton {{x} : x ∈ M} membentuk koleksi terhitung; bila tak terhitung (seperti ℝ diskrit), nyatakan gagal second-countable.</p>
+  <h4>Contoh &amp; latihan</h4><p>Himpunan bilangan bulat ℤ dan himpunan berhingga {1, 2, 3} keduanya sah sebagai 0-manifold; sedangkan (ℝ, P(ℝ)) (diskrit tak terhitung) ditolak! Latihan: Apakah ruang Cantor K termasuk 0-manifold? (ingat: titik-titiknya tidak terisolasi!).</p>
+  <h4>Batas Cakupan</h4><p>Menegaskan konsistensi definisi bahkan pada kasus batas n = 0.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan baris 0-manifold pada tabel Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap ruang (ℝ, P(ℝ)) tetap boleh disebut 0-manifold karena ia metrisabel.</p>
   </details>
-
   <details>
-  <summary><h3>C. Menakar besarnya himpunan padat</h3></summary>
-
+  <summary><h3>C. Hubungan second-countable dengan separabilitas dan Lindelöf</h3></summary>
+  <p><strong>Catatan:</strong> Unit 10.3 — C. Hubungan second-countable dengan separabilitas dan Lindelöf.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menakar besarnya himpunan padat secara tepat dalam rangkaian manifold dan keterbilangan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menakar besarnya himpunan padat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menakar besarnya himpunan padat dalam manifold dan keterbilangan</li>
-    <li>Kerangka: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; dimensi hitung terkait: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menakar besarnya himpunan padat dipahami mengikuti pakem cabang Topologi — himpunan terbuka-tertutup, interior, closure, dan titik limit. Unsur istilah yang menyusunnya (menakar besarnya himpunan padat) diurai lebih dulu, sebab kekeliruan pada manifold dan keterbilangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menakar besarnya himpunan padat bertumpu pada pakem cabang ini: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menakar besarnya himpunan padat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi manifold dan keterbilangan diambil kasus yang memuat menakar besarnya himpunan padat, lalu menakar besarnya himpunan padat dikerjakan mengikuti pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menakar besarnya himpunan padat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menakar besarnya himpunan padat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam manifold dan keterbilangan. Ruang subbab sebelumnya ("Menandai bagan yang benar-benar perlu") dan subbab berikutnya ("Menyimpulkan keterbilangan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menandai bagan yang benar-benar perlu" sebagai bekal masuk; tanpa bekal itu, menakar besarnya himpunan padat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan keterbilangan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan manifold dan keterbilangan dengan pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengingat bahwa karena manifold bersifat metrisabel, ketiga sifat keterbilangan (second-countable, separabel, Lindelöf) saling ekuivalen.</p>
+  <h4>Poin bahasan</h4><p>Di dalam ruang lokal Euclidean + T₂: second-countable ⇔ separabel ⇔ Lindelöf ⇔ σ-kompak.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk ruang yang lokal Euclidean dan Hausdorff, sifat terhitung kedua, Lindelöf, σ-kompak, dan parakompak seluruhnya terhubung erat; secara khusus setiap komponen terhubung manifold otomatis second-countable bila parakompak (Lee, 2011, Bab 4).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan fakta bahwa untuk membuktikan sebuah manifold berdimensi n terhitung kedua, cukup tampilkan satu liputan atlas yang hanya beranggotakan terhitung banyak peta!</p>
+  <h4>Contoh &amp; latihan</h4><p>Karena bola S² cukup ditutupi oleh 2 peta stereografis (masing-masing homeomorfik ke ℝ² yang punya basis terhitung!), S² langsung terbukti second-countable! Latihan: Jelaskan mengapa keberadaan atlas terhitung selalu menjamin ruang bersifat second-countable.</p>
+  <h4>Batas Cakupan</h4><p>Shortcut pembuktian paling praktis untuk second-countable.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Buku 18 Bab 9.A dengan Buku 34.</p>
+  <h4>Kesalahan umum</h4><p>Mencoba membuktikan basis terhitung secara manual saat atlas berhingga (seperti 2 atau 4 peta) sudah diketahui.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyimpulkan keterbilangan</h3></summary>
-
+  <summary><h3>D. Akibat: setiap manifold dapat dibenamkan di ruang ℝᴺ (Whitney ringkas)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 10.4 — D. Akibat: setiap manifold dapat dibenamkan di ruang ℝᴺ (Whitney ringkas).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan keterbilangan secara tepat dalam rangkaian manifold dan keterbilangan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan keterbilangan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan keterbilangan dalam manifold dan keterbilangan</li>
-    <li>Kerangka: Banach kontraksi titik tetap dan Baire kategori; kerangka kerja terkait: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan keterbilangan sebagaimana dirumuskan pakem cabang Topologi: himpunan terbuka-tertutup, interior, closure, dan titik limit. Unsur istilah yang menyusunnya (menyimpulkan keterbilangan) diurai lebih dulu, sebab kekeliruan pada manifold dan keterbilangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan keterbilangan diringkas oleh pakem cabang berikut: homologi singular rantai-batas-siklus dan karakteristik Euler. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan keterbilangan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan keterbilangan dari awal sampai akhir: rumusan soal, penerapan pakem Banach kontraksi titik tetap dan Baire kategori pada menyimpulkan keterbilangan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan keterbilangan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan keterbilangan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam manifold dan keterbilangan. Ruang subbab sebelumnya ("Menakar besarnya himpunan padat") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menakar besarnya himpunan padat" sebagai bekal masuk; tanpa bekal itu, menyimpulkan keterbilangan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan keterbilangan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mengetahui sekilas bahwa syarat Hausdorff dan second-countable memungkinkan setiap manifold kompak dibenamkan ke dalam ℝᴺ untuk N cukup besar.</p>
+  <h4>Poin bahasan</h4><p>Atlas berhingga pada manifold kompak; partisi kesatuan; pemetaan ke ℝᴺ.</p>
+  <h4>Definisi &amp; notasi</h4><p>Setiap manifold topologis kompak berdimensi n dapat dibenamkan (embedded) sebagai subruang dari ruang Euclidean ℝᴺ untuk suatu N berhingga (Munkres, 2000, Bab 5, Teorema 36.2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan liputan berhingga peta φ₁, ..., φ_k bersama partisi kesatuan {ψ_1, ..., ψ_k} untuk merakit pemetaan injektif kontinu ke ℝ^{k(n+1)}.</p>
+  <h4>Contoh &amp; latihan</h4><p>Torus T² kompak dapat dibenamkan di ℝ³; botol Klein K kompak dapat dibenamkan di ℝ⁴ (dan tak bisa di ℝ³!). Latihan: Mengapa syarat kompak mempermudah pembuktian pembenaman di ℝᴺ dibanding manifold tak kompak?</p>
+  <h4>Batas Cakupan</h4><p>Menunjukkan manfaat luar biasa dari seluruh syarat definisi manifold.</p>
+  <h4>Keterkaitan</h4><p>Menautkan kembali ke partisi kesatuan Buku 18 Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Mengira setiap manifold kompak 2D pasti dapat dibenamkan di dalam ℝ³ (salah: ℝP² dan K!).</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>E. Latihan menguji syarat second-countable dengan atlas terhitung</h3></summary>
+  <p><strong>Catatan:</strong> Unit 10.5 — E. Latihan menguji syarat second-countable dengan atlas terhitung.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian manifold dan keterbilangan. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam manifold dan keterbilangan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam manifold dan keterbilangan</li>
-    <li>Kerangka: Peano pengisi ruang dan Weierstrass tak-terdiferensial; dimensi hitung terkait: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Topologi: terhubung lawan terhubung jalur: kurva sinus topolog pemisah. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam manifold dan keterbilangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: homologi singular rantai-batas-siklus dan karakteristik Euler. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang manifold dan keterbilangan yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam manifold dan keterbilangan. Ruang subbab sebelumnya ("Menyimpulkan keterbilangan") dan subbab berikutnya ("Menyigi bagan kedua") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan keterbilangan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyigi bagan kedua", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Membuktikan secara ringkas bahwa empat ruang (T², ℝP³, S¹ × ℝ, dan ⋃_{n∈ℤ} (n, n+1)) memenuhi syarat second-countable.</p>
+  <h4>Poin bahasan</h4><p>Menampilkan banyaknya peta atlas; mengutip sifat gabungan terhitung basis terhitung.</p>
+  <h4>Definisi &amp; notasi</h4><p>Gabungan terhitung dari himpunan-himpunan terbuka yang masing-masing second-countable (homeomorfik ke terbuka ℝⁿ) selalu menghasilkan ruang yang second-countable (Lee, 2011, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cukup hitung ukuran atlas (berhingga atau ℕ) dan nyatakan bahwa tiap peta homeomorfik ke ℝⁿ (yang punya basis terhitung).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada ℝP³: 4 peta standar U_i = {[x₀:x₁:x₂:x₃] : x_i ≠ 0} (masing-masing ≅ ℝ³) → gabungan 4 ruang second-countable → second-countable! Latihan: Tunjukkan jumlah peta yang cukup untuk membuktikan ℂPⁿ bersifat second-countable.</p>
+  <h4>Batas Cakupan</h4><p>Latihan singkat yang mempercepat verifikasi definisi manifold.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan tabel perbandingan Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Lupa menyebutkan bahwa gabungan terhitung dari basis terhitung tetap terhitung.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Menyigi bagan kedua</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyigi bagan kedua secara tepat dalam rangkaian manifold dan keterbilangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyigi bagan kedua tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyigi bagan kedua dalam manifold dan keterbilangan</li>
-    <li>Kerangka: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen; kerangka kerja terkait: separasi T0-T4, Urysohn, dan pemanjangan Tietze</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyigi bagan kedua, dibaca persis dalam pakem cabang Topologi: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Istilah penyusunnya — menyigi bagan kedua — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam manifold dan keterbilangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyigi bagan kedua.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyigi bagan kedua, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang manifold dan keterbilangan yang memuat menyigi bagan kedua: diketahui dan ditanyakan ditulis lebih dulu, pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan diterapkan pada menyigi bagan kedua baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyigi bagan kedua diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyigi bagan kedua, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam manifold dan keterbilangan. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, menyigi bagan kedua kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal manifold dan keterbilangan untuk dipakai pada bab berikutnya, "Tabel ruang dan status manifold". Pada peta cabang Topologi, pokok ini bertumpu pada pakem metrik ekuivalen kuat lawan ekuivalen topologis dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 11: Tabel ruang dan status manifold</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pengantar Manifold Topologis: Definisi, Manifold dengan Batas, dan Klasifikasi Satu-Dimensi" (Bidang Matematika, cabang Topologi, kelompok 08. Manifold Topologis dan Grup Topologis). Isi bab bergerak melalui kolom nama ruang; Kolom dimensi dan ada tidaknya tepi; Contoh pengisian beberapa ruang; Menyigi kekeliruan pengisian. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tabel ruang dan status manifold sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini merangkum seluruh ruang uji Buku 34 dalam satu tabel keputusan yang memisahkan manifold tanpa batas, manifold berbatas, dan bukan manifold.</p>
   <details>
-  <summary><h3>A. Kolom nama ruang</h3></summary>
-
+  <summary><h3>A. Merumuskan kolom ruang, lokal Euclidean, T₂, C₂, dan status</h3></summary>
+  <p><strong>Catatan:</strong> Unit 11.1 — A. Merumuskan kolom ruang, lokal Euclidean, T₂, C₂, dan status.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom nama ruang secara tepat dalam rangkaian tabel ruang dan status manifold. Pada akhir subbab, pembaca sanggup membedakan kolom nama ruang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel ruang dan status manifold.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom nama ruang dalam tabel ruang dan status manifold</li>
-    <li>Kerangka: homologi singular rantai-batas-siklus dan karakteristik Euler; dimensi hitung terkait: separasi T0-T4, Urysohn, dan pemanjangan Tietze</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kolom nama ruang dipahami mengikuti pakem cabang Topologi — barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Pembaca dikenalkan pada kosakata pokoknya — kolom nama ruang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel ruang dan status manifold, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kolom nama ruang bertumpu pada pakem cabang ini: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kolom nama ruang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel ruang dan status manifold diambil kasus yang memuat kolom nama ruang, lalu kolom nama ruang dikerjakan mengikuti pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kolom nama ruang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kolom nama ruang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel ruang dan status manifold. Ruang subbab berikutnya ("Kolom dimensi dan ada tidaknya tepi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kolom nama ruang meletakkan bekal bagi seluruh rangkaian tabel ruang dan status manifold. Ke depan, hasilnya diteruskan ke "Kolom dimensi dan ada tidaknya tepi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan tabel ruang dan status manifold dengan pakem himpunan terbuka-tertutup, interior, closure, dan titik limit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menetapkan lima kolom tabel baku: Ruang X, Lokal ℝⁿ / ℍⁿ, Hausdorff (T₂), Basis Terhitung (C₂), dan Status Manifold.</p>
+  <h4>Poin bahasan</h4><p>Struktur 5 kolom baku; keterangan dimensi n dan jenis batas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Penyajian tabular memisahkan secara tegas alasan mengapa suatu ruang gagal menjadi manifold: apakah gagal lokal Euclidean, gagal T₂, atau gagal C₂ (Lee, 2011, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun header 5 kolom konsisten dan wajibkan tiap baris &#x27;Bukan&#x27; menunjuk tepat satu kolom yang bernilai Tidak.</p>
+  <h4>Contoh &amp; latihan</h4><p>Baris acuan: S¹ | Ya (ℝ¹) | Ya | Ya | Manifold 1D tanpa batas. Latihan: Susun baris kerangka serupa untuk [0, 1] dan garis dua titik asal.</p>
+  <h4>Batas Cakupan</h4><p>Kerangka rujukan satu halaman.</p>
+  <h4>Keterkaitan</h4><p>Berlanjut langsung ke 11.B–11.C.</p>
+  <h4>Kesalahan umum</h4><p>Menulis &#x27;Bukan manifold&#x27; tanpa mencatat syarat mana yang gagal.</p>
   </details>
-
   <details>
-  <summary><h3>B. Kolom dimensi dan ada tidaknya tepi</h3></summary>
-
+  <summary><h3>B. Mengisi baris ruang manifold sah (dimensi 0, 1, 2, 3)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 11.2 — B. Mengisi baris ruang manifold sah (dimensi 0, 1, 2, 3).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom dimensi dan ada tidaknya tepi secara tepat dalam rangkaian tabel ruang dan status manifold. Pada akhir subbab, pembaca sanggup membedakan kolom dimensi dari ada tidaknya tepi dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel ruang dan status manifold.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom dimensi dalam tabel ruang dan status manifold</li>
-    <li>Pokok ada tidaknya tepi pada subbab ini</li>
-    <li>Kerangka: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga; kerangka kerja terkait: separasi T0-T4, Urysohn, dan pemanjangan Tietze</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kolom dimensi dan ada tidaknya tepi, dibaca persis dalam pakem cabang Topologi: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Pembaca dikenalkan pada kosakata pokoknya — kolom dimensi; ada tidaknya tepi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel ruang dan status manifold, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kolom dimensi dan ada tidaknya tepi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kolom dimensi dan ada tidaknya tepi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel ruang dan status manifold yang memuat kolom dimensi: diketahui dan ditanyakan ditulis lebih dulu, pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga diterapkan pada kolom dimensi dan ada tidaknya tepi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kolom dimensi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kolom dimensi dan ada tidaknya tepi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel ruang dan status manifold. Ruang subbab sebelumnya ("Kolom nama ruang") dan subbab berikutnya ("Contoh pengisian beberapa ruang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom nama ruang" sebagai bekal masuk; tanpa bekal itu, kolom dimensi dan ada tidaknya tepi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pengisian beberapa ruang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem homologi singular rantai-batas-siklus dan karakteristik Euler dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Melengkapi baris untuk ℤ, ℝ, S¹, [0, 1], [0, ∞), ℝ², S², T², K, ℝP², D², pita Möbius, dan ℝP³.</p>
+  <h4>Poin bahasan</h4><p>Pemisahan tegas tanpa batas vs berbatas; penulisan ∂M.</p>
+  <h4>Definisi &amp; notasi</h4><p>Keempat 1-manifold terhubung (ℝ, S¹, [0, ∞), [0, 1]) bersama permukaan klasik dan ℝP³ memenuhi seluruh syarat manifold topologis (Lee, 2011, Bab 2 dan 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Salin seluruh hasil Bab 3–6 ke dalam tabel dan cantumkan dimensi n serta bentuk batas ∂M pada kolom status.</p>
+  <h4>Contoh &amp; latihan</h4><p>Baris Pita Möbius: Lokal ℍ² | T₂ = Ya | C₂ = Ya | Manifold 2D berbatas (∂M ≅ S¹). Baris Botol Klein K: Lokal ℝ² | T₂ = Ya | C₂ = Ya | Manifold 2D tanpa batas. Latihan: Tambahkan baris untuk S³ dan D³.</p>
+  <h4>Batas Cakupan</h4><p>Bank ruang contoh positif utama Buku 34.</p>
+  <h4>Keterkaitan</h4><p>Dipakai pada Bab 13–16.</p>
+  <h4>Kesalahan umum</h4><p>Menulis botol Klein K sebagai &#x27;Bukan manifold&#x27; karena tidak bisa dibenamkan di ℝ³.</p>
   </details>
-
   <details>
-  <summary><h3>C. Contoh pengisian beberapa ruang</h3></summary>
-
+  <summary><h3>C. Mengisi baris enam contoh bukan manifold klasik</h3></summary>
+  <p><strong>Catatan:</strong> Unit 11.3 — C. Mengisi baris enam contoh bukan manifold klasik.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pengisian beberapa ruang secara tepat dalam rangkaian tabel ruang dan status manifold. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh pengisian beberapa ruang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pengisian beberapa ruang dalam tabel ruang dan status manifold</li>
-    <li>Kerangka: himpunan terbuka-tertutup, interior, closure, dan titik limit; dimensi hitung terkait: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh pengisian beberapa ruang sebagaimana dirumuskan pakem cabang Topologi: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Unsur istilah yang menyusunnya (contoh pengisian beberapa ruang) diurai lebih dulu, sebab kekeliruan pada tabel ruang dan status manifold umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh pengisian beberapa ruang diringkas oleh pakem cabang berikut: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pengisian beberapa ruang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh pengisian beberapa ruang dari awal sampai akhir: rumusan soal, penerapan pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga pada contoh pengisian beberapa ruang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh pengisian beberapa ruang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh pengisian beberapa ruang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel ruang dan status manifold. Ruang subbab sebelumnya ("Kolom dimensi dan ada tidaknya tepi") dan subbab berikutnya ("Menyigi kekeliruan pengisian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom dimensi dan ada tidaknya tepi" sebagai bekal masuk; tanpa bekal itu, contoh pengisian beberapa ruang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyigi kekeliruan pengisian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem metrik ekuivalen kuat lawan ekuivalen topologis; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh pengisian beberapa ruang sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Melengkapi baris penolakan untuk: huruf T / figur delapan, kerucut ganda, garis dua titik asal, garis panjang, ℚ, dan ℝ diskrit.</p>
+  <h4>Poin bahasan</h4><p>Enam contoh gagal yang mencakup seluruh jenis kegagalan definisi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Keenam contoh penyangkal klasik ini meliputi seluruh mekanisme kegagalan definisi manifold: lokal cabang, dimensi campur, non-Hausdorff, dan non-second-countable (Munkres, 2000, Bab 5, §36).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tandai satu huruf merah (Tidak) utama pada kolom yang menggagalkan masing-masing ruang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Baris Garis Panjang: Lokal ℝ¹ = Ya | T₂ = Ya | C₂ = Tidak | Bukan (gagal C₂). Baris Garis Dua Titik Asal: Lokal ℝ¹ = Ya | T₂ = Tidak | C₂ = Ya | Bukan (gagal T₂). Latihan: Tambahkan baris ke-7 untuk S² ∪ [0, 1] (dimensi campur) dan ke-8 untuk C[0, 1].</p>
+  <h4>Batas Cakupan</h4><p>Bank contoh penyangkal utama Buku 34.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan Bab 12 (kesalahan umum).</p>
+  <h4>Kesalahan umum</h4><p>Menandai figur delapan sebagai gagal T₂ (sebenarnya gagal lokal Euclidean di titik silang!).</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyigi kekeliruan pengisian</h3></summary>
-
+  <summary><h3>D. Verifikasi konsistensi baris terhadap sifat turunan</h3></summary>
+  <p><strong>Catatan:</strong> Unit 11.4 — D. Verifikasi konsistensi baris terhadap sifat turunan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyigi kekeliruan pengisian secara tepat dalam rangkaian tabel ruang dan status manifold. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyigi kekeliruan pengisian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyigi kekeliruan pengisian dalam tabel ruang dan status manifold</li>
-    <li>Kerangka: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen; kerangka kerja terkait: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyigi kekeliruan pengisian, dibaca persis dalam pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Istilah penyusunnya — menyigi kekeliruan pengisian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel ruang dan status manifold. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyigi kekeliruan pengisian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyigi kekeliruan pengisian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel ruang dan status manifold yang memuat menyigi kekeliruan pengisian: diketahui dan ditanyakan ditulis lebih dulu, pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen diterapkan pada menyigi kekeliruan pengisian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyigi kekeliruan pengisian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyigi kekeliruan pengisian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tabel ruang dan status manifold dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh pengisian beberapa ruang") dan subbab berikutnya ("Menutup tabel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pengisian beberapa ruang" sebagai bekal masuk; tanpa bekal itu, menyigi kekeliruan pengisian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menutup tabel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem metrik ekuivalen kuat lawan ekuivalen topologis dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memastikan setiap baris berstatus &#x27;Manifold&#x27; juga mematuhi sifat otomatis: lokal kompak, lokal terhubung, parakompak, dan metrisabel.</p>
+  <h4>Poin bahasan</h4><p>Audit 3 sifat turunan wajib; pendeteksian cepat kesalahan klasifikasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Setiap ruang yang ditandai &#x27;Manifold&#x27; wajib otomatis bersifat lokal kompak, lokal terhubung-lintasan, normal, dan metrisabel (Lee, 2011, Bab 4).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa ulang tiap baris &#x27;Ya&#x27; di tabel: bila ruang diketahui gagal metrisabel (seperti garis panjang) atau gagal lokal kompak (seperti ℚ), baris tersebut pasti salah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sifat &#x27;ℚ tidak lokal kompak&#x27; langsung menolak ℚ dari status manifold berdimensi berapa pun! Latihan: Cek mengapa kurva sinus topologis gagal memenuhi audit sifat turunan Bab 8.B.</p>
+  <h4>Batas Cakupan</h4><p>Disiplin verifikasi akhir tabel.</p>
+  <h4>Keterkaitan</h4><p>Menjaga keandalan rujukan Buku 34.</p>
+  <h4>Kesalahan umum</h4><p>Menerima baris &#x27;Manifold = Ya&#x27; padahal kolom C₂ bernilai &#x27;Tidak&#x27;.</p>
   </details>
-
   <details>
-  <summary><h3>E. Menutup tabel</h3></summary>
-
+  <summary><h3>E. Latihan menggunakan tabel untuk mematahkan dugaan salah</h3></summary>
+  <p><strong>Catatan:</strong> Unit 11.5 — E. Latihan menggunakan tabel untuk mematahkan dugaan salah.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menutup tabel secara tepat dalam rangkaian tabel ruang dan status manifold. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menutup tabel tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menutup tabel dalam tabel ruang dan status manifold</li>
-    <li>Kerangka: metrik ekuivalen kuat lawan ekuivalen topologis; dimensi hitung terkait: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menutup tabel, dibaca persis dalam pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Pembaca dikenalkan pada kosakata pokoknya — menutup tabel — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel ruang dan status manifold, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menutup tabel.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menutup tabel, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel ruang dan status manifold yang memuat menutup tabel: diketahui dan ditanyakan ditulis lebih dulu, pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial diterapkan pada menutup tabel baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menutup tabel diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menutup tabel, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini tabel ruang dan status manifold dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyigi kekeliruan pengisian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyigi kekeliruan pengisian" sebagai bekal masuk; tanpa bekal itu, menutup tabel kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tabel ruang dan status manifold untuk dipakai pada bab berikutnya, "Kesalahan umum manifold". Pada peta cabang Topologi, pokok ini bertumpu pada pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memindai tabel 11.B–11.C untuk membantah tiga dugaan salah tentang manifold.</p>
+  <h4>Poin bahasan</h4><p>Dugaan &#x27;lokal ℝ¹ + T₂ ⇒ manifold&#x27;; &#x27;setiap manifold kompak terbenam di ℝ³&#x27;; &#x27;setiap permukaan ber-sudut gagal manifold&#x27;.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemindaian baris &#x27;Bukan&#x27; dan baris &#x27;Ya&#x27; pada tabel menyediakan saksi penyangkal instan bagi pernyataan salah tentang manifold (Lee, 2011, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tulis satu nama ruang dari tabel sebagai saksi penyangkal bagi tiap pernyataan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dugaan: &#x27;Setiap ruang Hausdorff second-countable yang lokal Euclidean berdimensi 2 dapat digambar tanpa perpotongan diri di ℝ³.&#x27; Patahkan dengan botol Klein K dan ℝP²! Latihan: Cari saksi pada tabel untuk membantah &#x27;Setiap ruang lokal ℝ¹ yang second-countable adalah manifold&#x27;.</p>
+  <h4>Batas Cakupan</h4><p>Latihan penalaran cepat.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Mencoba membuktikan pernyataan salah tanpa menunjuk tepat satu contoh penyangkal.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 12: Kesalahan umum manifold</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pengantar Manifold Topologis: Definisi, Manifold dengan Batas, dan Klasifikasi Satu-Dimensi" (Bidang Matematika, cabang Topologi, kelompok 08. Manifold Topologis dan Grup Topologis). Isi bab bergerak melalui menganggap gambar cukup sebagai bukti; Lupa memeriksa titik tepi; Mencampur dimensi dua ruang; Memperbaiki dengan bagan tertulis. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum manifold sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini membedah lima jebakan tersering terkait definisi manifold topologis, batas manifold, titik sudut, serta klasifikasi dimensi satu.</p>
   <details>
-  <summary><h3>A. Menganggap gambar cukup sebagai bukti</h3></summary>
-
+  <summary><h3>A. Menolak ruang bersudut (kubus berongga, grafik |x|) sebagai manifold</h3></summary>
+  <p><strong>Catatan:</strong> Unit 12.1 — A. Menolak ruang bersudut (kubus berongga, grafik |x|) sebagai manifold.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menganggap gambar cukup sebagai bukti secara tepat dalam rangkaian kesalahan umum manifold. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menganggap gambar cukup sebagai bukti — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menganggap gambar cukup sebagai bukti dalam kesalahan umum manifold</li>
-    <li>Kerangka: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; dimensi hitung terkait: Banach kontraksi titik tetap dan Baire kategori</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menganggap gambar cukup sebagai bukti, dibaca persis dalam pakem cabang Topologi: metrik ekuivalen kuat lawan ekuivalen topologis. Istilah penyusunnya — menganggap gambar cukup sebagai bukti — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum manifold. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: himpunan terbuka-tertutup, interior, closure, dan titik limit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menganggap gambar cukup sebagai bukti.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menganggap gambar cukup sebagai bukti, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum manifold yang memuat menganggap gambar cukup sebagai bukti: diketahui dan ditanyakan ditulis lebih dulu, pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien diterapkan pada menganggap gambar cukup sebagai bukti baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menganggap gambar cukup sebagai bukti diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menganggap gambar cukup sebagai bukti, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum manifold. Ruang subbab berikutnya ("Lupa memeriksa titik tepi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menganggap gambar cukup sebagai bukti meletakkan bekal bagi seluruh rangkaian kesalahan umum manifold. Ke depan, hasilnya diteruskan ke "Lupa memeriksa titik tepi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Meluruskan kekeliruan yang mencampuradukkan manifold topologis (homeomorfisma kontinu) dengan manifold diferensial (mulus C^∞).</p>
+  <h4>Poin bahasan</h4><p>Kubus berongga ≅ S²; y = |x| ≅ ℝ; persegi [0, 1]² ≅ D².</p>
+  <h4>Definisi &amp; notasi</h4><p>Sifat sudut tajam atau ketiadaan turunan tidak merusak sifat manifold topologis karena peta koordinat hanya dituntut berupa homeomorfisma kontinu (Lee, 2011, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Sebelum menolak ruang bersudut, cek apakah ruang tersebut dapat diratakan secara kontinu (tanpa robek/tempel) ke bola terbuka ℝⁿ atau ℍⁿ.</p>
+  <h4>Contoh &amp; latihan</h4><p>Permukaan kubus berongga jelas homeomorfik ke bola S² (cukup proyeksi radial dari pusat kubus!), sehingga merupakan 2-manifold topologis sah! Latihan: Apakah permukaan tetrahedron berongga juga merupakan 2-manifold topologis?</p>
+  <h4>Batas Cakupan</h4><p>Kesalahan nomor satu pada pengantar manifold topologis.</p>
+  <h4>Keterkaitan</h4><p>Menguatkan Bab 1.E dan Bab 7.A.</p>
+  <h4>Kesalahan umum</h4><p>Menulis &#x27;grafik y = |x| bukan manifold topologis karena tidak terdiferensial di x = 0&#x27;.</p>
   </details>
-
   <details>
-  <summary><h3>B. Lupa memeriksa titik tepi</h3></summary>
-
+  <summary><h3>B. Mengira batas manifold ∂M sama dengan batas topologis ruang</h3></summary>
+  <p><strong>Catatan:</strong> Unit 12.2 — B. Mengira batas manifold ∂M sama dengan batas topologis ruang.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lupa memeriksa titik tepi secara tepat dalam rangkaian kesalahan umum manifold. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok lupa memeriksa titik tepi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok lupa memeriksa titik tepi dalam kesalahan umum manifold</li>
-    <li>Kerangka: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding; kerangka kerja terkait: Banach kontraksi titik tetap dan Baire kategori</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti lupa memeriksa titik tepi sebagaimana dirumuskan pakem cabang Topologi: Banach kontraksi titik tetap dan Baire kategori. Istilah penyusunnya — lupa memeriksa titik tepi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum manifold. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur lupa memeriksa titik tepi diringkas oleh pakem cabang berikut: himpunan terbuka-tertutup, interior, closure, dan titik limit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi lupa memeriksa titik tepi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus lupa memeriksa titik tepi dari awal sampai akhir: rumusan soal, penerapan pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze pada lupa memeriksa titik tepi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data lupa memeriksa titik tepi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang lupa memeriksa titik tepi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum manifold dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menganggap gambar cukup sebagai bukti") dan subbab berikutnya ("Mencampur dimensi dua ruang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menganggap gambar cukup sebagai bukti" sebagai bekal masuk; tanpa bekal itu, lupa memeriksa titik tepi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencampur dimensi dua ruang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil lupa memeriksa titik tepi sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Membedakan secara tajam batas intrinsik manifold (∂M) dari batas subhimpunan di dalam ruang ambient ℝᵏ.</p>
+  <h4>Poin bahasan</h4><p>S¹ di ℝ²: batas ambient = S¹, namun sebagai manifold ∂S¹ = ∅!</p>
+  <h4>Definisi &amp; notasi</h4><p>Lingkaran S¹ memiliki batas topologis penuh di dalam ℝ², namun sebagai manifold 1-dimensi ia tidak memiliki batas sama sekali (∂S¹ = ∅) (Lee, 2011, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan batas manifold ∂M hanya dengan memeriksa peta lokal ke ℍⁿ (ada titik ujung x_n = 0 atau tidak), bukan dengan melihat ruang tempat M ditanamkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Bola S² di dalam ℝ³ adalah batas dari bola pejal D³, tetapi sebagai manifold 2-dimensi tersendiri, ∂S² = ∅! Sebaliknya cakram D² adalah 2-manifold berbatas dengan ∂D² = S¹! Latihan: Sebutkan batas topologis di ℝ³ vs batas manifold ∂M bagi permukaan torus T².</p>
+  <h4>Batas Cakupan</h4><p>Pencegahan salah istilah paling sering di antara kedua jenis &#x27;batas&#x27;.</p>
+  <h4>Keterkaitan</h4><p>Menguatkan Bab 3.B.</p>
+  <h4>Kesalahan umum</h4><p>Menulis ∂S¹ = S¹ karena melihat lingkaran berada di tepi cakram D².</p>
   </details>
-
   <details>
-  <summary><h3>C. Mencampur dimensi dua ruang</h3></summary>
-
+  <summary><h3>C. Mengira ruang harus berwujud subruang ℝⁿ agar menjadi manifold</h3></summary>
+  <p><strong>Catatan:</strong> Unit 12.3 — C. Mengira ruang harus berwujud subruang ℝⁿ agar menjadi manifold.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencampur dimensi dua ruang secara tepat dalam rangkaian kesalahan umum manifold. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencampur dimensi dua ruang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencampur dimensi dua ruang dalam kesalahan umum manifold</li>
-    <li>Kerangka: terhubung lawan terhubung jalur: kurva sinus topolog pemisah; dimensi hitung terkait: Banach kontraksi titik tetap dan Baire kategori</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencampur dimensi dua ruang, dibaca persis dalam pakem cabang Topologi: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Unsur istilah yang menyusunnya (mencampur dimensi dua ruang) diurai lebih dulu, sebab kekeliruan pada kesalahan umum manifold umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencampur dimensi dua ruang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencampur dimensi dua ruang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum manifold yang memuat mencampur dimensi dua ruang: diketahui dan ditanyakan ditulis lebih dulu, pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga diterapkan pada mencampur dimensi dua ruang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencampur dimensi dua ruang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencampur dimensi dua ruang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum manifold. Ruang subbab sebelumnya ("Lupa memeriksa titik tepi") dan subbab berikutnya ("Memperbaiki dengan bagan tertulis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lupa memeriksa titik tepi" sebagai bekal masuk; tanpa bekal itu, mencampur dimensi dua ruang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memperbaiki dengan bagan tertulis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menegaskan bahwa manifold didefinisikan secara intrinsik (melalui atlas abstrak), seperti ℝP² dan botol Klein K.</p>
+  <h4>Poin bahasan</h4><p>Definisi intrinsik; kasus ℝP² dan K yang tak terbenam di ℝ³.</p>
+  <h4>Definisi &amp; notasi</h4><p>Konsep manifold topologis bersifat murni intrinsik; tidak ada kewajiban menyematkan ruang ke ℝ³ atau ℝⁿ lebih dulu untuk memverifikasi status manifold (Lee, 2011, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Verifikasi empat syarat langsung pada ruang abstrak M (lokal ℝⁿ, T₂, second-countable) memakai peta kuotient atau atlas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Botol Klein K didefinisikan secara sah sebagai hasil bagi persegi [0, 1]² dengan identifikasi tepi; ia adalah 2-manifold sejati meski tidak dapat digambar tanpa perpotongan di ℝ³! Latihan: Mengapa lingkaran S¹ tetap sama sebagai manifold abstrak baik ditulis sebagai hasil bagi [0, 1]/{0, 1} maupun x² + y² = 1?</p>
+  <h4>Batas Cakupan</h4><p>Meluruskan cara pandang intrinsik vs ekstrinsik.</p>
+  <h4>Keterkaitan</h4><p>Menguatkan Bab 5.C–5.D.</p>
+  <h4>Kesalahan umum</h4><p>Menolak ruang hasil bagi abstrak sebagai manifold hanya karena belum diberi rumus koordinat di ℝ³.</p>
   </details>
-
   <details>
-  <summary><h3>D. Memperbaiki dengan bagan tertulis</h3></summary>
-
+  <summary><h3>D. Lupa memisahkan kasus garis dua titik asal dari huruf Y</h3></summary>
+  <p><strong>Catatan:</strong> Unit 12.4 — D. Lupa memisahkan kasus garis dua titik asal dari huruf Y.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memperbaiki dengan bagan tertulis secara tepat dalam rangkaian kesalahan umum manifold. Pada akhir subbab, pembaca sanggup membedakan memperbaiki dengan bagan tertulis dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum manifold.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memperbaiki dengan bagan tertulis dalam kesalahan umum manifold</li>
-    <li>Kerangka: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan; kerangka kerja terkait: Peano pengisi ruang dan Weierstrass tak-terdiferensial</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memperbaiki dengan bagan tertulis sebagaimana dirumuskan pakem cabang Topologi: separasi T0-T4, Urysohn, dan pemanjangan Tietze. Unsur istilah yang menyusunnya (memperbaiki dengan bagan tertulis) diurai lebih dulu, sebab kekeliruan pada kesalahan umum manifold umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memperbaiki dengan bagan tertulis diringkas oleh pakem cabang berikut: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memperbaiki dengan bagan tertulis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memperbaiki dengan bagan tertulis dari awal sampai akhir: rumusan soal, penerapan pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu pada memperbaiki dengan bagan tertulis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memperbaiki dengan bagan tertulis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memperbaiki dengan bagan tertulis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum manifold dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencampur dimensi dua ruang") dan subbab berikutnya ("Mencatat pelajaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencampur dimensi dua ruang" sebagai bekal masuk; tanpa bekal itu, memperbaiki dengan bagan tertulis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat pelajaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem Banach kontraksi titik tetap dan Baire kategori; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memperbaiki dengan bagan tertulis sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan secara tegas bahwa keduanya gagal menjadi manifold karena alasan berbeda (gagal T₂ vs gagal lokal ℝ¹).</p>
+  <h4>Poin bahasan</h4><p>Huruf Y: T₂ lulus, lokal ℝ¹ gagal; garis dua titik asal: lokal ℝ¹ lulus, T₂ gagal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Huruf Y memenuhi sifat Hausdorff tetapi gagal lokal Euclidean di titik cabang, sedangkan garis dua titik asal lulus lokal Euclidean tetapi gagal Hausdorff (Lee, 2011, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Selalu pasangkan kedua ruang ini saat menguji pemahaman definisi: sebut tepat syarat mana yang gagal pada masing-masing.</p>
+  <h4>Contoh &amp; latihan</h4><p>Membuang titik cabang dari huruf Y memecah lingkungannya menjadi 3 komponen; pada garis dua titik asal setiap titik punya lingkungan homeomorfik ke ℝ penuh! Latihan: Bagaimana dengan garis panjang (syarat mana yang lulus dan mana yang gagal)?</p>
+  <h4>Batas Cakupan</h4><p>Menjaga ketepatan diagnosis penolakan.</p>
+  <h4>Keterkaitan</h4><p>Menguatkan Bab 9.B dan Bab 10.A.</p>
+  <h4>Kesalahan umum</h4><p>Menyebut garis dua titik asal gagal lokal Euclidean.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat pelajaran</h3></summary>
-
+  <summary><h3>E. Mengira klasifikasi 1-manifold juga berlaku pada ruang tak terhubung</h3></summary>
+  <p><strong>Catatan:</strong> Unit 12.5 — E. Mengira klasifikasi 1-manifold juga berlaku pada ruang tak terhubung.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat pelajaran secara tepat dalam rangkaian kesalahan umum manifold. Pada akhir subbab, pembaca sanggup membedakan mencatat pelajaran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum manifold.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat pelajaran dalam kesalahan umum manifold</li>
-    <li>Kerangka: separasi T0-T4, Urysohn, dan pemanjangan Tietze; dimensi hitung terkait: Peano pengisi ruang dan Weierstrass tak-terdiferensial</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat pelajaran, dibaca persis dalam pakem cabang Topologi: separasi T0-T4, Urysohn, dan pemanjangan Tietze. Pembaca dikenalkan pada kosakata pokoknya — mencatat pelajaran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum manifold, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat pelajaran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat pelajaran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum manifold yang memuat mencatat pelajaran: diketahui dan ditanyakan ditulis lebih dulu, pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu diterapkan pada mencatat pelajaran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat pelajaran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat pelajaran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum manifold. Ruang subbab sebelumnya ("Memperbaiki dengan bagan tertulis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memperbaiki dengan bagan tertulis" sebagai bekal masuk; tanpa bekal itu, mencatat pelajaran kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan umum manifold untuk dipakai pada bab berikutnya, "Latihan memeriksa lokal Euklides". Pada peta cabang Topologi, pokok ini bertumpu pada pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Meluruskan pembacaan Teorema Klasifikasi Bab 6 agar selalu menyertakan syarat &#x27;terhubung&#x27;.</p>
+  <h4>Poin bahasan</h4><p>Komponen terhubung = salah satu dari {ℝ, S¹, [0, ∞), [0, 1]}; ruang tak terhubung = gabungan lepas terhitungnya.</p>
+  <h4>Definisi &amp; notasi</h4><p>Teorema Klasifikasi 1-Manifold menyatakan bahwa setiap komponen terhubung dari sebuah 1-manifold homeomorfik ke ℝ, S¹, [0, ∞), atau [0, 1] (Gale, 1987).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pecah ruang M menjadi komponen-komponen terhubungnya terlebih dahulu, baru klasifikasikan satu per satu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ruang M = [0, 1] ∪ [2, 3] adalah 1-manifold kompak berbatas sah meski tidak homeomorfik ke [0, 1] (ia memiliki 2 komponen yang masing-masing ≅ [0, 1]!). Latihan: Sebutkan semua kemungkinan tipe 1-manifold kompak dengan tepat 2 komponen terhubung.</p>
+  <h4>Batas Cakupan</h4><p>Ketelitian membaca hipotesis teorema.</p>
+  <h4>Keterkaitan</h4><p>Menguatkan Bab 6.A.</p>
+  <h4>Kesalahan umum</h4><p>Menolak M = S¹ ⊔ S¹ sebagai 1-manifold kompak tanpa batas karena tidak terhubung.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 13: Latihan memeriksa lokal Euklides</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pengantar Manifold Topologis: Definisi, Manifold dengan Batas, dan Klasifikasi Satu-Dimensi" (Bidang Matematika, cabang Topologi, kelompok 08. Manifold Topologis dan Grup Topologis). Isi bab bergerak melalui soal lingkaran; Soal dua garis bersilang; Soal gabungan cakram dan selang; Pembahasan bertahap. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan memeriksa lokal Euklides sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 13: Latihan memeriksa lokal Euclidean</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyediakan paket latihan bertingkat untuk membuktikan sifat lokal Euclidean melalui peta eksplisit maupun menolaknya dengan uji titik kritis.</p>
   <details>
-  <summary><h3>A. Soal lingkaran</h3></summary>
-
+  <summary><h3>A. Soal menyusun peta lokal pada S¹, parabola, dan elips</h3></summary>
+  <p><strong>Catatan:</strong> Unit 13.1 — A. Soal menyusun peta lokal pada S¹, parabola, dan elips.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal lingkaran secara tepat dalam rangkaian latihan memeriksa lokal Euklides. Pada akhir subbab, pembaca sanggup membedakan soal lingkaran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan memeriksa lokal Euklides.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal lingkaran dalam latihan memeriksa lokal Euklides</li>
-    <li>Kerangka: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; dimensi hitung terkait: Peano pengisi ruang dan Weierstrass tak-terdiferensial</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal lingkaran, dibaca persis dalam pakem cabang Topologi: terhubung lawan terhubung jalur: kurva sinus topolog pemisah. Istilah penyusunnya — soal lingkaran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan memeriksa lokal Euklides. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal lingkaran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal lingkaran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan memeriksa lokal Euklides yang memuat soal lingkaran: diketahui dan ditanyakan ditulis lebih dulu, pakem grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen diterapkan pada soal lingkaran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal lingkaran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal lingkaran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan memeriksa lokal Euklides. Ruang subbab berikutnya ("Soal dua garis bersilang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal lingkaran meletakkan bekal bagi seluruh rangkaian latihan memeriksa lokal Euklides. Ke depan, hasilnya diteruskan ke "Soal dua garis bersilang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menuliskan secara lengkap domain terbuka U, rumus koordinat φ, dan invers kontinu φ⁻¹ untuk tiga kurva 1D.</p>
+  <h4>Poin bahasan</h4><p>Parabola y = x² (1 peta); elips x²/4 + y²/9 = 1 (4 peta); bola S² (2 peta stereografis).</p>
+  <h4>Definisi &amp; notasi</h4><p>Verifikasi sah sebuah peta koordinat (U, φ) menuntut penulisan eksplisit domain U terbuka, citra φ(U) terbuka di ℝⁿ, rumus φ, dan bukti kekontinuan φ⁻¹ (Lee, 2011, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk tiap peta, tulis empat unsur: (1) definisi U terbuka; (2) rumus φ(p); (3) himpunan V = φ(U); (4) rumus φ⁻¹(u).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada elips x²/4 + y²/9 = 1: peta atas U = {(x, y) : y positif} memakai φ(x, y) = x ∈ (−2, 2) dengan invers φ⁻¹(x) = (x, 3√(1 − x²/4))! Latihan: Tuliskan tiga peta sisa untuk menutupi seluruh elips tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Melatih penulisan peta yang rapi dan lengkap.</p>
+  <h4>Keterkaitan</h4><p>Menguji Bab 2.A–2.C.</p>
+  <h4>Kesalahan umum</h4><p>Menulis citra φ(U) sebagai [−2, 2] tertutup (padahal U terbuka → citranya (−2, 2)!).</p>
   </details>
-
   <details>
-  <summary><h3>B. Soal dua garis bersilang</h3></summary>
-
+  <summary><h3>B. Soal memeriksa titik cabang dan persimpangan pada ruang 1D</h3></summary>
+  <p><strong>Catatan:</strong> Unit 13.2 — B. Soal memeriksa titik cabang dan persimpangan pada ruang 1D.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal dua garis bersilang secara tepat dalam rangkaian latihan memeriksa lokal Euklides. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal dua garis bersilang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal dua garis bersilang dalam latihan memeriksa lokal Euklides</li>
-    <li>Kerangka: Banach kontraksi titik tetap dan Baire kategori; kerangka kerja terkait: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal dua garis bersilang dipahami mengikuti pakem cabang Topologi — Peano pengisi ruang dan Weierstrass tak-terdiferensial. Istilah penyusunnya — soal dua garis bersilang — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan memeriksa lokal Euklides. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal dua garis bersilang bertumpu pada pakem cabang ini: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal dua garis bersilang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan memeriksa lokal Euklides diambil kasus yang memuat soal dua garis bersilang, lalu soal dua garis bersilang dikerjakan mengikuti pakem metrik ekuivalen kuat lawan ekuivalen topologis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal dua garis bersilang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal dua garis bersilang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan memeriksa lokal Euklides dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal lingkaran") dan subbab berikutnya ("Soal gabungan cakram dan selang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal lingkaran" sebagai bekal masuk; tanpa bekal itu, soal dua garis bersilang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal gabungan cakram dan selang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan latihan memeriksa lokal Euklides dengan pakem himpunan terbuka-tertutup, interior, closure, dan titik limit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada soal dua garis bersilang, kekeliruan khas pembaca adalah tertukar antara soal dua garis bersilang dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menguji apakah huruf X, figur delapan, lingkaran bertangkai (lollipop), dan kurva spiral memenuhi lokal ℝ¹.</p>
+  <h4>Poin bahasan</h4><p>Uji pembuangan titik p: hitung komponen lokal U \ {p} untuk setiap calon titik gagal.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika lingkungan terbuka kecil U di sekitar p menghasilkan |π₀(U \ {p})| ≥ 3, maka ruang gagal menjadi 1-manifold (baik tanpa maupun dengan batas) (Munkres, 2000, Bab 5, §36).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa semua titik pertemuan ruas, buang titik p, lalu cacah jumlah cabang yang keluar dari p.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada kurva &#x27;lollipop&#x27; (lingkaran S¹ ditempeli satu segmen garis [0, 1]): di titik sambung p muncul 3 cabang (2 busur lingkaran + 1 segmen) → BUKAN 1-manifold! Latihan: Tentukan berapa banyak titik gagal lokal ℝ¹ pada huruf &#x27;A&#x27; dan huruf &#x27;B&#x27;.</p>
+  <h4>Batas Cakupan</h4><p>Latihan cepat penolakan kurva.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan kajian kasus Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Lupa memeriksa titik ujung bebas pada segmen saat menilai huruf T (ujung bebas lulus lokal ℍ¹, titik simpang gagal keduanya!).</p>
   </details>
-
   <details>
-  <summary><h3>C. Soal gabungan cakram dan selang</h3></summary>
-
+  <summary><h3>C. Soal memeriksa manifold berbatas pada daerah 2D</h3></summary>
+  <p><strong>Catatan:</strong> Unit 13.3 — C. Soal memeriksa manifold berbatas pada daerah 2D.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal gabungan cakram dan selang secara tepat dalam rangkaian latihan memeriksa lokal Euklides. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal gabungan cakram tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal gabungan cakram dalam latihan memeriksa lokal Euklides</li>
-    <li>Pokok selang pada subbab ini</li>
-    <li>Kerangka: Peano pengisi ruang dan Weierstrass tak-terdiferensial; dimensi hitung terkait: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal gabungan cakram dan selang sebagaimana dirumuskan pakem cabang Topologi: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Unsur istilah yang menyusunnya (soal gabungan cakram; selang) diurai lebih dulu, sebab kekeliruan pada latihan memeriksa lokal Euklides umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal gabungan cakram dan selang diringkas oleh pakem cabang berikut: metrik ekuivalen kuat lawan ekuivalen topologis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal gabungan cakram dan selang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal gabungan cakram dari awal sampai akhir: rumusan soal, penerapan pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga pada soal gabungan cakram dan selang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal gabungan cakram yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal gabungan cakram dan selang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan memeriksa lokal Euklides. Ruang subbab sebelumnya ("Soal dua garis bersilang") dan subbab berikutnya ("Pembahasan bertahap") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal dua garis bersilang" sebagai bekal masuk; tanpa bekal itu, soal gabungan cakram dan selang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan bertahap", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem Banach kontraksi titik tetap dan Baire kategori; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal gabungan cakram dan selang sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menentukan apakah persegi [0, 1]², cakram berlubang {1 ≤ r ≤ 2}, dan setengah bidang tertutup {y ≥ 0} termasuk 2-manifold berbatas.</p>
+  <h4>Poin bahasan</h4><p>Identifikasi titik interior, titik tepi halus, dan titik sudut; batas ∂M.</p>
+  <h4>Definisi &amp; notasi</h4><p>Setiap daerah tertutup poligonal cembung di ℝ² homeomorfik terhadap cakram tertutup D² sehingga merupakan 2-manifold berbatas (Lee, 2011, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cek titik dalam (bola terbuka), titik sisi (setengah bola terbuka), dan titik sudut (sektor sudut homeomorfik ke setengah cakram via pelebaran sudut!).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada persegi [0, 1]², di titik sudut (0, 0) sudut siku 90° dilebarkan dua kali lipat menjadi 180° (melalui peta polar (r, θ) ↦ (r, 2θ)!) sehingga tepat homeomorfik ke setengah cakram ℍ²! Latihan: Sebutkan batas ∂M dari anulus tertutup {1 ≤ x² + y² ≤ 4}.</p>
+  <h4>Batas Cakupan</h4><p>Membuat bukti homeomorfisma sudut menjadi konkret dan transparan.</p>
+  <h4>Keterkaitan</h4><p>Menguatkan Bab 3.E.</p>
+  <h4>Kesalahan umum</h4><p>Menolak anulus tertutup {1 ≤ r ≤ 2} karena batasnya tidak terhubung (S¹ ⊔ S¹ sah sebagai batas!).</p>
   </details>
-
   <details>
-  <summary><h3>D. Pembahasan bertahap</h3></summary>
-
+  <summary><h3>D. Soal menghitung fungsi transisi dua peta pada S²</h3></summary>
+  <p><strong>Catatan:</strong> Unit 13.4 — D. Soal menghitung fungsi transisi dua peta pada S².</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan bertahap secara tepat dalam rangkaian latihan memeriksa lokal Euklides. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok pembahasan bertahap tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan bertahap dalam latihan memeriksa lokal Euklides</li>
-    <li>Kerangka: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen; kerangka kerja terkait: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pembahasan bertahap dipahami mengikuti pakem cabang Topologi — kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan. Pembaca dikenalkan pada kosakata pokoknya — pembahasan bertahap — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan memeriksa lokal Euklides, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pembahasan bertahap bertumpu pada pakem cabang ini: Banach kontraksi titik tetap dan Baire kategori. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pembahasan bertahap dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan memeriksa lokal Euklides diambil kasus yang memuat pembahasan bertahap, lalu pembahasan bertahap dikerjakan mengikuti pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pembahasan bertahap dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pembahasan bertahap harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan memeriksa lokal Euklides. Ruang subbab sebelumnya ("Soal gabungan cakram dan selang") dan subbab berikutnya ("Mencatat pola jawaban") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal gabungan cakram dan selang" sebagai bekal masuk; tanpa bekal itu, pembahasan bertahap kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat pola jawaban", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan latihan memeriksa lokal Euklides dengan pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menghitung rumus peta transisi τ = φ_S ∘ φ_N⁻¹ antara dua proyeksi stereografis S² dari kutub utara dan selatan.</p>
+  <h4>Poin bahasan</h4><p>φ_N(x, y, z) = (x/(1−z), y/(1−z)); hasil τ(u, v) = (u, v) / (u² + v²).</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada S² dengan dua peta stereografis, peta transisi pada ℝ² \ {0} merupakan inversi lingkaran (u, v) ↦ (u, v)/(u² + v²) (Guillemin dan Pollack, 1974, Bab 1, §1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung φ_N(x, y, z) · φ_S(x, y, z) memakai identitas x² + y² = 1 − z² untuk memperoleh ‖φ_N‖² · ‖φ_S‖² = 1.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk titik (x, y, z) ∈ S² dengan z ≠ ±1: arah (x, y) sama, dan hasil kali panjang ‖φ_N‖·‖φ_S‖ = (x² + y²)/(1 − z²) = 1 sehingga φ_S = φ_N / ‖φ_N‖²! Latihan: Evaluasi titik (3, 4) di bawah peta transisi inversi lingkaran tersebut dan cek hasil dua kali penerapannya.</p>
+  <h4>Batas Cakupan</h4><p>Perhitungan wajib pada setiap mata kuliah manifold.</p>
+  <h4>Keterkaitan</h4><p>Menguji Bab 2.B dan Bab 2.D.</p>
+  <h4>Kesalahan umum</h4><p>Salah menulis penyebut sebagai √(u² + v²) alih-alih u² + v².</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat pola jawaban</h3></summary>
-
+  <summary><h3>E. Pembahasan dan kunci verifikasi lengkap status manifold</h3></summary>
+  <p><strong>Catatan:</strong> Unit 13.5 — E. Pembahasan dan kunci verifikasi lengkap status manifold.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat pola jawaban secara tepat dalam rangkaian latihan memeriksa lokal Euklides. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat pola jawaban tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat pola jawaban dalam latihan memeriksa lokal Euklides</li>
-    <li>Kerangka: homologi singular rantai-batas-siklus dan karakteristik Euler; dimensi hitung terkait: homologi singular rantai-batas-siklus dan karakteristik Euler</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat pola jawaban dipahami mengikuti pakem cabang Topologi — barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Istilah penyusunnya — mencatat pola jawaban — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan memeriksa lokal Euklides. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat pola jawaban bertumpu pada pakem cabang ini: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat pola jawaban dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan memeriksa lokal Euklides diambil kasus yang memuat mencatat pola jawaban, lalu mencatat pola jawaban dikerjakan mengikuti pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat pola jawaban dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat pola jawaban harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan memeriksa lokal Euklides. Ruang subbab sebelumnya ("Pembahasan bertahap") dan subbab berikutnya ("Menakar lipatan di tepi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan bertahap" sebagai bekal masuk; tanpa bekal itu, mencatat pola jawaban kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menakar lipatan di tepi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan latihan memeriksa lokal Euklides dengan pakem himpunan terbuka-tertutup, interior, closure, dan titik limit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menyusun format kunci 4 butir: lokal Euclidean (beserta n &amp; batas), Hausdorff, second-countable, dan kesimpulan tegas.</p>
+  <h4>Poin bahasan</h4><p>Empat baris baku; wajib menunjuk tepat satu syarat bila ditolak.</p>
+  <h4>Definisi &amp; notasi</h4><p>Keputusan status manifold hanya sah bila seluruh tiga syarat utama (lokal ℝⁿ/ℍⁿ, T₂, C₂) diperiksa secara terpisah (Lee, 2011, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tulis 4 baris: (1) Lokal ℝⁿ/ℍⁿ; (2) T₂; (3) C₂; (4) Status akhir (Ya beserta n &amp; ∂M, atau Tidak beserta alasannya).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: &#x27;Elips x²/4 + y²/9 = 1: (1) Lokal ℝ¹ (4 peta); (2) T₂ (subruang ℝ²); (3) C₂ (subruang ℝ²); (4) Manifold 1D kompak tanpa batas (≅ S¹).&#x27; Latihan: Tulis kunci 4 baris serupa untuk grafik z = |x| + |y| di ℝ³.</p>
+  <h4>Batas Cakupan</h4><p>Standar jawaban mandiri.</p>
+  <h4>Keterkaitan</h4><p>Sejalan dengan Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Lupa menyebut bahwa subruang dari ℝ² otomatis mewarisi sifat Hausdorff dan second-countable.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Menakar lipatan di tepi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menakar lipatan di tepi secara tepat dalam rangkaian latihan memeriksa lokal Euklides. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menakar lipatan di tepi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menakar lipatan di tepi dalam latihan memeriksa lokal Euklides</li>
-    <li>Kerangka: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga; kerangka kerja terkait: homologi singular rantai-batas-siklus dan karakteristik Euler</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menakar lipatan di tepi sebagaimana dirumuskan pakem cabang Topologi: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Pembaca dikenalkan pada kosakata pokoknya — menakar lipatan di tepi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan memeriksa lokal Euklides, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menakar lipatan di tepi diringkas oleh pakem cabang berikut: homologi singular rantai-batas-siklus dan karakteristik Euler. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menakar lipatan di tepi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menakar lipatan di tepi dari awal sampai akhir: rumusan soal, penerapan pakem metrik ekuivalen kuat lawan ekuivalen topologis pada menakar lipatan di tepi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menakar lipatan di tepi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menakar lipatan di tepi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan memeriksa lokal Euklides. Ruang subbab sebelumnya ("Mencatat pola jawaban") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat pola jawaban" sebagai bekal masuk; tanpa bekal itu, menakar lipatan di tepi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan memeriksa lokal Euklides untuk dipakai pada bab berikutnya, "Latihan klasifikasi dimensi satu". Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menakar lipatan di tepi sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 14: Latihan klasifikasi dimensi satu</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pengantar Manifold Topologis: Definisi, Manifold dengan Batas, dan Klasifikasi Satu-Dimensi" (Bidang Matematika, cabang Topologi, kelompok 08. Manifold Topologis dan Grup Topologis). Isi bab bergerak melalui soal graf sederhana; Soal gabungan dua lingkaran; Soal selang setengah terbuka; Pembahasan bertahap. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan klasifikasi dimensi satu sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini memusatkan latihan pada penggunaan Teorema Klasifikasi 1-Manifold untuk mengelompokkan ruang satu dimensi terhubung maupun tak terhubung.</p>
   <details>
-  <summary><h3>A. Soal graf sederhana</h3></summary>
-
+  <summary><h3>A. Soal mengklasifikasikan lima 1-manifold terhubung</h3></summary>
+  <p><strong>Catatan:</strong> Unit 14.1 — A. Soal mengklasifikasikan lima 1-manifold terhubung.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal graf sederhana secara tepat dalam rangkaian latihan klasifikasi dimensi satu. Pada akhir subbab, pembaca sanggup membedakan soal graf sederhana dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan klasifikasi dimensi satu.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal graf sederhana dalam latihan klasifikasi dimensi satu</li>
-    <li>Kerangka: himpunan terbuka-tertutup, interior, closure, dan titik limit; dimensi hitung terkait: homologi singular rantai-batas-siklus dan karakteristik Euler</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal graf sederhana, dibaca persis dalam pakem cabang Topologi: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Pembaca dikenalkan pada kosakata pokoknya — soal graf sederhana — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan klasifikasi dimensi satu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal graf sederhana.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal graf sederhana, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan klasifikasi dimensi satu yang memuat soal graf sederhana: diketahui dan ditanyakan ditulis lebih dulu, pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga diterapkan pada soal graf sederhana baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal graf sederhana diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal graf sederhana, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan klasifikasi dimensi satu dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Soal gabungan dua lingkaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal graf sederhana meletakkan bekal bagi seluruh rangkaian latihan klasifikasi dimensi satu. Ke depan, hasilnya diteruskan ke "Soal gabungan dua lingkaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada soal graf sederhana ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menentukan kelas (ℝ, S¹, [0, ∞), atau [0, 1]) bagi lima ruang terhubung berbeda melalui cek kompak dan |∂M|.</p>
+  <h4>Poin bahasan</h4><p>Selang (2, 7); [−3, 5]; (−∞, 0]; {e^{iθ} : 0 ≤ θ ≤ π}; grafik tan(x) pada (−π/2, π/2).</p>
+  <h4>Definisi &amp; notasi</h4><p>Dua invarian paling sederhana — kekompakan dan jumlah titik batas |∂M| — sudah sepenuhnya membedakan keempat kelas 1-manifold terhubung (Lee, 2011, Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk tiap ruang, jawab dua pertanyaan: (1) Kompak? (Ya/Tidak); (2) |∂M| = ? (0, 1, atau 2); lalu baca kelasnya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kunci: (2, 7) → Tidak, 0 → ℝ; [−3, 5] → Ya, 2 → [0, 1]; (−∞, 0] → Tidak, 1 → [0, ∞); busur atas tertutup → Ya, 2 → [0, 1]; grafik tan → Tidak, 0 → ℝ! Latihan: Klasifikasikan ruang hasil bagi [0, 1] / {0, 1} dan [0, 2) / {0, 1}.</p>
+  <h4>Batas Cakupan</h4><p>Latihan klasifikasi dasar.</p>
+  <h4>Keterkaitan</h4><p>Menguji Bab 6.A.</p>
+  <h4>Kesalahan umum</h4><p>Mengira grafik tan(x) pada (−π/2, π/2) gagal menjadi manifold karena punya asimtot vertikal.</p>
   </details>
-
   <details>
-  <summary><h3>B. Soal gabungan dua lingkaran</h3></summary>
-
+  <summary><h3>B. Soal membedakan 1-manifold tak terhubung</h3></summary>
+  <p><strong>Catatan:</strong> Unit 14.2 — B. Soal membedakan 1-manifold tak terhubung.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal gabungan dua lingkaran secara tepat dalam rangkaian latihan klasifikasi dimensi satu. Pada akhir subbab, pembaca sanggup membedakan soal gabungan dua lingkaran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan klasifikasi dimensi satu.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal gabungan dua lingkaran dalam latihan klasifikasi dimensi satu</li>
-    <li>Kerangka: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen; kerangka kerja terkait: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal gabungan dua lingkaran sebagaimana dirumuskan pakem cabang Topologi: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding. Unsur istilah yang menyusunnya (soal gabungan dua lingkaran) diurai lebih dulu, sebab kekeliruan pada latihan klasifikasi dimensi satu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal gabungan dua lingkaran diringkas oleh pakem cabang berikut: himpunan terbuka-tertutup, interior, closure, dan titik limit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal gabungan dua lingkaran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal gabungan dua lingkaran dari awal sampai akhir: rumusan soal, penerapan pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen pada soal gabungan dua lingkaran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal gabungan dua lingkaran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal gabungan dua lingkaran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan klasifikasi dimensi satu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal graf sederhana") dan subbab berikutnya ("Soal selang setengah terbuka") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal graf sederhana" sebagai bekal masuk; tanpa bekal itu, soal gabungan dua lingkaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal selang setengah terbuka", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal gabungan dua lingkaran sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menuliskan dekomposisi komponen terhubung (misal ℝ ⊔ S¹ ⊔ [0, 1]) untuk himpunan seperti ℝ \ ℤ dan {x ∈ ℝ : sin(x) ≥ 0}.</p>
+  <h4>Poin bahasan</h4><p>ℝ \ ℤ ≅ ⨆_{n∈ℤ} ℝ; {sin x ≥ 0} ≅ ⨆_{n∈ℤ} [0, 1].</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada 1-manifold tak terhubung, setiap komponen terhubung diklasifikasikan tersendiri sebagai salah satu dari {ℝ, S¹, [0, ∞), [0, 1]} (Lee, 2011, Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pecah himpunan menjadi selang-selang maksimal saling lepas, klasifikasikan tiap selang, lalu pastikan jumlahnya terhitung.</p>
+  <h4>Contoh &amp; latihan</h4><p>Himpunan {x ∈ ℝ : cos(x) ≥ 0} adalah gabungan terhitung selang tutup [2kπ − π/2, 2kπ + π/2] → ⨆_{k∈ℤ} [0, 1] (1-manifold berbatas tak kompak dengan terhitung komponen)! Latihan: Klasifikasikan dekomposisi komponen untuk {x ∈ ℝ : x²(x² − 1) positif}.</p>
+  <h4>Batas Cakupan</h4><p>Latihan dekomposisi komponen.</p>
+  <h4>Keterkaitan</h4><p>Menguji Bab 4.D dan Bab 12.E.</p>
+  <h4>Kesalahan umum</h4><p>Menolak {x ∈ ℝ : cos(x) ≥ 0} sebagai manifold karena batasnya memuat tak hingga banyak titik.</p>
   </details>
-
   <details>
-  <summary><h3>C. Soal selang setengah terbuka</h3></summary>
-
+  <summary><h3>C. Soal membuktikan dua ruang tidak homeomorfik memakai klasifikasi 1D</h3></summary>
+  <p><strong>Catatan:</strong> Unit 14.3 — C. Soal membuktikan dua ruang tidak homeomorfik memakai klasifikasi 1D.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal selang setengah terbuka secara tepat dalam rangkaian latihan klasifikasi dimensi satu. Pada akhir subbab, pembaca sanggup membedakan soal selang setengah terbuka dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan klasifikasi dimensi satu.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal selang setengah terbuka dalam latihan klasifikasi dimensi satu</li>
-    <li>Kerangka: metrik ekuivalen kuat lawan ekuivalen topologis; dimensi hitung terkait: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal selang setengah terbuka dipahami mengikuti pakem cabang Topologi — kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding. Istilah penyusunnya — soal selang setengah terbuka — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan klasifikasi dimensi satu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal selang setengah terbuka bertumpu pada pakem cabang ini: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal selang setengah terbuka dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan klasifikasi dimensi satu diambil kasus yang memuat soal selang setengah terbuka, lalu soal selang setengah terbuka dikerjakan mengikuti pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal selang setengah terbuka dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal selang setengah terbuka harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan klasifikasi dimensi satu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal gabungan dua lingkaran") dan subbab berikutnya ("Pembahasan bertahap") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal gabungan dua lingkaran" sebagai bekal masuk; tanpa bekal itu, soal selang setengah terbuka kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan bertahap", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan latihan klasifikasi dimensi satu dengan pakem homologi singular rantai-batas-siklus dan karakteristik Euler; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menggunakan ketiadaan isomorfisma antar keempat kelas (kompak vs tak kompak, titik batas) untuk membantah klaim homeomorfisma.</p>
+  <h4>Poin bahasan</h4><p>ℝ ≇ [0, ∞); ℝ ≇ S¹; [0, 1] ≇ [0, ∞); S¹ ≇ [0, 1].</p>
+  <h4>Definisi &amp; notasi</h4><p>Keempat ruang model ℝ, S¹, [0, ∞), dan [0, 1] saling tidak homeomorfik karena memiliki pasangan (kompak, |∂M|) yang berbeda semua (Lee, 2011, Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cantumkan tepat satu invarian pembeda (kekompakan, banyaknya titik batas, atau keterhubungan saat dibuang 1 titik).</p>
+  <h4>Contoh &amp; latihan</h4><p>Mengapa [0, 1] tidak homeomorfik ke S¹? Karena [0, 1] memiliki 2 titik batas (atau membuang titik tengah memutuskannya menjadi 2 komponen), sementara S¹ tanpa batas (tetap terhubung saat dibuang 1 titik)! Latihan: Berikan invarian pembeda tercepat antara ℝ dan [0, ∞).</p>
+  <h4>Batas Cakupan</h4><p>Melatih argumen pembeda yang ringkas dan tajam.</p>
+  <h4>Keterkaitan</h4><p>Menguatkan Bab 4.B–4.C.</p>
+  <h4>Kesalahan umum</h4><p>Mencoba membedakan [0, 1] dari [0, ∞) memakai keterhubungan saja (gagal karena keduanya terhubung!).</p>
   </details>
-
   <details>
-  <summary><h3>D. Pembahasan bertahap</h3></summary>
-
+  <summary><h3>D. Soal mengenali hasil bagi 1-manifold dari identifikasi ujung</h3></summary>
+  <p><strong>Catatan:</strong> Unit 14.4 — D. Soal mengenali hasil bagi 1-manifold dari identifikasi ujung.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan bertahap secara tepat dalam rangkaian latihan klasifikasi dimensi satu. Pada akhir subbab, pembaca sanggup membedakan pembahasan bertahap dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan klasifikasi dimensi satu.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan bertahap dalam latihan klasifikasi dimensi satu</li>
-    <li>Kerangka: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; kerangka kerja terkait: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pembahasan bertahap sebagaimana dirumuskan pakem cabang Topologi: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan. Istilah penyusunnya — pembahasan bertahap — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan klasifikasi dimensi satu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pembahasan bertahap diringkas oleh pakem cabang berikut: separasi T0-T4, Urysohn, dan pemanjangan Tietze. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pembahasan bertahap pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pembahasan bertahap dari awal sampai akhir: rumusan soal, penerapan pakem metrik ekuivalen kuat lawan ekuivalen topologis pada pembahasan bertahap, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pembahasan bertahap yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pembahasan bertahap dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan klasifikasi dimensi satu. Ruang subbab sebelumnya ("Soal selang setengah terbuka") dan subbab berikutnya ("Mencatat pola jawaban") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal selang setengah terbuka" sebagai bekal masuk; tanpa bekal itu, pembahasan bertahap kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat pola jawaban", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pembahasan bertahap sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menentukan kelas 1-manifold yang dihasilkan saat menempelkan ujung-ujung berhingga selang [0, 1] dan sinar [0, ∞).</p>
+  <h4>Poin bahasan</h4><p>Tempel dua ujung [0, 1] → S¹; tempel dua titik ujung [0, ∞) dan [0, ∞) → ℝ.</p>
+  <h4>Definisi &amp; notasi</h4><p>Menempelkan dua titik batas dari dua 1-manifold berbatas pada titik tunggal menghilangkan kedua titik batas tersebut dan menghasilkan ruang lokal ℝ¹ (Lee, 2011, Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gambar selang sebagai segmen, satukan titik sesuai aturan tempel, lalu periksa apakah ada simpul berderajat ≥ 3 (bila tidak, baca jumlah komponen, kompak, dan sisa |∂M|).</p>
+  <h4>Contoh &amp; latihan</h4><p>Menempelkan 3 salinan [0, 1] membentuk segitiga tertutup menghasilkan tepat S¹! Menempelkan 2 salinan [0, ∞) di titik 0 menghasilkan ℝ! Latihan: Apa yang dihasilkan jika 3 salinan [0, ∞) ditempel bersama di titik 0?</p>
+  <h4>Batas Cakupan</h4><p>Transisi halus menuju kajian kasus graf Bab 18.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Menempelkan 3 segmen [0, 1] di satu titik bersama lalu mengira hasilnya tetap 1-manifold.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat pola jawaban</h3></summary>
-
+  <summary><h3>E. Latihan membaca klasifikasi 1D untuk kurva yang tampak rumit</h3></summary>
+  <p><strong>Catatan:</strong> Unit 14.5 — E. Latihan membaca klasifikasi 1D untuk kurva yang tampak rumit.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat pola jawaban secara tepat dalam rangkaian latihan klasifikasi dimensi satu. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat pola jawaban tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat pola jawaban dalam latihan klasifikasi dimensi satu</li>
-    <li>Kerangka: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding; dimensi hitung terkait: himpunan terbuka-tertutup, interior, closure, dan titik limit</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat pola jawaban dipahami mengikuti pakem cabang Topologi — himpunan terbuka-tertutup, interior, closure, dan titik limit. Unsur istilah yang menyusunnya (mencatat pola jawaban) diurai lebih dulu, sebab kekeliruan pada latihan klasifikasi dimensi satu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat pola jawaban bertumpu pada pakem cabang ini: metrik ekuivalen kuat lawan ekuivalen topologis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat pola jawaban dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan klasifikasi dimensi satu diambil kasus yang memuat mencatat pola jawaban, lalu mencatat pola jawaban dikerjakan mengikuti pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat pola jawaban dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat pola jawaban harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan klasifikasi dimensi satu. Ruang subbab sebelumnya ("Pembahasan bertahap") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan bertahap" sebagai bekal masuk; tanpa bekal itu, mencatat pola jawaban kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan klasifikasi dimensi satu untuk dipakai pada bab berikutnya, "Soal cerita mengenali ruang yang dapat dipetakan". Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan latihan klasifikasi dimensi satu dengan pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengidentifikasi bahwa kurva terlipat tanpa persimpangan seperti grafik y = sin(eˣ) atau kurva sederhana terbuka tanpa persimpangan tetap ≅ ℝ.</p>
+  <h4>Poin bahasan</h4><p>Kurva parametrasi injektif ber-t ∈ [0, 1] (kompak → [0, 1]); kurva terbuka injektif pada ℝ (cek proper!).</p>
+  <h4>Definisi &amp; notasi</h4><p>Sebuah peta injektif kontinu f: [0, 1] → ℝⁿ selalu merupakan pembenaman (homeomorfisma ke citranya) karena [0, 1] kompak dan ℝⁿ Hausdorff (Munkres, 2000, Bab 3, Teorema 26.6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cek apakah domain parametrasi kompak ([0, 1] → [0, 1], S¹ → S¹) dan petanya injektif kontinu; bila ya, citranya otomatis homeomorfik ke domain!</p>
+  <h4>Contoh &amp; latihan</h4><p>Kurva spiral di ℝ² yang diberikan oleh f(t) = (t·cos(20t), t·sin(20t)) untuk t ∈ [0, 1] bersifat injektif dan kontinu dari [0, 1] kompak ke ℝ² Hausdorff → otomatis homeomorfik ke [0, 1]! Latihan: Mengapa kurva injektif kontinu dari [0, ∞) ke S¹ yang melilit mendekati seluruh S¹ belum tentu homeomorfik ke [0, ∞)?</p>
+  <h4>Batas Cakupan</h4><p>Menunjukkan kekuatan besar kekompakan pada pembenaman kurva.</p>
+  <h4>Keterkaitan</h4><p>Penutup latihan klasifikasi 1D.</p>
+  <h4>Kesalahan umum</h4><p>Mengira setiap peta kontinu injektif dari (0, 1) ke ℝ² pasti homeomorfik ke citranya (salah: figur angka 8 tertutup!).</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 15: Soal cerita mengenali ruang yang dapat dipetakan</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pengantar Manifold Topologis: Definisi, Manifold dengan Batas, dan Klasifikasi Satu-Dimensi" (Bidang Matematika, cabang Topologi, kelompok 08. Manifold Topologis dan Grup Topologis). Isi bab bergerak melalui membaca keterangan bentuk; Menyigi tiap titik yang disebut; Menyimpulkan status manifold; Menyusun catatan alasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita mengenali ruang yang dapat dipetakan sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini menerjemahkan skenario nyata seperti ruang posisi robot, tata surya orbit, dan sistem pemetaan geografi menjadi identifikasi manifold beserta dimensinya.</p>
   <details>
-  <summary><h3>A. Membaca keterangan bentuk</h3></summary>
-
+  <summary><h3>A. Kasus ruang konfigurasi lengan robot planar</h3></summary>
+  <p><strong>Catatan:</strong> Unit 15.1 — A. Kasus ruang konfigurasi lengan robot planar.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca keterangan bentuk secara tepat dalam rangkaian soal cerita mengenali ruang yang dapat dipetakan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membaca keterangan bentuk tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca keterangan bentuk dalam soal cerita mengenali ruang yang dapat dipetakan</li>
-    <li>Kerangka: terhubung lawan terhubung jalur: kurva sinus topolog pemisah; dimensi hitung terkait: himpunan terbuka-tertutup, interior, closure, dan titik limit</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca keterangan bentuk sebagaimana dirumuskan pakem cabang Topologi: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Istilah penyusunnya — membaca keterangan bentuk — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita mengenali ruang yang dapat dipetakan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca keterangan bentuk diringkas oleh pakem cabang berikut: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca keterangan bentuk pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca keterangan bentuk dari awal sampai akhir: rumusan soal, penerapan pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial pada membaca keterangan bentuk, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca keterangan bentuk yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca keterangan bentuk dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita mengenali ruang yang dapat dipetakan dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menyigi tiap titik yang disebut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca keterangan bentuk meletakkan bekal bagi seluruh rangkaian soal cerita mengenali ruang yang dapat dipetakan. Ke depan, hasilnya diteruskan ke "Menyigi tiap titik yang disebut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca keterangan bentuk sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menghitung dimensi dan mengenali bentuk manifold bagi lengan robot dengan 1 sendi, 2 sendi putar, dan 1 sendi geser.</p>
+  <h4>Poin bahasan</h4><p>1 sendi putar → S¹ (1D); 2 sendi putar → T² = S¹ × S¹ (2D); 1 putar + 1 geser terbatas → S¹ × [0, L] (2D berbatas).</p>
+  <h4>Definisi &amp; notasi</h4><p>Ruang konfigurasi mekanisme dengan m sendi putar bebas dan r sendi geser terbatas memodelkan manifold produk T^m × [0, 1]^r berdimensi m + r (Lee, 2011, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tetapkan satu faktor S¹ untuk tiap sendi putar penuh 360°, faktor [0, L] untuk tiap sendi geser terbatas, lalu kalikan secara Cartesian.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah lengan robot sederhana dengan 2 sendi putar penuh dan 1 capit pembuka linear [0, 5] cm memiliki ruang konfigurasi berupa manifold 3-dimensi berbatas S¹ × S¹ × [0, 5]! Latihan: Tentukan manifold ruang konfigurasi sebuah jarum jam biasa dan sebuah kompas magnetik datar.</p>
+  <h4>Batas Cakupan</h4><p>Aplikasi teknik mekanik dan robotika paling populer.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 2.E dan Bab 5.B dengan dunia nyata.</p>
+  <h4>Kesalahan umum</h4><p>Menulis ruang konfigurasi sendi putar penuh 360° sebagai [0, 360] (lupa 0° dan 360° adalah titik yang sama!).</p>
   </details>
-
   <details>
-  <summary><h3>B. Menyigi tiap titik yang disebut</h3></summary>
-
+  <summary><h3>B. Kasus pemetaan permukaan bumi dan perlunya minimal 2 peta</h3></summary>
+  <p><strong>Catatan:</strong> Unit 15.2 — B. Kasus pemetaan permukaan bumi dan perlunya minimal 2 peta.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyigi tiap titik yang disebut secara tepat dalam rangkaian soal cerita mengenali ruang yang dapat dipetakan. Pada akhir subbab, pembaca sanggup membedakan menyigi tiap titik yang disebut dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita mengenali ruang yang dapat dipetakan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyigi tiap titik yang disebut dalam soal cerita mengenali ruang yang dapat dipetakan</li>
-    <li>Kerangka: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan; kerangka kerja terkait: himpunan terbuka-tertutup, interior, closure, dan titik limit</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyigi tiap titik yang disebut dipahami mengikuti pakem cabang Topologi — Banach kontraksi titik tetap dan Baire kategori. Unsur istilah yang menyusunnya (menyigi tiap titik yang disebut) diurai lebih dulu, sebab kekeliruan pada soal cerita mengenali ruang yang dapat dipetakan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyigi tiap titik yang disebut bertumpu pada pakem cabang ini: himpunan terbuka-tertutup, interior, closure, dan titik limit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyigi tiap titik yang disebut dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita mengenali ruang yang dapat dipetakan diambil kasus yang memuat menyigi tiap titik yang disebut, lalu menyigi tiap titik yang disebut dikerjakan mengikuti pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyigi tiap titik yang disebut dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyigi tiap titik yang disebut harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita mengenali ruang yang dapat dipetakan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membaca keterangan bentuk") dan subbab berikutnya ("Menyimpulkan status manifold") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca keterangan bentuk" sebagai bekal masuk; tanpa bekal itu, menyigi tiap titik yang disebut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan status manifold", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan soal cerita mengenali ruang yang dapat dipetakan dengan pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan secara topologis mengapa tidak mungkin membuat satu peta datar tunggal yang mencakup seluruh permukaan bumi S² tanpa robekan atau distorsi kutub.</p>
+  <h4>Poin bahasan</h4><p>S² kompak vs terbuka ℝ² tak kompak; kebutuhan minimal 2 peta stereografis.</p>
+  <h4>Definisi &amp; notasi</h4><p>Karena bola S² kompak sedangkan tidak ada himpunan terbuka tak kosong di ℝ² yang kompak, setiap atlas bagi permukaan bumi S² wajib memiliki minimal dua peta (Lee, 2011, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan fakta homeomorfisma melestarikan kekompakan untuk langsung menolak keberadaan satu peta global tunggal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Peta dunia Mercator harus memotong garis tanggal 180° dan tak pernah benar-benar memuat kutub utara/selatan — bukti nyata perlunya peta kedua (peta kutub)! Latihan: Berapa minimal banyaknya peta koordinat untuk menutupi permukaan planet berbentuk torus?</p>
+  <h4>Batas Cakupan</h4><p>Penjelasan topologis yang mudah dipahami bagi kartografi.</p>
+  <h4>Keterkaitan</h4><p>Menguatkan Bab 2.C–2.D.</p>
+  <h4>Kesalahan umum</h4><p>Mengira kendala peta bumi hanya soal distorsi luas, bukan ketidakmungkinan topologis satu peta global.</p>
   </details>
-
   <details>
-  <summary><h3>C. Menyimpulkan status manifold</h3></summary>
-
+  <summary><h3>C. Kasus grafik jaringan jalan (persimpangan sebagai titik gagal)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 15.3 — C. Kasus grafik jaringan jalan (persimpangan sebagai titik gagal).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan status manifold secara tepat dalam rangkaian soal cerita mengenali ruang yang dapat dipetakan. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan status manifold — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan status manifold dalam soal cerita mengenali ruang yang dapat dipetakan</li>
-    <li>Kerangka: separasi T0-T4, Urysohn, dan pemanjangan Tietze; dimensi hitung terkait: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan status manifold dipahami mengikuti pakem cabang Topologi — barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Istilah penyusunnya — menyimpulkan status manifold — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita mengenali ruang yang dapat dipetakan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan status manifold bertumpu pada pakem cabang ini: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan status manifold dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita mengenali ruang yang dapat dipetakan diambil kasus yang memuat menyimpulkan status manifold, lalu menyimpulkan status manifold dikerjakan mengikuti pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan status manifold dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan status manifold harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita mengenali ruang yang dapat dipetakan. Ruang subbab sebelumnya ("Menyigi tiap titik yang disebut") dan subbab berikutnya ("Menyusun catatan alasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyigi tiap titik yang disebut" sebagai bekal masuk; tanpa bekal itu, menyimpulkan status manifold kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun catatan alasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan soal cerita mengenali ruang yang dapat dipetakan dengan pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memodelkan jaringan rel kereta atau jalan kota sebagai ruang 1D lalu mengenali tepat titik-titik mana yang merusak sifat manifold.</p>
+  <h4>Poin bahasan</h4><p>Jalur lingkar tunggal → S¹ (sah); jalur dengan percabangan T → gagal di wesel cabang!</p>
+  <h4>Definisi &amp; notasi</h4><p>Setiap jaringan rel atau pipa bercabang gagal menjadi 1-manifold tepat pada titik-titik simpul berderajat ≥ 3 (Munkres, 2000, Bab 5, §36).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung derajat (banyaknya ruas bertemu) di setiap simpul jaringan; derajat 1 (batas), derajat 2 (interior), derajat ≥ 3 (titik gagal!).</p>
+  <h4>Contoh &amp; latihan</h4><p>Rute bus melingkar kota tanpa cabang adalah 1-manifold kompak (S¹); bila ditambah 1 jalur cabang ke bandara, titik percabangan menjadi berderajat 3 sehingga ruang bukan 1-manifold! Latihan: Jika sebuah rel kota hanya berbentuk huruf &#x27;P&#x27;, berapa titik batas dan berapa titik gagal manifoldnya?</p>
+  <h4>Batas Cakupan</h4><p>Jembatan praktis menuju kajian kasus graf Bab 18.</p>
+  <h4>Keterkaitan</h4><p>Mengaplikasikan Bab 4.E dan Bab 13.B.</p>
+  <h4>Kesalahan umum</h4><p>Mengira titik buntu (derajat 1) adalah titik gagal manifold (sebenarnya titik batas sah!).</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyusun catatan alasan</h3></summary>
-
+  <summary><h3>D. Kasus ruang garis lurus pada bidang (pengantar ℝP²)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 15.4 — D. Kasus ruang garis lurus pada bidang (pengantar ℝP²).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun catatan alasan secara tepat dalam rangkaian soal cerita mengenali ruang yang dapat dipetakan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyusun catatan alasan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun catatan alasan dalam soal cerita mengenali ruang yang dapat dipetakan</li>
-    <li>Kerangka: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; kerangka kerja terkait: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun catatan alasan, dibaca persis dalam pakem cabang Topologi: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Istilah penyusunnya — menyusun catatan alasan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita mengenali ruang yang dapat dipetakan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun catatan alasan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun catatan alasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita mengenali ruang yang dapat dipetakan yang memuat menyusun catatan alasan: diketahui dan ditanyakan ditulis lebih dulu, pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga diterapkan pada menyusun catatan alasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun catatan alasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun catatan alasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita mengenali ruang yang dapat dipetakan. Ruang subbab sebelumnya ("Menyimpulkan status manifold") dan subbab berikutnya ("Menyigi bagan kedua") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan status manifold" sebagai bekal masuk; tanpa bekal itu, menyusun catatan alasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyigi bagan kedua", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun catatan alasan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Melihat mengapa kumpulan seluruh garis lurus melalui titik asal di ℝ² membentuk manifold 1D ℝP¹ ≅ S¹, dan di ℝ³ membentuk ℝP².</p>
+  <h4>Poin bahasan</h4><p>Garis melalui asal ditentukan oleh sudut θ ∈ [0, π) dengan 0 ∼ π → ℝP¹ ≅ S¹!</p>
+  <h4>Definisi &amp; notasi</h4><p>Himpunan seluruh garis lurus yang melalui titik asal di ℝⁿ membentuk ruang proyektif nyata ℝP^{n−1}, suatu manifold kompak tanpa batas berdimensi n − 1 (Lee, 2011, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Identifikasi setiap garis melalui asal dengan pasangan dua titik antipodal tempat ia memotong bola satuan S^{n−1}, sehingga langsung diperoleh S^{n−1}/{x ∼ −x} = ℝP^{n−1}.</p>
+  <h4>Contoh &amp; latihan</h4><p>Arah sumbu mata bor atau polarisasi cahaya linear (arah θ sama dengan θ + 180°!) hidup di dalam ℝP¹ ≅ S¹ (1-manifold kompak)! Latihan: Berapakah dimensi manifold dari seluruh garis lurus melalui titik asal di ruang ℝ⁴?</p>
+  <h4>Batas Cakupan</h4><p>Aplikasi optik dan geometri klasik dari ruang proyektif.</p>
+  <h4>Keterkaitan</h4><p>Menguatkan Bab 5.D.</p>
+  <h4>Kesalahan umum</h4><p>Mengira orientasi garis polarisasi cahaya memiliki ruang konfigurasi [0, π] tanpa menempelkan 0 dan π.</p>
   </details>
-
   <details>
-  <summary><h3>E. Menyigi bagan kedua</h3></summary>
-
+  <summary><h3>E. Mencatat keputusan pemetaan dalam ringkasan empat baris</h3></summary>
+  <p><strong>Catatan:</strong> Unit 15.5 — E. Mencatat keputusan pemetaan dalam ringkasan empat baris.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyigi bagan kedua secara tepat dalam rangkaian soal cerita mengenali ruang yang dapat dipetakan. Pada akhir subbab, pembaca sanggup membedakan menyigi bagan kedua dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita mengenali ruang yang dapat dipetakan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyigi bagan kedua dalam soal cerita mengenali ruang yang dapat dipetakan</li>
-    <li>Kerangka: Banach kontraksi titik tetap dan Baire kategori; dimensi hitung terkait: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyigi bagan kedua, dibaca persis dalam pakem cabang Topologi: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Pembaca dikenalkan pada kosakata pokoknya — menyigi bagan kedua — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita mengenali ruang yang dapat dipetakan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyigi bagan kedua.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyigi bagan kedua, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita mengenali ruang yang dapat dipetakan yang memuat menyigi bagan kedua: diketahui dan ditanyakan ditulis lebih dulu, pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen diterapkan pada menyigi bagan kedua baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyigi bagan kedua diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyigi bagan kedua, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita mengenali ruang yang dapat dipetakan. Ruang subbab sebelumnya ("Menyusun catatan alasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun catatan alasan" sebagai bekal masuk; tanpa bekal itu, menyigi bagan kedua kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita mengenali ruang yang dapat dipetakan untuk dipakai pada bab berikutnya, "Menaksir dimensi manifold". Pada peta cabang Topologi, pokok ini bertumpu pada pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Merangkum identifikasi manifold satu skenario nyata dalam empat baris padat.</p>
+  <h4>Poin bahasan</h4><p>Objek/Ruang, Model Manifold &amp; Dimensi, Batas ∂M &amp; Kompak, Atlas/Catatan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ringkasan empat baris menjaga keterlacakan antara asumsi fisis skenario dengan sifat topologis manifold modelnya (Lee, 2011, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Isi empat butir: (1) Deskripsi sistem; (2) Manifold &amp; dimensi n; (3) ∂M &amp; status kompak; (4) Jumlah peta atau titik gagal.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: Lengan robot 2 sendi putar | T² = S¹ × S¹ (2D) | ∂ = ∅, kompak | Atlas 4 peta produk. Latihan: Tulis ringkasan 4 baris serupa untuk silinder pejal vertikal terbatas D² × [0, H].</p>
+  <h4>Batas Cakupan</h4><p>Standar komunikasi teknis ringkas.</p>
+  <h4>Keterkaitan</h4><p>Penutup bagian pemodelan cerita.</p>
+  <h4>Kesalahan umum</h4><p>Melaporkan &#x27;manifold&#x27; tanpa menyebut dimensi n atau status batas ∂M.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 16: Menaksir dimensi manifold</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Pengantar Manifold Topologis: Definisi, Manifold dengan Batas, dan Klasifikasi Satu-Dimensi" (Bidang Matematika, cabang Topologi, kelompok 08. Manifold Topologis dan Grup Topologis). Isi bab bergerak melalui contoh pembanding dua ruang; Menakar keluasan bagan; Menyimpulkan dimensi; Mencatat dasar taksiran. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menaksir dimensi manifold sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini melatih intuisi menghitung cepat dimensi sebuah manifold (derajat kebebasan) dari deskripsi parameter, produk, dan kendala persamaan.</p>
   <details>
-  <summary><h3>A. Contoh pembanding dua ruang</h3></summary>
-
+  <summary><h3>A. Menghitung dimensi melalui jumlah parameter bebas</h3></summary>
+  <p><strong>Catatan:</strong> Unit 16.1 — A. Menghitung dimensi melalui jumlah parameter bebas.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pembanding dua ruang secara tepat dalam rangkaian menaksir dimensi manifold. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh pembanding dua ruang — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pembanding dua ruang dalam menaksir dimensi manifold</li>
-    <li>Kerangka: Peano pengisi ruang dan Weierstrass tak-terdiferensial; dimensi hitung terkait: metrik ekuivalen kuat lawan ekuivalen topologis</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh pembanding dua ruang, dibaca persis dalam pakem cabang Topologi: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Pembaca dikenalkan pada kosakata pokoknya — contoh pembanding dua ruang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir dimensi manifold, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh pembanding dua ruang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh pembanding dua ruang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir dimensi manifold yang memuat contoh pembanding dua ruang: diketahui dan ditanyakan ditulis lebih dulu, pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga diterapkan pada contoh pembanding dua ruang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh pembanding dua ruang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh pembanding dua ruang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir dimensi manifold. Ruang subbab berikutnya ("Menakar keluasan bagan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh pembanding dua ruang meletakkan bekal bagi seluruh rangkaian menaksir dimensi manifold. Ke depan, hasilnya diteruskan ke "Menakar keluasan bagan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menerjemahkan &#x27;derajat kebebasan&#x27; mekanis atau jumlah koordinat lokal menjadi dimensi manifold n.</p>
+  <h4>Poin bahasan</h4><p>dim(M) = jumlah parameter bebas independen; S¹ (1), T² (2), ℝP³ (3).</p>
+  <h4>Definisi &amp; notasi</h4><p>Dimensi sebuah manifold topologis tepat sama dengan banyaknya koordinat real bebas yang dibutuhkan untuk menentukan satu titik di dalam satu peta lokal (Lee, 2011, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tanyakan: &#x27;Berapa banyak angka real independen yang harus saya beri agar posisi titik di sekitar p terkunci tunggal?&#x27;</p>
+  <h4>Contoh &amp; latihan</h4><p>Posisi dan arah pandang sebuah pesawat datar (x, y, θ) memerlukan 3 angka bebas → manifold 3D (ℝ² × S¹)! Latihan: Berapakah dimensi ruang konfigurasi 5 partikel bebas yang masing-masing bergerak di atas lingkaran S¹?</p>
+  <h4>Batas Cakupan</h4><p>Heuristik tercepat bagi sains dan rekayasa.</p>
+  <h4>Keterkaitan</h4><p>Dikonfirmasi ulang dengan uji gradien di 16.B.</p>
+  <h4>Kesalahan umum</h4><p>Menghitung sudut θ sebagai 2 koordinat (cos θ, sin θ) tanpa mengurangkan 1 kendala x² + y² = 1.</p>
   </details>
-
   <details>
-  <summary><h3>B. Menakar keluasan bagan</h3></summary>
-
+  <summary><h3>B. Menghitung dimensi dari rumus &#x27;ambient minus kendala independen&#x27;</h3></summary>
+  <p><strong>Catatan:</strong> Unit 16.2 — B. Menghitung dimensi dari rumus &#x27;ambient minus kendala independen&#x27;.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menakar keluasan bagan secara tepat dalam rangkaian menaksir dimensi manifold. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menakar keluasan bagan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menakar keluasan bagan dalam menaksir dimensi manifold</li>
-    <li>Kerangka: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen; kerangka kerja terkait: metrik ekuivalen kuat lawan ekuivalen topologis</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menakar keluasan bagan, dibaca persis dalam pakem cabang Topologi: metrik ekuivalen kuat lawan ekuivalen topologis. Istilah penyusunnya — menakar keluasan bagan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir dimensi manifold. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menakar keluasan bagan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menakar keluasan bagan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir dimensi manifold yang memuat menakar keluasan bagan: diketahui dan ditanyakan ditulis lebih dulu, pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial diterapkan pada menakar keluasan bagan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menakar keluasan bagan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menakar keluasan bagan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir dimensi manifold. Ruang subbab sebelumnya ("Contoh pembanding dua ruang") dan subbab berikutnya ("Menyimpulkan dimensi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pembanding dua ruang" sebagai bekal masuk; tanpa bekal itu, menakar keluasan bagan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan dimensi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem Banach kontraksi titik tetap dan Baire kategori dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menakar keluasan bagan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menggunakan aturan dim(F⁻¹(c)) = N − k saat N variabel di ℝᴺ dibatasi k persamaan reguler yang saling bebas.</p>
+  <h4>Poin bahasan</h4><p>S² ⊂ ℝ³: 3 − 1 = 2; kurva perpotongan 2 permukaan di ℝ³: 3 − 2 = 1.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika F: U ⊆ ℝᴺ → ℝᵏ memiliki rank penuh k pada F⁻¹(c), maka dimensi manifold himpunan levelnya tepat sama dengan N − k (Guillemin dan Pollack, 1974, Bab 1, §4).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung banyaknya variabel N di ruang ambient ℝᴺ dan kurangkan banyaknya persamaan kendala independen k.</p>
+  <h4>Contoh &amp; latihan</h4><p>Perpotongan bola x² + y² + z² = 1 dan bidang z = 0,5 di ℝ³ mempunyai N = 3 dan k = 2 → dimensi 3 − 2 = 1 (lingkaran S¹)! Latihan: Taksir dimensi himpunan matriks ortogonal O(3) = {A ∈ ℝ⁹ : AᵀA = I} (perhatikan AᵀA simetris sehingga ada 6 persamaan independen!).</p>
+  <h4>Batas Cakupan</h4><p>Aturan emas bagi ruang matriks dan fisika teoretis.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Bab 7.B dengan grup Lie dasar (Buku 36).</p>
+  <h4>Kesalahan umum</h4><p>Mengira AᵀA = I (matriks 3×3) memberi 9 kendala independen (padahal simetris → hanya 6!).</p>
   </details>
-
   <details>
-  <summary><h3>C. Menyimpulkan dimensi</h3></summary>
-
+  <summary><h3>C. Aturan dimensi untuk produk, jumlah terhubung, dan batas</h3></summary>
+  <p><strong>Catatan:</strong> Unit 16.3 — C. Aturan dimensi untuk produk, jumlah terhubung, dan batas.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan dimensi secara tepat dalam rangkaian menaksir dimensi manifold. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan dimensi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dimensi dalam menaksir dimensi manifold</li>
-    <li>Kerangka: homologi singular rantai-batas-siklus dan karakteristik Euler; dimensi hitung terkait: metrik ekuivalen kuat lawan ekuivalen topologis</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan dimensi sebagaimana dirumuskan pakem cabang Topologi: homologi singular rantai-batas-siklus dan karakteristik Euler. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan dimensi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir dimensi manifold, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan dimensi diringkas oleh pakem cabang berikut: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan dimensi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dimensi dari awal sampai akhir: rumusan soal, penerapan pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding pada menyimpulkan dimensi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan dimensi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dimensi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir dimensi manifold dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menakar keluasan bagan") dan subbab berikutnya ("Mencatat dasar taksiran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menakar keluasan bagan" sebagai bekal masuk; tanpa bekal itu, menyimpulkan dimensi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat dasar taksiran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan dimensi sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Merangkum tiga aturan aritmetika cepat: dim(M × N) = dim M + dim N, dim(M # N) = dim M, dan dim(∂M) = dim M − 1.</p>
+  <h4>Poin bahasan</h4><p>Produk: jumlah; jumlah terhubung: tetap; batas: kurang 1; ruang penutup: tetap.</p>
+  <h4>Definisi &amp; notasi</h4><p>Operasi ruang penutup dan jumlah terhubung mempertahankan dimensi manifold, operasi produk menjumlahkan dimensi, dan pengambilan batas menurunkan dimensi sebesar satu (Lee, 2011, Bab 2 dan 4).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan langsung ketiga operasi dasar tanpa membangun peta baru dari awal.</p>
+  <h4>Contoh &amp; latihan</h4><p>dim(S¹ × S² × T²) = 1 + 2 + 2 = 5; dim(∂(D³ × [0, 1])) = (3 + 1) − 1 = 3! Latihan: Hitung dimensi dari batas manifold (T² # K) × [0, 1].</p>
+  <h4>Batas Cakupan</h4><p>Aritmetika dimensi yang wajib dikuasai.</p>
+  <h4>Keterkaitan</h4><p>Dipakai kembali pada Buku 35–37.</p>
+  <h4>Kesalahan umum</h4><p>Mengira jumlah terhubung dua torus T² # T² berdimensi 2 + 2 = 4 (tetap 2!).</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat dasar taksiran</h3></summary>
-
+  <summary><h3>D. Mengapa dimensi adalah invarian topologis (uji tidak homeomorfik)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 16.4 — D. Mengapa dimensi adalah invarian topologis (uji tidak homeomorfik).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat dasar taksiran secara tepat dalam rangkaian menaksir dimensi manifold. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat dasar taksiran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dasar taksiran dalam menaksir dimensi manifold</li>
-    <li>Kerangka: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga; kerangka kerja terkait: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat dasar taksiran, dibaca persis dalam pakem cabang Topologi: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan. Unsur istilah yang menyusunnya (mencatat dasar taksiran) diurai lebih dulu, sebab kekeliruan pada menaksir dimensi manifold umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat dasar taksiran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat dasar taksiran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir dimensi manifold yang memuat mencatat dasar taksiran: diketahui dan ditanyakan ditulis lebih dulu, pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen diterapkan pada mencatat dasar taksiran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat dasar taksiran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat dasar taksiran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir dimensi manifold dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan dimensi") dan subbab berikutnya ("Menakar lipatan di tepi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan dimensi" sebagai bekal masuk; tanpa bekal itu, mencatat dasar taksiran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menakar lipatan di tepi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat dasar taksiran ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (basis-subbasis, diskrit-kofinit, subruang-produk-kuosien); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menegaskan bahwa dua manifold dengan dimensi berbeda (m ≠ n) tidak pernah mungkin homeomorfik.</p>
+  <h4>Poin bahasan</h4><p>Invariansi dimensi dari homologi lokal Buku 32; contoh ℝ² ≇ ℝ³, S² ≇ S³.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika M adalah m-manifold tak kosong dan N adalah n-manifold tak kosong dengan m ≠ n, maka M tidak mungkin homeomorfik terhadap N (Munkres, 2000, Bab 5, §36).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung dimensi masing-masing ruang; bila berbeda, langsung simpulkan tidak homeomorfik tanpa menghitung grup homologi atau π₁.</p>
+  <h4>Contoh &amp; latihan</h4><p>S³ dan ℝP² sama-sama kompak dan terhubung, namun dim(S³) = 3 ≠ 2 = dim(ℝP²) → langsung mustahil homeomorfik! Latihan: Jelaskan mengapa S¹ × S¹ tidak mungkin homeomorfik terhadap S³.</p>
+  <h4>Batas Cakupan</h4><p>Alat eliminasi paling murah.</p>
+  <h4>Keterkaitan</h4><p>Menguatkan Bab 1.C dan Buku 32 Bab 6.B.</p>
+  <h4>Kesalahan umum</h4><p>Mencoba membuktikan T² ≇ S³ memakai π₁ atau Euler padahal beda dimensi sudah cukup.</p>
   </details>
-
   <details>
-  <summary><h3>E. Menakar lipatan di tepi</h3></summary>
-
+  <summary><h3>E. Latihan menaksir dimensi lima ruang majemuk</h3></summary>
+  <p><strong>Catatan:</strong> Unit 16.5 — E. Latihan menaksir dimensi lima ruang majemuk.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menakar lipatan di tepi secara tepat dalam rangkaian menaksir dimensi manifold. Pada akhir subbab, pembaca sanggup membedakan menakar lipatan di tepi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir dimensi manifold.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menakar lipatan di tepi dalam menaksir dimensi manifold</li>
-    <li>Kerangka: himpunan terbuka-tertutup, interior, closure, dan titik limit; dimensi hitung terkait: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menakar lipatan di tepi dipahami mengikuti pakem cabang Topologi — homologi singular rantai-batas-siklus dan karakteristik Euler. Pembaca dikenalkan pada kosakata pokoknya — menakar lipatan di tepi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir dimensi manifold, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menakar lipatan di tepi bertumpu pada pakem cabang ini: terhubung lawan terhubung jalur: kurva sinus topolog pemisah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menakar lipatan di tepi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir dimensi manifold diambil kasus yang memuat menakar lipatan di tepi, lalu menakar lipatan di tepi dikerjakan mengikuti pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menakar lipatan di tepi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menakar lipatan di tepi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir dimensi manifold. Ruang subbab sebelumnya ("Mencatat dasar taksiran") dan subbab berikutnya ("Menyigi bagan kedua") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat dasar taksiran" sebagai bekal masuk; tanpa bekal itu, menakar lipatan di tepi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyigi bagan kedua", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan menaksir dimensi manifold dengan pakem himpunan terbuka-tertutup, interior, closure, dan titik limit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menghitung dimensi serta status batas bagi lima ruang: S² × [0, 1], ∂(D⁴), ℝP² × S¹, {(x, y, z) : x²+y²+z²=1, x+y+z=0}, dan S¹ ⊔ S¹.</p>
+  <h4>Poin bahasan</h4><p>Lima taksiran cepat; verifikasi aturan aritmetika 16.A–16.C.</p>
+  <h4>Definisi &amp; notasi</h4><p>Latihan taksiran dimensi memperkuat intuisi parameter bebas, kendala reguler, dan batas manifold (Lee, 2011, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tulis dimensi n dan satu kata status (tanpa batas / berbatas) untuk tiap ruang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kunci: S² × [0, 1] → 3D berbatas; ∂(D⁴) = S³ → 3D tanpa batas; ℝP² × S¹ → 3D tanpa batas; irisan bola &amp; bidang → 1D tanpa batas; S¹ ⊔ S¹ → 1D tanpa batas! Latihan: Hitung dimensi bagi produk ℂP² × ∂(D² × [0, 1]).</p>
+  <h4>Batas Cakupan</h4><p>Latihan sintesis penaksiran.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan Bab 17 dan Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Menulis dim(∂(D⁴)) = 4 alih-alih 3.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Menyigi bagan kedua</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyigi bagan kedua secara tepat dalam rangkaian menaksir dimensi manifold. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyigi bagan kedua tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyigi bagan kedua dalam menaksir dimensi manifold</li>
-    <li>Kerangka: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen; kerangka kerja terkait: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyigi bagan kedua, dibaca persis dalam pakem cabang Topologi: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan. Istilah penyusunnya — menyigi bagan kedua — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir dimensi manifold. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: homologi singular rantai-batas-siklus dan karakteristik Euler. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyigi bagan kedua.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyigi bagan kedua, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir dimensi manifold yang memuat menyigi bagan kedua: diketahui dan ditanyakan ditulis lebih dulu, pakem Banach kontraksi titik tetap dan Baire kategori diterapkan pada menyigi bagan kedua baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyigi bagan kedua diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyigi bagan kedua, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir dimensi manifold. Ruang subbab sebelumnya ("Menakar lipatan di tepi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menakar lipatan di tepi" sebagai bekal masuk; tanpa bekal itu, menyigi bagan kedua kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menaksir dimensi manifold untuk dipakai pada bab berikutnya, "Manifold dan geometri". Pada peta cabang Topologi, pokok ini bertumpu pada pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 17: Manifold dan geometri</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Pengantar Manifold Topologis: Definisi, Manifold dengan Batas, dan Klasifikasi Satu-Dimensi" (Bidang Matematika, cabang Topologi, kelompok 08. Manifold Topologis dan Grup Topologis). Isi bab bergerak melalui menyigi bagan lengkung; Menandai arah di tiap bagan; Menakar perubahan arah; Menyimpulkan kaitan dengan geometri. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan manifold dan geometri sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab ini menjelaskan jembatan dari manifold topologis (Buku 34) menuju klasifikasi permukaan (Buku 29), manifold diferensial, serta menyiapkan kajian kasus graf Bab 18.</p>
   <details>
-  <summary><h3>A. Menyigi bagan lengkung</h3></summary>
-
+  <summary><h3>A. Dari manifold topologis ke manifold mulus (C^∞)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 17.1 — A. Dari manifold topologis ke manifold mulus (C^∞).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyigi bagan lengkung secara tepat dalam rangkaian manifold dan geometri. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyigi bagan lengkung tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyigi bagan lengkung dalam manifold dan geometri</li>
-    <li>Kerangka: metrik ekuivalen kuat lawan ekuivalen topologis; dimensi hitung terkait: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyigi bagan lengkung, dibaca persis dalam pakem cabang Topologi: terhubung lawan terhubung jalur: kurva sinus topolog pemisah. Unsur istilah yang menyusunnya (menyigi bagan lengkung) diurai lebih dulu, sebab kekeliruan pada manifold dan geometri umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyigi bagan lengkung.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyigi bagan lengkung, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang manifold dan geometri yang memuat menyigi bagan lengkung: diketahui dan ditanyakan ditulis lebih dulu, pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze diterapkan pada menyigi bagan lengkung baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyigi bagan lengkung diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyigi bagan lengkung, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam manifold dan geometri. Ruang subbab berikutnya ("Menandai arah di tiap bagan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menyigi bagan lengkung meletakkan bekal bagi seluruh rangkaian manifold dan geometri. Ke depan, hasilnya diteruskan ke "Menandai arah di tiap bagan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memahami secara ringkas satu tambahan syarat yang mengubah manifold topologis menjadi manifold diferensial: seluruh peta transisi τ_{βα} wajib C^∞.</p>
+  <h4>Poin bahasan</h4><p>Struktur halus (smooth structure); peta transisi terdiferensial; batas cakupan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sebuah manifold mulus adalah manifold topologis yang dilengkapi atlas sehingga seluruh fungsi transisi φ_β ∘ φ_α⁻¹ terdiferensial tak hingga kali (C^∞) (Lee, 2011, Bab 1–2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tambahkan satu baris syarat pada definisi Bab 2.B: bukan hanya homeomorfisma, melainkan difeomorfisma C^∞.</p>
+  <h4>Contoh &amp; latihan</h4><p>Baik peta stereografis pada S¹ (u ↦ 1/u) maupun pada S² (u ↦ u/‖u‖²) sudah otomatis C^∞, sehingga atlas stereografis langsung menjadikan S¹ dan S² manifold mulus! Latihan: Mengapa grafik y = |x| merupakan 1-manifold topologis sah tetapi gagal mulus pada peta proyeksi biasa?</p>
+  <h4>Batas Cakupan</h4><p>Hanya pengantar ringan; geometri diferensial menjadi milik cabang Geometri.</p>
+  <h4>Keterkaitan</h4><p>Menjaga batas cakupan Buku 34.</p>
+  <h4>Kesalahan umum</h4><p>Mengira setiap manifold topologis selalu hanya memiliki satu struktur mulus (pada dimensi ≥ 4 bisa eksotik!).</p>
   </details>
-
   <details>
-  <summary><h3>B. Menandai arah di tiap bagan</h3></summary>
-
+  <summary><h3>B. Peran manifold dalam klasifikasi permukaan kompak Buku 29</h3></summary>
+  <p><strong>Catatan:</strong> Unit 17.2 — B. Peran manifold dalam klasifikasi permukaan kompak Buku 29.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menandai arah di tiap bagan secara tepat dalam rangkaian manifold dan geometri. Pada akhir subbab, pembaca sanggup membedakan menandai arah di tiap bagan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam manifold dan geometri.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menandai arah di tiap bagan dalam manifold dan geometri</li>
-    <li>Kerangka: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; kerangka kerja terkait: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menandai arah di tiap bagan, dibaca persis dalam pakem cabang Topologi: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien. Unsur istilah yang menyusunnya (menandai arah di tiap bagan) diurai lebih dulu, sebab kekeliruan pada manifold dan geometri umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Banach kontraksi titik tetap dan Baire kategori. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menandai arah di tiap bagan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menandai arah di tiap bagan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang manifold dan geometri yang memuat menandai arah di tiap bagan: diketahui dan ditanyakan ditulis lebih dulu, pakem metrik ekuivalen kuat lawan ekuivalen topologis diterapkan pada menandai arah di tiap bagan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menandai arah di tiap bagan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menandai arah di tiap bagan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini manifold dan geometri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyigi bagan lengkung") dan subbab berikutnya ("Menakar perubahan arah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyigi bagan lengkung" sebagai bekal masuk; tanpa bekal itu, menandai arah di tiap bagan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menakar perubahan arah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem homologi singular rantai-batas-siklus dan karakteristik Euler dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Melihat bahwa seluruh klasifikasi permukaan kompak tertutup (S², Σ_g, N_h) di Buku 29 tepat merupakan klasifikasi 2-manifold kompak tanpa batas.</p>
+  <h4>Poin bahasan</h4><p>Dimensi 1: 4 kelas (Buku 34); Dimensi 2 kompak tanpa batas: S², Σ_g, N_h (Buku 29).</p>
+  <h4>Definisi &amp; notasi</h4><p>Klasifikasi 1-manifold terhubung pada Buku 34 merupakan langkah pertama sebelum klasifikasi permukaan kompak 2-dimensi pada Buku 29 (Lee, 2011, Bab 5–6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan kompleksitas: di dimensi 1 cukup 2 invarian (kompak, |∂M|); di dimensi 2 kompak tanpa batas butuh orientabilitas dan karakteristik Euler χ!</p>
+  <h4>Contoh &amp; latihan</h4><p>Daftar seluruh 2-manifold kompak terhubung tanpa batas: S² (χ=2), T² (χ=0), Σ_g (χ=2−2g), ℝP² (χ=1), K (χ=0), dan N_h (χ=2−h)! Latihan: Mengapa di dimensi 3 ke atas klasifikasi menjadi jauh lebih rumit daripada dimensi 1 dan 2?</p>
+  <h4>Batas Cakupan</h4><p>Menghubungkan kembali Buku 34 dengan Buku 29.</p>
+  <h4>Keterkaitan</h4><p>Menunjukkan peta besar seluruh seri Topologi.</p>
+  <h4>Kesalahan umum</h4><p>Mengira 2-manifold kompak tanpa batas hanya terdiri dari bola dan torus saja (lupa non-orientabel!).</p>
   </details>
-
   <details>
-  <summary><h3>C. Menakar perubahan arah</h3></summary>
-
+  <summary><h3>C. Peran manifold dalam grup topologis dan grup Lie (pengantar Buku 36)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 17.3 — C. Peran manifold dalam grup topologis dan grup Lie (pengantar Buku 36).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menakar perubahan arah secara tepat dalam rangkaian manifold dan geometri. Pada akhir subbab, pembaca sanggup membedakan menakar perubahan arah dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam manifold dan geometri.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menakar perubahan arah dalam manifold dan geometri</li>
-    <li>Kerangka: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding; dimensi hitung terkait: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menakar perubahan arah, dibaca persis dalam pakem cabang Topologi: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Pembaca dikenalkan pada kosakata pokoknya — menakar perubahan arah — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di manifold dan geometri, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: metrik ekuivalen kuat lawan ekuivalen topologis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menakar perubahan arah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menakar perubahan arah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang manifold dan geometri yang memuat menakar perubahan arah: diketahui dan ditanyakan ditulis lebih dulu, pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen diterapkan pada menakar perubahan arah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menakar perubahan arah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menakar perubahan arah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam manifold dan geometri. Ruang subbab sebelumnya ("Menandai arah di tiap bagan") dan subbab berikutnya ("Menyimpulkan kaitan dengan geometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menandai arah di tiap bagan" sebagai bekal masuk; tanpa bekal itu, menakar perubahan arah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan kaitan dengan geometri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem Banach kontraksi titik tetap dan Baire kategori dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Melihat bahwa grup yang sekaligus merupakan manifold (seperti S¹, T², SO(2), SO(3)) melahirkan grup Lie yang sangat indah.</p>
+  <h4>Poin bahasan</h4><p>S¹ = U(1); perkalian kontinu; sifat homogen (setiap titik tampak identik).</p>
+  <h4>Definisi &amp; notasi</h4><p>Sebuah grup topologis yang struktur dasarnya adalah manifold mulus disebut grup Lie; contoh paling sederhana adalah lingkaran S¹ dan torus Tⁿ (Lee, 2011, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cek bahwa ruang G adalah manifold (misal S¹) dan operasi perkalian serta inversnya kontinu (misal e^{iα} · e^{iβ} = e^{i(α+β)}).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada S¹ = {z ∈ ℂ : |z| = 1}, karena perkalian bilangan kompleks kontinu dan S¹ adalah 1-manifold kompak, S¹ otomatis menjadi grup topologis sekaligus grup Lie! Latihan: Mengapa tidak ada satu pun permukaan tertutup Σ_g (g ≥ 2) yang dapat menjadi grup topologis (petunjuk: medan vektor tak nol / χ = 0)?</p>
+  <h4>Batas Cakupan</h4><p>Jembatan ringan menuju Buku 36 (Grup Topologis).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan rumpun 08 (Buku 34 → 35 → 36).</p>
+  <h4>Kesalahan umum</h4><p>Mengira setiap manifold kompak pasti dapat diberi struktur grup kontinu.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyimpulkan kaitan dengan geometri</h3></summary>
-
+  <summary><h3>D. Menyimpan ringkasan tiga tahap belajar manifold</h3></summary>
+  <p><strong>Catatan:</strong> Unit 17.4 — D. Menyimpan ringkasan tiga tahap belajar manifold.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan kaitan dengan geometri secara tepat dalam rangkaian manifold dan geometri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan kaitan dengan geometri dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan kaitan dengan geometri dalam manifold dan geometri</li>
-    <li>Kerangka: terhubung lawan terhubung jalur: kurva sinus topolog pemisah; kerangka kerja terkait: terhubung lawan terhubung jalur: kurva sinus topolog pemisah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan kaitan dengan geometri sebagaimana dirumuskan pakem cabang Topologi: separasi T0-T4, Urysohn, dan pemanjangan Tietze. Istilah penyusunnya — menyimpulkan kaitan dengan geometri — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam manifold dan geometri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan kaitan dengan geometri diringkas oleh pakem cabang berikut: metrik ekuivalen kuat lawan ekuivalen topologis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan kaitan dengan geometri pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan kaitan dengan geometri dari awal sampai akhir: rumusan soal, penerapan pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen pada menyimpulkan kaitan dengan geometri, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan kaitan dengan geometri yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan kaitan dengan geometri dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam manifold dan geometri. Ruang subbab sebelumnya ("Menakar perubahan arah") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menakar perubahan arah" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kaitan dengan geometri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan kaitan dengan geometri sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Merangkum alur penguasaan Buku 34: (1) uji definisi &amp; batas, (2) bangun atlas &amp; peta transisi, (3) klasifikasi dimensi 1.</p>
+  <h4>Poin bahasan</h4><p>Tiga pilar utama Buku 34; kesiapan menuju studi lanjut.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tiga pilar dasar — syarat definisi, konstruksi atlas/transisi, dan klasifikasi 1D — menjadi modal baku bagi seluruh cabang geometri dan fisika matematis modern (Lee, 2011, Bab 2–5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan checklist 3 langkah setiap kali bertemu ruang baru: cek lokal ℝⁿ/ℍⁿ → cek T₂ &amp; C₂ → hitung dimensi &amp; ∂M.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh alur lengkap: saat bertemu ℝP¹, kita cek lokal ℝ¹ (2 peta), T₂ dan C₂ (dari atlas berhingga), lalu menyimpulkan 1-manifold kompak tanpa batas → pasti homeomorfik ke S¹! Latihan: Terapkan alur 3 langkah tersebut pada himpunan {z ∈ ℂ : 1 ≤ |z| ≤ 2}.</p>
+  <h4>Batas Cakupan</h4><p>Ringkasan akhir sebelum kajian kasus.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Langsung menyebut nama klasifikasi tanpa memverifikasi syarat T₂ dan C₂ terlebih dahulu.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-
+  <summary><h3>E. Menyiapkan kajian kasus manifold dimensi satu dari graf Bab 18</h3></summary>
+  <p><strong>Catatan:</strong> Unit 17.5 — E. Menyiapkan kajian kasus manifold dimensi satu dari graf Bab 18.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian manifold dan geometri. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam manifold dan geometri</li>
-    <li>Kerangka: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan; dimensi hitung terkait: terhubung lawan terhubung jalur: kurva sinus topolog pemisah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Topologi — kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada manifold dan geometri umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi manifold dan geometri diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam manifold dan geometri. Ruang subbab sebelumnya ("Menyimpulkan kaitan dengan geometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan kaitan dengan geometri" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal manifold dan geometri untuk dipakai pada bab berikutnya, "Kajian kasus manifold dimensi satu dari graf". Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan manifold dan geometri dengan pakem metrik ekuivalen kuat lawan ekuivalen topologis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mencatat hasil, kekeliruan khas pembaca adalah tertukar antara mencatat hasil dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menetapkan empat graf berhingga (lintasan P₄, siklus C₅, bintang K₁,₃, dan graf bentuk &#x27;P&#x27;) untuk diaudit penuh sebagai 1-manifold pada Bab 18.</p>
+  <h4>Poin bahasan</h4><p>P₄ (4 simpul berantai), C₅ (5 simpul melingkar), K₁,₃ (huruf Y), dan graf &#x27;P&#x27; (siklus + ekor).</p>
+  <h4>Definisi &amp; notasi</h4><p>Kajian kasus keempat graf terhubung ini memperlihatkan secara gamblang bagaimana derajat setiap simpul graf sepenuhnya menentukan status 1-manifold dan klasifikasinya (Munkres, 2000, Bab 5, §36).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tetapkan lima kolom audit: (1) Banyaknya simpul &amp; derajat; (2) Titik gagal (deg ≥ 3); (3) Titik batas (deg = 1); (4) Status 1-manifold; (5) Kelas klasifikasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Uji awal cepat: pada lintasan P₄ derajat simpulnya adalah (1, 2, 2, 1) → lulus 1-manifold dengan 2 titik batas! Pada bintang K₁,₃ ada simpul berderajat 3 → gagal! Latihan: Prediksikan status 1-manifold untuk graf siklus berjumlah n simpul (C_n) dan graf pohon terhubung tanpa cabang.</p>
+  <h4>Batas Cakupan</h4><p>Transisi langsung ke Bab 18.</p>
+  <h4>Keterkaitan</h4><p>Agenda penutup terukur Buku 34.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap setiap graf berhingga yang terhubung pasti merupakan 1-manifold.</p>
   </details>
-
 </details>
 
 <details>
 <summary><h2>Bab 18: Kajian kasus manifold dimensi satu dari graf</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Pengantar Manifold Topologis: Definisi, Manifold dengan Batas, dan Klasifikasi Satu-Dimensi" (Bidang Matematika, cabang Topologi, kelompok 08. Manifold Topologis dan Grup Topologis). Isi bab bergerak melalui membaca data graf; Menyigi derajat tiap titik; Menyimpulkan bentuk akhir; Menyusun laporan singkat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus manifold dimensi satu dari graf sebagai benang merah bahasannya.</p>
-
+<p><strong>Catatan:</strong> Bab penutup ini mengaudit secara tuntas empat graf terhubung (P₄, C₅, K₁,₃, dan graf &#x27;P&#x27;) memakai definisi manifold berbatas dan Teorema Klasifikasi 1-Manifold.</p>
   <details>
-  <summary><h3>A. Membaca data graf</h3></summary>
-
+  <summary><h3>A. Audit graf lintasan P₄ dan graf siklus C₅</h3></summary>
+  <p><strong>Catatan:</strong> Unit 18.1 — A. Audit graf lintasan P₄ dan graf siklus C₅.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data graf secara tepat dalam rangkaian kajian kasus manifold dimensi satu dari graf. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membaca data graf dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca data graf dalam kajian kasus manifold dimensi satu dari graf</li>
-    <li>Kerangka: separasi T0-T4, Urysohn, dan pemanjangan Tietze; dimensi hitung terkait: terhubung lawan terhubung jalur: kurva sinus topolog pemisah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membaca data graf dipahami mengikuti pakem cabang Topologi — metrik ekuivalen kuat lawan ekuivalen topologis. Pembaca dikenalkan pada kosakata pokoknya — membaca data graf — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus manifold dimensi satu dari graf, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membaca data graf bertumpu pada pakem cabang ini: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membaca data graf dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus manifold dimensi satu dari graf diambil kasus yang memuat membaca data graf, lalu membaca data graf dikerjakan mengikuti pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membaca data graf dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membaca data graf harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus manifold dimensi satu dari graf dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menyigi derajat tiap titik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data graf meletakkan bekal bagi seluruh rangkaian kajian kasus manifold dimensi satu dari graf. Ke depan, hasilnya diteruskan ke "Menyigi derajat tiap titik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan kajian kasus manifold dimensi satu dari graf dengan pakem Banach kontraksi titik tetap dan Baire kategori; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada membaca data graf, kekeliruan khas pembaca adalah tertukar antara membaca data graf dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Membuktikan bahwa P₄ merupakan 1-manifold kompak berbatas (≅ [0, 1]) dan C₅ merupakan 1-manifold kompak tanpa batas (≅ S¹).</p>
+  <h4>Poin bahasan</h4><p>P₄: derajat (1, 2, 2, 1) → |∂| = 2 → [0, 1]; C₅: derajat (2, 2, 2, 2, 2) → |∂| = 0 → S¹.</p>
+  <h4>Definisi &amp; notasi</h4><p>Setiap graf terhubung berhingga yang seluruh simpulnya berderajat ≤ 2 adalah 1-manifold kompak: homeomorfik ke [0, 1] bila memuat simpul berderajat 1, dan ke S¹ bila seluruh simpul berderajat 2 (Lee, 2011, Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa derajat seluruh simpul: derajat 2 punya lingkungan terbuka ≅ (−1, 1); derajat 1 punya lingkungan terbuka relatif ≅ [0, 1); keduanya T₂ dan C₂ (subruang ℝ²).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada P₄ (tiga segmen [0, 1] berantai): seluruh titik dalam dan 2 simpul tengah lokal ℝ¹, sedangkan 2 simpul ujung lokal ℍ¹ → kompak dengan |∂| = 2 → oleh klasifikasi Bab 6 tepat homeomorfik ke [0, 1]! Pada C₅: seluruh 5 simpul berderajat 2 → kompak tanpa batas → tepat homeomorfik ke S¹! Latihan: Verifikasi bahwa setiap graf lintasan P_k (k ≥ 2) homeomorfik ke [0, 1].</p>
+  <h4>Batas Cakupan</h4><p>Tahap 1 kajian kasus penuh.</p>
+  <h4>Keterkaitan</h4><p>Mengaplikasikan Bab 3.B, 4.C, dan 6.A.</p>
+  <h4>Kesalahan umum</h4><p>Mengira titik simpul tengah P₄ (berderajat 2) gagal lokal ℝ¹ karena menyambungkan dua ruas garis.</p>
   </details>
-
   <details>
-  <summary><h3>B. Menyigi derajat tiap titik</h3></summary>
-
+  <summary><h3>B. Audit graf bintang K₁,₃ (huruf Y) dan uji cabang lokal</h3></summary>
+  <p><strong>Catatan:</strong> Unit 18.2 — B. Audit graf bintang K₁,₃ (huruf Y) dan uji cabang lokal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyigi derajat tiap titik secara tepat dalam rangkaian kajian kasus manifold dimensi satu dari graf. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyigi derajat tiap titik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyigi derajat tiap titik dalam kajian kasus manifold dimensi satu dari graf</li>
-    <li>Kerangka: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; kerangka kerja terkait: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyigi derajat tiap titik, dibaca persis dalam pakem cabang Topologi: Banach kontraksi titik tetap dan Baire kategori. Pembaca dikenalkan pada kosakata pokoknya — menyigi derajat tiap titik — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus manifold dimensi satu dari graf, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: himpunan terbuka-tertutup, interior, closure, dan titik limit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyigi derajat tiap titik.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyigi derajat tiap titik, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus manifold dimensi satu dari graf yang memuat menyigi derajat tiap titik: diketahui dan ditanyakan ditulis lebih dulu, pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien diterapkan pada menyigi derajat tiap titik baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyigi derajat tiap titik diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyigi derajat tiap titik, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus manifold dimensi satu dari graf. Ruang subbab sebelumnya ("Membaca data graf") dan subbab berikutnya ("Menyimpulkan bentuk akhir") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data graf" sebagai bekal masuk; tanpa bekal itu, menyigi derajat tiap titik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan bentuk akhir", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Membuktikan bahwa K₁,₃ bukan 1-manifold akibat simpul pusat p berderajat 3 meski seluruh simpul tepi berderajat 1 lulus lokal ℍ¹.</p>
+  <h4>Poin bahasan</h4><p>Derajat simpul (3, 1, 1, 1); lingkungan U \ {p} terpecah menjadi 3 komponen; gagal lokal ℝ¹ maupun ℍ¹.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada graf bintang K₁,₃, membuang titik pusat p dari sembarang lingkungan terbuka terhubung U memecah U \ {p} menjadi 3 komponen terhubung, menyangkal lokal ℝ¹ (2 komponen) dan lokal ℍ¹ (1 komponen) (Munkres, 2000, Bab 5, §36).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ambil lingkungan kecil U memuat p yang tak menyentuh ujung daun, buang p, lalu hitung tepat banyaknya komponen terhubung (3).</p>
+  <h4>Contoh &amp; latihan</h4><p>Meskipun K₁,₃ kompak, Hausdorff, dan second-countable, keberadaan tepat satu simpul berderajat 3 langsung menggugurkannya sebagai 1-manifold! Latihan: Buktikan bahwa K₁,₃ juga tetap bukan 1-manifold bila satu daunnya diperpanjang menjadi sinar tak terbatas [0, ∞).</p>
+  <h4>Batas Cakupan</h4><p>Tahap 2 kajian kasus penuh.</p>
+  <h4>Keterkaitan</h4><p>Mengaplikasikan Bab 4.E dan Bab 13.B.</p>
+  <h4>Kesalahan umum</h4><p>Mencoba menyebut 3 simpul ujung K₁,₃ sebagai &#x27;batas manifold&#x27; padahal ruangnya sendiri bukan manifold.</p>
   </details>
-
   <details>
-  <summary><h3>C. Menyimpulkan bentuk akhir</h3></summary>
-
+  <summary><h3>C. Audit graf &#x27;P&#x27; (siklus C₃ ditempeli satu ekor)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 18.3 — C. Audit graf &#x27;P&#x27; (siklus C₃ ditempeli satu ekor).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan bentuk akhir secara tepat dalam rangkaian kajian kasus manifold dimensi satu dari graf. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan bentuk akhir tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan bentuk akhir dalam kajian kasus manifold dimensi satu dari graf</li>
-    <li>Kerangka: Banach kontraksi titik tetap dan Baire kategori; dimensi hitung terkait: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan bentuk akhir dipahami mengikuti pakem cabang Topologi — homologi singular rantai-batas-siklus dan karakteristik Euler. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan bentuk akhir — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus manifold dimensi satu dari graf, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bentuk akhir bertumpu pada pakem cabang ini: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan bentuk akhir dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus manifold dimensi satu dari graf diambil kasus yang memuat menyimpulkan bentuk akhir, lalu menyimpulkan bentuk akhir dikerjakan mengikuti pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan bentuk akhir dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan bentuk akhir harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus manifold dimensi satu dari graf. Ruang subbab sebelumnya ("Menyigi derajat tiap titik") dan subbab berikutnya ("Menyusun laporan singkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyigi derajat tiap titik" sebagai bekal masuk; tanpa bekal itu, menyimpulkan bentuk akhir kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun laporan singkat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan kajian kasus manifold dimensi satu dari graf dengan pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memastikan bahwa graf &#x27;P&#x27; gagal menjadi 1-manifold tepat di satu titik sambung (derajat 3), sekaligus melihat cara memperbaikinya (membuang titik sambung!).</p>
+  <h4>Poin bahasan</h4><p>Derajat (3, 2, 2, 1); gagal lokal ℝ¹ di titik sambung; setelah titik sambung dibuang → 2 komponen ≅ ℝ ⊔ [0, ∞)!</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika satu titik singular berderajat 3 dibuang dari graf &#x27;P&#x27;, sisa ruangnya terpecah menjadi dua komponen terhubung yang masing-masing sah sebagai 1-manifold (ℝ dan [0, ∞)) (Lee, 2011, Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tunjukkan (1) titik sambung berderajat 3 gagal lokal ℝ¹/ℍ¹; (2) buang titik sambung tersebut, lalu identifikasi kedua komponen yang tersisa memakai klasifikasi Bab 6.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada graf &#x27;P&#x27;: membuang titik sambung v langsung membuka lingkaran menjadi busur terbuka (≅ ℝ) dan memutus ekor menjadi selang setengah tertutup (≅ [0, ∞)) — keduanya langsung lulus 1-manifold! Latihan: Apa dua komponen 1-manifold yang tersisa bila titik persimpangan pusat dibuang dari figur delapan S¹ ∨ S¹?</p>
+  <h4>Batas Cakupan</h4><p>Tahap 3 kajian kasus penuh.</p>
+  <h4>Keterkaitan</h4><p>Mengaplikasikan Bab 4.D, Bab 6.A, dan Bab 14.B.</p>
+  <h4>Kesalahan umum</h4><p>Menulis bahwa membuang titik sambung dari graf &#x27;P&#x27; meninggalkan dua selang tertutup [0, 1] (seharusnya terbuka di ujung yang dibuang!).</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyusun laporan singkat</h3></summary>
-
+  <summary><h3>D. Menyusun laporan perbandingan akhir satu tabel</h3></summary>
+  <p><strong>Catatan:</strong> Unit 18.4 — D. Menyusun laporan perbandingan akhir satu tabel.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun laporan singkat secara tepat dalam rangkaian kajian kasus manifold dimensi satu dari graf. Pada akhir subbab, pembaca sanggup membedakan menyusun laporan singkat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus manifold dimensi satu dari graf.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun laporan singkat dalam kajian kasus manifold dimensi satu dari graf</li>
-    <li>Kerangka: Peano pengisi ruang dan Weierstrass tak-terdiferensial; kerangka kerja terkait: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyusun laporan singkat dipahami mengikuti pakem cabang Topologi — Peano pengisi ruang dan Weierstrass tak-terdiferensial. Istilah penyusunnya — menyusun laporan singkat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus manifold dimensi satu dari graf. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyusun laporan singkat bertumpu pada pakem cabang ini: homologi singular rantai-batas-siklus dan karakteristik Euler. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyusun laporan singkat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus manifold dimensi satu dari graf diambil kasus yang memuat menyusun laporan singkat, lalu menyusun laporan singkat dikerjakan mengikuti pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyusun laporan singkat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyusun laporan singkat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus manifold dimensi satu dari graf. Ruang subbab sebelumnya ("Menyimpulkan bentuk akhir") dan subbab berikutnya ("Menakar lipatan di tepi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan bentuk akhir" sebagai bekal masuk; tanpa bekal itu, menyusun laporan singkat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menakar lipatan di tepi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan kajian kasus manifold dimensi satu dari graf dengan pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyusun laporan singkat, kekeliruan khas pembaca adalah tertukar antara menyusun laporan singkat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Merangkum seluruh hasil audit graf P₄, C₅, K₁,₃, dan graf &#x27;P&#x27; ke dalam satu tabel lima kolom lengkap.</p>
+  <h4>Poin bahasan</h4><p>Tabel 4 baris × 5 kolom; syarat mudah graf terhubung: max_v deg(v) ≤ 2.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ringkasan tabular menegaskan kriteria satu baris: sebuah graf terhubung berhingga adalah 1-manifold (mungkin berbatas) jika dan hanya jika derajat maksimum semua simpulnya ≤ 2 (Lee, 2011, Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Salin seluruh data derajat, titik batas, titik gagal, status, dan kelas dari 18.A–18.C ke satu tabel seragam.</p>
+  <h4>Contoh &amp; latihan</h4><p>Kunci tabel: P₄ → max deg 2 (|∂|=2) → Ya ≅ [0, 1]; C₅ → max deg 2 (|∂|=0) → Ya ≅ S¹; K₁,₃ → max deg 3 → Tidak (1 titik gagal); &#x27;P&#x27; → max deg 3 → Tidak (sisa pasca-buang: ℝ ⊔ [0, ∞))! Latihan: Verifikasi kriteria max deg ≤ 2 tersebut untuk satu titik tunggal terisolasi (K₁) sebagai 0-manifold.</p>
+  <h4>Batas Cakupan</h4><p>Laporan penutup satu halaman kajian kasus.</p>
+  <h4>Keterkaitan</h4><p>Merangkum seluruh Buku 34.</p>
+  <h4>Kesalahan umum</h4><p>Mengira graf terhubung tanpa siklus (pohon) selalu merupakan 1-manifold (hanya benar bila pohon berupa lintasan P_k!).</p>
   </details>
-
   <details>
-  <summary><h3>E. Menakar lipatan di tepi</h3></summary>
-
+  <summary><h3>E. Verifikasi akhir dan jembatan ke Buku 35</h3></summary>
+  <p><strong>Catatan:</strong> Unit 18.5 — E. Verifikasi akhir dan jembatan ke Buku 35.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menakar lipatan di tepi secara tepat dalam rangkaian kajian kasus manifold dimensi satu dari graf. Pada akhir subbab, pembaca sanggup membedakan menakar lipatan di tepi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus manifold dimensi satu dari graf.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menakar lipatan di tepi dalam kajian kasus manifold dimensi satu dari graf</li>
-    <li>Kerangka: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen; dimensi hitung terkait: separasi T0-T4, Urysohn, dan pemanjangan Tietze</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menakar lipatan di tepi, dibaca persis dalam pakem cabang Topologi: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Istilah penyusunnya — menakar lipatan di tepi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus manifold dimensi satu dari graf. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menakar lipatan di tepi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menakar lipatan di tepi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus manifold dimensi satu dari graf yang memuat menakar lipatan di tepi: diketahui dan ditanyakan ditulis lebih dulu, pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah diterapkan pada menakar lipatan di tepi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menakar lipatan di tepi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menakar lipatan di tepi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus manifold dimensi satu dari graf. Ruang subbab sebelumnya ("Menyusun laporan singkat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun laporan singkat" sebagai bekal masuk; tanpa bekal itu, menakar lipatan di tepi kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 08. Manifold Topologis dan Grup Topologis. Pada peta cabang Topologi, pokok ini bertumpu pada pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menakar lipatan di tepi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Memastikan seluruh kompetensi manifold topologis, atlas, batas, dan klasifikasi 1D telah tuntas serta memberi pratinjau menuju kompleks simplicial atau buku berikutnya.</p>
+  <h4>Poin bahasan</h4><p>Checklist 3 butir akhir; rangkuman definisi + atlas + klasifikasi 1D; pratinjau ruang lanjut.</p>
+  <h4>Definisi &amp; notasi</h4><p>Seluruh pemahaman tentang peta lokal, manifold berbatas, dan invariansi dimensi pada Buku 34 menjadi fondasi langsung bagi struktur triangulasi simplicial dan topik geometri/topologi lanjut pada Buku 35 dan seterusnya (Lee, 2011, Bab 2–5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jalankan daftar periksa akhir: (1) uji lokal ℝⁿ/ℍⁿ, T₂, dan C₂ secara terpisah; (2) bangun atlas &amp; peta transisi; (3) klasifikasikan 1-manifold terhubung memakai kompak dan |∂M|.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jembatan ke buku selanjutnya: dengan bekal definisi manifold topologis (Buku 34) dan homologi seluler (Buku 33), Anda siap mempelajari bagaimana manifold direpresentasikan secara kombinatorial melalui kompleks simplicial dan triangulasi pada Buku 35! Latihan: Sebutkan dua sifat topologis yang otomatis dimiliki setiap manifold topologis berkat syarat Hausdorff dan second-countable.</p>
+  <h4>Batas Cakupan</h4><p>Penutup resmi Buku 34.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan Buku 34 langsung ke kelanjutan rumpun 08 (Manifold Topologis dan Grup Topologis).</p>
+  <h4>Kesalahan umum</h4><p>Lupa menguasai syarat atlas kontinu sebelum melompat ke teori manifold diferensial atau triangulasi.</p>
   </details>
-
 </details>
