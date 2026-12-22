@@ -257,7 +257,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Tetapkan $t_1=x_1$; 2) Hitung $t_2=k^{t_1}(y_1)$; 3) Secara induktif tentukan $t_{2n-1}=k^{t_2+\dots+t_{2n-2}}(x_n)$ dan $t_{2n}=k^{t_1+\dots+t_{2n-1}}(y_n)$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk $x=(0.20\dots)_3$ dan $y=(0.12\dots)_3$, diperoleh $t_1=2$, $t_2=k^2(1)=1$, $t_3=k^1(0)=2$, $t_4=k^{3}(2)=0$; latihan: rekonstruksi 4 digit pertama $t$ bagi $(x,y)=(1/2, 1/4)$.</p>
+  <p>Contoh: untuk $x=(0.20\dots)_3$ dan $y=(0.12\dots)_3$, diperoleh $t_1=2$, $t_2=k^2(1)=1$, $t_3=k^1(0)=2$, $t_4=k^{2+2}(2)=k^4(2)=2$ (sehingga $t=(0.2122\dots)_3$); latihan: rekonstruksi 4 digit pertama $t$ bagi $(x,y)=(1/2, 1/4)$.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mengulas kardinalitas serat $f^{-1}(x,y)$ secara menyeluruh (dibahas di Bab 3).</p>
   <h4>Keterkaitan</h4>
@@ -721,13 +721,13 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Pisahkan suku $n=0$ dari deret $W(x)$; 2) Faktorkan $1/4$ dari suku $n\ge 1$; 3) Substitusikan $k=n-1$ untuk memperoleh $W(x)=\phi(x)+\frac{1}{4}W(4x)$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: $W(1/4)=1/4+\frac{1}{4}W(1)=1/4$, sementara $W(1/2)=1/2+\frac{1}{4}W(2)=1/2$; latihan: buktikan $W(x)$ memiliki nilai maksimum $2/3$.</p>
+  <p>Contoh: $W(1/4)=1/4+\frac{1}{4}W(1)=1/4$, sementara $W(1/2)=1/2+\frac{1}{4}W(2)=1/2$; latihan: buktikan $\phi(u)+\frac{1}{4}\phi(4u)\le 1/2$ untuk menyimpulkan nilai maksimum $W(x)$ adalah $8/15$ (dicapai di $x=2/5$).</p>
   <h4>Batas Cakupan</h4>
   <p>Hanya berlaku untuk basis $a=1/4, b=4$ yang simetris.</p>
   <h4>Keterkaitan</h4>
   <p>Digunakan dalam perhitungan cepat contoh dan latihan pada Bab 14 serta 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengira nilai maksimum tercapai di $x=1/2$ padahal $W(1/2)=1/2\lt 2/3$.</p>
+  <p>Mengira nilai maksimum $W(x)$ adalah $2/3$ (hanya batas atas deret) atau $1/2$ (nilai di $x=1/2$), padahal maksimum sejatinya adalah $8/15$.</p>
   </details>
 
   <details>
@@ -763,15 +763,15 @@
   <p><strong>Catatan:</strong> Merancang langkah mundur/maju agar seluruh suku berindeks tinggi lenyap.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu memilih tanda $\varepsilon_m\in\{+1,-1\}$ sedemikian rupa sehingga $x$ dan $x+\varepsilon_m 4^{-m-1}$ berada di separuh selang yang sama bagi $\phi(4^m\cdot)$.</p>
+  <p>Pembaca mampu menentukan selang grid $[u_m,v_m]$ dengan $u_m=j\cdot 4^{-m-1}$, $v_m=(j+1)4^{-m-1}$, dan $j=\lfloor 4^{m+1}x\rfloor$ sehingga $u_m\le x\le v_m$.</p>
   <h4>Poin bahasan</h4>
   <p>Menjelaskan mengapa penggunaan dua titik grid $u_m=j\cdot 4^{-m-1}$ dan $v_m=(j+1)4^{-m-1}$ dengan $u_m\le x\le v_m$ menjamin setiap suku $0\le n\le m$ tetap monoton penuh di $[u_m,v_m]$. Teknik estimasi kuosien selisih maju-mundur pada titik dyadik merujuk pada metode pembuktian analitis [S3] Bab 11.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk setiap $x$ dan $m\ge 0$, pilih $j=\lfloor 4^{m+1}x\rfloor$, $u_m=j\cdot 4^{-m-1}$, dan $v_m=(j+1)4^{-m-1}$ sehingga $u_m\le x\le v_m$ dan tidak ada kelipatan $1/(2\cdot 4^n)$ ($0\le n\le m$) di dalam $(u_m,v_m)$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Tentukan posisi $4^m x \pmod 1$; 2) Jika bagian pecahan di $[0,1/4)$ atau $[1/2,3/4)$ pilih $\varepsilon_m=+1$, sebaliknya pilih $\varepsilon_m=-1$; 3) Pastikan jarak $4^m|h_m|=1/4$ tidak melewati kelipatan $1/2$.</p>
+  <p>1) Hitung indeks grid $j=\lfloor 4^{m+1}x\rfloor$; 2) Tetapkan $u_m=j\cdot 4^{-m-1}$ dan $v_m=(j+1)4^{-m-1}$; 3) Pastikan untuk setiap $0\le n\le m$, selang terbuka $(4^n u_m, 4^n v_m)$ tidak memuat kelipatan $1/2$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk $x=0.3$ dan $m=0$, $4^0(0.3)=0.3\in[1/4,1/2)$ sehingga dipilih $\varepsilon_0=-1$, memberi $x+h_0=0.05$; latihan: tentukan $\varepsilon_1$ dan $\varepsilon_2$ untuk $x=0.3$.</p>
+  <p>Contoh: untuk $x=0.3$ dan $m=0$, $j=\lfloor 4(0.3)\rfloor=\lfloor 1.2\rfloor=1$ sehingga $[u_0,v_0]=[0.25,0.5]$; latihan: tentukan $[u_1,v_1]$ dan $[u_2,v_2]$ untuk $x=0.3$.</p>
   <h4>Batas Cakupan</h4>
   <p>Khusus untuk parameter $a=1/4, b=4$ pada fungsi van der Waerden.</p>
   <h4>Keterkaitan</h4>
@@ -804,7 +804,7 @@
 
   <details>
   <summary><h3>C. Hitung kuosien selisih sebagai jumlah bilangan $\pm 1$</h3></summary>
-  <p><strong>Catatan:</strong> Mengubah rasio selisih $\frac{W(x+h_m)-W(x)}{h_m}$ menjadi deret tanda sederhana.</p>
+  <p><strong>Catatan:</strong> Mengubah rasio selisih grid $\frac{W(v_m)-W(u_m)}{v_m-u_m}$ menjadi deret tanda sederhana.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu membuktikan bahwa kuosien selisih dua titik grid $q_m=\frac{W(v_m)-W(u_m)}{v_m-u_m}$ selalu berbentuk bilangan bulat $\sum_{n=0}^m s_n$ dengan $s_n\in\{+1,-1\}$.</p>
@@ -829,7 +829,7 @@
   <p><strong>Catatan:</strong> Menutup pembuktian menggunakan perbedaan paritas antara suku berurutan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menyimpulkan barisan bilangan bulat $q_m=\frac{W(x+h_m)-W(x)}{h_m}$ tidak mungkin konvergen ke bilangan real mana pun.</p>
+  <p>Pembaca mampu menyimpulkan barisan bilangan bulat $q_m=\frac{W(v_m)-W(u_m)}{v_m-u_m}$ tidak mungkin konvergen ke bilangan real mana pun.</p>
   <h4>Poin bahasan</h4>
   <p>Menggunakan lema: bila $W'(x)$ ada dan $u_m\le x\le v_m$ dengan $u_m\lt v_m$ serta $v_m-u_m\to 0$, maka $\frac{W(v_m)-W(u_m)}{v_m-u_m}\to W'(x)$, padahal $q_m\equiv m+1\pmod 2$ memaksa $|q_m-q_{m-1}|\ge 1$. Teknik estimasi kuosien selisih maju-mundur pada titik dyadik merujuk pada metode pembuktian analitis [S3] Bab 11.</p>
   <h4>Definisi &amp; notasi</h4>
