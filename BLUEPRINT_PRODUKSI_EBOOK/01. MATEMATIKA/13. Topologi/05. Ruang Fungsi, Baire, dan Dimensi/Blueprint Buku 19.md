@@ -695,7 +695,7 @@
   <h4>Poin bahasan</h4><p>Penyematan C¹[0, 1] ↪ C[0, 1]; syarat |f_n| ≤ M dan |f_n&#x27;| ≤ L; tidak menjamin konvergen di C¹.</p>
   <h4>Definisi &amp; notasi</h4><p>Setiap barisan terbatas di norma C¹([a, b]) memiliki subbarisan yang konvergen seragam di C([a, b]) berdasarkan Teorema Ascoli (Rudin, 1976, Bab 7).</p>
   <h4>Rumus &amp; prosedur</h4><p>Tunjukkan ‖f_n‖_∞ ≤ M memberi keterbatasan seragam, dan ‖f_n&#x27;‖_∞ ≤ L memberi L-Lipschitz (ekuikontinuitas); simpulkan ada subbarisan konvergen seragam ke fungsi kontinu f.</p>
-  <h4>Contoh &amp; latihan</h4><p>Barisan f_n(x) = √((x − 0,5)² + 1/n) memenuhi |f_n| ≤ 1 dan |f_n&#x27;| ≤ 1, sehingga memuat subbarisan konvergen seragam ke f(x) = |x − 0,5| (kontinu, namun tidak C¹ di x = 0,5!). Latihan: Jelaskan apakah batas ‖f_n‖_∞ ≤ M dan ‖f_n&#x27;‖_∞ ≤ L menjamin limit f pasti terdiferensial di mana-mana.</p>
+  <h4>Contoh &amp; latihan</h4><p>Barisan f_n(x) = √((x − 0,5)² + 1/n) memenuhi |f_n| ≤ 2 dan |f_n&#x27;| ≤ 1, sehingga memuat subbarisan konvergen seragam ke f(x) = |x − 0,5| (kontinu, namun tidak C¹ di x = 0,5!). Latihan: Jelaskan apakah batas ‖f_n‖_∞ ≤ M dan ‖f_n&#x27;‖_∞ ≤ L menjamin limit f pasti terdiferensial di mana-mana.</p>
   <h4>Batas Cakupan</h4><p>Peringatan halus tentang bedanya konvergen di C⁰ vs C¹.</p>
   <h4>Keterkaitan</h4><p>Menyiapkan pembahasan kesalahan umum di Bab 12.</p>
   <h4>Kesalahan umum</h4><p>Menyimpulkan limit seragam dari barisan di C¹ ber-turunan terbatas pasti tetap berada di C¹.</p>
