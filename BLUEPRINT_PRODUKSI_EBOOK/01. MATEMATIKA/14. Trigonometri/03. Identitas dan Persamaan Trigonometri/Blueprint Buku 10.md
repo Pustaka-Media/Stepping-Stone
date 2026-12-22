@@ -1,3127 +1,2820 @@
 <h1>Identitas Fundamental dan Teknik Verifikasi</h1>
 
-<p><strong>Identitas Berkas:</strong> Bidang 01. Matematika &mdash; Cabang 14. Trigonometri &mdash; Kelompok 03. Identitas dan Persamaan Trigonometri &mdash; Buku 10</p>
-<p><strong>Batas Cakupan:</strong> Blueprint ini membahas identitas trigonometri dasar (kebalikan, hasil bagi, Pythagoras, sudut negatif/paritas, dan kofungsi/sudut komplementer), syarat domain sahih setiap identitas, teknik penyederhanaan ekspresi, serta strategi verifikasi identitas satu ruas dan dua ruas secara logis. Identitas jumlah dan selisih sudut dibahas pada Buku 11; sudut ganda, setengah sudut, dan turun pangkat pada Buku 12; rumus perkalian-penjumlahan pada Buku 13; persamaan trigonometri umum pada Buku 14&ndash;15; serta manipulasi aljabar umum (pemfaktoran polinomial dan pecahan dasar) berada pada cabang Aljabar.</p>
-<p><strong>Pembaca Sasaran &amp; Prasyarat:</strong> Pembelajar matematika sekolah menengah atas tingkat lanjut, mahasiswa tahun pertama sains dan teknik, serta pengajar pra-kalkulus. Prasyarat meliputi definisi enam fungsi trigonometri pada lingkaran satuan (Rumpun 01), sifat dasar grafik dan domain empat fungsi non-sinusoidal (Buku 06&ndash;07), serta keterampilan pecahan aljabar dan pemfaktoran dasar.</p>
-
-<h2>Daftar Pustaka Terverifikasi</h2>
-<ul>
-  <li><strong>[S1]</strong> Stewart, J., Redlin, L., &amp; Watson, S. (2016). <em>Precalculus: Mathematics for Calculus</em> (ed. 7). Cengage Learning. ISBN <code>978-1-305-07175-9</code>.</li>
-  <li><strong>[S2]</strong> Lial, M. L., Hornsby, J., Schneider, D. I., &amp; Daniels, C. J. (2021). <em>Trigonometry</em> (ed. 12). Pearson. ISBN <code>978-0-13-592418-1</code> (rujukan khusus Bab 5).</li>
-  <li><strong>[S3]</strong> Sullivan, M. (2019). <em>Algebra and Trigonometry</em> (ed. 11). Pearson. ISBN <code>978-0-13-516307-8</code> (rujukan khusus Bagian 8.4).</li>
-  <li><strong>[S4]</strong> Abramson, J., Falduto, V., Gross, R., Lippman, D., Rasmussen, M., dkk. (2021). <em>Precalculus</em> (ed. 2). OpenStax, Rice University. ISBN <code>978-1-71149-400-5</code> (rujukan khusus Bab 7.1).</li>
-  <li><strong>[S5]</strong> Gelfand, I. M., &amp; Saul, M. (2001). <em>Trigonometry</em> (Gelfand Mathematical Seminar). Birkh&auml;user Boston. ISBN <code>978-0-8176-3914-3</code>.</li>
-  <li><strong>[S6]</strong> Axler, S. (2016). <em>Precalculus: A Prelude to Calculus</em> (ed. 3). John Wiley &amp; Sons. ISBN <code>978-1-119-32151-4</code>.</li>
-</ul>
-
 <h2>Daftar Bab Buku 10</h2>
 
+<p><strong>Batas Cakupan:</strong> identitas trigonometri dasar (kebalikan, hasil bagi, Pythagoras, paritas genap–ganjil, dan kofungsi), teknik penyederhanaan aljabar, pembuktian satu ruas maupun temu tengah, keluarga sekan–tangen serta kosekan–kotangen, audit kesalahan umum, pengujian numerik terkendali, ketelitian notasi, dan kajian kasus verifikasi berantai satu sudut; grafik dasar dan fungsi invers menjadi milik Buku 06–09, identitas jumlah–selisih sudut menjadi milik Buku 11, sudut ganda dan turun pangkat menjadi milik Buku 12, hasil kali dan rumus produktif menjadi milik Buku 13, serta persamaan dan pertidaksamaan trigonometri menjadi milik Buku 14–15.</p>
+
 <details>
-<summary><h2>Bab 1: Gagasan Identitas Trigonometri dan Syarat Domain</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini membedakan secara tegas identitas dari persamaan bersyarat, menegaskan peran domain bersama tempat kedua ruas terdefinisi, serta memperkenalkan metode contoh tandingan untuk menolak klaim identitas palsu [S1][S4].</p>
-
+<summary><h2>Bab 1: Gagasan Identitas Trigonometri dan Perbedaannya dengan Persamaan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membangun pembedaan mendasar antara identitas trigonometri yang berlaku pada seluruh domain terdefinisi dan persamaan bersyarat yang hanya dipenuhi oleh nilai sudut tertentu. Cakupan dibatasi pada kerangka konseptual serta uji domain tanpa menyelesaikan persamaan trigonometri umum yang menjadi ranah Buku 14.</p>
   <details>
-  <summary><h3>A. Membedakan identitas dari persamaan bersyarat</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjelaskan bahwa identitas benar untuk seluruh nilai variabel dalam domainnya, sedangkan persamaan bersyarat hanya benar untuk nilai tertentu.</p>
+  <summary><h3>A. Pengertian identitas trigonometri sebagai kesamaan universal</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan syarat bahwa kedua ruas bernilai sama untuk setiap sudut θ di dalam irisan domain kedua ruas.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menjelaskan bahwa identitas benar untuk seluruh nilai variabel dalam domainnya, sedangkan persamaan bersyarat hanya benar untuk nilai tertentu.</p>
-
+  <p>Pembaca mampu membedakan pernyataan identitas trigonometri dari persamaan trigonometri bersyarat beserta syarat domainnya.</p>
   <h4>Poin bahasan</h4>
-  <p>Membandingkan $\sin^2 x + \cos^2 x = 1$ (selalu benar) dengan $\sin x = 1/2$ (hanya benar di $x = \pi/6 + 2k\pi$ atau $5\pi/6 + 2k\pi$) serta memperjelas notasi tanda sama dengan ekuivalen $\equiv$ [S1][S4].</p>
-
+  <ul>
+    <li>Definisi identitas sebagai persamaan yang selalu benar pada domain bersama.</li>
+    <li>Peran simbol kesamaan dan kondisi pengecualian penyebut nol.</li>
+    <li>Contoh kontras antara sin²θ + cos²θ = 1 dan sin θ = 1/2.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Identitas: $f(x) = g(x)$ untuk setiap $x \in D_f \cap D_g$. Persamaan bersyarat: $f(x) = g(x)$ hanya pada himpunan bagian sejati dari $D_f \cap D_g$.</p>
-
+  <p>Suatu persamaan trigonometri disebut identitas apabila kedua ruas menghasilkan nilai yang sama untuk setiap nilai variabel di dalam irisan domain kedua ruas. Sumber: (Abramson, 2021), Precalculus 2e (OpenStax, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah klasifikasi: (1) uji dua sudut istimewa berbeda; (2) bila satu saja menghasilkan ruas kiri $\neq$ ruas kanan, langsung nyatakan bukan identitas; (3) bila keduanya cocok, lanjutkan pembuktian aljabar umum.</p>
-
+  <p>1. Tentukan domain ruas kiri (D₁) dan ruas kanan (D₂). 2. Bentuk domain bersama D = D₁ ∩ D₂. 3. Uji kesamaan secara aljabar untuk sebarang θ ∈ D, bukan hanya satu atau dua angka.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada $x = \pi/4$, $\sin x = \cos x = \sqrt{2}/2$, tetapi pada $x = 0$, $\sin 0 = 0 \neq 1 = \cos 0$; jadi $\sin x = \cos x$ adalah persamaan bersyarat. Sebaliknya, $\sin^2 x = 1 - \cos^2 x$ benar di semua $x \in \mathbb{R}$. Latihan: klasifikasikan tiga pernyataan: (a) $\tan x = \sin x / \cos x$, (b) $\cos x = 1$, (c) $\sec x = 1/\cos x$.</p>
-
+  <p>Contoh: sin²θ + cos²θ = 1 berlaku untuk semua θ ∈ ℝ, sehingga merupakan identitas. Sebaliknya, cos θ = 1 hanya benar untuk θ = 2kπ (k ∈ ℤ), sehingga merupakan persamaan bersyarat. Latihan: Tentukan apakah tan θ = sin θ / cos θ adalah identitas, dan sebutkan nilai θ yang dikecualikan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan metode penyelesaian persamaan bersyarat secara menyeluruh dialihkan ke Buku 14&ndash;15; di sini fokusnya hanya pembedaan konseptual.</p>
-
+  <p>Tidak membahas himpunan penyelesaian umum persamaan trigonometri yang dipelajari pada Buku 14.</p>
   <h4>Keterkaitan</h4>
-  <p>Membuka seluruh kerangka logika Buku 10 dan mencegah pembaca 'menyelesaikan $x$' ketika diminta membuktikan identitas.</p>
-
+  <p>Menjadi fondasi logis bagi seluruh teknik verifikasi pada Bab 2 sampai Bab 21.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menganggap menguji tiga nilai sudut yang kebetulan cocok sudah cukup untuk membuktikan sebuah pernyataan adalah identitas.</p>
+  <p>Menganggap dua fungsi yang sama pada satu sudut uji pasti merupakan identitas.</p>
   </details>
-
   <details>
-  <summary><h3>B. Domain kesahihan sebuah identitas trigonometri</h3></summary>
-
-  <p><strong>Catatan:</strong> Menetapkan himpunan nilai variabel yang diizinkan agar tidak terjadi pembagian nol tersembunyi di salah satu ruas identitas.</p>
+  <summary><h3>B. Irisan domain dan titik diskontinuitas pada identitas</h3></summary>
+  <p><strong>Catatan:</strong> Menekankan pentingnya mencatat sudut yang membuat penyebut bernilai nol saat menyatakan identitas.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menetapkan himpunan nilai variabel yang diizinkan agar tidak terjadi pembagian nol tersembunyi di salah satu ruas identitas.</p>
-
+  <p>Pembaca mampu menentukan domain valid suatu identitas trigonometri yang memuat tan, cot, sec, dan csc.</p>
   <h4>Poin bahasan</h4>
-  <p>Menjelaskan irisan domain $D_f \cap D_g$ dan menunjukkan contoh identitas yang benar secara simbolik tetapi mengecualikan titik tertentu seperti $x = \pi/2 + k\pi$ [S2][S3].</p>
-
+  <ul>
+    <li>Pengecualian cos θ = 0 untuk tan θ dan sec θ.</li>
+    <li>Pengecualian sin θ = 0 untuk cot θ dan csc θ.</li>
+    <li>Menjaga syarat domain tetap utuh setelah pencoretan faktor.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Domain identitas $f(x) = g(x)$: $D_{\text{id}} = D_f \cap D_g = \{x \in \mathbb{R} \mid f(x) \text{ dan } g(x) \text{ sama-sama terdefinisi}\}$.</p>
-
+  <p>Saat menyederhanakan ekspresi rasional seperti tan θ cos θ = sin θ, kesamaan identitas tetap dibatasi oleh syarat domain ekspresi awal, yaitu cos θ ≠ 0. Sumber: (Abramson, 2021), Algebra and Trigonometry 2e (OpenStax, Bab 9.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah menentukan domain: (1) cari semua pembuat nol penyebut di ruas kiri; (2) cari semua pembuat nol penyebut di ruas kanan; (3) gabungkan seluruh titik pengecualian.</p>
-
+  <p>1. Catat seluruh pembagi sebelum melakukan substitusi atau pencoretan. 2. Susun syarat θ ≠ kπ atau θ ≠ π/2 + kπ sesuai fungsi. 3. Cantumkan syarat domain tersebut pada simpulan akhir.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: identitas $\tan x \cdot \cot x = 1$ tidak berlaku di $x = k\pi/2$ karena $\tan$ tak terdefinisi di $(2k+1)\pi/2$ dan $\cot$ tak terdefinisi di $k\pi$. Latihan: tuliskan domain sahih dari identitas $\sec^2 x - \tan^2 x = 1$ dan $\cos x \cdot \tan x = \sin x$.</p>
-
+  <p>Contoh: sin θ cot θ = cos θ berlaku hanya untuk sin θ ≠ 0 (θ ≠ kπ, k ∈ ℤ), meskipun ruas kanan cos θ terdefinisi di seluruh ℝ. Latihan: Tuliskan domain valid dari identitas csc θ tan θ = sec θ.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan lubang domain pada grafik fungsi dikupas di Buku 07 Bab 11; di sini fokus pada pernyataan syarat aljabar identitas.</p>
-
+  <p>Tidak membahas analisis limit di sekitar asimtot tegak yang menjadi materi kalkulus.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi prinsip ketelitian yang wajib diterapkan setiap kali mencoret faktor pada Bab 6&ndash;11.</p>
-
+  <p>Mencegah kekeliruan domain saat menyederhanakan bentuk pada Bab 6 dan Bab 9.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mencoret $\cos x$ pada $\cos x \cdot \tan x = \sin x$ lalu menyimpulkan identitas berlaku untuk seluruh $x \in \mathbb{R}$, termasuk $x = \pi/2$.</p>
+  <p>Mencoret faktor sin θ/sin θ tanpa menyertakan syarat sin θ ≠ 0.</p>
   </details>
-
   <details>
-  <summary><h3>C. Uji penyangkalan dengan contoh tandingan numerik</h3></summary>
-
-  <p><strong>Catatan:</strong> Melatih penggunaan satu nilai sudut istimewa untuk membongkar klaim identitas yang keliru secara cepat dan sahih.</p>
+  <summary><h3>C. Uji numerik sebagai penyangkal klaim identitas palsu</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan satu contoh penyangkal (counterexample) untuk membuktikan suatu klaim bukan identitas.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Melatih penggunaan satu nilai sudut istimewa untuk membongkar klaim identitas yang keliru secara cepat dan sahih.</p>
-
+  <p>Pembaca mampu memilih sudut istimewa yang efektif untuk menyangkal klaim identitas yang keliru.</p>
   <h4>Poin bahasan</h4>
-  <p>Menunjukkan bahwa untuk menyangkal klaim 'untuk semua $x$, $P(x)$ benar', secara logika cukup menemukan satu $x_0 \in D_{\text{id}}$ sehingga $P(x_0)$ bernilai salah [S4][S6].</p>
-
+  <ul>
+    <li>Prinsip logika: satu contoh penyangkal cukup menggugurkan klaim universal.</li>
+    <li>Pemilihan sudut istimewa seperti 0, π/6, π/4, π/3, dan π/2.</li>
+    <li>Keterbatasan uji numerik sebagai bukti positif.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kriteria penyangkalan: terdapat $x_0 \in D_f \cap D_g$ dengan $f(x_0) \neq g(x_0)$.</p>
-
+  <p>Pengujian numerik dengan substitusi sudut dapat membuktikan suatu persamaan bukan identitas bila kedua ruas berbeda, tetapi kecocokan pada beberapa sudut belum menjamin kebenaran untuk seluruh domain. Sumber: (Lippman &amp; Rasmussen, 2017), Precalculus: An Investigation of Functions (OpenTextBookStore, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur cepat: pilih sudut mudah yang berada dalam domain bersama (seperti $0, \pi/6, \pi/4, \pi/3$, hindari $0$ bila menguji bentuk linearitas karena $0$ sering menyamarkan galat), evaluasi kedua ruas terpisah, lalu bandingkan.</p>
-
+  <p>1. Pilih sudut θ yang mudah dihitung dan berada di domain kedua ruas. 2. Evaluasi nilai eksak ruas kiri dan ruas kanan secara terpisah. 3. Jika berbeda, simpulkan bukan identitas; jika sama, lanjutkan bukti aljabar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uji klaim palsu $\sin(2x) = 2\sin x$. Pilih $x = \pi/2$: ruas kiri $\sin(\pi) = 0$, ruas kanan $2\sin(\pi/2) = 2$; karena $0 \neq 2$, klaim gugur. (Perhatikan $x=0$ gagal membongkar klaim ini karena keduanya $0$.) Latihan: cari satu contoh tandingan untuk menyangkal $\sqrt{\sin^2 x + \cos^2 x} = \sin x + \cos x$ dan $\tan(2x) = 2\tan x$.</p>
-
+  <p>Contoh: Klaim sin(2θ) = 2 sin θ disangkal dengan θ = π/2: ruas kiri sin(π) = 0, ruas kanan 2 sin(π/2) = 2 ≠ 0. Latihan: Sanggah klaim cos(θ + π/4) = cos θ + cos(π/4) menggunakan θ = 0.</p>
   <h4>Batas Cakupan</h4>
-  <p>Contoh tandingan hanya dapat **menolak** identitas palsu, tidak pernah dapat **membuktikan** identitas benar.</p>
-
+  <p>Tidak menggantikan pembuktian deduktif untuk menyatakan identitas benar secara universal.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi saringan awal praktis sebelum menghabiskan waktu mencoba membuktikan soal salah di Bab 15.</p>
-
+  <p>Menjadi langkah pemeriksaan cepat sebelum memulai verifikasi panjang di Bab 7 dan Bab 8.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menggunakan $x = 0$ sebagai satu-satunya titik uji untuk $\sin(2x) = 2\sin x$ sehingga tertipu menyangka klaim tersebut benar.</p>
+  <p>Menyimpulkan suatu rumus pasti benar hanya karena cocok pada θ = 0 dan θ = π.</p>
   </details>
-
   <details>
-  <summary><h3>D. Perbedaan manipulasi satu ruas dan penyamaan dua ruas</h3></summary>
-
-  <p><strong>Catatan:</strong> Memperkenalkan etika pembuktian logika agar tidak terjadi argumen melingkar (*begging the question*).</p>
+  <summary><h3>D. Verifikasi visual melalui kesimpitan grafik dua fungsi</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan kurva y = ruas kiri dan y = ruas kanan secara konseptual untuk menilai kesetaraan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memperkenalkan etika pembuktian logika agar tidak terjadi argumen melingkar (*begging the question*).</p>
-
+  <p>Pembaca mampu menafsirkan tumpang-tindih dua grafik sebagai indikasi awal kesamaan identitas.</p>
   <h4>Poin bahasan</h4>
-  <p>Menjelaskan bahwa memperlakukan persamaan yang ingin dibuktikan sebagai sudah benar (mengalikan silang atau mengkuadratkan kedua ruas) rentan menyisipkan solusi atau langkah tak reversibel [S2][S4].</p>
-
+  <ul>
+    <li>Plot simultan f(θ) dan g(θ) pada selang [−2π, 2π].</li>
+    <li>Pengamatan lubang (removable discontinuity) pada ekspresi rasional.</li>
+    <li>Keterbatasan resolusi piksel layar dalam membedakan perbedaan kecil.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Skema sahih satu ruas: $L = E_1 = E_2 = \dots = R$, di mana setiap tanda '$=$' adalah ekuivalensi yang tidak bergantung pada kebenaran klaim awal.</p>
-
+  <p>Secara grafis, identitas trigonometri ditunjukkan oleh dua kurva y = f(θ) dan y = g(θ) yang berimpit penuh di seluruh titik domain bersama. Sumber: (Abramson, 2021), Precalculus 2e (OpenStax, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Aturan emas verifikasi: ubah satu ruas secara berurutan menggunakan identitas yang sudah terbukti sebelumnya sampai tepat sama dengan ruas lain; jangan memindahkan suku menyeberangi tanda '$=$' yang belum terbukti.</p>
-
+  <p>1. Tentukan kedua fungsi f(θ) = LHS dan g(θ) = RHS. 2. Bandingkan nilai puncak, periode, dan titik potong sumbu. 3. Periksa kembali secara aljabar untuk memastikan tidak ada penyimpangan kecil.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh kontras: untuk membuktikan $\sin^2 x = (1 - \cos x)(1 + \cos x)$, mulai dari ruas kanan $(1 - \cos x)(1 + \cos x) = 1 - \cos^2 x = \sin^2 x = \text{ruas kiri}$. Latihan: susun kritik logika mengapa mengkuadratkan klaim palsu $\sin x = -\sin x$ memberi hasil benar palsu $\sin^2 x = \sin^2 x$.</p>
-
+  <p>Contoh: Grafik y = (1 − cos²θ)/sin θ berimpit dengan y = sin θ kecuali adanya lubang pada θ = kπ. Latihan: Jelaskan perbedaan visual antara grafik y = tan θ cot θ dan garis konstan y = 1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Detail teknis pembuktian satu ruas dan dua ruas terpisah diuraikan penuh di Bab 7 dan Bab 8.</p>
-
+  <p>Tidak menggantikan prosedur pembuktian aljabar analitik pada penilaian formal.</p>
   <h4>Keterkaitan</h4>
-  <p>Menetapkan standar pembuktian ketat yang berlaku di seluruh sisa buku.</p>
-
+  <p>Menghubungkan kembali konsep grafik Buku 06–07 dengan verifikasi aljabar di Buku 10.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menganggap mengkuadratkan kedua ruas klaim $\sqrt{1 - \cos^2 x} = \sin x$ sudah membuktikan kebenarannya di kuadran III dan IV (padahal di sana $\sin x \lt 0$ sedangkan akar utama selalu $\ge 0$).</p>
+  <p>Mengabaikan titik lubang pada grafik hasil penyederhanaan fungsi rasional.</p>
   </details>
-
   <details>
-  <summary><h3>E. Peta keluarga identitas fundamental Buku 10</h3></summary>
-
-  <p><strong>Catatan:</strong> Menyajikan ikhtisar hubungan antarkelima kelompok identitas dasar yang menjadi perangkat kerja utama di seluruh cabang Trigonometri.</p>
+  <summary><h3>E. Hierarki aturan aljabar dan sifat fungsi trigonometri</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum instrumen aljabar yang sah dipakai ketika memanipulasi ekspresi trigonometri.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menyajikan ikhtisar hubungan antarkelima kelompok identitas dasar yang menjadi perangkat kerja utama di seluruh cabang Trigonometri.</p>
-
+  <p>Pembaca mampu memilih sifat aljabar yang tepat (distributif, pemfaktoran, sekawan) pada ekspresi trigonometri.</p>
   <h4>Poin bahasan</h4>
-  <p>Mengelompokkan identitas kebalikan, hasil bagi, Pythagoras, sudut negatif (paritas), dan kofungsi (sudut komplementer) ke dalam satu peta alur penalaran [S1][S3].</p>
-
+  <ul>
+    <li>Sifat distributif, komutatif, dan asosiatif pada bilangan real.</li>
+    <li>Pola selisih kuadrat a² − b² = (a − b)(a + b).</li>
+    <li>Penyamakan penyebut pecahan trigonometri.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Lima pilar: (1) Kebalikan ($\csc, \sec, \cot$); (2) Hasil bagi ($\tan, \cot$); (3) Pythagoras (3 bentuk); (4) Paritas ($-x$); (5) Kofungsi ($\pi/2 - x$).</p>
-
+  <p>Seluruh identitas aljabar bilangan real tetap berlaku pada nilai-nilai fungsi trigonometri selama setiap ekspresi terdefinisi. Sumber: (Abramson, 2021), Algebra and Trigonometry 2e (OpenStax, Bab 9.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah penggunaan peta: setiap kali menghadapi ekspresi trigonometri baru, periksa berurutan: apakah ada fungsi kebalikan/hasil bagi yang bisa diubah ke $\sin/\cos$? Apakah ada bentuk kuadrat? Apakah ada sudut negatif $-x$?</p>
-
+  <p>1. Identifikasi struktur aljabar (faktor persekutuan, kuadrat sempurna, atau pecahan). 2. Terapkan rumus aljabar tanpa mengubah argumen sudut. 3. Sederhanakan hasil sebelum substitusi identitas lanjut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ekspresi $\sec(-x)\cot(x)\sin(x)$ diselesaikan memakai tiga pilar sekaligus: paritas ($\sec(-x)=\sec x$), kebalikan ($\sec x = 1/\cos x$), dan hasil bagi ($\cot x = \cos x/\sin x$), menghasilkan $1$. Latihan: sebutkan pilar identitas yang menghubungkan $\sin(\pi/2 - x)$ dengan $1/\sec x$.</p>
-
+  <p>Contoh: 1 − sin²θ = (1 − sin θ)(1 + sin θ) dan sin θ + sin θ cos θ = sin θ(1 + cos θ). Latihan: Faktorkan 4 sec²θ − 9 sebagai hasil kali dua binomial.</p>
   <h4>Batas Cakupan</h4>
-  <p>Peta ini membatasi diri pada lima pilar dasar Buku 10; identitas penjumlahan sudut mulai masuk di Buku 11.</p>
-
+  <p>Tidak memanipulasi argumen di dalam fungsi secara linear seperti menganggap sin(a + b) = sin a + sin b.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi daftar isi konseptual bagi Bab 2&ndash;5 yang akan mengulas tiap pilar secara mendalam.</p>
-
+  <p>Membekali keterampilan manipulasi untuk Bab 6 sampai Bab 11.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menghafalkan semua turunan bentuk identitas secara terpisah alih-alih memahami bahwa puluhan variasi diturunkan dari lima pilar inti.</p>
+  <p>Menarik konstanta keluar dari argumen fungsi trigonometri.</p>
   </details>
-
+  <details>
+  <summary><h3>F. Peta jalan identitas fundamental menuju rumus lanjut</h3></summary>
+  <p><strong>Catatan:</strong> Memetakan posisi Buku 10 terhadap Buku 11 (jumlah-selisih), Buku 12 (sudut ganda), dan Buku 13 (hasil kali).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menempatkan delapan identitas dasar sebagai fondasi pembuktian rumus trigonometri lanjutan.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Tiga kelompok identitas dasar: kebalikan, hasil bagi, Pythagoras, dan genap-ganjil.</li>
+    <li>Alur ketergantungan menuju identitas jumlah-selisih pada Buku 11.</li>
+    <li>Keterkaitan dengan penyederhanaan integral dan persamaan.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Identitas dasar (fundamental identities) merupakan tulang punggung transformasi ekspresi dalam trigonometri analitik maupun kalkulus. Sumber: (Abramson, 2021), Precalculus 2e (OpenStax, Bab 7.1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Kelompokkan identitas ke dalam kebalikan, hasil bagi, Pythagoras, dan paritas. 2. Gunakan identitas dasar untuk menurunkan bentuk ekuivalen baru. 3. Tandai rumus yang menjadi prasyarat buku berikutnya.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Identitas Pythagoras sin²θ + cos²θ = 1 bersama definisi tan θ = sin θ / cos θ langsung menurunkan 1 + tan²θ = sec²θ. Latihan: Kelompokkan sin(−θ) = −sin θ dan cot θ = 1/tan θ ke kategorinya masing-masing.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menurunkan rumus sudut ganda atau jumlah-selisih yang dibahas lengkap di Buku 11–12.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memberi kerangka menyeluruh bagi seluruh sisa bab Buku 10.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menghafal puluhan turunan terpisah tanpa memahami asal-usulnya dari identitas dasar.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 2: Identitas Pythagoras dan Variasi Bentuknya</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini menurunkan tiga identitas Pythagoras utama dari persamaan lingkaran satuan $X^2 + Y^2 = 1$, membongkar setiap bentuk penataan ulang serta syarat tanda akar kuadratnya [S1][S5].</p>
-
+<summary><h2>Bab 2: Identitas Pythagoras dan Bentuk-Bentuk Ekuivalennya</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menurunkan ketiga identitas Pythagoras secara langsung dari lingkaran satuan dan segitiga siku-siku, serta melatih penulisan ulang bentuk kuadrat untuk penyederhanaan dan verifikasi.</p>
   <details>
-  <summary><h3>A. Penurunan identitas sinus kuadrat tambah kosinus kuadrat</h3></summary>
-
-  <p><strong>Catatan:</strong> Membuktikan secara geometris dan aljabar bahwa $\sin^2 x + \cos^2 x = 1$ berlaku untuk setiap bilangan riil $x$.</p>
+  <summary><h3>A. Penurunan sin²θ + cos²θ = 1 dari lingkaran satuan</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan identitas utama Pythagoras menggunakan persamaan lingkaran satuan x² + y² = 1.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Membuktikan secara geometris dan aljabar bahwa $\sin^2 x + \cos^2 x = 1$ berlaku untuk setiap bilangan riil $x$.</p>
-
+  <p>Pembaca mampu menurunkan dan memaknai identitas sin²θ + cos²θ = 1 beserta konvensi penulisan pangkat.</p>
   <h4>Poin bahasan</h4>
-  <p>Menggunakan koordinat titik $(\cos x, \sin x)$ pada lingkaran satuan $X^2 + Y^2 = 1$ serta menegaskan konvensi notasi $\sin^2 x = (\sin x)^2$ [S1][S6].</p>
-
+  <ul>
+    <li>Hubungan koordinat titik terminal (cos θ, sin θ) dengan x² + y² = 1.</li>
+    <li>Konvensi notasi: sin²θ berarti (sin θ)², bukan sin(θ²).</li>
+    <li>Keberlakuan untuk seluruh sudut real positif, negatif, maupun lebih dari 2π.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Identitas Pythagoras utama: $\sin^2 x + \cos^2 x = 1$ untuk seluruh $x \in \mathbb{R}$. Penataan ulang: $\sin^2 x = 1 - \cos^2 x$ dan $\cos^2 x = 1 - \sin^2 x$.</p>
-
+  <p>Untuk setiap bilangan real θ, koordinat titik pada lingkaran satuan memenuhi x = cos θ dan y = sin θ, sehingga x² + y² = 1 menghasilkan cos²θ + sin²θ = 1. Sumber: (Abramson, 2021), Precalculus 2e (OpenStax, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pemakaian: (1) kenali pola $1 - \sin^2 u$ atau $1 - \cos^2 u$; (2) ganti dengan bentuk kuadrat pasangannya; (3) periksa apakah tanda minus di depan memerlukan pemfaktoran $(-1)$.</p>
-
+  <p>1. Letakkan titik terminal P(x, y) pada lingkaran satuan. 2. Substitusi x = cos θ dan y = sin θ ke persamaan x² + y² = 1. 3. Gunakan sifat komutatif untuk menulis sin²θ + cos²θ = 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uji di $x = \pi/6$: $(1/2)^2 + (\sqrt{3}/2)^2 = 1/4 + 3/4 = 1$. Pada penyederhanaan $\cos^2 x - 1 = -(1 - \cos^2 x) = -\sin^2 x$. Latihan: sederhanakan $(1 - \sin x)(1 + \sin x)$ dan $\cos^2(3\theta) + \sin^2(3\theta)$.</p>
-
+  <p>Contoh: Untuk θ = π/6, sin²(π/6) + cos²(π/6) = (1/2)² + (√3/2)² = 1/4 + 3/4 = 1. Latihan: Verifikasi identitas utama pada θ = 2π/3 dan θ = −π/4.</p>
   <h4>Batas Cakupan</h4>
-  <p>Memakai definisi lingkaran satuan sehingga berlaku untuk seluruh sudut riil (bukan hanya segitiga lancip).</p>
-
+  <p>Tidak membahas metrik non-Euklides atau fungsi hiperbolik.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi induk bagi penurunan dua identitas Pythagoras lainnya di subbab 2.B dan 2.C.</p>
-
+  <p>Menjadi induk bagi dua identitas Pythagoras turunan di subbab 2.B dan 2.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menulis $\sin(x^2)$ sebagai arti dari $\sin^2 x$, atau menulis $\sin x + \cos x = 1$ akibat mencabut akar tiap suku secara ilegal.</p>
+  <p>Menulis sin²θ + cos²θ = 1 dengan argumen berbeda seperti sin²α + cos²β = 1.</p>
   </details>
-
   <details>
-  <summary><h3>B. Identitas satu tambah tangen kuadrat sama dengan sekan kuadrat</h3></summary>
-
-  <p><strong>Catatan:</strong> Menurunkan dan memverifikasi domain identitas $1 + \tan^2 x = \sec^2 x$ dari identitas Pythagoras utama.</p>
+  <summary><h3>B. Penurunan 1 + tan²θ = sec²θ dan syarat domainnya</h3></summary>
+  <p><strong>Catatan:</strong> Membagi identitas utama dengan cos²θ disertai pencatatan syarat cos θ ≠ 0.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menurunkan dan memverifikasi domain identitas $1 + \tan^2 x = \sec^2 x$ dari identitas Pythagoras utama.</p>
-
+  <p>Pembaca mampu menurunkan 1 + tan²θ = sec²θ serta menggunakannya pada penulisan ulang ekspresi.</p>
   <h4>Poin bahasan</h4>
-  <p>Membagi kedua ruas $\sin^2 x + \cos^2 x = 1$ oleh $\cos^2 x$ dengan syarat eksplisit $\cos x \neq 0$, lalu menuliskan bentuk selisihnya $\sec^2 x - \tan^2 x = 1$ [S2][S4].</p>
-
+  <ul>
+    <li>Langkah pembagian tiap suku dengan cos²θ.</li>
+    <li>Syarat domain: cos θ ≠ 0 atau θ ≠ π/2 + kπ.</li>
+    <li>Bentuk ulang sec²θ − tan²θ = 1 dan tan²θ = sec²θ − 1.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Identitas: $1 + \tan^2 x = \sec^2 x$, domain $x \neq \pi/2 + k\pi$. Penataan ulang: $\tan^2 x = \sec^2 x - 1$ dan $\sec^2 x - \tan^2 x = 1$.</p>
-
+  <p>Dengan membagi sin²θ + cos²θ = 1 oleh cos²θ (syarat cos θ ≠ 0), diperoleh tan²θ + 1 = sec²θ atau 1 + tan²θ = sec²θ. Sumber: (Abramson, 2021), Precalculus 2e (OpenStax, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah penurunan: (1) mulai dari $\sin^2 x + \cos^2 x = 1$; (2) bagi setiap suku oleh $\cos^2 x$ ($\cos x \neq 0$); (3) terapkan $\sin x/\cos x = \tan x$ dan $1/\cos x = \sec x$.</p>
-
+  <p>1. Tulis sin²θ + cos²θ = 1. 2. Bagi seluruh suku dengan cos²θ dengan asumsi cos θ ≠ 0. 3. Substitusi sin θ/cos θ = tan θ dan 1/cos θ = sec θ.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada $x = \pi/3$, $1 + (\sqrt{3})^2 = 1 + 3 = 4 = 2^2 = \sec^2(\pi/3)$. Pemfaktoran: $\sec^2 x - \tan^2 x = (\sec x - \tan x)(\sec x + \tan x) = 1$. Latihan: sederhanakan $\dfrac{\sec^2 x - 1}{\tan x}$ untuk $\tan x \neq 0$.</p>
-
+  <p>Contoh: Untuk θ = π/3, 1 + tan²(π/3) = 1 + (√3)² = 4, dan sec²(π/3) = 2² = 4. Latihan: Nyatakan 5 sec²θ − 5 tan²θ dalam bentuk paling sederhana beserta syarat domainnya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Selalu cantumkan pengecualian $\cos x \neq 0$ karena baik $\tan$ maupun $\sec$ tak terdefinisi di sana.</p>
-
+  <p>Tidak berlaku pada sudut kuadran ganjil π/2 + kπ.</p>
   <h4>Keterkaitan</h4>
-  <p>Banyak dipakai langsung pada penyederhanaan ekspresi sekan di Bab 9.</p>
-
+  <p>Menjadi kunci pembahasan identitas yang melibatkan sekan pada Bab 9.</p>
   <h4>Kesalahan umum</h4>
-  <p>Tertukar tanda sehingga menulis $\tan^2 x - \sec^2 x = 1$ atau $\tan^2 x = 1 - \sec^2 x$.</p>
+  <p>Melupakan tanda kuadrat atau menulis 1 + tan θ = sec θ.</p>
   </details>
-
   <details>
-  <summary><h3>C. Identitas satu tambah kotangen kuadrat sama dengan kosekan kuadrat</h3></summary>
-
-  <p><strong>Catatan:</strong> Menurunkan dan menerapkan identitas $1 + \cot^2 x = \csc^2 x$ beserta syarat domain $\sin x \neq 0$.</p>
+  <summary><h3>C. Penurunan 1 + cot²θ = csc²θ dan syarat domainnya</h3></summary>
+  <p><strong>Catatan:</strong> Membagi identitas utama dengan sin²θ disertai syarat sin θ ≠ 0.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menurunkan dan menerapkan identitas $1 + \cot^2 x = \csc^2 x$ beserta syarat domain $\sin x \neq 0$.</p>
-
+  <p>Pembaca mampu menurunkan 1 + cot²θ = csc²θ serta menghindari kekeliruan tanda saat memindah ruas.</p>
   <h4>Poin bahasan</h4>
-  <p>Membagi kedua ruas $\sin^2 x + \cos^2 x = 1$ oleh $\sin^2 x$ dan menampilkan variasi $\csc^2 x - \cot^2 x = 1$ serta $\cot^2 x = \csc^2 x - 1$ [S2][S3].</p>
-
+  <ul>
+    <li>Pembagian dengan sin²θ untuk memperoleh 1 + cot²θ = csc²θ.</li>
+    <li>Syarat domain: sin θ ≠ 0 atau θ ≠ kπ.</li>
+    <li>Bentuk selisih kuadrat csc²θ − cot²θ = 1.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Identitas: $1 + \cot^2 x = \csc^2 x$, domain $x \neq k\pi$. Penataan ulang: $\cot^2 x = \csc^2 x - 1$ dan $\csc^2 x - \cot^2 x = 1$.</p>
-
+  <p>Dengan membagi sin²θ + cos²θ = 1 oleh sin²θ (syarat sin θ ≠ 0), diperoleh 1 + cot²θ = csc²θ. Sumber: (Abramson, 2021), Algebra and Trigonometry 2e (OpenStax, Bab 9.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah menghafal berbasis turunan: ingat hanya $\sin^2 + \cos^2 = 1$; bila perlu pasangan 'ko-' ($\cot, \csc$), bagi dengan $\sin^2 x$; bila perlu pasangan non-'ko-' ($\tan, \sec$), bagi dengan $\cos^2 x$.</p>
-
+  <p>1. Mulai dari sin²θ + cos²θ = 1. 2. Bagi kedua ruas dengan sin²θ (sin θ ≠ 0). 3. Terapkan cos θ/sin θ = cot θ dan 1/sin θ = csc θ.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada $x = \pi/6$, $1 + (\sqrt{3})^2 = 4 = 2^2 = \csc^2(\pi/6)$. Latihan: buktikan bahwa $\csc^4 x - \cot^4 x = \csc^2 x + \cot^2 x$ dengan pemfaktoran selisih kuadrat.</p>
-
+  <p>Contoh: Pada θ = π/4, 1 + cot²(π/4) = 1 + 1 = 2, sama dengan csc²(π/4) = (√2)² = 2. Latihan: Sederhanakan csc²θ − 1 menjadi satu suku trigonometri.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas substitusi trigonometri integral ($x = a\csc u$); itu merupakan materi Kalkulus lanjut.</p>
-
+  <p>Tidak berlaku untuk kelipatan bulat dari π.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi tiga identitas Pythagoras fundamental untuk enam fungsi trigonometri.</p>
-
+  <p>Dipakai langsung pada penyederhanaan pecahan dan verifikasi di Bab 7 dan Bab 15.</p>
   <h4>Kesalahan umum</h4>
-  <p>Membagi dengan $\sin x$ (bukan $\sin^2 x$) atau melupakan tanda $+$ dan tertukar menjadi $\cot^2 x - 1 = \csc^2 x$.</p>
+  <p>Menukar urutan pengurangan sehingga menulis cot²θ − csc²θ = 1.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menentukan nilai fungsi lain dengan menjaga tanda kuadran</h3></summary>
-
-  <p><strong>Catatan:</strong> Menggunakan ketiga identitas Pythagoras untuk menghitung nilai eksak lima fungsi lainnya dari satu nilai fungsi dan informasi kuadran.</p>
+  <summary><h3>D. Bentuk isolasi dan pemfaktoran selisih kuadrat</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah identitas Pythagoras menjadi bentuk terisolasi untuk substitusi langsung.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menggunakan ketiga identitas Pythagoras untuk menghitung nilai eksak lima fungsi lainnya dari satu nilai fungsi dan informasi kuadran.</p>
-
+  <p>Pembaca mampu memfaktorkan bentuk 1 − sin²θ, 1 − cos²θ, sec²θ − 1, dan csc²θ − 1 secara luwes.</p>
   <h4>Poin bahasan</h4>
-  <p>Menjelaskan bahwa pengambilan akar kuadrat selalu memunculkan $\pm$, dan hanya informasi kuadran yang menentukan apakah tanda positif atau negatif yang dipilih [S1][S2].</p>
-
+  <ul>
+    <li>Isolasi sin²θ = 1 − cos²θ = (1 − cos θ)(1 + cos θ).</li>
+    <li>Isolasi cos²θ = 1 − sin²θ = (1 − sin θ)(1 + sin θ).</li>
+    <li>Kegunaan bentuk selisih kuadrat pada penyederhanaan pecahan.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Aturan tanda: $\sin x = \pm\sqrt{1 - \cos^2 x}$, dengan tanda $+$ di kuadran I/II dan $-$ di kuadran III/IV.</p>
-
+  <p>Menggunakan identitas selisih kuadrat, substitusi Pythagoras memungkinkan pencoretan faktor linear pada pembilang dan penyebut. Sumber: (Lippman &amp; Rasmussen, 2017), Precalculus: An Investigation of Functions (OpenTextBookStore, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur empat langkah: (1) identifikasi kuadran dan kunci tanda semua fungsi target; (2) pakai identitas Pythagoras yang relevan untuk mencari besar kuadrat; (3) cabut akar kuadrat dan sematkan tanda sesuai kuadran; (4) hitung fungsi sisa dari rasio/resiprokal.</p>
-
+  <p>1. Isolasi suku kuadrat pada salah satu ruas. 2. Uraikan selisih kuadrat menjadi dua faktor konjugat. 3. Periksa faktor persekutuan yang dapat disederhanakan dengan tetap mencatat syarat pembagi ≠ 0.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: diketahui $\cos x = -3/5$ dengan $x$ di kuadran III. Maka $\sin x = -\sqrt{1 - 9/25} = -4/5$ (tanda minus wajib karena kuadran III!). Sehingga $\tan x = (-4/5)/(-3/5) = +4/3$, $\sec x = -5/3$, $\csc x = -5/4$, dan $\cot x = 3/4$. Latihan: cari nilai kelima fungsi lainnya jika $\tan x = -5/12$ dan $\sin x \gt 0$.</p>
-
+  <p>Contoh: sin²θ / (1 + cos θ) = (1 − cos²θ) / (1 + cos θ) = 1 − cos θ untuk cos θ ≠ −1. Latihan: Sederhanakan cos²θ / (1 − sin θ) beserta syarat domainnya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya digunakan untuk nilai tunggal pada kuadran yang ditentukan; tidak membahas solusi umum sudut $\theta$ (Buku 14).</p>
-
+  <p>Tidak mengubah nilai bertanda dengan penarikan akar sembarangan tanpa tanda ±.</p>
   <h4>Keterkaitan</h4>
-  <p>Menunjukkan kegunaan praktis identitas Pythagoras tanpa menggambar segitiga siku-siku manual.</p>
-
+  <p>Menyiapkan teknik konjugat yang diperdalam pada Bab 6 dan Bab 7.</p>
   <h4>Kesalahan umum</h4>
-  <p>Otomatis mengambil akar positif $\sqrt{1 - \cos^2 x}$ walaupun soal secara tegas menyebut sudut berada di kuadran III atau IV.</p>
+  <p>Menyederhanakan 1 − sin²θ menjadi (1 − sin θ)².</p>
   </details>
-
   <details>
-  <summary><h3>E. Pemfaktoran selisih kuadrat dari bentuk Pythagoras</h3></summary>
-
-  <p><strong>Catatan:</strong> Mengubah ekspresi kuadrat maupun pangkat empat menjadi hasil kali faktor-faktor sederhana yang mudah dicoret.</p>
+  <summary><h3>E. Evaluasi nilai fungsi lain dengan penentuan tanda kuadran</h3></summary>
+  <p><strong>Catatan:</strong> Memanfaatkan identitas Pythagoras untuk mencari rasio trigonometri lain saat satu rasio dan kuadran diketahui.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Mengubah ekspresi kuadrat maupun pangkat empat menjadi hasil kali faktor-faktor sederhana yang mudah dicoret.</p>
-
+  <p>Pembaca mampu menghitung nilai eksak lima fungsi trigonometri lain secara konsisten dengan kuadran sudut.</p>
   <h4>Poin bahasan</h4>
-  <p>Menerapkan pola aljabar $A^2 - B^2 = (A - B)(A + B)$ pada $1 - \sin^2 x$, $1 - \cos^2 x$, $\sec^2 x - 1$, serta $\sin^4 x - \cos^4 x$ [S3][S5].</p>
-
+  <ul>
+    <li>Pemilihan tanda positif atau negatif berdasarkan kuadran.</li>
+    <li>Perhitungan berantai dari sin atau cos menuju tan, cot, sec, csc.</li>
+    <li>Verifikasi hasil menggunakan identitas kedua.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Contoh pola: $\sin^4 x - \cos^4 x = (\sin^2 x - \cos^2 x)(\sin^2 x + \cos^2 x) = \sin^2 x - \cos^2 x$.</p>
-
+  <p>Saat menarik akar dari cos²θ = 1 − sin²θ, tanda ± ditentukan secara unik oleh kuadran tempat sisi terminal sudut θ berada. Sumber: (Abramson, 2021), Precalculus 2e (OpenStax, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah kerja: (1) kenali bentuk pangkat genap ($2$ atau $4$) yang dipisahkan tanda kurang; (2) faktorkan sebagai selisih kuadrat; (3) ganti faktor $\sin^2 + \cos^2$, $\sec^2 - \tan^2$, atau $\csc^2 - \cot^2$ dengan angka $1$.</p>
-
+  <p>1. Substitusi nilai rasio yang diketahui ke identitas Pythagoras. 2. Selesaikan untuk kuadrat rasio yang dicari. 3. Ambil akar dengan tanda sesuai kuadran θ, lalu hitung rasio kebalikan dan hasil baginya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sederhanakan $\dfrac{1 - \cos^2 x}{1 + \cos x} = \dfrac{(1 - \cos x)(1 + \cos x)}{1 + \cos x} = 1 - \cos x$ (syarat $\cos x \neq -1$). Latihan: sederhanakan $\dfrac{\sec^4 x - \tan^4 x}{\sec^2 x + \tan^2 x}$ dan nyatakan domainnya.</p>
-
+  <p>Contoh: Jika sin θ = 3/5 dan θ di Kuadran II, maka cos²θ = 1 − 9/25 = 16/25 sehingga cos θ = −4/5 dan tan θ = −3/4. Latihan: Jika cos θ = −5/13 dan θ di Kuadran III, tentukan sin θ dan cot θ.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pemfaktoran polinomial berderajat tinggi umum berada di cabang Aljabar; di sini difokuskan pada interaksi langsung dengan identitas Pythagoras.</p>
-
+  <p>Tidak mengulas ulang aturan tanda kuadran dari nol karena telah dibahas di Buku 04.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi teknik penyederhanaan inti yang terus dipakai di Bab 6, 7, 9, dan 11.</p>
-
+  <p>Menggabungkan konsep kuadran Buku 04 dengan instrumen aljabar Buku 10.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengubah $1 - \cos x$ menjadi $\sin x$ karena lupa bahwa identitas Pythagoras hanya berlaku pada bentuk **kuadrat** $1 - \cos^2 x$.</p>
+  <p>Mengambil akar positif saja tanpa memeriksa kuadran yang diminta soal.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 3: Identitas Kebalikan dan Syarat Penyebut</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini meresmikan enam hubungan kebalikan antarfungsi trigonometri, memantau kehilangan titik domain saat perkalian resiprokal dilakukan, serta menyederhanakan pecahan bersusun [S1][S2].</p>
-
+<summary><h2>Bab 3: Identitas Kebalikan (Resiprokal) dan Batas Pembagian Nol</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas pasangan fungsi kebalikan sin–csc, cos–sec, dan tan–cot, cara mengubah ekspresi resiprokal ke bentuk dasar, serta pencegahan kesalahan konsep antara kebalikan perkalian dan fungsi invers.</p>
   <details>
-  <summary><h3>A. Enam pasangan identitas kebalikan dasar</h3></summary>
-
-  <p><strong>Catatan:</strong> Menuliskan keenam bentuk identitas resiprokal secara berpasangan beserta domain pengecualian masing-masing.</p>
+  <summary><h3>A. Enam rumus identitas kebalikan dan pasangannya</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun ketiga pasangan fungsi resiprokal beserta syarat penyebut tidak nol.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menuliskan keenam bentuk identitas resiprokal secara berpasangan beserta domain pengecualian masing-masing.</p>
-
+  <p>Pembaca mampu menuliskan dan menggunakan keenam identitas resiprokal secara akurat.</p>
   <h4>Poin bahasan</h4>
-  <p>Memastikan pasangan $\sin \leftrightarrow \csc$, $\cos \leftrightarrow \sec$, dan $\tan \leftrightarrow \cot$ ditulis lengkap dengan syarat tak nol pada penyebut [S1][S4].</p>
-
+  <ul>
+    <li>Pasangan sin θ = 1/csc θ dan csc θ = 1/sin θ.</li>
+    <li>Pasangan cos θ = 1/sec θ dan sec θ = 1/cos θ.</li>
+    <li>Pasangan tan θ = 1/cot θ dan cot θ = 1/tan θ.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pasangan: $\csc x = \frac{1}{\sin x}$ ($\sin x \neq 0$), $\sec x = \frac{1}{\cos x}$ ($\cos x \neq 0$), $\cot x = \frac{1}{\tan x}$ ($\sin x, \cos x \neq 0$), serta bentuk kebalikannya $\sin x = \frac{1}{\csc x}$, $\cos x = \frac{1}{\sec x}$, $\tan x = \frac{1}{\cot x}$.</p>
-
+  <p>Identitas kebalikan menyatakan hubungan resiprokal perkalian antara tiga fungsi utama dan tiga fungsi kebalikannya pada titik-titik yang terdefinisi. Sumber: (Abramson, 2021), Precalculus 2e (OpenStax, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pemeriksaan: sebelum mengganti suatu fungsi dengan bentuk kebalikannya, pastikan penyebut baru tidak bernilai nol pada nilai $x$ yang sedang ditinjau.</p>
-
+  <p>1. Identifikasi pasangan resiprokal (sin↔csc, cos↔sec, tan↔cot). 2. Ganti fungsi sekunder dengan bentuk 1/(fungsi utama). 3. Pastikan penyebut tidak bernilai nol pada domain yang diuji.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: $\sec(\pi/3) = 2 \iff \cos(\pi/3) = 1/2$. Pada $x = \pi/2$, $\cot(\pi/2) = 0$ sahih, tetapi $1/\tan(\pi/2)$ tidak terdefinisi. Latihan: tuliskan domain sahih dari identitas $\sin x = 1/\csc x$ dan $\tan x = 1/\cot x$.</p>
-
+  <p>Contoh: Jika sin θ = 2/7, maka csc θ = 7/2; jika tan θ = −3/4, maka cot θ = −4/3. Latihan: Sederhanakan hasil kali sin θ · cos θ · csc θ · sec θ beserta syarat domainnya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Penekanan pada perbedaan domain $\cot x = \cos x / \sin x$ dan $1/\tan x$ dirujuk singkat ke Buku 07 Bab 5.A tanpa mengulang plot grafiknya.</p>
-
+  <p>Tidak membahas sifat periodisitas atau asimtot grafik resiprokal yang menjadi ranah Buku 07.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi alat dasar mengubah semua fungsi ke basis sinus-kosinus pada Bab 6&ndash;7.</p>
-
+  <p>Bekerja beriringan dengan identitas hasil bagi pada Bab 4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menghubungkan $\sin$ dengan $\sec$ dan $\cos$ dengan $\csc$ karena mengira awalan yang sama berarti pasangan resiprokal.</p>
+  <p>Memasangkan sin dengan sec atau cos dengan csc.</p>
   </details>
-
   <details>
-  <summary><h3>B. Perkalian pasangan resiprokal sama dengan satu</h3></summary>
-
-  <p><strong>Catatan:</strong> Menggunakan hasil kali pasangan kebalikan untuk mereduksi ekspresi perkalian panjang secara instan dengan tetap mencatat domainnya.</p>
+  <summary><h3>B. Pembedaan tegas antara kebalikan perkalian dan fungsi invers</h3></summary>
+  <p><strong>Catatan:</strong> Meluruskan salah tafsir notasi sin⁻¹θ dengan (sin θ)⁻¹.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menggunakan hasil kali pasangan kebalikan untuk mereduksi ekspresi perkalian panjang secara instan dengan tetap mencatat domainnya.</p>
-
+  <p>Pembaca mampu membedakan 1/sin θ (kosekan) dari arcsin θ (invers trigonometri).</p>
   <h4>Poin bahasan</h4>
-  <p>Menganalisis bentuk $\sin x \cdot \csc x = 1$, $\cos x \cdot \sec x = 1$, dan $\tan x \cdot \cot x = 1$ beserta lubang domain yang ditimbulkannya [S2][S3].</p>
-
+  <ul>
+    <li>Makna (sin θ)⁻¹ = 1/sin θ = csc θ.</li>
+    <li>Makna sin⁻¹(x) = arcsin(x) sebagai sudut yang sinusnya x.</li>
+    <li>Uji nilai numerik untuk melihat perbedaan keduanya.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Identitas perkalian: $\sin x \csc x = 1$ ($x \neq k\pi$); $\cos x \sec x = 1$ ($x \neq \pi/2 + k\pi$); $\tan x \cot x = 1$ ($x \neq k\pi/2$).</p>
-
+  <p>Notasi sin⁻¹(x) melambangkan fungsi invers (sudut), bukan kebalikan aljabar 1/sin(x) = csc(x). Sumber: (Abramson, 2021), Algebra and Trigonometry 2e (OpenStax, Bab 9.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah penyederhanaan: kelompokkan faktor-faktor yang saling berkebalikan terlebih dahulu menggunakan sifat komutatif dan asosiatif perkalian, lalu ganti tiap pasangan dengan $1$ sambil mencatat syarat pengecualian.</p>
-
+  <p>1. Periksa letak pangkat −1: di luar tanda kurung berarti resiprokal perkalian. 2. Jika pangkat −1 melekat langsung pada nama fungsi, tafsirkan sebagai fungsi invers. 3. Hindari menulis csc θ sebagai sin⁻¹θ.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sederhanakan $\tan(2x)\cdot\sin(x)\cdot\cot(2x)\cdot\csc(x) = (\tan 2x \cot 2x)(\sin x \csc x) = 1 \cdot 1 = 1$, dengan syarat $2x \neq k\pi/2$ (yakni $x \neq k\pi/4$, yang otomatis mencakup $x \neq k\pi$). Latihan: sederhanakan $\cos^2 x \cdot \sec x \cdot \csc x$ beserta syarat domainnya.</p>
-
+  <p>Contoh: Untuk θ = π/6, csc(π/6) = 1/(1/2) = 2, sedangkan arcsin(1/2) = π/6 ≈ 0,5236. Latihan: Hitung nilai (cos(π/3))⁻¹ dan bandingkan dengan arccos(1/2).</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas manipulasi limit bentuk $0 \cdot \infty$ (seperti $\lim_{x \to 0} \sin x \csc x$ secara formal); cukup nilai fungsi pada domain sahih.</p>
-
+  <p>Tidak membahas domain dan rentang fungsi invers trigonometri secara mendalam (milik Buku 09).</p>
   <h4>Keterkaitan</h4>
-  <p>Mempercepat verifikasi berantai pada Bab 11 dan Bab 19.</p>
-
+  <p>Mencegah kesalahan notasi fatal pada verifikasi dan perhitungan kalkulator.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyederhanakan $\sin x \cdot \csc x$ menjadi $1$ dan melupakan bahwa pada $x = 0$ hasil kali tersebut berbentuk $0 \cdot \text{tak terdefinisi}$.</p>
+  <p>Menulis 1/tan θ = tan⁻¹θ.</p>
   </details>
-
   <details>
-  <summary><h3>C. Mengubah ekspresi fungsi ke basis sinus dan kosinus</h3></summary>
-
-  <p><strong>Catatan:</strong> Menggunakan identitas kebalikan untuk menstandarkan ekspresi campuran $\sec, \csc, \tan, \cot$ ke dalam dua fungsi utama $\sin$ dan $\cos$.</p>
+  <summary><h3>C. Penyederhanaan hasil kali silang pasangan resiprokal</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan bentuk perkalian sin θ csc θ = 1, cos θ sec θ = 1, dan tan θ cot θ = 1.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menggunakan identitas kebalikan untuk menstandarkan ekspresi campuran $\sec, \csc, \tan, \cot$ ke dalam dua fungsi utama $\sin$ dan $\cos$.</p>
-
+  <p>Pembaca mampu mengenali pasangan resiprokal yang langsung mereduksi menjadi 1 dalam ekspresi panjang.</p>
   <h4>Poin bahasan</h4>
-  <p>Menunjukkan bahwa konversi ke $\sin$ dan $\cos$ mengurangi jumlah simbol berbeda dari enam menjadi hanya dua, sehingga struktur pembilang dan penyebut mudah disederhanakan [S1][S4].</p>
-
+  <ul>
+    <li>Sifat perkalian resiprokal f(θ) · (1/f(θ)) = 1.</li>
+    <li>Aplikasi pada ekspansi binomial seperti (tan θ + cot θ)².</li>
+    <li>Pencatatan syarat tidak ada faktor nol.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Peta konversi: $\sec \to 1/\cos$, $\csc \to 1/\sin$, $\tan \to \sin/\cos$, $\cot \to \cos/\sin$.</p>
-
+  <p>Selama keduanya terdefinisi, hasil kali setiap fungsi trigonometri dengan kebalikannya selalu bernilai tepat 1. Sumber: (Lippman &amp; Rasmussen, 2017), Precalculus: An Investigation of Functions (OpenTextBookStore, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah standar: (1) ganti seluruh $\sec, \csc, \tan, \cot$ dengan pecahan $\sin/\cos$; (2) samakan penyebut bila ada penjumlahan/pengurangan; (3) kalikan pembilang dan penyebut oleh penyebut sekutu terkecil (KPK).</p>
-
+  <p>1. Kelompokkan faktor-faktor yang saling berkebalikan. 2. Ganti setiap pasangan yang valid dengan angka 1. 3. Catat syarat domain bahwa tidak ada penyebut yang nol.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: $\dfrac{\sec x}{\csc x} = \dfrac{1/\cos x}{1/\sin x} = \dfrac{\sin x}{\cos x} = \tan x$ (syarat $\sin x \neq 0$ dan $\cos x \neq 0$). Latihan: ubah $\sec x \cdot \cot x$ dan $\dfrac{\csc x}{\tan x + \cot x}$ ke bentuk $\sin/\cos$ lalu sederhanakan.</p>
-
+  <p>Contoh: (tan θ + cot θ)² = tan²θ + 2 tan θ cot θ + cot²θ = tan²θ + 2 + cot²θ untuk θ ≠ kπ/2. Latihan: Jabarkan dan sederhanakan (sin θ + csc θ)².</p>
   <h4>Batas Cakupan</h4>
-  <p>Metode ini sangat andal sebagai strategi cadangan, meski pada beberapa soal kuadrat justru lebih cepat memakai identitas Pythagoras $\sec^2/\csc^2$ langsung (Bab 9).</p>
-
+  <p>Tidak berlaku pada titik tempat salah satu fungsi tidak terdefinisi.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi strategi nomor satu pada verifikasi satu ruas di Bab 7.</p>
-
+  <p>Menyediakan jalan pintas efisien saat menjabarkan kuadrat pada Bab 6 dan Bab 11.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menjumlahkan $\sec x + \csc x$ menjadi $\frac{1}{\cos x + \sin x}$ (kesalahan fatal menjumlahkan penyebut pecahan).</p>
+  <p>Mengira tan(π/2) · cot(π/2) = 1 padahal tan(π/2) tidak terdefinisi.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyederhanakan pecahan bersusun dengan resiprokal</h3></summary>
-
-  <p><strong>Catatan:</strong> Menghindari kekeliruan urutan pembagian pada pecahan kompleks yang memuat kombinasi $\sec, \csc, \tan, \cot$.</p>
+  <summary><h3>D. Transformasi pecahan bertingkat dengan identitas kebalikan</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah ekspresi pecahan kompleks yang memuat csc, sec, atau cot menjadi pecahan tunggal sederhana.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menghindari kekeliruan urutan pembagian pada pecahan kompleks yang memuat kombinasi $\sec, \csc, \tan, \cot$.</p>
-
+  <p>Pembaca mampu menyederhanakan pecahan majemuk berisi fungsi kebalikan tanpa kehilangan syarat domain.</p>
   <h4>Poin bahasan</h4>
-  <p>Menerapkan aturan $\dfrac{a/b}{c/d} = \dfrac{ad}{bc}$ serta teknik mengalikan pembilang dan penyebut oleh $\sin x \cos x$ secara seragam [S3][S6].</p>
-
+  <ul>
+    <li>Konversi seluruh fungsi sekunder ke sin, cos, atau tan.</li>
+    <li>Perkalian pembilang dan penyebut dengan KPK penyebut dalam.</li>
+    <li>Pemeriksaan faktor yang dapat dicoret.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Faktor pembersih umum: kalikan pembilang dan penyebut pecahan bersusun oleh KPK seluruh penyebut kecil (sering kali $\sin x$, $\cos x$, atau $\sin x \cos x$).</p>
-
+  <p>Pecahan majemuk trigonometri dapat disederhanakan dengan mengalikan pembilang dan penyebut oleh kelipatan persekutuan terkecil (KPK) penyebut kecilnya. Sumber: (Abramson, 2021), Precalculus 2e (OpenStax, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur cepat: (1) kenali semua penyebut internal; (2) kalikan seluruh pembilang utama dan seluruh penyebut utama dengan faktor pembersih yang sama; (3) periksa apakah hasilnya dapat difaktorkan atau memakai Pythagoras.</p>
-
+  <p>1. Ganti csc θ, sec θ, dan cot θ dengan bentuk pecahannya. 2. Tentukan KPK dari semua penyebut di dalam pembilang dan penyebut. 3. Kalikan pembilang dan penyebut utama dengan KPK tersebut lalu sederhanakan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sederhanakan $\dfrac{\sec x + \csc x}{\tan x + \cot x}$. Kalikan pembilang dan penyebut oleh $\sin x \cos x$: pembilang menjadi $\sin x + \cos x$, penyebut menjadi $\sin^2 x + \cos^2 x = 1$. Hasil akhir: $\sin x + \cos x$ (dengan $\sin x \cos x \neq 0$). Latihan: gunakan metode faktor pembersih untuk $\dfrac{1 - \sec x}{1 - \cos x}$.</p>
-
+  <p>Contoh: (1 + 1/cos θ) / (1/cos θ) = (cos θ + 1) / 1 = 1 + cos θ untuk cos θ ≠ 0. Latihan: Sederhanakan (csc θ − 1) / (csc θ + 1) menjadi bentuk yang hanya memuat sin θ.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya berlaku bila faktor pengali tidak bernilai nol pada domain yang diuji.</p>
-
+  <p>Tidak membahas pecahan kontinu tak berhingga.</p>
   <h4>Keterkaitan</h4>
-  <p>Meningkatkan efisiensi aljabar untuk Bab 6 dan Bab 11.</p>
-
+  <p>Mendukung teknik konversi ke sinus-kosinus pada Bab 4 dan Bab 7.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengalikan hanya salah satu suku di pembilang oleh faktor pembersih ketika pembilang terdiri atas dua suku yang dijumlahkan.</p>
+  <p>Membagi hanya sebagian suku saat mengalikan dengan KPK.</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan singkat membedakan resiprokal dan invers fungsi</h3></summary>
-
-  <p><strong>Catatan:</strong> Mempertegas perbedaan notasi agar pembaca tidak pernah tertukar antara $1/\sin x$ ($\csc x$) dan $\arcsin x$ ($\sin^{-1} x$).</p>
+  <summary><h3>E. Evaluasi nilai resiprokal mendekati titik pembagian nol</h3></summary>
+  <p><strong>Catatan:</strong> Menyadari perilaku nilai besar tak terbatas di sekitar sudut yang membuat penyebut bernilai nol.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Mempertegas perbedaan notasi agar pembaca tidak pernah tertukar antara $1/\sin x$ ($\csc x$) dan $\arcsin x$ ($\sin^{-1} x$).</p>
-
+  <p>Pembaca mampu memverifikasi mengapa resiprokal tidak terdefinisi tepat pada nol dari fungsi utamanya.</p>
   <h4>Poin bahasan</h4>
-  <p>Membandingkan nilai numerik pada $x = \pi/6$: $(\sin(\pi/6))^{-1} = 1/(1/2) = 2$, sedangkan $\sin^{-1}(1/2) = \pi/6 \approx 0{,}524$ [S1][S2].</p>
-
+  <ul>
+    <li>Perilaku 1/sin θ saat θ mendekati 0 atau π.</li>
+    <li>Perilaku 1/cos θ saat θ mendekati π/2 atau 3π/2.</li>
+    <li>Hubungan domain resiprokal dengan batas kelayakan identitas.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Notasi baku: resiprokal $= (\sin x)^{-1} = \dfrac{1}{\sin x} = \csc x$; fungsi invers $= \arcsin x$ atau $\sin^{-1} x$.</p>
-
+  <p>Ketika fungsi utama mendekati nol, kebalikannya membesar tanpa batas sehingga identitas resiprokal kehilangan definisi tepat pada titik nol tersebut. Sumber: (Abramson, 2021), Precalculus 2e (OpenStax, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Uji kewajaran cepat: masukkan sebuah bilangan $y = 1/2$ ke dalam dua ekspresi berbeda dan bandingkan apakah keluarannya berupa rasio bilangan ($\ge 1$ atau $\le -1$) atau berupa sudut dalam radian.</p>
-
+  <p>1. Identifikasi nilai θ yang menyebabkan penyebut sama dengan 0. 2. Amati nilai rasio di dekat titik tersebut dari kiri dan kanan. 3. Pastikan titik singular selalu dikeluarkan dari himpunan definisi identitas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: $(\cos(\pi/3))^{-1} = (1/2)^{-1} = 2 = \sec(\pi/3)$, sedangkan $\cos^{-1}(1/2) = \pi/3 \approx 1{,}047$ rad. Latihan: evaluasi dan bandingkan $(\tan(\pi/4))^{-1}$ dengan $\tan^{-1}(\pi/4)$ (cukup jelaskan jenis keluarannya).</p>
-
+  <p>Contoh: Untuk θ = 0,01 rad, sin(0,01) ≈ 0,0100 sehingga csc(0,01) ≈ 100,00; tepat di θ = 0, csc(0) tidak terdefinisi. Latihan: Hitung perkiraan sec(1,56) menggunakan cos(1,56) ≈ 0,0108.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan sifat dan grafik fungsi invers merupakan hak penuh Buku 09.</p>
-
+  <p>Tidak melakukan pembuktian limit ε–δ formal.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjaga keakuratan simbol yang ditekankan sejak Bab 1 dan berlanjut ke Bab 18.</p>
-
+  <p>Menjaga ketelitian domain ketika menyusun bukti bertahap di Bab 11.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menulis $\sec x = \cos^{-1} x$ sebagai identitas kebalikan padahal kedua fungsi tersebut memiliki domain dan kisaran yang sama sekali berbeda.</p>
+  <p>Menulis 1/0 = 0 atau memperlakukan tak hingga sebagai bilangan real biasa.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 4: Identitas Hasil Bagi dan Keterkaitannya</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini memformalkan identitas hasil bagi $\tan x = \sin x/\cos x$ dan $\cot x = \cos x/\sin x$ beserta variasi perkalian, pembagian silang, dan kombinasi langsung dengan identitas Pythagoras [S1][S4].</p>
-
+<summary><h2>Bab 4: Identitas Hasil Bagi dan Strategi Ubah ke Sinus–Kosinus</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan identitas hasil bagi tan θ = sin θ / cos θ dan cot θ = cos θ / sin θ serta strategi universal mengubah seluruh fungsi trigonometri menjadi kombinasi sinus dan kosinus.</p>
   <details>
-  <summary><h3>A. Identitas hasil bagi tangen dan kotangen</h3></summary>
-
-  <p><strong>Catatan:</strong> Menetapkan dua identitas hasil bagi beserta domain masing-masing sebagai alat pengubah utama antara fungsi linear dan rasio.</p>
+  <summary><h3>A. Penurunan identitas hasil bagi tan θ dan cot θ</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan bentuk rasio sinus dan kosinus dari definisi lingkaran satuan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menetapkan dua identitas hasil bagi beserta domain masing-masing sebagai alat pengubah utama antara fungsi linear dan rasio.</p>
-
+  <p>Pembaca mampu menyatakan tan θ dan cot θ dalam sinus dan kosinus beserta syarat domain masing-masing.</p>
   <h4>Poin bahasan</h4>
-  <p>Menunjukkan $\tan x = \dfrac{\sin x}{\cos x}$ ($\cos x \neq 0$) dan $\cot x = \dfrac{\cos x}{\sin x}$ ($\sin x \neq 0$) serta menurunkan identitas hasil bagi resiprokal $\tan x = \dfrac{\sec x}{\csc x}$ [S1][S2].</p>
-
+  <ul>
+    <li>Definisi tan θ = y/x = sin θ/cos θ (cos θ ≠ 0).</li>
+    <li>Definisi cot θ = x/y = cos θ/sin θ (sin θ ≠ 0).</li>
+    <li>Keselarasan dengan identitas resiprokal tan θ = 1/cot θ.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Identitas hasil bagi utama: $\tan x = \dfrac{\sin x}{\cos x}$; $\cot x = \dfrac{\cos x}{\sin x}$. Bentuk turunan resiprokal: $\tan x = \dfrac{\sec x}{\csc x}$, $\cot x = \dfrac{\csc x}{\sec x}$.</p>
-
+  <p>Identitas hasil bagi menyatakan bahwa tangen adalah rasio sinus terhadap kosinus (cos θ ≠ 0) dan kotangen adalah rasio kosinus terhadap sinus (sin θ ≠ 0). Sumber: (Abramson, 2021), Precalculus 2e (OpenStax, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah verifikasi bentuk turunan: ganti $\sec x / \csc x = (1/\cos x)/(1/\sin x) = \sin x / \cos x = \tan x$ (syarat tambahan $\sin x \neq 0$).</p>
-
+  <p>1. Gunakan koordinat lingkaran satuan x = cos θ dan y = sin θ. 2. Substitusi ke definisi tan θ = y/x dan cot θ = x/y. 3. Cantumkan syarat penyebut tidak nol.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada $x = \pi/3$, $\sec(\pi/3)/\csc(\pi/3) = 2 / (2\sqrt{3}/3) = 3/\sqrt{3} = \sqrt{3} = \tan(\pi/3)$. Latihan: buktikan $\sin x \cdot \cot x = \cos x$ beserta syarat domainnya.</p>
-
+  <p>Contoh: Pada θ = π/3, tan(π/3) = (√3/2)/(1/2) = √3 dan cot(π/3) = (1/2)/(√3/2) = √3/3. Latihan: Hitung tan(5π/6) dan cot(5π/6) langsung dari nilai sinus dan kosinusnya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas derivasi identitas hasil bagi sudut ganda $\tan(2x)$ (cakupan Buku 12).</p>
-
+  <p>Tidak membahas interpretasi kemiringan garis pada bidang kartesius secara mendalam.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi identitas kebalikan dari Bab 3 menjadi perangkat konversi penuh.</p>
-
+  <p>Menjadi alat terpenting untuk strategi konversi universal pada subbab 4.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menulis $\tan x = \cos x / \sin x$ (rumus kotangen) atau menganggap domain $\sec x/\csc x$ identik dengan domain $\tan x$ tanpa mengecualikan $x = k\pi$.</p>
+  <p>Menukar pembilang dan penyebut dengan menulis tan θ = cos θ / sin θ.</p>
   </details>
-
   <details>
-  <summary><h3>B. Penataan ulang perkalian untuk mengeliminasi penyebut</h3></summary>
-
-  <p><strong>Catatan:</strong> Menggunakan bentuk $\sin x = \tan x \cos x$ dan $\cos x = \cot x \sin x$ untuk menghapus pecahan dalam penyederhanaan.</p>
+  <summary><h3>B. Strategi universal konversi ke sinus dan kosinus</h3></summary>
+  <p><strong>Catatan:</strong> Menyajikan algoritma aman untuk mengubah ekspresi campuran menjadi hanya memuat sin dan cos.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menggunakan bentuk $\sin x = \tan x \cos x$ dan $\cos x = \cot x \sin x$ untuk menghapus pecahan dalam penyederhanaan.</p>
-
+  <p>Pembaca mampu menerjemahkan sebarang ekspresi trigonometri dasar ke dalam bentuk sinus dan kosinus.</p>
   <h4>Poin bahasan</h4>
-  <p>Menunjukkan kapan mengganti $\sin x$ menjadi $\tan x \cos x$ membantu memfaktorkan ekspresi yang bercampur antara $\tan$ dan $\sin$ [S2][S3].</p>
-
+  <ul>
+    <li>Penggantian serentak tan, cot, sec, dan csc.</li>
+    <li>Pengurangan jumlah nama fungsi dari enam menjadi dua.</li>
+    <li>Kapan strategi ini lebih lambat dibanding identitas Pythagoras langsung.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Bentuk bebas pecahan: $\sin x = \tan x \cos x$ ($\cos x \neq 0$); $\cos x = \cot x \sin x$ ($\sin x \neq 0$).</p>
-
+  <p>Apabila langkah pemfaktoran atau substitusi identitas langsung belum terlihat, mengubah seluruh suku menjadi sinus dan kosinus merupakan strategi paling andal untuk membuka jalan penyederhanaan. Sumber: (Abramson, 2021), Precalculus 2e (OpenStax, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pakai: bila sebuah suku memuat $\tan x$ dan suku lain memuat $\sin x$, ubah $\tan x$ ke $\sin x/\cos x$ atau tulis $\sin x = \tan x \cos x$ lalu keluarkan faktor sekutu.</p>
-
+  <p>1. Ganti tan θ → sin θ/cos θ, cot θ → cos θ/sin θ, sec θ → 1/cos θ, csc θ → 1/sin θ. 2. Sederhanakan hasil kali dan jumlah pecahan. 3. Gunakan sin²θ + cos²θ = 1 bila muncul jumlah kuadrat.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: faktorkan $\sin x + \tan x = \tan x \cos x + \tan x = \tan x (\cos x + 1)$ (syarat $\cos x \neq 0$). Latihan: faktorkan $\cos x - \cot x$ dengan cara serupa dan tuliskan syarat domainnya.</p>
-
+  <p>Contoh: csc θ · cos θ · tan θ = (1/sin θ)(cos θ)(sin θ/cos θ) = 1 untuk sin θ ≠ 0 dan cos θ ≠ 0. Latihan: Ubah sec θ − cos θ ke dalam sinus dan kosinus lalu sederhanakan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Catatan penting: bentuk akhir tetap wajib memuat pengecualian $\cos x \neq 0$ walaupun tidak tampak penyebutnya secara kasat mata.</p>
-
+  <p>Tidak digunakan secara membuta bila identitas seperti sec²θ − tan²θ = 1 sudah langsung dikenali.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi jembatan menuju teknik pemfaktoran pada Bab 6.C.</p>
-
+  <p>Menjadi teknik cadangan utama saat memverifikasi identitas rumit di Bab 7 dan Bab 8.</p>
   <h4>Kesalahan umum</h4>
-  <p>Membagi dua suku berbeda dengan $\cos x$ tanpa mengalikannya kembali atau tanpa menyeimbangkan penyebut.</p>
+  <p>Salah menyederhanakan penjumlahan pecahan berbeda penyebut setelah konversi.</p>
   </details>
-
   <details>
-  <summary><h3>C. Penjumlahan tangen dan kotangen menjadi hasil kali sekan-kosekan</h3></summary>
-
-  <p><strong>Catatan:</strong> Membuktikan salah satu identitas hasil bagi gabungan paling sering muncul: $\tan x + \cot x = \sec x \csc x$.</p>
+  <summary><h3>C. Penyederhanaan jumlah dan selisih tan θ ± cot θ</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan tangen dan kotangen menjadi pecahan tunggal berpenyebut sin θ cos θ.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Membuktikan salah satu identitas hasil bagi gabungan paling sering muncul: $\tan x + \cot x = \sec x \csc x$.</p>
-
+  <p>Pembaca mampu membuktikan tan θ + cot θ = sec θ csc θ dan menyederhanakan bentuk selisihnya.</p>
   <h4>Poin bahasan</h4>
-  <p>Menyamakan penyebut $\dfrac{\sin x}{\cos x} + \dfrac{\cos x}{\sin x} = \dfrac{\sin^2 x + \cos^2 x}{\sin x \cos x} = \dfrac{1}{\sin x \cos x} = \sec x \csc x$ [S3][S4].</p>
-
+  <ul>
+    <li>Penyamakan penyebut menuju sin θ cos θ.</li>
+    <li>Penerapan sin²θ + cos²θ = 1 pada pembilang.</li>
+    <li>Pengenalan selisih sin²θ − cos²θ pada tan θ − cot θ.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Identitas klasik: $\tan x + \cot x = \sec x \csc x$ untuk seluruh $x \neq k\pi/2$.</p>
-
+  <p>Melalui identitas hasil bagi dan Pythagoras, jumlah tan θ + cot θ menyatu menjadi 1/(sin θ cos θ) = sec θ csc θ pada domain sin θ cos θ ≠ 0. Sumber: (Lippman &amp; Rasmussen, 2017), Precalculus: An Investigation of Functions (OpenTextBookStore, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pembuktian: (1) ubah $\tan$ dan $\cot$ ke rasio $\sin/\cos$; (2) samakan penyebut menjadi $\sin x \cos x$; (3) pakai identitas Pythagoras $\sin^2 x + \cos^2 x = 1$; (4) pecah $1/(\sin x \cos x) = (1/\cos x)(1/\sin x) = \sec x \csc x$.</p>
-
+  <p>1. Tulis tan θ + cot θ = sin θ/cos θ + cos θ/sin θ. 2. Samakan penyebut menjadi sin θ cos θ sehingga pembilang menjadi sin²θ + cos²θ. 3. Ganti pembilang dengan 1 dan pisahkan menjadi (1/cos θ)(1/sin θ).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uji pada $x = \pi/6$: $\tan(\pi/6) + \cot(\pi/6) = \frac{\sqrt{3}}{3} + \sqrt{3} = \frac{4\sqrt{3}}{3}$. Sementara $\sec(\pi/6)\csc(\pi/6) = \frac{2\sqrt{3}}{3} \cdot 2 = \frac{4\sqrt{3}}{3}$. Cocok! Latihan: sederhanakan bentuk selisihnya $\tan x - \cot x$ menjadi satu pecahan tunggal dalam $\sin x$ dan $\cos x$.</p>
-
+  <p>Contoh: Pada θ = π/4, tan(π/4) + cot(π/4) = 1 + 1 = 2, sama dengan sec(π/4)csc(π/4) = √2 · √2 = 2. Latihan: Buktikan bahwa tan θ − cot θ = (sin²θ − cos²θ)/(sin θ cos θ).</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak menggunakan rumus sudut rangkap $\sin(2x) = 2\sin x\cos x$ karena materi tersebut milik Buku 12.</p>
-
+  <p>Tidak mengubah menjadi sudut ganda (2/sin 2θ) yang dibahas pada Buku 12.</p>
   <h4>Keterkaitan</h4>
-  <p>Menunjukkan kolaborasi langsung identitas hasil bagi (Bab 4), Pythagoras (Bab 2), dan kebalikan (Bab 3).</p>
-
+  <p>Menguatkan penguasaan penjumlahan pecahan trigonometri untuk Bab 6.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyederhanakan $\tan x + \cot x$ menjadi $1$ karena tertukar dengan identitas perkalian $\tan x \cdot \cot x = 1$.</p>
+  <p>Menjumlahkan pembilang dengan pembilang dan penyebut dengan penyebut.</p>
   </details>
-
   <details>
-  <summary><h3>D. Bentuk kuadrat hasil bagi dan hubungannya dengan sekan</h3></summary>
-
-  <p><strong>Catatan:</strong> Menunjukkan manipulasi cepat $\tan^2 x = \dfrac{\sin^2 x}{\cos^2 x} = \dfrac{1 - \cos^2 x}{\cos^2 x} = \sec^2 x - 1$.</p>
+  <summary><h3>D. Perbandingan efisiensi: jalur langsung vs jalur sinus–kosinus</h3></summary>
+  <p><strong>Catatan:</strong> Melatih pertimbangan strategis agar bukti lebih ringkas dan rapi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menunjukkan manipulasi cepat $\tan^2 x = \dfrac{\sin^2 x}{\cos^2 x} = \dfrac{1 - \cos^2 x}{\cos^2 x} = \sec^2 x - 1$.</p>
-
+  <p>Pembaca mampu memilih antara identitas Pythagoras langsung dan konversi ke sinus-kosinus.</p>
   <h4>Poin bahasan</h4>
-  <p>Memperlihatkan keterkaitan melingkar yang konsisten antara identitas hasil bagi dan dua identitas Pythagoras sekunder [S1][S5].</p>
-
+  <ul>
+    <li>Keunggulan jalur langsung pada ekspresi berpasangan (sec–tan, csc–cot).</li>
+    <li>Keunggulan jalur sinus-kosinus pada campuran fungsi berbeda keluarga.</li>
+    <li>Kriteria kesederhanaan dan kejelasan bukti.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Identitas kuadrat hasil bagi: $\tan^2 x = \dfrac{\sin^2 x}{\cos^2 x}$ dan $\cot^2 x = \dfrac{\cos^2 x}{\sin^2 x}$.</p>
-
+  <p>Suatu identitas sering kali memiliki lebih dari satu jalur pembuktian yang sama sahnya; memilih jalur yang mempertahankan keluarga fungsi yang sama biasanya jauh lebih ringkas. Sumber: (Abramson, 2021), Algebra and Trigonometry 2e (OpenStax, Bab 9.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah konversi: pecah pecahan $\dfrac{1 - \cos^2 x}{\cos^2 x}$ menjadi $\dfrac{1}{\cos^2 x} - \dfrac{\cos^2 x}{\cos^2 x} = \sec^2 x - 1$ untuk memperlihatkan asal mula identitas Pythagoras Bab 2.B.</p>
-
+  <p>1. Amati apakah kedua ruas berbagi keluarga fungsi (misalnya sec dan tan). 2. Jika ya, dahulukan 1 + tan²θ = sec²θ. 3. Jika campur aduk, ubah ke sinus dan kosinus.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sederhanakan $\tan^2 x \cdot \cos^2 x = \frac{\sin^2 x}{\cos^2 x}\cdot\cos^2 x = \sin^2 x$ (syarat $\cos x \neq 0$). Latihan: sederhanakan $(\tan^2 x + 1)\cos^2 x$ dengan dua cara berbeda (langsung ke Pythagoras dan lewat hasil bagi).</p>
-
+  <p>Contoh: (sec²θ − 1)/tan θ langsung menjadi tan²θ/tan θ = tan θ (2 langkah), jauh lebih ringkas daripada konversi ke sin–cos. Latihan: Selesaikan (csc²θ − cot²θ) / sin θ dengan kedua metode dan bandingkan jumlah langkahnya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Fokus pada manipulasi aljabar pangkat dua; bentuk turun pangkat (mengubah $\sin^2 x$ ke $\cos(2x)$) milik Buku 12.</p>
-
+  <p>Tidak memaksakan satu metode tunggal bila metode lain lebih mudah dibaca.</p>
   <h4>Keterkaitan</h4>
-  <p>Menguatkan kohesi antara Bab 2, 3, dan 4 sebelum masuk ke paritas sudut negatif Bab 5.</p>
-
+  <p>Melatih kepekaan pemilihan strategi sebelum masuk ke Bab 7 (verifikasi ruas kiri).</p>
   <h4>Kesalahan umum</h4>
-  <p>Menganggap $\dfrac{1 - \cos^2 x}{\cos^2 x}$ dapat dicoret $\cos^2 x$-nya sehingga salah menghasilkan $1 - 1 = 0$.</p>
+  <p>Selalu mengonversi ekspresi sederhana ke sin–cos sehingga rawan salah hitung pecahan.</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan cepat konversi hasil bagi pada ekspresi bersarang</h3></summary>
-
-  <p><strong>Catatan:</strong> Melatih kecepatan mengubah kombinasi $\tan, \cot, \sin, \cos$ bertingkat menjadi satu fungsi tunggal.</p>
+  <summary><h3>E. Kasus rasio sinus dan kosinus dalam bentuk akar dan parameter</h3></summary>
+  <p><strong>Catatan:</strong> Menangani ekspresi aljabar yang menyamakan tan θ dengan rasio parameter tertentu.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Melatih kecepatan mengubah kombinasi $\tan, \cot, \sin, \cos$ bertingkat menjadi satu fungsi tunggal.</p>
-
+  <p>Pembaca mampu mengevaluasi bentuk homogen derajat sama dalam sin dan cos menggunakan tan θ.</p>
   <h4>Poin bahasan</h4>
-  <p>Menyajikan variasi ekspresi bertipe soal ujian pra-kalkulus yang menguji ketelitian pembagian pecahan dan syarat penyebut [S2][S4].</p>
-
+  <ul>
+    <li>Teknik membagi pembilang dan penyebut dengan cos θ.</li>
+    <li>Transformasi (a sin θ + b cos θ)/(c sin θ + d cos θ).</li>
+    <li>Syarat pembagian cos θ ≠ 0.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pola uji: $\dfrac{\tan x}{1 + \tan^2 x} = \sin x \cos x$ (dengan $\cos x \neq 0$).</p>
-
+  <p>Bentuk rasional homogen dalam sinus dan kosinus dapat direduksi langsung menjadi fungsi linear dari tan θ dengan membagi pembilang dan penyebut oleh cos θ. Sumber: (Lippman &amp; Rasmussen, 2017), Precalculus: An Investigation of Functions (OpenTextBookStore, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah kerja: ganti penyebut $1 + \tan^2 x$ dengan $\sec^2 x = 1/\cos^2 x$, ganti $\tan x$ dengan $\sin x / \cos x$, lalu kalikan pembilang dengan kebalikan penyebut.</p>
-
+  <p>1. Pastikan setiap suku pada pembilang dan penyebut memiliki derajat sama dalam sin dan cos. 2. Bagi seluruh suku dengan cos θ (syarat cos θ ≠ 0). 3. Substitusi nilai tan θ yang diketahui.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: $\dfrac{\tan x}{1 + \tan^2 x} = \dfrac{\sin x / \cos x}{1 / \cos^2 x} = \dfrac{\sin x}{\cos x} \cdot \cos^2 x = \sin x \cos x$. Uji $x = \pi/4$: $\frac{1}{1+1} = \frac{1}{2}$ dan $\frac{\sqrt{2}}{2}\cdot\frac{\sqrt{2}}{2} = \frac{1}{2}$. Latihan: sederhanakan $\dfrac{\cot x}{1 + \cot^2 x}$ dan $\dfrac{\tan x - \sin x}{\tan x}$ menjadi ekspresi paling sederhana.</p>
-
+  <p>Contoh: Jika tan θ = 2, maka (3 sin θ + cos θ)/(sin θ − cos θ) = (3 tan θ + 1)/(tan θ − 1) = (6 + 1)/(2 − 1) = 7. Latihan: Hitung nilai (sin θ + 4 cos θ)/(2 sin θ − 3 cos θ) bila tan θ = 3.</p>
   <h4>Batas Cakupan</h4>
-  <p>Setiap soal latihan mensyaratkan penulisan domain yang hilang akibat pencoretan faktor.</p>
-
+  <p>Tidak berlaku untuk ekspresi non-homogen seperti (sin θ + 1)/cos θ.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup pilar hasil bagi dan menyiapkan transisi menuju identitas sudut negatif di Bab 5.</p>
-
+  <p>Memperlihatkan kegunaan praktis identitas hasil bagi pada soal evaluasi cepat.</p>
   <h4>Kesalahan umum</h4>
-  <p>Langsung memakai bentuk sudut rangkap $\frac{1}{2}\sin(2x)$ padahal batas buku ini masih pada fungsi sudut tunggal $x$.</p>
+  <p>Membagi pembilang dengan cos θ tetapi lupa membagi seluruh suku pada penyebut.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 5: Identitas Sudut Negatif dan Paritas Fungsi</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini merumuskan keenam identitas genap-ganjil untuk argumen $-x$ dan menunjukkannya secara konsisten pada lingkaran satuan, lengkap dengan cara menormalkan bentuk $b - a$ atau $-x$ dalam pembuktian identitas [S1][S2].</p>
-
+<summary><h2>Bab 5: Identitas Negatif (Genap–Ganjil) dan Simetri Lingkaran Satuan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas sifat paritas keenam fungsi trigonometri terhadap pergantian θ menjadi −θ beserta penerapannya untuk menyederhanakan ekspresi sudut negatif.</p>
   <details>
-  <summary><h3>A. Pembuktian identitas genap-ganjil pada lingkaran satuan</h3></summary>
-
-  <p><strong>Catatan:</strong> Menurunkan tanda keluaran seluruh enam fungsi trigonometri ketika sudut $x$ diganti dengan $-x$.</p>
+  <summary><h3>A. Klasifikasi fungsi genap dan ganjil pada trigonometri</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan cos(−θ) = cos θ dan sin(−θ) = −sin θ dari pencerminan titik terhadap sumbu-x.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menurunkan tanda keluaran seluruh enam fungsi trigonometri ketika sudut $x$ diganti dengan $-x$.</p>
-
+  <p>Pembaca mampu mengelompokkan keenam fungsi trigonometri ke dalam fungsi genap atau ganjil.</p>
   <h4>Poin bahasan</h4>
-  <p>Membandingkan titik $(\cos x, \sin x)$ dengan titik pantulnya terhadap sumbu-$x$, yaitu $(\cos(-x), \sin(-x)) = (\cos x, -\sin x)$, lalu menurunkan keempat fungsi lainnya [S1][S5].</p>
-
+  <ul>
+    <li>Fungsi genap: cos(−θ) = cos θ dan sec(−θ) = sec θ.</li>
+    <li>Fungsi ganjil: sin(−θ) = −sin θ, csc(−θ) = −csc θ, tan(−θ) = −tan θ, cot(−θ) = −cot θ.</li>
+    <li>Simetri grafik terhadap sumbu-y (genap) dan titik asal (ganjil).</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Fungsi genap: $\cos(-x) = \cos x$, $\sec(-x) = \sec x$. Fungsi ganjil: $\sin(-x) = -\sin x$, $\csc(-x) = -\csc x$, $\tan(-x) = -\tan x$, $\cot(-x) = -\cot x$.</p>
-
+  <p>Karena pencerminan titik (cos θ, sin θ) terhadap sumbu-x menghasilkan (cos θ, −sin θ), kosinus dan sekan bersifat genap, sedangkan empat fungsi lainnya bersifat ganjil. Sumber: (Abramson, 2021), Precalculus 2e (OpenStax, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah penurunan: (1) pastikan $\cos(-x) = \cos x$ dan $\sin(-x) = -\sin x$ dari simetri sumbu-$x$; (2) hitung $\tan(-x) = \sin(-x)/\cos(-x) = -\tan x$; (3) terapkan kebalikan untuk $\sec, \csc, \cot$.</p>
-
+  <p>1. Periksa fungsi yang mengalami input negatif. 2. Untuk cos dan sec, hilangkan tanda minus pada argumen. 3. Untuk sin, csc, tan, dan cot, keluarkan tanda minus ke depan fungsi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: $\cos(-\pi/3) = 1/2 = \cos(\pi/3)$, sedangkan $\sin(-\pi/3) = -\sqrt{3}/2 = -\sin(\pi/3)$. Pada fungsi tangen, $\tan(-\pi/4) = -1 = -\tan(\pi/4)$. Latihan: buktikan secara aljabar bahwa $\cot(-x) = -\cot x$ dan $\sec(-x) = \sec x$.</p>
-
+  <p>Contoh: cos(−π/3) = cos(π/3) = 1/2, sedangkan sin(−π/3) = −sin(π/3) = −√3/2. Latihan: Sederhanakan tan(−θ) + cot(−θ) + sec(−θ).</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan sifat simetri kurva secara visual sudah dibahas pada Buku 06&ndash;07; di sini fokusnya adalah manipulasi aljabar.</p>
-
+  <p>Tidak membahas sifat simetri pergeseran π atau π/2 (dibahas pada Bab 10).</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi alat wajib sebelum memulai penyederhanaan ekspresi campuran pada Bab 6.</p>
-
+  <p>Melengkapi delapan identitas fundamental sebelum masuk ke Bab 6.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menarik tanda minus keluar dari $\cos(-x)$ menjadi $-\cos x$ karena menganggap semua fungsi trigonometri bersifat ganjil.</p>
+  <p>Menganggap cos(−θ) = −cos θ karena menyamaratakan aturan fungsi ganjil.</p>
   </details>
-
   <details>
-  <summary><h3>B. Menangani argumen negatif dalam bentuk pangkat genap</h3></summary>
-
-  <p><strong>Catatan:</strong> Menunjukkan bagaimana kuadrat atau pangkat genap menghapus tanda negatif hasil identitas ganjil secara otomatis.</p>
+  <summary><h3>B. Pembuktian paritas tan, cot, sec, dan csc secara aljabar</h3></summary>
+  <p><strong>Catatan:</strong> Menurunkan paritas empat fungsi lain dari paritas sinus dan kosinus.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menunjukkan bagaimana kuadrat atau pangkat genap menghapus tanda negatif hasil identitas ganjil secara otomatis.</p>
-
+  <p>Pembaca mampu membuktikan sifat genap-ganjil tan, cot, sec, dan csc memakai identitas hasil bagi dan kebalikan.</p>
   <h4>Poin bahasan</h4>
-  <p>Membandingkan $\sin^2(-x) = (-\sin x)^2 = \sin^2 x$ dengan $\sin^3(-x) = (-\sin x)^3 = -\sin^3 x$ agar pembaca berhati-hati pada eksponen [S2][S4].</p>
-
+  <ul>
+    <li>tan(−θ) = sin(−θ)/cos(−θ) = −sin θ/cos θ = −tan θ.</li>
+    <li>sec(−θ) = 1/cos(−θ) = 1/cos θ = sec θ.</li>
+    <li>cot(−θ) = −cot θ dan csc(−θ) = −csc θ.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Aturan pangkat: untuk bilangan bulat $n$, $\sin^{2n}(-x) = \sin^{2n} x$ dan $\sin^{2n+1}(-x) = -\sin^{2n+1} x$. Demikian pula untuk $\tan, \cot, \csc$.</p>
-
+  <p>Sifat paritas tangen, kotangen, sekan, dan kosekan merupakan konsekuensi langsung dari identitas hasil bagi dan kebalikan terhadap sinus dan kosinus. Sumber: (Abramson, 2021), Precalculus 2e (OpenStax, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah kerja: selalu tulis $\sin^k(-x) = (\sin(-x))^k = (-\sin x)^k$, lalu terapkan aturan tanda $(-1)^k$ sebelum menyederhanakan suku lain.</p>
-
+  <p>1. Tulis fungsi dengan argumen −θ ke dalam bentuk sinus atau kosinus. 2. Terapkan sin(−θ) = −sin θ dan cos(−θ) = cos θ. 3. Kembalikan ke fungsi asal dan simpulkan paritasnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sederhanakan $\sin^2(-x) + \cos^2(-x) = (-\sin x)^2 + (\cos x)^2 = \sin^2 x + \cos^2 x = 1$. Pada pangkat ganjil, $\tan^3(-x) + \tan^3(x) = -\tan^3 x + \tan^3 x = 0$. Latihan: sederhanakan $\tan^2(-x) - \sec^2(-x)$ dan $\sin(-x)\cos(-x) + \sin x \cos x$.</p>
-
+  <p>Contoh: csc(−θ) = 1/sin(−θ) = 1/(−sin θ) = −1/sin θ = −csc θ (ganjil). Latihan: Buktikan secara lengkap bahwa cot(−θ) = −cot θ.</p>
   <h4>Batas Cakupan</h4>
-  <p>Berlaku untuk pangkat bilangan bulat positif; pangkat pecahan dibatasi oleh domain akar riil.</p>
-
+  <p>Tidak membahas paritas fungsi invers trigonometri (milik Buku 09).</p>
   <h4>Keterkaitan</h4>
-  <p>Menghindari jebakan tanda saat membuktikan identitas berderajat genap dan ganjil di Bab 11.</p>
-
+  <p>Menjadi contoh pertama pembuktian deduktif singkat berbasis identitas dasar.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menulis $\tan^2(-x) = -\tan^2 x$ akibat mengeluarkan tanda minus melewati tanda pangkat kuadrat.</p>
+  <p>Menggunakan dalil tanpa menurunkan langkah perantara dari sinus dan kosinus.</p>
   </details>
-
   <details>
-  <summary><h3>C. Pembalikan selisih sudut di dalam argumen</h3></summary>
-
-  <p><strong>Catatan:</strong> Mengubah argumen seperti $(-\theta)$ atau $(a - b)$ menjadi bentuk standar $(b - a)$ memakai paritas.</p>
+  <summary><h3>C. Penyederhanaan ekspresi yang memuat argumen (−θ) dan kuadrat</h3></summary>
+  <p><strong>Catatan:</strong> Mengolah kombinasi pangkat genap dan ganjil dari fungsi berargumen negatif.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Mengubah argumen seperti $(-\theta)$ atau $(a - b)$ menjadi bentuk standar $(b - a)$ memakai paritas.</p>
-
+  <p>Pembaca mampu menentukan tanda akhir dari ekspresi seperti sin²(−θ), tan³(−θ), dan sec²(−θ).</p>
   <h4>Poin bahasan</h4>
-  <p>Menunjukkan bahwa $\cos(a - b) = \cos(b - a)$ sementara $\sin(a - b) = -\sin(b - a)$ dan $\tan(a - b) = -\tan(b - a)$ [S3][S6].</p>
-
+  <ul>
+    <li>Pengaruh kuadrat: sin²(−θ) = (−sin θ)² = sin²θ.</li>
+    <li>Pengaruh pangkat ganjil: tan³(−θ) = (−tan θ)³ = −tan³θ.</li>
+    <li>Eliminasi tanda negatif argumen sebagai langkah awal verifikasi.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Aturan pembalikan: karena $a - b = -(b - a)$, maka $\cos(a - b) = \cos(b - a)$ dan $\sin(a - b) = -\sin(b - a)$.</p>
-
+  <p>Untuk fungsi ganjil berpangkat genap, tanda negatif saling meniadakan sehingga f²(−θ) = f²(θ). Sumber: (Lippman &amp; Rasmussen, 2017), Precalculus: An Investigation of Functions (OpenTextBookStore, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah normalisasi: (1) faktorkan $-1$ dari dalam argumen menjadi $-(b - a)$; (2) terapkan identitas genap-ganjil untuk mengurus tanda minus tersebut.</p>
-
+  <p>1. Keluarkan atau hilangkan tanda minus dari dalam argumen terlebih dahulu. 2. Terapkan pangkat di luar tanda kurung. 3. Lanjutkan penyederhanaan dengan identitas Pythagoras bila memungkinkan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: buktikan bahwa $\dfrac{\sin(\theta - \pi/2)}{\cos(\theta - \pi/2)} = -\dfrac{\sin(\pi/2 - \theta)}{\cos(\pi/2 - \theta)} = -\tan(\pi/2 - \theta) = -\cot\theta$. Latihan: sederhanakan $\sec(b - a)\cos(a - b)$ dan $\sin(u - v) + \sin(v - u)$.</p>
-
+  <p>Contoh: sin²(−θ) + cos²(−θ) = (−sin θ)² + (cos θ)² = sin²θ + cos²θ = 1. Latihan: Sederhanakan csc(−θ) · tan(−θ) · cos(−θ).</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak menguraikan rumus selisih sudut $\sin(a-b) = \sin a\cos b - \cos a\sin b$ karena ekspansi tersebut milik Buku 11.</p>
-
+  <p>Tidak mengubah argumen berbentuk (a − θ) menjadi −θ tanpa menggunakan identitas selisih (Buku 11).</p>
   <h4>Keterkaitan</h4>
-  <p>Sangat membantu pada verifikasi identitas sudut komplementer di Bab 10.</p>
-
+  <p>Mempersiapkan siswa menghadapi soal verifikasi campuran argumen negatif pada Bab 7 dan Bab 15.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menganggap $\sin(a - b) = \sin(b - a)$ atau menuliskan $\sin(\pi/2 - x) = -\sin(x - \pi/2)$ lalu lupa membuang minus di kosinus.</p>
+  <p>Menulis sin²(−θ) = −sin²θ.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menormalkan ekspresi campuran sudut positif dan negatif</h3></summary>
-
-  <p><strong>Catatan:</strong> Menetapkan aturan praktis: sebelum melakukan pemfaktoran atau Pythagoras, ubah seluruh argumen $-x$ menjadi $+x$.</p>
+  <summary><h3>D. Penggunaan paritas untuk menguji sifat genap-ganjil fungsi gabungan</h3></summary>
+  <p><strong>Catatan:</strong> Menentukan apakah hasil kali atau jumlah fungsi trigonometri bersifat genap, ganjil, atau bukan keduanya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menetapkan aturan praktis: sebelum melakukan pemfaktoran atau Pythagoras, ubah seluruh argumen $-x$ menjadi $+x$.</p>
-
+  <p>Pembaca mampu menguji paritas fungsi gabungan h(θ) dengan mengevaluasi h(−θ).</p>
   <h4>Poin bahasan</h4>
-  <p>Menunjukkan bahwa langkah normalisasi paritas di baris pertama pembuktian sering kali langsung membuat suku-suku saling meniadakan [S2][S4].</p>
-
+  <ul>
+    <li>Uji genap: h(−θ) = h(θ).</li>
+    <li>Uji ganjil: h(−θ) = −h(θ).</li>
+    <li>Contoh fungsi yang tidak genap maupun ganjil seperti sin θ + cos θ.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Urutan baku: (1) Normalkan semua $-x \to x$ via paritas; (2) Terapkan kebalikan/hasil bagi; (3) Terapkan Pythagoras dan aljabar.</p>
-
+  <p>Suatu fungsi gabungan h(θ) dikatakan genap jika h(−θ) = h(θ) untuk setiap θ di domainnya, dan ganjil jika h(−θ) = −h(θ). Sumber: (Abramson, 2021), Precalculus 2e (OpenStax, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah kerja: pindai ekspresi dari kiri ke kanan, tandai setiap kemunculan $-x$, ganti satu per satu dengan fungsi dari $+x$, lalu periksa penyederhanaan yang muncul.</p>
-
+  <p>1. Substitusi −θ menggantikan setiap θ pada h(θ). 2. Sederhanakan memakai identitas paritas dasar. 3. Bandingkan hasil akhir dengan h(θ) dan −h(θ).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sederhanakan $\dfrac{\sin(-x)\cos(-x)}{\tan(-x)} = \dfrac{(-\sin x)(\cos x)}{-\tan x} = \dfrac{\sin x \cos x}{\sin x / \cos x} = \cos^2 x$ (syarat $\sin x \neq 0, \cos x \neq 0$). Latihan: sederhanakan $\dfrac{1 + \cot(-x)}{1 + \tan(-x)}$ dan $\csc(-x) + \sec(-x)$.</p>
-
+  <p>Contoh: Untuk h(θ) = θ sin θ, h(−θ) = (−θ)(−sin θ) = θ sin θ = h(θ), sehingga h genap. Latihan: Uji apakah g(θ) = tan θ + sin θ genap, ganjil, atau tidak keduanya.</p>
   <h4>Batas Cakupan</h4>
-  <p>Bila semua suku dalam ekspresi sudah memakai sudut $-x$ yang seragam, terkadang tidak perlu diubah sampai akhir; normalisasi paling wajib saat $+x$ dan $-x$ tercampur.</p>
-
+  <p>Tidak membahas dekomposisi sembarang fungsi menjadi bagian genap dan ganjil secara lanjut.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi prosedur pembuka standar pada Bab 6&ndash;8.</p>
-
+  <p>Mengaitkan aljabar identitas dengan sifat simetri grafik Buku 06–07.</p>
   <h4>Kesalahan umum</h4>
-  <p>Langsung mencoba menggabungkan $\sin(-x)$ dan $\sin x$ tanpa mengubah $\sin(-x)$ menjadi $-\sin x$ terlebih dahulu.</p>
+  <p>Mengasumsikan jumlah fungsi genap dan ganjil tetap memiliki salah satu paritas.</p>
   </details>
-
   <details>
-  <summary><h3>E. Uji paritas fungsi komposit dan kombinasi trigonometri</h3></summary>
-
-  <p><strong>Catatan:</strong> Menggunakan identitas sudut negatif untuk mengklasifikasikan apakah ekspresi gabungan bersifat genap, ganjil, atau bukan keduanya.</p>
+  <summary><h3>E. Evaluasi cepat identitas berargumen (−x) pada verifikasi</h3></summary>
+  <p><strong>Catatan:</strong> Membiasakan pembersihan tanda negatif argumen sebagai langkah pembuka pembuktian.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menggunakan identitas sudut negatif untuk mengklasifikasikan apakah ekspresi gabungan bersifat genap, ganjil, atau bukan keduanya.</p>
-
+  <p>Pembaca mampu merapikan ruas berargumen negatif agar seragam dengan ruas berargumen positif.</p>
   <h4>Poin bahasan</h4>
-  <p>Menguji $f(-x)$ terhadap $f(x)$ dan $-f(x)$ pada ekspresi seperti $x\sin x$, $\tan x / x$, dan $\sin x + \cos x$ [S5][S6].</p>
-
+  <ul>
+    <li>Penyeragaman argumen sebelum operasi pecahan.</li>
+    <li>Verifikasi contoh klasik sin(−θ) sec(−θ) cot(−θ) = 1.</li>
+    <li>Pengecekan tanda hasil akhir.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Uji paritas: genap bila $f(-x) = f(x)$; ganjil bila $f(-x) = -f(x)$; bukan keduanya bila tidak memenuhi keduanya.</p>
-
+  <p>Menyeragamkan semua argumen menjadi positif di awal pembuktian mencegah kesalahan tanda berantai pada langkah-langkah aljabar selanjutnya. Sumber: (Abramson, 2021), Algebra and Trigonometry 2e (OpenStax, Bab 9.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah uji: (1) substitusi seluruh $x$ dengan $-x$; (2) sederhanakan dengan identitas genap-ganjil; (3) bandingkan hasil akhir secara utuh terhadap $f(x)$ dan $-f(x)$.</p>
-
+  <p>1. Identifikasi suku dengan argumen −θ. 2. Terapkan identitas genap-ganjil untuk mengubah semuanya menjadi θ. 3. Baru lakukan konversi hasil bagi atau Pythagoras.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uji $f(x) = \sec x \cdot \tan x$: $f(-x) = \sec(-x)\tan(-x) = (\sec x)(-\tan x) = -f(x)$ (ganjil). Uji $g(x) = \sin x + \cos x$: $g(-x) = -\sin x + \cos x$ (bukan genap maupun ganjil). Latihan: tentukan paritas dari (a) $\cos x + \sec x$, (b) $\sin x \cdot \cot x$, (c) $\sin^3 x \cdot \csc x$.</p>
-
+  <p>Contoh: sin(−θ) sec(−θ) cot(−θ) = (−sin θ)(sec θ)(−cot θ) = sin θ · (1/cos θ) · (cos θ/sin θ) = 1. Latihan: Buktikan bahwa (1 − cos(−θ))(1 + cos(−θ)) = sin²(−θ).</p>
   <h4>Batas Cakupan</h4>
-  <p>Penentuan paritas ini hanya secara aljabar; visualisasi sumbu simetri telah dibahas pada Buku 06&ndash;07.</p>
-
+  <p>Tidak membahas identitas pencerminan (π − θ) yang dibahas pada Bab 10.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup lima pilar dasar identitas sebelum masuk ke teknik manipulasi ekspresi di Bab 6.</p>
-
+  <p>Menutup kelompok identitas dasar sebelum beralih ke teknik manipulasi pada Bab 6.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyimpulkan bahwa jumlah dua fungsi ganjil-genap ($\sin x + \cos x$) selalu bersifat ganjil.</p>
+  <p>Mencoba mencoret fungsi berargumen −θ dengan fungsi berargumen θ secara langsung.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 6: Menyederhanakan Bentuk Trigonometri</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini melatih empat teknik aljabar utama khusus konteks trigonometri: menyamakan penyebut, pemfaktoran, konversi ke sinus-kosinus, dan pengalian dengan bentuk sekawan [S1][S3][S4].</p>
-
+<summary><h2>Bab 6: Menyederhanakan Bentuk Trigonometri Secara Sistematis</h2></summary>
+<p><strong>Catatan:</strong> Bab ini melatih alur kerja penyederhanaan ekspresi trigonometri menggunakan pemfaktoran, penyamaan penyebut, perkalian sekawan, dan substitusi identitas fundamental.</p>
   <details>
-  <summary><h3>A. Menyamakan penyebut pecahan trigonometri</h3></summary>
-
-  <p><strong>Catatan:</strong> Menggabungkan dua pecahan atau lebih yang memiliki penyebut fungsi trigonometri berbeda menjadi satu pecahan tunggal.</p>
+  <summary><h3>A. Memfaktorkan faktor persekutuan terbesar (FPB) trigonometri</h3></summary>
+  <p><strong>Catatan:</strong> Mengeluarkan faktor fungsi yang sama untuk mengungkap identitas Pythagoras atau pembatalan faktor.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menggabungkan dua pecahan atau lebih yang memiliki penyebut fungsi trigonometri berbeda menjadi satu pecahan tunggal.</p>
-
+  <p>Pembaca mampu memfaktorkan FPB dari suku-suku trigonometri hingga mencapai bentuk paling ringkas.</p>
   <h4>Poin bahasan</h4>
-  <p>Menerapkan pola $\dfrac{A}{B} \pm \dfrac{C}{D} = \dfrac{AD \pm BC}{BD}$ dan langsung memantau munculnya identitas Pythagoras pada pembilang [S1][S4].</p>
-
+  <ul>
+    <li>Pengenalan faktor sama seperti sin θ atau tan θ.</li>
+    <li>Contoh bentuk sin θ cos²θ + sin³θ = sin θ.</li>
+    <li>Kewaspadaan terhadap tanda negatif saat memfaktorkan.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Contoh pola: $\dfrac{1}{1 - \sin x} + \dfrac{1}{1 + \sin x} = \dfrac{(1 + \sin x) + (1 - \sin x)}{(1 - \sin x)(1 + \sin x)} = \dfrac{2}{1 - \sin^2 x} = \dfrac{2}{\cos^2 x} = 2\sec^2 x$.</p>
-
+  <p>Teknik pemfaktoran aljabar seperti mengeluarkan faktor persekutuan sering kali langsung memunculkan identitas Pythagoras yang menyederhanakan ekspresi secara drastis. Sumber: (Abramson, 2021), Precalculus 2e (OpenStax, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah kerja: (1) pastikan tidak ada faktor persekutuan yang terlewat; (2) kalikan pembilang secara silang dengan tetap menjaga tanda kurung di sekitar suku negatif; (3) sederhanakan pembilang dan penyebut memakai Pythagoras.</p>
-
+  <p>1. Cari faktor trigonometri yang muncul di seluruh suku. 2. Keluarkan FPB tersebut di depan tanda kurung. 3. Sederhanakan ekspresi di dalam kurung memakai identitas fundamental.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sederhanakan $\dfrac{\cos x}{1 + \sin x} + \dfrac{1 + \sin x}{\cos x}$. KPK adalah $\cos x(1+\sin x)$. Pembilang menjadi $\cos^2 x + (1 + 2\sin x + \sin^2 x) = 2 + 2\sin x = 2(1 + \sin x)$. Coret $(1+\sin x)$ memberi $2/\cos x = 2\sec x$ (syarat $\cos x \neq 0$, otomatis $1+\sin x \neq 0$). Latihan: sederhanakan $\dfrac{1}{\sec x - 1} - \dfrac{1}{\sec x + 1}$.</p>
-
+  <p>Contoh: sin θ − sin θ cos²θ = sin θ(1 − cos²θ) = sin θ · sin²θ = sin³θ. Latihan: Sederhanakan cos³θ + cos θ sin²θ dengan memfaktorkan cos θ.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya memanfaatkan pecahan aljabar berpenyebut fungsi dasar; dekomposisi pecahan parsial berada di cabang Aljabar/Kalkulus.</p>
-
+  <p>Tidak melakukan pemfaktoran untuk mencari akar persamaan (dibahas di Buku 14).</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi keterampilan taktis yang langsung dipakai dalam pembuktian satu ruas Bab 7.</p>
-
+  <p>Menjadi teknik pertama dalam kotak perkakas penyederhanaan Buku 10.</p>
   <h4>Kesalahan umum</h4>
-  <p>Lupa mendistribusikan tanda kurang pada seluruh pembilang pecahan kedua saat menyamakan penyebut.</p>
+  <p>Mengeluarkan faktor tetapi lupa menyisakan angka 1 pada suku yang identik dengan FPB.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mengalikan dengan bentuk sekawan (konjugat)</h3></summary>
-
-  <p><strong>Catatan:</strong> Memanfaatkan bentuk sekawan $1 \pm \sin x$, $1 \pm \cos x$, atau $\sec x \pm \tan x$ untuk menciptakan selisih kuadrat Pythagoras.</p>
+  <summary><h3>B. Pemfaktoran trinomial kuadrat dalam satu fungsi</h3></summary>
+  <p><strong>Catatan:</strong> Memfaktorkan bentuk kuadrat seperti 2 sin²θ − sin θ − 1 atau sec⁴θ − tan⁴θ.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memanfaatkan bentuk sekawan $1 \pm \sin x$, $1 \pm \cos x$, atau $\sec x \pm \tan x$ untuk menciptakan selisih kuadrat Pythagoras.</p>
-
+  <p>Pembaca mampu memperlakukan fungsi trigonometri sebagai variabel substitusi sementara u.</p>
   <h4>Poin bahasan</h4>
-  <p>Menunjukkan bahwa perkalian pembilang dan penyebut dengan sekawan $1 + \cos x$ mengubah penyebut menjadi $1 - \cos^2 x = \sin^2 x$ [S2][S3].</p>
-
+  <ul>
+    <li>Substitusi mental u = sin θ atau u = cos θ.</li>
+    <li>Pemfaktoran trinomial kuadrat dan selisih pangkat empat.</li>
+    <li>Pengembalian variabel u ke fungsi trigonometri awal.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pasangan sekawan populer: $(1 - \sin x)(1 + \sin x) = \cos^2 x$; $(1 - \cos x)(1 + \cos x) = \sin^2 x$; $(\sec x - \tan x)(\sec x + \tan x) = 1$.</p>
-
+  <p>Ekspresi trigonometri berstruktur polinomial dapat difaktorkan dengan substitusi aljabar sementara sebelum identitas trigonometri diterapkan. Sumber: (Lippman &amp; Rasmussen, 2017), Precalculus: An Investigation of Functions (OpenTextBookStore, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah aplikasi: (1) identifikasi suku binomial $1 \pm \sin x$ atau $1 \pm \cos x$ di penyebut atau pembilang; (2) kalikan pembilang dan penyebut oleh sekawannya; (3) **jangan langsung kembangkan** faktor yang bukan pasangan sekawan agar faktor dapat dicoret.</p>
-
+  <p>1. Tetapkan substitusi sementara (misalnya u = cos θ). 2. Faktorkan polinomial dalam u. 3. Kembalikan u ke fungsi semula dan periksa apakah faktor dapat disederhanakan lagi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: ubah $\dfrac{\sin x}{1 - \cos x}$ dengan mengalikan $\dfrac{1 + \cos x}{1 + \cos x}$: hasil $= \dfrac{\sin x (1 + \cos x)}{1 - \cos^2 x} = \dfrac{\sin x(1 + \cos x)}{\sin^2 x} = \dfrac{1 + \cos x}{\sin x} = \csc x + \cot x$ (syarat $\sin x \neq 0$). Latihan: terapkan teknik sekawan pada $\dfrac{\cos x}{1 + \sin x}$ dan $\dfrac{1}{\csc x - \cot x}$.</p>
-
+  <p>Contoh: (sec⁴θ − tan⁴θ) = (sec²θ − tan²θ)(sec²θ + tan²θ) = 1 · (sec²θ + tan²θ) = sec²θ + tan²θ. Latihan: Sederhanakan (sin²θ − 1)/(sin θ − 1) untuk sin θ ≠ 1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Catatan domain: sekawan yang dikalikan tidak boleh bernilai nol pada nilai $x$ yang ditinjau.</p>
-
+  <p>Tidak membahas rumus kuadrat ABC untuk solusi numerik persamaan (Buku 14).</p>
   <h4>Keterkaitan</h4>
-  <p>Salah satu trik paling kuat untuk mengubah penyebut binomial menjadi monomial tunggal.</p>
-
+  <p>Mempersiapkan siswa untuk teknik verifikasi pecahan di Bab 7 dan Bab 14.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengembangkan pembilang $\sin x(1 + \cos x)$ terlalu dini sehingga tidak melihat bahwa $\sin x$ dapat langsung dicoret terhadap $\sin^2 x$.</p>
+  <p>Keliru memfaktorkan sin²θ + cos²θ sebagai (sin θ + cos θ)².</p>
   </details>
-
   <details>
-  <summary><h3>C. Pemfaktoran faktor sekutu dan bentuk kuadratik</h3></summary>
-
-  <p><strong>Catatan:</strong> Menangani ekspresi trigonometri sebagai polinomial dalam variabel substitusi $u = \sin x$, $u = \cos x$, atau $u = \tan x$.</p>
+  <summary><h3>C. Menyamakan penyebut pecahan trigonometri</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan dua pecahan berbeda penyebut menjadi satu pecahan terpadu.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menangani ekspresi trigonometri sebagai polinomial dalam variabel substitusi $u = \sin x$, $u = \cos x$, atau $u = \tan x$.</p>
-
+  <p>Pembaca mampu menjumlahkan atau mengurangkan pecahan trigonometri dengan penyebut binomial.</p>
   <h4>Poin bahasan</h4>
-  <p>Melatih pengenalan pola $u^2 + bu + c$, selisih kuadrat, dan penarikan faktor sekutu (FPB) tanpa terintimidasi simbol fungsi trigonometri [S1][S2].</p>
-
+  <ul>
+    <li>Penentuan KPK penyebut (misalnya (1 + sin θ)(1 − sin θ)).</li>
+    <li>Munculnya identitas Pythagoras pada penyebut atau pembilang.</li>
+    <li>Penggunaan tanda kurung saat mengurangkan pembilang.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Substitusi mental: $\cos^2 x - 5\cos x + 6 = (\cos x - 2)(\cos x - 3)$ dengan $u = \cos x$.</p>
-
+  <p>Menjumlahkan dua pecahan yang penyebutnya berupa sekawan seperti 1 + cos θ dan 1 − cos θ otomatis membentuk identitas Pythagoras 1 − cos²θ = sin²θ di penyebut. Sumber: (Abramson, 2021), Algebra and Trigonometry 2e (OpenStax, Bab 9.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pemfaktoran: (1) pastikan ekspresi dinyatakan dalam satu jenis fungsi yang sama (ubah memakai Pythagoras bila perlu); (2) lakukan substitusi $u$ di kertas buram; (3) faktorkan aljabar seperti biasa; (4) kembalikan $u$ ke fungsi aslinya.</p>
-
+  <p>1. Kalikan masing-masing pecahan dengan penyebut lawannya. 2. Gabungkan pembilang di atas satu penyebut bersama. 3. Sederhanakan pembilang dan penyebut menggunakan identitas Pythagoras.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sederhanakan $\dfrac{\sin^2 x - 2\sin x + 1}{\sin x - 1} = \dfrac{(\sin x - 1)^2}{\sin x - 1} = \sin x - 1$ (syarat $\sin x \neq 1$). Pada kasus campuran, ubah $2\sin^2 x + \cos x - 1 = 2(1 - \cos^2 x) + \cos x - 1 = -2\cos^2 x + \cos x + 1 = (1 - \cos x)(2\cos x + 1)$. Latihan: faktorkan $\tan^2 x + 3\tan x + 2$ dan $\sec^2 x - \sec x - 2$.</p>
-
+  <p>Contoh: 1/(1 + cos θ) + 1/(1 − cos θ) = (1 − cos θ + 1 + cos θ)/(1 − cos²θ) = 2/sin²θ = 2 csc²θ. Latihan: Gabungkan dan sederhanakan cos θ/(1 + sin θ) + tan θ.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak mencari akar atau penyelesaian $= 0$; pencarian solusi sudutnya menjadi tugas Buku 14.</p>
-
+  <p>Tidak melakukan dekomposisi pecahan parsial kalkulus.</p>
   <h4>Keterkaitan</h4>
-  <p>Memperlihatkan keterkaitan erat keterampilan pemfaktoran cabang Aljabar dengan efisiensi identitas trigonometri.</p>
-
+  <p>Menjadi teknik sentral pada latihan verifikasi Bab 15.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mencoret suku pada $\dfrac{\sin^2 x - 1}{\sin x - 1}$ secara serampangan menjadi $\sin x - 1$ alih-alih hasil yang benar $\sin x + 1$.</p>
+  <p>Lupa mendistribusikan tanda minus ke seluruh suku pembilang kedua.</p>
   </details>
-
   <details>
-  <summary><h3>D. Strategi memilih substitusi antara Pythagoras dan sinus-kosinus</h3></summary>
-
-  <p><strong>Catatan:</strong> Membangun intuisi cepat untuk memilih jalur penyederhanaan terpendek dari beberapa opsi yang sama benarnya.</p>
+  <summary><h3>D. Perkalian dengan bentuk sekawan (konjugat)</h3></summary>
+  <p><strong>Catatan:</strong> Mengalikan pembilang dan penyebut dengan sekawan binomial untuk memicu identitas Pythagoras.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Membangun intuisi cepat untuk memilih jalur penyederhanaan terpendek dari beberapa opsi yang sama benarnya.</p>
-
+  <p>Pembaca mampu mengubah bentuk 1/(1 − cos θ) atau sin θ/(1 + cos θ) memakai konjugat.</p>
   <h4>Poin bahasan</h4>
-  <p>Membandingkan dua jalur untuk $\sec^2 x \cot^2 x - \cot^2 x$: jalur pemfaktoran+Pythagoras (2 langkah) vs jalur ubah semua ke $\sin/\cos$ (4 langkah) [S3][S4].</p>
-
+  <ul>
+    <li>Pasangan konjugat (1 + sin θ) ↔ (1 − sin θ) dan (sec θ + 1) ↔ (sec θ − 1).</li>
+    <li>Tujuan mengubah penyebut binomial menjadi satu suku kuadrat.</li>
+    <li>Penggunaan untuk menghilangkan penyebut binomial pada bukti.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Heuristik pilihan: bila muncul pangkat genap bersama ($\sin^2/\cos^2$ atau $\sec^2/\tan^2$), prioritaskan faktor+Pythagoras; bila muncul campuran lebih dari dua fungsi berpangkat satu, prioritaskan ubah ke $\sin/\cos$.</p>
-
+  <p>Perkalian dengan bentuk konjugat (a + b)(a − b) = a² − b² menghasilkan ekspresi kuadrat yang dapat segera diganti oleh identitas Pythagoras. Sumber: (Abramson, 2021), Precalculus 2e (OpenStax, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah evaluasi jalur: sebelum menulis baris pertama, amati apakah ada faktor bersama atau identitas Pythagoras langsung; pilih jalur yang paling cepat menurunkan jumlah jenis fungsi.</p>
-
+  <p>1. Identifikasi binomial seperti 1 − sin θ. 2. Kalikan pembilang dan penyebut dengan konjugatnya (1 + sin θ)/(1 + sin θ). 3. Ubah penyebut menjadi cos²θ lalu pecah atau sederhanakan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada $\sec^2 x \cot^2 x - \cot^2 x$: tarik $\cot^2 x(\sec^2 x - 1) = \cot^2 x \cdot \tan^2 x = 1$ (domain $\sin x \cos x \neq 0$). Hanya dua langkah! Latihan: selesaikan $\csc^2 x \tan^2 x - \tan^2 x$ dengan jalur terpendek lalu konfirmasi dengan konversi $\sin/\cos$.</p>
-
+  <p>Contoh: cos θ/(1 + sin θ) = [cos θ(1 − sin θ)]/(1 − sin²θ) = [cos θ(1 − sin θ)]/cos²θ = (1 − sin θ)/cos θ. Latihan: Buktikan bahwa sin θ/(1 − cos θ) = (1 + cos θ)/sin θ.</p>
   <h4>Batas Cakupan</h4>
-  <p>Kedua jalur tetap sahih secara matematis; heuristik hanya membantu efisiensi waktu pengerjaan.</p>
-
+  <p>Tidak mengubah nilai ekspresi karena selalu mengalikan dengan pecahan bernilai 1.</p>
   <h4>Keterkaitan</h4>
-  <p>Melatih pengambilan keputusan yang sangat berguna pada soal kompleks Bab 11 dan Bab 19.</p>
-
+  <p>Menjadi teknik favorit saat memverifikasi identitas pecahan pada Bab 7.</p>
   <h4>Kesalahan umum</h4>
-  <p>Langsung mengubah setiap soal ke $\sin/\cos$ secara mekanis sehingga terjebak dalam pecahan bersusun panjang yang mudah salah hitung.</p>
+  <p>Mengalikan penyebut dengan sekawan tetapi lupa mengalikan pembilang.</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan integrasi menyederhanakan hingga bentuk paling ringkas</h3></summary>
-
-  <p><strong>Catatan:</strong> Mengukur penguasaan pembaca dengan kriteria bahwa hasil akhir tidak memuat penyebut bila dapat dihilangkan dan memakai sesedikit mungkin jenis fungsi.</p>
+  <summary><h3>E. Memecah pecahan tunggal menjadi beberapa suku</h3></summary>
+  <p><strong>Catatan:</strong> Kebalikan dari penyamaan penyebut: membagi setiap suku pembilang oleh penyebut monomial.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Mengukur penguasaan pembaca dengan kriteria bahwa hasil akhir tidak memuat penyebut bila dapat dihilangkan dan memakai sesedikit mungkin jenis fungsi.</p>
-
+  <p>Pembaca mampu memecah (a + b)/c menjadi a/c + b/c untuk memunculkan identitas dasar.</p>
   <h4>Poin bahasan</h4>
-  <p>Menyajikan paket soal berjenjang dengan kunci pemeriksaan domain dan uji numerik pada $x = \pi/6$ atau $\pi/4$ [S1][S4].</p>
-
+  <ul>
+    <li>Syarat pemecahan: penyebut berupa monomial atau dipertahankan utuh.</li>
+    <li>Larangan memecah penyebut binomial a/(b + c) ≠ a/b + a/c.</li>
+    <li>Aplikasi pada bentuk (1 + sin θ)/cos θ = sec θ + tan θ.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kriteria 'bentuk paling sederhana': sedikit suku, sedikit fungsi berbeda, tanpa pecahan bersusun, serta bebas akar tak perlu.</p>
-
+  <p>Ketika penyebut hanya terdiri dari satu suku, memecah pecahan menjadi jumlah pecahan terpisah sering kali langsung menampilkan bentuk kebalikan dan hasil bagi. Sumber: (Abramson, 2021), Algebra and Trigonometry 2e (OpenStax, Bab 9.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah kerja: (1) sederhanakan ekspresi; (2) catat seluruh syarat domain dari setiap langkah yang mengandung pembagian; (3) uji ekspresi awal dan ekspresi akhir pada satu sudut aman seperti $x = \pi/3$.</p>
-
+  <p>1. Pastikan penyebut berupa satu suku (monomial). 2. Pisahkan pembilang menjadi beberapa pecahan berpenyebut sama. 3. Sederhanakan tiap pecahan secara mandiri.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sederhanakan $\dfrac{1 - \cos^2 x}{\sin x} + \cos x \tan x = \dfrac{\sin^2 x}{\sin x} + \sin x = 2\sin x$ (syarat $\sin x \neq 0, \cos x \neq 0$). Uji $x = \pi/6$: $1 - \cos^2(\pi/6) = 1 - 3/4 = 1/4$, sehingga ruas awal bernilai $\frac{1/4}{1/2} + \frac{\sqrt{3}}{2}\cdot\frac{\sqrt{3}}{3} = \frac{1}{2} + \frac{1}{2} = 1$, sama persis dengan $2\sin(\pi/6) = 1$. Latihan: sederhanakan (a) $(\sec x - \cos x)\cot x$, (b) $\dfrac{\tan^2 x}{\sec x - 1} - 1$.</p>
-
+  <p>Contoh: (cos θ + sin θ)/cos θ = cos θ/cos θ + sin θ/cos θ = 1 + tan θ untuk cos θ ≠ 0. Latihan: Pecah dan sederhanakan (1 − cos²θ)/sin θ serta (csc θ − sin θ)/sin θ.</p>
   <h4>Batas Cakupan</h4>
-  <p>Catatan verifikasi mandiri seperti di contoh menegaskan pentingnya uji numerik sebagai jaring pengaman terhadap salah hitung aritmetika.</p>
-
+  <p>Tidak berlaku untuk penjumlahan atau pengurangan di posisi penyebut.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup bab teknik penyederhanaan sebelum beralih ke teknik pembuktian identitas penuh di Bab 7&ndash;8.</p>
-
+  <p>Sangat membantu saat target ruas kanan berbentuk jumlah dua fungsi (misal sec θ + tan θ).</p>
   <h4>Kesalahan umum</h4>
-  <p>Berhenti di bentuk pecahan bersusun yang sebenarnya masih bisa dipangkas menjadi satu fungsi tunggal.</p>
+  <p>Memecah sin θ/(1 + cos θ) menjadi sin θ/1 + sin θ/cos θ.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 7: Teknik Verifikasi Identitas dari Satu Ruas</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini memformalkan strategi pembuktian paling bersih dan standar dalam buku teks akademik: memulai dari ruas yang lebih rumit dan menurunkannya langkah demi langkah sampai identik persis dengan ruas yang lebih sederhana [S1][S2][S4].</p>
-
+<summary><h2>Bab 7: Teknik Verifikasi Identitas dari Satu Ruas (Ruas Kiri)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menetapkan standar baku verifikasi satu ruas: memulai dari ruas yang lebih kompleks dan memanipulasinya langkah demi langkah hingga tepat sama dengan ruas lainnya tanpa melintasi tanda sama dengan.</p>
   <details>
-  <summary><h3>A. Memilih ruas yang lebih rumit sebagai titik awal</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjelaskan alasan logis mengapa jauh lebih mudah menyederhanakan ekspresi kompleks menjadi ekspresi ringkas daripada memperumit ekspresi ringkas.</p>
+  <summary><h3>A. Prinsip emas verifikasi satu ruas (tidak memindah suku)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa bukti identitas tidak boleh memperlakukan pernyataan yang belum terbukti sebagai benar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menjelaskan alasan logis mengapa jauh lebih mudah menyederhanakan ekspresi kompleks menjadi ekspresi ringkas daripada memperumit ekspresi ringkas.</p>
-
+  <p>Pembaca mampu menyusun bukti identitas satu arah yang sah secara logika deduktif.</p>
   <h4>Poin bahasan</h4>
-  <p>Membandingkan dua arah pembuktian untuk identitas $\sec x - \cos x = \sin x \tan x$: mulai dari kiri (mengurangi dua suku menjadi pecahan) vs mulai dari kanan [S1][S4].</p>
-
+  <ul>
+    <li>Alasan logis: menghindari penalaran melingkar (circular reasoning).</li>
+    <li>Memulai dari ruas yang lebih rumit (biasanya LHS).</li>
+    <li>Menjaga format rantai kesamaan vertikal.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Prinsip pemilihan: pilih ruas yang memiliki lebih banyak suku, pecahan, fungsi campuran ($\sec, \csc, \tan, \cot$), atau tanda kurung.</p>
-
+  <p>Memverifikasi identitas harus dimulai dari satu ruas dan diubah menggunakan identitas yang sudah sah hingga menghasilkan ruas lainnya, tanpa memindahkan suku melintasi tanda sama dengan. Sumber: (Abramson, 2021), Precalculus 2e (OpenStax, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah persiapan: tulis `Ruas Kiri = ...` (atau `Ruas Kanan = ...`), lalu identifikasi elemen target pada ruas tujuan (misal targetnya hanya memuat $\sin x$).</p>
-
+  <p>1. Pilih ruas yang lebih rumit (LHS atau RHS). 2. Tulis kembali ruas tersebut tanpa menyalin tanda sama dengan ke ruas target. 3. Ubah secara bertahap dengan justifikasi di tiap baris hingga mencapai ruas target.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada $\dfrac{\cos x}{1 - \sin x} - \tan x = \sec x$, ruas kiri jauh lebih rumit. Ubah $\tan x$ menjadi $\sin x/\cos x$, samakan penyebut $\cos x(1-\sin x)$: pembilang $\cos^2 x - \sin x + \sin^2 x = 1 - \sin x$, coret $(1-\sin x)$ memberi $1/\cos x = \sec x = \text{Ruas Kanan}$. Latihan: tentukan ruas awal terbaik untuk tiga identitas berbeda tanpa menyelesaikannya terlebih dahulu.</p>
-
+  <p>Contoh: Verifikasi tan θ cos θ = sin θ. Mulai LHS = tan θ cos θ = (sin θ/cos θ)·cos θ = sin θ = RHS (terbukti, cos θ ≠ 0). Latihan: Verifikasi sec θ cot θ = csc θ dengan aturan satu ruas.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak ada larangan memulai dari ruas kanan jika memang ruas kanan yang lebih kompleks.</p>
-
+  <p>Tidak menguji kebenaran dengan menguadratkan kedua ruas persamaan awal.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi kebiasaan pembuka wajib bagi seluruh bukti Bab 7 dan Bab 15.</p>
-
+  <p>Menjadi aturan disiplin utama bagi Bab 8, Bab 11, dan Bab 15.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memulai dari ruas sederhana seperti `1` atau `\sec x` lalu kebingungan menebak faktor manipulasi apa yang harus dimunculkan.</p>
+  <p>Mengalikan silang kedua ruas seolah-olah kesamaan yang sedang dibuktikan sudah pasti benar.</p>
   </details>
-
   <details>
-  <summary><h3>B. Menulis rantai kesamaan dengan alasan tiap langkah</h3></summary>
-
-  <p><strong>Catatan:</strong> Menerapkan disiplin dokumentasi pembuktian dua kolom atau beranotasi agar setiap transisi dapat diverifikasi pembaca lain.</p>
+  <summary><h3>B. Kriteria memilih ruas yang lebih kompleks</h3></summary>
+  <p><strong>Catatan:</strong> Menilai apakah lebih menguntungkan memulai dari ruas kiri atau ruas kanan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menerapkan disiplin dokumentasi pembuktian dua kolom atau beranotasi agar setiap transisi dapat diverifikasi pembaca lain.</p>
-
+  <p>Pembaca mampu menentukan titik awal tercepat pada sebarang soal verifikasi identitas.</p>
   <h4>Poin bahasan</h4>
-  <p>Menampilkan format standar di mana setiap baris hanya menerapkan satu aturan identitas atau aljabar yang jelas (misal 'kebalikan', 'Pythagoras', 'samakan penyebut') [S2][S3].</p>
-
+  <ul>
+    <li>Ruas berisi pecahan majemuk lebih mudah disederhanakan daripada satu fungsi tunggal.</li>
+    <li>Ruas berisi fungsi tan, cot, sec, csc memberi lebih banyak pilihan substitusi.</li>
+    <li>Boleh memulai dari ruas kanan selama tetap satu arah.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Format rantai: $\text{LHS} = E_1 \quad [\text{alasan 1}] = E_2 \quad [\text{alasan 2}] = \text{RHS}$.</p>
-
+  <p>Umumnya jauh lebih mudah menyederhanakan ekspresi yang lebih kompleks daripada mengembangkan ekspresi sederhana menjadi bentuk rumit. Sumber: (Abramson, 2021), Precalculus 2e (OpenStax, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah dokumentasi: (1) tulis satu langkah per baris; (2) beri label singkat nama identitas di kanan baris; (3) akhiri dengan penegasan `= Ruas Kanan` dan syarat domain yang relevan.</p>
-
+  <p>1. Bandingkan banyaknya suku, pecahan, dan fungsi sekunder pada LHS dan RHS. 2. Pilih ruas yang memiliki lebih banyak struktur aljabar. 3. Tetapkan ruas yang tersisa sebagai kompas target.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh bukti rapi untuk $\cot x + \tan x = \sec x \csc x$: baris 1 `= cos x/sin x + sin x/cos x` [hasil bagi]; baris 2 `= (cos^2 x + sin^2 x)/(sin x cos x)` [samakan penyebut]; baris 3 `= 1/(sin x cos x)` [Pythagoras]; baris 4 `= sec x csc x` [kebalikan]. Domain $x \neq k\pi/2$. Latihan: tulis bukti beranotasi lengkap untuk $(1 - \cos^2 x)(1 + \cot^2 x) = 1$.</p>
-
+  <p>Contoh: Pada cos θ = 1/sec θ, atau pada sin θ = (1 − cos²θ) csc θ, memulai dari ruas kanan (RHS) jauh lebih singkat karena langsung menjadi sin²θ · (1/sin θ) = sin θ = LHS. Latihan: Tentukan ruas awal terbaik untuk membuktikan 2 tan θ sec θ = 2 sin θ/(1 − sin²θ).</p>
   <h4>Batas Cakupan</h4>
-  <p>Penulisan bukti formal beraksioma bukan target di sini; anotasi alasan ringkas sudah mencukupi standar matematika universitas tingkat awal.</p>
-
+  <p>Tidak ada kewajiban kaku harus selalu mulai dari kiri bila kanan jelas lebih kompleks.</p>
   <h4>Keterkaitan</h4>
-  <p>Mencegah langkah melompat yang menyembunyikan kekeliruan tanda pada Bab 11.</p>
-
+  <p>Mempercepat penulisan bukti yang rapi pada Bab 11 dan Bab 15.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menggabungkan tiga identitas sekaligus dalam satu baris tanpa penjelasan sehingga pembaca atau korektor tidak bisa melacak galat.</p>
+  <p>Memaksakan diri mengembangkan angka 1 atau sin θ menuju pecahan bertingkat.</p>
   </details>
-
   <details>
-  <summary><h3>C. Mengubah semua fungsi ke sinus dan kosinus dalam pembuktian</h3></summary>
-
-  <p><strong>Catatan:</strong> Menggunakan konversi penuh $\sin/\cos$ sebagai metode pamungkas ketika strategi langsung tidak tampak jelas.</p>
+  <summary><h3>C. Membaca target ruas lain sebagai kompas strategi</h3></summary>
+  <p><strong>Catatan:</strong> Menyesuaikan pilihan substitusi berdasarkan fungsi apa yang ada di ruas tujuan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menggunakan konversi penuh $\sin/\cos$ sebagai metode pamungkas ketika strategi langsung tidak tampak jelas.</p>
-
+  <p>Pembaca mampu memilih identitas perantara yang tepat agar mengarah langsung ke fungsi target.</p>
   <h4>Poin bahasan</h4>
-  <p>Menunjukkan bahwa hampir seluruh identitas fundamental tereduksi menjadi manipulasi polinomial/pecahan dua variabel $(s, c)$ dengan kendala tunggal $s^2 + c^2 = 1$ [S1][S6].</p>
-
+  <ul>
+    <li>Jika target hanya memuat sin θ, ubah cos²θ menjadi 1 − sin²θ.</li>
+    <li>Jika target berupa jumlah dua suku, pertimbangkan memecah pecahan.</li>
+    <li>Jika target berupa pecahan tunggal, pertimbangkan menyamakan penyebut.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Substitusi mental: misalkan $s = \sin x$ dan $c = \cos x$ sehingga identitas menjadi pernyataan aljabar pada $(s, c)$ di atas lingkaran $s^2 + c^2 = 1$.</p>
-
+  <p>Selalu perhatikan fungsi dan struktur yang muncul pada ekspresi tujuan agar setiap substitusi yang dipilih mendekatkan bentuk ke hasil akhir. Sumber: (Abramson, 2021), Precalculus 2e (OpenStax, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah kerja: (1) ganti seluruh $\tan, \cot, \sec, \csc$ ke $s, c$; (2) sederhanakan pecahan bersusun; (3) gunakan $s^2 + c^2 = 1$ bila perlu; (4) ubah kembali ke bentuk ruas target.</p>
-
+  <p>1. Amati jenis fungsi di ruas target (misal hanya cos θ). 2. Eliminasi fungsi yang tidak muncul di target menggunakan identitas dasar. 3. Sesuaikan bentuk pecahan dengan target.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: buktikan $\dfrac{\csc x - \cot x}{\sec x - 1} = \cot x$. Ubah ke $s, c$: $\dfrac{(1/s) - (c/s)}{(1/c) - 1} = \dfrac{(1 - c)/s}{(1 - c)/c} = \dfrac{c}{s} = \cot x$ (syarat $s \neq 0, c \neq 0, c \neq 1$). Latihan: gunakan metode $s, c$ untuk membuktikan $\dfrac{\tan x + \sec x}{\cot x + \cos x} = \tan x \sec x$.</p>
-
+  <p>Contoh: Untuk membuktikan sec²θ − 1 = sin²θ/cos²θ, ganti sec²θ − 1 dengan tan²θ lalu (sin θ/cos θ)² = sin²θ/cos²θ = RHS. Latihan: Verifikasi (1 − sin²θ)/cos θ = cos θ sambil mengarahkan semua ke cos.</p>
   <h4>Batas Cakupan</h4>
-  <p>Berhati-hati untuk selalu mencatat syarat bahwa faktor yang dicoret (seperti $1 - c$) tidak bernilai nol.</p>
-
+  <p>Tidak memaksakan substitusi yang menambah fungsi baru yang tidak diminta target.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyediakan jaring pengaman yang sangat konsisten bagi Bab 15.</p>
-
+  <p>Mengurangi langkah buntu pada soal verifikasi tingkat menengah.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mencoret $(1 - \cos x)$ di pembilang dan penyebut tanpa menyadari bahwa $\cos x = 1$ ($x = 2k\pi$) membuat ekspresi awal tak terdefinisi.</p>
+  <p>Mengubah ekspresi secara acak tanpa mengecek bentuk ruas tujuan.</p>
   </details>
-
   <details>
-  <summary><h3>D. Memisahkan satu pecahan menjadi beberapa suku</h3></summary>
-
-  <p><strong>Catatan:</strong> Memecah pecahan berpenyebut tunggal (monomial) menjadi jumlah/selisih suku yang langsung cocok dengan ruas tujuan.</p>
+  <summary><h3>D. Format penulisan bukti vertikal yang terbaca dan ketat</h3></summary>
+  <p><strong>Catatan:</strong> Menstandarkan penyajian langkah bukti lengkap dengan alasan di samping kanan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memecah pecahan berpenyebut tunggal (monomial) menjadi jumlah/selisih suku yang langsung cocok dengan ruas tujuan.</p>
-
+  <p>Pembaca mampu menuliskan bukti identitas yang jernih, terstruktur, dan mudah diaudit.</p>
   <h4>Poin bahasan</h4>
-  <p>Menerapkan sifat distributif $\dfrac{A \pm B}{C} = \dfrac{A}{C} \pm \dfrac{B}{C}$ yang sering menghasilkan bentuk $\sec x \pm \tan x$ atau $\csc x \pm \cot x$ [S3][S4].</p>
-
+  <ul>
+    <li>Satu transformasi utama per baris.</li>
+    <li>Label justifikasi: (Identitas Pythagoras), (Hasil Bagi), (Pemfaktoran).</li>
+    <li>Penutup tegas 'terbukti' beserta syarat domain.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Aturan pecah pecahan: $\dfrac{A + B}{C} = \dfrac{A}{C} + \dfrac{B}{C}$, namun $\dfrac{C}{A + B} \neq \dfrac{C}{A} + \dfrac{C}{B}$.</p>
-
+  <p>Menuliskan satu perubahan jelas pada setiap baris beserta alasan identitasnya memudahkan pelacakan kesalahan dan memenuhi standar penulisan bukti matematis. Sumber: (Lippman &amp; Rasmussen, 2017), Precalculus: An Investigation of Functions (OpenTextBookStore, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pakai: bila ruas kiri berbentuk pecahan berpenyebut satu suku dan ruas kanan berbentuk jumlah/selisih dua suku, segera pecah pembilangnya.</p>
-
+  <p>1. Tulis baris pertama 'LHS = ...'. 2. Di setiap baris baru, tulis '=' sejajar vertikal dan cantumkan identitas yang dipakai. 3. Akhiri dengan '= RHS (terbukti untuk ...)' sesuai domain.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: buktikan $\dfrac{1 + \sin x}{\cos x} = \sec x + \tan x$. Pecah ruas kiri menjadi $\dfrac{1}{\cos x} + \dfrac{\sin x}{\cos x} = \sec x + \tan x$ (syarat $\cos x \neq 0$). Latihan: buktikan $\dfrac{\cos x - 1}{\sin x} = \cot x - \csc x$ dan $\dfrac{\sin^2 x + \cos x}{\sin x} = \sin x + \cot x$.</p>
-
+  <p>Contoh: LHS = cot θ / csc θ = (cos θ/sin θ) / (1/sin θ) [Hasil bagi &amp; kebalikan] = (cos θ/sin θ)·(sin θ/1) [Pembagian pecahan] = cos θ [Penyederhanaan, sin θ ≠ 0] = RHS. Latihan: Tulis ulang bukti cos²θ(1 + tan²θ) = 1 dalam format vertikal berjustifikasi.</p>
   <h4>Batas Cakupan</h4>
-  <p>Jangan pernah mencoba memecah penyebut yang terdiri atas dua suku yang dijumlahkan atau dikurangkan.</p>
-
+  <p>Tidak menggabungkan tiga langkah tersembunyi ke dalam satu baris.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi teknik pelengkap bagi metode penyamaan penyebut (Bab 6.A).</p>
-
+  <p>Menjadi format resmi untuk penyusunan bukti bertahap di Bab 11.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memecah penyebut secara ilegal seperti menulis $\dfrac{\cos x}{1 + \sin x} = \dfrac{\cos x}{1} + \dfrac{\cos x}{\sin x}$.</p>
+  <p>Menulis panah implikasi (⇒) sembarangan di tempat tanda sama dengan (=).</p>
   </details>
-
   <details>
-  <summary><h3>E. Verifikasi identitas yang memuat bentuk akar kuadrat</h3></summary>
-
-  <p><strong>Catatan:</strong> Menangani pembuktian yang melibatkan $\sqrt{\dots}$ dengan sangat berhati-hati agar nilai mutlak $|u|$ tidak hilang.</p>
+  <summary><h3>E. Contoh lengkap verifikasi bertingkat dengan kombinasi teknik</h3></summary>
+  <p><strong>Catatan:</strong> Memadukan konversi, penyamaan penyebut, dan Pythagoras dalam satu bukti satu ruas.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menangani pembuktian yang melibatkan $\sqrt{\dots}$ dengan sangat berhati-hati agar nilai mutlak $|u|$ tidak hilang.</p>
-
+  <p>Pembaca mampu menuntaskan verifikasi identitas yang memerlukan 4–6 langkah berurutan.</p>
   <h4>Poin bahasan</h4>
-  <p>Menunjukkan bahwa $\sqrt{u^2} = |u|$ dan bukan $u$, sehingga identitas seperti $\sqrt{\dfrac{1 - \sin x}{1 + \sin x}} = \dfrac{|1 - \sin x|}{|\cos x|} = \dfrac{1 - \sin x}{|\cos x|}$ memerlukan pemeriksaan tanda kuadran [S1][S5].</p>
-
+  <ul>
+    <li>Penggabungan strategi pada ekspresi bertingkat.</li>
+    <li>Pemeriksaan syarat domain di setiap langkah pembagian.</li>
+    <li>Pengecekan balik dengan sudut uji θ = π/4.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Identitas akar sejati: $\sqrt{\cos^2 x} = |\cos x|$. Karena $-1 \le \sin x \le 1$, maka $1 - \sin x \ge 0$ selalu berlaku sehingga $|1 - \sin x| = 1 - \sin x$.</p>
-
+  <p>Soal verifikasi yang kompleks umumnya terselesaikan dengan menggabungkan secara berurutan dua atau tiga teknik dasar seperti pemfaktoran, konversi ke sin–cos, dan identitas Pythagoras. Sumber: (Abramson, 2021), Algebra and Trigonometry 2e (OpenStax, Bab 9.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah kerja: (1) kalikan isi akar dengan bentuk sekawan penyebut; (2) cabut akar sebagai nilai mutlak $|\dots|$; (3) buang tanda mutlak hanya bila faktornya dijamin tak negatif pada domain yang ditetapkan soal.</p>
-
+  <p>1. Mulai dari LHS. 2. Gunakan teknik pertama yang paling jelas (misal samakan penyebut atau konjugat). 3. Terapkan Pythagoras lalu sederhanakan ke RHS dan cek satu sudut uji.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: buktikan $\sqrt{\dfrac{1 - \cos x}{1 + \cos x}} = \dfrac{1 - \cos x}{|\sin x|} = |\csc x - \cot x|$ (syarat $\sin x \neq 0$). Uji di kuadran III ($x = 7\pi/6$): $\sin x = -1/2$, $\cos x = -\sqrt{3}/2$. Karena $\sin x \lt 0$, $|\sin x| = -\sin x = 1/2$, cocok dengan tanda positif akar utama! Latihan: buktikan $\sqrt{\dfrac{1 + \cos x}{1 - \cos x}} = \csc x + \cot x$ dengan syarat domain $\sin x \gt 0$.</p>
-
+  <p>Contoh: Verifikasi (sin θ)/(1 + cos θ) + (1 + cos θ)/(sin θ) = 2 csc θ. LHS = [sin²θ + (1 + cos θ)²] / [sin θ(1 + cos θ)] = [sin²θ + 1 + 2 cos θ + cos²θ] / [sin θ(1 + cos θ)] = [2(1 + cos θ)] / [sin θ(1 + cos θ)] = 2/sin θ = 2 csc θ = RHS. Latihan: Buktikan (cos θ)/(1 − sin θ) − (cos θ)/(1 + sin θ) = 2 tan θ.</p>
   <h4>Batas Cakupan</h4>
-  <p>Identitas akar tanpa nilai mutlak hanya berlaku pada kuadran terbatas yang wajib disebutkan eksplisit oleh soal.</p>
-
+  <p>Tidak menggunakan manipulasi dua ruas bila satu ruas sudah tuntas secara rapi.</p>
   <h4>Keterkaitan</h4>
-  <p>Mencegah cacat logika paling halus yang sering luput pada bukti pra-kalkulus (Bab 13).</p>
-
+  <p>Menjadi jembatan langsung ke teknik dua ruas pada Bab 8.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menulis $\sqrt{\cos^2 x} = \cos x$ untuk semua $x$, yang jelas salah saat $x = \pi$ karena $\sqrt{(-1)^2} = +1 \neq -1$.</p>
+  <p>Mengabaikan syarat 1 + cos θ ≠ 0 dan sin θ ≠ 0 saat mencoret faktor.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 8: Teknik Verifikasi Identitas dari Dua Ruas</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini memformalkan strategi 'bekerja terpisah pada kedua ruas menuju bentuk perantara yang sama' (metode Jembatan), sekaligus menjelaskan syarat logika reversibilitas agar bukti tetap 100% sahih [S2][S4].</p>
-
+<summary><h2>Bab 8: Teknik Verifikasi dari Dua Ruas Menuju Bentuk Perantara</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas metode dua ruas yang sah (meet in the middle): menyederhanakan LHS dan RHS secara terpisah ke satu ekspresi perantara M yang sama, lalu menghubungkannya kembali secara logis.</p>
   <details>
-  <summary><h3>A. Prinsip bekerja terpisah menuju bentuk perantara yang sama</h3></summary>
-
-  <p><strong>Catatan:</strong> Mengajarkan metode dua jalur independen ketika baik ruas kiri maupun ruas kanan sama-sama rumit dan tidak jelas mana yang harus diutamakan.</p>
+  <summary><h3>A. Syarat sah metode temu tengah (meet in the middle)</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan perbedaan besar antara menyederhanakan dua ruas secara terpisah vs memindahkan suku melintasi '='.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Mengajarkan metode dua jalur independen ketika baik ruas kiri maupun ruas kanan sama-sama rumit dan tidak jelas mana yang harus diutamakan.</p>
-
+  <p>Pembaca mampu menerapkan metode dua ruas tanpa jatuh ke dalam penalaran melingkar.</p>
   <h4>Poin bahasan</h4>
-  <p>Menunjukkan diagram `LHS -> M` dan `RHS -> M`, lalu menyimpulkan `LHS = RHS` melalui sifat transitif kesamaan [S2][S4].</p>
-
+  <ul>
+    <li>Bekerja pada dua kolom atau dua blok terpisah (LHS → M dan RHS → M).</li>
+    <li>Tidak pernah memindahkan suku dari kiri ke kanan.</li>
+    <li>Menggunakan sifat transitif kesamaan: jika A = M dan B = M, maka A = B.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Sifat transitif: jika $\text{LHS} = M$ (valid) dan $\text{RHS} = M$ (valid), maka $\text{LHS} = \text{RHS}$.</p>
-
+  <p>Bila kedua ruas sama-sama rumit, masing-masing dapat disederhanakan secara terpisah hingga bertemu pada ekspresi perantara M yang sama; sifat transitif kesamaan menjamin LHS = RHS. Sumber: (Lippman &amp; Rasmussen, 2017), Precalculus: An Investigation of Functions (OpenTextBookStore, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur dua kolom: buat garis vertikal pemisah; kerjakan **hanya** ruas kiri di sisi kiri sampai sederhana ($M$); lalu kerjakan **hanya** ruas kanan di sisi kanan sampai persis sama dengan $M$. Tidak boleh ada suku menyeberangi garis pemisah!</p>
-
+  <p>1. Kerjakan LHS secara mandiri sampai diperoleh ekspresi sederhana M. 2. Kerjakan RHS secara mandiri sampai diperoleh ekspresi M yang identik. 3. Simpulkan LHS = M = RHS.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: buktikan $\dfrac{\sec x - 1}{\tan x} = \dfrac{\tan x}{\sec x + 1}$. Jalur alternatif dua ruas menuju bentuk sinus-kosinus: Ruas kiri $= \dfrac{(1 - \cos x)/\cos x}{\sin x/\cos x} = \dfrac{1 - \cos x}{\sin x}$. Ruas kanan $= \dfrac{\sin x/\cos x}{(1 + \cos x)/\cos x} = \dfrac{\sin x}{1 + \cos x} = \dfrac{\sin x(1-\cos x)}{1-\cos^2 x} = \dfrac{1 - \cos x}{\sin x}$. Keduanya bertemu di $M = \dfrac{1 - \cos x}{\sin x}$! Latihan: gunakan dua jalur terpisah untuk membuktikan $\dfrac{1 - \tan^2 x}{1 + \tan^2 x} = \cos^2 x - \sin^2 x$.</p>
-
+  <p>Contoh: Verifikasi tan θ + cot θ = sec θ csc θ. LHS = sin θ/cos θ + cos θ/sin θ = 1/(sin θ cos θ) = M. RHS = (1/cos θ)(1/sin θ) = 1/(sin θ cos θ) = M. Karena LHS = M = RHS, identitas terbukti. Latihan: Terapkan metode temu tengah pada (sec θ − cos θ) = tan θ sin θ.</p>
   <h4>Batas Cakupan</h4>
-  <p>Setiap langkah di kedua sisi tetap tidak boleh memindahkan suku melintasi tanda sama dengan utama.</p>
-
+  <p>Tidak mencampurkan kedua ruas dalam satu persamaan saat proses penyederhanaan.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi opsi pelengkap dari metode satu ruas Bab 7 saat kedua sisi terlihat sama kompleksnya.</p>
-
+  <p>Memberi opsi fleksibel untuk soal verifikasi kompleks di Bab 15.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mencampuradukkan metode dua ruas dengan perkalian silang antar-ruas seolah-olah klaim awal sudah terbukti.</p>
+  <p>Menulis tanda sama dengan di antara kedua ruas yang belum terbukti sama.</p>
   </details>
-
   <details>
-  <summary><h3>B. Menyusun ulang bukti dua ruas menjadi satu rantai lurus</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjelaskan cara merangkai bukti dua ruas `LHS -> M <- RHS` menjadi satu rantai satu arah `LHS -> ... -> M -> ... -> RHS` agar diterima di semua rubrik penilaian ketat.</p>
+  <summary><h3>B. Menyusun ulang bukti temu tengah menjadi bukti satu ruas</h3></summary>
+  <p><strong>Catatan:</strong> Mengubah hasil dua jalur (LHS → M dan RHS → M) menjadi satu rantai lurus (LHS → M → RHS).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menjelaskan cara merangkai bukti dua ruas `LHS -> M <- RHS` menjadi satu rantai satu arah `LHS -> ... -> M -> ... -> RHS` agar diterima di semua rubrik penilaian ketat.</p>
-
+  <p>Pembaca mampu membalik langkah dari M ke RHS agar memenuhi syarat bukti satu ruas ketat.</p>
   <h4>Poin bahasan</h4>
-  <p>Membalik urutan langkah pada jalur kedua (dari $M$ naik kembali ke $\text{RHS}$) dan memeriksa bahwa setiap langkah dapat dibalik secara sah [S3][S6].</p>
-
+  <ul>
+    <li>Setiap langkah aljabar ekuivalen dapat dibaca mundur.</li>
+    <li>Penggabungan LHS = ... = M = ... = RHS.</li>
+    <li>Keuntungan estetika dan keabsahan formal.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Konversi: bila $\text{LHS} = E_1 = M$ dan $\text{RHS} = F_1 = M$, maka $\text{LHS} = E_1 = M = F_1 = \text{RHS}$.</p>
-
+  <p>Setelah bertemu pada ekspresi perantara M, langkah-langkah pada ruas kanan cukup dibaca terbalik dari M menuju RHS untuk menghasilkan bukti satu ruas yang mulus. Sumber: (Abramson, 2021), Algebra and Trigonometry 2e (OpenStax, Bab 9.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah konversi: (1) temukan bentuk perantara $M$ memakai draf dua jalur; (2) tulis jalur kiri turun ke $M$; (3) sambung dengan jalur kanan yang dibaca dari bawah ke atas; (4) pastikan tiap langkah reversibel tanpa pembagian nol.</p>
-
+  <p>1. Temukan M lewat pengerjaan terpisah LHS → M dan RHS → M. 2. Tulis rantai LHS → M. 3. Sambungkan dengan langkah terbalik M → RHS dan pastikan setiap langkah reversibel.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada pembuktian $\dfrac{\sin x}{1 - \cos x} = \csc x + \cot x$, jika draf kiri berakhir di $M = \frac{1 + \cos x}{\sin x}$ dan draf kanan berakhir di $M = \frac{1 + \cos x}{\sin x}$, maka rantai lurusnya adalah $\frac{\sin x}{1-\cos x} = \frac{1+\cos x}{\sin x} = \frac{1}{\sin x} + \frac{\cos x}{\sin x} = \csc x + \cot x$. Latihan: susun ulang draf dua ruas dari soal $\frac{1}{1-\sin x} - \frac{1}{1+\sin x} = 2\tan x\sec x$ menjadi satu rantai lurus.</p>
-
+  <p>Contoh: Dari contoh 8.A, rantai satu ruas menjadi LHS = sin θ/cos θ + cos θ/sin θ = 1/(sin θ cos θ) = (1/cos θ)(1/sin θ) = sec θ csc θ = RHS. Latihan: Balikkan bukti temu tengah untuk (1 − sin²θ)/cos θ = cos θ tan θ / tan θ.</p>
   <h4>Batas Cakupan</h4>
-  <p>Sangat direkomendasikan ketika dosen atau instruktur mewajibkan bukti murni satu arah.</p>
-
+  <p>Tidak membalik langkah yang tidak reversibel seperti pencoretan nol.</p>
   <h4>Keterkaitan</h4>
-  <p>Menggabungkan kemudahan eksplorasi Bab 8.A dengan kerapian logika Bab 7.B.</p>
-
+  <p>Menjamin bukti diterima baik oleh penilai satu ruas maupun dua ruas.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memasukkan langkah mengkuadratkan di salah satu sisi sehingga jalur tidak dapat dibalik secara sah.</p>
+  <p>Salah membalik operasi saat langkah mengandung pembagian variabel yang mungkin nol.</p>
   </details>
-
   <details>
-  <summary><h3>C. Kapan metode dua ruas paling tepat digunakan</h3></summary>
-
-  <p><strong>Catatan:</strong> Mengidentifikasi ciri-ciri soal yang paling cocok ditangani lewat metode dua ruas daripada memaksa satu ruas.</p>
+  <summary><h3>C. Contoh identitas simetris dua ruas</h3></summary>
+  <p><strong>Catatan:</strong> Menyelesaikan verifikasi yang menampilkan struktur pecahan mirip di kedua sisi.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Mengidentifikasi ciri-ciri soal yang paling cocok ditangani lewat metode dua ruas daripada memaksa satu ruas.</p>
-
+  <p>Pembaca mampu mengolah kedua ruas secara seimbang menuju bentuk perantara berbasis sinus dan kosinus.</p>
   <h4>Poin bahasan</h4>
-  <p>Membandingkan ciri visual: kedua ruas memuat pecahan berbeda, kedua ruas memuat pasangan fungsi komplementer yang berbeda ($\sec/\tan$ di kiri vs $\csc/\cot$ di kanan), atau keduanya memiliki struktur simetris [S2][S4].</p>
-
+  <ul>
+    <li>Identifikasi ekspresi perantara M yang paling netral.</li>
+    <li>Pemanfaatan sifat sekawan pada masing-masing sisi.</li>
+    <li>Pemeriksaan syarat domain dari kedua ruas.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Tanda cocok dua ruas: LHS dan RHS memiliki kompleksitas seimbang (selisih jumlah suku $\le 1$) dan himpunan fungsi yang berbeda total.</p>
-
+  <p>Pada identitas yang kedua sisinya sama-sama memuat kombinasi fungsi sekunder berbeda, bentuk dalam sinus dan kosinus sering menjadi titik temu M yang paling alami. Sumber: (Abramson, 2021), Precalculus 2e (OpenStax, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pemilihan: beri waktu 15 detik mengamati kedua sisi; jika menyederhanakan satu sisi ke basis $\sin/\cos$ belum terlihat jelas bagaimana membentuk sisi lain, segera beralih ke metode dua ruas menuju $\sin/\cos$.</p>
-
+  <p>1. Konversi LHS ke sinus dan kosinus lalu sederhanakan menjadi M. 2. Konversi RHS ke sinus dan kosinus lalu sederhanakan. 3. Gabungkan syarat domain dari kedua ruas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada $\dfrac{\sec x + 1}{\tan x} = \dfrac{\tan x}{\sec x - 1}$ atau $\tan^2 x - \sin^2 x = \tan^2 x \sin^2 x$, kedua ruas cukup terpisah sehingga menyederhanakan masing-masing ke $M = \dfrac{\sin^4 x}{\cos^2 x}$ sangat cepat dan transparan. Latihan: klasifikasikan lima soal identitas campuran apakah lebih efisien memakai satu ruas atau dua ruas.</p>
-
+  <p>Contoh: Verifikasi (1 + sec θ)/sec θ = sin²θ/(1 − cos θ). LHS = (1/sec θ) + (sec θ/sec θ) = cos θ + 1. RHS = (1 − cos²θ)/(1 − cos θ) = 1 + cos θ. Keduanya bertemu di M = 1 + cos θ. Latihan: Buktikan (csc θ − 1)/cot θ = cot θ/(csc θ + 1) dengan temu tengah.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak berarti metode satu ruas gagal pada soal tersebut; ini murni panduan strategi efisiensi.</p>
-
+  <p>Tidak melupakan penyertaan syarat penyebut dari LHS maupun RHS sekaligus.</p>
   <h4>Keterkaitan</h4>
-  <p>Membantu manajemen waktu pengerjaan pada paket latihan Bab 15.</p>
-
+  <p>Memperkaya strategi untuk soal verifikasi berantai di Bab 21.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menghabiskan waktu lama memaksakan satu ruas padahal mengubah keduanya ke basis $\sin/\cos$ langsung bertemu di tengah.</p>
+  <p>Menganggap dua bentuk seperti 1/(1 − cos θ) dan (1 + cos θ)/sin²θ berbeda padahal keduanya ekuivalen.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menghindari jebakan asumsi awal dan langkah tak reversibel</h3></summary>
-
-  <p><strong>Catatan:</strong> Membedah bahaya spesifik mengalikan silang `LHS = RHS` atau mencoret faktor yang bisa bernilai nol di kedua ruas.</p>
+  <summary><h3>D. Verifikasi menggunakan rasio LHS/RHS = 1 atau selisih LHS − RHS = 0</h3></summary>
+  <p><strong>Catatan:</strong> Mengenal varian alternatif bukti identitas dengan syarat pembagi tidak nol.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Membedah bahaya spesifik mengalikan silang `LHS = RHS` atau mencoret faktor yang bisa bernilai nol di kedua ruas.</p>
-
+  <p>Pembaca mampu menggunakan teknik selisih nol bila pengurangan dua ruas langsung menyederhanakan ekspresi.</p>
   <h4>Poin bahasan</h4>
-  <p>Menganalisis bukti cacat yang menghasilkan kesimpulan palsu seperti $1 = -1$ akibat pembagian nol atau mengkuadratkan pernyataan salah [S4][S6].</p>
-
+  <ul>
+    <li>Teknik selisih: hitung LHS − RHS dan tunjukkan hasilnya 0.</li>
+    <li>Teknik rasio: hitung LHS/RHS (khusus bila RHS ≠ 0) dan tunjukkan hasilnya 1.</li>
+    <li>Perbedaan dengan menyimpulkan dari asumsi awal.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Daftar larangan saat membuktikan `LHS = RHS`: (1) dilarang mengali silang; (2) dilarang menjumlahkan suku yang sama ke kedua ruas; (3) dilarang mengkuadratkan kedua ruas; (4) dilarang membagi kedua ruas oleh fungsi variabel.</p>
-
+  <p>Menunjukkan bahwa selisih LHS − RHS = 0 secara aljabar untuk seluruh domain bersama setara secara logis dengan membuktikan LHS = RHS. Sumber: (Lippman &amp; Rasmussen, 2017), Precalculus: An Investigation of Functions (OpenTextBookStore, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Uji deteksi cacat bukti: jika sebuah baris bukti menulis dua ruas berdampingan dipisahkan `$=$` lalu mengubah keduanya secara serentak (seperti 'kali silang' atau 'pindah ruas'), tandai sebagai bukti tidak sahih.</p>
-
+  <p>1. Bentuk ekspresi baru D = LHS − RHS tanpa menulis '= 0'. 2. Sederhanakan D menggunakan identitas sah. 3. Jika diperoleh D = 0, simpulkan LHS = RHS.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh klasik: klaim palsu $\cos x = -\cos x$. Bila seseorang mengkuadratkannya secara ilegal, diperoleh $\cos^2 x = \cos^2 x$ (benar!). Ini menunjukkan bahwa menurunkan kebenaran dari klaim awal sama sekali **tidak membuktikan** klaim awal. Latihan: perbaiki bukti perkalian silang pada $\dfrac{1 - \cos x}{\sin x} = \dfrac{\sin x}{1 + \cos x}$ menjadi bukti satu ruas yang sahih.</p>
-
+  <p>Contoh: Untuk membuktikan sec²θ − tan²θ = 1, hitung D = (sec²θ − tan²θ) − 1 = (1 + tan²θ − tan²θ) − 1 = 0, sehingga terbukti. Latihan: Buktikan (sin θ + cos θ)² − 2 sin θ cos θ = 1 dengan metode selisih.</p>
   <h4>Batas Cakupan</h4>
-  <p>Catatan: untuk menyelesaikan *persamaan* (mencari nilai $x$), mengali kedua ruas diperbolehkan asal memeriksa solusi asing; untuk *membuktikan identitas*, hal itu dilarang tanpa pembuktian ekuivalensi dua arah.</p>
-
+  <p>Hindari metode rasio LHS/RHS bila penyebut RHS berpotensi bernilai nol di banyak titik domain.</p>
   <h4>Keterkaitan</h4>
-  <p>Mengokohkan disiplin Bab 1.D sebelum melangkah ke kasus lanjutan Bab 9&ndash;11.</p>
-
+  <p>Memberi alat bantu tambahan untuk pembuktian klaim di Bab 16.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menerima bukti yang diakhiri dengan pernyataan `0 = 0` atau `1 = 1` sebagai bukti sahih padahal dicapai lewat manipulasi ilegal kedua ruas.</p>
+  <p>Menulis LHS − RHS = 0 di baris pertama seolah sudah terbukti.</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan terbimbing verifikasi dua ruas menuju bentuk tengah</h3></summary>
-
-  <p><strong>Catatan:</strong> Memberikan paket latihan terstruktur untuk mengasah penglihatan mengenali bentuk perantara $M$ pada kedua ruas.</p>
+  <summary><h3>E. Evaluasi keabsahan langkah temu tengah</h3></summary>
+  <p><strong>Catatan:</strong> Mengaudit draf bukti dua ruas agar bebas dari manipulasi ilegal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memberikan paket latihan terstruktur untuk mengasah penglihatan mengenali bentuk perantara $M$ pada kedua ruas.</p>
-
+  <p>Pembaca mampu mendeteksi dan memperbaiki kesalahan penalaran dalam bukti dua ruas.</p>
   <h4>Poin bahasan</h4>
-  <p>Menyajikan tiga soal identitas simetris dengan petunjuk awal pemilihan $M$, lalu dua soal mandiri tanpa petunjuk [S1][S3].</p>
-
+  <ul>
+    <li>Cek apakah ada tanda pengali melintasi '='.</li>
+    <li>Cek apakah ada penarikan akar atau penguadratan yang menambah akar palsu.</li>
+    <li>Cek kecocokan domain di awal dan akhir.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Bentuk perantara ideal $M$: ekspresi murni dalam $\sin x$ dan $\cos x$ (tanpa $\sec, \csc, \tan, \cot$).</p>
-
+  <p>Setiap langkah dalam pembuktian temu tengah harus berupa kesamaan identitas yang sah secara mandiri pada masing-masing ruas. Sumber: (Abramson, 2021), Algebra and Trigonometry 2e (OpenStax, Bab 9.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah kerja: (1) turunkan ruas kiri sampai murni dalam $\sin, \cos$ ($M_1$); (2) turunkan ruas kanan sampai murni dalam $\sin, \cos$ ($M_2$); (3) periksa kesamaan aljabar $M_1 = M_2$; (4) tulis rangkuman kesimpulan beserta domainnya.</p>
-
+  <p>1. Tutup kolom RHS dan periksa apakah rantai LHS → M benar-benar sah. 2. Tutup kolom LHS dan periksa apakah rantai RHS → M sah. 3. Pastikan ekspresi akhir M identik secara simbolik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: buktikan $\dfrac{\sec x}{\tan x + \cot x} = \sin x$. Ruas kiri: $\dfrac{1/\cos x}{(\sin^2 x + \cos^2 x)/(\sin x\cos x)} = \dfrac{1/\cos x}{1/(\sin x\cos x)} = \sin x = \text{Ruas Kanan}$. Latihan: buktikan secara dua ruas: (a) $\sec x(1 - \sin^2 x) = \cos x$, (b) $\dfrac{\cot x - 1}{\cot x + 1} = \dfrac{1 - \tan x}{1 + \tan x}$, (c) $\tan^2 x \cos^2 x + \cot^2 x \sin^2 x = 1$.</p>
-
+  <p>Contoh: Jika seorang siswa menguadratkan kedua ruas untuk membuktikan sin θ = √(1 − cos²θ), langkah tersebut cacat karena gagal saat sin θ negatif (Kuadran III–IV). Latihan: Identifikasi cacat logika pada klaim pembuktian tan θ + 1 = sec θ lewat penguadratan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Selalu cantumkan domain irisan kedua ruas pada penutup pembuktian.</p>
-
+  <p>Tidak menuntut penilaian ulang teori kuadran Buku 04.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup kelompok teknik umum Bab 7&ndash;8 sebelum masuk ke studi kasus khusus identitas sekan (Bab 9) dan kofungsi (Bab 10).</p>
-
+  <p>Menyiapkan mentalitas kritis untuk Bab 13 (kesalahan umum verifikasi).</p>
   <h4>Kesalahan umum</h4>
-  <p>Menghentikan jalur kanan pada bentuk yang hampir sama dengan jalur kiri (misal $1 - \sin^2 x$ vs $\cos^2 x$) tanpa menulis langkah akhir yang menyamakannya.</p>
+  <p>Menyimpulkan sin θ = √(1 − cos²θ) berlaku untuk semua θ padahal hanya benar bila sin θ ≥ 0.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 9: Identitas yang Melibatkan Sekan dan Tangen</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini memfokuskan latihan khusus pada pasangan sekawan $\sec x$ dan $\tan x$ yang sangat sering muncul bersama dalam soal identitas maupun pengantar Kalkulus (substitusi dan integral) [S1][S2].</p>
-
+<summary><h2>Bab 9: Identitas yang Melibatkan Sekan, Kosekan, Tangen, dan Kotangen</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mendalami keluarga identitas sekunder (sec–tan dan csc–cot) beserta berbagai pola pecahan, faktorisasi, dan substitusi kuadratnya.</p>
   <details>
-  <summary><h3>A. Pasangan sekawan sekan-tangen dan hasil kali sama dengan satu</h3></summary>
-
-  <p><strong>Catatan:</strong> Menggunakan identitas $(\sec x - \tan x)(\sec x + \tan x) = 1$ untuk menukar posisi pembilang dan penyebut dengan cepat.</p>
+  <summary><h3>A. Keluarga identitas pasangan sekan–tangen</h3></summary>
+  <p><strong>Catatan:</strong> Menguasai segala variasi bentuk dari 1 + tan²θ = sec²θ.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menggunakan identitas $(\sec x - \tan x)(\sec x + \tan x) = 1$ untuk menukar posisi pembilang dan penyebut dengan cepat.</p>
-
+  <p>Pembaca mampu mengubah ekspresi yang memuat sec²θ dan tan²θ ke satu bentuk tunggal dengan cepat.</p>
   <h4>Poin bahasan</h4>
-  <p>Menurunkan dari $\sec^2 x - \tan^2 x = 1$ bahwa $\sec x - \tan x = \dfrac{1}{\sec x + \tan x}$ untuk seluruh $x \neq \pi/2 + k\pi$ [S2][S5].</p>
-
+  <ul>
+    <li>Bentuk sec²θ − tan²θ = 1 dan (sec θ − tan θ)(sec θ + tan θ) = 1.</li>
+    <li>Penggantian tan²θ = sec²θ − 1.</li>
+    <li>Syarat domain cos θ ≠ 0.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Identitas resiprokal sekawan: $\sec x + \tan x = \dfrac{1}{\sec x - \tan x}$ (perhatikan $\sec x \pm \tan x \neq 0$ selalu berlaku karena keduanya tak mungkin bernilai sama atau berlawanan pada $x$ riil!).</p>
-
+  <p>Identitas sec²θ − tan²θ = 1 memiliki pemfaktoran istimewa (sec θ − tan θ)(sec θ + tan θ) = 1 yang menunjukkan bahwa kedua faktor saling berkebalikan. Sumber: (Abramson, 2021), Precalculus 2e (OpenStax, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pembuktian singkat bahwa $\sec x \pm \tan x \neq 0$: andaikan $\sec x = \pm \tan x$, maka $1/\cos x = \pm\sin x/\cos x \Rightarrow \sin x = \pm 1$, padahal saat itu $\cos x = 0$ (di luar domain!).</p>
-
+  <p>1. Cek apakah terdapat selisih kuadrat sec²θ − tan²θ atau kombinasi penjumlahan sec θ ± tan θ. 2. Gunakan sifat (sec θ + tan θ) = 1/(sec θ − tan θ). 3. Catat syarat cos θ ≠ 0.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sederhanakan $\dfrac{1}{\sec x - \tan x} - \tan x = (\sec x + \tan x) - \tan x = \sec x$. Uji pada $x = \pi/3$: $\frac{1}{2 - \sqrt{3}} - \sqrt{3} = (2 + \sqrt{3}) - \sqrt{3} = 2 = \sec(\pi/3)$! Latihan: buktikan bahwa $\dfrac{\sec x + \tan x}{\sec x - \tan x} = (\sec x + \tan x)^2$.</p>
-
+  <p>Contoh: Jika sec θ + tan θ = 4, maka sec θ − tan θ = 1/4, sehingga 2 sec θ = 4 + 1/4 = 17/4 dan sec θ = 17/8. Latihan: Jika sec θ − tan θ = 1/3, tentukan nilai sec θ dan tan θ.</p>
   <h4>Batas Cakupan</h4>
-  <p>Berlaku pada seluruh domain alami $x \neq \pi/2 + k\pi$.</p>
-
+  <p>Tidak berlaku saat cos θ = 0.</p>
   <h4>Keterkaitan</h4>
-  <p>Memperdalam identitas Pythagoras Bab 2.B ke dalam pola sekawan aljabar Bab 6.B.</p>
-
+  <p>Menjadi teknik unggulan untuk identitas aljabar lanjut pada soal olimpiade maupun kalkulus.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyangka $\sec x - \tan x$ bernilai nol pada suatu sudut sehingga ragu atau salah saat membagi oleh bentuk tersebut.</p>
+  <p>Keliru menulis sec θ − tan θ = 1 tanpa pangkat kuadrat.</p>
   </details>
-
   <details>
-  <summary><h3>B. Substitusi cepat sekan kuadrat dan tangen kuadrat</h3></summary>
-
-  <p><strong>Catatan:</strong> Melatih perubahan timbal balik $\sec^2 x = 1 + \tan^2 x$ dan $\tan^2 x = \sec^2 x - 1$ tanpa perlu turun ke sinus-kosinus.</p>
+  <summary><h3>B. Keluarga identitas pasangan kosekan–kotangen</h3></summary>
+  <p><strong>Catatan:</strong> Menguasai variasi bentuk dari 1 + cot²θ = csc²θ.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Melatih perubahan timbal balik $\sec^2 x = 1 + \tan^2 x$ dan $\tan^2 x = \sec^2 x - 1$ tanpa perlu turun ke sinus-kosinus.</p>
-
+  <p>Pembaca mampu menerapkan pemfaktoran csc²θ − cot²θ = (csc θ − cot θ)(csc θ + cot θ) = 1.</p>
   <h4>Poin bahasan</h4>
-  <p>Menunjukkan efisiensi tinggi saat ekspresi hanya memuat pangkat genap dari sekan dan tangen [S1][S3].</p>
-
+  <ul>
+    <li>Hubungan resiprokal antara (csc θ + cot θ) dan (csc θ − cot θ).</li>
+    <li>Penggantian cot²θ = csc²θ − 1.</li>
+    <li>Syarat domain sin θ ≠ 0.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Rumus tukar langsung: $\sec^2 x - 1 = \tan^2 x$, $1 + \tan^2 x = \sec^2 x$, $\sec^2 x - \tan^2 x = 1$.</p>
-
+  <p>Serupa dengan pasangan sekan–tangen, identitas 1 + cot²θ = csc²θ melahirkan pasangan konjugat csc θ + cot θ dan csc θ − cot θ yang hasil kalinya tepat 1. Sumber: (Abramson, 2021), Algebra and Trigonometry 2e (OpenStax, Bab 9.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah kerja: periksa apakah semua fungsi dalam soal berjenis $\sec$ dan $\tan$ dengan pangkat genap; jika iya, ubah salah satu agar seluruh ekspresi hanya memuat satu fungsi tunggal (misal hanya $\tan x$ atau hanya $\sec x$).</p>
-
+  <p>1. Susun ekspresi untuk mengisolasi csc²θ − cot²θ. 2. Faktorkan sebagai perkalian dua binomial konjugat. 3. Terapkan substitusi atau pencoretan sesuai target.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: buktikan $\sec^4 x - \sec^2 x = \tan^4 x + \tan^2 x$. Mulai dari kiri: $\sec^2 x(\sec^2 x - 1) = (1 + \tan^2 x)(\tan^2 x) = \tan^2 x + \tan^4 x$. Hanya dua langkah! Latihan: buktikan $\sec^4 x - \tan^4 x = 2\tan^2 x + 1$.</p>
-
+  <p>Contoh: 1/(csc θ − cot θ) = (csc θ + cot θ)/[(csc θ − cot θ)(csc θ + cot θ)] = csc θ + cot θ. Latihan: Jika csc θ + cot θ = 5, hitung nilai csc θ dan sin θ.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas integral $\int \sec^3 x\,dx$ atau $\int \tan^n x\,dx$ yang merupakan ranah Kalkulus Integral.</p>
-
+  <p>Tidak berlaku saat sin θ = 0.</p>
   <h4>Keterkaitan</h4>
-  <p>Mewujudkan heuristik efisiensi Bab 6.D secara nyata pada keluarga $\sec/\tan$.</p>
-
+  <p>Sejajar penuh dengan subbab 9.A untuk melengkapi penguasaan fungsi sekunder.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mencoba mengubah $\sec^4 x - \sec^2 x$ langsung ke pecahan sinus-kosinus yang memunculkan penyebut $\cos^4 x$.</p>
+  <p>Tertukar menulis cot²θ − csc²θ = 1.</p>
   </details>
-
   <details>
-  <summary><h3>C. Mengubah kombinasi sekan-tangen ke satu pecahan sinus-kosinus</h3></summary>
-
-  <p><strong>Catatan:</strong> Membuktikan bahwa $\sec x + \tan x = \dfrac{1 + \sin x}{\cos x} = \dfrac{\cos x}{1 - \sin x}$ beserta variasi tandanya.</p>
+  <summary><h3>C. Identitas pecahan khas sec θ ± tan θ terhadap sin θ</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan kesetaraan antara sec θ + tan θ dan (1 + sin θ)/cos θ serta cos θ/(1 − sin θ).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Membuktikan bahwa $\sec x + \tan x = \dfrac{1 + \sin x}{\cos x} = \dfrac{\cos x}{1 - \sin x}$ beserta variasi tandanya.</p>
-
+  <p>Pembaca mampu menghubungkan bentuk sekan–tangen langsung dengan pecahan sinus–kosinus.</p>
   <h4>Poin bahasan</h4>
-  <p>Menampilkan jembatan langsung yang menghubungkan keluarga $(\sec, \tan)$ ke keluarga $(1 \pm \sin x, \cos x)$ [S3][S4].</p>
-
+  <ul>
+    <li>sec θ + tan θ = (1 + sin θ)/cos θ = cos θ/(1 − sin θ).</li>
+    <li>sec θ − tan θ = (1 − sin θ)/cos θ = cos θ/(1 + sin θ).</li>
+    <li>Penerapan perkalian sekawan (1 − sin θ).</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Identitas jembatan: $\sec x + \tan x = \dfrac{1 + \sin x}{\cos x} = \dfrac{\cos x}{1 - \sin x}$; $\sec x - \tan x = \dfrac{1 - \sin x}{\cos x} = \dfrac{\cos x}{1 + \sin x}$.</p>
-
+  <p>Menyatakan sec θ + tan θ ke dalam sinus dan kosinus lalu mengalikan sekawan langsung menghubungkan keluarga sekan–tangen dengan bentuk rasional sederhana. Sumber: (Lippman &amp; Rasmussen, 2017), Precalculus: An Investigation of Functions (OpenTextBookStore, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah verifikasi jembatan: gabungkan $\frac{1}{\cos x} + \frac{\sin x}{\cos x} = \frac{1 + \sin x}{\cos x}$, lalu kalikan pembilang dan penyebut oleh sekawan $1 - \sin x$ untuk memperoleh $\frac{\cos^2 x}{\cos x(1 - \sin x)} = \frac{\cos x}{1 - \sin x}$.</p>
-
+  <p>1. Ubah sec θ + tan θ menjadi (1 + sin θ)/cos θ. 2. Kalikan pembilang dan penyebut dengan (1 − sin θ). 3. Sederhanakan pembilang menjadi cos²θ lalu coret satu faktor cos θ.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: buktikan $\dfrac{\cos x}{1 - \sin x} - \sec x = \tan x$: langsung ganti $\frac{\cos x}{1 - \sin x} = \sec x + \tan x$, kurangi $\sec x$, tersisa $\tan x$! Latihan: buktikan $\dfrac{\sec x - \tan x}{\cos x} = \dfrac{1}{1 + \sin x}$ untuk $\cos x \neq 0$.</p>
-
+  <p>Contoh: (1 + sin θ)/cos θ = (1 − sin²θ)/[cos θ(1 − sin θ)] = cos²θ/[cos θ(1 − sin θ)] = cos θ/(1 − sin θ). Latihan: Buktikan bahwa csc θ − cot θ = sin θ/(1 + cos θ).</p>
   <h4>Batas Cakupan</h4>
-  <p>Domain tetap mengecualikan $\cos x = 0$ (yakni $x = \pi/2 + k\pi$).</p>
-
+  <p>Tidak membahas pemakaian rumus ini dalam integral sec θ (ranah kalkulus).</p>
   <h4>Keterkaitan</h4>
-  <p>Mempermudah soal-soal campuran $\sec/\tan$ dengan $\sin/\cos$ pada Bab 15.</p>
-
+  <p>Menjadi contoh identitas klasik yang sering muncul pada evaluasi dan kalkulus.</p>
   <h4>Kesalahan umum</h4>
-  <p>Tertukar tanda sehingga menulis $\sec x + \tan x = \dfrac{1 - \sin x}{\cos x}$.</p>
+  <p>Mengabaikan syarat sin θ ≠ ±1 dan cos θ ≠ 0 saat mencoret.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menangani ekspresi sekan bersama kosekan dan kotangen</h3></summary>
-
-  <p><strong>Catatan:</strong> Menerapkan pola paralel yang sama untuk pasangan $(\csc x, \cot x)$ beserta interaksi silangnya dengan $(\sec x, \tan x)$.</p>
+  <summary><h3>D. Substitusi kuadrat untuk mereduksi pangkat tinggi</h3></summary>
+  <p><strong>Catatan:</strong> Menyederhanakan bentuk seperti tan⁴θ + tan²θ atau sec⁴θ − sec²θ.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menerapkan pola paralel yang sama untuk pasangan $(\csc x, \cot x)$ beserta interaksi silangnya dengan $(\sec x, \tan x)$.</p>
-
+  <p>Pembaca mampu memfaktorkan dan mengonversi pangkat tinggi pada keluarga sec–tan dan csc–cot.</p>
   <h4>Poin bahasan</h4>
-  <p>Menurunkan $\csc x - \cot x = \dfrac{1}{\csc x + \cot x}$ serta identitas campuran $\dfrac{\sec x - \tan x}{\csc x - \cot x} = \dots$ melalui konversi terstruktur [S2][S4].</p>
-
+  <ul>
+    <li>tan⁴θ + tan²θ = tan²θ(tan²θ + 1) = tan²θ sec²θ.</li>
+    <li>sec⁴θ − sec²θ = sec²θ(sec²θ − 1) = sec²θ tan²θ.</li>
+    <li>Kesamaan identik keduanya: tan⁴θ + tan²θ = sec⁴θ − sec²θ.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pasangan paralel: $(\csc x - \cot x)(\csc x + \cot x) = 1$ (domain $x \neq k\pi$), $\csc x + \cot x = \dfrac{1 + \cos x}{\sin x} = \dfrac{\sin x}{1 - \cos x}$.</p>
-
+  <p>Ekspresi berderajat empat dalam tan θ dan sec θ sering dapat ditransformasikan satu sama lain menggunakan satu kali pemfaktoran dan substitusi Pythagoras. Sumber: (Abramson, 2021), Precalculus 2e (OpenStax, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah silang: ketika $(\sec, \tan)$ bertemu $(\csc, \cot)$, periksa terlebih dahulu apakah bentuk $(\sec^2 - \tan^2)$ atau $(\csc^2 - \cot^2)$ muncul; jika tidak, turunkan keduanya ke basis $\sin/\cos$.</p>
-
+  <p>1. Faktorkan suku kuadrat persekutuan. 2. Ganti faktor (tan²θ + 1) menjadi sec²θ atau (sec²θ − 1) menjadi tan²θ. 3. Bila target berbeda keluarga, substitusi kembali suku luarnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sederhanakan $\dfrac{1}{\csc x + \cot x} + \cot x = (\csc x - \cot x) + \cot x = \csc x$ (syarat $x \neq k\pi$). Latihan: buktikan $\csc^4 x - \csc^2 x = \cot^4 x + \cot^2 x$ dan $\dfrac{\sec x + \tan x}{\csc x + \cot x}$ dalam bentuk $\sin x$ dan $\cos x$.</p>
-
+  <p>Contoh: sec⁴θ − sec²θ = sec²θ(sec²θ − 1) = (1 + tan²θ) tan²θ = tan²θ + tan⁴θ. Latihan: Buktikan bahwa csc⁴θ − csc²θ = cot⁴θ + cot²θ.</p>
   <h4>Batas Cakupan</h4>
-  <p>Fokus pada identitas rasional sudut tunggal; rumus penjumlahan sudut tidak digunakan.</p>
-
+  <p>Tidak membahas penurunan pangkat ke sudut ganda (ranah Buku 12).</p>
   <h4>Keterkaitan</h4>
-  <p>Memastikan pasangan 'ko-' mendapat perlakuan setara dengan pasangan $(\sec, \tan)$.</p>
-
+  <p>Melatih keluwesan pindah keluarga fungsi sebelum masuk ke Bab 11.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menganggap $\csc x \pm \cot x$ memiliki penyebut $\cos x$ karena menyalin mentah rumus $\sec x \pm \tan x$.</p>
+  <p>Mengira tan⁴θ + 1 = sec⁴θ.</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan terfokus verifikasi keluarga sekan-tangen</h3></summary>
-
-  <p><strong>Catatan:</strong> Menguji ketajaman pengenalan pola sekawan, substitusi kuadrat, dan jembatan sinus-kosinus pada empat soal variatif.</p>
+  <summary><h3>E. Menilai efisiensi penggunaan keluarga sec–tan</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan manipulasi dalam keluarga sec–tan dengan konversi ke sin–cos.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menguji ketajaman pengenalan pola sekawan, substitusi kuadrat, dan jembatan sinus-kosinus pada empat soal variatif.</p>
-
+  <p>Pembaca mampu memutuskan kapan harus tetap di sec–tan dan kapan beralih ke sin–cos.</p>
   <h4>Poin bahasan</h4>
-  <p>Menggabungkan semua trik Bab 9.A&ndash;D agar pembaca mampu menyelesaikan soal bertingkat tanpa ragu [S1][S2].</p>
-
+  <ul>
+    <li>Tetap di sec–tan saat kedua ruas hanya memuat sec dan tan.</li>
+    <li>Beralih ke sin–cos saat sec–tan bercampur dengan csc–cot.</li>
+    <li>Menghindari langkah bolak-balik yang mubazir.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Target waktu konseptual: mengenali pola kunci (sekawan / kuadrat / jembatan) dalam satu menit pertama.</p>
-
+  <p>Menjaga homogenitas keluarga fungsi memperpendek pembuktian dan menekan risiko kesalahan manipulasi pecahan. Sumber: (Abramson, 2021), Algebra and Trigonometry 2e (OpenStax, Bab 9.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah kerja: tandai pola kunci di samping soal sebelum menulis baris bukti pertama; tulis minimal 1 alasan tiap baris dan verifikasi syarat domain.</p>
-
+  <p>1. Periksa daftar fungsi pada kedua ruas. 2. Bila pasangan konsisten (hanya sec–tan atau hanya csc–cot), terapkan 1 + tan²θ = sec²θ atau 1 + cot²θ = csc²θ. 3. Bila lintas keluarga, konversi semua ke sin dan cos.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh soal: buktikan $\dfrac{\tan x}{\sec x - 1} + \dfrac{\tan x}{\sec x + 1} = 2\csc x$. Bukti: samakan penyebut $\sec^2 x - 1 = \tan^2 x$; pembilang $\tan x((\sec x + 1) + (\sec x - 1)) = 2\tan x \sec x$; hasil $= \dfrac{2\tan x \sec x}{\tan^2 x} = \dfrac{2\sec x}{\tan x} = \dfrac{2(1/\cos x)}{\sin x/\cos x} = 2\csc x$ (syarat $\sin x \cos x \neq 0$). Latihan: buktikan (a) $\dfrac{\sec x - 1}{\sec x + 1} = \left(\dfrac{1 - \cos x}{\sin x}\right)^2$, (b) $\tan^2 x - \sin^2 x = \tan^2 x \sin^2 x$.</p>
-
+  <p>Contoh: Membuktikan (sec θ + tan θ)(sec θ − tan θ) = 1 langsung selesai dalam 1 baris dengan selisih kuadrat dibandingkan 4 baris via sin–cos. Latihan: Selesaikan (sec θ cot θ)² − 1 = cot²θ dengan strategi tercepat.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pastikan faktor $\sec x - 1$ dan $\sec x + 1$ tak nol ($\cos x 
-eq \pm 1$) tercantum pada domain soal contoh.</p>
-
+  <p>Tidak melarang metode konversi apabila pembaca lebih nyaman dengannya.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup pendalaman keluarga sekan sebelum membahas kofungsi dan sudut sekutu di Bab 10.</p>
-
+  <p>Meningkatkan kecepatan pemecahan masalah pada Bab 14 dan Bab 15.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan tanda kurung pada pembilang saat menjumlahkan dua pecahan berpenyebut $\sec x - 1$ dan $\sec x + 1$.</p>
+  <p>Mengubah sec θ menjadi 1/cos θ terlalu dini saat berpasangan dengan tan²θ.</p>
   </details>
-
+  <details>
+  <summary><h3>F. Kasus gabungan sec–tan dan csc–cot dalam satu identitas</h3></summary>
+  <p><strong>Catatan:</strong> Menangani identitas silang yang mempertemukan keempat fungsi sekunder.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mereduksi identitas silang seperti (1 + tan²θ)/(1 + cot²θ) = tan²θ.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Penggunaan Pythagoras simultan pada pembilang dan penyebut.</li>
+    <li>Penyederhanaan sec²θ/csc²θ menjadi sin²θ/cos²θ = tan²θ.</li>
+    <li>Penentuan syarat domain gabungan.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Identitas yang mempertemukan keluarga sec–tan dan csc–cot paling bersih diselesaikan dengan mereduksi tiap keluarga dulu lewat Pythagoras lalu mengonversinya ke sinus dan kosinus. Sumber: (Lippman &amp; Rasmussen, 2017), Precalculus: An Investigation of Functions (OpenTextBookStore, Bab 7.1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Sederhanakan pembilang dan penyebut memakai identitas Pythagoras masing-masing. 2. Konversi rasio sec/csc ke sin/cos. 3. Catat syarat bahwa baik sin θ ≠ 0 maupun cos θ ≠ 0.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: (1 + tan²θ)/(1 + cot²θ) = sec²θ / csc²θ = (1/cos²θ) / (1/sin²θ) = sin²θ/cos²θ = tan²θ. Latihan: Buktikan bahwa (sec²θ − 1)/(csc²θ − 1) = tan⁴θ.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak mencakup ekspresi sudut majemuk.</p>
+  <h4>Keterkaitan</h4>
+  <p>Merangkum seluruh instrumen sekunder Bab 2 sampai Bab 9.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencatat hanya syarat cos θ ≠ 0 dan melupakan syarat sin θ ≠ 0 dari cot θ.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 10: Identitas Sekutu Sudut dan Kofungsi Komplementer</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini membahas hubungan antarfungsi dari dua sudut yang saling berpenyiku ($\pi/2 - x$) serta kaitannya dengan pergeseran sudut $\pi$ dan $2\pi$ (sudut koterminal/pelurus) tanpa memasuki rumus jumlah/selisih sudut umum milik Buku 11 [S1][S5].</p>
-
+<summary><h2>Bab 10: Identitas Kofungsi dan Sudut Sekutu</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengulas identitas kofungsi (pasangan sudut berkomplemen π/2 − θ) serta keterkaitannya dengan sudut berelasi pada lingkaran satuan untuk mempercepat penyederhanaan ekspresi.</p>
   <details>
-  <summary><h3>A. Enam identitas kofungsi untuk sudut berpenyiku</h3></summary>
-
-  <p><strong>Catatan:</strong> Menurunkan enam identitas kofungsi dari geometri segitiga siku-siku dan memperluasnya ke lingkaran satuan.</p>
+  <summary><h3>A. Keenam identitas kofungsi pada sudut berkomplemen</h3></summary>
+  <p><strong>Catatan:</strong> Menyatakan hubungan sin(π/2 − θ) = cos θ, tan(π/2 − θ) = cot θ, dan sec(π/2 − θ) = csc θ beserta kebalikannya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menurunkan enam identitas kofungsi dari geometri segitiga siku-siku dan memperluasnya ke lingkaran satuan.</p>
-
+  <p>Pembaca mampu menggunakan keenam identitas kofungsi dalam derajat maupun radian.</p>
   <h4>Poin bahasan</h4>
-  <p>Menunjukkan pasangan kofungsi $\sin \leftrightarrow \cos$, $\tan \leftrightarrow \cot$, dan $\sec \leftrightarrow \csc$ pada sudut $x$ dan $\pi/2 - x$ [S1][S2].</p>
-
+  <ul>
+    <li>Pasangan kofungsi: sin↔cos, tan↔cot, sec↔csc.</li>
+    <li>Bentuk radian (π/2 − θ) dan bentuk derajat (90° − θ).</li>
+    <li>Makna geometris dari dua sudut lancip segitiga siku-siku.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Identitas kofungsi: $\sin(\frac{\pi}{2} - x) = \cos x$, $\cos(\frac{\pi}{2} - x) = \sin x$, $\tan(\frac{\pi}{2} - x) = \cot x$, $\cot(\frac{\pi}{2} - x) = \tan x$, $\sec(\frac{\pi}{2} - x) = \csc x$, $\csc(\frac{\pi}{2} - x) = \sec x$.</p>
-
+  <p>Identitas kofungsi berlaku karena dua sudut lancip pada segitiga siku-siku berjumlah π/2 (90°), sehingga sinus suatu sudut sama dengan kosinus komplemennya. Sumber: (Abramson, 2021), Precalculus 2e (OpenStax, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pemakaian: setiap kali muncul ungkapan $(\pi/2 - x)$ atau $(90^\circ - \theta)$, langsung tukar fungsi ke pasangan kofungsinya dan ganti argumennya menjadi $x$ atau $\theta$.</p>
-
+  <p>1. Deteksi argumen berbentuk (π/2 − θ) atau (90° − θ). 2. Tukar fungsi dengan pasangan kofungsinya. 3. Hilangkan bagian π/2 atau 90° dan pertahankan tanda positifnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: $\cos(20^\circ) = \sin(70^\circ)$ dan $\tan(\pi/6) = \cot(\pi/3) = \sqrt{3}/3$. Dalam ekspresi aljabar, $\sin^2(\pi/2 - x) + \sin^2 x = \cos^2 x + \sin^2 x = 1$. Latihan: sederhanakan $\sec(\pi/2 - x)\sin(\pi/2 - x) - \cot x$.</p>
-
+  <p>Contoh: sin(π/2 − θ) = cos θ dan cot(90° − θ) = tan θ. Latihan: Sederhanakan tan(π/2 − θ) · sin(π/2 − θ) · sec(π/2 − θ).</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembuktian kofungsi untuk seluruh $x \in \mathbb{R}$ di sini merujuk pada pencerminan terhadap garis $y = x$ pada lingkaran satuan; bukti analitik lewat $\cos(a-b)$ berada di Buku 11.</p>
-
+  <p>Tidak mengulang seluruh tabel sudut kuadran I–IV dari Buku 04.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi empat pilar identitas sebelumnya (Bab 2&ndash;5) menjadi lima pilar lengkap.</p>
-
+  <p>Menghubungkan konsep sudut berelasi Buku 04 ke dalam verifikasi identitas Buku 10.</p>
   <h4>Kesalahan umum</h4>
-  <p>Tertukar pasangan kofungsi dengan pasangan resiprokal sehingga menulis $\sin(\pi/2 - x) = \csc x$ alih-alih $\cos x$.</p>
+  <p>Menambah tanda minus secara keliru pada kuadran I untuk bentuk (π/2 − θ).</p>
   </details>
-
   <details>
-  <summary><h3>B. Kombinasi kofungsi dengan paritas sudut negatif</h3></summary>
-
-  <p><strong>Catatan:</strong> Menurunkan nilai fungsi pada argumen $(x - \pi/2)$ tanpa perlu menghafal rumus tambahan.</p>
+  <summary><h3>B. Kombinasi identitas kofungsi dan identitas paritas</h3></summary>
+  <p><strong>Catatan:</strong> Menangani argumen berbentuk (θ − π/2) menggunakan sifat genap-ganjil.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menurunkan nilai fungsi pada argumen $(x - \pi/2)$ tanpa perlu menghafal rumus tambahan.</p>
-
+  <p>Pembaca mampu menyederhanakan sin(θ − π/2) = −cos θ dan cos(θ − π/2) = sin θ.</p>
   <h4>Poin bahasan</h4>
-  <p>Menggabungkan identitas paritas Bab 5.C dengan kofungsi Bab 10.A: misalnya $\sin(x - \pi/2) = -\sin(\pi/2 - x) = -\cos x$, sedangkan $\cos(x - \pi/2) = \cos(\pi/2 - x) = \sin x$ [S2][S5].</p>
-
+  <ul>
+    <li>Penulisan ulang θ − π/2 = −(π/2 − θ).</li>
+    <li>Penerapan paritas sebelum atau sesudah kofungsi.</li>
+    <li>Penerapan pada verifikasi identitas campuran.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Rumus turunan: $\cos(x - \frac{\pi}{2}) = \sin x$; $\sin(x - \frac{\pi}{2}) = -\cos x$; $\tan(x - \frac{\pi}{2}) = -\cot x$.</p>
-
+  <p>Argumen berbentuk (θ − π/2) dapat ditulis sebagai −(π/2 − θ) sehingga identitas paritas dan kofungsi langsung bekerja berurutan. Sumber: (Abramson, 2021), Algebra and Trigonometry 2e (OpenStax, Bab 9.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah dua tahap: (1) balik urutan menjadi $-(\pi/2 - x)$ dan terapkan aturan genap/ganjil; (2) ubah fungsi pada $(\pi/2 - x)$ menjadi kofungsinya.</p>
-
+  <p>1. Faktorkan tanda negatif: θ − π/2 = −(π/2 − θ). 2. Terapkan identitas genap-ganjil. 3. Terapkan identitas kofungsi untuk mendapat fungsi tunggal dalam θ.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uji pada $x = \pi$: $\sin(\pi - \pi/2) = \sin(\pi/2) = 1$, sementara $-\cos(\pi) = -(-1) = 1$. Cocok! Latihan: turunkan dengan dua tahap yang sama hasil dari $\sec(x - \pi/2)$, $\csc(x - \pi/2)$, dan $\cot(x - \pi/2)$.</p>
-
+  <p>Contoh: sin(θ − π/2) = sin(−(π/2 − θ)) = −sin(π/2 − θ) = −cos θ. Latihan: Tunjukkan bahwa cos(θ − π/2) = sin θ dan tan(θ − π/2) = −cot θ.</p>
   <h4>Batas Cakupan</h4>
-  <p>Fokus pada pola pergeseran $\pi/2$; pergeseran sebarang sudut $\alpha$ adalah ranah Buku 11.</p>
-
+  <p>Tidak menurunkan rumus umum sin(A − B) yang menjadi cakupan Buku 11.</p>
   <h4>Keterkaitan</h4>
-  <p>Mengokohkan alasan di balik relasi fase grafik Buku 07 Bab 6.C dan Bab 10.C.</p>
-
+  <p>Menunjukkan kekuatan menggabungkan dua kelompok identitas sederhana.</p>
   <h4>Kesalahan umum</h4>
-  <p>Langsung mengganti $\sin(x - \pi/2)$ dengan $+\cos x$ karena lupa bahwa sinus adalah fungsi ganjil.</p>
+  <p>Menganggap sin(θ − π/2) sama dengan cos θ karena lupa tanda negatif.</p>
   </details>
-
   <details>
-  <summary><h3>C. Identitas sudut sekutu setengah putaran dan pelurus</h3></summary>
-
-  <p><strong>Catatan:</strong> Merumuskan efek penambahan atau pengurangan sudut $\pi$ ($180^\circ$) dari simetri titik pusat lingkaran satuan.</p>
+  <summary><h3>C. Pasangan sudut sekutu: komplemen dalam identitas Pythagoras</h3></summary>
+  <p><strong>Catatan:</strong> Menyederhanakan jumlah kuadrat sudut-sudut berkomplemen seperti sin²(20°) + sin²(70°).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Merumuskan efek penambahan atau pengurangan sudut $\pi$ ($180^\circ$) dari simetri titik pusat lingkaran satuan.</p>
-
+  <p>Pembaca mampu mengubah salah satu suku dengan kofungsi untuk memunculkan identitas Pythagoras.</p>
   <h4>Poin bahasan</h4>
-  <p>Menggunakan rotasi setengah putaran $(\cos(x+\pi), \sin(x+\pi)) = (-\cos x, -\sin x)$ serta pencerminan sumbu-$y$ untuk sudut pelurus $\pi - x$ [S1][S5].</p>
-
+  <ul>
+    <li>sin²(α) + sin²(90° − α) = sin²α + cos²α = 1.</li>
+    <li>cos²(α) + cos²(90° − α) = cos²α + sin²α = 1.</li>
+    <li>Penerapan pada deret pasangan sudut.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pelurus: $\sin(\pi - x) = \sin x$, $\cos(\pi - x) = -\cos x$, $\tan(\pi - x) = -\tan x$. Setengah putaran: $\sin(x + \pi) = -\sin x$, $\cos(x + \pi) = -\cos x$, $\tan(x + \pi) = \tan x$.</p>
-
+  <p>Ketika dua sudut berjumlah 90° (π/2), identitas kofungsi memungkinkan pengubahan salah satu suku kuadrat menjadi pasangan Pythagorasnya sehingga jumlahnya bernilai 1. Sumber: (Lippman &amp; Rasmussen, 2017), Precalculus: An Investigation of Functions (OpenTextBookStore, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah cek cepat: ingat tanda kuadran sudut uji $x$ kecil positif di kuadran I: $\pi - x$ ada di kuadran II (hanya $\sin, \csc$ positif); $\pi + x$ ada di kuadran III (hanya $\tan, \cot$ positif).</p>
-
+  <p>1. Pasangkan sudut-sudut yang jumlahnya 90° atau π/2. 2. Ganti salah satu fungsi dengan kofungsinya. 3. Terapkan sin²α + cos²α = 1 untuk tiap pasangan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: sederhanakan $\dfrac{\sin(\pi - x)\cos(\pi + x)}{\tan(\pi + x)} = \dfrac{(\sin x)(-\cos x)}{\tan x} = -\cos^2 x$. Latihan: sederhanakan $\sin(\pi + x) + \sin(\pi - x)$ dan $\cos(2\pi - x)\sec(-x)$.</p>
-
+  <p>Contoh: sin²(15°) + sin²(75°) = sin²(15°) + cos²(15°) = 1. Latihan: Hitung nilai eksak cos²(10°) + cos²(40°) + cos²(50°) + cos²(80°).</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak memakai rumus ekspansi $\sin(\pi \pm x)$ dari Buku 11; semua diperoleh murni dari simetri lingkaran satuan.</p>
-
+  <p>Tidak membahas rumus deret teleskopik lanjutan.</p>
   <h4>Keterkaitan</h4>
-  <p>Memperluas daftar identitas sudut sekutu agar soal verifikasi Bab 11 lebih variatif.</p>
-
+  <p>Menampilkan aplikasi praktis kofungsi dalam perhitungan nilai eksak.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengira $\cos(\pi - x) = +\cos x$ akibat menyamakan aturan pelurus kosinus dengan sinus.</p>
+  <p>Mengubah kedua suku sekaligus sehingga tidak terbentuk pasangan sin² + cos².</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyederhanakan penjumlahan berpasangan sudut berpenyiku</h3></summary>
-
-  <p><strong>Catatan:</strong> Menerapkan identitas kofungsi untuk mereduksi deret jumlah kuadrat sudut seperti $\sin^2(1^\circ) + \sin^2(2^\circ) + \dots + \sin^2(89^\circ)$.</p>
+  <summary><h3>D. Verifikasi identitas yang memuat sudut komplemen dan resiprokal</h3></summary>
+  <p><strong>Catatan:</strong> Menyelesaikan pembuktian identitas berbentuk cos(π/2 − θ) csc θ = 1.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menerapkan identitas kofungsi untuk mereduksi deret jumlah kuadrat sudut seperti $\sin^2(1^\circ) + \sin^2(2^\circ) + \dots + \sin^2(89^\circ)$.</p>
-
+  <p>Pembaca mampu mereduksi ekspresi berargumen (π/2 − θ) hingga seragam dalam θ.</p>
   <h4>Poin bahasan</h4>
-  <p>Memasangkan suku pertama dengan suku terakhir ($\sin^2(89^\circ) = \cos^2(1^\circ)$) sehingga tiap pasang berjumlah tepat $1$ [S5][S6].</p>
-
+  <ul>
+    <li>Pembersihan argumen (π/2 − θ) sebagai langkah pembuka.</li>
+    <li>Penerapan lanjutan identitas kebalikan atau hasil bagi.</li>
+    <li>Penulisan syarat domain yang akurat.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pola pasangan: $\sin^2(\theta) + \sin^2(90^\circ - \theta) = \sin^2(\theta) + \cos^2(\theta) = 1$, dan $\tan(\theta)\tan(90^\circ - \theta) = \tan(\theta)\cot(\theta) = 1$.</p>
-
+  <p>Seperti halnya argumen negatif, argumen komplemen sebaiknya langsung diubah menjadi fungsi tunggal berargumen θ di baris pertama verifikasi. Sumber: (Abramson, 2021), Precalculus 2e (OpenStax, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah penjumlahan: (1) hitung total suku $n$; (2) pasangkan $(k)$ dengan $(n+1-k)$; (3) identifikasi apakah ada satu suku tengah yang tidak memiliki pasangan (seperti $45^\circ$); (4) jumlahkan semua angka $1$ plus nilai suku tengah.</p>
-
+  <p>1. Ganti setiap fungsi berargumen (π/2 − θ) dengan kofungsinya dalam θ. 2. Lanjutkan penyederhanaan memakai kebalikan, hasil bagi, atau Pythagoras. 3. Tutup bukti dengan pencatatan domain.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: hitung $S = \sin^2(10^\circ) + \sin^2(20^\circ) + \dots + \sin^2(80^\circ)$ (8 suku). Terbentuk 4 pasang: $(10,80), (20,70), (30,60), (40,50)$, masing-masing bernilai $1$. Jadi $S = 4$. Bila termasuk $\sin^2(45^\circ) = 1/2$, total untuk kelipatan $5^\circ$ dari $5^\circ$ sampai $85^\circ$ (17 suku = 8 pasang + tengah $45^\circ$) adalah $8{,}5$. Latihan: hitung hasil kali $\tan(10^\circ)\tan(20^\circ)\tan(45^\circ)\tan(70^\circ)\tan(80^\circ)$.</p>
-
+  <p>Contoh: Verifikasi sec(π/2 − θ) sin θ = 1. LHS = csc θ · sin θ = (1/sin θ)·sin θ = 1 = RHS (sin θ ≠ 0). Latihan: Buktikan bahwa sin(π/2 − θ) tan θ = cos(π/2 − θ).</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas rumus jumlah deret trigonometri umum (teleskopik / Dirichlet); hanya pasangan sudut berpenyiku.</p>
-
+  <p>Tidak membahas transformasi pergeseran grafik sinus–kosinus (Buku 06).</p>
   <h4>Keterkaitan</h4>
-  <p>Menunjukkan keindahan aplikasi identitas kofungsi dan Pythagoras dalam satu perhitungan eksak.</p>
-
+  <p>Melengkapi teknik penyeragaman argumen sebelum Bab 11.</p>
   <h4>Kesalahan umum</h4>
-  <p>Salah menghitung suku tengah $45^\circ$ sebagai bagian dari pasangan utuh bernilai $1$, padahal $\sin^2(45^\circ) = 1/2$.</p>
+  <p>Mencampur satuan derajat (90°) dan radian (π/2) dalam satu argumen.</p>
   </details>
-
   <details>
-  <summary><h3>E. Verifikasi identitas yang memuat kofungsi dan pelurus</h3></summary>
-
-  <p><strong>Catatan:</strong> Menggabungkan penyederhanaan sudut $(\pi/2 - x)$, $(\pi - x)$, dan $(-x)$ ke dalam bukti identitas lengkap.</p>
+  <summary><h3>E. Ringkasan sudut berelasi sederhana sebagai identitas</h3></summary>
+  <p><strong>Catatan:</strong> Menautkan kembali sin(π − θ) = sin θ dan cos(π − θ) = −cos θ sebagai identitas bantu.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menggabungkan penyederhanaan sudut $(\pi/2 - x)$, $(\pi - x)$, dan $(-x)$ ke dalam bukti identitas lengkap.</p>
-
+  <p>Pembaca mampu mengenali identitas sudut berelasi kuadran II dan III sebagai alat bantu penyederhanaan.</p>
   <h4>Poin bahasan</h4>
-  <p>Menyajikan contoh pembuktian berantai yang menguji ketelitian mengubah semua sudut ke argumen tunggal $x$ di baris pertama [S2][S4].</p>
-
+  <ul>
+    <li>Identitas suplemen: sin(π − θ) = sin θ, cos(π − θ) = −cos θ.</li>
+    <li>Identitas periodik dasar: sin(θ + 2π) = sin θ, tan(θ + π) = tan θ.</li>
+    <li>Penerapan langsung pada penyederhanaan berantai.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Aturan normalisasi sudut: ubah semua argumen sekutu menjadi $x$ terlebih dahulu sebelum menerapkan kebalikan, hasil bagi, atau Pythagoras.</p>
-
+  <p>Sifat periodik dan simetri sudut berelasi memungkinkan penyederhanaan ekspresi yang memuat kelipatan π tanpa perlu menguraikan rumus jumlah-selisih. Sumber: (Abramson, 2021), Algebra and Trigonometry 2e (OpenStax, Bab 9.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah kerja: (1) tandai semua fungsi dengan argumen bukan $x$; (2) konversi memakai kofungsi, pelurus, dan paritas; (3) sederhanakan seperti soal sudut tunggal biasa.</p>
-
+  <p>1. Kenali apakah argumen berpola (π ± θ) atau (θ + 2kπ). 2. Ganti dengan fungsi dasar berargumen θ disertai tanda sesuai kuadran acuan. 3. Lanjutkan dengan identitas fundamental.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: buktikan $\dfrac{\cos(\pi/2 - x)}{\csc x} + \dfrac{\cos(\pi - x)}{-\sec x} = 1$. Bukti: $\frac{\sin x}{1/\sin x} + \frac{-\cos x}{-1/\cos x} = \sin^2 x + \cos^2 x = 1$ (syarat $\sin x \cos x \neq 0$). Latihan: buktikan $\tan(\pi/2 - x)\sin(\pi - x) - \cos(-x) = 0$ beserta domainnya.</p>
-
+  <p>Contoh: sin(π − θ) cos(π − θ) = (sin θ)(−cos θ) = −sin θ cos θ. Latihan: Sederhanakan tan(π − θ) + cot(π/2 − θ).</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya melibatkan sudut kelipatan $\pi/2$ dan $\pi$; sudut seperti $\pi/3 - x$ dibahas pada Buku 11.</p>
-
+  <p>Pembuktian formal dari rumus jumlah-selisih baru disajikan di Buku 11.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup seluruh materi lima pilar identitas dasar sebelum memasuki strategi bukti bertahap di Bab 11.</p>
-
+  <p>Menjembatani Buku 04, Buku 10, dan Buku 11.</p>
   <h4>Kesalahan umum</h4>
-  <p>Lupa mengubah fungsi ke kofungsinya ketika mencoret faktor $(\pi/2 - x)$, sehingga salah mempertahankan fungsi semula.</p>
+  <p>Salah menetapkan tanda kosinus pada kuadran II.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 11: Menyusun Bukti Bertahap untuk Identitas Kompleks</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini melatih penguraian identitas panjang menjadi rangkaian subtujuan kecil yang terkelola, termasuk ekspansi binomial, manipulasi faktor berantai, dan verifikasi syarat domain penuh di setiap langkah [S1][S2][S4].</p>
-
+<summary><h2>Bab 11: Menyusun Bukti Bertahap yang Logis dan Terstruktur</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengintegrasikan seluruh instrumen Bab 1–10 untuk menyusun bukti identitas panjang yang berurutan, jelas, dan mudah diaudit oleh pembaca maupun penguji.</p>
   <details>
-  <summary><h3>A. Memecah ekspresi kompleks menjadi blok subtujuan</h3></summary>
-
-  <p><strong>Catatan:</strong> Menerapkan strategi dekomposisi agar identitas lima langkah ke atas tetap terbaca jernih dan bebas salah salin.</p>
+  <summary><h3>A. Anatomi bukti identitas yang lengkap</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan komponen wajib pada setiap pembuktian: pernyataan target, syarat domain, rantai langkah, dan kesimpulan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menerapkan strategi dekomposisi agar identitas lima langkah ke atas tetap terbaca jernih dan bebas salah salin.</p>
-
+  <p>Pembaca mampu memproduksi lembar pembuktian identitas yang memenuhi standar akademik.</p>
   <h4>Poin bahasan</h4>
-  <p>Menjelaskan cara memberi nama sementara pada blok pembilang dan penyebut sebelum menggabungkannya kembali ke hasil akhir [S1][S4].</p>
-
+  <ul>
+    <li>Pernyataan domain awal.</li>
+    <li>Rantai transformasi satu langkah per baris.</li>
+    <li>Anotasi nama identitas di sisi kanan dan kesimpulan akhir.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Dekomposisi modular: misalkan $N$ = pembilang yang disederhanakan dan $D$ = penyebut yang disederhanakan; selesaikan $N$ dan $D$ terpisah lalu gabungkan $N/D$.</p>
-
+  <p>Bukti identitas yang baik tidak sekadar benar secara hasil akhir, melainkan transparan pada setiap transisi aljabar dan tegas menyatakan kondisi domain keberlakuannya. Sumber: (Abramson, 2021), Precalculus 2e (OpenStax, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah kerja: (1) identifikasi batas blok (pembilang/penyebut atau suku 1/suku 2); (2) sederhanakan tiap blok secara mandiri; (3) gabungkan kembali seluruh blok; (4) lakukan pencoretan akhir dan catat domain.</p>
-
+  <p>1. Tuliskan klaim dan identifikasi syarat penyebut ≠ 0. 2. Susun langkah dari ruas awal dengan satu perubahan utama per baris. 3. Akhiri dengan pernyataan '= RHS (terbukti untuk ...)'.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada $\dfrac{\tan x + \cot x}{\sec x \csc x}$, tulis blok $N = \frac{\sin x}{\cos x} + \frac{\cos x}{\sin x} = \frac{1}{\sin x \cos x}$ dan blok $D = \frac{1}{\cos x}\cdot\frac{1}{\sin x} = \frac{1}{\sin x \cos x}$. Maka $N/D = 1$ (syarat $x \neq k\pi/2$). Latihan: pecah dan buktikan $\dfrac{(\sec x - \tan x)(\sec x + \tan x)}{1 + \cot^2 x} = \sin^2 x$.</p>
-
+  <p>Contoh: Klaim cos θ/(1 − sin θ) = sec θ + tan θ (cos θ ≠ 0). Bukti: LHS = [cos θ(1 + sin θ)]/(1 − sin²θ) [Konjugat] = [cos θ(1 + sin θ)]/cos²θ [Pythagoras] = (1 + sin θ)/cos θ [Coret cos θ ≠ 0] = sec θ + tan θ [Pecah pecahan] = RHS. Latihan: Lengkapi anotasi alasan pada bukti tan θ + cot θ = sec θ csc θ.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membutuhkan notasi lema formal; pemisahan blok sementara sudah memadai untuk pra-kalkulus.</p>
-
+  <p>Tidak mencakup metode induksi matematika.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi panduan organisasi bagi seluruh bukti bertingkat di Bab 15 dan Bab 19.</p>
-
+  <p>Menjadi standar penulisan seluruh soal pembuktian pada Bab 15 dan Bab 21.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyalin ulang ekspresi raksasa berkali-kali dalam satu baris sehingga rentan kehilangan tanda negatif atau pangkat.</p>
+  <p>Melompati langkah aljabar krusial sehingga pembaca bingung dari mana hasil muncul.</p>
   </details>
-
   <details>
-  <summary><h3>B. Ekspansi binomial dan pangkat tiga pada fungsi trigonometri</h3></summary>
-
-  <p><strong>Catatan:</strong> Menggunakan rumus aljabar $(a \pm b)^2$, $(a \pm b)^3$, dan $a^3 \pm b^3$ yang digabungkan dengan Pythagoras untuk meringkas identitas berderajat tinggi.</p>
+  <summary><h3>B. Strategi dekomposisi masalah saat menemui jalan buntu</h3></summary>
+  <p><strong>Catatan:</strong> Memberikan daftar periksa terurut ketika langkah pertama tidak langsung menuju ruas target.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menggunakan rumus aljabar $(a \pm b)^2$, $(a \pm b)^3$, dan $a^3 \pm b^3$ yang digabungkan dengan Pythagoras untuk meringkas identitas berderajat tinggi.</p>
-
+  <p>Pembaca mampu melepaskan diri dari kebuntuan dengan menerapkan algoritma evaluasi ulang.</p>
   <h4>Poin bahasan</h4>
-  <p>Menunjukkan penyederhanaan instan $(\sin x + \cos x)^2 = 1 + 2\sin x \cos x$ serta pemfaktoran jumlah/selisih kubik $\sin^3 x + \cos^3 x$ [S2][S3].</p>
-
+  <ul>
+    <li>Cek 1: Apakah ada argumen negatif atau (π/2 − θ)?</li>
+    <li>Cek 2: Apakah ada pemfaktoran atau pecahan yang bisa digabung?</li>
+    <li>Cek 3: Konversi seluruh suku ke sinus dan kosinus.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pola utama: $(\sin x \pm \cos x)^2 = 1 \pm 2\sin x \cos x$; $\sin^3 x + \cos^3 x = (\sin x + \cos x)(1 - \sin x \cos x)$.</p>
-
+  <p>Kebuntuan dalam pembuktian biasanya terjadi akibat menahan terlalu banyak jenis fungsi sekaligus; beralih kembali ke sinus dan kosinus sering langsung membuka pola tersembunyi. Sumber: (Abramson, 2021), Precalculus 2e (OpenStax, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah kerja: (1) kembangkan kuadrat binomial dengan tidak melupakan suku silang $2ab$; (2) segera pasangkan $\sin^2 x + \cos^2 x = 1$; (3) pada pangkat tiga, gunakan $a^3 \pm b^3 = (a \pm b)(a^2 \mp ab + b^2)$ lalu ganti $a^2 + b^2 = 1$.</p>
-
+  <p>1. Hentikan langkah bila ekspresi makin panjang selama lebih dari 3 baris. 2. Evaluasi kembali dari ruas sebelahnya atau konversi semua ke sin–cos. 3. Bandingkan dengan target untuk melihat faktor yang kurang.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: buktikan $\dfrac{\sin^3 x + \cos^3 x}{\sin x + \cos x} = 1 - \sin x \cos x$ (syarat $\sin x + \cos x \neq 0$). Pembilang difaktorkan menjadi $(\sin x + \cos x)(\sin^2 x - \sin x\cos x + \cos^2 x) = (\sin x + \cos x)(1 - \sin x\cos x)$. Coret faktor $(\sin x + \cos x)$. Latihan: buktikan $(\sin x + \cos x)^2 + (\sin x - \cos x)^2 = 2$.</p>
-
+  <p>Contoh: Jika membuktikan (sin θ + cos θ)² = 1 + 2 sin θ cos θ, jangan ubah ke tan; cukup jabarkan kuadrat binomial lalu terapkan sin²θ + cos²θ = 1. Latihan: Terapkan daftar periksa pada (1 − cos θ)/(1 + cos θ) = (csc θ − cot θ)².</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak menggunakan rumus sudut rangkap $\sin(2x)$ untuk mengganti $2\sin x \cos x$ (materi Buku 12).</p>
-
+  <p>Tidak menggantikan latihan soal terarah di Bab 15.</p>
   <h4>Keterkaitan</h4>
-  <p>Memperluas keterampilan pemfaktoran Bab 2.E dan Bab 6.C ke pangkat tiga dan ekspansi binomial.</p>
-
+  <p>Melatih ketangguhan pemecahan masalah pada soal pembuktian tak dikenal.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menulis $(\sin x + \cos x)^2 = \sin^2 x + \cos^2 x = 1$ dengan menghilangkan suku silang $2\sin x \cos x$.</p>
+  <p>Terus mengulang substitusi siklik (misalnya mengubah sin² ke 1 − cos² lalu kembali ke sin²).</p>
   </details>
-
   <details>
-  <summary><h3>C. Mengenali identitas tersembunyi melalui penambahan nol kreatif</h3></summary>
-
-  <p><strong>Catatan:</strong> Menjelaskan teknik menambahkan dan mengurangkan suku yang sama ($+1 - 1$ atau $+\sin^2 x - \sin^2 x$) untuk memicu pemfaktoran Pythagoras.</p>
+  <summary><h3>C. Membuktikan identitas berantai tiga bentuk (A = B = C)</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun rantai kesamaan yang menghubungkan tiga ekspresi ekuivalen sekaligus.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menjelaskan teknik menambahkan dan mengurangkan suku yang sama ($+1 - 1$ atau $+\sin^2 x - \sin^2 x$) untuk memicu pemfaktoran Pythagoras.</p>
-
+  <p>Pembaca mampu membuktikan kesetaraan A = B = C secara efisien tanpa mengulang kerja dua kali.</p>
   <h4>Poin bahasan</h4>
-  <p>Menerapkan trik aljabar melengkapi kuadrat atau menata ulang pembilang agar memuat faktor penyebut secara persis [S3][S5].</p>
-
+  <ul>
+    <li>Rantai berurutan A → B → C.</li>
+    <li>Pendekatan alternatif A → C dan B → C.</li>
+    <li>Penyelarasan irisan domain ketiga bentuk.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Contoh pola: $\sin^4 x + \cos^4 x = (\sin^2 x + \cos^2 x)^2 - 2\sin^2 x \cos^2 x = 1 - 2\sin^2 x \cos^2 x$.</p>
-
+  <p>Untuk membuktikan identitas tiga ruas A = B = C, cukup dibuktikan dua kesamaan terhubung (misalnya A = B dan B = C) yang kemudian menyimpulkan A = C lewat sifat transitif. Sumber: (Abramson, 2021), Algebra and Trigonometry 2e (OpenStax, Bab 9.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah kerja: (1) identifikasi suku kuadrat ganda tanpa suku silang; (2) tambahkan dan kurangkan $2\sin^2 x \cos^2 x$; (3) bentuk kuadrat sempurna $(\sin^2 x + \cos^2 x)^2 = 1$.</p>
-
+  <p>1. Tentukan domain bersama D = D_A ∩ D_B ∩ D_C. 2. Buktikan A = B secara terstruktur. 3. Lanjutkan dari B menuju C atau dari A menuju C.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: buktikan $\sin^6 x + \cos^6 x = 1 - 3\sin^2 x \cos^2 x$. Gunakan $a^3 + b^3 = (a+b)(a^2 - ab + b^2)$ dengan $a=\sin^2 x, b=\cos^2 x$: diperoleh $1 \cdot (\sin^4 x - \sin^2 x \cos^2 x + \cos^4 x) = 1 \cdot (1 - 2\sin^2 x\cos^2 x - \sin^2 x\cos^2 x) = 1 - 3\sin^2 x\cos^2 x$! Uji $x=\pi/4$: $(1/2)^3 + (1/2)^3 = 1/4$ dan $1 - 3(1/4) = 1/4$. Latihan: buktikan $\sec^4 x - 2\sec^2 x \tan^2 x + \tan^4 x = 1$.</p>
-
+  <p>Contoh: Buktikan tan²θ = sec²θ − 1 = (1 − cos²θ)/cos²θ. Dari LHS = tan²θ = sec²θ − 1 [Pythagoras] = 1/cos²θ − cos²θ/cos²θ = (1 − cos²θ)/cos²θ. Latihan: Buktikan rantai cot²θ = csc²θ − 1 = (1 − sin²θ)/sin²θ.</p>
   <h4>Batas Cakupan</h4>
-  <p>Trik ini khusus untuk pangkat simetris tinggi; bukan alat wajib bagi identitas dasar satu langkah.</p>
-
+  <p>Tidak membahas rangkaian identitas untuk fungsi hiperbolik.</p>
   <h4>Keterkaitan</h4>
-  <p>Menunjukkan kedalaman manipulasi identitas Pythagoras murni sebelum masuk ke tabel rangkuman Bab 12.</p>
-
+  <p>Menjadi latihan pemanasan bagi kajian kasus verifikasi berantai di Bab 21.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengalikan salah satu suku saja dengan $-1$ tanpa mengimbanginya sehingga mengubah nilai ekspresi.</p>
+  <p>Membuktikan A = B namun lupa memastikan B = C.</p>
   </details>
-
   <details>
-  <summary><h3>D. Melacak syarat domain yang berubah di setiap baris bukti</h3></summary>
-
-  <p><strong>Catatan:</strong> Menanamkan kebiasaan mencatat setiap titik terlarang baru yang muncul akibat konversi fungsi atau pencoretan faktor.</p>
+  <summary><h3>D. Substitusi berurutan identitas Pythagoras pada pangkat genap</h3></summary>
+  <p><strong>Catatan:</strong> Memanipulasi ekspresi berpangkat 4 dan 6 seperti sin⁴θ − cos⁴θ dan sin⁶θ + cos⁶θ.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menanamkan kebiasaan mencatat setiap titik terlarang baru yang muncul akibat konversi fungsi atau pencoretan faktor.</p>
-
+  <p>Pembaca mampu menurunkan identitas pangkat tinggi menggunakan pola jumlah dan selisih pangkat.</p>
   <h4>Poin bahasan</h4>
-  <p>Menunjukkan bagaimana mengganti $\sin x / \cos x$ menjadi $\tan x$ tidak mengubah domain, tetapi mencoret $(\cos x - 1)$ di pembilang dan penyebut menyembunyikan syarat $\cos x \neq 1$ [S2][S4].</p>
-
+  <ul>
+    <li>Faktorisasi sin⁴θ − cos⁴θ = sin²θ − cos²θ.</li>
+    <li>Faktorisasi jumlah kubus a³ + b³ = (a + b)(a² − ab + b²).</li>
+    <li>Pembuktian sin⁶θ + cos⁶θ = 1 − 3 sin²θ cos²θ.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Himpunan pengecualian kumulatif: $E = E_{\text{awal}} \cup E_{\text{tengah}} \cup E_{\text{akhir}}$.</p>
-
+  <p>Dengan memandang sin⁶θ sebagai (sin²θ)³, pola aljabar jumlah kubus segera memunculkan faktor sin²θ + cos²θ = 1 yang mereduksi derajat secara signifikan. Sumber: (Lippman &amp; Rasmussen, 2017), Precalculus: An Investigation of Functions (OpenTextBookStore, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah audit domain: periksa tiap baris bukti satu per satu dan tanyakan: 'Apakah baris ini membagi dengan ekspresi variabel atau memperkenalkan penyebut baru?' Bila ya, catat pembuat nolnya.</p>
-
+  <p>1. Tulis pangkat enam sebagai kubus dari kuadrat. 2. Faktorkan memakai a³ + b³ = (a + b)(a² − ab + b²). 3. Sederhanakan a² + b² = (a + b)² − 2ab lalu substitusi a + b = 1.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dalam bukti $\dfrac{\sin^2 x}{1 - \cos x} = 1 + \cos x$, penyebut awal mengharuskan $1 - \cos x \neq 0 \iff x \neq 2k\pi$. Meskipun ruas kanan terdefinisi di $x = 0$, identitasnya hanya sahih untuk $x \neq 2k\pi$. Latihan: lacak seluruh syarat pengecualian pada setiap baris bukti $\dfrac{\tan x - \sin x}{\sin^3 x} = \dfrac{\sec x}{1 + \cos x}$.</p>
-
+  <p>Contoh: sin⁶θ + cos⁶θ = (sin²θ + cos²θ)(sin⁴θ − sin²θ cos²θ + cos⁴θ) = 1 · [(sin²θ + cos²θ)² − 3 sin²θ cos²θ] = 1 − 3 sin²θ cos²θ. Latihan: Buktikan bahwa sin⁴θ + cos⁴θ = 1 − 2 sin²θ cos²θ.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya mengecek domain riil; nilai kompleks tidak dibahas di Buku 10.</p>
-
+  <p>Tidak menggunakan rumus sudut ganda cos 2θ (ranah Buku 12).</p>
   <h4>Keterkaitan</h4>
-  <p>Menyambung langsung prinsip domain Bab 1.B ke dalam bukti bertingkat panjang.</p>
-
+  <p>Menampilkan sinergi puncak antara aljabar polinomial dan identitas dasar.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menghapus syarat penyebut dari laporan akhir hanya karena penyebut tersebut sudah berhasil dicoret di tengah jalan.</p>
+  <p>Menganggap (a² + b²)² = a⁴ + b⁴ tanpa suku tengah 2a²b².</p>
   </details>
-
   <details>
-  <summary><h3>E. Daftar periksa validasi akhir sebelum menyimpulkan terbukti</h3></summary>
-
-  <p><strong>Catatan:</strong> Menetapkan protokol empat langkah penutup yang selalu dijalankan setelah rantai bukti selesai ditulis.</p>
+  <summary><h3>E. Evaluasi mandiri draf bukti dengan rubrik ketelitian</h3></summary>
+  <p><strong>Catatan:</strong> Menggunakan daftar cek 5 butir untuk mengaudit bukti sendiri sebelum diserahkan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menetapkan protokol empat langkah penutup yang selalu dijalankan setelah rantai bukti selesai ditulis.</p>
-
+  <p>Pembaca mampu menilai kualitas draf buktinya secara objektif dari sisi logika dan domain.</p>
   <h4>Poin bahasan</h4>
-  <p>Memastikan tidak ada langkah melompat, tidak ada manipulasi dua ruas terlarang, syarat domain tercatat, dan lolos satu uji numerik sudut acak [S4][S6].</p>
-
+  <ul>
+    <li>Butir 1: Satu ruas atau temu tengah sah?</li>
+    <li>Butir 2: Tiap tanda '=' benar secara matematis?</li>
+    <li>Butir 3: Domain dikecualikan dengan tepat?</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Empat cek akhir: (1) satu arah / dua jalur sahih; (2) alasan identitas di tiap baris; (3) domain pengecualian lengkap; (4) uji nilai di $x = \pi/6$ atau $\pi/3$.</p>
-
+  <p>Audit mandiri dengan rubrik sederhana membantu menangkap kesalahan tanda, penyederhanaan terlarang, serta syarat domain yang terlupakan. Sumber: (Lippman &amp; Rasmussen, 2017), Precalculus: An Investigation of Functions (OpenTextBookStore, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah kerja: baca ulang bukti dari bawah ke atas secara singkat untuk menguji apakah setiap persamaan benar-benar reversibel tanpa lompatan tersembunyi.</p>
-
+  <p>1. Periksa tidak ada pemindahan suku melintasi '='. 2. Uji satu sudut istimewa (misal θ = π/6) di baris awal dan baris akhir. 3. Pastikan semua pembagi dicatat tidak nol.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk bukti $(\sec x - \cos x)\cot x = \sin x$, baris 1 $= (\frac{1}{\cos x} - \cos x)\frac{\cos x}{\sin x}$, baris 2 $= \frac{1 - \cos^2 x}{\sin x}$, baris 3 $= \frac{\sin^2 x}{\sin x} = \sin x$. Cek domain: $\sin x \cos x \neq 0$. Uji $x = \pi/3$: $(2 - 1/2)\frac{\sqrt{3}}{3} = \frac{3}{2}\cdot\frac{\sqrt{3}}{3} = \frac{\sqrt{3}}{2} = \sin(\pi/3)$. Valid! Latihan: audit sebuah bukti buatan sendiri untuk $\dfrac{1 + \tan^2 x}{1 + \cot^2 x} = \tan^2 x$ memakai keempat cek akhir.</p>
-
+  <p>Contoh: Jika baris awal bernilai 2 dan baris tengah bernilai −2 pada θ = π/6, segera periksa kembali tanda pada langkah transisi. Latihan: Audit bukti sin θ/(1 + cos θ) = csc θ − cot θ menggunakan 5 butir rubrik.</p>
   <h4>Batas Cakupan</h4>
-  <p>Uji numerik tetap hanya sebagai detektor galat hitung akhir, bukan pengganti bukti simbolik.</p>
-
+  <p>Tidak menggantikan koreksi substantif oleh pengajar.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi standar kerja baku untuk seluruh latihan Bab 14&ndash;15 dan kajian kasus Bab 19.</p>
-
+  <p>Menutup bagian konstruksi bukti sebelum masuk ke tabel referensi Bab 12.</p>
   <h4>Kesalahan umum</h4>
-  <p>Langsung menulis kata 'terbukti' segera setelah kedua ruas tampak mirip tanpa memeriksa ulang tanda minus di baris pertengahan.</p>
+  <p>Melewatkan pengecekan tanda pada langkah pengurangan pecahan.</p>
   </details>
-
+  <details>
+  <summary><h3>F. Pengarsipan pola bukti berulang sebagai pustaka pribadi</h3></summary>
+  <p><strong>Catatan:</strong> Membangun kebiasaan mencatat pola kunci seperti perkalian konjugat dan faktorisasi kubus.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mengelompokkan teknik verifikasi ke dalam kategori pola yang siap pakai.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pola A: Konjugat untuk 1 ± sin θ dan 1 ± cos θ.</li>
+    <li>Pola B: Pecah pembilang saat penyebut satu suku.</li>
+    <li>Pola C: Ubah ke sin–cos untuk campuran lintas keluarga.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Mengenali pola struktur ekspresi secara cepat mengurangi waktu pengerjaan sekaligus menurunkan ketergantungan pada hafalan mekanis. Sumber: (Abramson, 2021), Precalculus 2e (OpenStax, Bab 7.1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Catat pola bentuk awal dan pemicu utamanya. 2. Tuliskan 1 contoh ringkas di samping tiap pola. 3. Perbarui catatan ketika menemukan identitas baru di Bab 15 dan Buku 11.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Setiap melihat 1/(1 − cos θ) + 1/(1 + cos θ), langsung kenali pola penjumlahan konjugat menuju 2 csc²θ. Latihan: Buat peta pola pribadi berisi 4 strategi utama yang paling sering muncul pada Bab 6–11.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menggantikan pemahaman konsep dasar di balik setiap pola.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyiapkan jembatan menuju Tabel Identitas Dasar pada Bab 12.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyalin ratusan soal utuh tanpa mengekstrak pola intinya.</p>
+  </details>
 </details>
 
 <details>
-<summary><h2>Bab 12: Tabel Identitas Dasar dan Lembar Rujukan Terpadu</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini merangkum seluruh identitas fundamental Buku 10 dalam satu katalog sistematis lengkap dengan domain, versi alternatif, dan penanda hubungan antaridentitas sebagai rujukan cepat [S1][S2][S3].</p>
-
+<summary><h2>Bab 12: Tabel Referensi Identitas Dasar dan Syarat Domainnya</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyusun referensi ringkas seluruh identitas dasar (kebalikan, hasil bagi, Pythagoras, paritas, dan kofungsi) lengkap dengan irisan domain serta kondisi pembagian nol.</p>
   <details>
-  <summary><h3>A. Matriks identitas kebalikan, hasil bagi, dan Pythagoras</h3></summary>
-
-  <p><strong>Catatan:</strong> Menyatukan sebelas identitas inti ke dalam satu tabel rujukan ringkas bebas duplikasi beserta syarat domainnya.</p>
+  <summary><h3>A. Peta lengkap identitas kebalikan dan hasil bagi</h3></summary>
+  <p><strong>Catatan:</strong> Menyatukan keenam identitas resiprokal dan dua identitas hasil bagi beserta domain validnya.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menyatukan sebelas identitas inti ke dalam satu tabel rujukan ringkas bebas duplikasi beserta syarat domainnya.</p>
-
+  <p>Pembaca mampu memilih dan menyalin rumus resiprokal maupun hasil bagi lengkap dengan syarat penyebut.</p>
   <h4>Poin bahasan</h4>
-  <p>Mengelompokkan 6 identitas kebalikan, 2 hasil bagi, dan 3 Pythagoras bersama bentuk penataan ulang yang paling sering dipakai [S1][S4].</p>
-
+  <ul>
+    <li>sin θ = 1/csc θ (sin θ ≠ 0), cos θ = 1/sec θ (cos θ ≠ 0).</li>
+    <li>tan θ = 1/cot θ = sin θ/cos θ (cos θ ≠ 0).</li>
+    <li>cot θ = 1/tan θ = cos θ/sin θ (sin θ ≠ 0).</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Domain ringkas: $\sin^2+\cos^2=1$ ($\mathbb{R}$); $1+\tan^2=\sec^2$ ($x\neq \pi/2+k\pi$); $1+\cot^2=\csc^2$ ($x\neq k\pi$).</p>
-
+  <p>Setiap identitas rasional berlaku pada seluruh bilangan real kecuali nilai θ yang menyebabkan salah satu penyebut di kedua ruas bernilai nol. Sumber: (Abramson, 2021), Precalculus 2e (OpenStax, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah penggunaan lembar rujukan: gunakan sebagai kamus verifikasi ketika menulis label alasan di kanan setiap baris bukti.</p>
-
+  <p>1. Identifikasi fungsi asal pada soal. 2. Pilih bentuk resiprokal atau hasil bagi padanannya. 3. Pastikan sudut uji atau syarat domain menghindari kπ atau π/2 + kπ.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh pemetaan cepat: bila menemui $1 - \sin^2 x$ (ruas kiri) segera rujuk baris Pythagoras ke-1 $\to \cos^2 x$. Bila menemui $\sec^2 x - 1$ segera rujuk baris Pythagoras ke-2 $\to \tan^2 x$. Latihan: lengkapi tabel dua kolom berisi 'Bentuk Ditemui' dan 'Pengganti Pythagoras Setara' untuk 6 penataan ulang.</p>
-
+  <p>Contoh: tan θ cot θ = 1 mensyaratkan sekaligus cos θ ≠ 0 dan sin θ ≠ 0, yaitu θ ≠ kπ/2 (k ∈ ℤ). Latihan: Tuliskan syarat domain gabungan untuk identitas sec θ cot θ = csc θ.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak memasukkan rumus sudut ganda, setengah sudut, atau penjumlahan sudut agar batas rujukan Buku 10 tetap murni.</p>
-
+  <p>Tidak mencakup fungsi hiperbolik.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi pusat referensi cepat bagi seluruh soal Bab 14&ndash;16.</p>
-
+  <p>Menjadi referensi cepat bagi seluruh latihan Bab 14 sampai Bab 21.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyalin rumus Pythagoras dari lembar rujukan sambil membuang kolom syarat domainnya.</p>
+  <p>Mengira syarat domain hanya dilihat dari ruas hasil akhir saja.</p>
   </details>
-
   <details>
-  <summary><h3>B. Matriks identitas paritas, kofungsi, dan sudut sekutu</h3></summary>
-
-  <p><strong>Catatan:</strong> Menyusun tabel ringkas perilaku keenam fungsi terhadap $-x$, $\pi/2 - x$, $\pi - x$, dan $\pi + x$.</p>
+  <summary><h3>B. Peta lengkap tiga identitas Pythagoras dan bentuk ulangnya</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum sembilan variasi aljabar dari tiga identitas Pythagoras utama.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menyusun tabel ringkas perilaku keenam fungsi terhadap $-x$, $\pi/2 - x$, $\pi - x$, dan $\pi + x$.</p>
-
+  <p>Pembaca mampu mengakses bentuk isolasi sin², cos², tan², sec², cot², dan csc² secara instan.</p>
   <h4>Poin bahasan</h4>
-  <p>Memperlihatkan pola keteraturan tanda positif/negatif dan perubahan nama fungsi secara berdampingan sehingga mudah dibandingkan [S2][S5].</p>
-
+  <ul>
+    <li>sin²θ + cos²θ = 1 serta isolasinya.</li>
+    <li>1 + tan²θ = sec²θ serta bentuk sec²θ − tan²θ = 1.</li>
+    <li>1 + cot²θ = csc²θ serta bentuk csc²θ − cot²θ = 1.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Ringkasan tanda: $\cos, \sec$ genap pada $-x$; $\sin, \csc$ tetap positif pada $\pi - x$; $\tan, \cot$ tetap positif pada $\pi + x$; seluruhnya berubah menjadi kofungsi pada $\pi/2 - x$.</p>
-
+  <p>Tiga identitas Pythagoras beserta bentuk penataan ulangnya merupakan identitas kuadrat yang paling sering dipakai dalam penyederhanaan maupun pembuktian. Sumber: (Abramson, 2021), Precalculus 2e (OpenStax, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pakai: tentukan terlebih dahulu jenis pergeseran argumen, lalu baca apakah fungsi berganti ke kofungsinya dan apakah tanda minus muncul di depan.</p>
-
+  <p>1. Identifikasi pasangan kuadrat dalam soal. 2. Tarik bentuk isolasi yang menyisakan fungsi target. 3. Periksa tanda positif/negatif sebelum mengganti suku.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada satu baris fungsi $\tan$: $\tan(-x) = -\tan x$, $\tan(\pi/2 - x) = \cot x$, $\tan(\pi - x) = -\tan x$, $\tan(\pi + x) = \tan x$. Latihan: susun baris lengkap serupa untuk fungsi $\sec x$ dan $\csc x$.</p>
-
+  <p>Contoh: Bentuk ulang cos²θ = 1 − sin²θ dan tan²θ = sec²θ − 1 sama-sama siap pakai untuk substitusi langsung. Latihan: Tuliskan ketiga bentuk ekuivalen dari 1 + cot²θ = csc²θ.</p>
   <h4>Batas Cakupan</h4>
-  <p>Terbatas pada kelipatan bulat $\pi/2$ dan $\pi$ sesuai cakupan Buku 10.</p>
-
+  <p>Tidak menyertakan identitas sudut ganda (Buku 12).</p>
   <h4>Keterkaitan</h4>
-  <p>Memadatkan hasil Bab 5 dan Bab 10 dalam format tabel komparatif satu pandang.</p>
-
+  <p>Berfungsi sebagai indeks praktis untuk Bab 14–16.</p>
   <h4>Kesalahan umum</h4>
-  <p>Tertukar baris $\tan(\pi + x)$ (tetap positif) dengan baris $\sin(\pi + x)$ (berubah negatif).</p>
+  <p>Tertukar tanda antara 1 − sec²θ dan sec²θ − 1.</p>
   </details>
-
   <details>
-  <summary><h3>C. Mengenali identitas turunan populer tanpa menghafal</h3></summary>
-
-  <p><strong>Catatan:</strong> Menunjukkan cara menurunkan ulang lima identitas turunan terkenal dari tabel dasar dalam kurang dari 20 detik.</p>
+  <summary><h3>C. Peta identitas genap–ganjil (paritas)</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum keenam rumus paritas θ → −θ dalam satu panduan ringkas.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menunjukkan cara menurunkan ulang lima identitas turunan terkenal dari tabel dasar dalam kurang dari 20 detik.</p>
-
+  <p>Pembaca mampu menata ulang argumen negatif tanpa keraguan tanda.</p>
   <h4>Poin bahasan</h4>
-  <p>Membahas $\tan x + \cot x = \sec x \csc x$, $\sec x + \tan x = \frac{\cos x}{1 - \sin x}$, $\sec^4 x - \tan^4 x = \sec^2 x + \tan^2 x$, $\sin^4 x - \cos^4 x = \sin^2 x - \cos^2 x$, dan $\frac{1}{1-\sin x} + \frac{1}{1+\sin x} = 2\sec^2 x$ [S3][S4].</p>
-
+  <ul>
+    <li>Genap: cos(−θ) = cos θ, sec(−θ) = sec θ.</li>
+    <li>Ganjil: sin(−θ) = −sin θ, csc(−θ) = −csc θ.</li>
+    <li>Ganjil: tan(−θ) = −tan θ, cot(−θ) = −cot θ.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Prinsip hafalan minimal: hafal hanya lima pilar inti; identitas turunan cukup dipahami jalur pembentukannya.</p>
-
+  <p>Hanya kosinus dan kebalikannya (sekan) yang mempertahankan tanda ketika argumennya dinegasikan; empat fungsi lainnya membalik tanda. Sumber: (Abramson, 2021), Precalculus 2e (OpenStax, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah penurunan kilat: identifikasi operasi utama di ruas kiri (samakan penyebut / pemfaktoran / sekawan), lalu terapkan satu identitas inti.</p>
-
+  <p>1. Cek apakah fungsi termasuk pasangan genap {cos, sec}. 2. Bila ya, hapus tanda minus di dalam argumen. 3. Bila tidak, keluarkan tanda minus ke depan fungsi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk $\frac{1}{1-\cos x} + \frac{1}{1+\cos x}$, samakan penyebut memberi $\frac{2}{1-\cos^2 x} = \frac{2}{\sin^2 x} = 2\csc^2 x$. Latihan: turunkan ulang tanpa melihat catatan kelima identitas turunan di atas dalam waktu 5 menit.</p>
-
+  <p>Contoh: sec(−π/4) = √2, sedangkan csc(−π/4) = −√2. Latihan: Lengkapi tabel nilai untuk sin, cos, tan pada θ = −π/6.</p>
   <h4>Batas Cakupan</h4>
-  <p>Daftar ini bersifat pilihan representatif, bukan ensiklopedia seluruh identitas trigonometri.</p>
-
+  <p>Tidak membahas paritas fungsi invers (Buku 09).</p>
   <h4>Keterkaitan</h4>
-  <p>Mengurangi beban hafalan dan mendorong pemahaman struktural menuju Buku 11&ndash;13.</p>
-
+  <p>Melengkapi rujukan Bab 5 untuk verifikasi cepat.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menghafalkan identitas turunan sebagai rumus terpisah lalu salah menulis satu tanda ketika lupa di ujian.</p>
+  <p>Menulis tan(−θ) = tan θ.</p>
   </details>
-
   <details>
-  <summary><h3>D. Tabel konversi ekspresi antar enam fungsi dalam satu putaran</h3></summary>
-
-  <p><strong>Catatan:</strong> Menunjukkan secara ilustratif bagaimana setiap fungsi dapat ditulis dalam bentuk fungsi lain (dengan catatan tanda $\pm$ kuadran).</p>
+  <summary><h3>D. Peta identitas kofungsi (komplemen π/2 − θ)</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum keenam pasangan kofungsi dalam radian maupun derajat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menunjukkan secara ilustratif bagaimana setiap fungsi dapat ditulis dalam bentuk fungsi lain (dengan catatan tanda $\pm$ kuadran).</p>
-
+  <p>Pembaca mampu mengonversi fungsi berargumen (π/2 − θ) atau (90° − θ) secara seketika.</p>
   <h4>Poin bahasan</h4>
-  <p>Menjelaskan bahwa seluruh enam fungsi saling terhubung: misalnya menyatakan $\sin x, \cos x, \cot x, \sec x, \csc x$ dalam bentuk $\tan x$ pada kuadran I [S2][S5].</p>
-
+  <ul>
+    <li>sin(π/2 − θ) = cos θ dan cos(π/2 − θ) = sin θ.</li>
+    <li>tan(π/2 − θ) = cot θ dan cot(π/2 − θ) = tan θ.</li>
+    <li>sec(π/2 − θ) = csc θ dan csc(π/2 − θ) = sec θ.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Contoh konversi kuadran I ($\tan x = t \gt 0$): $\sec x = \sqrt{1 + t^2}$, $\cos x = \frac{1}{\sqrt{1 + t^2}}$, $\sin x = \frac{t}{\sqrt{1 + t^2}}$, $\csc x = \frac{\sqrt{1+t^2}}{t}$, $\cot x = \frac{1}{t}$.</p>
-
+  <p>Pada domain yang terdefinisi, nilai suatu fungsi trigonometri di sudut θ sama dengan nilai kofungsinya di komplemen π/2 − θ. Sumber: (Abramson, 2021), Algebra and Trigonometry 2e (OpenStax, Bab 9.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pembentukan: (1) tetapkan segitiga siku-siku bantu dengan sisi depan $t$, samping $1$, miring $\sqrt{1+t^2}$; (2) baca seluruh lima fungsi lainnya dari segitiga; (3) tambahkan tanda $\pm$ bila diperluas keluar kuadran I.</p>
-
+  <p>1. Pastikan sudut dalam bentuk (π/2 − θ) atau (90° − θ). 2. Ganti fungsi dengan kofungsinya. 3. Evaluasi domain bila melibatkan tan, cot, sec, atau csc.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: bila $\tan x = 3/4$ di kuadran I, segitiga $3$-$4$-$5$ memberi $\sin x = 3/5$, $\cos x = 4/5$, $\sec x = 5/4$, $\csc x = 5/3$, $\cot x = 4/3$. Latihan: nyatakan seluruh lima fungsi lainnya dalam $s = \sin x$ pada kuadran II ($s \gt 0$, $\cos x \lt 0$).</p>
-
+  <p>Contoh: tan(π/2 − θ) = cot θ berlaku untuk θ ≠ kπ/2 (k ∈ ℤ). Latihan: Sebutkan domain valid untuk identitas sec(π/2 − θ) = csc θ.</p>
   <h4>Batas Cakupan</h4>
-  <p>Konversi memakai akar kuadrat hanya tunggal tanda di kuadran yang dinyatakan eksplisit; secara umum wajib disertai $\pm$.</p>
-
+  <p>Tidak menurunkan rumus umum cos(α − β) yang menjadi bagian Buku 11.</p>
   <h4>Keterkaitan</h4>
-  <p>Memperlihatkan keterkaitan menyeluruh antarfungsi yang mendasari substitusi trigonometri di Kalkulus.</p>
-
+  <p>Memperkuat Bab 10 sebagai lembar acuan terpadu.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengabaikan tanda minus pada $\cos x = -\sqrt{1 - s^2}$ saat mengekspresikan fungsi di kuadran II atau III.</p>
+  <p>Menukar pasangan kofungsi sec dengan cos.</p>
   </details>
-
   <details>
-  <summary><h3>E. Panduan memilih identitas tepat berdasarkan bentuk soal</h3></summary>
-
-  <p><strong>Catatan:</strong> Menyusun pohon keputusan singkat untuk mengarahkan pembaca dari 'bentuk visual soal' ke 'baris tabel yang relevan'.</p>
+  <summary><h3>E. Cara menyusun lembar ringkasan identitas bebas hafalan buta</h3></summary>
+  <p><strong>Catatan:</strong> Membimbing pembaca menurunkan seluruh tabel hanya dari 4 fakta inti.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menyusun pohon keputusan singkat untuk mengarahkan pembaca dari 'bentuk visual soal' ke 'baris tabel yang relevan'.</p>
-
+  <p>Pembaca mampu merekonstruksi ulang seluruh identitas dasar bila sewaktu-waktu lupa.</p>
   <h4>Poin bahasan</h4>
-  <p>Memetakan enam pemicu visual: ada $1 \pm \sin/\cos$ $\to$ sekawan; ada pangkat 2 $\to$ Pythagoras; ada $-x$ $\to$ paritas; ada $\pi/2 - x$ $\to$ kofungsi; ada pecahan campuran $\to$ konversi $\sin/\cos$; ada dua suku terfaktor $\to$ FPB [S1][S4].</p>
-
+  <ul>
+    <li>Empat fakta inti: sin²+cos²=1, tan=sin/cos, kebalikan, dan simetri lingkaran satuan.</li>
+    <li>Penurunan cepat 1+tan²=sec² dan 1+cot²=csc².</li>
+    <li>Latihan rekonstruksi dalam 2 menit.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Enam pemicu keputusan cepat (alur 10 detik sebelum memulai bukti).</p>
-
+  <p>Seluruh tabel identitas fundamental dapat diturunkan kembali secara logis dalam hitungan detik dari lingkaran satuan dan identitas utama sin²θ + cos²θ = 1. Sumber: (Lippman &amp; Rasmussen, 2017), Precalculus: An Investigation of Functions (OpenTextBookStore, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pemakaian: pindai soal dengan daftar enam pemicu dari urutan paling khas (paritas/kofungsi $\to$ Pythagoras/sekawan $\to$ FPB $\to$ konversi penuh $\sin/\cos$).</p>
-
+  <p>1. Tulis sin²θ + cos²θ = 1 dan definisi tan θ, cot θ, sec θ, csc θ. 2. Bagi dengan cos²θ dan sin²θ untuk memperoleh dua identitas Pythagoras lain. 3. Turunkan paritas dari pencerminan (cos θ, −sin θ).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada $\dfrac{\cos(-x)}{1 + \sin(\pi/2 - x)}$: pemicu 1 ($-x$) memberi $\cos x$; pemicu 2 ($\pi/2 - x$) memberi $\cos x$ di penyebut; hasil $\dfrac{\cos x}{1 + \cos x}$. Latihan: cocokkan empat soal baru dengan pemicu pertama yang paling efisien tanpa menyelesaikan penuh.</p>
-
+  <p>Contoh: Dari sin²θ + cos²θ = 1 dibagi cos²θ langsung muncul tan²θ + 1 = sec²θ. Latihan: Tutup buku lalu turunkan kembali seluruh 8 identitas fundamental dari koordinat (x, y) lingkaran satuan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pohon keputusan ini merupakan panduan heuristik umum yang dapat beririsan pada soal kompleks.</p>
-
+  <p>Tidak menggantikan perlunya latihan penerapan di Bab 14 dan Bab 15.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup bagian rujukan terpadu sebelum membedah katalog kesalahan umum verifikasi di Bab 13.</p>
-
+  <p>Menutup kelompok referensi sebelum beralih ke analisis kesalahan di Bab 13.</p>
   <h4>Kesalahan umum</h4>
-  <p>Langsung memulai manipulasi sebelum memindai apakah ada penyederhanaan paritas atau kofungsi yang langsung menghilangkan separuh pekerjaan.</p>
+  <p>Menghafal daftar panjang tanpa melatih proses penurunan singkatnya.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 13: Kesalahan Umum dalam Verifikasi Identitas</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini membedah secara khusus lima jenis kesalahan logika dan aljabar yang paling sering merusak pembuktian identitas trigonometri, lengkap dengan contoh tandingan dan cara perbaikannya [S2][S4][S6].</p>
-
+<summary><h2>Bab 13: Kesalahan Umum dalam Verifikasi dan Penyederhanaan Identitas</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengaudit kekeliruan yang paling sering muncul dalam pekerjaan siswa: pembagian nol, penghapusan pangkat sembarangan, manipulasi lintas tanda sama dengan, dan kekeliruan domain.</p>
   <details>
-  <summary><h3>A. Pembuktian melingkar dengan mengasumsikan klaim awal</h3></summary>
-
-  <p><strong>Catatan:</strong> Menyadarkan bahwa menulis klaim awal lalu mengutak-atik kedua ruas hingga didapat `1 = 1` adalah kesalahan logika paling fatal.</p>
+  <summary><h3>A. Kesalahan pembatalan suku (bukan faktor)</h3></summary>
+  <p><strong>Catatan:</strong> Meluruskan kekeliruan fatal seperti mencoret sin θ pada (sin θ + cos θ)/sin θ menjadi cos θ.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menyadarkan bahwa menulis klaim awal lalu mengutak-atik kedua ruas hingga didapat `1 = 1` adalah kesalahan logika paling fatal.</p>
-
+  <p>Pembaca mampu membedakan faktor yang boleh dicoret dari suku penjumlahan yang tidak boleh dicoret.</p>
   <h4>Poin bahasan</h4>
-  <p>Membedah bagaimana klaim salah pun dapat direduksi menjadi `0 = 0` jika langkah tak reversibel seperti mengkuadratkan atau mengalikan $0$ dipakai [S4][S6].</p>
-
+  <ul>
+    <li>Aturan pecahan: (a + b)/a = 1 + b/a, bukan b.</li>
+    <li>Uji angka cepat untuk membongkar pencoretan ilegal.</li>
+    <li>Cara pemfaktoran yang benar sebelum mencoret.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Ciri pembuktian melingkar: baris pertama sudah menulis `LHS = RHS` yang belum terbukti, diikuti tanda `$\implies$` menuju pernyataan benar.</p>
-
+  <p>Hanya faktor pengali bersama pada pembilang dan penyebut yang dapat dicoret; mencoret satu suku dari penjumlahan selalu mengubah nilai ekspresi. Sumber: (Abramson, 2021), Precalculus 2e (OpenStax, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur koreksi: hapus seluruh baris yang memindahkan suku antar-ruas; mulai ulang dari satu ruas saja (`LHS = ...`) dan berhenti tepat saat tiba di `RHS`.</p>
-
+  <p>1. Periksa apakah elemen yang akan dicoret dihubungkan oleh tanda kali (·) atau tambah (+). 2. Bila dihubungkan tanda (+), faktorkan terlebih dahulu atau pecah pecahan. 3. Uji dengan θ = π/4 untuk memastikan nilai tidak berubah.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh cacat: 'Buktikan $\sin x + \cos x = 1$. Kuadratkan: $\sin^2 x + 2\sin x\cos x + \cos^2 x = 1$, coba $x=0$: $1=1$, terbukti!' Ini jelas salah karena di $x = \pi/4$, $\sqrt{2} \neq 1$. Perbaikan: uji contoh tandingan di awal bila ragu, dan gunakan manipulasi satu ruas bila benar. Latihan: perbaiki sebuah bukti dua ruas ilegal untuk $\sec x - \tan x \sin x = \cos x$.</p>
-
+  <p>Contoh salah: (1 + sin θ)/sin θ = 1 (SALAH). Contoh benar: (1 + sin θ)/sin θ = 1/sin θ + sin θ/sin θ = csc θ + 1. Latihan: Perbaiki penyederhanaan keliru (cos²θ − sin²θ)/cos²θ = −sin²θ.</p>
   <h4>Batas Cakupan</h4>
-  <p>Fokus pada kesalahan logika verifikasi; bukan kesalahan penyelesaian persamaan bersyarat.</p>
-
+  <p>Tidak mengulas ulang aritmetika pecahan SD.</p>
   <h4>Keterkaitan</h4>
-  <p>Menegakkan aturan emas Bab 1.D dan Bab 8.D melalui kasus nyata.</p>
-
+  <p>Menjaga kebersihan aljabar pada Bab 14 sampai Bab 21.</p>
   <h4>Kesalahan umum</h4>
-  <p>Membenarkan langkah mengalikan silang kedua ruas dengan alasan 'sama seperti menyelesaikan persamaan aljabar'.</p>
+  <p>Mengira pencoretan selalu sah asal simbol terlihat sama di atas dan di bawah.</p>
   </details>
-
   <details>
-  <summary><h3>B. Mencoret suku penjumlahan secara ilegal</h3></summary>
-
-  <p><strong>Catatan:</strong> Meluruskan kebiasaan aljabar keliru yang mencoret bagian dari suatu penjumlahan atau pengurangan pada pecahan.</p>
+  <summary><h3>B. Kesalahan mendistribusikan fungsi ke dalam penjumlahan</h3></summary>
+  <p><strong>Catatan:</strong> Membongkar miskonsepsi sin(a + b) = sin a + sin b atau √(sin²θ + cos²θ) = sin θ + cos θ.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Meluruskan kebiasaan aljabar keliru yang mencoret bagian dari suatu penjumlahan atau pengurangan pada pecahan.</p>
-
+  <p>Pembaca mampu mengenali dan menyangkal sifat linearitas palsu pada fungsi trigonometri dan akar.</p>
   <h4>Poin bahasan</h4>
-  <p>Membandingkan $\dfrac{\sin x + \cos x}{\sin x} = 1 + \cot x$ (benar) dengan pencoretan salah $\sin x$ menjadi $\cos x$ [S1][S2].</p>
-
+  <ul>
+    <li>sin(π/2 + π/2) = 0 ≠ sin(π/2) + sin(π/2) = 2.</li>
+    <li>√(sin²θ + cos²θ) = √1 = 1 ≠ sin θ + cos θ.</li>
+    <li>Penerapan nilai uji istimewa sebagai penangkal cepat.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Aturan pencoretan sahih: hanya **faktor pengali bersama** seluruh pembilang dan seluruh penyebut yang boleh dicoret ($\dfrac{AB}{AC} = \dfrac{B}{C}$, $A \neq 0$).</p>
-
+  <p>Fungsi trigonometri dan operasi akar kuadrat tidak bersifat aditif terhadap penjumlahan argumen maupun sukunya. Sumber: (Abramson, 2021), Algebra and Trigonometry 2e (OpenStax, Bab 9.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah cek cepat: sebelum mencoret simbol apa pun, pastikan simbol tersebut terhubung dengan tanda kali di luar kurung pada seluruh pembilang dan penyebut.</p>
-
+  <p>1. Setiap melihat f(a + b), jangan pernah langsung memecahnya menjadi f(a) + f(b). 2. Bila terdapat √(a² + b²), periksa apakah a² + b² bisa disederhanakan dulu sebelum ditarik akar. 3. Gunakan contoh penyangkal angka jika ragu.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh salah: $\dfrac{1 - \cos^2 x}{1 - \cos x} \stackrel{\text{salah}}{=} 1 - \cos x$ atau $\dfrac{\tan x + 1}{\tan x} \stackrel{\text{salah}}{=} 1$. Perbaikan benar: $\dfrac{1 - \cos^2 x}{1 - \cos x} = \dfrac{(1 - \cos x)(1 + \cos x)}{1 - \cos x} = 1 + \cos x$ ($\cos x \neq 1$). Latihan: temukan dan perbaiki tiga pencoretan ilegal pada lembar kerja simulasi.</p>
-
+  <p>Contoh: Pada θ = π/4, √(sin²(π/4) + cos²(π/4)) = √1 = 1, sedangkan sin(π/4) + cos(π/4) = √2 ≠ 1. Latihan: Sanggah klaim tan(π/4 + π/4) = tan(π/4) + tan(π/4) dengan perhitungan eksak.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pencoretan faktor juga wajib menyertakan syarat bahwa faktor yang dicoret tidak bernilai nol.</p>
-
+  <p>Rumus jumlah sudut yang benar sin(a + b) dibahas tuntas di Buku 11.</p>
   <h4>Keterkaitan</h4>
-  <p>Mencegah kesalahan manipulasi dasar yang dapat menggugurkan seluruh rantai bukti di Bab 15.</p>
-
+  <p>Menghindari salah konsep paling umum pada soal verifikasi dan ujian.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mencoret $\sin x$ dari $\dfrac{\sin x + 1}{\sin x}$ dan menganggap sisanya adalah $1$ karena lupa sisa suku $\frac{\sin x}{\sin x} = 1$.</p>
+  <p>Menarik fungsi sin atau cos keluar dari penjumlahan seperti variabel pengali.</p>
   </details>
-
   <details>
-  <summary><h3>C. Mengira fungsi trigonometri bersifat linear atau distributif</h3></summary>
-
-  <p><strong>Catatan:</strong> Membongkar kesalahan klasik menganggap $\sin(a + b) = \sin a + \sin b$, $\cos(2x) = 2\cos x$, atau $\tan(x + y) = \tan x + \tan y$.</p>
+  <summary><h3>C. Penalaran melingkar dan pemindahan suku lintas '='</h3></summary>
+  <p><strong>Catatan:</strong> Menunjukkan mengapa mengalikan silang klaim identitas awal tidak sah sebagai bukti.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Membongkar kesalahan klasik menganggap $\sin(a + b) = \sin a + \sin b$, $\cos(2x) = 2\cos x$, atau $\tan(x + y) = \tan x + \tan y$.</p>
-
+  <p>Pembaca mampu mengoreksi draf bukti melingkar menjadi bukti satu arah atau temu tengah.</p>
   <h4>Poin bahasan</h4>
-  <p>Menjelaskan bahwa simbol $\sin(u)$ adalah nama fungsi (bukan pengali variabel '$\sin$' dikali '$u$'), lalu memvalidasi kegagalannya memakai contoh tandingan [S1][S5].</p>
-
+  <ul>
+    <li>Bahaya mengasumsikan LHS = RHS untuk membuktikan LHS = RHS.</li>
+    <li>Contoh bukti palsu dari 0 = 0.</li>
+    <li>Konversi kembali ke format vertikal satu ruas.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Contoh tandingan ringkas: $\sin(\pi/2 + \pi/2) = \sin(\pi) = 0 \neq 1 + 1 = \sin(\pi/2) + \sin(\pi/2)$.</p>
-
+  <p>Penalaran yang memindahkan suku melintasi tanda sama dengan mengandaikan pernyataan sudah benar; padahal pernyataan yang masih salah pun dapat direduksi menjadi 0 = 0 lewat operasi non-reversibel seperti penguadratan. Sumber: (Lippman &amp; Rasmussen, 2017), Precalculus: An Investigation of Functions (OpenTextBookStore, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah uji: bila ragu apakah sebuah konstanta atau penjumlahan boleh ditarik keluar dari argumen fungsi trigonometri, segera substitusi $x = \pi/2$ atau $x = \pi/4$.</p>
-
+  <p>1. Audit setiap draf bukti: apakah tanda '=' asli dari soal ikut dioperasikan? 2. Bila ya, pisahkan LHS dan RHS lalu kerjakan secara mandiri. 3. Satukan kembali sebagai rantai lurus.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh lain: klaim palsu $\cos(x/2) = \frac{1}{2}\cos x$. Pada $x = \pi$, ruas kiri $\cos(\pi/2) = 0$ sementara ruas kanan $\frac{1}{2}(-1) = -1/2$. Gugur! Latihan: cari masing-masing satu contoh tandingan untuk menolak $\sec(2x) = 2\sec x$ dan $\sin(x^2) = \sin^2 x$.</p>
-
+  <p>Contoh cacat: 'Buktikan sin θ = −sin θ; kuadratkan → sin²θ = sin²θ (benar)'. Ini salah fatal karena penguadratan tidak reversibel. Latihan: Ubah bukti lintas-ruas sec θ − cos θ = tan θ sin θ menjadi bukti satu ruas yang sah.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan rumus asli $\sin(a+b)$ dan $\cos(2x)$ ada di Buku 11 dan Buku 12.</p>
-
+  <p>Tidak melarang metode temu tengah yang dikerjakan pada dua blok terpisah.</p>
   <h4>Keterkaitan</h4>
-  <p>Mengaitkan kembali metode contoh tandingan Bab 1.C terhadap kesalahan notasi paling populer.</p>
-
+  <p>Menguatkan disiplin pembuktian Bab 7 dan Bab 8.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memperlakukan tanda kurung pada $\cos(x + \pi/4)$ sebagai perkalian distributif seperti $a(b + c)$.</p>
+  <p>Menganggap munculnya hasil benar 1 = 1 dari penguadratan sudah membuktikan klaim.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menghilangkan tanda nilai mutlak saat menarik akar</h3></summary>
-
-  <p><strong>Catatan:</strong> Memperbaiki klaim keliru seperti $\sqrt{1 - \sin^2 x} = \cos x$ tanpa pembatasan kuadran.</p>
+  <summary><h3>D. Mengabaikan tanda mutlak saat menarik akar kuadrat</h3></summary>
+  <p><strong>Catatan:</strong> Menjelaskan mengapa √(cos²θ) = |cos θ|, bukan selalu cos θ.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memperbaiki klaim keliru seperti $\sqrt{1 - \sin^2 x} = \cos x$ tanpa pembatasan kuadran.</p>
-
+  <p>Pembaca mampu menyertakan tanda mutlak atau membatasi kuadran ketika berhadapan dengan akar kuadrat.</p>
   <h4>Poin bahasan</h4>
-  <p>Menunjukkan bahwa $\sqrt{\cos^2 x} = |\cos x|$, yang bernilai $-\cos x$ di kuadran II dan III [S2][S5].</p>
-
+  <ul>
+    <li>Definisi √(x²) = |x| untuk semua real x.</li>
+    <li>√(1 − sin²θ) = |cos θ| dan kapan bernilai −cos θ.</li>
+    <li>Uji pada kuadran II dan III.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kaidah baku: $\sqrt{u^2} = |u| = \begin{cases} u & u \ge 0 \\ -u & u \lt 0 \end{cases}$.</p>
-
+  <p>Untuk setiap sudut real θ, akar kuadrat utama selalu tak negatif sehingga √(cos²θ) = |cos θ| dan baru sama dengan cos θ pada kuadran tempat cos θ ≥ 0. Sumber: (Abramson, 2021), Precalculus 2e (OpenStax, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pemeriksaan: setiap kali mencabut akar kuadrat di dalam identitas, periksa dulu apakah domain soal membatasi fungsi hasil akar agar selalu tak negatif.</p>
-
+  <p>1. Ganti setiap √(f²(θ)) dengan |f(θ)|. 2. Cek apakah soal membatasi kuadran θ (misal 0 kurang dari θ kurang dari π/2). 3. Hanya hapus tanda mutlak bila tanda fungsi dijamin tak negatif.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada $x = \pi$, $\sqrt{1 - \sin^2 \pi} = \sqrt{1} = +1$, sedangkan $\cos(\pi) = -1$. Maka klaim tanpa mutlak gugur! Penulisan benar: $\sqrt{1 - \sin^2 x} = |\cos x|$. Latihan: tentukan bentuk sederhana tanpa tanda mutlak dari $\sqrt{\sec^2 x - 1}$ untuk $x$ di kuadran II ($\pi/2 \lt x \lt \pi$).</p>
-
+  <p>Contoh: Pada θ = π, √(cos²π) = √((−1)²) = 1 = |cos π|, bukan −1. Latihan: Tentukan hasil sederhana √(1 − cos²θ) / sin θ untuk θ di Kuadran III.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pada soal yang tidak menyebut kuadran, mempertahankan tanda nilai mutlak adalah satu-satunya jawaban sahih.</p>
-
+  <p>Tidak membahas bilangan kompleks.</p>
   <h4>Keterkaitan</h4>
-  <p>Menindaklanjuti disiplin Bab 7.E ke dalam daftar audit kesalahan umum.</p>
-
+  <p>Menjaga ketelitian pada verifikasi yang memuat akar kuadrat.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menulis $\sqrt{\tan^2 x} = \tan x$ di kuadran IV padahal di sana $\tan x \lt 0$.</p>
+  <p>Langsung mencoret akar dengan pangkat dua tanpa memeriksa tanda.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mengabaikan tanda minus dan salah menulis notasi pangkat</h3></summary>
-
-  <p><strong>Catatan:</strong> Menertibkan dua jebakan tipografi yang sering mengubah arti identitas: perbedaan $\sin^2 x$ vs $\sin(x^2)$ vs $\sin^{-1} x$, serta hilangnya argumen $x$ saat menulis cepat.</p>
+  <summary><h3>E. Kehilangan syarat pengecualian domain</h3></summary>
+  <p><strong>Catatan:</strong> Menyoroti titik-titik yang hilang ketika faktor (sin θ) atau (1 − cos θ) dicoret.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menertibkan dua jebakan tipografi yang sering mengubah arti identitas: perbedaan $\sin^2 x$ vs $\sin(x^2)$ vs $\sin^{-1} x$, serta hilangnya argumen $x$ saat menulis cepat.</p>
-
+  <p>Pembaca mampu melampirkan syarat domain lengkap di akhir setiap bukti dan penyederhanaan.</p>
   <h4>Poin bahasan</h4>
-  <p>Menunjukkan bahwa menulis `$\sin^2 + \cos^2 = 1$` tanpa variabel $x$ atau mencampuradukkan `$\sin$` dengan `$\cos$` menghilangkan makna matematis ekspresi [S4][S6].</p>
-
+  <ul>
+    <li>Perbedaan domain sebelum dan sesudah pencoretan.</li>
+    <li>Mencatat semua nilai θ pembuat nol pada pembagi awal maupun tengah.</li>
+    <li>Contoh tan θ cos θ = sin θ untuk cos θ ≠ 0.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Notasi baku: $(\sin x)^2 = \sin^2 x \neq \sin(x^2)$; $\frac{1}{\sin x} = (\sin x)^{-1} = \csc x \neq \sin^{-1} x$.</p>
-
+  <p>Dua ekspresi hasil penyederhanaan aljabar hanya benar-benar identik sebagai fungsi pada irisan domain ekspresi asli sebelum pencoretan. Sumber: (Abramson, 2021), Algebra and Trigonometry 2e (OpenStax, Bab 9.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pemeriksaan simbol: pastikan setiap fungsi trigonometri selalu diikuti argumen yang konsisten ($x$ atau $\theta$), dan pangkat negatif $-1$ di luar fungsi ditulis sebagai pecahan atau nama resiprokal agar tak rancu dengan invers.</p>
-
+  <p>1. Tandai setiap penyebut di baris awal dan baris substitusi. 2. Kumpulkan seluruh kondisi '≠ 0'. 3. Tuliskan domain lengkap di kalimat kesimpulan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: menulis $\cos^2 x - 1$ berbeda dari $1 - \cos^2 x$ (tanda berlawanan!). Menulis $\sin + \tan = \sin(1 + \sec)$ salah karena fungsi tanpa argumen tidak bermakna aljabar. Latihan: perbaiki lima baris bukti yang kehilangan variabel atau salah penempatan pangkat.</p>
-
+  <p>Contoh: (1 − cos²θ)/(1 − cos θ) = 1 + cos θ hanya berlaku untuk cos θ ≠ 1 (θ ≠ 2kπ). Latihan: Sebutkan seluruh nilai θ pada [0, 2π) yang dikecualikan pada (tan θ sin θ)/sec θ = sin²θ.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan ketelitian simbol lanjutan diperluas secara khusus pada Bab 18.</p>
-
+  <p>Tidak menganalisis kekontinuan epsilon-delta.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi jaring pengaman sebelum pembaca mengerjakan latihan intensif di Bab 14 dan Bab 15.</p>
-
+  <p>Menutup analisis kesalahan sebelum memasuki blok latihan intensif Bab 14–15.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menulis `$\sin^2 x$` untuk maksud `$\sin(x^2)$` atau sebaliknya saat menyalin soal berantai.</p>
+  <p>Menulis bahwa dua ekspresi sama untuk seluruh ℝ setelah pencoretan.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 14: Latihan Terstruktur Menyederhanakan Bentuk</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini menyajikan tiga tingkat kesulitan latihan penyederhanaan ekspresi trigonometri yang mencakup seluruh identitas dasar Bab 2&ndash;5 tanpa memasuki identitas jumlah sudut [S1][S2][S4].</p>
-
+<summary><h2>Bab 14: Latihan Terarah Menyederhanakan Ekspresi Trigonometri</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyajikan latihan berjenjang mulai dari ekspresi satu langkah hingga pecahan bertingkat untuk membangun kelincahan manipulasi aljabar dan pemilihan identitas.</p>
   <details>
   <summary><h3>A. Latihan tingkat dasar: kebalikan dan hasil bagi</h3></summary>
-
-  <p><strong>Catatan:</strong> Melatih kecepatan mengubah ekspresi pendek satu atau dua langkah ke satu fungsi tunggal.</p>
+  <p><strong>Catatan:</strong> Kumpulan soal pendek 1–2 langkah untuk memperkuat refleks substitusi dasar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Melatih kecepatan mengubah ekspresi pendek satu atau dua langkah ke satu fungsi tunggal.</p>
-
+  <p>Pembaca mampu menyederhanakan ekspresi rasional dasar menjadi satu fungsi tunggal.</p>
   <h4>Poin bahasan</h4>
-  <p>Menyajikan 6 soal fokus pada pembatalan faktor pasangan resiprokal dan pengubahan rasio $\sin/\cos$ beserta penulisan domain [S1][S2].</p>
-
+  <ul>
+    <li>Contoh perkalian silang sin–cos–tan–cot–sec–csc.</li>
+    <li>Pemeriksaan syarat domain sederhana.</li>
+    <li>Uji cepat pada θ = π/4.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Target keluaran: bentuk monomial tunggal tanpa pecahan bila memungkinkan.</p>
-
+  <p>Penguasaan otomatis enam identitas kebalikan dan dua hasil bagi menjadi fondasi kecepatan saat menghadapi soal tingkat lanjut. Sumber: (Abramson, 2021), Precalculus 2e (OpenStax, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah kerja: ubah $\sec, \csc, \tan, \cot$ ke basis $\sin/\cos$, coret faktor sama sambil mencatat syarat tak nol, lalu tulis hasil akhir.</p>
-
+  <p>1. Ganti fungsi sekunder ke bentuk sin/cos atau resiprokal. 2. Coret faktor sama dengan mencatat pembagi ≠ 0. 3. Cek hasil dengan nilai θ = π/6 atau π/4.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh soal: sederhanakan $\tan x \cdot \cos x \cdot \csc x$. Jawab: $\frac{\sin x}{\cos x}\cdot\cos x\cdot\frac{1}{\sin x} = 1$ (syarat $\sin x \cos x \neq 0$). Latihan: sederhanakan (a) $\cot x \sin x$, (b) $\sec x \cot x$, (c) $\cos x \tan x \csc x$, (d) $\dfrac{\csc x}{\cot x}$, (e) $\dfrac{\tan x}{\sec x}$, (f) $\sin x \cos x \sec x \csc x$.</p>
-
+  <p>Contoh: cos θ · csc θ = cos θ · (1/sin θ) = cot θ (sin θ ≠ 0). Latihan: Sederhanakan (1) tan θ · cos θ, (2) sin θ · sec θ, dan (3) csc θ / sec θ.</p>
   <h4>Batas Cakupan</h4>
-  <p>Seluruh soal tetap pada satu argumen sudut $x$ tanpa sudut rangkap.</p>
-
+  <p>Tidak memakai sudut ganda atau jumlah-selisih.</p>
   <h4>Keterkaitan</h4>
-  <p>Menguji kembali penguasaan Bab 3 dan Bab 4 secara terpadu.</p>
-
+  <p>Mempersiapkan siswa untuk latihan tingkat menengah di subbab 14.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Lupa menuliskan syarat domain awal setelah seluruh simbol berhasil dicoret menjadi angka $1$.</p>
+  <p>Menyisakan bentuk pecahan ganda seperti 1/(1/sin θ).</p>
   </details>
-
   <details>
-  <summary><h3>B. Latihan tingkat menengah: kombinasi Pythagoras dan paritas</h3></summary>
-
-  <p><strong>Catatan:</strong> Menguji pengenalan tiga bentuk identitas Pythagoras yang tercampur dengan argumen $-x$ dan kofungsi $\pi/2 - x$.</p>
+  <summary><h3>B. Latihan tingkat menengah: kombinasi Pythagoras dan pemfaktoran</h3></summary>
+  <p><strong>Catatan:</strong> Soal yang menuntut pengeluaran FPB atau penguraian selisih kuadrat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menguji pengenalan tiga bentuk identitas Pythagoras yang tercampur dengan argumen $-x$ dan kofungsi $\pi/2 - x$.</p>
-
+  <p>Pembaca mampu memfaktorkan ekspresi 2–3 suku lalu mereduksinya memakai identitas Pythagoras.</p>
   <h4>Poin bahasan</h4>
-  <p>Menyajikan paket soal yang memadukan normalisasi argumen dengan pemfaktoran atau penggantian kuadrat [S2][S3].</p>
-
+  <ul>
+    <li>Pemfaktoran FPB dan binomial kuadrat.</li>
+    <li>Penerapan 1 − sin²θ dan sec²θ − 1.</li>
+    <li>Penggabungan dengan identitas paritas.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Urutan kerja: paritas/kofungsi $\to$ Pythagoras $\to$ penyederhanaan akhir.</p>
-
+  <p>Sebagian besar soal penyederhanaan menengah memiliki kunci tunggal: kenali faktor persekutuan atau selisih kuadrat yang mengungkap identitas Pythagoras. Sumber: (Abramson, 2021), Precalculus 2e (OpenStax, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Petunjuk pengerjaan: normalkan semua sudut $-x$ dan $\pi/2 - x$ terlebih dahulu pada baris 1 sebelum menggunakan identitas Pythagoras.</p>
-
+  <p>1. Hilangkan tanda negatif dalam argumen bila ada. 2. Faktorkan FPB atau selisih kuadrat. 3. Substitusi identitas Pythagoras yang muncul.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh soal: sederhanakan $\sec^2(-x) - \tan^2(\pi - x)$. Jawab: $\sec^2 x - (-\tan x)^2 = \sec^2 x - \tan^2 x = 1$ (syarat $\cos x \neq 0$). Latihan: sederhanakan (a) $1 - \sin^2(-x)$, (b) $\cos(\pi/2 - x)\csc x$, (c) $(\sin x + \cos x)^2 - 2\sin x \cos x$, (d) $\dfrac{\csc^2 x - 1}{\cot^2 x}$.</p>
-
+  <p>Contoh: cos θ + cos θ tan²θ = cos θ(1 + tan²θ) = cos θ sec²θ = sec θ. Latihan: Sederhanakan (1) (1 − cos²θ) sec²θ, (2) sin θ(csc θ − sin θ), dan (3) tan(−θ) cot(−θ) − 1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Untuk soal (d), catat syarat tambahan $\cot x \neq 0$ selain $\sin x \neq 0$.</p>
-
+  <p>Tidak mencari solusi numerik persamaan.</p>
   <h4>Keterkaitan</h4>
-  <p>Menguji sinergi Bab 2, Bab 5, dan Bab 10.</p>
-
+  <p>Meningkatkan ketepatan langkah sebelum masuk ke pecahan majemuk di 14.C.</p>
   <h4>Kesalahan umum</h4>
-  <p>Membuang tanda minus pada $\tan^2(\pi - x)$ secara keliru sebelum mengkuadratkannya.</p>
+  <p>Menjabarkan kurung padahal seharusnya memfaktorkan.</p>
   </details>
-
   <details>
-  <summary><h3>C. Latihan tingkat lanjut: pecahan bersusun dan sekawan</h3></summary>
-
-  <p><strong>Catatan:</strong> Melatih penyederhanaan pecahan kompleks yang memuat penjumlahan binomial $1 \pm \sin x$, $1 \pm \cos x$, atau $\sec x \pm \tan x$.</p>
+  <summary><h3>C. Latihan tingkat mahir: pecahan bertingkat dan konjugat</h3></summary>
+  <p><strong>Catatan:</strong> Menyederhanakan penjumlahan pecahan berpenyebut binomial dan pecahan majemuk.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Melatih penyederhanaan pecahan kompleks yang memuat penjumlahan binomial $1 \pm \sin x$, $1 \pm \cos x$, atau $\sec x \pm \tan x$.</p>
-
+  <p>Pembaca mampu menggabungkan dan merasionalkan pecahan trigonometri menjadi bentuk tunggal paling ringkas.</p>
   <h4>Poin bahasan</h4>
-  <p>Menyajikan variasi soal yang membutuhkan penyamaan penyebut atau perkalian bentuk sekawan untuk menghasilkan bentuk bebas pecahan [S3][S4].</p>
-
+  <ul>
+    <li>Penyamakan penyebut menuju sin²θ atau cos²θ.</li>
+    <li>Perkalian sekawan (1 ± sin θ) atau (sec θ ± 1).</li>
+    <li>Penyederhanaan hasil akhir.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Target keluaran: ekspresi bebas pecahan kompleks, disarankan menyertakan satu uji angka di $x = \pi/6$ atau $\pi/3$.</p>
-
+  <p>Pecahan berpenyebut binomial dalam sinus dan kosinus hampir selalu dapat dibuka memakai konjugat atau penyamaan penyebut. Sumber: (Abramson, 2021), Algebra and Trigonometry 2e (OpenStax, Bab 9.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah kerja: pilih KPK penyebut internal atau bentuk sekawan yang langsung memunculkan $1 - \sin^2 x$ atau $\sec^2 x - 1$.</p>
-
+  <p>1. Identifikasi penyebut binomial. 2. Samakan penyebut atau kalikan konjugatnya. 3. Reduksi pembilang dan penyebut memakai Pythagoras lalu catat domain.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh soal: sederhanakan $\dfrac{1}{\sec x - \tan x} - \dfrac{1}{\sec x + \tan x}$. Jawab: $(\sec x + \tan x) - (\sec x - \tan x) = 2\tan x$ ($\cos x \neq 0$). Latihan: sederhanakan (a) $\dfrac{\sin x}{1 + \cos x} + \dfrac{1 + \cos x}{\sin x}$, (b) $\dfrac{\sec x - 1}{1 - \cos x}$, (c) $\dfrac{\csc x + \cot x}{\sin x + \tan x}$.</p>
-
+  <p>Contoh: sin θ/(1 + cos θ) + sin θ/(1 − cos θ) = [sin θ(1 − cos θ + 1 + cos θ)]/(1 − cos²θ) = 2 sin θ/sin²θ = 2 csc θ. Latihan: Sederhanakan (1) (sec θ − 1)/(1 − cos θ) dan (2) (tan θ)/(sec θ − 1) − (tan θ)/(sec θ + 1).</p>
   <h4>Batas Cakupan</h4>
-  <p>Pastikan pembilang dan penyebut dikalikan faktor pembersih yang sama persis.</p>
-
+  <p>Tidak menggunakan dekomposisi integral.</p>
   <h4>Keterkaitan</h4>
-  <p>Menguji keterampilan taktis Bab 6 dan Bab 9.</p>
-
+  <p>Bertransisi mulus ke latihan verifikasi penuh di Bab 15.</p>
   <h4>Kesalahan umum</h4>
-  <p>Lupa membuka tanda kurung negatif pada $-(\sec x - \tan x)$ sehingga menghasilkan $0$ alih-alih $2\tan x$.</p>
+  <p>Melupakan distribusi tanda minus pada pembilang pecahan kedua.</p>
   </details>
-
   <details>
-  <summary><h3>D. Latihan menyatakan ekspresi dalam satu fungsi target saja</h3></summary>
-
-  <p><strong>Catatan:</strong> Mengubah ekspresi campuran menjadi pernyataan murni hanya dalam $\sin x$, hanya dalam $\cos x$, atau hanya dalam $\tan x$.</p>
+  <summary><h3>D. Latihan pangkat tinggi dan faktorisasi khusus</h3></summary>
+  <p><strong>Catatan:</strong> Menangani ekspresi berpangkat tiga dan empat dalam sin, cos, tan, dan sec.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Mengubah ekspresi campuran menjadi pernyataan murni hanya dalam $\sin x$, hanya dalam $\cos x$, atau hanya dalam $\tan x$.</p>
-
+  <p>Pembaca mampu menggunakan pola kuadrat sempurna, selisih kuadrat, dan jumlah kubus.</p>
   <h4>Poin bahasan</h4>
-  <p>Melatih fleksibilitas manipulasi yang sangat penting untuk substitusi aljabar dan penyelesaian persamaan di Buku 14 [S1][S5].</p>
-
+  <ul>
+    <li>Ekspresi sin⁴θ − cos⁴θ.</li>
+    <li>Ekspresi tan³θ + tan θ.</li>
+    <li>Pemeriksaan bentuk akhir paling sederhana.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Contoh target: ubah $2\sin^2 x - 3\cos x + 1$ murni ke dalam $\cos x$: $2(1 - \cos^2 x) - 3\cos x + 1 = -2\cos^2 x - 3\cos x + 3$.</p>
-
+  <p>Pangkat tinggi pada ekspresi trigonometri sering kali menyembunyikan faktor bernilai 1 seperti (sin²θ + cos²θ) atau (sec²θ − tan²θ). Sumber: (Lippman &amp; Rasmussen, 2017), Precalculus: An Investigation of Functions (OpenTextBookStore, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah kerja: identifikasi fungsi target; ganti setiap fungsi non-target memakai hasil bagi/kebalikan/Pythagoras (tambahkan $\pm$ bila mencabut akar).</p>
-
+  <p>1. Pandang ekspresi sebagai polinomial pangkat 3 atau 4. 2. Faktorkan hingga muncul pasangan Pythagoras. 3. Sederhanakan faktor tersisa.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh lain: nyatakan $\dfrac{\sec^2 x - 2\tan x}{1 + \tan^2 x}$ dalam $\tan x$. Penyebut $1 + \tan^2 x = \sec^2 x$, pembilang $1 + \tan^2 x - 2\tan x = (1 - \tan x)^2$, hasil $= \dfrac{(1 - \tan x)^2}{1 + \tan^2 x}$. Latihan: nyatakan (a) $\sin^2 x + \cos^4 x$ hanya dalam $\cos x$, (b) $\tan x + \sec^2 x$ hanya dalam $\tan x$, (c) $\cot x \cdot \csc^2 x$ hanya dalam $\cot x$.</p>
-
+  <p>Contoh: sin⁴θ − cos⁴θ = (sin²θ − cos²θ)(sin²θ + cos²θ) = sin²θ − cos²θ. Latihan: Sederhanakan (sec⁴θ − 1)/(tan²θ) dan (sin³θ + cos³θ)/(sin θ + cos θ).</p>
   <h4>Batas Cakupan</h4>
-  <p>Jika diminta dalam $\sin x$ untuk $\cos x$ tanpa kuadran, wajib tulis $\pm\sqrt{1 - \sin^2 x}$.</p>
-
+  <p>Tidak membahas rumus de Moivre atau bilangan kompleks.</p>
   <h4>Keterkaitan</h4>
-  <p>Mempersiapkan alur berpikir manipulasi satu variabel yang dibutuhkan langsung pada Buku 14 (Persamaan Trigonometri).</p>
-
+  <p>Melatih kreativitas aljabar sebelum kajian kasus berantai di Bab 21.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengganti $\cos x$ dengan $1 - \sin x$ alih-alih $\pm\sqrt{1 - \sin^2 x}$.</p>
+  <p>Mencoba mengonversi semua pangkat empat ke pecahan panjang tanpa memfaktorkan.</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan diagnostik menilai penyederhanaan teman</h3></summary>
-
-  <p><strong>Catatan:</strong> Meningkatkan ketelitian membaca langkah aljabar dengan mencari kesalahan tersembunyi di dalam solusi yang tampak rapi.</p>
+  <summary><h3>E. Kalibrasi bentuk akhir dan kunci pemeriksaan numerik</h3></summary>
+  <p><strong>Catatan:</strong> Membantu pembaca mengenali kapan ekspresi sudah dianggap paling sederhana.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Meningkatkan ketelitian membaca langkah aljabar dengan mencari kesalahan tersembunyi di dalam solusi yang tampak rapi.</p>
-
+  <p>Pembaca mampu mengonfirmasi ekuivalensi bentuk awal dan bentuk akhir dengan satu titik uji.</p>
   <h4>Poin bahasan</h4>
-  <p>Menyajikan tiga contoh solusi beranotasi cacat (satu galat domain, satu galat tanda, satu galat pencoretan) untuk dikoreksi [S4][S6].</p>
-
+  <ul>
+    <li>Kriteria paling sederhana: sesedikit mungkin suku, tanpa pecahan bila memungkinkan.</li>
+    <li>Uji numerik dengan θ = π/6 atau π/3.</li>
+    <li>Perbandingan dua bentuk sederhana yang setara.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Rubrik evaluasi: (1) validitas tiap baris; (2) kelengkapan domain; (3) apakah bentuk akhir benar-benar paling sederhana.</p>
-
+  <p>Suatu ekspresi dikatakan paling sederhana apabila memuat jumlah suku dan fungsi sesedikit mungkin tanpa penyebut yang dapat dirasionalkan. Sumber: (Lippman &amp; Rasmussen, 2017), Precalculus: An Investigation of Functions (OpenTextBookStore, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah kerja: periksa tiap transisi `$=$` secara terpisah dan uji ekspresi awal vs ekspresi akhir pada satu sudut kuadran II ($x = 2\pi/3$ atau $3\pi/4$).</p>
-
+  <p>1. Periksa tidak ada lagi faktor persekutuan atau pasangan Pythagoras tersembunyi. 2. Hitung nilai ekspresi awal dan hasil akhir pada θ = π/6. 3. Pastikan kedua angka tepat sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh audit: seorang siswa menyederhanakan $\dfrac{\cos^2 x - 1}{1 - \cos x} = \dfrac{(1 - \cos x)(1 + \cos x)}{1 - \cos x} = 1 + \cos x$. Koreksi: **salah tanda!** $\cos^2 x - 1 = -(1 - \cos^2 x) = -(1 - \cos x)(1 + \cos x)$, sehingga hasil benar adalah $-(1 + \cos x) = -1 - \cos x$ (syarat $\cos x \neq 1$). Uji $x = \pi/2$: awal $= -1/1 = -1$, akhir $= -1 - 0 = -1$. Latihan: audit tiga contoh solusi serupa yang disiapkan dengan satu kesalahan spesifik masing-masing.</p>
-
+  <p>Contoh: Jika ekspresi awal bernilai 2/√3 pada θ = π/6 dan hasil akhir sec θ bernilai 2/√3, keduanya konsisten. Latihan: Periksa kesetaraan (1 − cos²θ)/sin θ dan sin θ pada θ = π/3 dan θ = 4π/3.</p>
   <h4>Batas Cakupan</h4>
-  <p>Berfokus pada penyederhanaan ekspresi; pembuktian klaim salah dibahas khusus pada Bab 15.</p>
-
+  <p>Tidak menganggap satu sudut uji sebagai bukti mutlak.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup latihan penyederhanaan sebelum beralih ke paket lengkap verifikasi identitas di Bab 15.</p>
-
+  <p>Menutup Bab 14 dengan kebiasaan verifikasi angka yang sehat.</p>
   <h4>Kesalahan umum</h4>
-  <p>Hanya melihat apakah langkah terlihat lancar secara visual tanpa menguji satu titik angka.</p>
+  <p>Berhenti di tengah jalan saat hasil masih berbentuk sin θ/cos θ padahal bisa ditulis tan θ.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 15: Latihan Terstruktur Verifikasi Identitas</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini memuat bank latihan pembuktian identitas penuh — termasuk latihan memilah mana pernyataan yang benar-benar identitas dan mana pernyataan palsu yang wajib ditolak dengan contoh tandingan [S1][S2][S4].</p>
-
+<summary><h2>Bab 15: Latihan Terarah Verifikasi Identitas Trigonometri</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyajikan paket pembuktian identitas berjenjang dari tingkat pemula hingga mahir lengkap dengan peta strategi dan penulisan bukti berjustifikasi.</p>
   <details>
-  <summary><h3>A. Paket verifikasi satu ruas dasar dan menengah</h3></summary>
-
-  <p><strong>Catatan:</strong> Melatih disiplin pembuktian lurus beranotasi mulai dari ruas yang lebih kompleks.</p>
+  <summary><h3>A. Paket verifikasi dasar satu jalur</h3></summary>
+  <p><strong>Catatan:</strong> Soal pembuktian 2–3 langkah untuk melatih struktur vertikal LHS = ... = RHS.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Melatih disiplin pembuktian lurus beranotasi mulai dari ruas yang lebih kompleks.</p>
-
+  <p>Pembaca mampu menulis bukti satu ruas rapi tanpa melompati justifikasi.</p>
   <h4>Poin bahasan</h4>
-  <p>Menyediakan 5 soal satu ruas yang menguji kebalikan, hasil bagi, Pythagoras, dan pecah pecahan [S1][S2].</p>
-
+  <ul>
+    <li>Buktikan cos θ sec θ = 1.</li>
+    <li>Buktikan tan θ csc θ = sec θ.</li>
+    <li>Buktikan sin²θ(1 + cot²θ) = 1.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Format wajib: satu baris satu langkah, anotasi aturan di sisi kanan, dan domain irisan di akhir bukti.</p>
-
+  <p>Latihan terstruktur dari identitas pendek membangun kebiasaan menulis rantai kesamaan yang disiplin sebelum beralih ke soal panjang. Sumber: (Abramson, 2021), Precalculus 2e (OpenStax, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah kerja: pilih ruas paling rumit, arahkan manipulasi ke himpunan fungsi ruas tujuan, dan tutup dengan `= Ruas Kanan`.</p>
-
+  <p>1. Pilih ruas yang lebih rumit. 2. Terapkan identitas kebalikan, hasil bagi, atau Pythagoras. 3. Tulis label alasan di kanan tiap baris.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh soal: buktikan $\dfrac{1 - \sin^2 x}{\cos x} = \cos x$ (domain $\cos x \neq 0$). Bukti: $\frac{\cos^2 x}{\cos x}$ [Pythagoras] $= \cos x$ [pencoretan]. Latihan: buktikan (a) $\sec x \cos x - \cos^2 x = \sin^2 x$, (b) $\tan x (\csc x - \sin x) = \cos x$, (c) $\dfrac{\sec x}{\tan x} = \csc x$, (d) $\dfrac{1 + \cot^2 x}{\csc x} = \csc x$, (e) $\sin x \tan x + \cos x = \sec x$.</p>
-
+  <p>Contoh: Buktikan sin²θ(1 + cot²θ) = 1. LHS = sin²θ · csc²θ [Pythagoras] = sin²θ · (1/sin²θ) [Kebalikan] = 1 [sin θ ≠ 0] = RHS. Latihan: Buktikan (1) cos²θ(1 + tan²θ) = 1 dan (2) cot θ sec θ sin θ = 1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Seluruh latihan tidak memerlukan rumus jumlah sudut atau sudut ganda.</p>
-
+  <p>Tidak memindah suku melintasi '='.</p>
   <h4>Keterkaitan</h4>
-  <p>Menguji penguasaan penuh Bab 7 dalam format soal bertahap.</p>
-
+  <p>Pemanasan langsung untuk paket menengah pada 15.B.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyisipkan langkah memindahkan suku melintasi tanda '$=$' yang belum terbukti.</p>
+  <p>Mengabaikan pencatatan syarat sin θ ≠ 0 atau cos θ ≠ 0.</p>
   </details>
-
   <details>
-  <summary><h3>B. Paket verifikasi dua ruas dan bentuk sekawan</h3></summary>
-
-  <p><strong>Catatan:</strong> Melatih kemampuan menangani identitas simetris yang melibatkan pasangan sekawan $1 \pm \sin x$, $1 \pm \cos x$, dan $\sec x \pm 1$.</p>
+  <summary><h3>B. Paket verifikasi berbasis pecahan dan konjugat</h3></summary>
+  <p><strong>Catatan:</strong> Pembuktian identitas yang memerlukan perkalian sekawan atau penyamaan penyebut.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Melatih kemampuan menangani identitas simetris yang melibatkan pasangan sekawan $1 \pm \sin x$, $1 \pm \cos x$, dan $\sec x \pm 1$.</p>
-
+  <p>Pembaca mampu menyelesaikan verifikasi klasik berpenyebut 1 ± sin θ dan 1 ± cos θ.</p>
   <h4>Poin bahasan</h4>
-  <p>Menyajikan 4 soal verifikasi yang sangat cocok menggunakan metode dua ruas menuju bentuk perantara $M$ maupun pengalian sekawan [S2][S4].</p>
-
+  <ul>
+    <li>Buktikan cos θ/(1 − sin θ) = sec θ + tan θ.</li>
+    <li>Buktikan (1 − cos θ)/sin θ = sin θ/(1 + cos θ).</li>
+    <li>Penggunaan metode temu tengah bila diperlukan.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Target: temukan bentuk tengah $M$ murni dalam $\sin x$ dan $\cos x$, lalu susun ulang menjadi satu rantai lurus.</p>
-
+  <p>Mengalikan pembilang dan penyebut oleh konjugat membuka identitas Pythagoras yang segera memisahkan atau menyederhanakan pecahan. Sumber: (Abramson, 2021), Precalculus 2e (OpenStax, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah kerja: buat draf dua kolom terpisah untuk LHS dan RHS; pastikan keduanya berakhir pada bentuk aljabar identik.</p>
-
+  <p>1. Pilih ruas yang memuat penyebut binomial. 2. Kalikan atas-bawah dengan sekawannya. 3. Reduksi penyebut menjadi sin²θ atau cos²θ lalu pecah atau coret faktor.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh soal: buktikan $\dfrac{\csc x - 1}{\cot x} = \dfrac{\cot x}{\csc x + 1}$. Draf kiri: $\frac{(1 - \sin x)/\sin x}{\cos x/\sin x} = \frac{1 - \sin x}{\cos x}$. Draf kanan: $\frac{\cos x}{1 + \sin x} = \frac{\cos x(1 - \sin x)}{1 - \sin^2 x} = \frac{1 - \sin x}{\cos x}$. Sama di $M = \frac{1 - \sin x}{\cos x}$! Latihan: buktikan (a) $\dfrac{1}{1 - \cos x} + \dfrac{1}{1 + \cos x} = 2\csc^2 x$, (b) $\dfrac{\tan x + \sin x}{\tan x - \sin x} = \dfrac{\sec x + 1}{\sec x - 1}$, (c) $\dfrac{\sec x - \cos x}{\tan x} = \sin x$, (d) $\dfrac{\cot x - \tan x}{\cot x + \tan x} = \cos^2 x - \sin^2 x$.</p>
-
+  <p>Contoh: (1 − cos θ)/sin θ = [(1 − cos θ)(1 + cos θ)]/[sin θ(1 + cos θ)] = sin²θ/[sin θ(1 + cos θ)] = sin θ/(1 + cos θ). Latihan: Buktikan (1 + sin θ)/cos θ = cos θ/(1 − sin θ).</p>
   <h4>Batas Cakupan</h4>
-  <p>Sertakan pengecualian $\sin x = 0, \cos x = 0$, dan $\sin x = \pm 1$ pada contoh.</p>
-
+  <p>Tidak mengubah nilai dengan menguadratkan kedua ruas.</p>
   <h4>Keterkaitan</h4>
-  <p>Menguji integrasi Bab 6.B, Bab 8, dan Bab 9.</p>
-
+  <p>Mematangkan teknik konjugat Bab 6.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menganggap selesai padahal ruas kiri berakhir di $\frac{1 - \sin x}{\cos x}$ dan ruas kanan berakhir di $\frac{\cos x}{1 + \sin x}$ tanpa langkah penyamaan.</p>
+  <p>Mencoret faktor (1 + cos θ) sebelum memfaktorkan pembilang.</p>
   </details>
-
   <details>
-  <summary><h3>C. Paket verifikasi identitas kofungsi dan paritas</h3></summary>
-
-  <p><strong>Catatan:</strong> Menguji penggabungan transformasi sudut $(\pi/2 - x)$, $(-x)$, dan $(\pi - x)$ ke dalam bukti lengkap.</p>
+  <summary><h3>C. Paket verifikasi berbasis pemfaktoran dan ekspansi</h3></summary>
+  <p><strong>Catatan:</strong> Identitas yang melibatkan kuadrat binomial dan selisih pangkat empat.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menguji penggabungan transformasi sudut $(\pi/2 - x)$, $(-x)$, dan $(\pi - x)$ ke dalam bukti lengkap.</p>
-
+  <p>Pembaca mampu menjabarkan (sin θ ± cos θ)² serta memfaktorkan bentuk kuadratik.</p>
   <h4>Poin bahasan</h4>
-  <p>Menyajikan 4 soal yang menuntut ketelitian normalisasi sudut sebelum langkah aljabar utama [S1][S5].</p>
-
+  <ul>
+    <li>Buktikan (sin θ + cos θ)² = 1 + 2 sin θ cos θ.</li>
+    <li>Buktikan (sin θ + cos θ)² + (sin θ − cos θ)² = 2.</li>
+    <li>Buktikan sec⁴θ − tan⁴θ = sec²θ + tan²θ.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Langkah pertama wajib: ubah semua argumen menjadi $x$ menggunakan tabel Bab 12.B.</p>
-
+  <p>Mengombinasikan ekspansi binomial dengan identitas utama sin²θ + cos²θ = 1 langsung menyingkirkan suku kuadrat menjadi konstanta. Sumber: (Abramson, 2021), Algebra and Trigonometry 2e (OpenStax, Bab 9.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah kerja: tandai sudut bukan-$x$, konversi fungsi dan tanda secara akurat, lalu lanjutkan pembuktian satu ruas.</p>
-
+  <p>1. Jabarkan kuadrat binomial secara lengkap (jangan lupa suku tengah 2ab). 2. Kelompokkan sin²θ + cos²θ menjadi 1. 3. Sederhanakan suku tengah yang saling meniadakan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh soal: buktikan $\sin(\pi/2 - x)\tan(-x) = -\sin x$. Bukti: $(\cos x)(-\tan x) = -\cos x \cdot \frac{\sin x}{\cos x} = -\sin x$ ($\cos x \neq 0$). Latihan: buktikan (a) $\cos(-x)\csc(\pi/2 - x) = 1$, (b) $\dfrac{\tan(\pi - x)}{\cot(\pi/2 - x)} = -1$, (c) $\sin^2(\pi/2 - x) + \cos^2(\pi - x) = 2\cos^2 x$, (d) $\sec(\pi/2 - x)\sin(-x) = -1$.</p>
-
+  <p>Contoh: (sin θ + cos θ)² + (sin θ − cos θ)² = (1 + 2 sin θ cos θ) + (1 − 2 sin θ cos θ) = 2. Latihan: Buktikan (tan θ + cot θ)² = sec²θ + csc²θ.</p>
   <h4>Batas Cakupan</h4>
-  <p>Semua sudut berada pada kelipatan $\pi/2$ dan $\pi$; sudut campuran seperti $\pi/3 + x$ berada di Buku 11.</p>
-
+  <p>Tidak memakai rumus sudut ganda untuk 2 sin θ cos θ.</p>
   <h4>Keterkaitan</h4>
-  <p>Menguji penguasaan Bab 5 dan Bab 10.</p>
-
+  <p>Mengeksekusi penuh keterampilan aljabar Bab 6.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mengubah $\sin(\pi/2 - x)$ ke $\cos x$ namun lupa membalik tanda pada fungsi ganjil $\tan(-x)$.</p>
+  <p>Menulis (sin θ + cos θ)² = sin²θ + cos²θ = 1.</p>
   </details>
-
   <details>
-  <summary><h3>D. Soal memilah: identitas benar atau klaim palsu?</h3></summary>
-
-  <p><strong>Catatan:</strong> Melatih kewaspadaan kritis agar tidak menghabiskan waktu mencoba membuktikan pernyataan yang sebenarnya salah.</p>
+  <summary><h3>D. Paket verifikasi berargumen negatif dan komplemen</h3></summary>
+  <p><strong>Catatan:</strong> Menggabungkan identitas paritas, kofungsi, dan identitas dasar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Melatih kewaspadaan kritis agar tidak menghabiskan waktu mencoba membuktikan pernyataan yang sebenarnya salah.</p>
-
+  <p>Pembaca mampu membersihkan argumen (−θ) dan (π/2 − θ) sebelum menyelesaikan bukti.</p>
   <h4>Poin bahasan</h4>
-  <p>Menyajikan campuran 6 pernyataan: 3 identitas sahih (wajib dibuktikan) dan 3 klaim palsu (wajib ditolak dengan satu contoh tandingan) [S4][S6].</p>
-
+  <ul>
+    <li>Buktikan sin(−θ) cot(−θ) = cos θ.</li>
+    <li>Buktikan cos(π/2 − θ) sec(π/2 − θ) = tan θ.</li>
+    <li>Buktikan 1 + tan²(−θ) = sec²(−θ).</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Aturan keputusan: uji $x = \pi/6$ atau $\pi/3$ terlebih dahulu bila klaim terlihat mencurigakan.</p>
-
+  <p>Langkah penyeragaman argumen di awal pembuktian mencegah kesalahan tanda dan memungkinkan penggunaan langsung seluruh identitas standar. Sumber: (Lippman &amp; Rasmussen, 2017), Precalculus: An Investigation of Functions (OpenTextBookStore, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah kerja: (1) uji satu sudut istimewa bukan nol; (2) bila tidak sama, langsung tulis 'Bukan identitas' dan sajikan hitung kedua ruasnya; (3) bila sama, lanjutkan bukti aljabar umum.</p>
-
+  <p>1. Ubah argumen (−θ) memakai identitas genap-ganjil. 2. Ubah argumen (π/2 − θ) memakai identitas kofungsi. 3. Lanjutkan rantai bukti satu ruas hingga RHS.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uji $\tan^2 x + \cot^2 x = 2$. Pilih $x = \pi/6$: $(\frac{\sqrt{3}}{3})^2 + (\sqrt{3})^2 = \frac{1}{3} + 3 = \frac{10}{3} \neq 2$. Jadi **bukan identitas** (meski cocok di $x = \pi/4$!). Latihan: pilah dan tindak lanjuti: (a) $\sin x \sec x = \tan x$, (b) $\cos^2 x - \sin^2 x = 1$, (c) $\sec x + \csc x = \frac{1}{\cos x + \sin x}$, (d) $\csc^2 x - \cot^2 x = 1$, (e) $\tan(-x) = \tan x$, (f) $\frac{1 - \cos^2 x}{\sin x} = \sin x$.</p>
-
+  <p>Contoh: sin(−θ) cot(−θ) = (−sin θ)(−cot θ) = sin θ · (cos θ/sin θ) = cos θ (sin θ ≠ 0). Latihan: Buktikan tan(π/2 − θ) sin(−θ) = −cos θ.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pernyataan (b) adalah persamaan bersyarat yang benar hanya di $x = k\pi$; untuk menolaknya sebagai identitas cukup satu titik seperti $x = \pi/2$.</p>
-
+  <p>Tidak melibatkan argumen (α + β) umum.</p>
   <h4>Keterkaitan</h4>
-  <p>Menerapkan logika kritis Bab 1.A dan Bab 1.C dalam skenario nyata.</p>
-
+  <p>Menyatukan Bab 5 dan Bab 10 dalam latihan terpadu.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memilih $x = \pi/4$ sebagai satu-satunya uji untuk $\tan^2 x + \cot^2 x = 2$ lalu menyimpulkan secara keliru bahwa itu identitas.</p>
+  <p>Keliru mengganti cos(−θ) menjadi −cos θ.</p>
   </details>
-
   <details>
-  <summary><h3>E. Latihan verifikasi berderajat empat dan enam</h3></summary>
-
-  <p><strong>Catatan:</strong> Menguji daya tahan aljabar dan kreativitas pemfaktoran pada identitas pangkat genap tinggi.</p>
+  <summary><h3>E. Evaluasi perbandingan dua bukti berbeda untuk soal sama</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan efisiensi bukti langsung vs bukti konversi sin–cos.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menguji daya tahan aljabar dan kreativitas pemfaktoran pada identitas pangkat genap tinggi.</p>
-
+  <p>Pembaca mampu meninjau dan memilih rute pembuktian yang paling ringkas dan transparan.</p>
   <h4>Poin bahasan</h4>
-  <p>Menyajikan 3 soal penutup yang memadukan pemfaktoran selisih kuadrat, binomial, dan penambahan nol kreatif [S3][S5].</p>
-
+  <ul>
+    <li>Perbandingan panjang baris dan kejelasan alasan.</li>
+    <li>Audit syarat domain pada kedua rute.</li>
+    <li>Refleksi kapan memilih rute cadangan.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pola kunci: $\sec^4 x - \tan^4 x$, $\sin^4 x + \cos^4 x$, dan $\sin^6 x + \cos^6 x$.</p>
-
+  <p>Satu identitas dapat terbukti sah melalui beberapa rute aljabar berbeda; membandingkan rute membantu mempertajam intuisi strategi matematis. Sumber: (Abramson, 2021), Algebra and Trigonometry 2e (OpenStax, Bab 9.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah kerja: substitusi sementara $u = \sin^2 x, v = \cos^2 x$ (dengan $u + v = 1$) agar struktur aljabar mudah terlihat.</p>
-
+  <p>1. Tulis bukti pertama menggunakan konversi ke sin–cos. 2. Tulis bukti kedua menggunakan identitas Pythagoras langsung. 3. Bandingkan jumlah langkah dan potensi kesalahan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh soal: buktikan $\sin^4 x + 2\sin^2 x \cos^2 x + \cos^4 x = 1$. Bukti: faktorkan sebagai $(\sin^2 x + \cos^2 x)^2 = 1^2 = 1$. Latihan: buktikan (a) $\csc^4 x - \cot^4 x = 2\cot^2 x + 1$, (b) $\cos^4 x - \sin^4 x = 1 - 2\sin^2 x$, (c) $\tan^4 x + \tan^2 x = \sec^4 x - \sec^2 x$.</p>
-
+  <p>Contoh: Untuk (1 + tan²θ) cos²θ = 1, rute Pythagoras selesai dalam 2 baris (sec²θ cos²θ = 1), sedangkan rute sin–cos butuh 4 baris. Latihan: Selesaikan csc²θ − cot²θ − sin²θ = cos²θ melalui dua cara berbeda.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak mengubah hasil ke bentuk sudut rangkap $\cos(2x)$ karena itu milik Buku 12.</p>
-
+  <p>Tidak mengklaim hanya satu cara yang benar.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup latihan murni pembuktian sebelum melangkah ke soal cerita dan aplikasi di Bab 16&ndash;17.</p>
-
+  <p>Menutup latihan formal sebelum aplikasi soal cerita pada Bab 16.</p>
   <h4>Kesalahan umum</h4>
-  <p>Langsung mengubah seluruh pangkat empat ke dalam $\sin x$ dan $\cos x$ tanpa mengenali faktor selisih kuadrat terlebih dahulu.</p>
+  <p>Menilai bukti yang lebih panjang otomatis lebih benar.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 16: Soal Cerita Pembuktian Klaim Geometris dan Fisika Dasar</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini memperlihatkan bagaimana identitas fundamental digunakan untuk membuktikan klaim hubungan rumus dalam geometri bidang, kemiringan, dan fisika dasar tanpa bergantung pada angka tertentu [S1][S2][S5].</p>
-
+<summary><h2>Bab 16: Soal Cerita dan Pembuktian Klaim Matematis</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengaplikasikan identitas fundamental untuk menguji klaim rumus dalam fisika dasar, geometri, dan teknik tanpa masuk ke perhitungan persamaan lanjut.</p>
   <details>
-  <summary><h3>A. Membuktikan konsistensi rumus proyeksi dan kemiringan</h3></summary>
-
-  <p><strong>Catatan:</strong> Menunjukkan bahwa dua rumus perhitungan tinggi atau kemiringan yang ditulis dengan fungsi berbeda sebenarnya identik secara matematis.</p>
+  <summary><h3>A. Memverifikasi klaim ekuivalensi rumus bidang miring dan vektor</h3></summary>
+  <p><strong>Catatan:</strong> Menguji apakah dua formula komponen gaya menghasilkan nilai yang sama.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menunjukkan bahwa dua rumus perhitungan tinggi atau kemiringan yang ditulis dengan fungsi berbeda sebenarnya identik secara matematis.</p>
-
+  <p>Pembaca mampu membuktikan kesetaraan dua penulisan rumus trigonometri terapan.</p>
   <h4>Poin bahasan</h4>
-  <p>Membandingkan rumus tinggi menara $h_1 = r\sin\theta$ dan $h_2 = d\tan\theta$ dengan hubungan jarak mendatar $d = r\cos\theta$ melalui identitas hasil bagi [S1][S2].</p>
-
+  <ul>
+    <li>Jumlah kuadrat komponen gaya (F cos θ)² + (F sin θ)² = F².</li>
+    <li>Rasio gaya gesek statis μ_s = tan θ saat tepat akan bergerak.</li>
+    <li>Keabsahan rumus untuk sudut lancip 0 kurang dari θ kurang dari π/2.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Hubungan geometris: $d = r\cos\theta$, $h = r\sin\theta$, sehingga $h/d = \tan\theta$.</p>
-
+  <p>Identitas Pythagoras menjamin bahwa besar resultan komponen ortogonal vektor (F cos θ, F sin θ) selalu tepat sama dengan F untuk sebarang sudut arah θ. Sumber: (Abramson, 2021), Precalculus 2e (OpenStax, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pembuktian klaim: (1) definisikan besaran fisik konstan dan sudut $\theta \in (0, \pi/2)$; (2) substitusi satu rumus ke rumus lain; (3) terapkan identitas dasar sampai keduanya bertemu persis.</p>
-
+  <p>1. Tuliskan kedua klaim rumus dari deskripsi soal. 2. Isolasi bentuk trigonometri murni. 3. Verifikasi kesetaraan memakai identitas Pythagoras atau hasil bagi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: seorang surveyor memakai $h = \dfrac{d}{\cot\theta}$ sementara surveyor kedua memakai $h = d\tan\theta$. Keduanya menghasilkan nilai identik untuk $\theta \in (0, \pi/2)$ karena $1/\cot\theta = \tan\theta$ (identitas kebalikan). Latihan: buktikan bahwa rumus panjang tali miring $L_1 = H\csc\theta$ dan $L_2 = \sqrt{H^2 + (H\cot\theta)^2}$ identik untuk $\theta \in (0, \pi/2)$.</p>
-
+  <p>Contoh: (F cos θ)² + (F sin θ)² = F²(cos²θ + sin²θ) = F². Latihan: Seorang teknisi menulis rumus tinggi h = d sin θ / cos θ sementara rekannya menulis h = d tan θ; buktikan keduanya setara pada 0 kurang dari θ kurang dari π/2.</p>
   <h4>Batas Cakupan</h4>
-  <p>Membatasi sudut pada kuadran I sesuai konteks panjang fisik positif.</p>
-
+  <p>Tidak membahas dinamika benda tegar penuh yang menjadi materi fisika.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan geometri terapan Buku 07 Bab 18 dengan pembuktian identitas Buku 10.</p>
-
+  <p>Menunjukkan nilai guna nyata identitas pada sains dan rekayasa.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menguji dua atau tiga angka sudut lalu langsung mengklaim kedua rumus surveyor pasti selalu identik.</p>
+  <p>Menyatakan dua rumus berbeda tanpa menguji penyederhanaan hasil bagi.</p>
   </details>
-
   <details>
-  <summary><h3>B. Membuktikan kesetaraan dua rumus luas dan keliling segitiga</h3></summary>
-
-  <p><strong>Catatan:</strong> Menggunakan identitas hasil bagi dan Pythagoras untuk membuktikan bahwa beberapa variasi rumus luas segitiga siku-siku ekuivalen.</p>
+  <summary><h3>B. Menyederhanakan ekspresi rasio sudut pada pengukuran lapangan</h3></summary>
+  <p><strong>Catatan:</strong> Mereduksi ekspresi sudut elevasi bertingkat menjadi bentuk yang mudah dihitung.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menggunakan identitas hasil bagi dan Pythagoras untuk membuktikan bahwa beberapa variasi rumus luas segitiga siku-siku ekuivalen.</p>
-
+  <p>Pembaca mampu menyederhanakan rumus survei yang memuat sec, tan, dan cot.</p>
   <h4>Poin bahasan</h4>
-  <p>Menurunkan kesetaraan $L = \frac{1}{2}a^2\tan\theta = \frac{1}{2}b^2\cot\theta = \frac{1}{2}c^2\sin\theta\cos\theta$ dari sisi alas $a = c\cos\theta$ dan tinggi $b = c\sin\theta$ [S2][S5].</p>
-
+  <ul>
+    <li>Konversi bentuk d(sec²θ − tan²θ) atau d·tan θ·cot θ.</li>
+    <li>Pengurangan jumlah operasi tombol kalkulator.</li>
+    <li>Pengurangan galat pembulatan akibat penyederhanaan awal.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Tiga rumus luas ekuivalen pada segitiga siku-siku (hipotenusa $c$, sudut lancip $\theta$): $\frac{1}{2}a^2\tan\theta$, $\frac{1}{2}b^2\cot\theta$, dan $\frac{1}{2}c^2\sin\theta\cos\theta$.</p>
-
+  <p>Menyederhanakan rumus trigonometri secara aljabar sebelum substitusi angka mengurangi risiko kesalahan pembulatan berulang. Sumber: (Lippman &amp; Rasmussen, 2017), Precalculus: An Investigation of Functions (OpenTextBookStore, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah bukti: substitusi $a = c\cos\theta$ dan $b = c\sin\theta$ ke masing-masing rumus lalu sederhanakan memakai $\tan\theta = \sin\theta/\cos\theta$ dan $\cot\theta = \cos\theta/\sin\theta$.</p>
-
+  <p>1. Terapkan identitas fundamental pada rumus yang diberikan. 2. Pastikan variabel sudut dan satuan tetap konsisten. 3. Baru masukkan nilai numerik sudut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: $\frac{1}{2}a^2\tan\theta = \frac{1}{2}(c^2\cos^2\theta)\frac{\sin\theta}{\cos\theta} = \frac{1}{2}c^2\sin\theta\cos\theta$. Uji segitiga $3$-$4$-$5$ ($a=4, b=3, c=5, \sin\theta=3/5, \cos\theta=4/5$): ketiga rumus memberi tepat $L = 6$. Latihan: buktikan kesetaraan rumus keliling $K = c(1 + \sin\theta + \cos\theta) = a(\sec\theta + \tan\theta + 1)$.</p>
-
+  <p>Contoh: Rumus jarak L = 50(1 + tan²θ) cos²θ dapat langsung disederhanakan menjadi L = 50 sec²θ cos²θ = 50 m tanpa perlu menghitung θ. Latihan: Sederhanakan rumus P = 120(sin θ + cos θ)² − 240 sin θ cos θ.</p>
   <h4>Batas Cakupan</h4>
-  <p>Khusus untuk segitiga siku-siku; aturan sinus dan kosinus untuk segitiga sembarang berada di Rumpun 04.</p>
-
+  <p>Tidak melakukan analisis ketidakpastian instrumen survei.</p>
   <h4>Keterkaitan</h4>
-  <p>Memperlihatkan kegunaan identitas untuk mengonfirmasi konsistensi rumus rekayasa.</p>
-
+  <p>Menghubungkan teori Buku 10 dengan keterampilan hitung praktis.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menganggap $\frac{1}{2}c^2\sin\theta\cos\theta$ memerlukan sudut ganda padahal cukup dibiarkan dalam bentuk hasil kali.</p>
+  <p>Memasukkan angka pendekatan desimal sejak langkah pertama sehingga memunculkan galat.</p>
   </details>
-
   <details>
-  <summary><h3>C. Klaim energi dan komponen vektor pada bidang miring</h3></summary>
-
-  <p><strong>Catatan:</strong> Membuktikan bahwa jumlah kuadrat komponen normal dan komponen sejajar gaya berat pada bidang miring selalu sama dengan kuadrat gaya berat total.</p>
+  <summary><h3>C. Membongkar klaim keliru dalam laporan atau solusi rekan</h3></summary>
+  <p><strong>Catatan:</strong> Menganalisis argumen tertulis yang mengandung identitas palsu menggunakan contoh penyangkal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Membuktikan bahwa jumlah kuadrat komponen normal dan komponen sejajar gaya berat pada bidang miring selalu sama dengan kuadrat gaya berat total.</p>
-
+  <p>Pembaca mampu menyusun sanggahan logis yang tegas dan berbasis bukti angka.</p>
   <h4>Poin bahasan</h4>
-  <p>Menggunakan $\sin^2\theta + \cos^2\theta = 1$ untuk menunjukkan $(mg\sin\theta)^2 + (mg\cos\theta)^2 = (mg)^2$ tanpa bergantung pada sudut kemiringan $\theta$ [S1][S5].</p>
-
+  <ul>
+    <li>Memeriksa klaim 'percepatan total sama dengan sin θ + cos θ'.</li>
+    <li>Menentukan sudut uji sederhana seperti θ = π/4 atau θ = π/6.</li>
+    <li>Menulis perbaikan rumus yang benar.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Komponen gaya: $W_{\parallel} = W\sin\theta$, $W_{\perp} = W\cos\theta$. Invarian: $W_{\parallel}^2 + W_{\perp}^2 = W^2$.</p>
-
+  <p>Satu sudut penyangkal pada domain fisis yang sah sudah cukup untuk menggugurkan klaim ekuivalensi rumus dalam laporan teknis. Sumber: (Abramson, 2021), Algebra and Trigonometry 2e (OpenStax, Bab 9.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pembuktian: (1) kuadratkan kedua komponen; (2) tarik faktor sekutu $W^2$; (3) terapkan $\sin^2\theta + \cos^2\theta = 1$; (4) tarik kesimpulan independensi terhadap sudut $\theta$.</p>
-
+  <p>1. Baca klaim kesetaraan dua rumus. 2. Uji dengan sudut realistis di domain masalah (misal 30° atau 45°). 3. Tunjukkan selisih kedua nilai dan sarankan bentuk yang benar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: untuk balok $W = 50\text{ N}$ pada bidang miring $\theta = 30^\circ$, $W_{\parallel} = 25\text{ N}$ dan $W_{\perp} = 25\sqrt{3}\text{ N}$. Jumlah kuadrat: $625 + 1875 = 2500 = 50^2$. Pada $\theta = 60^\circ$, hasilnya tetap $2500$. Latihan: buktikan bahwa rasio gaya sejajar terhadap gaya normal hanya bergantung pada $\tan\theta$ dan bebas dari massa $m$.</p>
-
+  <p>Contoh: Klaim 1/(sin θ + cos θ) = csc θ + sec θ disangkal dengan θ = π/4: LHS = 1/√2 ≈ 0,707, RHS = 2√2 ≈ 2,828. Latihan: Sanggah klaim seorang mahasiswa bahwa sin θ cos θ = 1 pada sudut lancip.</p>
   <h4>Batas Cakupan</h4>
-  <p>Hanya memanfaatkan aljabar vektor komponen ortogonal; dinamika gesekan lanjutan dibahas pada Bidang 03 (Fisika).</p>
-
+  <p>Tidak menyalahkan kesalahan tanpa menyertakan angka pembanding.</p>
   <h4>Keterkaitan</h4>
-  <p>Memberikan contoh fisik paling konkret mengapa identitas Pythagoras melambangkan kekekalan magnitudo.</p>
-
+  <p>Mengasah daya kritis terhadap rumus yang ditemui di literatur.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menjumlahkan langsung $W\sin\theta + W\cos\theta$ dan menyamakannya dengan $W$.</p>
+  <p>Menyatakan klaim salah hanya secara lisan tanpa perhitungan penyangkal.</p>
   </details>
-
   <details>
-  <summary><h3>D. Membantah klaim penyederhanaan keliru dalam laporan teknis</h3></summary>
-
-  <p><strong>Catatan:</strong> Melatih posisi sebagai pemeriksa yang menguji dan menyanggah rumus pintas yang keliru memakai contoh tandingan numerik.</p>
+  <summary><h3>D. Identitas bantu pada pembuktian sifat segitiga siku-siku</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan hubungan antar-rasio sudut lancip α dan β dengan α + β = 90°.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Melatih posisi sebagai pemeriksa yang menguji dan menyanggah rumus pintas yang keliru memakai contoh tandingan numerik.</p>
-
+  <p>Pembaca mampu memanfaatkan identitas kofungsi dan Pythagoras pada soal geometri.</p>
   <h4>Poin bahasan</h4>
-  <p>Menunjukkan kasus klaim palsu seperti mengira faktor daya total $\sqrt{\cos^2\phi + \sin^2\phi} = \cos\phi + \sin\phi$ yang melebihi $100\%$ [S4][S6].</p>
-
+  <ul>
+    <li>Hubungan sin α = cos β dan tan α · tan β = 1.</li>
+    <li>Pembuktian cos²α + cos²β = 1.</li>
+    <li>Keterkaitan langsung dengan segitiga siku-siku.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengecekan batas fisik: untuk setiap $\phi \in (0, \pi/2)$, $\cos\phi + \sin\phi \gt 1$ (misal di $\phi = \pi/4$ bernilai $\sqrt{2} \approx 1{,}414$).</p>
-
+  <p>Karena dua sudut lancip segitiga siku-siku saling berkomplemen (β = 90° − α), seluruh identitas kofungsi langsung menjadi sifat geometri segitiga tersebut. Sumber: (Abramson, 2021), Precalculus 2e (OpenStax, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah bantahan: (1) pilih satu sudut operasi wajar seperti $\phi = 45^\circ$ atau $30^\circ$; (2) hitung rumus asli vs rumus klaim; (3) tunjukkan kontradiksi angkanya beserta alasan matematisnya.</p>
-
+  <p>1. Substitusi β = 90° − α. 2. Terapkan identitas kofungsi untuk menyeragamkan argumen ke α. 3. Selesaikan bukti dengan identitas Pythagoras atau kebalikan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: jika seorang analis mengganti faktor koreksi $\sqrt{1 - \cos^2\phi}$ dengan $1 - \cos\phi$ pada $\phi = 60^\circ$: nilai benar $\sin(60^\circ) = \sqrt{3}/2 \approx 0{,}866$, sedangkan rumus pintas memberi $1 - 0{,}5 = 0{,}500$ (galat $-42{,}3\%$!). Latihan: bantah klaim bahwa $\sec\theta - \tan\theta = 1 - \sin\theta$ dengan memilih satu sudut uji yang jelas.</p>
-
+  <p>Contoh: Pada segitiga siku-siku dengan sudut lancip α dan β, tan α tan β = tan α tan(90° − α) = tan α cot α = 1. Latihan: Buktikan sin²α + sin²β = 1 untuk segitiga siku-siku.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak masuk ke teori rangkaian listrik arus bolak-balik; fokus pada pembuktian/bantahan rumus trigonometri.</p>
-
+  <p>Tidak membahas Hukum Sinus dan Kosinus segitiga sembarang (Buku 16–17).</p>
   <h4>Keterkaitan</h4>
-  <p>Mengubah teknik contoh tandingan Bab 1.C menjadi keterampilan audit dokumen teknis.</p>
-
+  <p>Menghubungkan geometri dasar dengan identitas kofungsi Bab 10.</p>
   <h4>Kesalahan umum</h4>
-  <p>Memakai sudut ekstrem $0^\circ$ yang membuat kedua rumus kebetulan sama ($0 = 0$) sehingga galat lolos.</p>
+  <p>Menggunakan rumus ini pada segitiga tumpul atau sembarang.</p>
   </details>
-
   <details>
-  <summary><h3>E. Menyederhanakan rumus jarak tempuh berparameter sudut</h3></summary>
-
-  <p><strong>Catatan:</strong> Merampingkan formula teknis yang memuat banyak rasio resiprokal menjadi satu fungsi tunggal sebelum evaluasi angka.</p>
+  <summary><h3>E. Menyusun argumen verifikasi ringkas untuk pembaca non-teknis</h3></summary>
+  <p><strong>Catatan:</strong> Menerjemahkan langkah aljabar menjadi penjelasan naratif yang jernih.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Merampingkan formula teknis yang memuat banyak rasio resiprokal menjadi satu fungsi tunggal sebelum evaluasi angka.</p>
-
+  <p>Pembaca mampu menjelaskan alasan ekuivalensi dua rumus secara ringkas dan akurat.</p>
   <h4>Poin bahasan</h4>
-  <p>Memperlihatkan bagaimana penyederhanaan analitik mengurangi operasi pembagian dan memperkecil kesalahan pembulatan numerik [S3][S4].</p>
-
+  <ul>
+    <li>Menyebutkan identitas yang dipakai secara lugas.</li>
+    <li>Menyertakan satu contoh numerik pendukung.</li>
+    <li>Menyatakan batas domain berlakunya rumus.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Contoh rumus: $d(\theta) = L\left(\dfrac{1 + \tan^2\theta}{\sec\theta}\right)$ direduksi menjadi $L\sec\theta$ untuk $\theta \in (0, \pi/2)$.</p>
-
+  <p>Penjelasan praktis yang baik selalu memadukan bukti simbolik singkat, contoh numerik konkret, dan pernyataan batas berlaku. Sumber: (Lippman &amp; Rasmussen, 2017), Precalculus: An Investigation of Functions (OpenTextBookStore, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah kerja: (1) sederhanakan faktor trigonometri menggunakan identitas dasar; (2) nyatakan syarat sudut; (3) bandingkan jumlah operasi aritmetika sebelum dan sesudah penyederhanaan.</p>
-
+  <p>1. Ringkas tujuan perbandingan dua rumus. 2. Tampilkan 2–3 baris penyederhanaan inti. 3. Tambahkan satu uji angka (misal θ = 30°) dan syarat sudut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: rumus awal $L\frac{1+\tan^2\theta}{\sec\theta}$ membutuhkan 5 operasi ($\tan$, kuadrat, tambah 1, $\sec$, bagi). Dengan identitas $1 + \tan^2\theta = \sec^2\theta$, rumus turun menjadi $L\sec\theta$ (hanya 2 operasi). Pada $\theta = 60^\circ, L = 10$, keduanya memberi tepat $20$. Latihan: sederhanakan rumus waktu tempuh $t(\theta) = \dfrac{H}{v}\left(\csc\theta - \cot\theta\cos\theta\right)$ menjadi satu suku tunggal.</p>
-
+  <p>Contoh: Karena tan θ = sin θ / cos θ, menulis tinggi sebagai d tan θ selalu setara dengan d sin θ / cos θ selama sudut di bawah 90°. Latihan: Buat penjelasan singkat 3 kalimat bahwa (1 − cos²θ) selalu sama dengan sin²θ.</p>
   <h4>Batas Cakupan</h4>
-  <p>Pembahasan turunan untuk mencari sudut minimum berada di mata kuliah Kalkulus.</p>
-
+  <p>Tidak mengorbankan ketelitian matematis demi penyederhanaan bahasa.</p>
   <h4>Keterkaitan</h4>
-  <p>Menunjukkan manfaat komputasi langsung dari keterampilan Bab 6 dan Bab 9.</p>
-
+  <p>Menutup bab aplikasi sebelum pembahasan taksiran numerik di Bab 17.</p>
   <h4>Kesalahan umum</h4>
-  <p>Langsung memasukkan angka desimal ke rumus mentah yang belum disederhanakan sehingga terjadi penumpukan pembulatan.</p>
+  <p>Menjelaskan secara kabur tanpa menyertakan contoh angka atau syarat domain.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 17: Menaksir Kesetaraan Bentuk Secara Numerik dan Grafik</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini melatih cara memanfaatkan tabel nilai numerik serta tumpang-tindih grafik sebagai uji kewajaran awal (*sanity check*) sebelum dan sesudah pembuktian simbolik dilakukan [S1][S4][S6].</p>
-
+<summary><h2>Bab 17: Menaksir Kesetaraan Bentuk dan Pengujian Numerik Terkendali</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengajarkan cara menggunakan perhitungan desimal terukur dan sudut uji strategis untuk menyaring dugaan identitas sebelum melakukan pembuktian simbolik.</p>
   <details>
-  <summary><h3>A. Uji tabel tiga sudut acak di kuadran berbeda</h3></summary>
-
-  <p><strong>Catatan:</strong> Menyusun protokol pengujian numerik cepat pada tiga sudut tidak istimewa dan lintas kuadran guna menghindari kebetulan titik tunggal.</p>
+  <summary><h3>A. Pemilihan sudut uji strategis yang bebas kebetulan</h3></summary>
+  <p><strong>Catatan:</strong> Menghindari sudut terlalu sederhana (seperti 0 atau π/2) yang sering memberi positif palsu.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menyusun protokol pengujian numerik cepat pada tiga sudut tidak istimewa dan lintas kuadran guna menghindari kebetulan titik tunggal.</p>
-
+  <p>Pembaca mampu memilih nilai sudut asimetris (seperti θ = 0,7 rad atau θ = π/6) untuk uji saring.</p>
   <h4>Poin bahasan</h4>
-  <p>Memilih sudut uji seperti $x = 0{,}5;\; 2{,}1;\; 4{,}0$ rad (kuadran I, II, III) untuk membandingkan nilai ruas kiri dan ruas kanan hingga empat desimal [S4][S6].</p>
-
+  <ul>
+    <li>Kelemahan θ = 0 (sin 0 = 0 menyamarkan kesalahan faktor).</li>
+    <li>Kelemahan θ = π/4 (sin = cos sehingga pertukaran tidak terdeteksi).</li>
+    <li>Keunggulan θ = π/6 atau nilai sembarang dalam radian.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kriteria konsistensi numerik: $|f(x_i) - g(x_i)| \lt 10^{-4}$ pada seluruh titik uji di dalam domain.</p>
-
+  <p>Sudut uji yang terlalu simetris seperti 0 atau π/4 berisiko menyembunyikan kekeliruan pertukaran fungsi sin dan cos sehingga menghasilkan kecocokan palsu. Sumber: (Lippman &amp; Rasmussen, 2017), Precalculus: An Investigation of Functions (OpenTextBookStore, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah kerja: (1) pastikan kalkulator/skrip dalam mode radian; (2) hindari sudut $0, \pi/4, \pi/2, \pi$; (3) evaluasi $f(x_i)$ dan $g(x_i)$ secara terpisah lalu catat selisih mutlaknya.</p>
-
+  <p>1. Hindari memilih hanya θ = 0, π/4, atau π/2. 2. Gunakan θ = π/6 (nilai sin = 1/2 dan cos = √3/2 berbeda jelas) serta satu sudut di Kuadran II. 3. Pastikan kedua ruas terdefinisi di titik uji.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: uji apakah $\sqrt{1 - \cos^2 x}$ setara dengan $\sin x$. Pada $x = 0{,}5$ rad (kuadran I): keduanya $+0{,}4794$. Pada $x = 4{,}0$ rad (kuadran III): $\sqrt{1 - \cos^2(4)} \approx +0{,}7568$, sedangkan $\sin(4) \approx -0{,}7568$ (selisih $1{,}5136$!). Kuadran III langsung membongkar kesalahan hilangnya tanda mutlak! Latihan: jalankan uji tiga sudut untuk memeriksa klaim $\dfrac{1}{\sec x - \tan x} = \sec x + \tan x$.</p>
-
+  <p>Contoh: Klaim palsu sin θ = cos θ tampak benar di θ = π/4 (keduanya 0,7071), namun langsung gugur di θ = π/6 (0,5000 ≠ 0,8660). Latihan: Pilih satu sudut uji yang langsung menggugurkan klaim tan θ = cot θ.</p>
   <h4>Batas Cakupan</h4>
-  <p>Uji tiga sudut tetap bukan bukti matematis formal; ia berfungsi sebagai alat deteksi awal yang sangat kuat.</p>
-
+  <p>Tidak menjadikan uji saring sebagai bukti mutlak.</p>
   <h4>Keterkaitan</h4>
-  <p>Mengembangkan uji contoh tandingan tunggal (Bab 1.C) menjadi protokol kuadran lengkap.</p>
-
+  <p>Menajamkan keterampilan uji awal dari Bab 1.</p>
   <h4>Kesalahan umum</h4>
-  <p>Hanya memilih sudut kuadran I sehingga gagal mendeteksi kesalahan tanda di kuadran II, III, atau IV.</p>
+  <p>Hanya menguji θ = 0 dan menyimpulkan identitas benar.</p>
   </details>
-
   <details>
-  <summary><h3>B. Overlay grafik dua ruas untuk mendeteksi ketidaksetaraan</h3></summary>
-
-  <p><strong>Catatan:</strong> Menggunakan perangkat grafik (Desmos/GeoGebra/Python) untuk memplot ruas kiri dan ruas kanan secara bersamaan dan memeriksa apakah keduanya berimpit sempurna.</p>
+  <summary><h3>B. Toleransi pembulatan desimal saat membandingkan dua ruas</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan selisih akibat pembulatan kalkulator dari perbedaan matematis sejati.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menggunakan perangkat grafik (Desmos/GeoGebra/Python) untuk memplot ruas kiri dan ruas kanan secara bersamaan dan memeriksa apakah keduanya berimpit sempurna.</p>
-
+  <p>Pembaca mampu menetapkan batas toleransi (misal 10⁻⁴) saat mengevaluasi secara numerik.</p>
   <h4>Poin bahasan</h4>
-  <p>Menjelaskan bahwa bila ada selisih kecil yang terlihat sebagai dua kurva terpisah, klaim pasti bukan identitas; namun bila berimpit sempurna tetap wajib dibuktikan aljabar [S1][S4].</p>
-
+  <ul>
+    <li>Pengaruh pembulatan 4 angka desimal terhadap pecahan.</li>
+    <li>Contoh selisih 0,0001 yang wajar vs selisih 0,05 yang bermakna.</li>
+    <li>Penggunaan modus angka penuh (unrounded) pada kalkulator.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Metode selisih: plot $h(x) = f(x) - g(x)$. Untuk identitas sahih, grafik $h(x)$ berupa garis mendatar $y = 0$ (berlubang di titik pengecualian domain).</p>
-
+  <p>Saat membandingkan evaluasi numerik dengan nilai eksak yang dibulatkan, periksa seluruh rantai sampai minimal empat angka di belakang koma agar perbedaan kecil tidak terlewat. Sumber: (Abramson, 2021), Precalculus 2e (OpenStax, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah overlay: (1) plot $y_1 = \text{LHS}$ dengan garis tebal dan $y_2 = \text{RHS}$ dengan garis putus-putus warna kontras; (2) atau plot $y_3 = \text{LHS} - \text{RHS}$ dan perbesar skala $y$ ke $[-0{,}1, 0{,}1]$.</p>
-
+  <p>1. Hitung kedua ruas dengan ketelitian minimal 4–6 desimal. 2. Bandingkan selisih mutlak |LHS − RHS|. 3. Bila selisih lebih besar dari 10⁻³, curigai klaim bukan identitas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: memplot $y = \tan x \cot x - 1$ menghasilkan garis datar tepat di $y = 0$ dengan lubang tak terdefinisi di setiap kelipatan $\pi/2$. Sebaliknya, memplot $y = \sin(2x) - 2\sin x$ langsung menampilkan gelombang berosilasi hingga $\pm 3{,}5$, membuktikan bukan identitas. Latihan: prediksi tampilan grafik selisih $h(x) = \sec^2 x - \tan^2 x - 1$ beserta lubang domainnya.</p>
-
+  <p>Contoh: Pada θ = 0,5 rad, sin²(0,5) + cos²(0,5) = 0,229849 + 0,770151 = 1,000000; pembulatan kasar 0,23 + 0,77 = 1,00 dapat menyembunyikan galat kecil di tempat lain. Latihan: Evaluasi LHS dan RHS dari (1 − cos θ)/sin θ = sin θ/(1 + cos θ) pada θ = 0,8 rad dengan 4 desimal.</p>
   <h4>Batas Cakupan</h4>
-  <p>Kesalahan pembulatan perangkat lunak dapat menampilkan derau mikro ($\sim 10^{-15}$) di sekitar $y = 0$; itu bukan kegagalan identitas.</p>
-
+  <p>Tidak membahas analisis galat floating-point IEEE 754 secara mendalam.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan keterampilan membaca grafik Buku 06&ndash;07 dengan verifikasi identitas Buku 10.</p>
-
+  <p>Menghubungkan komputasi sederhana dengan ketelitian simbol Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mempercayai plot beresolusi rendah pada jendela besar sebagai bukti sahih padahal ada selisih $0{,}01$ yang tak tampak.</p>
+  <p>Menyatakan 0,50 dan 0,52 sama karena keduanya dekat dengan 0,5.</p>
   </details>
-
   <details>
-  <summary><h3>C. Mengenali identitas hampir sama yang menipu secara visual</h3></summary>
-
-  <p><strong>Catatan:</strong> Menganalisis pasangan ekspresi yang nilainya berdekatan untuk sudut kecil ($x \approx 0$), namun sebenarnya bukan identitas.</p>
+  <summary><h3>C. Uji tanda di empat kuadran sekaligus</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan tidak ada perbedaan tanda tersembunyi antara ekspresi awal dan hasil penyederhanaan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menganalisis pasangan ekspresi yang nilainya berdekatan untuk sudut kecil ($x \approx 0$), namun sebenarnya bukan identitas.</p>
-
+  <p>Pembaca mampu mengambil satu sudut sampel dari tiap kuadran I–IV.</p>
   <h4>Poin bahasan</h4>
-  <p>Membandingkan $\tan x$ vs $\sin x$ (sama-sama $\approx x$ di dekat $0$) dan $1 - \cos x$ vs $\frac{1}{2}x^2$ agar pembaca tidak tertipu kesamaan lokal [S5][S6].</p>
-
+  <ul>
+    <li>Pemeriksaan khusus bentuk yang memuat √(...) atau fungsi ganjil.</li>
+    <li>Contoh kegagalan di Kuadran III–IV akibat melupakan nilai mutlak.</li>
+    <li>Tabel cek tanda sederhana.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Contoh selisih sudut kecil: pada $x = 0{,}1$ rad, $\sin(0{,}1) \approx 0{,}0998$ dan $\tan(0{,}1) \approx 0{,}1003$ (selisih hanya $0{,}0005$!). Pada $x = 1{,}0$ rad, $\sin(1) \approx 0{,}8415$ sedangkan $\tan(1) \approx 1{,}5574$.</p>
-
+  <p>Identitas palsu yang melibatkan penarikan akar sering bernilai benar di Kuadran I namun berlawanan tanda di Kuadran II, III, atau IV. Sumber: (Abramson, 2021), Algebra and Trigonometry 2e (OpenStax, Bab 9.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah antisipasi: selalu masukkan minimal satu sudut besar (misal $x \in [1{,}0, 2{,}5]$ rad) saat melakukan uji numerik.</p>
-
+  <p>1. Siapkan 4 sudut wakil: π/6 (KI), 5π/6 (KII), 7π/6 (KIII), 11π/6 (KIV). 2. Cek tanda positif/negatif kedua ruas pada keempat kuadran. 3. Jika satu kuadran berbeda tanda, klaim bukan identitas global.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: membandingkan $\sin x$ dan $\tan x$ hanya pada jendela $[-0{,}2, 0{,}2]$ membuatnya tampak identik. Memperlebar jendela ke $[-1{,}4, 1{,}4]$ langsung menampakkan perbedaan mencolok. Latihan: uji numerik $\cos x$ vs $1 - x^2/2$ pada $x = 0{,}1$ dan $x = 1{,}2$ rad.</p>
-
+  <p>Contoh: Klaim sin θ = √(1 − cos²θ) cocok di KI dan KII, tetapi gagal di KIII (sin(7π/6) = −1/2 ≠ +1/2). Latihan: Uji kesetaraan √(1 + tan²θ) dan sec θ di keempat kuadran.</p>
   <h4>Batas Cakupan</h4>
-  <p>Aproksimasi Taylor/Maclaurin berada di ranah Kalkulus; di sini cukup ditunjukkan sebagai peringatan terhadap kesamaan lokal.</p>
-
+  <p>Tidak mengulang pengenalan dasar kuadran dari Buku 04.</p>
   <h4>Keterkaitan</h4>
-  <p>Melindungi pembaca dari kesimpulan prematur saat menggunakan kalkulator pada sudut kecil.</p>
-
+  <p>Menyempurnakan pembahasan kesalahan nilai mutlak pada Bab 13.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menarik kesimpulan dua fungsi identik hanya karena plot di $[-0{,}5, 0{,}5]$ tampak berimpit.</p>
+  <p>Berhenti menguji setelah Kuadran I terlihat cocok.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menaksir galat pembulatan kalkulator dalam verifikasi numerik</h3></summary>
-
-  <p><strong>Catatan:</strong> Membedakan selisih nyata akibat identitas salah dari derau *floating-point* bernilai sangat kecil ($10^{-16}$ hingga $10^{-14}$).</p>
+  <summary><h3>D. Memanfaatkan tabel nilai cepat untuk mendeteksi bentuk setara</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun tabel evaluasi 3 titik guna mencocokkan bentuk misterius dengan kandidat fungsi dasar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Membedakan selisih nyata akibat identitas salah dari derau *floating-point* bernilai sangat kecil ($10^{-16}$ hingga $10^{-14}$).</p>
-
+  <p>Pembaca mampu memperkirakan hasil penyederhanaan sebelum melakukan manipulasi panjang.</p>
   <h4>Poin bahasan</h4>
-  <p>Menunjukkan mengapa evaluasi $\sin^2(1{,}2) + \cos^2(1{,}2) - 1$ di komputer bisa bernilai `1.11e-16` namun tetap merupakan identitas sejati [S4][S6].</p>
-
+  <ul>
+    <li>Pengujian 3 nilai θ pada ekspresi yang belum disederhanakan.</li>
+    <li>Pencocokan pola dengan sin, cos, tan, sec, csc, cot.</li>
+    <li>Pembuktian aljabar sebagai langkah pengesahan akhir.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Ambang toleransi praktis: selisih $|f(x) - g(x)| \le 10^{-12}$ biasanya berasal dari presisi biner; selisih $\ge 10^{-6}$ wajib dicurigai sebagai galat identitas atau salah ketik tanda.</p>
-
+  <p>Evaluasi pada tiga sudut berbeda memungkinkan pembaca menebak target penyederhanaan secara akurat sehingga pembuktian aljabar memiliki arah yang jelas. Sumber: (Lippman &amp; Rasmussen, 2017), Precalculus: An Investigation of Functions (OpenTextBookStore, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pemeriksaan: jika selisih berada di kisaran $10^{-15}$, ulangi dengan bentuk eksak pecahan/akar sudut istimewa (misal $x = \pi/6$) untuk konfirmasi.</p>
-
+  <p>1. Hitung nilai ekspresi pada θ = π/6, π/4, dan π/3. 2. Bandingkan dengan tabel nilai enam fungsi trigonometri dasar. 3. Setelah menemukan kandidat cocok, buktikan secara aljabar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: di IEEE 754 presisi ganda, $\tan(\pi/4) - 1 = -1{,}11 \times 10^{-16}$ karena nilai $\pi/4$ biner terpotong di bit ke-53. Sebaliknya, pada klaim salah $\sec(1) - 1/\sin(1) \approx 0{,}6624$, selisihnya ratusan triliun kali lebih besar dari derau mesin! Latihan: tafsirkan dua keluaran selisih numerik: `2.22e-16` vs `0.0045`.</p>
-
+  <p>Contoh: Ekspresi E(θ) menghasilkan √3/3 di π/6, 1 di π/4, dan √3 di π/3 — pola ini mengarah kuat ke tan θ. Latihan: Taksir hasil sederhana (sec θ − cos θ)/tan θ dengan mengevaluasi pada π/6, π/4, dan π/3.</p>
   <h4>Batas Cakupan</h4>
-  <p>Fokus pada literasi numerik pengguna kalkulator/Python; tidak membahas struktur internal IEEE 754 secara mendalam.</p>
-
+  <p>Tidak berhenti di tahap tebakan tanpa bukti simbolik.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyelaraskan peringatan presisi komputasi Buku 07 Bab 11.D ke dalam pengujian identitas.</p>
-
+  <p>Membantu siswa mengatasi soal 'sederhanakanlah' yang tidak memberi petunjuk ruas kanan.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menolak identitas sahih hanya karena komputer menampilkan `1.11e-16` alih-alih angka `0` murni.</p>
+  <p>Menyimpulkan tebakan tabel pasti benar tanpa menurunkan buktinya.</p>
   </details>
-
   <details>
-  <summary><h3>E. Alur kerja terpadu: taksir, buktikan, lalu uji balik</h3></summary>
-
-  <p><strong>Catatan:</strong> Menyatukan uji numerik/grafik dengan pembuktian aljabar dalam satu siklus verifikasi yang cepat dan tahan kesalahan.</p>
+  <summary><h3>E. Menentukan batas kapan uji numerik harus berhenti</h3></summary>
+  <p><strong>Catatan:</strong> Menegaskan transisi tegas dari eksplorasi numerik ke pembuktian deduktif.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menyatukan uji numerik/grafik dengan pembuktian aljabar dalam satu siklus verifikasi yang cepat dan tahan kesalahan.</p>
-
+  <p>Pembaca mampu memposisikan uji numerik sebagai alat saring, bukan bukti.</p>
   <h4>Poin bahasan</h4>
-  <p>Menetapkan alur 3 tahap: (1) Taksir numerik di 2&ndash;3 sudut kuadran berbeda; (2) Buktikan secara aljabar ketat bila lolos taksiran; (3) Uji satu titik akhir serta domain pengecualian [S1][S4].</p>
-
+  <ul>
+    <li>Uji numerik gagal → klaim gugur seketika.</li>
+    <li>Uji numerik lolos → lanjutkan bukti aljabar.</li>
+    <li>Disiplin pelaporan hasil uji.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Siklus 3 tahap: Taksir $\to$ Buktikan (atau Sanggah) $\to$ Verifikasi Domain.</p>
-
+  <p>Dalam matematika formal, sejuta kecocokan numerik tidak mampu membuktikan satu identitas, sedangkan satu contoh penyangkal cukup untuk membatalkannya. Sumber: (Abramson, 2021), Precalculus 2e (OpenStax, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah kerja: jangan langsung membuktikan klaim asing tanpa taksiran; jangan berhenti di taksiran tanpa pembuktian aljabar.</p>
-
+  <p>1. Lakukan maksimal 2–3 uji sudut strategis untuk menyaring klaim. 2. Bila ada ketidakcocokan, berhenti dan laporkan contoh penyangkal. 3. Bila cocok semua, lanjutkan bukti aljabar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: dihadapi klaim $\dfrac{1 - \tan^2 x}{1 + \tan^2 x} = 1 - 2\sin^2 x$. Tahap 1 (taksir di $x = \pi/6$): LHS $= (1 - 1/3)/(1 + 1/3) = (2/3)/(4/3) = 1/2$; RHS $= 1 - 2(1/4) = 1/2$ (lolos!). Tahap 2 (bukti): ubah $\tan^2 x$ ke $\sin^2 x/\cos^2 x$, kalikan $\cos^2 x$ atas-bawah memberi $\cos^2 x - \sin^2 x = (1 - \sin^2 x) - \sin^2 x = 1 - 2\sin^2 x$. Tahap 3 (domain): $x \neq \pi/2 + k\pi$. Latihan: terapkan siklus 3 tahap pada klaim $\dfrac{\cot^2 x - 1}{\cot^2 x + 1} = 2\cos^2 x - 1$.</p>
-
+  <p>Contoh: Menguji f(θ) = sin(2θ) − 2 sin θ cos θ pada 10 sudut tidak membuktikan nilainya selalu nol; tetap diperlukan pembuktian identitas. Latihan: Jelaskan perbedaan logis antara 'tidak ditemukan penyangkal' dan 'terbukti identitas'.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tetap menjaga batas buku: tidak mengubah $1 - 2\sin^2 x$ menjadi $\cos(2x)$ (ranah Buku 12).</p>
-
+  <p>Tidak membahas pembuktian probabilistik ilmu komputer.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjadi jembatan menuju pembahasan disiplin simbol pada Bab 18.</p>
-
+  <p>Menjembatani eksplorasi numerik dengan ketelitian simbol di Bab 18.</p>
   <h4>Kesalahan umum</h4>
-  <p>Langsung mengerjakan pembuktian 10 baris pada soal salah ketik yang sebenarnya bisa gugur dalam 5 detik uji numerik.</p>
+  <p>Menganggap tabel 5 baris angka sudah cukup sebagai pengganti bukti.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 18: Identitas dan Ketelitian Simbol Matematis</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini memusatkan perhatian pada kualitas penulisan bukti: kejelasan notasi, penghematan kurung yang tepat, keterbacaan domain pada setiap transisi, serta pemeliharaan presisi eksak tanpa pembulatan dini [S1][S2][S6].</p>
-
+<summary><h2>Bab 18: Identitas, Konvensi Penulisan, dan Ketelitian Simbol</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas disiplin notasi trigonometri yang menjamin kejelasan komunikasi matematis dan mencegah salah tafsir antara pangkat, invers, dan argumen.</p>
   <details>
-  <summary><h3>A. Disiplin tanda kurung dan prioritas operasi trigonometri</h3></summary>
-
-  <p><strong>Catatan:</strong> Mencegah ambiguitas penulisan antara $\sin(x) + 1$ dan $\sin(x + 1)$, atau $-\cos^2 x$ dan $(-\cos x)^2$.</p>
+  <summary><h3>A. Konvensi pangkat fungsi vs pangkat argumen</h3></summary>
+  <p><strong>Catatan:</strong> Membedakan secara tegas sin²θ = (sin θ)² dari sin(θ²) dan sin(2θ).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Mencegah ambiguitas penulisan antara $\sin(x) + 1$ dan $\sin(x + 1)$, atau $-\cos^2 x$ dan $(-\cos x)^2$.</p>
-
+  <p>Pembaca mampu membaca dan menulis notasi pangkat trigonometri tanpa ambiguitas.</p>
   <h4>Poin bahasan</h4>
-  <p>Menjelaskan bahwa $-\cos^2 x = -(\cos x)^2$ (selalu $\le 0$), sedangkan $(-\cos x)^2 = \cos^2 x$ (selalu $\ge 0$) [S1][S6].</p>
-
+  <ul>
+    <li>sin²θ artinya (sin θ)².</li>
+    <li>sin(θ²) artinya sinus dari kuadrat sudut θ.</li>
+    <li>Peringatan khusus: sin⁻¹θ selalu berarti arcsin θ, bukan 1/sin θ.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Prioritas standar: (1) Argumen dalam kurung; (2) Pangkat fungsi $\sin^2 x$; (3) Perkalian/pembagian; (4) Tanda minus depan dan penjumlahan/pengurangan.</p>
-
+  <p>Konvensi baku menulis (sin θ)^n sebagai sin^n θ berlaku untuk bilangan bulat positif n, namun pengecualian wajib berlaku untuk n = −1 yang melambangkan fungsi invers. Sumber: (Abramson, 2021), Precalculus 2e (OpenStax, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah pemeriksaan: gunakan tanda kurung eksplisit setiap kali argumen memiliki dua suku atau setiap kali suku negatif dipangkatkan.</p>
-
+  <p>1. Untuk pangkat n ≥ 2, sin^n θ ditulis sebagai (sin θ)^n saat menghitung. 2. Untuk argumen berpangkat, wajib beri tanda kurung sin(θ²). 3. Untuk kebalikan perkalian, tulis 1/sin θ atau csc θ.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada $x = 0$, $-\cos^2(0) = -(1)^2 = -1$, sedangkan $(-\cos 0)^2 = (-1)^2 = +1$. Pada $\sin x + 1$, tanpa kurung berarti $(\sin x) + 1$, bukan $\sin(x + 1)$. Latihan: sisipkan tanda kurung yang memperjelas urutan operasi pada lima ekspresi campuran tanpa mengubah nilainya.</p>
-
+  <p>Contoh: Pada θ = π/2, sin²(π/2) = 1² = 1, sedangkan sin((π/2)²) = sin(π²/4) ≈ 0,624. Latihan: Hitung dan bandingkan cos²(π/3) dengan cos((π/3)²).</p>
   <h4>Batas Cakupan</h4>
-  <p>Fokus pada notasi cetak dan tulisan tangan matematika standar.</p>
-
+  <p>Tidak membahas konvensi penulisan fungsi hiperbolik.</p>
   <h4>Keterkaitan</h4>
-  <p>Melengkapi pencegahan salah notasi Bab 13.E dengan kaidah positif penulisan rapi.</p>
-
+  <p>Menghilangkan sumber salah baca terbesar pada kalkulator ilmiah dan kode program.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menulis `-sin^2 x` ketika yang dimaksud adalah `(-sin x)^2`, sehingga salah mengganti tanda negatif.</p>
+  <p>Menulis sin²θ = sin(θ²) atau (sin θ)⁻¹ = arcsin θ.</p>
   </details>
-
   <details>
-  <summary><h3>B. Menjaga variabel argumen yang seragam sepanjang bukti</h3></summary>
-
-  <p><strong>Catatan:</strong> Menghindari kesalahan menghilangkan variabel (`sin`, `cos`) atau mencampur dua nama variabel berbeda (`x` dan `$\theta$`) dalam satu rantai bukti.</p>
+  <summary><h3>B. Konsistensi penggunaan tanda kurung pada argumen majemuk</h3></summary>
+  <p><strong>Catatan:</strong> Mencegah salah tafsir seperti sin θ + 1 (berarti (sin θ) + 1) vs sin(θ + 1).</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menghindari kesalahan menghilangkan variabel (`sin`, `cos`) atau mencampur dua nama variabel berbeda (`x` dan `$\theta$`) dalam satu rantai bukti.</p>
-
+  <p>Pembaca mampu menambahkan tanda kurung penjelas pada setiap argumen lebih dari satu suku.</p>
   <h4>Poin bahasan</h4>
-  <p>Menjelaskan mengapa setiap baris yang mengganti $\sin x$ menjadi sekadar `s` hanya boleh dilakukan di kertas buram atau setelah mendeklarasikan substitusi eksplisit `Misalkan s = sin x` [S2][S4].</p>
-
+  <ul>
+    <li>Aturan keterbacaan: sin(θ + 1) vs (sin θ) + 1.</li>
+    <li>Ambiguitas pada sin 2θ cos θ vs sin(2θ cos θ).</li>
+    <li>Penulisan rapat dan jernih pada pecahan bertingkat.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Konvensi penulisan bersih: deklarasikan simbol singkatan secara eksplisit di awal bukti jika ingin menggunakannya, lalu kembalikan ke simbol asli di baris kesimpulan.</p>
-
+  <p>Tanda kurung eksplisit menghilangkan ambiguitas urutan operasi ketika fungsi trigonometri berdampingan dengan penjumlahan atau perkalian. Sumber: (Abramson, 2021), Algebra and Trigonometry 2e (OpenStax, Bab 9.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah audit tulisan: baca seluruh baris bukti dan pastikan tidak ada kata `sin`, `cos`, `tan` yang berdiri tanpa argumen sudut di belakangnya.</p>
-
+  <p>1. Selalu bungkus argumen yang berisi tanda +, −, atau pecahan dalam kurung. 2. Bila ada konstanta di luar fungsi, letakkan di depan seperti 2 sin θ. 3. Periksa kembali letak penutup kurung.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: menulis `Misalkan s = sin x dan c = cos x. Maka (1 - c^2)/s = s^2/s = s = sin x (syarat sin x != 0)` jauh lebih sahih dan rapi daripada menulis `(1 - cos^2)/sin = sin`. Latihan: rapikan sebuah bukti singkat yang kehilangan argumen variabel di tiga baris pertengahan.</p>
-
+  <p>Contoh: sin(π/6) + 1 = 0,5 + 1 = 1,5, sedangkan sin(π/6 + 1) = sin(1,5236) ≈ 0,9989. Latihan: Beri tanda kurung tegas pada ekspresi 'sin θ cos θ + sin θ' agar urutannya tidak ambigu.</p>
   <h4>Batas Cakupan</h4>
-  <p>Penggunaan variabel sudut Yunani ($\alpha, \beta, \theta$) sepenuhnya setara selama konsisten dalam satu bukti.</p>
-
+  <p>Tidak membahas sintaksis parser bahasa pemrograman tertentu.</p>
   <h4>Keterkaitan</h4>
-  <p>Menjaga kualitas komunikasi matematis yang memenuhi standar buku teks dan jurnal.</p>
-
+  <p>Meningkatkan kerapian seluruh bukti pada Bab 19–21.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mencampur `x` di ruas kiri dan `$\theta$` di ruas kanan dalam satu pernyataan identitas.</p>
+  <p>Menghilangkan kurung pada pembilang atau penyebut pecahan panjang.</p>
   </details>
-
   <details>
-  <summary><h3>C. Ketelitian penulisan notasi kuadrat, invers, dan kebalikan</h3></summary>
-
-  <p><strong>Catatan:</strong> Membedakan secara tegas tiga arti penulisan eksponen pada nama fungsi trigonometri.</p>
+  <summary><h3>C. Konsistensi variabel sudut dalam satu identitas</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga agar θ, x, α, dan t tidak tertukar di tengah pembuktian.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Membedakan secara tegas tiga arti penulisan eksponen pada nama fungsi trigonometri.</p>
-
+  <p>Pembaca mampu menulis ulang langkah dengan satu nama variabel yang konsisten dari awal hingga akhir.</p>
   <h4>Poin bahasan</h4>
-  <p>Menampilkan perbandingan langsung $\cos^2 x = (\cos x)^2$, $\cos(x^2)$, $\cos^{-1} x = \arccos x$, dan $(\cos x)^{-1} = \frac{1}{\cos x} = \sec x$ [S1][S2].</p>
-
+  <ul>
+    <li>Larangan mengganti x menjadi θ tanpa pemberitahuan di tengah bukti.</li>
+    <li>Perbedaan identitas satu variabel dengan identitas dua variabel (α, β).</li>
+    <li>Penulisan syarat domain dengan variabel yang seragam.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengecualian konvensi historis: untuk $n \ge 2$, $\sin^n x = (\sin x)^n$; khusus untuk $n = -1$, $\sin^{-1} x$ umumnya dibaca sebagai **fungsi invers** $\arcsin x$, bukan $1/\sin x$.</p>
-
+  <p>Pergantian nama variabel di tengah pembuktian dapat menimbulkan kesan adanya dua sudut berbeda yang seharusnya tidak digabung oleh identitas satu sudut. Sumber: (Lippman &amp; Rasmussen, 2017), Precalculus: An Investigation of Functions (OpenTextBookStore, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Aturan aman penulis: bila bermaksud kebalikan, selalu tulis `1/sin x` atau `csc x`; hindari menulis `sin^{-1} x` untuk resiprokal.</p>
-
+  <p>1. Periksa variabel yang digunakan pada soal awal (misal x atau t). 2. Pertahankan variabel tersebut pada setiap baris bukti. 3. Tuliskan syarat domain menggunakan variabel yang sama.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada $x = \pi/2$, $\sin^{-1}(\sin(\pi/2)) = \sin^{-1}(1) = \pi/2$, sementara $(\sin(\pi/2))^{-1} = 1^{-1} = 1$. Dua hasil yang sama sekali berbeda! Latihan: tulis ulang empat ekspresi berpangkat negatif agar bebas ambiguitas antara invers dan resiprokal.</p>
-
+  <p>Contoh: Jika soal meminta verifikasi 1 + tan²x = sec²x, hindari menulis tan²θ di baris kedua. Latihan: Perbaiki konsistensi variabel pada bukti yang mencampur t dan θ.</p>
   <h4>Batas Cakupan</h4>
-  <p>Fokus pada tata tulis notasi; grafik dan sifat fungsi invers tetap milik Buku 09.</p>
-
+  <p>Tidak membahas notasi indeks vektor.</p>
   <h4>Keterkaitan</h4>
-  <p>Memperkuat pembedaan Bab 3.E dan Bab 13.E sebagai standar editorial.</p>
-
+  <p>Menjamin kerapian editorial dalam karya tulis maupun ujian.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menulis `tan^{-1} x = cot x` dalam bukti identitas yang justru membingungkan pembaca yang mengenal `tan^{-1}` sebagai `arctan`.</p>
+  <p>Menulis sin²x + cos²y = 1 seolah sama dengan 1.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menulis pernyataan domain dan kesimpulan bukti yang lengkap</h3></summary>
-
-  <p><strong>Catatan:</strong> Membakukan kalimat penutup pembuktian sehingga mencakup batas keabsahan domain secara eksplisit dan sopan.</p>
+  <summary><h3>D. Penulisan satuan derajat vs radian secara disiplin</h3></summary>
+  <p><strong>Catatan:</strong> Mencegah pencampuran simbol ° dengan bilangan radian tanpa satuan.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Membakukan kalimat penutup pembuktian sehingga mencakup batas keabsahan domain secara eksplisit dan sopan.</p>
-
+  <p>Pembaca mampu memakai 90° saat berderajat dan π/2 saat beradian secara konsisten.</p>
   <h4>Poin bahasan</h4>
-  <p>Menampilkan tiga pola penutup standar: `untuk semua x in R`, `untuk x != pi/2 + k*pi, k in Z`, dan `untuk x in (0, pi/2)` [S2][S4].</p>
-
+  <ul>
+    <li>Aturan: θ berderajat memakai tanda ° eksplisit.</li>
+    <li>Aturan: tanpa tanda ° berarti radian.</li>
+    <li>Konsistensi pada identitas kofungsi dan periodik.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Template penutup: `Dengan demikian, [LHS] = [RHS] terbukti untuk semua x in R dengan [syarat pengecualian].`</p>
-
+  <p>Radian adalah rasio tak berdimensi sehingga tidak memerlukan simbol satuan, sedangkan derajat wajib ditandai simbol ° agar tidak tertukar. Sumber: (Abramson, 2021), Precalculus 2e (OpenStax, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah akhir: kumpulkan seluruh syarat pengecualian dari baris pertama sampai baris terakhir, sederhanakan gabungannya (misal `cos x != 0` dan `sin x != 0` dapat digabung menjadi `x != k*pi/2, k in Z`), lalu tulis di kalimat kesimpulan.</p>
-
+  <p>1. Pilih satu sistem sudut sesuai soal (derajat atau radian). 2. Pertahankan tanda ° di setiap konstanta sudut jika memakai derajat. 3. Jangan pernah menulis (π/2 − θ°) atau (90° − π/6).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada bukti $\tan x + \cot x = \sec x \csc x$, syarat $\cos x \neq 0$ dan $\sin x \neq 0$ digabung rapi menjadi `$x \neq \frac{k\pi}{2},\; k \in \mathbb{Z}$`. Latihan: gabungkan syarat pengecualian untuk tiga identitas campuran menjadi satu ekspresi indeks $k \in \mathbb{Z}$ paling ringkas.</p>
-
+  <p>Contoh benar: sin(90° − θ) = cos θ (θ dalam derajat) atau sin(π/2 − θ) = cos θ (θ dalam radian). Latihan: Koreksi penulisan campuran 'sin(180° − x) = sin(x) dengan x = π/6'.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas notasi interval topologis rumit; himpunan bilangan bulat $k \in \mathbb{Z}$ sudah mencukupi.</p>
-
+  <p>Tidak mengulang rumus konversi derajat-radian dari Buku 01.</p>
   <h4>Keterkaitan</h4>
-  <p>Mengokohkan ketelitian akademis di seluruh contoh Buku 10.</p>
-
+  <p>Memastikan keabsahan seluruh pernyataan domain.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menulis `x != pi/2` saja tanpa menyertakan perulangan periodik `+ k*pi` untuk seluruh bilangan bulat $k$.</p>
+  <p>Menghilangkan tanda ° pada sin 90 sehingga kalkulator radian menghitung sin(90 rad).</p>
   </details>
-
   <details>
-  <summary><h3>E. Presisi eksak dalam verifikasi dibanding pembulatan desimal</h3></summary>
-
-  <p><strong>Catatan:</strong> Menegaskan mengapa bukti dan uji utama selalu mengutamakan bentuk akar/pecahan eksak daripada angka desimal terpotong.</p>
+  <summary><h3>E. Penggunaan tanda '=' yang akurat (tanpa menyalahgunakan '⇒')</h3></summary>
+  <p><strong>Catatan:</strong> Menegakkan penggunaan tanda kesamaan '=' dalam rantai ekspresi aljabar.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menegaskan mengapa bukti dan uji utama selalu mengutamakan bentuk akar/pecahan eksak daripada angka desimal terpotong.</p>
-
+  <p>Pembaca mampu membedakan '=' (untuk ekspresi bernilai sama) dan '⇒' (untuk implikasi antar-pernyataan).</p>
   <h4>Poin bahasan</h4>
-  <p>Membandingkan pengujian $\sec^2(\pi/6) - \tan^2(\pi/6)$ memakai bentuk eksak ($4/3 - 1/3 = 1$) vs pembulatan terlalu dini ($1{,}15^2 - 0{,}58^2 = 1{,}3225 - 0{,}3364 = 0{,}9861$) [S5][S6].</p>
-
+  <ul>
+    <li>Tanda '=' menghubungkan dua ekspresi matematika.</li>
+    <li>Tanda '⇒' menghubungkan dua kalimat atau persamaan.</li>
+    <li>Struktur bukti vertikal yang sesuai kaidah.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Aturan presisi: tahan seluruh pecahan dan tanda akar hingga langkah paling akhir; bila desimal diperlukan, gunakan minimal 4&ndash;5 angka bermakna.</p>
-
+  <p>Tanda sama dengan (=) menghubungkan ekspresi bernilai setara, sedangkan tanda implikasi (⇒) dipakai antara pernyataan penuh seperti 'sin²θ + cos²θ = 1 ⇒ cos²θ = 1 − sin²θ'. Sumber: (Lippman &amp; Rasmussen, 2017), Precalculus: An Investigation of Functions (OpenTextBookStore, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah kerja: evaluasi sudut istimewa memakai nilai tabel eksak ($\sqrt{3}/3, \sqrt{2}/2, 2\sqrt{3}/3$) dan rasionalkan penyebut sebelum menjumlahkan pecahan.</p>
-
+  <p>1. Gunakan '=' bila melanjutkan nilai dari ekspresi di baris sebelumnya. 2. Gunakan '⇒' hanya untuk menurunkan satu persamaan utuh dari persamaan utuh lain. 3. Hindari tanda panah tunggal '→' di dalam bukti formal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada $x = \pi/3$, uji eksak $\tan(\pi/3)\cot(\pi/3) = (\sqrt{3})(\sqrt{3}/3) = 3/3 = 1$ (tepat!). Bila dibulatkan dua desimal menjadi $1{,}73 \times 0{,}58 = 1{,}0034$ (melenceng!). Latihan: buktikan kesesuaian eksak $\sin(\pi/3)\sec(\pi/3) = \tan(\pi/3)$ dan bandingkan dengan galat bila memakai pembulatan 2 desimal.</p>
-
+  <p>Contoh tepat: cos²θ = 1 − sin²θ ⇒ cos²(π/3) = 1 − 3/4 = 1/4. Latihan: Koreksi penggunaan tanda '=' dan '⇒' pada sebaris rantai manipulasi pecahan.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas analisis perambatan galat numerik tingkat lanjut.</p>
-
+  <p>Tidak membahas simbol logika predikat tingkat lanjut.</p>
   <h4>Keterkaitan</h4>
-  <p>Menyiapkan transisi mulus menuju kajian kasus verifikasi berantai di Bab 19.</p>
-
+  <p>Mematangkan gaya penulisan matematis sebelum Bab 19.</p>
   <h4>Kesalahan umum</h4>
-  <p>Membulatkan $\sqrt{3} \approx 1{,}7$ di baris pertama lalu terkejut ketika hasil akhirnya tidak tepat sama dengan $1$.</p>
+  <p>Menulis '= sin θ = cos θ' pada pernyataan yang sebenarnya berbeda makna.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 19: Kajian Kasus Verifikasi Berantai dan Jembatan Buku Lanjutan</h2></summary>
-
-<p><strong>Catatan:</strong> Bab penutup ini menyajikan enam kajian kasus komprehensif yang menggabungkan seluruh pilar identitas dasar, strategi dekomposisi, audit bukti bermasalah, pemeriksaan numerik Python, dan peta transisi menuju Buku 11&ndash;15 [S1][S2][S4][S6].</p>
-
+<summary><h2>Bab 19: Transformasi Ekspresi Trigonometri ke Satu Fungsi Tunggal</h2></summary>
+<p><strong>Catatan:</strong> Bab ini melatih keterampilan strategis menyatakan suatu ekspresi campuran hanya dalam satu fungsi target (misalnya hanya dalam sin θ atau hanya dalam tan θ) beserta pemantauan tanda kuadrannya.</p>
   <details>
-  <summary><h3>A. Kajian kasus 1: pembuktian berantai keluarga sekan-tangen</h3></summary>
-
-  <p><strong>Catatan:</strong> Membuktikan satu rantai kesamaan tiga ruas bertingkat yang seluruhnya bertumpu pada pasangan sekawan dan Pythagoras.</p>
+  <summary><h3>A. Menyatakan seluruh fungsi trigonometri dalam sin θ saja</h3></summary>
+  <p><strong>Catatan:</strong> Mengonversi cos, tan, cot, sec, dan csc menjadi ekspresi aljabar dari sin θ.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Membuktikan satu rantai kesamaan tiga ruas bertingkat yang seluruhnya bertumpu pada pasangan sekawan dan Pythagoras.</p>
-
+  <p>Pembaca mampu menulis ulang sebarang ekspresi hanya memakai sin θ pada kuadran tertentu.</p>
   <h4>Poin bahasan</h4>
-  <p>Menguraikan langkah pembuktian $\dfrac{1}{\sec x - \tan x} - \dfrac{1}{\cos x} = \dfrac{\sin x}{\cos x} = \tan x$ lalu memperluasnya ke bentuk kuadrat [S1][S2].</p>
-
+  <ul>
+    <li>cos θ = ±√(1 − sin²θ) sesuai kuadran.</li>
+    <li>tan θ = sin θ / (±√(1 − sin²θ)).</li>
+    <li>csc θ = 1/sin θ tanpa akar.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Rantai target: $\dfrac{\cos x}{1 - \sin x} - \dfrac{1}{\cos x} = \dfrac{1}{\sec x - \tan x} - \sec x = \tan x$, domain $x \neq \pi/2 + k\pi$.</p>
-
+  <p>Menggunakan identitas Pythagoras dan tanda kuadran, kelima fungsi trigonometri lain dapat dinyatakan seluruhnya sebagai fungsi aljabar dari sin θ. Sumber: (Abramson, 2021), Precalculus 2e (OpenStax, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah kerja: (1) buktikan tautan pertama lewat pembagian atas-bawah oleh $\cos x$; (2) buktikan tautan kedua lewat identitas sekawan $(\sec x - \tan x)(\sec x + \tan x) = 1$; (3) gabungkan seluruh syarat domain.</p>
-
+  <p>1. Tentukan tanda cos θ dari kuadran θ yang diketahui. 2. Ganti cos θ dengan ±√(1 − sin²θ). 3. Turunkan tan, cot, dan sec dari rasio dan kebalikan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada tautan kedua, $\frac{1}{\sec x - \tan x} - \sec x = (\sec x + \tan x) - \sec x = \tan x$. Uji $x = \pi/6$: $\frac{\sqrt{3}/2}{1 - 1/2} - \frac{2\sqrt{3}}{3} = \sqrt{3} - \frac{2\sqrt{3}}{3} = \frac{\sqrt{3}}{3} = \tan(\pi/6)$! Latihan: susun rantai kesamaan tiga ruas paralel untuk keluarga $\csc x$ dan $\cot x$.</p>
-
+  <p>Contoh: Pada Kuadran I, cos θ = √(1 − sin²θ) dan sec θ = 1/√(1 − sin²θ). Latihan: Nyatakan cot θ dan tan θ hanya dalam sin θ untuk θ di Kuadran II.</p>
   <h4>Batas Cakupan</h4>
-  <p>Fokus pada identitas rasional sudut tunggal; rumus penjumlahan sudut tidak dilibatkan.</p>
-
+  <p>Tidak berlaku tanpa kepastian kuadran bila tanpa tanda mutlak.</p>
   <h4>Keterkaitan</h4>
-  <p>Merangkum penerapan penuh Bab 2.B, Bab 6.B, dan Bab 9.</p>
-
+  <p>Menjadi teknik penting pada substitusi trigonometri kalkulus.</p>
   <h4>Kesalahan umum</h4>
-  <p>Lupa membuktikan bahwa $\sec x - \tan x \neq 0$ pada seluruh domain $\cos x \neq 0$ sebelum menggunakannya sebagai penyebut.</p>
+  <p>Menghilangkan tanda negatif pada akar ketika θ berada di Kuadran II atau III.</p>
   </details>
-
   <details>
-  <summary><h3>B. Kajian kasus 2: identitas berantai berbasis kofungsi dan pelurus</h3></summary>
-
-  <p><strong>Catatan:</strong> Memverifikasi satu ekspresi panjang yang memadukan sudut $(-x)$, $(\pi/2 - x)$, $(\pi - x)$, dan $(\pi + x)$ sekaligus.</p>
+  <summary><h3>B. Menyatakan seluruh fungsi trigonometri dalam cos θ saja</h3></summary>
+  <p><strong>Catatan:</strong> Mengonversi sin, tan, cot, sec, dan csc ke dalam bentuk aljabar dari cos θ.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memverifikasi satu ekspresi panjang yang memadukan sudut $(-x)$, $(\pi/2 - x)$, $(\pi - x)$, dan $(\pi + x)$ sekaligus.</p>
-
+  <p>Pembaca mampu mereduksi ekspresi campuran menjadi satu variabel u = cos θ.</p>
   <h4>Poin bahasan</h4>
-  <p>Menunjukkan bagaimana seluruh ekspresi panjang mereduksi menjadi angka konstanta sederhana berkat normalisasi teratur di baris pertama [S2][S5].</p>
-
+  <ul>
+    <li>sin θ = ±√(1 − cos²θ).</li>
+    <li>sec θ = 1/cos θ.</li>
+    <li>Penerapan pada ekspresi kuadratik tanpa akar.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Target kasus: buktikan $\dfrac{\sin(\pi - x)\cos(\pi/2 - x)}{\tan(\pi + x)} + \dfrac{\cos(-x)\sin(\pi/2 - x)}{\cot(\pi/2 - x)\tan(\pi/2 - x)} = \sin x \cos x + \cos^2 x$.</p>
-
+  <p>Ketika ekspresi hanya memuat pangkat genap sinus seperti sin²θ, substitusi sin²θ = 1 − cos²θ langsung menghasilkan polinomial murni dalam cos θ tanpa tanda ±. Sumber: (Abramson, 2021), Algebra and Trigonometry 2e (OpenStax, Bab 9.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah normalisasi: konversi setiap sudut bukan-$x$ satu per satu dalam tabel mini sebelum menuliskannya ke pecahan utama.</p>
-
+  <p>1. Cek apakah semua sinus berpangkat genap. 2. Bila ya, ganti langsung sin²θ = 1 − cos²θ. 3. Bila ganjil, sertakan tanda sesuai kuadran saat memakai ±√(1 − cos²θ).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: $\sin(\pi - x) = \sin x$, $\cos(\pi/2 - x) = \sin x$, $\tan(\pi + x) = \tan x$. Suku pertama $= \frac{\sin^2 x}{\sin x / \cos x} = \sin x \cos x$. Suku kedua: $\cos(-x) = \cos x$, $\sin(\pi/2 - x) = \cos x$, penyebut $\tan x \cot x = 1$, sehingga suku kedua $= \cos^2 x$. Total $= \sin x \cos x + \cos^2 x$ (syarat $x \neq k\pi/2$). Uji $x = \pi/6$: $\frac{\sqrt{3}}{4} + \frac{3}{4}$. Latihan: ubah hasil akhir menjadi bentuk terfaktor $\cos x(\sin x + \cos x)$ dan verifikasi pada $x = 2\pi/3$.</p>
-
+  <p>Contoh: 2 sin²θ + 3 cos θ − 1 = 2(1 − cos²θ) + 3 cos θ − 1 = −2 cos²θ + 3 cos θ + 1. Latihan: Ubah 3 cos²θ − sin²θ + 2 hanya dalam cos θ.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tetap terbatas pada kelipatan sudut $\pi/2$ dan $\pi$.</p>
-
+  <p>Tidak menyelesaikan persamaan kuadratik (dibahas di Buku 14).</p>
   <h4>Keterkaitan</h4>
-  <p>Menggabungkan Bab 5, Bab 10, dan Bab 11.D dalam satu studi kasus utuh.</p>
-
+  <p>Menyiapkan teknik penyederhanaan langsung untuk persamaan trigonometri Buku 14.</p>
   <h4>Kesalahan umum</h4>
-  <p>Salah mengubah tanda pada salah satu dari enam sudut sekutu sehingga seluruh penjumlahan akhir gagal.</p>
+  <p>Mengubah sin θ menjadi 1 − cos θ tanpa akar atau kuadrat.</p>
   </details>
-
   <details>
-  <summary><h3>C. Kajian kasus 3: audit dan perbaikan bukti identitas bermasalah</h3></summary>
-
-  <p><strong>Catatan:</strong> Melakukan bedah menyeluruh terhadap sebuah lembar bukti 8 baris yang sengaja disisipi tiga cacat logika dan aljabar.</p>
+  <summary><h3>C. Menyatakan seluruh fungsi dalam tan θ dan sec θ</h3></summary>
+  <p><strong>Catatan:</strong> Mengonversi ekspresi berbentuk rasional ke dalam bentuk polinomial tan θ.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Melakukan bedah menyeluruh terhadap sebuah lembar bukti 8 baris yang sengaja disisipi tiga cacat logika dan aljabar.</p>
-
+  <p>Pembaca mampu memanfaatkan identitas 1 + tan²θ = sec²θ untuk mengeliminasi sec²θ.</p>
   <h4>Poin bahasan</h4>
-  <p>Menemukan galat (1) perkalian silang ilegal, (2) pencoretan faktor nol tanpa catatan domain, dan (3) penghilangan tanda nilai mutlak akar, lalu menulis ulang versi bersihnya [S4][S6].</p>
-
+  <ul>
+    <li>sec²θ = 1 + tan²θ tanpa tanda akar.</li>
+    <li>sec θ = ±√(1 + tan²θ) sesuai kuadran.</li>
+    <li>Rasio sin θ/cos θ = tan θ.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Kriteria audit: setiap baris diberi label `SAHIH` atau `CACAT` beserta jenis kesalahannya (logika / aljabar / domain).</p>
-
+  <p>Pada ekspresi yang memuat sec²θ dan tan θ, substitusi langsung sec²θ = 1 + tan²θ segera mereduksi seluruh ekspresi menjadi polinomial dalam tan θ. Sumber: (Lippman &amp; Rasmussen, 2017), Precalculus: An Investigation of Functions (OpenTextBookStore, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah perbaikan: pertahankan ide matematis yang benar, buang langkah ilegal dua ruas, perbaiki tanda mutlak, dan susun ulang menjadi satu rantai lurus.</p>
-
+  <p>1. Ganti sec²θ menjadi 1 + tan²θ. 2. Ganti cot θ menjadi 1/tan θ. 3. Gabungkan suku sejenis dan sederhanakan.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh audit pada klaim $\sqrt{\frac{1 - \cos x}{1 + \cos x}} = \csc x - \cot x$: cacat paling kritis adalah melupakan nilai mutlak pada $|\sin x|$ sehingga identitas hanya sahih saat $\sin x \gt 0$ (kuadran I dan II). Perbaikan resmi: tambahkan syarat eksplisit `$\sin x \gt 0$` (atau tulis `$|\csc x - \cot x|$` untuk seluruh `$x \neq k\pi$`). Latihan: audit lengkap empat baris bukti yang menggunakan pembagian oleh $(1 - \cos x)$ tanpa syarat $x \neq 2k\pi$.</p>
-
+  <p>Contoh: sec²θ − 2 tan θ − 3 = (1 + tan²θ) − 2 tan θ − 3 = tan²θ − 2 tan θ − 2. Latihan: Nyatakan 2 sec²θ + 5 tan θ − 4 hanya dalam tan θ.</p>
   <h4>Batas Cakupan</h4>
-  <p>Fokus pada pembuktian identitas mahasiswa/buku ajar; bukan koreksi bahasa umum.</p>
-
+  <p>Tidak mencakup substitusi Weierstrass tan(θ/2) (Buku 12).</p>
   <h4>Keterkaitan</h4>
-  <p>Menyatukan semua keterampilan Bab 13 dan Bab 18 ke dalam tugas penelaahan kritis.</p>
-
+  <p>Sangat berguna untuk persamaan tangen–sekan di Buku 14.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menerima kesimpulan yang kebetulan benar di kuadran I sebagai bukti sahih bagi seluruh garis bilangan riil.</p>
+  <p>Salah tanda dengan menulis sec²θ = tan²θ − 1.</p>
   </details>
-
   <details>
-  <summary><h3>D. Kajian kasus 4: mereduksi identitas berderajat tinggi dengan substitusi</h3></summary>
-
-  <p><strong>Catatan:</strong> Memanfaatkan substitusi aljabar $s = \sin x, c = \cos x$ dengan kendala $s^2 + c^2 = 1$ untuk membuktikan identitas pangkat enam yang menantang.</p>
+  <summary><h3>D. Aplikasi eliminasi parameter sudut pada kurva sederhana</h3></summary>
+  <p><strong>Catatan:</strong> Menghapus parameter θ dari pasangan x = a cos θ, y = b sin θ memakai identitas utama.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memanfaatkan substitusi aljabar $s = \sin x, c = \cos x$ dengan kendala $s^2 + c^2 = 1$ untuk membuktikan identitas pangkat enam yang menantang.</p>
-
+  <p>Pembaca mampu mengubah persamaan parametrik dasar ke persamaan kartesius lingkaran atau elips.</p>
   <h4>Poin bahasan</h4>
-  <p>Menunjukkan bahwa $\sin^6 x + \cos^6 x + 3\sin^2 x \cos^2 x = 1$ dapat dibuktikan bersih dalam empat baris dengan pola kubik $(s^2 + c^2)^3$ [S3][S5].</p>
-
+  <ul>
+    <li>Isolasi cos θ = x/a dan sin θ = y/b.</li>
+    <li>Substitusi ke cos²θ + sin²θ = 1.</li>
+    <li>Hasil akhir (x/a)² + (y/b)² = 1.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Identitas kubik: $(s^2 + c^2)^3 = s^6 + 3s^4 c^2 + 3s^2 c^4 + c^6 = s^6 + c^6 + 3s^2 c^2(s^2 + c^2)$.</p>
-
+  <p>Identitas Pythagoras memungkinkan penghapusan parameter sudut θ pada persamaan parametrik sehingga hubungan geometris langsung terlihat dalam koordinat (x, y). Sumber: (Abramson, 2021), Precalculus 2e (OpenStax, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah kerja: substitusi $s^2 + c^2 = 1$ pada ruas kiri dan di dalam tanda kurung kanan sekaligus, sehingga diperoleh $1 = s^6 + c^6 + 3s^2 c^2$.</p>
-
+  <p>1. Isolasi fungsi trigonometri dari masing-masing persamaan x dan y. 2. Pilih identitas yang mengaitkan kedua fungsi (sin²+cos²=1 atau sec²−tan²=1). 3. Substitusi hingga θ lenyap.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh uji numerik: pada $x = \pi/6$, $s^2 = 1/4, c^2 = 3/4$. Maka $s^6 + c^6 + 3s^2 c^2 = \frac{1}{64} + \frac{27}{64} + 3\cdot\frac{3}{16} = \frac{28}{64} + \frac{36}{64} = \frac{64}{64} = 1$! Latihan: gunakan ekspansi serupa $(s^2 + c^2)^2$ untuk membuktikan $\sin^4 x + \cos^4 x + 2\sin^2 x \cos^2 x = 1$.</p>
-
+  <p>Contoh: Dari x = 3 cos θ dan y = 2 sin θ, diperoleh (x/3)² + (y/2)² = 1 (elips). Latihan: Eliminasi parameter θ dari x = 4 sec θ dan y = 4 tan θ.</p>
   <h4>Batas Cakupan</h4>
-  <p>Metode substitusi ini berlaku untuk seluruh identitas polinomial simetris dalam $\sin^2 x$ dan $\cos^2 x$.</p>
-
+  <p>Tidak membahas kalkulus parametrik atau panjang busur.</p>
   <h4>Keterkaitan</h4>
-  <p>Mengangkat teknik Bab 11.B&ndash;C ke bentuk ekspansi elegan tanpa perhitungan panjang.</p>
-
+  <p>Memperlihatkan kegunaan lintas-cabang antara Trigonometri dan Geometri Analitik.</p>
   <h4>Kesalahan umum</h4>
-  <p>Lupa mengalikan koefisien binomial $3$ pada suku tengah $(a + b)^3 = a^3 + 3a^2 b + 3ab^2 + b^3$.</p>
+  <p>Menguadratkan x dan y sebelum membagi dengan koefisien a dan b.</p>
   </details>
-
   <details>
-  <summary><h3>E. Kajian kasus 5: skrip verifikasi numerik Python lintas kuadran</h3></summary>
-
-  <p><strong>Catatan:</strong> Menyusun kerangka skrip pemeriksaan sederhana menggunakan NumPy untuk menguji sebuah klaim identitas pada ratusan titik acak di dalam domain.</p>
+  <summary><h3>E. Evaluasi keutuhan domain setelah eliminasi</h3></summary>
+  <p><strong>Catatan:</strong> Memastikan hasil transformasi tidak melanggar syarat domain asal.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Menyusun kerangka skrip pemeriksaan sederhana menggunakan NumPy untuk menguji sebuah klaim identitas pada ratusan titik acak di dalam domain.</p>
-
+  <p>Pembaca mampu menyertakan syarat tanda dan pengecualian titik nol.</p>
   <h4>Poin bahasan</h4>
-  <p>Menjelaskan cara mengecualikan titik dekat asimtot (`|cos x| > 1e-6`, `|sin x| > 1e-6`) dan menghitung selisih maksimum `np.max(np.abs(lhs - rhs))` [S4][S6].</p>
-
+  <ul>
+    <li>Cek syarat tan θ ≠ 0 saat menggunakan cot θ = 1/tan θ.</li>
+    <li>Cek batas −1 ≤ x/a ≤ 1 pada elips.</li>
+    <li>Verifikasi kembali dengan satu sudut sampel.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Ambang lulus skrip numerik: `max_err < 1e-11` pada minimal 1000 titik sampel valid di $[-2\pi, 2\pi]$.</p>
-
+  <p>Meskipun variabel sudut θ berhasil dihilangkan secara aljabar, rentang nilai fungsi trigonometri asal tetap membatasi domain koordinat hasil transformasi. Sumber: (Abramson, 2021), Algebra and Trigonometry 2e (OpenStax, Bab 9.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah audit komputasi: (1) bangkitkan `x = np.linspace(-2*np.pi, 2*np.pi, 2000)`; (2) saring `mask` domain agar penyebut tidak terlalu dekat nol; (3) hitung `lhs` dan `rhs`; (4) cetak `max_err` beserta lokasi `x` terjadinya selisih terbesar jika gagal.</p>
-
+  <p>1. Catat rentang asal (misal −1 ≤ sin θ ≤ 1). 2. Terjemahkan ke batasan variabel baru. 3. Uji satu titik dari himpunan solusi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh hasil: untuk $\frac{\sec x - 1}{\tan x} - \frac{\tan x}{\sec x + 1}$, pada titik valid didapat `max_err ~ 1e-14` (konsisten!). Untuk klaim palsu $\sqrt{1 - \cos^2 x} - \sin x$, skrip langsung mencetak `max_err = 2.000` di dekat $x = -\pi/2$! Latihan: tuliskan syarat `mask` filter domain yang tepat untuk menguji $\tan x + \cot x = \sec x \csc x$.</p>
-
+  <p>Contoh: Pada x = cos²θ dan y = sin²θ, eliminasi menghasilkan x + y = 1, tetapi terbatas hanya pada segmen 0 ≤ x ≤ 1 dan 0 ≤ y ≤ 1. Latihan: Tentukan batas nilai x dan y dari x = 2 sin θ, y = 2 cos θ − 1.</p>
   <h4>Batas Cakupan</h4>
-  <p>Skrip berfungsi sebagai alat bantu uji cepat, **bukan** bukti matematis formal.</p>
-
+  <p>Tidak membahas domain topologis lanjut.</p>
   <h4>Keterkaitan</h4>
-  <p>Mengotomatiskan protokol uji tiga sudut dan derau *floating-point* dari Bab 17.</p>
-
+  <p>Menutup Bab 19 dengan penegasan konsistensi domain.</p>
   <h4>Kesalahan umum</h4>
-  <p>Tidak memasang filter `mask` sehingga pembagian nol di dekat asimtot menghasilkan `nan` atau `inf` yang merusak laporan `max_err`.</p>
+  <p>Menggambar seluruh garis x + y = 1 padahal parameternya hanya berada di segmen [0, 1].</p>
   </details>
+</details>
 
+<details>
+<summary><h2>Bab 20: Membandingkan Jalur Pembuktian dan Optimasi Langkah</h2></summary>
+<p><strong>Catatan:</strong> Bab ini melatih pembaca menilai beberapa alternatif pembuktian yang sama sahnya berdasarkan kejelasan, keringkasan, dan daya tahan terhadap kesalahan aljabar.</p>
   <details>
-  <summary><h3>F. Sintesis lintas buku menuju Buku 11 sampai Buku 15</h3></summary>
-
-  <p><strong>Catatan:</strong> Memetakan bagaimana lima pilar identitas fundamental Buku 10 menjadi pondasi mutlak bagi seluruh sisa Rumpun 03.</p>
+  <summary><h3>A. Kriteria kualitas suatu bukti identitas</h3></summary>
+  <p><strong>Catatan:</strong> Menetapkan tiga tolok ukur: kesahihan logis, kelengkapan domain, dan keringkasan langkah.</p>
   <p><strong>Brief:</strong></p>
-
   <h4>Tujuan</h4>
-  <p>Memetakan bagaimana lima pilar identitas fundamental Buku 10 menjadi pondasi mutlak bagi seluruh sisa Rumpun 03.</p>
-
+  <p>Pembaca mampu menilai kualitas bukti di luar sekadar 'hasil akhirnya cocok'.</p>
   <h4>Poin bahasan</h4>
-  <p>Menjelaskan urutan ketergantungan: identitas jumlah/selisih sudut (Buku 11) memakai Pythagoras dan paritas; sudut ganda/turun pangkat (Buku 12) menurunkan rumus dari Buku 11 dan Pythagoras; perkalian-penjumlahan (Buku 13) memadukan Buku 11; sedangkan penyelesaian persamaan trigonometri (Buku 14&ndash;15) mengandalkan penyederhanaan satu fungsi target Buku 10 [S1][S2][S4].</p>
-
+  <ul>
+    <li>Kesahihan logis: tidak ada langkah ilegal atau melingkar.</li>
+    <li>Kelengkapan domain: seluruh pembagi dicatat ≠ 0.</li>
+    <li>Keringkasan: tidak ada putaran substitusi berulang.</li>
+  </ul>
   <h4>Definisi &amp; notasi</h4>
-  <p>Peta Rumpun 03: Buku 10 (Fundamental &amp; Verifikasi) $\to$ Buku 11 (Jumlah/Selisih) $\to$ Buku 12 (Sudut Ganda/Setengah) $\to$ Buku 13 (Perkalian-Penjumlahan) $\to$ Buku 14&ndash;15 (Persamaan Trigonometri).</p>
-
+  <p>Bukti yang ringkas dan jelas bukan hanya menghemat waktu, melainkan juga menekan peluang munculnya salah hitung tanda maupun kehilangan syarat domain. Sumber: (Lippman &amp; Rasmussen, 2017), Precalculus: An Investigation of Functions (OpenTextBookStore, Bab 7.1).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur transisi: pastikan lima pilar inti (tabel Bab 12.A&ndash;B), pemfaktoran Pythagoras, dan pemeriksaan domain sudah otomatis sebelum melangkah ke pembuktian rumus baru di Buku 11.</p>
-
+  <p>1. Pastikan bukti valid secara deduktif. 2. Pastikan syarat domain tercantum. 3. Hitung jumlah baris dan identifikasi apakah ada langkah yang dapat diringkas.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh prasyarat lintas buku: pada Buku 12, rumus $\cos(2x) = \cos^2 x - \sin^2 x$ langsung dipecah menjadi $1 - 2\sin^2 x$ atau $2\cos^2 x - 1$ memakai identitas Pythagoras Bab 2.A. Pada Buku 14, persamaan $2\sin^2 x + \cos x - 1 = 0$ langsung diubah ke fungsi tunggal $\cos x$ memakai Bab 14.D. Latihan: pilih dua identitas dari Buku 10 yang menurut Anda paling sering menjadi langkah kunci di bab lanjutan dan tuliskan alasannya.</p>
-
+  <p>Contoh: Membuktikan tan θ cos θ = sin θ dalam 2 baris langsung lebih jelas daripada memperpanjangnya lewat identitas Pythagoras. Latihan: Bandingkan kejelasan dua draf bukti (1 − cos²θ) csc θ = sin θ.</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak menurunkan rumus jumlah/selisih sudut, sudut ganda, maupun solusi persamaan umum di Buku 10.</p>
-
+  <p>Tidak menuntut hanya satu bukti terbaik tunggal.</p>
   <h4>Keterkaitan</h4>
-  <p>Menutup seluruh isi Buku 10 secara utuh dan mengarahkan estafet ke Buku 11.</p>
-
+  <p>Melatih refleksi kritis sebelum puncak kajian kasus Bab 21.</p>
   <h4>Kesalahan umum</h4>
-  <p>Melompat langsung menghafal rumus Buku 11&ndash;14 tanpa menguasai alasan domain dan teknik manipulasi dasar Buku 10.</p>
+  <p>Mengira bukti yang panjang dan penuh pecahan otomatis lebih bermutu.</p>
   </details>
+  <details>
+  <summary><h3>B. Studi banding: jalur konjugat vs jalur pecahan biasa</h3></summary>
+  <p><strong>Catatan:</strong> Membandingkan kecepatan kedua metode pada identitas berbentuk pecahan trigonometri.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memilih rute yang tepat berdasarkan bentuk penyebut.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rute konjugat untuk satu pecahan berpenyebut 1 ± sin θ.</li>
+    <li>Rute samakan penyebut untuk dua pecahan berpenyebut konjugat.</li>
+    <li>Analisis jumlah langkah masing-masing.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pemilihan antara konjugat dan penyamaan penyebut bergantung pada apakah target ruas kanan berbentuk pecahan tunggal atau jumlah beberapa suku. Sumber: (Abramson, 2021), Precalculus 2e (OpenStax, Bab 7.1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Amati jumlah pecahan di kedua ruas. 2. Bila ada dua pecahan berbeda penyebut sekawan, langsung samakan penyebut. 3. Bila satu pecahan menuju jumlah suku, gunakan konjugat.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Untuk cos θ/(1 − sin θ) − cos θ/(1 + sin θ) = 2 tan θ, langsung menyamakan penyebut jauh lebih singkat daripada merasionalkan masing-masing. Latihan: Pilih metode tercepat untuk membuktikan sin θ/(1 + cos θ) = csc θ − cot θ.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak membatasi kebebasan eksplorasi pembaca.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memperkuat kemampuan memilih strategi Bab 6–8.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengonversi ke konjugat dua kali berturut-turut sehingga berputar di tempat.</p>
+  </details>
+  <details>
+  <summary><h3>C. Menghindari jebakan over-simplification atau ekspansi berlebih</h3></summary>
+  <p><strong>Catatan:</strong> Menjaga fokus pada target agar tidak menjabarkan ekspresi yang sebenarnya siap dicoret.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menahan diri sebelum menjabarkan perkalian faktor.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Trik: biarkan penyebut tetap terfaktor.</li>
+    <li>Amati potensi pembatalan sebelum mendistribusikan.</li>
+    <li>Contoh nyata penghematan 3 baris kerja.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Membiarkan penyebut dalam bentuk terfaktor memudahkan pengamatan pembatalan faktor bersama setelah pembilang disederhanakan. Sumber: (Abramson, 2021), Algebra and Trigonometry 2e (OpenStax, Bab 9.1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Saat menyamakan penyebut, tulis penyebut sebagai hasil kali (a)(b) tanpa segera dikalikan. 2. Sederhanakan pembilang terlebih dahulu. 3. Cari faktor di pembilang yang cocok dengan penyebut.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada [sin²θ + (1 + cos θ)²]/[sin θ(1 + cos θ)], biarkan penyebut terfaktor sehingga (1 + cos θ) langsung tercoret di baris akhir. Latihan: Terapkan prinsip ini pada cos θ/(1 − sin θ) − 1/cos θ.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak berlaku bila penyebut merupakan selisih kuadrat langsung (1 − sin θ)(1 + sin θ).</p>
+  <h4>Keterkaitan</h4>
+  <p>Menekan risiko kesalahan hitung pada Bab 21.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung mengalikan sin θ(1 + cos θ) menjadi sin θ + sin θ cos θ sehingga faktor pencoretan tersembunyi.</p>
+  </details>
+  <details>
+  <summary><h3>D. Mengidentifikasi identitas yang merupakan variasi dari identitas lain</h3></summary>
+  <p><strong>Catatan:</strong> Melihat keserupaan pola di balik perubahan nama fungsi (misal pasangan sin–cos vs tan–cot).</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu mentransfer bukti dari keluarga sec–tan ke keluarga csc–cot secara simetris.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Simetri peran sin↔cos, tan↔cot, dan sec↔csc.</li>
+    <li>Penghematan usaha dengan prinsip dualitas.</li>
+    <li>Pengecekan tanda minus pada fungsi tertentu.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Banyak identitas pada keluarga kosekan–kotangen memiliki struktur aljabar yang persis simetris dengan identitas pada keluarga sekan–tangen. Sumber: (Lippman &amp; Rasmussen, 2017), Precalculus: An Investigation of Functions (OpenTextBookStore, Bab 7.1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Bandingkan struktur identitas baru dengan identitas yang sudah pernah dibuktikan. 2. Periksa apakah menukar pasangan kofungsi menghasilkan struktur identik. 3. Verifikasi tanda masing-masing suku.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Bukti (sec⁴θ − tan⁴θ) = sec²θ + tan²θ langsung memiliki kembaran simetris (csc⁴θ − cot⁴θ) = csc²θ + cot²θ. Latihan: Turunkan versi csc–cot yang setara dengan tan θ + 1/tan θ = sec θ csc θ.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menggantikan pemeriksaan tanda khusus kofungsi.</p>
+  <h4>Keterkaitan</h4>
+  <p>Meningkatkan penguasaan pola struktural menjelang akhir buku.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menyalin bukti tanpa mengecek apakah tanda identitas tetap sama.</p>
+  </details>
+  <details>
+  <summary><h3>E. Checklist peninjauan cepat sebelum melangkah ke Buku 11</h3></summary>
+  <p><strong>Catatan:</strong> Menyusun evaluasi kesiapan mandiri sebelum berpindah ke Identitas Jumlah dan Selisih Sudut.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memastikan delapan identitas dasar dan teknik satu ruas telah dikuasai penuh.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Cek 1: Menurunkan 3 identitas Pythagoras tanpa melihat catatan.</li>
+    <li>Cek 2: Menyelesaikan 3 bukti konjugat dan pemfaktoran.</li>
+    <li>Cek 3: Konsistensi pencatatan domain dan tanda.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kesiapan memasuki identitas jumlah-selisih pada Buku 11 bertumpu penuh pada kelancaran manipulasi identitas dasar yang dipelajari pada Buku 10. Sumber: (Abramson, 2021), Precalculus 2e (OpenStax, Bab 7.1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Uji kemampuan menurunkan seluruh identitas fundamental dari lingkaran satuan. 2. Selesaikan 2 soal verifikasi acak dari Bab 15 tanpa bantuan. 3. Catat topik yang masih perlu diulang.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Jika seseorang masih ragu menulis 1 + cot²θ = csc²θ atau mencoret suku penjumlahan, ulangi Bab 2 dan Bab 13 sebelum membuka Buku 11. Latihan: Lakukan evaluasi mandiri 3 soal dari Bab 15 dengan batas waktu 10 menit.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menguji materi jumlah-selisih sudut Buku 11.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi gerbang kesiapan menuju kajian kasus puncak Bab 21.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Langsung melompat ke rumus lanjut sebelum dasar verifikasi kokoh.</p>
+  </details>
+</details>
 
+<details>
+<summary><h2>Bab 21: Kajian Kasus Verifikasi Berantai dan Sintesis Akhir</h2></summary>
+<p><strong>Catatan:</strong> Bab penutup ini menyajikan kajian kasus verifikasi berantai multi-tahap yang menggabungkan seluruh instrumen Bab 1–20 sekaligus menegaskan batas cakupan Buku 10 terhadap buku berikutnya.</p>
+  <details>
+  <summary><h3>A. Kajian kasus 1: verifikasi berantai tiga bentuk pecahan</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan kesetaraan penuh (1 − cos θ)/sin θ = sin θ/(1 + cos θ) = csc θ − cot θ.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu merangkai dua teknik berbeda (konjugat dan pemecahan pecahan) dalam satu bukti utuh.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Rantai A → B memakai konjugat (1 + cos θ).</li>
+    <li>Rantai A → C memakai pemecahan penyebut monomial.</li>
+    <li>Penggabungan syarat domain sin θ ≠ 0 dan cos θ ≠ −1.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Identitas tiga bentuk memperlihatkan bagaimana ekspresi yang sama dapat berganti rupa sesuai kebutuhan analisis, baik rasional maupun selisih fungsi kebalikan. Sumber: (Abramson, 2021), Precalculus 2e (OpenStax, Bab 7.1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Buktikan A = B lewat konjugat. 2. Buktikan A = C lewat pemecahan pecahan 1/sin θ − cos θ/sin θ. 3. Gabungkan ketiga syarat domain dan uji satu sudut sampel.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada θ = π/2, A = 1, B = 1, dan C = 1 − 0 = 1. Latihan: Buktikan rantai (1 + sin θ)/cos θ = cos θ/(1 − sin θ) = sec θ + tan θ beserta syarat domainnya.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menyertakan metode integrasi kalkulus.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menggabungkan teknik Bab 6, Bab 7, dan Bab 11.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Lupa memeriksa bahwa cos θ = −1 menyebabkan penyebut B menjadi nol.</p>
+  </details>
+  <details>
+  <summary><h3>B. Kajian kasus 2: verifikasi identitas simetris pangkat tinggi</h3></summary>
+  <p><strong>Catatan:</strong> Membuktikan (sin⁶θ + cos⁶θ) + 3 sin²θ cos²θ = 1 dan variasi selisihnya.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menggabungkan faktorisasi kubus, pemisahan suku, dan identitas Pythagoras.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Faktorisasi a³ + b³ dengan a = sin²θ, b = cos²θ.</li>
+    <li>Reduksi memakai a + b = 1.</li>
+    <li>Verifikasi silang memakai θ = π/6.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kajian pangkat tinggi menegaskan kekuatan memandang identitas trigonometri melalui lensa struktur polinomial aljabar. Sumber: (Lippman &amp; Rasmussen, 2017), Precalculus: An Investigation of Functions (OpenTextBookStore, Bab 7.1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Nyatakan sin⁶θ + cos⁶θ sebagai (sin²θ)³ + (cos²θ)³. 2. Faktorkan dan ganti sin²θ + cos²θ = 1. 3. Tambahkan 3 sin²θ cos²θ dan amati bentuk akhir bernilai 1.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada θ = π/6, (1/2)⁶ + (√3/2)⁶ + 3(1/4)(3/4) = 1/64 + 27/64 + 36/64 = 64/64 = 1. Latihan: Buktikan (sin⁴θ + cos⁴θ) + 2 sin²θ cos²θ = 1 dan uji pada θ = π/4.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menggunakan rumus sudut ganda atau ekspansi binomial Newton.</p>
+  <h4>Keterkaitan</h4>
+  <p>Memantapkan penguasaan aljabar identitas tingkat lanjut.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Salah menghitung pangkat (√3/2)⁶ sehingga gagal memverifikasi angka.</p>
+  </details>
+  <details>
+  <summary><h3>C. Kajian kasus 3: audit dan perbaikan bukti cacat multi-langkah</h3></summary>
+  <p><strong>Catatan:</strong> Menelaah satu contoh pembuktian yang tampak meyakinkan namun memuat dua kesalahan tersembunyi.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menemukan kesalahan pencoretan nol serta asumsi tanda akar dalam draf bukti.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Deteksi langkah ilegal pada draf.</li>
+    <li>Koreksi menggunakan metode temu tengah atau satu ruas.</li>
+    <li>Penulisan ulang versi bersih berdomain lengkap.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Melatih mata untuk menangkap kesalahan halus di dalam bukti orang lain adalah puncak pemahaman aturan verifikasi identitas. Sumber: (Abramson, 2021), Algebra and Trigonometry 2e (OpenStax, Bab 9.1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Baca tiap baris dan uji dengan θ = 7π/6 (Kuadran III) serta θ = π/4. 2. Tandai baris pertama tempat nilai numerik berubah atau melanggar aturan aljabar. 3. Tulis ulang bukti yang benar.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Draf yang menulis √(1 − sin²θ) = cos θ tanpa syarat kuadran gagal di θ = 7π/6 karena LHS = +√3/2 sementara RHS = −√3/2. Latihan: Temukan dan perbaiki cacat logika pada klaim 'sin θ/(1 − cos θ) = (sin θ)/1 − sin θ/cos θ'.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menguji kembali identitas di luar ruang lingkup Buku 10.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menyatukan seluruh pelajaran Bab 13 dan Bab 17.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memeriksa hanya baris pertama dan terakhir tanpa mengaudit transisi tengah.</p>
+  </details>
+  <details>
+  <summary><h3>D. Sintesis pustaka strategi verifikasi Buku 10</h3></summary>
+  <p><strong>Catatan:</strong> Merangkum seluruh strategi ke dalam satu diagram alur keputusan praktis.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu menavigasi sebarang soal identitas dasar memakai urutan keputusan yang jelas.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Langkah 1: Bersihkan argumen (−θ) dan (π/2 − θ).</li>
+    <li>Langkah 2: Cek pemfaktoran, FPB, atau identitas Pythagoras langsung.</li>
+    <li>Langkah 3: Gunakan konjugat, samakan penyebut, atau ubah semua ke sin–cos.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Memiliki alur keputusan ringkas mengubah penyelesaian soal verifikasi dari tebak-tebakan menjadi proses analitik yang dapat diulang secara konsisten. Sumber: (Abramson, 2021), Precalculus 2e (OpenStax, Bab 7.1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Jalankan alur 3 tahap di atas pada setiap soal baru. 2. Selalu tutup bukti dengan pengecekan satu sudut sampel. 3. Pastikan syarat domain tertera jelas.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pada tan(−θ) + cot(π/2 − θ) = 0, Langkah 1 langsung memberi −tan θ + tan θ = 0 tanpa perlu langkah lain. Latihan: Terapkan diagram alur 3 tahap untuk menyederhanakan (1 + tan²(−θ))/(1 + cot²(π/2 − θ)) menjadi nilai konstanta tunggal.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak memasukkan identitas jumlah-selisih Buku 11 ke dalam alur dasar.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menjadi ringkasan eksekutif seluruh 21 bab Buku 10.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Melompat ke langkah paling rumit sebelum membersihkan argumen negatif.</p>
+  </details>
+  <details>
+  <summary><h3>E. Peta transisi menuju Buku 11–15 dan batas cakupan rumpun</h3></summary>
+  <p><strong>Catatan:</strong> Menegaskan batas akhir Buku 10 dan menghubungkannya dengan buku lanjutan dalam Rumpun 03.</p>
+  <p><strong>Brief:</strong></p>
+  <h4>Tujuan</h4>
+  <p>Pembaca mampu memetakan topik mana yang sudah selesai di Buku 10 dan mana yang dilanjutkan pada Buku 11–15.</p>
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Buku 11: Identitas Jumlah dan Selisih Sudut.</li>
+    <li>Buku 12–13: Identitas Sudut Ganda, Turun Pangkat, dan Hasil Kali.</li>
+    <li>Buku 14–15: Persamaan dan Pertidaksamaan Trigonometri.</li>
+  </ul>
+  <h4>Definisi &amp; notasi</h4>
+  <p>Buku 10 menuntaskan seluruh identitas fundamental satu sudut dan teknik verifikasinya; perluasan ke kombinasi dua sudut serta pencarian himpunan penyelesaian persamaan menjadi fokus buku berikutnya dalam rumpun ini. Sumber: (Abramson, 2021), Precalculus 2e (OpenStax, Bab 7.1).</p>
+  <h4>Rumus &amp; prosedur</h4>
+  <p>1. Identifikasi apakah ekspresi masih melibatkan satu sudut tunggal θ atau sudah dua sudut (α ± β). 2. Gunakan instrumen Buku 10 untuk verifikasi dasar dan penyederhanaan. 3. Lanjutkan ke Buku 11–15 sesuai topik.</p>
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: Pembuktian sin²θ + cos²θ = 1 adalah ranah Buku 10; pembuktian sin(α + β) = sin α cos β + cos α sin β adalah ranah Buku 11; penyelesaian 2 sin²θ − 1 = 0 adalah ranah Buku 14. Latihan: Kelompokkan tiga soal berikut ke Buku 10, 11, atau 14: (a) sec θ − cos θ = tan θ sin θ, (b) cos(2θ) = 1 − 2 sin²θ, (c) tan θ = √3.</p>
+  <h4>Batas Cakupan</h4>
+  <p>Tidak menguraikan silabus lengkap di luar cabang Trigonometri.</p>
+  <h4>Keterkaitan</h4>
+  <p>Menutup seluruh rangkaian 21 bab Blueprint Buku 10 secara utuh dan terarah.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap seluruh materi identitas dan persamaan trigonometri sudah berakhir di Buku 10.</p>
+  </details>
+</details>
+
+<details>
+<summary><h2>Daftar Pustaka Utama</h2></summary>
+<p><strong>Catatan:</strong> Rujukan primer dan buku ajar akademik standar yang melandasi seluruh definisi identitas fundamental, teknik verifikasi, syarat domain, serta evaluasi contoh pada Buku 10.</p>
+<ul>
+  <li>Abramson, J. (2021). <em>Precalculus 2e</em> (Bab 7.1 Simplifying and Verifying Trigonometric Identities). OpenStax, Rice University. https://openstax.org/books/precalculus-2e/pages/7-1-simplifying-and-verifying-trigonometric-identities</li>
+  <li>Abramson, J. (2021). <em>Algebra and Trigonometry 2e</em> (Bab 9.1 Verifying Trigonometric Identities and Using Trigonometric Identities to Simplify Trigonometric Expressions). OpenStax, Rice University. https://openstax.org/books/algebra-and-trigonometry-2e/pages/9-introduction-to-trigonometric-identities-and-equations</li>
+  <li>Lippman, D., &amp; Rasmussen, M. (2017). <em>Precalculus: An Investigation of Functions</em> (Bab 7.1 Solving Trigonometric Equations with Identities). OpenTextBookStore. https://math.libretexts.org/Bookshelves/Precalculus/Book%3A_Precalculus__An_Investigation_of_Functions_(Lippman_and_Rasmussen)/07%3A_Trigonometric_Equations_and_Identities/7.01%3A_Solving_Trigonometric_Equations_with_Identities</li>
+</ul>
 </details>
