@@ -147,7 +147,7 @@
   <p>Kesalahan yang sering terjadi ialah menganggap setiap pasangan koordinat berada pada lingkaran satuan; periksa selalu apakah jumlah kuadratnya tepat 1. Jangan menghilangkan tanda negatif koordinat karena tanda menentukan letak titik.</p>
   </details>
   <details>
-  <summary><h3>B. Pemetaan satu-banyak dari bilangan real t ke titik (x, y) pada lingkaran satuan</h3></summary>
+  <summary><h3>B. Pemetaan banyak-ke-satu dari bilangan real t ke titik (x, y) pada lingkaran satuan</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini menjelaskan pemetaan setiap bilangan real t ke satu titik terminal P(t), sekaligus menunjukkan bahwa beberapa nilai t dapat menghasilkan titik yang sama. Periodisitas dipahami melalui lintasan penuh pada lingkaran.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
@@ -548,7 +548,7 @@
   <h4>Poin bahasan</h4>
   <p>Domain sinus dan cosinus dapat ditulis sebagai ℝ, sedangkan domain tangen dan secan diperoleh dengan menghapus titik π/2 + kπ. Titik-titik itu membagi ℝ menjadi interval terbuka yang berurutan. Untuk kotangen dan cosecan, titik kπ membagi ℝ menjadi interval (kπ, (k + 1)π) (Young, 2020).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Notasi {x ∈ ℝ : P(x)} menyatakan himpunan semua bilangan real x yang memenuhi syarat P(x). Interval terbuka (a, b) memuat x ∈ ℝ dengan a tidak digunakan dalam penulisan domain di sini, sehingga syarat tersebut dapat dibaca sebagai a kurang dari x dan x kurang dari b. Simbol ∪ menyatakan gabungan.</p>
+  <p>Notasi {x ∈ ℝ : P(x)} menyatakan himpunan semua bilangan real x yang memenuhi syarat P(x). Interval terbuka (a, b) memuat x ∈ ℝ yang memenuhi a &lt; x &lt; b (a kurang dari x dan x kurang dari b), sehingga titik ujung a dan b tidak termasuk ke dalam interval. Simbol ∪ menyatakan gabungan.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Dom(tan θ) = Dom(sec θ) = ⋃ₖ∈ℤ (−π/2 + kπ, π/2 + kπ). Dom(cot θ) = Dom(csc θ) = ⋃ₖ∈ℤ (kπ, (k + 1)π). Langkah: tentukan titik terlarang, urutkan titik-titik tersebut, lalu tulis setiap celah sebagai interval terbuka; Dom(sin θ) = Dom(cos θ) = ℝ.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -857,7 +857,7 @@
   <h4>Poin bahasan</h4>
   <p>Fungsi kosekan, sekan, dan kotangen didefinisikan sebagai kebalikan perkalian dari sinus, kosinus, dan tangen. Hasil kali setiap pasangan bernilai satu pada domain tempat kedua faktor terdefinisi. Syarat domain perlu ditulis karena kebalikan perkalian tidak terdefinisi ketika fungsi asal bernilai nol (Lial dkk., 2021).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Untuk t ∈ ℝ, csc t = 1/sin t jika sin t ≠ 0, sec t = 1/cos t jika cos t ≠ 0, dan cot t = 1/tan t jika tan t terdefinisi serta tan t ≠ 0. Dengan demikian, sin t · csc t berlaku saat sin t ≠ 0; cos t · sec t berlaku saat cos t ≠ 0; tan t · cot t berlaku saat sin t ≠ 0 dan cos t ≠ 0.</p>
+  <p>Untuk t ∈ ℝ, csc t = 1/sin t jika sin t ≠ 0, sec t = 1/cos t jika cos t ≠ 0, dan cot t = 1/tan t jika tan t terdefinisi serta tan t ≠ 0. Dengan demikian, sin t · csc t = 1 berlaku saat sin t ≠ 0; cos t · sec t = 1 berlaku saat cos t ≠ 0; tan t · cot t = 1 berlaku saat sin t ≠ 0 dan cos t ≠ 0.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Jika sin t ≠ 0, maka sin t · csc t = sin t · (1/sin t) = 1. Jika cos t ≠ 0, maka cos t · sec t = cos t · (1/cos t) = 1. Jika sin t ≠ 0 dan cos t ≠ 0, maka tan t · cot t = (sin t/cos t) · (cos t/sin t) = 1.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -1411,7 +1411,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>sin(t + π) = −sin t; cos(t + π) = −cos t; sec(t + π) = −sec t jika cos t ≠ 0; csc(t + π) = −csc t jika sin t ≠ 0. Prosedur: identifikasi fungsi, terapkan perubahan tanda, lalu periksa apakah penyebutnya nol.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk t = 0,37 rad, sin(0,37 + π) = −sin(0,37) ≈ −0,3616 dan cos(0,37 + π) = −cos(0,37) ≈ −0,9323. Karena kedua nilai asal tidak nol, sec(0,37 + π) ≈ −1,0726 dan csc(0,37 + π) ≈ −2,7655. Latihan: gunakan identitas yang sama untuk menentukan tanda sin(2,4 + π), cos(2,4 + π), sec(2,4 + π), dan csc(2,4 + π), serta periksa domainnya.</p>
+  <p>Untuk t = 0,37 rad, sin(0,37 + π) = −sin(0,37) ≈ −0,3616 dan cos(0,37 + π) = −cos(0,37) ≈ −0,9323. Karena kedua nilai asal tidak nol, sec(0,37 + π) ≈ −1,0726 dan csc(0,37 + π) ≈ −2,7654. Latihan: gunakan identitas yang sama untuk menentukan tanda sin(2,4 + π), cos(2,4 + π), sec(2,4 + π), dan csc(2,4 + π), serta periksa domainnya.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas perubahan tanda akibat pergeseran π, bukan penentuan nilai sudut istimewa atau grafik. Nilai numerik pendekatan hanya digunakan untuk sudut yang domainnya memenuhi syarat.</p>
   <h4>Keterkaitan</h4>
@@ -1432,7 +1432,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>tan(t + π) = sin(t + π)/cos(t + π) = (−sin t)/(−cos t) = tan t, jika cos t ≠ 0. cot(t + π) = cos(t + π)/sin(t + π) = (−cos t)/(−sin t) = cot t, jika sin t ≠ 0. Prosedur: tulis sebagai rasio, ubah kedua tanda, sederhanakan, lalu cek penyebut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk t = 0,37 rad, tan(0,37 + π) = tan(0,37) ≈ 0,3880, sebab sinus dan kosinus sama-sama berubah tanda sehingga rasionya tetap. Demikian pula cot(0,37 + π) = cot(0,37) ≈ 2,5778. Latihan: tentukan tan(1,1 + π) dan cot(1,1 + π) dalam bentuk fungsi sudut 1,1, lalu nyatakan syarat domainnya.</p>
+  <p>Untuk t = 0,37 rad, tan(0,37 + π) = tan(0,37) ≈ 0,3879, sebab sinus dan kosinus sama-sama berubah tanda sehingga rasionya tetap. Demikian pula cot(0,37 + π) = cot(0,37) ≈ 2,5778. Latihan: tentukan tan(1,1 + π) dan cot(1,1 + π) dalam bentuk fungsi sudut 1,1, lalu nyatakan syarat domainnya.</p>
   <h4>Batas Cakupan</h4>
   <p>Identitas hanya berlaku ketika fungsi terkait terdefinisi, yakni cos t ≠ 0 untuk tangen dan sin t ≠ 0 untuk kotangen. Pembahasan tidak mencakup grafik periodik ataupun fungsi invers.</p>
   <h4>Keterkaitan</h4>
@@ -1453,7 +1453,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>sin(π − t) = sin t; cos(π − t) = −cos t; tan(π − t) = −tan t jika cos t ≠ 0; cot(π − t) = −cot t jika sin t ≠ 0; sec(π − t) = −sec t jika cos t ≠ 0; csc(π − t) = csc t jika sin t ≠ 0. Prosedur: tentukan perubahan koordinat, lalu turunkan rasio dan kebalikannya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk t = 0,37 rad, sin(π − 0,37) = sin(0,37) ≈ 0,3616 dan cos(π − 0,37) = −cos(0,37) ≈ −0,9323. Karena itu tan(π − 0,37) ≈ −0,3880 dan sec(π − 0,37) ≈ −1,0726. Latihan: tuliskan csc(π − 1,2) dan cot(π − 1,2) dalam fungsi sudut 1,2, termasuk tandanya.</p>
+  <p>Untuk t = 0,37 rad, sin(π − 0,37) = sin(0,37) ≈ 0,3616 dan cos(π − 0,37) = −cos(0,37) ≈ −0,9323. Karena itu tan(π − 0,37) ≈ −0,3879 dan sec(π − 0,37) ≈ −1,0726. Latihan: tuliskan csc(π − 1,2) dan cot(π − 1,2) dalam fungsi sudut 1,2, termasuk tandanya.</p>
   <h4>Batas Cakupan</h4>
   <p>Sifat suplemen dibahas sebagai identitas aljabar dan geometri koordinat, bukan sebagai tabel nilai sudut istimewa. Grafik dan transformasi sudut diserahkan kepada Buku 06–08.</p>
   <h4>Keterkaitan</h4>
@@ -1842,7 +1842,7 @@
   <h4>Poin bahasan</h4>
   <p>Di kuadran I, sinus dan kosinus bernilai positif, sedangkan kosinus bernilai kurang dari 1. Perbandingan sin t dengan cos t berubah pada t = π/4: sinus lebih kecil sebelum batas itu dan lebih besar sesudahnya. Karena tan t = sin t / cos t dan cos t kurang dari 1, tan t lebih besar daripada sin t untuk 0 kurang dari t kurang dari π/2 (Lial dkk., 2021).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Ambil t ∈ (0, π/2), yaitu sudut interior kuadran I. Pada interval tersebut sin t ∈ (0, 1), cos t ∈ (0, 1), dan tan t = sin t / cos t. Simbol tidak digunakan dalam notasi perbandingan teks; istilah lebih kecil dan lebih besar menyatakan urutan nilai real.</p>
+  <p>Ambil t ∈ (0, π/2), yaitu sudut interior kuadran I. Pada interval tersebut sin t ∈ (0, 1), cos t ∈ (0, 1), dan tan t = sin t / cos t. Simbol &lt; dan &gt; masing-masing menyatakan relasi urutan 'lebih kecil dari' dan 'lebih besar dari' pada bilangan real.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Pada kuadran I (0 &lt; t &lt; π/2): bandingkan sin t dan cos t menggunakan titik potong t = π/4 tempat sin(π/4) = cos(π/4). Untuk 0 &lt; t &lt; π/4 berlaku sin t &lt; cos t, sedangkan untuk π/4 &lt; t &lt; π/2 berlaku sin t &gt; cos t. Selain itu, karena 0 &lt; cos t &lt; 1 dan sin t &gt; 0 pada (0, π/2), berlaku tan t = sin t / cos t &gt; sin t.</p>
   <h4>Contoh &amp; latihan</h4>
