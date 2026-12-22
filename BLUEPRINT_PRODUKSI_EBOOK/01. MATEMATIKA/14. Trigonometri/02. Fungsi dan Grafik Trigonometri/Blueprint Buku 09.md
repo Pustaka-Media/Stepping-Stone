@@ -161,7 +161,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: Untuk x = 1/2, sudut π/6 berada dalam [−π/2, π/2] dan sin(π/6) = 1/2; jadi arcsin(1/2) = π/6. Latihan: Tentukan apakah y = −π/4 memenuhi y = arcsin(−√2/2).</p>
   <h4>Batas Cakupan</h4>
-  <p>Definisi ini menetapkan nilai pokok dalam radian dan tidak mencakup seluruh sudut yang sinusnya sama dengan x. Penyelesaње persamaan sinus secara umum dibahas di luar cakupan subbab ini.</p>
+  <p>Definisi ini menetapkan nilai pokok dalam radian dan tidak mencakup seluruh sudut yang sinusnya sama dengan x. Penyelesaian persamaan sinus secara umum dibahas di luar cakupan subbab ini.</p>
   <h4>Keterkaitan</h4>
   <p>Pemahaman fungsi invers dan rentang sinus terbatas dari Subbab A menjadi prasyarat langsung. Definisi ini mendasari pembahasan notasi pada Subbab C dan evaluasi nilai pada Subbab D.</p>
   <h4>Kesalahan umum</h4>
@@ -462,7 +462,7 @@
   <h4>Tujuan</h4>
   <p>Mahasiswa mampu menjelaskan mengapa grafik arccos merupakan refleksi grafik kosinus terbatas terhadap y = x. Mahasiswa mampu menentukan dan memeriksa tiga titik kunci (−1, π), (0, π/2), dan (1, 0).</p>
   <h4>Poin bahasan</h4>
-  <p>Fungsi kosinus dibatasi pada interval [0, π] agar bersifat satu-satu dan memiliki invers. Refleksi terhadap garis y = x menukar koordinat setiap titik grafik, sehingga titik (0, π/2), (π/2, 0), dan (π, −1) pada grafik kosinus terbatas menghasilkan titik (π/2, 0), (0, π/2), dan (−1, π) pada grafik invers setelah dipasangkan sesuai koordinat (x, y). Secara langsung, cos π = −1, cos(π/2) = 0, dan cos 0 = 1, sehingga titik arccos yang benar ialah (−1, π), (0, π/2), dan (1, 0) (Lial dkk., 2021).</p>
+  <p>Fungsi kosinus dibatasi pada interval [0, π] agar bersifat satu-satu dan memiliki invers. Refleksi terhadap garis y = x menukar koordinat setiap titik grafik, sehingga titik (0, 1), (π/2, 0), dan (π, −1) pada grafik kosinus terbatas menghasilkan titik (1, 0), (0, π/2), dan (−1, π) pada grafik invers setelah dipasangkan sesuai koordinat (x, y). Secara langsung, cos π = −1, cos(π/2) = 0, dan cos 0 = 1, sehingga titik arccos yang benar ialah (−1, π), (0, π/2), dan (1, 0) (Lial dkk., 2021).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Fungsi arccos adalah invers fungsi cosinus yang dibatasi pada [0, π]. Untuk x ∈ [−1, 1], arccos x = θ berarti θ ∈ [0, π] dan cos θ = x; grafiknya terdiri atas pasangan (x, θ) yang diperoleh dengan menukar koordinat titik grafik cosinus terbatas.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -959,7 +959,7 @@
   <p>Kesalahan umum ialah menggambar grafik untuk nilai x di antara −1 dan 1. Periksa domain arcsec sebelum menempatkan titik; nilai tersebut tidak mempunyai pasangan sudut real.</p>
   </details>
   <details>
-  <summary><h3>D. Asimptot horizontal y = π/2 dan kemonotonan naik pada setiap cabang</h3></summary>
+  <summary><h3>D. Asimptot horizontal y = π/2 dan arah kemonotonan pada setiap cabang</h3></summary>
   <p><strong>Catatan:</strong> Subbab ini menguraikan perilaku kedua cabang grafik ketika |x| membesar dan membedakan arah kemonotonannya. Pada rentang nilai pokok yang ditetapkan, cabang positif naik, sedangkan cabang negatif turun; keduanya mendekati garis y = π/2.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
@@ -1164,7 +1164,7 @@
   <h4>Tujuan</h4>
   <p>Peserta didik dapat menentukan apakah suatu x memenuhi |x| ≥ 1 dan menggunakan identitas komposisi terkait jika syarat itu terpenuhi. Peserta didik dapat mengevaluasi contoh dengan masukan positif maupun negatif yang berada dalam domain.</p>
   <h4>Poin bahasan</h4>
-  <p>Domain arcsec dan arccsc sebagai fungsi real adalah {x ∈ ℝ : |x| ≥ 1}. Oleh karena itu, sec(arcsec x) dan csc(arccsc x) mengembalikan x tepat pada domain tersebut. Misalnya, sudut π/3 memiliki secan 2 dan kosekan 2√3, sesuai dengan pasangan fungsi asal dan inversnya (Stewart dkk., 2016).</p>
+  <p>Domain arcsec dan arccsc sebagai fungsi real adalah {x ∈ ℝ : |x| ≥ 1}. Oleh karena itu, sec(arcsec x) dan csc(arccsc x) mengembalikan x tepat pada domain tersebut. Misalnya, sudut π/3 memiliki secan 2 dan kosekan 2/√3 (yakni 2√3/3), sesuai dengan pasangan fungsi asal dan inversnya (Stewart dkk., 2016).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk x ∈ ℝ dengan |x| ≥ 1, arcsec x adalah sudut yang secannya x dan arccsc x adalah sudut yang kosekannya x. Domain kedua komposisi sec(arcsec x) dan csc(arccsc x) ialah {x ∈ ℝ : |x| ≥ 1}.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1917,7 +1917,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk fungsi invers nilai pokok, domain adalah himpunan masukan yang menghasilkan nilai fungsi terdefinisi, sedangkan rentang pokok adalah himpunan sudut keluaran yang dipilih. Dengan konvensi di sini, arcsin: [−1, 1] → [−π/2, π/2], arccos: [−1, 1] → [0, π], arctan: ℝ → (−π/2, π/2), arccot: ℝ → (0, π), arcsec: (−∞, −1] ∪ [1, ∞) → [0, π/2) ∪ (π/2, π], dan arccsc: (−∞, −1] ∪ [1, ∞) → [−π/2, 0) ∪ (0, π/2]. Paritas genap berarti f(−x) = f(x), dan paritas ganjil berarti f(−x) = −f(x), untuk setiap x dalam domain yang sesuai.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Ringkasan profil: arcsin—domain [−1, 1], rentang [−π/2, π/2], ganjil, meningkat, tanpa asimtot; arccos—[−1, 1], [0, π], tidak genap maupun ganjil, menurun, tanpa asimtot; arctan—ℝ, (−π/2, π/2), ganjil, meningkat, asimtot horizontal y = ±π/2; arccot—ℝ, (0, π), tidak genap maupun ganjil, menurun, tanpa asimtot; arcsec—(−∞, −1] ∪ [1, ∞), [0, π/2) ∪ (π/2, π], tidak genap maupun ganjil, meningkat pada [1, ∞) dan menurun pada (−∞, −1], asimtot horizontal y = π/2 saat x → ±∞; arccsc—(−∞, −1] ∪ [1, ∞), [−π/2, 0) ∪ (0, π/2], ganjil, menurun pada setiap bagian domain, asimtot horizontal y = 0 saat x → ±∞. Untuk memeriksa monotoni, urutkan dua masukan dalam satu bagian domain, lalu bandingkan keluaran fungsi.</p>
+  <p>Ringkasan profil: arcsin—domain [−1, 1], rentang [−π/2, π/2], ganjil, meningkat, tanpa asimtot; arccos—[−1, 1], [0, π], tidak genap maupun ganjil, menurun, asimtot horizontal y = 0 dan y = π; arctan—ℝ, (−π/2, π/2), ganjil, meningkat, asimtot horizontal y = ±π/2; arccot—ℝ, (0, π), tidak genap maupun ganjil, menurun, asimtot horizontal y = 0 dan y = π; arcsec—(−∞, −1] ∪ [1, ∞), [0, π/2) ∪ (π/2, π], tidak genap maupun ganjil, meningkat pada [1, ∞) dan menurun pada (−∞, −1], asimtot horizontal y = π/2 saat x → ±∞; arccsc—(−∞, −1] ∪ [1, ∞), [−π/2, 0) ∪ (0, π/2], ganjil, menurun pada setiap bagian domain, asimtot horizontal y = 0 saat x → ±∞. Untuk memeriksa monotoni, urutkan dua masukan dalam satu bagian domain, lalu bandingkan keluaran fungsi.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: arctan(1) = π/4 = 45,0000°. Karena arctan meningkat dan memiliki rentang (−π/2, π/2), nilai tersebut merupakan satu-satunya sudut dalam rentang pokok yang memiliki tangen 1. Latihan: Tentukan domain, rentang, dan nilai arccos(−1/2) dalam derajat.</p>
   <h4>Batas Cakupan</h4>
