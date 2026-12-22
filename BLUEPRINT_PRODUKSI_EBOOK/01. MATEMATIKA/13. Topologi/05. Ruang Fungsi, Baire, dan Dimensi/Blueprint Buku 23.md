@@ -19,7 +19,7 @@
   <p>Intuisi Poincaré: dimensi ditentukan batas pemisah minimal serta membedakannya secara tegas dari sifat geometri atau aljabar linear.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Intuisi Poincaré: dimensi ditentukan batas pemisah minimal.</li><li>Rumusan inti: Menurut Poincaré (1912), ruang berdimensi $n$ bila pemisah dua bagiannya membutuhkan objek berdimensi $n-1$.</li><li>Batas penerapan: Intuisi pemisahan; tanpa dimensi Hausdorff.</li></ul>
+  <ul><li>Inti konsep ukuran kebebasan memisahkan suatu ruang beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan ukuran kebebasan memisahkan suatu ruang dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks intuisi pemisahan tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Menurut Poincaré (1912), ruang berdimensi $n$ bila pemisah dua bagiannya membutuhkan objek berdimensi $n-1$.</p>
@@ -34,7 +34,7 @@
   <p>Intuisi pemisahan; tanpa dimensi Hausdorff.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini membuka fondasi seluruh buku dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
+  <p>Subbab pembuka ini menyiapkan pijakan konseptual yang langsung dilanjutkan oleh pembahasan <em>Dimensi induktif kecil (ind X)</em>. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menyamakan dimensi topologis dengan jumlah koordinat mentah.</p>
@@ -51,7 +51,7 @@
   <p>Definisi rekursif $\operatorname{ind}(X)$ lewat batas lingkungan buka lengkap dengan pemeriksaan seluruh hipotesis teorema sebelum diterapkan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Definisi rekursif $\operatorname{ind}(X)$ lewat batas lingkungan buka.</li><li>Rumusan inti: Pada ruang reguler $X$: $\operatorname{ind}(\emptyset)=-1$; $\operatorname{ind}(X)\le n$ bila tiap $x\in V$ buka memuat $U$ buka dengan $\operatorname{ind}(\partial U)\le n-1$.</li><li>Batas penerapan: Definisi Menger-Urysohn pada ruang reguler.</li></ul>
+  <ul><li>Inti konsep dimensi induktif kecil (ind x) beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan dimensi induktif kecil (ind x) dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks definisi menger-urysohn pada ruang reguler tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada ruang reguler $X$: $\operatorname{ind}(\emptyset)=-1$; $\operatorname{ind}(X)\le n$ bila tiap $x\in V$ buka memuat $U$ buka dengan $\operatorname{ind}(\partial U)\le n-1$.</p>
@@ -66,7 +66,7 @@
   <p>Definisi Menger-Urysohn pada ruang reguler.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
+  <p>Melanjutkan kerangka dari <em>Ukuran kebebasan memisahkan suatu ruang</em>, subbab ini membangun landasan langsung menuju <em>Dimensi peliputan Lebesgue (dim X)</em>. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira $\partial U$ berupa himpunan buka.</p>
@@ -83,7 +83,7 @@
   <p>Definisi $\dim(X)$ via penghalusan liputan buka berhingga dan memverifikasinya pada contoh ruang maupun contoh penyangkal klasik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Definisi $\dim(X)$ via penghalusan liputan buka berhingga.</li><li>Rumusan inti: $\dim(X)\le n$ bila tiap liputan buka berhingga punya penghalusan buka berhingga berorde $\le n$ (irisan $n+2$ anggota selalu kosong).</li><li>Batas penerapan: Definisi peliputan Lebesgue.</li></ul>
+  <ul><li>Inti konsep dimensi peliputan lebesgue (dim x) beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan dimensi peliputan lebesgue (dim x) dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks definisi peliputan lebesgue tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>$\dim(X)\le n$ bila tiap liputan buka berhingga punya penghalusan buka berhingga berorde $\le n$ (irisan $n+2$ anggota selalu kosong).</p>
@@ -98,7 +98,7 @@
   <p>Definisi peliputan Lebesgue.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Dimensi induktif kecil (ind X)</em>, subbab ini membangun landasan langsung menuju <em>Kesetaraan ind = Ind = dim pada metrik separabel</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menulis orde $n+1$ alih-alih $n$.</p>
@@ -115,7 +115,7 @@
   <p>Teorema Hurewicz-Wallman tentang kesamaan tiga definisi sehingga siap dipakai sebagai fondasi analisis ruang hasil kuotien dan manifold.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Teorema Hurewicz-Wallman tentang kesamaan tiga definisi.</li><li>Rumusan inti: Untuk setiap ruang metrik separabel $X$, berlaku tepat $\operatorname{ind}(X)=\operatorname{Ind}(X)=\dim(X)$.</li><li>Batas penerapan: Kelas metrik separabel; tak separabel di luar inti.</li></ul>
+  <ul><li>Inti konsep kesetaraan ind = ind = dim pada metrik separabel beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan kesetaraan ind = ind = dim pada metrik separabel dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks kelas metrik separabel tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk setiap ruang metrik separabel $X$, berlaku tepat $\operatorname{ind}(X)=\operatorname{Ind}(X)=\dim(X)$.</p>
@@ -130,7 +130,7 @@
   <p>Kelas metrik separabel; tak separabel di luar inti.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
+  <p>Melanjutkan kerangka dari <em>Dimensi peliputan Lebesgue (dim X)</em>, subbab ini membangun landasan langsung menuju <em>Invariansi topologis dimensi</em>. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menganggap ketiganya sama untuk semua ruang topologi.</p>
@@ -147,7 +147,7 @@
   <p>Bukti dua ruang homeomorfis wajib berdimensi sama dengan argumentasi topologi titik-himpunan yang runtut dan bebas celah.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Bukti dua ruang homeomorfis wajib berdimensi sama.</li><li>Rumusan inti: Jika $h:X\to Y$ homeomorfisma, maka $h$ mempertahankan batas $\partial U$ dan orde liputan sehingga $\dim(X)=\dim(Y)$.</li><li>Batas penerapan: Invariansi homeomorfisma.</li></ul>
+  <ul><li>Inti konsep invariansi topologis dimensi beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan invariansi topologis dimensi dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks invariansi homeomorfisma tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Jika $h:X\to Y$ homeomorfisma, maka $h$ mempertahankan batas $\partial U$ dan orde liputan sehingga $\dim(X)=\dim(Y)$.</p>
@@ -162,7 +162,7 @@
   <p>Invariansi homeomorfisma.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menghubungkan ke Bab 2. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
+  <p>Melanjutkan kerangka dari <em>Kesetaraan ind = Ind = dim pada metrik separabel</em>, subbab ini membangun landasan langsung menuju <em>Basis himpunan buka-tutup (clopen)</em>. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira peta kontinu surjektif menjaga dimensi.</p>
@@ -186,7 +186,7 @@
   <p>Karakterisasi $\operatorname{ind}(X)=0$ lewat basis clopen serta menghindari kesalahpahaman antara dimensi intrinsik dan ruang ambient.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Karakterisasi $\operatorname{ind}(X)=0$ lewat basis clopen.</li><li>Rumusan inti: Ruang reguler tak kosong $X$ berdimensi $0$ tepat bila tiap $x\in V$ buka memuat $U$ yang sekaligus buka dan tutup.</li><li>Batas penerapan: Karakterisasi ruang berdimensi nol.</li></ul>
+  <ul><li>Inti konsep basis himpunan buka-tutup (clopen) beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan basis himpunan buka-tutup (clopen) dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks karakterisasi ruang berdimensi nol tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Ruang reguler tak kosong $X$ berdimensi $0$ tepat bila tiap $x\in V$ buka memuat $U$ yang sekaligus buka dan tutup.</p>
@@ -201,7 +201,7 @@
   <p>Karakterisasi ruang berdimensi nol.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Bab 1 dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
+  <p>Melanjutkan kerangka dari <em>Invariansi topologis dimensi</em>, subbab ini membangun landasan langsung menuju <em>Rasional Q dan irasional R\Q</em>. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira dimensi nol wajib diskrit.</p>
@@ -218,7 +218,7 @@
   <p>Bukti $\dim(\mathbb{Q})=\dim(\mathbb{R}\setminus\mathbb{Q})=0$ serta membedakannya secara tegas dari sifat geometri atau aljabar linear.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Bukti $\dim(\mathbb{Q})=\dim(\mathbb{R}\setminus\mathbb{Q})=0$.</li><li>Rumusan inti: Interval $(\alpha,\beta)\cap\mathbb{Q}$ dengan ujung irasional bersifat clopen di $\mathbb{Q}$.</li><li>Batas penerapan: Ruang padat tak diskrit berdimensi $0$.</li></ul>
+  <ul><li>Inti konsep rasional q dan irasional r\q beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan rasional q dan irasional r\q dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks ruang padat tak diskrit berdimensi objek terkait tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Interval $(\alpha,\beta)\cap\mathbb{Q}$ dengan ujung irasional bersifat clopen di $\mathbb{Q}$.</p>
@@ -233,7 +233,7 @@
   <p>Ruang padat tak diskrit berdimensi $0$.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
+  <p>Melanjutkan kerangka dari <em>Basis himpunan buka-tutup (clopen)</em>, subbab ini membangun landasan langsung menuju <em>Himpunan Cantor C</em>. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira tanpa titik terisolasi tidak ada himpunan clopen.</p>
@@ -250,7 +250,7 @@
   <p>Bukti ruang kompak sempurna tak terhitung tetap berdimensi nol lengkap dengan pemeriksaan seluruh hipotesis teorema sebelum diterapkan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Bukti ruang kompak sempurna tak terhitung tetap berdimensi nol.</li><li>Rumusan inti: $C\cong\{0,2\}^{\mathbb{N}}$ memiliki basis silinder prefix hingga yang clopen.</li><li>Batas penerapan: Kontras dimensi dan kardinalitas.</li></ul>
+  <ul><li>Inti konsep himpunan cantor c beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan himpunan cantor c dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks kontras dimensi dan kardinalitas tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>$C\cong\{0,2\}^{\mathbb{N}}$ memiliki basis silinder prefix hingga yang clopen.</p>
@@ -265,7 +265,7 @@
   <p>Kontras dimensi dan kardinalitas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
+  <p>Melanjutkan kerangka dari <em>Rasional Q dan irasional R\Q</em>, subbab ini membangun landasan langsung menuju <em>Dimensi nol vs terputus total</em>. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira ruang berdimensi nol wajib terhitung.</p>
@@ -282,7 +282,7 @@
   <p>Membedakan ind(X)=0 dari totally disconnected dan memverifikasinya pada contoh ruang maupun contoh penyangkal klasik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Membedakan ind(X)=0 dari totally disconnected.</li><li>Rumusan inti: $\dim(X)=0$ selalu mengimplikasikan terputus total; kebalikannya berlaku pada ruang kompak Hausdorff.</li><li>Batas penerapan: Distingsi halus keterputusan total.</li></ul>
+  <ul><li>Inti konsep dimensi nol vs terputus total beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan dimensi nol vs terputus total dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks distingsi halus keterputusan total tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>$\dim(X)=0$ selalu mengimplikasikan terputus total; kebalikannya berlaku pada ruang kompak Hausdorff.</p>
@@ -297,7 +297,7 @@
   <p>Distingsi halus keterputusan total.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
+  <p>Melanjutkan kerangka dari <em>Himpunan Cantor C</em>, subbab ini membangun landasan langsung menuju <em>Teorema jumlah terhitung dimensi nol</em>. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menyamakan keduanya pada ruang metrik tak kompak.</p>
@@ -314,7 +314,7 @@
   <p>Gabungan terhitung subruang tertutup berdimensi nol sehingga siap dipakai sebagai fondasi analisis ruang hasil kuotien dan manifold.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gabungan terhitung subruang tertutup berdimensi nol.</li><li>Rumusan inti: Jika $X=\bigcup_{k=1}^\infty F_k$ metrik separabel dengan $F_k$ tertutup dan $\dim(F_k)=0$, maka $\dim(X)=0$.</li><li>Batas penerapan: Teorema penjumlahan $n=0$.</li></ul>
+  <ul><li>Inti konsep teorema jumlah terhitung dimensi nol beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan teorema jumlah terhitung dimensi nol dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks teorema penjumlahan objek terkait tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Jika $X=\bigcup_{k=1}^\infty F_k$ metrik separabel dengan $F_k$ tertutup dan $\dim(F_k)=0$, maka $\dim(X)=0$.</p>
@@ -329,7 +329,7 @@
   <p>Teorema penjumlahan $n=0$.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
+  <p>Melanjutkan kerangka dari <em>Dimensi nol vs terputus total</em>, subbab ini membangun landasan langsung menuju <em>Pembenaman ke ruang Cantor</em>. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Melupakan syarat tertutup pada $F_k$.</p>
@@ -346,7 +346,7 @@
   <p>Universalitas himpunan Cantor untuk ruang metrik separabel 0-dimensi dengan argumentasi topologi titik-himpunan yang runtut dan bebas celah.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Universalitas himpunan Cantor untuk ruang metrik separabel 0-dimensi.</li><li>Rumusan inti: Basis clopen terhitung $\{U_k\}$ mendefinisikan pembenaman $x\mapsto(\mathbf{1}_{U_k}(x))\in\{0,1\}^{\mathbb{N}}\cong C$.</li><li>Batas penerapan: Pembenaman kasus $n=0$.</li></ul>
+  <ul><li>Inti konsep pembenaman ke ruang cantor beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan pembenaman ke ruang cantor dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks pembenaman kasus objek terkait tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Basis clopen terhitung $\{U_k\}$ mendefinisikan pembenaman $x\mapsto(\mathbf{1}_{U_k}(x))\in\{0,1\}^{\mathbb{N}}\cong C$.</p>
@@ -361,7 +361,7 @@
   <p>Pembenaman kasus $n=0$.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menghubungkan ke Bab 3. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
+  <p>Melanjutkan kerangka dari <em>Teorema jumlah terhitung dimensi nol</em>, subbab ini membangun landasan langsung menuju <em>Ruang R, [0,1], dan S^1</em>. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira ruang 0-dimensi harus terisolasi.</p>
@@ -385,7 +385,7 @@
   <p>Bukti batas atas dan bawah untuk ruang 1-dimensi dasar serta menghindari kesalahpahaman antara dimensi intrinsik dan ruang ambient.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Bukti batas atas dan bawah untuk ruang 1-dimensi dasar.</li><li>Rumusan inti: Terhubung tak trivial memberi $\dim\ge 1$; batas interval/busur berisi $2$ titik diskrit memberi $\dim\le 1$.</li><li>Batas penerapan: Bukti lengkap prototipe kurva.</li></ul>
+  <ul><li>Inti konsep ruang r, [0,1], dan s^1 beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan ruang r, [0,1], dan s^1 dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks bukti lengkap prototipe kurva tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Terhubung tak trivial memberi $\dim\ge 1$; batas interval/busur berisi $2$ titik diskrit memberi $\dim\le 1$.</p>
@@ -400,7 +400,7 @@
   <p>Bukti lengkap prototipe kurva.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Bab 2 dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
+  <p>Melanjutkan kerangka dari <em>Pembenaman ke ruang Cantor</em>, subbab ini membangun landasan langsung menuju <em>Graf topologis hingga dan simpul cabang</em>. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Hanya membuktikan batas atas tanpa batas bawah.</p>
@@ -417,7 +417,7 @@
   <p>Dimensi huruf T, Y, angka 8, dan graf terhubung serta membedakannya secara tegas dari sifat geometri atau aljabar linear.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Dimensi huruf T, Y, angka 8, dan graf terhubung.</li><li>Rumusan inti: Di simpul berderajat $d$, batas bola kecil terdiri tepat dari $d$ titik diskrit ($\dim=0$).</li><li>Batas penerapan: Dimensi graf 1-dimensi.</li></ul>
+  <ul><li>Inti konsep graf topologis hingga dan simpul cabang beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan graf topologis hingga dan simpul cabang dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks dimensi graf 1-dimensi tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Di simpul berderajat $d$, batas bola kecil terdiri tepat dari $d$ titik diskrit ($\dim=0$).</p>
@@ -432,7 +432,7 @@
   <p>Dimensi graf 1-dimensi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
+  <p>Melanjutkan kerangka dari <em>Ruang R, [0,1], dan S^1</em>, subbab ini membangun landasan langsung menuju <em>Ruang 1-dimensi tak lokal Euklides</em>. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira derajat simpul tinggi menaikkan dimensi ke $2$.</p>
@@ -449,7 +449,7 @@
   <p>Pembeda dim(X)=1 dari 1-manifold lengkap dengan pemeriksaan seluruh hipotesis teorema sebelum diterapkan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Pembeda dim(X)=1 dari 1-manifold.</li><li>Rumusan inti: Graf bercabang dan kurva sinus topolog berdimensi $1$ namun gagal lokal Euklides.</li><li>Batas penerapan: Pembeda awal 1-manifold.</li></ul>
+  <ul><li>Inti konsep ruang 1-dimensi tak lokal euklides beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan ruang 1-dimensi tak lokal euklides dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks pembeda awal 1-manifold tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Graf bercabang dan kurva sinus topolog berdimensi $1$ namun gagal lokal Euklides.</p>
@@ -464,7 +464,7 @@
   <p>Pembeda awal 1-manifold.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Graf topologis hingga dan simpul cabang</em>, subbab ini membangun landasan langsung menuju <em>Liputan batu bata berorde 1</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menyamakan seluruh ruang 1-dimensi dengan kurva halus.</p>
@@ -481,7 +481,7 @@
   <p>Bukti $\dim([0,1])\le 1$ lewat Lebesgue dan memverifikasinya pada contoh ruang maupun contoh penyangkal klasik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Bukti $\dim([0,1])\le 1$ lewat Lebesgue.</li><li>Rumusan inti: Bagi $[0,1]$ memakai bilangan Lebesgue $\delta>0$ lalu perlebar $\eta<\frac{1}{4N}$ agar tak ada $3$ interval beririsan.</li><li>Batas penerapan: Bukti eksplisit definisi Lebesgue.</li></ul>
+  <ul><li>Inti konsep liputan batu bata berorde 1 beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan liputan batu bata berorde 1 dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks bukti eksplisit definisi lebesgue tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Bagi $[0,1]$ memakai bilangan Lebesgue $\delta>0$ lalu perlebar $\eta<\frac{1}{4N}$ agar tak ada $3$ interval beririsan.</p>
@@ -496,7 +496,7 @@
   <p>Bukti eksplisit definisi Lebesgue.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Ruang 1-dimensi tak lokal Euklides</em>, subbab ini membangun landasan langsung menuju <em>Pembenaman ke R^3 (Menger-Nobeling n=1)</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memilih $\eta$ terlalu besar sehingga orde menjadi $2$.</p>
@@ -513,7 +513,7 @@
   <p>Batas universal $2(1)+1=3$ untuk ruang 1-dimensi sehingga siap dipakai sebagai fondasi analisis ruang hasil kuotien dan manifold.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Batas universal $2(1)+1=3$ untuk ruang 1-dimensi.</li><li>Rumusan inti: Setiap ruang metrik separabel berdimensi $1$ terbenam di $\mathbb{R}^3$; graf non-planar gagal di $\mathbb{R}^2$.</li><li>Batas penerapan: Pembenaman kasus $n=1$.</li></ul>
+  <ul><li>Inti konsep pembenaman ke r^3 (menger-nobeling n=1) beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan pembenaman ke r^3 (menger-nobeling n=1) dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks pembenaman kasus objek terkait tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Setiap ruang metrik separabel berdimensi $1$ terbenam di $\mathbb{R}^3$; graf non-planar gagal di $\mathbb{R}^2$.</p>
@@ -528,7 +528,7 @@
   <p>Pembenaman kasus $n=1$.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menghubungkan ke Bab 4. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
+  <p>Melanjutkan kerangka dari <em>Liputan batu bata berorde 1</em>, subbab ini membangun landasan langsung menuju <em>Bidang R^2, [0,1]^2, dan S^2</em>. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira semua ruang 1-dimensi planar.</p>
@@ -552,7 +552,7 @@
   <p>Bukti batas atas $\dim\le 2$ lewat liputan bata bergeser dengan argumentasi topologi titik-himpunan yang runtut dan bebas celah.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Bukti batas atas $\dim\le 2$ lewat liputan bata bergeser.</li><li>Rumusan inti: Tiap cakram buka di $\mathbb{R}^2$ berbatas $S^1$ ($\dim=1$); kisi bata bergeser menjamin maksimal $3$ bata bertemu.</li><li>Batas penerapan: Batas atas ruang 2-dimensi.</li></ul>
+  <ul><li>Inti konsep bidang r^2, [0,1]^2, dan s^2 beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan bidang r^2, [0,1]^2, dan s^2 dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks batas atas ruang 2-dimensi tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Tiap cakram buka di $\mathbb{R}^2$ berbatas $S^1$ ($\dim=1$); kisi bata bergeser menjamin maksimal $3$ bata bertemu.</p>
@@ -567,7 +567,7 @@
   <p>Batas atas ruang 2-dimensi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Bab 3 dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
+  <p>Melanjutkan kerangka dari <em>Pembenaman ke R^3 (Menger-Nobeling n=1)</em>, subbab ini membangun landasan langsung menuju <em>Batas bawah dim([0,1]^2)>=2 (Sperner/Brouwer)</em>. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira kisi persegi lurus berorde $2$.</p>
@@ -584,10 +584,10 @@
   <p>Mengapa argumen batas bawah 2-dimensi tidak sepele serta menghindari kesalahpahaman antara dimensi intrinsik dan ruang ambient.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Mengapa argumen batas bawah 2-dimensi tidak sepele.</li><li>Rumusan inti: Mustahil menghaluskan liputan kecil $[0,1]^2$ ke orde $1$ karena setara dengan tidak adanya retraksi $D^2	o S^1$.</li><li>Batas penerapan: Batas bawah non-elementer.</li></ul>
+  <ul><li>Inti konsep batas bawah dim([0,1]^2)>=2 (sperner/brouwer) beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan batas bawah dim([0,1]^2)>=2 (sperner/brouwer) dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks batas bawah non-elementer tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Mustahil menghaluskan liputan kecil $[0,1]^2$ ke orde $1$ karena setara dengan tidak adanya retraksi $D^2	o S^1$.</p>
+  <p>Mustahil menghaluskan liputan kecil $[0,1]^2$ ke orde $1$ karena setara dengan tidak adanya retraksi $D^2\to S^1$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan kontradiksi Lema Sperner atau Teorema Titik Tetap Brouwer.</p>
@@ -599,7 +599,7 @@
   <p>Batas bawah non-elementer.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
+  <p>Melanjutkan kerangka dari <em>Bidang R^2, [0,1]^2, dan S^2</em>, subbab ini membangun landasan langsung menuju <em>Permukaan dasar: T^2, silinder, dan Mobius</em>. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira kurva Peano membuktikan $\dim(I^2)=1$.</p>
@@ -616,7 +616,7 @@
   <p>Dimensi permukaan kompak, tak kompak, dan tak berorientasi serta membedakannya secara tegas dari sifat geometri atau aljabar linear.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Dimensi permukaan kompak, tak kompak, dan tak berorientasi.</li><li>Rumusan inti: Semua permukaan memiliki titik interior $\sim\mathbb{R}^2$ dan tepi $\sim\mathbb{H}^2$, sehingga $\dim=2$.</li><li>Batas penerapan: Klasifikasi dimensi permukaan.</li></ul>
+  <ul><li>Inti konsep permukaan dasar: t^2, silinder, dan mobius beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan permukaan dasar: t^2, silinder, dan mobius dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks klasifikasi dimensi permukaan tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Semua permukaan memiliki titik interior $\sim\mathbb{R}^2$ dan tepi $\sim\mathbb{H}^2$, sehingga $\dim=2$.</p>
@@ -631,7 +631,7 @@
   <p>Klasifikasi dimensi permukaan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Batas bawah dim([0,1]^2)>=2 (Sperner/Brouwer)</em>, subbab ini membangun landasan langsung menuju <em>Subruang padat 2-dimensi tanpa interior</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira tak berorientasi menaikkan dimensi ke $3$ atau $4$.</p>
@@ -648,7 +648,7 @@
   <p>Perbandingan $\mathbb{Q}^2$, $(\mathbb{R}\setminus\mathbb{Q})^2$, dan $\mathbb{R}^2\setminus\mathbb{Q}^2$ lengkap dengan pemeriksaan seluruh hipotesis teorema sebelum diterapkan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Perbandingan $\mathbb{Q}^2$, $(\mathbb{R}\setminus\mathbb{Q})^2$, dan $\mathbb{R}^2\setminus\mathbb{Q}^2$.</li><li>Rumusan inti: $\dim(\mathbb{Q}^2)=0$, $\dim((\mathbb{R}\setminus\mathbb{Q})^2)=0$, namun $\dim(\mathbb{R}^2\setminus\mathbb{Q}^2)=1$.</li><li>Batas penerapan: Subruang rapat berdimensi lebih rendah.</li></ul>
+  <ul><li>Inti konsep subruang padat 2-dimensi tanpa interior beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan subruang padat 2-dimensi tanpa interior dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks subruang rapat berdimensi lebih rendah tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>$\dim(\mathbb{Q}^2)=0$, $\dim((\mathbb{R}\setminus\mathbb{Q})^2)=0$, namun $\dim(\mathbb{R}^2\setminus\mathbb{Q}^2)=1$.</p>
@@ -663,7 +663,7 @@
   <p>Subruang rapat berdimensi lebih rendah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
+  <p>Melanjutkan kerangka dari <em>Permukaan dasar: T^2, silinder, dan Mobius</em>, subbab ini membangun landasan langsung menuju <em>Karakterisasi interior di R^2</em>. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira subruang rapat di $\mathbb{R}^2$ pasti berdimensi $2$.</p>
@@ -680,7 +680,7 @@
   <p>Teorema: subruang $A\subset\mathbb{R}^2$ berdimensi $2$ tepat bila berinterior tak kosong dan memverifikasinya pada contoh ruang maupun contoh penyangkal klasik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Teorema: subruang $A\subset\mathbb{R}^2$ berdimensi $2$ tepat bila berinterior tak kosong.</li><li>Rumusan inti: Untuk $A\subset\mathbb{R}^n$, $\dim(A)=n\iff\operatorname{int}_{\mathbb{R}^n}(A)\neq\emptyset$.</li><li>Batas penerapan: Karakterisasi dimensi penuh.</li></ul>
+  <ul><li>Inti konsep karakterisasi interior di r^2 beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan karakterisasi interior di r^2 dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks karakterisasi dimensi penuh tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk $A\subset\mathbb{R}^n$, $\dim(A)=n\iff\operatorname{int}_{\mathbb{R}^n}(A)\neq\emptyset$.</p>
@@ -695,7 +695,7 @@
   <p>Karakterisasi dimensi penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menghubungkan ke Bab 5. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
+  <p>Melanjutkan kerangka dari <em>Subruang padat 2-dimensi tanpa interior</em>, subbab ini membangun landasan langsung menuju <em>Teorema fundamental dim(R^n)=dim(I^n)=n</em>. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memakai kriteria interior untuk dimensi antara $1$.</p>
@@ -719,7 +719,7 @@
   <p>Dua bagian bukti untuk setiap bilangan asli $n$ sehingga siap dipakai sebagai fondasi analisis ruang hasil kuotien dan manifold.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Dua bagian bukti untuk setiap bilangan asli $n$.</li><li>Rumusan inti: Untuk semua $n\ge 1$, $\operatorname{ind}(\mathbb{R}^n)=\operatorname{Ind}(\mathbb{R}^n)=\dim(\mathbb{R}^n)=n$.</li><li>Batas penerapan: Teorema fundamental teori dimensi.</li></ul>
+  <ul><li>Inti konsep teorema fundamental dim(r^n)=dim(i^n)=n beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan teorema fundamental dim(r^n)=dim(i^n)=n dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks teorema fundamental teori dimensi tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk semua $n\ge 1$, $\operatorname{ind}(\mathbb{R}^n)=\operatorname{Ind}(\mathbb{R}^n)=\dim(\mathbb{R}^n)=n$.</p>
@@ -734,7 +734,7 @@
   <p>Teorema fundamental teori dimensi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Bab 4 dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
+  <p>Melanjutkan kerangka dari <em>Karakterisasi interior di R^2</em>, subbab ini membangun landasan langsung menuju <em>Teorema invariansi domain Brouwer (1912)</em>. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menganggap batas bawah otomatis dari aljabar linear.</p>
@@ -751,7 +751,7 @@
   <p>Injeksi kontinu dari buka $U\subset\mathbb{R}^n$ ke $\mathbb{R}^n$ adalah peta buka dengan argumentasi topologi titik-himpunan yang runtut dan bebas celah.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Injeksi kontinu dari buka $U\subset\mathbb{R}^n$ ke $\mathbb{R}^n$ adalah peta buka.</li><li>Rumusan inti: Jika $U\subset\mathbb{R}^n$ terbuka dan $f:U\to\mathbb{R}^n$ kontinu injektif, maka $f(U)$ terbuka dan $f:U\to f(U)$ homeomorfisma.</li><li>Batas penerapan: Teorema inti Brouwer.</li></ul>
+  <ul><li>Inti konsep teorema invariansi domain brouwer (1912) beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan teorema invariansi domain brouwer (1912) dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks teorema inti brouwer tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Jika $U\subset\mathbb{R}^n$ terbuka dan $f:U\to\mathbb{R}^n$ kontinu injektif, maka $f(U)$ terbuka dan $f:U\to f(U)$ homeomorfisma.</p>
@@ -766,7 +766,7 @@
   <p>Teorema inti Brouwer.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Wikipedia, <em>Invariance of domain</em> (Brouwer, 1912; <a href="https://en.wikipedia.org/wiki/Invariance_of_domain">en.wikipedia.org</a>).</p>
+  <p>Melanjutkan kerangka dari <em>Teorema fundamental dim(R^n)=dim(I^n)=n</em>, subbab ini membangun landasan langsung menuju <em>Akibat R^n homeomorfis R^m tepat bila n=m</em>. <em>Sumber:</em> Wikipedia, <em>Invariance of domain</em> (Brouwer, 1912; <a href="https://en.wikipedia.org/wiki/Invariance_of_domain">en.wikipedia.org</a>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menerapkan Brouwer pada ruang Banach tak hingga seperti $\ell^\infty$.</p>
@@ -783,7 +783,7 @@
   <p>Ketidakmungkinan homeomorfisma beda dimensi serta menghindari kesalahpahaman antara dimensi intrinsik dan ruang ambient.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ketidakmungkinan homeomorfisma beda dimensi.</li><li>Rumusan inti: Bila $n>m$ dan $f:U\subset\mathbb{R}^n\to\mathbb{R}^m$ injeksi kontinu, inklusi $\iota\circ f:U\to\mathbb{R}^n$ berinterior kosong (melanggar Brouwer).</li><li>Batas penerapan: Invariansi dimensi ruang Euklides.</li></ul>
+  <ul><li>Inti konsep akibat r^n homeomorfis r^m tepat bila n=m beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan akibat r^n homeomorfis r^m tepat bila n=m dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks invariansi dimensi ruang euklides tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Bila $n>m$ dan $f:U\subset\mathbb{R}^n\to\mathbb{R}^m$ injeksi kontinu, inklusi $\iota\circ f:U\to\mathbb{R}^n$ berinterior kosong (melanggar Brouwer).</p>
@@ -798,7 +798,7 @@
   <p>Invariansi dimensi ruang Euklides.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Tao, T. (2011), <em>Brouwer&rsquo;s fixed point and invariance of domain theorems</em> (<a href="https://terrytao.wordpress.com/2011/06/13/brouwers-fixed-point-and-invariance-of-domain-theorems-and-hilberts-fifth-problem/">terrytao.wordpress.com</a>).</p>
+  <p>Melanjutkan kerangka dari <em>Teorema invariansi domain Brouwer (1912)</em>, subbab ini membangun landasan langsung menuju <em>Mengapa aljabar linear tidak cukup</em>. <em>Sumber:</em> Tao, T. (2011), <em>Brouwer&rsquo;s fixed point and invariance of domain theorems</em> (<a href="https://terrytao.wordpress.com/2011/06/13/brouwers-fixed-point-and-invariance-of-domain-theorems-and-hilberts-fifth-problem/">terrytao.wordpress.com</a>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira $|\mathbb{R}^2|=|\mathbb{R}^3|$ menjamin homeomorfisma.</p>
@@ -815,7 +815,7 @@
   <p>Pembeda dimensi Hamel/vektor vs dimensi topologis serta membedakannya secara tegas dari sifat geometri atau aljabar linear.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Pembeda dimensi Hamel/vektor vs dimensi topologis.</li><li>Rumusan inti: Homeomorfisma tidak wajib linear sehingga dimensi ruang vektor tidak membuktikan invariansi topologis.</li><li>Batas penerapan: Klarifikasi aljabar vs topologi.</li></ul>
+  <ul><li>Inti konsep mengapa aljabar linear tidak cukup beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan mengapa aljabar linear tidak cukup dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks klarifikasi aljabar vs topologi tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Homeomorfisma tidak wajib linear sehingga dimensi ruang vektor tidak membuktikan invariansi topologis.</p>
@@ -830,10 +830,10 @@
   <p>Klarifikasi aljabar vs topologi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Tao, T. (2011), <em>Brouwer&rsquo;s fixed point and invariance of domain theorems</em> (<a href="https://terrytao.wordpress.com/2011/06/13/brouwers-fixed-point-and-invariance-of-domain-theorems-and-hilberts-fifth-problem/">terrytao.wordpress.com</a>).</p>
+  <p>Melanjutkan kerangka dari <em>Akibat R^n homeomorfis R^m tepat bila n=m</em>, subbab ini membangun landasan langsung menuju <em>Teorema titik tetap Brouwer sebagai ekuivalen</em>. <em>Sumber:</em> Tao, T. (2011), <em>Brouwer&rsquo;s fixed point and invariance of domain theorems</em> (<a href="https://terrytao.wordpress.com/2011/06/13/brouwers-fixed-point-and-invariance-of-domain-theorems-and-hilberts-fifth-problem/">terrytao.wordpress.com</a>).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Membuktikan $\dim_{	ext{top}}(\mathbb{R}^n)=n$ hanya dari basis standar.</p>
+  <p>Membuktikan $\dim_{\text{top}}(\mathbb{R}^n)=n$ hanya dari basis standar.</p>
 
   </details>
 
@@ -847,13 +847,13 @@
   <p>Rantai implikasi Brouwer -> stabilitas nol -> invariansi domain lengkap dengan pemeriksaan seluruh hipotesis teorema sebelum diterapkan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Rantai implikasi Brouwer -> stabilitas nol -> invariansi domain.</li><li>Rumusan inti: Tao (2011) merangkai bukti Brouwer dari tidak adanya retraksi $D^n	o S^{n-1}$.</li><li>Batas penerapan: Rantai konseptual Brouwer.</li></ul>
+  <ul><li>Inti konsep teorema titik tetap brouwer sebagai ekuivalen beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan teorema titik tetap brouwer sebagai ekuivalen dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks rantai konseptual brouwer tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Tao (2011) merangkai bukti Brouwer dari tidak adanya retraksi $D^n	o S^{n-1}$.</p>
+  <p>Tao (2011) merangkai bukti Brouwer dari tidak adanya retraksi $D^n\to S^{n-1}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Komposisikan retraksi hipotetis $r:D^n	o S^{n-1}$ dengan $x\mapsto -x$ untuk mendapat peta tanpa titik tetap.</p>
+  <p>Komposisikan retraksi hipotetis $r:D^n\to S^{n-1}$ dengan $x\mapsto -x$ untuk mendapat peta tanpa titik tetap.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: pada $n=1$, $[-1,1]\to\{-1,1\}$ mustahil karena Teorema Nilai Antara. Latihan: uji mengapa $x\mapsto -x$ menghancurkan titik tetap.</p>
@@ -862,7 +862,7 @@
   <p>Rantai konseptual Brouwer.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Tao, T. (2011), <em>Brouwer&rsquo;s fixed point and invariance of domain theorems</em> (<a href="https://terrytao.wordpress.com/2011/06/13/brouwers-fixed-point-and-invariance-of-domain-theorems-and-hilberts-fifth-problem/">terrytao.wordpress.com</a>).</p>
+  <p>Melanjutkan kerangka dari <em>Mengapa aljabar linear tidak cukup</em>, subbab ini membangun landasan langsung menuju <em>Pemisahan R^n oleh tertutup berdimensi <= n-2</em>. <em>Sumber:</em> Tao, T. (2011), <em>Brouwer&rsquo;s fixed point and invariance of domain theorems</em> (<a href="https://terrytao.wordpress.com/2011/06/13/brouwers-fixed-point-and-invariance-of-domain-theorems-and-hilberts-fifth-problem/">terrytao.wordpress.com</a>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira titik tetap Brouwer berlaku pada bola buka $B^n$.</p>
@@ -879,7 +879,7 @@
   <p>Generalisasi Poincaré untuk komplemen himpunan tertutup dan memverifikasinya pada contoh ruang maupun contoh penyangkal klasik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Generalisasi Poincaré untuk komplemen himpunan tertutup.</li><li>Rumusan inti: Himpunan tertutup $F\subset\mathbb{R}^n$ dengan $\dim(F)\le n-2$ tidak pernah memisahkan $\mathbb{R}^n$.</li><li>Batas penerapan: Teorema pemisahan Engelking.</li></ul>
+  <ul><li>Inti konsep pemisahan r^n oleh tertutup berdimensi <= n-2 beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan pemisahan r^n oleh tertutup berdimensi <= n-2 dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks teorema pemisahan engelking tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Himpunan tertutup $F\subset\mathbb{R}^n$ dengan $\dim(F)\le n-2$ tidak pernah memisahkan $\mathbb{R}^n$.</p>
@@ -894,7 +894,7 @@
   <p>Teorema pemisahan Engelking.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menghubungkan ke Bab 6. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
+  <p>Melanjutkan kerangka dari <em>Teorema titik tetap Brouwer sebagai ekuivalen</em>, subbab ini membangun landasan langsung menuju <em>Monotonisitas subruang</em>. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira himpunan Cantor tertutup dapat memutus $\mathbb{R}^2$.</p>
@@ -918,7 +918,7 @@
   <p>$Y\subset X\implies\dim(Y)\le\dim(X)$ tanpa syarat tertutup sehingga siap dipakai sebagai fondasi analisis ruang hasil kuotien dan manifold.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>$Y\subset X\implies\dim(Y)\le\dim(X)$ tanpa syarat tertutup.</li><li>Rumusan inti: Pada ruang metrik separabel, setiap subruang $Y\subset X$ memenuhi $\dim(Y)\le\dim(X)$.</li><li>Batas penerapan: Pewarisan ke bawah mutlak.</li></ul>
+  <ul><li>Inti konsep monotonisitas subruang beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan monotonisitas subruang dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks pewarisan ke bawah mutlak tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada ruang metrik separabel, setiap subruang $Y\subset X$ memenuhi $\dim(Y)\le\dim(X)$.</p>
@@ -933,7 +933,7 @@
   <p>Pewarisan ke bawah mutlak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Bab 5 dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
+  <p>Melanjutkan kerangka dari <em>Pemisahan R^n oleh tertutup berdimensi <= n-2</em>, subbab ini membangun landasan langsung menuju <em>Teorema penjumlahan tertutup terhitung</em>. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menulis $\partial_Y(Y\cap U)=Y\cap\partial_X U$.</p>
@@ -950,7 +950,7 @@
   <p>Gabungan terhitung $F_k$ tertutup berdimensi $\le n$ dengan argumentasi topologi titik-himpunan yang runtut dan bebas celah.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gabungan terhitung $F_k$ tertutup berdimensi $\le n$.</li><li>Rumusan inti: Jika $X=\bigcup_{k=1}^\infty F_k$ metrik separabel dengan $F_k$ tertutup dan $\dim(F_k)\le n$, maka $\dim(X)\le n$.</li><li>Batas penerapan: Teorema penjumlahan klasik.</li></ul>
+  <ul><li>Inti konsep teorema penjumlahan tertutup terhitung beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan teorema penjumlahan tertutup terhitung dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks teorema penjumlahan klasik tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Jika $X=\bigcup_{k=1}^\infty F_k$ metrik separabel dengan $F_k$ tertutup dan $\dim(F_k)\le n$, maka $\dim(X)\le n$.</p>
@@ -965,7 +965,7 @@
   <p>Teorema penjumlahan klasik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Monotonisitas subruang</em>, subbab ini membangun landasan langsung menuju <em>Pertidaksamaan Urysohn</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memakai teorema tanpa mengecek ketertutupan relatif $F_k$.</p>
@@ -982,7 +982,7 @@
   <p>$\dim(A\cup B)\le\dim A+\dim B+1$ untuk subruang sembarang serta menghindari kesalahpahaman antara dimensi intrinsik dan ruang ambient.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>$\dim(A\cup B)\le\dim A+\dim B+1$ untuk subruang sembarang.</li><li>Rumusan inti: Untuk sembarang dua subruang metrik separabel, $\dim(A\cup B)\le\dim(A)+\dim(B)+1$.</li><li>Batas penerapan: Teorema dekomposisi Urysohn.</li></ul>
+  <ul><li>Inti konsep pertidaksamaan urysohn beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan pertidaksamaan urysohn dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks teorema dekomposisi urysohn tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk sembarang dua subruang metrik separabel, $\dim(A\cup B)\le\dim(A)+\dim(B)+1$.</p>
@@ -997,7 +997,7 @@
   <p>Teorema dekomposisi Urysohn.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
+  <p>Melanjutkan kerangka dari <em>Teorema penjumlahan tertutup terhitung</em>, subbab ini membangun landasan langsung menuju <em>Subruang terbuka tak kosong di R^n</em>. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menghilangkan suku $+1$ pada rumus gabungan tak tertutup.</p>
@@ -1014,7 +1014,7 @@
   <p>Setiap open set tak kosong di $\mathbb{R}^n$ tepat berdimensi $n$ serta membedakannya secara tegas dari sifat geometri atau aljabar linear.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Setiap open set tak kosong di $\mathbb{R}^n$ tepat berdimensi $n$.</li><li>Rumusan inti: Bola buka $B(x,\varepsilon)\subset U\subset\mathbb{R}^n$ memberi jepitan $n\le\dim(U)\le n$.</li><li>Batas penerapan: Jepitan himpunan buka.</li></ul>
+  <ul><li>Inti konsep subruang terbuka tak kosong di r^n beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan subruang terbuka tak kosong di r^n dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks jepitan himpunan buka tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Bola buka $B(x,\varepsilon)\subset U\subset\mathbb{R}^n$ memberi jepitan $n\le\dim(U)\le n$.</p>
@@ -1029,7 +1029,7 @@
   <p>Jepitan himpunan buka.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Pertidaksamaan Urysohn</em>, subbab ini membangun landasan langsung menuju <em>Pewarisan pada irisan</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira membuang titik terhitung menurunkan dimensi $\mathbb{R}^n$.</p>
@@ -1046,7 +1046,7 @@
   <p>$\dim(A\cap B)\le\min(\dim A,\dim B)$ lengkap dengan pemeriksaan seluruh hipotesis teorema sebelum diterapkan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>$\dim(A\cap B)\le\min(\dim A,\dim B)$.</li><li>Rumusan inti: Dari monotonisitas pada $A\cap B\subset A$ dan $A\cap B\subset B$, diperoleh $\dim(A\cap B)\le\min(\dim A,\dim B)$.</li><li>Batas penerapan: Batas atas irisan umum.</li></ul>
+  <ul><li>Inti konsep pewarisan pada irisan beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan pewarisan pada irisan dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks batas atas irisan umum tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Dari monotonisitas pada $A\cap B\subset A$ dan $A\cap B\subset B$, diperoleh $\dim(A\cap B)\le\min(\dim A,\dim B)$.</p>
@@ -1061,7 +1061,7 @@
   <p>Batas atas irisan umum.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menghubungkan ke Bab 7. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
+  <p>Melanjutkan kerangka dari <em>Subruang terbuka tak kosong di R^n</em>, subbab ini membangun landasan langsung menuju <em>Teorema produk subaditif</em>. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira irisan dua permukaan di $\mathbb{R}^3$ wajib selalu garis.</p>
@@ -1085,7 +1085,7 @@
   <p>$\dim(X\times Y)\le\dim X+\dim Y$ untuk ruang tak kosong dan memverifikasinya pada contoh ruang maupun contoh penyangkal klasik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>$\dim(X\times Y)\le\dim X+\dim Y$ untuk ruang tak kosong.</li><li>Rumusan inti: Untuk ruang metrik separabel tak kosong $X,Y$, berlaku $\dim(X\times Y)\le\dim(X)+\dim(Y)$.</li><li>Batas penerapan: Subaditivitas produk berhingga.</li></ul>
+  <ul><li>Inti konsep teorema produk subaditif beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan teorema produk subaditif dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks subaditivitas produk berhingga tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk ruang metrik separabel tak kosong $X,Y$, berlaku $\dim(X\times Y)\le\dim(X)+\dim(Y)$.</p>
@@ -1100,7 +1100,7 @@
   <p>Subaditivitas produk berhingga.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Bab 6 dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
+  <p>Melanjutkan kerangka dari <em>Pewarisan pada irisan</em>, subbab ini membangun landasan langsung menuju <em>Kasus kesamaan tepat produk</em>. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Lupa mengecualikan kasus $Y=\emptyset$ ($\dim=-1$).</p>
@@ -1117,7 +1117,7 @@
   <p>Kapan $\dim(X\times Y)=\dim X+\dim Y$ berlaku sehingga siap dipakai sebagai fondasi analisis ruang hasil kuotien dan manifold.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Kapan $\dim(X\times Y)=\dim X+\dim Y$ berlaku.</li><li>Rumusan inti: Kesamaan selalu berlaku bila salah satu faktor adalah $[0,1], \mathbb{R}, S^k$, atau manifold.</li><li>Batas penerapan: Kondisi cukup kesamaan.</li></ul>
+  <ul><li>Inti konsep kasus kesamaan tepat produk beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan kasus kesamaan tepat produk dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks kondisi cukup kesamaan tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Kesamaan selalu berlaku bila salah satu faktor adalah $[0,1], \mathbb{R}, S^k$, atau manifold.</p>
@@ -1132,7 +1132,7 @@
   <p>Kondisi cukup kesamaan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
+  <p>Melanjutkan kerangka dari <em>Teorema produk subaditif</em>, subbab ini membangun landasan langsung menuju <em>Kejutan Pontryagin (1930)</em>. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira kesamaan berlaku untuk seluruh pasangan kompak.</p>
@@ -1149,7 +1149,7 @@
   <p>Dua ruang kompak $2$-dimensi berproduk $3$-dimensi dengan argumentasi topologi titik-himpunan yang runtut dan bebas celah.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Dua ruang kompak $2$-dimensi berproduk $3$-dimensi.</li><li>Rumusan inti: Pontryagin membangun $P_2, P_3$ kompak dengan $\dim P_2=\dim P_3=2$ namun $\dim(P_2\times P_3)=3$.</li><li>Batas penerapan: Batas tajam teorema produk.</li></ul>
+  <ul><li>Inti konsep kejutan pontryagin (1930) beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan kejutan pontryagin (1930) dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks batas tajam teorema produk tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pontryagin membangun $P_2, P_3$ kompak dengan $\dim P_2=\dim P_3=2$ namun $\dim(P_2\times P_3)=3$.</p>
@@ -1158,16 +1158,16 @@
   <p>Gunakan selalu tanda $\le$ pada pembuktian umum tanpa hipotesis faktor.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: interaksi torsi mod $2$ dan mod $3$ menurunkan dimensi produk dari $4$ ke $3$. Latihan: mengapa $\mathbb{R}^2	imes\mathbb{R}^2$ tetap $4$.</p>
+  <p>Contoh: interaksi torsi mod $2$ dan mod $3$ menurunkan dimensi produk dari $4$ ke $3$. Latihan: mengapa $\mathbb{R}^2\times\mathbb{R}^2$ tetap $4$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Batas tajam teorema produk.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
+  <p>Melanjutkan kerangka dari <em>Kasus kesamaan tepat produk</em>, subbab ini membangun landasan langsung menuju <em>Produk dengan ruang 0-dimensi</em>. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menulis $\dim(X	imes Y)=\dim X+\dim Y$ tanpa syarat.</p>
+  <p>Menulis $\dim(X\times Y)=\dim X+\dim Y$ tanpa syarat.</p>
 
   </details>
 
@@ -1181,7 +1181,7 @@
   <p>$\dim(X\times Z)=\dim X$ bila $Z\neq\emptyset, \dim Z=0$ serta menghindari kesalahpahaman antara dimensi intrinsik dan ruang ambient.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>$\dim(X\times Z)=\dim X$ bila $Z\neq\emptyset, \dim Z=0$.</li><li>Rumusan inti: Jepitan $\dim(X)=\dim(X\times\{z\})\le\dim(X\times Z)\le\dim X+0$ memberi kesamaan tepat.</li><li>Batas penerapan: Produk dengan faktor nol.</li></ul>
+  <ul><li>Inti konsep produk dengan ruang 0-dimensi beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan produk dengan ruang 0-dimensi dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks produk dengan faktor nol tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Jepitan $\dim(X)=\dim(X\times\{z\})\le\dim(X\times Z)\le\dim X+0$ memberi kesamaan tepat.</p>
@@ -1196,10 +1196,10 @@
   <p>Produk dengan faktor nol.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
+  <p>Melanjutkan kerangka dari <em>Kejutan Pontryagin (1930)</em>, subbab ini membangun landasan langsung menuju <em>Produk terhitung dan kubus Hilbert</em>. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Mengira $\mathbb{R}	imes C$ berdimensi $2$.</p>
+  <p>Mengira $\mathbb{R}\times C$ berdimensi $2$.</p>
 
   </details>
 
@@ -1213,7 +1213,7 @@
   <p>$\dim([0,1]^\mathbb{N})=\dim(\ell^2)=\infty$ serta membedakannya secara tegas dari sifat geometri atau aljabar linear.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>$\dim([0,1]^\mathbb{N})=\dim(\ell^2)=\infty$.</li><li>Rumusan inti: Kubus Hilbert $Q=[0,1]^{\mathbb{N}}$ memuat salinan $[0,1]^n$ untuk semua $n$, sehingga $\dim(Q)=\infty$.</li><li>Batas penerapan: Dimensi tak hingga.</li></ul>
+  <ul><li>Inti konsep produk terhitung dan kubus hilbert beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan produk terhitung dan kubus hilbert dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks dimensi tak hingga tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Kubus Hilbert $Q=[0,1]^{\mathbb{N}}$ memuat salinan $[0,1]^n$ untuk semua $n$, sehingga $\dim(Q)=\infty$.</p>
@@ -1228,7 +1228,7 @@
   <p>Dimensi tak hingga.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menghubungkan ke Bab 8. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
+  <p>Melanjutkan kerangka dari <em>Produk dengan ruang 0-dimensi</em>, subbab ini membangun landasan langsung menuju <em>Definisi lokal-Euklides n-dimensi</em>. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira ruang metrik kompak wajib berdimensi hingga.</p>
@@ -1252,7 +1252,7 @@
   <p>Setiap titik punya lingkungan buka homeomorfis $\mathbb{R}^n$ lengkap dengan pemeriksaan seluruh hipotesis teorema sebelum diterapkan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Setiap titik punya lingkungan buka homeomorfis $\mathbb{R}^n$.</li><li>Rumusan inti: $X$ lokal-Euklides $n$-dimensi bila tiap $x\in X$ punya $U$ buka dengan $\varphi:U\to V\subset\mathbb{R}^n$ homeomorfisma.</li><li>Batas penerapan: Definisi murni lokal-Euklides.</li></ul>
+  <ul><li>Inti konsep definisi lokal-euklides n-dimensi beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan definisi lokal-euklides n-dimensi dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks definisi murni lokal-euklides tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>$X$ lokal-Euklides $n$-dimensi bila tiap $x\in X$ punya $U$ buka dengan $\varphi:U\to V\subset\mathbb{R}^n$ homeomorfisma.</p>
@@ -1267,7 +1267,7 @@
   <p>Definisi murni lokal-Euklides.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Bab 7 dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Produk terhitung dan kubus Hilbert</em>, subbab ini membangun landasan langsung menuju <em>Peta lokal (chart) dan atlas topologis</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira $X$ harus homeomorfis global dengan $\mathbb{R}^n$.</p>
@@ -1284,7 +1284,7 @@
   <p>Keluarga peta peliput beserta peta transisi dan memverifikasinya pada contoh ruang maupun contoh penyangkal klasik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Keluarga peta peliput beserta peta transisi.</li><li>Rumusan inti: Atlas topologis $\{(U_\alpha,\varphi_\alpha)\}$ memenuhi $\bigcup U_\alpha=X$ dengan transisi $\varphi_\beta\circ\varphi_\alpha^{-1}$ homeomorfisma.</li><li>Batas penerapan: Bahasa atlas topologis.</li></ul>
+  <ul><li>Inti konsep peta lokal (chart) dan atlas topologis beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan peta lokal (chart) dan atlas topologis dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks bahasa atlas topologis tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Atlas topologis $\{(U_\alpha,\varphi_\alpha)\}$ memenuhi $\bigcup U_\alpha=X$ dengan transisi $\varphi_\beta\circ\varphi_\alpha^{-1}$ homeomorfisma.</p>
@@ -1299,7 +1299,7 @@
   <p>Bahasa atlas topologis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Definisi lokal-Euklides n-dimensi</em>, subbab ini membangun landasan langsung menuju <em>Keunikan dimensi lokal</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira $S^n$ bisa diliput satu peta tunggal.</p>
@@ -1316,7 +1316,7 @@
   <p>Bukti via invariansi domain Brouwer sehingga siap dipakai sebagai fondasi analisis ruang hasil kuotien dan manifold.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Bukti via invariansi domain Brouwer.</li><li>Rumusan inti: Jika satu titik berada di peta ke $\mathbb{R}^n$ dan $\mathbb{R}^m$, transisi memaksa $n=m$ lewat Brouwer (Bab 5C).</li><li>Batas penerapan: Keunikan dimensi ruang lokal-Euklides.</li></ul>
+  <ul><li>Inti konsep keunikan dimensi lokal beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan keunikan dimensi lokal dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks keunikan dimensi ruang lokal-euklides tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Jika satu titik berada di peta ke $\mathbb{R}^n$ dan $\mathbb{R}^m$, transisi memaksa $n=m$ lewat Brouwer (Bab 5C).</p>
@@ -1331,7 +1331,7 @@
   <p>Keunikan dimensi ruang lokal-Euklides.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Wikipedia, <em>Invariance of domain</em> (Brouwer, 1912; <a href="https://en.wikipedia.org/wiki/Invariance_of_domain">en.wikipedia.org</a>).</p>
+  <p>Melanjutkan kerangka dari <em>Peta lokal (chart) dan atlas topologis</em>, subbab ini membangun landasan langsung menuju <em>Syarat Hausdorff dan basis terhitung</em>. <em>Sumber:</em> Wikipedia, <em>Invariance of domain</em> (Brouwer, 1912; <a href="https://en.wikipedia.org/wiki/Invariance_of_domain">en.wikipedia.org</a>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menganggap keunikan otomatis tanpa Brouwer.</p>
@@ -1348,7 +1348,7 @@
   <p>Menutup celah patologi menuju manifold topologis dengan argumentasi topologi titik-himpunan yang runtut dan bebas celah.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Menutup celah patologi menuju manifold topologis.</li><li>Rumusan inti: Menambahkan Hausdorff dan basis terhitung mencegah garis dua asal dan garis panjang.</li><li>Batas penerapan: Transisi ke definisi manifold Buku 34.</li></ul>
+  <ul><li>Inti konsep syarat hausdorff dan basis terhitung beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan syarat hausdorff dan basis terhitung dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks transisi ke definisi manifold buku 34 tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Menambahkan Hausdorff dan basis terhitung mencegah garis dua asal dan garis panjang.</p>
@@ -1363,7 +1363,7 @@
   <p>Transisi ke definisi manifold Buku 34.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Keunikan dimensi lokal</em>, subbab ini membangun landasan langsung menuju <em>Ruang lokal-Euklides berbatas (H^n)</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menyamakan lokal-Euklides dengan manifold.</p>
@@ -1380,7 +1380,7 @@
   <p>Peta ke setengah-ruang $\mathbb{H}^n=\{x_n\ge 0\}$ serta menghindari kesalahpahaman antara dimensi intrinsik dan ruang ambient.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Peta ke setengah-ruang $\mathbb{H}^n=\{x_n\ge 0\}$.</li><li>Rumusan inti: Akibat Brouwer, titik interior ($\{x_n>0\}$) tak pernah dipetakan homeomorfis ke titik batas ($\{x_n=0\}$).</li><li>Batas penerapan: Pengantar ruang berbatas.</li></ul>
+  <ul><li>Inti konsep ruang lokal-euklides berbatas (h^n) beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan ruang lokal-euklides berbatas (h^n) dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks pengantar ruang berbatas tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Akibat Brouwer, titik interior ($\{x_n>0\}$) tak pernah dipetakan homeomorfis ke titik batas ($\{x_n=0\}$).</p>
@@ -1395,7 +1395,7 @@
   <p>Pengantar ruang berbatas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menghubungkan ke Bab 9. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Syarat Hausdorff dan basis terhitung</em>, subbab ini membangun landasan langsung menuju <em>Ruang Euklides, open set, dan bola S^n</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira sudut persegi bukan titik batas.</p>
@@ -1419,7 +1419,7 @@
   <p>Atlas eksplisit proyeksi stereografis serta membedakannya secara tegas dari sifat geometri atau aljabar linear.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Atlas eksplisit proyeksi stereografis.</li><li>Rumusan inti: $\varphi_N(x_1,\dots,x_{n+1})=\frac{1}{1-x_{n+1}}(x_1,\dots,x_n)$ memetakan $S^n\setminus\{N\}\xrightarrow{\sim}\mathbb{R}^n$.</li><li>Batas penerapan: Atlas bola $S^n$.</li></ul>
+  <ul><li>Inti konsep ruang euklides, open set, dan bola s^n beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan ruang euklides, open set, dan bola s^n dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks atlas bola objek terkait tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>$\varphi_N(x_1,\dots,x_{n+1})=\frac{1}{1-x_{n+1}}(x_1,\dots,x_n)$ memetakan $S^n\setminus\{N\}\xrightarrow{\sim}\mathbb{R}^n$.</p>
@@ -1434,7 +1434,7 @@
   <p>Atlas bola $S^n$.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Bab 8 dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Ruang lokal-Euklides berbatas (H^n)</em>, subbab ini membangun landasan langsung menuju <em>Produk: silinder dan torus T^n</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Lupa mengecualikan kutub proyeksi $N$.</p>
@@ -1451,7 +1451,7 @@
   <p>Hasil kali peta lokal tetap peta lokal lengkap dengan pemeriksaan seluruh hipotesis teorema sebelum diterapkan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Hasil kali peta lokal tetap peta lokal.</li><li>Rumusan inti: Produk peta $(U\times V,\varphi\times\psi)$ mendarat di $\mathbb{R}^{m+n}$.</li><li>Batas penerapan: Produk ruang lokal-Euklides.</li></ul>
+  <ul><li>Inti konsep produk: silinder dan torus t^n beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan produk: silinder dan torus t^n dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks produk ruang lokal-euklides tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Produk peta $(U\times V,\varphi\times\psi)$ mendarat di $\mathbb{R}^{m+n}$.</p>
@@ -1466,7 +1466,7 @@
   <p>Produk ruang lokal-Euklides.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Ruang Euklides, open set, dan bola S^n</em>, subbab ini membangun landasan langsung menuju <em>Ruang proyektif real RP^n</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira $\dim(T^2)=3$ karena gambar di $\mathbb{R}^3$.</p>
@@ -1483,7 +1483,7 @@
   <p>Atlas koordinat homogen standar dan memverifikasinya pada contoh ruang maupun contoh penyangkal klasik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Atlas koordinat homogen standar.</li><li>Rumusan inti: $U_i=\{[x_0:\dots:x_n]:x_i\neq 0\}$ dengan peta membagi oleh $x_i$ mendarat di $\mathbb{R}^n$.</li><li>Batas penerapan: Contoh kuotien klasik.</li></ul>
+  <ul><li>Inti konsep ruang proyektif real rp^n beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan ruang proyektif real rp^n dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks contoh kuotien klasik tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>$U_i=\{[x_0:\dots:x_n]:x_i\neq 0\}$ dengan peta membagi oleh $x_i$ mendarat di $\mathbb{R}^n$.</p>
@@ -1498,7 +1498,7 @@
   <p>Contoh kuotien klasik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Produk: silinder dan torus T^n</em>, subbab ini membangun landasan langsung menuju <em>Grup matriks GL_n(R) dan SO(2)</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira $\mathbb{R}P^2$ berdimensi $3$ karena tak muat di $\mathbb{R}^3$.</p>
@@ -1515,13 +1515,13 @@
   <p>Himpunan matriks sebagai lokal-Euklides sehingga siap dipakai sebagai fondasi analisis ruang hasil kuotien dan manifold.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Himpunan matriks sebagai lokal-Euklides.</li><li>Rumusan inti: $\mathrm{GL}_n(\mathbb{R})=\det^{-1}(\mathbb{R}\setminus\{0\})$ buka di $\mathbb{R}^{n^2}$, sehingga lokal-Euklides berdimensi $n^2$.</li><li>Batas penerapan: Pengantar grup matriks Lie.</li></ul>
+  <ul><li>Inti konsep grup matriks gl_n(r) dan so(2) beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan grup matriks gl_n(r) dan so(2) dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks pengantar grup matriks lie tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>$\mathrm{GL}_n(\mathbb{R})=\det^{-1}(\mathbb{R}\setminus\{0\})$ buka di $\mathbb{R}^{n^2}$, sehingga lokal-Euklides berdimensi $n^2$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Gunakan kontinuitas determinan untuk $\mathrm{GL}_n$ dan sudut $(\cos	heta,\sin	heta)$ untuk $\mathrm{SO}(2)$.</p>
+  <p>Gunakan kontinuitas determinan untuk $\mathrm{GL}_n$ dan sudut $(\cos\theta,\sin\theta)$ untuk $\mathrm{SO}(2)$.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: $\mathrm{GL}_2(\mathbb{R})$ berdimensi $4$ dan $\mathrm{SO}(2)\cong S^1$ berdimensi $1$. Latihan: dimensi $\mathrm{SL}_2(\mathbb{R})$.</p>
@@ -1530,7 +1530,7 @@
   <p>Pengantar grup matriks Lie.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Ruang proyektif real RP^n</em>, subbab ini membangun landasan langsung menuju <em>Grafik fungsi kontinu di R^{n+1}</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira $\dim(\mathrm{GL}_2(\mathbb{R}))=2$.</p>
@@ -1547,7 +1547,7 @@
   <p>Homeomorfisma proyeksi vertikal untuk grafik kontinu dengan argumentasi topologi titik-himpunan yang runtut dan bebas celah.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Homeomorfisma proyeksi vertikal untuk grafik kontinu.</li><li>Rumusan inti: $\Gamma_f=\{(x,f(x)):x\in U\}\cong U$ via $\pi(x,f(x))=x$ dengan invers kontinu $x\mapsto(x,f(x))$.</li><li>Batas penerapan: Grafik kontinu vs diferensial.</li></ul>
+  <ul><li>Inti konsep grafik fungsi kontinu di r^{n+1} beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan grafik fungsi kontinu di r^{n+1} dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks grafik kontinu vs diferensial tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>$\Gamma_f=\{(x,f(x)):x\in U\}\cong U$ via $\pi(x,f(x))=x$ dengan invers kontinu $x\mapsto(x,f(x))$.</p>
@@ -1562,7 +1562,7 @@
   <p>Grafik kontinu vs diferensial.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menghubungkan ke Bab 10. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Grup matriks GL_n(R) dan SO(2)</em>, subbab ini membangun landasan langsung menuju <em>Titik percabangan: huruf T, salib, dan kerucut ganda</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menolak $y=|x|$ sebagai lokal-Euklides karena tak terdiferensialkan.</p>
@@ -1586,7 +1586,7 @@
   <p>Uji penghapusan titik (cut-point) serta menghindari kesalahpahaman antara dimensi intrinsik dan ruang ambient.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Uji penghapusan titik (cut-point).</li><li>Rumusan inti: Pada $\mathbb{R}^n\setminus\{0\}$, ada $2$ komponen ($n=1$) atau $1$ komponen ($n\ge 2$).</li><li>Batas penerapan: Uji penyangkal cut-point.</li></ul>
+  <ul><li>Inti konsep titik percabangan: huruf t, salib, dan kerucut ganda beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan titik percabangan: huruf t, salib, dan kerucut ganda dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks uji penyangkal cut-point tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada $\mathbb{R}^n\setminus\{0\}$, ada $2$ komponen ($n=1$) atau $1$ komponen ($n\ge 2$).</p>
@@ -1601,7 +1601,7 @@
   <p>Uji penyangkal cut-point.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Bab 9 dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Grafik fungsi kontinu di R^{n+1}</em>, subbab ini membangun landasan langsung menuju <em>Ruang 0-dimensi tak diskrit (Q dan Cantor)</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menyangkal tanpa argumen komponen.</p>
@@ -1618,7 +1618,7 @@
   <p>Keterhubungan lokal wajib untuk n>=1 serta membedakannya secara tegas dari sifat geometri atau aljabar linear.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Keterhubungan lokal wajib untuk n>=1.</li><li>Rumusan inti: Setiap ruang lokal-Euklides ($n\ge 1$) terhubung lokal; $\mathbb{Q}$ dan $C$ terputus total.</li><li>Batas penerapan: Kegagalan ruang 0-dimensi rapat.</li></ul>
+  <ul><li>Inti konsep ruang 0-dimensi tak diskrit (q dan cantor) beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan ruang 0-dimensi tak diskrit (q dan cantor) dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks kegagalan ruang 0-dimensi rapat tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Setiap ruang lokal-Euklides ($n\ge 1$) terhubung lokal; $\mathbb{Q}$ dan $C$ terputus total.</p>
@@ -1633,7 +1633,7 @@
   <p>Kegagalan ruang 0-dimensi rapat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
+  <p>Melanjutkan kerangka dari <em>Titik percabangan: huruf T, salib, dan kerucut ganda</em>, subbab ini membangun landasan langsung menuju <em>Ruang tak terhubung lokal</em>. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira $\mathbb{Q}$ adalah 0-manifold.</p>
@@ -1650,7 +1650,7 @@
   <p>Kurva sinus topolog dan ruang sisir lengkap dengan pemeriksaan seluruh hipotesis teorema sebelum diterapkan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Kurva sinus topolog dan ruang sisir.</li><li>Rumusan inti: Pada kurva sinus topolog, setiap bola di sekitar $(0,0)$ memuat tak hingga cabang terpisah.</li><li>Batas penerapan: Terhubung global vs lokal.</li></ul>
+  <ul><li>Inti konsep ruang tak terhubung lokal beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan ruang tak terhubung lokal dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks terhubung global vs lokal tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada kurva sinus topolog, setiap bola di sekitar $(0,0)$ memuat tak hingga cabang terpisah.</p>
@@ -1665,7 +1665,7 @@
   <p>Terhubung global vs lokal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Ruang 0-dimensi tak diskrit (Q dan Cantor)</em>, subbab ini membangun landasan langsung menuju <em>Dimensi heterogen (lollipop)</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira keterhubungan global cukup.</p>
@@ -1682,7 +1682,7 @@
   <p>Cakram ditempeli antena ruas garis dan memverifikasinya pada contoh ruang maupun contoh penyangkal klasik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Cakram ditempeli antena ruas garis.</li><li>Rumusan inti: Titik sambung memiliki potongan 2D sekaligus 1D sehingga tidak homeomorfis $\mathbb{R}^1$ maupun $\mathbb{R}^2$.</li><li>Batas penerapan: Kegagalan akibat dimensi tak seragam.</li></ul>
+  <ul><li>Inti konsep dimensi heterogen (lollipop) beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan dimensi heterogen (lollipop) dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks kegagalan akibat dimensi tak seragam tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Titik sambung memiliki potongan 2D sekaligus 1D sehingga tidak homeomorfis $\mathbb{R}^1$ maupun $\mathbb{R}^2$.</p>
@@ -1697,7 +1697,7 @@
   <p>Kegagalan akibat dimensi tak seragam.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
+  <p>Melanjutkan kerangka dari <em>Ruang tak terhubung lokal</em>, subbab ini membangun landasan langsung menuju <em>Ruang Banach tak hingga (l^2, C([0,1]))</em>. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira seluruh titik ruang berdimensi $2$ berlingkungan 2D.</p>
@@ -1714,7 +1714,7 @@
   <p>Ketidakkompakan lokal bola satuan (teorema Riesz) sehingga siap dipakai sebagai fondasi analisis ruang hasil kuotien dan manifold.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ketidakkompakan lokal bola satuan (teorema Riesz).</li><li>Rumusan inti: Ruang lokal-Euklides wajib lokal kompak; bola tertutup satuan di $\ell^2$ tidak kompak.</li><li>Batas penerapan: Batas ruang berdimensi tak hingga.</li></ul>
+  <ul><li>Inti konsep ruang banach tak hingga (l^2, c([0,1])) beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan ruang banach tak hingga (l^2, c([0,1])) dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks batas ruang berdimensi tak hingga tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Ruang lokal-Euklides wajib lokal kompak; bola tertutup satuan di $\ell^2$ tidak kompak.</p>
@@ -1729,7 +1729,7 @@
   <p>Batas ruang berdimensi tak hingga.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menghubungkan ke Bab 11. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Dimensi heterogen (lollipop)</em>, subbab ini membangun landasan langsung menuju <em>Katalog ruang 0D dan 1D</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mencoba proyeksi berhingga ke $\mathbb{R}^n$.</p>
@@ -1753,7 +1753,7 @@
   <p>Tabel ringkas sifat kunci ruang dimensi rendah dengan argumentasi topologi titik-himpunan yang runtut dan bebas celah.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Tabel ringkas sifat kunci ruang dimensi rendah.</li><li>Rumusan inti: Kolom baku: Ruang, $\dim$, Kompak?, Lokal-Euklides?, dan ciri utama.</li><li>Batas penerapan: Rujukan cepat 0D/1D.</li></ul>
+  <ul><li>Inti konsep katalog ruang 0d dan 1d beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan katalog ruang 0d dan 1d dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks rujukan cepat 0d/1d tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Kolom baku: Ruang, $\dim$, Kompak?, Lokal-Euklides?, dan ciri utama.</p>
@@ -1768,7 +1768,7 @@
   <p>Rujukan cepat 0D/1D.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Bab 10 dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
+  <p>Melanjutkan kerangka dari <em>Ruang Banach tak hingga (l^2, C([0,1]))</em>, subbab ini membangun landasan langsung menuju <em>Katalog ruang 2D dan 3D</em>. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menulis $\mathbb{Q}$ lokal-Euklides.</p>
@@ -1785,7 +1785,7 @@
   <p>Tabel permukaan dan 3-manifold dasar serta menghindari kesalahpahaman antara dimensi intrinsik dan ruang ambient.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Tabel permukaan dan 3-manifold dasar.</li><li>Rumusan inti: Kolom mencakup orientabilitas dan ruang pembenaman minimal $\mathbb{R}^k$.</li><li>Batas penerapan: Rujukan cepat 2D/3D.</li></ul>
+  <ul><li>Inti konsep katalog ruang 2d dan 3d beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan katalog ruang 2d dan 3d dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks rujukan cepat 2d/3d tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Kolom mencakup orientabilitas dan ruang pembenaman minimal $\mathbb{R}^k$.</p>
@@ -1800,7 +1800,7 @@
   <p>Rujukan cepat 2D/3D.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Katalog ruang 0D dan 1D</em>, subbab ini membangun landasan langsung menuju <em>Perbandingan ind, Ind, dim</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menulis dimensi botol Klein $4$.</p>
@@ -1817,7 +1817,7 @@
   <p>Kelas kesetaraan vs perbedaan ketiga fungsi dimensi serta membedakannya secara tegas dari sifat geometri atau aljabar linear.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Kelas kesetaraan vs perbedaan ketiga fungsi dimensi.</li><li>Rumusan inti: Metrik separabel: $\operatorname{ind}=\operatorname{Ind}=\dim$; metrik non-separabel bisa berbeda.</li><li>Batas penerapan: Batas ketiga definisi.</li></ul>
+  <ul><li>Inti konsep perbandingan ind, ind, dim beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan perbandingan ind, ind, dim dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks batas ketiga definisi tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Metrik separabel: $\operatorname{ind}=\operatorname{Ind}=\dim$; metrik non-separabel bisa berbeda.</p>
@@ -1832,7 +1832,7 @@
   <p>Batas ketiga definisi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
+  <p>Melanjutkan kerangka dari <em>Katalog ruang 2D dan 3D</em>, subbab ini membangun landasan langsung menuju <em>Tabel subruang R^2 dan R^3</em>. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menganggap ketiganya identik tanpa syarat.</p>
@@ -1849,7 +1849,7 @@
   <p>Ringkasan diagnostik subruang rapat, buka, tutup lengkap dengan pemeriksaan seluruh hipotesis teorema sebelum diterapkan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ringkasan diagnostik subruang rapat, buka, tutup.</li><li>Rumusan inti: Kardinalitas dan kerapatan bukan penentu dimensi topologis.</li><li>Batas penerapan: Rujukan diagnostik subruang.</li></ul>
+  <ul><li>Inti konsep tabel subruang r^2 dan r^3 beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan tabel subruang r^2 dan r^3 dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks rujukan diagnostik subruang tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Kardinalitas dan kerapatan bukan penentu dimensi topologis.</p>
@@ -1864,7 +1864,7 @@
   <p>Rujukan diagnostik subruang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
+  <p>Melanjutkan kerangka dari <em>Perbandingan ind, Ind, dim</em>, subbab ini membangun landasan langsung menuju <em>Pohon keputusan lokal-Euklides</em>. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menulis $\dim((\mathbb{R}\setminus\mathbb{Q})^2)=2$.</p>
@@ -1881,7 +1881,7 @@
   <p>Alur 4 uji dari termurah hingga konstruksi peta dan memverifikasinya pada contoh ruang maupun contoh penyangkal klasik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Alur 4 uji dari termurah hingga konstruksi peta.</li><li>Rumusan inti: Urutan: keterhubungan lokal -> kekompakan lokal -> cut-point -> peta eksplisit.</li><li>Batas penerapan: Panduan identifikasi cepat.</li></ul>
+  <ul><li>Inti konsep pohon keputusan lokal-euklides beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan pohon keputusan lokal-euklides dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks panduan identifikasi cepat tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Urutan: keterhubungan lokal -> kekompakan lokal -> cut-point -> peta eksplisit.</p>
@@ -1896,7 +1896,7 @@
   <p>Panduan identifikasi cepat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menghubungkan ke Bab 12. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Tabel subruang R^2 dan R^3</em>, subbab ini membangun landasan langsung menuju <em>Dimensi topologis vs Hausdorff</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mencoba membangun peta sebelum uji cut-point.</p>
@@ -1920,7 +1920,7 @@
   <p>Perbandingan bilangan bulat vs fraktal desimal sehingga siap dipakai sebagai fondasi analisis ruang hasil kuotien dan manifold.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Perbandingan bilangan bulat vs fraktal desimal.</li><li>Rumusan inti: Aturan Szpilrajn: $\dim_{\text{top}}(X)\le\dim_H(X)$ untuk ruang metrik separabel.</li><li>Batas penerapan: Pembeda fraktal vs topologi.</li></ul>
+  <ul><li>Inti konsep dimensi topologis vs hausdorff beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan dimensi topologis vs hausdorff dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks pembeda fraktal vs topologi tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Aturan Szpilrajn: $\dim_{\text{top}}(X)\le\dim_H(X)$ untuk ruang metrik separabel.</p>
@@ -1935,7 +1935,7 @@
   <p>Pembeda fraktal vs topologi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Bab 11 dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
+  <p>Melanjutkan kerangka dari <em>Pohon keputusan lokal-Euklides</em>, subbab ini membangun landasan langsung menuju <em>Peta kontinu surjektif menaikkan dimensi</em>. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menulis dimensi topologis Cantor $0{,}63$.</p>
@@ -1952,7 +1952,7 @@
   <p>Contoh penyangkal kurva Peano dengan argumentasi topologi titik-himpunan yang runtut dan bebas celah.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Contoh penyangkal kurva Peano.</li><li>Rumusan inti: Kurva Peano $f:[0,1]\twoheadrightarrow[0,1]^2$ kontinu surjektif tetapi gagal injektif.</li><li>Batas penerapan: Batas peta kontinu biasa.</li></ul>
+  <ul><li>Inti konsep peta kontinu surjektif menaikkan dimensi beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan peta kontinu surjektif menaikkan dimensi dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks batas peta kontinu biasa tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Kurva Peano $f:[0,1]\twoheadrightarrow[0,1]^2$ kontinu surjektif tetapi gagal injektif.</p>
@@ -1967,7 +1967,7 @@
   <p>Batas peta kontinu biasa.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
+  <p>Melanjutkan kerangka dari <em>Dimensi topologis vs Hausdorff</em>, subbab ini membangun landasan langsung menuju <em>Mengabaikan ketertutupan pada penjumlahan</em>. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menyimpulkan $\dim(f(X))\le\dim(X)$.</p>
@@ -1984,7 +1984,7 @@
   <p>Kegagalan max dim untuk gabungan tak tertutup serta menghindari kesalahpahaman antara dimensi intrinsik dan ruang ambient.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Kegagalan max dim untuk gabungan tak tertutup.</li><li>Rumusan inti: Teorema penjumlahan menuntut $F_k$ tertutup relatif; selain itu pakai batas Urysohn.</li><li>Batas penerapan: Syarat ketertutupan penjumlahan.</li></ul>
+  <ul><li>Inti konsep mengabaikan ketertutupan pada penjumlahan beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan mengabaikan ketertutupan pada penjumlahan dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks syarat ketertutupan penjumlahan tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Teorema penjumlahan menuntut $F_k$ tertutup relatif; selain itu pakai batas Urysohn.</p>
@@ -1999,7 +1999,7 @@
   <p>Syarat ketertutupan penjumlahan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
+  <p>Melanjutkan kerangka dari <em>Peta kontinu surjektif menaikkan dimensi</em>, subbab ini membangun landasan langsung menuju <em>Dimensi intrinsik vs ambient</em>. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menggabungkan dua ruang 0D sembarang jadi 0D.</p>
@@ -2016,7 +2016,7 @@
   <p>Tidak tergantung ruang tempat menggambar serta membedakannya secara tegas dari sifat geometri atau aljabar linear.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Tidak tergantung ruang tempat menggambar.</li><li>Rumusan inti: Dimensi topologis bersifat intrinsik, tidak berubah oleh ruang pembenaman $\mathbb{R}^k$.</li><li>Batas penerapan: Koreksi dimensi ambient.</li></ul>
+  <ul><li>Inti konsep dimensi intrinsik vs ambient beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan dimensi intrinsik vs ambient dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks koreksi dimensi ambient tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Dimensi topologis bersifat intrinsik, tidak berubah oleh ruang pembenaman $\mathbb{R}^k$.</p>
@@ -2031,7 +2031,7 @@
   <p>Koreksi dimensi ambient.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Mengabaikan ketertutupan pada penjumlahan</em>, subbab ini membangun landasan langsung menuju <em>Lokal-Euklides vs global Euklides</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menghitung jumlah koordinat ruang luar.</p>
@@ -2048,7 +2048,7 @@
   <p>Sifat lokal tidak menuntut homeomorfisma global lengkap dengan pemeriksaan seluruh hipotesis teorema sebelum diterapkan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Sifat lokal tidak menuntut homeomorfisma global.</li><li>Rumusan inti: $S^n$ kompak tidak mungkin homeomorfis dengan $\mathbb{R}^n$ tak kompak, namun tetap lokal-Euklides.</li><li>Batas penerapan: Pemisahan lokal vs global.</li></ul>
+  <ul><li>Inti konsep lokal-euklides vs global euklides beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan lokal-euklides vs global euklides dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks pemisahan lokal vs global tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>$S^n$ kompak tidak mungkin homeomorfis dengan $\mathbb{R}^n$ tak kompak, namun tetap lokal-Euklides.</p>
@@ -2063,7 +2063,7 @@
   <p>Pemisahan lokal vs global.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menghubungkan ke Bab 13. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Dimensi intrinsik vs ambient</em>, subbab ini membangun landasan langsung menuju <em>Ruang kompak {0} U {1/n}</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menolak $T^2$ karena berlubang.</p>
@@ -2087,7 +2087,7 @@
   <p>Basis clopen pada ruang dengan titik limit dan memverifikasinya pada contoh ruang maupun contoh penyangkal klasik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Basis clopen pada ruang dengan titik limit.</li><li>Rumusan inti: $K=\{0\}\cup\{1/n:n\ge 1\}$ memiliki basis clopen $(-\alpha,\alpha)\cap K$ ($\alpha$ irasional).</li><li>Batas penerapan: Latihan 0D tak diskrit.</li></ul>
+  <ul><li>Inti konsep ruang kompak {0} u {1/n} beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan ruang kompak {0} u {1/n} dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks latihan 0d tak diskrit tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>$K=\{0\}\cup\{1/n:n\ge 1\}$ memiliki basis clopen $(-\alpha,\alpha)\cap K$ ($\alpha$ irasional).</p>
@@ -2102,7 +2102,7 @@
   <p>Latihan 0D tak diskrit.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Bab 12 dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
+  <p>Melanjutkan kerangka dari <em>Lokal-Euklides vs global Euklides</em>, subbab ini membangun landasan langsung menuju <em>Garis Sorgenfrey R_l</em>. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira titik limit menaikkan dimensi.</p>
@@ -2119,7 +2119,7 @@
   <p>Bukti $\operatorname{ind}(\mathbb{R}_l)=0$ tanpa basis terhitung sehingga siap dipakai sebagai fondasi analisis ruang hasil kuotien dan manifold.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Bukti $\operatorname{ind}(\mathbb{R}_l)=0$ tanpa basis terhitung.</li><li>Rumusan inti: Interval $[a,b)$ terbuka sekaligus tertutup di $\mathbb{R}_l$.</li><li>Batas penerapan: Perubahan topologi mengubah dimensi.</li></ul>
+  <ul><li>Inti konsep garis sorgenfrey r_l beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan garis sorgenfrey r_l dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks perubahan topologi mengubah dimensi tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Interval $[a,b)$ terbuka sekaligus tertutup di $\mathbb{R}_l$.</p>
@@ -2134,7 +2134,7 @@
   <p>Perubahan topologi mengubah dimensi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
+  <p>Melanjutkan kerangka dari <em>Ruang kompak {0} U {1/n}</em>, subbab ini membangun landasan langsung menuju <em>Jaring padat (Q x I) U (I x Q)</em>. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira dimensi hanya bergantung himpunan titik.</p>
@@ -2151,7 +2151,7 @@
   <p>Teorema penjumlahan pada gabungan terhitung garis dengan argumentasi topologi titik-himpunan yang runtut dan bebas celah.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Teorema penjumlahan pada gabungan terhitung garis.</li><li>Rumusan inti: $X=\bigcup_{q\in\mathbb{Q}\cap[0,1]}((\{q\}\times I)\cup(I\times\{q\}))$.</li><li>Batas penerapan: Latihan penjumlahan terhitung.</li></ul>
+  <ul><li>Inti konsep jaring padat (q x i) u (i x q) beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan jaring padat (q x i) u (i x q) dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks latihan penjumlahan terhitung tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>$X=\bigcup_{q\in\mathbb{Q}\cap[0,1]}((\{q\}\times I)\cup(I\times\{q\}))$.</p>
@@ -2166,7 +2166,7 @@
   <p>Latihan penjumlahan terhitung.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
+  <p>Melanjutkan kerangka dari <em>Garis Sorgenfrey R_l</em>, subbab ini membangun landasan langsung menuju <em>Kerangka graf roda W_n dan kubus Q_3</em>. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menebak $\dim(X)=2$ karena rapat.</p>
@@ -2183,7 +2183,7 @@
   <p>Dimensi 1-skeleton polihedron serta menghindari kesalahpahaman antara dimensi intrinsik dan ruang ambient.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Dimensi 1-skeleton polihedron.</li><li>Rumusan inti: Batas $B(v,\varepsilon)$ di simpul derajat $d$ berupa $d$ titik diskrit.</li><li>Batas penerapan: Latihan 1-skeleton.</li></ul>
+  <ul><li>Inti konsep kerangka graf roda w_n dan kubus q_3 beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan kerangka graf roda w_n dan kubus q_3 dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks latihan 1-skeleton tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Batas $B(v,\varepsilon)$ di simpul derajat $d$ berupa $d$ titik diskrit.</p>
@@ -2198,7 +2198,7 @@
   <p>Latihan 1-skeleton.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Jaring padat (Q x I) U (I x Q)</em>, subbab ini membangun landasan langsung menuju <em>Dekomposisi I^1 dan S^1 menjadi dua ruang 0D</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mencampur rusuk, permukaan, dan isi.</p>
@@ -2215,7 +2215,7 @@
   <p>Praktik kebalikan pertidaksamaan Urysohn serta membedakannya secara tegas dari sifat geometri atau aljabar linear.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Praktik kebalikan pertidaksamaan Urysohn.</li><li>Rumusan inti: Partisi $S^1$ menjadi sudut rasional dan irasional terhadap $2\pi$.</li><li>Batas penerapan: Latihan dekomposisi.</li></ul>
+  <ul><li>Inti konsep dekomposisi i^1 dan s^1 menjadi dua ruang 0d beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan dekomposisi i^1 dan s^1 menjadi dua ruang 0d dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks latihan dekomposisi tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Partisi $S^1$ menjadi sudut rasional dan irasional terhadap $2\pi$.</p>
@@ -2230,7 +2230,7 @@
   <p>Latihan dekomposisi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
+  <p>Melanjutkan kerangka dari <em>Kerangka graf roda W_n dan kubus Q_3</em>, subbab ini membangun landasan langsung menuju <em>Garis paralel plus titik limit</em>. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira ruang terhubung tak terpecah jadi 0D.</p>
@@ -2247,7 +2247,7 @@
   <p>Status tertutup relatif di dalam ruang Y lengkap dengan pemeriksaan seluruh hipotesis teorema sebelum diterapkan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Status tertutup relatif di dalam ruang Y.</li><li>Rumusan inti: $Y=(\bigcup_{k=1}^\infty I\times\{1/k\})\cup\{(0,0)\}$: tiap potongan tertutup relatif di $Y$.</li><li>Batas penerapan: Latihan ketertutupan relatif.</li></ul>
+  <ul><li>Inti konsep garis paralel plus titik limit beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan garis paralel plus titik limit dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks latihan ketertutupan relatif tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>$Y=(\bigcup_{k=1}^\infty I\times\{1/k\})\cup\{(0,0)\}$: tiap potongan tertutup relatif di $Y$.</p>
@@ -2262,7 +2262,7 @@
   <p>Latihan ketertutupan relatif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menghubungkan ke Bab 14. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
+  <p>Melanjutkan kerangka dari <em>Dekomposisi I^1 dan S^1 menjadi dua ruang 0D</em>, subbab ini membangun landasan langsung menuju <em>Atlas stereografis S^1 dan transisi</em>. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira tiap $F_k$ wajib kompak.</p>
@@ -2286,7 +2286,7 @@
   <p>Perhitungan lengkap dua peta lingkaran dan memverifikasinya pada contoh ruang maupun contoh penyangkal klasik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Perhitungan lengkap dua peta lingkaran.</li><li>Rumusan inti: $\varphi_N(x,y)=x/(1-y)$ dan $\varphi_S(x,y)=x/(1+y)$.</li><li>Batas penerapan: Latihan atlas eksplisit.</li></ul>
+  <ul><li>Inti konsep atlas stereografis s^1 dan transisi beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan atlas stereografis s^1 dan transisi dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks latihan atlas eksplisit tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>$\varphi_N(x,y)=x/(1-y)$ dan $\varphi_S(x,y)=x/(1+y)$.</p>
@@ -2301,7 +2301,7 @@
   <p>Latihan atlas eksplisit.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Bab 13 dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Garis paralel plus titik limit</em>, subbab ini membangun landasan langsung menuju <em>Homeomorfisma R^2\{0} dan S^1 x R</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Lupa mengecualikan $t=0$ dari domain transisi.</p>
@@ -2318,7 +2318,7 @@
   <p>Koordinat Kartesius bebas lompatan sudut sehingga siap dipakai sebagai fondasi analisis ruang hasil kuotien dan manifold.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Koordinat Kartesius bebas lompatan sudut.</li><li>Rumusan inti: $h(x,y)=(x/r, y/r, \ln r)$ dengan $r=\sqrt{x^2+y^2}$.</li><li>Batas penerapan: Latihan homeomorfisma silinder.</li></ul>
+  <ul><li>Inti konsep homeomorfisma r^2\{0} dan s^1 x r beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan homeomorfisma r^2\{0} dan s^1 x r dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks latihan homeomorfisma silinder tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>$h(x,y)=(x/r, y/r, \ln r)$ dengan $r=\sqrt{x^2+y^2}$.</p>
@@ -2333,10 +2333,10 @@
   <p>Latihan homeomorfisma silinder.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Atlas stereografis S^1 dan transisi</em>, subbab ini membangun landasan langsung menuju <em>Garis dengan dua titik asal</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Memakai $	heta\in[0,2\pi)$ yang tak kontinu.</p>
+  <p>Memakai $\theta\in[0,2\pi)$ yang tak kontinu.</p>
 
   </details>
 
@@ -2350,7 +2350,7 @@
   <p>Bukti formal gagal Hausdorff dengan argumentasi topologi titik-himpunan yang runtut dan bebas celah.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Bukti formal gagal Hausdorff.</li><li>Rumusan inti: Tiap lingkungan $U\ni 0_A$ dan $V\ni 0_B$ memuat $(-\varepsilon,\varepsilon)\setminus\{0\}$.</li><li>Batas penerapan: Penyangkal Hausdorff.</li></ul>
+  <ul><li>Inti konsep garis dengan dua titik asal beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan garis dengan dua titik asal dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks penyangkal hausdorff tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Tiap lingkungan $U\ni 0_A$ dan $V\ni 0_B$ memuat $(-\varepsilon,\varepsilon)\setminus\{0\}$.</p>
@@ -2366,7 +2366,7 @@ eq\emptyset$.</p>
   <p>Penyangkal Hausdorff.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Homeomorfisma R^2\{0} dan S^1 x R</em>, subbab ini membangun landasan langsung menuju <em>Kerucut satu sisi vs kerucut ganda</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira lokal-Euklides otomatis metrisabel.</p>
@@ -2383,7 +2383,7 @@ eq\emptyset$.</p>
   <p>Grafik kontinu vs singularitas sejati serta menghindari kesalahpahaman antara dimensi intrinsik dan ruang ambient.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Grafik kontinu vs singularitas sejati.</li><li>Rumusan inti: $z=\sqrt{x^2+y^2}$ adalah grafik kontinu atas $\mathbb{R}^2$; $z^2=x^2+y^2$ gagal cut-point.</li><li>Batas penerapan: Latihan sudut tajam topologis.</li></ul>
+  <ul><li>Inti konsep kerucut satu sisi vs kerucut ganda beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan kerucut satu sisi vs kerucut ganda dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks latihan sudut tajam topologis tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>$z=\sqrt{x^2+y^2}$ adalah grafik kontinu atas $\mathbb{R}^2$; $z^2=x^2+y^2$ gagal cut-point.</p>
@@ -2398,7 +2398,7 @@ eq\emptyset$.</p>
   <p>Latihan sudut tajam topologis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Garis dengan dua titik asal</em>, subbab ini membangun landasan langsung menuju <em>Peta lokal kuotien torus T^2</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menolak kerucut satu sisi karena runcing.</p>
@@ -2415,7 +2415,7 @@ eq\emptyset$.</p>
   <p>Pemeriksaan interior, tepi, dan empat sudut serta membedakannya secara tegas dari sifat geometri atau aljabar linear.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Pemeriksaan interior, tepi, dan empat sudut.</li><li>Rumusan inti: Pada $[0,1]^2/\sim$, empat seperempat-cakram sudut menyatu menjadi satu cakram penuh.</li><li>Batas penerapan: Latihan peta kuotien.</li></ul>
+  <ul><li>Inti konsep peta lokal kuotien torus t^2 beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan peta lokal kuotien torus t^2 dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks latihan peta kuotien tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada $[0,1]^2/\sim$, empat seperempat-cakram sudut menyatu menjadi satu cakram penuh.</p>
@@ -2430,7 +2430,7 @@ eq\emptyset$.</p>
   <p>Latihan peta kuotien.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menghubungkan ke Bab 15. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Kerucut satu sisi vs kerucut ganda</em>, subbab ini membangun landasan langsung menuju <em>Dua titik tak terurut di S^1</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Lupa memeriksa kelas titik sudut.</p>
@@ -2454,7 +2454,7 @@ eq\emptyset$.</p>
   <p>Ruang konfigurasi pita Mobius buka lengkap dengan pemeriksaan seluruh hipotesis teorema sebelum diterapkan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang konfigurasi pita Mobius buka.</li><li>Rumusan inti: $(S^1\times S^1\setminus\Delta)/\mathbb{Z}_2$ lokal-Euklides $2$-dimensi dan tak berorientasi.</li><li>Batas penerapan: Aplikasi ruang konfigurasi.</li></ul>
+  <ul><li>Inti konsep dua titik tak terurut di s^1 beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan dua titik tak terurut di s^1 dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks aplikasi ruang konfigurasi tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>$(S^1\times S^1\setminus\Delta)/\mathbb{Z}_2$ lokal-Euklides $2$-dimensi dan tak berorientasi.</p>
@@ -2469,7 +2469,7 @@ eq\emptyset$.</p>
   <p>Aplikasi ruang konfigurasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Bab 14 dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Peta lokal kuotien torus T^2</em>, subbab ini membangun landasan langsung menuju <em>Lengan robot dua sendi planar</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira kuotien $\mathbb{Z}_2$ mengubah dimensi.</p>
@@ -2486,7 +2486,7 @@ eq\emptyset$.</p>
   <p>Ruang konfigurasi sudut adalah torus T^2 dan memverifikasinya pada contoh ruang maupun contoh penyangkal klasik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Ruang konfigurasi sudut adalah torus T^2.</li><li>Rumusan inti: $(\theta_1,\theta_2)\in S^1\times S^1=T^2$ ($\dim=2$, kompak).</li><li>Batas penerapan: Pemodelan robotika.</li></ul>
+  <ul><li>Inti konsep lengan robot dua sendi planar beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan lengan robot dua sendi planar dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks pemodelan robotika tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>$(\theta_1,\theta_2)\in S^1\times S^1=T^2$ ($\dim=2$, kompak).</p>
@@ -2501,7 +2501,7 @@ eq\emptyset$.</p>
   <p>Pemodelan robotika.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Dua titik tak terurut di S^1</em>, subbab ini membangun landasan langsung menuju <em>Jaringan pipa dan persimpangan</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menyamakan ruang sendi dan posisi ujung.</p>
@@ -2518,7 +2518,7 @@ eq\emptyset$.</p>
   <p>Model 1-dimensi vs gagal lokal-Euklides sehingga siap dipakai sebagai fondasi analisis ruang hasil kuotien dan manifold.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Model 1-dimensi vs gagal lokal-Euklides.</li><li>Rumusan inti: Simpul berderajat $\ge 3$ menghancurkan sifat lokal-Euklides jaringan.</li><li>Batas penerapan: Aplikasi jaringan fisik.</li></ul>
+  <ul><li>Inti konsep jaringan pipa dan persimpangan beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan jaringan pipa dan persimpangan dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks aplikasi jaringan fisik tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Simpul berderajat $\ge 3$ menghancurkan sifat lokal-Euklides jaringan.</p>
@@ -2533,7 +2533,7 @@ eq\emptyset$.</p>
   <p>Aplikasi jaringan fisik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
+  <p>Melanjutkan kerangka dari <em>Lengan robot dua sendi planar</em>, subbab ini membangun landasan langsung menuju <em>Orientasi satelit SO(3)</em>. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira jalan lingkar bukan 1-manifold.</p>
@@ -2550,7 +2550,7 @@ eq\emptyset$.</p>
   <p>Identifikasi SO(3) dengan RP^3 (3-manifold) dengan argumentasi topologi titik-himpunan yang runtut dan bebas celah.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Identifikasi SO(3) dengan RP^3 (3-manifold).</li><li>Rumusan inti: Sumbu $S^2$ dan sudut $[0,\pi]$ dengan identifikasi antipodal di $\pi$ memberi $\mathbb{R}P^3$.</li><li>Batas penerapan: Aplikasi kedirgantaraan.</li></ul>
+  <ul><li>Inti konsep orientasi satelit so(3) beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan orientasi satelit so(3) dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks aplikasi kedirgantaraan tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Sumbu $S^2$ dan sudut $[0,\pi]$ dengan identifikasi antipodal di $\pi$ memberi $\mathbb{R}P^3$.</p>
@@ -2565,7 +2565,7 @@ eq\emptyset$.</p>
   <p>Aplikasi kedirgantaraan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Jaringan pipa dan persimpangan</em>, subbab ini membangun landasan langsung menuju <em>Layar permainan melingkar</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira dimensi $\mathrm{SO}(3)$ adalah $9$.</p>
@@ -2582,7 +2582,7 @@ eq\emptyset$.</p>
   <p>Visualisasi torus datar T^2 serta menghindari kesalahpahaman antara dimensi intrinsik dan ruang ambient.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Visualisasi torus datar T^2.</li><li>Rumusan inti: Menyambung tepi kanan-kiri dan atas-bawah membentuk kuotien $[0,1]^2/\sim=T^2$.</li><li>Batas penerapan: Visualisasi kuotien sehari-hari.</li></ul>
+  <ul><li>Inti konsep layar permainan melingkar beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan layar permainan melingkar dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks visualisasi kuotien sehari-hari tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Menyambung tepi kanan-kiri dan atas-bawah membentuk kuotien $[0,1]^2/\sim=T^2$.</p>
@@ -2597,7 +2597,7 @@ eq\emptyset$.</p>
   <p>Visualisasi kuotien sehari-hari.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menghubungkan ke Bab 16. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Orientasi satelit SO(3)</em>, subbab ini membangun landasan langsung menuju <em>Derajat kebebasan parameter lokal</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira sudut layar titik singular.</p>
@@ -2621,7 +2621,7 @@ eq\emptyset$.</p>
   <p>Heuristik n ≈ k - r serta membedakannya secara tegas dari sifat geometri atau aljabar linear.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Heuristik n ≈ k - r.</li><li>Rumusan inti: Kurangkan jumlah kendala independen $r$ dari jumlah koordinat ambient $k$.</li><li>Batas penerapan: Heuristik parameter bebas.</li></ul>
+  <ul><li>Inti konsep derajat kebebasan parameter lokal beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan derajat kebebasan parameter lokal dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks heuristik parameter bebas tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Kurangkan jumlah kendala independen $r$ dari jumlah koordinat ambient $k$.</p>
@@ -2636,7 +2636,7 @@ eq\emptyset$.</p>
   <p>Heuristik parameter bebas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Bab 15 dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Layar permainan melingkar</em>, subbab ini membangun landasan langsung menuju <em>Uji pemisah minimal Poincare</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Tidak memeriksa redundansi persamaan.</p>
@@ -2653,7 +2653,7 @@ eq\emptyset$.</p>
   <p>Estimasi cepat dari objek pemisah lengkap dengan pemeriksaan seluruh hipotesis teorema sebelum diterapkan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Estimasi cepat dari objek pemisah.</li><li>Rumusan inti: Kosong ($0$), titik ($1$), kurva ($2$), permukaan ($3$).</li><li>Batas penerapan: Intuisi batas pemisah.</li></ul>
+  <ul><li>Inti konsep uji pemisah minimal poincare beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan uji pemisah minimal poincare dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks intuisi batas pemisah tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Kosong ($0$), titik ($1$), kurva ($2$), permukaan ($3$).</p>
@@ -2668,7 +2668,7 @@ eq\emptyset$.</p>
   <p>Intuisi batas pemisah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
+  <p>Melanjutkan kerangka dari <em>Derajat kebebasan parameter lokal</em>, subbab ini membangun landasan langsung menuju <em>Orde liputan bercak kecil</em>. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira kurva tertutup memisahkan $\mathbb{R}^3$.</p>
@@ -2685,7 +2685,7 @@ eq\emptyset$.</p>
   <p>Taksiran batas bawah via tumpang tindih dan memverifikasinya pada contoh ruang maupun contoh penyangkal klasik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Taksiran batas bawah via tumpang tindih.</li><li>Rumusan inti: Jumlah maksimal bercak beririsan dikurangi $1$ memberi taksiran dimensi.</li><li>Batas penerapan: Intuisi Lebesgue.</li></ul>
+  <ul><li>Inti konsep orde liputan bercak kecil beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan orde liputan bercak kecil dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks intuisi lebesgue tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Jumlah maksimal bercak beririsan dikurangi $1$ memberi taksiran dimensi.</p>
@@ -2700,7 +2700,7 @@ eq\emptyset$.</p>
   <p>Intuisi Lebesgue.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
+  <p>Melanjutkan kerangka dari <em>Uji pemisah minimal Poincare</em>, subbab ini membangun landasan langsung menuju <em>Dimensi lokal titik-demi-titik</em>. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Lupa mengurangi $1$ dari jumlah bercak.</p>
@@ -2717,7 +2717,7 @@ eq\emptyset$.</p>
   <p>$\dim_x(X)$ dan $\dim(X)=\sup_x\dim_x(X)$ sehingga siap dipakai sebagai fondasi analisis ruang hasil kuotien dan manifold.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>$\dim_x(X)$ dan $\dim(X)=\sup_x\dim_x(X)$.</li><li>Rumusan inti: Ruang heterogen seperti lollipop punya $\dim_x=1$ di antena dan $\dim_x=2$ di cakram.</li><li>Batas penerapan: Dimensi lokal vs global.</li></ul>
+  <ul><li>Inti konsep dimensi lokal titik-demi-titik beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan dimensi lokal titik-demi-titik dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks dimensi lokal vs global tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Ruang heterogen seperti lollipop punya $\dim_x=1$ di antena dan $\dim_x=2$ di cakram.</p>
@@ -2732,7 +2732,7 @@ eq\emptyset$.</p>
   <p>Dimensi lokal vs global.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
+  <p>Melanjutkan kerangka dari <em>Orde liputan bercak kecil</em>, subbab ini membangun landasan langsung menuju <em>Taksiran cepat grup matriks</em>. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira ruang heterogen tak berdimensi.</p>
@@ -2749,7 +2749,7 @@ eq\emptyset$.</p>
   <p>Rumus $\mathrm{GL}_n, \mathrm{SL}_n, \mathrm{SO}(n)$ dengan argumentasi topologi titik-himpunan yang runtut dan bebas celah.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Rumus $\mathrm{GL}_n, \mathrm{SL}_n, \mathrm{SO}(n)$.</li><li>Rumusan inti: $\mathrm{GL}_n: n^2$; $\mathrm{SL}_n: n^2-1$; $\mathrm{O}(n), \mathrm{SO}(n): n(n-1)/2$.</li><li>Batas penerapan: Taksiran grup klasik.</li></ul>
+  <ul><li>Inti konsep taksiran cepat grup matriks beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan taksiran cepat grup matriks dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks taksiran grup klasik tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>$\mathrm{GL}_n: n^2$; $\mathrm{SL}_n: n^2-1$; $\mathrm{O}(n), \mathrm{SO}(n): n(n-1)/2$.</p>
@@ -2764,7 +2764,7 @@ eq\emptyset$.</p>
   <p>Taksiran grup klasik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menghubungkan ke Bab 17. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Dimensi lokal titik-demi-titik</em>, subbab ini membangun landasan langsung menuju <em>Dimensi n-manifold tepat n</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Salah hitung syarat $A^TA=I$ sebagai $n^2$.</p>
@@ -2788,7 +2788,7 @@ eq\emptyset$.</p>
   <p>Bukti lewat basis terhitung bola tutup serta menghindari kesalahpahaman antara dimensi intrinsik dan ruang ambient.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Bukti lewat basis terhitung bola tutup.</li><li>Rumusan inti: Setiap $n$-manifold metrisabel separabel; liputan terhitung $\overline{B_k}\cong D^n$ memberi $\dim(M)=n$.</li><li>Batas penerapan: Jembatan ke Buku 34.</li></ul>
+  <ul><li>Inti konsep dimensi n-manifold tepat n beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan dimensi n-manifold tepat n dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks jembatan ke buku 34 tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Setiap $n$-manifold metrisabel separabel; liputan terhitung $\overline{B_k}\cong D^n$ memberi $\dim(M)=n$.</p>
@@ -2803,7 +2803,7 @@ eq\emptyset$.</p>
   <p>Jembatan ke Buku 34.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Bab 16 dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Taksiran cepat grup matriks</em>, subbab ini membangun landasan langsung menuju <em>Pembenaman Menger/Whitney ke R^{2n+1}</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Melupakan syarat basis terhitung.</p>
@@ -2820,7 +2820,7 @@ eq\emptyset$.</p>
   <p>Hasil Munkres §50 untuk manifold tertutup serta membedakannya secara tegas dari sifat geometri atau aljabar linear.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Hasil Munkres §50 untuk manifold tertutup.</li><li>Rumusan inti: Setiap $n$-manifold terbenam sebagai subruang tertutup dari $\mathbb{R}^{2n+1}$.</li><li>Batas penerapan: Akibat pembenaman manifold.</li></ul>
+  <ul><li>Inti konsep pembenaman menger/whitney ke r^{2n+1} beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan pembenaman menger/whitney ke r^{2n+1} dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks akibat pembenaman manifold tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Setiap $n$-manifold terbenam sebagai subruang tertutup dari $\mathbb{R}^{2n+1}$.</p>
@@ -2835,7 +2835,7 @@ eq\emptyset$.</p>
   <p>Akibat pembenaman manifold.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Dimensi n-manifold tepat n</em>, subbab ini membangun landasan langsung menuju <em>Produk dua manifold M^m x N^n</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira $2n+1$ selalu minimal.</p>
@@ -2852,7 +2852,7 @@ eq\emptyset$.</p>
   <p>Bebas anomali Pontryagin lengkap dengan pemeriksaan seluruh hipotesis teorema sebelum diterapkan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Bebas anomali Pontryagin.</li><li>Rumusan inti: Produk peta $\varphi\times\psi$ memberi $(m+n)$-manifold langsung tanpa penurunan dimensi.</li><li>Batas penerapan: Kestabilan produk manifold.</li></ul>
+  <ul><li>Inti konsep produk dua manifold m^m x n^n beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan produk dua manifold m^m x n^n dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks kestabilan produk manifold tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Produk peta $\varphi\times\psi$ memberi $(m+n)$-manifold langsung tanpa penurunan dimensi.</p>
@@ -2867,7 +2867,7 @@ eq\emptyset$.</p>
   <p>Kestabilan produk manifold.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Pembenaman Menger/Whitney ke R^{2n+1}</em>, subbab ini membangun landasan langsung menuju <em>Dimensi batas manifold</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menerapkan anomali Pontryagin ke manifold.</p>
@@ -2884,7 +2884,7 @@ eq\emptyset$.</p>
   <p>$\dim(\partial M)=n-1$ untuk $\partial M\neq\emptyset$ dan memverifikasinya pada contoh ruang maupun contoh penyangkal klasik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>$\dim(\partial M)=n-1$ untuk $\partial M\neq\emptyset$.</li><li>Rumusan inti: Batas $n$-manifold berbatas selalu $(n-1)$-manifold tanpa batas.</li><li>Batas penerapan: Struktur dimensi batas.</li></ul>
+  <ul><li>Inti konsep dimensi batas manifold beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan dimensi batas manifold dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks struktur dimensi batas tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Batas $n$-manifold berbatas selalu $(n-1)$-manifold tanpa batas.</p>
@@ -2899,7 +2899,7 @@ eq\emptyset$.</p>
   <p>Struktur dimensi batas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Produk dua manifold M^m x N^n</em>, subbab ini membangun landasan langsung menuju <em>Batas cakupan ke Buku 34 dan Geometri</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menulis $\dim(\partial D^2)=2$.</p>
@@ -2916,7 +2916,7 @@ eq\emptyset$.</p>
   <p>Peran Buku 23 dalam peta cabang Topologi sehingga siap dipakai sebagai fondasi analisis ruang hasil kuotien dan manifold.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Peran Buku 23 dalam peta cabang Topologi.</li><li>Rumusan inti: Klasifikasi manifold dan atlas halus ada di Buku 34–38; kelengkungan Riemann di Geometri.</li><li>Batas penerapan: Penegasan batas antar-buku.</li></ul>
+  <ul><li>Inti konsep batas cakupan ke buku 34 dan geometri beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan batas cakupan ke buku 34 dan geometri dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks penegasan batas antar-buku tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Klasifikasi manifold dan atlas halus ada di Buku 34–38; kelengkungan Riemann di Geometri.</p>
@@ -2931,7 +2931,7 @@ eq\emptyset$.</p>
   <p>Penegasan batas antar-buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menghubungkan ke Bab 18. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Dimensi batas manifold</em>, subbab ini membangun landasan langsung menuju <em>Baji S^1 v S^1 dan S^2 v S^1</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memakai Gauss-Bonnet untuk dimensi topologis.</p>
@@ -2955,7 +2955,7 @@ eq\emptyset$.</p>
   <p>Dimensi bertahan, lokal-Euklides rusak dengan argumentasi topologi titik-himpunan yang runtut dan bebas celah.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Dimensi bertahan, lokal-Euklides rusak.</li><li>Rumusan inti: $\dim(X\vee Y)=\max(\dim X,\dim Y)$ namun gagal lokal-Euklides di titik rekat.</li><li>Batas penerapan: Perekatan satu titik.</li></ul>
+  <ul><li>Inti konsep baji s^1 v s^1 dan s^2 v s^1 beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan baji s^1 v s^1 dan s^2 v s^1 dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks perekatan satu titik tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>$\dim(X\vee Y)=\max(\dim X,\dim Y)$ namun gagal lokal-Euklides di titik rekat.</p>
@@ -2970,7 +2970,7 @@ eq\emptyset$.</p>
   <p>Perekatan satu titik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan Bab 17 dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Batas cakupan ke Buku 34 dan Geometri</em>, subbab ini membangun landasan langsung menuju <em>Menguncupkan batas D^n / S^{n-1} = S^n</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira baji manifold tetap manifold.</p>
@@ -2987,7 +2987,7 @@ eq\emptyset$.</p>
   <p>Kuotien yang mempertahankan manifold serta menghindari kesalahpahaman antara dimensi intrinsik dan ruang ambient.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Kuotien yang mempertahankan manifold.</li><li>Rumusan inti: Menguncupkan $S^{n-1}$ ke satu titik menghasilkan $S^n$ yang kompak dan lokal-Euklides.</li><li>Batas penerapan: Kuotien ideal manifold.</li></ul>
+  <ul><li>Inti konsep menguncupkan batas d^n / s^{n-1} = s^n beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan menguncupkan batas d^n / s^{n-1} = s^n dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks kuotien ideal manifold tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Menguncupkan $S^{n-1}$ ke satu titik menghasilkan $S^n$ yang kompak dan lokal-Euklides.</p>
@@ -3002,7 +3002,7 @@ eq\emptyset$.</p>
   <p>Kuotien ideal manifold.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Baji S^1 v S^1 dan S^2 v S^1</em>, subbab ini membangun landasan langsung menuju <em>Menguncupkan garis tak kompak di R^2</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira semua kuotien merusak lokal-Euklides.</p>
@@ -3019,7 +3019,7 @@ eq\emptyset$.</p>
   <p>Kegagalan lokal kompak dan metrisasi serta membedakannya secara tegas dari sifat geometri atau aljabar linear.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Kegagalan lokal kompak dan metrisasi.</li><li>Rumusan inti: $\mathbb{R}^2/(\mathbb{R}\times\{0\})$ gagal lokal kompak di titik rekat.</li><li>Batas penerapan: Bahaya kuotien tak kompak.</li></ul>
+  <ul><li>Inti konsep menguncupkan garis tak kompak di r^2 beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan menguncupkan garis tak kompak di r^2 dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks bahaya kuotien tak kompak tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>$\mathbb{R}^2/(\mathbb{R}\times\{0\})$ gagal lokal kompak di titik rekat.</p>
@@ -3034,7 +3034,7 @@ eq\emptyset$.</p>
   <p>Bahaya kuotien tak kompak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Menguncupkan batas D^n / S^{n-1} = S^n</em>, subbab ini membangun landasan langsung menuju <em>Identifikasi tepi poligon persegi</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira menguncupkan garis sama seperti titik.</p>
@@ -3051,7 +3051,7 @@ eq\emptyset$.</p>
   <p>Torus, Mobius, botol Klein, dan RP^2 lengkap dengan pemeriksaan seluruh hipotesis teorema sebelum diterapkan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Torus, Mobius, botol Klein, dan RP^2.</li><li>Rumusan inti: Semua kuotien persegi berdimensi $2$; pastikan jumlah sektor sudut penuh $2\pi$ (atau $\pi$).</li><li>Batas penerapan: Klasifikasi kuotien persegi.</li></ul>
+  <ul><li>Inti konsep identifikasi tepi poligon persegi beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan identifikasi tepi poligon persegi dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks klasifikasi kuotien persegi tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Semua kuotien persegi berdimensi $2$; pastikan jumlah sektor sudut penuh $2\pi$ (atau $\pi$).</p>
@@ -3066,7 +3066,7 @@ eq\emptyset$.</p>
   <p>Klasifikasi kuotien persegi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Menguncupkan garis tak kompak di R^2</em>, subbab ini membangun landasan langsung menuju <em>Kuotien aksi grup hingga C/Z_k</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira balik orientasi mengubah dimensi.</p>
@@ -3083,7 +3083,7 @@ eq\emptyset$.</p>
   <p>Titik tetap yang tetap lokal-Euklides dan memverifikasinya pada contoh ruang maupun contoh penyangkal klasik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Titik tetap yang tetap lokal-Euklides.</li><li>Rumusan inti: $\mathbb{C}/\mathbb{Z}_k\cong\mathbb{C}$ lewat peta $z\mapsto z^k$ meski $0$ titik tetap.</li><li>Batas penerapan: Titik tetap aksi grup.</li></ul>
+  <ul><li>Inti konsep kuotien aksi grup hingga c/z_k beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan kuotien aksi grup hingga c/z_k dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks titik tetap aksi grup tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>$\mathbb{C}/\mathbb{Z}_k\cong\mathbb{C}$ lewat peta $z\mapsto z^k$ meski $0$ titik tetap.</p>
@@ -3098,7 +3098,7 @@ eq\emptyset$.</p>
   <p>Titik tetap aksi grup.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Identifikasi tepi poligon persegi</em>, subbab ini membangun landasan langsung menuju <em>Protokol audit 5 langkah ruang kuotien</em>. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira setiap titik tetap merusak lokal-Euklides.</p>
@@ -3115,7 +3115,7 @@ eq\emptyset$.</p>
   <p>Checklist final Buku 23 sehingga siap dipakai sebagai fondasi analisis ruang hasil kuotien dan manifold.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Checklist final Buku 23.</li><li>Rumusan inti: Lima uji wajib: Hausdorff, lokal kompak, dimensi tiap bagian, cut-point, dan peta lokal.</li><li>Batas penerapan: Sintesis penutup Buku 23.</li></ul>
+  <ul><li>Inti konsep protokol audit 5 langkah ruang kuotien beserta posisi teoretisnya dalam bab.</li><li>Kerangka formal dan operasional: mengaitkan gagasan protokol audit 5 langkah ruang kuotien dengan prosedur verifikasi yang terukur.</li><li>Batasan pembahasan difokuskan pada konteks sintesis penutup buku 23 tanpa melebar ke cabang lanjutan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Lima uji wajib: Hausdorff, lokal kompak, dimensi tiap bagian, cut-point, dan peta lokal.</p>
@@ -3130,7 +3130,7 @@ eq\emptyset$.</p>
   <p>Sintesis penutup Buku 23.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Subbab ini melanjutkan subbab sebelumnya dan menutup seluruh kajian teori dimensi buku ini. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
+  <p>Subbab penutup ini merangkum seluruh alur pembahasan setelah <em>Kuotien aksi grup hingga C/Z_k</em> sebagai jembatan ke buku berikutnya. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira $\dim(X/\sim)=\dim(X)$ selalu benar.</p>
