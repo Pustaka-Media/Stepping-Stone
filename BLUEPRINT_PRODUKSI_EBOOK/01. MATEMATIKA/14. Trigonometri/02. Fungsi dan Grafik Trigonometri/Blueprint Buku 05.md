@@ -1432,7 +1432,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>tan(t + π) = sin(t + π)/cos(t + π) = (−sin t)/(−cos t) = tan t, jika cos t ≠ 0. cot(t + π) = cos(t + π)/sin(t + π) = (−cos t)/(−sin t) = cot t, jika sin t ≠ 0. Prosedur: tulis sebagai rasio, ubah kedua tanda, sederhanakan, lalu cek penyebut.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk t = 0,37 rad, tan(0,37 + π) = tan(0,37) ≈ 0,3879, sebab sinus dan kosinus sama-sama berubah tanda sehingga rasionya tetap. Demikian pula cot(0,37 + π) = cot(0,37) ≈ 2,5778. Latihan: tentukan tan(1,1 + π) dan cot(1,1 + π) dalam bentuk fungsi sudut 1,1, lalu nyatakan syarat domainnya.</p>
+  <p>Untuk t = 0,37 rad, tan(0,37 + π) = tan(0,37) ≈ 0,3879, sebab sinus dan kosinus sama-sama berubah tanda sehingga rasionya tetap. Demikian pula cot(0,37 + π) = cot(0,37) ≈ 2,5782. Latihan: tentukan tan(1,1 + π) dan cot(1,1 + π) dalam bentuk fungsi sudut 1,1, lalu nyatakan syarat domainnya.</p>
   <h4>Batas Cakupan</h4>
   <p>Identitas hanya berlaku ketika fungsi terkait terdefinisi, yakni cos t ≠ 0 untuk tangen dan sin t ≠ 0 untuk kotangen. Pembahasan tidak mencakup grafik periodik ataupun fungsi invers.</p>
   <h4>Keterkaitan</h4>
@@ -1474,7 +1474,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk t + π/2: sin = cos t, cos = −sin t, tan = −cot t, cot = −tan t, sec = −csc t, csc = sec t. Untuk t − π/2: sin = −cos t, cos = sin t, tan = −cot t, cot = −tan t, sec = csc t, csc = −sec t. Identitas rasio berlaku hanya saat penyebut terkait tidak nol; prosedur: tentukan arah rotasi, tukar koordinat, lalu tetapkan tanda.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk t = 0,37 rad, sin(0,37 + π/2) = cos(0,37) ≈ 0,9323 dan cos(0,37 − π/2) = sin(0,37) ≈ 0,3616. Selain itu, tan(0,37 + π/2) = −cot(0,37) ≈ −2,5778. Latihan: nyatakan sec(1,1 − π/2) dan csc(1,1 + π/2) menggunakan fungsi sudut 1,1, beserta tandanya.</p>
+  <p>Untuk t = 0,37 rad, sin(0,37 + π/2) = cos(0,37) ≈ 0,9323 dan cos(0,37 − π/2) = sin(0,37) ≈ 0,3616. Selain itu, tan(0,37 + π/2) = −cot(0,37) ≈ −2,5782. Latihan: nyatakan sec(1,1 − π/2) dan csc(1,1 + π/2) menggunakan fungsi sudut 1,1, beserta tandanya.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini membahas identitas pergeseran sudut, bukan grafik atau transformasi grafik. Evaluasi numerik sudut istimewa tidak termasuk cakupan dan menjadi bagian Buku 03.</p>
   <h4>Keterkaitan</h4>
@@ -1694,7 +1694,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Pilih ε kecil dan positif, lalu hitung f(a − ε) dan f(a + ε). Catat tanda kedua nilai dan ulangi dengan ε yang lebih kecil; pola tanda yang stabil mendukung kesimpulan limit satu sisi. Untuk f(t) = sin t/cos t, periksa tanda sin t dan cos t secara terpisah sebelum menyimpulkan tanda hasil bagi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Untuk tan t di sekitar a = π/2, ambil ε = 0,01. Pada t = π/2 − 0,01, tan t ≈ 99,996 bernilai positif; pada t = π/2 + 0,01, tan t ≈ −99,996 bernilai negatif. Maka tan t menuju ∞ dari kiri dan −∞ dari kanan. Latihan: Untuk cot t di sekitar a = 0, hitung cot(−0,01) dan cot(0,01), lalu tentukan tanda limit satu sisi.</p>
+  <p>Contoh: Untuk tan t di sekitar a = π/2, ambil ε = 0,01. Pada t = π/2 − 0,01, tan t ≈ 99,997 bernilai positif; pada t = π/2 + 0,01, tan t ≈ −99,997 bernilai negatif. Maka tan t menuju ∞ dari kiri dan −∞ dari kanan. Latihan: Untuk cot t di sekitar a = 0, hitung cot(−0,01) dan cot(0,01), lalu tentukan tanda limit satu sisi.</p>
   <h4>Batas Cakupan</h4>
   <p>Nilai numerik berfungsi sebagai pemeriksaan dan tidak menggantikan pembuktian limit atau analisis tanda. Pembahasan tidak mencakup perangkat lunak grafik maupun transformasi grafik yang menjadi cakupan Buku 06–08.</p>
   <h4>Keterkaitan</h4>
