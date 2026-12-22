@@ -337,7 +337,7 @@
   <p>Konstanta prima kembar ialah C₂ ≈ 0,6601618. Taksiran sederhana untuk cacah pasangan dengan p ≤ x adalah 2C₂x / (ln x)²; perbandingan dengan data dapat dinyatakan sebagai π₂(x) / [2C₂Li₂(x)], dengan Li₂(x) = ∫₂ˣ dt / (ln t)².</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk x = 10000, ln(10000) ≈ 9,2103 sehingga x / (ln x)^2 ≈ 117,88; dikalikan 2 C_2 ≈ 1,3203 diperoleh taksiran Hardy-Littlewood ≈ 155,64 sedangkan cacah aktual pi_2(10000) = 205 (rasio aktual/taksiran ≈ 1.317). Latihan: gunakan π₂(1000) = 35 dan C₂ ≈ 0,6601618 untuk menghitung rasio 35 / [2C₂ · 1000 / (ln 1000)²].</p>
+  <p>Untuk x = 10000, ln(10000) ≈ 9,2103 sehingga x / (ln x)^2 ≈ 117,88; dikalikan 2 C_2 ≈ 1,3203 diperoleh taksiran Hardy-Littlewood ≈ 155,64 sedangkan cacah aktual pi_2(10000) = 205 (rasio aktual/taksiran ≈ 1,317). Latihan: gunakan π₂(1000) = 35 dan C₂ ≈ 0,6601618 untuk menghitung rasio 35 / [2C₂ · 1000 / (ln 1000)²].</p>
 
   <h4>Batas Cakupan</h4>
   <p>Data rekor numerik hanya memaparkan kecenderungan empiris dan bukan bukti infinitude.</p>
@@ -495,7 +495,7 @@
   <p>Pembaca mampu membedakan pernyataan p' − p = 2m untuk prima sembarang dari p_{n+1} − p_n = 2m untuk prima berurutan.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Dua prima berselisih 4 seperti (13, 17) bersifat berurutan, sebagai contoh (7, 11) dan (19, 23) keduanya merupakan pasangan prima berurutan berselisih 4, sedangkan pasangan (13, 17) juga berselisih 4 namun tidak berurutan bila mempertimbangkan lompatan seperti (11, 17) yang memuat prima perantara 13 (Hardy &amp; Wright, 2008).</p>
+  <p>Pasangan prima berselisih 4 seperti (7, 11), (13, 17), dan (19, 23) bersifat berurutan, sedangkan pasangan (11, 17) berselisih 6 namun tidak berurutan karena memuat prima perantara 13 (Hardy &amp; Wright, 2008).</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pasangan (p, p+2m) dengan p_{n+1} = p+2m menuntut p+2, p+4, ..., p+2m-2 semuanya komposit, yang menambah faktor peluruhan eksponensial sekitar exp(-2m / ln x).</p>
@@ -2110,7 +2110,7 @@
   <p>Rasio Cramér: c_n = g_n / (ln p_n)². Konjektur kuat menyatakan lim sup c_n = 1, sedangkan bentuk lemahnya menyatakan c_n = O(1).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada jarak maksimal awal: p = 113 → g = 14 → c = 0,6264; p = 523 → g = 18 → c = 0,4594; p = 1327 → g = 34 → c = 0,6576. Latihan: untuk p_n = 523 dan p_{n+1} = 541 (g_n = 18), hitung merit c_n = g_n / ln(p_n) hingga tiga angka di belakang koma.</p>
+  <p>Pada jarak maksimal awal: p = 113 → g = 14 → c = 0,6264; p = 523 → g = 18 → c = 0,4594; p = 1327 → g = 34 → c = 0,6576. Latihan: untuk p_n = 523 dan p_{n+1} = 541 (g_n = 18), hitung rasio Cramér c_n = g_n / (ln p_n)² hingga empat angka di belakang koma.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Untuk n = 1 (p=2, g=1), c = 2,0814 terlalu kecil untuk mencerminkan perilaku asimtotik.</p>
@@ -2675,7 +2675,7 @@
   <p>H_m = lim inf_{n→∞}(p_{n+m} − p_n) kurang dari ∞ untuk setiap bilangan bulat m ≥ 1. Syarat variasional yang digunakan adalah (θ / 2)M_k lebih dari m.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk m = 2 (3 prima dalam satu selang terbatas), Untuk m = 2 (3 prima dalam satu selang terbatas), Polymath8b (2014) memperoleh batas eksplisit tanpa syarat H₂ ≤ 398.130, serta H₂ ≤ 600 bila mengasumsikan Elliott-Halberstam. Latihan: untuk m = 2 dan θ = 1/2, tuliskan syarat pada M_k agar dapat disimpulkan bahwa ada tak hingga banyak selang terbatas yang memuat sedikitnya tiga prima.</p>
+  <p>Untuk m = 2 (3 prima dalam satu selang terbatas), Polymath8b (2014) memperoleh batas eksplisit tanpa syarat H₂ ≤ 398.130, serta H₂ ≤ 600 bila mengasumsikan Elliott-Halberstam. Latihan: untuk m = 2 dan θ = 1/2, tuliskan syarat pada M_k agar dapat disimpulkan bahwa ada tak hingga banyak selang terbatas yang memuat sedikitnya tiga prima.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pertumbuhan eksponensial terhadap m masih sangat jauh dari dugaan Hardy-Littlewood H_m ~ m ln m.</p>
