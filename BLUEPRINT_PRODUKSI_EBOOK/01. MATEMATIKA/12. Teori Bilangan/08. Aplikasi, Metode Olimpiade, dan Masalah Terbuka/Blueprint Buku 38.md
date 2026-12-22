@@ -37,7 +37,7 @@
   <p>Klasifikasi status: (1) terbukti tanpa syarat; (2) terbukti bersyarat di bawah hipotesis seperti Elliott-Halberstam; (3) terverifikasi numerik hingga batas X; (4) terbuka penuh.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Taksonomi pernyataan terbuka dan hasil parsial: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Taksonomi pernyataan terbuka dan hasil parsial: (1) rumuskan ekspresi atau hipotesis taksonomi pernyataan terbuka dan hasil parsial secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Klasifikasi status: (1) terbukti tanpa syarat; (2) terbukti bersyarat di bawah hipotesis seperti Elliott-Halberstam; (3) terverifikasi numer); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Terkaan Goldbach biner terverifikasi untuk seluruh genap 4 ≤ n ≤ 4 x 10^18 (Oliveira e Silva dkk., 2014), namun belum terbukti secara umum. Latihan: klasifikasikan Teorema Vinogradov, Teorema Helfgott, dan terkaan prima kembar.</p>
@@ -67,7 +67,7 @@
   <p>Konvensi modern mengecualikan 1 dari himpunan prima sehingga Goldbach biner ditulis n = p + q untuk setiap genap n ≥ 4 dan terner ditulis n = p + q + r untuk setiap ganjil n ≥ 7.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Sejarah korespondensi Goldbach-Euler dan abad ke-18: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Sejarah korespondensi Goldbach-Euler dan abad ke-18: (1) rumuskan ekspresi atau hipotesis sejarah korespondensi goldbach-euler dan abad ke-18 secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Konvensi modern mengecualikan 1 dari himpunan prima sehingga Goldbach biner ditulis n = p + q untuk setiap genap n ≥ 4 dan terner ditulis n ); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Uji n = 14: 14 = 3 + 11 = 7 + 7 (2 pasangan). Uji n = 15: 15 = 2 + 2 + 11 = 3 + 5 + 7 = 5 + 5 + 5 (3 tripel tak-terurut). Latihan: daftar semua partisi terner untuk n = 19.</p>
@@ -97,7 +97,7 @@
   <p>Prosedur uji: cukup periksa prima p ≤ k karena untuk p melebihi k otomatis berlaku nu_p(H) ≤ k kurang dari p.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Kriteria keterterimaan (admissibility) awal: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Kriteria keterterimaan (admissibility) awal: (1) rumuskan ekspresi atau hipotesis kriteria keterterimaan (admissibility) awal secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Prosedur uji: cukup periksa prima p ≤ k karena untuk p melebihi k otomatis berlaku nu_p(H) ≤ k kurang dari p); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>H = {0, 2, 4} tidak admissible sebab modulo 3 menghasilkan {0, 2, 1} sehingga nu_3(H) = 3. Sebaliknya {0, 2, 6} admissible (nu_2 = 1, nu_3 = 2). Latihan: uji {0, 4, 6, 10, 12}.</p>
@@ -127,10 +127,10 @@
   <p>Heuristik naif memberi ekspektasi banyaknya pasangan (p, p+2) ≤ x sebesar x / (ln x)^2; koreksi korelasi lokal modulo prima kecil menambahkan faktor 2 C_2.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Model heuristik Cramér dan analogi probabilistik: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Model heuristik Cramér dan analogi probabilistik: (1) rumuskan ekspresi atau hipotesis model heuristik cramér dan analogi probabilistik secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Heuristik naif memberi ekspektasi banyaknya pasangan (p, p+2) ≤ x sebesar x / (ln x)^2; koreksi korelasi lokal modulo prima kecil menambahka); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk x = 1000, ln(1000) ~ 6,9078 sehingga x / (ln x)^2 ~ 20,96 sedangkan cacah aktual pi_2(1000) = 35; setelah dikali 2 C_2 ~ 1,3203 diperoleh taksiran ~ 27,7.</p>
+  <p>Untuk x = 1000, ln(1000) ~ 6,9078 sehingga x / (ln x)^2 ~ 20,96 sedangkan cacah aktual pi_2(1000) = 35; setelah dikali 2 C_2 ~ 1,3203 diperoleh taksiran ~ 27,7. Latihan: periksa kembali kasus numerik pada model heuristik cramér dan analogi probabilistik untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Heuristik hanya memberi prediksi urutan besar, bukan jaminan ketiadaan contoh penyangkal ekstrem.</p>
@@ -157,10 +157,10 @@
   <p>Untuk kelas kongruensi tertentu seperti 4k + 3 atau 6k + 5 metode Euclid tetap berjalan, namun untuk himpunan berpola aditif seperti (p, p+2) kendala divisibilitas silang menghalangi induksi sederhana.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Mengapa bukti elementer Euclid tidak mudah diperluas: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Mengapa bukti elementer Euclid tidak mudah diperluas: (1) rumuskan ekspresi atau hipotesis mengapa bukti elementer euclid tidak mudah diperluas secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Untuk kelas kongruensi tertentu seperti 4k + 3 atau 6k + 5 metode Euclid tetap berjalan, namun untuk himpunan berpola aditif seperti (p, p+2); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: P = 2 x 3 x 5 + 1 = 31 (prima), tetapi 31 - 2 = 29 kebetulan prima sedangkan untuk 2 x 3 x 5 x 7 x 11 x 13 + 1 = 30031 = 59 x 509 faktor-faktornya bukan kembar.</p>
+  <p>Contoh: P = 2 x 3 x 5 + 1 = 31 (prima), tetapi 31 - 2 = 29 kebetulan prima sedangkan untuk 2 x 3 x 5 x 7 x 11 x 13 + 1 = 30031 = 59 x 509 faktor-faktornya bukan kembar. Latihan: periksa kembali kasus numerik pada mengapa bukti elementer euclid tidak mudah diperluas untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Bukti klasik infinitude prima tetap berada di Buku 02; subbab ini hanya membedah batas perluasannya.</p>
@@ -194,7 +194,7 @@
   <p>Setiap bilangan prima p lebih dari 3 kongruen dengan 1 atau 5 mod 6. Bila p = 6k + 1 maka p + 2 = 6k + 3 habis dibagi 3, sehingga p harus 6k - 1.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Definisi prima kembar dan bentuk 6k plus minus 1: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Definisi prima kembar dan bentuk 6k plus minus 1: (1) rumuskan ekspresi atau hipotesis definisi prima kembar dan bentuk 6k plus minus 1 secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Setiap bilangan prima p lebih dari 3 kongruen dengan 1 atau 5 mod 6. Bila p = 6k + 1 maka p + 2 = 6k + 3 habis dibagi 3, sehingga p harus 6k); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Untuk x ≤ 100 terdapat 8 pasangan kembar: (3,5), (5,7), (11,13), (17,19), (29,31), (41,43), (59,61), (71,73). Latihan: temukan pasangan kembar antara 100 dan 200.</p>
@@ -224,7 +224,7 @@
   <p>Identitas aljabar: p(p+2) + 1 = (p+1)^2 = 36k^2 sehingga hasil kali dua prima kembar selalu kongruen -1 mod 36.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Jumlah digit, rata-rata, dan divisibilitas kembar: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Jumlah digit, rata-rata, dan divisibilitas kembar: (1) rumuskan ekspresi atau hipotesis jumlah digit, rata-rata, dan divisibilitas kembar secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Identitas aljabar: p(p+2) + 1 = (p+1)^2 = 36k^2 sehingga hasil kali dua prima kembar selalu kongruen -1 mod 36); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Pasangan (11, 13): 11 x 13 = 143 = 12^2 - 1 dan 143 + 1 = 144 = 4 x 36. Pasangan (29, 31): 29 x 31 = 899 = 30^2 - 1. Latihan: periksa sisa p(p+2) modulo 9 dan modulo 4.</p>
@@ -254,7 +254,7 @@
   <p>Untuk p lebih dari 3, p = 6k + 1 menghasilkan p + 4 = 6k + 5 yang koprima dengan 6. Faktor singularitas lokal sama dengan 2 C_2.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Prima sepupu (cousin primes) berselisih 4: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Prima sepupu (cousin primes) berselisih 4: (1) rumuskan ekspresi atau hipotesis prima sepupu (cousin primes) berselisih 4 secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Untuk p lebih dari 3, p = 6k + 1 menghasilkan p + 4 = 6k + 5 yang koprima dengan 6. Faktor singularitas lokal sama dengan 2 C_2); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Di bawah 50 terdapat (3,7), (7,11), (13,17), (19,23), (37,41), (43,47) — total 6 pasangan. Latihan: daftar prima sepupu antara 50 dan 120.</p>
@@ -284,7 +284,7 @@
   <p>Pada deret singularitas lokal, faktor untuk prima q = 3 menjadi (3-1)/(3-2) = 2 kali faktor prima kembar, sehingga pi_6(x) ~ 4 C_2 x / (ln x)^2.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Prima seksi (sexy primes) berselisih 6: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Prima seksi (sexy primes) berselisih 6: (1) rumuskan ekspresi atau hipotesis prima seksi (sexy primes) berselisih 6 secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Pada deret singularitas lokal, faktor untuk prima q = 3 menjadi (3-1)/(3-2) = 2 kali faktor prima kembar, sehingga pi_6(x) ~ 4 C_2 x / (ln x); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Pasangan awal: (5,11), (7,13), (11,17), (13,19), (17,23), (23,29), (31,37). Latihan: hitung rasio cacah prima seksi terhadap prima kembar untuk p ≤ 100.</p>
@@ -314,10 +314,10 @@
   <p>Perbandingan galat relatif dilakukan dengan menghitung rasio pi_2(x) / [2 C_2 Li_2(x)] dengan Li_2(x) = integral dt / (ln t)^2.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Statistik empiris pasangan kembar hingga batas komputasi: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Statistik empiris pasangan kembar hingga batas komputasi: (1) rumuskan ekspresi atau hipotesis statistik empiris pasangan kembar hingga batas komputasi secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Perbandingan galat relatif dilakukan dengan menghitung rasio pi_2(x) / [2 C_2 Li_2(x)] dengan Li_2(x) = integral dt / (ln t)^2); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada x = 1000, pi_2(1000) = 35 dibandingkan taksiran 2 C_2 x / (ln x)^2 ~ 27,7; rasio mendekati 1 seiring x membesar melewati 10^6.</p>
+  <p>Pada x = 1000, pi_2(1000) = 35 dibandingkan taksiran 2 C_2 x / (ln x)^2 ~ 27,7; rasio mendekati 1 seiring x membesar melewati 10^6. Latihan: periksa kembali kasus numerik pada statistik empiris pasangan kembar hingga batas komputasi untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Data rekor numerik hanya memaparkan kecenderungan empiris dan bukan bukti infinitude.</p>
@@ -344,10 +344,10 @@
   <p>Prosedur roda-30 (wheel factorization): iterasi k ≥ 0 dan uji hanya (30k+11, 30k+13), (30k+17, 30k+19), serta (30k+29, 30k+31).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Aplikasi pemetaan residu modulo 30 dalam pencacahan cepat: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Aplikasi pemetaan residu modulo 30 dalam pencacahan cepat: (1) rumuskan ekspresi atau hipotesis aplikasi pemetaan residu modulo 30 dalam pencacahan cepat secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Prosedur roda-30 (wheel factorization): iterasi k ≥ 0 dan uji hanya (30k+11, 30k+13), (30k+17, 30k+19), serta (30k+29, 30k+31)); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk k = 0 diperoleh (11,13), (17,19), (29,31); untuk k = 1 diperoleh (41,43), (47,49 gagal 7^2), (59,61). Efisiensi eliminasi mencapai 90% kandidat bulat.</p>
+  <p>Untuk k = 0 diperoleh (11,13), (17,19), (29,31); untuk k = 1 diperoleh (41,43), (47,49 gagal 7^2), (59,61). Efisiensi eliminasi mencapai 90% kandidat bulat. Latihan: periksa kembali kasus numerik pada aplikasi pemetaan residu modulo 30 dalam pencacahan cepat untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Teknik optimasi saringan komputasi; implementasi algoritmik penuh menjadi domain ilmu komputer.</p>
@@ -381,7 +381,7 @@
   <p>Kasus khusus k = 1 setara dengan terkaan prima kembar. Status modern: terbukti untuk sejumlah nilai k tak diketahui yang jumlahnya tak hingga (Zhang, 2014; Maynard, 2015).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Pernyataan konjektur de Polignac tahun 1849: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Pernyataan konjektur de Polignac tahun 1849: (1) rumuskan ekspresi atau hipotesis pernyataan konjektur de polignac tahun 1849 secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Kasus khusus k = 1 setara dengan terkaan prima kembar. Status modern: terbukti untuk sejumlah nilai k tak diketahui yang jumlahnya tak hingg); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Untuk k = 3 (selisih 6), selisih prima berurutan muncul pada (23, 29), (31, 37), (47, 53), (53, 59). Latihan: cari pasangan prima berurutan pertama berselisih 14.</p>
@@ -411,10 +411,10 @@
   <p>Setiap pembagi prima ganjil p dari m menaikkan faktor sebesar (p-1)/(p-2) lebih dari 1 karena syarat p tidak membagi n dan n+2m menyatu menjadi satu larangan residu.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Faktor prima pembagi selisih 2m pada deret singularitas: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Faktor prima pembagi selisih 2m pada deret singularitas: (1) rumuskan ekspresi atau hipotesis faktor prima pembagi selisih 2m pada deret singularitas secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Setiap pembagi prima ganjil p dari m menaikkan faktor sebesar (p-1)/(p-2) lebih dari 1 karena syarat p tidak membagi n dan n+2m menyatu menj); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk 2m = 6 (m = 3): faktor 3 memberi 2/1 = 2 sehingga S(6) = 4 C_2. Untuk 2m = 30 (m = 15): faktor 3 dan 5 memberi (2/1)(4/3) = 8/3 sehingga S(30) = (16/3) C_2.</p>
+  <p>Untuk 2m = 6 (m = 3): faktor 3 memberi 2/1 = 2 sehingga S(6) = 4 C_2. Untuk 2m = 30 (m = 15): faktor 3 dan 5 memberi (2/1)(4/3) = 8/3 sehingga S(30) = (16/3) C_2. Latihan: periksa kembali kasus numerik pada faktor prima pembagi selisih 2m pada deret singularitas untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Rumus ini berlaku sebagai prediksi asimtotik Hardy-Littlewood tanpa jaminan konvergensi kesalahan seragam.</p>
@@ -441,10 +441,10 @@
   <p>Model heuristik Odlyzko-Rubinstein-Wolf memprediksi juara lompatan berupa 4 untuk rentang kecil lalu melompat ke primorial 6, 30, 210, 2310.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Fenomena jumping champions (juara lompatan jarak prima): susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Fenomena jumping champions (juara lompatan jarak prima): (1) rumuskan ekspresi atau hipotesis fenomena jumping champions (juara lompatan jarak prima) secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Model heuristik Odlyzko-Rubinstein-Wolf memprediksi juara lompatan berupa 4 untuk rentang kecil lalu melompat ke primorial 6, 30, 210, 2310); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Di antara prima ≤ 1000, selisih 6 muncul lebih sering daripada selisih 2 atau 4; transisi dari 6 ke 30 diperkirakan terjadi sekitar 1,7 x 10^35.</p>
+  <p>Di antara prima ≤ 1000, selisih 6 muncul lebih sering daripada selisih 2 atau 4; transisi dari 6 ke 30 diperkirakan terjadi sekitar 1,7 x 10^35. Latihan: periksa kembali kasus numerik pada fenomena jumping champions (juara lompatan jarak prima) untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Kajian batas transisi hanya bersifat heuristik dan belum dibuktikan tanpa syarat.</p>
@@ -471,7 +471,7 @@
   <p>Pasangan (p, p+2m) dengan p_{n+1} = p+2m menuntut p+2, p+4, ..., p+2m-2 semuanya komposit, yang menambah faktor peluruhan eksponensial sekitar exp(-2m / ln x).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Perbedaan selisih dua prima vs selisih prima berurutan: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Perbedaan selisih dua prima vs selisih prima berurutan: (1) rumuskan ekspresi atau hipotesis perbedaan selisih dua prima vs selisih prima berurutan secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Pasangan (p, p+2m) dengan p_{n+1} = p+2m menuntut p+2, p+4, ..., p+2m-2 semuanya komposit, yang menambah faktor peluruhan eksponensial sekit); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Pasangan (3, 11) berselisih 8 tetapi bukan berurutan karena 5 dan 7 berada di antaranya. Pasangan berurutan pertama berselisih 8 adalah (89, 97). Latihan: uji (101, 113).</p>
@@ -501,10 +501,10 @@
   <p>Jika H memiliki k eleman, teorema hanya menjamin max_{i ≠ j} |h_i - h_j| ≥ jarak ≥ min |h_i - h_j|, sehingga himpunan selisih mungkin terbagi pada beberapa nilai genap.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Keterbatasan pernyataan eksistensial pada himpunan jarak: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Keterbatasan pernyataan eksistensial pada himpunan jarak: (1) rumuskan ekspresi atau hipotesis keterbatasan pernyataan eksistensial pada himpunan jarak secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Jika H memiliki k eleman, teorema hanya menjamin max_{i ≠ j} |h_i - h_j| ≥ jarak ≥ min |h_i - h_j|, sehingga himpunan selisih mungkin terbag); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk k = 2 hanya ada satu jarak (prima kembar). Untuk k = 3 seperti {0, 2, 6}, dua prima di dalamnya menghasilkan selisih dalam {2, 4, 6} tanpa menunjuk satu nilai tunggal.</p>
+  <p>Untuk k = 2 hanya ada satu jarak (prima kembar). Untuk k = 3 seperti {0, 2, 6}, dua prima di dalamnya menghasilkan selisih dalam {2, 4, 6} tanpa menunjuk satu nilai tunggal. Latihan: periksa kembali kasus numerik pada keterbatasan pernyataan eksistensial pada himpunan jarak untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Hambatan paritas saringan Selberg yang mencegah pemilihan indeks tunggal dibahas mendalam di Bab 17.</p>
@@ -532,16 +532,16 @@
   <p>Pembaca mampu memahami bahwa jumlah kebalikan seluruh prima kembar konvergen meskipun himpunannya mungkin tak hingga secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
-  <p>Teorema Brun menyatakan deret B_2 = sum_{(p,p+2) prima} (1/p + 1/(p+2)) bernilai hingga, berbeda dari deret kebalikan semua prima yang divergen (Hardy &amp; Wright, 2008).</p>
+  <p>Teorema Brun menyatakan deret B_2 = sum_{p termasuk prima kembar} (1/p) (tiap prima kembar dihitung sekali agar konsisten dengan nilai standar 1,902160583104) bernilai hingga, berbeda dari deret kebalikan semua prima yang divergen (Hardy &amp; Wright, 2008).</p>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Divergensi B_2 akan langsung membuktikan infinitude prima kembar, namun konvergensinya menyisakan dua kemungkinan: pasangan kembar berhingga atau tak hingga namun jarang.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Pernyataan dan makna Teorema Brun tahun 1919: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Pernyataan dan makna Teorema Brun tahun 1919: (1) rumuskan ekspresi atau hipotesis pernyataan dan makna teorema brun tahun 1919 secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Divergensi B_2 akan langsung membuktikan infinitude prima kembar, namun konvergensinya menyisakan dua kemungkinan: pasangan kembar berhingga); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Jumlah parsial hingga p ≤ 100 adalah 1,330990; hingga p ≤ 1000 adalah 1,518032; hingga p ≤ 10000 adalah 1,616894.</p>
+  <p>Jumlah parsial hingga p ≤ 100 adalah 1,130990; hingga p ≤ 1000 adalah 1,318032; hingga p ≤ 10000 adalah 1,416894. Latihan: periksa kembali kasus numerik pada pernyataan dan makna teorema brun tahun 1919 untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Fokus pada interpretasi teorema; pembuktian teknis saringan kombinasi lengkap berada pada kursus teori saringan lanjutan.</p>
@@ -568,10 +568,10 @@
   <p>Untuk himpunan A dan batas saring z, gunakan pertidaksamaan sum_{d|n, omega(d)≤2r+1} mu(d) ≤ 1_{(n,P(z))=1} ≤ sum_{d|n, omega(d)≤2r} mu(d).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Ide saringan murni Brun (pure Brun sieve): susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Ide saringan murni Brun (pure Brun sieve): (1) rumuskan ekspresi atau hipotesis ide saringan murni brun (pure brun sieve) secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Untuk himpunan A dan batas saring z, gunakan pertidaksamaan sum_{d|n, omega(d)≤2r+1} mu(d) ≤ 1_{(n,P(z))=1} ≤ sum_{d|n, omega(d)≤2r} mu(d)); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk n memiliki 3 faktor prima berbeda: jumlah binomial C(3,0)-C(3,1)+C(3,2) = 1-3+3 = 1 ≥ 0 (batas atas). Memotong di 1 memberi 1-3 = -2 ≤ 0 (batas bawah).</p>
+  <p>Untuk n memiliki 3 faktor prima berbeda: jumlah binomial C(3,0)-C(3,1)+C(3,2) = 1-3+3 = 1 ≥ 0 (batas atas). Memotong di 1 memberi 1-3 = -2 ≤ 0 (batas bawah). Latihan: periksa kembali kasus numerik pada ide saringan murni brun (pure brun sieve) untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini memuat prinsip aljabar pemotongan; optimasi parameter r dan z dirangkum di subbab C.</p>
@@ -598,10 +598,10 @@
   <p>Integrasi parsial (summation by parts) mengubah batas atas pi_2(t) ≪ t / (ln t)^2 menjadi konvergensi integral dt / (t (ln t)^2) = 1 / ln x_0 bernilai hingga.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Batas atas asimtotik densitas prima kembar: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Batas atas asimtotik densitas prima kembar: (1) rumuskan ekspresi atau hipotesis batas atas asimtotik densitas prima kembar secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Integrasi parsial (summation by parts) mengubah batas atas pi_2(t) ≪ t / (ln t)^2 menjadi konvergensi integral dt / (t (ln t)^2) = 1 / ln x_); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Karena integral dari 2 ke infinity atas 1 / (t (ln t)^2) bernilai 1 / ln 2 ~ 1,4427, deret kebalikan prima kembar wajib konvergen.</p>
+  <p>Karena integral dari 2 ke infinity atas 1 / (t (ln t)^2) bernilai 1 / ln 2 ~ 1,4427, deret kebalikan prima kembar wajib konvergen. Latihan: periksa kembali kasus numerik pada batas atas asimtotik densitas prima kembar untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Konstanta eksplisit terbaik oleh Jie Wu (C = 3,3996 x 2 C_2 kurang dari 4,5) dikutip sebagai hasil literatur mutakhir.</p>
@@ -628,10 +628,10 @@
   <p>Ekor deret meluruh kira-kira sebesar 4 C_2 / ln x sehingga untuk menambah satu digit ketelitian diperlukan peningkatan batas x secara eksponensial.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Estimasi numerik konstanta Brun B_2 dan bug Pentium FDIV: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Estimasi numerik konstanta Brun B_2 dan bug Pentium FDIV: (1) rumuskan ekspresi atau hipotesis estimasi numerik konstanta brun b_2 dan bug pentium fdiv secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Ekor deret meluruh kira-kira sebesar 4 C_2 / ln x sehingga untuk menambah satu digit ketelitian diperlukan peningkatan batas x secara ekspon); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dari x = 100 (1,331) ke x = 10000 (1,617), selisih terhadap 1,902 masih sekitar 0,285. Pada 1994 Thomas Nicely menemukan bug pembagian FDIV Intel Pentium saat menghitung B_2.</p>
+  <p>Dari x = 100 (1,131) ke x = 10000 (1,417), selisih terhadap 1,902 masih sekitar 0,485, Pada 1994 Thomas Nicely menemukan bug pembagian FDIV Intel Pentium saat menghitung B_2. Latihan: periksa kembali kasus numerik pada estimasi numerik konstanta brun b_2 dan bug pentium fdiv untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Taksiran desimal akhir B_2 bergantung pada asumsi heuristik Hardy-Littlewood untuk ekor deret.</p>
@@ -655,13 +655,13 @@
   <p>Jika jumlah prima kembar berhingga, maka B_2 adalah jumlah berhingga bilangan rasional sehingga pasti rasional; kontrapositifnya, jika B_2 irasional maka prima kembar tak hingga (Crandall &amp; Pomerance, 2005).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Logika implikasi: (B_2 irasional) =lebih dari (infinitude prima kembar). Arah sebaliknya tidak otomatis tanpa analisis aproksimasi Diophantine.</p>
+  <p>Logika implikasi: (B_2 irasional) ⇒ (infinitude prima kembar). Arah sebaliknya tidak otomatis tanpa analisis aproksimasi Diophantine.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Rasionalitas vs irasionalitas konstanta Brun: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Rasionalitas vs irasionalitas konstanta Brun: (1) rumuskan ekspresi atau hipotesis rasionalitas vs irasionalitas konstanta brun secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Logika implikasi: (B_2 irasional) ⇒ (infinitude prima kembar). Arah sebaliknya tidak otomatis tanpa analisis aproksimasi Diophantine); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pecahan parsial hingga (11,13) adalah 1/3 + 1/5 + 1/5 + 1/7 + 1/11 + 1/13 = 1054 / 1001 ~ 1,052947. Latihan: tambahkan suku (17,19) sebagai pecahan eksak.</p>
+  <p>Pecahan parsial hingga (11,13) adalah 1/3 + 1/5 + 1/7 + 1/11 + 1/13 = 12673 / 15015 ~ 0,844023. Latihan: tambahkan suku (17,19) sebagai pecahan eksak.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas kriteria irasionalitas Mahler atau Liouville tingkat lanjut.</p>
@@ -688,10 +688,10 @@
   <p>Laju konvergensi ekor B_4 mengikuti integral dt / (t (ln t)^4) = 1 / (3 (ln x)^3) yang meluruh jauh lebih tajam dibanding 1 / ln x.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Generalisasi jumlah kebalikan untuk kuadruplet B_4: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Generalisasi jumlah kebalikan untuk kuadruplet B_4: (1) rumuskan ekspresi atau hipotesis generalisasi jumlah kebalikan untuk kuadruplet b_4 secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Laju konvergensi ekor B_4 mengikuti integral dt / (t (ln t)^4) = 1 / (3 (ln x)^3) yang meluruh jauh lebih tajam dibanding 1 / ln x); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dua kuadruplet pertama adalah (5,7,11,13) dan (11,13,17,19). Sumbangan pertama 1/5+1/7+1/11+1/13 ~ 0,5107 sudah lebih dari separuh nilai B_4.</p>
+  <p>Dua kuadruplet pertama adalah (5,7,11,13) dan (11,13,17,19). Sumbangan pertama 1/5+1/7+1/11+1/13 ~ 0,5107 sudah lebih dari separuh nilai B_4. Latihan: periksa kembali kasus numerik pada generalisasi jumlah kebalikan untuk kuadruplet b_4 untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Jangan tertukar notasi B_4 kuadruplet dengan jumlah kebalikan prima sepupu.</p>
@@ -725,7 +725,7 @@
   <p>Syarat ekuivalen: ada bilangan bulat x sehingga prod_{i=1}^k (x + h_i) tidak habis dibagi p, untuk setiap prima p ≤ k.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Definisi k-tupel prima admissible: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Definisi k-tupel prima admissible: (1) rumuskan ekspresi atau hipotesis definisi k-tupel prima admissible secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Syarat ekuivalen: ada bilangan bulat x sehingga prod_{i=1}^k (x + h_i) tidak habis dibagi p, untuk setiap prima p ≤ k); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Tupel (0, 2, 6) admissible karena mod 2 sisa {0}, mod 3 sisa {0, 2}. Tupel (0, 2, 4) gagal di p = 3. Latihan: uji (0, 2, 6, 8, 12).</p>
@@ -755,10 +755,10 @@
   <p>Diameter minimum admissible untuk k = 3 adalah H(3) = 6, diwujudkan oleh tepat dua pola berbeda: (0, 2, 6) dan (0, 4, 6).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Triplet prima (p, p+2, p+6) dan (p, p+4, p+6): susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Triplet prima (p, p+2, p+6) dan (p, p+4, p+6): (1) rumuskan ekspresi atau hipotesis triplet prima (p, p+2, p+6) dan (p, p+4, p+6) secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Diameter minimum admissible untuk k = 3 adalah H(3) = 6, diwujudkan oleh tepat dua pola berbeda: (0, 2, 6) dan (0, 4, 6)); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Triplet awal (0, 2, 6): (5, 7, 11), (11, 13, 17), (17, 19, 23). Triplet awal (0, 4, 6): (7, 11, 13), (13, 17, 19), (37, 41, 43).</p>
+  <p>Triplet awal (0, 2, 6): (5, 7, 11), (11, 13, 17), (17, 19, 23). Triplet awal (0, 4, 6): (7, 11, 13), (13, 17, 19), (37, 41, 43). Latihan: periksa kembali kasus numerik pada triplet prima (p, p+2, p+6) dan (p, p+4, p+6) untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Membatasi pada k = 3; optimasi diameter untuk k ≥ 4 dipaparkan di Bab 15.</p>
@@ -785,10 +785,10 @@
   <p>Karena mod 3 dan mod 5 menuntut p kongruen 11 mod 30, setiap kuadruplet setelah (5,7,11,13) berwujud (30m+11, 30m+13, 30m+17, 30m+19).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Kuadruplet prima dan konsep prime decade: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Kuadruplet prima dan konsep prime decade: (1) rumuskan ekspresi atau hipotesis kuadruplet prima dan konsep prime decade secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Karena mod 3 dan mod 5 menuntut p kongruen 11 mod 30, setiap kuadruplet setelah (5,7,11,13) berwujud (30m+11, 30m+13, 30m+17, 30m+19)); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk m = 0 diperoleh (11,13,17,19); untuk m = 3 diperoleh (101,103,107,109); untuk m = 6 diperoleh (191,193,197,199).</p>
+  <p>Untuk m = 0 diperoleh (11,13,17,19); untuk m = 3 diperoleh (101,103,107,109); untuk m = 6 diperoleh (191,193,197,199). Latihan: periksa kembali kasus numerik pada kuadruplet prima dan konsep prime decade untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Konstelasi dengan diameter lebih besar seperti (0, 2, 8, 12) bukan fokus utama subbab ini.</p>
@@ -815,10 +815,10 @@
   <p>Hasil kali tak hingga S(H) konvergen ke bilangan positif jika dan hanya jika nu_p(H) kurang dari p untuk setiap prima p, yakni H admissible.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Rumus konjektur pertama Hardy-Littlewood: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Rumus konjektur pertama Hardy-Littlewood: (1) rumuskan ekspresi atau hipotesis rumus konjektur pertama hardy-littlewood secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Hasil kali tak hingga S(H) konvergen ke bilangan positif jika dan hanya jika nu_p(H) kurang dari p untuk setiap prima p, yakni H admissible); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk H = (0, 2), p = 2 memberi (1/2)/(1/4) = 2; p lebih dari 2 memberi (1 - 2/p)/(1 - 1/p)^2 = 1 - 1/(p-1)^2 sehingga S(0,2) = 2 C_2 ~ 1,320324.</p>
+  <p>Untuk H = (0, 2), p = 2 memberi (1/2)/(1/4) = 2; p lebih dari 2 memberi (1 - 2/p)/(1 - 1/p)^2 = 1 - 1/(p-1)^2 sehingga S(0,2) = 2 C_2 ~ 1,320324. Latihan: periksa kembali kasus numerik pada rumus konjektur pertama hardy-littlewood untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Bukti konvergensi penuh produk Euler menggunakan ln(1 + t) ~ t dikerjakan dalam kuliah analisis kompleks.</p>
@@ -845,10 +845,10 @@
   <p>Untuk k-tupel linear f_i(n) = n + h_i, ketiadaan faktor prima tetap bersama tepat setara dengan definisi admissibility nu_p(H) kurang dari p.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Kaitan logis antara k-tupel dan hipotesis Schinzel: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Kaitan logis antara k-tupel dan hipotesis Schinzel: (1) rumuskan ekspresi atau hipotesis kaitan logis antara k-tupel dan hipotesis schinzel secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Untuk k-tupel linear f_i(n) = n + h_i, ketiadaan faktor prima tetap bersama tepat setara dengan definisi admissibility nu_p(H) kurang dari p); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Polinomial f_1(n) = n, f_2(n) = n + 2, f_3(n) = n + 4 memiliki faktor tetap 3 karena 3 selalu membagi hasil kalinya; dengan demikian gagal Hipotesis H.</p>
+  <p>Polinomial f_1(n) = n, f_2(n) = n + 2, f_3(n) = n + 4 memiliki faktor tetap 3 karena 3 selalu membagi hasil kalinya; dengan demikian gagal Hipotesis H. Latihan: periksa kembali kasus numerik pada kaitan logis antara k-tupel dan hipotesis schinzel untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Polinomial derajat ≥ 2 seperti n^2 + 1 dikupas terpisah pada Bab 18.</p>
@@ -882,10 +882,10 @@
   <p>Faktor-faktor awal: p=3 → 3/4 = 0,75; p=5 → 15/16 = 0,9375; p=7 → 35/36 ~ 0,9722; p=11 → 99/100 = 0,99.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Definisi analitik konstanta prima kembar C_2: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Definisi analitik konstanta prima kembar C_2: (1) rumuskan ekspresi atau hipotesis definisi analitik konstanta prima kembar c_2 secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Faktor-faktor awal: p=3 → 3/4 = 0,75; p=5 → 15/16 = 0,9375; p=7 → 35/36 ~ 0,9722; p=11 → 99/100 = 0,99); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Produk hingga p=3..11 menghasilkan 0,67668; hingga p ≤ 10000 menghasilkan 0,660168 (galat sekitar 6 x 10^-6 terhadap nilai presisi tinggi).</p>
+  <p>Produk hingga p=3..11 menghasilkan 0,67676; hingga p ≤ 10000 menghasilkan 0,660168 (galat sekitar 6 x 10^-6 terhadap nilai presisi tinggi). Latihan: periksa kembali kasus numerik pada definisi analitik konstanta prima kembar c_2 untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Transformasi percepatan konvergensi melalui fungsi zeta Riemann dikupas di subbab C.</p>
@@ -912,10 +912,10 @@
   <p>Rasio koreksi lokal R_p = (1 - 2/p) / (1 - 1/p)^2 = p(p-2)/(p-1)^2 = 1 - 1/(p-1)^2 kurang dari 1 menunjukkan efek tolak-menolak untuk prima ganjil.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Interpretasi faktor koreksi lokal (p - 2) / (p - 1): susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Interpretasi faktor koreksi lokal (p - 2) / (p - 1): (1) rumuskan ekspresi atau hipotesis interpretasi faktor koreksi lokal (p - 2) / (p - 1) secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Rasio koreksi lokal R_p = (1 - 2/p) / (1 - 1/p)^2 = p(p-2)/(p-1)^2 = 1 - 1/(p-1)^2 kurang dari 1 menunjukkan efek tolak-menolak untuk prima ); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk p = 2, n ganjil otomatis menjamin n+2 ganjil sehingga peluang gabungan 1/2 dan rasio koreksi R_2 = (1/2) / (1/2)^2 = 2 lebih dari 1 (efek saling menarik).</p>
+  <p>Untuk p = 2, n ganjil otomatis menjamin n+2 ganjil sehingga peluang gabungan 1/2 dan rasio koreksi R_2 = (1/2) / (1/2)^2 = 2 lebih dari 1 (efek saling menarik). Latihan: periksa kembali kasus numerik pada interpretasi faktor koreksi lokal (p - 2) / (p - 1) untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Model heuristik mengasumsikan independensi antar-prima berbeda via Teorema Sisa Cina.</p>
@@ -942,10 +942,10 @@
   <p>Identitas Wrench menggunakan zeta(2) = pi^2/6, zeta(4) = pi^4/90, ... memisahkan suku utama -1/p^2 dan mempercepat konvergensi secara eksponensial terhadap jumlah suku.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Percepatan konvergensi produk Euler menggunakan zeta(s): susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Percepatan konvergensi produk Euler menggunakan zeta(s): (1) rumuskan ekspresi atau hipotesis percepatan konvergensi produk euler menggunakan zeta(s) secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Identitas Wrench menggunakan zeta(2) = pi^2/6, zeta(4) = pi^4/90, ... memisahkan suku utama -1/p^2 dan mempercepat konvergensi secara ekspon); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Suku koreksi awal membagi faktor oleh (1 - 1/p^2), lalu mengali dengan (1 - 1/p^2)^{-1} yang bernilai zeta(2) = pi^2/6.</p>
+  <p>Suku koreksi awal membagi faktor oleh (1 - 1/p^2), lalu mengali dengan (1 - 1/p^2)^{-1} yang bernilai zeta(2) = pi^2/6. Latihan: periksa kembali kasus numerik pada percepatan konvergensi produk euler menggunakan zeta(s) untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Penurunan ekspansi deret tak hingga Wrench lengkap berada pada literatur komputasi khusus.</p>
@@ -972,10 +972,10 @@
   <p>Integrasi parsial memberi Li_2(x) = x/(ln x)^2 + 2x/(ln x)^3 + 6x/(ln x)^4 + ... sehingga untuk x sedang suku koreksi kedua masih sangat signifikan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Koreksi fungsi Li_2(x) vs x / (ln x)^2: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Koreksi fungsi Li_2(x) vs x / (ln x)^2: (1) rumuskan ekspresi atau hipotesis koreksi fungsi li_2(x) vs x / (ln x)^2 secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Integrasi parsial memberi Li_2(x) = x/(ln x)^2 + 2x/(ln x)^3 + 6x/(ln x)^4 + ... sehingga untuk x sedang suku koreksi kedua masih sangat sig); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada x = 10^6, ln x ~ 13,8155 sehingga suku kedua 2/(ln x) menambah sekitar 14,5% di atas suku utama x/(ln x)^2.</p>
+  <p>Pada x = 10^6, ln x ~ 13,8155 sehingga suku kedua 2/(ln x) menambah sekitar 14,5% di atas suku utama x/(ln x)^2. Latihan: periksa kembali kasus numerik pada koreksi fungsi li_2(x) vs x / (ln x)^2 untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Untuk x kecil seperti x = 100, fluktuasi diskrit masih mendominasi perbedaan kedua rumus.</p>
@@ -1002,10 +1002,10 @@
   <p>Rumus umum: S(H) = prod_{p} (1 - nu_p(H)/p) / (1 - 1/p)^k, menghasilkan faktor rasional di depan produk asimtotik prima besar.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Variasi deret singularitas untuk konstelasi umum: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Variasi deret singularitas untuk konstelasi umum: (1) rumuskan ekspresi atau hipotesis variasi deret singularitas untuk konstelasi umum secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Rumus umum: S(H) = prod_{p} (1 - nu_p(H)/p) / (1 - 1/p)^k, menghasilkan faktor rasional di depan produk asimtotik prima besar); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada k = 3, faktor p = 2 adalah (1/2)/(1/8) = 4, faktor p = 3 adalah (1/3)/(8/27) = 9/8, sehingga konstanta awal 4 x 9/8 = 4,5 sebelum dikalikan faktor p ≥ 5.</p>
+  <p>Pada k = 3, faktor p = 2 adalah (1/2)/(1/8) = 4, faktor p = 3 adalah (1/3)/(8/27) = 9/8, sehingga konstanta awal 4 x 9/8 = 4,5 sebelum dikalikan faktor p ≥ 5. Latihan: periksa kembali kasus numerik pada variasi deret singularitas untuk konstelasi umum untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Nilai numerik presisi tinggi S(0,2,6) ~ 2,858248 dan S(0,2,6,8) ~ 4,151181 dikutip dari tabel standar.</p>
@@ -1039,7 +1039,7 @@
   <p>Kecuali p = 2 dan p = 3, p harus kongruen 5 mod 6 karena bila p = 6k + 1 maka 2p + 1 = 12k + 3 habis dibagi 3.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Prima kembar vs prima Sophie Germain (p, 2p + 1): susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Prima kembar vs prima Sophie Germain (p, 2p + 1): (1) rumuskan ekspresi atau hipotesis prima kembar vs prima sophie germain (p, 2p + 1) secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Kecuali p = 2 dan p = 3, p harus kongruen 5 mod 6 karena bila p = 6k + 1 maka 2p + 1 = 12k + 3 habis dibagi 3); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Pasangan awal: (2,5), (3,7), (5,11), (11,23), (23,47), (29,59), (41,83). Latihan: uji apakah 53 dan 89 merupakan prima Sophie Germain.</p>
@@ -1069,7 +1069,7 @@
   <p>Untuk p_1 melebihi 5, pembagian oleh p_1 sendiri memaksa panjang rantai maksimum terbatas (misalnya bila rantai dimulai di p_1 ganjil maka suku ke-(p_1) habis dibagi p_1 oleh Fermat kecil).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Rantai Cunningham jenis pertama dan kedua: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Rantai Cunningham jenis pertama dan kedua: (1) rumuskan ekspresi atau hipotesis rantai cunningham jenis pertama dan kedua secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Untuk p_1 melebihi 5, pembagian oleh p_1 sendiri memaksa panjang rantai maksimum terbatas (misalnya bila rantai dimulai di p_1 ganjil maka s); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Rantai jenis pertama sepanjang 5 dari 2: (2, 5, 11, 23, 47). Rantai jenis kedua sepanjang 3 dari 19: (19, 37, 73). Latihan: temukan suku berikutnya dari (2, 5, 11, 23, 47) dan faktorkan.</p>
@@ -1099,7 +1099,7 @@
   <p>Syarat ekuivalen: p bukan bagian dari pasangan prima kembar manapun. Menurut Teorema Brun, densitas prima yang tidak terisolasi menuju nol.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Prima terisolasi (isolated primes) dan jurang di kedua sisi: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Prima terisolasi (isolated primes) dan jurang di kedua sisi: (1) rumuskan ekspresi atau hipotesis prima terisolasi (isolated primes) dan jurang di kedua sisi secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Syarat ekuivalen: p bukan bagian dari pasangan prima kembar manapun. Menurut Teorema Brun, densitas prima yang tidak terisolasi menuju nol); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Prima 23 adalah prima terisolasi ganjil terkecil karena 21 = 3 x 7 dan 25 = 5^2 komposit. Berikutnya 37 (35, 39) dan 47 (45, 49). Latihan: cari prima terisolasi antara 50 dan 100.</p>
@@ -1129,10 +1129,10 @@
   <p>Secara heuristik, apabila gcd(a, q) = 1 dan gcd(a+2, q) = 1, jumlah pasangan kembar dengan p = a mod q tetap sebanding dengan pi_2(x) / phi_2(q).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Prima kembar pangkat dan pasangan dekat lainnya: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Prima kembar pangkat dan pasangan dekat lainnya: (1) rumuskan ekspresi atau hipotesis prima kembar pangkat dan pasangan dekat lainnya secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Secara heuristik, apabila gcd(a, q) = 1 dan gcd(a+2, q) = 1, jumlah pasangan kembar dengan p = a mod q tetap sebanding dengan pi_2(x) / phi_); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada mod 10, pasangan kembar p lebih dari 5 selalu berakhiran (1,3), (7,9), atau (9,1) — tidak pernah (3,5) atau (5,7) karena angka akhir 5 habis dibagi 5.</p>
+  <p>Pada mod 10, pasangan kembar p lebih dari 5 selalu berakhiran (1,3), (7,9), atau (9,1) — tidak pernah (3,5) atau (5,7) karena angka akhir 5 habis dibagi 5. Latihan: periksa kembali kasus numerik pada prima kembar pangkat dan pasangan dekat lainnya untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak mendalami varian rekreasional seperti prima palindrom kembar.</p>
@@ -1159,10 +1159,10 @@
   <p>Ini merupakan versi non-monik dari konjektur k-tupel admissible: syarat agar ketiga faktor serentak prima diprediksi memenuhi laju x / (ln x)^3.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Kaitan prima kembar dengan bilangan Carmichael dan semuprima: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Kaitan prima kembar dengan bilangan Carmichael dan semuprima: (1) rumuskan ekspresi atau hipotesis kaitan prima kembar dengan bilangan carmichael dan semuprima secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Ini merupakan versi non-monik dari konjektur k-tupel admissible: syarat agar ketiga faktor serentak prima diprediksi memenuhi laju x / (ln x); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk k = 1 diperoleh 7 x 13 x 19 = 1729 (bilangan Carmichael terkecil sekaligus bilangan Hardy-Ramanujan).</p>
+  <p>Untuk k = 1 diperoleh 7 x 13 x 19 = 1729 (bilangan Carmichael terkecil sekaligus bilangan Hardy-Ramanujan). Latihan: periksa kembali kasus numerik pada kaitan prima kembar dengan bilangan carmichael dan semuprima untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pembahasan mendalam uji primalisasi dan bilangan Carmichael sendiri berada pada ranah komputasi teori bilangan.</p>
@@ -1196,10 +1196,10 @@
   <p>Pencacahan r_2(n) = #{(p, q) : p ≤ q, p dan q prima, p + q = n}. Alternatifnya R_2(n) menghitung pasangan terurut.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Pernyataan formal dan fungsi partisi Goldbach r_2(n): susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Pernyataan formal dan fungsi partisi Goldbach r_2(n): (1) rumuskan ekspresi atau hipotesis pernyataan formal dan fungsi partisi goldbach r_2(n) secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Pencacahan r_2(n) = #{(p, q) : p ≤ q, p dan q prima, p + q = n}. Alternatifnya R_2(n) menghitung pasangan terurut); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Perhitungan eksak: r_2(28) = 2 dari (5,23) dan (11,17); r_2(48) = 5 dari (5,43), (7,41), (11,37), (17,31), (19,29); r_2(100) = 6 dari (3,97), (11,89), (17,83), (29,71), (41,59), (47,53).</p>
+  <p>Perhitungan eksak: r_2(28) = 2 dari (5,23) dan (11,17); r_2(48) = 5 dari (5,43), (7,41), (11,37), (17,31), (19,29); r_2(100) = 6 dari (3,97), (11,89), (17,83), (29,71), (41,59), (47,53). Latihan: periksa kembali kasus numerik pada pernyataan formal dan fungsi partisi goldbach r_2(n) untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Membatasi pada formulasi biner; varian ganjil terner dikupas pada Bab 10–11.</p>
@@ -1226,10 +1226,10 @@
   <p>Faktor pembagi prima ganjil p | n memberi pengali (p-1)/(p-2) pada deret singularitas: untuk n = 6m nilainya dua kali lipat n = 6m + 2.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Komet Goldbach dan lonjakan pada kelipatan 6: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Komet Goldbach dan lonjakan pada kelipatan 6: (1) rumuskan ekspresi atau hipotesis komet goldbach dan lonjakan pada kelipatan 6 secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Faktor pembagi prima ganjil p | n memberi pengali (p-1)/(p-2) pada deret singularitas: untuk n = 6m nilainya dua kali lipat n = 6m + 2); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Bandingkan n = 48 (kelipatan 6, r_2 = 5) dengan n = 46 (bukan kelipatan 3, r_2 = 4) atau n = 100 (r_2 = 6) dengan n = 96 (kelipatan 6, r_2 = 7: (7,89),(13,83),(17,79),(23,73),(29,67),(37,59),(43,53)).</p>
+  <p>Bandingkan n = 48 (kelipatan 6, r_2 = 5) dengan n = 46 (bukan kelipatan 3, r_2 = 4) atau n = 100 (r_2 = 6) dengan n = 96 (kelipatan 6, r_2 = 7: (7,89),(13,83),(17,79),(23,73),(29,67),(37,59),(43,53)). Latihan: periksa kembali kasus numerik pada komet goldbach dan lonjakan pada kelipatan 6 untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Visualisasi numerik menampilkan tren lokal, bukan bukti ketiadaan celah r_2(n) = 0.</p>
@@ -1247,19 +1247,19 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Pembaca mampu menghitung aproksimasi asimtotik r_2(n) ~ 2 C_2 prod_{p|n, plebih dari2} (p-1)/(p-2) * n / (ln n)^2 secara akurat dan terukur.</p>
+  <p>Pembaca mampu menghitung aproksimasi asimtotik r_2(n) ~ 2 C_2 prod_{p|n, p lebih dari 2} (p-1)/(p-2) * n / (ln n)^2 secara akurat dan terukur.</p>
 
   <h4>Poin bahasan</h4>
   <p>Konjektur Hardy-Littlewood untuk pasangan terurut R_2(n) memberi faktor 2 C_2 kali hasil kali pembagi ganjil n; untuk pasangan tak-terurut r_2(n) dibagi 2 sehingga faktor depannya C_2 (Hardy &amp; Wright, 2008).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Rumus taksiran: r_2(n) ~ C_2 * [prod_{p|n, plebih dari2} (p-1)/(p-2)] * n / (ln n)^2.</p>
+  <p>Rumus taksiran: r_2(n) ~ C_2 * [prod_{p|n, p lebih dari 2} (p-1)/(p-2)] * n / (ln n)^2.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Deret singularitas Hardy-Littlewood untuk Goldbach biner: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Deret singularitas Hardy-Littlewood untuk Goldbach biner: (1) rumuskan ekspresi atau hipotesis deret singularitas hardy-littlewood untuk goldbach biner secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Rumus taksiran: r_2(n) ~ C_2 * [prod_{p|n, p lebih dari 2} (p-1)/(p-2)] * n / (ln n)^2); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk n = 100 (pembagi ganjil hanya 5): faktor = (4/3), sehingga taksiran ~ 0,6602 * (4/3) * 100 / (4,6052)^2 ~ 4,15; nilai aktual r_2(100) = 6.</p>
+  <p>Untuk n = 100 (pembagi ganjil hanya 5): faktor = (4/3), sehingga taksiran ~ 0,6602 * (4/3) * 100 / (4,6052)^2 ~ 4,15; nilai aktual r_2(100) = 6. Latihan: periksa kembali kasus numerik pada deret singularitas hardy-littlewood untuk goldbach biner untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Galat kecil pada n = 100 disebabkan rendahnya skala x; akurasi membaik tajam di atas 10^6.</p>
@@ -1286,10 +1286,10 @@
   <p>Verifikasi cepat meminimalkan p terkecil sehingga n - p prima (Goldbach minimal partition), sebab secara heuristik p biasanya sangat kecil.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Verifikasi komputasional Oliveira e Silva, Herzog, dan Pardi: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Verifikasi komputasional Oliveira e Silva, Herzog, dan Pardi: (1) rumuskan ekspresi atau hipotesis verifikasi komputasional oliveira e silva, herzog, dan pardi secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Verifikasi cepat meminimalkan p terkecil sehingga n - p prima (Goldbach minimal partition), sebab secara heuristik p biasanya sangat kecil); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Hingga batas 4 x 10^18, nilai prima terkecil p yang diperlukan tidak pernah melebihi 9781; seluruh pencarian memverifikasi sekaligus data jarak prima maksimal.</p>
+  <p>Hingga batas 4 x 10^18, nilai prima terkecil p yang diperlukan tidak pernah melebihi 9781; seluruh pencarian memverifikasi sekaligus data jarak prima maksimal. Latihan: periksa kembali kasus numerik pada verifikasi komputasional oliveira e silva, herzog, dan pardi untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Rincian teknis implementasi paralel GPU/CPU tidak diuraikan dalam buku teori bilangan ini.</p>
@@ -1316,10 +1316,10 @@
   <p>Akibatnya lim_{x→infinity} E(x) / (x/2) = 0, sehingga probabilitas memilih bilangan genap pengecualian secara acak mendekati nol.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Himpunan pengecualian Goldbach dan Teorema Montgomery-Vaughan: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Himpunan pengecualian Goldbach dan Teorema Montgomery-Vaughan: (1) rumuskan ekspresi atau hipotesis himpunan pengecualian goldbach dan teorema montgomery-vaughan secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Akibatnya lim_{x→infinity} E(x) / (x/2) = 0, sehingga probabilitas memilih bilangan genap pengecualian secara acak mendekati nol); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Secara analogi, bilangan genap pengecualian (bila ada) jauh lebih langka daripada bilangan kuadrat sempurna x^{1/2} jika delta melebihi 1/2.</p>
+  <p>Secara analogi, bilangan genap pengecualian (bila ada) jauh lebih langka daripada bilangan kuadrat sempurna x^{1/2} jika delta melebihi 1/2. Latihan: periksa kembali kasus numerik pada himpunan pengecualian goldbach dan teorema montgomery-vaughan untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Penurunan nilai eksplisit delta (sekitar 0,01–0,28 dalam berbagai makalah) melampaui cakupan buku pengantar.</p>
@@ -1353,7 +1353,7 @@
   <p>Chen Jingrun (1973) membuktikan {1, 2} tanpa syarat: untuk semua genap n ≥ N_0, terdapat prima p sehingga n - p adalah prima (P_1) atau semiprima (p_1 p_2).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Pernyataan notasi {1, c} dan Teorema Chen {1, 2}: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Pernyataan notasi {1, c} dan Teorema Chen {1, 2}: (1) rumuskan ekspresi atau hipotesis pernyataan notasi {1, c} dan teorema chen {1, 2} secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Chen Jingrun (1973) membuktikan {1, 2} tanpa syarat: untuk semua genap n ≥ N_0, terdapat prima p sehingga n - p adalah prima (P_1) atau semi); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh n = 36: 36 = 5 + 31 (p + p) atau 36 = 11 + 25 (p + 5 x 5, bentuk p + P_2). Latihan: temukan representasi p + P_2 untuk n = 22 dengan p = 7.</p>
@@ -1383,10 +1383,10 @@
   <p>Teorema Bombieri-Vinogradov (1965) menggantikan GRH secara rata-rata pada distribusi prima dalam progresi aritmetika dengan level distribusi theta = 1/2.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Evolusi historis dari Rényi {1, c} hingga Chen: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Evolusi historis dari Rényi {1, c} hingga Chen: (1) rumuskan ekspresi atau hipotesis evolusi historis dari rényi {1, c} hingga chen secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Teorema Bombieri-Vinogradov (1965) menggantikan GRH secara rata-rata pada distribusi prima dalam progresi aritmetika dengan level distribusi); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Urutan historis utama tanpa syarat: Rényi (c besar) → Barban/Pan ({1, 5}, {1, 4}) → Buchstab ({1, 3}) → Chen (1973, {1, 2}).</p>
+  <p>Urutan historis utama tanpa syarat: Rényi (c besar) → Barban/Pan ({1, 5}, {1, 4}) → Buchstab ({1, 3}) → Chen (1973, {1, 2}). Latihan: periksa kembali kasus numerik pada evolusi historis dari rényi {1, c} hingga chen untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Hanya meringkas tonggak utama tanpa menurunkan ulang versi {1, 4} secara penuh.</p>
@@ -1410,13 +1410,13 @@
   <p>Untuk menyingkirkan kasus n - p = p_1 p_2 p_3 (semitripel), Chen menukar peran sehingga yang disaring adalah keprimaan n - p_1 p_2 p_3 saat p_1, p_2, p_3 bervariasi (Guy, 2004).</p>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Strategi utama: batas bawah jumlah W(n) bagi Omega(n-p) ≤ 3 dikurangi setengah batas atas Omega untuk kasus tepat tiga faktor prima dalam rentang p_1 di atas n^{1/10} ≤ n^{1/3} kurang dari p_2 kurang dari p_3.</p>
+  <p>Strategi utama: batas bawah jumlah W(n) bagi Omega(n-p) ≤ 3 dikurangi setengah batas atas Omega untuk kasus tepat tiga faktor prima dalam rentang n^{1/10} kurang dari p_1 ≤ n^{1/3} kurang dari p_2 kurang dari p_3.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Prinsip pertukaran Chen (Chen's switching principle): susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Prinsip pertukaran Chen (Chen's switching principle): (1) rumuskan ekspresi atau hipotesis prinsip pertukaran chen (chen's switching principle) secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Strategi utama: batas bawah jumlah W(n) bagi Omega(n-p) ≤ 3 dikurangi setengah batas atas Omega untuk kasus tepat tiga faktor prima dalam re); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Sketsa angka: bila batas bawah W(n) ≥ 2,6408 S(n) n/(ln n)^2 dan batas atas kasus tiga faktor ≤ 3,9404 S(n) n/(ln n)^2, maka 2,6408 - 3,9404 / 2 = 0,6706 positif.</p>
+  <p>Sketsa angka: bila batas bawah W(n) ≥ 2,6408 S(n) n/(ln n)^2 dan batas atas kasus tiga faktor ≤ 3,9404 S(n) n/(ln n)^2, maka 2,6408 - 3,9404 / 2 = 0,6706 positif. Latihan: periksa kembali kasus numerik pada prinsip pertukaran chen (chen's switching principle) untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Koefisien numerik eksplisit mengacu pada pembuktian saringan terperbaiki di literatur analitik.</p>
@@ -1443,10 +1443,10 @@
   <p>Struktur bukti hampir identik dengan mengganti himpunan {n - p} menjadi {p + 2} dengan batas saring yang disesuaikan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Teorema Chen versi prima kembar (p, p + 2): susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Teorema Chen versi prima kembar (p, p + 2): (1) rumuskan ekspresi atau hipotesis teorema chen versi prima kembar (p, p + 2) secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Struktur bukti hampir identik dengan mengganti himpunan {n - p} menjadi {p + 2} dengan batas saring yang disesuaikan); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh pasangan (p, p+2) dengan p+2 semiprima: (7, 9 = 3^2), (13, 15 = 3x5), (19, 21 = 3x7), (31, 33 = 3x11), (37, 39 = 3x13).</p>
+  <p>Contoh pasangan (p, p+2) dengan p+2 semiprima: (7, 9 = 3^2), (13, 15 = 3x5), (19, 21 = 3x7), (31, 33 = 3x11), (37, 39 = 3x13). Latihan: periksa kembali kasus numerik pada teorema chen versi prima kembar (p, p + 2) untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak menyelesaikan konjektur prima kembar karena belum bisa menyingkirkan seluruh kasus semiprima.</p>
@@ -1473,10 +1473,10 @@
   <p>Akibatnya, saringan dapat menjamin Omega(m) ≤ 2 (genap atau ganjil) namun selalu bisa tercapai oleh m semiprima (Omega = 2) alih-alih m prima (Omega = 1).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Mengapa hambatan paritas menghentikan Chen pada {1, 2}: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Mengapa hambatan paritas menghentikan Chen pada {1, 2}: (1) rumuskan ekspresi atau hipotesis mengapa hambatan paritas menghentikan chen pada {1, 2} secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Akibatnya, saringan dapat menjamin Omega(m) ≤ 2 (genap atau ganjil) namun selalu bisa tercapai oleh m semiprima (Omega = 2) alih-alih m prim); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Analogi diskrit: bila hanya diketahui suatu bilangan ≤ 100 tidak punya faktor prima ≤ 7, bilangan itu bisa prima (11, 13, ...) atau semiprima (11 x 11 = 121 lebih dari 100; atau pada skala 200: 11 x 13 = 143).</p>
+  <p>Analogi diskrit: bila hanya diketahui suatu bilangan ≤ 200 tidak punya faktor prima ≤ 7, bilangan itu bisa prima (11, 13, ...) atau semiprima (11 x 11 = 121 atau 11 x 13 = 143). Latihan: periksa kembali kasus numerik pada mengapa hambatan paritas menghentikan chen pada {1, 2} untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pembahasan varian paritas modern terhadap batas H_1 ≥ 6 dihadirkan di Bab 17.</p>
@@ -1510,13 +1510,13 @@
   <p>Implikasi satu arah: jika Goldbach biner benar, ambil p = 3 maka n - 3 ≥ 4 genap sehingga n - 3 = q + r, menghasilkan n = 3 + q + r.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Pernyataan Goldbach terner dan kaitan logis dengan biner: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Pernyataan Goldbach terner dan kaitan logis dengan biner: (1) rumuskan ekspresi atau hipotesis pernyataan goldbach terner dan kaitan logis dengan biner secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Implikasi satu arah: jika Goldbach biner benar, ambil p = 3 maka n - 3 ≥ 4 genap sehingga n - 3 = q + r, menghasilkan n = 3 + q + r); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk n = 15: r_3(15) = 3 yakni (2,2,11), (3,5,7), (5,5,5). Untuk n = 27: r_3(27) = 7 termasuk (3,5,19), (3,7,17), (5,11,11), (7,7,13).</p>
+  <p>Untuk n = 15: r_3(15) = 3 yakni (2,2,11), (3,5,7), (5,5,5). Untuk n = 27: r_3(27) = 7 termasuk (3,5,19), (3,7,17), (5,11,11), (7,7,13). Latihan: periksa kembali kasus numerik pada pernyataan goldbach terner dan kaitan logis dengan biner untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Arah kebalikan (terner =lebih dari biner) tidak berlaku secara logis.</p>
+  <p>Arah kebalikan (terner ⇒ biner) tidak berlaku secara logis.</p>
 
   <h4>Keterkaitan</h4>
   <p>Menghubungkan Bab 8 (biner) ke bukti penuh Helfgott di Bab 11.</p>
@@ -1540,10 +1540,10 @@
   <p>Deret singularitas terner: S_3(n) = prod_{p|n} (1 - 1/(p-1)^2) * prod_{p tidak membagi n} (1 + 1/(p-1)^3), selalu bernilai positif terbatas jauh dari nol.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Jumlah representasi terner r_3(n) dan deret singularitas ganjil: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Jumlah representasi terner r_3(n) dan deret singularitas ganjil: (1) rumuskan ekspresi atau hipotesis jumlah representasi terner r_3(n) dan deret singularitas ganjil secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Deret singularitas terner: S_3(n) = prod_{p|n} (1 - 1/(p-1)^2) * prod_{p tidak membagi n} (1 + 1/(p-1)^3), selalu bernilai positif terbatas ); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk n ganjil besar, nilai minimum S_3(n) dicapai saat banyak prima kecil membagi n, namun tetap S_3(n) ≥ 2 C_2 ~ 1,3203.</p>
+  <p>Untuk n ganjil besar, nilai minimum S_3(n) dicapai saat banyak prima kecil membagi n, namun tetap S_3(n) ≥ 2 C_2 ~ 1,3203. Latihan: periksa kembali kasus numerik pada jumlah representasi terner r_3(n) dan deret singularitas ganjil untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Penurunan ekspresi S_3(n) dari jumlah Ramanujan disajikan ringkas tanpa integral kompleks berat.</p>
@@ -1570,10 +1570,10 @@
   <p>Metode Vinogradov mengganti pendugaan Hardy-Littlewood bersyarat pada busur minor (minor arcs) dengan batas atas jumlah eksponensial prima tak-bersyarat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Teorema Vinogradov (1937) untuk bilangan ganjil cukup besar: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Teorema Vinogradov (1937) untuk bilangan ganjil cukup besar: (1) rumuskan ekspresi atau hipotesis teorema vinogradov (1937) untuk bilangan ganjil cukup besar secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Metode Vinogradov mengganti pendugaan Hardy-Littlewood bersyarat pada busur minor (minor arcs) dengan batas atas jumlah eksponensial prima t); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Versi eksplisit awal memberi N_0 ~ 3^{3^{15}} (sekitar 10^{6,8 x 10^6}), lalu diturunkan Borozdkin (1956) ke ~ 10^{4,0 x 10^6} dan Chen-Wang (1989) ke ~ 10^{43000}.</p>
+  <p>Versi eksplisit awal memberi N_0 ~ 3^{3^{15}} (sekitar 10^{6,8 x 10^6}), lalu diturunkan Borozdkin (1956) ke ~ 10^{4,0 x 10^6} dan Chen-Wang (1989) ke ~ 10^{43000}. Latihan: periksa kembali kasus numerik pada teorema vinogradov (1937) untuk bilangan ganjil cukup besar untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Kesenjangan besar antara 10^{43000} dan batas komputasi manusia menjadi masalah utama selama puluhan tahun.</p>
@@ -1600,10 +1600,10 @@
   <p>Bukti bersyarat menurunkan ambang analitik hingga n melebihi 10^{20}, lalu menuntaskan rentang 7 ≤ n ≤ 10^{20} dengan menggunakan batas verifikasi Goldbach biner.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Pendekatan bersyarat GRH (Deshouillers, Effinger, te Riele, Zinoviev): susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Pendekatan bersyarat GRH (Deshouillers, Effinger, te Riele, Zinoviev): (1) rumuskan ekspresi atau hipotesis pendekatan bersyarat grh (deshouillers, effinger, te riele, zinoviev) secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Bukti bersyarat menurunkan ambang analitik hingga n melebihi 10^{20}, lalu menuntaskan rentang 7 ≤ n ≤ 10^{20} dengan menggunakan batas veri); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Cukup memverifikasi bahwa setiap celah antara dua prima berurutan di rentang komputasi tidak melebihi batas Goldbach genap yang sudah teruji.</p>
+  <p>Cukup memverifikasi bahwa setiap celah antara dua prima berurutan di rentang komputasi tidak melebihi batas Goldbach genap yang sudah teruji. Latihan: periksa kembali kasus numerik pada pendekatan bersyarat grh (deshouillers, effinger, te riele, zinoviev) untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Hasil ini bersifat bersyarat pada GRH dan baru menjadi tak-bersyarat oleh Helfgott (2013/2015).</p>
@@ -1630,10 +1630,10 @@
   <p>Dalam pernyataan formal modern, Goldbach terner mengizinkan prima yang sama berulang; bila dibatasi hanya prima ganjil berbeda, batas minimumnya naik.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Mengapa representasi tiga prima juga mencakup 2 + 2 + p: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Mengapa representasi tiga prima juga mencakup 2 + 2 + p: (1) rumuskan ekspresi atau hipotesis mengapa representasi tiga prima juga mencakup 2 + 2 + p secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Dalam pernyataan formal modern, Goldbach terner mengizinkan prima yang sama berulang; bila dibatasi hanya prima ganjil berbeda, batas minimu); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk n = 15, (2, 2, 11) valid namun memuat angka 2. Jika dibatasi hanya prima ganjil (p, q, r ≥ 3), 7 tidak bisa ditulis (3+3+3=9 lebih dari 7), sehingga batas naik menjadi n ≥ 9.</p>
+  <p>Untuk n = 15, (2, 2, 11) valid namun memuat angka 2. Jika dibatasi hanya prima ganjil (p, q, r ≥ 3), 7 tidak bisa ditulis (3+3+3=9 lebih dari 7), sehingga batas naik menjadi n ≥ 9. Latihan: periksa kembali kasus numerik pada mengapa representasi tiga prima juga mencakup 2 + 2 + p untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Konvensi utama Helfgott mencakup 7 = 2 + 2 + 3 sehingga pernyataan berlaku untuk semua ganjil n ≥ 7.</p>
@@ -1667,10 +1667,10 @@
   <p>Definisikan S(alpha) = sum_{p ≤ x} (ln p) eta(p/x) e(alpha p). Maka integral int_0^1 S(alpha)^3 e(-alpha n) d(alpha) tepat menghitung jumlah berbobot dari p_1 + p_2 + p_3 = n.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Ide Fourier pada lingkaran R/Z untuk masalah aditif: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Ide Fourier pada lingkaran R/Z untuk masalah aditif: (1) rumuskan ekspresi atau hipotesis ide fourier pada lingkaran r/z untuk masalah aditif secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Definisikan S(alpha) = sum_{p ≤ x} (ln p) eta(p/x) e(alpha p). Maka integral int_0^1 S(alpha)^3 e(-alpha n) d(alpha) tepat menghitung jumlah); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Uji ortogonalitas diskrit sederhana untuk N = 3: (1/3) sum_{k=0}^2 exp(2 pi i k m / 3) bernilai 1 untuk m = 0, 3 dan 0 untuk m = 1, 2.</p>
+  <p>Uji ortogonalitas diskrit sederhana untuk N = 3: (1/3) sum_{k=0}^2 exp(2 pi i k m / 3) bernilai 1 untuk m = 0, 3 dan 0 untuk m = 1, 2. Latihan: periksa kembali kasus numerik pada ide fourier pada lingkaran r/z untuk masalah aditif untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Penggunaan bobot penghalus (smoothing) eta(t) merupakan inovasi penting Helfgott untuk memperkecil error term.</p>
@@ -1697,10 +1697,10 @@
   <p>Di busur mayor, S(alpha) didekati memakai distribusi prima dalam progresi aritmetika mod q (deret singularitas x integral singularitas). Di busur minor, |S(alpha)| dibatasi dari atas.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Pembagian busur mayor (major arcs) dan busur minor (minor arcs): susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Pembagian busur mayor (major arcs) dan busur minor (minor arcs): (1) rumuskan ekspresi atau hipotesis pembagian busur mayor (major arcs) dan busur minor (minor arcs) secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Di busur mayor, S(alpha) didekati memakai distribusi prima dalam progresi aritmetika mod q (deret singularitas x integral singularitas). Di ); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk membuktikan R_3(n) positif, cukup menunjukkan |int_m S(alpha)^3 e(-alpha n) d(alpha)| kurang dari int_M S(alpha)^3 e(-alpha n) d(alpha).</p>
+  <p>Untuk membuktikan R_3(n) positif, cukup menunjukkan |int_m S(alpha)^3 e(-alpha n) d(alpha)| kurang dari int_M S(alpha)^3 e(-alpha n) d(alpha). Latihan: periksa kembali kasus numerik pada pembagian busur mayor (major arcs) dan busur minor (minor arcs) untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Ketidaksamaan Cauchy-Schwarz memudahkan batas integral L^2: int_0^1 |S(alpha)|^2 d(alpha) dihitung langsung oleh identitas Parseval.</p>
@@ -1727,10 +1727,10 @@
   <p>Tiga komponen utama: (1) batas busur minor diperbaiki via identitas Vaughan; (2) batas busur mayor diperbaiki via verifikasi nol Dirichlet L-functions (Platt); (3) rentang 7 ≤ n ≤ 10^{27} ditutup tangga biner.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Ambang analitik n melebihi 10^27 dalam bukti Helfgott: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Ambang analitik n lebih dari 10^27 dalam bukti Helfgott: (1) rumuskan ekspresi atau hipotesis ambang analitik n lebih dari 10^27 dalam bukti helfgott secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Tiga komponen utama: (1) batas busur minor diperbaiki via identitas Vaughan; (2) batas busur mayor diperbaiki via verifikasi nol Dirichlet L); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Tangga komputasi (prime ladder): karena Goldbach biner sudah teruji hingga 4 x 10^{18} (Oliveira e Silva dkk., 2014), dengan jarak prima kecil maka setiap ganjil hingga 8,875 x 10^{30} dapat ditulis n = p + (genap ≤ 4 x 10^{18}).</p>
+  <p>Tangga komputasi (prime ladder): karena Goldbach biner sudah teruji hingga 4 x 10^{18} (Oliveira e Silva dkk., 2014), dengan jarak prima kecil maka setiap ganjil hingga 8,875 x 10^{30} dapat ditulis n = p + (genap ≤ 4 x 10^{18}). Latihan: periksa kembali kasus numerik pada ambang analitik n lebih dari 10^27 dalam bukti helfgott untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Dokumen lengkap Helfgott setebal 317+ halaman menyajikan detail verifikasi numerik interval arithmetic yang terpisah.</p>
@@ -1757,10 +1757,10 @@
   <p>Pada masalah terner, satu faktor tambahan |S(alpha)| dikeluarkan sebagai sup_{alpha in m} |S(alpha)| yang memberi penghematan faktor (ln x)^{-A} terhadap int |S|^2.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Mengapa metode lingkaran gagal pada Goldbach biner: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Mengapa metode lingkaran gagal pada Goldbach biner: (1) rumuskan ekspresi atau hipotesis mengapa metode lingkaran gagal pada goldbach biner secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Pada masalah terner, satu faktor tambahan |S(alpha)| dikeluarkan sebagai sup_{alpha in m} |S(alpha)| yang memberi penghematan faktor (ln x)^); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Secara kasar: terner memberi saving factor O(x / (ln x)^A) dikali Parseval x ln x = O(x^2 / (ln x)^{A-1}), sedangkan biner tidak mempunyai faktor sup ekstra.</p>
+  <p>Secara kasar: terner memberi saving factor O(x / (ln x)^A) dikali Parseval x ln x = O(x^2 / (ln x)^{A-1}), sedangkan biner tidak mempunyai faktor sup ekstra. Latihan: periksa kembali kasus numerik pada mengapa metode lingkaran gagal pada goldbach biner untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Metode lingkaran biner tetap sukses membuktikan bahwa hampir seluruh genap adalah p + q (Bab 8E).</p>
@@ -1787,10 +1787,10 @@
   <p>Lebih rapi: untuk genap n ≥ 10, n - 3 ≥ 7 ganjil sehingga n = 3 + p + q + r; untuk n = 8, 8 = 2 + 2 + 2 + 2.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Implikasi bukti terner terhadap variasi jumlah prima: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Implikasi bukti terner terhadap variasi jumlah prima: (1) rumuskan ekspresi atau hipotesis implikasi bukti terner terhadap variasi jumlah prima secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Lebih rapi: untuk genap n ≥ 10, n - 3 ≥ 7 ganjil sehingga n = 3 + p + q + r; untuk n = 8, 8 = 2 + 2 + 2 + 2); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Cek n = 10: 10 - 3 = 7 = 2 + 2 + 3 sehingga 10 = 2 + 2 + 3 + 3. Induksi trivial membuktikan setiap n ≥ 2k dapat ditulis sebagai jumlah k prima untuk k ≥ 4.</p>
+  <p>Cek n = 10: 10 - 3 = 7 = 2 + 2 + 3 sehingga 10 = 2 + 2 + 3 + 3. Induksi trivial membuktikan setiap n ≥ 2k dapat ditulis sebagai jumlah k prima untuk k ≥ 4. Latihan: periksa kembali kasus numerik pada implikasi bukti terner terhadap variasi jumlah prima untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Klaim untuk tepat 2 prima tetap merupakan Goldbach biner yang belum terpecahkan.</p>
@@ -1824,10 +1824,10 @@
   <p>Konstruksi faktorial klasik: untuk sembarang m ≥ 2, m - 1 bilangan berturut-turut m! + 2, m! + 3, ..., m! + m semuanya habis dibagi berturut-turut oleh 2, 3, ..., m.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Definisi jarak prima g_n dan bukti celah sebarang besar: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Definisi jarak prima g_n dan bukti celah sebarang besar: (1) rumuskan ekspresi atau hipotesis definisi jarak prima g_n dan bukti celah sebarang besar secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Konstruksi faktorial klasik: untuk sembarang m ≥ 2, m - 1 bilangan berturut-turut m! + 2, m! + 3, ..., m! + m semuanya habis dibagi berturut); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk m = 5: 5! = 120 memberi 122, 123, 124, 125 (4 bilangan komposit berturut-turut). Faktanya jarak pertama ≥ 6 muncul jauh lebih awal di (23, 29).</p>
+  <p>Untuk m = 5: 5! = 120 memberi 122, 123, 124, 125 (4 bilangan komposit berturut-turut). Faktanya jarak pertama ≥ 6 muncul jauh lebih awal di (23, 29). Latihan: periksa kembali kasus numerik pada definisi jarak prima g_n dan bukti celah sebarang besar untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Konstruksi faktorial hanya menjamin lim sup g_n = infinity tanpa memberi batas ukuran p_n paling kecil.</p>
@@ -1854,10 +1854,10 @@
   <p>Hitung g_n = p_{n+1} - p_n dan bandingkan terhadap ln p_n. Nilai m lebih dari 1 berarti lebih lebar dari jarak rata-rata.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Jarak prima maksimal (maximal prime gaps) dan merit: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Jarak prima maksimal (maximal prime gaps) dan merit: (1) rumuskan ekspresi atau hipotesis jarak prima maksimal (maximal prime gaps) dan merit secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Hitung g_n = p_{n+1} - p_n dan bandingkan terhadap ln p_n. Nilai m lebih dari 1 berarti lebih lebar dari jarak rata-rata); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Hingga p_n ≤ 2000 jarak maksimalnya adalah: (2,3; g=1), (3,5; g=2), (7,11; g=4), (23,29; g=6), (89,97; g=8), (113,127; g=14), (523,541; g=18), (887,907; g=20), (1129,1151; g=22), (1327,1361; g=34).</p>
+  <p>Hingga p_n ≤ 2000 jarak maksimalnya adalah: (2,3; g=1), (3,5; g=2), (7,11; g=4), (23,29; g=6), (89,97; g=8), (113,127; g=14), (523,541; g=18), (887,907; g=20), (1129,1151; g=22), (1327,1361; g=34). Latihan: periksa kembali kasus numerik pada jarak prima maksimal (maximal prime gaps) dan merit untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Rekor merit terbesar yang diketahui saat ini sekitar 41,93878 pada jarak sangat besar dikutip sebagai data empiris.</p>
@@ -1884,10 +1884,10 @@
   <p>Versi modern yang lebih ketat: Nagura (1952) menjamin prima di (n, 6n/5) untuk n ≥ 25, dan Baker-Harman-Pintz (2001) menjamin g_n kurang dari p_n^{0,525} untuk n cukup besar.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Postulat Bertrand dan keberadaan prima pada [n, 2n]: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Postulat Bertrand dan keberadaan prima pada [n, 2n]: (1) rumuskan ekspresi atau hipotesis postulat bertrand dan keberadaan prima pada [n, 2n] secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Versi modern yang lebih ketat: Nagura (1952) menjamin prima di (n, 6n/5) untuk n ≥ 25, dan Baker-Harman-Pintz (2001) menjamin g_n kurang dar); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Uji n = 10: rentang (10, 20) memuat prima 11, 13, 17, 19. Uji n = 25: rentang (25, 30) memuat 29.</p>
+  <p>Uji n = 10: rentang (10, 20) memuat prima 11, 13, 17, 19. Uji n = 25: rentang (25, 30) memuat 29. Latihan: periksa kembali kasus numerik pada postulat bertrand dan keberadaan prima pada [n, 2n] untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Bukti lengkap Postulat Bertrand dan versi lanjutan Baker-Harman-Pintz menjadi domain Buku 04.</p>
@@ -1914,7 +1914,7 @@
   <p>Jika Hipotesis Riemann benar, batas Cramér bersyarat memberi g_n = O(p_n^{1/2} ln p_n), yang masih belum cukup ketat untuk membuktikan Legendre tanpa menekan faktor ln p_n.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Konjektur Legendre tentang prima di antara n^2 dan (n+1)^2: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Konjektur Legendre tentang prima di antara n^2 dan (n+1)^2: (1) rumuskan ekspresi atau hipotesis konjektur legendre tentang prima di antara n^2 dan (n+1)^2 secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Jika Hipotesis Riemann benar, batas Cramér bersyarat memberi g_n = O(p_n^{1/2} ln p_n), yang masih belum cukup ketat untuk membuktikan Legen); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Untuk n = 5 (25..36): prima 29, 31. Untuk n = 10 (100..121): prima 101, 103, 107, 109, 113. Latihan: daftar prima antara 144 dan 169.</p>
@@ -1944,10 +1944,10 @@
   <p>Mekanisme utamanya memanfaatkan varian saringan Jacobsthal untuk menutupi interval panjang dengan kelas kongruensi prima kecil tanpa tersisa satu elemen pun.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Jarak prima besar dan rekor Rankin / Ford-Green-Konyagin-Maynard-Tao: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Jarak prima besar dan rekor Rankin / Ford-Green-Konyagin-Maynard-Tao: (1) rumuskan ekspresi atau hipotesis jarak prima besar dan rekor rankin / ford-green-konyagin-maynard-tao secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Mekanisme utamanya memanfaatkan varian saringan Jacobsthal untuk menutupi interval panjang dengan kelas kongruensi prima kecil tanpa tersisa); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk nilai kecil n = 23, g = 6 memberi merit ~ 1,91; untuk n = 1327, g = 34 memberi merit ~ 4,73. Faktor logaritma berulang tumbuh luar biasa lambat.</p>
+  <p>Untuk nilai kecil n = 23, g = 6 memberi merit ~ 1,91; untuk n = 1327, g = 34 memberi merit ~ 4,73. Faktor logaritma berulang tumbuh luar biasa lambat. Latihan: periksa kembali kasus numerik pada jarak prima besar dan rekor rankin / ford-green-konyagin-maynard-tao untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Teknik probabilistik dan saringan hipergraf Maynard-Tao berada di luar cakupan pengantar.</p>
@@ -1981,10 +1981,10 @@
   <p>Rasio Cramér didefinisikan sebagai c_n = g_n / (ln p_n)^2. Konjektur kuat menuntut lim sup c_n = 1; bentuk lemah menuntut c_n = O(1).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Pernyataan konjektur Cramér tahun 1936: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Pernyataan konjektur Cramér tahun 1936: (1) rumuskan ekspresi atau hipotesis pernyataan konjektur cramér tahun 1936 secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Rasio Cramér didefinisikan sebagai c_n = g_n / (ln p_n)^2. Konjektur kuat menuntut lim sup c_n = 1; bentuk lemah menuntut c_n = O(1)); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada jarak maksimal awal: p = 113 → g = 14 → c = 0,6264; p = 523 → g = 18 → c = 0,4594; p = 1327 → g = 34 → c = 0,6576.</p>
+  <p>Pada jarak maksimal awal: p = 113 → g = 14 → c = 0,6264; p = 523 → g = 18 → c = 0,4594; p = 1327 → g = 34 → c = 0,6576. Latihan: periksa kembali kasus numerik pada pernyataan konjektur cramér tahun 1936 untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Untuk n = 1 (p=2, g=1), c = 2,0814 terlalu kecil untuk mencerminkan perilaku asimtotik.</p>
@@ -2011,10 +2011,10 @@
   <p>Nilai numerik: gamma ~ 0,57721566, e^{-gamma} ~ 0,56145948, sehingga 2 e^{-gamma} ~ 1,12291897.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Penyempurnaan Granville tahun 1995 (faktor 2 e^{-gamma}): susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Penyempurnaan Granville tahun 1995 (faktor 2 e^{-gamma}): (1) rumuskan ekspresi atau hipotesis penyempurnaan granville tahun 1995 (faktor 2 e^{-gamma}) secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Nilai numerik: gamma ~ 0,57721566, e^{-gamma} ~ 0,56145948, sehingga 2 e^{-gamma} ~ 1,12291897); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Bandingkan batas bawah Granville ~ 1,1229 dengan prediksi naif Cramér = 1,0000; selisih sekitar 12,3% mencerminkan bias kongruensi lokal.</p>
+  <p>Bandingkan batas bawah Granville ~ 1,1229 dengan prediksi naif Cramér = 1,0000; selisih sekitar 12,3% mencerminkan bias kongruensi lokal. Latihan: periksa kembali kasus numerik pada penyempurnaan granville tahun 1995 (faktor 2 e^{-gamma}) untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Apakah batas atas sejati tepat 2 e^{-gamma} atau lebih besar masih terbuka.</p>
@@ -2041,10 +2041,10 @@
   <p>Perbandingan orde untuk x = 10^{18}: sqrt(x) ln x ~ 4,1 x 10^{10}, sedangkan (ln x)^2 ~ 1718 — jurang lebih dari 7 orde besaran.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Batas bersyarat di bawah Hipotesis Riemann: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Batas bersyarat di bawah Hipotesis Riemann: (1) rumuskan ekspresi atau hipotesis batas bersyarat di bawah hipotesis riemann secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Perbandingan orde untuk x = 10^{18}: sqrt(x) ln x ~ 4,1 x 10^{10}, sedangkan (ln x)^2 ~ 1718 — jurang lebih dari 7 orde besaran); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Di sisi lain, batas tanpa syarat Baker-Harman-Pintz x^{0,525} untuk x = 10^{18} adalah 10^{9,45} ~ 2,82 x 10^9 (justru lebih kecil daripada faktor konstan sqrt(x) ln x ~ 4,14 x 10^{10} karena eksponen logaritma belum kalah oleh 0,025 pada skala 10^{18}).</p>
+  <p>Di sisi lain, batas tanpa syarat Baker-Harman-Pintz x^{0,525} untuk x = 10^{18} adalah 10^{9,45} ~ 2,82 x 10^9 (justru lebih kecil daripada faktor konstan sqrt(x) ln x ~ 4,14 x 10^{10} karena eksponen logaritma belum kalah oleh 0,025 pada skala 10^{18}). Latihan: periksa kembali kasus numerik pada batas bersyarat di bawah hipotesis riemann untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Bukti analitik fungsi eksplisit von Mangoldt yang mendasari batas RH dibahas di jenjang lanjut (Buku 39).</p>
@@ -2071,10 +2071,10 @@
   <p>Implikasi asimtotik Firoozbakht memaksa g_n kurang dari (ln p_n)^2 - ln p_n untuk n cukup besar, sehingga berpotensi bertentangan dengan prediksi Granville 2 e^{-gamma} (ln p_n)^2.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Konjektur Firoozbakht dan hubungannya dengan Cramér: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Konjektur Firoozbakht dan hubungannya dengan Cramér: (1) rumuskan ekspresi atau hipotesis konjektur firoozbakht dan hubungannya dengan cramér secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Implikasi asimtotik Firoozbakht memaksa g_n kurang dari (ln p_n)^2 - ln p_n untuk n cukup besar, sehingga berpotensi bertentangan dengan pre); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Uji n = 1: 2^1 = 2 lebih dari 3^{1/2} ~ 1,732. Uji n = 2: 3^{1/2} ~ 1,732 lebih dari 5^{1/3} ~ 1,710. Uji n = 3: 5^{1/3} ~ 1,710 lebih dari 7^{1/4} ~ 1,627.</p>
+  <p>Uji n = 1: 2^1 = 2 lebih dari 3^{1/2} ~ 1,732. Uji n = 2: 3^{1/2} ~ 1,732 lebih dari 5^{1/3} ~ 1,710. Uji n = 3: 5^{1/3} ~ 1,710 lebih dari 7^{1/4} ~ 1,627. Latihan: periksa kembali kasus numerik pada konjektur firoozbakht dan hubungannya dengan cramér untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Status saat ini: terverifikasi numerik sangat jauh namun diduga secara heuristik memiliki contoh penyangkal pada skala raksasa.</p>
@@ -2101,10 +2101,10 @@
   <p>Lebih presisi, frekuensi prima p_n ≤ x dengan g_n lebih dari f(x) sqrt(p_n) ln p_n menuju nol setiap kali f(x) → infinity.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Rata-rata kuadrat jarak dan hasil Selberg: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Rata-rata kuadrat jarak dan hasil Selberg: (1) rumuskan ekspresi atau hipotesis rata-rata kuadrat jarak dan hasil selberg secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Lebih presisi, frekuensi prima p_n ≤ x dengan g_n lebih dari f(x) sqrt(p_n) ln p_n menuju nol setiap kali f(x) → infinity); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Secara intuitif, rata-rata g_n adalah ln p_n, sedangkan simpangan baku menurut model Poisson juga sekitar ln p_n.</p>
+  <p>Secara intuitif, rata-rata g_n adalah ln p_n, sedangkan simpangan baku menurut model Poisson juga sekitar ln p_n. Latihan: periksa kembali kasus numerik pada rata-rata kuadrat jarak dan hasil selberg untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Batas momen kedua jarak prima tanpa syarat jauh lebih lemah dan tidak diuraikan penuh.</p>
@@ -2138,10 +2138,10 @@
   <p>Teorema utama: untuk setiap himpunan admissible H dengan k_0 ≥ 3,5 x 10^6, terdapat tak hingga n sehingga {n + h_1, ..., n + h_{k_0}} memuat paling sedikit dua prima.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Pernyataan Teorema Zhang dan angka 7 x 10^7: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Pernyataan Teorema Zhang dan angka 7 x 10^7: (1) rumuskan ekspresi atau hipotesis pernyataan teorema zhang dan angka 7 x 10^7 secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Teorema utama: untuk setiap himpunan admissible H dengan k_0 ≥ 3,5 x 10^6, terdapat tak hingga n sehingga {n + h_1, ..., n + h_{k_0}} memuat); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Zhang membangun H dari 3,5 x 10^6 bilangan prima berbeda yang semuanya lebih dari 3,5 x 10^6. Karena pi(7 x 10^7) - pi(3,5 x 10^6) lebih dari 3,5 x 10^6, diameternya kurang dari 7 x 10^7.</p>
+  <p>Zhang membangun H dari 3,5 x 10^6 bilangan prima berbeda yang semuanya lebih dari 3,5 x 10^6. Karena pi(7 x 10^7) - pi(3,5 x 10^6) lebih dari 3,5 x 10^6, diameternya kurang dari 7 x 10^7. Latihan: periksa kembali kasus numerik pada pernyataan teorema zhang dan angka 7 x 10^7 untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Menyajikan struktur argumen utama; estimasi jumlah Kloosterman teknis dibaca langsung dari makalah asli.</p>
@@ -2168,10 +2168,10 @@
   <p>GPY membuktikan bahwa jika prima memiliki level distribusi theta melebihi 1/2 (bahkan 1/2 + varepsilon sekecil apa pun), maka lim inf g_n bernilai hingga langsung berlaku.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Pondasi metode Goldston-Pintz-Yıldırım (GPY, 2005): susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Pondasi metode Goldston-Pintz-Yıldırım (GPY, 2005): (1) rumuskan ekspresi atau hipotesis pondasi metode goldston-pintz-yıldırım (gpy, 2005) secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (GPY membuktikan bahwa jika prima memiliki level distribusi theta melebihi 1/2 (bahkan 1/2 + varepsilon sekecil apa pun), maka lim inf g_n be); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Karena Bombieri-Vinogradov memberi theta = 1/2 secara tanpa syarat, metode GPY sebelum Zhang hanya mencapai lim inf g_n / ln p_n = 0.</p>
+  <p>Karena Bombieri-Vinogradov memberi theta = 1/2 secara tanpa syarat, metode GPY sebelum Zhang hanya mencapai lim inf g_n / ln p_n = 0. Latihan: periksa kembali kasus numerik pada pondasi metode goldston-pintz-yıldırım (gpy, 2005) untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Formulasi integral beta GPY yang tepat dibahas berdampingan dengan modifikasi Maynard pada Bab 16.</p>
@@ -2198,10 +2198,10 @@
   <p>Pembagi mulus d memungkinkan faktorisasi d = d_1 d_2 dengan ukuran terkendali sesuai kebutuhan metode dispersi dan batas Weil untuk jumlah Kloosterman.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Inovasi kunci Zhang: modulus halus (smooth moduli): susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Inovasi kunci Zhang: modulus halus (smooth moduli): (1) rumuskan ekspresi atau hipotesis inovasi kunci zhang: modulus halus (smooth moduli) secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Pembagi mulus d memungkinkan faktorisasi d = d_1 d_2 dengan ukuran terkendali sesuai kebutuhan metode dispersi dan batas Weil untuk jumlah K); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Angka 1/1168 memang sangat kecil, tetapi syarat GPY hanya menuntut delta positif apa saja; nilai k_0 = 3,5 x 10^6 muncul akibat kecilnya 1/1168.</p>
+  <p>Angka 1/1168 memang sangat kecil, tetapi syarat GPY hanya menuntut delta positif apa saja; nilai k_0 = 3,5 x 10^6 muncul akibat kecilnya 1/1168. Latihan: periksa kembali kasus numerik pada inovasi kunci zhang: modulus halus (smooth moduli) untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pembuktian rinci Tipe I, Tipe II, dan Tipe III memakai teorema Deligne berada di luar level buku ini.</p>
@@ -2228,10 +2228,10 @@
   <p>Dengan tidak adanya sisa 0 modulo p, hanya tersisa paling banyak p - 1 kelas sisa {1, 2, ..., p-1}, sehingga nu_p(H) ≤ p - 1 kurang dari p pasti terpenuhi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Mengapa himpunan prima melebihi k_0 selalu admissible: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Mengapa himpunan prima lebih dari k_0 selalu admissible: (1) rumuskan ekspresi atau hipotesis mengapa himpunan prima lebih dari k_0 selalu admissible secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Dengan tidak adanya sisa 0 modulo p, hanya tersisa paling banyak p - 1 kelas sisa {1, 2, ..., p-1}, sehingga nu_p(H) ≤ p - 1 kurang dari p p); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk k = 3: H = {5, 7, 11}. Mod 2 → {1} (1 kurang dari 2); mod 3 → {1, 2} (2 kurang dari 3). Dijamin admissible tanpa menghitung modulo satu per satu.</p>
+  <p>Untuk k = 3: H = {5, 7, 11}. Mod 2 → {1} (1 kurang dari 2); mod 3 → {1, 2} (2 kurang dari 3). Dijamin admissible tanpa menghitung modulo satu per satu. Latihan: periksa kembali kasus numerik pada mengapa himpunan prima lebih dari k_0 selalu admissible untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Metode ini memberi himpunan admissible cepat tetapi diameternya jauh dari optimum.</p>
@@ -2258,10 +2258,10 @@
   <p>Langkah pengurangan memotong dua sumber pemborosan: menaikkan delta dari 1/1168 serta mengganti k-tupel prima kasar dengan k-tupel optimum hasil optimasi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Dampak segera proyek Polymath8a (70 juta → 4680): susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Dampak segera proyek Polymath8a (70 juta → 4680): (1) rumuskan ekspresi atau hipotesis dampak segera proyek polymath8a (70 juta → 4680) secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Langkah pengurangan memotong dua sumber pemborosan: menaikkan delta dari 1/1168 serta mengganti k-tupel prima kasar dengan k-tupel optimum h); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Tonggak penurunan drastis: Mei 2013 (70.000.000) → Juni 2013 (~12.000.000) → Juli 2013 (~5.414) → Oktober 2013 (4.680).</p>
+  <p>Tonggak penurunan drastis: Mei 2013 (70.000.000) → Juni 2013 (~12.000.000) → Juli 2013 (~5.414) → Oktober 2013 (4.680). Latihan: periksa kembali kasus numerik pada dampak segera proyek polymath8a (70 juta → 4680) untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Detail perhitungan teknis Polymath8a kemudian terlampaui oleh terobosan Maynard pada November 2013.</p>
@@ -2295,10 +2295,10 @@
   <p>Untuk membuktikan batas atas H(k) ≤ D, cukup pamerkan satu himpunan admissible berdiameter D; untuk batas bawah diperlukan pencarian menyeluruh atau saringan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Definisi diameter H(k) dan masalah penyempitan: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Definisi diameter H(k) dan masalah penyempitan: (1) rumuskan ekspresi atau hipotesis definisi diameter h(k) dan masalah penyempitan secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Untuk membuktikan batas atas H(k) ≤ D, cukup pamerkan satu himpunan admissible berdiameter D; untuk batas bawah diperlukan pencarian menyelu); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Nilai eksak awal: H(2) = 2 via (0,2); H(3) = 6 via (0,2,6) atau (0,4,6); H(4) = 8 via (0,2,6,8); H(5) = 12 via (0,2,6,8,12) atau (0,4,6,10,12).</p>
+  <p>Nilai eksak awal: H(2) = 2 via (0,2); H(3) = 6 via (0,2,6) atau (0,4,6); H(4) = 8 via (0,2,6,8); H(5) = 12 via (0,2,6,8,12) atau (0,4,6,10,12). Latihan: periksa kembali kasus numerik pada definisi diameter h(k) dan masalah penyempitan untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Nilai eksak H(k) saat ini terverifikasi hingga k sedang; untuk k = 50 diperoleh H(50) = 246.</p>
@@ -2325,10 +2325,10 @@
   <p>Optimasi lanjutan memodifikasi satu atau dua kelas residu pada prima p ≤ 17 (saringan Schinzel / Engelsma) untuk memaksimalkan cacah elemen tersisa di [0, D].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Saringan Engelsma dan algoritma greedy untuk k-tupel: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Saringan Engelsma dan algoritma greedy untuk k-tupel: (1) rumuskan ekspresi atau hipotesis saringan engelsma dan algoritma greedy untuk k-tupel secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Optimasi lanjutan memodifikasi satu atau dua kelas residu pada prima p ≤ 17 (saringan Schinzel / Engelsma) untuk memaksimalkan cacah elemen ); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Menghilangkan 0 mod 2 menyisakan ganjil; menghilangkan 0 mod 3 dari [1, 13] menyisakan {1, 5, 7, 11, 13} berdiameter 12 (k = 5, persis H(5) = 12!).</p>
+  <p>Menghilangkan 0 mod 2 menyisakan ganjil; menghilangkan 0 mod 3 dari [1, 13] menyisakan {1, 5, 7, 11, 13} berdiameter 12 (k = 5, persis H(5) = 12!). Latihan: periksa kembali kasus numerik pada saringan engelsma dan algoritma greedy untuk k-tupel untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Penjelasan di atas adalah heuristik awal; basis data rekor H(k) disusun memakai komputasi SAT/backtracking.</p>
@@ -2355,10 +2355,10 @@
   <p>Pada Polymath8b (2014), perluasan ruang fungsi saringan menekan dimensi k dari 105 ke k = 50 sehingga batas tanpa syarat turun menjadi H(50) = 246, serta k = 3 memberi H(3) = 6 di bawah GEH (Polymath, 2014).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Nilai H(k) untuk k = 2, 3, 4, 5, 6, dan k = 50: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Nilai H(k) untuk k = 2, 3, 4, 5, 6, dan k = 50: (1) rumuskan ekspresi atau hipotesis nilai h(k) untuk k = 2, 3, 4, 5, 6, dan k = 50 secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Pada Polymath8b (2014), perluasan ruang fungsi saringan menekan dimensi k dari 105 ke k = 50 sehingga batas tanpa syarat turun menjadi H(50)); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Tupel H(5) = 12: {0, 2, 6, 8, 12}. Cek: mod 2 → {0}; mod 3 → {0, 2}; mod 5 → {0, 2, 1, 3} (4 kurang dari 5). Semua lolos!</p>
+  <p>Tupel H(5) = 12: {0, 2, 6, 8, 12}. Cek: mod 2 → {0}; mod 3 → {0, 2}; mod 5 → {0, 2, 1, 3} (4 kurang dari 5). Semua lolos!. Latihan: periksa kembali kasus numerik pada nilai h(k) untuk k = 2, 3, 4, 5, 6, dan k = 50 untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Himpunan eksplisit 50 elemen berdiameter 246 disimpan sebagai referensi katalog pada makalah Polymath8b.</p>
@@ -2385,10 +2385,10 @@
   <p>Untuk y cukup besar, terdapat k-tupel admissible H di [0, y] dengan ukuran k melebihi pi(y). Jika k-tupel tersebut terjadi tak hingga kali sebagai prima, maka pi(x + y) - pi(x) ≥ k melebihi pi(y).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Konflik antara konjektur k-tupel dan fungsi pi(x): susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Konflik antara konjektur k-tupel dan fungsi pi(x): (1) rumuskan ekspresi atau hipotesis konflik antara konjektur k-tupel dan fungsi pi(x) secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Untuk y cukup besar, terdapat k-tupel admissible H di [0, y] dengan ukuran k melebihi pi(y). Jika k-tupel tersebut terjadi tak hingga kali s); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Di skala kecil (seperti y = 100), H_max ≤ pi(100) = 25 sehingga tampak tidak bertentangan; benturan pertama terjadi di kisaran y ~ 3000 ke atas.</p>
+  <p>Di skala kecil (seperti y = 100), H_max ≤ pi(100) = 25 sehingga tampak tidak bertentangan; benturan pertama terjadi di kisaran y ~ 3000 ke atas. Latihan: periksa kembali kasus numerik pada konflik antara konjektur k-tupel dan fungsi pi(x) untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Bukti ketidaksesuaian kedua konjektur disajikan tanpa melanggar alur pembahasan jarak prima.</p>
@@ -2415,10 +2415,10 @@
   <p>Perbandingkan dengan teorema prima: rata-rata lebar rentang berisi k prima di sekitar x adalah k ln x, tetapi di awal garis bilangan jaraknya mendekati k ln k.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Pertumbuhan asimtotik H(k) ~ k ln k: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Pertumbuhan asimtotik H(k) ~ k ln k: (1) rumuskan ekspresi atau hipotesis pertumbuhan asimtotik h(k) ~ k ln k secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Perbandingkan dengan teorema prima: rata-rata lebar rentang berisi k prima di sekitar x adalah k ln x, tetapi di awal garis bilangan jarakny); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk k = 50: k ln k ~ 50 x 3,912 ~ 195,6 dibanding nilai eksak H(50) = 246 (rasio ~ 1,26).</p>
+  <p>Untuk k = 50: k ln k ~ 50 x 3,912 ~ 195,6 dibanding nilai eksak H(50) = 246 (rasio ~ 1,26). Latihan: periksa kembali kasus numerik pada pertumbuhan asimtotik h(k) ~ k ln k untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Taksiran ini menjadi fondasi perhitungan laju pertumbuhan H_m = lim inf (p_{n+m} - p_n) pada Bab 16.</p>
@@ -2452,10 +2452,10 @@
   <p>Pilihan bobot memakai fungsi kontinu simetris F(ln d_1 / ln R, ..., ln d_k / ln R) yang didukung pada simpleks t_1 + ... + t_k ≤ 1.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Ide inti saringan Selberg multidimensi: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Ide inti saringan Selberg multidimensi: (1) rumuskan ekspresi atau hipotesis ide inti saringan selberg multidimensi secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Pilihan bobot memakai fungsi kontinu simetris F(ln d_1 / ln R, ..., ln d_k / ln R) yang didukung pada simpleks t_1 + ... + t_k ≤ 1); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada k = 2, simpleks berupa segitiga t_1 ≥ 0, t_2 ≥ 0, t_1 + t_2 ≤ 1; membolehkan F bernilai tidak seragam memberi fleksibilitas optimasi yang jauh melampaui polinomial GPY.</p>
+  <p>Pada k = 2, simpleks berupa segitiga t_1 ≥ 0, t_2 ≥ 0, t_1 + t_2 ≤ 1; membolehkan F bernilai tidak seragam memberi fleksibilitas optimasi yang jauh melampaui polinomial GPY. Latihan: periksa kembali kasus numerik pada ide inti saringan selberg multidimensi untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Fokus pada perumusan konseptual; penyelesaian masalah variasional I_k / J_k dibahas ringkas di subbab B.</p>
@@ -2482,10 +2482,10 @@
   <p>Kriteria Maynard: jika terdapat integer m ≥ 1 sehingga (theta / 2) M_k lebih dari m, maka setiap k-tupel admissible memuat tak hingga kali paling sedikit m + 1 bilangan prima.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Rasio variasional M_k = sup J_k(F) / I_k(F): susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Rasio variasional M_k = sup J_k(F) / I_k(F): (1) rumuskan ekspresi atau hipotesis rasio variasional m_k = sup j_k(f) / i_k(f) secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Kriteria Maynard: jika terdapat integer m ≥ 1 sehingga (theta / 2) M_k lebih dari m, maka setiap k-tupel admissible memuat tak hingga kali p); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Karena Bombieri-Vinogradov memberi theta = 1/2, untuk m = 1 cukup dicari k dengan M_k melebihi 4. Maynard menunjukkan M_{105} melebihi 4 sehingga H_1 ≤ H(105) = 600.</p>
+  <p>Karena Bombieri-Vinogradov memberi theta = 1/2, untuk m = 1 cukup dicari k dengan M_k melebihi 4. Maynard menunjukkan M_{105} melebihi 4 sehingga H_1 ≤ H(105) = 600. Latihan: periksa kembali kasus numerik pada rasio variasional m_k = sup j_k(f) / i_k(f) untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Bukti asimtotik M_k ≥ ln k - 2 ln ln k - 2 memungkinkan m dibuat sebarang besar untuk k cukup besar.</p>
@@ -2512,10 +2512,10 @@
   <p>Dengan pertumbuhan M_k ≫ ln k, untuk sebarang m cukup dipilih k ~ exp(4m) agar (1/4) M_k lebih dari m.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Batas berhingga untuk m ≥ 2: banyak prima dalam selang terbatas: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Batas berhingga untuk m ≥ 2: banyak prima dalam selang terbatas: (1) rumuskan ekspresi atau hipotesis batas berhingga untuk m ≥ 2: banyak prima dalam selang terbatas secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Dengan pertumbuhan M_k ≫ ln k, untuk sebarang m cukup dipilih k ~ exp(4m) agar (1/4) M_k lebih dari m); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk m = 2 (3 prima dalam satu selang terbatas), Maynard mencatat batas eksplisit awal H_2 ≤ 398130 pada optimasi Polymath8b, serta H_2 ≤ 600 bila mengasumsikan Elliott-Halberstam.</p>
+  <p>Untuk m = 2 (3 prima dalam satu selang terbatas), Maynard mencatat batas eksplisit awal H_2 ≤ 398130 pada optimasi Polymath8b, serta H_2 ≤ 600 bila mengasumsikan Elliott-Halberstam. Latihan: periksa kembali kasus numerik pada batas berhingga untuk m ≥ 2: banyak prima dalam selang terbatas untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pertumbuhan eksponensial terhadap m masih sangat jauh dari dugaan Hardy-Littlewood H_m ~ m ln m.</p>
@@ -2542,10 +2542,10 @@
   <p>Di bawah EH, syarat (theta/2) M_k lebih dari 1 menjadi M_k melebihi 2, yang tercapai pada k = 5 sehingga langsung memberi H_1 ≤ H(5) = 12 dan H_2 ≤ H(105) = 600.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Dampak Elliott-Halberstam (EH) pada Maynard: batas 12: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Dampak Elliott-Halberstam (EH) pada Maynard: batas 12: (1) rumuskan ekspresi atau hipotesis dampak elliott-halberstam (eh) pada maynard: batas 12 secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Di bawah EH, syarat (theta/2) M_k lebih dari 1 menjadi M_k melebihi 2, yang tercapai pada k = 5 sehingga langsung memberi H_1 ≤ H(5) = 12 da); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Bandingkan efisiensi: theta = 1/2 menuntut M_k melebihi 4 (k = 105), sedangkan theta = 1 hanya menuntut M_k melebihi 2 (k = 5).</p>
+  <p>Bandingkan efisiensi: theta = 1/2 menuntut M_k melebihi 4 (k = 105), sedangkan theta = 1 hanya menuntut M_k melebihi 2 (k = 5). Latihan: periksa kembali kasus numerik pada dampak elliott-halberstam (eh) pada maynard: batas 12 untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Status Elliott-Halberstam sendiri masih terbuka penuh dan bahkan lebih sulit dari GRH.</p>
@@ -2572,10 +2572,10 @@
   <p>Saringan multidimensi langsung menghasilkan sifat generalisasi yang juga berlaku pada prima dalam progresi aritmetika dan bidang bilangan aljabar.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Mengapa bukti Maynard-Tao lebih ringkas dan fleksibel: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Mengapa bukti Maynard-Tao lebih ringkas dan fleksibel: (1) rumuskan ekspresi atau hipotesis mengapa bukti maynard-tao lebih ringkas dan fleksibel secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Saringan multidimensi langsung menghasilkan sifat generalisasi yang juga berlaku pada prima dalam progresi aritmetika dan bidang bilangan al); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Perbandingan cepat: Zhang (54 halaman, theta = 1/2 + 1/1168, k = 3,5 x 10^6, H_1 di bawah 7 x 10^7, hanya m = 1) vs Maynard (25 halaman, theta = 1/2, k = 105, H_1 ≤ 600, semua m ≥ 1).</p>
+  <p>Perbandingan cepat: Zhang (54 halaman, theta = 1/2 + 1/1168, k = 3,5 x 10^6, H_1 di bawah 7 x 10^7, hanya m = 1) vs Maynard (25 halaman, theta = 1/2, k = 105, H_1 ≤ 600, semua m ≥ 1). Latihan: periksa kembali kasus numerik pada mengapa bukti maynard-tao lebih ringkas dan fleksibel untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Perbandingan hanya menyoroti arsitektur pendekatan analisis, bukan menilai keutamaan historis.</p>
@@ -2609,10 +2609,10 @@
   <p>Dengan mengganti himpunan optimal k = 50 berdiameter H(50) = 246, diperoleh hasil tanpa syarat terbaik hingga kini: lim inf (p_{n+1} - p_n) ≤ 246.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Batas tanpa syarat H_1 ≤ 246 pada Polymath8b: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Batas tanpa syarat H_1 ≤ 246 pada Polymath8b: (1) rumuskan ekspresi atau hipotesis batas tanpa syarat h_1 ≤ 246 pada polymath8b secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Dengan mengganti himpunan optimal k = 50 berdiameter H(50) = 246, diperoleh hasil tanpa syarat terbaik hingga kini: lim inf (p_{n+1} - p_n) ); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Penurunan progresif H_1: 70.000.000 (Zhang) → 4.680 (Polymath8a) → 600 (Maynard) → 246 (Polymath8b, 2014).</p>
+  <p>Penurunan progresif H_1: 70.000.000 (Zhang) → 4.680 (Polymath8a) → 600 (Maynard) → 246 (Polymath8b, 2014). Latihan: periksa kembali kasus numerik pada batas tanpa syarat h_1 ≤ 246 pada polymath8b untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Batas 246 masih menjadi rekor resmi tanpa syarat selama lebih dari satu dekade.</p>
@@ -2639,10 +2639,10 @@
   <p>Karena himpunan admissible ukuran 3 adalah (0, 2, 6) atau (0, 4, 6), hasil bersyarat menyatakan paling sedikit dua dari {n, n+2, n+6} prima tak hingga kali.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Generalized Elliott-Halberstam (GEH) dan batas H_1 ≤ 6: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Generalized Elliott-Halberstam (GEH) dan batas H_1 ≤ 6: (1) rumuskan ekspresi atau hipotesis generalized elliott-halberstam (geh) dan batas h_1 ≤ 6 secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Karena himpunan admissible ukuran 3 adalah (0, 2, 6) atau (0, 4, 6), hasil bersyarat menyatakan paling sedikit dua dari {n, n+2, n+6} prima ); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Dengan kata lain, di bawah GEH salah satu dari prima kembar (selisih 2), prima sepupu (selisih 4), atau prima seksi (selisih 6) wajib terjadi tak hingga kali.</p>
+  <p>Dengan kata lain, di bawah GEH salah satu dari prima kembar (selisih 2), prima sepupu (selisih 4), atau prima seksi (selisih 6) wajib terjadi tak hingga kali. Latihan: periksa kembali kasus numerik pada generalized elliott-halberstam (geh) dan batas h_1 ≤ 6 untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Menyoroti disjungsi menarik Polymath8b terkait Goldbach biner dengan galat aditif ≤ 2 di bawah GEH.</p>
@@ -2669,10 +2669,10 @@
   <p>Secara prinsip, selalu ada fungsi bobot semu yang meniru distribusi prima hingga semua momen saringan namun hanya hidup pada bilangan dengan jumlah faktor prima genap/ganjil tertentu.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Bukti batas paritas: mengapa saringan murni tak bisa menembus 6: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Bukti batas paritas: mengapa saringan murni tak bisa menembus 6: (1) rumuskan ekspresi atau hipotesis bukti batas paritas: mengapa saringan murni tak bisa menembus 6 secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Secara prinsip, selalu ada fungsi bobot semu yang meniru distribusi prima hingga semua momen saringan namun hanya hidup pada bilangan dengan); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Keterbatasan ini menunjukkan bahwa untuk turun dari k = 3 (diameter 6) ke k = 2 (diameter 2, prima kembar), matematika membutuhkan gagasan baru yang sepenuhnya di luar teori saringan klasik.</p>
+  <p>Keterbatasan ini menunjukkan bahwa untuk turun dari k = 3 (diameter 6) ke k = 2 (diameter 2, prima kembar), matematika membutuhkan gagasan baru yang sepenuhnya di luar teori saringan klasik. Latihan: periksa kembali kasus numerik pada bukti batas paritas: mengapa saringan murni tak bisa menembus 6 untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pembuktian formal konstruksi fungsi bobot penyangkal paritas dibaca di seksi akhir makalah Polymath8b.</p>
@@ -2699,10 +2699,10 @@
   <p>Penggabungan ini menekan koefisien eksponen dari 4m (Maynard) menjadi sekitar (4 - 28/157) m ~ 3,8217 m.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Optimasi asimtotik H_m untuk m besar: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Optimasi asimtotik H_m untuk m besar: (1) rumuskan ekspresi atau hipotesis optimasi asimtotik h_m untuk m besar secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Penggabungan ini menekan koefisien eksponen dari 4m (Maynard) menjadi sekitar (4 - 28/157) m ~ 3,8217 m); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Evaluasi numerik sederhana untuk m = 10: exp(40) ~ 2,35 x 10^{17} vs exp(38,217) ~ 3,96 x 10^{16} — penurunan hampir enam kali lipat.</p>
+  <p>Evaluasi numerik sederhana untuk m = 10: exp(40) ~ 2,35 x 10^{17} vs exp(38,217) ~ 3,96 x 10^{16} — penurunan hampir enam kali lipat. Latihan: periksa kembali kasus numerik pada optimasi asimtotik h_m untuk m besar untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Kesenjangan terhadap m ln m tetap bersifat eksponensial.</p>
@@ -2729,10 +2729,10 @@
   <p>Untuk setiap baris dicantumkan metode utama, dimensi k-tupel admissible, serta apakah hasil terhalang masalah paritas.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Ringkasan posisi batas jarak prima masa kini: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Ringkasan posisi batas jarak prima masa kini: (1) rumuskan ekspresi atau hipotesis ringkasan posisi batas jarak prima masa kini secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Untuk setiap baris dicantumkan metode utama, dimensi k-tupel admissible, serta apakah hasil terhalang masalah paritas); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Nilai: Zhang (7 x 10^7, k=3,5x10^6), Maynard (600, k=105), Polymath8b (246, k=50), Maynard+EH (12, k=5), Polymath8b+GEH (6, k=3), Twin Prime (2, k=2).</p>
+  <p>Nilai: Zhang (7 x 10^7, k=3,5x10^6), Maynard (600, k=105), Polymath8b (246, k=50), Maynard+EH (12, k=5), Polymath8b+GEH (6, k=3), Twin Prime (2, k=2). Latihan: periksa kembali kasus numerik pada ringkasan posisi batas jarak prima masa kini untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Menyiapkan ringkasan akhir topik jarak sebelum beralih ke polinomial prima Bab 18.</p>
@@ -2766,10 +2766,10 @@
   <p>Keempatnya tampak elementer untuk dirumuskan namun membutuhkan teknik analitik yang belum tersedia: dua berkaitan aditif (Goldbach, kembar) dan dua berkaitan kepadatan/kuadratik (Legendre, n^2+1).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Empat masalah Landau tahun 1912: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Empat masalah Landau tahun 1912: (1) rumuskan ekspresi atau hipotesis empat masalah landau tahun 1912 secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Keempatnya tampak elementer untuk dirumuskan namun membutuhkan teknik analitik yang belum tersedia: dua berkaitan aditif (Goldbach, kembar) ); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Status saat ini: tiga pertama sudah dikupas pada Bab 2–17; masalah keempat n^2 + 1 menjadi fokus utama bab ini.</p>
+  <p>Status saat ini: tiga pertama sudah dikupas pada Bab 2–17; masalah keempat n^2 + 1 menjadi fokus utama bab ini. Latihan: periksa kembali kasus numerik pada empat masalah landau tahun 1912 untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Masalah terkait seperti prima Mersenne dan sempurna ganjil dibahas terpisah di Buku 39.</p>
@@ -2796,10 +2796,10 @@
   <p>Akibatnya, nilai n^2 + 1 tidak pernah habis dibagi 3, 7, 11, 19, dan prima sejenis 4k + 3; hal ini menaikkan konstanta heuristiknya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Prima berbentuk n^2 + 1 dan syarat paritas: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Prima berbentuk n^2 + 1 dan syarat paritas: (1) rumuskan ekspresi atau hipotesis prima berbentuk n^2 + 1 dan syarat paritas secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Akibatnya, nilai n^2 + 1 tidak pernah habis dibagi 3, 7, 11, 19, dan prima sejenis 4k + 3; hal ini menaikkan konstanta heuristiknya); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk 1 ≤ n ≤ 20, nilai n^2 + 1 prima diperoleh di n = 1 (2), 2 (5), 4 (17), 6 (37), 10 (101), 14 (197), 16 (257), 20 (401) — total 8 buah.</p>
+  <p>Untuk 1 ≤ n ≤ 20, nilai n^2 + 1 prima diperoleh di n = 1 (2), 2 (5), 4 (17), 6 (37), 10 (101), 14 (197), 16 (257), 20 (401) — total 8 buah. Latihan: periksa kembali kasus numerik pada prima berbentuk n^2 + 1 dan syarat paritas untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Hasil terbaik tanpa syarat (Iwaniec, 1978): tak hingga banyak n dengan n^2 + 1 berupa prima atau semiprima (P_2).</p>
@@ -2826,10 +2826,10 @@
   <p>Periksa syarat (3) dengan mengevaluasi gcd(f(0), f(1), ..., f(d)) untuk polinomial berderajat d, atau memeriksa semua prima p ≤ d.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Terkaan Bunyakovsky untuk satu polinomial tak-tereduksi: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Terkaan Bunyakovsky untuk satu polinomial tak-tereduksi: (1) rumuskan ekspresi atau hipotesis terkaan bunyakovsky untuk satu polinomial tak-tereduksi secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Periksa syarat (3) dengan mengevaluasi gcd(f(0), f(1), ..., f(d)) untuk polinomial berderajat d, atau memeriksa semua prima p ≤ d); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh gagal syarat (3): f(n) = n^2 + n + 2 selalu genap sebab n(n+1) genap sehingga tidak ada prima lebih dari 2. Contoh lolos: n^2 + 1 (f(0)=1, f(1)=2, gcd=1).</p>
+  <p>Contoh gagal syarat (3): f(n) = n^2 + n + 2 selalu genap sebab n(n+1) genap sehingga tidak ada prima lebih dari 2. Contoh lolos: n^2 + 1 (f(0)=1, f(1)=2, gcd=1). Latihan: periksa kembali kasus numerik pada terkaan bunyakovsky untuk satu polinomial tak-tereduksi untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Teorema Dirichlet (1837) membuktikan penuh kasus khusus derajat satu f(n) = a n + b.</p>
@@ -2856,10 +2856,10 @@
   <p>Tidak ada polinomial non-konstan yang selalu menghasilkan prima karena pada n = f(0) = c, f(c) selalu habis dibagi c.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Polinomial pembangkit prima Euler n^2 + n + 41: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Polinomial pembangkit prima Euler n^2 + n + 41: (1) rumuskan ekspresi atau hipotesis polinomial pembangkit prima euler n^2 + n + 41 secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Tidak ada polinomial non-konstan yang selalu menghasilkan prima karena pada n = f(0) = c, f(c) selalu habis dibagi c); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada n = 40: 40^2 + 40 + 41 = 40(41) + 41 = 41^2 = 1681 (komposit). Pada n = 41: 41^2 + 41 + 41 = 41 x 43.</p>
+  <p>Pada n = 40: 40^2 + 40 + 41 = 40(41) + 41 = 41^2 = 1681 (komposit). Pada n = 41: 41^2 + 41 + 41 = 41 x 43. Latihan: periksa kembali kasus numerik pada polinomial pembangkit prima euler n^2 + n + 41 untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Kaitan penuh diskriminan -163 dengan bilangan kelas h(-d) = 1 berada pada teori bilangan aljabar lanjut.</p>
@@ -2886,10 +2886,10 @@
   <p>Serupa, Heath-Brown (2001) membuktikan tak hingga prima berbentuk x^3 + 2y^3 (~ X^{2/3} nilai ≤ X).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Hasil Friedlander-Iwaniec (x^2 + y^4) dan Heath-Brown (x^3 + 2y^3): susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Hasil Friedlander-Iwaniec (x^2 + y^4) dan Heath-Brown (x^3 + 2y^3): (1) rumuskan ekspresi atau hipotesis hasil friedlander-iwaniec (x^2 + y^4) dan heath-brown (x^3 + 2y^3) secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Serupa, Heath-Brown (2001) membuktikan tak hingga prima berbentuk x^3 + 2y^3 (~ X^{2/3} nilai ≤ X)); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh prima x^2 + y^4: 2 = 1^2 + 1^4, 5 = 2^2 + 1^4, 17 = 4^2 + 1^4 = 1^2 + 2^4, 37 = 6^2 + 1^4.</p>
+  <p>Contoh prima x^2 + y^4: 2 = 1^2 + 1^4, 5 = 2^2 + 1^4, 17 = 4^2 + 1^4 = 1^2 + 2^4, 37 = 6^2 + 1^4. Latihan: periksa kembali kasus numerik pada hasil friedlander-iwaniec (x^2 + y^4) dan heath-brown (x^3 + 2y^3) untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Penurunan metode saringan asimtotik dua variabel tidak diulas teknis pada bab pengantar ini.</p>
@@ -2923,10 +2923,10 @@
   <p>Bentuk umum k-AP prima adalah a, a + d, a + 2d, ..., a + (k - 1)d dengan d positif. Syarat perlu untuk k ≥ 3: d wajib habis dibagi semua prima q ≤ k (kecuali jika a = k).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Teorema Green-Tao (2008) tentang progresi aritmetika: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Teorema Green-Tao (2008) tentang progresi aritmetika: (1) rumuskan ekspresi atau hipotesis teorema green-tao (2008) tentang progresi aritmetika secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Bentuk umum k-AP prima adalah a, a + d, a + 2d, ..., a + (k - 1)d dengan d positif. Syarat perlu untuk k ≥ 3: d wajib habis dibagi semua pri); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terverifikasi: 4-AP (5,11,17,23) d=6; 5-AP (5,11,17,23,29) d=6; 6-AP (7,37,67,97,127,157) d=30 (habis dibagi 2, 3, 5).</p>
+  <p>Contoh terverifikasi: 4-AP (5,11,17,23) d=6; 5-AP (5,11,17,23,29) d=6; 6-AP (7,37,67,97,127,157) d=30 (habis dibagi 2, 3, 5). Latihan: periksa kembali kasus numerik pada teorema green-tao (2008) tentang progresi aritmetika untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Teorema hanya menjamin eksistensi k-AP berhingga panjang k, bukan AP tak hingga.</p>
@@ -2953,10 +2953,10 @@
   <p>Agar suku tersebut tetap prima, suku itu harus sama dengan q sendiri; sehingga untuk seluruh k-AP dengan suku awal a melebihi k, setiap prima q ≤ k wajib membagi d.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Mengapa beda d wajib kelipatan primorial P(k): susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Mengapa beda d wajib kelipatan primorial P(k): (1) rumuskan ekspresi atau hipotesis mengapa beda d wajib kelipatan primorial p(k) secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Agar suku tersebut tetap prima, suku itu harus sama dengan q sendiri; sehingga untuk seluruh k-AP dengan suku awal a melebihi k, setiap prim); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada 6-AP (7, 37, 67, 97, 127, 157): karena a = 7 lebih dari 6, maka d = 30 wajib kelipatan 2 x 3 x 5 = 30. Pada 5-AP (5, 11, 17, 23, 29): a = 5 sehingga 5 tidak harus membagi d = 6.</p>
+  <p>Pada 6-AP (7, 37, 67, 97, 127, 157): karena a = 7 lebih dari 6, maka d = 30 wajib kelipatan 2 x 3 x 5 = 30. Pada 5-AP (5, 11, 17, 23, 29): a = 5 sehingga 5 tidak harus membagi d = 6. Latihan: periksa kembali kasus numerik pada mengapa beda d wajib kelipatan primorial p(k) untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Prinsip ini sejajar dengan syarat keterterimaan (admissibility) pada Bab 1C dan Bab 5A.</p>
@@ -2983,10 +2983,10 @@
   <p>Green dan Tao membangun ukuran pseudorandom nu yang terpusat pada almost-primes (menggunakan ide Goldston-Yıldırım) sehingga prima memiliki kerapatan relatif positif di bawah nu, lalu mentransfer Teorema Szemerédi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Prinsip transfer Green-Tao dan Teorema Szemerédi: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Prinsip transfer Green-Tao dan Teorema Szemerédi: (1) rumuskan ekspresi atau hipotesis prinsip transfer green-tao dan teorema szemerédi secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Green dan Tao membangun ukuran pseudorandom nu yang terpusat pada almost-primes (menggunakan ide Goldston-Yıldırım) sehingga prima memiliki ); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Sebagai perbandingan sederhana, kerapatan prima di [1, 10^6] sekitar 7,85% namun menuju 0; kerapatan relatif prima di dalam bilangan yang bebas faktor prima ≤ z tetap konstan positif.</p>
+  <p>Sebagai perbandingan sederhana, kerapatan prima di [1, 10^6] sekitar 7,85% namun menuju 0; kerapatan relatif prima di dalam bilangan yang bebas faktor prima ≤ z tetap konstan positif. Latihan: periksa kembali kasus numerik pada prinsip transfer green-tao dan teorema szemerédi untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pembuktian norma Gowers dan kondisi linear forms tidak masuk dalam buku pengantar.</p>
@@ -3013,10 +3013,10 @@
   <p>Dalam bahasa polinomial, k-AP merepresentasikan a + j d dengan dua derajat kebebasan (a, d), sedangkan prima kembar (n, n+2) hanya punya satu derajat kebebasan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Perbedaan struktural: k-AP vs k-tupel berdiameter terbatas: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Perbedaan struktural: k-AP vs k-tupel berdiameter terbatas: (1) rumuskan ekspresi atau hipotesis perbedaan struktural: k-ap vs k-tupel berdiameter terbatas secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Dalam bahasa polinomial, k-AP merepresentasikan a + j d dengan dua derajat kebebasan (a, d), sedangkan prima kembar (n, n+2) hanya punya sat); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk 5-AP prima kecil: d = 6 sudah cukup; untuk 26-AP rekor klasik diperlukan d berukuran triliunan (12 digit ke atas).</p>
+  <p>Untuk 5-AP prima kecil: d = 6 sudah cukup; untuk 26-AP rekor klasik diperlukan d berukuran triliunan (12 digit ke atas). Latihan: periksa kembali kasus numerik pada perbedaan struktural: k-ap vs k-tupel berdiameter terbatas untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Rekor panjang k-AP komputasional terkini (27-AP) disebutkan sebagai konteks kemajuan numerik.</p>
@@ -3043,10 +3043,10 @@
   <p>Daftar periksa pembacaan riset: selalu bedakan klaim bersyarat (RH/GRH/EH/GEH), batas asimtotik 'cukup besar', verifikasi empiris hingga X, dan teorema tanpa syarat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Langkah operasional pada Peta sintesis masalah terbuka vs hasil terbukti abad ke-21: susun ekspresi formal yang relevan, verifikasi seluruh hipotesis lokal atau asimtotik, lalu cocokkan perhitungan contoh terhadap sumber acuan.</p>
+  <p>Urutan pengerjaan Peta sintesis masalah terbuka vs hasil terbukti abad ke-21: (1) rumuskan ekspresi atau hipotesis peta sintesis masalah terbuka vs hasil terbukti abad ke-21 secara eksplisit dari notasi bab; (2) periksa syarat berlakunya (Daftar periksa pembacaan riset: selalu bedakan klaim bersyarat (RH/GRH/EH/GEH), batas asimtotik 'cukup besar', verifikasi empiris hingga X, ); (3) jalankan evaluasi numerik atau verifikasi langkah demi langkah lalu bandingkan hasilnya dengan batas yang terbukti.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pencapaian utama abad ke-21 dalam satu garis waktu: 2004/2008 Green-Tao → 2013 Zhang → 2013/2015 Helfgott → 2013 Maynard-Tao → 2014 Polymath8b → 2014 Oliveira e Silva dkk.</p>
+  <p>Pencapaian utama abad ke-21 dalam satu garis waktu: 2004/2008 Green-Tao → 2013 Zhang → 2013/2015 Helfgott → 2013 Maynard-Tao → 2014 Polymath8b → 2014 Oliveira e Silva dkk. Latihan: periksa kembali kasus numerik pada peta sintesis masalah terbuka vs hasil terbukti abad ke-21 untuk satu parameter uji baru dan jelaskan apakah seluruh syarat berlakunya tetap terpenuhi.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Rincian lanjutan tentang bilangan sempurna ganjil, Mersenne, dan Hipotesis Riemann diteruskan di Buku 39.</p>
