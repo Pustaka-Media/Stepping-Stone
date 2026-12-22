@@ -43,7 +43,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Bangun subbasis dari pra-peta π_α^{-1}(U_α), bentuk irisan berhingga untuk memperoleh basis ℬ, lalu periksa aksioma basis.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada ℝ^ℕ, tunjukkan bahwa ∏_{n=1}^∞ (-1/n, 1/n) bukan himpunan terbuka dalam topologi produk. Latihan: nyatakan himpunan {x ∈ ℝ^J : x(α_1) &gt; 0 dan x(α_2) &lt; 1} sebagai irisan dua anggota subbasis.</p>
+  <p>Pada ℝ^ℕ, tunjukkan bahwa ∏_{n=1}^∞ (0, 1) bukan himpunan terbuka dalam topologi produk karena membatasi tak berhingga banyak koordinat. Latihan: nyatakan himpunan {x ∈ ℝ^J : x(α_1) &gt; 0 dan x(α_2) &lt; 1} sebagai irisan dua anggota subbasis.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas topologi kotak secara luas selain pembanding singkat pada subbab C.</p>
   <h4>Keterkaitan</h4>
@@ -326,7 +326,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Arah (⇒): gunakan Lemma Tabung pada (X × Y) \ F untuk Y \ π_Y(F). Arah (⇐): konstruksi ruang Y khusus dari keluarga FIP pada X.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Tunjukkan mengapa ℝ tidak kompak dengan memilih F = {(x, y) : xy = 1} di ℝ × ℝ sehingga π_2(F) = ℝ \ {0} gagal tertutup. Latihan: periksa apakah cukup menguji Y = ℝ saja.</p>
+  <p>Tunjukkan mengapa ℕ (dengan topologi diskret) tidak kompak dengan memilih F = {(n, 1/n) : n ∈ ℕ} tertutup di ℕ × ℝ sehingga proyeksi π_2(F) = {1/n : n ∈ ℕ} gagal tertutup di ℝ karena memuat 0 sebagai titik limit. Latihan: periksa apakah cukup menguji Y = ℝ saja.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak menggeneralisasi ke pemetaan proper secara penuh (milik Buku 14).</p>
   <h4>Keterkaitan</h4>
@@ -347,7 +347,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Coba replikasi langkah tabung untuk ∏_{n=1}^∞ [0, 1] dan tunjukkan persis pada baris mana argumen kehilangan sifat terbuka.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Bandingkan dengan produk ∏_{n=1}^∞ (-1/n, 1/n) di ℝ^ℕ yang tidak terbuka di topologi produk. Latihan: jelaskan mengapa hal ini memunculkan kebutuhan subbasis Alexander atau FIP maksimal.</p>
+  <p>Bandingkan dengan irisan tak berhingga ⋂_{n=1}^∞ π_n^{-1}((-1/n, 1/n)) di ℝ^ℕ (merujuk analisis keterbukaan pada Bab 1.C) yang gagal menjadi terbuka di topologi produk. Latihan: jelaskan mengapa hal ini memunculkan kebutuhan subbasis Alexander atau FIP maksimal.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak masuk ke topologi kotak sebagai solusi (karena T_box malah merusak kekompakan).</p>
   <h4>Keterkaitan</h4>
@@ -542,7 +542,7 @@
   <h4>Poin bahasan</h4>
   <p>Himpunan berarah (D, ≤), jaring (x_d), subjaring kofinal, dan teorema: X kompak ⇔ setiap jaring memiliki subjaring konvergen.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>X kompak ⇔ setiap jaring (x_d)_{d∈D} memiliki titik klaster (ekuivalen: memiliki subjaring konvergen) (Kelley, 1955, Bab 2; Munkres, 2000, §28).</p>
+  <p>X kompak ⇔ setiap jaring (x_d)_{d∈D} memiliki titik klaster (ekuivalen: memiliki subjaring konvergen) (Kelley, 1955, Bab 2; Willard, 1970, §11 &amp; §17.4).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Uji ekuivalensi antara memiliki titik klaster dan memiliki subjaring konvergen dengan mengindeks ulang pasangan (d, U) dengan x_d ∈ U.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -692,15 +692,15 @@
   <h4>Tujuan</h4>
   <p>Meninjau kasus khusus produk tak berhingga ruang diskret berhingga (seperti {0, 1}^J) yang juga ekuivalen dengan BPI.</p>
   <h4>Poin bahasan</h4>
-  <p>Kekompakan kubus Cantor {0, 1}^J dan ruang produk berhingga ∏_{α∈J} F_α; ekuivalensi dengan Teorema Kekompakan logika proposisional.</p>
+  <p>Kekompakan kubus Cantor {0, 1}^J dan ruang produk diskret berhingga ∏_{α∈J} F_α beserta posisi aksiomatiknya terhadap BPI di ZF.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Pernyataan '{0, 1}^J kompak untuk setiap himpunan J' ekuivalen dengan BPI di ZF (Engelking, 1989, §3.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Tafsirkan titik {0, 1}^J sebagai penetapan nilai kebenaran proposisi dan himpunan tutup silinder sebagai kendala logika berhingga.</p>
+  <p>Gunakan lemma filter prima Boolean untuk membangun ultrafilter yang memisahkan setiap penutup terbuka dasar pada {0, 1}^J dan tunjukkan arah balik dari kekompakan {0, 1}^J menuju BPI.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Tunjukkan bahwa 3-pewarnaan graf tak berhingga (Teorema De Bruijn-Erdős) adalah akibat langsung kekompakan {1, 2, 3}^V. Latihan: tuliskan himpunan tutup untuk kendala dua simpul bertetangga tidak boleh sama warna.</p>
+  <p>Untuk J = {1, 2, 3}, {0, 1}^3 kompak karena hanya memiliki 8 titik; pada J tak terhitung, sifat tak terhubung total dan berat {0, 1}^J tetap kompak melalui BPI. Latihan: buktikan bahwa setiap himpunan silinder dasar di {0, 1}^J sekaligus terbuka dan tertutup (clopen).</p>
   <h4>Batas Cakupan</h4>
-  <p>Detail pewarnaan graf lanjutan dibahas pada Matematika Diskret/Teori Graf.</p>
+  <p>Penerapan langsung kekompakan {0, 1}^J ke logika proposisional dan pewarnaan graf De Bruijn-Erdős ditunda ke Bab 19.B-C agar tidak tumpang tindih.</p>
   <h4>Keterkaitan</h4>
   <p>Memperlihatkan aplikasi mengejutkan Tychonoff di luar topologi geometri.</p>
   <h4>Kesalahan umum</h4>
@@ -1113,7 +1113,7 @@
   <h4>Poin bahasan</h4>
   <p>Topologi urutan pada [-∞, +∞], homeomorfisme [-∞, +∞] ≅ [-1, 1] melalui arctan atau t/(1+|t|), dan peta kuosien [-∞, +∞] → S^1.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>[-∞, +∞] ≅ [-1, 1] melalui g(t) = (2/π) arctan(t), g(±∞) = ±1 (Munkres, 2000, §24; Folland, 1999, §4.5).</p>
+  <p>[-∞, +∞] ≅ [-1, 1] melalui g(t) = (2/π) arctan(t), g(±∞) = ±1 (Willard, 1970, §19; Folland, 1999, §4.5).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Cek g bijeksi mempertahankan urutan sehingga homeomorfisme urutan, lalu simpulkan [-∞, +∞] kompak Hausdorff dengan remainder {-∞, +∞}.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -1269,7 +1269,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Buktikan ketunggalan titik irisan menggunakan normalitas X dan pemisahan dua titik berbeda y_1 ≠ y_2 di ruang kompak Hausdorff K.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Tunjukkan mengapa perluasan f̃ kontinu pada seluruh ω(X). Latihan: verifikasi di langkah mana tepat normalitas X menjamin ketunggalan f̃(ω).</p>
+  <p>Contoh terhitung: untuk X = ℕ normal dan f: ℕ → [0, 1] dengan f(n) = 1/n, setiap ultrafilter bebas ω memuat seluruh himpunan kofinit {n : n ≥ N}, sehingga cl(f({n ≥ N})) = [0, 1/N] dan ⋂_{F∈ω} cl(f(F)) = {0}, memberi f̃(ω) = 0. Latihan: verifikasi di langkah mana normalitas X menjamin ketunggalan f̃(ω) untuk ruang normal umum.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mengulang bukti perluasan pada βX via benam evaluasi (Bab 14).</p>
   <h4>Keterkaitan</h4>
@@ -1773,7 +1773,7 @@
   <h4>Poin bahasan</h4>
   <p>Himpunan βℕ = {p : p ultrafilter pada ℕ}, basis terbuka Â = {p ∈ βℕ : A ∈ p} untuk setiap A ⊆ ℕ, identifikasi n ∈ ℕ dengan ultrafilter utama p_n.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Â ∩ B̂ = (A ∩ B)^, Â ∪ B̂ = (A ∪ B)^, dan βℕ \ Â = (ℕ \ A)^ (Gillman &amp; Jerison, 1960, Bab 6; Willard, 1970, §19.4).</p>
+  <p>Â ∩ B̂ = cl_{βℕ}(A ∩ B), Â ∪ B̂ = cl_{βℕ}(A ∪ B), dan βℕ \ Â = cl_{βℕ}(ℕ \ A), dengan Â = cl_{βℕ}(A) (Gillman &amp; Jerison, 1960, Bab 6; Willard, 1970, §19.4).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Buktikan ketiga identitas aljabar Boolean pada Â, verifikasi Â sekaligus terbuka dan tertutup (clopen), lalu cek kerapatan ℕ di βℕ.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -1946,7 +1946,7 @@
   <h4>Poin bahasan</h4>
   <p>Sifat ketiadaan barisan kofinal di [0, ω_1), bukti bahwa setiap fungsi kontinu f: [0, ω_1) → ℝ akhirnya konstan, dan kesimpulan β([0, ω_1)) = [0, ω_1].</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>∀f ∈ C([0, ω_1), ℝ), Untuk setiap fungsi kontinu f: [0, ω_1) → ℝ, terdapat ordinal terhitung α_0 sehingga f(α) = f(α_0) untuk semua α ≥ α_0; akibatnya β([0, ω_1)) ~ [0, ω_1] (Munkres, 2000, §38; Steen &amp; Seebach, 1978, #42).</p>
+  <p>Untuk setiap fungsi kontinu f: [0, ω_1) → ℝ, terdapat ordinal terhitung α_0 sehingga f(α) = f(α_0) untuk semua α ≥ α_0; akibatnya β([0, ω_1)) ~ [0, ω_1] (Munkres, 2000, §38; Steen &amp; Seebach, 1978, #42).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Buktikan bahwa tidak mungkin ada α_n &lt; β_n menanjak dengan |f(α_n) - f(β_n)| ≥ 1/k (ambil supremum σ &lt; ω_1), lalu terapkan ketunggalan kompaktifikasi satu-titik.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -2166,11 +2166,11 @@
   <h4>Poin bahasan</h4>
   <p>Definisi limit invers ℤ_p = {(x_n) ∈ ∏ ℤ/p^nℤ : x_{n+1} ≡ x_n (mod p^n)}, sifat tertutup, dan kekompakan via Tychonoff.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>ℤ_p tertutup di dalam ruang kompak Hausdorff ∏_{n≥1} ℤ/p^nℤ sehingga kompak Hausdorff (Willard, 1970, §29; Engelking, 1989, §3.2).</p>
+  <p>ℤ_p tertutup di dalam ruang kompak Hausdorff ∏_{n≥1} ℤ/p^nℤ sehingga kompak Hausdorff (Engelking, 1989, §2.5 &amp; §3.2).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Tunjukkan kendala kompatibilitas proyeksi φ_n(x_{n+1}) = x_n mendefinisikan himpunan tertutup, lalu simpulkan ℤ_p kompak, tak terhubung total, dan metrisabel.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Tuliskan representasi ekspansi -1 pada ℤ_5 sebagai barisan (... , 4, 4, 4) modulo 5^n. Latihan: cek apakah barisan ini memenuhi x_{n+1} ≡ x_n (mod 5^n).</p>
+  <p>Tuliskan -1 pada limit invers ℤ_5 sebagai barisan x_n = 5^n - 1 (mod 5^n), yaitu (4, 24, 124, 624, ...), yang berbeda dari notasi digit ekspansi 5-adik ...444_5 = ∑_{k≥0} 4·5^k. Latihan: verifikasi x_{n+1} ≡ x_n (mod 5^n) untuk semua n ≥ 1.</p>
   <h4>Batas Cakupan</h4>
   <p>Teori medan bilangan p-adik lengkap dibahas pada Teori Bilangan / Aljabar Lanjut.</p>
   <h4>Keterkaitan</h4>
@@ -2217,7 +2217,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Gambar alur logika (secara tekstual) dari definisi subbasis produk menuju kedua teorema utama beserta tiga jalur buktinya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan reflektif: sebutkan masing-masing satu contoh ruang di mana produk gagal kompak di topologi kotak, gagal kompak berurutan di topologi produk, dan gagal Hausdorff di konstruksi Kelley.</p>
+  <p>Contoh terisi: [0, 1]^ℕ gagal kompak di topologi kotak (peta diagonal ke garis real atau penutup terbuka tak berpenyempurnaan berhingga); [0, 1]^{[0,1]} kompak di topologi produk tetapi gagal kompak berurutan (barisan koordinat biner); dan {0, 1}^J kompak di bawah BPI tanpa AC penuh. Latihan: tuliskan kembali jalur implikasi AC ⇔ Tychonoff umum ⇒ BPI ⇔ Tychonoff Hausdorff beserta rujukannya.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak menambahkan materi baru tentang topologi uniform atau fungsi multivariabel.</p>
   <h4>Keterkaitan</h4>
@@ -2238,7 +2238,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Uji empat syarat utama untuk setiap jenis kompaktifikasi pada daftar ruang baku: (0, 1), ℝ, ℝ^n, ℕ, ℚ, dan [0, ω_1).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Latihan mandiri: susun tabel berisi kolom (Ruang X, Ada X*?, Ada βX?, |βX|, Apakah βX = X*?) untuk keenam ruang baku tersebut.</p>
+  <p>Contoh baris terisi untuk X = ℝ: Ada X*? Ya (ℝ* ≅ S^1); Ada βX*? Ya (βℝ); |βℝ| = 2^{2^{ℵ_0}}; Apakah βℝ = ℝ*? Tidak (karena ℝ mempunyai remainder satu-titik S^1 sedangkan βℝ jauh lebih besar dan tidak metrisabel). Latihan: lengkapi lima baris tersisa untuk (0, 1), ℝ^n (n ≥ 2), ℕ, ℚ, dan [0, ω_1).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas kompaktifikasi yang tidak memuat salinan X sebagai subruang rapat.</p>
   <h4>Keterkaitan</h4>
