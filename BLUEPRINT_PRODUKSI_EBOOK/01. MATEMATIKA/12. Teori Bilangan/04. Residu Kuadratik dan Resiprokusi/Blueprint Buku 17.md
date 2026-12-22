@@ -829,7 +829,7 @@
   <h4>Poin bahasan</h4><p>Fakta kodomain hanya {-1, 0, 1} sehingga penjumlahan +1 + 1 = 2 sudah melanggar rentang.</p>
   <h4>Definisi &amp; notasi</h4><p>Counterexample: (1/7) + (1/7) = 2 ≠ (2/7) = 1.</p>
   <h4>Rumus &amp; prosedur</h4><p>Uji langsung pasangan (1, 1) dan (2, 1) pada modulo 7.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada p = 7: (1/7)=1, (2/7)=1, (3/7)=-1, namun (1/7)+(2/7)=0≠(3/7). Rujukan: Rosen, K. H. (2011). Elementary Number Theory and Its Applications (edisi ke-6). Addison-Wesley.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada p = 7: (1/7)=1, (2/7)=1, (3/7)=-1, namun (1/7)+(2/7)=2≠(3/7). Rujukan: Rosen, K. H. (2011). Elementary Number Theory and Its Applications (edisi ke-6). Addison-Wesley.</p>
   <h4>Batas Cakupan</h4><p>Hanya menunjukkan kegagalan aditivitas.</p>
   <h4>Keterkaitan</h4><p>Memperkuat pemahaman sifat multiplikatif murni Bab 3.A.</p>
   <h4>Kesalahan umum</h4><p>Memecah (a + p/p) menjadi (a/p) + (p/p) — kebetulan benar hanya karena (p/p) = 0!</p>
