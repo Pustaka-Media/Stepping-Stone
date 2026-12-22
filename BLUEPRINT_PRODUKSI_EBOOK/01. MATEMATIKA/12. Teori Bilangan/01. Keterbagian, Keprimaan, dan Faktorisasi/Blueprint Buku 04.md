@@ -51,7 +51,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>$N = 4(p_1\cdots p_k) - 1 \equiv 3 \pmod 4$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Daftar berhingga prima $4k+3$ selain $3$. 2) Bentuk $N = 4P - 1$. 3) Catat tak semua faktor prima $N$ bisa berbentuk $4k+1$. 4) Simpulkan ada faktor prima $4k+3$ di luar daftar.</p>
+  <p>1) Daftar berhingga prima $4k+3$. 2) Bentuk $N = 4P - 1$. 3) Catat tak semua faktor prima $N$ bisa berbentuk $4k+1$. 4) Simpulkan ada faktor prima $4k+3$ di luar daftar.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Untuk daftar $\{3, 7\}$: $N = 4(21)-1 = 83$ (prima $4k+3$). Untuk $\{3,7,11\}$: $N = 923 = 13 \cdot 71$ (memuat $71 \equiv 3 \pmod 4$). Latihan: Buktikan ada tak hingga prima berbentuk $6k+5$.</p>
   <h4>Batas Cakupan</h4>
@@ -445,7 +445,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Tulis $\psi(x)-\theta(x) = \sum_{k=2}^{\lfloor \log_2 x\rfloor} \theta(x^{1/k})$. 2) Gunakan batas trivial $\theta(y) \le y \ln y$. 3) Kumpulkan suku terbesar pada $k=2$ dan sisa logaritmik.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada $x=100$, $\psi(100)-\theta(100) \approx 10{,}2$, jauh di bawah batas kasar $2\cdot 10\cdot \ln 100 \approx 92{,}1$. Latihan: Evaluasi $\psi(16)-\theta(16)$ secara eksak.</p>
+  <p>Pada $x=100$, $\psi(100)-\theta(100) \approx 10{,}3$, jauh di bawah batas kasar $2\cdot 10\cdot \ln 100 \approx 92{,}1$. Latihan: Evaluasi $\psi(16)-\theta(16)$ secara eksak.</p>
   <h4>Batas Cakupan</h4>
   <p>Membuktikan ekuivalensi $\theta(x) \sim x \iff \psi(x) \sim x$.</p>
   <h4>Keterkaitan</h4>
@@ -571,7 +571,7 @@
   </details>
 
   <details>
-  <summary><h3>D. Konsekuensi urutan büyüme: $\pi(x) = \Theta(x/\ln x)$</h3></summary>
+  <summary><h3>D. Konsekuensi laju pertumbuhan: $\pi(x) = \Theta(x/\ln x)$</h3></summary>
   <p><strong>Catatan:</strong> Menyimpulkan orde sejati jumlah bilangan prima menggunakan notasi asimtotik besar.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
@@ -644,7 +644,7 @@
 
   <details>
   <summary><h3>B. Rantai prima kecil untuk memeriksa $n \lt  4000$</h3></summary>
-  <p><strong>Catatan:</strong> Menutup seluruh kasus kecil secara efisien hanya dengan satu daftar 12 prima!</p>
+  <p><strong>Catatan:</strong> Menutup seluruh kasus kecil secara efisien hanya dengan satu daftar 14 prima!</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Membuktikan Bertrand benar untuk $2 \le n \le 4000$ tanpa memeriksa 4000 bilangan satu per satu.</p>
@@ -749,7 +749,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Tulis $v_p(n!) = n/p + O(1) + \sum_{k\ge 2} \lfloor n/p^k\rfloor$. 2) Kalikan $\ln p$ dan jumlahkan atas $p \le n$. 3) Bagi seluruh persamaan dengan $n$ untuk mengisolasi $\sum (\ln p)/p$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk $x=100$: jumlah $(\ln p)/p \approx 3{,}78$, sementara $\ln 100 \approx 4{,}61$ (selisih konstan mendekati $-1{,}33$). Latihan: Hitung eksak $\sum_{p \le 10} (\ln p)/p$ dan bandingkan dengan $\ln 10$.</p>
+  <p>Untuk $x=100$: jumlah $(\ln p)/p \approx 3{,}37$, sementara $\ln 100 \approx 4{,}61$ (selisih konstan mendekati $-1{,}33$). Latihan: Hitung eksak $\sum_{p \le 10} (\ln p)/p$ dan bandingkan dengan $\ln 10$.</p>
   <h4>Batas Cakupan</h4>
   <p>Lebih mudah dibuktikan daripada $\sum 1/p$ karena faktor $\ln p$ langsung muncul dari $\ln(n!)$.</p>
   <h4>Keterkaitan</h4>
@@ -849,7 +849,7 @@
 </details>
 
 <details>
-<summary><h2>Bab 8: Celah Prima (*Prime Gaps*)</h2></summary>
+<summary><h2>Bab 8: Celah Prima</h2></summary>
 <p><strong>Catatan:</strong> Mengukur jarak $g_n = p_{n+1} - p_n$ dari celah raksasa tanpa batas hingga batas atas teoretis.</p>
 
   <details>
@@ -1185,7 +1185,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Bentuk $N = 4(p_1\cdots p_k)^2 + 1$. 2) Ambil sembarang pembagi prima ganjil $p \mid N$. 3) Gunakan Teorema Fermat kecil: jika $p \equiv 3 \pmod 4$, $(-1)^{(p-1)/2} = -1$ kontradiksi. 4) Pastikan $p$ tidak ada di daftar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk daftar $\{5\}$: $N = 4(25)+1 = 101$ (prima $4k+1$). Untuk $\{5, 13\}$: $N = 4(65)^2+1 = 16.901$ ($16901$ prima? atau punya faktor $4k+1$). Latihan: Buktikan ketakterhinggaan prima $6k+1$ memakai $N = 3(p_1\cdots p_k)^2 + 1$ atau polinomial siklotomik $n^2+n+1$.</p>
+  <p>Untuk daftar $\{5\}$: $N = 4(25)+1 = 101$ (prima $4k+1$). Untuk $\{5, 13\}$: $N = 4(65)^2+1 = 16.901$ (tidak habis dibagi prima mana pun $\le \lfloor\sqrt{16.901}\rfloor = 130$, sehingga $16.901$ sendiri adalah prima berbentuk $4k+1 = 4 \cdot 4225 + 1$). Latihan: Buktikan ketakterhinggaan prima $6k+1$ memakai $N = 3(p_1\cdots p_k)^2 + 1$ atau polinomial siklotomik $n^2+n+1$.</p>
   <h4>Batas Cakupan</h4>
   <p>Teknik umum untuk $mk+1$ memakai polinomial siklotomik $\Phi_m(n)$.</p>
   <h4>Keterkaitan</h4>
@@ -1257,7 +1257,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Tulis $\sum_{n\le x} \omega(n) = \sum_{p\le x} \lfloor x/p \rfloor$. 2) Pisahkan $\lfloor x/p \rfloor = x/p + O(1)$. 3) Bagi dengan $x$ dan pakai Teorema Mertens Kedua.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Hingga $x = 10^{100}$ ($\ln\ln x pprox 5{,}44$), rata-rata bilangan bulat hanya memiliki sekitar $5$ atau $6$ faktor prima berbeda! Latihan: Tunjukkan selisih rata-rata $\Omega(n) - \omega(n)$ berkonvergen ke konstanta $\sum_p \frac{1}{p(p-1)} \approx 0{,}773$.</p>
+  <p>Hingga $x = 10^{100}$ ($\ln\ln x \approx 5{,}44$), rata-rata bilangan bulat hanya memiliki sekitar $5$ atau $6$ faktor prima berbeda! Latihan: Tunjukkan selisih rata-rata $\Omega(n) - \omega(n)$ berkonvergen ke konstanta $\sum_p \frac{1}{p(p-1)} \approx 0{,}773$.</p>
   <h4>Batas Cakupan</h4>
   <p>Penjelasan mengejutkan mengapa bilangan raksasa pun umumnya hanya punya sedikit faktor prima.</p>
   <h4>Keterkaitan</h4>
@@ -1647,7 +1647,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>$r_n = \frac{p_{n+1} - p_n}{\ln^2 p_n}$.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>$1) Simpan `prev_p = 2` dan `max_gap = 0`. 2) Iterasi prima berikutnya `p`. 3) Cek `gap = p - prev_p`; perbarui jika melampaui `max_gap`. 4) Verifikasi `p \lt  2 * prev_p` selalu bernilai `True`.$</p>
+  <p>1) Simpan <code>prev_p = 2</code> dan <code>max_gap = 0</code>. 2) Iterasi prima berikutnya <code>p</code>. 3) Cek <code>gap = p - prev_p</code>; perbarui jika melampaui <code>max_gap</code>. 4) Verifikasi <code>p &lt; 2 * prev_p</code> selalu bernilai <code>True</code>.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Di bawah $10^6$, celah rekor terbesar adalah $114$ (antara $492.113$ dan $492.227$). Latihan: Hitung rasio $114 / \ln^2(492113)$ untuk mengecek konjektur Cramér.</p>
   <h4>Batas Cakupan</h4>
@@ -1851,7 +1851,7 @@
   <p><strong>Catatan:</strong> Terobosan dua jalur: batas real elementer vs fungsi zeta kompleks.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Membedakan kontribusi Chebyshev ($	heta, \psi$, Bertrand) dan revolusi analitik Riemann.</p>
+  <p>Membedakan kontribusi Chebyshev ($\theta, \psi$, Bertrand) dan revolusi analitik Riemann.</p>
   <h4>Poin bahasan</h4>
   <p>Chebyshev datang paling dekat ke PNT tanpa analisis kompleks; Riemann menghubungkan sebaran prima dengan nol $\zeta(s)$. Rujukan: [S2] Ch. 4.1. </p>
   <h4>Definisi &amp; notasi</h4>
@@ -1920,14 +1920,14 @@
 
   <details>
   <summary><h3>A. Mengira $p_1\cdots p_k + 1$ selalu prima</h3></summary>
-  <p><strong>Catatan:</strong> Audit terhadap contoh tandingan $59 \cdot 509 = 30.031$.</p>
+  <p><strong>Catatan:</strong> Audit terhadap contoh tandingan $2\cdot 3\cdot 5\cdot 7\cdot 11\cdot 13\cdot 17 + 1 = 510.511 = 19 \cdot 97 \cdot 277$.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Mendeteksi kesalahan klaim paling populer tentang bukti Euclid.</p>
   <h4>Poin bahasan</h4>
-  <p>Bilangan Euclid $2\cdot 3\cdot 5\cdot 7\cdot 11\cdot 13 + 1 = 30.031$ bersifat komposit. Rujukan: [S3] Ch. 3.2. </p>
+  <p>Bilangan Euclid $2\cdot 3\cdot 5\cdot 7\cdot 11\cdot 13\cdot 17 + 1 = 510.511$ bersifat komposit. Rujukan: [S3] Ch. 3.2. </p>
   <h4>Definisi &amp; notasi</h4>
-  <p>$30.031 = 59 \times 509$.</p>
+  <p>$510.511 = 19 \times 97 \times 277$.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Cek apakah klaim hanya butuh eksistensi pembagi prima baru. 2) Jangan pernah menulis 'maka $N$ adalah bilangan prima baru'. 3) Ganti menjadi 'maka $N$ memiliki faktor prima baru'.</p>
   <h4>Contoh &amp; latihan</h4>
