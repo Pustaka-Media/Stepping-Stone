@@ -133,7 +133,7 @@
   <h4>Poin bahasan</h4><p>Trikotomi sudut $A \lt 90^\circ$, $A=90^\circ$, $A \gt 90^\circ$; kesetaraan bentuk rasio langsung dan bentuk terbalik.</p>
   <h4>Definisi &amp; notasi</h4><p>Teorema Hukum Sinus: $\frac{a}{\sin A}=\frac{b}{\sin B}=\frac{c}{\sin C} \iff \frac{\sin A}{a}=\frac{\sin B}{b}=\frac{\sin C}{c}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Susun bukti terpadu tiga kasus, pastikan penyebut $\sin A,\sin B,\sin C \gt 0$ dan $a,b,c \gt 0$ tercantum sebagai hipotesis wajib [S4].</p>
-  <h4>Contoh &amp; latihan</h4><p>Verifikasi ketiga bentuk setara pada segitiga $(A,B,C)=(110^\circ,30^\circ,40^\circ)$ dengan $b=8$. Latihan: buktikan kesetaraan bentuk $\frac{a}{b}=\frac{\sin A}{\sin B}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada segitiga $(A,B,C)=(110^\circ,30^\circ,40^\circ)$ dengan $b=8$: diperoleh $2R=8/\sin 30^\circ=16$, $a=16\sin 110^\circ\approx 15{,}035$, $c=16\sin 40^\circ\approx 10{,}285$, sehingga $\frac{a}{\sin A}=\frac{b}{\sin B}=\frac{c}{\sin C}=16$ dan bentuk terbalik $\frac{\sin A}{a}=\frac{\sin B}{b}=\frac{\sin C}{c}=0{,}0625$. Latihan: buktikan kesetaraan bentuk $\frac{a}{b}=\frac{\sin A}{\sin B}$.</p>
   <h4>Batas Cakupan</h4><p>Tanpa membahas pembuktian melalui determinan atau produk silang vektor (ranah Buku 18).</p>
   <h4>Keterkaitan</h4><p>Menjadi rujukan teorema tunggal untuk semua bab berikutnya.</p>
   <h4>Kesalahan umum</h4><p>Menghilangkan syarat $0^\circ \lt A,B,C \lt 180^\circ$ sehingga pembagian oleh $\sin 0^\circ$ atau $\sin 180^\circ$ tidak terdeteksi.</p>
@@ -241,7 +241,7 @@
 <p><strong>Catatan:</strong> Bab ini menguraikan prosedur standar menyelesaikan segitiga ketika dua sudut dan satu sisi di luar apitan kedua sudut tersebut diketahui.</p>
   <details>
   <summary><h3>A. Pengenalan struktur data AAS dan keunikan solusi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini adalah pengenalan struktur data aas dan keunikan solusi dalam rangkaian penyelesaian segitiga aas (sudut–sudut–sisi).</p>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah pengenalan struktur data AAS dan keunikan solusi dalam rangkaian penyelesaian segitiga AAS (sudut–sudut–sisi).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membedakan konfigurasi AAS dari ASA dan membuktikan mengapa AAS selalu menghasilkan tepat satu segitiga (bila jumlah dua sudut $\lt 180^\circ$).</p>
   <h4>Poin bahasan</h4><p>Urutan elemen berputar pada keliling segitiga; penentuan otomatis sudut ketiga $C=180^\circ-(A+B)$.</p>
@@ -254,7 +254,7 @@
   </details>
   <details>
   <summary><h3>B. Algoritma perhitungan sisi kedua dan ketiga</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini adalah algoritma perhitungan sisi kedua dan ketiga dalam rangkaian penyelesaian segitiga aas (sudut–sudut–sisi).</p>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah algoritma perhitungan sisi kedua dan ketiga dalam rangkaian penyelesaian segitiga AAS (sudut–sudut–sisi).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerapkan bentuk sisi hukum sinus secara berurutan tanpa bergantung pada hasil pembulatan sisi antara.</p>
   <h4>Poin bahasan</h4><p>Menghitung $b$ dan $c$ masing-masing dari pasangan asli $(a,A)$ agar tidak terjadi akumulasi galat.</p>
@@ -267,7 +267,7 @@
   </details>
   <details>
   <summary><h3>C. AAS dengan sudut tumpul diketahui</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini adalah aas dengan sudut tumpul diketahui dalam rangkaian penyelesaian segitiga aas (sudut–sudut–sisi).</p>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah AAS dengan sudut tumpul diketahui dalam rangkaian penyelesaian segitiga AAS (sudut–sudut–sisi).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyelesaikan segitiga AAS yang salah satu sudutnya melebihi $90^\circ$ serta memeriksa urutan sisi lawan.</p>
   <h4>Poin bahasan</h4><p>Perhitungan $\sin$ sudut tumpul pada kalkulator; verifikasi sisi di hadapan sudut tumpul wajib terpanjang.</p>
@@ -280,7 +280,7 @@
   </details>
   <details>
   <summary><h3>D. Bentuk eksak menggunakan sudut istimewa</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini adalah bentuk eksak menggunakan sudut istimewa dalam rangkaian penyelesaian segitiga aas (sudut–sudut–sisi).</p>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah bentuk eksak menggunakan sudut istimewa dalam rangkaian penyelesaian segitiga AAS (sudut–sudut–sisi).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyelesaikan segitiga AAS tanpa kalkulator dengan memanipulasi bentuk akar dan rasionalisasi penyebut.</p>
   <h4>Poin bahasan</h4><p>Identitas penjumlahan sudut untuk $75^\circ$, $105^\circ$, dan $15^\circ$; rasionalisasi pecahan akar.</p>
@@ -293,7 +293,7 @@
   </details>
   <details>
   <summary><h3>E. Verifikasi akhir melalui proyeksi dan urutan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini adalah verifikasi akhir melalui proyeksi dan urutan dalam rangkaian penyelesaian segitiga aas (sudut–sudut–sisi).</p>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah verifikasi akhir melalui proyeksi dan urutan dalam rangkaian penyelesaian segitiga AAS (sudut–sudut–sisi).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memeriksa kebenaran numerik hasil AAS menggunakan persamaan proyeksi sisi $a\cos B + b\cos A = c$.</p>
   <h4>Poin bahasan</h4><p>Uji konsistensi independen di luar hukum sinus; cek batas ketaksamaan segitiga dan toleransi pembulatan.</p>
@@ -311,7 +311,7 @@
 <p><strong>Catatan:</strong> Bab ini membahas konfigurasi dua sudut dengan satu sisi terjepit di antara keduanya, mulai dari pencarian sudut apit lawan hingga aplikasi pengukuran jarak dua titik pengamat.</p>
   <details>
   <summary><h3>A. Karakteristik konfigurasi ASA dan strategi awal</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini adalah karakteristik konfigurasi asa dan strategi awal dalam rangkaian penyelesaian segitiga asa (sudut–sisi–sudut).</p>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah karakteristik konfigurasi ASA dan strategi awal dalam rangkaian penyelesaian segitiga ASA (sudut–sisi–sudut).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali pola sisi apit pada ASA dan membuktikan kebutuhan menghitung sudut ketiga sebelum memakai hukum sinus.</p>
   <h4>Poin bahasan</h4><p>Tidak adanya pasangan $(sisi, sudut lawan)$ secara langsung pada data awal; keunikan solusi saat $A+B \lt 180^\circ$.</p>
@@ -324,7 +324,7 @@
   </details>
   <details>
   <summary><h3>B. Substitusi bentuk $\sin(A+B)$ untuk sisi apit</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini adalah substitusi bentuk $\sin(a+b)$ untuk sisi apit dalam rangkaian penyelesaian segitiga asa (sudut–sisi–sudut).</p>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah substitusi bentuk $\sin(a+b)$ untuk sisi apit dalam rangkaian penyelesaian segitiga ASA (sudut–sisi–sudut).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memakai identitas $\sin(180^\circ-(A+B))=\sin(A+B)$ untuk merumuskan sisi-sisi ASA secara ringkas.</p>
   <h4>Poin bahasan</h4><p>Penulisan rumus tertutup $a=\frac{c\sin A}{\sin(A+B)}$ dan $b=\frac{c\sin B}{\sin(A+B)}$; manfaatnya pada pemrograman kalkulator.</p>
@@ -337,7 +337,7 @@
   </details>
   <details>
   <summary><h3>C. Aplikasi penentuan jarak titik tak terjangkau</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini adalah aplikasi penentuan jarak titik tak terjangkau dalam rangkaian penyelesaian segitiga asa (sudut–sisi–sudut).</p>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah aplikasi penentuan jarak titik tak terjangkau dalam rangkaian penyelesaian segitiga ASA (sudut–sisi–sudut).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memodelkan garis basis survei di tepi sungai atau jurang sebagai sisi apit ASA untuk menghitung jarak ke titik seberang.</p>
   <h4>Poin bahasan</h4><p>Mengubah deskripsi arah pandang menjadi sudut interior segitiga; mengidentifikasi galat akibat sudut sangat kecil.</p>
@@ -350,7 +350,7 @@
   </details>
   <details>
   <summary><h3>D. Sensitivitas sudut puncak kecil terhadap galat ukur</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini adalah sensitivitas sudut puncak kecil terhadap galat ukur dalam rangkaian penyelesaian segitiga asa (sudut–sisi–sudut).</p>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah sensitivitas sudut puncak kecil terhadap galat ukur dalam rangkaian penyelesaian segitiga ASA (sudut–sisi–sudut).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menganalisis mengapa garis basis terlalu pendek menghasilkan sudut puncak $C$ sangat kecil yang memperbesar galat jarak.</p>
   <h4>Poin bahasan</h4><p>Konsep geometri baseline sempit; perubahan $\Delta C=\pm 1^\circ$ terhadap fluktuasi jarak hasil.</p>
@@ -363,7 +363,7 @@
   </details>
   <details>
   <summary><h3>E. Latihan komparatif AAS vs ASA dalam satu lembar</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini adalah latihan komparatif aas vs asa dalam satu lembar dalam rangkaian penyelesaian segitiga asa (sudut–sisi–sudut).</p>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah latihan komparatif AAS vs ASA dalam satu lembar dalam rangkaian penyelesaian segitiga ASA (sudut–sisi–sudut).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memastikan pembaca mampu berpindah mulus antara kedua konfigurasi unik tanpa salah memasangkan sisi awal.</p>
   <h4>Poin bahasan</h4><p>Peta pasangan sudut–sisi pada 4 bentuk diagram berbeda; verifikasi silang memakai proyeksi sisi.</p>
@@ -381,7 +381,7 @@
 <p><strong>Catatan:</strong> Bab ini memperkenalkan konfigurasi dua sisi dan satu sudut non-apit (SSA), menjelaskan secara geometris mengapa lengkungan busur dapat memotong garis dasar di nol, satu, atau dua titik.</p>
   <details>
   <summary><h3>A. Konstruksi busur lingkaran pada konfigurasi SSA</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini adalah konstruksi busur lingkaran pada konfigurasi ssa dalam rangkaian pengenalan kasus ambigu ssa.</p>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah konstruksi busur lingkaran pada konfigurasi SSA dalam rangkaian pengenalan kasus ambigu ssa.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami asal-usul keambiguan SSA secara visual dengan mengayunkan sisi $a$ dari puncak $C$ ke arah sinar dasar $AB$.</p>
   <h4>Poin bahasan</h4><p>Konstruksi kompas: sudut $A$ dan sisi $b$ tetap, tinggi $h=b\sin A$, lalu busur berjari-jari $a$ diayunkan.</p>
@@ -407,7 +407,7 @@
   </details>
   <details>
   <summary><h3>C. SSA ketika sudut diketahui siku-siku atau tumpul</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini adalah ssa ketika sudut diketahui siku-siku atau tumpul dalam rangkaian pengenalan kasus ambigu ssa.</p>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah SSA ketika sudut diketahui siku-siku atau tumpul dalam rangkaian pengenalan kasus ambigu ssa.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membuktikan bahwa kasus ambigu tidak mungkin muncul saat $A \ge 90^\circ$.</p>
   <h4>Poin bahasan</h4><p>Jika $A$ tumpul atau siku-siku, sudut $B$ dan $C$ wajib lancip; akibatnya $a$ harus menjadi sisi terpanjang ($a \gt b$).</p>
@@ -420,7 +420,7 @@
   </details>
   <details>
   <summary><h3>D. Dual sudut $B_1$ dan $B_2$ melalui $\arcsin$</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini adalah dual sudut $b_1$ dan $b_2$ melalui $\arcsin$ dalam rangkaian pengenalan kasus ambigu ssa.</p>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah dual sudut $B_1$ dan $B_2$ melalui $\arcsin$ dalam rangkaian pengenalan kasus ambigu ssa.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menjelaskan secara aljabar bagaimana satu nilai $\sin B = \frac{b\sin A}{a}$ melahirkan dua sudut kandidat.</p>
   <h4>Poin bahasan</h4><p>Sifat simetri $\sin B_2 = \sin(180^\circ-B_1)$; hubungan segitiga sama kaki $CB_1B_2$ pada diagram.</p>
@@ -433,7 +433,7 @@
   </details>
   <details>
   <summary><h3>E. Mengapa SSA berbeda dari kekongruenan SAS</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini adalah mengapa ssa berbeda dari kekongruenan sas dalam rangkaian pengenalan kasus ambigu ssa.</p>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah mengapa SSA berbeda dari kekongruenan SAS dalam rangkaian pengenalan kasus ambigu ssa.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyandingkan diagram SSA dan SAS untuk mencegah kekeliruan klasifikasi saat membaca soal.</p>
   <h4>Poin bahasan</h4><p>Posisi sudut apit (di antara dua sisi) vs sudut non-apit; alasan buku ini tidak membahas SAS langsung.</p>
@@ -451,7 +451,7 @@
 <p><strong>Catatan:</strong> Bab ini memformalkan pohon keputusan aljabar untuk menentukan secara pasti apakah konfigurasi SSA menghasilkan 0, 1, atau 2 segitiga valid.</p>
   <details>
   <summary><h3>A. Matriks uji enam kondisi SSA</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini adalah matriks uji enam kondisi ssa dalam rangkaian menguji banyak solusi pada kasus ambigu.</p>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah matriks uji enam kondisi SSA dalam rangkaian menguji banyak solusi pada kasus ambigu.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghafalkan dan menurunkan logika keenam cabang klasifikasi SSA untuk $A$ lancip, siku-siku, maupun tumpul.</p>
   <h4>Poin bahasan</h4><p>Empat kasus untuk $A \lt 90^\circ$ ($a \lt h$, $a=h$, $h \lt a \lt b$, $a \ge b$) dan dua kasus untuk $A \ge 90^\circ$ ($a \le b$, $a \gt b$).</p>
@@ -490,7 +490,7 @@
   </details>
   <details>
   <summary><h3>D. Bukti aljabar relasi $c_1 + c_2 = 2b\cos A$</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini adalah bukti aljabar relasi $c_1 + c_2 = 2b\cos a$ dalam rangkaian menguji banyak solusi pada kasus ambigu.</p>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah bukti aljabar relasi $c_1 + c_2 = 2b\cos A$ dalam rangkaian menguji banyak solusi pada kasus ambigu.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membuktikan jumlah kedua sisi ketiga pada kasus dua solusi sama dengan dua kali proyeksi sisi $b$ ke alas.</p>
   <h4>Poin bahasan</h4><p>Persamaan kuadrat dalam $c$ dari hukum kosinus dibahas secara terbatas hanya untuk menunjukkan jumlah dan hasil kali akar.</p>
@@ -521,7 +521,7 @@
 <p><strong>Catatan:</strong> Bab ini mengembangkan konstanta nisbah $k$ menjadi diameter lingkaran luar $2R$, sekaligus membedakan fokusnya dari rumus luas segitiga yang dikaji terpisah pada Buku 17.</p>
   <details>
   <summary><h3>A. Pembuktian hukum sinus diperluas $a/\sin A = 2R$</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini adalah pembuktian hukum sinus diperluas $a/\sin a = 2r$ dalam rangkaian jari-jari lingkaran luar dan hukum sinus diperluas.</p>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah pembuktian hukum sinus diperluas $a/\sin a = 2R$ dalam rangkaian jari-jari lingkaran luar dan hukum sinus diperluas.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membuktikan bahwa konstanta bersama pada hukum sinus persis sama dengan diameter lingkaran luar $\triangle ABC$.</p>
   <h4>Poin bahasan</h4><p>Konstruksi diameter $BD$ melalui pusat lingkaran luar $O$; sudut keliling sama busur $\angle BDC=\angle BAC$; segitiga siku-siku $BCD$.</p>
@@ -636,7 +636,7 @@
   <h4>Poin bahasan</h4><p>Menghitung sudut sisa secara eksak terlebih dahulu; memakai konstanta awal untuk tiap sisi; menghindari $\arcsin$ pada sudut terbesar bila ragu tumpul.</p>
   <h4>Definisi &amp; notasi</h4><p>Prinsip akar data: setiap variabel dicari langsung dari masukan asli soal.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gambar tabel dua kolom: [Data asli] dan [Hasil turunan + rumus dari data asli] [S2].</p>
-  <h4>Contoh &amp; latihan</h4><p>Bila $a,b,A$ diberikan dan kedua sudut $B,C$ dicari, gunakan $C=180^\circ-A-B$ hanya setelah $B$ dicek; verifikasi ulang memakai $c=a\cos B+b\cos A$. Latihan: susun jadwal hitung aman untuk konfigurasi $A=28^\circ, B=119^\circ, c=44$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Diberi $A=28^\circ, B=119^\circ, c=44$: cari $C=180^\circ-28^\circ-119^\circ=33^\circ$, lalu hitung langsung dari data asli $a=44\sin 28^\circ/\sin 33^\circ\approx 37{,}93$ dan $b=44\sin 119^\circ/\sin 33^\circ\approx 70{,}66$. Verifikasi proyeksi: $37{,}93\cos 119^\circ+70{,}66\cos 28^\circ\approx -18{,}39+62{,}39=44{,}00$ (cocok!). Latihan: susun jadwal hitung aman untuk konfigurasi $A=28^\circ, B=119^\circ, c=44$.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada kalkulator ilmiah standar, bukan analisis galat IEEE-754.</p>
   <h4>Keterkaitan</h4><p>Menjadi pedoman kerja di Bab 17.</p>
   <h4>Kesalahan umum</h4><p>Menghitung sisi $c$ memakai nilai $b$ hasil pembulatan satu desimal.</p>
@@ -674,13 +674,13 @@
   </details>
   <details>
   <summary><h3>B. Mengabaikan solusi sudut tumpul pada SSA</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini adalah mengabaikan solusi sudut tumpul pada ssa dalam rangkaian kesalahan umum dalam penerapan hukum sinus.</p>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah mengabaikan solusi sudut tumpul pada SSA dalam rangkaian kesalahan umum dalam penerapan hukum sinus.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memperlihatkan dampak kehilangan separuh jawaban sah ketika pembaca hanya mengutip keluaran $\arcsin$.</p>
   <h4>Poin bahasan</h4><p>Analisis contoh nyata di mana segitiga tumpul adalah jawaban yang benar; pengecekan otomatis $A+B_2 \lt 180^\circ$.</p>
   <h4>Definisi &amp; notasi</h4><p>Keluaran kalkulator selalu $B_1 \in (0^\circ, 90^\circ]$ untuk masukan positif.</p>
   <h4>Rumus &amp; prosedur</h4><p>Setiap kali mencari sudut dengan $\arcsin$ pada kasus SSA, wajib tulis cabang $B_2=180^\circ-B_1$ lalu uji jumlah sudutnya [S3].</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada $A=25^\circ, b=18, a=11$: mengabaikan $B_2=136{,}22^\circ$ menghilangkan solusi segitiga ramping berjarak $c_2\approx 7{,}70$ dari total dua solusi ($c_1\approx 24{,}93$). Latihan: perbaiki jawaban cacat dari soal $A=34^\circ, b=15, a=10$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada $A=25^\circ, b=18, a=11$: mengabaikan $B_2\approx 136{,}25^\circ$ menghilangkan solusi segitiga ramping berjarak $c_2\approx 8{,}37$ dari total dua solusi ($c_1\approx 24{,}26$, dengan $B_1\approx 43{,}75^\circ$). Latihan: perbaiki jawaban cacat dari soal $A=34^\circ, b=15, a=10$.</p>
   <h4>Batas Cakupan</h4><p>Tidak berlaku bila sudut diketahui sudah siku-siku atau tumpul.</p>
   <h4>Keterkaitan</h4><p>Mengkonsolidasikan kewaspadaan dari Bab 6–7.</p>
   <h4>Kesalahan umum</h4><p>Menulis hanya 'tidak ada solusi lain' tanpa menguji ketaksamaan $A+B_2 \lt 180^\circ$.</p>
@@ -719,7 +719,7 @@
   <h4>Poin bahasan</h4><p>Pola salah: $\sin(A+B)=\sin A+\sin B$; $a/\sin A = b/\sin B \implies a=\sin A/(b\sin B)$; mencampurkan hukum sinus dengan rasio derajat.</p>
   <h4>Definisi &amp; notasi</h4><p>Isolasi benar: $a = \frac{b\sin A}{\sin B}$, $\sin B = \frac{b\sin A}{a}$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa konsistensi satuan ruas kiri dan kanan (panjang = panjang; tak berdimensi = tak berdimensi) [S5].</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada $\frac{a}{\sin 40^\circ}=\frac{12}{\sin 65^\circ}$, kalikan silang menjadi $a=12\sin 40^\circ/\sin 65^\circ\approx 8{,}510$ (perhatikan $40^\circ \lt 65^\circ \\implies a \lt 12$). Latihan: perbaiki 3 langkah isolasi aljabar yang melanggar dimensi satuan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada $\frac{a}{\sin 40^\circ}=\frac{12}{\sin 65^\circ}$, kalikan silang menjadi $a=12\sin 40^\circ/\sin 65^\circ\approx 8{,}510$ (perhatikan $40^\circ \lt 65^\circ \implies a \lt 12$). Latihan: perbaiki 3 langkah isolasi aljabar yang melanggar dimensi satuan.</p>
   <h4>Batas Cakupan</h4><p>Hanya audit aljabar proporsi dasar.</p>
   <h4>Keterkaitan</h4><p>Menyiapkan ketelitian penuh memasuki rangkaian latihan Bab 11–14.</p>
   <h4>Kesalahan umum</h4><p>Menerima hasil $a=16{,}92$ untuk sudut $40^\circ$ padahal sisi lawan $65^\circ$ hanya $12$.</p>
@@ -731,7 +731,7 @@
 <p><strong>Catatan:</strong> Bab ini menyediakan latihan berjenjang khusus konfigurasi ASA mulai dari data lancip eksak, sudut tumpul, data desimal survei, hingga soal parameter aljabar.</p>
   <details>
   <summary><h3>A. Latihan ASA sudut lancip dan rasio bulat</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini adalah latihan asa sudut lancip dan rasio bulat dalam rangkaian latihan terstruktur susunan sudut–sisi–sudut.</p>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah latihan ASA sudut lancip dan rasio bulat dalam rangkaian latihan terstruktur susunan sudut–sisi–sudut.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menguatkan kelancaran langkah hitung sudut sisa dan kedua sisi pada segitiga lancip berangka rapi.</p>
   <h4>Poin bahasan</h4><p>Pola tiga langkah baku; pembulatan dua tempat desimal konsisten; verifikasi silang $a\cos B+b\cos A=c$.</p>
@@ -744,7 +744,7 @@
   </details>
   <details>
   <summary><h3>B. Latihan ASA dengan satu sudut tumpul</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini adalah latihan asa dengan satu sudut tumpul dalam rangkaian latihan terstruktur susunan sudut–sisi–sudut.</p>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah latihan ASA dengan satu sudut tumpul dalam rangkaian latihan terstruktur susunan sudut–sisi–sudut.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Melatih akurasi ketika sudut apit atau sudut lawan melebihi $90^\circ$ dan memastikan sisi lawan sudut tumpul paling panjang.</p>
   <h4>Poin bahasan</h4><p>Perhitungan $\sin$ kuadran II tanpa tanda negatif; pengecekan otomatis urutan panjang sisi.</p>
@@ -757,7 +757,7 @@
   </details>
   <details>
   <summary><h3>C. Latihan ASA menggunakan bentuk eksak akar</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini adalah latihan asa menggunakan bentuk eksak akar dalam rangkaian latihan terstruktur susunan sudut–sisi–sudut.</p>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah latihan ASA menggunakan bentuk eksak akar dalam rangkaian latihan terstruktur susunan sudut–sisi–sudut.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Melatih manipulasi aljabar eksak untuk pasangan sudut $15^\circ, 30^\circ, 45^\circ, 60^\circ, 75^\circ, 105^\circ, 120^\circ$.</p>
   <h4>Poin bahasan</h4><p>Identitas radikal sudut istimewa; penyederhanaan pecahan tanpa desimal hingga langkah uji akhir.</p>
@@ -770,7 +770,7 @@
   </details>
   <details>
   <summary><h3>D. Latihan ASA berdata desimal dan satuan majemuk</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini adalah latihan asa berdata desimal dan satuan majemuk dalam rangkaian latihan terstruktur susunan sudut–sisi–sudut.</p>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah latihan ASA berdata desimal dan satuan majemuk dalam rangkaian latihan terstruktur susunan sudut–sisi–sudut.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengelola data sudut dalam format derajat–menit–detik (DMS) serta konversi satuan panjang meter–kilometer.</p>
   <h4>Poin bahasan</h4><p>Konversi $d^\circ m' s'' = d + m/60 + s/3600$; keseragaman satuan panjang sebelum substitusi.</p>
@@ -783,7 +783,7 @@
   </details>
   <details>
   <summary><h3>E. Latihan ASA dengan variabel simbolik dan perbandingan</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini adalah latihan asa dengan variabel simbolik dan perbandingan dalam rangkaian latihan terstruktur susunan sudut–sisi–sudut.</p>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah latihan ASA dengan variabel simbolik dan perbandingan dalam rangkaian latihan terstruktur susunan sudut–sisi–sudut.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyatakan panjang sisi yang dicari sebagai ekspresi trigonometri dalam parameter $d, \alpha, \beta$ tanpa angka.</p>
   <h4>Poin bahasan</h4><p>Pemodelan simbolik; penyederhanaan menggunakan $\sin(180^\circ-\alpha-\beta)=\sin(\alpha+\beta)$; uji dimensi satuan.</p>
@@ -941,7 +941,7 @@
 <p><strong>Catatan:</strong> Bab ini mengkaji pertanyaan eksistensi dan pencacahan segitiga secara analitik, termasuk variasi geometri saat satu parameter sudut atau sisi digeser terus-menerus.</p>
   <details>
   <summary><h3>A. Diagram fase jumlah solusi pada bidang $(a/b, A)$</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini adalah diagram fase jumlah solusi pada bidang $(a/b, a)$ dalam rangkaian menaksir banyak segitiga yang mungkin.</p>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah diagram fase jumlah solusi pada bidang $(a/b, A)$ dalam rangkaian menaksir banyak segitiga yang mungkin.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memetakan daerah $N=0, 1, 2$ dalam satu grafik kurva batas $a/b = \sin A$ dan garis horizontal $a/b = 1$.</p>
   <h4>Poin bahasan</h4><p>Normalisasi tanpa dimensi $r = a/b$; wilayah di bawah kurva $\sin A$ ($N=0$), di antara $\sin A$ dan $1$ untuk $A \lt 90^\circ$ ($N=2$), serta di atas $1$ ($N=1$).</p>
@@ -1069,7 +1069,7 @@
   <h4>Poin bahasan</h4><p>Analisis batas ekstrem: hitung $H_{\min}$ dan $H_{\max}$ pada sudut baca terjauh yang masih konsisten.</p>
   <h4>Definisi &amp; notasi</h4><p>Lebar selang ketidakpastian $\Delta H = (H_{\max}-H_{\min})/2$.</p>
   <h4>Rumus &amp; prosedur</h4><p>Evaluasi ulang pada $(\alpha+\delta, \beta-\delta)$ dan $(\alpha-\delta, \beta+\delta)$ untuk melihat skenario terburuk [S6].</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada Subbab A ($d=30\text{ m}, \alpha=32^\circ, \beta=49^\circ$), selisih baca $\beta-\alpha$ terburuk mengecil ke $16^\circ$ sehingga $H$ bergeser tajam ke $43{,}58\text{ m}$ ($+6{,}2\%$). Latihan: ukur sensitivitas bila jarak geser $d$ diperbesar menjadi $60\text{ m}$.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada Subbab A ($d=30\text{ m}, \alpha=32^\circ, \beta=49^\circ$), pasangan sudut ekstrem $(\alpha=32{,}5^\circ, \beta=48{,}5^\circ)$ memperkecil selisih baca ke $16^\circ$ sehingga $H=30\frac{\sin 32{,}5^\circ\sin 48{,}5^\circ}{\sin 16^\circ}\approx 43{,}80\text{ m}$ ($+6{,}7\%$ dari $41{,}04\text{ m}$). Latihan: ukur sensitivitas bila jarak geser $d$ diperbesar menjadi $60\text{ m}$.</p>
   <h4>Batas Cakupan</h4><p>Pendekatan batas skenario, bukan propagasi varians statistik.</p>
   <h4>Keterkaitan</h4><p>Menguatkan analisis sensitivitas Bab 5/D.</p>
   <h4>Kesalahan umum</h4><p>Mengasumsikan galat sudut $\pm 0{,}5^\circ$ hanya berdampak $\pm 0{,}5\%$ pada jarak.</p>
@@ -1190,7 +1190,7 @@
   </details>
   <details>
   <summary><h3>D. Uji konsistensi diameter lingkaran luar $2R$</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini adalah uji konsistensi diameter lingkaran luar $2r$ dalam rangkaian protokol pemeriksaan dan verifikasi hasil.</p>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah uji konsistensi diameter lingkaran luar $2R$ dalam rangkaian protokol pemeriksaan dan verifikasi hasil.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memastikan ketiga nisbah $a/\sin A$, $b/\sin B$, dan $c/\sin C$ menghasilkan angka yang sama dalam batas $0{,}05\%$.</p>
   <h4>Poin bahasan</h4><p>Komparasi ketiga nilai $2R$ dari hasil akhir; sensitif terhadap kesalahan penyalinan angka digit.</p>
@@ -1260,7 +1260,7 @@
   </details>
   <details>
   <summary><h3>D. Optimasi pemilihan posisi patok penentu $2R$ minimum</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini adalah optimasi pemilihan posisi patok penentu $2r$ minimum dalam rangkaian segitiga sembarang, skala, dan perancangan model.</p>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah optimasi pemilihan posisi patok penentu $2R$ minimum dalam rangkaian segitiga sembarang, skala, dan perancangan model.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengidentifikasi desain segitiga rangka paling ringkas yang memuat dua titik tetap dengan sudut puncak sebesar mungkin.</p>
   <h4>Poin bahasan</h4><p>Karena $2R = c/\sin C$, diameter luar terkecil untuk basis tetap $c$ tercapai saat $\sin C=1$ ($C=90^\circ$).</p>
@@ -1304,7 +1304,7 @@
   </details>
   <details>
   <summary><h3>B. Penentuan panjang batas lahan melalui triangulasi ASA</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab ini adalah penentuan panjang batas lahan melalui triangulasi asa dalam rangkaian kajian kasus komprehensif pengukuran lahan miring.</p>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah penentuan panjang batas lahan melalui triangulasi ASA dalam rangkaian kajian kasus komprehensif pengukuran lahan miring.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung panjang kedua batas miring $AC$ dan $BC$ pada bidang lahan menggunakan hukum sinus.</p>
   <h4>Poin bahasan</h4><p>Perhitungan sudut puncak $\angle ACB$; evaluasi sisi menggunakan konstanta memori penuh.</p>
