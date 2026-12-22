@@ -111,7 +111,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Pahami penamaan sisi (Bab 2). 2. Kuasai keenam rasio (Bab 3–7). 3. Gabungkan dengan Pythagoras untuk menyelesaikan segitiga (Bab 8–11). 4. Terapkan pada masalah nyata (Bab 12–20).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Dari tinggi menara dan sudut elevasi, satu perbandingan tangen langsung menghasilkan tinggi bangunan tanpa alat ukur langsung. Latihan: bedakan fokus utama Buku 02 vs Buku 03 dalam satu kalimat.</p>
+  <p>Pada jarak mendatar 20 m dengan sudut elevasi 30°, satu perbandingan tangen langsung memberi tinggi 20 tan 30° ≈ 11,55 m tanpa memanjat bangunan. Latihan: bedakan fokus utama Buku 02 vs Buku 03 dalam satu kalimat.</p>
   <h4>Batas Cakupan</h4>
   <p>Nilai sudut istimewa penuh menjadi cakupan Buku 03.</p>
   <h4>Keterkaitan</h4>
@@ -1148,7 +1148,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Labeli kedua sisi diketahui (d, s, m). 2. Pilih fungsi invers yang sesuai. 3. Pastikan rasio berada dalam domain valid (≤ 1 untuk sin⁻¹ dan cos⁻¹).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Diketahui depan 9 cm dan samping 14 cm → θ = tan⁻¹(9/14) ≈ 32,73°. Latihan: tentukan sudut α bila samping 11 cm dan miring 16 cm.</p>
+  <p>Diketahui depan 9 cm dan samping 14 cm → θ = tan⁻¹(9/14) ≈ 32,74°. Latihan: tentukan sudut α bila samping 11 cm dan miring 16 cm.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak ada batas atas 1 untuk masukan tan⁻¹.</p>
   <h4>Keterkaitan</h4>
@@ -1211,7 +1211,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Cek kecukupan data (minimal 1 sisi harus diketahui!). 2. Cari sisi/sudut hilang satu per satu. 3. Verifikasi dengan Pythagoras dan jumlah sudut 180°.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Jika hanya diketahui sudut 30° dan 60° tanpa satu pun sisi, ada tak hingga segitiga sebangun! Latihan: selesaikan penuh ΔABC siku-siku di C dengan a = 9 dan c = 15.</p>
+  <p>Diketahui hipotenusa c = 10 dan ∠A = 30°: diperoleh ∠B = 90° − 30° = 60°, a = 10 sin 30° = 5, dan b = 10 cos 30° ≈ 8,66 (cek 5² + 8,66² ≈ 100). Sebaliknya, jika hanya diketahui sudut 30° dan 60° tanpa satu pun sisi, ada tak hingga segitiga sebangun! Latihan: selesaikan penuh ΔABC siku-siku di C dengan a = 9 dan c = 15.</p>
   <h4>Batas Cakupan</h4>
   <p>Dua sudut tanpa sisi tidak cukup menentukan panjang sisi.</p>
   <h4>Keterkaitan</h4>
@@ -1279,7 +1279,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Gambar dua garis horizontal sejajar melalui A dan B. 2. Hubungkan garis pandang AB. 3. Tandai pasangan sudut sama besar.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Bila pilot di ketinggian 3.000 m melihat landasan pada sudut depresi 12°, maka petugas di landasan melihat pesawat pada sudut elevasi tepat 12°. Latihan: hitung jarak lurus miring dari pesawat ke landasan tersebut.</p>
+  <p>Bila pilot di ketinggian 3.000 m melihat landasan pada sudut depresi 12°, maka petugas di landasan melihat pesawat pada sudut elevasi tepat 12°, sehingga jarak mendatarnya 3.000 / tan 12° ≈ 14.113,89 m. Latihan: hitung jarak lurus miring dari pesawat ke landasan tersebut.</p>
   <h4>Batas Cakupan</h4>
   <p>Berlaku pada bidang datar tanpa memperhitungkan kelengkungan bumi.</p>
   <h4>Keterkaitan</h4>
@@ -2026,7 +2026,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Dua pengukuran elevasi terpisah jarak Δd pada garis lurus menuju kaki menara menghilangkan variabel jarak tak diketahui x (Stewart dkk., 2016, Bab 6.2).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1. Tulis x + Δd = h cot α dan x = h cot β. 2. Kurangkan kedua persamaan. 3. Selesaikan untuk h.</p>
+  <p>1. Langsung gunakan model dua persamaan yang sudah diturunkan pada Bab 12E. 2. Substitusi Δd, α, dan β ke rumus h = Δd / (cot α − cot β). 3. Verifikasi nilai x tersisa.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Pengamat berjalan 40 m mendekati menara sehingga elevasi naik dari 24° ke 38°: h = 40 / (cot 24° − cot 38°) = 40 / (2,2460 − 1,2799) ≈ 41,40 m! Latihan: cari pula jarak tersisa x dari posisi kedua ke kaki menara.</p>
   <h4>Batas Cakupan</h4>
@@ -2222,7 +2222,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1. Baca sudut depresi dari puncak ke titik awal. 2. Hitung tinggi memakai jarak peta X_tot. 3. Bandingkan dengan Y_tot awal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Dari puncak (X_tot = 250,43 m), bidikan balik memberi depresi 14,90° → Y_balik = 250,43 tan 14,90° ≈ 66,64 m (selisih 0,62 m terhadap 66,02 m). Latihan: hitung nilai rata-rata terbaik dari kedua pengukuran tersebut.</p>
+  <p>Dari puncak (X_tot = 250,43 m), bidikan balik memberi depresi 14,90° → Y_balik = 250,43 tan 14,90° ≈ 66,63 m (selisih 0,61 m terhadap 66,02 m). Latihan: hitung nilai rata-rata terbaik dari kedua pengukuran tersebut.</p>
   <h4>Batas Cakupan</h4>
   <p>Metode perataan survei geodetik lanjutan berada di luar cakupan.</p>
   <h4>Keterkaitan</h4>
