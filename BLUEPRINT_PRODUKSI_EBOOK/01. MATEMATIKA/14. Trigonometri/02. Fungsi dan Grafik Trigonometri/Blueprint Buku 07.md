@@ -1168,7 +1168,7 @@
   <p>Langkah perhitungan: (1) cari batas bawah pita $y_{\min} = d - |a|$; (2) cari batas atas pita $y_{\max} = d + |a|$; (3) nyatakan kisaran sebagai gabungan dua selang tertutup tak berhingga di luar pita tersebut.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: pada $y = 2\sec x + 3$, pita kosong adalah $(3 - 2, 3 + 2) = (1, 5)$. Semua cabang atas berada di $y \ge 5$ dan cabang bawah di $y \le 1$. Pada kasus ini, seluruh grafik masih tidak memotong sumbu-$x$ karena $y = 0 \le 1$ berada di cabang bawah! Latihan: cari kisaran dan cek apakah $y = 2\sec x - 1$ memotong sumbu-$x$.</p>
+  <p>Contoh: pada $y = 2\sec x + 3$, pita kosong adalah $(3 - 2, 3 + 2) = (1, 5)$. Semua cabang atas berada di $y \ge 5$ dan cabang bawah di $y \le 1$. Pada kasus ini, grafik **memotong sumbu-$x$** karena $y = 0 \le 1$ berada di dalam kisaran cabang bawah (di luar pita kosong, tepatnya saat $\cos x = -2/3$). Latihan: cari kisaran dan cek apakah $y = 2\sec x - 1$ memotong sumbu-$x$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Menjelaskan kondisi perpotongan atau persinggungan kurva dengan sumbu-$x$, yakni ketika $0 \notin (d - |a|, d + |a|)$ atau secara ekivalen memenuhi $|d| \ge |a|$.</p>
