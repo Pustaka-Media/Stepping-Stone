@@ -4,7 +4,7 @@
 
 <p><strong>Batas Cakupan:</strong> konstruksi lintasan dan gelung berpangkal, homotopi lintasan relatif ujung, operasi gabung gelung, aksioma grup pokok, unsur identitas dan invers, grup pokok lingkaran melalui peta eksponensial dan pengangkatan, ruang kontraktibel, teorema hasil kali berhingga, sifat funktorial homomorfisma terinduksi, kebebasan pilihan titik pangkal, tabel grup pokok ruang baku, kesalahan umum, latihan komputasi, soal cerita bilangan lilitan, invariansi tipe homotopi, aplikasi (Teorema Dasar Aljabar dan Brouwer 2D), serta kajian kasus torus. Pembuktian umum Teorema Seifert–van Kampen dan klasifikasi umum ruang berkover dibahas di buku berikutnya.</p>
 
-<p><strong>Rujukan Utama:</strong> Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 1, §1.1). Cambridge University Press; Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §52, §54, §58, §60). Prentice Hall; Math3ma (2015). <em>The Fundamental Group of the Circle, Part 1</em>.</p>
+<p><strong>Rujukan Utama:</strong> Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 1, §1.1). Cambridge University Press; Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §51, §52, §54, §58, §60). Prentice Hall; Math3ma (2015). <em>The Fundamental Group of the Circle, Part 1</em>.</p>
 
 <details>
 <summary><h2>Bab 1: Gagasan gelung dan pangkal</h2></summary>
@@ -21,7 +21,7 @@
   <p>Memahami definisi lintasan kontinu dan gelung berbasis satu titik pangkal.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok lintasan dan gelung pada ruang topologis beserta perannya dalam gagasan gelung dan pangkal.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan lintasan dan gelung pada ruang topologis.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Lintasan di ruang $X$ ialah peta kontinu $\gamma:[0,1]\to X$; ia menjadi gelung berpangkal di $x_0$ bila.</li><li>Periksa kekontinuan $\gamma$ pada seluruh interval tertutup $[0,1]$, lalu verifikasi kesamaan kedua ujung.</li><li>Ilustrasi konkret: $\gamma(s)=(\cos 2\pi s,\sin 2\pi s)$ pada $S^1$ adalah gelung di $(1,0)$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Lintasan di ruang $X$ ialah peta kontinu $\gamma:[0,1]\to X$; ia menjadi gelung berpangkal di $x_0$ bila $\gamma(0)=\gamma(1)=x_0$.</p>
@@ -53,7 +53,7 @@
   <p>Menjelaskan mengapa titik pangkal $x_0$ wajib dikunci saat mendefinisikan gelung.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok peran titik pangkal x0 beserta perannya dalam gagasan gelung dan pangkal.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan peran titik pangkal x0.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Ruang berpangkal $(X,x_0)$ memasangkan ruang topologis $X$ dengan satu titik tetap $x_0\in X$ sebagai tempat.</li><li>Tentukan pasangan $(X,x_0)$, lalu batasi koleksi peta hanya pada $\{\gamma\in.</li><li>Ilustrasi konkret: pada graf angka delapan $S^1\vee S^1$, titik simpul pusat alami sebagai $x_0$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Ruang berpangkal $(X,x_0)$ memasangkan ruang topologis $X$ dengan satu titik tetap $x_0\in X$ sebagai tempat mulai dan berakhir semua gelung.</p>
@@ -68,7 +68,7 @@
   <p>Fungsi titik pangkal; kebebasan pilihan pangkal di Bab 10.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Lintasan dan gelung pada ruang topologis</em>, subbab ini membangun landasan langsung menuju <em>Gelung konstan dan lintasan balik</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §52 &amp; §54). Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Lintasan dan gelung pada ruang topologis</em>, subbab ini membangun landasan langsung menuju <em>Gelung konstan dan lintasan balik</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §51 (Homotopy of Paths)). Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mencampur gelung berpangkal $x_0$ dengan gelung bebas tanpa titik acuan.</p>
@@ -85,7 +85,7 @@
   <p>Mengonstruksi gelung konstan $c_{x_0}$ serta lintasan balik $\overline{\gamma}$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok gelung konstan dan lintasan balik beserta perannya dalam gagasan gelung dan pangkal.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan gelung konstan dan lintasan balik.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Gelung konstan memenuhi $c_{x_0}(s)=x_0$ untuk semua $s\in[0,1]$, sedangkan lintasan balik didefinisikan oleh.</li><li>Balik orientasi parameter lewat substitusi $s\mapsto 1-s$ tanpa mengubah himpunan bayangan geometris lintasan.</li><li>Ilustrasi konkret: kebalikan gelung $\gamma(s)=e^{2\pi i s}$ di $S^1$ ialah $\overline{\gamma}(s)=e^{-2\pi i s}$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Gelung konstan memenuhi $c_{x_0}(s)=x_0$ untuk semua $s\in[0,1]$, sedangkan lintasan balik didefinisikan oleh $\overline{\gamma}(s)=\gamma(1-s)$.</p>
@@ -117,7 +117,7 @@
   <p>Mengaitkan keberadaan lintasan antar titik dengan partisi komponen lintasan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok keterhubungan lintasan dan komponen beserta perannya dalam gagasan gelung dan pangkal.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan keterhubungan lintasan dan komponen.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Ruang $X$ terhubung lintasan bila untuk tiap $x,y\in X$ ada lintasan kontinu $\gamma$ dengan $\gamma(0)=x$.</li><li>Gunakan relasi ekivalensi $x\sim y$ jika ada lintasan dari $x$ ke $y$ untuk mempartisi $X$ menjadi.</li><li>Ilustrasi konkret: $\mathbb{R}^2\setminus\{0\}$ terhubung lintasan karena dua titik dapat dihubungkan melalui busur.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Ruang $X$ terhubung lintasan bila untuk tiap $x,y\in X$ ada lintasan kontinu $\gamma$ dengan $\gamma(0)=x$ dan $\gamma(1)=y$.</p>
@@ -132,7 +132,7 @@
   <p>Peran komponen lintasan untuk $\pi_1(X,x_0)$; kurva pengisi ruang tidak dibahas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Gelung konstan dan lintasan balik</em>, subbab ini membangun landasan langsung menuju <em>Reparameterisasi lintasan</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §52 &amp; §54). Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Gelung konstan dan lintasan balik</em>, subbab ini membangun landasan langsung menuju <em>Reparameterisasi lintasan</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §51 (Homotopy of Paths)). Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira setiap ruang terhubung pasti terhubung lintasan (kontra-contoh: kurva sinus topolog).</p>
@@ -149,7 +149,7 @@
   <p>Membedakan dua gelung yang hanya berbeda kecepatan penelusuran parameter.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok reparameterisasi lintasan beserta perannya dalam gagasan gelung dan pangkal.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan reparameterisasi lintasan.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Reparameterisasi lintasan $\gamma$ adalah komposisi $\gamma\circ\varphi$ dengan peta kontinu.</li><li>Susun homotopi linear parameter $\Phi(s,t)=(1-t)s+t\varphi(s)$ di dalam $[0,1]$ lalu komposisikan dengan.</li><li>Ilustrasi konkret: $\varphi(s)=s^2$ mempercepat penelusuran paruh akhir lingkaran $S^1$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Reparameterisasi lintasan $\gamma$ adalah komposisi $\gamma\circ\varphi$ dengan peta kontinu $\varphi:[0,1]\to[0,1]$ memenuhi $\varphi(0)=0$ dan $\varphi(1)=1$.</p>
@@ -188,7 +188,7 @@
   <p>Memformalkan kesetaraan deformasi dua lintasan dengan kedua titik ujung terkunci.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok definisi homotopi lintasan relatif ujung beserta perannya dalam homotopi gelung.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan definisi homotopi lintasan relatif ujung.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Dua lintasan $\gamma_0,\gamma_1$ dari $x_0$ ke $x_1$ homotopik lintasan ($\gamma_0\simeq_p\gamma_1$) bila ada.</li><li>Verifikasi keempat syarat batas pada tepi persegi satuan $I\times I$ serta kekontinuan bersama $H$ pada.</li><li>Ilustrasi konkret: di ruang konveks $C\subset\mathbb{R}^n$, $H(s,t)=(1-t)\gamma_0(s)+t\gamma_1(s)$ mengunci kedua ujung.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Dua lintasan $\gamma_0,\gamma_1$ dari $x_0$ ke $x_1$ homotopik lintasan ($\gamma_0\simeq_p\gamma_1$) bila ada $H:I\times I\to X$ kontinu dengan $H(s,0)=\gamma_0(s)$, $H(s,1)=\gamma_1(s)$, serta $H(0,t)=x_0$ dan $H(1,t)=x_1$.</p>
@@ -220,7 +220,7 @@
   <p>Membuktikan homotopi lintasan bersifat refleksif, simetris, dan transitif.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok sifat relasi ekivalensi beserta perannya dalam homotopi gelung.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan sifat relasi ekivalensi.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Relasi $\simeq_p$ pada himpunan lintasan berujung sama membentuk relasi ekivalensi lewat $H(s,t)=\gamma(s)$.</li><li>Untuk transitivitas, susun $H(s,t)=F(s,2t)$ pada $t\in[0,1/2]$ dan $G(s,2t-1)$ pada $t\in[1/2,1]$, lalu.</li><li>Ilustrasi konkret: lema penempelan menjamin kekontinuan karena kedua domain tutup beririsan di $I\times\{1/2\}$ tempat.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Relasi $\simeq_p$ pada himpunan lintasan berujung sama membentuk relasi ekivalensi lewat $H(s,t)=\gamma(s)$, pembalikan $H(s,1-t)$, dan penempelan paruh waktu.</p>
@@ -235,7 +235,7 @@
   <p>Pembuktian lengkap lema penempelan dan relasi ekivalensi pada $I\times I$.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Definisi homotopi lintasan relatif ujung</em>, subbab ini membangun landasan langsung menuju <em>Kelas homotopi gelung [gamma]</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §52 &amp; §54). Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Definisi homotopi lintasan relatif ujung</em>, subbab ini membangun landasan langsung menuju <em>Kelas homotopi gelung [gamma]</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §51 (Homotopy of Paths)). Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menyatakan transitivitas tanpa memeriksa kesesuaian nilai pada garis $t=1/2$.</p>
@@ -252,7 +252,7 @@
   <p>Mengelompokkan gelung yang dapat saling dideformasi ke dalam satu kelas ekivalensi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok kelas homotopi gelung [gamma] beserta perannya dalam homotopi gelung.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan kelas homotopi gelung [gamma].</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Kelas homotopi $[\gamma]$ berisi semua gelung berpangkal di $x_0$ yang homotopik lintasan dengan $\gamma$.</li><li>Pilih satu perwakilan sederhana $\gamma$ untuk menghitung sifat kelas $[\gamma]$, dan pastikan operasi tak.</li><li>Ilustrasi konkret: pada $\mathbb{R}^2$, semua gelung di titik asal terhimpun dalam satu kelas tunggal $[c_0]$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Kelas homotopi $[\gamma]$ berisi semua gelung berpangkal di $x_0$ yang homotopik lintasan dengan $\gamma$.</p>
@@ -284,7 +284,7 @@
   <p>Menggunakan struktur konveks atau bintang untuk mematikan semua gelung.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok homotopi garis lurus di ruang bintang beserta perannya dalam homotopi gelung.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan homotopi garis lurus di ruang bintang.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Ruang $X\subset\mathbb{R}^n$ berbentuk bintang terhadap $x_0$ bila segmen $(1-t)x+tx_0$ termuat di $X$ untuk.</li><li>Terapkan $H(s,t)=(1-t)\gamma(s)+tx_0$ untuk mendeformasi setiap gelung berpangkal di $x_0$ ke $c_{x_0}$.</li><li>Ilustrasi konkret: bidang berlubang setengah-garis $\mathbb{R}^2\setminus(-\infty,0]$ berbentuk bintang terhadap.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Ruang $X\subset\mathbb{R}^n$ berbentuk bintang terhadap $x_0$ bila segmen $(1-t)x+tx_0$ termuat di $X$ untuk tiap $x\in X$ dan $t\in[0,1]$.</p>
@@ -299,7 +299,7 @@
   <p>Aplikasi homotopi garis lurus pada himpunan konveks dan bintang di $\mathbb{R}^n$.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Kelas homotopi gelung [gamma]</em>, subbab ini membangun landasan langsung menuju <em>Beda homotopi bebas dan ujung-tetap</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §52 &amp; §54). Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Kelas homotopi gelung [gamma]</em>, subbab ini membangun landasan langsung menuju <em>Beda homotopi bebas dan ujung-tetap</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §51 (Homotopy of Paths)). Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Memakai rumus kombinasi konveks pada ruang abstrak tanpa struktur vektor.</p>
@@ -316,7 +316,7 @@
   <p>Membedakan deformasi gelung yang titik pangkalnya boleh bergerak dengan yang terkunci.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok beda homotopi bebas dan ujung-tetap beserta perannya dalam homotopi gelung.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan beda homotopi bebas dan ujung-tetap.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Pada homotopi bebas, titik $H(0,t)=H(1,t)$ boleh melintasi jalur di $X$, sedangkan homotopi lintasan menuntut.</li><li>Lacak lintasan pangkal $\beta(t)=H(0,t)$: bila $\beta$ tak konstan, kelas homotopi bebas sama tetapi kelas.</li><li>Ilustrasi konkret: pada graf angka delapan $a\vee b$, gelung $aba^{-1}$ bebas-homotopik dengan $b$, namun tidak sama.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada homotopi bebas, titik $H(0,t)=H(1,t)$ boleh melintasi jalur di $X$, sedangkan homotopi lintasan menuntut $H(0,t)=H(1,t)=x_0$ konstan.</p>
@@ -355,7 +355,7 @@
   <p>Mengonstruksi penyambungan dua lintasan berujung serasi dengan laju ganda.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok definisi perkalian lintasan alpha * beta beserta perannya dalam operasi gabung gelung.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan definisi perkalian lintasan alpha * beta.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Untuk $\alpha$ dari $x_0$ ke $x_1$ dan $\beta$ dari $x_1$ ke $x_2$, hasil sambung $(\alpha*\beta)(s)$.</li><li>Pastikan syarat kompatibilitas $\alpha(1)=\beta(0)$, definisikan secara potong-potong, lalu buktikan.</li><li>Ilustrasi konkret: dua busur setengah lingkaran pada $S^1$ disambung menghasilkan satu putaran penuh.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk $\alpha$ dari $x_0$ ke $x_1$ dan $\beta$ dari $x_1$ ke $x_2$, hasil sambung $(\alpha*\beta)(s)$ bernilai $\alpha(2s)$ pada $[0,1/2]$ dan $\beta(2s-1)$ pada $[1/2,1]$.</p>
@@ -387,7 +387,7 @@
   <p>Membuktikan operasi $[\alpha]\cdot[\beta]=[\alpha*\beta]$ bebas dari pemilihan wakil.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok keterdefinisi-baikan pada kelas homotopi beserta perannya dalam operasi gabung gelung.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan keterdefinisi-baikan pada kelas homotopi.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Jika $\alpha_0\simeq_p\alpha_1$ lewat $F$ dan $\beta_0\simeq_p\beta_1$ lewat $G$, maka $(F*G)(s,t)$.</li><li>Definisikan $H(s,t)=F(2s,t)$ untuk $s\le 1/2$ dan $G(2s-1,t)$ untuk $s\ge 1/2$, lalu verifikasi kesamaan di.</li><li>Ilustrasi konkret: di $s=1/2$, $F(1,t)=x_1=G(0,t)$ sehingga dua persegi homotopi menempel mulus.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Jika $\alpha_0\simeq_p\alpha_1$ lewat $F$ dan $\beta_0\simeq_p\beta_1$ lewat $G$, maka $(F*G)(s,t)$ memberikan homotopi lintasan dari $\alpha_0*\beta_0$ ke $\alpha_1*\beta_1$.</p>
@@ -402,7 +402,7 @@
   <p>Bukti keterdefinisi-baikan perkalian di tingkat kelas ekivalensi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Definisi perkalian lintasan alpha * beta</em>, subbab ini membangun landasan langsung menuju <em>Sifat non-komutatif secara umum</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §52 &amp; §54). Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Definisi perkalian lintasan alpha * beta</em>, subbab ini membangun landasan langsung menuju <em>Sifat non-komutatif secara umum</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §51 (Homotopy of Paths)). Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mendefinisikan $[\alpha]\cdot[\beta]$ tanpa memeriksa ketidakbergantungan terhadap wakil.</p>
@@ -419,7 +419,7 @@
   <p>Menunjukkan bahwa urutan penyambungan gelung memengaruhi hasil kelas homotopi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok sifat non-komutatif secara umum beserta perannya dalam operasi gabung gelung.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan sifat non-komutatif secara umum.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Secara umum $\alpha*\beta$ tidak homotopik dengan $\beta*\alpha$, sehingga grup pokok tidak selalu bersifat.</li><li>Bandingkan kata hasil sambung pada ruang berlubang ganda seperti $\mathbb{R}^2\setminus\{p,q\}$ atau $S^1\vee.</li><li>Ilustrasi konkret: mengelilingi lubang kiri lalu kanan berbeda dari kanan lalu kiri pada bidang berlubang dua.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Secara umum $\alpha*\beta$ tidak homotopik dengan $\beta*\alpha$, sehingga grup pokok tidak selalu bersifat abelian.</p>
@@ -451,7 +451,7 @@
   <p>Membangun reparameterisasi persegi untuk membuktikan hukum asosiatif kelas homotopi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok homotopi asosiatif (alpha * beta) * gamma beserta perannya dalam operasi gabung gelung.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan homotopi asosiatif (alpha * beta) * gamma.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Meskipun $(\alpha*\beta)*\gamma\neq\alpha*(\beta*\gamma)$ sebagai fungsi, terdapat reparameterisasi linier.</li><li>Bagi interval $s$ di $t=0$ menjadi $[0,1/4],[1/4,1/2],[1/2,1]$ dan di $t=1$ menjadi.</li><li>Ilustrasi konkret: titik pemisah pertama bergerak sepanjang $s=\frac{1+t}{4}$ dan kedua sepanjang $s=\frac{2+t}{4}$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Meskipun $(\alpha*\beta)*\gamma\neq\alpha*(\beta*\gamma)$ sebagai fungsi, terdapat reparameterisasi linier potong-potong sehingga keduanya homotopik lintasan.</p>
@@ -466,7 +466,7 @@
   <p>Bukti geometris asosiatif lewat trapesium pada $I\times I$.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Sifat non-komutatif secara umum</em>, subbab ini membangun landasan langsung menuju <em>Diagram kotak parameter I x I</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §52 &amp; §54). Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Sifat non-komutatif secara umum</em>, subbab ini membangun landasan langsung menuju <em>Diagram kotak parameter I x I</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §51 (Homotopy of Paths)). Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengira hukum asosiatif sudah berlaku secara eksak sebelum pengambilan kelas homotopi.</p>
@@ -483,7 +483,7 @@
   <p>Menggunakan visualisasi persegi satuan untuk merancang homotopi gabungan gelung secara akurat.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok diagram kotak parameter i x i beserta perannya dalam operasi gabung gelung.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan diagram kotak parameter i x i.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Setiap homotopi lintasan $H:I\times I\to X$ digambarkan sebagai peta dari persegi satuan dengan sumbu datar.</li><li>Gambarkan tepi bawah ($\gamma_0$), tepi atas ($\gamma_1$), serta tepi kiri/kanan konstan $x_0$, lalu partisi.</li><li>Ilustrasi konkret: diagram tiga jalur trapesium memperjelas asosiatif tanpa kesalahan hitung koefisien batas.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Setiap homotopi lintasan $H:I\times I\to X$ digambarkan sebagai peta dari persegi satuan dengan sumbu datar $s$ dan sumbu tegak $t$.</p>
@@ -522,7 +522,7 @@
   <p>Menyusun himpunan kelas gelung berpangkal di $x_0$ beserta operasinya menjadi grup.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok definisi formal grup pokok pi1(x, x0) beserta perannya dalam membentuk grup pokok.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan definisi formal grup pokok pi1(x, x0).</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Grup pokok $\pi_1(X,x_0)$ adalah himpunan semua kelas homotopi lintasan gelung di $X$ berpangkal $x_0$ dengan.</li><li>Verifikasi keempat aksioma grup: ketertutupan operasi, asosiatif, eksistensi unsur identitas $[c_{x_0}]$, dan.</li><li>Ilustrasi konkret: untuk ruang satu titik $\{p\}$, himpunan gelung hanya memuat $c_p$ sehingga $\pi_1(\{p\},p)$ adalah.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Grup pokok $\pi_1(X,x_0)$ adalah himpunan semua kelas homotopi lintasan gelung di $X$ berpangkal $x_0$ dengan operasi biner $[\alpha]\cdot[\beta]=[\alpha*\beta]$.</p>
@@ -554,7 +554,7 @@
   <p>Memperluas gagasan grup pokok untuk mencakup lintasan antar dua titik pangkal berbeda.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok grupoid fundamental pada banyak pangkal beserta perannya dalam membentuk grup pokok.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan grupoid fundamental pada banyak pangkal.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Grupoid fundamental $\Pi_1(X)$ memiliki titik-titik $X$ sebagai objek dan kelas homotopi lintasan dari $x$ ke.</li><li>Operasi komposisi hanya berlaku bila ujung lintasan pertama berimpit dengan pangkal lintasan kedua, dan.</li><li>Ilustrasi konkret: himpunan endomorfisma dari objek $x_0$ di $\Pi_1(X)$ persis sama dengan $\pi_1(X,x_0)$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Grupoid fundamental $\Pi_1(X)$ memiliki titik-titik $X$ sebagai objek dan kelas homotopi lintasan dari $x$ ke $y$ sebagai morfisma.</p>
@@ -569,7 +569,7 @@
   <p>Perspektif kategorial singkat sebagai latar struktur grup pokok.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Definisi formal grup pokok pi1(X, x0)</em>, subbab ini membangun landasan langsung menuju <em>Pengaruh komponen lintasan X</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §52 &amp; §54). Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Definisi formal grup pokok pi1(X, x0)</em>, subbab ini membangun landasan langsung menuju <em>Pengaruh komponen lintasan X</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §52 (The Fundamental Group)). Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menganggap semua pasang morfisma di grupoid dapat selalu dikalikan.</p>
@@ -586,7 +586,7 @@
   <p>Menunjukkan bahwa $\pi_1(X,x_0)$ hanya bergantung pada komponen lintasan yang memuat $x_0$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok pengaruh komponen lintasan x beserta perannya dalam membentuk grup pokok.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan pengaruh komponen lintasan x.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Jika $C$ adalah komponen lintasan $x_0$ di $X$, maka inklusi $i:C\hookrightarrow X$ menginduksi isomorfisma.</li><li>Perhatikan bahwa bayangan kontinu $[0,1]$ dan $I\times I$ terhubung lintasan, sehingga semua gelung dan.</li><li>Ilustrasi konkret: untuk gabungan lepas $X=S^1\sqcup\mathbb{R}^2$, $\pi_1(X,x_0)\cong\mathbb{Z}$ bila $x_0\in S^1$ dan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Jika $C$ adalah komponen lintasan $x_0$ di $X$, maka inklusi $i:C\hookrightarrow X$ menginduksi isomorfisma $\pi_1(C,x_0)\cong\pi_1(X,x_0)$.</p>
@@ -618,7 +618,7 @@
   <p>Mendefinisikan sifat terhubung sederhana dan menguji contoh ruang dasar.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok ruang terhubung sederhana beserta perannya dalam membentuk grup pokok.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan ruang terhubung sederhana.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Ruang $X$ disebut terhubung sederhana (simply connected) bila $X$ terhubung lintasan dan $\pi_1(X,x_0)$.</li><li>Cek dua syarat terpisah: keterhubungan lintasan $X$, lalu buktikan setiap pasangan lintasan berujung sama.</li><li>Ilustrasi konkret: bola $S^n$ untuk $n\ge 2$ bersifat terhubung sederhana, sedangkan $S^1$ tidak.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Ruang $X$ disebut terhubung sederhana (simply connected) bila $X$ terhubung lintasan dan $\pi_1(X,x_0)$ merupakan grup trivial untuk suatu (setiap) $x_0\in X$.</p>
@@ -633,7 +633,7 @@
   <p>Klasifikasi ruang dengan grup pokok trivial; sifat ketunggalan kelas lintasan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Pengaruh komponen lintasan X</em>, subbab ini membangun landasan langsung menuju <em>Karakterisasi unik lintasan pada ruang terhubung sederhana</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §52 &amp; §54). Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Pengaruh komponen lintasan X</em>, subbab ini membangun landasan langsung menuju <em>Karakterisasi unik lintasan pada ruang terhubung sederhana</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §52 (The Fundamental Group)). Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Hanya mengecek $\pi_1(X,x_0)=\{e\}$ sambil melupakan syarat keterhubungan lintasan.</p>
@@ -650,7 +650,7 @@
   <p>Membuktikan kesetaraan antara terhubung sederhana dengan ketunggalan kelas homotopi lintasan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok karakterisasi unik lintasan pada ruang terhubung sederhana beserta perannya dalam membentuk grup pokok.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan karakterisasi unik lintasan pada ruang terhubung sederhana.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Ruang terhubung lintasan $X$ terhubung sederhana jika dan hanya jika untuk setiap pasang titik $x,y\in X$.</li><li>Jika $\alpha,\beta$ lintasan dari $x$ ke $y$, bentuk gelung $\alpha*\overline{\beta}$ di $x$; sifat trivial.</li><li>Ilustrasi konkret: di $\mathbb{R}^2$, dua kurva mana pun dari $(0,0)$ ke $(1,1)$ selalu satu kelas homotopi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Ruang terhubung lintasan $X$ terhubung sederhana jika dan hanya jika untuk setiap pasang titik $x,y\in X$ terdapat tepat satu kelas homotopi lintasan dari $x$ ke $y$.</p>
@@ -689,7 +689,7 @@
   <p>Membuktikan gelung konstan berperan sebagai unsur netral kiri dan kanan di $\pi_1(X,x_0)$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok identitas kiri dan kanan [c_x0] beserta perannya dalam unsur identitas dan invers.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan identitas kiri dan kanan [c_x0].</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Untuk setiap lintasan $\alpha$ dari $x_0$ ke $x_1$, berlaku $c_{x_0}*\alpha\simeq_p\alpha$ dan.</li><li>Gunakan reparameterisasi $H(s,t)=\alpha(\min(1,2s/(1+t)))$ untuk identitas kanan dan bentuk simetrisnya untuk.</li><li>Ilustrasi konkret: pada $\alpha*c_{x_1}$, di $t=0$ paruh akhir diam di $x_1$; saat $t$ menuju $1$, waktu diam menyusut.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk setiap lintasan $\alpha$ dari $x_0$ ke $x_1$, berlaku $c_{x_0}*\alpha\simeq_p\alpha$ dan $\alpha*c_{x_1}\simeq_p\alpha$.</p>
@@ -721,7 +721,7 @@
   <p>Menunjukkan bahwa menyambung lintasan dengan kebalikannya dapat ditarik kembali ke pangkal.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok pembuktian invers [alpha] * [alpha_bar] = [c_x0] beserta perannya dalam unsur identitas dan invers.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan pembuktian invers [alpha] * [alpha_bar] = [c_x0].</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Untuk setiap lintasan $\alpha$ dari $x_0$ ke $x_1$, hasil sambung $\alpha*\overline{\alpha}$ homotopik.</li><li>Definisikan homotopi pemendekan $H(s,t)$ yang melaju sepanjang $\alpha$ hingga parameter $1-t$ lalu mundur.</li><li>Ilustrasi konkret: secara intuitif, berjalan di sepanjang tali sampai jarak $1-t$ lalu mundur menelusuri jejak sendiri.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk setiap lintasan $\alpha$ dari $x_0$ ke $x_1$, hasil sambung $\alpha*\overline{\alpha}$ homotopik lintasan dengan $c_{x_0}$.</p>
@@ -736,7 +736,7 @@
   <p>Konstruksi rumus eksplisit invers kanan dan kiri dalam $\pi_1(X,x_0)$.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Identitas kiri dan kanan [c_x0]</em>, subbab ini membangun landasan langsung menuju <em>Rumus eksplisit homotopi pemendekan</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §52 &amp; §54). Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Identitas kiri dan kanan [c_x0]</em>, subbab ini membangun landasan langsung menuju <em>Rumus eksplisit homotopi pemendekan</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §52 (The Fundamental Group)). Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menarik tali memotong ruang kosong di luar gambar $\alpha$ (sebenarnya seluruh homotopi tetap di gambar $\alpha$).</p>
@@ -753,7 +753,7 @@
   <p>Menuliskan formula potong-potong kontinu untuk homotopi pembatalan dan memverifikasi tepinya.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok rumus eksplisit homotopi pemendekan beserta perannya dalam unsur identitas dan invers.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan rumus eksplisit homotopi pemendekan.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Ambil $H(s,t)=\alpha(2s(1-t))$ untuk $s\le 1/2$ dan $H(s,t)=\alpha((2-2s)(1-t))$ untuk $s\ge 1/2$ pada.</li><li>Periksa kesamaan di $s=1/2$ ($\alpha(1-t)$), tepi bawah $t=0$ ($\alpha*\overline{\alpha}$), tepi atas $t=1$.</li><li>Ilustrasi konkret: substitusi $s=1/2,t=1/2$ menghasilkan $\alpha(1/2)$ dari kedua cabang rumus.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Ambil $H(s,t)=\alpha(2s(1-t))$ untuk $s\le 1/2$ dan $H(s,t)=\alpha((2-2s)(1-t))$ untuk $s\ge 1/2$ pada persegi $[0,1]^2$.</p>
@@ -762,7 +762,7 @@
   <p>Periksa kesamaan di $s=1/2$ ($\alpha(1-t)$), tepi bawah $t=0$ ($\alpha*\overline{\alpha}$), tepi atas $t=1$ ($c_{x_0}$), dan sisi kiri/kanan ($x_0$).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: substitusi $s=1/2,t=1/2$ menghasilkan $\alpha(1/2)$ dari kedua cabang rumus. Latihan: modifikasi rumus untuk membuktikan $\overline{\alpha}*\alpha\simeq_p c_{x_1}$; kunci singkat: ganti $(1-t)$ dengan parameter mundur dari $1$ menuju $1-t$ lewat $\alpha(1-2s(1-t))$.</p>
+  <p>Contoh: substitusi $s=1/2,t=1/2$ menghasilkan $\alpha(1/2)$ dari kedua cabang rumus. Latihan: modifikasi rumus untuk membuktikan $\overline{\alpha}*\alpha\simeq_p c_{x_1}$; kunci singkat: $\alpha(1-2s(1-t))$ untuk $s\in[0,1/2]$ dan $\alpha(1-(2-2s)(1-t))$ untuk $s\in[1/2,1]$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Verifikasi aljabar presisi atas formula pemendekan standar Munkres.</p>
@@ -785,7 +785,7 @@
   <p>Menerapkan hukum dasar teori grup untuk menjamin ketunggalan elemen identitas dan invers.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok keunikan identitas dan invers grup beserta perannya dalam unsur identitas dan invers.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan keunikan identitas dan invers grup.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Karena $\pi_1(X,x_0)$ adalah grup, unsur identitas $[c_{x_0}]$ tunggal dan setiap $[\alpha]$ mempunyai tepat.</li><li>Gunakan argumen standar: bila $e,e'$ identitas maka $e=e\cdot e'=e'$; bila $b,c$ invers $a$ maka.</li><li>Ilustrasi konkret: bila $[\beta]\cdot[\alpha]=[c_{x_0}]$ pada $S^1$, maka $[\beta]$ pasti sama dengan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Karena $\pi_1(X,x_0)$ adalah grup, unsur identitas $[c_{x_0}]$ tunggal dan setiap $[\alpha]$ mempunyai tepat satu invers $[\overline{\alpha}]$.</p>
@@ -800,7 +800,7 @@
   <p>Konsekuensi aksiomatik langsung setelah seluruh aksioma grup terverifikasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Rumus eksplisit homotopi pemendekan</em>, subbab ini membangun landasan langsung menuju <em>Hukum pencoretan pada kelas gelung</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §52 &amp; §54). Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Rumus eksplisit homotopi pemendekan</em>, subbab ini membangun landasan langsung menuju <em>Hukum pencoretan pada kelas gelung</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §52 (The Fundamental Group)). Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Membalik invers hasil kali sebagai $[\overline{\alpha}*\overline{\beta}]$ tanpa menukar urutan.</p>
@@ -817,7 +817,7 @@
   <p>Menyelesaikan persamaan kelas gelung menggunakan aturan pencoretan kiri dan kanan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok hukum pencoretan pada kelas gelung beserta perannya dalam unsur identitas dan invers.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan hukum pencoretan pada kelas gelung.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Di $\pi_1(X,x_0)$, $[\alpha*\beta]=[\alpha*\gamma]$ mengimplikasikan $[\beta]=[\gamma]$ (dan simetris di.</li><li>Kalikan kedua ruas dengan $[\overline{\alpha}]$ dari sisi yang sama, terapkan asosiatif, identitas, dan invers.</li><li>Ilustrasi konkret: dari $[\alpha*\beta]=[\alpha]$, pencoretan kiri memberi $[\beta]=[c_{x_0}]$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Di $\pi_1(X,x_0)$, $[\alpha*\beta]=[\alpha*\gamma]$ mengimplikasikan $[\beta]=[\gamma]$ (dan simetris di kanan).</p>
@@ -856,7 +856,7 @@
   <p>Mengenalkan proyeksi penutup universal $p(s)=(\cos 2\pi s,\sin 2\pi s)$ untuk menganalisis lingkaran.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok peta pengangkat eksponensial p: r -> s1 beserta perannya dalam grup pokok lingkaran.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan peta pengangkat eksponensial p: r -> s1.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Peta kontinu surjektif $p:\mathbb{R}\to S^1$, $p(s)=(\cos 2\pi s,\sin 2\pi s)$, memetakan tiap bilangan bulat.</li><li>Identifikasi lingkungan buka terbagi rata (evenly covered) seperti $S^1\setminus\{(-1,0)\}$ yang.</li><li>Ilustrasi konkret: prabayangan titik $(1,0)$ adalah himpunan diskrit $\mathbb{Z}$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Peta kontinu surjektif $p:\mathbb{R}\to S^1$, $p(s)=(\cos 2\pi s,\sin 2\pi s)$, memetakan tiap bilangan bulat ke $(1,0)$ dan membuka lilitan $S^1$ ke garis real.</p>
@@ -888,7 +888,7 @@
   <p>Menggunakan sifat pengangkatan unik lintasan dan homotopi dari $S^1$ ke $\mathbb{R}$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok lema pengangkatan lintasan dan homotopi beserta perannya dalam grup pokok lingkaran.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan lema pengangkatan lintasan dan homotopi.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Setiap lintasan $f:I\to S^1$ dengan $f(0)=p(\tilde{x}_0)$ memiliki tepat satu pengangkat kontinu.</li><li>Gunakan bilangan Lebesgue pada penutup buka terbagi rata untuk memecah $I$ (atau $I\times I$) menjadi.</li><li>Ilustrasi konkret: gelung $\omega_n(s)=e^{2\pi i n s}$ diangkat dari $\tilde{x}_0=0$ menjadi garis lurus.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Setiap lintasan $f:I\to S^1$ dengan $f(0)=p(\tilde{x}_0)$ memiliki tepat satu pengangkat kontinu $\tilde{f}:I\to\mathbb{R}$ memenuhi $\tilde{f}(0)=\tilde{x}_0$ dan $p\circ\tilde{f}=f$.</p>
@@ -920,7 +920,7 @@
   <p>Mendefinisikan peta homomorfisma $\Phi:\mathbb{Z}\to\pi_1(S^1,b_0)$ dan derajat gelung.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok definisi bilangan lilitan (derajat) beserta perannya dalam grup pokok lingkaran.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan definisi bilangan lilitan (derajat).</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Jika $\tilde{f}$ adalah pengangkat unik gelung $f$ di $S^1$ dengan $\tilde{f}(0)=0$, maka derajat (bilangan.</li><li>Pastikan ketidaktergantungan terhadap wakil kelas lewat pengangkatan homotopi: ujung.</li><li>Ilustrasi konkret: gelung yang berputar dua kali searah jarum jam memiliki pengangkat berakhir di $-2$, jadi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Jika $\tilde{f}$ adalah pengangkat unik gelung $f$ di $S^1$ dengan $\tilde{f}(0)=0$, maka derajat (bilangan lilitan) $f$ adalah bilangan bulat $\deg(f)=\tilde{f}(1)\in\mathbb{Z}$.</p>
@@ -952,7 +952,7 @@
   <p>Menyusun bukti lengkap bahwa peta $\Phi(n)=[\omega_n]$ adalah isomorfisma grup.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok bukti isomorfisma pi1(s1, b0) = z beserta perannya dalam grup pokok lingkaran.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan bukti isomorfisma pi1(s1, b0) = z.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Peta $\Phi:\mathbb{Z}\to\pi_1(S^1,b_0)$ dengan $\omega_n(s)=e^{2\pi i ns}$ memenuhi tiga sifat: homomorfisma.</li><li>Buktikan surjektif dengan menarik $\tilde{f}$ ke garis lurus $\tilde{\omega}_n$ di $\mathbb{R}$, injektif.</li><li>Ilustrasi konkret: karena $\tilde{\omega}_m(s)=ms$ dan $\tilde{\omega}_n$ digeser ke $m+ns$, proyeksi $p$ menghasilkan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Peta $\Phi:\mathbb{Z}\to\pi_1(S^1,b_0)$ dengan $\omega_n(s)=e^{2\pi i ns}$ memenuhi tiga sifat: homomorfisma, surjektif, dan injektif.</p>
@@ -984,7 +984,7 @@
   <p>Menurunkan teorema ketiadaan retraksi cakram ke batasnya sebagai akibat langsung $\pi_1(S^1)\cong\mathbb{Z}$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok aplikasi: ketiadaan retraksi d2 -> s1 beserta perannya dalam grup pokok lingkaran.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan aplikasi: ketiadaan retraksi d2 -> s1.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Tidak ada peta kontinu $r:D^2\to S^1$ yang memenuhi $r(x)=x$ untuk setiap $x\in S^1$, sehingga Teorema Titik.</li><li>Jika retraksi $r$ ada, komposisi $r\circ i=\mathrm{id}_{S^1}$ memaksa $\mathbb{Z}\to\{0\}\to\mathbb{Z}$.</li><li>Ilustrasi konkret: ketiadaan retraksi $D^2\to S^1$ menjadi fondasi bukti Teorema Titik Tetap Brouwer 2D (konstruksi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Tidak ada peta kontinu $r:D^2\to S^1$ yang memenuhi $r(x)=x$ untuk setiap $x\in S^1$, sehingga Teorema Titik Tetap Brouwer di $D^2$ berlaku.</p>
@@ -993,7 +993,7 @@
   <p>Jika retraksi $r$ ada, komposisi $r\circ i=\mathrm{id}_{S^1}$ memaksa $\mathbb{Z}\to\{0\}\to\mathbb{Z}$ menjadi identitas, suatu kontradiksi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: misal $f:D^2\to D^2$ tanpa titik tetap; tarik sinar dari $f(x)$ lewat $x$ hingga memotong $S^1$ untuk membangun retraksi mustahil. Latihan: mengapa bukti ini gagal di $D^1$? Kunci singkat: $S^0$ tak terhubung lintasan dan $\pi_1(S^0)=\{0\}$.</p>
+  <p>Contoh: ketiadaan retraksi $D^2\to S^1$ menjadi fondasi bukti Teorema Titik Tetap Brouwer 2D (konstruksi penarikan sinar penuh disajikan pada Bab 17D). Latihan: mengapa bukti ini gagal di $D^1$? Kunci singkat: $S^0$ tak terhubung lintasan dan $\pi_1(S^0)=\{0\}$.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Aplikasi klasik pertama komputasi $\pi_1(S^1)$; kasus dimensi tinggi membutuhkan homologi.</p>
@@ -1023,7 +1023,7 @@
   <p>Mengkarakterisasi ruang yang dapat disusutkan secara kontinu ke satu titik tunggal.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok definisi ruang kontraktibel beserta perannya dalam grup pokok ruang kontraktibel.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan definisi ruang kontraktibel.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Ruang $X$ disebut kontraktibel bila peta identitas $\mathrm{id}_X$ homotopik dengan peta konstan.</li><li>Tulis homotopi $H:X\times I\to X$ dengan $H(x,0)=x$ dan $H(x,1)=x_0$ (catatan: $x_0$ tidak wajib tetap diam.</li><li>Ilustrasi konkret: $\mathbb{R}^n$, bola $D^n$, dan setiap himpunan bintang bersifat kontraktibel lewat homotopi garis.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Ruang $X$ disebut kontraktibel bila peta identitas $\mathrm{id}_X$ homotopik dengan peta konstan $c_{x_0}:X\to X$ untuk suatu $x_0\in X$.</p>
@@ -1055,7 +1055,7 @@
   <p>Membuktikan setiap ruang kontraktibel memiliki grup pokok trivial.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok bukti pi1(x, x0) = {e} untuk ruang kontraktibel beserta perannya dalam grup pokok ruang kontraktibel.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan bukti pi1(x, x0) = {e} untuk ruang kontraktibel.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Jika $X$ memiliki tipe homotopi satu titik $\{p\}$, invariansi homotopi grup pokok langsung memberi.</li><li>Gunakan argumen homotopi bebas: gelung $\gamma$ berubah menjadi $c_{x_0}$ sementara pangkal menelusuri.</li><li>Ilustrasi konkret: ruang $\mathbb{R}^n\setminus\{\text{sinar}\}$ kontraktibel sehingga setiap gelung di dalamnya.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Jika $X$ memiliki tipe homotopi satu titik $\{p\}$, invariansi homotopi grup pokok langsung memberi $\pi_1(X,x_0)\cong\pi_1(\{p\},p)=\{e\}$.</p>
@@ -1087,7 +1087,7 @@
   <p>Menegaskan bahwa terhubung sederhana tidak cukup untuk menjamin kontraktibilitas.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok konvers yang tidak selalu berlaku (s2) beserta perannya dalam grup pokok ruang kontraktibel.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan konvers yang tidak selalu berlaku (s2).</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Terdapat ruang dengan $\pi_1(X,x_0)=\{e\}$ yang tidak kontraktibel; contoh paling terkenal adalah bola $S^2$.</li><li>Bandingkan informasi yang dilihat $\pi_1$ (hanya lubang 1-dimensi) dengan lubang 2-dimensi yang membungkus.</li><li>Ilustrasi konkret: semua gelung pada $S^2$ dapat disusutkan ke kutub utara, tetapi permukaan bola sendiri tak dapat.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Terdapat ruang dengan $\pi_1(X,x_0)=\{e\}$ yang tidak kontraktibel; contoh paling terkenal adalah bola $S^2$.</p>
@@ -1119,7 +1119,7 @@
   <p>Memverifikasi ke-trivialan grup pokok bagi seluruh keluarga ruang konveks di $\mathbb{R}^n$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok ruang konveks dan bola d^n beserta perannya dalam grup pokok ruang kontraktibel.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan ruang konveks dan bola d^n.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Setiap subhimpunan konveks tak kosong $C\subset\mathbb{R}^n$ kontraktibel lewat homotopi garis lurus.</li><li>Verifikasi $H(x,t)\in C$ untuk semua $x\in C$ dan $t\in[0,1]$ langsung dari definisi himpunan konveks.</li><li>Ilustrasi konkret: kubus $[0,1]^n$, cakram tertutup $D^n$, dan simplex standar $\Delta^n$ seluruhnya memiliki.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Setiap subhimpunan konveks tak kosong $C\subset\mathbb{R}^n$ kontraktibel lewat homotopi garis lurus $H(x,t)=(1-t)x+tx_0$.</p>
@@ -1151,7 +1151,7 @@
   <p>Menunjukkan bahwa konstruksi kerucut mengubah sembarang ruang menjadi ruang kontraktibel.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok kerucut topologis cx beserta perannya dalam grup pokok ruang kontraktibel.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan kerucut topologis cx.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Kerucut atas $X$ adalah ruang kuosien $CX=(X\times[0,1])/(X\times\{1\})$ dengan puncak tunggal.</li><li>Terapkan homotopi kontraksi $H([x,u],t)=[x,(1-t)u+t]$ yang menarik setiap titik naik menuju puncak $v$.</li><li>Ilustrasi konkret: kerucut atas lingkaran $CS^1$ homeomorfik dengan cakram $D^2$ yang kontraktibel.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Kerucut atas $X$ adalah ruang kuosien $CX=(X\times[0,1])/(X\times\{1\})$ dengan puncak tunggal $v=[X\times\{1\}]$.</p>
@@ -1190,7 +1190,7 @@
   <p>Membuktikan grup pokok ruang produk berhingga isomorfik dengan hasil kali langsung grup pokoknya.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok teorema pi1(x x y) = pi1(x) x pi1(y) beserta perannya dalam grup pokok hasil kali.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan teorema pi1(x x y) = pi1(x) x pi1(y).</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Untuk ruang $(X,x_0)$ dan $(Y,y_0)$, peta $\Psi:\pi_1(X\times Y,(x_0,y_0))\to\pi_1(X,x_0)\times\pi_1(Y,y_0)$.</li><li>Manfaatkan sifat universal topologi produk: peta kontinu ke $X\times Y$ setara dengan pasangan peta kontinu.</li><li>Ilustrasi konkret: pada silinder $S^1\times\mathbb{R}$, $\pi_1\cong\mathbb{Z}\times\{0\}\cong\mathbb{Z}$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk ruang $(X,x_0)$ dan $(Y,y_0)$, peta $\Psi:\pi_1(X\times Y,(x_0,y_0))\to\pi_1(X,x_0)\times\pi_1(Y,y_0)$ oleh $\Psi([f])=([p_1\circ f],[p_2\circ f])$ adalah isomorfisma.</p>
@@ -1222,7 +1222,7 @@
   <p>Menjabarkan verifikasi homomorfisma, injektif, dan surjektif bagi peta proyeksi terinduksi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok sifat proyeksi koordinat p1 dan p2 beserta perannya dalam grup pokok hasil kali.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan sifat proyeksi koordinat p1 dan p2.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Karena $p_1(f*g)=(p_1\circ f)*(p_1\circ g)$ dan $p_2(f*g)=(p_2\circ f)*(p_2\circ g)$, peta $\Psi$.</li><li>Buktikan surjektif lewat pasangan $f(s)=(g(s),h(s))$, lalu injektif dengan menggabung dua homotopi komponen.</li><li>Ilustrasi konkret: dua gelung di $S^1\times S^1$ homotopik tepat bila komponen lintang dan bujurnya sama-sama homotopik.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Karena $p_1(f*g)=(p_1\circ f)*(p_1\circ g)$ dan $p_2(f*g)=(p_2\circ f)*(p_2\circ g)$, peta $\Psi$ mempertahankan operasi grup.</p>
@@ -1254,7 +1254,7 @@
   <p>Menghitung grup pokok torus langsung dari teorema hasil kali dan $\pi_1(S^1)\cong\mathbb{Z}$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok aplikasi pada torus t2 = s1 x s1 beserta perannya dalam grup pokok hasil kali.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan aplikasi pada torus t2 = s1 x s1.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Torus dua dimensi $T^2=S^1\times S^1$ memiliki grup pokok abelian bebas berpangkat dua.</li><li>Identifikasi dua generator baku: $a=[\omega_1\times c_{b_0}]$ (meridian) dan $b=[c_{b_0}\times\omega_1]$.</li><li>Ilustrasi konkret: kelas gelung yang melilit meridian $3$ kali dan longitudinal $-2$ kali direpresentasikan sebagai.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Torus dua dimensi $T^2=S^1\times S^1$ memiliki grup pokok abelian bebas berpangkat dua: $\pi_1(T^2,(b_0,b_0))\cong\mathbb{Z}\times\mathbb{Z}$.</p>
@@ -1286,7 +1286,7 @@
   <p>Memperumum teorema produk untuk $n$ ruang sekaligus termasuk torus $n$-dimensi $T^n$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok perluasan ke produk n faktor berhingga beserta perannya dalam grup pokok hasil kali.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan perluasan ke produk n faktor berhingga.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Dengan induksi matematika, $\pi_1(\prod_{i=1}^n X_i,(x_i))\cong\prod_{i=1}^n\pi_1(X_i,x_i)$ untuk setiap.</li><li>Gunakan sifat asosiatif produk Kartesius $\prod_{i=1}^n X_i\cong(\prod_{i=1}^{n-1}X_i)\times X_n$ sebagai.</li><li>Ilustrasi konkret: torus $n$-dimensi $T^n=(S^1)^n$ memiliki $\pi_1(T^n)\cong\mathbb{Z}^n$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Dengan induksi matematika, $\pi_1(\prod_{i=1}^n X_i,(x_i))\cong\prod_{i=1}^n\pi_1(X_i,x_i)$ untuk setiap bilangan asli $n$.</p>
@@ -1318,7 +1318,7 @@
   <p>Menggunakan perbedaan grup pokok hasil kali untuk membuktikan non-homeomorfisma antar ruang.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok membedakan ruang lewat faktor hasil kali beserta perannya dalam grup pokok hasil kali.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan membedakan ruang lewat faktor hasil kali.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Dua ruang berdimensi sama tidak homeomorfik bila grup pokoknya tidak isomorfik sebagai grup.</li><li>Hitung $\pi_1$ masing-masing ruang lalu bandingkan sifat aljabar seperti trivialitas, sifat abelian, atau.</li><li>Ilustrasi konkret: $S^1\times S^2$ ($\pi_1\cong\mathbb{Z}$) tidak homeomorfik dengan $S^3$ ($\pi_1\cong\{0\}$) maupun.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Dua ruang berdimensi sama tidak homeomorfik bila grup pokoknya tidak isomorfik sebagai grup.</p>
@@ -1357,7 +1357,7 @@
   <p>Mengonstruksi pemetaan grup yang diinduksi oleh peta kontinu berpangkal $f:(X,x_0)\to(Y,y_0)$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok homomorfisma terinduksi f*: pi1(x,x0) -> pi1(y,y0) beserta perannya dalam sifat funktorial.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan homomorfisma terinduksi f*: pi1(x,x0) -> pi1(y,y0).</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Untuk peta kontinu $f$ dengan $f(x_0)=y_0$, didefinisikan $f_*([\alpha])=[f\circ\alpha]$ sebagai homomorfisma.</li><li>Verifikasi keterdefinisi-baikan lewat $f\circ H$ bila $H$ homotopi lintasan, lalu buktikan.</li><li>Ilustrasi konkret: peta pangkat $f_k:S^1\to S^1$, $z\mapsto z^k$, menginduksi $(f_k)_*:\mathbb{Z}\to\mathbb{Z}$ berupa.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk peta kontinu $f$ dengan $f(x_0)=y_0$, didefinisikan $f_*([\alpha])=[f\circ\alpha]$ sebagai homomorfisma dari $\pi_1(X,x_0)$ ke $\pi_1(Y,y_0)$.</p>
@@ -1389,7 +1389,7 @@
   <p>Membuktikan dua aksioma utama funktor kovarian dari ruang berpangkal ke grup.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok aturan identitas dan komposisi funktor beserta perannya dalam sifat funktorial.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan aturan identitas dan komposisi funktor.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Untuk peta identitas berlaku $(\mathrm{id}_X)_*=\mathrm{id}_{\pi_1(X,x_0)}$ dan untuk komposisi berlaku.</li><li>Evaluasi langsung pada wakil kelas $[\alpha]$: $((g\circ f)_*)([\alpha])=[(g\circ.</li><li>Ilustrasi konkret: jika $g\circ f=\mathrm{id}_X$, maka $g_*\circ f_*=\mathrm{id}_{\pi_1(X,x_0)}$ sehingga $f_*$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk peta identitas berlaku $(\mathrm{id}_X)_*=\mathrm{id}_{\pi_1(X,x_0)}$ dan untuk komposisi berlaku $(g\circ f)_*=g_*\circ f_*$.</p>
@@ -1404,7 +1404,7 @@
   <p>Bahasa funktor dasar sesuai Hatcher §1.1 tanpa teori kategori abstrak berat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Homomorfisma terinduksi f*: pi1(X,x0) -> pi1(Y,y0)</em>, subbab ini membangun landasan langsung menuju <em>Invariansi terhadap homeomorfisma</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §52 &amp; §54). Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Homomorfisma terinduksi f*: pi1(X,x0) -> pi1(Y,y0)</em>, subbab ini membangun landasan langsung menuju <em>Invariansi terhadap homeomorfisma</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §58 (Deformation Retracts and Homotopy Type)). Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menukar urutan menjadi $f_*\circ g_*$ seperti pada funktor kontravarian.</p>
@@ -1421,7 +1421,7 @@
   <p>Menurunkan bahwa setiap homeomorfisma menginduksi isomorfisma antar grup pokok.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok invariansi terhadap homeomorfisma beserta perannya dalam sifat funktorial.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan invariansi terhadap homeomorfisma.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Bila $h:(X,x_0)\to(Y,y_0)$ homeomorfisma dengan invers $h^{-1}$, maka $h_*\circ(h^{-1})_*=\mathrm{id}$ dan.</li><li>Gunakan aturan komposisi dan identitas tanpa perlu menyentuh ulang definisi gelung atau homotopi.</li><li>Ilustrasi konkret: karena $\mathbb{R}^2\setminus\{0\}$ homeomorfik dengan $S^1\times(0,\infty)$, grup pokoknya.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Bila $h:(X,x_0)\to(Y,y_0)$ homeomorfisma dengan invers $h^{-1}$, maka $h_*\circ(h^{-1})_*=\mathrm{id}$ dan $(h^{-1})_*\circ h_*=\mathrm{id}$, jadi $h_*$ isomorfisma.</p>
@@ -1453,7 +1453,7 @@
   <p>Menganalisis dampak inklusi subruang dan retraksi terhadap sifat injektif serta surjektif $i_*$ dan $r_*$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok peran retraksi dan retraksi deformasi beserta perannya dalam sifat funktorial.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan peran retraksi dan retraksi deformasi.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Jika $r:X\to A$ retraksi ($r\circ i=\mathrm{id}_A$), maka $i_*:\pi_1(A,a_0)\to\pi_1(X,a_0)$ injektif dan.</li><li>Susun diagram komposisi $A\xrightarrow{i}X\xrightarrow{r}A$ lalu aplikasikan funktor $\pi_1$ untuk mendapat.</li><li>Ilustrasi konkret: inklusi $S^1\hookrightarrow\mathbb{R}^2\setminus\{0\}$ adalah retraksi deformasi sehingga.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Jika $r:X\to A$ retraksi ($r\circ i=\mathrm{id}_A$), maka $i_*:\pi_1(A,a_0)\to\pi_1(X,a_0)$ injektif dan $r_*$ surjektif; bila retraksi deformasi, keduanya isomorfisma.</p>
@@ -1468,7 +1468,7 @@
   <p>Penghubung praktis antara deformasi-retraksi Buku 24 dan komputasi $\pi_1$ Buku 25.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Invariansi terhadap homeomorfisma</em>, subbab ini membangun landasan langsung menuju <em>Diagram komutatif peta beruntun</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §52 &amp; §54). Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Invariansi terhadap homeomorfisma</em>, subbab ini membangun landasan langsung menuju <em>Diagram komutatif peta beruntun</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §58 (Deformation Retracts and Homotopy Type)). Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menganggap setiap retraksi selalu menginduksi isomorfisma (contoh penyangkal: $\{a\}\hookrightarrow S^1$).</p>
@@ -1485,7 +1485,7 @@
   <p>Memakai diagram komutatif sederhana untuk membuktikan ketiadaan atau keberadaan peta kontinu tertentu.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok diagram komutatif peta beruntun beserta perannya dalam sifat funktorial.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan diagram komutatif peta beruntun.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Setiap diagram segitiga atau persegi peta berpangkal kontinu yang komutatif tetap komutatif sesudah dikenai.</li><li>Terjemahkan kesamaan komposisi peta ruang menjadi kesamaan komposisi homomorfisma grup, lalu cek kontradiksi.</li><li>Ilustrasi konkret: tidak ada peta $f:D^2\to S^1$ yang membatasi peta berderajat $k\neq 0$ pada $S^1$ karena $k$ tidak.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Setiap diagram segitiga atau persegi peta berpangkal kontinu yang komutatif tetap komutatif sesudah dikenai funktor $\pi_1$.</p>
@@ -1524,7 +1524,7 @@
   <p>Mengonstruksi isomorfisma konjugasi antara $\pi_1(X,x_0)$ dan $\pi_1(X,x_1)$ lewat sebuah lintasan penghubung.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok isomorfisma ubah-pangkal beta_hat beserta perannya dalam kebebasan dari pilihan pangkal.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan isomorfisma ubah-pangkal beta_hat.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Jika $h$ lintasan dari $x_0$ ke $x_1$, maka peta ubah-pangkal $\beta_h:\pi_1(X,x_1)\to\pi_1(X,x_0)$.</li><li>Periksa bahwa $h*\gamma*\overline{h}$ berawal dan berakhir di $x_0$, buktikan sifat homomorfisma lewat.</li><li>Ilustrasi konkret: bila $x_0,x_1$ berada pada komponen lintasan sama di $X$, kedua grup pokok selalu isomorfik.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Jika $h$ lintasan dari $x_0$ ke $x_1$, maka peta ubah-pangkal $\beta_h:\pi_1(X,x_1)\to\pi_1(X,x_0)$ didefinisikan oleh $\beta_h([\gamma])=[h*\gamma*\overline{h}]$.</p>
@@ -1556,7 +1556,7 @@
   <p>Menunjukkan bahwa isomorfisma $\beta_h$ bergantung pada pilihan kelas homotopi lintasan $[h]$, bukan sembarang.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok ketergantungan isomorfisma pada kelas lintasan beserta perannya dalam kebebasan dari pilihan pangkal.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan ketergantungan isomorfisma pada kelas lintasan.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Bila $h_1,h_2$ dua lintasan dari $x_0$ ke $x_1$, maka $\beta_{h_1}$ dan $\beta_{h_2}$ berbeda oleh.</li><li>Tulis $h_1*\gamma*\overline{h_1}\simeq_p.</li><li>Ilustrasi konkret: pada $S^1\vee S^1$, memindahkan pangkal lewat dua lintasan berbeda yang mengitari lubang $a$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Bila $h_1,h_2$ dua lintasan dari $x_0$ ke $x_1$, maka $\beta_{h_1}$ dan $\beta_{h_2}$ berbeda oleh automorfisma dalam (konjugasi) oleh gelung $[h_1*\overline{h_2}]\in\pi_1(X,x_0)$.</p>
@@ -1571,7 +1571,7 @@
   <p>Analisis kebergantungan non-kanonik terhadap pilihan lintasan $h$.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Isomorfisma ubah-pangkal beta_hat</em>, subbab ini membangun landasan langsung menuju <em>Kemandirian kanonik pada grup abelian</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §52 &amp; §54). Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Isomorfisma ubah-pangkal beta_hat</em>, subbab ini membangun landasan langsung menuju <em>Kemandirian kanonik pada grup abelian</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §52 (The Fundamental Group)). Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menganggap isomorfisma ubah-pangkal selalu tunggal/kanonik untuk grup non-abelian.</p>
@@ -1588,7 +1588,7 @@
   <p>Membuktikan bahwa jika $\pi_1(X,x_0)$ abelian, maka isomorfisma ubah-pangkal tidak bergantung pada lintasan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok kemandirian kanonik pada grup abelian beserta perannya dalam kebebasan dari pilihan pangkal.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan kemandirian kanonik pada grup abelian.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Bila $\pi_1(X,x_0)$ abelian, maka setiap konjugasi $g\cdot x\cdot g^{-1}$ sama dengan $x$, sehingga.</li><li>Terapkan sifat komutatif pada $[h_1*\overline{h_2}]\cdot\beta_{h_2}([\gamma])\cdot[h_1*\overline{h_2}]^{-1}$.</li><li>Ilustrasi konkret: pada lingkaran $S^1$ atau torus $T^2$, pengidentifikasian $\pi_1(S^1,x)$ dengan $\mathbb{Z}$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Bila $\pi_1(X,x_0)$ abelian, maka setiap konjugasi $g\cdot x\cdot g^{-1}$ sama dengan $x$, sehingga $\beta_{h_1}=\beta_{h_2}$ untuk semua lintasan $h_1,h_2$.</p>
@@ -1620,7 +1620,7 @@
   <p>Menetapkan kapan penulisan singkat $\pi_1(X)$ sah dipakai dalam literatur topologi aljabar.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok konvensi penulisan pi1(x) tanpa pangkal beserta perannya dalam kebebasan dari pilihan pangkal.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan konvensi penulisan pi1(x) tanpa pangkal.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Untuk ruang terhubung lintasan $X$, notasi $\pi_1(X)$ dipakai untuk menyatakan tipe isomorfisma grup pokok.</li><li>Selalu verifikasi keterhubungan lintasan $X$ terlebih dahulu sebelum menghapus titik pangkal; untuk pemetaan.</li><li>Ilustrasi konkret: sah menulis $\pi_1(T^2)\cong\mathbb{Z}^2$ karena $T^2$ terhubung lintasan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk ruang terhubung lintasan $X$, notasi $\pi_1(X)$ dipakai untuk menyatakan tipe isomorfisma grup pokok yang sama di seluruh titik $X$.</p>
@@ -1635,7 +1635,7 @@
   <p>Standar notasi akademik Hatcher & Munkres untuk ruang terhubung lintasan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Kemandirian kanonik pada grup abelian</em>, subbab ini membangun landasan langsung menuju <em>Pengaruh homotopi bebas terhadap peta terinduksi</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §52 &amp; §54). Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Kemandirian kanonik pada grup abelian</em>, subbab ini membangun landasan langsung menuju <em>Pengaruh homotopi bebas terhadap peta terinduksi</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §52 (The Fundamental Group)). Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Menulis $\pi_1(X)$ pada ruang tak terhubung lintasan.</p>
@@ -1652,7 +1652,7 @@
   <p>Mengaitkan dua peta bebas-homotopik $f\simeq g$ lewat isomorfisma ubah-pangkal sepanjang lintasan jejak.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok pengaruh homotopi bebas terhadap peta terinduksi beserta perannya dalam kebebasan dari pilihan pangkal.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan pengaruh homotopi bebas terhadap peta terinduksi.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Jika $H:X\times I\to Y$ adalah homotopi bebas dari $f$ ke $g$ dan $h(t)=H(x_0,t)$, maka $f_*=\beta_h\circ.</li><li>Aplikasikan persegi homotopi $H(\gamma(s),t)$ dengan tepi bawah $f\circ\gamma$, tepi atas $g\circ\gamma$, dan.</li><li>Ilustrasi konkret: konsekuensi langsungnya adalah setiap kesetaraan homotopi $f:X\to Y$ menginduksi isomorfisma.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Jika $H:X\times I\to Y$ adalah homotopi bebas dari $f$ ke $g$ dan $h(t)=H(x_0,t)$, maka $f_*=\beta_h\circ g_*:\pi_1(X,x_0)\to\pi_1(Y,f(x_0))$.</p>
@@ -1691,7 +1691,7 @@
   <p>Merangkum seluruh ruang dasar yang memiliki grup pokok trivial $\{0\}$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok ruang terhubung sederhana baku beserta perannya dalam tabel grup pokok ruang baku.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan ruang terhubung sederhana baku.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Ruang baku dengan $\pi_1\cong\{0\}$ meliputi $\mathbb{R}^n$, bola tertutup $D^n$, bola buka, ruang konveks.</li><li>Kelompokkan berdasarkan mekanisme pembuktian: kontraksi garis lurus (untuk ruang konveks/bintang), kerucut.</li><li>Ilustrasi konkret: $\mathbb{R}^3\setminus\{0\}$ berretraksi deformasi ke $S^2$ sehingga memiliki $\pi_1\cong\{0\}$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Ruang baku dengan $\pi_1\cong\{0\}$ meliputi $\mathbb{R}^n$, bola tertutup $D^n$, bola buka, ruang konveks, bintang, kerucut $CX$, serta bola $S^n$ untuk $n\ge 2$.</p>
@@ -1723,7 +1723,7 @@
   <p>Mengumpulkan ruang-ruang klasik yang bergrup pokok siklik tak hingga $\mathbb{Z}$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok ruang ber-pi1 isomorfik z beserta perannya dalam tabel grup pokok ruang baku.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan ruang ber-pi1 isomorfik z.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Ruang dengan $\pi_1\cong\mathbb{Z}$ mencakup lingkaran $S^1$, bidang berlubang satu.</li><li>Identifikasi deformasi-retraksi masing-masing ruang ke $S^1$ sebagai lingkaran inti (core circle) untuk.</li><li>Ilustrasi konkret: pita Möbius berretraksi deformasi ke lingkaran tengahnya $S^1$ sehingga $\pi_1\cong\mathbb{Z}$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Ruang dengan $\pi_1\cong\mathbb{Z}$ mencakup lingkaran $S^1$, bidang berlubang satu $\mathbb{R}^2\setminus\{p\}$, anulus, silinder $S^1\times\mathbb{R}$, pita Möbius, dan $\mathbb{R}^3\setminus\{\text{garis}\}$.</p>
@@ -1755,7 +1755,7 @@
   <p>Memetakan grup pokok ruang-ruang hasil kali Kartesius yang paling sering dijumpai.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok ruang produk klasik (torus dan silinder) beserta perannya dalam tabel grup pokok ruang baku.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan ruang produk klasik (torus dan silinder).</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Silinder $S^1\times I$ memiliki $\mathbb{Z}$, torus $T^2=S^1\times S^1$ memiliki $\mathbb{Z}^2$, torus $T^n$.</li><li>Faktorkan ruang menjadi komponen paling sederhana lalu terapkan teorema produk $\pi_1(X\times.</li><li>Ilustrasi konkret: torus padat $D^2\times S^1$ memiliki $\pi_1\cong\{0\}\times\mathbb{Z}\cong\mathbb{Z}$, berbeda dari.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Silinder $S^1\times I$ memiliki $\mathbb{Z}$, torus $T^2=S^1\times S^1$ memiliki $\mathbb{Z}^2$, torus $T^n$ memiliki $\mathbb{Z}^n$, dan $S^1\times S^2$ memiliki $\mathbb{Z}$.</p>
@@ -1787,7 +1787,7 @@
   <p>Menyajikan ringkasan grup pokok ruang berlubang ganda dan permukaan klasik non-orientabel.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok ruang berlubang dan bidang projektif beserta perannya dalam tabel grup pokok ruang baku.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan ruang berlubang dan bidang projektif.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Ruang $\mathbb{R}^2\setminus\{p_1,\dots,p_n\}$ berretraksi ke buket $n$ lingkaran ($\pi_1\cong F_n$).</li><li>Catat generator dan sifat aljabarnya (bebas non-abelian untuk $n\ge 2$, torsi berorde $2$ untuk.</li><li>Ilustrasi konkret: $\mathbb{R}P^2$ adalah contoh pertama ruang kompak berdimensi $2$ yang grup pokoknya berhingga tak.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Ruang $\mathbb{R}^2\setminus\{p_1,\dots,p_n\}$ berretraksi ke buket $n$ lingkaran ($\pi_1\cong F_n$), sementara bidang projektif real $\mathbb{R}P^2$ memiliki $\pi_1(\mathbb{R}P^2)\cong\mathbb{Z}/2\mathbb{Z}$.</p>
@@ -1819,7 +1819,7 @@
   <p>Menggunakan tabel $\pi_1$ secara sistematis untuk membedakan ruang topologis.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok cara membaca dan memakai tabel invarian beserta perannya dalam tabel grup pokok ruang baku.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan cara membaca dan memakai tabel invarian.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Tabel invarian dipakai satu arah sebagai alat penolakan: bila $\pi_1(X)\not\cong\pi_1(Y)$, maka $X$ dan $Y$.</li><li>Langkah: (1) cek keterhubungan lintasan, (2) cari deformasi-retraksi ke ruang baku di tabel, (3) bandingkan.</li><li>Ilustrasi konkret: $\mathbb{R}^2\setminus\{p,q\}$ ($\pi_1\cong F_2$, non-abelian) berbeda dari $T^2$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Tabel invarian dipakai satu arah sebagai alat penolakan: bila $\pi_1(X)\not\cong\pi_1(Y)$, maka $X$ dan $Y$ pasti tidak homeomorfik dan tidak setara homotopi.</p>
@@ -1858,7 +1858,7 @@
   <p>Mengenali kesalahan penulisan atau penyambungan gelung akibat melupakan titik pangkal.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok mengabaikan syarat titik pangkal x0 beserta perannya dalam kesalahan umum grup pokok.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan mengabaikan syarat titik pangkal x0.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Menggabungkan dua gelung $\alpha$ dan $\beta$ hanya sah bila $\alpha(1)=\beta(0)$; jika berbeda komponen atau.</li><li>Selalu tuliskan titik pangkal saat menerapkan $f_*$, $\beta_h$, atau mendefinisikan ruang tak terhubung.</li><li>Ilustrasi konkret: pada $X=S^1\sqcup\{p\}$, menyebut $\pi_1(X)$ tanpa menentukan titik pangkal menimbulkan ambiguitas.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Menggabungkan dua gelung $\alpha$ dan $\beta$ hanya sah bila $\alpha(1)=\beta(0)$; jika berbeda komponen atau berbeda titik pangkal, perkalian tak terdefinisi.</p>
@@ -1890,7 +1890,7 @@
   <p>Menghindari asumsi keliru bahwa $[\alpha*\beta]=[\beta*\alpha]$ berlaku di setiap ruang.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok menganggap grup pokok selalu komutatif beserta perannya dalam kesalahan umum grup pokok.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan menganggap grup pokok selalu komutatif.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Sebagian besar ruang topologis menarik (seperti buket lingkaran $S^1\vee S^1$ atau permukaan genus $g\ge 2$).</li><li>Uji urutan penyambungan dengan melihat apakah ada relasi komutator.</li><li>Ilustrasi konkret: pada graf angka delapan, $aba^{-1}b^{-1}$ adalah gelung Pochhammer yang tak homotopik ke titik.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Sebagian besar ruang topologis menarik (seperti buket lingkaran $S^1\vee S^1$ atau permukaan genus $g\ge 2$) memiliki grup pokok non-abelian.</p>
@@ -1922,7 +1922,7 @@
   <p>Membedakan secara tegas objek analitik berupa fungsi dengan elemen grup berupa kelas ekivalensi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok mencampur peta gamma dengan kelas [gamma] beserta perannya dalam kesalahan umum grup pokok.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan mencampur peta gamma dengan kelas [gamma].</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Peta $\gamma:I\to X$ memenuhi sifat geometris (panjang, kecepatan), sedangkan $[\gamma]\in\pi_1(X,x_0)$ hanya.</li><li>Gunakan kurung siku $[\cdot]$ setiap kali menerapkan hukum grup (asosiatif, identitas, invers), dan hilangkan.</li><li>Ilustrasi konkret: menulis $(\alpha*\beta)*\gamma=\alpha*(\beta*\gamma)$ adalah salah, yang benar adalah.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Peta $\gamma:I\to X$ memenuhi sifat geometris (panjang, kecepatan), sedangkan $[\gamma]\in\pi_1(X,x_0)$ hanya menyimpan sifat deformasi topologisnya.</p>
@@ -1954,7 +1954,7 @@
   <p>Mengkritisi anggapan bahwa $\pi_1(X)\cong\pi_1(Y)$ menjamin $X$ dan $Y$ sama secara topologis.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok salah mengira pi1 sebagai invarian lengkap beserta perannya dalam kesalahan umum grup pokok.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan salah mengira pi1 sebagai invarian lengkap.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Grup pokok hanya mendeteksi lubang satu-dimensi (gelung) sehingga buta terhadap dimensi ruang dan rongga.</li><li>Siapkan koleksi kontra-contoh pasangan ruang berbeda dengan $\pi_1$ sama: $(\mathbb{R}^2,\mathbb{R}^3)$.</li><li>Ilustrasi konkret: ruang $\mathbb{R}^2$ dan $S^2$ sama-sama punya $\pi_1=\{0\}$, tetapi $S^2$ kompak sedangkan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Grup pokok hanya mendeteksi lubang satu-dimensi (gelung) sehingga buta terhadap dimensi ruang dan rongga berdimensi dua ke atas.</p>
@@ -1986,7 +1986,7 @@
   <p>Menghindari kesalahan fatal hanya membuktikan kekontinuan $H$ untuk setiap $t$ tetap secara terpisah.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok keliru memeriksa kekontinuan homotopi beserta perannya dalam kesalahan umum grup pokok.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan keliru memeriksa kekontinuan homotopi.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Kekontinuan bersama $H:I\times I\to X$ jauh lebih kuat daripada kekontinuan terpisah terhadap $s$ dan.</li><li>Gunakan lema penempelan pada himpunan tutup, komposisi peta kontinu baku, atau ketaksamaan.</li><li>Ilustrasi konkret: peta loncatan parameter yang menelusuri $S^1$ secara tak kontinu pada titik sudut persegi tetap.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Kekontinuan bersama $H:I\times I\to X$ jauh lebih kuat daripada kekontinuan terpisah terhadap $s$ dan terhadap $t$.</p>
@@ -2025,7 +2025,7 @@
   <p>Melatih visualisasi gelung berarah beserta identifikasi titik pangkal pada ruang baku.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok menggambar dan melabeli gelung sederhana beserta perannya dalam latihan kelas gelung.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan menggambar dan melabeli gelung sederhana.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Setiap gelung diwakili kurva berarah (panah orientasi) yang bermula dan berakhir pada titik bertanda $x_0$.</li><li>Berikan panah arah, nomor urutan lintasan, dan catat berapa kali gelung memotong garis acuan (cut line).</li><li>Ilustrasi konkret: pada anulus $1\le r\le 2$ dengan sinar acuan $\theta=0$, gelung melintasi sinar berlawanan jarum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Setiap gelung diwakili kurva berarah (panah orientasi) yang bermula dan berakhir pada titik bertanda $x_0$.</p>
@@ -2057,7 +2057,7 @@
   <p>Menentukan apakah dua gambar gelung dapat saling dideformasi tanpa memotong lubang ruang.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok mengidentifikasi gelung homotopik secara visual beserta perannya dalam latihan kelas gelung.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan mengidentifikasi gelung homotopik secara visual.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Dua gelung sekelas bila terdapat sapuan kontinu yang menggeser satu kurva ke kurva lain sambil tetap menjaga.</li><li>Tarik kurva seperti karet gelang yang terpaku di $x_0$; setiap bagian yang hanya berputar di luar lubang.</li><li>Ilustrasi konkret: pada bidang berlubang satu, gelung melingkar kecil di sekitar lubang homotopik dengan gelung.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Dua gelung sekelas bila terdapat sapuan kontinu yang menggeser satu kurva ke kurva lain sambil tetap menjaga kedua ujung di $x_0$ dan menghindari titik yang dibuang.</p>
@@ -2089,7 +2089,7 @@
   <p>Melatih reduksi aljabar kata lintasan melalui hukum invers, identitas, dan asosiatif.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok menyederhanakan kata hasil kali gelung beserta perannya dalam latihan kelas gelung.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan menyederhanakan kata hasil kali gelung.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Reduksi kata dilakukan dengan mencoret pasangan huruf bersebelahan $a\cdot a^{-1}$ atau $a^{-1}\cdot a$ serta.</li><li>Ulangi penyapuan dari kiri ke kanan sampai tidak tersisa lagi pasangan berlawanan yang berdampingan (bentuk.</li><li>Ilustrasi konkret: kata $a\cdot b\cdot b^{-1}\cdot a^{-1}\cdot c$ menyusut menjadi $a\cdot a^{-1}\cdot c=c$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Reduksi kata dilakukan dengan mencoret pasangan huruf bersebelahan $a\cdot a^{-1}$ atau $a^{-1}\cdot a$ serta menghapus huruf identitas $e$.</p>
@@ -2121,7 +2121,7 @@
   <p>Memastikan ketepatan penulisan invers hasil kali banyak gelung sekaligus.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok menentukan invers dan urutan pembalikan beserta perannya dalam latihan kelas gelung.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan menentukan invers dan urutan pembalikan.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Invers dari rangkaian $[\alpha_1*\alpha_2*\dots*\alpha_k]$ adalah.</li><li>Balikkan urutan seluruh faktor dari belakang ke depan sekaligus balikkan orientasi setiap faktor tunggalnya.</li><li>Ilustrasi konkret: invers dari $a\cdot b^2\cdot c^{-1}$ ialah $c\cdot b^{-2}\cdot a^{-1}$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Invers dari rangkaian $[\alpha_1*\alpha_2*\dots*\alpha_k]$ adalah $[\overline{\alpha_k}*\dots*\overline{\alpha_2}*\overline{\alpha_1}]$.</p>
@@ -2153,7 +2153,7 @@
   <p>Melatih pembaca membedakan kesamaan kelas konjugasi dari kesamaan elemen di $\pi_1(X,x_0)$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok membedakan kelas gelung bebas vs berpangkal beserta perannya dalam latihan kelas gelung.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan membedakan kelas gelung bebas vs berpangkal.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Dua elemen $g,h\in\pi_1(X,x_0)$ mewakili gelung bebas-homotopik yang sama tepat ketika $g$ dan $h$ saling.</li><li>Periksa apakah kata $h$ dapat diperoleh dari $g$ melalui pergeseran siklik huruf setelah bentuk tereduksi.</li><li>Ilustrasi konkret: di grup bebas $F_2$, kata $ab$ dan $ba$ saling konjugat ($ba=b(ab)b^{-1}$) sehingga homotopik.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Dua elemen $g,h\in\pi_1(X,x_0)$ mewakili gelung bebas-homotopik yang sama tepat ketika $g$ dan $h$ saling konjugat ($h=kgk^{-1}$).</p>
@@ -2192,7 +2192,7 @@
   <p>Menerapkan penyederhanaan ruang ke kerangka 1-dimensi sebelum membaca grup pokoknya.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok menghitung pi1 lewat deformasi-retraksi beserta perannya dalam latihan komputasi dasar.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan menghitung pi1 lewat deformasi-retraksi.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Bila $X$ berretraksi deformasi ke $A$, maka langsung diperoleh isomorfisma $\pi_1(X)\cong\pi_1(A)$.</li><li>Bangun rumus eksplisit retraksi $r$ dan homotopi $H:X\times I\to X$ dari $\mathrm{id}_X$ ke $i\circ r$ yang.</li><li>Ilustrasi konkret: ruang $\mathbb{R}^3\setminus\{\text{sumbu-}z\}$ berretraksi deformasi ke lingkaran satuan di bidang.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Bila $X$ berretraksi deformasi ke $A$, maka langsung diperoleh isomorfisma $\pi_1(X)\cong\pi_1(A)$.</p>
@@ -2224,7 +2224,7 @@
   <p>Menggunakan dekomposisi produk Kartesius untuk menghitung $\pi_1$ secara aljabar.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok menghitung pi1 ruang hasil kali berhingga beserta perannya dalam latihan komputasi dasar.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan menghitung pi1 ruang hasil kali berhingga.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Pecah ruang kompleks menjadi faktor-faktor $X_1\times X_2\times\dots\times X_n$ lalu kalikan langsung grup.</li><li>Verifikasi apakah ruang memang homeomorfik (atau setara homotopi) dengan produk Kartesius, bukan sekadar.</li><li>Ilustrasi konkret: $\pi_1((S^1\times.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pecah ruang kompleks menjadi faktor-faktor $X_1\times X_2\times\dots\times X_n$ lalu kalikan langsung grup pokok tiap faktor.</p>
@@ -2256,7 +2256,7 @@
   <p>Menentukan rumus homomorfisma $f_*$ pada tingkat bilangan bulat atau pasangan bulat.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok menghitung peta terinduksi f* eksplisit beserta perannya dalam latihan komputasi dasar.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan menghitung peta terinduksi f* eksplisit.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Untuk menghitung $f_*:\pi_1(S^1)\to\pi_1(S^1)$ cukup evaluasi citra generator $f_*([\omega_1])$, lalu.</li><li>Substitusikan $\omega_1(s)=e^{2\pi i s}$ ke $f$, angkat hasilnya ke $\mathbb{R}$, dan baca selisih ujung.</li><li>Ilustrasi konkret: peta $f(z)=z^{-3}$ mengirim $\omega_1(s)=e^{2\pi i s}$ ke $e^{-6\pi i s}$, sehingga $f_*(n)=-3n$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk menghitung $f_*:\pi_1(S^1)\to\pi_1(S^1)$ cukup evaluasi citra generator $f_*([\omega_1])$, lalu tentukan derajat pengangkat $f\circ\omega_1$.</p>
@@ -2288,7 +2288,7 @@
   <p>Menganalisis sifat aljabar $f_*$ untuk menguji keberadaan retraksi atau perluasan peta.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok menentukan sifat injektif dan surjektif f* beserta perannya dalam latihan komputasi dasar.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan menentukan sifat injektif dan surjektif f*.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Peta perkalian $n\mapsto kn$ pada $\mathbb{Z}$ bersifat injektif bila $k\neq 0$, surjektif bila $k=\pm 1$.</li><li>Gunakan sifat peta terinduksi bersama diagram komutatif untuk menentukan apakah $f_*$ memiliki invers kiri.</li><li>Ilustrasi konkret: peta $f(z)=z^2$ pada $S^1$ menginduksi $n\mapsto 2n$ yang injektif namun tidak surjektif sehingga.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Peta perkalian $n\mapsto kn$ pada $\mathbb{Z}$ bersifat injektif bila $k\neq 0$, surjektif bila $k=\pm 1$, dan isomorfisma hanya bila $k=\pm 1$.</p>
@@ -2320,7 +2320,7 @@
   <p>Menyusun bukti lengkap ketidak-homeomorfisman berbasis perbandingan grup pokok.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok membuktikan dua ruang tidak homeomorfik beserta perannya dalam latihan komputasi dasar.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan membuktikan dua ruang tidak homeomorfik.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Untuk membuktikan $X\not\cong Y$, cukup tampilkan satu sifat aljabar yang dimiliki $\pi_1(X)$ tetapi gagal.</li><li>Sifat pembeda baku: trivial vs tak trivial, berhingga vs tak hingga, abelian vs non-abelian, siklik vs tak.</li><li>Ilustrasi konkret: $\mathbb{R}P^2$ ($\mathbb{Z}/2\mathbb{Z}$) tidak homeomorfik dengan $S^2$ ($\{0\}$) maupun $S^1$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk membuktikan $X\not\cong Y$, cukup tampilkan satu sifat aljabar yang dimiliki $\pi_1(X)$ tetapi gagal pada $\pi_1(Y)$.</p>
@@ -2359,7 +2359,7 @@
   <p>Menerjemahkan lintasan tertutup robot di bidang berlubang satu menjadi bilangan lilitan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok robot bergerak mengelilingi satu rintangan beserta perannya dalam soal cerita menghitung lilitan.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan robot bergerak mengelilingi satu rintangan.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Lintasan tertutup robot di $\mathbb{R}^2\setminus\{p\}$ memiliki kelas $\pi_1\cong\mathbb{Z}$ yang sama.</li><li>Gunakan koordinat polar berpusat di $p$ untuk mengakumulasi perubahan sudut kontinu sepanjang lintasan.</li><li>Ilustrasi konkret: robot memutari tiang $2$ kali berlawanan jarum jam lalu kembali $1$ kali searah jarum jam memberi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Lintasan tertutup robot di $\mathbb{R}^2\setminus\{p\}$ memiliki kelas $\pi_1\cong\mathbb{Z}$ yang sama dengan total sudut bersih $\Delta\theta/(2\pi)$ mengelilingi tiang $p$.</p>
@@ -2391,7 +2391,7 @@
   <p>Memodelkan masalah pelilitan kabel di sekitar dua penghalang dengan urutan kata non-komutatif.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok melacak lilitan kabel di sekitar dua tiang beserta perannya dalam soal cerita menghitung lilitan.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan melacak lilitan kabel di sekitar dua tiang.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Dengan dua tiang $p$ dan $q$, setiap lintasan kembali ke pangkal menghasilkan kata bebas dalam huruf $a$.</li><li>Catat setiap penyeberangan dua sinar acuan tak berpotongan dari $p$ dan $q$ ke tak hingga secara berurutan.</li><li>Ilustrasi konkret: kabel melingkari $a$, lalu $b$, lalu kembali $a^{-1}$, lalu $b^{-1}$ membentuk kata.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Dengan dua tiang $p$ dan $q$, setiap lintasan kembali ke pangkal menghasilkan kata bebas dalam huruf $a$ (mengitari $p$) dan $b$ (mengitari $q$).</p>
@@ -2423,7 +2423,7 @@
   <p>Menghubungkan pengangkatan sudut $\tilde{\theta}(s)$ dengan integral garis diferensial sederhana.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok menghitung perubahan sudut total pada kurva polos beserta perannya dalam soal cerita menghitung lilitan.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan menghitung perubahan sudut total pada kurva polos.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Untuk kurva kontinu-sebagian-mulus $\gamma(s)=(x(s),y(s))$ di $\mathbb{R}^2\setminus\{0\}$, bilangan.</li><li>Gunakan turunan fungsi argumen $\theta'(s)=(xy'-yx')/(x^2+y^2)$ dan terapkan teorema dasar kalkulus pada.</li><li>Ilustrasi konkret: untuk $\gamma(s)=(2\cos 2\pi s,2\sin 2\pi s)$, integran konstan bernilai $2\pi$, menghasilkan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk kurva kontinu-sebagian-mulus $\gamma(s)=(x(s),y(s))$ di $\mathbb{R}^2\setminus\{0\}$, bilangan lilitannya sama dengan $\frac{1}{2\pi}\int_0^1 \frac{x(s)y'(s)-y(s)x'(s)}{x(s)^2+y(s)^2}\,ds$.</p>
@@ -2455,7 +2455,7 @@
   <p>Menerjemahkan navigasi di permukaan gelang atau torus ke pasangan bilangan bulat $(m,n)$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok navigasi lintasan tertutup pada gelang dan torus beserta perannya dalam soal cerita menghitung lilitan.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan navigasi lintasan tertutup pada gelang dan torus.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Lintasan tertutup di permukaan torus dicirikan secara utuh oleh pasangan bilangan lilitan.</li><li>Buka torus menjadi persegi $[0,1]^2$ dengan sisi berlawanan teridentifikasi; hitung selisih bersih.</li><li>Ilustrasi konkret: lintasan lurus bergradien $2/3$ di bidang penutup $\mathbb{R}^2$ dari $(0,0)$ ke $(3,2)$ menutup.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Lintasan tertutup di permukaan torus dicirikan secara utuh oleh pasangan bilangan lilitan $(m,n)\in\mathbb{Z}^2$ terhadap arah meridian dan longitudinal.</p>
@@ -2487,7 +2487,7 @@
   <p>Menentukan kesetaraan topologis dua rute tertutup dari pangkal sama di lingkungan berhalangan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok menguji apakah dua rute penjelajahan setara beserta perannya dalam soal cerita menghitung lilitan.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan menguji apakah dua rute penjelajahan setara.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Dua rute $\gamma_1,\gamma_2$ dari basis $x_0$ dapat dialihkan secara kontinu tanpa menabrak halangan tepat.</li><li>Konstruksikan gelung selisih $\gamma_1*\overline{\gamma_2}$ lalu periksa apakah kata lilitannya mereduksi ke.</li><li>Ilustrasi konkret: dua jalur robot berbeda melewati sisi kiri tiang tunggal sama-sama bernilai kelas $+1$ sehingga.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Dua rute $\gamma_1,\gamma_2$ dari basis $x_0$ dapat dialihkan secara kontinu tanpa menabrak halangan tepat bila $[\gamma_1]=[\gamma_2]$ di $\pi_1(X,x_0)$.</p>
@@ -2526,7 +2526,7 @@
   <p>Mengenali secara cepat apakah sebuah ruang memuat gelung tak tersusutkan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok strategi mendeteksi lubang satu-dimensi beserta perannya dalam menaksir grup pokok.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan strategi mendeteksi lubang satu-dimensi.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Langkah awal menaksir $\pi_1(X)$ adalah mencari struktur 1-dimensi (lingkaran, saluran berlubang, atau.</li><li>Tanyakan dua hal: (1) apakah ada celah tak tertutup yang dapat melingkari gelung, dan (2) apakah ada membran.</li><li>Ilustrasi konkret: permukaan bola $S^2$ tidak memiliki lubang 1-dimensi (seluruh gelung tertambal), tetapi memiliki.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Langkah awal menaksir $\pi_1(X)$ adalah mencari struktur 1-dimensi (lingkaran, saluran berlubang, atau pegangan) yang menghalangi penyusutan gelung.</p>
@@ -2558,7 +2558,7 @@
   <p>Mereduksi ruang berdimensi tinggi secara bertahap menjadi kerangka graf sederhana.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok prinsip deformasi-retraksi bertahap beserta perannya dalam menaksir grup pokok.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan prinsip deformasi-retraksi bertahap.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Deformasi-retraksi bertahap menjaga tipe homotopi sehingga membolehkan kita menipiskan dinding, lantai, atau.</li><li>Lakukan penyusutan satu demi satu bagian kontraktibel (ekor, rambut, tabung buntung) sampai tersisa inti.</li><li>Ilustrasi konkret: cangkir kopi dengan satu pegangan dapat ditipiskan menjadi torus padat lalu menjadi satu lingkaran.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Deformasi-retraksi bertahap menjaga tipe homotopi sehingga membolehkan kita menipiskan dinding, lantai, atau bola solid tanpa mengubah $\pi_1$.</p>
@@ -2590,7 +2590,7 @@
   <p>Menaksir apakah grup pokok suatu ruang bersifat abelian atau non-abelian.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok memperkirakan komutativitas dari ruang beserta perannya dalam menaksir grup pokok.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan memperkirakan komutativitas dari ruang.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Ruang berbentuk produk lingkaran seperti $T^n$ cenderung abelian ($\mathbb{Z}^n$), sedangkan graf bercabang.</li><li>Periksa apakah dua gelung independen dapat digeser saling melewati melintasi sel 2-dimensi yang menghubungkan.</li><li>Ilustrasi konkret: pada $T^2$, komutator $aba^{-1}b^{-1}$ terisi oleh persegi 2-dimensi sehingga $ab=ba$; pada.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Ruang berbentuk produk lingkaran seperti $T^n$ cenderung abelian ($\mathbb{Z}^n$), sedangkan graf bercabang dan permukaan berlubang ganda cenderung non-abelian.</p>
@@ -2622,7 +2622,7 @@
   <p>Menggunakan retraksi atau peta inklusi untuk menaksir ukuran minimum atau maksimum $\pi_1(X)$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok menguji batas bawah dan atas dengan peta beserta perannya dalam menaksir grup pokok.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan menguji batas bawah dan atas dengan peta.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Jika $A$ retrak dari $X$, maka $\pi_1(A)$ tertanam sebagai subgrup di $\pi_1(X)$ sehingga bila $\pi_1(A)$ tak.</li><li>Cari subruang sederhana $A\subset X$ yang menerima retraksi $r:X\to A$; ini langsung memberi batas bawah.</li><li>Ilustrasi konkret: karena lingkaran meridian $S^1$ adalah retrak dari torus $T^2$, kita langsung tahu $\pi_1(T^2)$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Jika $A$ retrak dari $X$, maka $\pi_1(A)$ tertanam sebagai subgrup di $\pi_1(X)$ sehingga bila $\pi_1(A)$ tak trivial maka $\pi_1(X)$ pasti tak trivial.</p>
@@ -2654,7 +2654,7 @@
   <p>Memvalidasi taksiran $\pi_1$ terhadap sifat ruang seperti keterhubungan, kompak, dan kasus ekstrem.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok memeriksa konsistensi hasil taksiran beserta perannya dalam menaksir grup pokok.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan memeriksa konsistensi hasil taksiran.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Setiap taksiran grup pokok wajib diuji dengan kasus batas: mencabut lubang, mengisi rongga, dan mengecek.</li><li>Gunakan daftar cek: apakah ruang terhubung lintasan?.</li><li>Ilustrasi konkret: bila taksiran untuk $\mathbb{R}^2\setminus\{p_1,\dots,p_n\}$ memberi hasil abelian saat $n=2$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Setiap taksiran grup pokok wajib diuji dengan kasus batas: mencabut lubang, mengisi rongga, dan mengecek apakah grupnya sesuai dengan tipe produk atau baji.</p>
@@ -2693,7 +2693,7 @@
   <p>Membuktikan bahwa kesetaraan homotopi antar ruang selalu menginduksi isomorfisma grup pokok.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok invariansi tipe homotopi grup pokok beserta perannya dalam grup pokok dan invarian.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan invariansi tipe homotopi grup pokok.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Jika $f:X\to Y$ kesetaraan homotopi (ada $g:Y\to X$ dengan $g\circ f\simeq\mathrm{id}_X$ dan $f\circ.</li><li>Terapkan hubungan homotopi bebas Bab 10 pada $g\circ f\simeq\mathrm{id}_X$ sehingga $g_*\circ f_*$ adalah.</li><li>Ilustrasi konkret: karena $\mathbb{R}^n$ dan $\{0\}$ setara homotopi, keduanya wajib memiliki $\pi_1$ yang sama.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Jika $f:X\to Y$ kesetaraan homotopi (ada $g:Y\to X$ dengan $g\circ f\simeq\mathrm{id}_X$ dan $f\circ g\simeq\mathrm{id}_Y$), maka $f_*:\pi_1(X,x_0)\to\pi_1(Y,f(x_0))$ adalah isomorfisma.</p>
@@ -2725,7 +2725,7 @@
   <p>Memisahkan invarian yang hanya terjaga oleh homeomorfisma dari yang terjaga oleh kesetaraan homotopi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok pembedaan sifat invarian topologis vs homotopi beserta perannya dalam grup pokok dan invarian.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan pembedaan sifat invarian topologis vs homotopi.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Grup pokok adalah invarian homotopi (lebih kuat dari sekadar invarian topologis), sedangkan kekompakan dan.</li><li>Bandingkan pasangan $S^1$ dan $S^1\times\mathbb{R}$: $\pi_1$ gagal membedakannya karena keduanya setara.</li><li>Ilustrasi konkret: titik tunggal $\{p\}$ dan $\mathbb{R}^2$ punya $\pi_1$ sama, namun tak homeomorfik karena satu.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Grup pokok adalah invarian homotopi (lebih kuat dari sekadar invarian topologis), sedangkan kekompakan dan dimensi lokal adalah invarian topologis saja.</p>
@@ -2740,7 +2740,7 @@
   <p>Hierarki invarian ruang: homeomorfisma $\Rightarrow$ kesetaraan homotopi $\Rightarrow$ isomorfisma $\pi_1$.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Invariansi tipe homotopi grup pokok</em>, subbab ini membangun landasan langsung menuju <em>Aplikasi pada Teorema Dasar Aljabar</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §52 &amp; §54). Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Invariansi tipe homotopi grup pokok</em>, subbab ini membangun landasan langsung menuju <em>Aplikasi pada Teorema Dasar Aljabar</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §58 (Deformation Retracts and Homotopy Type)). Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengharapkan $\pi_1$ mampu membedakan dua ruang yang saling setara homotopi.</p>
@@ -2757,7 +2757,7 @@
   <p>Menggunakan $\pi_1(S^1)\cong\mathbb{Z}$ untuk membuktikan setiap polinomial tak konstan di $\mathbb{C}$ punya akar.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok aplikasi pada teorema dasar aljabar beserta perannya dalam grup pokok dan invarian.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan aplikasi pada teorema dasar aljabar.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Andai polinomial monik $p(z)=z^n+a_{n-1}z^{n-1}+\dots+a_0$ ($n\ge 1$) tak punya akar di $\mathbb{C}$, maka.</li><li>Saat $r=0$, $f_0$ konstan sehingga $\deg(f_0)=0$; saat $r$ besar, suku $z^n$ mendominasi sehingga.</li><li>Ilustrasi konkret: untuk $p(z)=z^2+1$, pada $r=2$ suku $z^2$ dominan sehingga $|z^2|=4>1=|1|$, membuktikan putaran $2$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Andai polinomial monik $p(z)=z^n+a_{n-1}z^{n-1}+\dots+a_0$ ($n\ge 1$) tak punya akar di $\mathbb{C}$, maka gelung $f_r(s)=p(re^{2\pi is})/|p(re^{2\pi is})|$ di $S^1$ memberi kontradiksi derajat.</p>
@@ -2789,7 +2789,7 @@
   <p>Menyajikan sintesis penuh pembuktian bahwa setiap peta kontinu $f:D^2\to D^2$ memiliki minimal satu titik tetap.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok aplikasi pada teorema titik tetap brouwer 2d beserta perannya dalam grup pokok dan invarian.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan aplikasi pada teorema titik tetap brouwer 2d.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Andaikan ada peta kontinu $f:D^2\to D^2$ tanpa titik tetap; konstruksikan retraksi kontinu $r:D^2\to S^1$.</li><li>Untuk tiap $x\in D^2$, tarik sinar dari $f(x)$ melalui $x$ dan tentukan titik potong uniknya $r(x)$ dengan.</li><li>Ilustrasi konkret: untuk $x\in S^1$, sinar dari $f(x)$ menuju $x$ langsung memotong $S^1$ di $x$ sendiri sehingga.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Andaikan ada peta kontinu $f:D^2\to D^2$ tanpa titik tetap; konstruksikan retraksi kontinu $r:D^2\to S^1$, yang mustahil berdasarkan $\pi_1(S^1)\cong\mathbb{Z}$.</p>
@@ -2804,7 +2804,7 @@
   <p>Bukti lengkap 2D; generalisasi $n$-dimensi dirujuk ke teori homologi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Melanjutkan kerangka dari <em>Aplikasi pada Teorema Dasar Aljabar</em>, subbab ini membangun landasan langsung menuju <em>Pengantar invarian aljabar berikutnya</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §52 &amp; §54). Prentice Hall.</p>
+  <p>Melanjutkan kerangka dari <em>Aplikasi pada Teorema Dasar Aljabar</em>, subbab ini membangun landasan langsung menuju <em>Pengantar invarian aljabar berikutnya</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §58 (Deformation Retracts and Homotopy Type)). Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mengasumsikan teorema berlaku juga pada ruang tak tertutup seperti bola buka $B^2$ (kontra-contoh: translasi kecil).</p>
@@ -2821,7 +2821,7 @@
   <p>Memetakan posisi grup pokok dalam lanskap topologi aljabar menuju ruang berkover dan homologi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok pengantar invarian aljabar berikutnya beserta perannya dalam grup pokok dan invarian.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan pengantar invarian aljabar berikutnya.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Setelah $\pi_1$ dan komputasi dasarnya dikuasai, dua alat alami berikutnya ialah Teorema Seifert–van Kampen.</li><li>Hubungkan kebutuhan komputasi nyata: ruang kompleks dipecah menjadi potongan sederhana (van Kampen) atau.</li><li>Ilustrasi konkret: pada $\mathbb{R}P^2$, penutup universal $S^2\to\mathbb{R}P^2$ berlembar $2$ langsung membuktikan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Setelah $\pi_1$ dan komputasi dasarnya dikuasai, dua alat alami berikutnya ialah Teorema Seifert–van Kampen (untuk gabungan ruang) dan ruang berkover (untuk mengklasifikasikan subgrup $\pi_1$).</p>
@@ -2860,7 +2860,7 @@
   <p>Menyajikan torus $T^2$ baik sebagai hasil kali $S^1\times S^1$ maupun hasil tempel tepi persegi satuan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok model kuosien persegi i x i -> t2 beserta perannya dalam kajian kasus grup pokok torus.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan model kuosien persegi i x i -> t2.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Torus $T^2$ diperoleh dari $[0,1]^2$ dengan mengidentifikasi $(s,0)\sim(s,1)$ dan $(0,t)\sim(1,t)$, serta.</li><li>Definisikan peta kuosien $q(s,t)=(e^{2\pi i s},e^{2\pi i t})$ lalu terapkan sifat kompak-Hausdorff untuk.</li><li>Ilustrasi konkret: keempat sudut $(0,0),(1,0),(0,1),(1,1)$ seluruhnya runtuh menjadi satu titik pangkal $x_0=(1,1)$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Torus $T^2$ diperoleh dari $[0,1]^2$ dengan mengidentifikasi $(s,0)\sim(s,1)$ dan $(0,t)\sim(1,t)$, serta homeomorfik dengan $S^1\times S^1$.</p>
@@ -2892,7 +2892,7 @@
   <p>Mengidentifikasi dua gelung pembangun utama $a$ dan $b$ pada model kuosien dan model permukaan 3D.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok generator meridian a dan longitudinal b beserta perannya dalam kajian kasus grup pokok torus.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan generator meridian a dan longitudinal b.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Dua generator $\pi_1(T^2,x_0)$ adalah $a(s)=q(s,0)$ (lingkaran mendatar) dan $b(s)=q(0,s)$ (lingkaran tegak).</li><li>Verifikasi melalui peta proyeksi $p_1,p_2:T^2\to S^1$ bahwa $\Psi(a)=(1,0)$ dan $\Psi(b)=(0,1)$, yakni basis.</li><li>Ilustrasi konkret: memutar sekeliling tabung torus sepanjang lubang tengah sesuai dengan generator $b$, sedangkan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Dua generator $\pi_1(T^2,x_0)$ adalah $a(s)=q(s,0)$ (lingkaran mendatar) dan $b(s)=q(0,s)$ (lingkaran tegak) yang bertemu tepat di titik pangkal $x_0$.</p>
@@ -2924,7 +2924,7 @@
   <p>Melihat langsung relasi $a*b\simeq_p b*a$ dari isi dua-dimensi persegi satuan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok bukti geometris komutativitas ab = ba beserta perannya dalam kajian kasus grup pokok torus.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan bukti geometris komutativitas ab = ba.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Pada persegi satuan $[0,1]^2$, jalur tepi bawah lalu kanan ($a*b$) dapat dideformasi lurus melintasi bagian.</li><li>Tulis homotopi lurus di dalam $[0,1]^2$ antara dua lintasan patah tersebut, lalu proyeksikan melalui peta.</li><li>Ilustrasi konkret: secara aljabar, kata batas persegi adalah $aba^{-1}b^{-1}$, yang membungkus cakram dalam sehingga.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada persegi satuan $[0,1]^2$, jalur tepi bawah lalu kanan ($a*b$) dapat dideformasi lurus melintasi bagian dalam persegi menuju jalur tepi kiri lalu atas ($b*a$).</p>
@@ -2956,7 +2956,7 @@
   <p>Mengangkat gelung pada torus ke kisi bilangan bulat $\mathbb{Z}^2\subset\mathbb{R}^2$ untuk membaca kelasnya.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok menentukan kelas (m, n) lewat bidang penutup r2 beserta perannya dalam kajian kasus grup pokok torus.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan menentukan kelas (m, n) lewat bidang penutup r2.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Peta $p:\mathbb{R}^2\to T^2$, $p(x,y)=(e^{2\pi i x},e^{2\pi i y})$, adalah penutup universal torus dengan.</li><li>Angkat sembarang gelung $\gamma$ di $T^2$ mulai dari $(0,0)\in\mathbb{R}^2$; koordinat ujung akhir.</li><li>Ilustrasi konkret: gelung garis lurus $q(\{3s\}, \{2s\})$ diangkat menjadi segmen lurus dari $(0,0)$ ke $(3,2)$, jadi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Peta $p:\mathbb{R}^2\to T^2$, $p(x,y)=(e^{2\pi i x},e^{2\pi i y})$, adalah penutup universal torus dengan serat $p^{-1}(x_0)=\mathbb{Z}^2$.</p>
@@ -2988,7 +2988,7 @@
   <p>Mengaitkan bilangan lilitan $(m,n)$ dengan keberadaan wakil kurva tertutup sederhana (tanpa potong-diri) pada torus.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok kurva tertutup sederhana dan syarat koprima beserta perannya dalam kajian kasus grup pokok torus.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan kurva tertutup sederhana dan syarat koprima.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Kelas non-trivial $(m,n)\in\pi_1(T^2)\setminus\{(0,0)\}$ memiliki wakil kurva tertutup sederhana jika dan.</li><li>Untuk $(m,n)$ koprima, proyeksi segmen garis lurus $s\mapsto (ms,ns)$ di $\mathbb{R}^2$ tidak memuat titik.</li><li>Ilustrasi konkret: kelas $(2,3)$ terwakili kurva tertutup sederhana (trefoil pada torus di $\mathbb{R}^3$), sedangkan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Kelas non-trivial $(m,n)\in\pi_1(T^2)\setminus\{(0,0)\}$ memiliki wakil kurva tertutup sederhana jika dan hanya jika $\gcd(m,n)=1$.</p>
@@ -3020,7 +3020,7 @@
   <p>Merangkum kontras lengkap tiga permukaan/ruang dasar berdasarkan grup pokoknya.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Gagasan pokok sintesis komparatif torus, bola, dan angka delapan beserta perannya dalam kajian kasus grup pokok torus.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan sintesis komparatif torus, bola, dan angka delapan.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+  <ul><li>Tiga model utama berbeda secara mendasar: bola $S^2$ ($\{0\}$, tanpa lubang 1D), torus $T^2$ ($\mathbb{Z}^2$.</li><li>Bandingkan empat kriteria sekaligus: (1) generator, (2) ada/tiada relasi 2-sel, (3) sifat komutatif, dan (4).</li><li>Ilustrasi konkret: meskipun $T^2$ dan $S^1\vee S^1$ sama-sama dibangun dari dua lingkaran $a,b$, tambahan satu sel.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Tiga model utama berbeda secara mendasar: bola $S^2$ ($\{0\}$, tanpa lubang 1D), torus $T^2$ ($\mathbb{Z}^2$, abelian berpangkat 2), dan angka delapan $S^1\vee S^1$ ($F_2$, non-abelian bebas berpangkat 2).</p>
