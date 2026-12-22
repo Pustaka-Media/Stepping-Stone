@@ -339,7 +339,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>Residu relatif (%): selisih prediksi terhadap data ukur dibagi data ukur.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung galat pada minimal satu titik uji independen di luar titik kalibrasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: dengan n = 4,42 dari Subbab 4A, B = 2,0e-6 / 100^4,42 = 2,89x10^-15 h^-1.MPa^(-4,42). Uji balik pada sigma = 150 MPa: B * 150^4,42 = 1,20x10^-5 h^-1 (cocok tepat dengan 1,2e-5!). Latihan: selalu simpan 4 angka signifikan pada B karena pangkat n sangat peka terhadap pembulatan!</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dengan n = 4,42 dari Subbab 4A, B = 2,0e-6 / 100^4,42 = 2,89x10^-15 h^-1.MPa^(-4,42). Uji balik pada sigma = 150 MPa: B * 150^4,42 = 1,20x10^-5 h^-1 (cocok tepat dengan 1,2e-5!). Latihan: hitung ulang prediksi laju pada 150 MPa bila B dibulatkan menjadi 2,9e-15 dan n = 4,4 (kunci: 1,09e-5 h^-1, meleset 8,8% dari data uji 1,20e-5 h^-1!).</p>
   <h4>Batas Cakupan</h4><p>Jangan membulatkan n menjadi satu desimal bila B sudah dihitung dari n penuh.</p>
   <h4>Keterkaitan</h4><p>Memastikan akurasi numerik persamaan Norton. <strong>Sumber:</strong> Dowling (2013), Mechanical Behavior of Materials, ed. ke-4, Bab 15 (Creep and Stress Rupture), Pearson.</p>
   </details>
@@ -696,7 +696,7 @@
   </ul>
   <h4>Definisi &amp; notasi</h4><p>T_max (derajat C): suhu logam maksimum yang masih memenuhi target umur t_target.</p>
   <h4>Rumus &amp; prosedur</h4><p>T_max(C) = [ LMP / (C + log10(t_target)) ] - 273,15.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: komponen bekerja pada sigma = 80 MPa (LMP = 20.600 K, C = 20) dan wajib bertahan t_target = 100.000 jam (log10 = 5). Maka T_max = 20.600 / 25 = 824,0 K = 550,9 derajat C. Latihan: berapa T_max bila umur target cukup 50.000 jam? (kunci: 561,5 derajat C).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: komponen bekerja pada sigma = 80 MPa (LMP = 20.600 K, C = 20) dan wajib bertahan t_target = 100.000 jam (log10 = 5). Maka T_max = 20.600 / 25 = 824,0 K = 550,9 derajat C. Latihan: berapa T_max bila umur target cukup 50.000 jam? (kunci: 560,9 derajat C).</p>
   <h4>Batas Cakupan</h4><p>Periksa batas oksidasi material; peningkatan suhu di atas batas oksidasi tetap dilarang meski LMP cukup.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan ke risiko oksidasi Bab 18. <strong>Sumber:</strong> Tamura, Abe, Shiba, Sakasegawa, & Tanigawa (2013), Larson-Miller Constant of Heat-Resistant Steel, Metallurgical and Materials Transactions A, 44, 2645-2661.</p>
   </details>
