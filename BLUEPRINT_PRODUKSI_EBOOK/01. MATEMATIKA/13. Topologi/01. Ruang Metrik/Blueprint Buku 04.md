@@ -472,7 +472,7 @@
   <h4>Poin bahasan</h4><p>Barisan Cauchy di (Y, d|_Y) tetap Cauchy di (X, d); eksistensi limit x ∈ X oleh kelengkapan X; keanggotaan x ∈ Y oleh ketertutupan Y. Rujukan: Munkres (2000), ISBN 0-13-181629-2.</p>
   <h4>Definisi &amp; notasi</h4><p>(X lengkap dan Y tertutup di X) ⇒ Y lengkap.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Ambil sembarang barisan Cauchy (y_n) di (Y, d|_Y). 2. Karena metrik di Y adalah pembatasan metrik X, (y_n) juga Cauchy di (X, d). 3. Karena X lengkap, ∃x ∈ X dengan y_n → x. 4. Karena Y tertutup dan y_n ∈ Y, maka x ∈ Y; jadi (y_n) konvergen di Y.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: bola tertutup B̄(0, 1) di R^k, himpunan M = {f ∈ C[0, 1] : f(0) = 0} di (C[0, 1], d_∞), dan c_0 di (l^∞, d_∞) semuanya subruang tertutup dari ruang lengkap sehingga langsung lengkap. Latihan: buktikan {x ∈ l^2 : ∑ x_k = 0}? (Hati-hati: uji kekontinuan fungsional atau ganti ke ∑ x_k/k = 0!).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: bola tertutup B̄(0, 1) di R^k, himpunan M = {f ∈ C[0, 1] : f(0) = 0} di (C[0, 1], d_∞), dan c_0 di (l^∞, d_∞) semuanya subruang tertutup dari ruang lengkap sehingga langsung lengkap. Latihan: buktikan bahwa himpunan {x ∈ ℓ² : ∑_{k=1}^∞ x_k / k = 0} merupakan subruang lengkap dari (ℓ², d₂) dengan memanfaatkan kekontinuan fungsional hasil kali dalam terhadap vektor (1/k) ∈ ℓ².</p>
   <h4>Batas Cakupan</h4><p>Tidak berlaku jika metrik pada Y diganti dengan metrik lain yang tidak ekuivalen seragam.</p>
   <h4>Keterkaitan</h4><p>Menggunakan sifat himpunan tertutup dari Buku 02 dan katalog ruang lengkap Bab 4.</p>
   <h4>Kesalahan umum</h4><p>Lupa membuktikan terlebih dahulu bahwa Y tertutup di X sebelum memanggil teorema pewarisan.</p>
@@ -682,23 +682,23 @@
   <h4>Poin bahasan</h4><p>Tiga syarat penyempurnaan: (1) (X̂, d̂) adalah ruang metrik lengkap; (2) ι: X → X̂ adalah pembenaman isometrik; (3) ι(X) padat di X̂ (yakni cl_{X̂}(ι(X)) = X̂). Rujukan: Kreyszig (1978), ISBN 0-471-50731-8.</p>
   <h4>Definisi &amp; notasi</h4><p>cl_{X̂}(ι(X)) = X̂ dan d̂(ι(x_1), ι(x_2)) = d(x_1, x_2) ∀x_1, x_2 ∈ X.</p>
   <h4>Rumus &amp; prosedur</h4><p>Untuk memeriksa apakah pasangan (Y, j) yang diberikan merupakan penyempurnaan dari X, uji berurutan: (1) apakah Y lengkap? (2) apakah j isometrik? (3) apakah untuk setiap y ∈ Y dan ε &gt; 0 ada x ∈ X dengan d_Y(j(x), y) &lt; ε?</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: (R, |·|) adalah penyempurnaan dari (Q, |·|) via inklusi Q ↪ R; ([0, 1], |·|) adalah penyempurnaan dari ((0, 1), |·|). Namun (R, |·|) bukan penyempurnaan dari ((0, 1), |·|) karena (0, 1) tidak padat di R! Latihan: periksa apakah (C[0, 1], d_∞) merupakan penyempurnaan dari (P[0, 1], d_∞).</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: (R, |·|) adalah penyempurnaan dari (Q, |·|) via inklusi Q ↪ R; ([0, 1], |·|) adalah penyempurnaan dari ((0, 1), |·|). Namun (R, |·|) bukan penyempurnaan dari ((0, 1), |·|) karena (0, 1) tidak padat di R! Latihan: gunakan daftar periksa empat syarat untuk membuktikan bahwa (ℓ^∞, d_∞) gagal menjadi penyempurnaan dari (c_{00}, d_∞), lalu bandingkan dengan (c_0, d_∞).</p>
   <h4>Batas Cakupan</h4><p>Bukti eksistensi konstruktif dan ketunggalan penyempurnaan disajikan masing-masing pada Bab 11 dan Bab 12.</p>
   <h4>Keterkaitan</h4><p>Menyatukan konsep isometri (Bab 9B), kepadatan (Buku 02), dan kelengkapan (Bab 1B).</p>
   <h4>Kesalahan umum</h4><p>Lupa memeriksa syarat kepadatan cl_{X̂}(ι(X)) = X̂ sehingga menganggap setiap ruang lengkap pemuat X sebagai penyempurnaan X.</p>
   </details>
   <details>
-  <summary><h3>B. Penyempurnaan mudah: kasus X sebagai subruang dari ruang lengkap Y</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 10B adalah penyempurnaan mudah: kasus x sebagai subruang dari ruang lengkap y dalam kerangka gagasan dan definisi penyempurnaan ruang metrik. Rujukan utama: Kreyszig (1978), ISBN 0-471-50731-8.</p>
+  <summary><h3>B. Intuisi geometris: penutup subruang di dalam R^k</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab 10B adalah intuisi geometris: penutup subruang di dalam r^k dalam kerangka gagasan dan definisi penyempurnaan ruang metrik. Rujukan utama: Kreyszig (1978), ISBN 0-471-50731-8.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu membuktikan bahwa jika X merupakan subruang dari ruang metrik lengkap (Y, d_Y), maka penutupnya cl_Y(X) otomatis merupakan penyempurnaan dari X.</p>
-  <h4>Poin bahasan</h4><p>Identifikasi X̂ = cl_Y(X) dengan metrik pembatasan d_Y; bukti kelengkapan cl_Y(X) (subruang tertutup di ruang lengkap); bukti kepadatan X di cl_Y(X). Rujukan: Kreyszig (1978), ISBN 0-471-50731-8.</p>
-  <h4>Definisi &amp; notasi</h4><p>X ⊆ Y (Y lengkap) ⇒ (cl_Y(X), d_Y|_{cl_Y(X)}, inklusi) adalah penyempurnaan dari X.</p>
-  <h4>Rumus &amp; prosedur</h4><p>1. Karena cl_Y(X) tertutup di ruang lengkap Y, maka cl_Y(X) lengkap (Bab 7A). 2. Inklusi ι: X ↪ cl_Y(X) jelas mengawetkan jarak. 3. Menurut definisi penutup, setiap y ∈ cl_Y(X) adalah limit barisan di X sehingga X padat di cl_Y(X).</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk X = (0, 1) ∪ {3} ⊂ R, penyempurnaannya adalah cl_R(X) = [0, 1] ∪ {3}. Untuk X = c_{00} ⊂ (l^∞, d_∞), penyempurnaannya adalah cl_{l^∞}(c_{00}) = c_0 (bukan seluruh l^∞!). Latihan: tentukan penyempurnaan X = {1/n : n ∈ N} dan X = {(x, y) ∈ R^2 : x &gt; 0, y = sin(1/x)} di dalam R^2.</p>
-  <h4>Batas Cakupan</h4><p>Metode jalan pintas ini hanya bekerja jika suatu ruang lengkap induk Y sudah tersedia.</p>
-  <h4>Keterkaitan</h4><p>Mengaplikasikan Bab 7A langsung; menjadi tolok ukur verifikasi bagi konstruksi umum Bab 11.</p>
-  <h4>Kesalahan umum</h4><p>Mengambil seluruh Y (misal l^∞ untuk c_{00}) sebagai penyempurnaan alih-alih hanya penutupnya cl_Y(X).</p>
+  <h4>Tujuan</h4><p>Mampu mengkonstruksi penyempurnaan secara geometris bagi subruang-subruang standar di dalam ruang Euklides R^k dengan mengambil penutupnya cl_{R^k}(X) tanpa memerlukan teorema ketunggalan abstrak.</p>
+  <h4>Poin bahasan</h4><p>Pengamatan visual titik batas yang hilang pada subruang R^k; verifikasi kelengkapan cl_{R^k}(X) sebagai subruang tertutup R^k; verifikasi kepadatan X pada cl_{R^k}(X) melalui barisan konvergen. Rujukan: Kreyszig (1978), ISBN 0-471-50731-8.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk X ⊆ R^k, pasangan (cl_{R^k}(X), d_2|_{cl_{R^k}(X)}, ι) memenuhi syarat penyempurnaan dari (X, d_2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>1. Plot atau identifikasi semua titik limit dari X di dalam R^k untuk membentuk cl_{R^k}(X). 2. Karena R^k lengkap dan cl_{R^k}(X) tertutup di R^k, subruang ini lengkap (Bab 7A). 3. Pembatasan metrik Euklides mengawetkan jarak dan setiap titik di cl_{R^k}(X) merupakan limit barisan di X.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk X = (0, 1) ∪ {3} ⊂ R, titik batas yang hilang adalah 0 dan 1 sehingga penutupnya [0, 1] ∪ {3}. Untuk cakram terbuka B((0, 0), 1) ⊂ R^2, penutupnya adalah cakram tertutup B̄((0, 0), 1). Latihan: gambarkan dan tentukan penutup geometris dari X = {(x, y) ∈ R^2 : x &gt; 0, y = sin(1/x)} di dalam R^2.</p>
+  <h4>Batas Cakupan</h4><p>Subbab ini dibatasi pada intuisi geometris di R^k dan belum mengklaim ketunggalan abstrak hingga isometri (bukti umum cl_Y(X) ≅ X̂ dibahas di Bab 12D).</p>
+  <h4>Keterkaitan</h4><p>Mengaplikasikan Bab 7A pada R^k; menjadi jembatan visual menuju konstruksi intrinsik Bab 11 dan bukti isometri umum Bab 12D.</p>
+  <h4>Kesalahan umum</h4><p>Mengambil seluruh R^k sebagai penyempurnaan dari subruang terbatas X alih-alih hanya penutupnya cl_{R^k}(X).</p>
   </details>
   <details>
   <summary><h3>C. Mengapa diperlukan konstruksi abstrak tanpa ruang induk</h3></summary>
@@ -867,14 +867,14 @@
   <h4>Kesalahan umum</h4><p>Melupakan syarat keunikan f̃ yang bergantung pada kepadatan ι(X) dan sifat Hausdorff ruang metrik.</p>
   </details>
   <details>
-  <summary><h3>D. Penyempurnaan melalui penutup dalam ruang lengkap sekitar</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 12D adalah penyempurnaan melalui penutup dalam ruang lengkap sekitar dalam kerangka ketunggalan penyempurnaan dan sifat universal ekstensi. Rujukan utama: Kreyszig (1978), ISBN 0-471-50731-8.</p>
+  <summary><h3>D. Isometri cl_Y(X) ≅ X̂ sebagai akibat teorema ketunggalan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab 12D adalah isometri cl_y(x) ≅ x̂ sebagai akibat teorema ketunggalan dalam kerangka ketunggalan penyempurnaan dan sifat universal ekstensi. Rujukan utama: Kreyszig (1978), ISBN 0-471-50731-8.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Mampu membuktikan bahwa jika (X, d) merupakan subruang dari suatu ruang metrik lengkap (Y, d_Y), maka penutup X̄ di Y adalah penyempurnaan dari X.</p>
-  <h4>Poin bahasan</h4><p>Kriterium praktis mencari penyempurnaan tanpa membangun kelas ekuivalensi barisan Cauchy; pemeriksaan tiga syarat penyempurnaan pada X̄ ⊆ Y. Rujukan: Kreyszig (1978), ISBN 0-471-50731-8.</p>
+  <h4>Tujuan</h4><p>Mampu membuktikan secara formal isometri cl_Y(X) ≅ X̂ bagi sebarang ruang metrik lengkap Y pemuat X sebagai korolari langsung Teorema Ketunggalan 12B, serta menerapkannya pada ruang barisan dan fungsi.</p>
+  <h4>Poin bahasan</h4><p>Penerapan Teorema Ketunggalan 12B pada inklusi i: X ↪ cl_Y(X); bukti bahwa isometri unik memperluas peta identitas pada X; penerapan pada ruang barisan c_{00} ⊂ ℓ^∞ dan ruang polinomial P[0, 1] ⊂ C[0, 1]. Rujukan: Kreyszig (1978), ISBN 0-471-50731-8.</p>
   <h4>Definisi &amp; notasi</h4><p>(Y, d_Y) lengkap dan X ⊆ Y ⇒ X̄ lengkap, inklusi i: X ↪ X̄ isometri, dan X padat di X̄ ⇒ X̄ ≅ X̂.</p>
   <h4>Rumus &amp; prosedur</h4><p>Karena X̄ himpunan tertutup di ruang lengkap Y, menurut Bab 7 (pewarisan kelengkapan), X̄ lengkap. Pemetaan inklusi i(x) = x jelas mengawetkan jarak, dan penutup X di dalam X̄ adalah X̄ ∩ X̄ = X̄. Berdasarkan ketunggalan (subbab 12B), X̄ isometrik dengan X̂.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: penyempurnaan dari (0, 1) ∪ (1, 2) di dalam R adalah [0, 2]; penyempurnaan dari himpunan polinomial P[0, 1] dengan metrik sup di dalam (C[0, 1], d_∞) adalah seluruh C[0, 1] berkat Teorema Weierstrass. Latihan: tentukan penyempurnaan {1/n : n ∈ N} di dalam R.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: dengan korolari 12B, cl_{ℓ^∞}(c_{00}) = c_0 bersifat isometrik dengan penyempurnaan abstrak ĉ_{00}, dan cl_{C[0, 1]}(P[0, 1]) = C[0, 1] isometrik dengan P̂[0, 1] berkat Teorema Weierstrass. Latihan: buktikan bahwa penyempurnaan ruang fungsi tangga pada [0, 1] terhadap metrik L^2 isometrik dengan cl_{L^2}(S[0, 1]) = L^2[0, 1].</p>
   <h4>Batas Cakupan</h4><p>Tidak membuktikan Teorema Aproksimasi Weierstrass secara penuh di sini (diserahkan ke analisis real).</p>
   <h4>Keterkaitan</h4><p>Menyediakan jalan pintas terkuat untuk kajian kasus Bab 19 dan Bab 20.</p>
   <h4>Kesalahan umum</h4><p>Mengira penutup X di ruang Y yang belum lengkap sudah merupakan penyempurnaan X.</p>
@@ -1140,7 +1140,7 @@
   <h4>Tujuan</h4><p>Mampu menentukan batas galat |x_n - L| dari selisih dua suku berurutan dan faktor rasio r ∈ (0, 1) tanpa mengetahui nilai eksak limit L.</p>
   <h4>Poin bahasan</h4><p>Penurunan rumus galat a posteriori dan a priori dari deret geometri ekor; interpretasi numerik nilai rasio r mendekati 1 vs kecil. Rujukan: Rudin (1976), ISBN 0-07-054235-X.</p>
   <h4>Definisi &amp; notasi</h4><p>d(x_n, x_{n+1}) ≤ r d(x_{n-1}, x_n) ⇒ d(x_n, L) ≤ (r/(1 - r)) d(x_{n-1}, x_n) dan d(x_n, L) ≤ (r^n/(1 - r)) d(x_0, x_1).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tulis d(x_n, x_{n+k}) ≤ Σ_{j=0}^{k-1} d(x_{n+j}, x_{n+j+1}) ≤ d(x_n, x_{n+1}) Σ_{j=0}^{k-1} r^j ≤ d(x_n, x_{n+1})/(1 - r). Ambil limit k → ∞ untuk mendapatkan batas galat terhadap limit L ∈ X (yang dijamin ada oleh kelengkapan).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tulis d(x_n, x_{n+k}) ≤ Σ_{j=0}^{k-1} d(x_{n+j}, x_{n+j+1}) ≤ d(x_n, x_{n+1}) Σ_{j=0}^{k-1} r^j ≤ d(x_n, x_{n+1})/(1 - r). Karena d(x_n, x_{n+1}) ≤ r d(x_{n-1}, x_n), substitusi langsung menghasilkan d(x_n, x_{n+k}) ≤ (r/(1 - r)) d(x_{n-1}, x_n). Ambil limit k → ∞ untuk mendapatkan batas galat a posteriori d(x_n, L) ≤ (r/(1 - r)) d(x_{n-1}, x_n) terhadap limit L ∈ X (yang setara dengan (1/(1 - r)) d(x_n, x_{n+1})).</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: jika suatu proses iterasi memiliki r = 0,2 dan langkah terakhir menghasilkan d(x_4, x_5) = 0,004, maka galat terhadap limit sesungguhnya d(x_5, L) ≤ (0,2 / 0,8) · 0,004 = 0,001. Latihan: berapa banyak iterasi minimal agar d(x_n, L) ≤ 10^{-6} jika r = 0,5 dan d(x_0, x_1) = 1?</p>
   <h4>Batas Cakupan</h4><p>Hanya memakai ketaksamaan Cauchy dan kelengkapan ruang; teori titik tetap formal Banach dikaji di Buku 20.</p>
   <h4>Keterkaitan</h4><p>Menunjukkan nilai praktis syarat Cauchy ketika nilai eksak titik batas tidak dapat dihitung langsung.</p>
