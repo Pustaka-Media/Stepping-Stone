@@ -119,7 +119,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Tulis $f(s)=(r_1(s),\theta_1(s))$ dan $g(s)=(r_2(s),\theta_2(s))$; 2) Interpolasi linier $r(s,t)=(1-t)r_1(s)+tr_2(s)\gt 0$ dan $\theta(s,t)=(1-t)\theta_1(s)+t\theta_2(s)$; 3) Periksa kekontinuan pada $[0,1]\times[0,1]$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: busur lingkaran atas $f(s)=(\cos(\pi s),\sin(\pi s))$ dan segmen lurus di atas $y=1$? Cek $g(s)=(1-2s,1)$ untuk $s\in[0,1]$: keduanya di $y\ge 0$ (tidak memotong $(0,0)$ bila $s\in(0,1)$); latihan: buat homotopi antara $f(s)=(e^{i\pi s})$ dan $g(s)=(2e^{i\pi s})$ di $\mathbb{C}\setminus\{0\}$.</p>
+  <p>Contoh: busur lingkaran atas $f(s)=(\cos(\pi s),\sin(\pi s))$ dan segmen lurus mendatar $g(s)=(1-2s,1)$ sebagai contoh homotopi bebas karena titik ujung berbeda untuk $s\in[0,1]$: keduanya di $y\ge 0$ (tidak memotong $(0,0)$ bila $s\in(0,1)$); latihan: buat homotopi antara $f(s)=(e^{i\pi s})$ dan $g(s)=(2e^{i\pi s})$ di $\mathbb{C}\setminus\{0\}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas lilitan mengelilingi titik asal yang mengubah indeks lilitan.</p>
   <h4>Keterkaitan</h4>
@@ -357,7 +357,7 @@
   <h4>Keterkaitan</h4>
   <p>Menjadi tulang punggung pembuktian kesetaraan tipe homotopi di Bab 4.</p>
   <h4>Kesalahan umum</h4>
-  <p>Mencoba mengklaim $g_0\circ f_0\simeq g_1\circ f_1$ dengan langsung menulis $G(F(x,t),t)$ tanpa memverifikasi itu adalah bukti valid (tunggu: $G(F(x,t),t)$ juga valid dan kontinu! Catat bahwa keduanya sah, metode dua tahap lebih bersih untuk kasus <em>rel</em>).</p>
+  <p>Mencoba mengklaim $g_0\circ f_0\simeq g_1\circ f_1$ dengan langsung menulis $G(F(x,t),t)$ tanpa memverifikasi itu adalah bukti valid .</p>
   </details>
 
   <details>
@@ -967,13 +967,13 @@
   <p><strong>Catatan:</strong> Menyajikan sifat kategoris super berguna bagi pembuktian cepat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca mampu membuktikan: jika $X$ kontraktif maka setiap pemetaan $f:X\to Y$ nulhomotopik (bila $Y$ terhubung lintasan? Tidak perlu! Ia homotopik ke $f(x_0)$!); dan jika $Y$ kontraktif maka setiap $f:X\to Y$ nulhomotopik.</p>
+  <p>Pembaca mampu membuktikan: jika $X$ kontraktif maka setiap pemetaan $f:X\to Y$ nulhomotopik (jika $X$ kontraktif, setiap peta kontinu $f:X\to Y$ nulhomotopik karena homotopik ke $c_{f(x_0)}$); dan jika $Y$ kontraktif maka setiap $f:X\to Y$ nulhomotopik.</p>
   <h4>Poin bahasan</h4>
   <p>Menggabungkan sifat komposisi homotopi Bab 3.D dengan definisi kontraktif. Karakterisasi ruang kontraktif dan contoh ruang berbentuk bintang mengacu pada [S1] Ch. 0.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Jika $X$ atau $Y$ kontraktif, maka setiap dua pemetaan kontinu $f,g:X\to Y$ (dengan syarat komponen target sama bila $X$ kontraktif) homotopik.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>1) Bila $Y$ kontraktif ($ ext{id}_Y\simeq c_{y_0}$), maka $f=\text{id}_Y\circ f\simeq c_{y_0}\circ f=c_{y_0}$; 2) Bila $X$ kontraktif ($ ext{id}_X\simeq c_{x_0}$), maka $f=f\circ\text{id}_X\simeq f\circ c_{x_0}=c_{f(x_0)}$.</p>
+  <p>1) Bila $Y$ kontraktif ($\text{id}_Y\simeq c_{y_0}$), maka $f=\text{id}_Y\circ f\simeq c_{y_0}\circ f=c_{y_0}$; 2) Bila $X$ kontraktif ($\text{id}_X\simeq c_{x_0}$), maka $f=f\circ\text{id}_X\simeq f\circ c_{x_0}=c_{f(x_0)}$.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: setiap peta kontinu $S^1\to\mathbb{R}^2$ nulhomotopik karena $\mathbb{R}^2$ kontraktif; setiap peta kontinu $[0,1]\to S^1$ nulhomotopik karena $[0,1]$ kontraktif; latihan: jelaskan mengapa bila $X$ kontraktif, <em>semua</em> $f:X\to Y$ tetap homotopik hanya jika $Y$ terhubung lintasan.</p>
   <h4>Batas Cakupan</h4>
@@ -1063,7 +1063,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menjelaskan mengapa <em>comb space</em> dengan titik gigi puncak $A=\{(0,1)\}$ gagal memenuhi HEP.</p>
   <h4>Poin bahasan</h4>
-  <p>Menelaah bagaimana ruang <em>comb space</em> kontraktif ($A$ kontraktif!), namun menciutkan satu titik saja selalu menghasilkan ruang yang sama? Gunakan contoh yang lebih tajam: $A=\text{alas}+\text{gigi }1/n$ atau <em>Hawaiian earring</em>. Sifat perpanjangan homotopi (HEP) dan pasangan CW/kofibrasi merujuk pada [S1] Ch. 0 hlm. 14–16 dan [S2] Bab 6.</p>
+  <p>Menelaah bagaimana ruang <em>comb space</em> kontraktif ($A$ kontraktif!), Contoh pasangan gagal HEP standar adalah $([0,1], \{0\}\cup\{1/n:n\in\mathbb{N}\})$ (Hatcher hlm. 15).<em>Hawaiian earring</em>. Sifat perpanjangan homotopi (HEP) dan pasangan CW/kofibrasi merujuk pada [S1] Ch. 0 hlm. 14–16 dan [S2] Bab 6.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Contoh Hatcher [S1] hlm. 15: pada ruang $X=[0,1]$ dan $A=\{0\}\cup\{1/n:n\in\mathbb{N}\}$, pasangan $(X,A)$ gagal memenuhi HEP.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1389,7 +1389,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu memisahkan klaim $\cong$ dari klaim $\simeq$ secara tepat dalam pembuktian.</p>
   <h4>Poin bahasan</h4>
-  <p>Menjelaskan dua arah kesalahan: (1) mengira $X\not\cong Y\implies X\not\simeq Y$; (2) mengira $X\simeq Y\implies X\cong Y$. Koreksi miskonsepsi ruang kontraktif dan *comb space* merujuk pada [S1] Ch. 0 dan [S4].</p>
+  <p>Menjelaskan dua arah kesalahan: (1) mengira $X\not\cong Y\implies X\not\simeq Y$; (2) mengira $X\simeq Y\implies X\cong Y$. Koreksi miskonsepsi ruang kontraktif dan <em>comb space</em> merujuk pada [S1] Ch. 0 dan [S4].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Hanya implikasi $X\cong Y\implies X\simeq Y$ dan kontraposisinya $X\not\simeq Y\implies X\not\cong Y$ yang sah.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1411,7 +1411,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu mendeteksi kapan sebuah homotopi merusak syarat $H(0,t)=H(1,t)=x_0$.</p>
   <h4>Poin bahasan</h4>
-  <p>Menunjukkan contoh rotasi pada $S^1$ atau geseran titik pangkal pada <em>loop</em>. Koreksi miskonsepsi ruang kontraktif dan *comb space* merujuk pada [S1] Ch. 0 dan [S4].</p>
+  <p>Menunjukkan contoh rotasi pada $S^1$ atau geseran titik pangkal pada <em>loop</em>. Koreksi miskonsepsi ruang kontraktif dan <em>comb space</em> merujuk pada [S1] Ch. 0 dan [S4].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk kelas di $\pi_1(X,x_0)$, syarat $H(0,t)=x_0$ dan $H(1,t)=x_0$ wajib berlaku untuk <em>seluruh</em> $t\in[0,1]$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1433,7 +1433,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu menjelaskan mengapa gagalnya homotopi garis lurus tidak membuktikan dua pemetaan tidak homotopik.</p>
   <h4>Poin bahasan</h4>
-  <p>Membandingkan kegagalan rumus lurus pada $S^1$ dengan keberhasilan homotopi sudut melingkar. Koreksi miskonsepsi ruang kontraktif dan *comb space* merujuk pada [S1] Ch. 0 dan [S4].</p>
+  <p>Membandingkan kegagalan rumus lurus pada $S^1$ dengan keberhasilan homotopi sudut melingkar. Koreksi miskonsepsi ruang kontraktif dan <em>comb space</em> merujuk pada [S1] Ch. 0 dan [S4].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Klaim negatif $\neg(f\simeq g)$ adalah kuantor universal ($\forall H$ gagal) sehingga butuh <em>invarian</em>, bukan satu percobaan gagal.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1455,7 +1455,7 @@
   <h4>Tujuan</h4>
   <p>Pembaca mampu mengoreksi empat jenis cacat: penyebut nol, kegagalan *rel $A$*, komposisi terbalik, dan salah kuantor.</p>
   <h4>Poin bahasan</h4>
-  <p>Menerapkan format *identifikasi cacat $\to$ contoh gagal $\to$ perbaikan sah*. Koreksi miskonsepsi ruang kontraktif dan *comb space* merujuk pada [S1] Ch. 0 dan [S4].</p>
+  <p>Menerapkan format *identifikasi cacat $\to$ contoh gagal $\to$ perbaikan sah<em>. Koreksi miskonsepsi ruang kontraktif dan </em>comb space* merujuk pada [S1] Ch. 0 dan [S4].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Setiap rumus homotopi harus lulus <em>uji 4 titik</em>: $t=0$, $t=1$, $t=1/2$, dan batas $a\in A$.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1471,13 +1471,13 @@
   </details>
 
   <details>
-  <summary><h3>E. Mencatat miskonsepsi seputar ruang kontraktif dan <em>retake</em></h3></summary>
+  <summary><h3>E. Mencatat miskonsepsi seputar ruang kontraktif dan <em>retrak</em></h3></summary>
   <p><strong>Catatan:</strong> Melengkapi log kesalahan dengan dua kasus halus.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
   <p>Pembaca mampu mengingat perbedaan: (1) kontraktif vs <em>strong deformation retract</em> ke sebarang titik; (2) retraksi vs deformasi-retraksi.</p>
   <h4>Poin bahasan</h4>
-  <p>Mencatat <em>comb space</em> dan peta konstan $r:S^1\to\{1\}$ sebagai pengingat permanen. Koreksi miskonsepsi ruang kontraktif dan *comb space* merujuk pada [S1] Ch. 0 dan [S4].</p>
+  <p>Mencatat <em>comb space</em> dan peta konstan $r:S^1\to\{1\}$ sebagai pengingat permanen. Koreksi miskonsepsi ruang kontraktif dan <em>comb space</em> merujuk pada [S1] Ch. 0 dan [S4].</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Memiliki satu contoh tandingan tajam lebih efektif daripada menghafal lima kalimat peringatan.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1765,7 +1765,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Identifikasi apakah benda <em>berongga</em> (permukaan) atau <em>pejal</em> (volume padat); 2) Hitung rongga tembus (<em>tunnel</em>) dan rongga tertutup (<em>cavity</em>); 3) Nyatakan model topologi standarnya.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: mug bertangkai pejal $\simeq S^1$, sedangkan mug bertangkai berongga berdinding tipis ($T^2$ minus bagian? tetap $T^2$ bila tertutup!) berbeda; latihan: modelkan kerangka meja 4 kaki (permukaan atas + 4 batang kaki).</p>
+  <p>Contoh: mug bertangkai pejal $\simeq S^1$, sedangkan mug bertangkai berongga berdinding tipis (torus dengan satu cakram buka dibuang berretraksi ke baji dua lingkaran) berbeda; latihan: modelkan kerangka meja 4 kaki (permukaan atas + 4 batang kaki).</p>
   <h4>Batas Cakupan</h4>
   <p>Fokus pada penyederhanaan homotopi, bukan analisis kekuatan struktur.</p>
   <h4>Keterkaitan</h4>
@@ -1805,7 +1805,7 @@
   <h4>Poin bahasan</h4>
   <p>Mencatat bahwa kerangka kawat kubus pejal/kosong memiliki $V=8, E=12\implies\chi=-4$, sehingga bertipe homotopi buket 5 lingkaran ($\bigvee_5 S^1$). Pemodelan penyederhanaan bentuk mekanis dan huruf memakai ilustrasi [S1] Ch. 0 hlm. 1–2.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Rumus graf terhubung: jumlah lingkaran pada buket adalah $k=E-V+1=2 - \chi$.</p>
+  <p>Rumus graf terhubung: jumlah lingkaran pada buket adalah $k=E-V+1=1-\chi$.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Hitung simpul dan rusuk dari kerangka kawat; 2) Terapkan $k=E-V+1$; 3) Nyatakan tipe homotopi sebagai $\bigvee_k S^1$ (atau $\{pt\}$ bila $k=0$).</p>
   <h4>Contoh &amp; latihan</h4>
@@ -2037,7 +2037,7 @@
   <h4>Poin bahasan</h4>
   <p>Memperlihatkan operasi penggabungan (<em>concatenation</em>) dua <em>loop</em> yang hanya menjadi asosiatif <em>setelah</em> mengambil kelas homotopi. Peran homotopi sebagai jembatan menuju $\pi_1$ dan homologi mengacu pada [S2] Bab 1 dan [S1] Ch. 0–1.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Perkalian dua lintasan $\gamma_1*\gamma_2$ memenuhi $(\gamma_1*\gamma_2)*\gamma_3\simeq_p\gamma_1*(\gamma_2*\gamma_3)$ melalui reparametrisasi (Bab 2.B).</p>
+  <p>Perkalian dua lintasan $\gamma_1*\gamma_2$ memenuhi $(\gamma_1<em>\gamma_2)</em>\gamma_3\simeq_p\gamma_1<em>(\gamma_2</em>\gamma_3)$ melalui reparametrisasi (Bab 2.B).</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Definisikan elemen sebagai kelas $[\gamma]$ dari <em>loop</em> berdasar $x_0$ (Bab 2.C); 2) Definisikan identitas $[c_{x_0}]$ dan invers $[\bar{\gamma}]$; 3) Verifikasi seluruh aksioma grup melalui homotopi eksplisit.</p>
   <h4>Contoh &amp; latihan</h4>
@@ -2107,7 +2107,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Pastikan mampu menulis $H$ balik dan gabungan (Bab 3.A–B); 2) Pastikan mampu memeriksa *rel $\{0,1\}$<em> (Bab 2.C); 3) Pastikan mampu menghitung deformasi-retraksi ke </em>skeleton* (Bab 7); 4) Lanjutkan ke studi kasus cincin Bab 18.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh uji cepat: tulis homotopi eksplisit dari lintasan $\gamma(s)=e^{i\pi s}$ ke $\gamma_2(s)=e^{i\pi s^2}$ rel $\{0,1\}$ (cukup $H(s,t)=e^{i\pi((1-t)s+ts^2)}$!); latihan: ulangi untuk lintasan $e^{2\pi i s}$ ke $c_1$? (tidak bisa!).</p>
+  <p>Contoh uji cepat: tulis homotopi eksplisit dari lintasan $\gamma(s)=e^{i\pi s}$ ke $\gamma_2(s)=e^{i\pi s^2}$ rel $\{0,1\}$ (cukup $H(s,t)=e^{i\pi((1-t)s+ts^2)}$!); Latihan: tunjukkan mengapa lintasan $e^{2\pi i s}$ tidak dapat dihubungkan ke $c_1$ di $S^1$ rel $\{0,1\}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Panduan evaluasi mandiri tanpa skoring numerik.</p>
   <h4>Keterkaitan</h4>
@@ -2197,11 +2197,11 @@
   <h4>Poin bahasan</h4>
   <p>Mengkontraskan kolom yang <em>berbeda</em> (kompak, batas, orientabilitas) dengan kolom yang <em>identik</em> (tipe homotopi $S^1$, $\pi_1=\mathbb{Z}$, $\chi=0$). Studi kasus anulus, pita Möbius, dan cincin $S^1\times I$ merujuk pada [S1] Ch. 0 hlm. 2–3.</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Keempat ruang tidak satu pun yang saling homeomorfik, namun semuanya jatuh pada <em>satu</em> kelas homotopi $S^1$.</p>
+  <p>Dari keempat ruang terdapat 3 kelas homeomorfisma ($\{A\}, \{M\}, \{A^\circ, P\}$) dan 1 kelas homotopi ($S^1$), namun semuanya jatuh pada <em>satu</em> kelas homotopi $S^1$.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Sajikan tabel ringkas 4 ruang terhadap 6 atribut; 2) Buktikan tidak ada pasangan yang homeomorfik ($A$ vs $M$: 2 vs 1 batas; $A$ vs $A^\circ$: kompak vs tak kompak; $A^\circ$ vs $P$: periksa? Oh, $A^\circ$ dan $P$ ternyata <em>homeomorfik</em>! Catat pengecualian itu secara jujur!); 3) Simpulkan kekuatan invarian homotopi.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh temuan jujur laporan: **$A^\circ$ dan $\mathbb{R}^2\setminus\{0\}$ sebenarnya homeomorfik** (lewat fungsi jari-jari $r\mapsto\tan(\frac{\pi}{2}(r-1))$!), sehingga dari 4 ruang terdapat tepat 3 kelas homeomorfisma ($\{A\}, \{M\}, \{A^\circ, P\}$) dan tepat 1 kelas homotopi ($S^1$)!; latihan: tuliskan rumus homeomorfisma eksplisit $A^\circ\xrightarrow{\cong}\mathbb{R}^2\setminus\{0\}$.</p>
+  <p>Contoh temuan jujur laporan: <strong>$A^\circ$ dan $\mathbb{R}^2\setminus\{0\}$ sebenarnya homeomorfik</strong> (lewat fungsi jari-jari $r\mapsto\tan(\frac{\pi}{2}(r-1))$!), sehingga dari 4 ruang terdapat tepat 3 kelas homeomorfisma ($\{A\}, \{M\}, \{A^\circ, P\}$) dan tepat 1 kelas homotopi ($S^1$)!; latihan: tuliskan rumus homeomorfisma eksplisit $A^\circ\xrightarrow{\cong}\mathbb{R}^2\setminus\{0\}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Koreksi tajam ini memvalidasi pentingnya verifikasi ulang atas asumsi intuitif!</p>
   <h4>Keterkaitan</h4>
