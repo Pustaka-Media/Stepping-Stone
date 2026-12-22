@@ -37,7 +37,7 @@
   <h4>Tujuan</h4><p>Memverifikasi bahwa setiap sampel bootstrap memenuhi aturan ukuran n sama dengan sampel asli.</p>
   <h4>Poin bahasan</h4><p>Rata-rata proporsi nilai asli yang absen dalam satu ulangan adalah (1 - 1/n)^n → e^{-1} ≈ 0,3679 (sekitar 36,8%), sehingga rata-rata 63,2% pengamatan asli muncul minimal sekali (Efron & Tibshirani, 1993, Ch. 4.2–4.3).</p>
   <h4>Definisi &amp; notasi</h4><p>P(x_i absen) = (1 - 1/n)^n → e^{-1} ≈ 0,3679.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Periksa ukuran tiap ulangan wajib tepat n (bukan &lt; n atau &gt; n).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa ukuran tiap ulangan wajib tepat n (bukan kurang dari n atau lebih dari n).</p>
   <h4>Contoh &amp; latihan</h4><p>Pada n=6: P(absen) = 0,3349 (33,5%); pada n=30: 0,3617 (36,2%); pada n besar: 0,3679 (36,8%). Latihan: Jika ada ulangan bootstrap berukuran 4 padahal n asli = 6, apakah valid? Kunci: tidak valid, SE akan membengkak keliru.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas subsampling m-out-of-n.</p>
   <h4>Keterkaitan</h4><p>Dipakai kembali untuk memeriksa kode/alur di Bab 2 dan Bab 12A.</p>
@@ -106,7 +106,7 @@
   <h4>Tujuan</h4><p>Mengecek kewajaran hasil bootstrap dengan tolok ukur analitik pada statistik rata-rata.</p>
   <h4>Poin bahasan</h4><p>Untuk rata-rata sampel, secara teoretis saat B → tak hingga, se_boot → sqrt((n-1)/n) * s / sqrt(n) (Efron & Tibshirani, 1993, Ch. 6.2).</p>
   <h4>Definisi &amp; notasi</h4><p>Faktor koreksi: sqrt((n-1)/n) = sqrt(5/6) = 0,9129.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Bandingkan se_boot dengan s/sqrt(n); bila berselisih sangat tajam (misal &gt; 20% di B=2000), cek kemungkinan salah ukuran sampel ulangan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan se_boot dengan s/sqrt(n); bila berselisih sangat tajam (misal lebih dari 20% di B=2000), cek kemungkinan salah ukuran sampel ulangan.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk n=6 dan s=28,28: batas teoritis se_boot adalah 0,9129 * 11,55 = 10,54. Latihan: Hitung faktor sqrt((n-1)/n) pada n = 50. Kunci: sqrt(49/50) = 0,9899 (hampir 1).</p>
   <h4>Batas Cakupan</h4><p>Hanya berlaku untuk statistik rata-rata sampel.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan teori Buku 31 dengan statistika klasik rumpun 02-03.</p>
@@ -119,7 +119,7 @@
   <h4>Tujuan</h4><p>Menghitung taksiran bias bootstrap = theta_bar* - theta_hat.</p>
   <h4>Poin bahasan</h4><p>Untuk rata-rata sampel linier, nilai harapan bootstrap tepat sama dengan rata-rata sampel asli (bias teoritis = 0) (Efron & Tibshirani, 1993, Ch. 6.2).</p>
   <h4>Definisi &amp; notasi</h4><p>bias_boot = (1/B) sum theta*_b - theta_hat.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Jika |bias_boot| &lt; 0,1 * se_boot, bias dapat diabaikan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika |bias_boot| kurang dari 0,1 * se_boot, bias dapat diabaikan.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada ilustrasi Subbab A: theta_bar* = 110,00 dan theta_hat = 110,00 sehingga bias = 0,00. Latihan: Jika B ulangan acak nyata memberi theta_bar* = 110,35 dan se_boot = 10,5, berapa rasio |bias|/se? Kunci: 0,35/10,5 = 0,033 (sangat kecil, murni derau simulasi).</p>
   <h4>Batas Cakupan</h4><p>Bias non-nol umum terjadi pada statistik nonlinier (dibahas di Bab 3).</p>
   <h4>Keterkaitan</h4><p>Menyiapkan interpretasi hasil Bab 10.</p>
@@ -188,8 +188,8 @@
   <h4>Tujuan</h4><p>Menyampaikan estimasi SE dan bias pada statistik tanpa rumus bentuk tertutup.</p>
   <h4>Poin bahasan</h4><p>Contoh: bias rasio E[Y]/E[X] biasanya tidak nol dan dapat diperiksa dengan bias_boot = theta_bar* - theta_hat (Efron & Tibshirani, 1993, Ch. 6.3 & 7).</p>
   <h4>Definisi &amp; notasi</h4><p>bias relatif = |bias_boot| / se_boot.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Jika |bias_boot|/se_boot &gt; 0,25, tandai adanya bias substansial pada estimator.</p>
-  <h4>Contoh &amp; latihan</h4><p>Misal taksiran rasio R_hat = 2,40, rata-rata 2000 ulangan R_bar* = 2,48, se_boot = 0,20 → |bias|/se = 0,08/0,20 = 0,40 (&gt; 0,25, perlu perhatian bias). Latihan: Sebutkan satu statistik lain yang sering bias pada n kecil. Kunci: korelasi r mendekati +-1 atau rasio variansi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika |bias_boot|/se_boot lebih dari 0,25, tandai adanya bias substansial pada estimator.</p>
+  <h4>Contoh &amp; latihan</h4><p>Misal taksiran rasio R_hat = 2,40, rata-rata 2000 ulangan R_bar* = 2,48, se_boot = 0,20 → |bias|/se = 0,08/0,20 = 0,40 ( lebih dari 0,25, perlu perhatian bias). Latihan: Sebutkan satu statistik lain yang sering bias pada n kecil. Kunci: korelasi r mendekati +-1 atau rasio variansi.</p>
   <h4>Batas Cakupan</h4><p>Hanya pengenalan konsep koreksi bias.</p>
   <h4>Keterkaitan</h4><p>Mengantar Bab 4 dan Bab 6.</p>
   <h4>Kesalahan umum</h4><p>Memakai rumus s/sqrt(n) untuk menaksir SE dari korelasi atau rasio.</p>
@@ -295,7 +295,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami bahwa ekor distribusi membutuhkan ulangan B lebih besar daripada SE.</p>
   <h4>Poin bahasan</h4><p>Untuk SE stabil, B = 200-500 sering cukup; untuk persentil ekor 2,5% dan 97,5% yang stabil, dibutuhkan B = 1.000-2.000+ (Efron & Tibshirani, 1993, Ch. 6.4 & 13.3).</p>
-  <h4>Definisi &amp; notasi</h4><p>SE stabil (B≈200-500) &lt; SK ekor stabil (B≥1.000-2.000).</p>
+  <h4>Definisi &amp; notasi</h4><p>SE stabil (B≈200-500) kurang dari SK ekor stabil (B≥1.000-2.000).</p>
   <h4>Rumus &amp; prosedur</h4><p>Selalu gunakan B lebih besar ketika melaporkan selang kepercayaan persentil.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada B = 100, persentil 2,5% hanya bergantung pada 2-3 nilai terkecil sehingga sangat liar; pada B = 2.000, didasarkan pada 50 nilai terkecil. Latihan: Mengapa P50 (median) lebih cepat stabil daripada P97,5? Kunci: karena kepadatan data paling tinggi berada di tengah distribusi.</p>
   <h4>Batas Cakupan</h4><p>Menyiapkan Bab 9 (jumlah ulangan).</p>
@@ -363,7 +363,7 @@
   <p><strong>Catatan:</strong> Mengecek kestabilan se_boot antar 3 run simulasi berbeda (seed berbeda).</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menguji apakah jumlah ulangan B sudah menghasilkan se_boot yang konsisten.</p>
-  <h4>Poin bahasan</h4><p>Jalankan 3 seed independen; jika simpangan baku ketiga nilai se_boot &lt; 2-3% dari rata-ratanya, B sudah cukup (Efron & Tibshirani, 1993, Ch. 6.2 & 6.4).</p>
+  <h4>Poin bahasan</h4><p>Jalankan 3 seed independen; jika simpangan baku ketiga nilai se_boot kurang dari 2-3% dari rata-ratanya, B sudah cukup (Efron & Tibshirani, 1993, Ch. 6.2 & 6.4).</p>
   <h4>Definisi &amp; notasi</h4><p>Uji konvergensi 3-seed.</p>
   <h4>Rumus &amp; prosedur</h4><p>Catat kisaran min-max dari 3 run tersebut.</p>
   <h4>Contoh &amp; latihan</h4><p>Seed 1: 10,52; Seed 2: 10,48; Seed 3: 10,59 → rentang hanya 0,11 (~1% dari rata-rata, sangat stabil). Latihan: Apa tindakan jika Seed 1 = 8,2 dan Seed 2 = 13,5? Kunci: B terlalu kecil, naikkan B minimal 5-10 kali lipat.</p>
@@ -395,7 +395,7 @@
   <h4>Tujuan</h4><p>Memverifikasi keunggulan transformasi/persentil dibanding SK normal pada data terbatas.</p>
   <h4>Poin bahasan</h4><p>Karena setiap ulangan r* berada di [-1, 1], SK persentil otomatis selalu berada di dalam [-1, 1] (range-preserving) (Davison & Hinkley, 1997, Ch. 5.2).</p>
   <h4>Definisi &amp; notasi</h4><p>Sifat range-preserving milik SK persentil.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Bandingkan apakah SK normal menghasilkan angka mustahil (misal peluang &lt; 0 atau &gt; 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan apakah SK normal menghasilkan angka mustahil (misal peluang kurang dari 0 atau lebih dari 1).</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk korelasi r = 0,90 dengan P2,5*=0,70 dan P97,5*=0,98, SK persentil [0,70; 0,98] tetap sah; sementara SK normal bisa melampaui 1,00. Latihan: Apakah SK Basic juga selalu range-preserving? Kunci: tidak selalu (2*0,90 - 0,70 = 1,10 bisa keluar batas).</p>
   <h4>Batas Cakupan</h4><p>Hanya memvalidasi batas domain alami parameter pada SK persentil dan normal; koreksi BCa dibahas sebagai rujukan lanjutan.</p>
   <h4>Keterkaitan</h4><p>Menguatkan Bab 4A.</p>
@@ -407,7 +407,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan aturan praktis pemilihan antara Persentil, Normal, dan BCa.</p>
   <h4>Poin bahasan</h4><p>Persentil sangat intuitif dan aman domain; jika tersedia di perangkat lunak dan data miring/bias, BCa lebih unggul dalam tingkat cakupan (coverage) (Davison & Hinkley, 1997, Ch. 5.2).</p>
-  <h4>Definisi &amp; notasi</h4><p>Hierarki praktis: BCa &gt; Persentil ≥ Normal (bila simetris).</p>
+  <h4>Definisi &amp; notasi</h4><p>Hierarki praktis: BCa lebih dari Persentil ≥ Normal (bila simetris).</p>
   <h4>Rumus &amp; prosedur</h4><p>Sebutkan secara eksplisit metode SK mana yang dipakai (misal 'SK 95% persentil bootstrap, B=2.000').</p>
   <h4>Contoh &amp; latihan</h4><p>Pada data upah miring kanan n=6, SK persentil [91,7; 131,7] mencerminkan ketidakpastian ekor kanan yang lebih lebar daripada ekor kiri. Latihan: Kapan ketiga selang menghasilkan angka hampir identik? Kunci: ketika distribusi bootstrap simetris normal dan bias nol.</p>
   <h4>Batas Cakupan</h4><p>Tidak menurunkan faktor akselerasi a pada BCa.</p>
@@ -452,7 +452,7 @@
   <h4>Poin bahasan</h4><p>Di bawah H_0 (kedua kelompok berasal dari distribusi sama), label kelompok dapat ditukar bebas (exchangeability). Hitung selisih untuk seluruh C(6,3) = 20 pembagian label (Efron & Tibshirani, 1993, Ch. 15.2).</p>
   <h4>Definisi &amp; notasi</h4><p>A=[14,16,18] (mean 16), B=[8,10,12] (mean 10), d_obs = +6. Permutasi ekstrem: |d*| ≥ 6 terjadi 2 kali dari 20 (A semua tinggi atau A semua rendah) → p eksak dua sisi = 2/20 = 0,10.</p>
   <h4>Rumus &amp; prosedur</h4><p>Gabung kedua sampel, pilih n_1 data sebagai kelompok A* tanpa pengembalian, hitung selisih d*, lalu hitung proporsi |d*| ≥ |d_obs|.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dengan n_1=n_2=3, d_obs = +6 adalah selisih paling ekstrem yang mungkin terjadi, namun p eksak dua sisi hanya 0,10 (&gt; 0,05). Latihan: Berapa p-value eksak satu sisi (H_1: mu_A &gt; mu_B)? Kunci: 1/20 = 0,05 (tepat di batas).</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan n_1=n_2=3, d_obs = +6 adalah selisih paling ekstrem yang mungkin terjadi, namun p eksak dua sisi hanya 0,10 ( lebih dari 0,05). Latihan: Berapa p-value eksak satu sisi (H_1: mu_A lebih dari mu_B)? Kunci: 1/20 = 0,05 (tepat di batas).</p>
   <h4>Batas Cakupan</h4><p>Memerlukan asumsi pertukaran label (exchangeability) di bawah H_0.</p>
   <h4>Keterkaitan</h4><p>Padanan nonparametrik berbasis nilai asli bagi Mann-Whitney (Buku 30 Bab 4).</p>
   <h4>Kesalahan umum</h4><p>Mengacak dengan pengembalian (bootstrap) alih-alih tanpa pengembalian saat menjalankan uji permutasi.</p>
@@ -463,7 +463,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mencegah p-value bernilai 0 yang tidak valid secara statistik pada simulasi Monte Carlo.</p>
   <h4>Poin bahasan</h4><p>Rumus koreksi Davison-Hinkley: p = (b + 1) / (B + 1), di mana b adalah jumlah ulangan permutasi acak yang sama/lebih ekstrem dari d_obs (Davison & Hinkley, 1997, Ch. 4.2).</p>
-  <h4>Definisi &amp; notasi</h4><p>p_MC = (b + 1) / (B + 1) &gt; 0 selalu.</p>
+  <h4>Definisi &amp; notasi</h4><p>p_MC = (b + 1) / (B + 1) lebih dari 0 selalu.</p>
   <h4>Rumus &amp; prosedur</h4><p>Tambahkan 1 pada pembilang dan penyebut untuk mewakili sampel teramati asli.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada B = 999 permutasi acak, bila b = 0 ulangan ekstrem, laporkan p = 1/1000 = 0,001 (bukan 0,000). Latihan: Hitung p_MC jika B = 999 dan b = 24. Kunci: 25/1000 = 0,025.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada uji Monte Carlo saat C(N, n_1) terlalu besar.</p>
@@ -478,10 +478,10 @@
   <h4>Poin bahasan</h4><p>Permutasi menguji hipotesis nol kesamaan distribusi/lokasi dan mengembalikan p-value; selang kepercayaan dibuat melalui bootstrap (atau inversi uji permutasi) (Efron & Tibshirani, 1993, Ch. 15.2).</p>
   <h4>Definisi &amp; notasi</h4><p>Permutasi → p-value H_0; Bootstrap → SE & SK.</p>
   <h4>Rumus &amp; prosedur</h4><p>Laporkan d_obs, metode (eksak vs Monte Carlo + B), dan p-value.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk n_1=n_2=4 dengan pemisahan sempurna (A=[22,25,27,30], B=[12,14,16,18], d_obs=11), terdapat C(8,4)=70 permutasi → p eksak dua sisi = 2/70 = 0,0286 (&lt; 0,05, tolak H_0). Latihan: Mengapa uji permutasi pada data yang sama juga memberi p_min = 0,0286 sama seperti Mann-Whitney? Kunci: keduanya memiliki ruang kombinatorik C(8,4)=70 yang identik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk n_1=n_2=4 dengan pemisahan sempurna (A=[22,25,27,30], B=[12,14,16,18], d_obs=11), terdapat C(8,4)=70 permutasi → p eksak dua sisi = 2/70 = 0,0286 ( kurang dari 0,05, tolak H_0). Latihan: Mengapa uji permutasi pada data yang sama juga memberi p_min = 0,0286 sama seperti Mann-Whitney? Kunci: keduanya memiliki ruang kombinatorik C(8,4)=70 yang identik.</p>
   <h4>Batas Cakupan</h4><p>Tidak mencakup uji permutasi bertingkat (stratified).</p>
   <h4>Keterkaitan</h4><p>Dipakai langsung pada Bab 14A dan Bab 18.</p>
-  <h4>Kesalahan umum</h4><p>Menyimpulkan H_0 salah karena p &lt; 0,05 namun melupakan besarnya d_obs.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan H_0 salah karena p kurang dari 0,05 namun melupakan besarnya d_obs.</p>
   </details>
   <details>
   <summary><h3>D. Mencatat hasil</h3></summary>
@@ -491,8 +491,8 @@
   <h4>Poin bahasan</h4><p>Format: Perbandingan | n1, n2 | d_obs | Jenis (eksak/MC) | B | b | p-value (Efron & Tibshirani, 1993, Ch. 15.2).</p>
   <h4>Definisi &amp; notasi</h4><p>Sertakan keterangan 'tanpa pengembalian'.</p>
   <h4>Rumus &amp; prosedur</h4><p>Untuk MC, wajib mencantumkan nilai B dan seed acak.</p>
-  <h4>Contoh &amp; latihan</h4><p>Catatan: A vs B | n=4 vs 4 | d_obs=+11,0 | eksak C(8,4)=70 | ekstrem=2 | p=0,0286 (2 sisi). Latihan: Berapa nilai B minimum yang ideal jika C(N, n_1) &gt; 100.000? Kunci: B = 999 atau 9.999 agar penyebut (B+1) bulat 1.000 atau 10.000.</p>
-  <h4>Batas Cakupan</h4><p>Hanya membahas format pencatatan ringkas estimasi bootstrap satu statistik; otomasi skrip pencatatan diserahkan ke Buku 36.</p>
+  <h4>Contoh &amp; latihan</h4><p>Catatan: A vs B | n=4 vs 4 | d_obs=+11,0 | eksak C(8,4)=70 | ekstrem=2 | p=0,0286 (2 sisi). Latihan: Berapa nilai B minimum yang ideal jika C(N, n_1) lebih dari 100.000? Kunci: B = 999 atau 9.999 agar penyebut (B+1) bulat 1.000 atau 10.000.</p>
+  <h4>Batas Cakupan</h4><p>Hanya membahas format pencatatan ringkas hasil uji permutasi dua kelompok (eksak maupun Monte Carlo); otomasi skrip pelaporan diserahkan ke Buku 36.</p>
   <h4>Keterkaitan</h4><p>Sejajar dengan Bab 18D.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan perbedaan ekor satu sisi vs dua sisi saat menulis p-value.</p>
   </details>
@@ -547,10 +547,10 @@
   <h4>Poin bahasan</h4><p>Pada data mendekati normal bivariat, p permutasi sangat dekat dengan uji t; pada data berpencilan ekstrem, uji permutasi lebih terlindungi dari salah positif (Davison & Hinkley, 1997, Ch. 4.3).</p>
   <h4>Definisi &amp; notasi</h4><p>Uji t parametrik: t = r * sqrt((n-2)/(1-r^2)).</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan kedua p-value bila mencurigai adanya satu titik tuas ekstrem (high leverage).</p>
-  <h4>Contoh &amp; latihan</h4><p>Satu titik pencilan jauh (misal (50, 50) di tengah klaster (1...5, 1...5)) tetap ikut mengacak secara adil di permutasi sehingga tak mudah memicu p &lt; 0,01 palsu seperti uji t. Latihan: Apa yang diuji H_0 permutasi korelasi? Kunci: kebebasan antara X dan Y (bukan sekadar korelasi nol).</p>
+  <h4>Contoh &amp; latihan</h4><p>Satu titik pencilan jauh (misal (50, 50) di tengah klaster (1...5, 1...5)) tetap ikut mengacak secara adil di permutasi sehingga tak mudah memicu p kurang dari 0,01 palsu seperti uji t. Latihan: Apa yang diuji H_0 permutasi korelasi? Kunci: kebebasan antara X dan Y (bukan sekadar korelasi nol).</p>
   <h4>Batas Cakupan</h4><p>Diagnostik perbandingan.</p>
   <h4>Keterkaitan</h4><p>Melanjutkan Subbab 8A.</p>
-  <h4>Kesalahan umum</h4><p>Menyimpulkan p permutasi &gt; 0,05 membuktikan X dan Y saling bebas mutlak.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan p permutasi lebih dari 0,05 membuktikan X dan Y saling bebas mutlak.</p>
   </details>
   <details>
   <summary><h3>C. Menyimpulkan</h3></summary>
@@ -560,7 +560,7 @@
   <h4>Poin bahasan</h4><p>Sebutkan r_obs, n, jumlah permutasi B (atau eksak n!), nilai p dua sisi, serta batas non-kausalitas (Davison & Hinkley, 1997, Ch. 4.3).</p>
   <h4>Definisi &amp; notasi</h4><p>p_MC = (b+1)/(B+1).</p>
   <h4>Rumus &amp; prosedur</h4><p>Gunakan skema 2 kalimat: hasil uji + besar/arah r_obs.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada n = 10 pasang, r_obs = 0,72 dengan B = 9.999 memberi b = 185 → p = 186/10.000 = 0,0186 (&lt; 0,05, tolak H_0). Latihan: Jika r_obs = -0,72 dengan distribusi nol simetris, kira-kira berapa p dua sisinya? Kunci: sekitar 0,0186 juga.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada n = 10 pasang, r_obs = 0,72 dengan B = 9.999 memberi b = 185 → p = 186/10.000 = 0,0186 ( kurang dari 0,05, tolak H_0). Latihan: Jika r_obs = -0,72 dengan distribusi nol simetris, kira-kira berapa p dua sisinya? Kunci: sekitar 0,0186 juga.</p>
   <h4>Batas Cakupan</h4><p>Fokus interpretasi.</p>
   <h4>Keterkaitan</h4><p>Dipakai pada Bab 14B.</p>
   <h4>Kesalahan umum</h4><p>Menulis r_obs tanpa menyebutkan tanda positif atau negatifnya.</p>
@@ -573,7 +573,7 @@
   <h4>Poin bahasan</h4><p>Format: Pasangan | n | r_obs | Metode (eksak n! / MC) | B | Seed | p-value (Davison & Hinkley, 1997, Ch. 4.3).</p>
   <h4>Definisi &amp; notasi</h4><p>Wajib mencatat 'pengacakan kolom Y tanpa pengembalian'.</p>
   <h4>Rumus &amp; prosedur</h4><p>Bedakan tegas label laporan dari bootstrap SK korelasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Catatan: Jam vs Skor | n=10 | r_obs=0,72 | MC permutasi Y | B=9.999 | seed=7 | p=0,0186 (2 sisi). Latihan: Mengapa n=4 tidak disarankan untuk uji korelasi permutasi 2 sisi alpha=0,05? Kunci: p_min = 2/24 = 0,0833 &gt; 0,05.</p>
+  <h4>Contoh &amp; latihan</h4><p>Catatan: Jam vs Skor | n=10 | r_obs=0,72 | MC permutasi Y | B=9.999 | seed=7 | p=0,0186 (2 sisi). Latihan: Mengapa n=4 tidak disarankan untuk uji korelasi permutasi 2 sisi alpha=0,05? Kunci: p_min = 2/24 = 0,0833 lebih dari 0,05.</p>
   <h4>Batas Cakupan</h4><p>Hanya mengatur format ringkasan hasil simulasi satu uji; pelaporan proyek komputasi penuh dibahas di Buku 36.</p>
   <h4>Keterkaitan</h4><p>Sejajar dengan Bab 7D.</p>
   <h4>Kesalahan umum</h4><p>Mencampuradukkan laporan p permutasi dengan SK bootstrap.</p>
@@ -614,7 +614,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyesuaikan B agar efisien secara komputasi namun tetap stabil.</p>
   <h4>Poin bahasan</h4><p>Pedoman: SE cepat cukup B = 200-500; SK persentil cukup B = 1.000-2.000; p-value dekat alpha=0,05 pakai B = 5.000-10.000 (Efron & Tibshirani, 1993, Ch. 6.4 & 13.3).</p>
-  <h4>Definisi &amp; notasi</h4><p>SE &lt; SK persentil &lt; p-value dekat ambang.</p>
+  <h4>Definisi &amp; notasi</h4><p>SE kurang dari SK persentil kurang dari p-value dekat ambang.</p>
   <h4>Rumus &amp; prosedur</h4><p>Jangan memilih B terlalu kecil untuk keputusan kritis; perbesar B bila waktu hitung memungkinkan.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk dataset kecil n=10 di laptop modern, B = 10.000 berjalan kurang dari 1 detik sehingga tak ada alasan memakai B = 100. Latihan: Kapan B = 500 sudah sangat layak dipakai? Kunci: eksplorasi awal estimasi galat baku sederhana.</p>
   <h4>Batas Cakupan</h4><p>Pedoman komputasi umum.</p>
@@ -734,10 +734,10 @@
   <p><strong>Catatan:</strong> Mengecek apakah laporan sudah mencerminkan arah kemiringan data.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memverifikasi kesesuaian jarak batas SK terhadap taksiran titik asli.</p>
-  <h4>Poin bahasan</h4><p>Pada data miring kanan, umumnya jarak (atas - t) &gt; (t - bawah) di SK persentil (Davison & Hinkley, 1997, Ch. 2 & 4).</p>
+  <h4>Poin bahasan</h4><p>Pada data miring kanan, umumnya jarak (atas - t) lebih dari (t - bawah) di SK persentil (Davison & Hinkley, 1997, Ch. 2 & 4).</p>
   <h4>Definisi &amp; notasi</h4><p>Asimetri: (SK_atas - t) vs (t - SK_bawah).</p>
   <h4>Rumus &amp; prosedur</h4><p>Cek kembali posisi t relatif terhadap batas bawah dan atas.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada t=110 dan SK persentil [91,7; 131,7]: jarak atas = 21,7 &gt; jarak bawah = 18,3 (mencerminkan ekor kanan upah 160). Latihan: Bila t = 110 dan SK = [95; 125], apakah simetris? Kunci: ya, sama-sama berjarak 15.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada t=110 dan SK persentil [91,7; 131,7]: jarak atas = 21,7 lebih dari jarak bawah = 18,3 (mencerminkan ekor kanan upah 160). Latihan: Bila t = 110 dan SK = [95; 125], apakah simetris? Kunci: ya, sama-sama berjarak 15.</p>
   <h4>Batas Cakupan</h4><p>Menutup Bab 10 menuju tabel Bab 11.</p>
   <h4>Keterkaitan</h4><p>Validasi visual angka.</p>
   <h4>Kesalahan umum</h4><p>Melupakan pemeriksaan posisi titik asli di dalam selang.</p>
@@ -835,7 +835,7 @@
   <h4>Tujuan</h4><p>Menunjukkan fluktuasi acak besar pada ekor distribusi saat B terlalu kecil.</p>
   <h4>Poin bahasan</h4><p>Pada B = 50, batas P2,5 dan P97,5 hanya ditentukan oleh 1-2 nilai ekstrem acak sehingga SK berubah liar setiap dijalankan (Efron & Tibshirani, 1993, Ch. 13.4).</p>
   <h4>Definisi &amp; notasi</h4><p>B minimal 1.000 untuk SK/p; 5.000-10.000 bila p dekat 0,05.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Uji stabilitas dengan 2-3 seed berbeda; jika melonjak &gt; 5%, naikkan B.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji stabilitas dengan 2-3 seed berbeda; jika melonjak lebih dari 5%, naikkan B.</p>
   <h4>Contoh &amp; latihan</h4><p>Dua analis dengan B = 50 bisa memperoleh SK 95% berbeda jauh ([90; 120] vs [98; 138]) dari data yang persis sama. Latihan: Berapa SE_MC pada p = 0,05 saat B = 50? Kunci: sqrt(0,0475/50) = 0,0308 (terlalu lebar).</p>
   <h4>Batas Cakupan</h4><p>Menguatkan Bab 9.</p>
   <h4>Keterkaitan</h4><p>Transparansi B.</p>
@@ -846,9 +846,9 @@
   <p><strong>Catatan:</strong> Menunjukkan bahaya bootstrap nonparametrik pada n = 3 atau n = 4.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mengenali kapan ruang sampel terlalu sempit sehingga cakupan SK bootstrap jauh di bawah 95%.</p>
-  <h4>Poin bahasan</h4><p>Pada n sangat kecil (misal n &lt; 8), ekor populasi sangat mungkin tidak terwakili sama sekali di sampel asli; akibatnya SK persentil bootstrap terlalu sempit (undercoverage) (Efron & Tibshirani, 1993, Ch. 13.4).</p>
+  <h4>Poin bahasan</h4><p>Pada n sangat kecil (misal n kurang dari 8), ekor populasi sangat mungkin tidak terwakili sama sekali di sampel asli; akibatnya SK persentil bootstrap terlalu sempit (undercoverage) (Efron & Tibshirani, 1993, Ch. 13.4).</p>
   <h4>Definisi &amp; notasi</h4><p>Undercoverage: cakupan nyata bisa 70-80% bukan 95%.</p>
-  <h4>Rumus &amp; prosedur</h4><p>Pada n &lt; 8-10, utamakan uji permutasi eksak (untuk uji H_0) atau laporkan keterbatasan eksplisit.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pada n kurang dari 8-10, utamakan uji permutasi eksak (untuk uji H_0) atau laporkan keterbatasan eksplisit.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk n = 4 data, seluruh nilai bootstrap terkunci di dalam [min(x), max(x)]; peluang sejati populasi jatuh di luar rentang 4 sampel sangat tinggi (2/(n+1) ≈ 40%). Latihan: Mana yang lebih sah di n=4 vs 4: SK persentil bootstrap atau uji permutasi eksak? Kunci: uji permutasi eksak untuk p-value H_0.</p>
   <h4>Batas Cakupan</h4><p>Peringatan n kecil.</p>
   <h4>Keterkaitan</h4><p>Melengkapi Bab 17.</p>
@@ -905,7 +905,7 @@
   <h4>Poin bahasan</h4><p>Diberi n=30, mean=52,4, se_boot=3,20, P2,5*=46,5, P97,5*=58,9 (Efron & Tibshirani, 1993, Ch. 6.2 & 12).</p>
   <h4>Definisi &amp; notasi</h4><p>Normal = 52,4 +- 1,96*3,20; Basic = [2*52,4 - 58,9; 2*52,4 - 46,5].</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung ketiga selang dan bandingkan lebarnya.</p>
-  <h4>Contoh &amp; latihan</h4><p>Normal = [46,13; 58,67] (lebar 12,54); Persentil = [46,50; 58,90] (lebar 12,40); Basic = [45,90; 58,30] (lebar 12,40). Latihan: Arah mana kemiringan sebaran bootstrap ini? Kunci: sedikit miring kanan (atas-t = 6,5 &gt; t-bawah = 5,9).</p>
+  <h4>Contoh &amp; latihan</h4><p>Normal = [46,13; 58,67] (lebar 12,54); Persentil = [46,50; 58,90] (lebar 12,40); Basic = [45,90; 58,30] (lebar 12,40). Latihan: Arah mana kemiringan sebaran bootstrap ini? Kunci: sedikit miring kanan (atas-t = 6,5 lebih dari t-bawah = 5,9).</p>
   <h4>Batas Cakupan</h4><p>Evaluasi keluaran.</p>
   <h4>Keterkaitan</h4><p>Menguatkan Bab 6A.</p>
   <h4>Kesalahan umum</h4><p>Tertukar menggunakan P2,5 dan P97,5 pada batas SK Basic.</p>
@@ -915,10 +915,10 @@
   <p><strong>Catatan:</strong> Latihan menilai kelayakan B, faktor (n-1)/n, dan bias relatif.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menggabungkan tiga indikator diagnostik bootstrap dalam satu keputusan.</p>
-  <h4>Poin bahasan</h4><p>Uji apakah B cukup, apakah |bias|/se &lt; 0,25, dan apakah SK normal selaras dengan persentil (Efron & Tibshirani, 1993, Ch. 6.2 & 12).</p>
+  <h4>Poin bahasan</h4><p>Uji apakah B cukup, apakah |bias|/se kurang dari 0,25, dan apakah SK normal selaras dengan persentil (Efron & Tibshirani, 1993, Ch. 6.2 & 12).</p>
   <h4>Definisi &amp; notasi</h4><p>Checklist 3 indikator.</p>
   <h4>Rumus &amp; prosedur</h4><p>Evaluasi tiap indikator terhadap ambangnya.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada Subbab B, selisih batas SK normal vs persentil &lt; 0,4 (sangat kecil) sehingga distribusi cukup simetris. Latihan: Hitung faktor koreksi sqrt((n-1)/n) pada n = 30. Kunci: sqrt(29/30) = 0,9832.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada Subbab B, selisih batas SK normal vs persentil kurang dari 0,4 (sangat kecil) sehingga distribusi cukup simetris. Latihan: Hitung faktor koreksi sqrt((n-1)/n) pada n = 30. Kunci: sqrt(29/30) = 0,9832.</p>
   <h4>Batas Cakupan</h4><p>Latihan diagnostik.</p>
   <h4>Keterkaitan</h4><p>Menyatukan Bab 2, 5, dan 6.</p>
   <h4>Kesalahan umum</h4><p>Mengabaikan pengecekan bias relatif.</p>
@@ -974,7 +974,7 @@
   <h4>Poin bahasan</h4><p>Kelompok A=[22,25,27,30] (mean 26,0), B=[12,14,16,18] (mean 15,0) → d_obs = +11,0 (Davison & Hinkley, 1997, Ch. 4.2–4.3).</p>
   <h4>Definisi &amp; notasi</h4><p>C(8,4) = 70; p eksak 2 sisi = 2/70 = 0,0286.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung banyak pembagian ekstrem |d*| ≥ |d_obs| dan bagi dengan 70.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dengan pemisahan sempurna, hanya 2 dari 70 permutasi mencapai |d*| ≥ 11,0 → p eksak 2 sisi = 0,0286 (&lt; 0,05, tolak H_0). Latihan: Jika B memiliki 1 angka 23 menggantikan 18 (d_obs turun), apakah p menjadi ≥ 0,0286? Kunci: ya, bisa naik ke 4/70 atau 6/70.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan pemisahan sempurna, hanya 2 dari 70 permutasi mencapai |d*| ≥ 11,0 → p eksak 2 sisi = 0,0286 ( kurang dari 0,05, tolak H_0). Latihan: Jika B memiliki 1 angka 23 menggantikan 18 (d_obs turun), apakah p menjadi ≥ 0,0286? Kunci: ya, bisa naik ke 4/70 atau 6/70.</p>
   <h4>Batas Cakupan</h4><p>Hanya mencakup enumerasi eksak untuk sampel kecil n ≤ 5 per kelompok; sampel lebih besar memakai pendekatan Monte Carlo (Bab 7B).</p>
   <h4>Keterkaitan</h4><p>Menguatkan Bab 7A.</p>
   <h4>Kesalahan umum</h4><p>Lupa mengalikan ekor dua sisi sehingga menulis 1/70 = 0,0143.</p>
@@ -987,7 +987,7 @@
   <h4>Poin bahasan</h4><p>Diberi n = 12 pasang, r_obs = 0,68, B = 9.999, diperoleh b = 142 ulangan dengan |r*| ≥ 0,68 (Davison & Hinkley, 1997, Ch. 4.2–4.3).</p>
   <h4>Definisi &amp; notasi</h4><p>p_MC = (142+1)/(9999+1) = 0,0143.</p>
   <h4>Rumus &amp; prosedur</h4><p>Evaluasi p_MC dan SE_MC, lalu tentukan keputusan pada alpha = 0,05.</p>
-  <h4>Contoh &amp; latihan</h4><p>p_MC = 143/10.000 = 0,0143 (&lt; 0,05, tolak H_0). SE_MC = sqrt(0,0143*0,9857/10000) = 0,0012 (sangat presisi). Latihan: Hitung p_MC bila hanya memakai B = 999 dan b = 14. Kunci: 15/1000 = 0,0150 (SE_MC = 0,0038).</p>
+  <h4>Contoh &amp; latihan</h4><p>p_MC = 143/10.000 = 0,0143 ( kurang dari 0,05, tolak H_0). SE_MC = sqrt(0,0143*0,9857/10000) = 0,0012 (sangat presisi). Latihan: Hitung p_MC bila hanya memakai B = 999 dan b = 14. Kunci: 15/1000 = 0,0150 (SE_MC = 0,0038).</p>
   <h4>Batas Cakupan</h4><p>Hanya mengevaluasi rumus p-value Monte Carlo untuk korelasi; pembangkitan bilangan acak berkinerja tinggi dibahas di Buku 36.</p>
   <h4>Keterkaitan</h4><p>Menguatkan Bab 8 & 9.</p>
   <h4>Kesalahan umum</h4><p>Membagi b/B = 142/9999 tanpa koreksi +1.</p>
@@ -1079,7 +1079,7 @@
   <p><strong>Catatan:</strong> Menjalankan tiga cek kualitas: rentang batas, kesesuaian faktor sqrt(5/6), dan lebar selang.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memverifikasi tidak ada galat hitung pada hasil kasus Bab 15.</p>
-  <h4>Poin bahasan</h4><p>Cek 1: 80 ≤ 91,7 &lt; 110,0 &lt; 131,7 ≤ 160 (valid). Cek 2: se_boot = 10,54 == 0,9129*11,55 (tepat). Cek 3: jarak atas 21,7 &gt; jarak bawah 18,3 (cocok miring kanan) (Efron & Tibshirani, 1993, Ch. 12–13).</p>
+  <h4>Poin bahasan</h4><p>Cek 1: 80 ≤ 91,7 kurang dari 110,0 kurang dari 131,7 ≤ 160 (valid). Cek 2: se_boot = 10,54 == 0,9129*11,55 (tepat). Cek 3: jarak atas 21,7 lebih dari jarak bawah 18,3 (cocok miring kanan) (Efron & Tibshirani, 1993, Ch. 12–13).</p>
   <h4>Definisi &amp; notasi</h4><p>3/3 cek lolos.</p>
   <h4>Rumus &amp; prosedur</h4><p>Jalankan ketiga cek sebelum menulis laporan akhir.</p>
   <h4>Contoh &amp; latihan</h4><p>Seluruh tiga cek lolos tanpa anomali. Latihan: Bila se_boot tercatat 2,15 ribu, apa dugaan kesalahan utamanya? Kunci: salah kode rumus atau pembagi.</p>
@@ -1135,7 +1135,7 @@
   <p><strong>Catatan:</strong> Menyimpulkan keandalan se_boot berdasarkan kestabilan antar-seed dan besar bias.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menilai apakah se_boot siap digunakan sebagai dasar inferensi.</p>
-  <h4>Poin bahasan</h4><p>Kriteria siap pakai: B memadai, variasi antar 3 seed &lt; 3%, dan unit resampling sudah sesuai struktur data (Efron & Tibshirani, 1993, Ch. 6.2).</p>
+  <h4>Poin bahasan</h4><p>Kriteria siap pakai: B memadai, variasi antar 3 seed kurang dari 3%, dan unit resampling sudah sesuai struktur data (Efron & Tibshirani, 1993, Ch. 6.2).</p>
   <h4>Definisi &amp; notasi</h4><p>Keandalan 3 syarat.</p>
   <h4>Rumus &amp; prosedur</h4><p>Laporkan status kestabilan SE bersama angkanya.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika 3 seed (B=2.000) memberi [10,48; 10,54; 10,59], variasi hanya ~1% sehingga se_boot sangat andal. Latihan: Apa yang paling perlu diperbaiki bila variasi antar seed mencapai 18%? Kunci: naikkan nilai B.</p>
@@ -1152,7 +1152,7 @@
   <h4>Definisi &amp; notasi</h4><p>Ringkas & jelas.</p>
   <h4>Rumus &amp; prosedur</h4><p>Isi 'Tidak tertutup' pada kolom analitik untuk statistik nonlinier.</p>
   <h4>Contoh &amp; latihan</h4><p>Baris Mean: 10,54 vs 10,54 (cocok). Baris Median: tidak tertutup vs se_boot. Latihan: Mengapa kolom B tetap dicatat? Kunci: indikator ketelitian simulasi.</p>
-  <h4>Batas Cakupan</h4><p>Hanya mengatur format ringkasan hasil simulasi satu uji; pelaporan proyek komputasi penuh dibahas di Buku 36.</p>
+  <h4>Batas Cakupan</h4><p>Hanya mengatur format tabel perbandingan se_analitik dan se_boot untuk ringkasan galat baku; pelaporan proyek komputasi penuh dibahas di Buku 36.</p>
   <h4>Keterkaitan</h4><p>Sejajar dengan Bab 5D.</p>
   <h4>Kesalahan umum</h4><p>Mengosongkan keterangan faktor (n-1)/n saat membandingkan mean.</p>
   </details>
@@ -1162,7 +1162,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan apakah selisih masih dalam rentang acakan wajar.</p>
   <h4>Poin bahasan</h4><p>Selisih % = |se_boot - se_analitik| / se_analitik * 100% (Efron & Tibshirani, 1993, Ch. 6.2).</p>
-  <h4>Definisi &amp; notasi</h4><p>Ambang wajar: &lt; 5% pada B ≥ 1.000.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ambang wajar: kurang dari 5% pada B ≥ 1.000.</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung nilai absolut selisih lalu bagi dengan se_analitik.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika se_analitik = 2,40 dan se_boot = 2,31 → selisih = 0,09/2,40 = 3,75% (wajar). Latihan: Hitung selisih % bila se_boot = 1,20 (setengahnya). Kunci: 50% (curigai salah ukuran sampel ulangan atau bug kode).</p>
   <h4>Batas Cakupan</h4><p>Latihan numerik.</p>
@@ -1185,7 +1185,7 @@
 </details>
 <details>
 <summary><h2>Bab 17: Resampling dan data terbatas</h2></summary>
-<p><strong>Catatan:</strong> Bab ini menyoroti batas praktis resampling pada ukuran sampel sangat kecil (n &lt; 10) serta strategi mitigasi.</p>
+<p><strong>Catatan:</strong> Bab ini menyoroti batas praktis resampling pada ukuran sampel sangat kecil (n kurang dari 10) serta strategi mitigasi.</p>
   <details>
   <summary><h3>A. Contoh kasus</h3></summary>
   <p><strong>Catatan:</strong> Membandingkan perilaku bootstrap SK vs permutasi eksak pada sampel kecil n = 4 vs 4.</p>
@@ -1204,7 +1204,7 @@
   <p><strong>Catatan:</strong> Menghitung peluang bahwa rentang sampel asli [min, max] gagal memuat median populasi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Memahami batas fisik keterwakilan sampel kecil.</p>
-  <h4>Poin bahasan</h4><p>Untuk median populasi m dan sampel acak kontinu berukuran n, P(m &lt; min atau m &gt; max) = 2 * (0,5)^n = 0,5^{n-1} (Davison & Hinkley, 1997, Ch. 2 & 4).</p>
+  <h4>Poin bahasan</h4><p>Untuk median populasi m dan sampel acak kontinu berukuran n, P(m kurang dari min atau m lebih dari max) = 2 * (0,5)^n = 0,5^{n-1} (Davison & Hinkley, 1997, Ch. 2 & 4).</p>
   <h4>Definisi &amp; notasi</h4><p>P(median di luar [min, max]) = 1 / 2^{n-1}.</p>
   <h4>Rumus &amp; prosedur</h4><p>Evaluasi rumus untuk n = 4, 6, dan 10.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada n=4: P = 1/8 = 12,5% sampel bahkan tidak mengapit median populasi; pada n=6: P = 1/32 = 3,1%; pada n=10: P = 1/512 = 0,2%. Latihan: Hitung untuk n = 5. Kunci: 1/16 = 6,25%.</p>
@@ -1216,7 +1216,7 @@
   <summary><h3>C. Menyimpulkan</h3></summary>
   <p><strong>Catatan:</strong> Menyusun rekomendasi analisis untuk data terbatas.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memilih alternatif terbaik ketika n &lt; 10.</p>
+  <h4>Tujuan</h4><p>Memilih alternatif terbaik ketika n kurang dari 10.</p>
   <h4>Poin bahasan</h4><p>Rekomendasi: (1) uji H_0 pakai permutasi eksak atau uji nonparametrik eksak (Buku 30); (2) sajikan seluruh titik data mentah; (3) perlakukan estimasi SK sebagai indikasi eksploratif (Davison & Hinkley, 1997, Ch. 2 & 4).</p>
   <h4>Definisi &amp; notasi</h4><p>Transparansi titik data mentah di n kecil.</p>
   <h4>Rumus &amp; prosedur</h4><p>Plot/cantumkan seluruh angka mentah bila n ≤ 10.</p>
@@ -1236,7 +1236,7 @@
   <h4>Contoh &amp; latihan</h4><p>Contoh catatan: 'Karena n=4 vs 4, digunakan uji permutasi eksak (C(8,4)=70); seluruh data mentah ditampilkan untuk transparansi.' Latihan: Mengapa peringatan undercoverage tidak dibutuhkan pada uji permutasi eksak? Kunci: karena sifat eksak permutasi mengontrol galat Tipe I pada ukuran sampel berhingga.</p>
   <h4>Batas Cakupan</h4><p>Format standar.</p>
   <h4>Keterkaitan</h4><p>Menyiapkan Bab 18.</p>
-  <h4>Kesalahan umum</h4><p>Tidak menuliskan peringatan keterbatasan pada n &lt; 10.</p>
+  <h4>Kesalahan umum</h4><p>Tidak menuliskan peringatan keterbatasan pada n kurang dari 10.</p>
   </details>
   <details>
   <summary><h3>E. Memeriksa sebaran hasil</h3></summary>
@@ -1273,7 +1273,7 @@
   <p><strong>Catatan:</strong> Menjalankan uji permutasi eksak penuh C(8,4) = 70 beserta pelaporan bootstrap selisih sebagai konteks eksploratif.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung p-value eksak dua sisi dan memverifikasi kesamaan dengan Mann-Whitney.</p>
-  <h4>Poin bahasan</h4><p>Dari 70 pembagian label, tepat 2 pembagian memberi |d*| ≥ 11,0 (seluruh A di atas B, atau sebaliknya) → p eksak 2 sisi = 2/70 = 0,0286 (&lt; 0,05, tolak H_0) (Efron & Tibshirani, 1993, Ch. 15).</p>
+  <h4>Poin bahasan</h4><p>Dari 70 pembagian label, tepat 2 pembagian memberi |d*| ≥ 11,0 (seluruh A di atas B, atau sebaliknya) → p eksak 2 sisi = 2/70 = 0,0286 ( kurang dari 0,05, tolak H_0) (Efron & Tibshirani, 1993, Ch. 15).</p>
   <h4>Definisi &amp; notasi</h4><p>p eksak = 2/70 = 0,0286 (setara Mann-Whitney U=0).</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung d_obs, cacah permutasi ekstrem, laporkan p eksak, lalu tampilkan titik data mentah.</p>
   <h4>Contoh &amp; latihan</h4><p>Tidak ada asumsi normalitas yang diperlukan dan tingkat galat Tipe I tepat terkontrol pada alpha = 0,05. Latihan: Jika nilai 22 di Metode A turun jadi 17 (tumpang tindih ringan dengan 18 di B), apakah p tetap 0,0286? Kunci: tidak, ada permutasi lain yang menyamai/melampaui d_obs sehingga p naik.</p>
@@ -1312,7 +1312,7 @@
   <p><strong>Catatan:</strong> Menutup Blueprint Buku 31 dengan arsip lengkap dan rujukan ke buku berikutnya di Rumpun 07.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mendokumentasikan kelengkapan struktur, rujukan pustaka, dan posisi dalam rangkaian Statistika.</p>
-  <h4>Poin bahasan</h4><p>Arsip: 18 bab, 96 subbab, seluruh contoh bootstrap dan permutasi terverifikasi, rujukan Efron & Tibshirani (1993) serta Davison & Hinkley (1997).</p>
+  <h4>Poin bahasan</h4><p>Arsip: 18 bab, 96 subbab, seluruh contoh bootstrap dan permutasi terverifikasi, rujukan Efron &amp; Tibshirani (1993, Ch. 15) serta Davison &amp; Hinkley (1997, Ch. 4).</p>
   <h4>Definisi &amp; notasi</h4><p>Lanjutan Rumpun 07: Buku 32 (Pengantar Statistika Bayes).</p>
   <h4>Rumus &amp; prosedur</h4><p>Simpan data mentah, seed simulasi, dan rujukan buku teks utama.</p>
   <h4>Contoh &amp; latihan</h4><p>Blueprint Buku 31 tuntas dan menjadi jembatan komputasional menuju pendekatan probabilistik penuh di Buku 32 (Statistika Bayes). Latihan: Sebutkan perbedaan utama antara resampling (Buku 31) dan metode nonparametrik peringkat (Buku 30). Kunci: resampling memakai data asli berulang kali, sedangkan uji peringkat mengubah data menjadi urutan 1...N.</p>
