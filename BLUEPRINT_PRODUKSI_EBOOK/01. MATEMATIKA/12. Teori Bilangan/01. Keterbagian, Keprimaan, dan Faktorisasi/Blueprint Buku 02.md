@@ -131,7 +131,7 @@
   <p><strong>Catatan:</strong> Unit 2.3 — Saringan Eratosthenes untuk daftar prima hingga N.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun seluruh bilangan prima ≤ N sekaligus dengan mencoret kelipatan tiap prima ≤ √N.</p>
-  <h4>Poin bahasan</h4><p>Menyusun seluruh bilangan prima ≤ N sekaligus dengan mencoret kelipatan tiap prima ≤ √N; Tulis 2..N; waspadai: Mencoret bilangan prima p itu sendiri alih-alih hanya kelipatan sejatinya mulai p².</p>
+  <h4>Poin bahasan</h4><p>Menyusun seluruh bilangan prima ≤ N sekaligus dengan mencoret kelipatan tiap prima ≤ √N; Tulis 2..N; untuk tiap p tak tercoret dengan p² ≤ N, coret p², p²+p, p²+2p, …; waspadai: Mencoret bilangan prima p itu sendiri alih-alih hanya kelipatan sejatinya mulai p².</p>
   <h4>Definisi &amp; notasi</h4><p>Saringan Eratosthenes mencoret kelipatan p mulai dari p² karena kelipatan lebih kecil sudah tercoret oleh prima di bawah p (Silverman, 2012, Bab 7).</p>
   <h4>Rumus &amp; prosedur</h4><p>Tulis 2..N; untuk tiap p tak tercoret dengan p² ≤ N, coret p², p²+p, p²+2p, …</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk N = 50 (√50 ≈ 7,1), cukup coret kelipatan 2, 3, 5, dan 7; yang tersisa tepat 15 bilangan prima hingga 47. Latihan: Gunakan saringan untuk mencari semua prima di antara 50 dan 80.</p>
@@ -193,7 +193,7 @@
   <p><strong>Catatan:</strong> Unit 3.2 — Contoh pencacahan pembagi pada bilangan kuadrat vs bukan kuadrat.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membandingkan paritas (genap/ganjil) banyak pembagi τ(n) pada kedua jenis bilangan.</p>
-  <h4>Poin bahasan</h4><p>Membandingkan paritas (genap/ganjil) banyak pembagi τ(n) pada kedua jenis bilangan; Cek apakah ada faktor kembar d = n/d; waspadai: Mengira bilangan besar pasti punya pembagi lebih banyak dari bilangan kecil (bandingkan prima 97 ber-τ = 2 vs 12 ber-τ = 6).</p>
+  <h4>Poin bahasan</h4><p>Membandingkan paritas (genap/ganjil) banyak pembagi τ(n) pada kedua jenis bilangan; Cek apakah ada faktor kembar d = n/d; bila ada, banyak pembagi pasti ganjil; waspadai: Mengira bilangan besar pasti punya pembagi lebih banyak dari bilangan kecil (bandingkan prima 97 ber-τ = 2 vs 12 ber-τ = 6).</p>
   <h4>Definisi &amp; notasi</h4><p>τ(n) bernilai ganjil jika dan hanya jika n merupakan bilangan kuadrat sempurna (Burton, 2011, Bab 6).</p>
   <h4>Rumus &amp; prosedur</h4><p>Cek apakah ada faktor kembar d = n/d; bila ada, banyak pembagi pasti ganjil.</p>
   <h4>Contoh &amp; latihan</h4><p>n = 24 bukan kuadrat → pasangan (1,24),(2,12),(3,8),(4,6) memberi τ(24) = 8 (genap); n = 25 kuadrat → (1,25),(5,5) memberi τ(25) = 3 (ganjil). Latihan: Tentukan tanpa mendaftar semua faktor apakah τ(144) dan τ(150) genap atau ganjil.</p>
@@ -255,7 +255,7 @@
   <p><strong>Catatan:</strong> Unit 4.1 — Pernyataan dan bukti Lemma Euclid.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Membuktikan bahwa bilangan prima p yang membagi hasil kali a·b wajib membagi sedikitnya satu faktornya.</p>
-  <h4>Poin bahasan</h4><p>Membuktikan bahwa bilangan prima p yang membagi hasil kali a·b wajib membagi sedikitnya satu faktornya; Bukti: andaikan p ∤ a; waspadai: Menerapkan Lemma Euclid pada pembagi komposit (misal 6 | 4·9 ⇒ 6 | 4 atau 6 | 9 — salah!).</p>
+  <h4>Poin bahasan</h4><p>Membuktikan bahwa bilangan prima p yang membagi hasil kali a·b wajib membagi sedikitnya satu faktornya; Bukti: andaikan p ∤ a; karena p prima maka FPB(p, a) = 1; oleh Bézout p·x + a·y = 1, kalikan b menjadi p·b·x + (a·b)·y = b; karena p | p·b·x dan p | a·b, maka p | b; waspadai: Menerapkan Lemma Euclid pada pembagi komposit (misal 6 | 4·9 ⇒ 6 | 4 atau 6 | 9 — salah!).</p>
   <h4>Definisi &amp; notasi</h4><p>Jika p prima dan p | a·b, maka p | a atau p | b (Rosen, 2011, Bab 3).</p>
   <h4>Rumus &amp; prosedur</h4><p>Bukti: andaikan p ∤ a; karena p prima maka FPB(p, a) = 1; oleh Bézout p·x + a·y = 1, kalikan b menjadi p·b·x + (a·b)·y = b; karena p | p·b·x dan p | a·b, maka p | b.</p>
   <h4>Contoh &amp; latihan</h4><p>Karena 7 | (14·19) dan 7 prima, pasti 7 | 14 atau 7 | 19 (nyatanya 7 | 14). Latihan: Gunakan bukti yang sama untuk menyimpulkan 11 | c jika 11 | (25·c).</p>
@@ -477,10 +477,10 @@
   <p><strong>Catatan:</strong> Unit 6.5 — Mencatat langkah pembagian berulang dalam tabel vertikal.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menyusun tata letak pembagian berulang dua kolom agar rapi dan mudah ditelusuri.</p>
-  <h4>Poin bahasan</h4><p>Menyusun tata letak pembagian berulang dua kolom agar rapi dan mudah ditelusuri; Kolom kiri berisi prima pembagi; waspadai: Lupa menuliskan faktor prima terakhir saat hasil bagi menyisakan bilangan prima.</p>
+  <h4>Poin bahasan</h4><p>Menyusun tata letak pembagian berulang dua kolom agar rapi dan mudah ditelusuri; Kolom kiri berisi prima pembagi; kolom kanan berisi hasil bagi hingga tepat menyisakan 1; waspadai: Lupa menuliskan faktor prima terakhir saat hasil bagi menyisakan bilangan prima.</p>
   <h4>Definisi &amp; notasi</h4><p>Format tangga/tabel vertikal meminimalkan kesalahan kehilangan satu faktor saat menyalin ulang (Silverman, 2012, Bab 12).</p>
   <h4>Rumus &amp; prosedur</h4><p>Kolom kiri berisi prima pembagi; kolom kanan berisi hasil bagi hingga tepat menyisakan 1.</p>
-  <h4>Contoh &amp; latihan</h4><p>Tangga 180: 180|2 → 90|2 → 45|3 → 15|3 → 5|5 → 1 ⇒ {fmt_pf(180)}. Latihan: Buat tangga pembagian untuk 252 dan 315.</p>
+  <h4>Contoh &amp; latihan</h4><p>Tangga 180: 180|2 → 90|2 → 45|3 → 15|3 → 5|5 → 1 ⇒ 2^2·3^2·5. Latihan: Buat tangga pembagian untuk 252 dan 315.</p>
   <h4>Batas Cakupan</h4><p>Alternatif visual bersih selain pohon faktor Bab 10.</p>
   <h4>Keterkaitan</h4><p>Menutup Bab 6 sebelum pembandingan dua faktorisasi Bab 7.</p>
   <h4>Kesalahan umum</h4><p>Lupa menuliskan faktor prima terakhir saat hasil bagi menyisakan bilangan prima.</p>
@@ -567,7 +567,7 @@
   <p><strong>Catatan:</strong> Unit 7.6 — Memeriksa keprimaan pasangan koprima lewat faktorisasi.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menentukan FPB(a, b) = 1 secara visual dengan memeriksa tidak adanya prima yang sama.</p>
-  <h4>Poin bahasan</h4><p>Menentukan FPB(a, b) = 1 secara visual dengan memeriksa tidak adanya prima yang sama; Bandingkan daftar basis prima a dan b; waspadai: Mengira dua bilangan ganjil selalu memiliki himpunan faktor prima saling lepas.</p>
+  <h4>Poin bahasan</h4><p>Menentukan FPB(a, b) = 1 secara visual dengan memeriksa tidak adanya prima yang sama; Bandingkan daftar basis prima a dan b; jika irisannya kosong maka keduanya koprima; waspadai: Mengira dua bilangan ganjil selalu memiliki himpunan faktor prima saling lepas.</p>
   <h4>Definisi &amp; notasi</h4><p>Dua bilangan bulat positif koprima jika dan hanya jika himpunan faktor prima keduanya saling lepas (Niven, Zuckerman, dan Montgomery, 1991, Bab 1).</p>
   <h4>Rumus &amp; prosedur</h4><p>Bandingkan daftar basis prima a dan b; jika irisannya kosong maka keduanya koprima.</p>
   <h4>Contoh &amp; latihan</h4><p>a = 2³·5 = 40 dan b = 3²·7 = 63 tidak berbagi satu pun prima → FPB(40, 63) = 1. Latihan: Cek apakah 2²·11 dan 3·7·11 koprima.</p>
@@ -1037,7 +1037,7 @@
   <p><strong>Catatan:</strong> Unit 13.5 — Latihan mencari faktorisasi dari hasil kali dua bilangan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menggunakan faktorisasi a dan b untuk langsung memperoleh faktorisasi a·b dan KPK(a, b).</p>
-  <h4>Poin bahasan</h4><p>Menggunakan faktorisasi a dan b untuk langsung memperoleh faktorisasi a·b dan KPK(a, b); Jumlahkan pangkat tiap prima untuk hasil kali; waspadai: Mengalikan dulu kedua bilangan menjadi angka raksasa sebelum memfaktorkannya ulang.</p>
+  <h4>Poin bahasan</h4><p>Menggunakan faktorisasi a dan b untuk langsung memperoleh faktorisasi a·b dan KPK(a, b); Jumlahkan pangkat tiap prima untuk hasil kali; ambil max untuk KPK; ambil min untuk FPB; waspadai: Mengalikan dulu kedua bilangan menjadi angka raksasa sebelum memfaktorkannya ulang.</p>
   <h4>Definisi &amp; notasi</h4><p>Jika a = ∏ pᵢ^(αᵢ) dan b = ∏ pᵢ^(βᵢ), maka a·b = ∏ pᵢ^(αᵢ+βᵢ) (Rosen, 2011, Bab 3).</p>
   <h4>Rumus &amp; prosedur</h4><p>Jumlahkan pangkat tiap prima untuk hasil kali; ambil max untuk KPK; ambil min untuk FPB.</p>
   <h4>Contoh &amp; latihan</h4><p>Jika a = 2²·3 dan b = 2·3²·5, maka a·b = 2³·3³·5, FPB = 2·3 = 6, dan KPK = 2²·3²·5 = 180. Latihan: Lakukan hal sama untuk a = 2³·5² dan b = 2·3·5.</p>
@@ -1282,7 +1282,7 @@
   <h4>Poin bahasan</h4><p>Memanfaatkan tabel faktorisasi sebagai alat hitung cepat FPB dan KPK; Jangan mengkalikan ulang ke bilangan asli sampai hasil pangkat selesai ditentukan; waspadai: Tertukar mengambil eksponen maksimum saat mencari FPB.</p>
   <h4>Definisi &amp; notasi</h4><p>Cukup baca dua baris tabel dan ambil eksponen min (FPB) serta max (KPK) tiap prima (Rosen, 2011, Bab 3).</p>
   <h4>Rumus &amp; prosedur</h4><p>Jangan mengkalikan ulang ke bilangan asli sampai hasil pangkat selesai ditentukan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dari baris 36 (2^2·3^2) dan 48 (2^4·3): FPB = 2²·3 = 12; KPK = 2⁴·3 = 48. Latihan: Baca baris 40 dan 50 untuk menentukan FPB dan KPK-nya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari baris 36 (2^2·3^2) dan 48 (2^4·3): FPB = 2²·3 = 12; KPK = 2⁴·3² = 144. Latihan: Baca baris 40 dan 50 untuk menentukan FPB dan KPK-nya.</p>
   <h4>Batas Cakupan</h4><p>Menunjukkan manfaat praktis tabel.</p>
   <h4>Keterkaitan</h4><p>Menyiapkan latihan kasus Bab 18.</p>
   <h4>Kesalahan umum</h4><p>Tertukar mengambil eksponen maksimum saat mencari FPB.</p>
@@ -1431,7 +1431,7 @@
   <p><strong>Catatan:</strong> Unit 18.4 — Menyusun laporan ringkas analisis pembagi persekutuan.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Merangkum data, faktorisasi kanonik, FPB, KPK, jumlah pembagi bersama, dan bukti cek silang dalam satu tabel.</p>
-  <h4>Poin bahasan</h4><p>Merangkum data, faktorisasi kanonik, FPB, KPK, jumlah pembagi bersama, dan bukti cek silang dalam satu tabel; Cantumkan baris: Pasangan | Kanonik a &amp;amp; waspadai: Menampilkan angka 180 dan 1.080 tanpa menyertakan τ(FPB) yang diminta kajian kasus.</p>
+  <h4>Poin bahasan</h4><p>Merangkum data, faktorisasi kanonik, FPB, KPK, jumlah pembagi bersama, dan bukti cek silang dalam satu tabel; Cantumkan baris: Pasangan | Kanonik a &amp;amp; b | FPB | KPK | τ(FPB) | Cek FPB·KPK; waspadai: Menampilkan angka 180 dan 1.080 tanpa menyertakan τ(FPB) yang diminta kajian kasus.</p>
   <h4>Definisi &amp; notasi</h4><p>Laporan ringkas yang terstruktur memudahkan pembaca memverifikasi seluruh angka kunci dalam sekali lihat (Rosen, 2011, Bab 3).</p>
   <h4>Rumus &amp; prosedur</h4><p>Cantumkan baris: Pasangan | Kanonik a &amp;amp; b | FPB | KPK | τ(FPB) | Cek FPB·KPK.</p>
   <h4>Contoh &amp; latihan</h4><p>Ringkasan: &#x27;(360, 540) → FPB=180, KPK=1.080, 18 pembagi bersama; terverifikasi Euclidean &amp;amp; hasil kali 194.400.&#x27; Latihan: Tulis ringkasan satu kalimat serupa untuk pasangan (252, 378).</p>
