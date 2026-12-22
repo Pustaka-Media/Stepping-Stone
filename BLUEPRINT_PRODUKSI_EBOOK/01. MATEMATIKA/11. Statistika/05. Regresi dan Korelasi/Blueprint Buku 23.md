@@ -77,7 +77,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Polinomial: $\hat y=\beta_0+\beta_1x+\beta_2x^2$; transformasi: $\ln(\hat y)=\alpha+\beta x$.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Dataset A menghasilkan y_hat = 2,1357 + 0,10125x - 0,000655x^2; R^2=0,9989, SSE=0,0143, dengan puncak x*=77,32 kg/ha dan y*=6,05 ton/ha. Dataset B memiliki ln(y)=2,3024 + 0,3000x (R^2_log=1,0000), a=9,9985, b=0,3000, t_2=2,31. <strong>Latihan pembaca (1C):</strong> Untuk x=[0,1,2,3] dan y=[4,6,9,14], bandingkan secara konseptual model kuadratik dengan model log respons.</p>
+<p>Dataset A menghasilkan y_hat = 2,0429 + 0,10446x - 0,000670x^2; R^2=0,9985, SSE=0,0186, dengan puncak x*=78,00 kg/ha dan y*=6,12 ton/ha. Dataset B memiliki ln(y)=2,3024 + 0,3000x (R^2_log=1,0000), a=9,9985, b=0,3000, t_2=2,31. <strong>Latihan pembaca (1C):</strong> Untuk x=[0,1,2,3] dan y=[4,6,9,14], bandingkan secara konseptual model kuadratik dengan model log respons.</p>
 <h4>Batas Cakupan</h4>
 <p>Transformasi dapat mengubah bobot kesalahan dan memerlukan interpretasi kembali pada skala asli.</p>
 <h4>Keterkaitan</h4>
@@ -102,7 +102,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>$e_i=y_i-\hat y_i$</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada Dataset D, pemusatan x_c = x - 60 memberi y_hat = 5,8529 + 0,02268x_c - 0,000655x_c^2; R^2 tetap 0,9989. <strong>Latihan pembaca (1D):</strong> Untuk prediksi [2,4,6,8] dan observasi [2,5,5,9], hitung residual lalu periksa tandanya.</p>
+<p>Pada Dataset D, pemusatan x_c = x - 60 memberi y_hat = 5,9000 + 0,02411x_c - 0,000670x_c^2; R^2 tetap 0,9985. <strong>Latihan pembaca (1D):</strong> Untuk prediksi [2,4,6,8] dan observasi [2,5,5,9], hitung residual lalu periksa tandanya.</p>
 <h4>Batas Cakupan</h4>
 <p>Grafik residual tidak menggantikan validasi prediksi atau pemeriksaan asumsi lain.</p>
 <h4>Keterkaitan</h4>
@@ -111,7 +111,7 @@
 <p>Menyatakan residual acak hanya berdasarkan satu atau dua titik ekstrem.</p>
 </details>
 <details>
-<summary><h3>E. Batas cakupan terhadap Buku 19-21</h3></summary>
+<summary><h3>E. Batas cakupan terhadap Buku 19–21</h3></summary>
 <p><strong>Catatan:</strong> Bab ini membangun intuisi awal dan membatasi pembahasan sebelum metode lanjutan.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
@@ -120,14 +120,14 @@
 <ul>
   <li>Bab ini mengenalkan bentuk kurva tanpa menurunkan seluruh prosedur inferensial.</li>
   <li>Pemodelan lanjutan memerlukan diagnostik, validasi, dan pertimbangan desain penelitian.</li>
-  <li>Pembahasan khusus pada Buku 19-21 tidak diulang sebagai materi utama.</li>
+  <li>Pembahasan khusus pada Buku 19–21 tidak diulang sebagai materi utama.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
 <p>$\mathcal{M}=\{m(x): m\text{ merupakan bentuk rerata yang dipertimbangkan}\}$ menandai himpunan model kandidat (Kutner dkk., 2005).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>$\text{cakupan bab}=\text{pengenalan pola} + \text{pilihan bentuk} + \text{diagnostik awal}$</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Dataset C mengilustrasikan kurva jenuh: x=[10,20,40,80,160], y=[2,0; 3,3; 5,0; 6,7; 8,0]; 1/y = 0,1002 + 3,9958(1/x), V_max=9,98, K_m=39,88. Contoh ini hanya memperkenalkan transformasi resiprokal Lineweaver-Burk. <strong>Latihan pembaca (1E):</strong> Dengan x=[5,10,20] dan y=[2,4,7], tuliskan satu pertanyaan diagnostik untuk bab lanjutan.</p>
+<p>Dataset C mengilustrasikan kurva jenuh: x=[10,20,40,80,160], y=[2,0; 3,3; 5,0; 6,7; 8,0]; 1/y = 0,1001 + 4,0092(1/x), V_max=9,99, K_m=40,05. Contoh ini hanya memperkenalkan transformasi resiprokal Lineweaver-Burk. <strong>Latihan pembaca (1E):</strong> Dengan x=[5,10,20] dan y=[2,4,7], tuliskan satu pertanyaan diagnostik untuk bab lanjutan.</p>
 <h4>Batas Cakupan</h4>
 <p>Bab ini tidak merinci inferensi, pemilihan otomatis, atau validasi model tingkat lanjut.</p>
 <h4>Keterkaitan</h4>
@@ -291,29 +291,29 @@
 <p>Menafsirkan koefisien linier sebagai kenaikan respons yang sama pada setiap nilai peubah.</p>
 </details>
 <details>
-<summary><h3>F. Menafsirkan titik puncak dan batas rentang pengamatan</h3></summary>
-<p><strong>Catatan:</strong> Titik optimum kuadratik hanya bermakna secara praktis apabila berada di dalam rentang data yang benar-benar diamati.</p>
+<summary><h3>F. Uji interpolasi versus ekstrapolasi titik stasioner</h3></summary>
+<p><strong>Catatan:</strong> Lokasi stasioner yang berada di luar rentang data sampel tidak boleh langsung dijadikan rekomendasi operasional karena kelengkungan di luar pengamatan tidak terjamin.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menghitung lokasi puncak $x^*=-\hat{\beta}_1/(2\hat{\beta}_2)$ sekaligus menilai apakah nilai tersebut merupakan interpolasi yang aman atau ekstrapolasi berisiko.</p>
+<p>Membedakan titik stasioner yang valid secara interpolasi dari titik yang jatuh pada wilayah ekstrapolasi serta menilai ketepatan lokalnya lewat selang prediksi.</p>
 <h4>Poin bahasan</h4>
 <ul>
-  <li>Gunakan tanda $\hat{\beta}_2$ untuk memastikan titik ekstrem berupa maksimum (negatif) atau minimum (positif).</li>
-  <li>Bandingkan $x^*$ terhadap nilai minimum dan maksimum prediktor pada sampel.</li>
-  <li>Hitung selang prediksi di sekitar $x^*$ sebelum menjadikannya rekomendasi operasional.</li>
+  <li>Bandingkan lokasi titik stasioner terhadap batas bawah $x_{\min}$ dan batas atas $x_{\max}$ data pengamatan.</li>
+  <li>Ukur jarak ekstrapolasi sebagai selisih dari batas terdekat sampel sebelum menarik kesimpulan substantif.</li>
+  <li>Gunakan selang prediksi lokal untuk memperlihatkan melebarnya ketidakpastian di dekat atau di luar ujung data.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk model kuadratik $\hat{y}=\hat{\beta}_0+\hat{\beta}_1x+\hat{\beta}_2x^2$ dengan $\hat{\beta}_2\neq 0$, turunan pertama nol terjadi pada $x^*=-\hat{\beta}_1/(2\hat{\beta}_2)$ (Kutner dkk., 2005).</p>
+<p>Suatu titik $x^*$ disebut berada dalam wilayah interpolasi jika $x_{\min}\le x^*\le x_{\max}$; di luar selang itu, prediksi $\hat{y}(x^*)$ berstatus ekstrapolasi dengan galat baku yang membesar cepat (Kutner dkk., 2005).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Pastikan $\hat{\beta}_2$ signifikan dan bertanda sesuai konteks (negatif untuk hasil maksimum). Langkah 2: Hitung $x^*=-\hat{\beta}_1/(2\hat{\beta}_2)$. Langkah 3: Evaluasi $\hat{y}^*=\hat{y}(x^*)$. Langkah 4: Periksa apakah $\min(x_i)\le x^*\le \max(x_i)$; jika di luar rentang, beri peringatan ekstrapolasi.</p>
+<p>Langkah 1: Ambil titik stasioner $x^*$ yang telah diturunkan pada subbab sebelumnya. Langkah 2: Catat rentang sampel $[x_{\min}, x_{\max}]$. Langkah 3: Jika $x^*$ berada di luar rentang, hitung jarak $\Delta = \max(x_{\min}-x^*,\, x^*-x_{\max})$. Langkah 4: Tandai rekomendasi sebagai hipotetis dan usulkan pengambilan data baru di sekitar $x^*$ alih-alih menetapkan kebijakan langsung.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada Dataset A ($\hat{y}=2{,}0429+0{,}10446x-0{,}000670x^2$), diperoleh $x^*=-0{,}10446/(2\times(-0{,}000670))\approx 78{,}00$ kg/ha dengan $\hat{y}^*\approx 6{,}12$ ton/ha, yang masih berada di dalam rentang pengamatan 0–120 kg/ha. <strong>Latihan pembaca (2F):</strong> Jika suatu model biaya memiliki $\hat{y}=50-2{,}4x+0{,}03x^2$ pada data $x\in[10,50]$, tentukan titik biaya minimum dan periksa apakah titik itu termasuk interpolasi.</p>
+<p>Sebuah percobaan waktu reaksi kimia diamati pada suhu $x\in[20, 60]\ ^\circ\text{C}$ dan menghasilkan model kuadratik $\hat{y}=18{,}0+0{,}72x-0{,}0045x^2$. Titik puncaknya jatuh pada $x^*=0{,}72/(2\times 0{,}0045)=80{,}0\ ^\circ\text{C}$, yaitu $20\ ^\circ\text{C}$ di luar rentang pengamatan, sehingga tidak boleh diklaim sebagai suhu optimum operasional tanpa uji lanjutan. <strong>Latihan pembaca (2F):</strong> Sebuah model biaya produksi memiliki $\hat{y}=50-2{,}4x+0{,}03x^2$ pada data $x\in[10, 35]$; tentukan apakah titik biaya minimumnya ($x^*=40$) termasuk interpolasi atau ekstrapolasi, lalu hitung jaraknya dari batas atas sampel.</p>
 <h4>Batas Cakupan</h4>
-<p>Penafsiran di sini tidak mencakup selang kepercayaan untuk titik stasioner (metode Fieller atau delta).</p>
+<p>Subbab ini tidak mengulang penurunan rumus titik puncak maupun konstruksi selang Fieller penuh.</p>
 <h4>Keterkaitan</h4>
-<p>Melengkapi Bab 2/A–E tentang estimasi kuadratik dan menjadi dasar kehati-hatian ekstrapolasi pada Bab 13 dan Bab 18.</p>
+<p>Melanjutkan perhitungan titik stasioner pada Bab 2/C dan memperkuat kehati-hatian ekstrapolasi yang dibahas kembali pada Bab 13 dan Bab 18.</p>
 <h4>Kesalahan umum</h4>
-<p>Menyatakan dosis optimum hasil rumus kuadratik sebagai kebenaran mutlak walaupun berada jauh di luar rentang data eksperimen.</p>
+<p>Menerima hasil optimum hasil perhitungan aljabar sebagai rekomendasi pasti meskipun berada jauh di luar rentang eksperimen.</p>
 </details>
 </details>
 <details>
@@ -412,7 +412,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>$F=\frac{(SSE_2-SSE_3)/(3-2)}{SSE_3/(n-4)}$ untuk perbandingan model derajat dua dan tiga.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada Dataset A, kuadratik memiliki $R^2=0,9989$ dan $SSE=0,0143$; angka ini tidak membuktikan kubik diperlukan. <strong>Latihan pembaca (3D):</strong> Untuk $n=14$, $SSE_2=32$ dan $SSE_3=24$, hitung $F$ serta derajat bebasnya.</p>
+<p>Pada Dataset A, kuadratik memiliki $R^2=0,9985$ dan $SSE=0,0186$; angka ini tidak membuktikan kubik diperlukan. <strong>Latihan pembaca (3D):</strong> Untuk $n=14$, $SSE_2=32$ dan $SSE_3=24$, hitung $F$ serta derajat bebasnya.</p>
 <h4>Batas Cakupan</h4>
 <p>SSE pelatihan saja tidak mengukur kemampuan generalisasi model.</p>
 <h4>Keterkaitan</h4>
@@ -467,7 +467,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>$\hat{y}(x)=\hat{\beta}_0+\hat{\beta}_1x+\cdots+\hat{\beta}_p x^p$</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Dataset A memiliki n=7 dan model kuadratik dengan R^2=0,9989 serta SSE=0,0143; kecocokan tinggi saja belum membuktikan bahwa derajat lebih tinggi diperlukan. <strong>Latihan pembaca (4A):</strong> Untuk 12 pengamatan, bandingkan polinom derajat 1, 2, dan 3; nyatakan bukti tambahan yang diperlukan sebelum memilih derajat 3.</p>
+<p>Dataset A memiliki n=7 dan model kuadratik dengan R^2=0,9985 serta SSE=0,0186; kecocokan tinggi saja belum membuktikan bahwa derajat lebih tinggi diperlukan. <strong>Latihan pembaca (4A):</strong> Untuk 12 pengamatan, bandingkan polinom derajat 1, 2, dan 3; nyatakan bukti tambahan yang diperlukan sebelum memilih derajat 3.</p>
 <h4>Batas Cakupan</h4>
 <p>Parsimoni bukan aturan untuk selalu memilih model berderajat paling rendah tanpa memeriksa kecocokan dan tujuan.</p>
 <h4>Keterkaitan</h4>
@@ -492,7 +492,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>$R^2_{\mathrm{adj}}=1-\frac{\mathrm{SSE}/(n-p-1)}{\mathrm{SST}/(n-1)}$</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada Dataset A, n=7 dan polinom kuadratik memiliki R^2=0,9989; jumlah prediktor nonintersep adalah p=2. <strong>Latihan pembaca (4B):</strong> Dengan n=15, R^2=0,82 untuk derajat 2 dan R^2=0,84 untuk derajat 3, hitung kedua R-kuadrat disesuaikan.</p>
+<p>Pada Dataset A, n=7 dan polinom kuadratik memiliki R^2=0,9985; jumlah prediktor nonintersep adalah p=2. <strong>Latihan pembaca (4B):</strong> Dengan n=15, R^2=0,82 untuk derajat 2 dan R^2=0,84 untuk derajat 3, hitung kedua R-kuadrat disesuaikan.</p>
 <h4>Batas Cakupan</h4>
 <p>Nilai tinggi tidak menjamin asumsi regresi terpenuhi ataupun galat prediksi luar sampel kecil.</p>
 <h4>Keterkaitan</h4>
@@ -567,7 +567,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>$H_0:\beta_{p+1}=0;\quad F=\frac{\mathrm{SSE}_R-\mathrm{SSE}_F}{\mathrm{SSE}_F/(n-k_F)}$ untuk penambahan satu suku.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada perbandingan derajat 2 melawan derajat 3, model lengkap menambahkan x^3; Dataset A hanya menyediakan SSE=0,0143 untuk model kuadratik. <strong>Latihan pembaca (4E):</strong> Untuk n=18, SSE model derajat 2 sebesar 40 dan SSE derajat 3 sebesar 30, hitung statistik F penambahan satu suku.</p>
+<p>Pada perbandingan derajat 2 melawan derajat 3, model lengkap menambahkan x^3; Dataset A hanya menyediakan SSE=0,0186 untuk model kuadratik. <strong>Latihan pembaca (4E):</strong> Untuk n=18, SSE model derajat 2 sebesar 40 dan SSE derajat 3 sebesar 30, hitung statistik F penambahan satu suku.</p>
 <h4>Batas Cakupan</h4>
 <p>Uji F bergantung pada asumsi galat dan tidak menjamin model terpilih memiliki prediksi terbaik.</p>
 <h4>Keterkaitan</h4>
@@ -597,7 +597,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>$y=\beta_0+\beta_1x+\cdots+\beta_dx^d+\varepsilon$</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada Dataset A, model kuadratik memiliki R²=0,9989 dan SSE=0,0143 untuk n=7; kecocokan tersebut tetap perlu diuji pada data baru. <strong>Latihan pembaca (5A):</strong> Gunakan Dataset A dengan n=7. Jelaskan mengapa R²=0,9989 saja tidak membuktikan bahwa model akan akurat pada pengamatan baru.</p>
+<p>Pada Dataset A, model kuadratik memiliki R²=0,9985 dan SSE=0,0186 untuk n=7; kecocokan tersebut tetap perlu diuji pada data baru. <strong>Latihan pembaca (5A):</strong> Gunakan Dataset A dengan n=7. Jelaskan mengapa R²=0,9985 saja tidak membuktikan bahwa model akan akurat pada pengamatan baru.</p>
 <h4>Batas Cakupan</h4>
 <p>Ukuran validasi juga tidak pasti ketika jumlah data sangat kecil atau pembagian sampel tidak representatif.</p>
 <h4>Keterkaitan</h4>
@@ -672,7 +672,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>$x_c=x-60,\quad y=\beta_0+\beta_1x_c+\beta_2x_c^2+\varepsilon$</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada Dataset D, pemusatan Dataset A menghasilkan ŷ=5,8529+0,02268x_c−0,000655x_c²; R² tetap 0,9989. <strong>Latihan pembaca (5D):</strong> Untuk Dataset A, hitung x_c ketika x=80 kg/ha, lalu tentukan nilai x_c pada x=60 kg/ha.</p>
+<p>Pada Dataset D, pemusatan Dataset A menghasilkan ŷ=5,9000+0,02411x_c−0,000670x_c²; R² tetap 0,9985. <strong>Latihan pembaca (5D):</strong> Untuk Dataset A, hitung x_c ketika x=80 kg/ha, lalu tentukan nilai x_c pada x=60 kg/ha.</p>
 <h4>Batas Cakupan</h4>
 <p>Pemusatan dapat memperbaiki interpretasi dan kondisi numerik, tetapi tidak menghapus semua ketergantungan antar kolom desain.</p>
 <h4>Keterkaitan</h4>
@@ -697,7 +697,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>$\ln(y)=\ln(a)+bx,\quad t_2=\frac{\ln 2}{b}$</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Dataset B memberikan ln(y)=2,3028+0,2999x, a=9,9985, b=0,3000, dan t₂=2,31. Dataset C memberikan V_max=9,98 dan K_m=39,88. <strong>Latihan pembaca (5E):</strong> Pada Dataset C, gunakan x=40 dan parameter V_max=9,98 serta K_m=39,88 untuk menghitung prediksi Michaelis-Menten.</p>
+<p>Dataset B memberikan ln(y)=2,3024+0,3000x, a=9,9985, b=0,3000, dan t₂=2,31. Dataset C memberikan V_max=9,99 dan K_m=40,05. <strong>Latihan pembaca (5E):</strong> Pada Dataset C, gunakan x=40 dan parameter V_max=9,99 serta K_m=40,05 untuk menghitung prediksi Michaelis-Menten.</p>
 <h4>Batas Cakupan</h4>
 <p>Model fisik hanya tepat jika mekanisme dan kondisi pengukuran yang diasumsikan memang berlaku.</p>
 <h4>Keterkaitan</h4>
@@ -758,7 +758,7 @@
 <h4>Keterkaitan</h4>
 <p>Model ini merupakan kasus khusus regresi eksponensial yang dilinierkan melalui log respons.</p>
 <h4>Kesalahan umum</h4>
-<p>Menyamakan kemiringan 0,2999 dengan pertumbuhan eksak 29,99 persen per unit.</p>
+<p>Menyamakan kemiringan 0,3000 dengan pertumbuhan eksak 30,00 persen per unit.</p>
 </details>
 <details>
 <summary><h3>C. Model log-log untuk elastisitas daya</h3></summary>
@@ -836,29 +836,29 @@
 <p>Menghapus nilai nol atau negatif secara otomatis tanpa menilai mekanisme pembentukan data.</p>
 </details>
 <details>
-<summary><h3>F. Membandingkan interpretasi koefisien pada skala log dan skala asli</h3></summary>
-<p><strong>Catatan:</strong> Koefisien model log-linear dibaca secara multiplikatif dalam persen, bukan sebagai tambahan satuan konstan seperti regresi linear.</p>
+<summary><h3>F. Pelaporan dua sisi: selang kepercayaan log, median, dan rerata</h3></summary>
+<p><strong>Catatan:</strong> Transformasi balik selang kepercayaan dari skala log menghasilkan taksiran median yang tak simetris pada skala asli, berbeda dari taksiran rerata bersyarat.</p>
 <p><strong>Brief:</strong></p>
 <h4>Tujuan</h4>
-<p>Menerjemahkan kemiringan $\hat{\beta}_1$ pada model $\ln(y)=\beta_0+\beta_1x+\varepsilon$ menjadi faktor pengali dan perubahan persentase yang akurat.</p>
+<p>Menyusun laporan dua sisi yang lengkap dari model log-linier dengan memisahkan selang kepercayaan untuk median bersyarat dari koreksi rerata lognormal.</p>
 <h4>Poin bahasan</h4>
 <ul>
-  <li>Bedakan pendekatan linier cepat ($100\hat{\beta}_1\%$) dari rumus eksak ($100(e^{\hat{\beta}_1}-1)\%$).</li>
-  <li>Tandai bahwa galat pendekatan membesar tajam saat $|\hat{\beta}_1|>0{,}10$.</li>
-  <li>Sertakan selang kepercayaan pada skala log lalu transformasikan kedua ujungnya dengan fungsi eksponensial.</li>
+  <li>Transformasikan kedua batas selang kepercayaan skala log secara eksponensial tanpa mengasumsikan lebar simetris di skala asli.</li>
+  <li>Nyatakan secara eksplisit apakah angka titik yang dilaporkan merujuk pada median bersyarat atau rerata bersyarat.</li>
+  <li>Laporkan estimasi ragam residual log $\hat{\sigma}^2$ agar pembaca dapat mereproduksi faktor koreksi lognormal.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Pada model $\ln(Y)=\beta_0+\beta_1x+\varepsilon$, kenaikan 1 unit pada $x$ mengalikan median respons bersyarat dengan faktor $e^{\beta_1}$, atau mengubahnya sebesar $100(e^{\beta_1}-1)\%$ (Walpole dkk., 2017).</p>
+<p>Jika selang kepercayaan $95\%$ pada skala $\ln(Y)$ adalah $[L, U]$, maka $[\exp(L), \exp(U)]$ adalah selang kepercayaan $95\%$ untuk median bersyarat $Y$ di skala asli; sementara taksiran rerata membutuhkan faktor $\exp(\hat{\sigma}^2/2)$ (Walpole dkk., 2017).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Langkah 1: Ekstrak taksiran $\hat{\beta}_1$ dari regresi pada $\ln(y)$. Langkah 2: Hitung faktor pengali $e^{\hat{\beta}_1}$. Langkah 3: Ubah ke persen perubahan eksak $100(e^{\hat{\beta}_1}-1)\%$. Langkah 4: Laporkan apakah interpretasi merujuk pada median (tanpa koreksi) atau rerata (dengan koreksi lognormal).</p>
+<p>Langkah 1: Hitung prediksi titik $\hat{\eta}$ dan selang kepercayaan $[L, U]$ pada skala log. Langkah 2: Hitung batas bawah $\exp(L)$ dan batas atas $\exp(U)$ untuk median bersyarat. Langkah 3: Hitung taksiran rerata $\exp(\hat{\eta}+\hat{\sigma}^2/2)$ jika sasaran keputusan berupa total atau rata-rata aritmetika. Langkah 4: Sajikan kedua ukuran berdampingan dengan label jelas.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada Dataset B dengan $\hat{\beta}_1=0{,}3000$, pendekatan cepat $30{,}0\%$ jauh meleset di bawah nilai eksak $100(e^{0{,}3000}-1)\approx 34{,}99\%$ per unit. <strong>Latihan pembaca (6F):</strong> Suatu model peluruhan memberi $\hat{\beta}_1=-0{,}25$; hitung persentase penurunan eksak per unit dan bandingkan dengan aproksimasi $-25\%$.</p>
+<p>Pada studi waktu tunggu layanan (menit), prediksi log adalah $\hat{\eta}=2{,}10$ dengan selang kepercayaan $95\%$ $[1{,}80,\, 2{,}40]$ dan ragam residual log $\hat{\sigma}^2=0{,}10$. Median bersyarat bernilai $\exp(2{,}10)\approx 8{,}17$ menit dengan selang $[6{,}05,\, 11{,}02]$ menit (asimetris: $-2{,}12$ di kiri, $+2{,}85$ di kanan), sedangkan taksiran reratanya $\exp(2{,}10+0{,}05)\approx 8{,}58$ menit. <strong>Latihan pembaca (6F):</strong> Suatu model log-biaya memberi $[L, U]=[3{,}00,\, 3{,}60]$ dan $\hat{\sigma}^2=0{,}08$; hitung selang kepercayaan median di skala asli dan periksa selisih antara median serta rerata pada titik tengah $\hat{\eta}=3{,}30$.</p>
 <h4>Batas Cakupan</h4>
-<p>Fokus subbab ini hanya pada interpretasi satu prediktor dalam model semilog, bukan interaksi antar-variabel pada skala log.</p>
+<p>Subbab ini tidak mengulang penurunan persentase laju pertumbuhan dari kemiringan yang telah dibahas pada Bab 6/B.</p>
 <h4>Keterkaitan</h4>
-<p>Menghubungkan hasil retransformasi pada Bab 6/D–E dengan praktik pelaporan model pada Bab 12 dan Bab 14.</p>
+<p>Memperluas hasil retransformasi pada Bab 6/D–E dan menjadi acuan pelaporan interval pada Bab 12 serta Bab 14.</p>
 <h4>Kesalahan umum</h4>
-<p>Membaca $\hat{\beta}_1=0{,}30$ sebagai kenaikan rata-rata sebesar $0{,}30$ satuan asli atau menganggap aproksimasi $30\%$ selalu akurat.</p>
+<p>Menambah atau mengurangi setengah lebar selang secara simetris pada skala asli setelah mengambil eksponensial dari prediksi titik.</p>
 </details>
 </details>
 <details>
@@ -882,7 +882,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>$y=V_{max}x/(K_m+x)$; saat $x\to\infty$, $y\to V_{max}$.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada Dataset C, $V_{max}=9,98$; kurva mendekati 9,98 saat x membesar. <strong>Latihan pembaca (7A):</strong> Untuk $V_{max}=12$ dan $K_m=4$, hitung prediksi y saat x=8.</p>
+<p>Pada Dataset C, $V_{max}=9,99$; kurva mendekati 9,99 saat x membesar. <strong>Latihan pembaca (7A):</strong> Untuk $V_{max}=12$ dan $K_m=4$, hitung prediksi y saat x=8.</p>
 <h4>Batas Cakupan</h4>
 <p>Asimtot adalah batas model; pengamatan terbatas mungkin belum mencapai nilai tersebut.</p>
 <h4>Keterkaitan</h4>
@@ -907,7 +907,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>$1/y=(K_m/V_{max})(1/x)+1/V_{max}$.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Dataset C menghasilkan $1/y=0,1002+3,9958(1/x)$ untuk lima pengamatan. <strong>Latihan pembaca (7B):</strong> Jika garisnya $1/y=0,125+2,5(1/x)$, tentukan intersep dan kemiringannya.</p>
+<p>Dataset C menghasilkan $1/y=0,1001+4,0092(1/x)$ untuk lima pengamatan. <strong>Latihan pembaca (7B):</strong> Jika garisnya $1/y=0,125+2,5(1/x)$, tentukan intersep dan kemiringannya.</p>
 <h4>Batas Cakupan</h4>
 <p>Transformasi mengubah bobot relatif pengamatan dan dapat memperbesar pengaruh nilai kecil.</p>
 <h4>Keterkaitan</h4>
@@ -932,7 +932,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Untuk $1/y=a+b(1/x)$, gunakan $V_{max}=1/a$ dan $K_m=b/a$.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Dataset C memberi $a=0,1002$ dan $b=3,9958$, sehingga $V_{max}=9,98$ dan $K_m=39,88$. <strong>Latihan pembaca (7C):</strong> Dari $1/y=0,2+1,6(1/x)$, hitung $V_{max}$ dan $K_m$.</p>
+<p>Dataset C memberi $a=0,1001$ dan $b=4,0092$, sehingga $V_{max}=9,99$ dan $K_m=40,05$. <strong>Latihan pembaca (7C):</strong> Dari $1/y=0,2+1,6(1/x)$, hitung $V_{max}$ dan $K_m$.</p>
 <h4>Batas Cakupan</h4>
 <p>Hasil cepat ini mewarisi ketidakpastian dan sensitivitas dari regresi garis transformasi.</p>
 <h4>Keterkaitan</h4>
@@ -982,7 +982,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Linearisasi: $1/y=a+b(1/x)$; nonlinear langsung: minimalkan $SSE=\sum_i(y_i-f(x_i;\theta))^2$.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk Dataset C, garis resiprokal memberi $V_{max}=9,98$ dan $K_m=39,88$ sebagai taksiran. <strong>Latihan pembaca (7E):</strong> Pilih pendekatan untuk respons dengan galat konstan pada skala y, lalu jelaskan alasannya.</p>
+<p>Untuk Dataset C, garis resiprokal memberi $V_{max}=9,99$ dan $K_m=40,05$ sebagai taksiran. <strong>Latihan pembaca (7E):</strong> Pilih pendekatan untuk respons dengan galat konstan pada skala y, lalu jelaskan alasannya.</p>
 <h4>Batas Cakupan</h4>
 <p>Tidak ada metode yang unggul universal; periksa asumsi, residu, dan tujuan analisis.</p>
 <h4>Keterkaitan</h4>
@@ -1167,7 +1167,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>$\widehat{\ln(y)}=\widehat{\alpha}+\widehat{b}x$, dengan $\widehat{a}=\exp(\widehat{\alpha})$.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Dataset B menghasilkan $\ln(y)=2,3028+0,2999x$, dengan $R^2_{\text{log}}=1,0000$ dan $a=9,9985$. <strong>Latihan pembaca (9B):</strong> Untuk data dengan intersep log 1,6094 dan kemiringan 0,12, hitung taksiran $a$ dan $b$.</p>
+<p>Dataset B menghasilkan $\ln(y)=2,3024+0,3000x$, dengan $R^2_{\text{log}}=1,0000$ dan $a=9,9985$. <strong>Latihan pembaca (9B):</strong> Untuk data dengan intersep log 1,6094 dan kemiringan 0,12, hitung taksiran $a$ dan $b$.</p>
 <h4>Batas Cakupan</h4>
 <p>Transformasi ini memerlukan nilai respons positif dan mengubah sasaran peminimuman galat.</p>
 <h4>Keterkaitan</h4>
@@ -1272,7 +1272,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>$\lim_{x\to\infty} f(x)=K$</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada model Michaelis-Menten Dataset C, $V_{\max}=9,98$ menjadi batas respons saat $x$ membesar. <strong>Latihan pembaca (10A):</strong> Jika $f(x)=12x/(30+x)$, tentukan asimtot atas ketika $x$ meningkat tanpa batas.</p>
+<p>Pada model Michaelis-Menten Dataset C, $V_{\max}=9,99$ menjadi batas respons saat $x$ membesar. <strong>Latihan pembaca (10A):</strong> Jika $f(x)=12x/(30+x)$, tentukan asimtot atas ketika $x$ meningkat tanpa batas.</p>
 <h4>Batas Cakupan</h4>
 <p>Batas teoritis tidak menjamin data teramati pernah mencapai nilai tersebut.</p>
 <h4>Keterkaitan</h4>
@@ -1322,7 +1322,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>$y=\dfrac{V_{\max}x}{K_m+x}$; bentuk Lineweaver-Burk: $\dfrac{1}{y}=\dfrac{K_m}{V_{\max}}\dfrac{1}{x}+\dfrac{1}{V_{\max}}$</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Dataset C menghasilkan $1/y=0,1002+3,9958(1/x)$, $V_{\max}=9,98$, dan $K_m=39,88$. <strong>Latihan pembaca (10C):</strong> Untuk $V_{\max}=12$ dan $K_m=30$, hitung respons saat $x=30$.</p>
+<p>Dataset C menghasilkan $1/y=0,1001+4,0092(1/x)$, $V_{\max}=9,99$, dan $K_m=40,05$. <strong>Latihan pembaca (10C):</strong> Untuk $V_{\max}=12$ dan $K_m=30$, hitung respons saat $x=30$.</p>
 <h4>Batas Cakupan</h4>
 <p>Linearisasi resiprokal dapat mengubah pengaruh galat pengamatan pada estimasi parameter.</p>
 <h4>Keterkaitan</h4>
@@ -1431,7 +1431,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan ini tidak mengembangkan koreksi bias untuk distribusi galat yang tidak normal.</p>
 <h4>Keterkaitan</h4>
-<p>Konsep residual dan asumsi galat melanjutkan dasar regresi linier baku dalam Buku 19-21.</p>
+<p>Konsep residual dan asumsi galat melanjutkan dasar regresi linier baku dalam Buku 19–21.</p>
 <h4>Kesalahan umum</h4>
 <p>Membandingkan RMSE skala log dengan RMSE skala asli mencampurkan ukuran galat yang tidak sebanding.</p>
 </details>
@@ -1456,7 +1456,7 @@
 <h4>Batas Cakupan</h4>
 <p>RMSE tidak dengan sendirinya menunjukkan apakah selisih prediksi penting secara ilmiah.</p>
 <h4>Keterkaitan</h4>
-<p>Penggunaan RMSE mengandalkan konsep jumlah kuadrat residual yang dibahas pada regresi linier baku Buku 19-21.</p>
+<p>Penggunaan RMSE mengandalkan konsep jumlah kuadrat residual yang dibahas pada regresi linier baku Buku 19–21.</p>
 <h4>Kesalahan umum</h4>
 <p>Memilih model hanya karena RMSE pelatihan paling kecil dapat mengabaikan kemampuan generalisasi.</p>
 </details>
@@ -1477,11 +1477,11 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Tentukan SSE dan jumlah parameter $k$ dengan konvensi yang sama untuk semua kandidat, lalu substitusikan bersama ukuran sampel $n$ ke rumus AICc; nilai lebih kecil lebih didukung.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Sebagai ilustrasi dengan $n=7$ dan $k=3$, koreksi sampel kecil adalah $2(3)(4)/(7-3-1)=24$; komponen ini harus ditambahkan pada bagian kecocokan dan penalti parameter. <strong>Latihan pembaca (11C):</strong> Dengan $n=12$, $k=2$, dan SSE $4{,}8$, hitung AICc Gaussian menggunakan rumus pada subbab ini.</p>
+<p>Sebagai ilustrasi dengan $n=7$ dan $k=3$, koreksi sampel kecil adalah $2(3)(4)/(7-3-1)=24/3=8$; komponen ini harus ditambahkan pada bagian kecocokan dan penalti parameter. <strong>Latihan pembaca (11C):</strong> Dengan $n=12$, $k=2$, dan SSE $4{,}8$, hitung AICc Gaussian menggunakan rumus pada subbab ini.</p>
 <h4>Batas Cakupan</h4>
 <p>AICc tidak membandingkan model yang dipasang pada respons atau data berbeda.</p>
 <h4>Keterkaitan</h4>
-<p>SSE yang diperlukan dalam AICc berasal dari kerangka estimasi regresi linier baku Buku 19-21.</p>
+<p>SSE yang diperlukan dalam AICc berasal dari kerangka estimasi regresi linier baku Buku 19–21.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengabaikan parameter varians atau menggunakan jumlah parameter yang berbeda konvensinya merusak perbandingan AICc.</p>
 </details>
@@ -1506,7 +1506,7 @@
 <h4>Batas Cakupan</h4>
 <p>Penilaian domain memerlukan pengetahuan substantif yang tidak dapat digantikan oleh kriteria statistik.</p>
 <h4>Keterkaitan</h4>
-<p>Penafsiran koefisien dan batas prediksi melengkapi pembahasan regresi linier baku pada Buku 19-21.</p>
+<p>Penafsiran koefisien dan batas prediksi melengkapi pembahasan regresi linier baku pada Buku 19–21.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap parameter yang signifikan secara statistik otomatis memiliki arti praktis atau mekanistik.</p>
 </details>
@@ -1531,7 +1531,7 @@
 <h4>Batas Cakupan</h4>
 <p>Tabel keputusan merangkum bukti, tetapi tidak menggantikan penilaian dan tanggung jawab peneliti.</p>
 <h4>Keterkaitan</h4>
-<p>Format perbandingan ini menerapkan evaluasi kecocokan regresi linier baku Buku 19-21 pada beragam bentuk model.</p>
+<p>Format perbandingan ini menerapkan evaluasi kecocokan regresi linier baku Buku 19–21 pada beragam bentuk model.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyembunyikan kriteria yang bertentangan membuat alasan pemilihan model tidak transparan.</p>
 </details>
@@ -1561,7 +1561,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan ini terbatas pada perbandingan kecocokan antarskala respons, bukan pemilihan seluruh keluarga model.</p>
 <h4>Keterkaitan</h4>
-<p>Bab ini melengkapi regresi linier baku dalam Buku 19-21 dengan perhatian pada perubahan skala respons.</p>
+<p>Bab ini melengkapi regresi linier baku dalam Buku 19–21 dengan perhatian pada perubahan skala respons.</p>
 <h4>Kesalahan umum</h4>
 <p>Kesalahan umum ialah memilih model hanya karena nilai R-kuadrat transformasinya tampak paling tinggi.</p>
 </details>
@@ -1586,7 +1586,7 @@
 <h4>Batas Cakupan</h4>
 <p>Koreksi lognormal ini mengandaikan galat log normal dan ragamnya terestimasi secara memadai.</p>
 <h4>Keterkaitan</h4>
-<p>Konsep transformasi balik memperluas interpretasi koefisien regresi linier baku dalam Buku 19-21.</p>
+<p>Konsep transformasi balik memperluas interpretasi koefisien regresi linier baku dalam Buku 19–21.</p>
 <h4>Kesalahan umum</h4>
 <p>Kesalahan umum ialah menganggap $\exp(\hat\eta)$ sebagai taksiran rataan respons tanpa memeriksa ragam residual.</p>
 </details>
@@ -1611,7 +1611,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan ini menyoroti ekstrapolasi kuantitatif, bukan validasi mekanistik lengkap bagi model.</p>
 <h4>Keterkaitan</h4>
-<p>Pemeriksaan rentang prediksi ini melengkapi penggunaan garis regresi linier baku dalam Buku 19-21.</p>
+<p>Pemeriksaan rentang prediksi ini melengkapi penggunaan garis regresi linier baku dalam Buku 19–21.</p>
 <h4>Kesalahan umum</h4>
 <p>Kesalahan umum ialah menyajikan prediksi jauh di luar rentang data seolah-olah didukung langsung oleh pengamatan.</p>
 </details>
@@ -1636,7 +1636,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan ini berfokus pada pemilihan derajat polinomial untuk sampel kecil.</p>
 <h4>Keterkaitan</h4>
-<p>Prinsip parsimoni di sini juga mendukung pemodelan regresi linier baku dalam Buku 19-21.</p>
+<p>Prinsip parsimoni di sini juga mendukung pemodelan regresi linier baku dalam Buku 19–21.</p>
 <h4>Kesalahan umum</h4>
 <p>Kesalahan umum ialah memilih derajat tinggi karena kecocokan pelatihan meningkat tanpa memeriksa kestabilan prediksi.</p>
 </details>
@@ -1661,7 +1661,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pembahasan ini membedakan ringkasan asosiasi linear dari pemeriksaan kecocokan kurva.</p>
 <h4>Keterkaitan</h4>
-<p>Pembedaan ini memperjelas interpretasi korelasi dan regresi linier baku pada Buku 19-21.</p>
+<p>Pembedaan ini memperjelas interpretasi korelasi dan regresi linier baku pada Buku 19–21.</p>
 <h4>Kesalahan umum</h4>
 <p>Kesalahan umum ialah menyimpulkan bahwa korelasi kuat membuktikan model kurva tertentu telah cocok.</p>
 </details>
@@ -1691,7 +1691,7 @@
 <h4>Batas Cakupan</h4>
 <p>Latihan ini membatasi pemodelan pada polinom kuadratik dan tidak membahas inferensi koefisien.</p>
 <h4>Keterkaitan</h4>
-<p>Pembentukan model berangkat dari regresi linier baku yang dibahas dalam Buku 19-21 dengan menambahkan suku kuadrat.</p>
+<p>Pembentukan model berangkat dari regresi linier baku yang dibahas dalam Buku 19–21 dengan menambahkan suku kuadrat.</p>
 <h4>Kesalahan umum</h4>
 <p>Kesalahan yang sering terjadi ialah menghilangkan suku kuadrat saat menghitung prediksi.</p>
 </details>
@@ -1716,7 +1716,7 @@
 <h4>Batas Cakupan</h4>
 <p>Penentuan optimum dibatasi pada puncak kurva taksiran, bukan rekomendasi agronomis.</p>
 <h4>Keterkaitan</h4>
-<p>Penafsiran koefisien mengikuti landasan regresi linier baku dalam Buku 19-21, sedangkan optimasi memanfaatkan suku kuadrat.</p>
+<p>Penafsiran koefisien mengikuti landasan regresi linier baku dalam Buku 19–21, sedangkan optimasi memanfaatkan suku kuadrat.</p>
 <h4>Kesalahan umum</h4>
 <p>Kesalahan umum ialah menyebut titik minimum sebagai dosis optimum tanpa memeriksa tanda koefisien kuadrat.</p>
 </details>
@@ -1741,7 +1741,7 @@
 <h4>Batas Cakupan</h4>
 <p>Latihan ini membahas pemusatan pada 60 dan tidak membandingkan pusat alternatif.</p>
 <h4>Keterkaitan</h4>
-<p>Pemusatan mempertahankan kerangka regresi linier baku dalam Buku 19-21, tetapi mengubah representasi prediktornya.</p>
+<p>Pemusatan mempertahankan kerangka regresi linier baku dalam Buku 19–21, tetapi mengubah representasi prediktornya.</p>
 <h4>Kesalahan umum</h4>
 <p>Kesalahan spesifik ialah memusatkan $x$ tetapi tetap menggunakan $x^2$ alih-alih $x_c^2$.</p>
 </details>
@@ -1766,7 +1766,7 @@
 <h4>Batas Cakupan</h4>
 <p>Perbandingan dibatasi pada dua ukuran kecocokan dan tidak menggantikan pemeriksaan residu.</p>
 <h4>Keterkaitan</h4>
-<p>Ukuran ini memperluas evaluasi model regresi linier baku yang dipelajari dalam Buku 19-21.</p>
+<p>Ukuran ini memperluas evaluasi model regresi linier baku yang dipelajari dalam Buku 19–21.</p>
 <h4>Kesalahan umum</h4>
 <p>Kesalahan umum ialah menganggap kenaikan $R^2$ saja membuktikan model tambahan lebih baik.</p>
 </details>
@@ -1791,7 +1791,7 @@
 <h4>Batas Cakupan</h4>
 <p>Latihan ini membahas deteksi indikatif dan tidak menetapkan derajat polinom universal.</p>
 <h4>Keterkaitan</h4>
-<p>Pemilihan kompleksitas meneruskan evaluasi regresi linier baku dalam Buku 19-21 ke model dengan pangkat lebih tinggi.</p>
+<p>Pemilihan kompleksitas meneruskan evaluasi regresi linier baku dalam Buku 19–21 ke model dengan pangkat lebih tinggi.</p>
 <h4>Kesalahan umum</h4>
 <p>Kesalahan spesifik ialah memilih derajat empat hanya karena galat pelatihan lebih kecil.</p>
 </details>
@@ -1817,7 +1817,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Hitung $w_i = \ln(y_i)$, jalankan regresi linier $w$ terhadap $x$ untuk memperoleh $\hat{w}_0$ dan $b$, lalu hitung $\hat{a} = e^{\hat{w}_0}$.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada Dataset B ($n=6$), diperoleh $\ln(y) = 2{,}3028 + 0{,}2999x$ dengan $R^2_{\log} = 1{,}0000$, sehingga $\hat{a} = e^{2{,}3028} = 10{,}002$ dan $\hat{b} = 0{,}2999$. <strong>Latihan pembaca (14A):</strong> Jika pada $x=6$ nilai terukur $y=60{,}5$, hitung nilai $\ln(y)$ prediksi dari persamaan Dataset B dan galat prediksinya pada skala logaritma.</p>
+<p>Pada Dataset B ($n=6$), diperoleh $\ln(y) = 2{,}3024 + 0{,}3000x$ dengan $R^2_{\log} = 1{,}0000$, sehingga $\hat{a} = e^{2{,}3024} = 9{,}9985$ dan $\hat{b} = 0{,}3000$. <strong>Latihan pembaca (14A):</strong> Jika pada $x=6$ nilai terukur $y=60{,}5$, hitung nilai $\ln(y)$ prediksi dari persamaan Dataset B dan galat prediksinya pada skala logaritma.</p>
 <h4>Batas Cakupan</h4>
 <p>Hanya berlaku untuk seluruh nilai respons $y &gt; 0$.</p>
 <h4>Keterkaitan</h4>
@@ -1842,7 +1842,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Bagikan $\ln(2) \approx 0{,}6931$ dengan taksiran laju $b$, lalu bandingkan dengan lompatan nilai $y$ pada tabel asli.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Untuk Dataset B dengan $b = 0{,}2999$, diperoleh $t_2 = 0{,}6931 / 0{,}2999 = 2{,}31$ satuan waktu (pada $x=2{,}31$, $y$ naik dari $10$ ke $20$). <strong>Latihan pembaca (14B):</strong> Suatu populasi tumbuh dengan laju $b = 0{,}1733$ per tahun; hitung waktu penggandaannya hingga dua desimal.</p>
+<p>Untuk Dataset B dengan $b = 0{,}3000$, diperoleh $t_2 = 0{,}6931 / 0{,}3000 = 2{,}31$ satuan waktu (pada $x=2{,}31$, $y$ naik dari $10$ ke $20$). <strong>Latihan pembaca (14B):</strong> Suatu populasi tumbuh dengan laju $b = 0{,}1733$ per tahun; hitung waktu penggandaannya hingga dua desimal.</p>
 <h4>Batas Cakupan</h4>
 <p>Rumus hanya sah selama laju pertumbuhan relatif tetap konstan.</p>
 <h4>Keterkaitan</h4>
@@ -1867,13 +1867,13 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>Hitung $u=1/x$ dan $v=1/y$, regresi linier $v = c_0 + c_1 u$, lalu hitung $V_{\max}=1/c_0$ dan $K_m=c_1 V_{\max}$.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada Dataset C ($n=5$), diperoleh $1/y = 0{,}1002 + 3{,}9958(1/x)$, menghasilkan $V_{\max} = 9{,}98$ dan $K_m = 39{,}88$. <strong>Latihan pembaca (14C):</strong> Bila persamaan resiprokal baru memberi $1/y = 0{,}0800 + 2{,}4000(1/x)$, tentukan nilai $V_{\max}$ dan $K_m$.</p>
+<p>Pada Dataset C ($n=5$), diperoleh $1/y = 0{,}1001 + 4{,}0092(1/x)$, menghasilkan $V_{\max} = 9{,}99$ dan $K_m = 40{,}05$. <strong>Latihan pembaca (14C):</strong> Bila persamaan resiprokal baru memberi $1/y = 0{,}0800 + 2{,}4000(1/x)$, tentukan nilai $V_{\max}$ dan $K_m$.</p>
 <h4>Batas Cakupan</h4>
 <p>Rentan terhadap galat pada titik $x$ kecil sehingga hanya direkomendasikan sebagai taksiran awal.</p>
 <h4>Keterkaitan</h4>
 <p>Menyambung Bab 7 tentang kebalikan dengan pembahasan batas jenuh Bab 16.</p>
 <h4>Kesalahan umum</h4>
-<p>Membaca langsung intersep $0{,}1002$ sebagai nilai jenuh tanpa mengambil kebalikannya $1/0{,}1002$.</p>
+<p>Membaca langsung intersep $0{,}1001$ sebagai nilai jenuh tanpa mengambil kebalikannya $1/0{,}1001$.</p>
 </details>
 <details>
 <summary><h3>D. Latihan transformasi akar data cacahan</h3></summary>
@@ -1951,7 +1951,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pemeriksaan grafik tidak menetapkan hubungan sebab-akibat tanpa rancangan percobaan yang sesuai.</p>
 <h4>Keterkaitan</h4>
-<p>Pemeriksaan awal ini melengkapi penelaahan hubungan linear baku yang dibahas dalam Buku 19-21.</p>
+<p>Pemeriksaan awal ini melengkapi penelaahan hubungan linear baku yang dibahas dalam Buku 19–21.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap kenaikan hasil pada dosis awal membuktikan bahwa penambahan dosis selalu menguntungkan.</p>
 </details>
@@ -1976,7 +1976,7 @@
 <h4>Batas Cakupan</h4>
 <p>Prediksi kurva di luar rentang dosis pengamatan memerlukan kehati-hatian karena merupakan ekstrapolasi.</p>
 <h4>Keterkaitan</h4>
-<p>Pemilihan bentuk kurva memperluas pemodelan hubungan yang diperkenalkan dalam regresi linier baku Buku 19-21.</p>
+<p>Pemilihan bentuk kurva memperluas pemodelan hubungan yang diperkenalkan dalam regresi linier baku Buku 19–21.</p>
 <h4>Kesalahan umum</h4>
 <p>Menafsirkan titik puncak kuadratik sebagai batas jenuh biologis tanpa memeriksa bentuk model.</p>
 </details>
@@ -2001,7 +2001,7 @@
 <h4>Batas Cakupan</h4>
 <p>Perhitungan ekonomi sederhana tidak mencakup risiko harga, tenaga kerja, atau biaya lingkungan.</p>
 <h4>Keterkaitan</h4>
-<p>Analisis ini menggunakan prediksi regresi yang berkaitan dengan materi regresi linier baku Buku 19-21.</p>
+<p>Analisis ini menggunakan prediksi regresi yang berkaitan dengan materi regresi linier baku Buku 19–21.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyebut dosis dengan hasil tertinggi sebagai paling menguntungkan tanpa memasukkan biaya pupuk.</p>
 </details>
@@ -2026,7 +2026,7 @@
 <h4>Batas Cakupan</h4>
 <p>Ringkasan kecocokan tidak menggantikan pemeriksaan asumsi dan ketidakpastian koefisien.</p>
 <h4>Keterkaitan</h4>
-<p>Pemeriksaan sisa meneruskan evaluasi model yang juga digunakan pada regresi linier baku Buku 19-21.</p>
+<p>Pemeriksaan sisa meneruskan evaluasi model yang juga digunakan pada regresi linier baku Buku 19–21.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap nilai $R^2$ tinggi menjamin model tepat pada setiap dosis.</p>
 </details>
@@ -2051,7 +2051,7 @@
 <h4>Batas Cakupan</h4>
 <p>Rekomendasi model tidak menggantikan uji lapangan pada tanah dan varietas setempat.</p>
 <h4>Keterkaitan</h4>
-<p>Penyampaian hasil model menggunakan pemahaman prediksi yang dibangun dalam regresi linier baku Buku 19-21.</p>
+<p>Penyampaian hasil model menggunakan pemahaman prediksi yang dibangun dalam regresi linier baku Buku 19–21.</p>
 <h4>Kesalahan umum</h4>
 <p>Memberikan satu dosis pasti tanpa menyebut rentang data atau kondisi penerapannya.</p>
 </details>
@@ -2081,7 +2081,7 @@
 <h4>Batas Cakupan</h4>
 <p>Penafsiran ini mengandaikan bentuk kurva jenuh sesuai dengan mekanisme eksperimen yang dikaji.</p>
 <h4>Keterkaitan</h4>
-<p>Bab ini memakai gagasan pemodelan regresi linier baku yang dibahas dalam Buku 19-21 sebagai dasar perbandingan.</p>
+<p>Bab ini memakai gagasan pemodelan regresi linier baku yang dibahas dalam Buku 19–21 sebagai dasar perbandingan.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyebut $V_{\max}$ sebagai respons yang pasti terukur dapat mengabaikan bahwa nilai itu merupakan batas model.</p>
 </details>
@@ -2106,7 +2106,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pemeriksaan respons ujung tidak menggantikan pemodelan kurva dan evaluasi galat pengukuran.</p>
 <h4>Keterkaitan</h4>
-<p>Pemeriksaan ini melengkapi ringkasan data dan regresi linier baku yang diperkenalkan dalam Buku 19-21.</p>
+<p>Pemeriksaan ini melengkapi ringkasan data dan regresi linier baku yang diperkenalkan dalam Buku 19–21.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap respons tertinggi sebagai nilai jenuh dapat meremehkan batas saat kurva belum mencapai plateau.</p>
 </details>
@@ -2131,7 +2131,7 @@
 <h4>Batas Cakupan</h4>
 <p>Perbandingan ini terbatas pada kurva jenuh yang sesuai dengan bentuk Michaelis-Menten.</p>
 <h4>Keterkaitan</h4>
-<p>Linearisasi menghubungkan model nonlinier dengan teknik regresi linier baku yang dibahas dalam Buku 19-21.</p>
+<p>Linearisasi menghubungkan model nonlinier dengan teknik regresi linier baku yang dibahas dalam Buku 19–21.</p>
 <h4>Kesalahan umum</h4>
 <p>Membandingkan kedua metode hanya berdasarkan kecocokan garis dapat mengabaikan perubahan bobot galat akibat resiprokal.</p>
 </details>
@@ -2156,7 +2156,7 @@
 <h4>Batas Cakupan</h4>
 <p>Rasio tersebut merupakan diagnostik desain, bukan kriteria universal untuk menolak model.</p>
 <h4>Keterkaitan</h4>
-<p>Penilaian kecukupan data melanjutkan pemeriksaan kecocokan regresi linier baku dalam Buku 19-21.</p>
+<p>Penilaian kecukupan data melanjutkan pemeriksaan kecocokan regresi linier baku dalam Buku 19–21.</p>
 <h4>Kesalahan umum</h4>
 <p>Melaporkan asimtot dengan presisi tinggi dari rentang yang belum memperlihatkan perlambatan respons menyesatkan pembaca.</p>
 </details>
@@ -2181,7 +2181,7 @@
 <h4>Batas Cakupan</h4>
 <p>Selang pendekatan bergantung pada asumsi model, galat, dan metode estimasi yang digunakan.</p>
 <h4>Keterkaitan</h4>
-<p>Perhitungan selang menerapkan prinsip inferensi regresi linier baku dalam Buku 19-21 pada parameter model jenuh.</p>
+<p>Perhitungan selang menerapkan prinsip inferensi regresi linier baku dalam Buku 19–21 pada parameter model jenuh.</p>
 <h4>Kesalahan umum</h4>
 <p>Menafsirkan selang kepercayaan sebagai probabilitas bahwa parameter tetap berada di dalam selang setelah data diamati merupakan kekeliruan.</p>
 </details>
@@ -2211,7 +2211,7 @@
 <h4>Batas Cakupan</h4>
 <p>Klasifikasi ini tidak dengan sendirinya menyatakan bahwa ramalan interpolasi bebas dari galat.</p>
 <h4>Keterkaitan</h4>
-<p>Pembedaan rentang ini melengkapi pemeriksaan residual dan kecocokan model pada regresi linier baku Buku 19-21.</p>
+<p>Pembedaan rentang ini melengkapi pemeriksaan residual dan kecocokan model pada regresi linier baku Buku 19–21.</p>
 <h4>Kesalahan umum</h4>
 <p>Kesalahan umum ialah menganggap nilai $R^2$ tinggi menjamin ramalan ekstrapolasi tetap andal.</p>
 </details>
@@ -2236,7 +2236,7 @@
 <h4>Batas Cakupan</h4>
 <p>Rumus tersebut mengandalkan spesifikasi model dan asumsi ragam galat yang sesuai.</p>
 <h4>Keterkaitan</h4>
-<p>Penguraian ketidakpastian ini menggunakan matriks desain yang juga muncul pada regresi linier baku Buku 19-21.</p>
+<p>Penguraian ketidakpastian ini menggunakan matriks desain yang juga muncul pada regresi linier baku Buku 19–21.</p>
 <h4>Kesalahan umum</h4>
 <p>Kesalahan umum ialah menyajikan galat baku rerata sebagai selang prediksi respons individual.</p>
 </details>
@@ -2261,7 +2261,7 @@
 <h4>Batas Cakupan</h4>
 <p>Satu blok tahanan dapat memberi hasil tidak stabil jika pola data berubah menurut waktu.</p>
 <h4>Keterkaitan</h4>
-<p>Prosedur evaluasi ini melengkapi ukuran kecocokan yang dibahas dalam regresi linier baku Buku 19-21.</p>
+<p>Prosedur evaluasi ini melengkapi ukuran kecocokan yang dibahas dalam regresi linier baku Buku 19–21.</p>
 <h4>Kesalahan umum</h4>
 <p>Kesalahan umum ialah menghitung galat tahanan memakai koefisien yang sudah ditaksir dari pengamatan tahanan.</p>
 </details>
@@ -2286,7 +2286,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pemeriksaan ini tidak menentukan sendiri lokasi atau penyebab perubahan rezim.</p>
 <h4>Keterkaitan</h4>
-<p>Pemeriksaan kendala interpretasi ini memperluas penilaian model regresi linier baku Buku 19-21.</p>
+<p>Pemeriksaan kendala interpretasi ini memperluas penilaian model regresi linier baku Buku 19–21.</p>
 <h4>Kesalahan umum</h4>
 <p>Kesalahan umum ialah menerima ramalan negatif hanya karena persamaan kuadratik dapat menghitungnya.</p>
 </details>
@@ -2311,7 +2311,7 @@
 <h4>Batas Cakupan</h4>
 <p>Ramalan titik saja tidak menggambarkan seluruh variasi respons masa depan.</p>
 <h4>Keterkaitan</h4>
-<p>Pelaporan koefisien dan ketidakpastian ini sejalan dengan praktik interpretasi pada regresi linier baku Buku 19-21.</p>
+<p>Pelaporan koefisien dan ketidakpastian ini sejalan dengan praktik interpretasi pada regresi linier baku Buku 19–21.</p>
 <h4>Kesalahan umum</h4>
 <p>Kesalahan umum ialah menyampaikan angka ramalan ekstrapolasi tanpa menyebut rentang data pendukung.</p>
 </details>
@@ -2341,7 +2341,7 @@
 <h4>Batas Cakupan</h4>
 <p>Audit ini menilai konsistensi data tercatat, bukan ketepatan alat ukur atau rancangan percobaan.</p>
 <h4>Keterkaitan</h4>
-<p>Pemeriksaan pasangan data menjadi prasyarat bagi regresi linier baku yang dibahas dalam Buku 19-21.</p>
+<p>Pemeriksaan pasangan data menjadi prasyarat bagi regresi linier baku yang dibahas dalam Buku 19–21.</p>
 <h4>Kesalahan umum</h4>
 <p>Mengabaikan satuan dapat membuat koefisien model ditafsirkan pada skala dosis yang keliru.</p>
 </details>
@@ -2366,7 +2366,7 @@
 <h4>Batas Cakupan</h4>
 <p>Perbandingan ini tidak menetapkan bahwa satu bentuk model berlaku di luar rentang data.</p>
 <h4>Keterkaitan</h4>
-<p>Perbandingan bentuk kurva memperluas pembahasan pemodelan dan interpretasi koefisien pada Buku 19-21.</p>
+<p>Perbandingan bentuk kurva memperluas pembahasan pemodelan dan interpretasi koefisien pada Buku 19–21.</p>
 <h4>Kesalahan umum</h4>
 <p>Memilih model hanya dari nilai kecocokan tanpa memeriksa kesesuaian bentuk terhadap mekanisme respons.</p>
 </details>
@@ -2391,7 +2391,7 @@
 <h4>Batas Cakupan</h4>
 <p>Uji ketahanan ini tidak menggantikan percobaan lapangan teracak pada beberapa lokasi dan musim.</p>
 <h4>Keterkaitan</h4>
-<p>Penilaian kestabilan melengkapi inferensi koefisien yang menjadi pokok regresi linier baku Buku 19-21.</p>
+<p>Penilaian kestabilan melengkapi inferensi koefisien yang menjadi pokok regresi linier baku Buku 19–21.</p>
 <h4>Kesalahan umum</h4>
 <p>Menganggap dosis puncak dari tujuh pengamatan sebagai rekomendasi universal tanpa validasi lapangan.</p>
 </details>
@@ -2416,7 +2416,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pemeriksaan visual sisa tidak membuktikan bahwa seluruh asumsi model telah terpenuhi.</p>
 <h4>Keterkaitan</h4>
-<p>Diagnostik sisa menerapkan prinsip evaluasi model yang juga digunakan pada regresi linier baku Buku 19-21.</p>
+<p>Diagnostik sisa menerapkan prinsip evaluasi model yang juga digunakan pada regresi linier baku Buku 19–21.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyimpulkan model sempurna hanya karena nilai $R^2$ tinggi tanpa memeriksa pola sisa.</p>
 </details>
@@ -2441,7 +2441,7 @@
 <h4>Batas Cakupan</h4>
 <p>Ringkasan ini tidak menghitung keuntungan ekonomi atau menetapkan ambang dosis aman.</p>
 <h4>Keterkaitan</h4>
-<p>Penyajian rekomendasi menerapkan interpretasi taksiran yang sejalan dengan materi regresi linier baku Buku 19-21.</p>
+<p>Penyajian rekomendasi menerapkan interpretasi taksiran yang sejalan dengan materi regresi linier baku Buku 19–21.</p>
 <h4>Kesalahan umum</h4>
 <p>Menyajikan satu dosis optimum tanpa menyebut rentang pengamatan atau syarat penerapannya.</p>
 </details>
@@ -2496,7 +2496,7 @@
 <h4>Batas Cakupan</h4>
 <p>Plot ini menunjukkan pola, tetapi tidak dengan sendirinya membuktikan bahwa suatu model benar.</p>
 <h4>Keterkaitan</h4>
-<p>Pembacaan plot sisa memperluas pemeriksaan kecocokan yang diperkenalkan dalam regresi linier baku Buku 19-21.</p>
+<p>Pembacaan plot sisa memperluas pemeriksaan kecocokan yang diperkenalkan dalam regresi linier baku Buku 19–21.</p>
 <h4>Kesalahan umum</h4>
 <p>Kesalahan umum adalah menilai kecocokan hanya dari besar sisa tanpa memeriksa pola terhadap nilai ramalan.</p>
 </details>
@@ -2521,7 +2521,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pola lengkung visual perlu ditafsirkan bersama konteks data dan kemungkinan variasi acak.</p>
 <h4>Keterkaitan</h4>
-<p>Pemeriksaan kelengkungan sisa melengkapi pembahasan suku polinomial dan spesifikasi model pada Buku 19-21.</p>
+<p>Pemeriksaan kelengkungan sisa melengkapi pembahasan suku polinomial dan spesifikasi model pada Buku 19–21.</p>
 <h4>Kesalahan umum</h4>
 <p>Kesalahan umum adalah menambahkan suku polinomial hanya karena beberapa titik sisa kebetulan berurutan.</p>
 </details>
@@ -2546,7 +2546,7 @@
 <h4>Batas Cakupan</h4>
 <p>Pemeriksaan visual ragam tidak konstan bukan pengganti pemodelan ketidakpastian yang sesuai.</p>
 <h4>Keterkaitan</h4>
-<p>Pola ragam sisa menghubungkan analisis kurva nonlinier dengan asumsi galat regresi linier baku Buku 19-21.</p>
+<p>Pola ragam sisa menghubungkan analisis kurva nonlinier dengan asumsi galat regresi linier baku Buku 19–21.</p>
 <h4>Kesalahan umum</h4>
 <p>Kesalahan umum adalah menyamakan ragam yang meningkat dengan ketidakcocokan bentuk rata-rata model.</p>
 </details>
@@ -2571,7 +2571,7 @@
 <h4>Batas Cakupan</h4>
 <p>Penghapusan titik hanya alat diagnosis dan tidak membenarkan pembuangan data tanpa alasan substantif.</p>
 <h4>Keterkaitan</h4>
-<p>Pemeriksaan pengaruh ini menerapkan gagasan leverage regresi linier baku pada kurva polinomial di Buku 19-21.</p>
+<p>Pemeriksaan pengaruh ini menerapkan gagasan leverage regresi linier baku pada kurva polinomial di Buku 19–21.</p>
 <h4>Kesalahan umum</h4>
 <p>Kesalahan umum adalah menghapus pengamatan berpengaruh semata-mata agar kurva tampak lebih sesuai.</p>
 </details>
@@ -2596,7 +2596,7 @@
 <h4>Batas Cakupan</h4>
 <p>Daftar periksa tidak menjamin ketepatan ramalan di luar rentang pengamatan.</p>
 <h4>Keterkaitan</h4>
-<p>Validasi ini merangkum diagnostik yang sejalan dengan regresi linier baku Buku 19-21 dan memperluasnya untuk kurva nonlinier.</p>
+<p>Validasi ini merangkum diagnostik yang sejalan dengan regresi linier baku Buku 19–21 dan memperluasnya untuk kurva nonlinier.</p>
 <h4>Kesalahan umum</h4>
 <p>Kesalahan umum adalah menerima model hanya berdasarkan nilai $R^2$ tanpa menilai sisa dan kestabilan kurva.</p>
 </details>
