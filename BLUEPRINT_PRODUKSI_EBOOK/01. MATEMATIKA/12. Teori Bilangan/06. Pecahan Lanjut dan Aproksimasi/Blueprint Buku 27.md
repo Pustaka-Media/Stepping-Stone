@@ -58,7 +58,7 @@
   <h4>Poin bahasan</h4><p>Menghitung nilai eksak pecahan lanjut akhirnya periodik dengan memisahkan bagian ekor periodik; Selesaikan persamaan kuadrat untuk y positif terlebih dahulu, kemudian rasionalkan penyebut pada a₀ + 1/y; waspadai: Lupa membalik ekor y menjadi 1/y saat menggabungkannya dengan suku awal a₀.</p>
   <h4>Definisi &amp; notasi</h4><p>Jika α = [a₀; (b₁, …, bₚ)], definisikan ekor y = [(b₁, …, bₚ)] lalu hitung α = a₀ + 1/y (Rosen, 2011, Bab 10).</p>
   <h4>Rumus &amp; prosedur</h4><p>Selesaikan persamaan kuadrat untuk y positif terlebih dahulu, kemudian rasionalkan penyebut pada a₀ + 1/y.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada α = [1; (1, 2)]: ekor y = [(1, 2)] memenuhi y = 1 + 1/(2 + 1/y) = 1 + y/(2y+1), memberi y² − y − 1? Cek teliti: (2y+1)y = 3y+1 ⇒ 2y² − 2y − 1 = 0 ⇒ y = (1 + √3)/2; maka α = 1 + 2/(1 + √3) = 1 + (√3 − 1) = √3. Latihan: Hitung nilai eksak dari [2; (4)].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada α = [1; (1, 2)]: ekor y = [(1, 2)] memenuhi y = 1 + 1/(2 + 1/y) = 1 + y/(2y+1), memberi y = (3y + 1)/(2y + 1), sehingga (2y + 1)y = 3y + 1 ⇒ 2y² − 2y − 1 = 0 ⇒ y = (1 + √3)/2; maka α = 1 + 2/(1 + √3) = 1 + (√3 − 1) = √3. Latihan: Hitung nilai eksak dari [2; (4)].</p>
   <h4>Batas Cakupan</h4><p>Hanya mencakup periode berpanjang 1–2.</p>
   <h4>Keterkaitan</h4><p>Menjadi metode verifikasi balik di seluruh Bab 3 dan Bab 4.</p>
   <h4>Kesalahan umum</h4><p>Lupa membalik ekor y menjadi 1/y saat menggabungkannya dengan suku awal a₀.</p>
@@ -386,9 +386,9 @@
   <summary><h3>D. Mencatat hubungan palindrom dengan konjugat kuadratik</h3></summary>
   <p><strong>Catatan:</strong> Unit 5.4 — Mencatat hubungan palindrom dengan konjugat kuadratik.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Memahami sekilas bahwa membalik periode berkaitan dengan akar konjugat −α&#x27; = [0; (2a₀, a_(p−1), …, a₁)].</p>
-  <h4>Poin bahasan</h4><p>Memahami sekilas bahwa membalik periode berkaitan dengan akar konjugat −α&#x27; = [0; (2a₀, a_(p−1), …, a₁)]; Fakta ini menjadi dasar bukti formal sifat palindrom pada Teorema Galois; waspadai: Membalik ikut suku pra-periode a₀ ke ujung kanan blok.</p>
-  <h4>Definisi &amp; notasi</h4><p>Bilangan α = a₀ + √D memiliki invers dari konjugat negatifnya 1/(−α&#x27;) = [0; (a_(p−1), …, a₁, 2a₀)] yang membalik urutan periode (Rosen, 2011, Bab 10).</p>
+  <h4>Tujuan</h4><p>Memahami sekilas bahwa membalik periode berkaitan dengan akar konjugat −α&#x27; = [0; (a_(p−1), …, a₁, 2a₀)].</p>
+  <h4>Poin bahasan</h4><p>Memahami sekilas bahwa membalik periode berkaitan dengan akar konjugat −α&#x27; = [0; (a_(p−1), …, a₁, 2a₀)]; Fakta ini menjadi dasar bukti formal sifat palindrom pada Teorema Galois; waspadai: Membalik ikut suku pra-periode a₀ ke ujung kanan blok.</p>
+  <h4>Definisi &amp; notasi</h4><p>Bilangan α = a₀ + √D memiliki invers dari konjugat negatifnya 1/(−α&#x27;) = [(a_(p−1), …, a₁, 2a₀)] yang membalik urutan periode (Rosen, 2011, Bab 10).</p>
   <h4>Rumus &amp; prosedur</h4><p>Fakta ini menjadi dasar bukti formal sifat palindrom pada Teorema Galois.</p>
   <h4>Contoh &amp; latihan</h4><p>Untuk √14 = [3; (1, 2, 1, 6)], balikkan blok (1, 2, 1, 6) menjadi (6, 1, 2, 1); karena (1, 2, 1) palindrom, struktur periode tetap terpantul utuh. Latihan: Cek apakah bagian dalam [4; (2, 3, 2, 8)] memenuhi syarat cermin.</p>
   <h4>Batas Cakupan</h4><p>Disajikan secara ringkas tanpa penurunan Teorema Galois penuh.</p>
@@ -646,7 +646,7 @@
   <h4>Poin bahasan</h4><p>Menguji sifat tereduksi pada pecahan kuadratik berpenyebut 2; Hitung nilai desimal kasar β dan β&#x27; untuk memverifikasi kedua pertidaksamaan Galois; waspadai: Menyederhanakan tanda konjugat secara salah menjadi (−3 − √13)/2.</p>
   <h4>Definisi &amp; notasi</h4><p>Bilangan β = (a + √D)/b tereduksi tepat saat β lebih dari 1 dan −1 kurang dari (a − √D)/b kurang dari 0 (Rosen, 2011, Bab 10).</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung nilai desimal kasar β dan β&#x27; untuk memverifikasi kedua pertidaksamaan Galois.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk β = (√13 + 3)/2 ≈ 3,303: konjugatnya β&#x27; = (3 − √13)/2 ≈ −0,303 ∈ (−1, 0) → tereduksi! Ekspansinya adalah [(3, 3)]. Latihan: Cek apakah (√5 + 1)/2 dan (√7 + 2)/3 tereduksi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk β = (√13 + 3)/2 ≈ 3,303: konjugatnya β&#x27; = (3 − √13)/2 ≈ −0,303 ∈ (−1, 0) → tereduksi! Ekspansinya adalah [(3)] (periode minimum p = 1). Latihan: Cek apakah (√5 + 1)/2 dan (√7 + 2)/3 tereduksi.</p>
   <h4>Batas Cakupan</h4><p>Menutup Bab 8 sebelum membahas dualitas kuadrat Bab 9.</p>
   <h4>Keterkaitan</h4><p>Memperluas contoh melampaui √D murni.</p>
   <h4>Kesalahan umum</h4><p>Menyederhanakan tanda konjugat secara salah menjadi (−3 − √13)/2.</p>
@@ -1150,7 +1150,7 @@
   <h4>Poin bahasan</h4><p>Memahami mengapa rasio panjang:lebar kertas seri A (A4, A3) dirancang mendekati √2 ≈ 1,4142; Cari pasangan bilangan bulat kecil (p, q) dengan p/q sedekat mungkin ke √2 memakai konvergen [1; (2)]; waspadai: Mengira 99/70 dipilih secara acak tanpa kaitan dengan pecahan lanjut √2.</p>
   <h4>Definisi &amp; notasi</h4><p>Rasio √2 mempertahankan proporsi bentuk yang sama persis ketika lembaran dilipat menjadi dua bagian sama besar (Rosen, 2011, Bab 10).</p>
   <h4>Rumus &amp; prosedur</h4><p>Cari pasangan bilangan bulat kecil (p, q) dengan p/q sedekat mungkin ke √2 memakai konvergen [1; (2)].</p>
-  <h4>Contoh &amp; latihan</h4><p>Standar A4 berukuran 297 × 210 mm memiliki rasio 297/210 = 99/70 = 1,414286 — persis merupakan konvergen ke-7 dari √2 = [1; (2)]! Latihan: Hitung selisih |99/70 − √2|.</p>
+  <h4>Contoh &amp; latihan</h4><p>Standar A4 berukuran 297 × 210 mm memiliki rasio 297/210 = 99/70 = 1,414286 — persis merupakan konvergen ke-6 (p₅/q₅) dari √2 = [1; (2)]! Latihan: Hitung selisih |99/70 − √2|.</p>
   <h4>Batas Cakupan</h4><p>Contoh terapan nyata dari pecahan lanjut √2.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan konvergen Bab 3.B ke desain sehari-hari.</p>
   <h4>Kesalahan umum</h4><p>Mengira 99/70 dipilih secara acak tanpa kaitan dengan pecahan lanjut √2.</p>
@@ -1282,7 +1282,7 @@
   <h4>Poin bahasan</h4><p>Memakai gabungan kriteria jarak m² dan aturan faktor prima mod 4 untuk menebak periode; Tandai apakah p = 1, p = 2, atau p ≥ 4 beserta status wajib genap; waspadai: Menebak D = 25 punya periode 1 (padahal 25 kuadrat sempurna!).</p>
   <h4>Definisi &amp; notasi</h4><p>Kombinasi dua aturan cepat memberi tebakan tajam sebelum memulai perhitungan tabel (Rosen, 2011, Bab 10).</p>
   <h4>Rumus &amp; prosedur</h4><p>Tandai apakah p = 1, p = 2, atau p ≥ 4 beserta status wajib genap.</p>
-  <h4>Contoh &amp; latihan</h4><p>22(2·11→genap, p=6), 23(≡3 mod 4→genap, p=4), 24(5²−1→p=2), 26(5²+1→p=1), 27(5²+2→p=2), 28(3·...7→genap, p=4). Latihan: Terapkan tebakan yang sama untuk D = 30.</p>
+  <h4>Contoh &amp; latihan</h4><p>22(2·11→genap, p=6), 23(≡3 mod 4→genap, p=4), 24(5²−1→p=2), 26(5²+1→p=1), 27(5²+2→p=2), 28(2²·7→genap, p=4). Latihan: Terapkan tebakan yang sama untuk D = 30.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada intuisi sebelum menghitung.</p>
   <h4>Keterkaitan</h4><p>Mengantar tinjauan struktur kuadrat Bab 17.</p>
   <h4>Kesalahan umum</h4><p>Menebak D = 25 punya periode 1 (padahal 25 kuadrat sempurna!).</p>
