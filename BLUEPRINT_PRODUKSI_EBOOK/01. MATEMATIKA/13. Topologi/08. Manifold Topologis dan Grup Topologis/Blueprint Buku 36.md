@@ -519,7 +519,7 @@
   <h4>Tujuan</h4>
   <p>Membedakan S^∞ bertopologi CW dari bola satuan ruang Hilbert S(ℓ^2).</p>
   <h4>Poin bahasan</h4>
-  <p>Ambil barisan x_n = √(1 − 1/n^2) e_1 + (1/n) e_n pada S^∞ (∥x_n∥ = 1); di ℓ^2 jaraknya ke e_1 adalah √((√(1 − 1/n^2) − 1)^2 + 1/n^2) → 0, sedangkan di S^∞ (CW), himpunan {x_n : n ≥ 1} memotong tiap S^N pada berhingga titik sehingga tertutup dan tidak memuat e_1.</p>
+  <p>Ambil barisan x_n = √(1 − 1/n^2) e_1 + (1/n) e_n untuk n ≥ 2 pada S^∞ (∥x_n∥ = 1); di ℓ^2 jaraknya ke e_1 adalah √((√(1 − 1/n^2) − 1)^2 + 1/n^2) → 0, sedangkan di S^∞ (CW), himpunan {x_n : n ≥ 2} memotong tiap S^N pada berhingga titik sehingga tertutup dan tidak memuat e_1.</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Topologi lemah CW lebih halus (strictly finer) daripada topologi subruang ℓ^2.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1179,7 +1179,7 @@
   <h4>Tujuan</h4>
   <p>Melihat pola sederhana sel dimensi tinggi dalam satu tampilan.</p>
   <h4>Poin bahasan</h4>
-  <p>S^n: c_0=1, c_n=1, χ=1+(−1)^n. RP^n: c_k=1 untuk 0 ≤ k ≤ n, χ=(1+(−1)^n)/2. CP^n: c_{2k}=1 untuk 0 ≤ k ≤ n, χ=n+1. S^m × S^n (m ≠ n): 1 sel tiap dimensi 0, m, n, m+n; χ=(1+(−1)^m)(1+(−1)^n).</p>
+  <p>S^n: c_0=1, c_n=1, χ=1+(−1)^n. RP^n: c_k=1 untuk 0 ≤ k ≤ n, χ=(1+(−1)^n)/2. CP^n: c_{2k}=1 untuk 0 ≤ k ≤ n, χ=n+1. S^m × S^n (m, n ≥ 1, m ≠ n): 1 sel tiap dimensi 0, m, n, m+n; χ=(1+(−1)^m)(1+(−1)^n).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Jumlah sel total: S^n (2), RP^n (n+1), CP^n (n+1), S^m × S^n (4).</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1384,7 +1384,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Mulai dari satu sudut, ikuti semua identifikasi rusuk yang menempel padanya untuk menentukan sudut mana saja yang menjadi satu titik di hasil kuotien.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh kunci: pada heksagon dengan pasangan sisi berseberangan searah (aba^{-1}? Tidak: abca^{-1}b^{-1}c^{-1}), lacak 6 sudut: terbagi menjadi 2 kelas simpul sehingga (c_0, c_1, c_2) = (2, 3, 1), χ = 2 − 3 + 1 = 0 (torus!). Latihan: lacak kelas simpul persegi RP^2 (kata abab).</p>
+  <p>Contoh kunci: pada heksagon dengan pasangan sisi berseberangan searah (kata batas abca^{-1}b^{-1}c^{-1}), lacak 6 sudut: terbagi menjadi 2 kelas simpul sehingga (c_0, c_1, c_2) = (2, 3, 1), χ = 2 − 3 + 1 = 0 (torus!). Latihan: lacak kelas simpul persegi RP^2 (kata abab).</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas klasifikasi permukaan penuh.</p>
   <h4>Keterkaitan</h4>
