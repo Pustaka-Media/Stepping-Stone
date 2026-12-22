@@ -6,1550 +6,1551 @@
 
 <details>
 <summary><h2>Bab 1: Gagasan komputasi statistika</h2></summary>
-<p><strong>Catatan:</strong> Memperkenalkan peran simulasi Monte Carlo dan perangkat bantu hitung untuk memverifikasi konsep statistika S1.</p>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan bagaimana pengulangan komputasi dengan bilangan acak terprogram menggantikan atau memvalidasi penurunan analitik pada persoalan statistika S1.</p>
 
   <details>
-  <summary><h3>A. Perhitungan berulang untuk menjawab pertanyaan</h3></summary>
-  <p><strong>Catatan:</strong> Unit 1.1 — Perhitungan berulang untuk menjawab pertanyaan.</p>
+  <summary><h3>A. Perhitungan berulang untuk menjawab pertanyaan statistika</h3></summary>
+  <p><strong>Catatan:</strong> Unit 1.1 — Perhitungan berulang untuk menjawab pertanyaan statistika.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Kompetensi 1.1 mencakup kecakapan menguji aspek Perhitungan berulang untuk menjawab pertanyaan tanpa galat.</p>
-  <h4>Poin bahasan</h4><p>Penjelasan merinci peran Perhitungan berulang untuk menjawab pertanyaan dalam kerangka Gagasan komputasi statistika menurut (Wasserman, 2004, Bab 8).</p>
-  <h4>Definisi &amp; notasi</h4><p>Rujukan notasi: Notasi seed acak memastikan keterulangan eksperimen Perhitungan berulang untuk menjawab pertanyaan sehingga setiap pembaca dapat mereproduksi angka Gagasan komputasi statistika (Wasserman, 2004, Bab 8).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah utama: Tetapkan parameter populasi, bangkitkan B sampel berukuran n, hitung statistik tiap ulangan, lalu rangkum proporsi atau rata-ratanya pada Perhitungan berulang untuk menjawab pertanyaan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh ringkas 1.1: Pada simulasi 1000 ulangan rata-rata sampel (n=10, μ=100, σ=15), simpangan baku teoritis σ/√n = 4.743 dibanding hasil empiris mendekati angka tersebut. Coba sendiri: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.05 diperoleh dari B = 400 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Model Bayesian hierarkis penuh tidak dimasukkan dalam kajian Perhitungan berulang untuk menjawab pertanyaan.</p>
-  <h4>Keterkaitan</h4><p>Kerangka Perhitungan berulang untuk menjawab pertanyaan menyatukan definisi awal dengan persoalan terpadu di cabang Teori Bilangan (Buku 01).</p>
-  <h4>Kesalahan umum</h4><p>Mempercayai keluaran spreadsheet atau perangkat lunak untuk Perhitungan berulang untuk menjawab pertanyaan tanpa melakukan audit silang manual.</p>
+  <h4>Tujuan</h4><p>Menjelaskan peran simulasi berulang ketika distribusi statistik sulit diturunkan secara tertutup.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Perhitungan berulang untuk menjawab pertanyaan statistika dalam konteks Gagasan komputasi statistika.</p>
+  <h4>Definisi &amp; notasi</h4><p>Simulasi Monte Carlo mengaproksimasi peluang atau ekspektasi E[g(X)] memakai rata-rata empiris B replikasi independen (Rizzo, 2019, Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Taksiran Monte Carlo dinyatakan sebagai θ̂ = (1/B)·Σ g(X⁽ᵇ⁾) untuk b = 1 sampai B.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan B = 1.000 ulangan sampel normal (n = 25, μ = 100, σ = 15), rata-rata empiris tercatat 99.99 dan simpangan baku 2.91, sangat dekat ke teori σ/√25 = 3,00. Latihan: Ubah B menjadi 250 ulangan dan catat berapa jauh rata-rata empiris bergeser dari 100.</p>
+  <h4>Batas Cakupan</h4><p>Hanya mencakup Monte Carlo dasar tanpa metode rantai Markov lanjut (MCMC).</p>
+  <h4>Keterkaitan</h4><p>Pembuka seluruh rangkaian komputasi Buku 36 sebelum masuk ke simulasi sebaran sampel di Bab 2.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan satu kali keluaran simulasi dengan nilai eksak populasi tanpa memeriksa fluktuasi acak.</p>
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
-  <p><strong>Catatan:</strong> Unit 1.2 — Contoh kasus.</p>
+  <summary><h3>B. Peran benih acak (seed) untuk reproduktibilitas</h3></summary>
+  <p><strong>Catatan:</strong> Unit 1.2 — Peran benih acak (seed) untuk reproduktibilitas.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Kompetensi 1.2 mencakup kecakapan membuktikan aspek Contoh kasus tanpa galat.</p>
-  <h4>Poin bahasan</h4><p>Penjelasan mengilustrasikan peran Contoh kasus dalam kerangka Gagasan komputasi statistika menurut (Rizzo, 2019, Bab 7).</p>
-  <h4>Definisi &amp; notasi</h4><p>Ringkasan definisi: Format tidy data pada Contoh kasus mensyaratkan setiap baris mewakili satu unit observasi dan tiap kolom satu peubah (Rizzo, 2019, Bab 7).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Susun tabel verifikasi dua kolom: nilai analitik eksak dibanding nilai simulasi, lalu evaluasi selisih absolutnya pada Contoh kasus.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh ringkas 1.2: Pada simulasi 2000 ulangan rata-rata sampel (n=15, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.873 dibanding hasil empiris mendekati angka tersebut. Uji pemahaman: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.10 diperoleh dari B = 800 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Cakupan Contoh kasus diarahkan pada pembacaan tabel, galat baku, serta diagnostik dasar.</p>
-  <h4>Keterkaitan</h4><p>Tahap Contoh kasus memperkuat konsistensi notasi antarunit sejak Bab 1.</p>
-  <h4>Kesalahan umum</h4><p>Waspadai kekeliruan: Membiarkan sel kosong terisi nol secara otomatis saat membersihkan data Contoh kasus sehingga rata-rata menjadi bias.</p>
+  <h4>Tujuan</h4><p>Menerapkan penetapan seed agar eksperimen komputasi dapat diulang dengan angka persis sama.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Peran benih acak (seed) untuk reproduktibilitas dalam konteks Gagasan komputasi statistika.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pembangkit bilangan acak semu (PRNG) menghasilkan barisan deterministik dari nilai awal seed yang dipilih pengguna (Givens dan Hoeting, 2013, Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tetapkan seed tetap sebelum memanggil fungsi sampel acak, lalu catat nomor seed di samping tabel hasil.</p>
+  <h4>Contoh &amp; latihan</h4><p>Memakai seed 101 pada B = 1.000 ulangan selalu menghasilkan rata-rata 99,98 dan SD 3,03 di setiap eksekusi ulang. Latihan: Jalankan dua replikasi memakai seed 202 dan seed 303 lalu bandingkan selisih rata-ratanya.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas kriptografi atau keamanan generator acak perangkat keras.</p>
+  <h4>Keterkaitan</h4><p>Menjadi standar kerja wajib untuk semua simulasi di Bab 2 sampai Bab 19.</p>
+  <h4>Kesalahan umum</h4><p>Mengubah-ubah seed hingga menemukan angka yang kebetulan cocok dengan dugaan awal.</p>
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-  <p><strong>Catatan:</strong> Unit 1.3 — Memeriksa hasil.</p>
+  <summary><h3>C. Menaksir galat baku Monte Carlo</h3></summary>
+  <p><strong>Catatan:</strong> Unit 1.3 — Menaksir galat baku Monte Carlo.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Setelah unit 1.3, mahasiswa dapat menaksir Memeriksa hasil di lingkungan Gagasan komputasi statistika.</p>
-  <h4>Poin bahasan</h4><p>Bahasan membandingkan Memeriksa hasil di Gagasan komputasi statistika, disertai rujukan ringkas (Rizzo, 2019, Bab 7).</p>
-  <h4>Definisi &amp; notasi</h4><p>Acuan simbol: Notasi seed acak memastikan keterulangan eksperimen Memeriksa hasil sehingga setiap pembaca dapat mereproduksi angka Gagasan komputasi statistika (Rizzo, 2019, Bab 7).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Alur hitung: Tetapkan parameter populasi, bangkitkan B sampel berukuran n, hitung statistik tiap ulangan, lalu rangkum proporsi atau rata-ratanya pada Memeriksa hasil.</p>
-  <h4>Contoh &amp; latihan</h4><p>Simulasi mini 1.3: Pada simulasi 3000 ulangan rata-rata sampel (n=20, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.354 dibanding hasil empiris mendekati angka tersebut. Latihan: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.15 diperoleh dari B = 1200 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Kajian Memeriksa hasil mengutamakan verifikasi rumus dan reproduktibilitas hasil hitung dengan seed tetap.</p>
-  <h4>Keterkaitan</h4><p>Prinsip Memeriksa hasil memberi jembatan logis dari pengantar menuju pendalaman pada Bab 2.</p>
-  <h4>Kesalahan umum</h4><p>Jebakan lazim: Membiarkan sel kosong terisi nol secara otomatis saat membersihkan data Memeriksa hasil sehingga rata-rata menjadi bias.</p>
+  <h4>Tujuan</h4><p>Mengukur ketidakpastian hasil simulasi menggunakan simpangan baku antar-replikasi.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Menaksir galat baku Monte Carlo dalam konteks Gagasan komputasi statistika.</p>
+  <h4>Definisi &amp; notasi</h4><p>Galat baku Monte Carlo (MCSE) mengukur seberapa jauh taksiran simulasi dapat bergeser akibat keterbatasan jumlah ulangan B (Rizzo, 2019, Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk peluang empiris p̂, gunakan MCSE = √(p̂(1−p̂)/B); untuk rata-rata sampel, pakai MCSE = s_B / √B.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika p̂ = 0,20 dari B = 1.600 ulangan, MCSE = √(0,16/1600) = 0,010. Untuk B = 4.000 rata-rata di atas (s = 3.03), MCSE rata-rata = 0.048. Latihan: Hitung MCSE jika p̂ = 0,05 dan B = 1.000.</p>
+  <h4>Batas Cakupan</h4><p>Berfokus pada replikasi independen, bukan deret berkorelasi.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar perhitungan kebutuhan ulangan B pada Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Mengacaukan ukuran sampel data n dengan jumlah ulangan simulasi B di penyebut rumus MCSE.</p>
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-  <p><strong>Catatan:</strong> Unit 1.4 — Menyimpulkan.</p>
+  <summary><h3>D. Menyimpulkan temuan simulasi secara terukur</h3></summary>
+  <p><strong>Catatan:</strong> Unit 1.4 — Menyimpulkan temuan simulasi secara terukur.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca sanggup menganalisis Menyimpulkan pada Gagasan komputasi statistika secara tepat (unit 1.4).</p>
-  <h4>Poin bahasan</h4><p>Bagian berikut mengaitkan langkah kerja Menyimpulkan pada soal Gagasan komputasi statistika (Moore et al., 2021, Bab 5).</p>
-  <h4>Definisi &amp; notasi</h4><p>Rujukan notasi: Konsep Menyimpulkan dalam Gagasan komputasi statistika memisahkan parameter populasi sejati (θ) dari statistik hasil sampel ulang (θ̂*) (Moore et al., 2021, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tahapan baku: Tetapkan parameter populasi, bangkitkan B sampel berukuran n, hitung statistik tiap ulangan, lalu rangkum proporsi atau rata-ratanya pada Menyimpulkan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Peragaan hitung 1.4: Pada simulasi 4000 ulangan rata-rata sampel (n=25, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.000 dibanding hasil empiris mendekati angka tersebut. Tugas mandiri: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.20 diperoleh dari B = 1600 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Cakupan Menyimpulkan diarahkan pada pembacaan tabel, galat baku, serta diagnostik dasar.</p>
-  <h4>Keterkaitan</h4><p>Hasil Menyimpulkan menjadi bekal kuat sebelum menyusun rangkuman tabel dan kajian kasus terpadu.</p>
-  <h4>Kesalahan umum</h4><p>Jebakan lazim: Memakai jumlah ulangan terlalu kecil (misalnya B = 50) pada Menyimpulkan sehingga estimasi peluang ekor meleset jauh.</p>
+  <h4>Tujuan</h4><p>Merumuskan kesimpulan numerik berbasis interval ketidakpastian, bukan angka tunggal.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Menyimpulkan temuan simulasi secara terukur dalam konteks Gagasan komputasi statistika.</p>
+  <h4>Definisi &amp; notasi</h4><p>Interval keyakinan Monte Carlo 95% bagi taksiran simulasi berbentuk θ̂ ± 1,96·MCSE (Wasserman, 2004, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan nilai teoritis terhadap rentang [θ̂ − 1,96·MCSE, θ̂ + 1,96·MCSE] untuk menilai konsistensi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan p̂ = 0,052 dan MCSE = 0,007 (B = 1.000), rentang 95% adalah [0,038; 0,066] sehingga nilai nominal α = 0,05 tercakup dengan wajar. Latihan: Tentukan apakah nilai nominal 0,10 tercakup oleh p̂ = 0,082 dengan B = 900.</p>
+  <h4>Batas Cakupan</h4><p>Membatasi diri pada inferensi hasil eksperimen simulasi, bukan keputusan kebijakan riil.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan hasil mentah simulasi dengan pelaporan ringkas di Bab 15 dan Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Menarik kesimpulan mutlak &#x27;terbukti sama persis&#x27; hanya karena selisih angka terlihat kecil.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan menjalankan simulasi</h3></summary>
-  <p><strong>Catatan:</strong> Unit 1.5 — Latihan menjalankan simulasi.</p>
+  <summary><h3>E. Langkah merancang simulasi satu pertanyaan</h3></summary>
+  <p><strong>Catatan:</strong> Unit 1.5 — Langkah merancang simulasi satu pertanyaan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Target utama 1.5: mengevaluasi gagasan Latihan menjalankan simulasi guna mendukung Gagasan komputasi statistika.</p>
-  <h4>Poin bahasan</h4><p>Cakupan materi memperkuat sifat inti Latihan menjalankan simulasi untuk kebutuhan Gagasan komputasi statistika (Wasserman, 2004, Bab 8).</p>
-  <h4>Definisi &amp; notasi</h4><p>Ringkasan definisi: Format tidy data pada Latihan menjalankan simulasi mensyaratkan setiap baris mewakili satu unit observasi dan tiap kolom satu peubah (Wasserman, 2004, Bab 8).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah utama: Gunakan jumlah ulangan B = 10.000 saat menaksir peluang ekor kecil agar hasil Latihan menjalankan simulasi stabil hingga tiga desimal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Penerapan numerik 1.5: Pada simulasi 5000 ulangan rata-rata sampel (n=30, μ=100, σ=15), simpangan baku teoritis σ/√n = 2.739 dibanding hasil empiris mendekati angka tersebut. Coba sendiri: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.25 diperoleh dari B = 400 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Fokus Latihan menjalankan simulasi terbatas pada komputasi statistika S1; algoritma pemrograman lanjut menjadi milik Ilmu Komputer.</p>
-  <h4>Keterkaitan</h4><p>Prinsip Latihan menjalankan simulasi memberi jembatan logis dari pengantar menuju pendalaman pada Bab 2.</p>
-  <h4>Kesalahan umum</h4><p>Titik rawan: Mencampur antara simpangan baku data (s) dan galat baku Monte Carlo (s/√B) pada laporan Latihan menjalankan simulasi.</p>
+  <h4>Tujuan</h4><p>Menyusun alur kerja terstruktur: parameter populasi, fungsi pembangkit, metrik ringkasan, dan B.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Langkah merancang simulasi satu pertanyaan dalam konteks Gagasan komputasi statistika.</p>
+  <h4>Definisi &amp; notasi</h4><p>Desain eksperimen simulasi terdiri atas skenario tetap, statistik yang dihitung ulang, serta aturan penyimpanan hasil (Rizzo, 2019, Bab 3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Urutan: (1) definisikan H₀/model, (2) pilih n dan B, (3) generate data, (4) hitung statistik, (5) rangkum sebaran empiris.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk menguji median sampel n = 9 dari sebaran Eksponensial(λ = 0,5), buat B = 1.000 vektor berpanjang 9, ambil nilai ke-5 terurut, lalu hitung rata-rata dari 1.000 median itu (teori mendekati ln(2)/0,5 = 1,386). Latihan: Rancang 5 langkah serupa untuk menguji kuartil atas (Q3) data Seragam(0, 10).</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada eksperimen satu faktor sederhana.</p>
+  <h4>Keterkaitan</h4><p>Mempersiapkan kerangka kode dan tabel log bagi seluruh simulasi Bab 2 hingga Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Langsung menjalankan ribuan replikasi sebelum menguji jalannya fungsi pada 1 atau 2 contoh kecil.</p>
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa hasil ulangan</h3></summary>
-  <p><strong>Catatan:</strong> Unit 1.6 — Memeriksa hasil ulangan.</p>
+  <summary><h3>F. Verifikasi ulang replikasi independen</h3></summary>
+  <p><strong>Catatan:</strong> Unit 1.6 — Verifikasi ulang replikasi independen.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Setelah unit 1.6, mahasiswa dapat menyusun Memeriksa hasil ulangan di lingkungan Gagasan komputasi statistika.</p>
-  <h4>Poin bahasan</h4><p>Bagian berikut membedakan langkah kerja Memeriksa hasil ulangan pada soal Gagasan komputasi statistika (Rizzo, 2019, Bab 7).</p>
-  <h4>Definisi &amp; notasi</h4><p>Ringkasan definisi: Notasi seed acak memastikan keterulangan eksperimen Memeriksa hasil ulangan sehingga setiap pembaca dapat mereproduksi angka Gagasan komputasi statistika (Rizzo, 2019, Bab 7).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Hitung galat baku simulasi SE_MC = √[p̂(1−p̂)/B] guna menilai apakah jumlah ulangan B sudah cukup untuk Memeriksa hasil ulangan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Penerapan numerik 1.6: Pada simulasi 6000 ulangan rata-rata sampel (n=10, μ=100, σ=15), simpangan baku teoritis σ/√n = 4.743 dibanding hasil empiris mendekati angka tersebut. Coba sendiri: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.30 diperoleh dari B = 800 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Uraian Memeriksa hasil ulangan menghindari optimasi kode paralel dan berfokus pada interpretasi keluaran.</p>
-  <h4>Keterkaitan</h4><p>Prinsip Memeriksa hasil ulangan memberi jembatan logis dari pengantar menuju pendalaman pada Bab 2.</p>
-  <h4>Kesalahan umum</h4><p>Catatan koreksi: Lupa mencatat nilai seed acak pada Memeriksa hasil ulangan membuat eksperimen simulasi gagal direproduksi ulang.</p>
+  <h4>Tujuan</h4><p>Mengecek kestabilan kesimpulan dengan membandingkan dua kelompok ulangan terpisah.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Verifikasi ulang replikasi independen dalam konteks Gagasan komputasi statistika.</p>
+  <h4>Definisi &amp; notasi</h4><p>Uji konsistensi antar-batch membagi B ulangan menjadi beberapa blok sama besar untuk memantau kestabilan rata-rata dan ragam (Givens dan Hoeting, 2013, Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung statistik ringkas pada batch 1 (seed A) dan batch 2 (seed B), lalu periksa apakah |θ̂₁ − θ̂₂| kurang dari 2·√(MCSE₁² + MCSE₂²).</p>
+  <h4>Contoh &amp; latihan</h4><p>Batch 1 (B=1.000) memberi rata-rata 99.99 dan batch 2 (B=4.000) memberi 99.99; selisih 0.00 jauh lebih kecil dari 2·√(0.0107) = 0.21. Latihan: Cek konsistensi dua batch proporsi p̂₁ = 0,48 dan p̂₂ = 0,53 masing-masing B = 500.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menggantikan diagnosis konvergensi rantai MCMC.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 1 sekaligus membekali pembaca sebelum menyelidiki sebaran sampel di Bab 2.</p>
+  <h4>Kesalahan umum</h4><p>Menghitung ulang menggunakan seed yang identik sehingga dua batch hanya menyalin angka yang sama.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 2: Simulasi untuk memeriksa sebaran sampel</h2></summary>
-<p><strong>Catatan:</strong> Menggunakan simulasi berulang guna memetakan sebaran sampling rata-rata dan proporsi sampel.</p>
+<p><strong>Catatan:</strong> Bab ini memperlihatkan secara empiris bagaimana bentuk, pusat, dan penyebaran statistik sampel berubah mengikuti distribusi asal populasi.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-  <p><strong>Catatan:</strong> Unit 2.1 — Contoh kasus.</p>
+  <summary><h3>A. Menurunkan sebaran empiris rata-rata dari data miring</h3></summary>
+  <p><strong>Catatan:</strong> Unit 2.1 — Menurunkan sebaran empiris rata-rata dari data miring.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Target utama 2.1: menguji gagasan Contoh kasus guna mendukung Simulasi untuk memeriksa sebaran sampel.</p>
-  <h4>Poin bahasan</h4><p>Bagian berikut membandingkan langkah kerja Contoh kasus pada soal Simulasi untuk memeriksa sebaran sampel (Wasserman, 2004, Bab 8).</p>
-  <h4>Definisi &amp; notasi</h4><p>Penegasan istilah: Simulasi Monte Carlo pada Contoh kasus menggunakan B ulangan acak independen untuk menghampiri nilai ekspektasi atau peluang (Wasserman, 2004, Bab 8).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tahapan baku: Uji perangkat bantu dengan data kecil buatan yang jawabannya telah diketahui secara manual untuk memvalidasi Contoh kasus.</p>
-  <h4>Contoh &amp; latihan</h4><p>Penerapan numerik 2.1: Pada simulasi 7000 ulangan rata-rata sampel (n=15, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.873 dibanding hasil empiris mendekati angka tersebut. Soal uji: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.35 diperoleh dari B = 1200 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Pembahasan Contoh kasus membatasi diri pada metode Monte Carlo dasar dan pengujian asumsi klasik.</p>
-  <h4>Keterkaitan</h4><p>Hasil Contoh kasus menjadi bekal kuat sebelum menyusun rangkuman tabel dan kajian kasus terpadu.</p>
-  <h4>Kesalahan umum</h4><p>Catatan koreksi: Membiarkan sel kosong terisi nol secara otomatis saat membersihkan data Contoh kasus sehingga rata-rata menjadi bias.</p>
+  <h4>Tujuan</h4><p>Mensimulasikan rata-rata sampel dari populasi Eksponensial untuk melihat kemiringan awal.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Menurunkan sebaran empiris rata-rata dari data miring dalam konteks Simulasi untuk memeriksa sebaran sampel.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sebaran sampel adalah distribusi semua nilai statistik T(X₁,…,Xₙ) yang mungkin muncul pada pengambilan acak berulang (Moore, McCabe, dan Craig, 2021, Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ambil B = 2.000 sampel berukuran n dari Eksponensial(λ = 1), lalu hitung rata-rata dan simpangan baku ke-2.000 nilai x̄ tersebut.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk n = 5 (λ = 1), diperoleh rata-rata empiris 0.989 (teori 1,000) dan SD 0.452 (teori 1/√5 = 0.447). Latihan: Prediksi berapa SD teoritis untuk n = 16 pada sebaran yang sama.</p>
+  <h4>Batas Cakupan</h4><p>Hanya menggunakan populasi berhingga ragamnya (eksistensi σ²).</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan gagasan replikasi Bab 1 dan menjadi dasar analisis ukuran contoh Bab 3.</p>
+  <h4>Kesalahan umum</h4><p>Mengira sebaran sampel otomatis berbentuk normal meskipun ukuran sampel n masih sangat kecil.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-  <p><strong>Catatan:</strong> Unit 2.2 — Memeriksa hasil.</p>
+  <summary><h3>B. Membandingkan pusat dan keragaman terhadap rumus baku</h3></summary>
+  <p><strong>Catatan:</strong> Unit 2.2 — Membandingkan pusat dan keragaman terhadap rumus baku.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Target utama 2.2: menyusun gagasan Memeriksa hasil guna mendukung Simulasi untuk memeriksa sebaran sampel.</p>
-  <h4>Poin bahasan</h4><p>Penjelasan merinci peran Memeriksa hasil dalam kerangka Simulasi untuk memeriksa sebaran sampel menurut (Wasserman, 2004, Bab 8).</p>
-  <h4>Definisi &amp; notasi</h4><p>Galat baku Monte Carlo MCSE = s_sim / √B mengukur presisi hasil simulasi terkait Memeriksa hasil pada Simulasi untuk memeriksa sebaran sampel (Wasserman, 2004, Bab 8).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Uji perangkat bantu dengan data kecil buatan yang jawabannya telah diketahui secara manual untuk memvalidasi Memeriksa hasil.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh ringkas 2.2: Pada simulasi 8000 ulangan rata-rata sampel (n=20, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.354 dibanding hasil empiris mendekati angka tersebut. Uji pemahaman: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.40 diperoleh dari B = 1600 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Teori pembangkitan bilangan acak kriptografis tidak dibahas pada unit Memeriksa hasil.</p>
-  <h4>Keterkaitan</h4><p>Pemahaman Memeriksa hasil mendukung pemeriksaan silang pada latihan bab berikutnya serta evaluasi akhir buku.</p>
-  <h4>Kesalahan umum</h4><p>Periksa kembali: Memakai jumlah ulangan terlalu kecil (misalnya B = 50) pada Memeriksa hasil sehingga estimasi peluang ekor meleset jauh.</p>
+  <h4>Tujuan</h4><p>Memvalidasi hasil simulasi E[x̄] = μ dan SD(x̄) = σ/√n secara berdampingan.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Membandingkan pusat dan keragaman terhadap rumus baku dalam konteks Simulasi untuk memeriksa sebaran sampel.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kesalahan baku rata-rata mengukur penyebaran nilai x̄ antar-sampel berbeda pada ukuran n yang tetap (Moore, McCabe, dan Craig, 2021, Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung galat relatif |s_x̄ − σ/√n| / (σ/√n) × 100% sebagai tolok ukur akurasi simulasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada n = 30 (B = 2.000, λ = 1), rata-rata empiris 1.003 dan s_x̄ = 0.181 dibanding teori 0.183 (galat relatif 0.65%). Latihan: Hitung galat relatif bila simulasi menghasilkan s_x̄ = 0,240 sementara teori adalah 0,250.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas koreksi populasi berhingga untuk penarikan tanpa pengembalian.</p>
+  <h4>Keterkaitan</h4><p>Dipakai ulang saat meriksa tabel perbandingan di Bab 19.</p>
+  <h4>Kesalahan umum</h4><p>Membagi simpangan baku empiris x̄ lagi dengan √B ketika maksudnya adalah membandingkannya dengan σ/√n.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-  <p><strong>Catatan:</strong> Unit 2.3 — Menyimpulkan.</p>
+  <summary><h3>C. Menilai simetri dan ekor sebaran melalui kuantil</h3></summary>
+  <p><strong>Catatan:</strong> Unit 2.3 — Menilai simetri dan ekor sebaran melalui kuantil.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Target utama 2.3: merumuskan gagasan Menyimpulkan guna mendukung Simulasi untuk memeriksa sebaran sampel.</p>
-  <h4>Poin bahasan</h4><p>Penjelasan menjelaskan peran Menyimpulkan dalam kerangka Simulasi untuk memeriksa sebaran sampel menurut (Moore et al., 2021, Bab 5).</p>
-  <h4>Definisi &amp; notasi</h4><p>Ringkasan definisi: Galat baku Monte Carlo MCSE = s_sim / √B mengukur presisi hasil simulasi terkait Menyimpulkan pada Simulasi untuk memeriksa sebaran sampel (Moore et al., 2021, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah utama: Hitung galat baku simulasi SE_MC = √[p̂(1−p̂)/B] guna menilai apakah jumlah ulangan B sudah cukup untuk Menyimpulkan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Penerapan numerik 2.3: Pada simulasi 9000 ulangan rata-rata sampel (n=25, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.000 dibanding hasil empiris mendekati angka tersebut. Latihan: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.05 diperoleh dari B = 400 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Model Bayesian hierarkis penuh tidak dimasukkan dalam kajian Menyimpulkan.</p>
-  <h4>Keterkaitan</h4><p>Gagasan Menyimpulkan melanjutkan Bab 1 dan langsung dipakai pada pengerjaan Bab 3.</p>
-  <h4>Kesalahan umum</h4><p>Menyimpulkan model valid hanya karena satu percobaan acak kebetulan sesuai harapan pada Menyimpulkan.</p>
+  <h4>Tujuan</h4><p>Mengevaluasi apakah distribusi statistik sudah simetris lewat kuartil dan persentil ekstrem.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Menilai simetri dan ekor sebaran melalui kuantil dalam konteks Simulasi untuk memeriksa sebaran sampel.</p>
+  <h4>Definisi &amp; notasi</h4><p>Persentil empiris q_p memetakan posisi ekor kiri dan ekor kanan sebaran sampel tanpa mengasumsikan kenormalan (Rizzo, 2019, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan jarak (q_0,95 − q_0,50) terhadap (q_0,50 − q_0,05); kesetaraan jarak menandakan simetri.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada data miring kanan n = 5, jarak ekor kanan sering 1,4× sampai 1,8× lebih panjang dari ekor kiri, sedangkan pada n = 30 rasio tersebut turun mendekati 1,05–1,15. Latihan: Tentukan apakah distribusi dengan q_0,05 = 8, q_0,50 = 12, q_0,95 = 19 miring ke kiri atau ke kanan.</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada diagnostik visual dan rasio kuantil dasar.</p>
+  <h4>Keterkaitan</h4><p>Mengantar pemahaman konvergensi menuju normal di Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Hanya memeriksa rata-rata dan simpangan baku tanpa melirik kemiringan atau ekor ekstrem.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-  <p><strong>Catatan:</strong> Unit 2.4 — Mencatat hasil.</p>
+  <summary><h3>D. Menyusun tabel ringkas sebaran sampel</h3></summary>
+  <p><strong>Catatan:</strong> Unit 2.4 — Menyusun tabel ringkas sebaran sampel.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca sanggup menyusun Mencatat hasil pada Simulasi untuk memeriksa sebaran sampel secara tepat (unit 2.4).</p>
-  <h4>Poin bahasan</h4><p>Bahasan menyelidiki Mencatat hasil di Simulasi untuk memeriksa sebaran sampel, disertai rujukan ringkas (Givens dan Hoeting, 2013, Bab 6).</p>
-  <h4>Definisi &amp; notasi</h4><p>Rujukan notasi: Simulasi Monte Carlo pada Mencatat hasil menggunakan B ulangan acak independen untuk menghampiri nilai ekspektasi atau peluang (Givens dan Hoeting, 2013, Bab 6).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Skema pengerjaan: Gunakan jumlah ulangan B = 10.000 saat menaksir peluang ekor kecil agar hasil Mencatat hasil stabil hingga tiga desimal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Simulasi mini 2.4: Pada simulasi 10000 ulangan rata-rata sampel (n=30, μ=100, σ=15), simpangan baku teoritis σ/√n = 2.739 dibanding hasil empiris mendekati angka tersebut. Latihan: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.10 diperoleh dari B = 800 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Cakupan Mencatat hasil diarahkan pada pembacaan tabel, galat baku, serta diagnostik dasar.</p>
-  <h4>Keterkaitan</h4><p>Alur penalaran Mencatat hasil melengkapi keseluruhan rangkaian materi menuju cabang Teori Bilangan (Buku 01).</p>
-  <h4>Kesalahan umum</h4><p>Periksa kembali: Lupa mencatat nilai seed acak pada Mencatat hasil membuat eksperimen simulasi gagal direproduksi ulang.</p>
+  <h4>Tujuan</h4><p>Mencatat parameter skenario, jumlah ulangan, rata-rata, SD, kuartil, dan selisih teori.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Menyusun tabel ringkas sebaran sampel dalam konteks Simulasi untuk memeriksa sebaran sampel.</p>
+  <h4>Definisi &amp; notasi</h4><p>Dokumentasi eksperimen yang rapi memuat nama distribusi, nilai parameter, n, B, seed, dan ringkasan lima angka (Wickham, 2014, hlm. 4).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Simpan satu baris per kombinasi (distribusi, n) agar mudah dibandingkan antar-baris.</p>
+  <h4>Contoh &amp; latihan</h4><p>Baris contoh: Eksponensial(λ=1) | n=30 | B=2000 | seed=202 | mean=1,001 | SD=0,183 | teori=0,183. Latihan: Rancang header tabel serupa untuk simulasi median dari sebaran Seragam.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada format tabel hasil ringkas, bukan desain basis data SQL.</p>
+  <h4>Keterkaitan</h4><p>Mendukung penataan data siap olah di Bab 9 dan tabel evaluasi Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Menghapus kolom nilai parameter atau seed sehingga hasil tidak dapat dilacak kembali.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa hasil ulangan</h3></summary>
-  <p><strong>Catatan:</strong> Unit 2.5 — Memeriksa hasil ulangan.</p>
+  <summary><h3>E. Menguji ulang sebaran proporsi biner</h3></summary>
+  <p><strong>Catatan:</strong> Unit 2.5 — Menguji ulang sebaran proporsi biner.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Kompetensi 2.5 mencakup kecakapan menentukan aspek Memeriksa hasil ulangan tanpa galat.</p>
-  <h4>Poin bahasan</h4><p>Bahasan menjelaskan Memeriksa hasil ulangan di Simulasi untuk memeriksa sebaran sampel, disertai rujukan ringkas (Givens dan Hoeting, 2013, Bab 6).</p>
-  <h4>Definisi &amp; notasi</h4><p>Acuan simbol: Galat baku Monte Carlo MCSE = s_sim / √B mengukur presisi hasil simulasi terkait Memeriksa hasil ulangan pada Simulasi untuk memeriksa sebaran sampel (Givens dan Hoeting, 2013, Bab 6).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur ringkas: Rapikan header tunggal, hapus sel gabungan (merged cells), dan tandai nilai hilang konsisten sebelum mengolah Memeriksa hasil ulangan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh ringkas 2.5: Pada simulasi 1000 ulangan rata-rata sampel (n=10, μ=100, σ=15), simpangan baku teoritis σ/√n = 4.743 dibanding hasil empiris mendekati angka tersebut. Soal uji: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.15 diperoleh dari B = 1200 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Model Bayesian hierarkis penuh tidak dimasukkan dalam kajian Memeriksa hasil ulangan.</p>
-  <h4>Keterkaitan</h4><p>Latihan Memeriksa hasil ulangan menjadi prasyarat praktis sebelum memasuki bahasan lanjutan Bab 3.</p>
-  <h4>Kesalahan umum</h4><p>Lupa mencatat nilai seed acak pada Memeriksa hasil ulangan membuat eksperimen simulasi gagal direproduksi ulang.</p>
+  <h4>Tujuan</h4><p>Menerapkan alur pemeriksaan sebaran sampel pada variabel dikotomis Bernoulli(p).</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Menguji ulang sebaran proporsi biner dalam konteks Simulasi untuk memeriksa sebaran sampel.</p>
+  <h4>Definisi &amp; notasi</h4><p>Proporsi sampel p̂ memiliki nilai harapan p dan simpangan baku teoritis √(p(1−p)/n) (Moore, McCabe, dan Craig, 2021, Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Simulasikan B kali jumlah sukses X ~ Binomial(n, p), lalu bagi dengan n untuk memperoleh distribusi p̂.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan n = 40, p = 0,40, B = 2.000, diperoleh rata-rata p̂ = 0.399 dan SD = 0.076, dekat ke teori √(0,24/40) = 0.077. Latihan: Hitung SD teoritis p̂ untuk n = 100 dan p = 0,20.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pendekatan Poisson untuk kejadian sangat langka.</p>
+  <h4>Keterkaitan</h4><p>Menjadi bekal langsung untuk soal latihan proporsi di Bab 13.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan rumus simpangan baku rata-rata σ/√n tanpa mengganti σ dengan √(p(1−p)).</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 3: Simulasi untuk memeriksa pengaruh ukuran contoh</h2></summary>
-<p><strong>Catatan:</strong> Menunjukkan bagaimana kenaikan ukuran contoh n mempersempit simpangan baku sebaran sampel.</p>
+<p><strong>Catatan:</strong> Bab ini menunjukkan hukum akar kuadrat n: melipatempatkan ukuran contoh n hanya memangkas kesalahan baku menjadi separuhnya.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-  <p><strong>Catatan:</strong> Unit 3.1 — Contoh kasus.</p>
+  <summary><h3>A. Efek melipatempatkan ukuran contoh n pada SD rata-rata</h3></summary>
+  <p><strong>Catatan:</strong> Unit 3.1 — Efek melipatempatkan ukuran contoh n pada SD rata-rata.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Fokus capaian 3.1 menuntut kemampuan menguraikan Contoh kasus secara runtut.</p>
-  <h4>Poin bahasan</h4><p>Uraian ini menegaskan struktur Contoh kasus serta kaitannya pada Simulasi untuk memeriksa pengaruh ukuran contoh (Givens dan Hoeting, 2013, Bab 6).</p>
-  <h4>Definisi &amp; notasi</h4><p>Konsep inti: Daya uji empiris pada Contoh kasus dihitung sebagai proporsi simulasi di mana H₀ ditolak saat H₁ benar (Givens dan Hoeting, 2013, Bab 6).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Alur hitung: Rapikan header tunggal, hapus sel gabungan (merged cells), dan tandai nilai hilang konsisten sebelum mengolah Contoh kasus.</p>
-  <h4>Contoh &amp; latihan</h4><p>Ilustrasi 3.1: Pada simulasi 2000 ulangan rata-rata sampel (n=15, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.873 dibanding hasil empiris mendekati angka tersebut. Coba sendiri: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.20 diperoleh dari B = 1600 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Teori pembangkitan bilangan acak kriptografis tidak dibahas pada unit Contoh kasus.</p>
-  <h4>Keterkaitan</h4><p>Penerapan Contoh kasus memudahkan verifikasi jawaban cepat pada lembar kerja lanjutan.</p>
-  <h4>Kesalahan umum</h4><p>Catatan koreksi: Menyimpulkan model valid hanya karena satu percobaan acak kebetulan sesuai harapan pada Contoh kasus.</p>
+  <h4>Tujuan</h4><p>Membandingkan sebaran empiris x̄ pada n = 10, n = 40, dan n = 90.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Efek melipatempatkan ukuran contoh n pada SD rata-rata dalam konteks Simulasi untuk memeriksa pengaruh ukuran contoh.</p>
+  <h4>Definisi &amp; notasi</h4><p>Hukum penurunan galat baku menyatakan SD(x̄) berbanding terbalik dengan √n (Moore, McCabe, dan Craig, 2021, Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung rasio SD(n₁) / SD(n₂) dan bandingkan terhadap √(n₂ / n₁).</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan μ = 100, σ = 15, B = 2.000: SD(n=10) = 4.83, SD(n=40) = 2.39, SD(n=90) = 1.58. Rasio SD(10)/SD(40) = 2.02 (teori 2,00). Latihan: Berapa kali lipat n harus dinaikkan agar SD turun menjadi sepertiga nilai semula?</p>
+  <h4>Batas Cakupan</h4><p>Hanya membahas pengaruh n pada populasi homogen tanpa klaster.</p>
+  <h4>Keterkaitan</h4><p>Meneruskan hasil Bab 2 menuju desain ukuran sampel pada daya uji Bab 4.</p>
+  <h4>Kesalahan umum</h4><p>Mengira menggandakan ukuran contoh n akan memangkas galat baku tepat setengahnya.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-  <p><strong>Catatan:</strong> Unit 3.2 — Memeriksa hasil.</p>
+  <summary><h3>B. Memeriksa lebar interval keyakinan terhadap n</h3></summary>
+  <p><strong>Catatan:</strong> Unit 3.2 — Memeriksa lebar interval keyakinan terhadap n.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Setelah unit 3.2, mahasiswa dapat memverifikasi Memeriksa hasil di lingkungan Simulasi untuk memeriksa pengaruh ukuran contoh.</p>
-  <h4>Poin bahasan</h4><p>Bagian berikut menjabarkan langkah kerja Memeriksa hasil pada soal Simulasi untuk memeriksa pengaruh ukuran contoh (Rizzo, 2019, Bab 6).</p>
-  <h4>Definisi &amp; notasi</h4><p>Rujukan notasi: Konsep Memeriksa hasil dalam Simulasi untuk memeriksa pengaruh ukuran contoh memisahkan parameter populasi sejati (θ) dari statistik hasil sampel ulang (θ̂*) (Rizzo, 2019, Bab 6).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Uji perangkat bantu dengan data kecil buatan yang jawabannya telah diketahui secara manual untuk memvalidasi Memeriksa hasil.</p>
-  <h4>Contoh &amp; latihan</h4><p>Ilustrasi 3.2: Pada simulasi 3000 ulangan rata-rata sampel (n=20, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.354 dibanding hasil empiris mendekati angka tersebut. Soal uji: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.25 diperoleh dari B = 400 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Model Bayesian hierarkis penuh tidak dimasukkan dalam kajian Memeriksa hasil.</p>
-  <h4>Keterkaitan</h4><p>Latihan Memeriksa hasil menjadi prasyarat praktis sebelum memasuki bahasan lanjutan Bab 4.</p>
-  <h4>Kesalahan umum</h4><p>Waspadai kekeliruan: Menyimpulkan model valid hanya karena satu percobaan acak kebetulan sesuai harapan pada Memeriksa hasil.</p>
+  <h4>Tujuan</h4><p>Melihat penyempitan rata-rata lebar selang kepercayaan 95% ketika n diperbesar.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Memeriksa lebar interval keyakinan terhadap n dalam konteks Simulasi untuk memeriksa pengaruh ukuran contoh.</p>
+  <h4>Definisi &amp; notasi</h4><p>Lebar selang z 95% adalah W = 2·1,96·σ/√n sehingga menciut seiring kenaikan √n (Wasserman, 2004, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk setiap replikasi, hitung [x̄ − 1,96·s/√n, x̄ + 1,96·s/√n] dan rekam lebar serta cakupan μ.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada σ = 15, lebar selang z turun dari 18,59 (n=10) menjadi 9,30 (n=40) dan 6,20 (n=90). Latihan: Hitung lebar selang z 95% jika σ = 12 dan n = 64.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas selang Bootstrap nonparametrik pada unit ini.</p>
+  <h4>Keterkaitan</h4><p>Berkaitan erat dengan evaluasi kesahihan selang di Bab 5.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap tingkat keyakinan 95% berarti peluang parameter bergerak masuk ke selang.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-  <p><strong>Catatan:</strong> Unit 3.3 — Menyimpulkan.</p>
+  <summary><h3>C. Menilai titik balik keuntungan penambahan contoh (diminishing returns)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 3.3 — Menilai titik balik keuntungan penambahan contoh (diminishing returns).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Setelah unit 3.3, mahasiswa dapat merumuskan Menyimpulkan di lingkungan Simulasi untuk memeriksa pengaruh ukuran contoh.</p>
-  <h4>Poin bahasan</h4><p>Penjelasan menegaskan peran Menyimpulkan dalam kerangka Simulasi untuk memeriksa pengaruh ukuran contoh menurut (Givens dan Hoeting, 2013, Bab 6).</p>
-  <h4>Definisi &amp; notasi</h4><p>Penegasan istilah: Konsep Menyimpulkan dalam Simulasi untuk memeriksa pengaruh ukuran contoh memisahkan parameter populasi sejati (θ) dari statistik hasil sampel ulang (θ̂*) (Givens dan Hoeting, 2013, Bab 6).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Alur hitung: Susun tabel verifikasi dua kolom: nilai analitik eksak dibanding nilai simulasi, lalu evaluasi selisih absolutnya pada Menyimpulkan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Simulasi mini 3.3: Pada simulasi 4000 ulangan rata-rata sampel (n=25, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.000 dibanding hasil empiris mendekati angka tersebut. Soal uji: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.30 diperoleh dari B = 800 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Uraian Menyimpulkan menghindari optimasi kode paralel dan berfokus pada interpretasi keluaran.</p>
-  <h4>Keterkaitan</h4><p>Keterampilan Menyimpulkan berguna kembali saat membandingkan alternatif penyelesaian di bagian penutup.</p>
-  <h4>Kesalahan umum</h4><p>Catatan koreksi: Mencampur antara simpangan baku data (s) dan galat baku Monte Carlo (s/√B) pada laporan Menyimpulkan.</p>
+  <h4>Tujuan</h4><p>Menunjukkan bahwa peningkatan n dari 200 ke 400 memberi pengurangan galat jauh lebih kecil dibanding dari 20 ke 40.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Menilai titik balik keuntungan penambahan contoh (diminishing returns) dalam konteks Simulasi untuk memeriksa pengaruh ukuran contoh.</p>
+  <h4>Definisi &amp; notasi</h4><p>Laju perubahan marjinal galat baku d(σ/√n)/dn = −σ/(2n^(3/2)) mengecil cepat saat n besar (Givens dan Hoeting, 2013, Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan ΔSD = SD(n_awal) − SD(n_akhir) untuk setiap penambahan Δn yang sama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada σ = 15, naik dari n = 10 ke 30 menurunkan SD dari 4,74 menjadi 2,74 (turun 2,00 poin), sedangkan dari n = 110 ke 130 hanya turun dari 1,43 menjadi 1,32 (turun 0,11 poin). Latihan: Hitung penurunan SD dari n = 25 ke n = 45 untuk σ = 20.</p>
+  <h4>Batas Cakupan</h4><p>Tidak memperhitungkan biaya finansial per responden secara rinci.</p>
+  <h4>Keterkaitan</h4><p>Membantu perencanaan sampel realistis di kajian kasus Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Memaksakan sampel sangat besar meski penurunan galat tidak lagi bermakna secara praktis.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-  <p><strong>Catatan:</strong> Unit 3.4 — Mencatat hasil.</p>
+  <summary><h3>D. Mencatat hubungan log-log antara n dan SD empiris</h3></summary>
+  <p><strong>Catatan:</strong> Unit 3.4 — Mencatat hubungan log-log antara n dan SD empiris.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Fokus capaian 3.4 menuntut kemampuan memverifikasi Mencatat hasil secara runtut.</p>
-  <h4>Poin bahasan</h4><p>Diskusi menjelaskan contoh konkret Mencatat hasil sesuai panduan (Rizzo, 2019, Bab 6).</p>
-  <h4>Definisi &amp; notasi</h4><p>Galat baku Monte Carlo MCSE = s_sim / √B mengukur presisi hasil simulasi terkait Mencatat hasil pada Simulasi untuk memeriksa pengaruh ukuran contoh (Rizzo, 2019, Bab 6).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tahapan baku: Tetapkan parameter populasi, bangkitkan B sampel berukuran n, hitung statistik tiap ulangan, lalu rangkum proporsi atau rata-ratanya pada Mencatat hasil.</p>
-  <h4>Contoh &amp; latihan</h4><p>Ilustrasi 3.4: Pada simulasi 5000 ulangan rata-rata sampel (n=30, μ=100, σ=15), simpangan baku teoritis σ/√n = 2.739 dibanding hasil empiris mendekati angka tersebut. Uji pemahaman: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.35 diperoleh dari B = 1200 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Uraian Mencatat hasil menghindari optimasi kode paralel dan berfokus pada interpretasi keluaran.</p>
-  <h4>Keterkaitan</h4><p>Pemahaman Mencatat hasil mendukung pemeriksaan silang pada latihan bab berikutnya serta evaluasi akhir buku.</p>
-  <h4>Kesalahan umum</h4><p>Mencampur antara simpangan baku data (s) dan galat baku Monte Carlo (s/√B) pada laporan Mencatat hasil.</p>
+  <h4>Tujuan</h4><p>Memeriksa kemiringan −0,5 pada plot ln(SD) terhadap ln(n) sebagai uji cepat kewajaran simulasi.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Mencatat hubungan log-log antara n dan SD empiris dalam konteks Simulasi untuk memeriksa pengaruh ukuran contoh.</p>
+  <h4>Definisi &amp; notasi</h4><p>Karena SD = σ·n^(−0,5), maka ln(SD) = ln(σ) − 0,5·ln(n) membentuk garis lurus bergradien −0,5 (Rizzo, 2019, Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung kemiringan (ln SD₂ − ln SD₁) / (ln n₂ − ln n₁) untuk memeriksa apakah dekat dengan −0,50.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari n = 10 ke n = 90: (ln 1.578 − ln 4.827) / (ln 90 − ln 10) = -0.509, sangat dekat ke −0,500. Latihan: Cek gradien bila SD(16) = 3,75 dan SD(64) = 1,88.</p>
+  <h4>Batas Cakupan</h4><p>Berlaku untuk statistik akar-n reguler, bukan taksiran tepi seperti max(X).</p>
+  <h4>Keterkaitan</h4><p>Menjadi trik validasi cepat pada Bab 10 (Memeriksa hasil perangkat bantu).</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan skala linear biasa saat membandingkan banyak orde besaran n.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan menjalankan simulasi</h3></summary>
-  <p><strong>Catatan:</strong> Unit 3.5 — Latihan menjalankan simulasi.</p>
+  <summary><h3>E. Latihan merancang tangga ukuran contoh</h3></summary>
+  <p><strong>Catatan:</strong> Unit 3.5 — Latihan merancang tangga ukuran contoh.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Target utama 3.5: menguraikan gagasan Latihan menjalankan simulasi guna mendukung Simulasi untuk memeriksa pengaruh ukuran contoh.</p>
-  <h4>Poin bahasan</h4><p>Cakupan materi memperkuat sifat inti Latihan menjalankan simulasi untuk kebutuhan Simulasi untuk memeriksa pengaruh ukuran contoh (Rizzo, 2019, Bab 6).</p>
-  <h4>Definisi &amp; notasi</h4><p>Daya uji empiris pada Latihan menjalankan simulasi dihitung sebagai proporsi simulasi di mana H₀ ditolak saat H₁ benar (Rizzo, 2019, Bab 6).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah utama: Susun tabel verifikasi dua kolom: nilai analitik eksak dibanding nilai simulasi, lalu evaluasi selisih absolutnya pada Latihan menjalankan simulasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh ringkas 3.5: Pada simulasi 6000 ulangan rata-rata sampel (n=10, μ=100, σ=15), simpangan baku teoritis σ/√n = 4.743 dibanding hasil empiris mendekati angka tersebut. Latihan: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.40 diperoleh dari B = 1600 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Pembahasan Latihan menjalankan simulasi membatasi diri pada metode Monte Carlo dasar dan pengujian asumsi klasik.</p>
-  <h4>Keterkaitan</h4><p>Gagasan Latihan menjalankan simulasi melanjutkan Bab 2 dan langsung dipakai pada pengerjaan Bab 4.</p>
-  <h4>Kesalahan umum</h4><p>Waspadai kekeliruan: Membiarkan sel kosong terisi nol secara otomatis saat membersihkan data Latihan menjalankan simulasi sehingga rata-rata menjadi bias.</p>
+  <h4>Tujuan</h4><p>Memilih barisan n (misal 10, 25, 50, 100, 200) untuk menggambarkan kurva konvergensi.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Latihan merancang tangga ukuran contoh dalam konteks Simulasi untuk memeriksa pengaruh ukuran contoh.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemilihan grid n berjarak proporsional (geometrik) meratakan kepadatan titik sepanjang kurva akar-n (Rizzo, 2019, Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan faktor pengali konstan sekitar 2× antar-titik simulasi untuk menghemat waktu hitung.</p>
+  <h4>Contoh &amp; latihan</h4><p>Grid 10, 20, 40, 80, 160 memberi 5 titik tajam pada rentang galat baku 4,74 hingga 1,19 (σ=15). Latihan: Buat grid 5 titik antara n = 15 dan n = 240.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup penentuan ukuran sampel adaptif bertahap.</p>
+  <h4>Keterkaitan</h4><p>Mengantar langsung ke kurva daya uji di Bab 4 dan latihan Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Memakai grid linear 10, 11, 12, 13, 14 sehingga perubahan galat sulit teramati.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 4: Simulasi daya uji</h2></summary>
-<p><strong>Catatan:</strong> Menaksir daya uji (power) serta peluang salah jenis I secara empiris melalui percobaan simulasi.</p>
+<p><strong>Catatan:</strong> Bab ini menunjukkan cara menaksir peluang menolak H₀ yang salah (daya uji 1 − β) serta memverifikasi laju galat jenis I (α) melalui simulasi berulang.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-  <p><strong>Catatan:</strong> Unit 4.1 — Contoh kasus.</p>
+  <summary><h3>A. Merancang hipotesis nol, alternatif, dan ukuran efek</h3></summary>
+  <p><strong>Catatan:</strong> Unit 4.1 — Merancang hipotesis nol, alternatif, dan ukuran efek.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca sanggup menjelaskan Contoh kasus pada Simulasi daya uji secara tepat (unit 4.1).</p>
-  <h4>Poin bahasan</h4><p>Penjelasan mengukur peran Contoh kasus dalam kerangka Simulasi daya uji menurut (Rizzo, 2019, Bab 6).</p>
-  <h4>Definisi &amp; notasi</h4><p>Acuan simbol: Daya uji empiris pada Contoh kasus dihitung sebagai proporsi simulasi di mana H₀ ditolak saat H₁ benar (Rizzo, 2019, Bab 6).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Alur hitung: Gunakan jumlah ulangan B = 10.000 saat menaksir peluang ekor kecil agar hasil Contoh kasus stabil hingga tiga desimal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kasus terhitung 4.1: Pada simulasi 7000 ulangan rata-rata sampel (n=15, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.873 dibanding hasil empiris mendekati angka tersebut. Uji pemahaman: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.05 diperoleh dari B = 400 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Ruang lingkup Contoh kasus berhenti pada validasi numerik skala kecil yang bisa dicek ulang.</p>
-  <h4>Keterkaitan</h4><p>Konsep Contoh kasus mengaitkan fondasi teori awal dengan penerapan soal cerita kontekstual.</p>
-  <h4>Kesalahan umum</h4><p>Titik rawan: Mencampur antara simpangan baku data (s) dan galat baku Monte Carlo (s/√B) pada laporan Contoh kasus.</p>
+  <h4>Tujuan</h4><p>Menetapkan H₀, H₁, σ, α, dan selisih efek δ = |μ₁ − μ₀| sebelum menjalankan simulasi.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Merancang hipotesis nol, alternatif, dan ukuran efek dalam konteks Simulasi daya uji.</p>
+  <h4>Definisi &amp; notasi</h4><p>Daya uji (1 − β) adalah peluang menolak H₀ ketika nilai parameter sebenarnya berada di H₁ (Wasserman, 2004, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Nyatakan ukuran efek baku d = |μ₁ − μ₀| / σ untuk membandingkan skenario lintas satuan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk skenario μ₀ = 50, μ₁ = 53, σ = 10, diperoleh ukuran efek d = 0,30 (kecil-sedang). Latihan: Hitung ukuran efek d bila μ₀ = 120, μ₁ = 128, dan σ = 16.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada uji satu sampel rata-rata dua arah.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pemilihan ukuran contoh Bab 3 ke pengujian hipotesis.</p>
+  <h4>Kesalahan umum</h4><p>Menjalankan simulasi daya tanpa mendefinisikan nilai alternatif μ₁ secara tegas.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-  <p><strong>Catatan:</strong> Unit 4.2 — Memeriksa hasil.</p>
+  <summary><h3>B. Memverifikasi galat jenis I (α empiris) saat H₀ benar</h3></summary>
+  <p><strong>Catatan:</strong> Unit 4.2 — Memverifikasi galat jenis I (α empiris) saat H₀ benar.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Setelah unit 4.2, mahasiswa dapat menentukan Memeriksa hasil di lingkungan Simulasi daya uji.</p>
-  <h4>Poin bahasan</h4><p>Diskusi membedakan contoh konkret Memeriksa hasil sesuai panduan (Rizzo, 2019, Bab 6).</p>
-  <h4>Definisi &amp; notasi</h4><p>Rujukan notasi: Daya uji empiris pada Memeriksa hasil dihitung sebagai proporsi simulasi di mana H₀ ditolak saat H₁ benar (Rizzo, 2019, Bab 6).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tahapan baku: Susun tabel verifikasi dua kolom: nilai analitik eksak dibanding nilai simulasi, lalu evaluasi selisih absolutnya pada Memeriksa hasil.</p>
-  <h4>Contoh &amp; latihan</h4><p>Ilustrasi 4.2: Pada simulasi 8000 ulangan rata-rata sampel (n=20, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.354 dibanding hasil empiris mendekati angka tersebut. Latihan cepat: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.10 diperoleh dari B = 800 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Model Bayesian hierarkis penuh tidak dimasukkan dalam kajian Memeriksa hasil.</p>
-  <h4>Keterkaitan</h4><p>Hasil Memeriksa hasil menjadi bekal kuat sebelum menyusun rangkuman tabel dan kajian kasus terpadu.</p>
-  <h4>Kesalahan umum</h4><p>Lupa mencatat nilai seed acak pada Memeriksa hasil membuat eksperimen simulasi gagal direproduksi ulang.</p>
+  <h4>Tujuan</h4><p>Mengecek bahwa prosedur uji menolak H₀ kira-kira 5% dari waktu ketika tidak ada efek nyata.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Memverifikasi galat jenis I (α empiris) saat H₀ benar dalam konteks Simulasi daya uji.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tingkat signifikansi empiris adalah proporsi penolakan H₀ dalam B ulangan yang dibangkitkan di bawah μ = μ₀ (Rizzo, 2019, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung α̂ = (# penolakan saat H₀ benar) / B lalu cek apakah tercakup interval α ± 1,96·√(α(1−α)/B).</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari B = 2.000 ulangan di bawah μ₀ = 50 (n = 25, σ = 10, α = 0,05), tercatat 113 penolakan sehingga α̂ = 0.057 (rentang wajar [0,040; 0,060]). Latihan: Hitung rentang wajar α̂ untuk B = 1.000 pada α = 0,01.</p>
+  <h4>Batas Cakupan</h4><p>Hanya menguji kasus parametrik normal dengan σ diketahui.</p>
+  <h4>Keterkaitan</h4><p>Wajib lulus sebelum mempercayai angka daya uji pada subbab berikutnya.</p>
+  <h4>Kesalahan umum</h4><p>Lupa memverifikasi α empiris sehingga daya uji tampak tinggi padahal uji terlalu sering menolak secara keliru.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-  <p><strong>Catatan:</strong> Unit 4.3 — Menyimpulkan.</p>
+  <summary><h3>C. Menghitung daya uji empiris terhadap efek kecil</h3></summary>
+  <p><strong>Catatan:</strong> Unit 4.3 — Menghitung daya uji empiris terhadap efek kecil.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca sanggup menaksir Menyimpulkan pada Simulasi daya uji secara tepat (unit 4.3).</p>
-  <h4>Poin bahasan</h4><p>Diskusi menjabarkan contoh konkret Menyimpulkan sesuai panduan (Rizzo, 2019, Bab 7).</p>
-  <h4>Definisi &amp; notasi</h4><p>Rujukan notasi: Simulasi Monte Carlo pada Menyimpulkan menggunakan B ulangan acak independen untuk menghampiri nilai ekspektasi atau peluang (Rizzo, 2019, Bab 7).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Alur hitung: Gunakan jumlah ulangan B = 10.000 saat menaksir peluang ekor kecil agar hasil Menyimpulkan stabil hingga tiga desimal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh ringkas 4.3: Pada simulasi 9000 ulangan rata-rata sampel (n=25, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.000 dibanding hasil empiris mendekati angka tersebut. Latihan: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.15 diperoleh dari B = 1200 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Pembahasan Menyimpulkan membatasi diri pada metode Monte Carlo dasar dan pengujian asumsi klasik.</p>
-  <h4>Keterkaitan</h4><p>Kerangka Menyimpulkan menyatukan definisi awal dengan persoalan terpadu di cabang Teori Bilangan (Buku 01).</p>
-  <h4>Kesalahan umum</h4><p>Catatan koreksi: Memakai jumlah ulangan terlalu kecil (misalnya B = 50) pada Menyimpulkan sehingga estimasi peluang ekor meleset jauh.</p>
+  <h4>Tujuan</h4><p>Menaksir daya uji secara langsung sebagai proporsi ulangan yang menolak H₀ di bawah H₁.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Menghitung daya uji empiris terhadap efek kecil dalam konteks Simulasi daya uji.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika X₁,…,Xₙ dibangkitkan dari N(μ₁, σ²), fraksi |Z| lebih dari z_(1−α/2) merupakan taksiran tak bias dari daya uji (Rizzo, 2019, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan rumus daya_MC = (# tolak H₀) / B dengan MCSE = √(daya_MC·(1 − daya_MC)/B).</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk μ₀=50, μ₁=53, σ=10, n=25, α=0,05 (B=1.000): 324 ulangan menolak H₀ sehingga daya empiris = 0.324 (MCSE = 0.015). Latihan: Bandingkan daya empiris 0,312 dengan target daya baku 0,80.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas koreksi Bonferroni untuk uji berganda.</p>
+  <h4>Keterkaitan</h4><p>Diterapkan kembali pada variasi sampel kecil dan besar di Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Membaca nilai p rata-rata alih-alih proporsi p-value yang lebih kecil dari α.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-  <p><strong>Catatan:</strong> Unit 4.4 — Mencatat hasil.</p>
+  <summary><h3>D. Mengamati lonjakan daya akibat kenaikan ukuran sampel</h3></summary>
+  <p><strong>Catatan:</strong> Unit 4.4 — Mengamati lonjakan daya akibat kenaikan ukuran sampel.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Target utama 4.4: menghitung gagasan Mencatat hasil guna mendukung Simulasi daya uji.</p>
-  <h4>Poin bahasan</h4><p>Diskusi mengkritisi contoh konkret Mencatat hasil sesuai panduan (Moore et al., 2021, Bab 5).</p>
-  <h4>Definisi &amp; notasi</h4><p>Rujukan notasi: Daya uji empiris pada Mencatat hasil dihitung sebagai proporsi simulasi di mana H₀ ditolak saat H₁ benar (Moore et al., 2021, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Alur hitung: Hitung galat baku simulasi SE_MC = √[p̂(1−p̂)/B] guna menilai apakah jumlah ulangan B sudah cukup untuk Mencatat hasil.</p>
-  <h4>Contoh &amp; latihan</h4><p>Ilustrasi 4.4: Pada simulasi 10000 ulangan rata-rata sampel (n=30, μ=100, σ=15), simpangan baku teoritis σ/√n = 2.739 dibanding hasil empiris mendekati angka tersebut. Latihan cepat: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.20 diperoleh dari B = 1600 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Kajian Mencatat hasil mengutamakan verifikasi rumus dan reproduktibilitas hasil hitung dengan seed tetap.</p>
-  <h4>Keterkaitan</h4><p>Tahap Mencatat hasil memperkuat konsistensi notasi antarunit sejak Bab 3.</p>
-  <h4>Kesalahan umum</h4><p>Waspadai kekeliruan: Memakai jumlah ulangan terlalu kecil (misalnya B = 50) pada Mencatat hasil sehingga estimasi peluang ekor meleset jauh.</p>
+  <h4>Tujuan</h4><p>Membandingkan daya uji n = 25 vs n = 64 pada ukuran efek yang identik.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Mengamati lonjakan daya akibat kenaikan ukuran sampel dalam konteks Simulasi daya uji.</p>
+  <h4>Definisi &amp; notasi</h4><p>Naiknya n mengecilkan penyebut σ/√n sehingga statistik uji Z bergeser lebih jauh ke luar daerah kritis (Moore, McCabe, dan Craig, 2021, Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ulangi simulasi pada beberapa nilai n dengan μ₁, σ, dan α tetap, lalu catat titik saat daya melewati 0,80.</p>
+  <h4>Contoh &amp; latihan</h4><p>Saat n dinaikkan dari 25 ke 64 (μ₁=53, σ=10, α=0,05), penolakan naik dari 324/1.000 (0.324) menjadi 659/1.000 (0.659). Latihan: Taksir berapa n minimum agar daya uji-z dua arah untuk d = 0,30 mencapai 0,80.</p>
+  <h4>Batas Cakupan</h4><p>Berfokus pada kurva daya satu arah/dua arah sederhana.</p>
+  <h4>Keterkaitan</h4><p>Memperkuat intuisi hukum akar-n yang dibangun pada Bab 3.</p>
+  <h4>Kesalahan umum</h4><p>Mengira menambah B (ulangan simulasi) dapat menaikkan daya uji riil seperti menambah n.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan menjalankan simulasi</h3></summary>
-  <p><strong>Catatan:</strong> Unit 4.5 — Latihan menjalankan simulasi.</p>
+  <summary><h3>E. Mengamati pengaruh ukuran efek terhadap kurva daya</h3></summary>
+  <p><strong>Catatan:</strong> Unit 4.5 — Mengamati pengaruh ukuran efek terhadap kurva daya.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Kompetensi 4.5 mencakup kecakapan memverifikasi aspek Latihan menjalankan simulasi tanpa galat.</p>
-  <h4>Poin bahasan</h4><p>Bahasan memeriksa Latihan menjalankan simulasi di Simulasi daya uji, disertai rujukan ringkas (Moore et al., 2021, Bab 5).</p>
-  <h4>Definisi &amp; notasi</h4><p>Acuan simbol: Simulasi Monte Carlo pada Latihan menjalankan simulasi menggunakan B ulangan acak independen untuk menghampiri nilai ekspektasi atau peluang (Moore et al., 2021, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah utama: Uji perangkat bantu dengan data kecil buatan yang jawabannya telah diketahui secara manual untuk memvalidasi Latihan menjalankan simulasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh ringkas 4.5: Pada simulasi 1000 ulangan rata-rata sampel (n=10, μ=100, σ=15), simpangan baku teoritis σ/√n = 4.743 dibanding hasil empiris mendekati angka tersebut. Coba sendiri: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.25 diperoleh dari B = 400 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Pembahasan Latihan menjalankan simulasi membatasi diri pada metode Monte Carlo dasar dan pengujian asumsi klasik.</p>
-  <h4>Keterkaitan</h4><p>Keterampilan Latihan menjalankan simulasi berguna kembali saat membandingkan alternatif penyelesaian di bagian penutup.</p>
-  <h4>Kesalahan umum</h4><p>Mempercayai keluaran spreadsheet atau perangkat lunak untuk Latihan menjalankan simulasi tanpa melakukan audit silang manual.</p>
+  <h4>Tujuan</h4><p>Menunjukkan bahwa efek besar (d = 0,60) lebih mudah terdeteksi dibanding efek kecil (d = 0,30).</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Mengamati pengaruh ukuran efek terhadap kurva daya dalam konteks Simulasi daya uji.</p>
+  <h4>Definisi &amp; notasi</h4><p>Fungsi daya π(δ) naik monoton terhadap jarak efek |δ| = |μ₁ − μ₀| dan simetris pada uji dua arah (Wasserman, 2004, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Simulasikan minimal 3 nilai δ (misal 0, 3, dan 6) pada n tetap lalu susun kurva daya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada n = 25 tetap (σ = 10, α = 0,05), menaikkan μ₁ dari 53 ke 56 (d = 0,60) mendongkrak penolakan dari 324/1.000 (0.324) menjadi 848/1.000 (0.848). Latihan: Jelaskan mengapa pada δ = 0 tinggi kurva daya harus sama dengan α.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas uji nonparametrik Mann-Whitney pada bab ini.</p>
+  <h4>Keterkaitan</h4><p>Menjadi rujukan latihan campuran daya uji di Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan tidak ada efek nyata hanya karena uji berdaya rendah gagal menolak H₀.</p>
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa hasil ulangan</h3></summary>
-  <p><strong>Catatan:</strong> Unit 4.6 — Memeriksa hasil ulangan.</p>
+  <summary><h3>F. Memeriksa ketepatan daya simulasi terhadap rumus analitik</h3></summary>
+  <p><strong>Catatan:</strong> Unit 4.6 — Memeriksa ketepatan daya simulasi terhadap rumus analitik.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Setelah unit 4.6, mahasiswa dapat merumuskan Memeriksa hasil ulangan di lingkungan Simulasi daya uji.</p>
-  <h4>Poin bahasan</h4><p>Uraian ini mengaitkan struktur Memeriksa hasil ulangan serta kaitannya pada Simulasi daya uji (Rizzo, 2019, Bab 6).</p>
-  <h4>Definisi &amp; notasi</h4><p>Acuan simbol: Konsep Memeriksa hasil ulangan dalam Simulasi daya uji memisahkan parameter populasi sejati (θ) dari statistik hasil sampel ulang (θ̂*) (Rizzo, 2019, Bab 6).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Skema pengerjaan: Gunakan jumlah ulangan B = 10.000 saat menaksir peluang ekor kecil agar hasil Memeriksa hasil ulangan stabil hingga tiga desimal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Penerapan numerik 4.6: Pada simulasi 2000 ulangan rata-rata sampel (n=15, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.873 dibanding hasil empiris mendekati angka tersebut. Soal uji: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.30 diperoleh dari B = 800 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Simulasi model stokastik terapan di luar cakupan Memeriksa hasil ulangan dirujuk ke Matematika Terapan Buku 34.</p>
-  <h4>Keterkaitan</h4><p>Pemahaman Memeriksa hasil ulangan mendukung pemeriksaan silang pada latihan bab berikutnya serta evaluasi akhir buku.</p>
-  <h4>Kesalahan umum</h4><p>Periksa kembali: Mempercayai keluaran spreadsheet atau perangkat lunak untuk Memeriksa hasil ulangan tanpa melakukan audit silang manual.</p>
+  <h4>Tujuan</h4><p>Membandingkan hasil Monte Carlo terhadap rumus daya uji-z tertutup.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Memeriksa ketepatan daya simulasi terhadap rumus analitik dalam konteks Simulasi daya uji.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk uji-z dua arah, daya analitik = P(Z lebih dari z_crit − δ√n/σ) + P(Z kurang dari −z_crit − δ√n/σ) (Moore, McCabe, dan Craig, 2021, Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung selisih |daya_MC − daya_teori| lalu pastikan berada dalam ±2·MCSE.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk d = 0,30, n = 25, α = 0,05, teori memberi daya 0,323 dibanding simulasi 0.324 (selisih 0.001). Latihan: Cek apakah daya simulasi 0,645 masuk akal untuk teori 0,669 pada B = 1.000.</p>
+  <h4>Batas Cakupan</h4><p>Berlaku sebagai validasi kode simulasi pada kondisi ideal.</p>
+  <h4>Keterkaitan</h4><p>Mengantar perbandingan jalur hitung ganda di Bab 19.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan perbedaan antara uji-z (σ diketahui) dan uji-t (σ ditaksir s) saat n kecil.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 5: Simulasi untuk memeriksa kesahihan model</h2></summary>
-<p><strong>Catatan:</strong> Memeriksa kelayakan asumsi normalitas, homogenitas ragam, dan ketahanan uji lewat data bangkitan.</p>
+<p><strong>Catatan:</strong> Bab ini memakai simulasi untuk melihat seberapa tahan (robust) selang kepercayaan dan uji hipotesis ketika asumsi normalitas atau ragam sama dilanggar.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-  <p><strong>Catatan:</strong> Unit 5.1 — Contoh kasus.</p>
+  <summary><h3>A. Menguji laju cakupan selang t pada data miring</h3></summary>
+  <p><strong>Catatan:</strong> Unit 5.1 — Menguji laju cakupan selang t pada data miring.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Target utama 5.1: membuktikan gagasan Contoh kasus guna mendukung Simulasi untuk memeriksa kesahihan model.</p>
-  <h4>Poin bahasan</h4><p>Diskusi membedakan contoh konkret Contoh kasus sesuai panduan (Moore et al., 2021, Bab 5).</p>
-  <h4>Definisi &amp; notasi</h4><p>Acuan simbol: Format tidy data pada Contoh kasus mensyaratkan setiap baris mewakili satu unit observasi dan tiap kolom satu peubah (Moore et al., 2021, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Alur hitung: Rapikan header tunggal, hapus sel gabungan (merged cells), dan tandai nilai hilang konsisten sebelum mengolah Contoh kasus.</p>
-  <h4>Contoh &amp; latihan</h4><p>Penerapan numerik 5.1: Pada simulasi 3000 ulangan rata-rata sampel (n=20, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.354 dibanding hasil empiris mendekati angka tersebut. Latihan cepat: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.35 diperoleh dari B = 1200 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Uraian Contoh kasus menghindari optimasi kode paralel dan berfokus pada interpretasi keluaran.</p>
-  <h4>Keterkaitan</h4><p>Konsep Contoh kasus mengaitkan fondasi teori awal dengan penerapan soal cerita kontekstual.</p>
-  <h4>Kesalahan umum</h4><p>Lupa mencatat nilai seed acak pada Contoh kasus membuat eksperimen simulasi gagal direproduksi ulang.</p>
+  <h4>Tujuan</h4><p>Mengecek apakah selang kepercayaan 95% benar-benar mencakup μ sejati sebesar 95% saat data berasal dari sebaran miring.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Menguji laju cakupan selang t pada data miring dalam konteks Simulasi untuk memeriksa kesahihan model.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tingkat cakupan empiris adalah proporsi dari B selang kepercayaan yang memuat parameter populasi sejati θ (Rizzo, 2019, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bangkitkan B = 2.000 sampel Eksponensial(λ = 1), hitung selang t 95%, lalu hitung fraksi selang yang memuat nilai 1.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada n = 10, cakupan empiris selang t untuk Eksponensial(1) turun di sekitar 90%–92% (bukan 95%) akibat kemiringan kuat; pada n = 50 cakupan membaik mendekati 94%. Latihan: Jelaskan mengapa galat cakupan paling sering terjadi di ekor bawah pada data miring kanan.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada ketahanan selang satu sampel klasik.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan Bab 2 tentang kemiringan sampel menuju diagnosis asumsi di Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap label &#x27;95%&#x27; selalu berlaku tanpa memandang bentuk distribusi asal.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-  <p><strong>Catatan:</strong> Unit 5.2 — Memeriksa hasil.</p>
+  <summary><h3>B. Mengamati dampak ketidaksetaraan ragam pada uji dua sampel</h3></summary>
+  <p><strong>Catatan:</strong> Unit 5.2 — Mengamati dampak ketidaksetaraan ragam pada uji dua sampel.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Target utama 5.2: menghitung gagasan Memeriksa hasil guna mendukung Simulasi untuk memeriksa kesahihan model.</p>
-  <h4>Poin bahasan</h4><p>Cakupan materi merinci sifat inti Memeriksa hasil untuk kebutuhan Simulasi untuk memeriksa kesahihan model (Givens dan Hoeting, 2013, Bab 6).</p>
-  <h4>Definisi &amp; notasi</h4><p>Acuan simbol: Notasi seed acak memastikan keterulangan eksperimen Memeriksa hasil sehingga setiap pembaca dapat mereproduksi angka Simulasi untuk memeriksa kesahihan model (Givens dan Hoeting, 2013, Bab 6).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur ringkas: Uji perangkat bantu dengan data kecil buatan yang jawabannya telah diketahui secara manual untuk memvalidasi Memeriksa hasil.</p>
-  <h4>Contoh &amp; latihan</h4><p>Penerapan numerik 5.2: Pada simulasi 4000 ulangan rata-rata sampel (n=25, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.000 dibanding hasil empiris mendekati angka tersebut. Coba sendiri: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.40 diperoleh dari B = 1600 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Fokus Memeriksa hasil terbatas pada komputasi statistika S1; algoritma pemrograman lanjut menjadi milik Ilmu Komputer.</p>
-  <h4>Keterkaitan</h4><p>Gagasan Memeriksa hasil melanjutkan Bab 4 dan langsung dipakai pada pengerjaan Bab 6.</p>
-  <h4>Kesalahan umum</h4><p>Titik rawan: Lupa mencatat nilai seed acak pada Memeriksa hasil membuat eksperimen simulasi gagal direproduksi ulang.</p>
+  <h4>Tujuan</h4><p>Mensimulasikan uji-t Pooled vs uji-t Welch ketika σ₁ jauh berbeda dari σ₂.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Mengamati dampak ketidaksetaraan ragam pada uji dua sampel dalam konteks Simulasi untuk memeriksa kesahihan model.</p>
+  <h4>Definisi &amp; notasi</h4><p>Uji-t Welch menyesuaikan derajat bebas sehingga menjaga laju galat jenis I saat asumsi homoskedastisitas dilanggar (Moore, McCabe, dan Craig, 2021, Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan α empiris kedua uji pada n₁ = 10, n₂ = 30 dengan σ₁ = 20, σ₂ = 5 di bawah μ₁ = μ₂.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ketika kelompok kecil memiliki ragam besar (n₁=10, σ₁=20 vs n₂=30, σ₂=5), uji Pooled sering menghasilkan α empiris sekitar 0,14–0,16 (jauh di atas 0,05), sementara uji Welch tetap dekat 0,05. Latihan: Apa yang terjadi sebaliknya bila kelompok besar yang memiliki ragam besar?</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas uji permutasi penuh pada subbab ini.</p>
+  <h4>Keterkaitan</h4><p>Berkaitan dengan peringatan memakai keluaran tanpa memeriksa asumsi di Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Memilih uji-t Pooled secara otomatis hanya karena menu perangkat lunak menempatkannya paling atas.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-  <p><strong>Catatan:</strong> Unit 5.3 — Menyimpulkan.</p>
+  <summary><h3>C. Mendeteksi dampak pencilan ekstrem pada rata-rata dan median</h3></summary>
+  <p><strong>Catatan:</strong> Unit 5.3 — Mendeteksi dampak pencilan ekstrem pada rata-rata dan median.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca sanggup menguji Menyimpulkan pada Simulasi untuk memeriksa kesahihan model secara tepat (unit 5.3).</p>
-  <h4>Poin bahasan</h4><p>Cakupan materi memeriksa sifat inti Menyimpulkan untuk kebutuhan Simulasi untuk memeriksa kesahihan model (Moore et al., 2021, Bab 5).</p>
-  <h4>Definisi &amp; notasi</h4><p>Acuan simbol: Konsep Menyimpulkan dalam Simulasi untuk memeriksa kesahihan model memisahkan parameter populasi sejati (θ) dari statistik hasil sampel ulang (θ̂*) (Moore et al., 2021, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tahapan baku: Susun tabel verifikasi dua kolom: nilai analitik eksak dibanding nilai simulasi, lalu evaluasi selisih absolutnya pada Menyimpulkan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Penerapan numerik 5.3: Pada simulasi 5000 ulangan rata-rata sampel (n=30, μ=100, σ=15), simpangan baku teoritis σ/√n = 2.739 dibanding hasil empiris mendekati angka tersebut. Tugas mandiri: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.05 diperoleh dari B = 400 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Teori pembangkitan bilangan acak kriptografis tidak dibahas pada unit Menyimpulkan.</p>
-  <h4>Keterkaitan</h4><p>Penguasaan Menyimpulkan membantu meminimalkan kekeliruan teknis saat mengerjakan latihan mandiri.</p>
-  <h4>Kesalahan umum</h4><p>Titik rawan: Lupa mencatat nilai seed acak pada Menyimpulkan membuat eksperimen simulasi gagal direproduksi ulang.</p>
+  <h4>Tujuan</h4><p>Memasukkan 5% data kontaminasi (ragam besar) guna membandingkan ketahanan statistik pusat.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Mendeteksi dampak pencilan ekstrem pada rata-rata dan median dalam konteks Simulasi untuk memeriksa kesahihan model.</p>
+  <h4>Definisi &amp; notasi</h4><p>Model campuran kontaminasi (1−ε)N(0,1) + εN(0,k²) meniru keberadaan pencilan dalam data lapangan (Rizzo, 2019, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung MSE empiris rata-rata, rata-rata terpangkas 10%, dan median pada B = 1.000 ulangan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada kontaminasi ε = 0,05 dengan k = 10 (n = 20), MSE rata-rata melonjak di atas 0,30 sementara MSE median tetap stabil di kisaran 0,08–0,10. Latihan: Hitung selisih rasio MSE antara rata-rata dan median jika MSE₁ = 0,32 dan MSE₂ = 0,09.</p>
+  <h4>Batas Cakupan</h4><p>Hanya menguji kontaminasi simetris sederhana.</p>
+  <h4>Keterkaitan</h4><p>Memberikan jembatan menuju kajian data kotor di Bab 9 dan Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Menghapus pencilan secara diam-diam tanpa melaporkannya dalam perbandingan model.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-  <p><strong>Catatan:</strong> Unit 5.4 — Mencatat hasil.</p>
+  <summary><h3>D. Memeriksa residual simulasi dengan plot kuantil</h3></summary>
+  <p><strong>Catatan:</strong> Unit 5.4 — Memeriksa residual simulasi dengan plot kuantil.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Peserta didik terlatih menghitung Mencatat hasil untuk kasus Simulasi untuk memeriksa kesahihan model (5.4).</p>
-  <h4>Poin bahasan</h4><p>Uraian ini mengaitkan struktur Mencatat hasil serta kaitannya pada Simulasi untuk memeriksa kesahihan model (Wasserman, 2004, Bab 8).</p>
-  <h4>Definisi &amp; notasi</h4><p>Penegasan istilah: Konsep Mencatat hasil dalam Simulasi untuk memeriksa kesahihan model memisahkan parameter populasi sejati (θ) dari statistik hasil sampel ulang (θ̂*) (Wasserman, 2004, Bab 8).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Skema pengerjaan: Uji perangkat bantu dengan data kecil buatan yang jawabannya telah diketahui secara manual untuk memvalidasi Mencatat hasil.</p>
-  <h4>Contoh &amp; latihan</h4><p>Penerapan numerik 5.4: Pada simulasi 6000 ulangan rata-rata sampel (n=10, μ=100, σ=15), simpangan baku teoritis σ/√n = 4.743 dibanding hasil empiris mendekati angka tersebut. Uji pemahaman: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.10 diperoleh dari B = 800 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Simulasi model stokastik terapan di luar cakupan Mencatat hasil dirujuk ke Matematika Terapan Buku 34.</p>
-  <h4>Keterkaitan</h4><p>Penguasaan Mencatat hasil membantu meminimalkan kekeliruan teknis saat mengerjakan latihan mandiri.</p>
-  <h4>Kesalahan umum</h4><p>Lupa mencatat nilai seed acak pada Mencatat hasil membuat eksperimen simulasi gagal direproduksi ulang.</p>
+  <h4>Tujuan</h4><p>Menggunakan simulasi amplop normal (Q-Q envelope) untuk membedakan penyimpangan acak vs pelanggaran nyata.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Memeriksa residual simulasi dengan plot kuantil dalam konteks Simulasi untuk memeriksa kesahihan model.</p>
+  <h4>Definisi &amp; notasi</h4><p>Amplop Q-Q membangkitkan beberapa dataset normal berukuran sama sebagai pembanding visual terhadap residual nyata (Givens dan Hoeting, 2013, Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Urutkan residual, hitung kuantil normal teoritis, lalu amati apakah titik data keluar dari pita simulasi 95%.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sampel normal n = 15 masih lazim menunjukkan sedikit lengkungan acak di ujung ekor; amplop simulasi mencegah kesimpulan palsu bahwa data tidak normal. Latihan: Mengapa n kecil membutuhkan batas toleransi visual lebih lebar di ujung Q-Q plot?</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas transformasi Box-Cox penuh.</p>
+  <h4>Keterkaitan</h4><p>Membantu membaca keluaran diagnostik pada Bab 10 dan Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Menolak asumsi normalitas hanya karena 1 titik ujung sedikit menjauh dari garis pada sampel n = 12.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa hasil ulangan</h3></summary>
-  <p><strong>Catatan:</strong> Unit 5.5 — Memeriksa hasil ulangan.</p>
+  <summary><h3>E. Menyusun kesimpulan kesahihan berbasis sensitivitas</h3></summary>
+  <p><strong>Catatan:</strong> Unit 5.5 — Menyusun kesimpulan kesahihan berbasis sensitivitas.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Fokus capaian 5.5 menuntut kemampuan membandingkan Memeriksa hasil ulangan secara runtut.</p>
-  <h4>Poin bahasan</h4><p>Bahasan mengaitkan Memeriksa hasil ulangan di Simulasi untuk memeriksa kesahihan model, disertai rujukan ringkas (Rizzo, 2019, Bab 7).</p>
-  <h4>Definisi &amp; notasi</h4><p>Ringkasan definisi: Galat baku Monte Carlo MCSE = s_sim / √B mengukur presisi hasil simulasi terkait Memeriksa hasil ulangan pada Simulasi untuk memeriksa kesahihan model (Rizzo, 2019, Bab 7).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur ringkas: Gunakan jumlah ulangan B = 10.000 saat menaksir peluang ekor kecil agar hasil Memeriksa hasil ulangan stabil hingga tiga desimal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Simulasi mini 5.5: Pada simulasi 7000 ulangan rata-rata sampel (n=15, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.873 dibanding hasil empiris mendekati angka tersebut. Latihan: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.15 diperoleh dari B = 1200 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Fokus Memeriksa hasil ulangan terbatas pada komputasi statistika S1; algoritma pemrograman lanjut menjadi milik Ilmu Komputer.</p>
-  <h4>Keterkaitan</h4><p>Keterampilan Memeriksa hasil ulangan berguna kembali saat membandingkan alternatif penyelesaian di bagian penutup.</p>
-  <h4>Kesalahan umum</h4><p>Waspadai kekeliruan: Membiarkan sel kosong terisi nol secara otomatis saat membersihkan data Memeriksa hasil ulangan sehingga rata-rata menjadi bias.</p>
+  <h4>Tujuan</h4><p>Mencatat batas kondisi di mana metode klasik masih layak dipakai dan kapan harus beralih metode.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Menyusun kesimpulan kesahihan berbasis sensitivitas dalam konteks Simulasi untuk memeriksa kesahihan model.</p>
+  <h4>Definisi &amp; notasi</h4><p>Analisis sensitivitas memetakan performa prosedur statistik lintas skenario pelanggaran asumsi (Wasserman, 2004, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun matriks ringkas: skenario | α atau cakupan | status layak/waspada | tindakan perbaikan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Bila cakupan empiris turun di bawah 92% untuk target 95%, tandai status &#x27;waspada&#x27; dan pertimbangkan Bootstrap atau transformasi. Latihan: Buat rekomendasi singkat untuk uji dua sampel ber-n timpang dan rasio SD = 4.</p>
+  <h4>Batas Cakupan</h4><p>Berfokus pada ringkasan praktis untuk praktisi S1.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 5 dan menyiapkan landasan teorema batas di Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Mengatakan &#x27;asumsi cukup terpenuhi&#x27; tanpa menunjukkan angka cakupan atau α empiris.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 6: Peragaan teorema batas melalui simulasi</h2></summary>
-<p><strong>Catatan:</strong> Memperagakan Hukum Bilangan Besar dan Teorema Limit Pusat secara visual lewat ribuan replikasi.</p>
+<p><strong>Catatan:</strong> Bab ini memperagakan Hukum Bilangan Besar (LLN) dan Teorema Limit Pusat (CLT) secara langsung dari sebaran non-normal.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-  <p><strong>Catatan:</strong> Unit 6.1 — Contoh kasus.</p>
+  <summary><h3>A. Peragaan Hukum Bilangan Besar (LLN) pada lemparan koin</h3></summary>
+  <p><strong>Catatan:</strong> Unit 6.1 — Peragaan Hukum Bilangan Besar (LLN) pada lemparan koin.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Peserta didik terlatih membuktikan Contoh kasus untuk kasus Peragaan teorema batas melalui simulasi (6.1).</p>
-  <h4>Poin bahasan</h4><p>Diskusi membandingkan contoh konkret Contoh kasus sesuai panduan (Rizzo, 2019, Bab 6).</p>
-  <h4>Definisi &amp; notasi</h4><p>Acuan simbol: Simulasi Monte Carlo pada Contoh kasus menggunakan B ulangan acak independen untuk menghampiri nilai ekspektasi atau peluang (Rizzo, 2019, Bab 6).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Hitung galat baku simulasi SE_MC = √[p̂(1−p̂)/B] guna menilai apakah jumlah ulangan B sudah cukup untuk Contoh kasus.</p>
-  <h4>Contoh &amp; latihan</h4><p>Peragaan hitung 6.1: Pada simulasi 8000 ulangan rata-rata sampel (n=20, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.354 dibanding hasil empiris mendekati angka tersebut. Soal uji: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.20 diperoleh dari B = 1600 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Pengembangan antarmuka perangkat lunak di luar Contoh kasus berada pada ranah rekayasa sistem.</p>
-  <h4>Keterkaitan</h4><p>Latihan Contoh kasus menjadi prasyarat praktis sebelum memasuki bahasan lanjutan Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Catatan koreksi: Mencampur antara simpangan baku data (s) dan galat baku Monte Carlo (s/√B) pada laporan Contoh kasus.</p>
+  <h4>Tujuan</h4><p>Melihat rata-rata berjalan (running mean) X̄ₙ mengerucut menuju peluang sejati p saat n membesar.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Peragaan Hukum Bilangan Besar (LLN) pada lemparan koin dalam konteks Peragaan teorema batas melalui simulasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>LLN lemah menyatakan X̄ₙ konvergen dalam peluang menuju μ seiring n → ∞ (Wasserman, 2004, Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bangkitkan 1.000 hasil Bernoulli(0,5), hitung Sₙ/n untuk n = 1..1000, lalu rekam jarak |Sₙ/n − 0,5|.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada simulasi lintasan tunggal, jarak dari 0,5 turun dari ~0,20 di n = 10 menjadi ~0,05 di n = 100 dan di bawah 0,02 pada n = 1.000. Latihan: Jelaskan perbedaan &#x27;rata-rata mengerucut&#x27; dengan mitos &#x27;hukum keseimbangan&#x27; pada selisih absolut Sₙ − n·p.</p>
+  <h4>Batas Cakupan</h4><p>Membahas LLN lemah secara visual, bukan pembuktian ukuran-teoretis.</p>
+  <h4>Keterkaitan</h4><p>Meneruskan konsep konvergensi Bab 3 menuju CLT di subbab berikut.</p>
+  <h4>Kesalahan umum</h4><p>Mengira jumlah absolut sukses dan gagal harus kembali tepat imbang (kegagalan penjudi).</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-  <p><strong>Catatan:</strong> Unit 6.2 — Memeriksa hasil.</p>
+  <summary><h3>B. Konvergensi bentuk distribusi menuju normal (CLT)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 6.2 — Konvergensi bentuk distribusi menuju normal (CLT).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca sanggup menjelaskan Memeriksa hasil pada Peragaan teorema batas melalui simulasi secara tepat (unit 6.2).</p>
-  <h4>Poin bahasan</h4><p>Uraian ini membedakan struktur Memeriksa hasil serta kaitannya pada Peragaan teorema batas melalui simulasi (Moore et al., 2021, Bab 5).</p>
-  <h4>Definisi &amp; notasi</h4><p>Penegasan istilah: Notasi seed acak memastikan keterulangan eksperimen Memeriksa hasil sehingga setiap pembaca dapat mereproduksi angka Peragaan teorema batas melalui simulasi (Moore et al., 2021, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah utama: Rapikan header tunggal, hapus sel gabungan (merged cells), dan tandai nilai hilang konsisten sebelum mengolah Memeriksa hasil.</p>
-  <h4>Contoh &amp; latihan</h4><p>Simulasi mini 6.2: Pada simulasi 9000 ulangan rata-rata sampel (n=25, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.000 dibanding hasil empiris mendekati angka tersebut. Tugas mandiri: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.25 diperoleh dari B = 400 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Cakupan Memeriksa hasil diarahkan pada pembacaan tabel, galat baku, serta diagnostik dasar.</p>
-  <h4>Keterkaitan</h4><p>Keterampilan Memeriksa hasil berguna kembali saat membandingkan alternatif penyelesaian di bagian penutup.</p>
-  <h4>Kesalahan umum</h4><p>Catatan koreksi: Mempercayai keluaran spreadsheet atau perangkat lunak untuk Memeriksa hasil tanpa melakukan audit silang manual.</p>
+  <h4>Tujuan</h4><p>Membandingkan histogram x̄ dari Eksponensial(λ = 1) pada n = 2, n = 10, dan n = 40.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Konvergensi bentuk distribusi menuju normal (CLT) dalam konteks Peragaan teorema batas melalui simulasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Teorema Limit Pusat menyatakan √n(X̄ₙ − μ)/σ mendekati distribusi N(0,1) untuk n cukup besar (Wasserman, 2004, Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Standarkan B = 2.000 nilai rata-rata menjadi Z* = (x̄ − μ)/(σ/√n), lalu periksa rata-rata, SD, dan kemiringannya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada Eksponensial(1), kemiringan (skewness) teoritis x̄ turun dari 2/√2 = 1,414 (n=2) menjadi 2/√10 = 0,632 (n=10) dan 2/√40 = 0,316 (n=40). Latihan: Hitung kemiringan teoritis x̄ untuk n = 100 pada Eksponensial(1).</p>
+  <h4>Batas Cakupan</h4><p>Hanya berlaku bagi variabel i.i.d. ber-ragam hingga.</p>
+  <h4>Keterkaitan</h4><p>Memperjelas alasan angka n ≥ 30 sering dipakai sebagai patokan kasar, sekaligus batasnya.</p>
+  <h4>Kesalahan umum</h4><p>Mengira aturan n ≥ 30 menjamin kenormalan sempurna bahkan untuk data sangat miring.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-  <p><strong>Catatan:</strong> Unit 6.3 — Menyimpulkan.</p>
+  <summary><h3>C. Menilai kecepatan konvergensi lintas distribusi asal</h3></summary>
+  <p><strong>Catatan:</strong> Unit 6.3 — Menilai kecepatan konvergensi lintas distribusi asal.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca sanggup mengevaluasi Menyimpulkan pada Peragaan teorema batas melalui simulasi secara tepat (unit 6.3).</p>
-  <h4>Poin bahasan</h4><p>Diskusi membedakan contoh konkret Menyimpulkan sesuai panduan (Rizzo, 2019, Bab 7).</p>
-  <h4>Definisi &amp; notasi</h4><p>Ringkasan definisi: Galat baku Monte Carlo MCSE = s_sim / √B mengukur presisi hasil simulasi terkait Menyimpulkan pada Peragaan teorema batas melalui simulasi (Rizzo, 2019, Bab 7).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tahapan baku: Uji perangkat bantu dengan data kecil buatan yang jawabannya telah diketahui secara manual untuk memvalidasi Menyimpulkan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Ilustrasi 6.3: Pada simulasi 10000 ulangan rata-rata sampel (n=30, μ=100, σ=15), simpangan baku teoritis σ/√n = 2.739 dibanding hasil empiris mendekati angka tersebut. Latihan cepat: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.30 diperoleh dari B = 800 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Cakupan Menyimpulkan diarahkan pada pembacaan tabel, galat baku, serta diagnostik dasar.</p>
-  <h4>Keterkaitan</h4><p>Penerapan Menyimpulkan memudahkan verifikasi jawaban cepat pada lembar kerja lanjutan.</p>
-  <h4>Kesalahan umum</h4><p>Waspadai kekeliruan: Menyimpulkan model valid hanya karena satu percobaan acak kebetulan sesuai harapan pada Menyimpulkan.</p>
+  <h4>Tujuan</h4><p>Membandingkan kecepatan CLT pada Seragam(0,1) (simetris) vs Chi-kuadrat(1) (sangat miring).</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Menilai kecepatan konvergensi lintas distribusi asal dalam konteks Peragaan teorema batas melalui simulasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kecepatan konvergensi CLT bergantung pada besar kemiringan dan kurtosis distribusi asal (Moore, McCabe, dan Craig, 2021, Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ukur deviasi maksimum antara CDF empiris Z* dan CDF normal baku pada nilai n yang sama.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk Seragam(0,1), n = 12 sudah hampir tak terbedakan dari normal baku, sementara Chi-kuadrat(1) (skewness = 2,828) masih tampak miring bahkan pada n = 30. Latihan: Tentukan berapa n yang diperlukan agar skewness x̄ dari Chi-kuadrat(1) turun di bawah 0,30.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas ekspansi Edgeworth atau batas Berry-Esseen formal.</p>
+  <h4>Keterkaitan</h4><p>Berkaitan dengan bahasan cakupan selang pada Bab 5.</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan seluruh distribusi asal mencapai bentuk lonceng pada ukuran contoh n yang persis sama.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-  <p><strong>Catatan:</strong> Unit 6.4 — Mencatat hasil.</p>
+  <summary><h3>D. Peragaan kasus gagal CLT (distribusi Cauchy)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 6.4 — Peragaan kasus gagal CLT (distribusi Cauchy).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Target utama 6.4: menyusun gagasan Mencatat hasil guna mendukung Peragaan teorema batas melalui simulasi.</p>
-  <h4>Poin bahasan</h4><p>Penjelasan menjelaskan peran Mencatat hasil dalam kerangka Peragaan teorema batas melalui simulasi menurut (Rizzo, 2019, Bab 6).</p>
-  <h4>Definisi &amp; notasi</h4><p>Konsep inti: Format tidy data pada Mencatat hasil mensyaratkan setiap baris mewakili satu unit observasi dan tiap kolom satu peubah (Rizzo, 2019, Bab 6).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Skema pengerjaan: Gunakan jumlah ulangan B = 10.000 saat menaksir peluang ekor kecil agar hasil Mencatat hasil stabil hingga tiga desimal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh ringkas 6.4: Pada simulasi 1000 ulangan rata-rata sampel (n=10, μ=100, σ=15), simpangan baku teoritis σ/√n = 4.743 dibanding hasil empiris mendekati angka tersebut. Uji pemahaman: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.35 diperoleh dari B = 1200 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Uraian Mencatat hasil menghindari optimasi kode paralel dan berfokus pada interpretasi keluaran.</p>
-  <h4>Keterkaitan</h4><p>Penerapan Mencatat hasil memudahkan verifikasi jawaban cepat pada lembar kerja lanjutan.</p>
-  <h4>Kesalahan umum</h4><p>Periksa kembali: Memakai jumlah ulangan terlalu kecil (misalnya B = 50) pada Mencatat hasil sehingga estimasi peluang ekor meleset jauh.</p>
+  <h4>Tujuan</h4><p>Menunjukkan bahwa rata-rata sampel distribusi Cauchy tidak pernah mengerucut meski n besar.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Peragaan kasus gagal CLT (distribusi Cauchy) dalam konteks Peragaan teorema batas melalui simulasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Distribusi Cauchy tidak memiliki nilai harapan maupun ragam berhingga sehingga tidak memenuhi syarat LLN dan CLT (Rizzo, 2019, Bab 3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bangkitkan B = 1.000 rata-rata sampel n = 10 dan n = 500 dari Cauchy(0,1), lalu bandingkan rentang antarkuartilnya (IQR).</p>
+  <h4>Contoh &amp; latihan</h4><p>Baik pada n = 10 maupun n = 500, IQR rata-rata sampel Cauchy tetap bertahan di sekitar 2,0 dengan lompatan ekstrem sesekali mencapai ratusan. Latihan: Bandingkan sifat median vs rata-rata pada distribusi berekor sangat berat.</p>
+  <h4>Batas Cakupan</h4><p>Disajikan sebagai contoh tandingan batas berlakunya teorema.</p>
+  <h4>Keterkaitan</h4><p>Menguatkan peringatan memeriksa asumsi distribusi di Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan syarat E[|X|] dan Var(X) hingga saat menerapkan rumus teorema batas.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan menjalankan simulasi</h3></summary>
-  <p><strong>Catatan:</strong> Unit 6.5 — Latihan menjalankan simulasi.</p>
+  <summary><h3>E. Latihan membaca grafik dan tabel CLT</h3></summary>
+  <p><strong>Catatan:</strong> Unit 6.5 — Latihan membaca grafik dan tabel CLT.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Setelah unit 6.5, mahasiswa dapat menganalisis Latihan menjalankan simulasi di lingkungan Peragaan teorema batas melalui simulasi.</p>
-  <h4>Poin bahasan</h4><p>Cakupan materi mengkritisi sifat inti Latihan menjalankan simulasi untuk kebutuhan Peragaan teorema batas melalui simulasi (Rizzo, 2019, Bab 7).</p>
-  <h4>Definisi &amp; notasi</h4><p>Rujukan notasi: Konsep Latihan menjalankan simulasi dalam Peragaan teorema batas melalui simulasi memisahkan parameter populasi sejati (θ) dari statistik hasil sampel ulang (θ̂*) (Rizzo, 2019, Bab 7).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tahapan baku: Hitung galat baku simulasi SE_MC = √[p̂(1−p̂)/B] guna menilai apakah jumlah ulangan B sudah cukup untuk Latihan menjalankan simulasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Simulasi mini 6.5: Pada simulasi 2000 ulangan rata-rata sampel (n=15, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.873 dibanding hasil empiris mendekati angka tersebut. Latihan: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.40 diperoleh dari B = 1600 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Fokus Latihan menjalankan simulasi terbatas pada komputasi statistika S1; algoritma pemrograman lanjut menjadi milik Ilmu Komputer.</p>
-  <h4>Keterkaitan</h4><p>Hasil Latihan menjalankan simulasi menjadi bekal kuat sebelum menyusun rangkuman tabel dan kajian kasus terpadu.</p>
-  <h4>Kesalahan umum</h4><p>Waspadai kekeliruan: Mempercayai keluaran spreadsheet atau perangkat lunak untuk Latihan menjalankan simulasi tanpa melakukan audit silang manual.</p>
+  <h4>Tujuan</h4><p>Merangkum hasil perbandingan n kecil vs besar dalam satu tabel diagnostik.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Latihan membaca grafik dan tabel CLT dalam konteks Peragaan teorema batas melalui simulasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pelaporan peragaan CLT memuat rata-rata, SD, kemiringan, kurtosis, dan selisih kuantil 95% terhadap z = 1,96 (Rizzo, 2019, Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Isi tabel perbandingan untuk 3 nilai n, lalu berikan komentar batas praktis penerapannya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada Eksponensial(1) n = 40, kuantil 97,5% Z* ada di ~2,02 (sedikit di atas 1,96), sedangkan kuantil 2,5% di ~−1,84. Latihan: Buat satu kalimat kesimpulan jujur membandingkan dua kuantil tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada interpretasi deskriptif kuantitatif.</p>
+  <h4>Keterkaitan</h4><p>Mengantar pemanfaatan simulasi pada peragaan kekeliruan penalaran di Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Hanya mencantumkan rata-rata = 1,00 dan SD = 0,158 tanpa mengecek kuantil ekor.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 7: Peragaan kekeliruan penalaran</h2></summary>
-<p><strong>Catatan:</strong> Mendemonstrasikan kekeliruan penalaran seperti p-hacking dan abai peluang dasar melalui eksperimen komputer.</p>
+<p><strong>Catatan:</strong> Bab ini memperagakan bagaimana praktik pengujian berganda (p-hacking), pengintipan data dini, dan kekeliruan penafsiran p-value menggelembungkan temuan palsu.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-  <p><strong>Catatan:</strong> Unit 7.1 — Contoh kasus.</p>
+  <summary><h3>A. Menguji dampak uji berganda tanpa koreksi (p-hacking)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 7.1 — Menguji dampak uji berganda tanpa koreksi (p-hacking).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Setelah unit 7.1, mahasiswa dapat menaksir Contoh kasus di lingkungan Peragaan kekeliruan penalaran.</p>
-  <h4>Poin bahasan</h4><p>Uraian ini membedakan struktur Contoh kasus serta kaitannya pada Peragaan kekeliruan penalaran (Moore et al., 2021, Bab 5).</p>
-  <h4>Definisi &amp; notasi</h4><p>Rujukan notasi: Galat baku Monte Carlo MCSE = s_sim / √B mengukur presisi hasil simulasi terkait Contoh kasus pada Peragaan kekeliruan penalaran (Moore et al., 2021, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur ringkas: Susun tabel verifikasi dua kolom: nilai analitik eksak dibanding nilai simulasi, lalu evaluasi selisih absolutnya pada Contoh kasus.</p>
-  <h4>Contoh &amp; latihan</h4><p>Ilustrasi 7.1: Pada simulasi 3000 ulangan rata-rata sampel (n=20, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.354 dibanding hasil empiris mendekati angka tersebut. Soal uji: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.05 diperoleh dari B = 400 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Cakupan Contoh kasus diarahkan pada pembacaan tabel, galat baku, serta diagnostik dasar.</p>
-  <h4>Keterkaitan</h4><p>Prinsip Contoh kasus memberi jembatan logis dari pengantar menuju pendalaman pada Bab 8.</p>
-  <h4>Kesalahan umum</h4><p>Jebakan lazim: Mempercayai keluaran spreadsheet atau perangkat lunak untuk Contoh kasus tanpa melakukan audit silang manual.</p>
+  <h4>Tujuan</h4><p>Mensimulasikan k pengujian independen di bawah H₀ benar untuk melihat peluang minimal 1 hasil &#x27;signifikan&#x27;.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Menguji dampak uji berganda tanpa koreksi (p-hacking) dalam konteks Peragaan kekeliruan penalaran.</p>
+  <h4>Definisi &amp; notasi</h4><p>Laju galat keluarga (FWER) untuk k uji independen pada taraf α adalah 1 − (1 − α)^k (Wasserman, 2004, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bangkitkan k nilai-p seragam (0,1) per ulangan, lalu hitung fraksi ulangan dengan min(p) kurang dari 0,05.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari B = 2.000 ulangan di bawah H₀ benar: pada k = 5 tercatat 466 positif palsu (0.233, teori 0,226), dan pada k = 20 melonjak menjadi 1277 positif palsu (0.638, teori 0,642). Latihan: Hitung FWER teoritis untuk k = 10 pada α = 0,05.</p>
+  <h4>Batas Cakupan</h4><p>Berfokus pada uji independen sebagai ilustrasi batas bawah intuisi.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan pemahaman galat jenis I dari Bab 4.</p>
+  <h4>Kesalahan umum</h4><p>Melaporkan hanya variabel yang kebetulan memiliki p kurang dari 0,05 sambil menyembunyikan 19 uji lainnya.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-  <p><strong>Catatan:</strong> Unit 7.2 — Memeriksa hasil.</p>
+  <summary><h3>B. Memeriksa efektivitas koreksi Bonferroni</h3></summary>
+  <p><strong>Catatan:</strong> Unit 7.2 — Memeriksa efektivitas koreksi Bonferroni.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Target utama 7.2: menguji gagasan Memeriksa hasil guna mendukung Peragaan kekeliruan penalaran.</p>
-  <h4>Poin bahasan</h4><p>Diskusi mengaitkan contoh konkret Memeriksa hasil sesuai panduan (Rizzo, 2019, Bab 6).</p>
-  <h4>Definisi &amp; notasi</h4><p>Ringkasan definisi: Format tidy data pada Memeriksa hasil mensyaratkan setiap baris mewakili satu unit observasi dan tiap kolom satu peubah (Rizzo, 2019, Bab 6).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Alur hitung: Gunakan jumlah ulangan B = 10.000 saat menaksir peluang ekor kecil agar hasil Memeriksa hasil stabil hingga tiga desimal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh ringkas 7.2: Pada simulasi 4000 ulangan rata-rata sampel (n=25, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.000 dibanding hasil empiris mendekati angka tersebut. Coba sendiri: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.10 diperoleh dari B = 800 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Model Bayesian hierarkis penuh tidak dimasukkan dalam kajian Memeriksa hasil.</p>
-  <h4>Keterkaitan</h4><p>Keterampilan Memeriksa hasil berguna kembali saat membandingkan alternatif penyelesaian di bagian penutup.</p>
-  <h4>Kesalahan umum</h4><p>Menyimpulkan model valid hanya karena satu percobaan acak kebetulan sesuai harapan pada Memeriksa hasil.</p>
+  <h4>Tujuan</h4><p>Mengulang simulasi uji berganda dengan ambang baru α* = α / k.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Memeriksa efektivitas koreksi Bonferroni dalam konteks Peragaan kekeliruan penalaran.</p>
+  <h4>Definisi &amp; notasi</h4><p>Koreksi Bonferroni membagi tingkat signifikansi α dengan jumlah uji k guna menjaga FWER tidak melebihi α (Wasserman, 2004, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ganti aturan penolakan menjadi min(p) kurang dari 0,05 / k, lalu ukur ulang FWER empiris dan daya uji.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada k = 20, ambang Bonferroni turun ke α* = 0,05/20 = 0,0025 sehingga FWER teoritis kembali ke 1 − (0,9975)^20 = 0,0488. Latihan: Tentukan ambang α* untuk 8 perbandingan berpasangan pada taraf keluarga 0,05.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas prosedur Benjamini-Hochberg (FDR) secara mendalam.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi subbab A dengan satu solusi koreksi langsung.</p>
+  <h4>Kesalahan umum</h4><p>Memakai ambang Bonferroni namun lupa bahwa daya uji ikut turun sehingga membutuhkan n lebih besar.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-  <p><strong>Catatan:</strong> Unit 7.3 — Menyimpulkan.</p>
+  <summary><h3>C. Peragaan bahaya pengintipan data (optional stopping)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 7.3 — Peragaan bahaya pengintipan data (optional stopping).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Setelah unit 7.3, mahasiswa dapat menguraikan Menyimpulkan di lingkungan Peragaan kekeliruan penalaran.</p>
-  <h4>Poin bahasan</h4><p>Penjelasan menegaskan peran Menyimpulkan dalam kerangka Peragaan kekeliruan penalaran menurut (Rizzo, 2019, Bab 7).</p>
-  <h4>Definisi &amp; notasi</h4><p>Penegasan istilah: Konsep Menyimpulkan dalam Peragaan kekeliruan penalaran memisahkan parameter populasi sejati (θ) dari statistik hasil sampel ulang (θ̂*) (Rizzo, 2019, Bab 7).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Alur hitung: Rapikan header tunggal, hapus sel gabungan (merged cells), dan tandai nilai hilang konsisten sebelum mengolah Menyimpulkan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh ringkas 7.3: Pada simulasi 5000 ulangan rata-rata sampel (n=30, μ=100, σ=15), simpangan baku teoritis σ/√n = 2.739 dibanding hasil empiris mendekati angka tersebut. Soal uji: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.15 diperoleh dari B = 1200 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Fokus Menyimpulkan terbatas pada komputasi statistika S1; algoritma pemrograman lanjut menjadi milik Ilmu Komputer.</p>
-  <h4>Keterkaitan</h4><p>Penerapan Menyimpulkan memudahkan verifikasi jawaban cepat pada lembar kerja lanjutan.</p>
-  <h4>Kesalahan umum</h4><p>Periksa kembali: Memakai jumlah ulangan terlalu kecil (misalnya B = 50) pada Menyimpulkan sehingga estimasi peluang ekor meleset jauh.</p>
+  <h4>Tujuan</h4><p>Menunjukkan bahwa terus menambah data sambil berulang kali menguji p-value menaikkan positif palsu.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Peragaan bahaya pengintipan data (optional stopping) dalam konteks Peragaan kekeliruan penalaran.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pengecekan berulang (peeking) mengubah aturan henti sehingga sebaran nilai-p tidak lagi seragam di bawah H₀ (Moore, McCabe, dan Craig, 2021, Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Simulasikan data normal nol, cek uji-z setiap tambahan 10 pengamatan hingga n = 100, dan hentikan segera bila p kurang dari 0,05.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan mengintip 10 kali (n = 10, 20, …, 100) di bawah H₀ benar, laju positif palsu melompat dari 5% menjadi kisaran 19%–20%. Latihan: Jelaskan mengapa ukuran sampel n harus ditetapkan sebelum pengambilan data dimulai.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pengujian sekuensial resmi (alpha-spending).</p>
+  <h4>Keterkaitan</h4><p>Berkaitan erat dengan disiplin rancangan penelitian pada Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap penambahan data selalu &#x27;aman&#x27; ketika hasil sementara belum signifikan.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-  <p><strong>Catatan:</strong> Unit 7.4 — Mencatat hasil.</p>
+  <summary><h3>D. Meluruskan salah tafsir nilai-p sebagai peluang H₀ benar</h3></summary>
+  <p><strong>Catatan:</strong> Unit 7.4 — Meluruskan salah tafsir nilai-p sebagai peluang H₀ benar.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Setelah unit 7.4, mahasiswa dapat menentukan Mencatat hasil di lingkungan Peragaan kekeliruan penalaran.</p>
-  <h4>Poin bahasan</h4><p>Uraian ini membedakan struktur Mencatat hasil serta kaitannya pada Peragaan kekeliruan penalaran (Moore et al., 2021, Bab 5).</p>
-  <h4>Definisi &amp; notasi</h4><p>Ringkasan definisi: Simulasi Monte Carlo pada Mencatat hasil menggunakan B ulangan acak independen untuk menghampiri nilai ekspektasi atau peluang (Moore et al., 2021, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Skema pengerjaan: Tetapkan parameter populasi, bangkitkan B sampel berukuran n, hitung statistik tiap ulangan, lalu rangkum proporsi atau rata-ratanya pada Mencatat hasil.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh ringkas 7.4: Pada simulasi 6000 ulangan rata-rata sampel (n=10, μ=100, σ=15), simpangan baku teoritis σ/√n = 4.743 dibanding hasil empiris mendekati angka tersebut. Uji pemahaman: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.20 diperoleh dari B = 1600 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Ruang lingkup Mencatat hasil berhenti pada validasi numerik skala kecil yang bisa dicek ulang.</p>
-  <h4>Keterkaitan</h4><p>Alur penalaran Mencatat hasil melengkapi keseluruhan rangkaian materi menuju cabang Teori Bilangan (Buku 01).</p>
-  <h4>Kesalahan umum</h4><p>Waspadai kekeliruan: Membiarkan sel kosong terisi nol secara otomatis saat membersihkan data Mencatat hasil sehingga rata-rata menjadi bias.</p>
+  <h4>Tujuan</h4><p>Memakai simulasi berbasis prevalensi efek nyata untuk membedakan P(data | H₀) dari P(H₀ | data).</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Meluruskan salah tafsir nilai-p sebagai peluang H₀ benar dalam konteks Peragaan kekeliruan penalaran.</p>
+  <h4>Definisi &amp; notasi</h4><p>Aturan Bayes menunjukkan laju penemuan palsu bergantung pada peluang awal efek nyata π₁, daya uji (1−β), dan α (Wasserman, 2004, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung P(H₀ benar | signifikan) = (1−π₁)·α / [(1−π₁)·α + π₁·(1−β)].</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika hanya 10% hipotesis yang benar-benar berefek (π₁ = 0,10), daya uji 0,80, dan α = 0,05, maka dari 1.000 studi ada 45 positif palsu vs 80 positif sejati, sehingga P(H₀ | signifikan) = 45/125 = 36%. Latihan: Hitung persentase temuan palsu jika π₁ = 0,50.</p>
+  <h4>Batas Cakupan</h4><p>Disajikan sebagai peragaan konseptual berbasis tabel frekuensi alami.</p>
+  <h4>Keterkaitan</h4><p>Memperkaya interpretasi keluaran inferensi di Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Menyatakan p = 0,04 berarti &#x27;peluang H₀ benar hanya 4%&#x27;.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan menjalankan simulasi</h3></summary>
-  <p><strong>Catatan:</strong> Unit 7.5 — Latihan menjalankan simulasi.</p>
+  <summary><h3>E. Latihan mendeteksi bias seleksi publikasi</h3></summary>
+  <p><strong>Catatan:</strong> Unit 7.5 — Latihan mendeteksi bias seleksi publikasi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Fokus capaian 7.5 menuntut kemampuan mengevaluasi Latihan menjalankan simulasi secara runtut.</p>
-  <h4>Poin bahasan</h4><p>Uraian ini memperkuat struktur Latihan menjalankan simulasi serta kaitannya pada Peragaan kekeliruan penalaran (Moore et al., 2021, Bab 5).</p>
-  <h4>Definisi &amp; notasi</h4><p>Rujukan notasi: Notasi seed acak memastikan keterulangan eksperimen Latihan menjalankan simulasi sehingga setiap pembaca dapat mereproduksi angka Peragaan kekeliruan penalaran (Moore et al., 2021, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Uji perangkat bantu dengan data kecil buatan yang jawabannya telah diketahui secara manual untuk memvalidasi Latihan menjalankan simulasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh ringkas 7.5: Pada simulasi 7000 ulangan rata-rata sampel (n=15, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.873 dibanding hasil empiris mendekati angka tersebut. Latihan cepat: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.25 diperoleh dari B = 400 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Simulasi model stokastik terapan di luar cakupan Latihan menjalankan simulasi dirujuk ke Matematika Terapan Buku 34.</p>
-  <h4>Keterkaitan</h4><p>Kerangka Latihan menjalankan simulasi menyatukan definisi awal dengan persoalan terpadu di cabang Teori Bilangan (Buku 01).</p>
-  <h4>Kesalahan umum</h4><p>Catatan koreksi: Lupa mencatat nilai seed acak pada Latihan menjalankan simulasi membuat eksperimen simulasi gagal direproduksi ulang.</p>
+  <h4>Tujuan</h4><p>Mensimulasikan penyaringan hanya studi dengan p kurang dari 0,05 untuk melihat pembesaran semu ukuran efek.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Latihan mendeteksi bias seleksi publikasi dalam konteks Peragaan kekeliruan penalaran.</p>
+  <h4>Definisi &amp; notasi</h4><p>Bias file-drawer terjadi saat efek nyata kecil hanya terbit bila fluktuasi acak mendorong taksiran melewati ambang kritis (Moore, McCabe, dan Craig, 2021, Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Simulasikan B = 1.000 studi dengan efek sejati kecil d = 0,20, lalu bandingkan rata-rata efek semua studi vs hanya yang signifikan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada n = 25 dan efek sejati d = 0,20, rata-rata efek dari studi yang lolos p kurang dari 0,05 melonjak di atas d = 0,48 (lebih dari dua kali efek asli). Latihan: Mengapa studi berdaya rendah yang kebetulan signifikan cenderung melebih-lebihkan efek?</p>
+  <h4>Batas Cakupan</h4><p>Hanya mencakup simulasi penyaringan ambang sederhana.</p>
+  <h4>Keterkaitan</h4><p>Membangun sikap kritis saat membaca laporan statistik di Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Langsung mengutip ukuran efek tunggal dari studi ber-sampel kecil sebagai kebenaran tetap.</p>
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa hasil ulangan</h3></summary>
-  <p><strong>Catatan:</strong> Unit 7.6 — Memeriksa hasil ulangan.</p>
+  <summary><h3>F. Memeriksa ulang laju positif palsu setelah koreksi</h3></summary>
+  <p><strong>Catatan:</strong> Unit 7.6 — Memeriksa ulang laju positif palsu setelah koreksi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Kompetensi 7.6 mencakup kecakapan memetakan aspek Memeriksa hasil ulangan tanpa galat.</p>
-  <h4>Poin bahasan</h4><p>Cakupan materi mengkritisi sifat inti Memeriksa hasil ulangan untuk kebutuhan Peragaan kekeliruan penalaran (Moore et al., 2021, Bab 5).</p>
-  <h4>Definisi &amp; notasi</h4><p>Penegasan istilah: Daya uji empiris pada Memeriksa hasil ulangan dihitung sebagai proporsi simulasi di mana H₀ ditolak saat H₁ benar (Moore et al., 2021, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur ringkas: Rapikan header tunggal, hapus sel gabungan (merged cells), dan tandai nilai hilang konsisten sebelum mengolah Memeriksa hasil ulangan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh ringkas 7.6: Pada simulasi 8000 ulangan rata-rata sampel (n=20, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.354 dibanding hasil empiris mendekati angka tersebut. Uji pemahaman: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.30 diperoleh dari B = 800 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Pengembangan antarmuka perangkat lunak di luar Memeriksa hasil ulangan berada pada ranah rekayasa sistem.</p>
-  <h4>Keterkaitan</h4><p>Alur penalaran Memeriksa hasil ulangan melengkapi keseluruhan rangkaian materi menuju cabang Teori Bilangan (Buku 01).</p>
-  <h4>Kesalahan umum</h4><p>Periksa kembali: Membiarkan sel kosong terisi nol secara otomatis saat membersihkan data Memeriksa hasil ulangan sehingga rata-rata menjadi bias.</p>
+  <h4>Tujuan</h4><p>Menguji bahwa setelah mengunci hipotesis awal dan memakai koreksi yang tepat, α kembali terkendali.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Memeriksa ulang laju positif palsu setelah koreksi dalam konteks Peragaan kekeliruan penalaran.</p>
+  <h4>Definisi &amp; notasi</h4><p>Praregistrasi analisis mencegah eksplorasi pasca-data berubah menjadi klaim konfirmasi semu (Moore, McCabe, dan Craig, 2021, Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan FWER sebelum dan sesudah penerapan koreksi Bonferroni pada B = 2.000 ulangan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sesudah koreksi k = 5 (α* = 0,01), laju penolakan palsu turun dari 22,6% menjadi ~4,9%. Latihan: Tuliskan satu aturan pelaporan hasil uji ganda yang jujur untuk laporan praktikum.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada disiplin statistik dasar S1.</p>
+  <h4>Keterkaitan</h4><p>Menutup bagian simulasi teori (Bab 1–7) sebelum masuk ke perangkat bantu hitung (Bab 8).</p>
+  <h4>Kesalahan umum</h4><p>Menganggap hasil eksplorasi data yang menarik memiliki tingkat pembuktian sama dengan uji hipotesis tunggal.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 8: Perangkat bantu hitung statistika</h2></summary>
-<p><strong>Catatan:</strong> Membandingkan fungsi dasar perangkat bantu hitung statistika (kalkulator ilmiah, spreadsheet, dan R).</p>
+<p><strong>Catatan:</strong> Bab ini membandingkan peran kalkulator ilmiah, lembar sebar (spreadsheet), dan perangkat lunak statistik (R/Python) dalam pekerjaan komputasi S1.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-  <p><strong>Catatan:</strong> Unit 8.1 — Contoh kasus.</p>
+  <summary><h3>A. Membandingkan tiga kelas alat bantu hitung</h3></summary>
+  <p><strong>Catatan:</strong> Unit 8.1 — Membandingkan tiga kelas alat bantu hitung.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Kompetensi 8.1 mencakup kecakapan menaksir aspek Contoh kasus tanpa galat.</p>
-  <h4>Poin bahasan</h4><p>Bagian berikut menjelaskan langkah kerja Contoh kasus pada soal Perangkat bantu hitung statistika (Rizzo, 2019, Bab 7).</p>
-  <h4>Definisi &amp; notasi</h4><p>Konsep inti: Notasi seed acak memastikan keterulangan eksperimen Contoh kasus sehingga setiap pembaca dapat mereproduksi angka Perangkat bantu hitung statistika (Rizzo, 2019, Bab 7).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Skema pengerjaan: Susun tabel verifikasi dua kolom: nilai analitik eksak dibanding nilai simulasi, lalu evaluasi selisih absolutnya pada Contoh kasus.</p>
-  <h4>Contoh &amp; latihan</h4><p>Penerapan numerik 8.1: Pada simulasi 9000 ulangan rata-rata sampel (n=25, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.000 dibanding hasil empiris mendekati angka tersebut. Coba sendiri: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.35 diperoleh dari B = 1200 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Ruang lingkup Contoh kasus berhenti pada validasi numerik skala kecil yang bisa dicek ulang.</p>
-  <h4>Keterkaitan</h4><p>Pemahaman Contoh kasus mendukung pemeriksaan silang pada latihan bab berikutnya serta evaluasi akhir buku.</p>
-  <h4>Kesalahan umum</h4><p>Memakai jumlah ulangan terlalu kecil (misalnya B = 50) pada Contoh kasus sehingga estimasi peluang ekor meleset jauh.</p>
+  <h4>Tujuan</h4><p>Mengidentifikasi kelebihan dan keterbatasan kalkulator, spreadsheet, dan bahasa statistik.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Membandingkan tiga kelas alat bantu hitung dalam konteks Perangkat bantu hitung statistika.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemilihan perangkat bantu statistika mempertimbangkan ukuran data, kerumitan model, serta keterlacakan langkah hitung (Wickham, 2014, hlm. 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Nilai tiga kriteria: (1) transparansi rumus/skrip, (2) kemudahan audit ulang, (3) batas kapasitas baris.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk menghitung rata-rata 8 angka, kalkulator cukup (10 detik); untuk anggaran 200 baris, spreadsheet ideal; untuk simulasi B = 10.000 ulangan, skrip R/Python jauh lebih cepat dan tahan salah salin. Latihan: Tentukan alat paling cocok untuk menghitung daya uji 5 skenario ukuran sampel.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas perbandingan merek dagang atau biaya lisensi perangkat lunak.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan konsep simulasi Bab 1–7 dengan eksekusi praktis.</p>
+  <h4>Kesalahan umum</h4><p>Memaksakan simulasi ribuan replikasi secara manual dengan salin-tempel baris di spreadsheet.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-  <p><strong>Catatan:</strong> Unit 8.2 — Memeriksa hasil.</p>
+  <summary><h3>B. Memeriksa presisi angka dan pemisah desimal</h3></summary>
+  <p><strong>Catatan:</strong> Unit 8.2 — Memeriksa presisi angka dan pemisah desimal.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Peserta didik terlatih menganalisis Memeriksa hasil untuk kasus Perangkat bantu hitung statistika (8.2).</p>
-  <h4>Poin bahasan</h4><p>Penjelasan menelaah peran Memeriksa hasil dalam kerangka Perangkat bantu hitung statistika menurut (Wasserman, 2004, Bab 8).</p>
-  <h4>Definisi &amp; notasi</h4><p>Penegasan istilah: Galat baku Monte Carlo MCSE = s_sim / √B mengukur presisi hasil simulasi terkait Memeriksa hasil pada Perangkat bantu hitung statistika (Wasserman, 2004, Bab 8).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Alur hitung: Gunakan jumlah ulangan B = 10.000 saat menaksir peluang ekor kecil agar hasil Memeriksa hasil stabil hingga tiga desimal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Peragaan hitung 8.2: Pada simulasi 10000 ulangan rata-rata sampel (n=30, μ=100, σ=15), simpangan baku teoritis σ/√n = 2.739 dibanding hasil empiris mendekati angka tersebut. Soal uji: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.40 diperoleh dari B = 1600 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Pembahasan Memeriksa hasil membatasi diri pada metode Monte Carlo dasar dan pengujian asumsi klasik.</p>
-  <h4>Keterkaitan</h4><p>Latihan Memeriksa hasil menjadi prasyarat praktis sebelum memasuki bahasan lanjutan Bab 9.</p>
-  <h4>Kesalahan umum</h4><p>Periksa kembali: Mempercayai keluaran spreadsheet atau perangkat lunak untuk Memeriksa hasil tanpa melakukan audit silang manual.</p>
+  <h4>Tujuan</h4><p>Mengenali perbedaan koma/titik desimal serta pembulatan tampilan vs nilai tersimpan.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Memeriksa presisi angka dan pemisah desimal dalam konteks Perangkat bantu hitung statistika.</p>
+  <h4>Definisi &amp; notasi</h4><p>Presisi floating-point IEEE 754 dapat memunculkan galat pembulatan kecil sekitar 10^(−15) pada operasi desimal (Rizzo, 2019, Bab 3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Simpan angka penuh di memori selama perhitungan antara, lalu bulatkan hanya pada tabel laporan akhir.</p>
+  <h4>Contoh &amp; latihan</h4><p>Di banyak spreadsheet lokal, &#x27;1.250&#x27; bisa terbaca seribu dua ratus lima puluh atau satu koma dua lima tergantung setelan wilayah (locale), yang mengubah rata-rata hingga 1.000× lipat. Latihan: Periksa bagaimana teks &#x27;3,5&#x27; diperlakukan bila impor memakai format titik desimal.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengulas arsitektur biner floating-point secara mendalam.</p>
+  <h4>Keterkaitan</h4><p>Mencegah galat impor yang berlanjut pada penataan data Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Membulatkan hasil antara terlalu dini (misal membulatkan 1/3 menjadi 0,33) sebelum dikalikan 10.000.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-  <p><strong>Catatan:</strong> Unit 8.3 — Menyimpulkan.</p>
+  <summary><h3>C. Membaca dokumentasi dan sintaks fungsi statistik</h3></summary>
+  <p><strong>Catatan:</strong> Unit 8.3 — Membaca dokumentasi dan sintaks fungsi statistik.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca sanggup membandingkan Menyimpulkan pada Perangkat bantu hitung statistika secara tepat (unit 8.3).</p>
-  <h4>Poin bahasan</h4><p>Diskusi menyelidiki contoh konkret Menyimpulkan sesuai panduan (Rizzo, 2019, Bab 7).</p>
-  <h4>Definisi &amp; notasi</h4><p>Penegasan istilah: Format tidy data pada Menyimpulkan mensyaratkan setiap baris mewakili satu unit observasi dan tiap kolom satu peubah (Rizzo, 2019, Bab 7).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah utama: Rapikan header tunggal, hapus sel gabungan (merged cells), dan tandai nilai hilang konsisten sebelum mengolah Menyimpulkan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Penerapan numerik 8.3: Pada simulasi 1000 ulangan rata-rata sampel (n=10, μ=100, σ=15), simpangan baku teoritis σ/√n = 4.743 dibanding hasil empiris mendekati angka tersebut. Latihan: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.05 diperoleh dari B = 400 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Simulasi model stokastik terapan di luar cakupan Menyimpulkan dirujuk ke Matematika Terapan Buku 34.</p>
-  <h4>Keterkaitan</h4><p>Gagasan Menyimpulkan melanjutkan Bab 7 dan langsung dipakai pada pengerjaan Bab 9.</p>
-  <h4>Kesalahan umum</h4><p>Waspadai kekeliruan: Mencampur antara simpangan baku data (s) dan galat baku Monte Carlo (s/√B) pada laporan Menyimpulkan.</p>
+  <h4>Tujuan</h4><p>Memastikan apakah fungsi bawaan memakai ragam sampel (n−1) atau ragam populasi (n).</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Membaca dokumentasi dan sintaks fungsi statistik dalam konteks Perangkat bantu hitung statistika.</p>
+  <h4>Definisi &amp; notasi</h4><p>Setiap perangkat bantu memiliki konvensi bawaan berbeda, misalnya VAR.S vs VAR.P di spreadsheet dan var() di R (Moore, McCabe, dan Craig, 2021, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji fungsi dengan data mini [2, 4, 6] (rata-rata = 4, ragam sampel = 4, ragam populasi = 8/3 ≈ 2,667).</p>
+  <h4>Contoh &amp; latihan</h4><p>Bila perangkat mengeluarkan 2,667 untuk [2, 4, 6], berarti ia memakai pembagi n (populasi), bukan n−1 (sampel). Latihan: Verifikasi nilai simpangan baku sampel untuk data [10, 12, 14, 16].</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada fungsi deskriptif dan uji dasar.</p>
+  <h4>Keterkaitan</h4><p>Menjadi protokol standar sebelum mempercayai perangkat di Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Langsung memakai fungsi uji tanpa mengecek apakah p-value bersifat satu arah atau dua arah.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-  <p><strong>Catatan:</strong> Unit 8.4 — Mencatat hasil.</p>
+  <summary><h3>D. Mencatat jejak kerja komputasi agar dapat diaudit</h3></summary>
+  <p><strong>Catatan:</strong> Unit 8.4 — Mencatat jejak kerja komputasi agar dapat diaudit.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Target utama 8.4: menjelaskan gagasan Mencatat hasil guna mendukung Perangkat bantu hitung statistika.</p>
-  <h4>Poin bahasan</h4><p>Bahasan menegaskan Mencatat hasil di Perangkat bantu hitung statistika, disertai rujukan ringkas (Rizzo, 2019, Bab 7).</p>
-  <h4>Definisi &amp; notasi</h4><p>Penegasan istilah: Notasi seed acak memastikan keterulangan eksperimen Mencatat hasil sehingga setiap pembaca dapat mereproduksi angka Perangkat bantu hitung statistika (Rizzo, 2019, Bab 7).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Skema pengerjaan: Tetapkan parameter populasi, bangkitkan B sampel berukuran n, hitung statistik tiap ulangan, lalu rangkum proporsi atau rata-ratanya pada Mencatat hasil.</p>
-  <h4>Contoh &amp; latihan</h4><p>Simulasi mini 8.4: Pada simulasi 2000 ulangan rata-rata sampel (n=15, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.873 dibanding hasil empiris mendekati angka tersebut. Soal uji: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.10 diperoleh dari B = 800 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Uraian Mencatat hasil menghindari optimasi kode paralel dan berfokus pada interpretasi keluaran.</p>
-  <h4>Keterkaitan</h4><p>Hasil Mencatat hasil menjadi bekal kuat sebelum menyusun rangkuman tabel dan kajian kasus terpadu.</p>
-  <h4>Kesalahan umum</h4><p>Menyimpulkan model valid hanya karena satu percobaan acak kebetulan sesuai harapan pada Mencatat hasil.</p>
+  <h4>Tujuan</h4><p>Menyimpan versi skrip/rumus, sumber data mentah, dan tanggal eksekusi dalam satu folder proyek.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Mencatat jejak kerja komputasi agar dapat diaudit dalam konteks Perangkat bantu hitung statistika.</p>
+  <h4>Definisi &amp; notasi</h4><p>Alur kerja reproduksibel memisahkan berkas data mentah (read-only) dari berkas olahan dan kode analisis (Wickham, 2014, hlm. 3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Buat struktur 3 bagian: data_mentah, kode_analisis, dan tabel_hasil beserta log singkat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Menyimpan data_survei_asli.csv secara terpisah mencegah nilai asli tertimpa saat menghapus baris kosong. Latihan: Tuliskan 3 item metadata wajib pada baris teratas catatan analisis.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas sistem kontrol versi Git lanjutan.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan disiplin reproduktibilitas seed dari Bab 1 ke level berkas.</p>
+  <h4>Kesalahan umum</h4><p>Menimpa langsung berkas data mentah sehingga tidak bisa mengecek ulang saat terjadi kekeliruan.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa hasil ulangan</h3></summary>
-  <p><strong>Catatan:</strong> Unit 8.5 — Memeriksa hasil ulangan.</p>
+  <summary><h3>E. Latihan mencocokkan tugas kecil dengan fungsi tepat</h3></summary>
+  <p><strong>Catatan:</strong> Unit 8.5 — Latihan mencocokkan tugas kecil dengan fungsi tepat.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Setelah unit 8.5, mahasiswa dapat menghitung Memeriksa hasil ulangan di lingkungan Perangkat bantu hitung statistika.</p>
-  <h4>Poin bahasan</h4><p>Cakupan materi menyelidiki sifat inti Memeriksa hasil ulangan untuk kebutuhan Perangkat bantu hitung statistika (Wasserman, 2004, Bab 8).</p>
-  <h4>Definisi &amp; notasi</h4><p>Acuan simbol: Notasi seed acak memastikan keterulangan eksperimen Memeriksa hasil ulangan sehingga setiap pembaca dapat mereproduksi angka Perangkat bantu hitung statistika (Wasserman, 2004, Bab 8).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Hitung galat baku simulasi SE_MC = √[p̂(1−p̂)/B] guna menilai apakah jumlah ulangan B sudah cukup untuk Memeriksa hasil ulangan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Ilustrasi 8.5: Pada simulasi 3000 ulangan rata-rata sampel (n=20, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.354 dibanding hasil empiris mendekati angka tersebut. Tugas mandiri: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.15 diperoleh dari B = 1200 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Fokus Memeriksa hasil ulangan terbatas pada komputasi statistika S1; algoritma pemrograman lanjut menjadi milik Ilmu Komputer.</p>
-  <h4>Keterkaitan</h4><p>Tahap Memeriksa hasil ulangan memperkuat konsistensi notasi antarunit sejak Bab 7.</p>
-  <h4>Kesalahan umum</h4><p>Mempercayai keluaran spreadsheet atau perangkat lunak untuk Memeriksa hasil ulangan tanpa melakukan audit silang manual.</p>
+  <h4>Tujuan</h4><p>Menentukan rumus atau fungsi yang tepat untuk ringkasan deskriptif, kuantil, dan uji dasar.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Latihan mencocokkan tugas kecil dengan fungsi tepat dalam konteks Perangkat bantu hitung statistika.</p>
+  <h4>Definisi &amp; notasi</h4><p>Fungsi kuantil berbeda definisi antar-perangkat lunak untuk sampel kecil (Rizzo, 2019, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan keluaran kuartil data genap [1, 2, 3, 4, 5, 6] pada dua metode interpolasi umum.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk [1, 2, 3, 4, 5, 6], median selalu 3,5, sedangkan Q1 dapat bernilai 2,00 (metode eksklusif) atau 2,25 (interpolasi linear tipe-7). Latihan: Hitung Q1 dan Q3 untuk [4, 7, 9, 12, 15, 18, 20].</p>
+  <h4>Batas Cakupan</h4><p>Berfokus pada kesadaran perbedaan definisi fungsi antar-alat.</p>
+  <h4>Keterkaitan</h4><p>Mengantar tabel pemetaan pekerjaan-alat pada Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap perbedaan desimal kecil pada kuartil pasti berasal dari kerusakan berkas.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 9: Menata data agar siap diolah</h2></summary>
-<p><strong>Catatan:</strong> Menata struktur data rapi (tidy data: satu baris satu pengamatan, satu kolom satu variabel) sebelum diolah.</p>
+<p><strong>Catatan:</strong> Bab ini membahas prinsip data rapi (tidy data): setiap variabel satu kolom, setiap pengamatan satu baris, dan setiap nilai satu sel.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-  <p><strong>Catatan:</strong> Unit 9.1 — Contoh kasus.</p>
+  <summary><h3>A. Mengubah tabel melebar (wide) menjadi data rapi (long/tidy)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 9.1 — Mengubah tabel melebar (wide) menjadi data rapi (long/tidy).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Peserta didik terlatih menghitung Contoh kasus untuk kasus Menata data agar siap diolah (9.1).</p>
-  <h4>Poin bahasan</h4><p>Bahasan mengukur Contoh kasus di Menata data agar siap diolah, disertai rujukan ringkas (Rizzo, 2019, Bab 7).</p>
-  <h4>Definisi &amp; notasi</h4><p>Ringkasan definisi: Konsep Contoh kasus dalam Menata data agar siap diolah memisahkan parameter populasi sejati (θ) dari statistik hasil sampel ulang (θ̂*) (Rizzo, 2019, Bab 7).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Skema pengerjaan: Gunakan jumlah ulangan B = 10.000 saat menaksir peluang ekor kecil agar hasil Contoh kasus stabil hingga tiga desimal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Penerapan numerik 9.1: Pada simulasi 4000 ulangan rata-rata sampel (n=25, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.000 dibanding hasil empiris mendekati angka tersebut. Latihan: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.20 diperoleh dari B = 1600 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Kajian Contoh kasus mengutamakan verifikasi rumus dan reproduktibilitas hasil hitung dengan seed tetap.</p>
-  <h4>Keterkaitan</h4><p>Latihan Contoh kasus menjadi prasyarat praktis sebelum memasuki bahasan lanjutan Bab 10.</p>
-  <h4>Kesalahan umum</h4><p>Titik rawan: Mempercayai keluaran spreadsheet atau perangkat lunak untuk Contoh kasus tanpa melakukan audit silang manual.</p>
+  <h4>Tujuan</h4><p>Mempraktikkan struktur ulang tabel rekap agar dapat langsung dihitung perangkat statistik.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Mengubah tabel melebar (wide) menjadi data rapi (long/tidy) dalam konteks Menata data agar siap diolah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Data rapi (tidy data) menempatkan satu variabel di tiap kolom, satu pengamatan di tiap baris, dan satu jenis unit di tiap tabel (Wickham, 2014, hlm. 4).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pindahkan nama kolom nilai (misal Nilai_2024, Nilai_2025) menjadi satu kolom &#x27;Tahun&#x27; dan satu kolom &#x27;Nilai&#x27;.</p>
+  <h4>Contoh &amp; latihan</h4><p>Tabel wide 3 siswa × 3 kolom (Nama, UTS, UAS) diubah menjadi tabel tidy 6 baris × 3 kolom (Nama, Ujian, Skor) agar mudah dihitung rata-rata per jenis ujian. Latihan: Berapa jumlah baris jika tabel 12 wilayah × 4 triwulan ditata menjadi format tidy?</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas normalisasi basis data relasional tingkat lanjut.</p>
+  <h4>Keterkaitan</h4><p>Meneruskan pemilihan alat di Bab 8 dan menghindari galat Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Menggabungkan dua informasi berbeda dalam satu sel, seperti &#x27;85 (Lulus)&#x27;.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-  <p><strong>Catatan:</strong> Unit 9.2 — Memeriksa hasil.</p>
+  <summary><h3>B. Memeriksa tipe data, nilai hilang, dan spasi tersembunyi</h3></summary>
+  <p><strong>Catatan:</strong> Unit 9.2 — Memeriksa tipe data, nilai hilang, dan spasi tersembunyi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca sanggup memverifikasi Memeriksa hasil pada Menata data agar siap diolah secara tepat (unit 9.2).</p>
-  <h4>Poin bahasan</h4><p>Uraian ini mengilustrasikan struktur Memeriksa hasil serta kaitannya pada Menata data agar siap diolah (Rizzo, 2019, Bab 7).</p>
-  <h4>Definisi &amp; notasi</h4><p>Simulasi Monte Carlo pada Memeriksa hasil menggunakan B ulangan acak independen untuk menghampiri nilai ekspektasi atau peluang (Rizzo, 2019, Bab 7).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Alur hitung: Uji perangkat bantu dengan data kecil buatan yang jawabannya telah diketahui secara manual untuk memvalidasi Memeriksa hasil.</p>
-  <h4>Contoh &amp; latihan</h4><p>Simulasi mini 9.2: Pada simulasi 5000 ulangan rata-rata sampel (n=30, μ=100, σ=15), simpangan baku teoritis σ/√n = 2.739 dibanding hasil empiris mendekati angka tersebut. Uji pemahaman: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.25 diperoleh dari B = 400 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Pengembangan antarmuka perangkat lunak di luar Memeriksa hasil berada pada ranah rekayasa sistem.</p>
-  <h4>Keterkaitan</h4><p>Kerangka Memeriksa hasil menyatukan definisi awal dengan persoalan terpadu di cabang Teori Bilangan (Buku 01).</p>
-  <h4>Kesalahan umum</h4><p>Titik rawan: Membiarkan sel kosong terisi nol secara otomatis saat membersihkan data Memeriksa hasil sehingga rata-rata menjadi bias.</p>
+  <h4>Tujuan</h4><p>Membersihkan inkonsistensi kategori, teks angka, dan penanda nilai hilang yang beragam.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Memeriksa tipe data, nilai hilang, dan spasi tersembunyi dalam konteks Menata data agar siap diolah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Nilai hilang harus dibedakan secara tegas dari angka nol karena nol mengubah rata-rata dan ragam secara nyata (Moore, McCabe, dan Craig, 2021, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Audit kolom: cek jumlah sel kosong, standarkan label kategori (misal &#x27;Aceh&#x27; vs &#x27;aceh &#x27;), dan konversi teks numerik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Mengganti 4 sel pendapatan kosong dengan angka 0 pada sampel 10 orang memangkas rata-rata pendapatan dari Rp5.000.000 menjadi Rp3.000.000 (salah sebesar 40%). Latihan: Identifikasi 3 perbedaan efek antara membiarkan sel kosong (NA) vs mengisi angka 0.</p>
+  <h4>Batas Cakupan</h4><p>Berfokus pada pembersihan data tabel tabular dasar.</p>
+  <h4>Keterkaitan</h4><p>Menjadi syarat sebelum menjalankan pengujian hipotesis dan simulasi.</p>
+  <h4>Kesalahan umum</h4><p>Membiarkan kode survei &#x27;999&#x27; atau &#x27;−99&#x27; (artinya tidak menjawab) ikut dirata-ratakan sebagai data asli.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-  <p><strong>Catatan:</strong> Unit 9.3 — Menyimpulkan.</p>
+  <summary><h3>C. Menangani baris ganda dan kunci pengamatan unik</h3></summary>
+  <p><strong>Catatan:</strong> Unit 9.3 — Menangani baris ganda dan kunci pengamatan unik.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Peserta didik terlatih menaksir Menyimpulkan untuk kasus Menata data agar siap diolah (9.3).</p>
-  <h4>Poin bahasan</h4><p>Diskusi menelaah contoh konkret Menyimpulkan sesuai panduan (Givens dan Hoeting, 2013, Bab 6).</p>
-  <h4>Definisi &amp; notasi</h4><p>Acuan simbol: Galat baku Monte Carlo MCSE = s_sim / √B mengukur presisi hasil simulasi terkait Menyimpulkan pada Menata data agar siap diolah (Givens dan Hoeting, 2013, Bab 6).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Alur hitung: Gunakan jumlah ulangan B = 10.000 saat menaksir peluang ekor kecil agar hasil Menyimpulkan stabil hingga tiga desimal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Penerapan numerik 9.3: Pada simulasi 6000 ulangan rata-rata sampel (n=10, μ=100, σ=15), simpangan baku teoritis σ/√n = 4.743 dibanding hasil empiris mendekati angka tersebut. Latihan cepat: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.30 diperoleh dari B = 800 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Kajian Menyimpulkan mengutamakan verifikasi rumus dan reproduktibilitas hasil hitung dengan seed tetap.</p>
-  <h4>Keterkaitan</h4><p>Hasil Menyimpulkan menjadi bekal kuat sebelum menyusun rangkuman tabel dan kajian kasus terpadu.</p>
-  <h4>Kesalahan umum</h4><p>Titik rawan: Membiarkan sel kosong terisi nol secara otomatis saat membersihkan data Menyimpulkan sehingga rata-rata menjadi bias.</p>
+  <h4>Tujuan</h4><p>Memastikan tidak ada pengamatan terhitung dua kali sebelum meringkas statistik.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Menangani baris ganda dan kunci pengamatan unik dalam konteks Menata data agar siap diolah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Duplikasi baris memperkecil galat baku semu dan membiaskan rata-rata ke arah pengamatan yang terulang (Wickham, 2014, hlm. 6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa keunikan kunci gabungan (misal ID_Responden + Periode) lalu pisahkan duplikat asli vs pengukuran berulang.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada data 50 responden, 5 baris ganda yang tidak terdeteksi membuat n tampak 55 dan menggeser taksiran proporsi hingga 4–5 poin persentase. Latihan: Bagaimana membedakan baris ganda akibat salin-tempel vs siswa yang memang mengikuti ujian susulan?</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pencocokan probabilistik record linkage.</p>
+  <h4>Keterkaitan</h4><p>Mendukung ketelitian audit data pada Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Menghapus semua baris ber-ID sama tanpa memeriksa apakah tanggal pengukurannya berbeda.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-  <p><strong>Catatan:</strong> Unit 9.4 — Mencatat hasil.</p>
+  <summary><h3>D. Menuliskan kamus data (data dictionary) singkat</h3></summary>
+  <p><strong>Catatan:</strong> Unit 9.4 — Menuliskan kamus data (data dictionary) singkat.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Target utama 9.4: memverifikasi gagasan Mencatat hasil guna mendukung Menata data agar siap diolah.</p>
-  <h4>Poin bahasan</h4><p>Uraian ini menjabarkan struktur Mencatat hasil serta kaitannya pada Menata data agar siap diolah (Moore et al., 2021, Bab 5).</p>
-  <h4>Definisi &amp; notasi</h4><p>Ringkasan definisi: Konsep Mencatat hasil dalam Menata data agar siap diolah memisahkan parameter populasi sejati (θ) dari statistik hasil sampel ulang (θ̂*) (Moore et al., 2021, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah utama: Rapikan header tunggal, hapus sel gabungan (merged cells), dan tandai nilai hilang konsisten sebelum mengolah Mencatat hasil.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh ringkas 9.4: Pada simulasi 7000 ulangan rata-rata sampel (n=15, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.873 dibanding hasil empiris mendekati angka tersebut. Latihan cepat: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.35 diperoleh dari B = 1200 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Pengembangan antarmuka perangkat lunak di luar Mencatat hasil berada pada ranah rekayasa sistem.</p>
-  <h4>Keterkaitan</h4><p>Pemahaman Mencatat hasil mendukung pemeriksaan silang pada latihan bab berikutnya serta evaluasi akhir buku.</p>
-  <h4>Kesalahan umum</h4><p>Catatan koreksi: Mempercayai keluaran spreadsheet atau perangkat lunak untuk Mencatat hasil tanpa melakukan audit silang manual.</p>
+  <h4>Tujuan</h4><p>Mendokumentasikan arti setiap kolom, satuan ukur, rentang sah, dan kode nilai hilang.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Menuliskan kamus data (data dictionary) singkat dalam konteks Menata data agar siap diolah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kamus data menjaga makna variabel tetap jelas saat tabel dibuka kembali atau dibagikan ke rekan lain (Wickham, 2014, hlm. 15).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Buat tabel 4 kolom: Nama_Variabel | Deskripsi | Satuan/Tipe | Rentang/Kode_NA.</p>
+  <h4>Contoh &amp; latihan</h4><p>Baris contoh: tinggi_cm | Tinggi badan peserta | numerik (cm) | 100–220; NA = kosong. Latihan: Buat satu baris kamus data untuk kolom status_kehadiran berisi H/I/S/A.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas standar metadata XML/JSON.</p>
+  <h4>Keterkaitan</h4><p>Berpasangan dengan pencatatan log kerja pada Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Memakai singkatan kolom samar seperti &#x27;var1&#x27;, &#x27;x2_rev&#x27;, &#x27;tmp&#x27; tanpa catatan keterangan.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan menjalankan simulasi</h3></summary>
-  <p><strong>Catatan:</strong> Unit 9.5 — Latihan menjalankan simulasi.</p>
+  <summary><h3>E. Latihan merapikan tabel survei campuran</h3></summary>
+  <p><strong>Catatan:</strong> Unit 9.5 — Latihan merapikan tabel survei campuran.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Kompetensi 9.5 mencakup kecakapan menaksir aspek Latihan menjalankan simulasi tanpa galat.</p>
-  <h4>Poin bahasan</h4><p>Penjelasan membandingkan peran Latihan menjalankan simulasi dalam kerangka Menata data agar siap diolah menurut (Wasserman, 2004, Bab 8).</p>
-  <h4>Definisi &amp; notasi</h4><p>Acuan simbol: Notasi seed acak memastikan keterulangan eksperimen Latihan menjalankan simulasi sehingga setiap pembaca dapat mereproduksi angka Menata data agar siap diolah (Wasserman, 2004, Bab 8).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan jumlah ulangan B = 10.000 saat menaksir peluang ekor kecil agar hasil Latihan menjalankan simulasi stabil hingga tiga desimal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kasus terhitung 9.5: Pada simulasi 8000 ulangan rata-rata sampel (n=20, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.354 dibanding hasil empiris mendekati angka tersebut. Soal uji: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.40 diperoleh dari B = 1600 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Simulasi model stokastik terapan di luar cakupan Latihan menjalankan simulasi dirujuk ke Matematika Terapan Buku 34.</p>
-  <h4>Keterkaitan</h4><p>Penerapan Latihan menjalankan simulasi memudahkan verifikasi jawaban cepat pada lembar kerja lanjutan.</p>
-  <h4>Kesalahan umum</h4><p>Catatan koreksi: Mempercayai keluaran spreadsheet atau perangkat lunak untuk Latihan menjalankan simulasi tanpa melakukan audit silang manual.</p>
+  <h4>Tujuan</h4><p>Menerapkan seluruh prinsip Bab 9 pada satu tabel laporan bulanan berantakan.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Latihan merapikan tabel survei campuran dalam konteks Menata data agar siap diolah.</p>
+  <h4>Definisi &amp; notasi</h4><p>Menghilangkan baris subtotal dan header ganda membuat tabel siap dibaca fungsi agregasi otomatis (Wickham, 2014, hlm. 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Urutan: (1) buang baris judul/subtotal, (2) ratakan header jadi 1 baris, (3) pivot wide→long, (4) cek tipe dan NA.</p>
+  <h4>Contoh &amp; latihan</h4><p>Tabel laporan 4 kota × 2 bulan + 1 baris &#x27;Total&#x27; diubah menjadi 8 baris data murni tanpa baris &#x27;Total&#x27; sehingga rata-rata tidak tercemar angka total. Latihan: Sebutkan 2 risiko bila baris &#x27;Total&#x27; tertinggal saat menghitung simpangan baku.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada persiapan data deskriptif dan inferensial dasar.</p>
+  <h4>Keterkaitan</h4><p>Menutup persiapan data sebelum memasuki pemeriksaan keluaran di Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Menyatukan tabel data mentah dan grafik hasil dalam satu lembar sheet tanpa batas jelas.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 10: Memeriksa hasil perangkat bantu</h2></summary>
-<p><strong>Catatan:</strong> Melakukan audit silang keluaran perangkat lunak terhadap hitungan manual sampel kecil.</p>
+<p><strong>Catatan:</strong> Bab ini melatih kebiasaan skeptis sehat: memverifikasi keluaran komputer lewat hitung cepat manual, uji batas, dan pemeriksaan kewajaran.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-  <p><strong>Catatan:</strong> Unit 10.1 — Contoh kasus.</p>
+  <summary><h3>A. Uji silang keluaran komputer dengan hitung manual kecil</h3></summary>
+  <p><strong>Catatan:</strong> Unit 10.1 — Uji silang keluaran komputer dengan hitung manual kecil.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca sanggup menganalisis Contoh kasus pada Memeriksa hasil perangkat bantu secara tepat (unit 10.1).</p>
-  <h4>Poin bahasan</h4><p>Bahasan menyelidiki Contoh kasus di Memeriksa hasil perangkat bantu, disertai rujukan ringkas (Moore et al., 2021, Bab 5).</p>
-  <h4>Definisi &amp; notasi</h4><p>Konsep inti: Daya uji empiris pada Contoh kasus dihitung sebagai proporsi simulasi di mana H₀ ditolak saat H₁ benar (Moore et al., 2021, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tahapan baku: Uji perangkat bantu dengan data kecil buatan yang jawabannya telah diketahui secara manual untuk memvalidasi Contoh kasus.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kasus terhitung 10.1: Pada simulasi 9000 ulangan rata-rata sampel (n=25, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.000 dibanding hasil empiris mendekati angka tersebut. Tugas mandiri: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.05 diperoleh dari B = 400 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Pengembangan antarmuka perangkat lunak di luar Contoh kasus berada pada ranah rekayasa sistem.</p>
-  <h4>Keterkaitan</h4><p>Pemahaman Contoh kasus mendukung pemeriksaan silang pada latihan bab berikutnya serta evaluasi akhir buku.</p>
-  <h4>Kesalahan umum</h4><p>Mempercayai keluaran spreadsheet atau perangkat lunak untuk Contoh kasus tanpa melakukan audit silang manual.</p>
+  <h4>Tujuan</h4><p>Memastikan rumus yang dipanggil perangkat lunak sudah sesuai definisi yang diinginkan.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Uji silang keluaran komputer dengan hitung manual kecil dalam konteks Memeriksa hasil perangkat bantu.</p>
+  <h4>Definisi &amp; notasi</h4><p>Verifikasi unit (sanity check) memakai dataset sangat kecil berjawaban diketahui untuk menangkap salah sintaks (Rizzo, 2019, Bab 3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jalankan fungsi statistik pada 4–5 bilangan bulat sederhana, lalu bandingkan dengan hitungan tangan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk data [2, 4, 4, 4, 5, 5, 7, 9], rata-rata = 5,0, simpangan baku sampel = 2,138 (√(32/7)), dan ragam sampel = 4,571. Latihan: Hitung manual rata-rata dan ragam sampel untuk [3, 6, 9, 12] guna menguji fungsi perangkat Anda.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada verifikasi fungsi dasar, bukan pengujian perangkat lunak penuh.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan kesadaran konvensi fungsi dari Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Langsung menyalin angka ke laporan hanya karena dicetak rapi oleh komputer.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-  <p><strong>Catatan:</strong> Unit 10.2 — Memeriksa hasil.</p>
+  <summary><h3>B. Memeriksa batas rentang nilai statistik</h3></summary>
+  <p><strong>Catatan:</strong> Unit 10.2 — Memeriksa batas rentang nilai statistik.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Fokus capaian 10.2 menuntut kemampuan menguji Memeriksa hasil secara runtut.</p>
-  <h4>Poin bahasan</h4><p>Cakupan materi mengilustrasikan sifat inti Memeriksa hasil untuk kebutuhan Memeriksa hasil perangkat bantu (Rizzo, 2019, Bab 7).</p>
-  <h4>Definisi &amp; notasi</h4><p>Ringkasan definisi: Daya uji empiris pada Memeriksa hasil dihitung sebagai proporsi simulasi di mana H₀ ditolak saat H₁ benar (Rizzo, 2019, Bab 7).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah utama: Tetapkan parameter populasi, bangkitkan B sampel berukuran n, hitung statistik tiap ulangan, lalu rangkum proporsi atau rata-ratanya pada Memeriksa hasil.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kasus terhitung 10.2: Pada simulasi 10000 ulangan rata-rata sampel (n=30, μ=100, σ=15), simpangan baku teoritis σ/√n = 2.739 dibanding hasil empiris mendekati angka tersebut. Latihan: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.10 diperoleh dari B = 800 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Ruang lingkup Memeriksa hasil berhenti pada validasi numerik skala kecil yang bisa dicek ulang.</p>
-  <h4>Keterkaitan</h4><p>Tahap Memeriksa hasil memperkuat konsistensi notasi antarunit sejak Bab 9.</p>
-  <h4>Kesalahan umum</h4><p>Titik rawan: Mempercayai keluaran spreadsheet atau perangkat lunak untuk Memeriksa hasil tanpa melakukan audit silang manual.</p>
+  <h4>Tujuan</h4><p>Menangkap kekeliruan seketika lewat batas matematis wajib (peluang di [0,1], ragam ≥ 0, |r| ≤ 1).</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Memeriksa batas rentang nilai statistik dalam konteks Memeriksa hasil perangkat bantu.</p>
+  <h4>Definisi &amp; notasi</h4><p>Statistik baku memenuhi batasan domain mutlak sehingga pelanggaran kecil pun menandakan galat input atau salah rumus (Moore, McCabe, dan Craig, 2021, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cek daftar cepat: 0 ≤ p ≤ 1; s ≥ 0; −1 ≤ r ≤ 1; q₁ ≤ median ≤ q₃; min ≤ mean ≤ max.</p>
+  <h4>Contoh &amp; latihan</h4><p>Bila korelasi keluar r = 1,08 atau simpangan baku tercatat negatif, pasti ada kesalahan pengetikan rumus atau pembacaan kolom. Latihan: Temukan kejanggalan dari ringkasan n = 20, min = 12, mean = 9,5, max = 45.</p>
+  <h4>Batas Cakupan</h4><p>Hanya mencakup pemeriksaan invarian aljabar dasar.</p>
+  <h4>Keterkaitan</h4><p>Dipakai berulang dalam soal cerita memeriksa hasil hitung di Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan tanda minus pada statistik yang seharusnya selalu tak negatif.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-  <p><strong>Catatan:</strong> Unit 10.3 — Menyimpulkan.</p>
+  <summary><h3>C. Uji perilaku ekstrem dan kasus tepi (edge cases)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 10.3 — Uji perilaku ekstrem dan kasus tepi (edge cases).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Fokus capaian 10.3 menuntut kemampuan menguji Menyimpulkan secara runtut.</p>
-  <h4>Poin bahasan</h4><p>Cakupan materi mengilustrasikan sifat inti Menyimpulkan untuk kebutuhan Memeriksa hasil perangkat bantu (Givens dan Hoeting, 2013, Bab 6).</p>
-  <h4>Definisi &amp; notasi</h4><p>Konsep inti: Notasi seed acak memastikan keterulangan eksperimen Menyimpulkan sehingga setiap pembaca dapat mereproduksi angka Memeriksa hasil perangkat bantu (Givens dan Hoeting, 2013, Bab 6).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Susun tabel verifikasi dua kolom: nilai analitik eksak dibanding nilai simulasi, lalu evaluasi selisih absolutnya pada Menyimpulkan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kasus terhitung 10.3: Pada simulasi 1000 ulangan rata-rata sampel (n=10, μ=100, σ=15), simpangan baku teoritis σ/√n = 4.743 dibanding hasil empiris mendekati angka tersebut. Tugas mandiri: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.15 diperoleh dari B = 1200 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Uraian Menyimpulkan menghindari optimasi kode paralel dan berfokus pada interpretasi keluaran.</p>
-  <h4>Keterkaitan</h4><p>Konsep Menyimpulkan mengaitkan fondasi teori awal dengan penerapan soal cerita kontekstual.</p>
-  <h4>Kesalahan umum</h4><p>Jebakan lazim: Menyimpulkan model valid hanya karena satu percobaan acak kebetulan sesuai harapan pada Menyimpulkan.</p>
+  <h4>Tujuan</h4><p>Memasukkan data konstan, data terbalik, atau n kecil untuk memastikan kode tidak macet atau menyesatkan.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Uji perilaku ekstrem dan kasus tepi (edge cases) dalam konteks Memeriksa hasil perangkat bantu.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pengujian kasus batas memverifikasi bahwa saat semua nilai sama, simpangan baku tepat 0 (Givens dan Hoeting, 2013, Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji 3 kasus: semua data identik [5,5,5,5], data ber-NA satu buah, dan dua kelompok identik (beda rata-rata = 0, p = 1).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada dua kelompok sama [10, 12, 14] vs [10, 12, 14], uji-t harus menghasilkan t = 0 dan p = 1,000. Latihan: Apa keluaran yang seharusnya muncul untuk korelasi antara X dan −X?</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas fuzz testing otomatis.</p>
+  <h4>Keterkaitan</h4><p>Menghindari bug diam-diam dalam simulasi daya Bab 4 dan Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Hanya menguji kode memakai satu dataset acak yang hasilnya tampak &#x27;masuk akal&#x27;.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-  <p><strong>Catatan:</strong> Unit 10.4 — Mencatat hasil.</p>
+  <summary><h3>D. Menyusun daftar periksa kewajaran skala dan satuan</h3></summary>
+  <p><strong>Catatan:</strong> Unit 10.4 — Menyusun daftar periksa kewajaran skala dan satuan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Target utama 10.4: menyusun gagasan Mencatat hasil guna mendukung Memeriksa hasil perangkat bantu.</p>
-  <h4>Poin bahasan</h4><p>Penjelasan membandingkan peran Mencatat hasil dalam kerangka Memeriksa hasil perangkat bantu menurut (Givens dan Hoeting, 2013, Bab 6).</p>
-  <h4>Definisi &amp; notasi</h4><p>Konsep inti: Simulasi Monte Carlo pada Mencatat hasil menggunakan B ulangan acak independen untuk menghampiri nilai ekspektasi atau peluang (Givens dan Hoeting, 2013, Bab 6).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah utama: Uji perangkat bantu dengan data kecil buatan yang jawabannya telah diketahui secara manual untuk memvalidasi Mencatat hasil.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kasus terhitung 10.4: Pada simulasi 2000 ulangan rata-rata sampel (n=15, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.873 dibanding hasil empiris mendekati angka tersebut. Tugas mandiri: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.20 diperoleh dari B = 1600 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Cakupan Mencatat hasil diarahkan pada pembacaan tabel, galat baku, serta diagnostik dasar.</p>
-  <h4>Keterkaitan</h4><p>Gagasan Mencatat hasil melanjutkan Bab 9 dan langsung dipakai pada pengerjaan Bab 11.</p>
-  <h4>Kesalahan umum</h4><p>Periksa kembali: Mempercayai keluaran spreadsheet atau perangkat lunak untuk Mencatat hasil tanpa melakukan audit silang manual.</p>
+  <h4>Tujuan</h4><p>Mengecek apakah besaran angka cocok dengan satuan pengukuran nyata.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Menyusun daftar periksa kewajaran skala dan satuan dalam konteks Memeriksa hasil perangkat bantu.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kesalahan skala (misal meter vs sentimeter, persen vs proporsi) mengubah rata-rata dan selang tepat sebesar faktor konversi (Moore, McCabe, dan Craig, 2021, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan nilai mean dan SD terhadap batas fisik masuk akal objek yang diukur.</p>
+  <h4>Contoh &amp; latihan</h4><p>Tinggi badan mahasiswa tercatat mean = 1,68 namun SD = 7,5 menunjukkan tercampurnya satuan meter (1,68) dan sentimeter (168). Latihan: Sebutkan penyebab paling mungkin jika rata-rata berat bayi lahir keluar 3.200 kg.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada ketelitian satuan dasar.</p>
+  <h4>Keterkaitan</h4><p>Berkaitan erat dengan pembersihan data pada Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan grafik atau tabel tanpa mencantumkan satuan ukur pada judul sumbu.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan menjalankan simulasi</h3></summary>
-  <p><strong>Catatan:</strong> Unit 10.5 — Latihan menjalankan simulasi.</p>
+  <summary><h3>E. Latihan mendiagnosis keluaran statistik yang mencurigakan</h3></summary>
+  <p><strong>Catatan:</strong> Unit 10.5 — Latihan mendiagnosis keluaran statistik yang mencurigakan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Fokus capaian 10.5 menuntut kemampuan menyusun Latihan menjalankan simulasi secara runtut.</p>
-  <h4>Poin bahasan</h4><p>Uraian ini menjelaskan struktur Latihan menjalankan simulasi serta kaitannya pada Memeriksa hasil perangkat bantu (Rizzo, 2019, Bab 7).</p>
-  <h4>Definisi &amp; notasi</h4><p>Penegasan istilah: Format tidy data pada Latihan menjalankan simulasi mensyaratkan setiap baris mewakili satu unit observasi dan tiap kolom satu peubah (Rizzo, 2019, Bab 7).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tahapan baku: Tetapkan parameter populasi, bangkitkan B sampel berukuran n, hitung statistik tiap ulangan, lalu rangkum proporsi atau rata-ratanya pada Latihan menjalankan simulasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Simulasi mini 10.5: Pada simulasi 3000 ulangan rata-rata sampel (n=20, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.354 dibanding hasil empiris mendekati angka tersebut. Uji pemahaman: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.25 diperoleh dari B = 400 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Pengembangan antarmuka perangkat lunak di luar Latihan menjalankan simulasi berada pada ranah rekayasa sistem.</p>
-  <h4>Keterkaitan</h4><p>Keterampilan Latihan menjalankan simulasi berguna kembali saat membandingkan alternatif penyelesaian di bagian penutup.</p>
-  <h4>Kesalahan umum</h4><p>Jebakan lazim: Memakai jumlah ulangan terlalu kecil (misalnya B = 50) pada Latihan menjalankan simulasi sehingga estimasi peluang ekor meleset jauh.</p>
+  <h4>Tujuan</h4><p>Menemukan kesalahan tersembunyi dari tabel ringkasan hasil regresi atau uji rata-rata.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Latihan mendiagnosis keluaran statistik yang mencurigakan dalam konteks Memeriksa hasil perangkat bantu.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemeriksaan konsistensi internal mengecek kecocokan antara nilai t, df, p-value, dan selang kepercayaan (Moore, McCabe, dan Craig, 2021, Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk uji dua arah α = 0,05, p kurang dari 0,05 harus sejalan dengan selang kepercayaan 95% yang tidak memuat 0.</p>
+  <h4>Contoh &amp; latihan</h4><p>Laporan menampilkan selang 95% beda rata-rata [0,8; 4,2] namun tertulis p = 0,24 — dua angka ini saling bertentangan dan menandakan salah salin atau salah taraf α. Latihan: Jika selang 95% beda rata-rata adalah [−1,2; 3,5], apakah p mungkin bernilai 0,01?</p>
+  <h4>Batas Cakupan</h4><p>Berfokus pada konsistensi antar-angka laporan.</p>
+  <h4>Keterkaitan</h4><p>Melatih pembaca untuk tugas kajian kasus Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Tidak mencocokkan tanda statistik uji (t) dengan arah beda rata-rata (x̄₁ − x̄₂).</p>
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa hasil ulangan</h3></summary>
-  <p><strong>Catatan:</strong> Unit 10.6 — Memeriksa hasil ulangan.</p>
+  <summary><h3>F. Memeriksa ulang efek urutan dan pengurutan kolom</h3></summary>
+  <p><strong>Catatan:</strong> Unit 10.6 — Memeriksa ulang efek urutan dan pengurutan kolom.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca sanggup memetakan Memeriksa hasil ulangan pada Memeriksa hasil perangkat bantu secara tepat (unit 10.6).</p>
-  <h4>Poin bahasan</h4><p>Bahasan mengukur Memeriksa hasil ulangan di Memeriksa hasil perangkat bantu, disertai rujukan ringkas (Rizzo, 2019, Bab 7).</p>
-  <h4>Definisi &amp; notasi</h4><p>Ringkasan definisi: Galat baku Monte Carlo MCSE = s_sim / √B mengukur presisi hasil simulasi terkait Memeriksa hasil ulangan pada Memeriksa hasil perangkat bantu (Rizzo, 2019, Bab 7).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Rapikan header tunggal, hapus sel gabungan (merged cells), dan tandai nilai hilang konsisten sebelum mengolah Memeriksa hasil ulangan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Simulasi mini 10.6: Pada simulasi 4000 ulangan rata-rata sampel (n=25, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.000 dibanding hasil empiris mendekati angka tersebut. Uji pemahaman: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.30 diperoleh dari B = 800 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Ruang lingkup Memeriksa hasil ulangan berhenti pada validasi numerik skala kecil yang bisa dicek ulang.</p>
-  <h4>Keterkaitan</h4><p>Prinsip Memeriksa hasil ulangan memberi jembatan logis dari pengantar menuju pendalaman pada Bab 11.</p>
-  <h4>Kesalahan umum</h4><p>Memakai jumlah ulangan terlalu kecil (misalnya B = 50) pada Memeriksa hasil ulangan sehingga estimasi peluang ekor meleset jauh.</p>
+  <h4>Tujuan</h4><p>Mencegah pergeseran baris tak sengaja saat mengurutkan satu kolom saja.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Memeriksa ulang efek urutan dan pengurutan kolom dalam konteks Memeriksa hasil perangkat bantu.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pengurutan terpisah (unsynced sorting) memutus pasangan pengamatan (xᵢ, yᵢ) sehingga menghancurkan korelasi sejati (Wickham, 2014, hlm. 6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Selalu periksa jumlah baris dan pasangan sampel acak 3 baris sebelum dan sesudah pengurutan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Mengurutkan kolom nilai ujian tanpa ikut mengurutkan kolom nama siswa membuat korelasi tinggi (misal r = 0,85) dengan jam belajar mendadak jatuh mendekati 0. Latihan: Sebutkan satu cek cepat setelah memfilter atau mengurutkan tabel di spreadsheet.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada keselamatan manipulasi tabel dasar.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 10 sebelum menyusun tabel pekerjaan-alat di Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Menekan tombol sort hanya pada satu kolom yang sedang disorot.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 11: Tabel pekerjaan dan alat bantu</h2></summary>
-<p><strong>Catatan:</strong> Merangkum pemetaan tugas statistika terhadap perangkat bantu yang paling tepat dan hemat waktu.</p>
+<p><strong>Catatan:</strong> Bab ini membangun matriks keputusan praktis untuk memetakan jenis pekerjaan statistika terhadap perangkat bantu yang paling efisien dan aman.</p>
 
   <details>
-  <summary><h3>A. Kolom pekerjaan</h3></summary>
-  <p><strong>Catatan:</strong> Unit 11.1 — Kolom pekerjaan.</p>
+  <summary><h3>A. Merumuskan kolom pekerjaan statistika</h3></summary>
+  <p><strong>Catatan:</strong> Unit 11.1 — Merumuskan kolom pekerjaan statistika.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Target utama 11.1: menjelaskan gagasan Kolom pekerjaan guna mendukung Tabel pekerjaan dan alat bantu.</p>
-  <h4>Poin bahasan</h4><p>Diskusi mengukur contoh konkret Kolom pekerjaan sesuai panduan (Rizzo, 2019, Bab 7).</p>
-  <h4>Definisi &amp; notasi</h4><p>Rujukan notasi: Notasi seed acak memastikan keterulangan eksperimen Kolom pekerjaan sehingga setiap pembaca dapat mereproduksi angka Tabel pekerjaan dan alat bantu (Rizzo, 2019, Bab 7).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah utama: Hitung galat baku simulasi SE_MC = √[p̂(1−p̂)/B] guna menilai apakah jumlah ulangan B sudah cukup untuk Kolom pekerjaan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kasus terhitung 11.1: Pada simulasi 5000 ulangan rata-rata sampel (n=30, μ=100, σ=15), simpangan baku teoritis σ/√n = 2.739 dibanding hasil empiris mendekati angka tersebut. Coba sendiri: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.35 diperoleh dari B = 1200 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Pembahasan Kolom pekerjaan membatasi diri pada metode Monte Carlo dasar dan pengujian asumsi klasik.</p>
-  <h4>Keterkaitan</h4><p>Penguasaan Kolom pekerjaan membantu meminimalkan kekeliruan teknis saat mengerjakan latihan mandiri.</p>
-  <h4>Kesalahan umum</h4><p>Waspadai kekeliruan: Membiarkan sel kosong terisi nol secara otomatis saat membersihkan data Kolom pekerjaan sehingga rata-rata menjadi bias.</p>
+  <h4>Tujuan</h4><p>Mengelompokkan tugas harian ke kategori jelas: ringkasan kecil, pembersihan tabel, uji klasik, dan simulasi berulang.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Merumuskan kolom pekerjaan statistika dalam konteks Tabel pekerjaan dan alat bantu.</p>
+  <h4>Definisi &amp; notasi</h4><p>Klasifikasi tugas menurut ukuran data, kompleksitas hitungan, dan kebutuhan replikasi mempermudah pemilihan alat (Wickham, 2014, hlm. 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun baris tugas spesifik dari sederhana (menghitung rata-rata 5 nilai) hingga kompleks (B = 10.000 ulangan).</p>
+  <h4>Contoh &amp; latihan</h4><p>Kategori contoh: (1) hitung cepat kelas, (2) bersih-bersih data survei 500 baris, (3) uji-t/ANOVA, (4) simulasi daya uji. Latihan: Tambahkan 2 tugas statistika kuliah Anda ke dalam kategori tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada kurikulum statistika dasar S1.</p>
+  <h4>Keterkaitan</h4><p>Merangkum kebutuhan kerja dari Bab 1 sampai Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Menuliskan nama pekerjaan terlalu kabur seperti &#x27;olah data&#x27; tanpa merinci jumlah baris dan metodenya.</p>
   </details>
 
   <details>
-  <summary><h3>B. Kolom alat yang sesuai</h3></summary>
-  <p><strong>Catatan:</strong> Unit 11.2 — Kolom alat yang sesuai.</p>
+  <summary><h3>B. Menetapkan kolom alat yang sesuai beserta alasan</h3></summary>
+  <p><strong>Catatan:</strong> Unit 11.2 — Menetapkan kolom alat yang sesuai beserta alasan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Target utama 11.2: merumuskan gagasan Kolom alat yang sesuai guna mendukung Tabel pekerjaan dan alat bantu.</p>
-  <h4>Poin bahasan</h4><p>Penjelasan menjelaskan peran Kolom alat yang sesuai dalam kerangka Tabel pekerjaan dan alat bantu menurut (Rizzo, 2019, Bab 7).</p>
-  <h4>Definisi &amp; notasi</h4><p>Konsep inti: Konsep Kolom alat yang sesuai dalam Tabel pekerjaan dan alat bantu memisahkan parameter populasi sejati (θ) dari statistik hasil sampel ulang (θ̂*) (Rizzo, 2019, Bab 7).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur ringkas: Rapikan header tunggal, hapus sel gabungan (merged cells), dan tandai nilai hilang konsisten sebelum mengolah Kolom alat yang sesuai.</p>
-  <h4>Contoh &amp; latihan</h4><p>Simulasi mini 11.2: Pada simulasi 6000 ulangan rata-rata sampel (n=10, μ=100, σ=15), simpangan baku teoritis σ/√n = 4.743 dibanding hasil empiris mendekati angka tersebut. Coba sendiri: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.40 diperoleh dari B = 1600 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Cakupan Kolom alat yang sesuai diarahkan pada pembacaan tabel, galat baku, serta diagnostik dasar.</p>
-  <h4>Keterkaitan</h4><p>Alur penalaran Kolom alat yang sesuai melengkapi keseluruhan rangkaian materi menuju cabang Teori Bilangan (Buku 01).</p>
-  <h4>Kesalahan umum</h4><p>Jebakan lazim: Mempercayai keluaran spreadsheet atau perangkat lunak untuk Kolom alat yang sesuai tanpa melakukan audit silang manual.</p>
+  <h4>Tujuan</h4><p>Menghubungkan tiap tugas ke kalkulator, spreadsheet, atau R/Python dengan pertimbangan risiko galat.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Menetapkan kolom alat yang sesuai beserta alasan dalam konteks Tabel pekerjaan dan alat bantu.</p>
+  <h4>Definisi &amp; notasi</h4><p>Alat tepat guna meminimalkan langkah manual rawan salah sekaligus tetap menjaga keterbacaan bagi pembaca lain (Rizzo, 2019, Bab 3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cantumkan alat utama, alat cadangan, dan risiko utama bila salah memilih alat.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk simulasi daya 20 skenario, R/Python terpilih karena skrip 15 baris selesai kurang dari 1 detik dan dapat diulang dengan seed tetap. Latihan: Jelaskan kapan spreadsheet justru lebih menguntungkan daripada menulis skrip panjang.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mempromosikan perangkat berbayar tertentu.</p>
+  <h4>Keterkaitan</h4><p>Memperjelas panduan praktis yang diperkenalkan di Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Memilih alat hanya karena kebiasaan meski berisiko besar menimbulkan salah salin.</p>
   </details>
 
   <details>
-  <summary><h3>C. Contoh pengisian</h3></summary>
-  <p><strong>Catatan:</strong> Unit 11.3 — Contoh pengisian.</p>
+  <summary><h3>C. Contoh pengisian matriks lengkap lima baris</h3></summary>
+  <p><strong>Catatan:</strong> Unit 11.3 — Contoh pengisian matriks lengkap lima baris.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca sanggup menaksir Contoh pengisian pada Tabel pekerjaan dan alat bantu secara tepat (unit 11.3).</p>
-  <h4>Poin bahasan</h4><p>Cakupan materi mengaitkan sifat inti Contoh pengisian untuk kebutuhan Tabel pekerjaan dan alat bantu (Rizzo, 2019, Bab 7).</p>
-  <h4>Definisi &amp; notasi</h4><p>Ringkasan definisi: Simulasi Monte Carlo pada Contoh pengisian menggunakan B ulangan acak independen untuk menghampiri nilai ekspektasi atau peluang (Rizzo, 2019, Bab 7).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Alur hitung: Rapikan header tunggal, hapus sel gabungan (merged cells), dan tandai nilai hilang konsisten sebelum mengolah Contoh pengisian.</p>
-  <h4>Contoh &amp; latihan</h4><p>Penerapan numerik 11.3: Pada simulasi 7000 ulangan rata-rata sampel (n=15, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.873 dibanding hasil empiris mendekati angka tersebut. Latihan: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.05 diperoleh dari B = 400 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Kajian Contoh pengisian mengutamakan verifikasi rumus dan reproduktibilitas hasil hitung dengan seed tetap.</p>
-  <h4>Keterkaitan</h4><p>Latihan Contoh pengisian menjadi prasyarat praktis sebelum memasuki bahasan lanjutan Bab 12.</p>
-  <h4>Kesalahan umum</h4><p>Memakai jumlah ulangan terlalu kecil (misalnya B = 50) pada Contoh pengisian sehingga estimasi peluang ekor meleset jauh.</p>
+  <h4>Tujuan</h4><p>Menampilkan contoh tabel terisi utuh mencakup tugas, alat, keluaran, dan langkah cek.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Contoh pengisian matriks lengkap lima baris dalam konteks Tabel pekerjaan dan alat bantu.</p>
+  <h4>Definisi &amp; notasi</h4><p>Matriks kerja operasional memuat kolom Verifikasi agar setiap hasil alat tetap dicek silang (Moore, McCabe, dan Craig, 2021, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Format 4 kolom: Pekerjaan | Alat Utama | Bukti Reproduktibilitas | Cek Kewajaran.</p>
+  <h4>Contoh &amp; latihan</h4><p>Baris contoh: &#x27;Cek α empiris uji-t&#x27; | R/Python | skrip + seed=403 | α̂ dekat 0,05 ± 0,01. Latihan: Lengkapi baris ke-5 untuk pekerjaan &#x27;Mengubah tabel 30 wilayah × 12 bulan ke format tidy&#x27;.</p>
+  <h4>Batas Cakupan</h4><p>Berupa contoh kerangka kerja satu halaman.</p>
+  <h4>Keterkaitan</h4><p>Menjadi rujukan cepat bagi latihan simulasi di Bab 13 dan Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Mengosongkan kolom verifikasi sehingga tabel hanya berisi daftar perangkat.</p>
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-  <p><strong>Catatan:</strong> Unit 11.4 — Memeriksa hasil.</p>
+  <summary><h3>D. Memeriksa konsistensi matriks terhadap beban data</h3></summary>
+  <p><strong>Catatan:</strong> Unit 11.4 — Memeriksa konsistensi matriks terhadap beban data.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Setelah unit 11.4, mahasiswa dapat menguji Memeriksa hasil di lingkungan Tabel pekerjaan dan alat bantu.</p>
-  <h4>Poin bahasan</h4><p>Uraian ini mengaitkan struktur Memeriksa hasil serta kaitannya pada Tabel pekerjaan dan alat bantu (Givens dan Hoeting, 2013, Bab 6).</p>
-  <h4>Definisi &amp; notasi</h4><p>Rujukan notasi: Notasi seed acak memastikan keterulangan eksperimen Memeriksa hasil sehingga setiap pembaca dapat mereproduksi angka Tabel pekerjaan dan alat bantu (Givens dan Hoeting, 2013, Bab 6).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Skema pengerjaan: Hitung galat baku simulasi SE_MC = √[p̂(1−p̂)/B] guna menilai apakah jumlah ulangan B sudah cukup untuk Memeriksa hasil.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh ringkas 11.4: Pada simulasi 8000 ulangan rata-rata sampel (n=20, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.354 dibanding hasil empiris mendekati angka tersebut. Latihan cepat: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.10 diperoleh dari B = 800 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Cakupan Memeriksa hasil diarahkan pada pembacaan tabel, galat baku, serta diagnostik dasar.</p>
-  <h4>Keterkaitan</h4><p>Penerapan Memeriksa hasil memudahkan verifikasi jawaban cepat pada lembar kerja lanjutan.</p>
-  <h4>Kesalahan umum</h4><p>Jebakan lazim: Menyimpulkan model valid hanya karena satu percobaan acak kebetulan sesuai harapan pada Memeriksa hasil.</p>
+  <h4>Tujuan</h4><p>Mengevaluasi ulang pilihan alat ketika jumlah baris atau skenario membengkak 10 kali lipat.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Memeriksa konsistensi matriks terhadap beban data dalam konteks Tabel pekerjaan dan alat bantu.</p>
+  <h4>Definisi &amp; notasi</h4><p>Skalabilitas kerja menilai apakah alat masih dapat diaudit saat data bertambah besar (Wickham, 2014, hlm. 3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji pertanyaan: &#x27;Jika besok ada revisi 1 parameter, berapa menit ulangi semua tabel?&#x27;</p>
+  <h4>Contoh &amp; latihan</h4><p>Bila revisi satu asumsi memakan waktu 2 jam salin-tempel ulang di spreadsheet, waktunya beralih ke skrip otomatis. Latihan: Tentukan ambang praktis pribadi Anda untuk beralih dari kalkulator ke skrip.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas komputasi awan atau klaster terdistribusi.</p>
+  <h4>Keterkaitan</h4><p>Mencegah kelelahan teknis yang memicu kesalahan Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Mempertahankan alur manual yang rapuh saat deadline revisi semakin dekat.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa hasil ulangan</h3></summary>
-  <p><strong>Catatan:</strong> Unit 11.5 — Memeriksa hasil ulangan.</p>
+  <summary><h3>E. Memperbarui catatan alat setelah uji coba</h3></summary>
+  <p><strong>Catatan:</strong> Unit 11.5 — Memperbarui catatan alat setelah uji coba.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Peserta didik terlatih membandingkan Memeriksa hasil ulangan untuk kasus Tabel pekerjaan dan alat bantu (11.5).</p>
-  <h4>Poin bahasan</h4><p>Cakupan materi menjelaskan sifat inti Memeriksa hasil ulangan untuk kebutuhan Tabel pekerjaan dan alat bantu (Wasserman, 2004, Bab 8).</p>
-  <h4>Definisi &amp; notasi</h4><p>Ringkasan definisi: Galat baku Monte Carlo MCSE = s_sim / √B mengukur presisi hasil simulasi terkait Memeriksa hasil ulangan pada Tabel pekerjaan dan alat bantu (Wasserman, 2004, Bab 8).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Skema pengerjaan: Uji perangkat bantu dengan data kecil buatan yang jawabannya telah diketahui secara manual untuk memvalidasi Memeriksa hasil ulangan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Penerapan numerik 11.5: Pada simulasi 9000 ulangan rata-rata sampel (n=25, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.000 dibanding hasil empiris mendekati angka tersebut. Soal uji: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.15 diperoleh dari B = 1200 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Kajian Memeriksa hasil ulangan mengutamakan verifikasi rumus dan reproduktibilitas hasil hitung dengan seed tetap.</p>
-  <h4>Keterkaitan</h4><p>Konsep Memeriksa hasil ulangan mengaitkan fondasi teori awal dengan penerapan soal cerita kontekstual.</p>
-  <h4>Kesalahan umum</h4><p>Titik rawan: Mempercayai keluaran spreadsheet atau perangkat lunak untuk Memeriksa hasil ulangan tanpa melakukan audit silang manual.</p>
+  <h4>Tujuan</h4><p>Mencatat temuan kendala nyata (misal waktu jalan, memori, atau bug tampilan) untuk perbaikan berikutnya.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Memperbarui catatan alat setelah uji coba dalam konteks Tabel pekerjaan dan alat bantu.</p>
+  <h4>Definisi &amp; notasi</h4><p>Evaluasi berkala menjaga efisiensi alur kerja komputasi sepanjang semester (Givens dan Hoeting, 2013, Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tambahkan kolom &#x27;Catatan Kendala&#x27; setelah tiap proyek selesai dikerjakan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh catatan: &#x27;Fungsi Excel T.TEST mengembalikan dua arah hanya bila tails=2 diisi tegas.&#x27; Latihan: Tulis satu pelajaran teknis dari perangkat yang paling sering Anda pakai.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada kebiasaan dokumentasi mandiri.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 11 sebelum membedah kesalahan umum di Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Mengulangi kesalahan pemakaian fungsi yang sama karena lupa mencatat solusi sebelumnya.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 12: Kesalahan umum komputasi statistika</h2></summary>
-<p><strong>Catatan:</strong> Membedah kesalahan umum komputasi statistika seperti salah seed, jumlah ulangan terlalu sedikit, atau bias data.</p>
+<p><strong>Catatan:</strong> Bab ini menghimpun jebakan paling sering dalam praktik komputasi statistika S1 beserta cara cepat mendeteksi dan memperbaikinya.</p>
 
   <details>
-  <summary><h3>A. Memakai keluaran tanpa memeriksa asumsi</h3></summary>
-  <p><strong>Catatan:</strong> Unit 12.1 — Memakai keluaran tanpa memeriksa asumsi.</p>
+  <summary><h3>A. Memakai keluaran tanpa memeriksa asumsi model</h3></summary>
+  <p><strong>Catatan:</strong> Unit 12.1 — Memakai keluaran tanpa memeriksa asumsi model.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Setelah unit 12.1, mahasiswa dapat memverifikasi Memakai keluaran tanpa memeriksa asumsi di lingkungan Kesalahan umum komputasi statistika.</p>
-  <h4>Poin bahasan</h4><p>Penjelasan merinci peran Memakai keluaran tanpa memeriksa asumsi dalam kerangka Kesalahan umum komputasi statistika menurut (Rizzo, 2019, Bab 7).</p>
-  <h4>Definisi &amp; notasi</h4><p>Konsep inti: Notasi seed acak memastikan keterulangan eksperimen Memakai keluaran tanpa memeriksa asumsi sehingga setiap pembaca dapat mereproduksi angka Kesalahan umum komputasi statistika (Rizzo, 2019, Bab 7).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur ringkas: Susun tabel verifikasi dua kolom: nilai analitik eksak dibanding nilai simulasi, lalu evaluasi selisih absolutnya pada Memakai keluaran tanpa memeriksa asumsi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Penerapan numerik 12.1: Pada simulasi 10000 ulangan rata-rata sampel (n=30, μ=100, σ=15), simpangan baku teoritis σ/√n = 2.739 dibanding hasil empiris mendekati angka tersebut. Soal uji: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.20 diperoleh dari B = 1600 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Model Bayesian hierarkis penuh tidak dimasukkan dalam kajian Memakai keluaran tanpa memeriksa asumsi.</p>
-  <h4>Keterkaitan</h4><p>Penerapan Memakai keluaran tanpa memeriksa asumsi memudahkan verifikasi jawaban cepat pada lembar kerja lanjutan.</p>
-  <h4>Kesalahan umum</h4><p>Catatan koreksi: Mempercayai keluaran spreadsheet atau perangkat lunak untuk Memakai keluaran tanpa memeriksa asumsi tanpa melakukan audit silang manual.</p>
+  <h4>Tujuan</h4><p>Menunjukkan bahaya menerima angka p-value dari data miring, ragam timpang, atau sampel bergantung.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Memakai keluaran tanpa memeriksa asumsi model dalam konteks Kesalahan umum komputasi statistika.</p>
+  <h4>Definisi &amp; notasi</h4><p>Validitas inferensi bergantung pada kesesuaian kondisi data terhadap asumsi matematis uji (Moore, McCabe, dan Craig, 2021, Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Sebelum melampirkan p-value, periksa tiga hal: bentuk distribusi, kesetaraan ragam, dan independensi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Uji-t Pooled pada dua kelompok timpang ragam dapat menghasilkan p = 0,012 palsu padahal uji Welch memberi p = 0,095. Latihan: Sebutkan satu diagnostik visual cepat untuk memeriksa kenormalan residual.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada uji parametrik klasik S1.</p>
+  <h4>Keterkaitan</h4><p>Merangkum kembali temuan ketahanan model di Bab 5.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap hasil otomatis perangkat lunak sudah otomatis memverifikasi asumsi data.</p>
   </details>
 
   <details>
-  <summary><h3>B. Salah menata data</h3></summary>
-  <p><strong>Catatan:</strong> Unit 12.2 — Salah menata data.</p>
+  <summary><h3>B. Salah menata data sebelum dihitung</h3></summary>
+  <p><strong>Catatan:</strong> Unit 12.2 — Salah menata data sebelum dihitung.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Target utama 12.2: menganalisis gagasan Salah menata data guna mendukung Kesalahan umum komputasi statistika.</p>
-  <h4>Poin bahasan</h4><p>Penjelasan mengukur peran Salah menata data dalam kerangka Kesalahan umum komputasi statistika menurut (Moore et al., 2021, Bab 5).</p>
-  <h4>Definisi &amp; notasi</h4><p>Daya uji empiris pada Salah menata data dihitung sebagai proporsi simulasi di mana H₀ ditolak saat H₁ benar (Moore et al., 2021, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tahapan baku: Hitung galat baku simulasi SE_MC = √[p̂(1−p̂)/B] guna menilai apakah jumlah ulangan B sudah cukup untuk Salah menata data.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh ringkas 12.2: Pada simulasi 1000 ulangan rata-rata sampel (n=10, μ=100, σ=15), simpangan baku teoritis σ/√n = 4.743 dibanding hasil empiris mendekati angka tersebut. Tugas mandiri: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.25 diperoleh dari B = 400 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Teori pembangkitan bilangan acak kriptografis tidak dibahas pada unit Salah menata data.</p>
-  <h4>Keterkaitan</h4><p>Penerapan Salah menata data memudahkan verifikasi jawaban cepat pada lembar kerja lanjutan.</p>
-  <h4>Kesalahan umum</h4><p>Jebakan lazim: Membiarkan sel kosong terisi nol secara otomatis saat membersihkan data Salah menata data sehingga rata-rata menjadi bias.</p>
+  <h4>Tujuan</h4><p>Mendeteksi dampak header ganda, baris total tertinggal, serta penggabungan teks dalam kolom numerik.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Salah menata data sebelum dihitung dalam konteks Kesalahan umum komputasi statistika.</p>
+  <h4>Definisi &amp; notasi</h4><p>Struktur tabel tidak rapi merusak perhitungan otomatis karena fungsi membaca baris subtotal atau header sebagai pengamatan (Wickham, 2014, hlm. 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan n pada keluaran fungsi sama persis dengan jumlah pengamatan riil tanpa baris judul/total.</p>
+  <h4>Contoh &amp; latihan</h4><p>Baris &#x27;Total = 1.000&#x27; yang tertinggal di bawah 10 baris ber-rata-rata 100 menaikkan mean menjadi 181,8 dan melipatgandakan SD secara drastis. Latihan: Hitung selisih mean 5 angka [10,10,10,10,10] jika angka total 50 ikut terhitung.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas kesalahan rekayasa ETL skala industri.</p>
+  <h4>Keterkaitan</h4><p>Berpijak langsung pada prinsip penataan data di Bab 9.</p>
+  <h4>Kesalahan umum</h4><p>Menyalin tabel publikasi langsung ke fungsi statistik tanpa membuang catatan kaki.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menganggap banyak ulangan menyembuhkan data buruk</h3></summary>
-  <p><strong>Catatan:</strong> Unit 12.3 — Menganggap banyak ulangan menyembuhkan data buruk.</p>
+  <summary><h3>C. Menganggap banyak ulangan simulasi menyembuhkan data buruk</h3></summary>
+  <p><strong>Catatan:</strong> Unit 12.3 — Menganggap banyak ulangan simulasi menyembuhkan data buruk.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Kompetensi 12.3 mencakup kecakapan menguraikan aspek Menganggap banyak ulangan menyembuhkan data buruk tanpa galat.</p>
-  <h4>Poin bahasan</h4><p>Diskusi mengukur contoh konkret Menganggap banyak ulangan menyembuhkan data buruk sesuai panduan (Rizzo, 2019, Bab 6).</p>
-  <h4>Definisi &amp; notasi</h4><p>Konsep inti: Notasi seed acak memastikan keterulangan eksperimen Menganggap banyak ulangan menyembuhkan data buruk sehingga setiap pembaca dapat mereproduksi angka Kesalahan umum komputasi statistika (Rizzo, 2019, Bab 6).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tahapan baku: Rapikan header tunggal, hapus sel gabungan (merged cells), dan tandai nilai hilang konsisten sebelum mengolah Menganggap banyak ulangan menyembuhkan data buruk.</p>
-  <h4>Contoh &amp; latihan</h4><p>Ilustrasi 12.3: Pada simulasi 2000 ulangan rata-rata sampel (n=15, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.873 dibanding hasil empiris mendekati angka tersebut. Uji pemahaman: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.30 diperoleh dari B = 800 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Uraian Menganggap banyak ulangan menyembuhkan data buruk menghindari optimasi kode paralel dan berfokus pada interpretasi keluaran.</p>
-  <h4>Keterkaitan</h4><p>Gagasan Menganggap banyak ulangan menyembuhkan data buruk melanjutkan Bab 11 dan langsung dipakai pada pengerjaan Bab 13.</p>
-  <h4>Kesalahan umum</h4><p>Catatan koreksi: Lupa mencatat nilai seed acak pada Menganggap banyak ulangan menyembuhkan data buruk membuat eksperimen simulasi gagal direproduksi ulang.</p>
+  <h4>Tujuan</h4><p>Membedakan peningkatan presisi simulasi (memperkecil MCSE) dari bias model atau data cacat.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Menganggap banyak ulangan simulasi menyembuhkan data buruk dalam konteks Kesalahan umum komputasi statistika.</p>
+  <h4>Definisi &amp; notasi</h4><p>Menaikkan B hanya memangkas galat Monte Carlo menuju nilai ekspektasi model yang disimulasikan, termasuk jika modelnya salah (Rizzo, 2019, Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ingat prinsip: bias tetap = bias asumsi; MCSE = galat numerik akibat B terbatas.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika rata-rata populasi sebenarnya bias +5 akibat salah rumus, menaikkan B dari 1.000 ke 1.000.000 tetap menghasilkan bias tepat +5 dengan sangat presisi. Latihan: Jelaskan beda fungsi B (ulangan simulasi) dan n (ukuran sampel).</p>
+  <h4>Batas Cakupan</h4><p>Berfokus pada pembedaan konseptual bias vs ragam numerik.</p>
+  <h4>Keterkaitan</h4><p>Menguatkan pelajaran MCSE dari Bab 1 dan Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Menambah B hingga jutaan sambil membiarkan bug tanda minus di rumus pembangkit data.</p>
   </details>
 
   <details>
-  <summary><h3>D. Cara memperbaiki</h3></summary>
-  <p><strong>Catatan:</strong> Unit 12.4 — Cara memperbaiki.</p>
+  <summary><h3>D. Protokol sistematis memperbaiki kesalahan komputasi</h3></summary>
+  <p><strong>Catatan:</strong> Unit 12.4 — Protokol sistematis memperbaiki kesalahan komputasi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Target utama 12.4: memverifikasi gagasan Cara memperbaiki guna mendukung Kesalahan umum komputasi statistika.</p>
-  <h4>Poin bahasan</h4><p>Bagian berikut mengaitkan langkah kerja Cara memperbaiki pada soal Kesalahan umum komputasi statistika (Givens dan Hoeting, 2013, Bab 6).</p>
-  <h4>Definisi &amp; notasi</h4><p>Penegasan istilah: Galat baku Monte Carlo MCSE = s_sim / √B mengukur presisi hasil simulasi terkait Cara memperbaiki pada Kesalahan umum komputasi statistika (Givens dan Hoeting, 2013, Bab 6).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur ringkas: Gunakan jumlah ulangan B = 10.000 saat menaksir peluang ekor kecil agar hasil Cara memperbaiki stabil hingga tiga desimal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Ilustrasi 12.4: Pada simulasi 3000 ulangan rata-rata sampel (n=20, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.354 dibanding hasil empiris mendekati angka tersebut. Coba sendiri: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.35 diperoleh dari B = 1200 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Pengembangan antarmuka perangkat lunak di luar Cara memperbaiki berada pada ranah rekayasa sistem.</p>
-  <h4>Keterkaitan</h4><p>Prinsip Cara memperbaiki memberi jembatan logis dari pengantar menuju pendalaman pada Bab 13.</p>
-  <h4>Kesalahan umum</h4><p>Titik rawan: Menyimpulkan model valid hanya karena satu percobaan acak kebetulan sesuai harapan pada Cara memperbaiki.</p>
+  <h4>Tujuan</h4><p>Menyediakan langkah pelacakan terurut ketika angka akhir tampak tidak masuk akal.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Protokol sistematis memperbaiki kesalahan komputasi dalam konteks Kesalahan umum komputasi statistika.</p>
+  <h4>Definisi &amp; notasi</h4><p>Debugging statistik berjalan mundur dari gejala → cek data → cek rumus/parameter → cek seed → bandingkan hitungan tangan (Givens dan Hoeting, 2013, Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Lakukan isolasi: uji kembali pada sampel n = 5 yang diketahui jawaban eksaknya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Saat daya uji keluar 0,000, periksa apakah tandanya terbalik (|Z| lebih dari z vs kurang dari z) atau satuan α salah diketik (0,5 vs 0,05). Latihan: Buat urutan 4 langkah pelacakan bila cakupan selang 95% tiba-tiba turun jadi 20%.</p>
+  <h4>Batas Cakupan</h4><p>Berfokus pada diagnosis logis dasar, bukan debugger IDE.</p>
+  <h4>Keterkaitan</h4><p>Memadukan protokol cek kewajaran dari Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Mengubah banyak baris kode sekaligus tanpa mencatat perubahan mana yang memperbaiki galat.</p>
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-  <p><strong>Catatan:</strong> Unit 12.5 — Mencatat hasil.</p>
+  <summary><h3>E. Mencatat log kesalahan agar tidak terulang</h3></summary>
+  <p><strong>Catatan:</strong> Unit 12.5 — Mencatat log kesalahan agar tidak terulang.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca sanggup menentukan Mencatat hasil pada Kesalahan umum komputasi statistika secara tepat (unit 12.5).</p>
-  <h4>Poin bahasan</h4><p>Uraian ini menelaah struktur Mencatat hasil serta kaitannya pada Kesalahan umum komputasi statistika (Rizzo, 2019, Bab 6).</p>
-  <h4>Definisi &amp; notasi</h4><p>Penegasan istilah: Daya uji empiris pada Mencatat hasil dihitung sebagai proporsi simulasi di mana H₀ ditolak saat H₁ benar (Rizzo, 2019, Bab 6).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Alur hitung: Rapikan header tunggal, hapus sel gabungan (merged cells), dan tandai nilai hilang konsisten sebelum mengolah Mencatat hasil.</p>
-  <h4>Contoh &amp; latihan</h4><p>Simulasi mini 12.5: Pada simulasi 4000 ulangan rata-rata sampel (n=25, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.000 dibanding hasil empiris mendekati angka tersebut. Latihan cepat: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.40 diperoleh dari B = 1600 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Cakupan Mencatat hasil diarahkan pada pembacaan tabel, galat baku, serta diagnostik dasar.</p>
-  <h4>Keterkaitan</h4><p>Konsep Mencatat hasil mengaitkan fondasi teori awal dengan penerapan soal cerita kontekstual.</p>
-  <h4>Kesalahan umum</h4><p>Waspadai kekeliruan: Mencampur antara simpangan baku data (s) dan galat baku Monte Carlo (s/√B) pada laporan Mencatat hasil.</p>
+  <h4>Tujuan</h4><p>Menyimpan catatan ringkas berisi gejala, akar penyebab, dan perbaikan yang berhasil.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Mencatat log kesalahan agar tidak terulang dalam konteks Kesalahan umum komputasi statistika.</p>
+  <h4>Definisi &amp; notasi</h4><p>Log revisi menjaga integritas pelaporan sekaligus menjadi panduan belajar pribadi (Wickham, 2014, hlm. 3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tulis format 3 kolom: Tanggal/Kasus | Penyebab Kesalahan | Cara Mencegah.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh entri: &#x27;Salah cakupan 95% (keluar 45%)&#x27; | lupa membagi σ dengan √n | tambahkan uji kasus n = 100 teori. Latihan: Catat satu kesalahan hitung statistik yang pernah Anda temui dan cara mencegahnya.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada kebiasaan kontrol mutu mandiri.</p>
+  <h4>Keterkaitan</h4><p>Menutup bagian kesalahan umum sebelum masuk ke blok latihan intensif (Bab 13–14).</p>
+  <h4>Kesalahan umum</h4><p>Langsung menghapus file gagal tanpa sempat memahami penyebab munculnya angka keliru.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 13: Latihan simulasi sebaran</h2></summary>
-<p><strong>Catatan:</strong> Paket latihan merancang simulasi distribusi sampling rata-rata, median, dan proporsi.</p>
+<p><strong>Catatan:</strong> Bab ini menyediakan paket latihan terarah untuk mensimulasikan dan memvalidasi sebaran rata-rata, proporsi, serta kombinasi statistik sederhana.</p>
 
   <details>
-  <summary><h3>A. Soal rata-rata</h3></summary>
-  <p><strong>Catatan:</strong> Unit 13.1 — Soal rata-rata.</p>
+  <summary><h3>A. Soal latihan sebaran rata-rata</h3></summary>
+  <p><strong>Catatan:</strong> Unit 13.1 — Soal latihan sebaran rata-rata.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Kompetensi 13.1 mencakup kecakapan memetakan aspek Soal rata-rata tanpa galat.</p>
-  <h4>Poin bahasan</h4><p>Bahasan menjabarkan Soal rata-rata di Latihan simulasi sebaran, disertai rujukan ringkas (Givens dan Hoeting, 2013, Bab 6).</p>
-  <h4>Definisi &amp; notasi</h4><p>Ringkasan definisi: Galat baku Monte Carlo MCSE = s_sim / √B mengukur presisi hasil simulasi terkait Soal rata-rata pada Latihan simulasi sebaran (Givens dan Hoeting, 2013, Bab 6).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah utama: Rapikan header tunggal, hapus sel gabungan (merged cells), dan tandai nilai hilang konsisten sebelum mengolah Soal rata-rata.</p>
-  <h4>Contoh &amp; latihan</h4><p>Penerapan numerik 13.1: Pada simulasi 5000 ulangan rata-rata sampel (n=30, μ=100, σ=15), simpangan baku teoritis σ/√n = 2.739 dibanding hasil empiris mendekati angka tersebut. Latihan: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.05 diperoleh dari B = 400 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Pengembangan antarmuka perangkat lunak di luar Soal rata-rata berada pada ranah rekayasa sistem.</p>
-  <h4>Keterkaitan</h4><p>Hasil Soal rata-rata menjadi bekal kuat sebelum menyusun rangkuman tabel dan kajian kasus terpadu.</p>
-  <h4>Kesalahan umum</h4><p>Titik rawan: Mempercayai keluaran spreadsheet atau perangkat lunak untuk Soal rata-rata tanpa melakukan audit silang manual.</p>
+  <h4>Tujuan</h4><p>Menghitung dan membandingkan pusat serta SD empiris x̄ dari populasi normal.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Soal latihan sebaran rata-rata dalam konteks Latihan simulasi sebaran.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk X ~ N(μ, σ²), sebaran X̄ₙ tepat mengikuti N(μ, σ²/n) (Moore, McCabe, dan Craig, 2021, Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jalankan B = 1.500 ulangan untuk n = 20, μ = 60, σ = 8 lalu hitung selisih terhadap teori σ/√20 = 1,789.</p>
+  <h4>Contoh &amp; latihan</h4><p>Hasil acuan (seed 1301): rata-rata empiris = 60.00, SD = 1.765 (teori 1,789). Latihan: Ulangi untuk n = 64 dan perkirakan berapa SD yang seharusnya muncul.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada populasi normal dasar.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan keterampilan Bab 2 secara mandiri.</p>
+  <h4>Kesalahan umum</h4><p>Lupa membandingkan SD empiris terhadap σ/√n dan justru membandingkannya dengan σ.</p>
   </details>
 
   <details>
-  <summary><h3>B. Soal proporsi</h3></summary>
-  <p><strong>Catatan:</strong> Unit 13.2 — Soal proporsi.</p>
+  <summary><h3>B. Soal latihan sebaran proporsi</h3></summary>
+  <p><strong>Catatan:</strong> Unit 13.2 — Soal latihan sebaran proporsi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Setelah unit 13.2, mahasiswa dapat mengevaluasi Soal proporsi di lingkungan Latihan simulasi sebaran.</p>
-  <h4>Poin bahasan</h4><p>Cakupan materi memeriksa sifat inti Soal proporsi untuk kebutuhan Latihan simulasi sebaran (Rizzo, 2019, Bab 7).</p>
-  <h4>Definisi &amp; notasi</h4><p>Ringkasan definisi: Simulasi Monte Carlo pada Soal proporsi menggunakan B ulangan acak independen untuk menghampiri nilai ekspektasi atau peluang (Rizzo, 2019, Bab 7).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur ringkas: Gunakan jumlah ulangan B = 10.000 saat menaksir peluang ekor kecil agar hasil Soal proporsi stabil hingga tiga desimal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Simulasi mini 13.2: Pada simulasi 6000 ulangan rata-rata sampel (n=10, μ=100, σ=15), simpangan baku teoritis σ/√n = 4.743 dibanding hasil empiris mendekati angka tersebut. Soal uji: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.10 diperoleh dari B = 800 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Model Bayesian hierarkis penuh tidak dimasukkan dalam kajian Soal proporsi.</p>
-  <h4>Keterkaitan</h4><p>Prinsip Soal proporsi memberi jembatan logis dari pengantar menuju pendalaman pada Bab 14.</p>
-  <h4>Kesalahan umum</h4><p>Mempercayai keluaran spreadsheet atau perangkat lunak untuk Soal proporsi tanpa melakukan audit silang manual.</p>
+  <h4>Tujuan</h4><p>Menguji akurasi taksiran SD proporsi sampel √(p(1−p)/n) pada berbagai p.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Soal latihan sebaran proporsi dalam konteks Latihan simulasi sebaran.</p>
+  <h4>Definisi &amp; notasi</h4><p>Varians proporsi p̂ maksimum saat p = 0,50 dan mengecil mendekati 0 atau 1 (Moore, McCabe, dan Craig, 2021, Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Simulasikan B = 1.500 nilai p̂ = X/n dengan X ~ Binomial(n, p).</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan n = 50, p = 0,30 (seed 1302): rata-rata p̂ = 0.300, SD = 0.064 (teori √(0,21/50) = 0.065). Latihan: Hitung SD teoritis untuk n = 50 saat p = 0,50 dan bandingkan dengan p = 0,30.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas pendekatan Poisson langka.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan latihan proporsi dari Bab 2.E.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan nilai n tanpa mengambil akar kuadrat di penyebut rumus SD proporsi.</p>
   </details>
 
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-  <p><strong>Catatan:</strong> Unit 13.3 — Soal campuran.</p>
+  <summary><h3>C. Soal campuran: rata-rata vs median pada sebaran miring</h3></summary>
+  <p><strong>Catatan:</strong> Unit 13.3 — Soal campuran: rata-rata vs median pada sebaran miring.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Peserta didik terlatih menaksir Soal campuran untuk kasus Latihan simulasi sebaran (13.3).</p>
-  <h4>Poin bahasan</h4><p>Cakupan materi membedakan sifat inti Soal campuran untuk kebutuhan Latihan simulasi sebaran (Givens dan Hoeting, 2013, Bab 6).</p>
-  <h4>Definisi &amp; notasi</h4><p>Penegasan istilah: Format tidy data pada Soal campuran mensyaratkan setiap baris mewakili satu unit observasi dan tiap kolom satu peubah (Givens dan Hoeting, 2013, Bab 6).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tetapkan parameter populasi, bangkitkan B sampel berukuran n, hitung statistik tiap ulangan, lalu rangkum proporsi atau rata-ratanya pada Soal campuran.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kasus terhitung 13.3: Pada simulasi 7000 ulangan rata-rata sampel (n=15, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.873 dibanding hasil empiris mendekati angka tersebut. Latihan cepat: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.15 diperoleh dari B = 1200 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Pembahasan Soal campuran membatasi diri pada metode Monte Carlo dasar dan pengujian asumsi klasik.</p>
-  <h4>Keterkaitan</h4><p>Penguasaan Soal campuran membantu meminimalkan kekeliruan teknis saat mengerjakan latihan mandiri.</p>
-  <h4>Kesalahan umum</h4><p>Periksa kembali: Lupa mencatat nilai seed acak pada Soal campuran membuat eksperimen simulasi gagal direproduksi ulang.</p>
+  <h4>Tujuan</h4><p>Membandingkan efisiensi empiris rata-rata dan median dari populasi Eksponensial.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Soal campuran: rata-rata vs median pada sebaran miring dalam konteks Latihan simulasi sebaran.</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio ragam relatif (efisiensi) membandingkan SD² dua penaksir parameter pada sampel yang sama (Rizzo, 2019, Bab 7).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ambil B = 1.000 sampel n = 25 dari Eksponensial(λ = 1); hitung SD rata-rata dan SD median.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada Eksponensial(1) n = 25, SD rata-rata mendekati 0,200 sedangkan SD median mendekati 0,200–0,215 (hampir seimbang). Latihan: Bandingkan pada distribusi Normal(0,1) di mana efisiensi median lebih rendah (SD median ≈ 1,253·SD rata-rata).</p>
+  <h4>Batas Cakupan</h4><p>Hanya membandingkan dua ukuran pemusatan dasar.</p>
+  <h4>Keterkaitan</h4><p>Mengaitkan ketahanan statistik Bab 5 dengan latihan numerik.</p>
+  <h4>Kesalahan umum</h4><p>Membandingkan rata-rata sampel dan median sampel tanpa menyesuaikan bahwa nilai ekspektasi Eksponensial berbeda (mean = 1, median = ln 2 ≈ 0,693).</p>
   </details>
 
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-  <p><strong>Catatan:</strong> Unit 13.4 — Pembahasan.</p>
+  <summary><h3>D. Pembahasan kunci dan tolok ukur evaluasi</h3></summary>
+  <p><strong>Catatan:</strong> Unit 13.4 — Pembahasan kunci dan tolok ukur evaluasi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca sanggup menguji Pembahasan pada Latihan simulasi sebaran secara tepat (unit 13.4).</p>
-  <h4>Poin bahasan</h4><p>Uraian ini memeriksa struktur Pembahasan serta kaitannya pada Latihan simulasi sebaran (Rizzo, 2019, Bab 7).</p>
-  <h4>Definisi &amp; notasi</h4><p>Ringkasan definisi: Daya uji empiris pada Pembahasan dihitung sebagai proporsi simulasi di mana H₀ ditolak saat H₁ benar (Rizzo, 2019, Bab 7).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Alur hitung: Gunakan jumlah ulangan B = 10.000 saat menaksir peluang ekor kecil agar hasil Pembahasan stabil hingga tiga desimal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Peragaan hitung 13.4: Pada simulasi 8000 ulangan rata-rata sampel (n=20, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.354 dibanding hasil empiris mendekati angka tersebut. Tugas mandiri: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.20 diperoleh dari B = 1600 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Pembahasan Pembahasan membatasi diri pada metode Monte Carlo dasar dan pengujian asumsi klasik.</p>
-  <h4>Keterkaitan</h4><p>Alur penalaran Pembahasan melengkapi keseluruhan rangkaian materi menuju cabang Teori Bilangan (Buku 01).</p>
-  <h4>Kesalahan umum</h4><p>Periksa kembali: Menyimpulkan model valid hanya karena satu percobaan acak kebetulan sesuai harapan pada Pembahasan.</p>
+  <h4>Tujuan</h4><p>Menyediakan rubrik pemeriksaan jawaban latihan sebaran berbasis toleransi MCSE.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Pembahasan kunci dan tolok ukur evaluasi dalam konteks Latihan simulasi sebaran.</p>
+  <h4>Definisi &amp; notasi</h4><p>Taksiran empiris dinyatakan sesuai bila berada dalam ±2·MCSE dari nilai teoritis eksaknya (Rizzo, 2019, Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cek dua kriteria: (1) pusat tak bias, (2) SD dalam rentang wajar sekitar nilai analitik.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada soal A (B = 1.500), selisih |60.00 − 60,00| = 0.00 masih di bawah 2·(1,789/√1500) = 0,092. Latihan: Tentukan batas toleransi 2·MCSE untuk rata-rata pada B = 400 dengan σ/√n = 2,0.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada validasi kunci jawaban simulasi.</p>
+  <h4>Keterkaitan</h4><p>Memandu pemeriksaan mandiri hasil Bab 13.A–C.</p>
+  <h4>Kesalahan umum</h4><p>Menilai simulasi gagal hanya karena angka belakang koma berbeda sedikit dari teori.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan menjalankan simulasi</h3></summary>
-  <p><strong>Catatan:</strong> Unit 13.5 — Latihan menjalankan simulasi.</p>
+  <summary><h3>E. Latihan menjalankan simulasi Bootstrap sederhana</h3></summary>
+  <p><strong>Catatan:</strong> Unit 13.5 — Latihan menjalankan simulasi Bootstrap sederhana.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Fokus capaian 13.5 menuntut kemampuan menguji Latihan menjalankan simulasi secara runtut.</p>
-  <h4>Poin bahasan</h4><p>Bagian berikut memperkuat langkah kerja Latihan menjalankan simulasi pada soal Latihan simulasi sebaran (Rizzo, 2019, Bab 6).</p>
-  <h4>Definisi &amp; notasi</h4><p>Ringkasan definisi: Daya uji empiris pada Latihan menjalankan simulasi dihitung sebagai proporsi simulasi di mana H₀ ditolak saat H₁ benar (Rizzo, 2019, Bab 6).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Alur hitung: Gunakan jumlah ulangan B = 10.000 saat menaksir peluang ekor kecil agar hasil Latihan menjalankan simulasi stabil hingga tiga desimal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Peragaan hitung 13.5: Pada simulasi 9000 ulangan rata-rata sampel (n=25, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.000 dibanding hasil empiris mendekati angka tersebut. Latihan cepat: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.25 diperoleh dari B = 400 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Teori pembangkitan bilangan acak kriptografis tidak dibahas pada unit Latihan menjalankan simulasi.</p>
-  <h4>Keterkaitan</h4><p>Latihan Latihan menjalankan simulasi menjadi prasyarat praktis sebelum memasuki bahasan lanjutan Bab 14.</p>
-  <h4>Kesalahan umum</h4><p>Periksa kembali: Mempercayai keluaran spreadsheet atau perangkat lunak untuk Latihan menjalankan simulasi tanpa melakukan audit silang manual.</p>
+  <h4>Tujuan</h4><p>Mengambil sampel ulang dengan pengembalian dari satu dataset tetap untuk menaksir galat baku.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Latihan menjalankan simulasi Bootstrap sederhana dalam konteks Latihan simulasi sebaran.</p>
+  <h4>Definisi &amp; notasi</h4><p>Bootstrap nonparametrik menaksir sebaran statistik langsung dari data sampel berukuran n dengan pengambilan ulang B kali (Efron dan Tibshirani, 1994, Bab 2 &amp; Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Dari data awal x₁..xₙ, tarik B sampel ulang berukuran n dengan pengembalian, hitung θ̂* tiap ulangan, lalu ambil simpangan baku θ̂*.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk data kecil [12, 15, 18, 22, 25, 30] (n = 6, mean = 20,33), galat baku klasik s/√6 = 2,70; Bootstrap B = 1.000 umumnya memberi SE sekitar 2,40–2,55. Latihan: Jelaskan mengapa Bootstrap memakai faktor penarik berukuran tepat n, bukan n/2.</p>
+  <h4>Batas Cakupan</h4><p>Hanya memperkenalkan Bootstrap galat baku dasar tanpa BCa.</p>
+  <h4>Keterkaitan</h4><p>Menjembatani metode parametrik klasik dengan resampling modern.</p>
+  <h4>Kesalahan umum</h4><p>Melakukan pengambilan ulang tanpa pengembalian sehingga setiap ulangan hanyalah urutan acak data asli.</p>
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa hasil ulangan</h3></summary>
-  <p><strong>Catatan:</strong> Unit 13.6 — Memeriksa hasil ulangan.</p>
+  <summary><h3>F. Memeriksa kestabilan hasil Bootstrap terhadap B</h3></summary>
+  <p><strong>Catatan:</strong> Unit 13.6 — Memeriksa kestabilan hasil Bootstrap terhadap B.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Peserta didik terlatih merumuskan Memeriksa hasil ulangan untuk kasus Latihan simulasi sebaran (13.6).</p>
-  <h4>Poin bahasan</h4><p>Bahasan menelaah Memeriksa hasil ulangan di Latihan simulasi sebaran, disertai rujukan ringkas (Rizzo, 2019, Bab 6).</p>
-  <h4>Definisi &amp; notasi</h4><p>Konsep inti: Format tidy data pada Memeriksa hasil ulangan mensyaratkan setiap baris mewakili satu unit observasi dan tiap kolom satu peubah (Rizzo, 2019, Bab 6).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tahapan baku: Susun tabel verifikasi dua kolom: nilai analitik eksak dibanding nilai simulasi, lalu evaluasi selisih absolutnya pada Memeriksa hasil ulangan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kasus terhitung 13.6: Pada simulasi 10000 ulangan rata-rata sampel (n=30, μ=100, σ=15), simpangan baku teoritis σ/√n = 2.739 dibanding hasil empiris mendekati angka tersebut. Latihan: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.30 diperoleh dari B = 800 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Fokus Memeriksa hasil ulangan terbatas pada komputasi statistika S1; algoritma pemrograman lanjut menjadi milik Ilmu Komputer.</p>
-  <h4>Keterkaitan</h4><p>Konsep Memeriksa hasil ulangan mengaitkan fondasi teori awal dengan penerapan soal cerita kontekstual.</p>
-  <h4>Kesalahan umum</h4><p>Memakai jumlah ulangan terlalu kecil (misalnya B = 50) pada Memeriksa hasil ulangan sehingga estimasi peluang ekor meleset jauh.</p>
+  <h4>Tujuan</h4><p>Mengecek perubahan SE Bootstrap ketika B dinaikkan dari 200 menjadi 2.000.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Memeriksa kestabilan hasil Bootstrap terhadap B dalam konteks Latihan simulasi sebaran.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jumlah ulangan B = 200 sering cukup untuk menaksir galat baku, namun persentil ekor membutuhkan B ≥ 1.000 (Efron dan Tibshirani, 1994, Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan nilai SE Bootstrap pada B = 200, 1.000, dan 2.000 memakai seed berbeda.</p>
+  <h4>Contoh &amp; latihan</h4><p>Bila SE(B=200) = 2,41 dan SE(B=2000) = 2,47, perbedaan 0,06 sudah memadai untuk estimasi galat baku awal. Latihan: Berapa B minimum yang disarankan untuk membentuk selang persentil 95% yang stabil?</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas Bootstrap terstratifikasi.</p>
+  <h4>Keterkaitan</h4><p>Menutup latihan sebaran Bab 13 dan mengantar ke latihan daya Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Berhenti di B = 50 ketika tujuan analisisnya adalah mencari persentil ekstrem 2,5% dan 97,5%.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 14: Latihan simulasi daya</h2></summary>
-<p><strong>Catatan:</strong> Paket latihan menaksir daya uji satu sampel dan dua sampel dengan berbagai ukuran efek.</p>
+<p><strong>Catatan:</strong> Bab ini mengajak pembaca menghitung dan membandingkan daya uji pada ukuran contoh kecil, besar, serta variasi efek nyata.</p>
 
   <details>
-  <summary><h3>A. Soal ukuran contoh kecil</h3></summary>
-  <p><strong>Catatan:</strong> Unit 14.1 — Soal ukuran contoh kecil.</p>
+  <summary><h3>A. Soal simulasi daya ukuran contoh kecil</h3></summary>
+  <p><strong>Catatan:</strong> Unit 14.1 — Soal simulasi daya ukuran contoh kecil.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Setelah unit 14.1, mahasiswa dapat menaksir Soal ukuran contoh kecil di lingkungan Latihan simulasi daya.</p>
-  <h4>Poin bahasan</h4><p>Diskusi memeriksa contoh konkret Soal ukuran contoh kecil sesuai panduan (Wasserman, 2004, Bab 8).</p>
-  <h4>Definisi &amp; notasi</h4><p>Ringkasan definisi: Konsep Soal ukuran contoh kecil dalam Latihan simulasi daya memisahkan parameter populasi sejati (θ) dari statistik hasil sampel ulang (θ̂*) (Wasserman, 2004, Bab 8).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Alur hitung: Susun tabel verifikasi dua kolom: nilai analitik eksak dibanding nilai simulasi, lalu evaluasi selisih absolutnya pada Soal ukuran contoh kecil.</p>
-  <h4>Contoh &amp; latihan</h4><p>Ilustrasi 14.1: Pada simulasi 1000 ulangan rata-rata sampel (n=10, μ=100, σ=15), simpangan baku teoritis σ/√n = 4.743 dibanding hasil empiris mendekati angka tersebut. Soal uji: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.35 diperoleh dari B = 1200 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Fokus Soal ukuran contoh kecil terbatas pada komputasi statistika S1; algoritma pemrograman lanjut menjadi milik Ilmu Komputer.</p>
-  <h4>Keterkaitan</h4><p>Hasil Soal ukuran contoh kecil menjadi bekal kuat sebelum menyusun rangkuman tabel dan kajian kasus terpadu.</p>
-  <h4>Kesalahan umum</h4><p>Mempercayai keluaran spreadsheet atau perangkat lunak untuk Soal ukuran contoh kecil tanpa melakukan audit silang manual.</p>
+  <h4>Tujuan</h4><p>Mengukur risiko gagal mendeteksi efek sedang saat sampel hanya n = 15.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Soal simulasi daya ukuran contoh kecil dalam konteks Latihan simulasi daya.</p>
+  <h4>Definisi &amp; notasi</h4><p>Daya rendah berarti peluang galat jenis II (β = 1 − daya) sangat tinggi sehingga studi rentan tidak konklusif (Wasserman, 2004, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jalankan B = 1.000 ulangan uji-z dua arah (μ₀=100, μ₁=105, σ=12, n=15, α=0,05).</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan n = 15 (seed 1401), tercatat 375/1.000 penolakan (daya = 0.375, β = 0.625). Artinya lebih dari separuh eksperimen berisiko melewatkan efek nyata +5. Latihan: Hitung ukuran efek d = 5/12.</p>
+  <h4>Batas Cakupan</h4><p>Berfokus pada uji satu sampel dua arah.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan metode Bab 4 dalam latihan terstruktur.</p>
+  <h4>Kesalahan umum</h4><p>Menafsirkan hasil tidak signifikan pada n = 15 sebagai bukti tidak adanya efek sama sekali.</p>
   </details>
 
   <details>
-  <summary><h3>B. Soal ukuran contoh besar</h3></summary>
-  <p><strong>Catatan:</strong> Unit 14.2 — Soal ukuran contoh besar.</p>
+  <summary><h3>B. Soal simulasi daya ukuran contoh besar</h3></summary>
+  <p><strong>Catatan:</strong> Unit 14.2 — Soal simulasi daya ukuran contoh besar.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca sanggup membandingkan Soal ukuran contoh besar pada Latihan simulasi daya secara tepat (unit 14.2).</p>
-  <h4>Poin bahasan</h4><p>Bahasan memperkuat Soal ukuran contoh besar di Latihan simulasi daya, disertai rujukan ringkas (Wasserman, 2004, Bab 8).</p>
-  <h4>Definisi &amp; notasi</h4><p>Acuan simbol: Format tidy data pada Soal ukuran contoh besar mensyaratkan setiap baris mewakili satu unit observasi dan tiap kolom satu peubah (Wasserman, 2004, Bab 8).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur ringkas: Rapikan header tunggal, hapus sel gabungan (merged cells), dan tandai nilai hilang konsisten sebelum mengolah Soal ukuran contoh besar.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh ringkas 14.2: Pada simulasi 2000 ulangan rata-rata sampel (n=15, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.873 dibanding hasil empiris mendekati angka tersebut. Tugas mandiri: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.40 diperoleh dari B = 1600 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Fokus Soal ukuran contoh besar terbatas pada komputasi statistika S1; algoritma pemrograman lanjut menjadi milik Ilmu Komputer.</p>
-  <h4>Keterkaitan</h4><p>Konsep Soal ukuran contoh besar mengaitkan fondasi teori awal dengan penerapan soal cerita kontekstual.</p>
-  <h4>Kesalahan umum</h4><p>Waspadai kekeliruan: Memakai jumlah ulangan terlalu kecil (misalnya B = 50) pada Soal ukuran contoh besar sehingga estimasi peluang ekor meleset jauh.</p>
+  <h4>Tujuan</h4><p>Menunjukkan bahwa n = 80 mengangkat daya uji untuk efek yang persis sama melampaui 0,90.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Soal simulasi daya ukuran contoh besar dalam konteks Latihan simulasi daya.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kenaikan ukuran contoh meningkatkan rasio sinyal terhadap galat baku secara proporsional terhadap √n (Moore, McCabe, dan Craig, 2021, Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pertahankan μ₀=100, μ₁=105, σ=12, α=0,05 dan naikkan n menjadi 80.</p>
+  <h4>Contoh &amp; latihan</h4><p>Saat n = 80 (seed 1402), penolakan melonjak ke 959/1.000 (daya = 0.959). Latihan: Taksir berapa banyak biaya sampel terhemat jika target daya cukup 0,80 dibanding 0,95.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas uji ekuivalensi.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi perbandingan langsung terhadap n kecil di subbab A.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan relevansi praktis efek sangat kecil yang otomatis signifikan bila n sangat besar.</p>
   </details>
 
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-  <p><strong>Catatan:</strong> Unit 14.3 — Soal campuran.</p>
+  <summary><h3>C. Soal campuran perubahan σ dan α</h3></summary>
+  <p><strong>Catatan:</strong> Unit 14.3 — Soal campuran perubahan σ dan α.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Fokus capaian 14.3 menuntut kemampuan mengevaluasi Soal campuran secara runtut.</p>
-  <h4>Poin bahasan</h4><p>Penjelasan mengkritisi peran Soal campuran dalam kerangka Latihan simulasi daya menurut (Moore et al., 2021, Bab 5).</p>
-  <h4>Definisi &amp; notasi</h4><p>Acuan simbol: Simulasi Monte Carlo pada Soal campuran menggunakan B ulangan acak independen untuk menghampiri nilai ekspektasi atau peluang (Moore et al., 2021, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah utama: Gunakan jumlah ulangan B = 10.000 saat menaksir peluang ekor kecil agar hasil Soal campuran stabil hingga tiga desimal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Penerapan numerik 14.3: Pada simulasi 3000 ulangan rata-rata sampel (n=20, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.354 dibanding hasil empiris mendekati angka tersebut. Latihan cepat: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.05 diperoleh dari B = 400 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Fokus Soal campuran terbatas pada komputasi statistika S1; algoritma pemrograman lanjut menjadi milik Ilmu Komputer.</p>
-  <h4>Keterkaitan</h4><p>Latihan Soal campuran menjadi prasyarat praktis sebelum memasuki bahasan lanjutan Bab 15.</p>
-  <h4>Kesalahan umum</h4><p>Catatan koreksi: Memakai jumlah ulangan terlalu kecil (misalnya B = 50) pada Soal campuran sehingga estimasi peluang ekor meleset jauh.</p>
+  <h4>Tujuan</h4><p>Memeriksa pengaruh ragam populasi σ yang melebar serta pengetatan α ke 0,01 terhadap daya uji.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Soal campuran perubahan σ dan α dalam konteks Latihan simulasi daya.</p>
+  <h4>Definisi &amp; notasi</h4><p>Daya uji turun bila ragam σ membesar atau taraf signifikansi α diperketat (Wasserman, 2004, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan skenario dasar (σ=12, α=0,05) terhadap skenario ketat (σ=12, α=0,01) dan bising (σ=18, α=0,05).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada n = 50, μ₁ − μ₀ = 5, teori memberi daya ~0,837 pada (σ=12, α=0,05), turun menjadi ~0,645 saat α=0,01, dan merosot ke ~0,502 saat σ=18. Latihan: Cara praktis apa yang dapat menekan ragam σ tanpa menaikkan n?</p>
+  <h4>Batas Cakupan</h4><p>Hanya menguji perubahan satu faktor tiap perbandingan.</p>
+  <h4>Keterkaitan</h4><p>Menyatukan pemahaman ukuran efek dan galat jenis I.</p>
+  <h4>Kesalahan umum</h4><p>Mengubah α menjadi 0,10 semata-mata agar daya tampak tinggi tanpa mempertimbangkan lonjakan positif palsu.</p>
   </details>
 
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-  <p><strong>Catatan:</strong> Unit 14.4 — Pembahasan.</p>
+  <summary><h3>D. Pembahasan dan verifikasi rumus daya analitik</h3></summary>
+  <p><strong>Catatan:</strong> Unit 14.4 — Pembahasan dan verifikasi rumus daya analitik.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Peserta didik terlatih membuktikan Pembahasan untuk kasus Latihan simulasi daya (14.4).</p>
-  <h4>Poin bahasan</h4><p>Diskusi menegaskan contoh konkret Pembahasan sesuai panduan (Wasserman, 2004, Bab 8).</p>
-  <h4>Definisi &amp; notasi</h4><p>Notasi seed acak memastikan keterulangan eksperimen Pembahasan sehingga setiap pembaca dapat mereproduksi angka Latihan simulasi daya (Wasserman, 2004, Bab 8).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Alur hitung: Hitung galat baku simulasi SE_MC = √[p̂(1−p̂)/B] guna menilai apakah jumlah ulangan B sudah cukup untuk Pembahasan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Penerapan numerik 14.4: Pada simulasi 4000 ulangan rata-rata sampel (n=25, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.000 dibanding hasil empiris mendekati angka tersebut. Soal uji: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.10 diperoleh dari B = 800 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Teori pembangkitan bilangan acak kriptografis tidak dibahas pada unit Pembahasan.</p>
-  <h4>Keterkaitan</h4><p>Penguasaan Pembahasan membantu meminimalkan kekeliruan teknis saat mengerjakan latihan mandiri.</p>
-  <h4>Kesalahan umum</h4><p>Jebakan lazim: Memakai jumlah ulangan terlalu kecil (misalnya B = 50) pada Pembahasan sehingga estimasi peluang ekor meleset jauh.</p>
+  <h4>Tujuan</h4><p>Mencocokkan hasil simulasi dengan perhitungan z-score analitik.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Pembahasan dan verifikasi rumus daya analitik dalam konteks Latihan simulasi daya.</p>
+  <h4>Definisi &amp; notasi</h4><p>Nilai daya analitik dua arah diperoleh dari fungsi distribusi normal baku Φ(·) pada titik batas bergeser (Moore, McCabe, dan Craig, 2021, Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung z_geser = |μ₁ − μ₀| / (σ/√n), lalu hitung 1 − Φ(1,96 − z_geser) + Φ(−1,96 − z_geser).</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk n = 15 (z_geser = 5/(12/√15) = 1,614), daya teori = 0,366 dibanding simulasi 0.375. Untuk n = 80 (z_geser = 3,727), daya teori = 0,962 dibanding simulasi 0.959. Latihan: Cek daya teori untuk z_geser = 2,80 pada α = 0,05.</p>
+  <h4>Batas Cakupan</h4><p>Dipakai sebagai alat verifikasi kode simulasi.</p>
+  <h4>Keterkaitan</h4><p>Sejalan dengan validasi Bab 4.F dan Bab 19.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan z_crit = 1,645 (satu arah) ketika simulasi memakai uji dua arah.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa hasil ulangan</h3></summary>
-  <p><strong>Catatan:</strong> Unit 14.5 — Memeriksa hasil ulangan.</p>
+  <summary><h3>E. Evaluasi kestabilan hasil ulangan daya</h3></summary>
+  <p><strong>Catatan:</strong> Unit 14.5 — Evaluasi kestabilan hasil ulangan daya.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Fokus capaian 14.5 menuntut kemampuan menguji Memeriksa hasil ulangan secara runtut.</p>
-  <h4>Poin bahasan</h4><p>Penjelasan menjabarkan peran Memeriksa hasil ulangan dalam kerangka Latihan simulasi daya menurut (Givens dan Hoeting, 2013, Bab 6).</p>
-  <h4>Definisi &amp; notasi</h4><p>Penegasan istilah: Notasi seed acak memastikan keterulangan eksperimen Memeriksa hasil ulangan sehingga setiap pembaca dapat mereproduksi angka Latihan simulasi daya (Givens dan Hoeting, 2013, Bab 6).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Gunakan jumlah ulangan B = 10.000 saat menaksir peluang ekor kecil agar hasil Memeriksa hasil ulangan stabil hingga tiga desimal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kasus terhitung 14.5: Pada simulasi 5000 ulangan rata-rata sampel (n=30, μ=100, σ=15), simpangan baku teoritis σ/√n = 2.739 dibanding hasil empiris mendekati angka tersebut. Latihan cepat: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.15 diperoleh dari B = 1200 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Ruang lingkup Memeriksa hasil ulangan berhenti pada validasi numerik skala kecil yang bisa dicek ulang.</p>
-  <h4>Keterkaitan</h4><p>Hasil Memeriksa hasil ulangan menjadi bekal kuat sebelum menyusun rangkuman tabel dan kajian kasus terpadu.</p>
-  <h4>Kesalahan umum</h4><p>Catatan koreksi: Menyimpulkan model valid hanya karena satu percobaan acak kebetulan sesuai harapan pada Memeriksa hasil ulangan.</p>
+  <h4>Tujuan</h4><p>Memastikan lebar interval Monte Carlo daya uji cukup sempit untuk pengambilan keputusan.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Evaluasi kestabilan hasil ulangan daya dalam konteks Latihan simulasi daya.</p>
+  <h4>Definisi &amp; notasi</h4><p>Karena MCSE daya maksimum saat daya = 0,50 (yaitu 0,5/√B), B = 1.000 menjamin MCSE ≤ 0,016 (Rizzo, 2019, Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tampilkan daya empiris bersama rentang ±1,96·MCSE.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada B = 1.000 dan daya = 0.375, MCSE = 0.015 sehingga rentang 95% adalah [0.345; 0.405]. Latihan: Berapa B agar MCSE maksimum selalu ≤ 0,01?</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas desain simulasi sekuensial adaptif.</p>
+  <h4>Keterkaitan</h4><p>Mengantar perhitungan ukuran B penuh pada Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Melaporkan daya simulasi dengan 4 angka di belakang koma padahal MCSE sebesar 0,02.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 15: Soal cerita memeriksa hasil hitung</h2></summary>
-<p><strong>Catatan:</strong> Soal cerita memverifikasi kejanggalan laporan hasil hitung otomatis perangkat lunak.</p>
+<p><strong>Catatan:</strong> Bab ini menyajikan kasus kontekstual untuk membaca keluaran laporan, menguji kewajaran angka, dan menulis simpulan jujur.</p>
 
   <details>
-  <summary><h3>A. Membaca keluaran</h3></summary>
-  <p><strong>Catatan:</strong> Unit 15.1 — Membaca keluaran.</p>
+  <summary><h3>A. Membaca keluaran laporan survei kepuasan pelanggan</h3></summary>
+  <p><strong>Catatan:</strong> Unit 15.1 — Membaca keluaran laporan survei kepuasan pelanggan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Setelah unit 15.1, mahasiswa dapat menguji Membaca keluaran di lingkungan Soal cerita memeriksa hasil hitung.</p>
-  <h4>Poin bahasan</h4><p>Penjelasan merinci peran Membaca keluaran dalam kerangka Soal cerita memeriksa hasil hitung menurut (Rizzo, 2019, Bab 6).</p>
-  <h4>Definisi &amp; notasi</h4><p>Rujukan notasi: Notasi seed acak memastikan keterulangan eksperimen Membaca keluaran sehingga setiap pembaca dapat mereproduksi angka Soal cerita memeriksa hasil hitung (Rizzo, 2019, Bab 6).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah utama: Uji perangkat bantu dengan data kecil buatan yang jawabannya telah diketahui secara manual untuk memvalidasi Membaca keluaran.</p>
-  <h4>Contoh &amp; latihan</h4><p>Peragaan hitung 15.1: Pada simulasi 6000 ulangan rata-rata sampel (n=10, μ=100, σ=15), simpangan baku teoritis σ/√n = 4.743 dibanding hasil empiris mendekati angka tersebut. Latihan: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.20 diperoleh dari B = 1600 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Kajian Membaca keluaran mengutamakan verifikasi rumus dan reproduktibilitas hasil hitung dengan seed tetap.</p>
-  <h4>Keterkaitan</h4><p>Gagasan Membaca keluaran melanjutkan Bab 14 dan langsung dipakai pada pengerjaan Bab 16.</p>
-  <h4>Kesalahan umum</h4><p>Titik rawan: Menyimpulkan model valid hanya karena satu percobaan acak kebetulan sesuai harapan pada Membaca keluaran.</p>
+  <h4>Tujuan</h4><p>Mengekstrak n, rata-rata, SD, dan nilai-p dari potongan keluaran perangkat lunak.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Membaca keluaran laporan survei kepuasan pelanggan dalam konteks Soal cerita memeriksa hasil hitung.</p>
+  <h4>Definisi &amp; notasi</h4><p>Interpretasi laporan statistik dimulai dari identifikasi satuan, populasi sasaran, ukuran sampel, dan metode uji (Moore, McCabe, dan Craig, 2021, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cocokkan apakah label grup dan selisih rata-rata (x̄_A − x̄_B) selaras dengan tanda statistik t.</p>
+  <h4>Contoh &amp; latihan</h4><p>Keluaran melaporkan skor layanan 1–5: Cabang A (n=40, x̄=4,2, s=0,5) vs Cabang B (n=40, x̄=3,8, s=0,6), beda +0,4, t = 3,24, p = 0,002. Latihan: Tentukan cabang mana yang lebih tinggi beserta besar bedanya dalam satuan skala.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada pembacaan keluaran deskriptif dan uji beda rata-rata.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan keterampilan verifikasi Bab 10 ke konteks bisnis/sosial.</p>
+  <h4>Kesalahan umum</h4><p>Melewatkan angka n sehingga mengira selisih besar otomatis berasal dari sampel memadai.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa kewajaran</h3></summary>
-  <p><strong>Catatan:</strong> Unit 15.2 — Memeriksa kewajaran.</p>
+  <summary><h3>B. Memeriksa kewajaran angka pada laporan media</h3></summary>
+  <p><strong>Catatan:</strong> Unit 15.2 — Memeriksa kewajaran angka pada laporan media.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Setelah unit 15.2, mahasiswa dapat menguji Memeriksa kewajaran di lingkungan Soal cerita memeriksa hasil hitung.</p>
-  <h4>Poin bahasan</h4><p>Cakupan materi menjabarkan sifat inti Memeriksa kewajaran untuk kebutuhan Soal cerita memeriksa hasil hitung (Wasserman, 2004, Bab 8).</p>
-  <h4>Definisi &amp; notasi</h4><p>Konsep Memeriksa kewajaran dalam Soal cerita memeriksa hasil hitung memisahkan parameter populasi sejati (θ) dari statistik hasil sampel ulang (θ̂*) (Wasserman, 2004, Bab 8).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah utama: Gunakan jumlah ulangan B = 10.000 saat menaksir peluang ekor kecil agar hasil Memeriksa kewajaran stabil hingga tiga desimal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Peragaan hitung 15.2: Pada simulasi 7000 ulangan rata-rata sampel (n=15, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.873 dibanding hasil empiris mendekati angka tersebut. Latihan cepat: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.25 diperoleh dari B = 400 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Kajian Memeriksa kewajaran mengutamakan verifikasi rumus dan reproduktibilitas hasil hitung dengan seed tetap.</p>
-  <h4>Keterkaitan</h4><p>Prinsip Memeriksa kewajaran memberi jembatan logis dari pengantar menuju pendalaman pada Bab 16.</p>
-  <h4>Kesalahan umum</h4><p>Catatan koreksi: Menyimpulkan model valid hanya karena satu percobaan acak kebetulan sesuai harapan pada Memeriksa kewajaran.</p>
+  <h4>Tujuan</h4><p>Mendeteksi kejanggalan seperti persentase di atas 100% atau perbandingan rata-rata tanpa ragam.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Memeriksa kewajaran angka pada laporan media dalam konteks Soal cerita memeriksa hasil hitung.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pemeriksaan kewajaran menangkap salah hitung cepat sebelum angka disebarluaskan (Moore, McCabe, dan Craig, 2021, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cek total jumlah kategori, kemungkinan tumpang tindih jawaban ganda, serta pembulatan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah brosur menyebut &#x27;60% puas, 35% netral, 18% tidak puas&#x27; (total 113%) tanpa keterangan responden boleh memilih lebih dari satu. Latihan: Ajukan 2 pertanyaan verifikasi kepada penyusun brosur tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Disajikan sebagai latihan literasi data dasar.</p>
+  <h4>Keterkaitan</h4><p>Menjadi bekal penting saat membaca laporan kajian kasus Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Menyalin tabel laporan pihak ketiga ke presentasi tanpa menjumlahkan kolom persen.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-  <p><strong>Catatan:</strong> Unit 15.3 — Menyimpulkan.</p>
+  <summary><h3>C. Menyimpulkan temuan secara berimbang</h3></summary>
+  <p><strong>Catatan:</strong> Unit 15.3 — Menyimpulkan temuan secara berimbang.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Target utama 15.3: menganalisis gagasan Menyimpulkan guna mendukung Soal cerita memeriksa hasil hitung.</p>
-  <h4>Poin bahasan</h4><p>Diskusi menjelaskan contoh konkret Menyimpulkan sesuai panduan (Givens dan Hoeting, 2013, Bab 6).</p>
-  <h4>Definisi &amp; notasi</h4><p>Konsep inti: Galat baku Monte Carlo MCSE = s_sim / √B mengukur presisi hasil simulasi terkait Menyimpulkan pada Soal cerita memeriksa hasil hitung (Givens dan Hoeting, 2013, Bab 6).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah utama: Tetapkan parameter populasi, bangkitkan B sampel berukuran n, hitung statistik tiap ulangan, lalu rangkum proporsi atau rata-ratanya pada Menyimpulkan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Peragaan hitung 15.3: Pada simulasi 8000 ulangan rata-rata sampel (n=20, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.354 dibanding hasil empiris mendekati angka tersebut. Tugas mandiri: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.30 diperoleh dari B = 800 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Model Bayesian hierarkis penuh tidak dimasukkan dalam kajian Menyimpulkan.</p>
-  <h4>Keterkaitan</h4><p>Konsep Menyimpulkan mengaitkan fondasi teori awal dengan penerapan soal cerita kontekstual.</p>
-  <h4>Kesalahan umum</h4><p>Waspadai kekeliruan: Lupa mencatat nilai seed acak pada Menyimpulkan membuat eksperimen simulasi gagal direproduksi ulang.</p>
+  <h4>Tujuan</h4><p>Membedakan signifikansi statistik (p-value) dari signifikansi praktis (besar efek).</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Menyimpulkan temuan secara berimbang dalam konteks Soal cerita memeriksa hasil hitung.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada sampel sangat besar, selisih kecil yang tak bermakna secara praktis mudah menghasilkan p kurang dari 0,001 (Wasserman, 2004, Bab 10).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Selalu sertakan selang kepercayaan besar efek di samping pernyataan nilai-p.</p>
+  <h4>Contoh &amp; latihan</h4><p>Survei n = 10.000 menemukan beda waktu tunggu 0,8 detik (p = 0,003); secara statistik signifikan namun secara layanan tidak bermakna. Latihan: Tulis 2 kalimat kesimpulan berimbang untuk hasil tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada kejelasan komunikasi temuan.</p>
+  <h4>Keterkaitan</h4><p>Menguatkan pelajaran daya dan ukuran sampel Bab 3 &amp; Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Menyamakan kata &#x27;signifikan&#x27; dalam statistik dengan arti &#x27;penting atau besar&#x27; sehari-hari.</p>
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa</h3></summary>
-  <p><strong>Catatan:</strong> Unit 15.4 — Memeriksa.</p>
+  <summary><h3>D. Memeriksa ulang keabsahan perbandingan antar-kelompok</h3></summary>
+  <p><strong>Catatan:</strong> Unit 15.4 — Memeriksa ulang keabsahan perbandingan antar-kelompok.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Target utama 15.4: menjelaskan gagasan Memeriksa guna mendukung Soal cerita memeriksa hasil hitung.</p>
-  <h4>Poin bahasan</h4><p>Cakupan materi menyelidiki sifat inti Memeriksa untuk kebutuhan Soal cerita memeriksa hasil hitung (Rizzo, 2019, Bab 6).</p>
-  <h4>Definisi &amp; notasi</h4><p>Penegasan istilah: Simulasi Monte Carlo pada Memeriksa menggunakan B ulangan acak independen untuk menghampiri nilai ekspektasi atau peluang (Rizzo, 2019, Bab 6).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tetapkan parameter populasi, bangkitkan B sampel berukuran n, hitung statistik tiap ulangan, lalu rangkum proporsi atau rata-ratanya pada Memeriksa.</p>
-  <h4>Contoh &amp; latihan</h4><p>Ilustrasi 15.4: Pada simulasi 9000 ulangan rata-rata sampel (n=25, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.000 dibanding hasil empiris mendekati angka tersebut. Coba sendiri: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.35 diperoleh dari B = 1200 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Pengembangan antarmuka perangkat lunak di luar Memeriksa berada pada ranah rekayasa sistem.</p>
-  <h4>Keterkaitan</h4><p>Gagasan Memeriksa melanjutkan Bab 14 dan langsung dipakai pada pengerjaan Bab 16.</p>
-  <h4>Kesalahan umum</h4><p>Waspadai kekeliruan: Mempercayai keluaran spreadsheet atau perangkat lunak untuk Memeriksa tanpa melakukan audit silang manual.</p>
+  <h4>Tujuan</h4><p>Memastikan perbandingan memakai periode, definisi, dan pembagi (denominator) yang setara.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Memeriksa ulang keabsahan perbandingan antar-kelompok dalam konteks Soal cerita memeriksa hasil hitung.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kesalahan pembagi (base-rate fallacy) atau efek Simpson dapat membalik arah kesimpulan agregat (Moore, McCabe, dan Craig, 2021, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa apakah persentase dihitung pada kelompok pembanding yang tepat dan cek pecahan subkelompok.</p>
+  <h4>Contoh &amp; latihan</h4><p>Tingkat kelulusan naik dari 70% ke 75%, tetapi jumlah peserta yang mengundurkan diri tidak lagi dimasukkan ke pembagi. Latihan: Jelaskan bagaimana perubahan definisi pembagi bisa menciptakan kenaikan semu.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas penyesuaian kausal penuh.</p>
+  <h4>Keterkaitan</h4><p>Menjaga ketelitian analisis data lapangan di Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Membandingkan angka mentah (jumlah kejadian) dua kota berpenduduk sangat berbeda tanpa membagi jumlah populasi.</p>
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-  <p><strong>Catatan:</strong> Unit 15.5 — Mencatat hasil.</p>
+  <summary><h3>E. Mencatat keputusan audit laporan secara ringkas</h3></summary>
+  <p><strong>Catatan:</strong> Unit 15.5 — Mencatat keputusan audit laporan secara ringkas.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Peserta didik terlatih membuktikan Mencatat hasil untuk kasus Soal cerita memeriksa hasil hitung (15.5).</p>
-  <h4>Poin bahasan</h4><p>Bagian berikut memeriksa langkah kerja Mencatat hasil pada soal Soal cerita memeriksa hasil hitung (Rizzo, 2019, Bab 6).</p>
-  <h4>Definisi &amp; notasi</h4><p>Acuan simbol: Galat baku Monte Carlo MCSE = s_sim / √B mengukur presisi hasil simulasi terkait Mencatat hasil pada Soal cerita memeriksa hasil hitung (Rizzo, 2019, Bab 6).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Alur hitung: Rapikan header tunggal, hapus sel gabungan (merged cells), dan tandai nilai hilang konsisten sebelum mengolah Mencatat hasil.</p>
-  <h4>Contoh &amp; latihan</h4><p>Simulasi mini 15.5: Pada simulasi 10000 ulangan rata-rata sampel (n=30, μ=100, σ=15), simpangan baku teoritis σ/√n = 2.739 dibanding hasil empiris mendekati angka tersebut. Tugas mandiri: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.40 diperoleh dari B = 1600 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Simulasi model stokastik terapan di luar cakupan Mencatat hasil dirujuk ke Matematika Terapan Buku 34.</p>
-  <h4>Keterkaitan</h4><p>Kerangka Mencatat hasil menyatukan definisi awal dengan persoalan terpadu di cabang Teori Bilangan (Buku 01).</p>
-  <h4>Kesalahan umum</h4><p>Catatan koreksi: Membiarkan sel kosong terisi nol secara otomatis saat membersihkan data Mencatat hasil sehingga rata-rata menjadi bias.</p>
+  <h4>Tujuan</h4><p>Merangkum status hasil pemeriksaan: diterima, diterima dengan catatan, atau perlu hitung ulang.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Mencatat keputusan audit laporan secara ringkas dalam konteks Soal cerita memeriksa hasil hitung.</p>
+  <h4>Definisi &amp; notasi</h4><p>Catatan audit yang jujur menyebut bagian mana yang sudah terverifikasi dan data apa yang masih perlu diminta (Wickham, 2014, hlm. 15).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Format memo singkat: (1) klaim utama, (2) angka tercek, (3) celah/risiko, (4) rekomendasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Memo contoh: &#x27;Beda 0,4 poin terkonfirmasi (t=3,24), namun perlu konfirmasi apakah data berasal dari responden acak atau sukarela.&#x27; Latihan: Tulis 1 paragraf memo audit untuk kasus brosur 113% di subbab B.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada format catatan singkat internal.</p>
+  <h4>Keterkaitan</h4><p>Menutup blok studi kasus sebelum optimasi B di Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Hanya menulis &#x27;salah&#x27; tanpa menjelaskan angka atau asumsi mana yang memicu masalah.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 16: Menaksir kebutuhan ulangan simulasi</h2></summary>
-<p><strong>Catatan:</strong> Menghitung jumlah replikasi B yang diperlukan agar galat Monte Carlo berada di bawah target ε.</p>
+<p><strong>Catatan:</strong> Bab ini menjelaskan cara menentukan jumlah ulangan simulasi B yang cukup agar galat Monte Carlo (MCSE) memenuhi target ketelitian.</p>
 
   <details>
-  <summary><h3>A. Contoh pembanding</h3></summary>
-  <p><strong>Catatan:</strong> Unit 16.1 — Contoh pembanding.</p>
+  <summary><h3>A. Menentukan B dari target galat baku Monte Carlo (proporsi)</h3></summary>
+  <p><strong>Catatan:</strong> Unit 16.1 — Menentukan B dari target galat baku Monte Carlo (proporsi).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Target utama 16.1: menguji gagasan Contoh pembanding guna mendukung Menaksir kebutuhan ulangan simulasi.</p>
-  <h4>Poin bahasan</h4><p>Diskusi merinci contoh konkret Contoh pembanding sesuai panduan (Wasserman, 2004, Bab 8).</p>
-  <h4>Definisi &amp; notasi</h4><p>Penegasan istilah: Simulasi Monte Carlo pada Contoh pembanding menggunakan B ulangan acak independen untuk menghampiri nilai ekspektasi atau peluang (Wasserman, 2004, Bab 8).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Alur hitung: Hitung galat baku simulasi SE_MC = √[p̂(1−p̂)/B] guna menilai apakah jumlah ulangan B sudah cukup untuk Contoh pembanding.</p>
-  <h4>Contoh &amp; latihan</h4><p>Peragaan hitung 16.1: Pada simulasi 1000 ulangan rata-rata sampel (n=10, μ=100, σ=15), simpangan baku teoritis σ/√n = 4.743 dibanding hasil empiris mendekati angka tersebut. Uji pemahaman: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.05 diperoleh dari B = 400 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Cakupan Contoh pembanding diarahkan pada pembacaan tabel, galat baku, serta diagnostik dasar.</p>
-  <h4>Keterkaitan</h4><p>Pemahaman Contoh pembanding mendukung pemeriksaan silang pada latihan bab berikutnya serta evaluasi akhir buku.</p>
-  <h4>Kesalahan umum</h4><p>Periksa kembali: Menyimpulkan model valid hanya karena satu percobaan acak kebetulan sesuai harapan pada Contoh pembanding.</p>
+  <h4>Tujuan</h4><p>Memakai rumus ukuran ulangan B untuk menaksir peluang empiris seperti daya uji atau α.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Menentukan B dari target galat baku Monte Carlo (proporsi) dalam konteks Menaksir kebutuhan ulangan simulasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk target galat maksimum ε pada peluang p, diperlukan B ≥ p(1−p)/ε² (Rizzo, 2019, Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jika p belum diketahui, gunakan batas atas konservatif p = 0,50 sehingga B ≥ 0,25 / ε².</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk target MCSE ε = 0,005 pada p̂ = 0,05, diperlukan B = (0,05×0,95)/0,005² = 1.900 ulangan; bila pakai kasus terburuk p = 0,50, butuh B = 10.000. Latihan: Hitung B untuk target ε = 0,01 dengan dugaan awal p = 0,80.</p>
+  <h4>Batas Cakupan</h4><p>Berlaku untuk ulangan i.i.d. sederhana.</p>
+  <h4>Keterkaitan</h4><p>Memformalkan konsep MCSE yang diperkenalkan di Bab 1.C.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan B = 100 untuk membedakan dua metode yang selisih dayanya hanya 0,02.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa kewajaran</h3></summary>
-  <p><strong>Catatan:</strong> Unit 16.2 — Memeriksa kewajaran.</p>
+  <summary><h3>B. Memeriksa kewajaran rasio waktu hitung vs presisi</h3></summary>
+  <p><strong>Catatan:</strong> Unit 16.2 — Memeriksa kewajaran rasio waktu hitung vs presisi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Setelah unit 16.2, mahasiswa dapat mengevaluasi Memeriksa kewajaran di lingkungan Menaksir kebutuhan ulangan simulasi.</p>
-  <h4>Poin bahasan</h4><p>Bagian berikut mengaitkan langkah kerja Memeriksa kewajaran pada soal Menaksir kebutuhan ulangan simulasi (Moore et al., 2021, Bab 5).</p>
-  <h4>Definisi &amp; notasi</h4><p>Ringkasan definisi: Notasi seed acak memastikan keterulangan eksperimen Memeriksa kewajaran sehingga setiap pembaca dapat mereproduksi angka Menaksir kebutuhan ulangan simulasi (Moore et al., 2021, Bab 5).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah utama: Gunakan jumlah ulangan B = 10.000 saat menaksir peluang ekor kecil agar hasil Memeriksa kewajaran stabil hingga tiga desimal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Ilustrasi 16.2: Pada simulasi 2000 ulangan rata-rata sampel (n=15, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.873 dibanding hasil empiris mendekati angka tersebut. Soal uji: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.10 diperoleh dari B = 800 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Model Bayesian hierarkis penuh tidak dimasukkan dalam kajian Memeriksa kewajaran.</p>
-  <h4>Keterkaitan</h4><p>Penerapan Memeriksa kewajaran memudahkan verifikasi jawaban cepat pada lembar kerja lanjutan.</p>
-  <h4>Kesalahan umum</h4><p>Catatan koreksi: Membiarkan sel kosong terisi nol secara otomatis saat membersihkan data Memeriksa kewajaran sehingga rata-rata menjadi bias.</p>
+  <h4>Tujuan</h4><p>Menyadari bahwa memangkas MCSE separuhnya menuntut kenaikan B sebesar 4 kali lipat.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Memeriksa kewajaran rasio waktu hitung vs presisi dalam konteks Menaksir kebutuhan ulangan simulasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Karena MCSE sebanding dengan 1/√B, menekan galat 10× lebih kecil membutuhkan 100× lebih banyak ulangan (Givens dan Hoeting, 2013, Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ukur waktu eksekusi untuk B = 1.000 (pilot), lalu kalikan secara proporsional ke B target.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika pilot B = 1.000 berjalan 0,4 detik, maka B = 10.000 memakan ~4 detik, sedangkan B = 1.000.000 sekitar 400 detik (6,7 menit). Latihan: Hitung perkiraan waktu B = 25.000 bila B = 1.000 selesai 1,2 detik.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas teknik reduksi ragam (antithetic/control variates) lanjut.</p>
+  <h4>Keterkaitan</h4><p>Menyeimbangkan efisiensi kerja di matriks alat Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Menjalankan B raksasa tanpa menjalankan uji pilot kecil lebih dahulu.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-  <p><strong>Catatan:</strong> Unit 16.3 — Menyimpulkan.</p>
+  <summary><h3>C. Menaksir B untuk rata-rata dan selang persentil</h3></summary>
+  <p><strong>Catatan:</strong> Unit 16.3 — Menaksir B untuk rata-rata dan selang persentil.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Peserta didik terlatih membuktikan Menyimpulkan untuk kasus Menaksir kebutuhan ulangan simulasi (16.3).</p>
-  <h4>Poin bahasan</h4><p>Bagian berikut menjelaskan langkah kerja Menyimpulkan pada soal Menaksir kebutuhan ulangan simulasi (Rizzo, 2019, Bab 6).</p>
-  <h4>Definisi &amp; notasi</h4><p>Penegasan istilah: Notasi seed acak memastikan keterulangan eksperimen Menyimpulkan sehingga setiap pembaca dapat mereproduksi angka Menaksir kebutuhan ulangan simulasi (Rizzo, 2019, Bab 6).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tahapan baku: Uji perangkat bantu dengan data kecil buatan yang jawabannya telah diketahui secara manual untuk memvalidasi Menyimpulkan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Simulasi mini 16.3: Pada simulasi 3000 ulangan rata-rata sampel (n=20, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.354 dibanding hasil empiris mendekati angka tersebut. Latihan: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.15 diperoleh dari B = 1200 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Simulasi model stokastik terapan di luar cakupan Menyimpulkan dirujuk ke Matematika Terapan Buku 34.</p>
-  <h4>Keterkaitan</h4><p>Keterampilan Menyimpulkan berguna kembali saat membandingkan alternatif penyelesaian di bagian penutup.</p>
-  <h4>Kesalahan umum</h4><p>Periksa kembali: Mencampur antara simpangan baku data (s) dan galat baku Monte Carlo (s/√B) pada laporan Menyimpulkan.</p>
+  <h4>Tujuan</h4><p>Menggunakan simpangan baku pilot s_pilot guna menentukan B bagi besaran kontinu.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Menaksir B untuk rata-rata dan selang persentil dalam konteks Menaksir kebutuhan ulangan simulasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>B ≥ (s_pilot / ε)² menjaga galat baku taksiran rata-rata simulasi tetap di bawah ε (Rizzo, 2019, Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Jalankan pilot B₀ = 500 untuk memperoleh s_pilot, lalu hitung ulang B target.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika s_pilot = 3,00 dan target ε = 0,05, maka B ≥ (3,00/0,05)² = 3.600 ulangan. Latihan: Tentukan B jika s_pilot = 1,50 dan target ε = 0,03.</p>
+  <h4>Batas Cakupan</h4><p>Untuk persentil ekor (misal q_0,99), disarankan B lebih besar.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi perhitungan B proporsi pada subbab A.</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan s_pilot akan selalu persis sama di seluruh skenario n.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-  <p><strong>Catatan:</strong> Unit 16.4 — Mencatat hasil.</p>
+  <summary><h3>D. Mencatat keputusan pemilihan B dalam laporan</h3></summary>
+  <p><strong>Catatan:</strong> Unit 16.4 — Mencatat keputusan pemilihan B dalam laporan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Kompetensi 16.4 mencakup kecakapan menguraikan aspek Mencatat hasil tanpa galat.</p>
-  <h4>Poin bahasan</h4><p>Penjelasan menjelaskan peran Mencatat hasil dalam kerangka Menaksir kebutuhan ulangan simulasi menurut (Rizzo, 2019, Bab 7).</p>
-  <h4>Definisi &amp; notasi</h4><p>Konsep inti: Notasi seed acak memastikan keterulangan eksperimen Mencatat hasil sehingga setiap pembaca dapat mereproduksi angka Menaksir kebutuhan ulangan simulasi (Rizzo, 2019, Bab 7).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tahapan baku: Rapikan header tunggal, hapus sel gabungan (merged cells), dan tandai nilai hilang konsisten sebelum mengolah Mencatat hasil.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kasus terhitung 16.4: Pada simulasi 4000 ulangan rata-rata sampel (n=25, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.000 dibanding hasil empiris mendekati angka tersebut. Latihan: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.20 diperoleh dari B = 1600 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Pembahasan Mencatat hasil membatasi diri pada metode Monte Carlo dasar dan pengujian asumsi klasik.</p>
-  <h4>Keterkaitan</h4><p>Penguasaan Mencatat hasil membantu meminimalkan kekeliruan teknis saat mengerjakan latihan mandiri.</p>
-  <h4>Kesalahan umum</h4><p>Membiarkan sel kosong terisi nol secara otomatis saat membersihkan data Mencatat hasil sehingga rata-rata menjadi bias.</p>
+  <h4>Tujuan</h4><p>Menjelaskan secara eksplisit mengapa nilai B tertentu dipilih beserta MCSE yang dicapai.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Mencatat keputusan pemilihan B dalam laporan dalam konteks Menaksir kebutuhan ulangan simulasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Transparansi target MCSE membantu pembaca menilai apakah selisih antar-metode nyata atau sekadar derau simulasi (Givens dan Hoeting, 2013, Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Sertakan kalimat baku: &#x27;B = ... ulangan dipakai sehingga MCSE maksimum ≤ ...&#x27;</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh laporan: &#x27;Menggunakan B = 4.000 ulangan menghasilkan MCSE daya uji ≤ 0,008.&#x27; Latihan: Tuliskan kalimat laporan serupa bila Anda memilih B = 2.500 untuk taksiran α = 0,05.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada kebiasaan pelaporan teknis.</p>
+  <h4>Keterkaitan</h4><p>Menjadi standar pelaporan kajian kasus Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Hanya menulis &#x27;simulasi dijalankan berkali-kali&#x27; tanpa menyebut angka B.</p>
   </details>
 
   <details>
-  <summary><h3>E. Latihan menjalankan simulasi</h3></summary>
-  <p><strong>Catatan:</strong> Unit 16.5 — Latihan menjalankan simulasi.</p>
+  <summary><h3>E. Latihan memilih B pada tiga skenario nyata</h3></summary>
+  <p><strong>Catatan:</strong> Unit 16.5 — Latihan memilih B pada tiga skenario nyata.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Kompetensi 16.5 mencakup kecakapan menyusun aspek Latihan menjalankan simulasi tanpa galat.</p>
-  <h4>Poin bahasan</h4><p>Bahasan membedakan Latihan menjalankan simulasi di Menaksir kebutuhan ulangan simulasi, disertai rujukan ringkas (Rizzo, 2019, Bab 7).</p>
-  <h4>Definisi &amp; notasi</h4><p>Rujukan notasi: Notasi seed acak memastikan keterulangan eksperimen Latihan menjalankan simulasi sehingga setiap pembaca dapat mereproduksi angka Menaksir kebutuhan ulangan simulasi (Rizzo, 2019, Bab 7).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Skema pengerjaan: Rapikan header tunggal, hapus sel gabungan (merged cells), dan tandai nilai hilang konsisten sebelum mengolah Latihan menjalankan simulasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kasus terhitung 16.5: Pada simulasi 5000 ulangan rata-rata sampel (n=30, μ=100, σ=15), simpangan baku teoritis σ/√n = 2.739 dibanding hasil empiris mendekati angka tersebut. Uji pemahaman: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.25 diperoleh dari B = 400 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Teori pembangkitan bilangan acak kriptografis tidak dibahas pada unit Latihan menjalankan simulasi.</p>
-  <h4>Keterkaitan</h4><p>Pemahaman Latihan menjalankan simulasi mendukung pemeriksaan silang pada latihan bab berikutnya serta evaluasi akhir buku.</p>
-  <h4>Kesalahan umum</h4><p>Periksa kembali: Menyimpulkan model valid hanya karena satu percobaan acak kebetulan sesuai harapan pada Latihan menjalankan simulasi.</p>
+  <h4>Tujuan</h4><p>Membandingkan kebutuhan B untuk estimasi α = 0,05, daya 0,80, dan persentil ekstrem.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Latihan memilih B pada tiga skenario nyata dalam konteks Menaksir kebutuhan ulangan simulasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Peluang sangat kecil di ekor (misal p = 0,01) membutuhkan ketelitian absolut ε jauh lebih ketat agar galat relatif tidak besar (Rizzo, 2019, Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Untuk p = 0,01 dan target galat relatif 10% (ε = 0,001), hitung B = 0,01×0,99 / 0,001² = 9.900.</p>
+  <h4>Contoh &amp; latihan</h4><p>Estimasi α = 0,05 (ε = 0,005) butuh B = 1.900; daya 0,80 (ε = 0,01) butuh B = 1.600; ekor 0,01 (ε = 0,001) butuh B = 9.900. Latihan: Mengapa peluang langka justru jauh lebih mahal untuk disimulasikan?</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas importance sampling.</p>
+  <h4>Keterkaitan</h4><p>Mempersiapkan penaksiran akurat pada perbandingan Bab 19.</p>
+  <h4>Kesalahan umum</h4><p>Memakai ε = 0,01 yang sama untuk mengestimasi p = 0,01 (galat relatif 100%!).</p>
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa hasil ulangan</h3></summary>
-  <p><strong>Catatan:</strong> Unit 16.6 — Memeriksa hasil ulangan.</p>
+  <summary><h3>F. Memeriksa kestabilan bertahap saat B dinaikkan</h3></summary>
+  <p><strong>Catatan:</strong> Unit 16.6 — Memeriksa kestabilan bertahap saat B dinaikkan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Fokus capaian 16.6 menuntut kemampuan menguraikan Memeriksa hasil ulangan secara runtut.</p>
-  <h4>Poin bahasan</h4><p>Bagian berikut memperkuat langkah kerja Memeriksa hasil ulangan pada soal Menaksir kebutuhan ulangan simulasi (Rizzo, 2019, Bab 6).</p>
-  <h4>Definisi &amp; notasi</h4><p>Penegasan istilah: Format tidy data pada Memeriksa hasil ulangan mensyaratkan setiap baris mewakili satu unit observasi dan tiap kolom satu peubah (Rizzo, 2019, Bab 6).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tahapan baku: Tetapkan parameter populasi, bangkitkan B sampel berukuran n, hitung statistik tiap ulangan, lalu rangkum proporsi atau rata-ratanya pada Memeriksa hasil ulangan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh ringkas 16.6: Pada simulasi 6000 ulangan rata-rata sampel (n=10, μ=100, σ=15), simpangan baku teoritis σ/√n = 4.743 dibanding hasil empiris mendekati angka tersebut. Soal uji: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.30 diperoleh dari B = 800 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Cakupan Memeriksa hasil ulangan diarahkan pada pembacaan tabel, galat baku, serta diagnostik dasar.</p>
-  <h4>Keterkaitan</h4><p>Tahap Memeriksa hasil ulangan memperkuat konsistensi notasi antarunit sejak Bab 15.</p>
-  <h4>Kesalahan umum</h4><p>Mempercayai keluaran spreadsheet atau perangkat lunak untuk Memeriksa hasil ulangan tanpa melakukan audit silang manual.</p>
+  <h4>Tujuan</h4><p>Memantau kurva nilai taksiran terhadap B untuk memastikan sudah mendatar sebelum berhenti.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Memeriksa kestabilan bertahap saat B dinaikkan dalam konteks Menaksir kebutuhan ulangan simulasi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Grafik konvergensi (trace plot kumulatif) memperlihatkan apakah taksiran telah stabil di sekitar nilai asimtotiknya (Rizzo, 2019, Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Catat nilai taksiran di B = 100, 500, 1.000, 2.000, dan 4.000 lalu amati penyempitan fluktuasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Bila perubahan dari B = 2.000 ke 4.000 hanya 0,003 (di bawah target ε = 0,01), simulasi dapat dihentikan dengan aman. Latihan: Apa yang harus dilakukan jika nilai masih melompat 0,04 antara B = 2.000 dan 4.000?</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada diagnostik konvergensi i.i.d.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 16 sebelum aplikasi pengajaran di Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Berhenti di titik B tertentu semata karena hasilnya kebetulan sesuai harapan.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 17: Komputasi dan pengajaran statistika</h2></summary>
-<p><strong>Catatan:</strong> Menguraikan peran komputasi interaktif dalam mempercepat intuisi mahasiswa saat belajar statistika.</p>
+<p><strong>Catatan:</strong> Bab ini menunjukkan cara memakai simulasi singkat dan peragaan visual untuk menjembatani konsep abstrak statistika di kelas maupun belajar mandiri.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
-  <p><strong>Catatan:</strong> Unit 17.1 — Contoh kasus.</p>
+  <summary><h3>A. Merancang peragaan interaktif sebaran sampel untuk pemula</h3></summary>
+  <p><strong>Catatan:</strong> Unit 17.1 — Merancang peragaan interaktif sebaran sampel untuk pemula.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca sanggup menaksir Contoh kasus pada Komputasi dan pengajaran statistika secara tepat (unit 17.1).</p>
-  <h4>Poin bahasan</h4><p>Cakupan materi menegaskan sifat inti Contoh kasus untuk kebutuhan Komputasi dan pengajaran statistika (Givens dan Hoeting, 2013, Bab 6).</p>
-  <h4>Definisi &amp; notasi</h4><p>Rujukan notasi: Konsep Contoh kasus dalam Komputasi dan pengajaran statistika memisahkan parameter populasi sejati (θ) dari statistik hasil sampel ulang (θ̂*) (Givens dan Hoeting, 2013, Bab 6).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Skema pengerjaan: Hitung galat baku simulasi SE_MC = √[p̂(1−p̂)/B] guna menilai apakah jumlah ulangan B sudah cukup untuk Contoh kasus.</p>
-  <h4>Contoh &amp; latihan</h4><p>Simulasi mini 17.1: Pada simulasi 7000 ulangan rata-rata sampel (n=15, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.873 dibanding hasil empiris mendekati angka tersebut. Uji pemahaman: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.35 diperoleh dari B = 1200 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Simulasi model stokastik terapan di luar cakupan Contoh kasus dirujuk ke Matematika Terapan Buku 34.</p>
-  <h4>Keterkaitan</h4><p>Penguasaan Contoh kasus membantu meminimalkan kekeliruan teknis saat mengerjakan latihan mandiri.</p>
-  <h4>Kesalahan umum</h4><p>Menyimpulkan model valid hanya karena satu percobaan acak kebetulan sesuai harapan pada Contoh kasus.</p>
+  <h4>Tujuan</h4><p>Mengubah konsep abstrak &#x27;semua sampel yang mungkin&#x27; menjadi animasi atau tumpukan titik nyata.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Merancang peragaan interaktif sebaran sampel untuk pemula dalam konteks Komputasi dan pengajaran statistika.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pendekatan berbasis simulasi mempercepat pemahaman intuisi sebaran sampel dibanding rumus aljabar murni (Moore, McCabe, dan Craig, 2021, Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Mulai dari 10 bola/kartu bernomor, ambil sampel 3 buah berulang, lalu bangun histogram rata-ratanya bertahap.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan populasi mini {2, 4, 6, 8} (μ = 5), mengambil sampel n = 2 dengan pengembalian membentuk 16 pasangan rata-rata tepat simetris antara 2 dan 8. Latihan: Daftar 16 pasangan tersebut dan hitung rata-rata dari seluruh 16 x̄.</p>
+  <h4>Batas Cakupan</h4><p>Berfokus pada alat bantu belajar tingkat dasar.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan teori Bab 2 &amp; Bab 6 ke praktik komunikasi edukatif.</p>
+  <h4>Kesalahan umum</h4><p>Langsung menampilkan rumus densitas normal tanpa memperlihatkan asal histogram x̄.</p>
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-  <p><strong>Catatan:</strong> Unit 17.2 — Memeriksa hasil.</p>
+  <summary><h3>B. Memeriksa pemahaman siswa lewat prediksi sebelum simulasi</h3></summary>
+  <p><strong>Catatan:</strong> Unit 17.2 — Memeriksa pemahaman siswa lewat prediksi sebelum simulasi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Setelah unit 17.2, mahasiswa dapat menentukan Memeriksa hasil di lingkungan Komputasi dan pengajaran statistika.</p>
-  <h4>Poin bahasan</h4><p>Cakupan materi merinci sifat inti Memeriksa hasil untuk kebutuhan Komputasi dan pengajaran statistika (Wasserman, 2004, Bab 8).</p>
-  <h4>Definisi &amp; notasi</h4><p>Penegasan istilah: Konsep Memeriksa hasil dalam Komputasi dan pengajaran statistika memisahkan parameter populasi sejati (θ) dari statistik hasil sampel ulang (θ̂*) (Wasserman, 2004, Bab 8).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Skema pengerjaan: Gunakan jumlah ulangan B = 10.000 saat menaksir peluang ekor kecil agar hasil Memeriksa hasil stabil hingga tiga desimal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Ilustrasi 17.2: Pada simulasi 8000 ulangan rata-rata sampel (n=20, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.354 dibanding hasil empiris mendekati angka tersebut. Coba sendiri: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.40 diperoleh dari B = 1600 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Fokus Memeriksa hasil terbatas pada komputasi statistika S1; algoritma pemrograman lanjut menjadi milik Ilmu Komputer.</p>
-  <h4>Keterkaitan</h4><p>Latihan Memeriksa hasil menjadi prasyarat praktis sebelum memasuki bahasan lanjutan Bab 18.</p>
-  <h4>Kesalahan umum</h4><p>Periksa kembali: Mencampur antara simpangan baku data (s) dan galat baku Monte Carlo (s/√B) pada laporan Memeriksa hasil.</p>
+  <h4>Tujuan</h4><p>Memakai teknik prediksi–amati–jelaskan (POE) agar peserta aktif menguji intuisinya.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Memeriksa pemahaman siswa lewat prediksi sebelum simulasi dalam konteks Komputasi dan pengajaran statistika.</p>
+  <h4>Definisi &amp; notasi</h4><p>Meminta peserta menebak perubahan kurva sebelum tombol simulasi dijalankan menyingkap miskonsepsi lebih cepat (Moore, McCabe, dan Craig, 2021, Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tanyakan: &#x27;Jika n naik dari 10 ke 40, apakah histogram x̄ menyempit 4× atau 2×?&#x27; lalu jalankan simulasi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Mayoritas pemula menebak 4× lipat; melihat hasil SD turun dari 4,74 ke 2,37 langsung memperbaiki intuisi hukum akar-n. Latihan: Buat satu pertanyaan POE serupa untuk membedakan efek menaikkan B vs menaikkan n.</p>
+  <h4>Batas Cakupan</h4><p>Berupa strategi pengajaran konseptual.</p>
+  <h4>Keterkaitan</h4><p>Memperkuat pelajaran ukuran sampel Bab 3.</p>
+  <h4>Kesalahan umum</h4><p>Menampilkan layar simulasi cepat tanpa jeda diskusi prediksi.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-  <p><strong>Catatan:</strong> Unit 17.3 — Menyimpulkan.</p>
+  <summary><h3>C. Menyimpulkan pelajaran utama tanpa terjebak kode</h3></summary>
+  <p><strong>Catatan:</strong> Unit 17.3 — Menyimpulkan pelajaran utama tanpa terjebak kode.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Setelah unit 17.3, mahasiswa dapat memverifikasi Menyimpulkan di lingkungan Komputasi dan pengajaran statistika.</p>
-  <h4>Poin bahasan</h4><p>Cakupan materi menelaah sifat inti Menyimpulkan untuk kebutuhan Komputasi dan pengajaran statistika (Givens dan Hoeting, 2013, Bab 6).</p>
-  <h4>Definisi &amp; notasi</h4><p>Ringkasan definisi: Format tidy data pada Menyimpulkan mensyaratkan setiap baris mewakili satu unit observasi dan tiap kolom satu peubah (Givens dan Hoeting, 2013, Bab 6).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah utama: Uji perangkat bantu dengan data kecil buatan yang jawabannya telah diketahui secara manual untuk memvalidasi Menyimpulkan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Peragaan hitung 17.3: Pada simulasi 9000 ulangan rata-rata sampel (n=25, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.000 dibanding hasil empiris mendekati angka tersebut. Coba sendiri: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.05 diperoleh dari B = 400 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Kajian Menyimpulkan mengutamakan verifikasi rumus dan reproduktibilitas hasil hitung dengan seed tetap.</p>
-  <h4>Keterkaitan</h4><p>Penerapan Menyimpulkan memudahkan verifikasi jawaban cepat pada lembar kerja lanjutan.</p>
-  <h4>Kesalahan umum</h4><p>Jebakan lazim: Membiarkan sel kosong terisi nol secara otomatis saat membersihkan data Menyimpulkan sehingga rata-rata menjadi bias.</p>
+  <h4>Tujuan</h4><p>Menjaga fokus diskusi pada makna angka dan penalaran statistik, bukan sintaks pemrograman.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Menyimpulkan pelajaran utama tanpa terjebak kode dalam konteks Komputasi dan pengajaran statistika.</p>
+  <h4>Definisi &amp; notasi</h4><p>Perangkat bantu berfungsi sebagai laboratorium konsep, bukan tujuan utama mata kuliah statistika dasar (Rizzo, 2019, Bab 3).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Akhiri setiap peragaan dengan 1 kalimat aturan emas bebas istilah kode.</p>
+  <h4>Contoh &amp; latihan</h4><p>Aturan emas contoh: &#x27;Nilai-p mengukur keanehan data bila tidak ada efek, bukan peluang hipotesis benar.&#x27; Latihan: Tulis 1 kalimat aturan emas untuk Hukum Bilangan Besar.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas kurikulum pemrograman Ilmu Komputer.</p>
+  <h4>Keterkaitan</h4><p>Sejalan dengan pelurusan miskonsepsi di Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Menghabiskan seluruh waktu kelas memperbaiki salah ketik sintaks alih-alih membahas grafik.</p>
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-  <p><strong>Catatan:</strong> Unit 17.4 — Mencatat hasil.</p>
+  <summary><h3>D. Mencatat pertanyaan miskonsepsi yang sering muncul</h3></summary>
+  <p><strong>Catatan:</strong> Unit 17.4 — Mencatat pertanyaan miskonsepsi yang sering muncul.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Kompetensi 17.4 mencakup kecakapan mengevaluasi aspek Mencatat hasil tanpa galat.</p>
-  <h4>Poin bahasan</h4><p>Penjelasan menyelidiki peran Mencatat hasil dalam kerangka Komputasi dan pengajaran statistika menurut (Wasserman, 2004, Bab 8).</p>
-  <h4>Definisi &amp; notasi</h4><p>Penegasan istilah: Notasi seed acak memastikan keterulangan eksperimen Mencatat hasil sehingga setiap pembaca dapat mereproduksi angka Komputasi dan pengajaran statistika (Wasserman, 2004, Bab 8).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah utama: Susun tabel verifikasi dua kolom: nilai analitik eksak dibanding nilai simulasi, lalu evaluasi selisih absolutnya pada Mencatat hasil.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh ringkas 17.4: Pada simulasi 10000 ulangan rata-rata sampel (n=30, μ=100, σ=15), simpangan baku teoritis σ/√n = 2.739 dibanding hasil empiris mendekati angka tersebut. Latihan: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.10 diperoleh dari B = 800 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Pembahasan Mencatat hasil membatasi diri pada metode Monte Carlo dasar dan pengujian asumsi klasik.</p>
-  <h4>Keterkaitan</h4><p>Prinsip Mencatat hasil memberi jembatan logis dari pengantar menuju pendalaman pada Bab 18.</p>
-  <h4>Kesalahan umum</h4><p>Menyimpulkan model valid hanya karena satu percobaan acak kebetulan sesuai harapan pada Mencatat hasil.</p>
+  <h4>Tujuan</h4><p>Membangun bank kecil contoh tandingan visual untuk pertanyaan sulit berulang.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Mencatat pertanyaan miskonsepsi yang sering muncul dalam konteks Komputasi dan pengajaran statistika.</p>
+  <h4>Definisi &amp; notasi</h4><p>Contoh tandingan konkret (misal distribusi Cauchy untuk CLT atau uji berganda untuk p-value) sangat efektif meluruskan salah kaprah (Wasserman, 2004, Bab 5).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pasangkan 1 miskonsepsi umum dengan 1 skenario simulasi 5 baris yang langsung membantahnya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Miskonsepsi: &#x27;Uji 20 kali pasti aman jika masing-masing α = 0,05.&#x27; Bukti simulasi: positif palsu melonjak ke 64%. Latihan: Susun satu contoh tandingan serupa untuk klaim &#x27;menambah B akan menaikkan daya uji&#x27;.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada perancangan bahan ajar ringkas.</p>
+  <h4>Keterkaitan</h4><p>Menjadi rangkuman pedagogis sebelum kajian kasus Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Hanya mengulang definisi buku teks saat peserta masih bingung.</p>
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa hasil ulangan</h3></summary>
-  <p><strong>Catatan:</strong> Unit 17.5 — Memeriksa hasil ulangan.</p>
+  <summary><h3>E. Menguji ulang kemudahan pakai lembar peragaan</h3></summary>
+  <p><strong>Catatan:</strong> Unit 17.5 — Menguji ulang kemudahan pakai lembar peragaan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca sanggup menentukan Memeriksa hasil ulangan pada Komputasi dan pengajaran statistika secara tepat (unit 17.5).</p>
-  <h4>Poin bahasan</h4><p>Bahasan mengaitkan Memeriksa hasil ulangan di Komputasi dan pengajaran statistika, disertai rujukan ringkas (Wasserman, 2004, Bab 8).</p>
-  <h4>Definisi &amp; notasi</h4><p>Ringkasan definisi: Notasi seed acak memastikan keterulangan eksperimen Memeriksa hasil ulangan sehingga setiap pembaca dapat mereproduksi angka Komputasi dan pengajaran statistika (Wasserman, 2004, Bab 8).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah utama: Gunakan jumlah ulangan B = 10.000 saat menaksir peluang ekor kecil agar hasil Memeriksa hasil ulangan stabil hingga tiga desimal.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh ringkas 17.5: Pada simulasi 1000 ulangan rata-rata sampel (n=10, μ=100, σ=15), simpangan baku teoritis σ/√n = 4.743 dibanding hasil empiris mendekati angka tersebut. Tugas mandiri: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.15 diperoleh dari B = 1200 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Pengembangan antarmuka perangkat lunak di luar Memeriksa hasil ulangan berada pada ranah rekayasa sistem.</p>
-  <h4>Keterkaitan</h4><p>Alur penalaran Memeriksa hasil ulangan melengkapi keseluruhan rangkaian materi menuju cabang Teori Bilangan (Buku 01).</p>
-  <h4>Kesalahan umum</h4><p>Catatan koreksi: Mencampur antara simpangan baku data (s) dan galat baku Monte Carlo (s/√B) pada laporan Memeriksa hasil ulangan.</p>
+  <h4>Tujuan</h4><p>Memastikan tabel dan instruksi peragaan dapat dijalankan ulang dalam kurang dari 5 menit.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Menguji ulang kemudahan pakai lembar peragaan dalam konteks Komputasi dan pengajaran statistika.</p>
+  <h4>Definisi &amp; notasi</h4><p>Skenario belajar efektif memakai parameter bilangan bulat mudah dihitung manual sebagai titik masuk (Moore, McCabe, dan Craig, 2021, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Sederhanakan input ke 3 tuas utama saja (n, σ atau p, dan B).</p>
+  <h4>Contoh &amp; latihan</h4><p>Mengubah μ = 100, σ = 15, n = 25 memberi SD bulat tepat 3,00 sehingga mudah dicek di kepala. Latihan: Pilih satu kombinasi (μ, σ, n) baru yang menghasilkan SD tepat 2,00.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada ergonomi peragaan kelas.</p>
+  <h4>Keterkaitan</h4><p>Menutup Bab 17 sebelum memasuki kajian kasus terpadu Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Memenuhi lembar peragaan dengan puluhan parameter teknis yang membingungkan pemula.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 18: Kajian kasus simulasi program bantuan sosial</h2></summary>
-<p><strong>Catatan:</strong> Kajian kasus simulasi ketepatan sasaran program bantuan sosial pada berbagai skenario galat data.</p>
+<p><strong>Catatan:</strong> Bab ini menerapkan alur komputasi statistika utuh untuk menyimulasikan kesalahan sasaran (inclusion error dan exclusion error) pada program bantuan sosial.</p>
 
   <details>
-  <summary><h3>A. Membaca data</h3></summary>
-  <p><strong>Catatan:</strong> Unit 18.1 — Membaca data.</p>
+  <summary><h3>A. Membaca data dan mendefinisikan kesalahan sasaran</h3></summary>
+  <p><strong>Catatan:</strong> Unit 18.1 — Membaca data dan mendefinisikan kesalahan sasaran.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Fokus capaian 18.1 menuntut kemampuan menguji Membaca data secara runtut.</p>
-  <h4>Poin bahasan</h4><p>Cakupan materi menjabarkan sifat inti Membaca data untuk kebutuhan Kajian kasus simulasi program bantuan sosial (Rizzo, 2019, Bab 6).</p>
-  <h4>Definisi &amp; notasi</h4><p>Konsep inti: Notasi seed acak memastikan keterulangan eksperimen Membaca data sehingga setiap pembaca dapat mereproduksi angka Kajian kasus simulasi program bantuan sosial (Rizzo, 2019, Bab 6).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Prosedur ringkas: Susun tabel verifikasi dua kolom: nilai analitik eksak dibanding nilai simulasi, lalu evaluasi selisih absolutnya pada Membaca data.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh ringkas 18.1: Pada simulasi 2000 ulangan rata-rata sampel (n=15, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.873 dibanding hasil empiris mendekati angka tersebut. Latihan: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.20 diperoleh dari B = 1600 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Pengembangan antarmuka perangkat lunak di luar Membaca data berada pada ranah rekayasa sistem.</p>
-  <h4>Keterkaitan</h4><p>Prinsip Membaca data memberi jembatan logis dari pengantar menuju pendalaman pada Bab 19.</p>
-  <h4>Kesalahan umum</h4><p>Waspadai kekeliruan: Memakai jumlah ulangan terlalu kecil (misalnya B = 50) pada Membaca data sehingga estimasi peluang ekor meleset jauh.</p>
+  <h4>Tujuan</h4><p>Merumuskan indikator warga layak (miskin) vs penerima bantuan dalam tabel kontingensi 2×2.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Membaca data dan mendefinisikan kesalahan sasaran dalam konteks Kajian kasus simulasi program bantuan sosial.</p>
+  <h4>Definisi &amp; notasi</h4><p>Inclusion error adalah proporsi penerima yang sebenarnya tidak layak; exclusion error adalah proporsi warga layak yang tidak menerima bantuan (Moore, McCabe, dan Craig, 2021, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Misal populasi N = 1.000 rumah tangga dengan 300 layak sejati (30%) dan kuota bantuan 300 paket.</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika 240 paket tepat sasaran, terdapat 60 paket salah sasaran (inclusion error = 60/300 = 20%) dan 60 warga layak terlewat (exclusion error = 60/300 = 20%). Latihan: Hitung inclusion dan exclusion error jika 210 paket tepat sasaran dari 300 penerima dan 350 warga layak.</p>
+  <h4>Batas Cakupan</h4><p>Studi kasus ilustratif berbasis data simulasi, bukan audit resmi instansi tertentu.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan penataan data Bab 9 dan literasi tabel Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Menghitung satu angka akurasi total (misal 88%) yang menutupi besarnya warga layak yang terlewat.</p>
   </details>
 
   <details>
-  <summary><h3>B. Mensimulasikan</h3></summary>
-  <p><strong>Catatan:</strong> Unit 18.2 — Mensimulasikan.</p>
+  <summary><h3>B. Mensimulasikan ketidakpastian akibat galat pengukuran skor</h3></summary>
+  <p><strong>Catatan:</strong> Unit 18.2 — Mensimulasikan ketidakpastian akibat galat pengukuran skor.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Peserta didik terlatih memverifikasi Mensimulasikan untuk kasus Kajian kasus simulasi program bantuan sosial (18.2).</p>
-  <h4>Poin bahasan</h4><p>Bagian berikut menjabarkan langkah kerja Mensimulasikan pada soal Kajian kasus simulasi program bantuan sosial (Rizzo, 2019, Bab 7).</p>
-  <h4>Definisi &amp; notasi</h4><p>Rujukan notasi: Galat baku Monte Carlo MCSE = s_sim / √B mengukur presisi hasil simulasi terkait Mensimulasikan pada Kajian kasus simulasi program bantuan sosial (Rizzo, 2019, Bab 7).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Skema pengerjaan: Rapikan header tunggal, hapus sel gabungan (merged cells), dan tandai nilai hilang konsisten sebelum mengolah Mensimulasikan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh ringkas 18.2: Pada simulasi 3000 ulangan rata-rata sampel (n=20, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.354 dibanding hasil empiris mendekati angka tersebut. Tugas mandiri: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.25 diperoleh dari B = 400 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Pembahasan Mensimulasikan membatasi diri pada metode Monte Carlo dasar dan pengujian asumsi klasik.</p>
-  <h4>Keterkaitan</h4><p>Latihan Mensimulasikan menjadi prasyarat praktis sebelum memasuki bahasan lanjutan Bab 19.</p>
-  <h4>Kesalahan umum</h4><p>Waspadai kekeliruan: Mencampur antara simpangan baku data (s) dan galat baku Monte Carlo (s/√B) pada laporan Mensimulasikan.</p>
+  <h4>Tujuan</h4><p>Menambahkan derau acak ε ~ N(0, τ²) pada skor kesejahteraan untuk melihat dampak pada salah sasaran.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Mensimulasikan ketidakpastian akibat galat pengukuran skor dalam konteks Kajian kasus simulasi program bantuan sosial.</p>
+  <h4>Definisi &amp; notasi</h4><p>Simulasi Monte Carlo memetakan bagaimana besar galat pendataan τ menaikkan inclusion dan exclusion error secara serentak (Rizzo, 2019, Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bangkitkan skor sejati Y, tambahkan galat ukur Y* = Y + ε, beri bantuan ke 300 skor terendah, lalu ulangi B = 1.000 kali.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada Y ~ N(50, 10²) dengan kuota 30% terbawah: saat τ = 2 (akurasi pendataan tinggi), exclusion error hanya ~5%; saat τ = 6 (pendataan bising), error melonjak ke ~16%–18%. Latihan: Jelaskan mengapa memperbaiki kualitas data di lapangan sering lebih efektif daripada sekadar menambah jumlah sampel.</p>
+  <h4>Batas Cakupan</h4><p>Menggunakan model aditif normal sederhana untuk intuisi kebijakan.</p>
+  <h4>Keterkaitan</h4><p>Menggabungkan teknik simulasi Bab 1 &amp; Bab 4 dalam kasus sosial.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap skor survei lapangan bebas dari galat pendataan atau salah lapor.</p>
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-  <p><strong>Catatan:</strong> Unit 18.3 — Menyimpulkan.</p>
+  <summary><h3>C. Menyimpulkan dampak kebijakan dari rentang simulasi</h3></summary>
+  <p><strong>Catatan:</strong> Unit 18.3 — Menyimpulkan dampak kebijakan dari rentang simulasi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Setelah unit 18.3, mahasiswa dapat menganalisis Menyimpulkan di lingkungan Kajian kasus simulasi program bantuan sosial.</p>
-  <h4>Poin bahasan</h4><p>Bagian berikut membandingkan langkah kerja Menyimpulkan pada soal Kajian kasus simulasi program bantuan sosial (Rizzo, 2019, Bab 7).</p>
-  <h4>Definisi &amp; notasi</h4><p>Acuan simbol: Notasi seed acak memastikan keterulangan eksperimen Menyimpulkan sehingga setiap pembaca dapat mereproduksi angka Kajian kasus simulasi program bantuan sosial (Rizzo, 2019, Bab 7).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tetapkan parameter populasi, bangkitkan B sampel berukuran n, hitung statistik tiap ulangan, lalu rangkum proporsi atau rata-ratanya pada Menyimpulkan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Ilustrasi 18.3: Pada simulasi 4000 ulangan rata-rata sampel (n=25, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.000 dibanding hasil empiris mendekati angka tersebut. Latihan cepat: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.30 diperoleh dari B = 800 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Pembahasan Menyimpulkan membatasi diri pada metode Monte Carlo dasar dan pengujian asumsi klasik.</p>
-  <h4>Keterkaitan</h4><p>Tahap Menyimpulkan memperkuat konsistensi notasi antarunit sejak Bab 17.</p>
-  <h4>Kesalahan umum</h4><p>Titik rawan: Mempercayai keluaran spreadsheet atau perangkat lunak untuk Menyimpulkan tanpa melakukan audit silang manual.</p>
+  <h4>Tujuan</h4><p>Membandingkan dua skenario: menaikkan kuota bantuan vs menurunkan galat pendataan.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Menyimpulkan dampak kebijakan dari rentang simulasi dalam konteks Kajian kasus simulasi program bantuan sosial.</p>
+  <h4>Definisi &amp; notasi</h4><p>Evaluasi kebijakan berbasis simulasi menampilkan trade-off antar-indikator beserta interval 95% hasil ulangan (Wasserman, 2004, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun tabel perbandingan: Skenario | Inclusion Error | Exclusion Error | Anggaran Relatif.</p>
+  <h4>Contoh &amp; latihan</h4><p>Menambah kuota dari 30% ke 40% memangkas exclusion error turun tajam (misal dari 17% ke 6%), tetapi menaikkan inclusion error karena lebih banyak warga tak layak ikut menerima. Latihan: Tulis 2 kalimat menjelaskan trade-off antara inclusion dan exclusion error bagi pengambil keputusan.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas evaluasi ekonometrika quasi-eksperimental.</p>
+  <h4>Keterkaitan</h4><p>Sejalan dengan pelaporan berimbang di Bab 15.C.</p>
+  <h4>Kesalahan umum</h4><p>Hanya melaporkan satu jenis error untuk membuat kebijakan tampak sukses.</p>
   </details>
 
   <details>
-  <summary><h3>D. Menyusun laporan</h3></summary>
-  <p><strong>Catatan:</strong> Unit 18.4 — Menyusun laporan.</p>
+  <summary><h3>D. Menyusun laporan ringkas bebas jargon teknis</h3></summary>
+  <p><strong>Catatan:</strong> Unit 18.4 — Menyusun laporan ringkas bebas jargon teknis.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca sanggup menjelaskan Menyusun laporan pada Kajian kasus simulasi program bantuan sosial secara tepat (unit 18.4).</p>
-  <h4>Poin bahasan</h4><p>Bahasan mengaitkan Menyusun laporan di Kajian kasus simulasi program bantuan sosial, disertai rujukan ringkas (Rizzo, 2019, Bab 6).</p>
-  <h4>Definisi &amp; notasi</h4><p>Rujukan notasi: Notasi seed acak memastikan keterulangan eksperimen Menyusun laporan sehingga setiap pembaca dapat mereproduksi angka Kajian kasus simulasi program bantuan sosial (Rizzo, 2019, Bab 6).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Uji perangkat bantu dengan data kecil buatan yang jawabannya telah diketahui secara manual untuk memvalidasi Menyusun laporan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Penerapan numerik 18.4: Pada simulasi 5000 ulangan rata-rata sampel (n=30, μ=100, σ=15), simpangan baku teoritis σ/√n = 2.739 dibanding hasil empiris mendekati angka tersebut. Uji pemahaman: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.35 diperoleh dari B = 1200 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Simulasi model stokastik terapan di luar cakupan Menyusun laporan dirujuk ke Matematika Terapan Buku 34.</p>
-  <h4>Keterkaitan</h4><p>Alur penalaran Menyusun laporan melengkapi keseluruhan rangkaian materi menuju cabang Teori Bilangan (Buku 01).</p>
-  <h4>Kesalahan umum</h4><p>Catatan koreksi: Memakai jumlah ulangan terlalu kecil (misalnya B = 50) pada Menyusun laporan sehingga estimasi peluang ekor meleset jauh.</p>
+  <h4>Tujuan</h4><p>Mengemas hasil tabel 2×2 dan rentang simulasi menjadi ringkasan satu halaman yang mudah dipahami.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Menyusun laporan ringkas bebas jargon teknis dalam konteks Kajian kasus simulasi program bantuan sosial.</p>
+  <h4>Definisi &amp; notasi</h4><p>Komunikasi statistik yang baik menerjemahkan angka MCSE dan error menjadi frekuensi alami per 1.000 rumah tangga (Moore, McCabe, dan Craig, 2021, Bab 1).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ganti &#x27;exclusion error 0,17&#x27; dengan &#x27;sekitar 51 dari setiap 300 keluarga layak berisiko terlewat&#x27;.</p>
+  <h4>Contoh &amp; latihan</h4><p>Ringkasan contoh: &#x27;Dari simulasi 1.000 skenario pendataan, perbaikan verifikasi menurunkan keluarga layak terlewat dari ~51 menjadi ~18 rumah tangga per 1.000 penduduk.&#x27; Latihan: Ubah angka inclusion error 0,22 (kuota 400 paket) ke dalam kalimat frekuensi alami.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada keterbacaan laporan bagi pembaca non-teknis.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan prinsip komunikasi edukatif dari Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Menyertakan kode simulasi panjang di halaman depan tanpa ringkasan eksekutif.</p>
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
-  <p><strong>Catatan:</strong> Unit 18.5 — Mencatat hasil.</p>
+  <summary><h3>E. Mencatat asumsi dan keterbatasan model bantuan sosial</h3></summary>
+  <p><strong>Catatan:</strong> Unit 18.5 — Mencatat asumsi dan keterbatasan model bantuan sosial.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Target utama 18.5: menentukan gagasan Mencatat hasil guna mendukung Kajian kasus simulasi program bantuan sosial.</p>
-  <h4>Poin bahasan</h4><p>Penjelasan menjelaskan peran Mencatat hasil dalam kerangka Kajian kasus simulasi program bantuan sosial menurut (Givens dan Hoeting, 2013, Bab 6).</p>
-  <h4>Definisi &amp; notasi</h4><p>Simulasi Monte Carlo pada Mencatat hasil menggunakan B ulangan acak independen untuk menghampiri nilai ekspektasi atau peluang (Givens dan Hoeting, 2013, Bab 6).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tahapan baku: Rapikan header tunggal, hapus sel gabungan (merged cells), dan tandai nilai hilang konsisten sebelum mengolah Mencatat hasil.</p>
-  <h4>Contoh &amp; latihan</h4><p>Penerapan numerik 18.5: Pada simulasi 6000 ulangan rata-rata sampel (n=10, μ=100, σ=15), simpangan baku teoritis σ/√n = 4.743 dibanding hasil empiris mendekati angka tersebut. Latihan cepat: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.40 diperoleh dari B = 1600 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Fokus Mencatat hasil terbatas pada komputasi statistika S1; algoritma pemrograman lanjut menjadi milik Ilmu Komputer.</p>
-  <h4>Keterkaitan</h4><p>Keterampilan Mencatat hasil berguna kembali saat membandingkan alternatif penyelesaian di bagian penutup.</p>
-  <h4>Kesalahan umum</h4><p>Waspadai kekeliruan: Lupa mencatat nilai seed acak pada Mencatat hasil membuat eksperimen simulasi gagal direproduksi ulang.</p>
+  <h4>Tujuan</h4><p>Mendokumentasikan seed, parameter galat ukur, dan batasan asumsi distribusi skor.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Mencatat asumsi dan keterbatasan model bantuan sosial dalam konteks Kajian kasus simulasi program bantuan sosial.</p>
+  <h4>Definisi &amp; notasi</h4><p>Transparansi asumsi mencegah pembaca menyamakan hasil simulasi laboratorium dengan angka audit lapangan aktual (Givens dan Hoeting, 2013, Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Buat blok penutup berisi 4 poin: asumsi distribusi, nilai τ yang diuji, nilai B &amp; seed, serta hal yang belum dimodelkan.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh batasan: &#x27;Model mengasumsikan galat pendataan acak seragam; belum memodelkan bias sistematis wilayah terpencil.&#x27; Latihan: Sebutkan 1 faktor nyata lain yang perlu ditambahkan agar simulasi lebih realistis.</p>
+  <h4>Batas Cakupan</h4><p>Berfokus pada etika dan keterbukaan pelaporan model.</p>
+  <h4>Keterkaitan</h4><p>Menutup kajian kasus terpadu sebelum bab pembanding akhir (Bab 19).</p>
+  <h4>Kesalahan umum</h4><p>Menyajikan hasil simulasi dengan nada pasti seolah-olah mencerminkan angka persis di seluruh daerah.</p>
   </details>
 
 </details>
 
 <details>
 <summary><h2>Bab 19: Membandingkan hasil simulasi dengan rumus</h2></summary>
-<p><strong>Catatan:</strong> Membandingkan nilai hampiran simulasi Monte Carlo terhadap rumus analitik eksak serta mengukur selisihnya.</p>
+<p><strong>Catatan:</strong> Bab penutup ini menyatukan jalur analitik dan jalur simulasi Monte Carlo untuk menguji selisih absolut, selisih relatif, dan keandalan komputasi.</p>
 
   <details>
-  <summary><h3>A. Dua jalur hitung</h3></summary>
-  <p><strong>Catatan:</strong> Unit 19.1 — Dua jalur hitung.</p>
+  <summary><h3>A. Menjalankan dua jalur hitung secara berdampingan</h3></summary>
+  <p><strong>Catatan:</strong> Unit 19.1 — Menjalankan dua jalur hitung secara berdampingan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca sanggup menguji Dua jalur hitung pada Membandingkan hasil simulasi dengan rumus secara tepat (unit 19.1).</p>
-  <h4>Poin bahasan</h4><p>Bahasan membandingkan Dua jalur hitung di Membandingkan hasil simulasi dengan rumus, disertai rujukan ringkas (Wasserman, 2004, Bab 8).</p>
-  <h4>Definisi &amp; notasi</h4><p>Ringkasan definisi: Format tidy data pada Dua jalur hitung mensyaratkan setiap baris mewakili satu unit observasi dan tiap kolom satu peubah (Wasserman, 2004, Bab 8).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Skema pengerjaan: Hitung galat baku simulasi SE_MC = √[p̂(1−p̂)/B] guna menilai apakah jumlah ulangan B sudah cukup untuk Dua jalur hitung.</p>
-  <h4>Contoh &amp; latihan</h4><p>Penerapan numerik 19.1: Pada simulasi 7000 ulangan rata-rata sampel (n=15, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.873 dibanding hasil empiris mendekati angka tersebut. Latihan cepat: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.05 diperoleh dari B = 400 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Model Bayesian hierarkis penuh tidak dimasukkan dalam kajian Dua jalur hitung.</p>
-  <h4>Keterkaitan</h4><p>Pemahaman Dua jalur hitung mendukung pemeriksaan silang pada latihan bab berikutnya serta evaluasi akhir buku.</p>
-  <h4>Kesalahan umum</h4><p>Catatan koreksi: Membiarkan sel kosong terisi nol secara otomatis saat membersihkan data Dua jalur hitung sehingga rata-rata menjadi bias.</p>
+  <h4>Tujuan</h4><p>Menghitung besaran target menggunakan rumus eksak dan simulasi independen secara terpisah.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Menjalankan dua jalur hitung secara berdampingan dalam konteks Membandingkan hasil simulasi dengan rumus.</p>
+  <h4>Definisi &amp; notasi</h4><p>Validasi silang analitik-komputasi memastikan tidak ada kesalahan penurunan rumus maupun bug kode (Rizzo, 2019, Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun dua kolom hasil sejajar: Jalur Rumus (eksak) dan Jalur Simulasi (θ̂_MC ± 1,96·MCSE).</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk X̄ dari N(100, 18²) dengan n = 36: jalur rumus memberi SD = 18/√36 = 3.000; jalur simulasi (B=4.000) memberi 3.014. Latihan: Tuliskan dua jalur hitung serupa untuk peluang melempar 2 dadu berjumlah 7.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada besaran yang memiliki rumus tertutup sebagai tolok ukur.</p>
+  <h4>Keterkaitan</h4><p>Merangkum seluruh alur verifikasi dari Bab 1 hingga Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Memakai hasil rumus sebagai input pembangkit sehingga kedua jalur tidak benar-benar independen.</p>
   </details>
 
   <details>
-  <summary><h3>B. Contoh satu kasus sebaran</h3></summary>
-  <p><strong>Catatan:</strong> Unit 19.2 — Contoh satu kasus sebaran.</p>
+  <summary><h3>B. Contoh satu kasus sebaran lengkap</h3></summary>
+  <p><strong>Catatan:</strong> Unit 19.2 — Contoh satu kasus sebaran lengkap.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Kompetensi 19.2 mencakup kecakapan menguraikan aspek Contoh satu kasus sebaran tanpa galat.</p>
-  <h4>Poin bahasan</h4><p>Cakupan materi mengaitkan sifat inti Contoh satu kasus sebaran untuk kebutuhan Membandingkan hasil simulasi dengan rumus (Wasserman, 2004, Bab 8).</p>
-  <h4>Definisi &amp; notasi</h4><p>Konsep inti: Konsep Contoh satu kasus sebaran dalam Membandingkan hasil simulasi dengan rumus memisahkan parameter populasi sejati (θ) dari statistik hasil sampel ulang (θ̂*) (Wasserman, 2004, Bab 8).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Rapikan header tunggal, hapus sel gabungan (merged cells), dan tandai nilai hilang konsisten sebelum mengolah Contoh satu kasus sebaran.</p>
-  <h4>Contoh &amp; latihan</h4><p>Ilustrasi 19.2: Pada simulasi 8000 ulangan rata-rata sampel (n=20, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.354 dibanding hasil empiris mendekati angka tersebut. Soal uji: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.10 diperoleh dari B = 800 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Pembahasan Contoh satu kasus sebaran membatasi diri pada metode Monte Carlo dasar dan pengujian asumsi klasik.</p>
-  <h4>Keterkaitan</h4><p>Prinsip Contoh satu kasus sebaran memberi jembatan logis dari pengantar menuju pendalaman pada Bab 19.</p>
-  <h4>Kesalahan umum</h4><p>Mempercayai keluaran spreadsheet atau perangkat lunak untuk Contoh satu kasus sebaran tanpa melakukan audit silang manual.</p>
+  <h4>Tujuan</h4><p>Mengeksekusi perbandingan penuh pada sebaran rata-rata dan peluang ekor ekstrem.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Contoh satu kasus sebaran lengkap dalam konteks Membandingkan hasil simulasi dengan rumus.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pada peluang ekor (misal P(X̄ lebih dari 106)), galat relatif simulasi lebih peka dibanding rata-rata pusat (Givens dan Hoeting, 2013, Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan nilai pusat, SD, serta peluang ekor P(Z lebih dari 2) = 0,0228.</p>
+  <h4>Contoh &amp; latihan</h4><p>Simulasi B = 4.000 (n=36, μ=100, σ=18) memberi rata-rata 99.941 (teori 100,000) dan SD 3.014 (teori 3.000). Latihan: Hitung peluang teoritis P(X̄ lebih dari 106) pada skenario ini.</p>
+  <h4>Batas Cakupan</h4><p>Berlaku untuk perbandingan tunggal yang lengkap.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan perbandingan daya di Bab 14.D pada statistik sebaran.</p>
+  <h4>Kesalahan umum</h4><p>Hanya membandingkan nilai rata-rata dan mengabaikan akurasi di bagian ekor.</p>
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa selisih hasil</h3></summary>
-  <p><strong>Catatan:</strong> Unit 19.3 — Memeriksa selisih hasil.</p>
+  <summary><h3>C. Memeriksa selisih absolut dan selisih relatif</h3></summary>
+  <p><strong>Catatan:</strong> Unit 19.3 — Memeriksa selisih absolut dan selisih relatif.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Setelah unit 19.3, mahasiswa dapat memverifikasi Memeriksa selisih hasil di lingkungan Membandingkan hasil simulasi dengan rumus.</p>
-  <h4>Poin bahasan</h4><p>Bagian berikut memperkuat langkah kerja Memeriksa selisih hasil pada soal Membandingkan hasil simulasi dengan rumus (Wasserman, 2004, Bab 8).</p>
-  <h4>Definisi &amp; notasi</h4><p>Daya uji empiris pada Memeriksa selisih hasil dihitung sebagai proporsi simulasi di mana H₀ ditolak saat H₁ benar (Wasserman, 2004, Bab 8).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Alur hitung: Susun tabel verifikasi dua kolom: nilai analitik eksak dibanding nilai simulasi, lalu evaluasi selisih absolutnya pada Memeriksa selisih hasil.</p>
-  <h4>Contoh &amp; latihan</h4><p>Simulasi mini 19.3: Pada simulasi 9000 ulangan rata-rata sampel (n=25, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.000 dibanding hasil empiris mendekati angka tersebut. Latihan cepat: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.15 diperoleh dari B = 1200 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Simulasi model stokastik terapan di luar cakupan Memeriksa selisih hasil dirujuk ke Matematika Terapan Buku 34.</p>
-  <h4>Keterkaitan</h4><p>Prinsip Memeriksa selisih hasil memberi jembatan logis dari pengantar menuju pendalaman pada Bab 19.</p>
-  <h4>Kesalahan umum</h4><p>Membiarkan sel kosong terisi nol secara otomatis saat membersihkan data Memeriksa selisih hasil sehingga rata-rata menjadi bias.</p>
+  <h4>Tujuan</h4><p>Mengukur kedekatan dua jalur menggunakan galat absolut |θ̂_MC − θ| dan galat relatif.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Memeriksa selisih absolut dan selisih relatif dalam konteks Membandingkan hasil simulasi dengan rumus.</p>
+  <h4>Definisi &amp; notasi</h4><p>Galat absolut dinyatakan sebagai Δ = |θ̂_MC − θ|, sedangkan galat relatif = (|θ̂_MC − θ| / |θ|) × 100% (Rizzo, 2019, Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa apakah Δ lebih kecil dari 2·MCSE untuk memastikan selisih hanya akibat fluktuasi acak.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari data subbab B: Δ_SD = |3.014 − 3.000| = 0.014, atau galat relatif 0.45%. Latihan: Hitung galat absolut dan relatif bila teori = 0,050 dan simulasi = 0,054.</p>
+  <h4>Batas Cakupan</h4><p>Hindari pembagian dengan nol saat nilai teori tepat 0.</p>
+  <h4>Keterkaitan</h4><p>Menutup latihan pemeriksaan kewajaran yang dimulai sejak Bab 10.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap galat absolut 0,01 selalu kecil padahal nilai teoritisnya hanya 0,005 (galat relatif 200%).</p>
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan keandalan simulasi</h3></summary>
-  <p><strong>Catatan:</strong> Unit 19.4 — Menyimpulkan keandalan simulasi.</p>
+  <summary><h3>D. Menyimpulkan keandalan simulasi untuk kasus tanpa rumus</h3></summary>
+  <p><strong>Catatan:</strong> Unit 19.4 — Menyimpulkan keandalan simulasi untuk kasus tanpa rumus.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Pembaca sanggup memetakan Menyimpulkan keandalan simulasi pada Membandingkan hasil simulasi dengan rumus secara tepat (unit 19.4).</p>
-  <h4>Poin bahasan</h4><p>Diskusi mengilustrasikan contoh konkret Menyimpulkan keandalan simulasi sesuai panduan (Wasserman, 2004, Bab 8).</p>
-  <h4>Definisi &amp; notasi</h4><p>Simulasi Monte Carlo pada Menyimpulkan keandalan simulasi menggunakan B ulangan acak independen untuk menghampiri nilai ekspektasi atau peluang (Wasserman, 2004, Bab 8).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Alur hitung: Rapikan header tunggal, hapus sel gabungan (merged cells), dan tandai nilai hilang konsisten sebelum mengolah Menyimpulkan keandalan simulasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Simulasi mini 19.4: Pada simulasi 10000 ulangan rata-rata sampel (n=30, μ=100, σ=15), simpangan baku teoritis σ/√n = 2.739 dibanding hasil empiris mendekati angka tersebut. Uji pemahaman: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.20 diperoleh dari B = 1600 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Pembahasan Menyimpulkan keandalan simulasi membatasi diri pada metode Monte Carlo dasar dan pengujian asumsi klasik.</p>
-  <h4>Keterkaitan</h4><p>Hasil Menyimpulkan keandalan simulasi menjadi bekal kuat sebelum menyusun rangkuman tabel dan kajian kasus terpadu.</p>
-  <h4>Kesalahan umum</h4><p>Lupa mencatat nilai seed acak pada Menyimpulkan keandalan simulasi membuat eksperimen simulasi gagal direproduksi ulang.</p>
+  <h4>Tujuan</h4><p>Membangun keyakinan terukur bahwa metode simulasi siap digunakan saat rumus tertutup tidak tersedia.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Menyimpulkan keandalan simulasi untuk kasus tanpa rumus dalam konteks Membandingkan hasil simulasi dengan rumus.</p>
+  <h4>Definisi &amp; notasi</h4><p>Lolosnya uji dua jalur pada kasus sederhana memberi bukti empiris bahwa struktur kode valid sebelum diperluas (Givens dan Hoeting, 2013, Bab 6).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tandai status &#x27;andal&#x27; bila galat dalam batas 2·MCSE di pusat maupun di ekor.</p>
+  <h4>Contoh &amp; latihan</h4><p>Setelah kode lolos validasi normal (selisih kurang dari 0,5%), struktur yang sama dapat dipakai untuk sebaran campuran miring yang tak punya rumus eksak. Latihan: Sebutkan 1 bagian kode yang masih harus diuji ulang saat mengganti distribusi asal.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menjamin kebenaran ekstrapolasi jauh di luar skenario uji.</p>
+  <h4>Keterkaitan</h4><p>Menjadi puncak evaluasi metode komputasi Buku 36.</p>
+  <h4>Kesalahan umum</h4><p>Langsung mempercayai skenario rumit tanpa lebih dulu menguji versi sederhananya.</p>
   </details>
 
   <details>
-  <summary><h3>E. Mencatat selisih terkecil</h3></summary>
-  <p><strong>Catatan:</strong> Unit 19.5 — Mencatat selisih terkecil.</p>
+  <summary><h3>E. Mencatat selisih terkecil dan target B optimal</h3></summary>
+  <p><strong>Catatan:</strong> Unit 19.5 — Mencatat selisih terkecil dan target B optimal.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Target utama 19.5: menganalisis gagasan Mencatat selisih terkecil guna mendukung Membandingkan hasil simulasi dengan rumus.</p>
-  <h4>Poin bahasan</h4><p>Bahasan mengkritisi Mencatat selisih terkecil di Membandingkan hasil simulasi dengan rumus, disertai rujukan ringkas (Wasserman, 2004, Bab 8).</p>
-  <h4>Definisi &amp; notasi</h4><p>Ringkasan definisi: Galat baku Monte Carlo MCSE = s_sim / √B mengukur presisi hasil simulasi terkait Mencatat selisih terkecil pada Membandingkan hasil simulasi dengan rumus (Wasserman, 2004, Bab 8).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah utama: Susun tabel verifikasi dua kolom: nilai analitik eksak dibanding nilai simulasi, lalu evaluasi selisih absolutnya pada Mencatat selisih terkecil.</p>
-  <h4>Contoh &amp; latihan</h4><p>Kasus terhitung 19.5: Pada simulasi 1000 ulangan rata-rata sampel (n=10, μ=100, σ=15), simpangan baku teoritis σ/√n = 4.743 dibanding hasil empiris mendekati angka tersebut. Uji pemahaman: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.25 diperoleh dari B = 400 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Kajian Mencatat selisih terkecil mengutamakan verifikasi rumus dan reproduktibilitas hasil hitung dengan seed tetap.</p>
-  <h4>Keterkaitan</h4><p>Gagasan Mencatat selisih terkecil melanjutkan Bab 18 dan langsung dipakai pada pengerjaan Bab 19.</p>
-  <h4>Kesalahan umum</h4><p>Jebakan lazim: Memakai jumlah ulangan terlalu kecil (misalnya B = 50) pada Mencatat selisih terkecil sehingga estimasi peluang ekor meleset jauh.</p>
+  <h4>Tujuan</h4><p>Mendokumentasikan ambang B saat galat relatif turun di bawah 1%.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Mencatat selisih terkecil dan target B optimal dalam konteks Membandingkan hasil simulasi dengan rumus.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kurva penurunan selisih terhadap B memverifikasi laju konvergensi O(B^(−1/2)) di lapangan (Wasserman, 2004, Bab 8).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Rekam tabel 3 kolom: B | θ̂_MC | galat relatif (%).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada B = 200 galat relatif SD sering ~5%; pada B = 1.000 turun ke ~2%; pada B = 4.000 menyusut di bawah 1%. Latihan: Taksir kira-kira berapa B agar galat relatif turun separuh dari level B = 4.000.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada dokumentasi akhir eksperimen.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi perhitungan B dari Bab 16 dalam konteks validasi akhir.</p>
+  <h4>Kesalahan umum</h4><p>Memilih satu titik B yang kebetulan paling dekat teori lalu menyembunyikan fluktuasi titik lainnya.</p>
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa hasil ulangan</h3></summary>
-  <p><strong>Catatan:</strong> Unit 19.6 — Memeriksa hasil ulangan.</p>
+  <summary><h3>F. Verifikasi penutup dan rujukan lanjut</h3></summary>
+  <p><strong>Catatan:</strong> Unit 19.6 — Verifikasi penutup dan rujukan lanjut.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Setelah unit 19.6, mahasiswa dapat menghitung Memeriksa hasil ulangan di lingkungan Membandingkan hasil simulasi dengan rumus.</p>
-  <h4>Poin bahasan</h4><p>Penjelasan mengukur peran Memeriksa hasil ulangan dalam kerangka Membandingkan hasil simulasi dengan rumus menurut (Givens dan Hoeting, 2013, Bab 6).</p>
-  <h4>Definisi &amp; notasi</h4><p>Penegasan istilah: Konsep Memeriksa hasil ulangan dalam Membandingkan hasil simulasi dengan rumus memisahkan parameter populasi sejati (θ) dari statistik hasil sampel ulang (θ̂*) (Givens dan Hoeting, 2013, Bab 6).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Langkah utama: Rapikan header tunggal, hapus sel gabungan (merged cells), dan tandai nilai hilang konsisten sebelum mengolah Memeriksa hasil ulangan.</p>
-  <h4>Contoh &amp; latihan</h4><p>Ilustrasi 19.6: Pada simulasi 2000 ulangan rata-rata sampel (n=15, μ=100, σ=15), simpangan baku teoritis σ/√n = 3.873 dibanding hasil empiris mendekati angka tersebut. Latihan: Hitung galat baku Monte Carlo bila peluang empiris p̂ = 0.30 diperoleh dari B = 800 ulangan acak.</p>
-  <h4>Batas Cakupan</h4><p>Teori pembangkitan bilangan acak kriptografis tidak dibahas pada unit Memeriksa hasil ulangan.</p>
-  <h4>Keterkaitan</h4><p>Hasil Memeriksa hasil ulangan menjadi bekal kuat sebelum menyusun rangkuman tabel dan kajian kasus terpadu.</p>
-  <h4>Kesalahan umum</h4><p>Periksa kembali: Lupa mencatat nilai seed acak pada Memeriksa hasil ulangan membuat eksperimen simulasi gagal direproduksi ulang.</p>
+  <h4>Tujuan</h4><p>Menyelesaikan daftar periksa kualitas seluruh analisis komputasi Buku 36.</p>
+  <h4>Poin bahasan</h4><p>Membahas konsep, prosedur, dan verifikasi Verifikasi penutup dan rujukan lanjut dalam konteks Membandingkan hasil simulasi dengan rumus.</p>
+  <h4>Definisi &amp; notasi</h4><p>Laporan komputasi statistika siap pakai selalu memuat tujuan, parameter, seed, B, MCSE, diagnostik asumsi, dan kesimpulan terukur (Efron dan Tibshirani, 1994, Bab 2).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Lakukan audit akhir 5 butir: seed tercatat, data rapi, uji unit lulus, MCSE dilaporkan, kesimpulan jujur.</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan kelima butir terpenuhi, tabel dan grafik simulasi dapat diuji ulang pihak ketiga tanpa keraguan. Latihan: Evaluasi satu laporan statistika Anda sebelumnya memakai 5 butir audit tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Penutup Buku 36; untuk simulasi model stokastik terapan lanjutan dapat dilanjutkan ke Matematika Terapan Buku 34.</p>
+  <h4>Keterkaitan</h4><p>Menutup Buku 36 Komputasi Statistika sebagai penutup rumpun Statistika sebelum melanjutkan ke cabang Matematika berikutnya.</p>
+  <h4>Kesalahan umum</h4><p>Menyerahkan laporan akhir tanpa menyertakan nilai B, seed, atau catatan batasan model.</p>
   </details>
 
 </details>
 
 <h2>Daftar Pustaka Utama</h2><ul>
-<li>Efron, B., &amp; Tibshirani, R. J. (1994). <em>An Introduction to the Bootstrap</em>. Boca Raton, FL: CRC Press.</li>
-<li>Givens, G. H., &amp; Hoeting, J. A. (2013). <em>Computational Statistics</em> (Edisi ke-2). Hoboken, NJ: John Wiley &amp; Sons.</li>
-<li>Moore, D. S., McCabe, G. P., &amp; Craig, B. A. (2021). <em>Introduction to the Practice of Statistics</em> (Edisi ke-10). New York: W. H. Freeman.</li>
-<li>Rizzo, M. L. (2019). <em>Statistical Computing with R</em> (Edisi ke-2). Boca Raton, FL: CRC Press.</li>
-<li>Wasserman, L. (2004). <em>All of Statistics: A Concise Course in Statistical Inference</em>. New York: Springer.</li>
+<li>Efron, B., &amp; Tibshirani, R. J. (1994). <em>An Introduction to the Bootstrap</em>. Chapman &amp; Hall/CRC.</li>
+<li>Givens, G. H., &amp; Hoeting, J. A. (2013). <em>Computational Statistics</em> (Ed. 2). Wiley.</li>
+<li>Moore, D. S., McCabe, G. P., &amp; Craig, B. A. (2021). <em>Introduction to the Practice of Statistics</em> (Ed. 10). W. H. Freeman.</li>
+<li>Rizzo, M. L. (2019). <em>Statistical Computing with R</em> (Ed. 2). CRC Press. https://www.routledge.com/Statistical-Computing-with-R-Second-Edition/Rizzo/p/book/9781466553323</li>
+<li>Wasserman, L. (2004). <em>All of Statistics: A Concise Course in Statistical Inference</em>. Springer.</li>
+<li>Wickham, H. (2014). Tidy Data. <em>Journal of Statistical Software</em>, 59(10), 1–23. https://www.jstatsoft.org/article/view/v059i10</li>
 </ul>
