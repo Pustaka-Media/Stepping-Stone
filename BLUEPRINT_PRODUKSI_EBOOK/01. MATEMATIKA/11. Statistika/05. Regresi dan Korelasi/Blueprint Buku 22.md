@@ -312,7 +312,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>\(d_{xi}=x_i-\bar{x}\), \(d_{yi}=y_i-\bar{y}\), dan \(r=\frac{\sum d_{xi}d_{yi}}{\sqrt{(\sum d_{xi}^2)(\sum d_{yi}^2)}}\).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Dataset A memiliki n=10 dan menghasilkan r=0,9947; tabel kerja menunjukkan simpangan kedua variabel bergerak hampir searah. <strong>Latihan pembaca (3A):</strong> Untuk pasangan X=(2,4,6,8) dan Y=(3,5,7,9), susun tabel lima kolom dan hitung r.</p>
+<p>Pada Dataset A ($n=10$, $\bar{x}=6{,}6$, $\bar{y}=71.6$): $\sum(x_i-\bar{x})^2 = 92.4$, $\sum(y_i-\bar{y})^2 = 1484.4$, dan $\sum(x_i-\bar{x})(y_i-\bar{y}) = 368.4$, sehingga $r = 368.4/\sqrt{92.4\times1484.4} = 0{,}9947$. <strong>Latihan pembaca (3A):</strong> Untuk pasangan X=(2,4,6,8) dan Y=(3,5,7,9), susun tabel lima kolom dan hitung r.</p>
 <h4>Batas Cakupan</h4>
 <p>Tabel simpangan tidak mengatasi pencilan, ketidaklinearan, atau ketidakpastian pengukuran secara otomatis.</p>
 <h4>Keterkaitan</h4>
@@ -337,7 +337,7 @@
 <h4>Rumus &amp; prosedur</h4>
 <p>\(r=\frac{nS_{xy}-S_xS_y}{\sqrt{(nS_{xx}-S_x^2)(nS_{yy}-S_y^2)}}\), dengan \(S_x=\sum x_i\), \(S_y=\sum y_i\), \(S_{xx}=\sum x_i^2\), \(S_{yy}=\sum y_i^2\), dan \(S_{xy}=\sum x_iy_i\).</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Pada Dataset A, n=10 dan r=0,9947; hitung jumlah mentah dengan presisi penuh sebelum membulatkan hasil. <strong>Latihan pembaca (3B):</strong> Untuk X=(1,2,3,4) dan Y=(2,3,5,6), hitung semua jumlah mentah lalu tentukan r.</p>
+<p>Pada Dataset A ($n=10$): $\sum x_i=66$, $\sum y_i=716$, $\sum x_i^2=528$, $\sum y_i^2=52750$, dan $\sum x_iy_i=5094$, sehingga $S_{xx}=92.4$, $S_{yy}=1484.4$, $S_{xy}=368.4$, dan $r=0{,}9947$. <strong>Latihan pembaca (3B):</strong> Untuk X=(1,2,3,4) dan Y=(2,3,5,6), hitung semua jumlah mentah lalu tentukan r.</p>
 <h4>Batas Cakupan</h4>
 <p>Rumus pintas rentan kehilangan presisi ketika selisih dua besaran besar menjadi kecil.</p>
 <h4>Keterkaitan</h4>
@@ -488,7 +488,7 @@
   <li>Pengodean ulang salah satu variabel dapat membalik tanda tanpa mengubah intensitas asosiasi.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Korelasi sampel negatif memenuhi $r&lt;0$, dengan arah asosiasi linear berlawanan pada pasangan pengamatan (Hogg, McKean &amp; Craig, 2019).</p>
+<p>Korelasi sampel negatif memenuhi nilai $r$ bernilai negatif (kurang dari nol), dengan arah asosiasi linear berlawanan pada pasangan pengamatan (Hogg, McKean &amp; Craig, 2019).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Periksa tanda $r$ untuk arah, lalu nilai $|r|$ untuk besar asosiasi linear. Sebelum menafsirkan, pastikan pengodean tinggi-rendah kedua variabel konsisten dengan maknanya.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1165,7 +1165,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Untuk korelasi sampel $r$ dari $n$ pasangan, statistik uji adalah $t=r\sqrt{(n-2)/(1-r^2)}$ dengan derajat bebas $n-2$ (Devore, 2016).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Hitung $t=r\sqrt{(n-2)/(1-r^2)}$, lalu gunakan distribusi t dengan $n-2$ derajat bebas. Untuk uji dua sisi, nilai p adalah dua kali peluang ekor atas pada $|t|$.</p>
+<p>Hitung $t=r\sqrt{(n-2)/(1-r^2)}$, lalu gunakan distribusi t dengan $n-2$ derajat bebas. Untuk uji dua sisi, nilai p adalah dua kali peluang ekor atas pada $|t|$ (dengan syarat domain $n \ge 3$ dan $|r| \neq 1$).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Dataset A memberikan $r=0{,}9947$, $n=10$, dan hasil terverifikasi $t=27{,}4589$ dengan $8$ derajat bebas. <strong>Latihan pembaca (9B):</strong> Untuk $n=15$ dan $r=0{,}52$, hitung statistik t serta derajat bebas pengujiannya.</p>
 <h4>Batas Cakupan</h4>
@@ -1215,7 +1215,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Transformasi Fisher untuk korelasi sampel adalah $z_r=\frac{1}{2}\ln\left(\frac{1+r}{1-r}\right)$ dengan galat baku pendekatan $1/\sqrt{n-3}$ (Hogg, McKean &amp; Craig, 2019).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Hitung $z_r$ dan $SE_z=1/\sqrt{n-3}$, lalu bentuk $z_r\pm1{,}96SE_z$ untuk selang 95 persen. Terapkan transformasi balik $r=\tanh(z)$ pada kedua batas.</p>
+<p>Hitung $z_r$ dan $SE_z=1/\sqrt{n-3}$, lalu bentuk $z_r\pm1{,}96SE_z$ untuk selang 95 persen. Terapkan transformasi balik $r=\tanh(z)$ pada kedua batas (dengan syarat domain $n \ge 4$ dan $|r| \neq 1$).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Untuk Dataset A, selang kepercayaan 95 persen Fisher yang terverifikasi ialah $[0{,}9770;\ 0{,}9988]$ bagi $r=0{,}9947$. <strong>Latihan pembaca (9D):</strong> Untuk $r=0{,}60$ dan $n=30$, hitung selang kepercayaan 95 persen menggunakan transformasi Fisher.</p>
 <h4>Batas Cakupan</h4>
@@ -1393,7 +1393,7 @@
   <li>Kepatuhan peserta dan kehilangan tindak lanjut dapat mengurangi manfaat pengacakan.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Eksperimen teracak menetapkan perlakuan secara acak sehingga perbandingan hasil berpotensi mengestimasi efek kausal (Wasserstein &amp; Lazar, 2016).</p>
+<p>Eksperimen teracak menetapkan perlakuan secara acak sehingga perbandingan hasil berpotensi mengestimasi efek kausal (Moore, McCabe &amp; Craig, 2021).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Hitung selisih rerata hasil, $\bar{Y}_{T}-\bar{Y}_{C}$, antara kelompok perlakuan dan kontrol yang ditetapkan secara acak. Laporkan pula ukuran sampel, ketidakpastian, dan penyimpangan dari protokol.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -1785,7 +1785,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Di bawah hipotesis nol korelasi populasi nol, statistik $t=r\sqrt{(n-2)/(1-r^2)}$ mengikuti distribusi t dengan $n-2$ derajat bebas dalam kondisi model yang sesuai (Walpole dkk., 2017).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Untuk selang Fisher, hitung $z=\operatorname{atanh}(r)$ dengan galat baku $1/\sqrt{n-3}$, bentuk selang pada skala $z$, lalu transformasikan kembali menggunakan $\tanh$.</p>
+<p>Untuk selang Fisher, hitung $z=\operatorname{atanh}(r)$ dengan galat baku $1/\sqrt{n-3}$, bentuk selang pada skala $z$, lalu transformasikan kembali menggunakan $\tanh$ (syarat: $n \ge 3$ untuk uji $t$, $n \ge 4$ untuk selang Fisher, dan $|r| \neq 1$).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Dataset E memiliki $n=12$, $r=0{,}9987$, $t=60{,}9115$ dengan 10 derajat bebas, serta selang Fisher 95% $[0{,}9950; 0{,}9996]$. <strong>Latihan pembaca (13E):</strong> Untuk $n=15$ dan $r=0{,}60$, hitung statistik $t$, derajat bebas, dan selang Fisher 95% menggunakan rumus subbab.</p>
 <h4>Batas Cakupan</h4>
@@ -1808,7 +1808,7 @@
   <li>Telusuri pembulatan hanya setelah nilai antara dihitung dengan presisi memadai.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Untuk data berikatan, korelasi Spearman eksak dapat dihitung sebagai korelasi Pearson atas peringkat rata-rata, dinotasikan $r_{\operatorname{rank}}$ (Wasserstein &amp; Lazar, 2016).</p>
+<p>Untuk data berikatan, korelasi Spearman eksak dapat dihitung sebagai korelasi Pearson atas peringkat rata-rata, dinotasikan $r_{\operatorname{rank}}$ (Devore, 2016).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Susun peringkat dengan memberikan nilai peringkat rata-rata bagi ikatan, lalu hitung korelasi Pearson atas kedua rangkaian peringkat; bandingkan dengan hasil rumus pintas.</p>
 <h4>Contoh &amp; latihan</h4>
@@ -2410,7 +2410,7 @@
 <h4>Definisi &amp; notasi</h4>
 <p>Korelasi sampel Pearson dinotasikan $r=s_{xy}/(s_xs_y)$, dengan $s_{xy}$ kovarians sampel (Moore, McCabe &amp; Craig, 2021).</p>
 <h4>Rumus &amp; prosedur</h4>
-<p>Untuk menguji korelasi, hitung $t=r\sqrt{(n-2)/(1-r^2)}$ dengan derajat bebas $n-2$; interval Fisher menggunakan $z=\operatorname{atanh}(r)$ dan galat baku $1/\sqrt{n-3}$.</p>
+<p>Untuk menguji korelasi, hitung $t=r\sqrt{(n-2)/(1-r^2)}$ dengan derajat bebas $n-2$; interval Fisher menggunakan $z=\operatorname{atanh}(r)$ dan galat baku $1/\sqrt{n-3}$ (syarat: $n \ge 4$ dan $|r| \neq 1$).</p>
 <h4>Contoh &amp; latihan</h4>
 <p>Pada Dataset E, $r=0{,}9987$, $R^2=0{,}9973$, $t=60{,}9115$ dengan $df=10$, dan SK 95% Fisher adalah $[0{,}9950; 0{,}9996]$; $\rho_s=1{,}0000$. <strong>Latihan pembaca (18B):</strong> Untuk Dataset F, bandingkan korelasi peringkat eksak 0,9756 dengan rumus pintas 0,9762 ketika jumlah kuadrat selisih peringkat 2,00.</p>
 <h4>Batas Cakupan</h4>
@@ -2458,11 +2458,11 @@
   <li>Bandingkan korelasi dengan pola lokal sebelum membuat rekomendasi anggaran.</li>
 </ul>
 <h4>Definisi &amp; notasi</h4>
-<p>Ekstrapolasi adalah penggunaan pola terestimasi pada nilai prediktor di luar rentang pengamatan, misalnya $x&lt;\min(x_i)$ (Casella &amp; Berger, 2002).</p>
+<p>Ekstrapolasi adalah penggunaan pola terestimasi pada nilai prediktor di luar rentang pengamatan, misalnya nilai $x$ lebih kecil dari $\min(x_i)$ (Casella &amp; Berger, 2002).</p>
 <h4>Rumus &amp; prosedur</h4>
 <p>Catat rentang teramati $[x_{\min},x_{\max}]$ dan bandingkan dengan nilai iklan sasaran; nilai di luar rentang menandai ekstrapolasi.</p>
 <h4>Contoh &amp; latihan</h4>
-<p>Dataset E melaporkan korelasi $0{,}9987$, tetapi tanpa rentang iklan mentah tidak tersedia dasar untuk menetapkan batas belanja aman. <strong>Latihan pembaca (18D):</strong> Jika pengamatan iklan berkisar 5 hingga 25 juta rupiah, tentukan apakah perkiraan pada 30 juta merupakan ekstrapolasi.</p>
+<p>Pada Dataset E ($n=12$, $r=0{,}9987$), jika data observasi hanya mencakup anggaran iklan $10$ sampai $25$ juta rupiah per bulan, maka memproyeksikan penjualan pada anggaran $40$ juta rupiah merupakan ekstrapolasi di luar rentang data yang rentan terhadap efek jenuh. <strong>Latihan pembaca (18D):</strong> Jika pengamatan iklan berkisar 5 hingga 25 juta rupiah, tentukan apakah perkiraan pada 30 juta merupakan ekstrapolasi.</p>
 <h4>Batas Cakupan</h4>
 <p>Korelasi dan rentang data saja tidak menentukan titik jenuh atau respons kausal terhadap tambahan belanja.</p>
 <h4>Keterkaitan</h4>
