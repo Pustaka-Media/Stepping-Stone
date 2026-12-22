@@ -2,274 +2,172 @@
 
 <h2>Daftar Bab Buku 25</h2>
 
-<p><strong>Batas Cakupan:</strong> pembangunan grup pokok, sifat funktorialnya, serta perhitungannya pada lingkaran, sfera, dan ruang hasil-produk; teori grup seperti produk bebas dan presentasi menjadi milik cabang Aljabar Buku 12–16, dan teori ruang berkover menjadi milik Buku 26.</p>
+<p><strong>Batas Cakupan:</strong> konstruksi lintasan dan gelung berpangkal, homotopi lintasan relatif ujung, operasi gabung gelung, aksioma grup pokok, unsur identitas dan invers, grup pokok lingkaran melalui peta eksponensial dan pengangkatan, ruang kontraktibel, teorema hasil kali berhingga, sifat funktorial homomorfisma terinduksi, kebebasan pilihan titik pangkal, tabel grup pokok ruang baku, kesalahan umum, latihan komputasi, soal cerita bilangan lilitan, invariansi tipe homotopi, aplikasi (Teorema Dasar Aljabar dan Brouwer 2D), serta kajian kasus torus. Pembuktian umum Teorema Seifert–van Kampen dan klasifikasi umum ruang berkover dibahas di buku berikutnya.</p>
+
+<p><strong>Rujukan Utama:</strong> Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 1, §1.1). Cambridge University Press; Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §52, §54, §58, §60). Prentice Hall; Math3ma (2015). <em>The Fundamental Group of the Circle, Part 1</em>.</p>
 
 <details>
 <summary><h2>Bab 1: Gagasan gelung dan pangkal</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Grup Pokok: Konstruksi dan Komputasi Dasar" (Bidang Matematika, cabang Topologi, kelompok 06. Homotopi, Grup Pokok, dan Ruang Berkover). Isi bab bergerak melalui jalur tertutup berpangkal tetap; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan gelung dan pangkal sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Gagasan gelung dan pangkal secara runtut melalui: Lintasan dan gelung pada ruang topologis, Peran titik pangkal x0, Gelung konstan dan lintasan balik, Keterhubungan lintasan dan komponen, Reparameterisasi lintasan. Seluruh definisi, pembuktian, dan latihan merujuk literatur baku topologi aljabar.</p>
 
   <details>
-  <summary><h3>A. Jalur tertutup berpangkal tetap</h3></summary>
+  <summary><h3>A. Lintasan dan gelung pada ruang topologis</h3></summary>
 
+  <p><strong>Catatan:</strong> Memahami definisi lintasan kontinu dan gelung berbasis satu titik pangkal.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jalur tertutup berpangkal tetap secara tepat dalam rangkaian gagasan gelung dan pangkal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai jalur tertutup berpangkal tetap — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memahami definisi lintasan kontinu dan gelung berbasis satu titik pangkal.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok jalur tertutup berpangkal tetap dalam gagasan gelung dan pangkal</li>
-    <li>Kerangka: himpunan terbuka-tertutup, interior, closure, dan titik limit; dimensi hitung terkait: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Gagasan pokok lintasan dan gelung pada ruang topologis beserta perannya dalam gagasan gelung dan pangkal.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan lintasan dan gelung pada ruang topologis.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah jalur tertutup berpangkal tetap, dibaca persis dalam pakem cabang Topologi: Banach kontraksi titik tetap dan Baire kategori. Istilah penyusunnya — jalur tertutup berpangkal tetap — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan gelung dan pangkal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Lintasan di ruang $X$ ialah peta kontinu $\gamma:[0,1]\to X$; ia menjadi gelung berpangkal di $x_0$ bila $\gamma(0)=\gamma(1)=x_0$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: terhubung lawan terhubung jalur: kurva sinus topolog pemisah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks jalur tertutup berpangkal tetap.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada jalur tertutup berpangkal tetap, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Periksa kekontinuan $\gamma$ pada seluruh interval tertutup $[0,1]$, lalu verifikasi kesamaan kedua ujung $\gamma(0)=\gamma(1)=x_0$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan gelung dan pangkal yang memuat jalur tertutup berpangkal tetap: diketahui dan ditanyakan ditulis lebih dulu, pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan diterapkan pada jalur tertutup berpangkal tetap baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada jalur tertutup berpangkal tetap diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada jalur tertutup berpangkal tetap, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: $\gamma(s)=(\cos 2\pi s,\sin 2\pi s)$ pada $S^1$ adalah gelung di $(1,0)$. Latihan: uji $\alpha(s)=(\cos\pi s,\sin\pi s)$; kunci singkat: bukan gelung karena $\alpha(0)=(1,0)\neq(-1,0)=\alpha(1)$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan gelung dan pangkal. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Gelung sebagai peta berparameter; belum mengelompokkan kelas homotopi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, jalur tertutup berpangkal tetap meletakkan bekal bagi seluruh rangkaian gagasan gelung dan pangkal. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian gagasan gelung dan pangkal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam gagasan gelung dan pangkal</li>
-    <li>Kerangka: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen; kerangka kerja terkait: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Topologi — terhubung lawan terhubung jalur: kurva sinus topolog pemisah. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada gagasan gelung dan pangkal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: separasi T0-T4, Urysohn, dan pemanjangan Tietze. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan gelung dan pangkal diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem himpunan terbuka-tertutup, interior, closure, dan titik limit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan gelung dan pangkal. Ruang subbab sebelumnya ("Jalur tertutup berpangkal tetap") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jalur tertutup berpangkal tetap" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan gagasan gelung dan pangkal dengan pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian gagasan gelung dan pangkal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam gagasan gelung dan pangkal</li>
-    <li>Kerangka: metrik ekuivalen kuat lawan ekuivalen topologis; dimensi hitung terkait: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Topologi: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada gagasan gelung dan pangkal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan gelung dan pangkal. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian gagasan gelung dan pangkal. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan gelung dan pangkal.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam gagasan gelung dan pangkal</li>
-    <li>Kerangka: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; kerangka kerja terkait: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Topologi — kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada gagasan gelung dan pangkal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: metrik ekuivalen kuat lawan ekuivalen topologis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan gelung dan pangkal diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem homologi singular rantai-batas-siklus dan karakteristik Euler sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan gelung dan pangkal. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan menyusun gelung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun gelung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan gagasan gelung dan pangkal dengan pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menyusun gelung</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun gelung secara tepat dalam rangkaian gagasan gelung dan pangkal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan menyusun gelung tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun gelung dalam gagasan gelung dan pangkal</li>
-    <li>Kerangka: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding; dimensi hitung terkait: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan menyusun gelung sebagaimana dirumuskan pakem cabang Topologi: homologi singular rantai-batas-siklus dan karakteristik Euler. Pembaca dikenalkan pada kosakata pokoknya — latihan menyusun gelung — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan gelung dan pangkal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan menyusun gelung diringkas oleh pakem cabang berikut: Banach kontraksi titik tetap dan Baire kategori. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan menyusun gelung pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan menyusun gelung dari awal sampai akhir: rumusan soal, penerapan pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial pada latihan menyusun gelung, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan menyusun gelung yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan menyusun gelung dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan gelung dan pangkal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa kelas homotopi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan menyusun gelung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kelas homotopi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan menyusun gelung sebagai bahan mentahnya.</p>
+  <p>Subbab pembuka ini menyiapkan pijakan konseptual yang langsung dilanjutkan oleh pembahasan <em>Peran titik pangkal x0</em>. <em>Sumber:</em> Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 1, §1.1: Basic Constructions). Cambridge University Press.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada latihan menyusun gelung rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gagasan gelung dan pangkal. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Banach kontraksi titik tetap dan Baire kategori, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menganggap kurva tertutup tanpa informasi arah dan kecepatan sebagai gelung yang sama.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa kelas homotopi</h3></summary>
+  <summary><h3>B. Peran titik pangkal x0</h3></summary>
 
+  <p><strong>Catatan:</strong> Menjelaskan mengapa titik pangkal $x_0$ wajib dikunci saat mendefinisikan gelung.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kelas homotopi secara tepat dalam rangkaian gagasan gelung dan pangkal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa kelas homotopi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menjelaskan mengapa titik pangkal $x_0$ wajib dikunci saat mendefinisikan gelung.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kelas homotopi dalam gagasan gelung dan pangkal</li>
-    <li>Kerangka: terhubung lawan terhubung jalur: kurva sinus topolog pemisah; kerangka kerja terkait: terhubung lawan terhubung jalur: kurva sinus topolog pemisah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Gagasan pokok peran titik pangkal x0 beserta perannya dalam gagasan gelung dan pangkal.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan peran titik pangkal x0.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa kelas homotopi, dibaca persis dalam pakem cabang Topologi: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Unsur istilah yang menyusunnya (memeriksa kelas homotopi) diurai lebih dulu, sebab kekeliruan pada gagasan gelung dan pangkal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Ruang berpangkal $(X,x_0)$ memasangkan ruang topologis $X$ dengan satu titik tetap $x_0\in X$ sebagai tempat mulai dan berakhir semua gelung.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa kelas homotopi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa kelas homotopi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Tentukan pasangan $(X,x_0)$, lalu batasi koleksi peta hanya pada $\{\gamma\in C([0,1],X):\gamma(0)=\gamma(1)=x_0\}$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan gelung dan pangkal yang memuat memeriksa kelas homotopi: diketahui dan ditanyakan ditulis lebih dulu, pakem metrik ekuivalen kuat lawan ekuivalen topologis diterapkan pada memeriksa kelas homotopi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa kelas homotopi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa kelas homotopi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: pada graf angka delapan $S^1\vee S^1$, titik simpul pusat alami sebagai $x_0$. Latihan: mengapa dua gelung di titik pangkal berbeda tak langsung dapat disambung? Kunci singkat: ujung pertama tak berimpit dengan awal kedua.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan gelung dan pangkal. Ruang subbab sebelumnya ("Latihan menyusun gelung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Fungsi titik pangkal; kebebasan pilihan pangkal di Bab 10.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun gelung" sebagai bekal masuk; tanpa bekal itu, memeriksa kelas homotopi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gagasan gelung dan pangkal untuk dipakai pada bab berikutnya, "Homotopi gelung". Pada peta cabang Topologi, pokok ini bertumpu pada pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan kerangka dari <em>Lintasan dan gelung pada ruang topologis</em>, subbab ini membangun landasan langsung menuju <em>Gelung konstan dan lintasan balik</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §52 &amp; §54). Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa kelas homotopi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mencampur gelung berpangkal $x_0$ dengan gelung bebas tanpa titik acuan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Gelung konstan dan lintasan balik</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengonstruksi gelung konstan $c_{x_0}$ serta lintasan balik $\overline{\gamma}$.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengonstruksi gelung konstan $c_{x_0}$ serta lintasan balik $\overline{\gamma}$.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Gagasan pokok gelung konstan dan lintasan balik beserta perannya dalam gagasan gelung dan pangkal.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan gelung konstan dan lintasan balik.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Gelung konstan memenuhi $c_{x_0}(s)=x_0$ untuk semua $s\in[0,1]$, sedangkan lintasan balik didefinisikan oleh $\overline{\gamma}(s)=\gamma(1-s)$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Balik orientasi parameter lewat substitusi $s\mapsto 1-s$ tanpa mengubah himpunan bayangan geometris lintasan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: kebalikan gelung $\gamma(s)=e^{2\pi i s}$ di $S^1$ ialah $\overline{\gamma}(s)=e^{-2\pi i s}$ berarah searah jarum jam. Latihan: hitung $\overline{\overline{\gamma}}(s)$; kunci singkat: $\gamma(1-(1-s))=\gamma(s)$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Konstruksi dasar aljabar lintasan; sifat identitas dan invers di Bab 5.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan kerangka dari <em>Peran titik pangkal x0</em>, subbab ini membangun landasan langsung menuju <em>Keterhubungan lintasan dan komponen</em>. <em>Sumber:</em> Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 1, §1.1: Basic Constructions). Cambridge University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis lintasan balik sebagai $-\gamma$ pada ruang umum yang tidak linear.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Keterhubungan lintasan dan komponen</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengaitkan keberadaan lintasan antar titik dengan partisi komponen lintasan.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengaitkan keberadaan lintasan antar titik dengan partisi komponen lintasan.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Gagasan pokok keterhubungan lintasan dan komponen beserta perannya dalam gagasan gelung dan pangkal.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan keterhubungan lintasan dan komponen.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ruang $X$ terhubung lintasan bila untuk tiap $x,y\in X$ ada lintasan kontinu $\gamma$ dengan $\gamma(0)=x$ dan $\gamma(1)=y$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan relasi ekivalensi $x\sim y$ jika ada lintasan dari $x$ ke $y$ untuk mempartisi $X$ menjadi komponen-komponen lintasan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: $\mathbb{R}^2\setminus\{0\}$ terhubung lintasan karena dua titik dapat dihubungkan melalui busur atau segmen patah. Latihan: sebut komponen lintasan $\mathbb{R}\setminus\{0\}$; kunci singkat: $(-\infty,0)$ dan $(0,\infty)$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Peran komponen lintasan untuk $\pi_1(X,x_0)$; kurva pengisi ruang tidak dibahas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan kerangka dari <em>Gelung konstan dan lintasan balik</em>, subbab ini membangun landasan langsung menuju <em>Reparameterisasi lintasan</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §52 &amp; §54). Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira setiap ruang terhubung pasti terhubung lintasan (kontra-contoh: kurva sinus topolog).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Reparameterisasi lintasan</h3></summary>
+
+  <p><strong>Catatan:</strong> Membedakan dua gelung yang hanya berbeda kecepatan penelusuran parameter.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membedakan dua gelung yang hanya berbeda kecepatan penelusuran parameter.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Gagasan pokok reparameterisasi lintasan beserta perannya dalam gagasan gelung dan pangkal.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan reparameterisasi lintasan.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Reparameterisasi lintasan $\gamma$ adalah komposisi $\gamma\circ\varphi$ dengan peta kontinu $\varphi:[0,1]\to[0,1]$ memenuhi $\varphi(0)=0$ dan $\varphi(1)=1$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Susun homotopi linear parameter $\Phi(s,t)=(1-t)s+t\varphi(s)$ di dalam $[0,1]$ lalu komposisikan dengan $\gamma$.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: $\varphi(s)=s^2$ mempercepat penelusuran paruh akhir lingkaran $S^1$. Latihan: cek $\Phi(0,t)$ dan $\Phi(1,t)$; kunci singkat: selalu $0$ dan $1$ sehingga titik ujung tetap.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Reparameterisasi ujung-tetap; belum membahas teori kurva halus diferensial.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan kerangka dari <em>Keterhubungan lintasan dan komponen</em>, subbab ini membangun landasan langsung menuju <em>Definisi homotopi lintasan relatif ujung</em>. <em>Sumber:</em> Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 1, §1.1: Basic Constructions). Cambridge University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menuntut $\varphi$ harus bijektif atau diferensiabel agar homotopi lintasan berlaku.</p>
 
   </details>
 
@@ -278,226 +176,165 @@
 <details>
 <summary><h2>Bab 2: Homotopi gelung</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Grup Pokok: Konstruksi dan Komputasi Dasar" (Bidang Matematika, cabang Topologi, kelompok 06. Homotopi, Grup Pokok, dan Ruang Berkover). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan homotopi gelung sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Homotopi gelung secara runtut melalui: Definisi homotopi lintasan relatif ujung, Sifat relasi ekivalensi, Kelas homotopi gelung [gamma], Homotopi garis lurus di ruang bintang, Beda homotopi bebas dan ujung-tetap. Seluruh definisi, pembuktian, dan latihan merujuk literatur baku topologi aljabar.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Definisi homotopi lintasan relatif ujung</h3></summary>
 
+  <p><strong>Catatan:</strong> Memformalkan kesetaraan deformasi dua lintasan dengan kedua titik ujung terkunci.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian homotopi gelung. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memformalkan kesetaraan deformasi dua lintasan dengan kedua titik ujung terkunci.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam homotopi gelung</li>
-    <li>Kerangka: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan; dimensi hitung terkait: terhubung lawan terhubung jalur: kurva sinus topolog pemisah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>Gagasan pokok definisi homotopi lintasan relatif ujung beserta perannya dalam homotopi gelung.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan definisi homotopi lintasan relatif ujung.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Topologi: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam homotopi gelung. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Dua lintasan $\gamma_0,\gamma_1$ dari $x_0$ ke $x_1$ homotopik lintasan ($\gamma_0\simeq_p\gamma_1$) bila ada $H:I\times I\to X$ kontinu dengan $H(s,0)=\gamma_0(s)$, $H(s,1)=\gamma_1(s)$, serta $H(0,t)=x_0$ dan $H(1,t)=x_1$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: homologi singular rantai-batas-siklus dan karakteristik Euler. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Verifikasi keempat syarat batas pada tepi persegi satuan $I\times I$ serta kekontinuan bersama $H$ pada $(s,t)$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang homotopi gelung yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: di ruang konveks $C\subset\mathbb{R}^n$, $H(s,t)=(1-t)\gamma_0(s)+t\gamma_1(s)$ mengunci kedua ujung. Latihan: cek $H(0,t)$ untuk rumus garis lurus; kunci singkat: $(1-t)x_0+tx_0=x_0$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini homotopi gelung dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Homotopi relatif $\{0,1\}$; homotopi bebas tanpa mengunci ujung dibedakan di subbab E.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian homotopi gelung. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian homotopi gelung. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam homotopi gelung</li>
-    <li>Kerangka: separasi T0-T4, Urysohn, dan pemanjangan Tietze; kerangka kerja terkait: terhubung lawan terhubung jalur: kurva sinus topolog pemisah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Topologi: separasi T0-T4, Urysohn, dan pemanjangan Tietze. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di homotopi gelung, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang homotopi gelung yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini homotopi gelung dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan kerangka dari <em>Reparameterisasi lintasan</em>, subbab ini membangun landasan langsung menuju <em>Sifat relasi ekivalensi</em>. <em>Sumber:</em> Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 1, §1.1: Basic Constructions). Cambridge University Press.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Lupa mencantumkan syarat $H(0,t)=x_0$ dan $H(1,t)=x_1$ pada deformasi gelung.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>B. Sifat relasi ekivalensi</h3></summary>
 
+  <p><strong>Catatan:</strong> Membuktikan homotopi lintasan bersifat refleksif, simetris, dan transitif.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian homotopi gelung. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membuktikan homotopi lintasan bersifat refleksif, simetris, dan transitif.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam homotopi gelung</li>
-    <li>Kerangka: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; dimensi hitung terkait: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Gagasan pokok sifat relasi ekivalensi beserta perannya dalam homotopi gelung.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan sifat relasi ekivalensi.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Topologi — metrisasi Urysohn serta Arzela-Ascoli ekuikontinu. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam homotopi gelung. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Relasi $\simeq_p$ pada himpunan lintasan berujung sama membentuk relasi ekivalensi lewat $H(s,t)=\gamma(s)$, pembalikan $H(s,1-t)$, dan penempelan paruh waktu.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Untuk transitivitas, susun $H(s,t)=F(s,2t)$ pada $t\in[0,1/2]$ dan $G(s,2t-1)$ pada $t\in[1/2,1]$, lalu terapkan lema penempelan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi homotopi gelung diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: lema penempelan menjamin kekontinuan karena kedua domain tutup beririsan di $I\times\{1/2\}$ tempat $F(s,1)=\gamma_1(s)=G(s,0)$. Latihan: tulis homotopi simetris dari $\gamma_1$ ke $\gamma_0$; kunci singkat: $\overline{H}(s,t)=H(s,1-t)$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam homotopi gelung. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembuktian lengkap lema penempelan dan relasi ekivalensi pada $I\times I$.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan homotopi gelung dengan pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian homotopi gelung. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam homotopi gelung</li>
-    <li>Kerangka: Banach kontraksi titik tetap dan Baire kategori; kerangka kerja terkait: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Topologi: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada homotopi gelung umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang homotopi gelung yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam homotopi gelung. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa kelas homotopi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kelas homotopi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa kelas homotopi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kelas homotopi secara tepat dalam rangkaian homotopi gelung. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa kelas homotopi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kelas homotopi dalam homotopi gelung</li>
-    <li>Kerangka: Peano pengisi ruang dan Weierstrass tak-terdiferensial; dimensi hitung terkait: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa kelas homotopi sebagaimana dirumuskan pakem cabang Topologi: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Istilah penyusunnya — memeriksa kelas homotopi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam homotopi gelung. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa kelas homotopi diringkas oleh pakem cabang berikut: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa kelas homotopi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa kelas homotopi dari awal sampai akhir: rumusan soal, penerapan pakem grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen pada memeriksa kelas homotopi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa kelas homotopi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa kelas homotopi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini homotopi gelung dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa kelas homotopi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal homotopi gelung untuk dipakai pada bab berikutnya, "Operasi gabung gelung". Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem Banach kontraksi titik tetap dan Baire kategori; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa kelas homotopi sebagai bahan mentahnya.</p>
+  <p>Melanjutkan kerangka dari <em>Definisi homotopi lintasan relatif ujung</em>, subbab ini membangun landasan langsung menuju <em>Kelas homotopi gelung [gamma]</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §52 &amp; §54). Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa kelas homotopi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam homotopi gelung. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menyatakan transitivitas tanpa memeriksa kesesuaian nilai pada garis $t=1/2$.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Kelas homotopi gelung [gamma]</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengelompokkan gelung yang dapat saling dideformasi ke dalam satu kelas ekivalensi.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengelompokkan gelung yang dapat saling dideformasi ke dalam satu kelas ekivalensi.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Gagasan pokok kelas homotopi gelung [gamma] beserta perannya dalam homotopi gelung.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan kelas homotopi gelung [gamma].</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kelas homotopi $[\gamma]$ berisi semua gelung berpangkal di $x_0$ yang homotopik lintasan dengan $\gamma$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pilih satu perwakilan sederhana $\gamma$ untuk menghitung sifat kelas $[\gamma]$, dan pastikan operasi tak bergantung pilihan perwakilan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada $\mathbb{R}^2$, semua gelung di titik asal terhimpun dalam satu kelas tunggal $[c_0]$. Latihan: bila $\gamma_1\in[\gamma_0]$, bagaimana hubungan $[\gamma_1]$ dan $[\gamma_0]$? Kunci singkat: $[\gamma_1]=[\gamma_0]$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Definisi himpunan kelas ekivalensi; struktur grup baru dibentuk di Bab 4.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan kerangka dari <em>Sifat relasi ekivalensi</em>, subbab ini membangun landasan langsung menuju <em>Homotopi garis lurus di ruang bintang</em>. <em>Sumber:</em> Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 1, §1.1: Basic Constructions). Cambridge University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan objek peta $\gamma$ dengan kelas ekivalensinya $[\gamma]$.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Homotopi garis lurus di ruang bintang</h3></summary>
+
+  <p><strong>Catatan:</strong> Menggunakan struktur konveks atau bintang untuk mematikan semua gelung.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menggunakan struktur konveks atau bintang untuk mematikan semua gelung.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Gagasan pokok homotopi garis lurus di ruang bintang beserta perannya dalam homotopi gelung.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan homotopi garis lurus di ruang bintang.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ruang $X\subset\mathbb{R}^n$ berbentuk bintang terhadap $x_0$ bila segmen $(1-t)x+tx_0$ termuat di $X$ untuk tiap $x\in X$ dan $t\in[0,1]$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Terapkan $H(s,t)=(1-t)\gamma(s)+tx_0$ untuk mendeformasi setiap gelung berpangkal di $x_0$ ke $c_{x_0}$.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: bidang berlubang setengah-garis $\mathbb{R}^2\setminus(-\infty,0]$ berbentuk bintang terhadap $(1,0)$. Latihan: apakah $S^1$ berbentuk bintang di $\mathbb{R}^2$? Kunci singkat: tidak, segmen antar titik antipodal lewat titik asal.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Aplikasi homotopi garis lurus pada himpunan konveks dan bintang di $\mathbb{R}^n$.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan kerangka dari <em>Kelas homotopi gelung [gamma]</em>, subbab ini membangun landasan langsung menuju <em>Beda homotopi bebas dan ujung-tetap</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §52 &amp; §54). Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai rumus kombinasi konveks pada ruang abstrak tanpa struktur vektor.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Beda homotopi bebas dan ujung-tetap</h3></summary>
+
+  <p><strong>Catatan:</strong> Membedakan deformasi gelung yang titik pangkalnya boleh bergerak dengan yang terkunci.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membedakan deformasi gelung yang titik pangkalnya boleh bergerak dengan yang terkunci.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Gagasan pokok beda homotopi bebas dan ujung-tetap beserta perannya dalam homotopi gelung.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan beda homotopi bebas dan ujung-tetap.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada homotopi bebas, titik $H(0,t)=H(1,t)$ boleh melintasi jalur di $X$, sedangkan homotopi lintasan menuntut $H(0,t)=H(1,t)=x_0$ konstan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Lacak lintasan pangkal $\beta(t)=H(0,t)$: bila $\beta$ tak konstan, kelas homotopi bebas sama tetapi kelas $\pi_1(X,x_0)$ dapat berkonjugasi oleh $[\beta]$.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada graf angka delapan $a\vee b$, gelung $aba^{-1}$ bebas-homotopik dengan $b$, namun tidak sama di $\pi_1$. Latihan: apa implikasi homotopi bebas pada grup abelian? Kunci singkat: konjugasi trivial sehingga kelas sama.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Kontras konseptual bebas versus relatif pangkal; teori konjugasi lengkap di Bab 10.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan kerangka dari <em>Homotopi garis lurus di ruang bintang</em>, subbab ini membangun landasan langsung menuju <em>Definisi perkalian lintasan alpha * beta</em>. <em>Sumber:</em> Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 1, §1.1: Basic Constructions). Cambridge University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap kelas homotopi bebas selalu identik dengan unsur $\pi_1(X,x_0)$.</p>
 
   </details>
 
@@ -506,223 +343,165 @@
 <details>
 <summary><h2>Bab 3: Operasi gabung gelung</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Grup Pokok: Konstruksi dan Komputasi Dasar" (Bidang Matematika, cabang Topologi, kelompok 06. Homotopi, Grup Pokok, dan Ruang Berkover). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan operasi gabung gelung sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Operasi gabung gelung secara runtut melalui: Definisi perkalian lintasan alpha * beta, Keterdefinisi-baikan pada kelas homotopi, Sifat non-komutatif secara umum, Homotopi asosiatif (alpha * beta) * gamma, Diagram kotak parameter I x I. Seluruh definisi, pembuktian, dan latihan merujuk literatur baku topologi aljabar.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Definisi perkalian lintasan alpha * beta</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengonstruksi penyambungan dua lintasan berujung serasi dengan laju ganda.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian operasi gabung gelung. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengonstruksi penyambungan dua lintasan berujung serasi dengan laju ganda.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam operasi gabung gelung</li>
-    <li>Kerangka: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen; dimensi hitung terkait: separasi T0-T4, Urysohn, dan pemanjangan Tietze</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Gagasan pokok definisi perkalian lintasan alpha * beta beserta perannya dalam operasi gabung gelung.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan definisi perkalian lintasan alpha * beta.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Topologi: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di operasi gabung gelung, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Untuk $\alpha$ dari $x_0$ ke $x_1$ dan $\beta$ dari $x_1$ ke $x_2$, hasil sambung $(\alpha*\beta)(s)$ bernilai $\alpha(2s)$ pada $[0,1/2]$ dan $\beta(2s-1)$ pada $[1/2,1]$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: metrik ekuivalen kuat lawan ekuivalen topologis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Pastikan syarat kompatibilitas $\alpha(1)=\beta(0)$, definisikan secara potong-potong, lalu buktikan kekontinuan memakai lema penempelan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: dua busur setengah lingkaran pada $S^1$ disambung menghasilkan satu putaran penuh $\gamma(s)=e^{2\pi i s}$. Latihan: evaluasi $(\alpha*\beta)(1/2)$; kunci singkat: $\alpha(1)=\beta(0)=x_1$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini operasi gabung gelung dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Konstruksi biner pada tingkat peta; belum tentu asosiatif sebelum diambil kelas homotopi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian operasi gabung gelung. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian operasi gabung gelung. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam operasi gabung gelung</li>
-    <li>Kerangka: homologi singular rantai-batas-siklus dan karakteristik Euler; kerangka kerja terkait: separasi T0-T4, Urysohn, dan pemanjangan Tietze</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di operasi gabung gelung, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: homologi singular rantai-batas-siklus dan karakteristik Euler. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang operasi gabung gelung yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam operasi gabung gelung. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian operasi gabung gelung. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam operasi gabung gelung</li>
-    <li>Kerangka: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga; dimensi hitung terkait: separasi T0-T4, Urysohn, dan pemanjangan Tietze</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Topologi — ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di operasi gabung gelung, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: Banach kontraksi titik tetap dan Baire kategori. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi operasi gabung gelung diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem homologi singular rantai-batas-siklus dan karakteristik Euler sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam operasi gabung gelung. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan operasi gabung gelung dengan pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian operasi gabung gelung. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam operasi gabung gelung</li>
-    <li>Kerangka: himpunan terbuka-tertutup, interior, closure, dan titik limit; kerangka kerja terkait: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Topologi: homologi singular rantai-batas-siklus dan karakteristik Euler. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di operasi gabung gelung, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini operasi gabung gelung dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menyusun gelung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun gelung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem Banach kontraksi titik tetap dan Baire kategori; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menyusun gelung</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun gelung secara tepat dalam rangkaian operasi gabung gelung. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menyusun gelung dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun gelung dalam operasi gabung gelung</li>
-    <li>Kerangka: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen; dimensi hitung terkait: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menyusun gelung, dibaca persis dalam pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Pembaca dikenalkan pada kosakata pokoknya — latihan menyusun gelung — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di operasi gabung gelung, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menyusun gelung.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menyusun gelung, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang operasi gabung gelung yang memuat latihan menyusun gelung: diketahui dan ditanyakan ditulis lebih dulu, pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah diterapkan pada latihan menyusun gelung baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menyusun gelung diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menyusun gelung, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini operasi gabung gelung dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menyusun gelung kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal operasi gabung gelung untuk dipakai pada bab berikutnya, "Membentuk grup pokok". Pada peta cabang Topologi, pokok ini bertumpu pada pakem Banach kontraksi titik tetap dan Baire kategori dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan kerangka dari <em>Beda homotopi bebas dan ujung-tetap</em>, subbab ini membangun landasan langsung menuju <em>Keterdefinisi-baikan pada kelas homotopi</em>. <em>Sumber:</em> Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 1, §1.1: Basic Constructions). Cambridge University Press.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menyusun gelung ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mencoba mengalikan dua lintasan yang ujung pertamanya tidak sama dengan awal keduanya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Keterdefinisi-baikan pada kelas homotopi</h3></summary>
+
+  <p><strong>Catatan:</strong> Membuktikan operasi $[\alpha]\cdot[\beta]=[\alpha*\beta]$ bebas dari pemilihan wakil.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membuktikan operasi $[\alpha]\cdot[\beta]=[\alpha*\beta]$ bebas dari pemilihan wakil.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Gagasan pokok keterdefinisi-baikan pada kelas homotopi beserta perannya dalam operasi gabung gelung.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan keterdefinisi-baikan pada kelas homotopi.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika $\alpha_0\simeq_p\alpha_1$ lewat $F$ dan $\beta_0\simeq_p\beta_1$ lewat $G$, maka $(F*G)(s,t)$ memberikan homotopi lintasan dari $\alpha_0*\beta_0$ ke $\alpha_1*\beta_1$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Definisikan $H(s,t)=F(2s,t)$ untuk $s\le 1/2$ dan $G(2s-1,t)$ untuk $s\ge 1/2$, lalu verifikasi kesamaan di garis $s=1/2$.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: di $s=1/2$, $F(1,t)=x_1=G(0,t)$ sehingga dua persegi homotopi menempel mulus. Latihan: cek batas $H(s,0)$ dan $H(s,1)$; kunci singkat: $\alpha_0*\beta_0$ dan $\alpha_1*\beta_1$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Bukti keterdefinisi-baikan perkalian di tingkat kelas ekivalensi.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan kerangka dari <em>Definisi perkalian lintasan alpha * beta</em>, subbab ini membangun landasan langsung menuju <em>Sifat non-komutatif secara umum</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §52 &amp; §54). Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mendefinisikan $[\alpha]\cdot[\beta]$ tanpa memeriksa ketidakbergantungan terhadap wakil.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Sifat non-komutatif secara umum</h3></summary>
+
+  <p><strong>Catatan:</strong> Menunjukkan bahwa urutan penyambungan gelung memengaruhi hasil kelas homotopi.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menunjukkan bahwa urutan penyambungan gelung memengaruhi hasil kelas homotopi.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Gagasan pokok sifat non-komutatif secara umum beserta perannya dalam operasi gabung gelung.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan sifat non-komutatif secara umum.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Secara umum $\alpha*\beta$ tidak homotopik dengan $\beta*\alpha$, sehingga grup pokok tidak selalu bersifat abelian.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bandingkan kata hasil sambung pada ruang berlubang ganda seperti $\mathbb{R}^2\setminus\{p,q\}$ atau $S^1\vee S^1$ lewat jejak mengelilingi tiap lubang.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: mengelilingi lubang kiri lalu kanan berbeda dari kanan lalu kiri pada bidang berlubang dua. Latihan: mengapa $\alpha*\beta$ berbeda dari $\beta*\alpha$ di $S^1\vee S^1$? Kunci singkat: $\pi_1(S^1\vee S^1)\cong F_2$ grup bebas tak abelian.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Peringatan non-komutativitas; kasus khusus abelian dibahas pada torus di Bab 18.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan kerangka dari <em>Keterdefinisi-baikan pada kelas homotopi</em>, subbab ini membangun landasan langsung menuju <em>Homotopi asosiatif (alpha * beta) * gamma</em>. <em>Sumber:</em> Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 1, §1.1: Basic Constructions). Cambridge University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengasumsikan perkalian gelung komutatif seperti penjumlahan bilangan real.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Homotopi asosiatif (alpha * beta) * gamma</h3></summary>
+
+  <p><strong>Catatan:</strong> Membangun reparameterisasi persegi untuk membuktikan hukum asosiatif kelas homotopi.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membangun reparameterisasi persegi untuk membuktikan hukum asosiatif kelas homotopi.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Gagasan pokok homotopi asosiatif (alpha * beta) * gamma beserta perannya dalam operasi gabung gelung.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan homotopi asosiatif (alpha * beta) * gamma.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Meskipun $(\alpha*\beta)*\gamma\neq\alpha*(\beta*\gamma)$ sebagai fungsi, terdapat reparameterisasi linier potong-potong sehingga keduanya homotopik lintasan.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bagi interval $s$ di $t=0$ menjadi $[0,1/4],[1/4,1/2],[1/2,1]$ dan di $t=1$ menjadi $[0,1/2],[1/2,3/4],[3/4,1]$, lalu interpolasi garis lurus.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: titik pemisah pertama bergerak sepanjang $s=\frac{1+t}{4}$ dan kedua sepanjang $s=\frac{2+t}{4}$. Latihan: hitung panjang subinterval saat $t=1/2$; kunci singkat: $3/8$, $1/4$, dan $3/8$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Bukti geometris asosiatif lewat trapesium pada $I\times I$.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan kerangka dari <em>Sifat non-komutatif secara umum</em>, subbab ini membangun landasan langsung menuju <em>Diagram kotak parameter I x I</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §52 &amp; §54). Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira hukum asosiatif sudah berlaku secara eksak sebelum pengambilan kelas homotopi.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Diagram kotak parameter I x I</h3></summary>
+
+  <p><strong>Catatan:</strong> Menggunakan visualisasi persegi satuan untuk merancang homotopi gabungan gelung secara akurat.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menggunakan visualisasi persegi satuan untuk merancang homotopi gabungan gelung secara akurat.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Gagasan pokok diagram kotak parameter i x i beserta perannya dalam operasi gabung gelung.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan diagram kotak parameter i x i.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap homotopi lintasan $H:I\times I\to X$ digambarkan sebagai peta dari persegi satuan dengan sumbu datar $s$ dan sumbu tegak $t$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gambarkan tepi bawah ($\gamma_0$), tepi atas ($\gamma_1$), serta tepi kiri/kanan konstan $x_0$, lalu partisi persegi menjadi poligon sederhana tempat formula didefinisikan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: diagram tiga jalur trapesium memperjelas asosiatif tanpa kesalahan hitung koefisien batas. Latihan: tepi mana yang selalu dipetakan ke titik tunggal pada homotopi gelung? Kunci singkat: tepi kiri $s=0$ dan kanan $s=1$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Alat bantu diagramatis standar Hatcher untuk membuktikan aksioma grupoid fundamental.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan kerangka dari <em>Homotopi asosiatif (alpha * beta) * gamma</em>, subbab ini membangun landasan langsung menuju <em>Definisi formal grup pokok pi1(X, x0)</em>. <em>Sumber:</em> Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 1, §1.1: Basic Constructions). Cambridge University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Salah menukar peran sumbu ruang-waktu antara parameter lintasan $s$ dan deformasi $t$.</p>
 
   </details>
 
@@ -731,269 +510,165 @@
 <details>
 <summary><h2>Bab 4: Membentuk grup pokok</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Grup Pokok: Konstruksi dan Komputasi Dasar" (Bidang Matematika, cabang Topologi, kelompok 06. Homotopi, Grup Pokok, dan Ruang Berkover). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan membentuk grup pokok sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Membentuk grup pokok secara runtut melalui: Definisi formal grup pokok pi1(X, x0), Grupoid fundamental pada banyak pangkal, Pengaruh komponen lintasan X, Ruang terhubung sederhana, Karakterisasi unik lintasan pada ruang terhubung sederhana. Seluruh definisi, pembuktian, dan latihan merujuk literatur baku topologi aljabar.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Definisi formal grup pokok pi1(X, x0)</h3></summary>
 
+  <p><strong>Catatan:</strong> Menyusun himpunan kelas gelung berpangkal di $x_0$ beserta operasinya menjadi grup.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian membentuk grup pokok. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam membentuk grup pokok.</p>
+  <p>Menyusun himpunan kelas gelung berpangkal di $x_0$ beserta operasinya menjadi grup.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam membentuk grup pokok</li>
-    <li>Kerangka: metrik ekuivalen kuat lawan ekuivalen topologis; dimensi hitung terkait: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Gagasan pokok definisi formal grup pokok pi1(x, x0) beserta perannya dalam membentuk grup pokok.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan definisi formal grup pokok pi1(x, x0).</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Topologi: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membentuk grup pokok. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Grup pokok $\pi_1(X,x_0)$ adalah himpunan semua kelas homotopi lintasan gelung di $X$ berpangkal $x_0$ dengan operasi biner $[\alpha]\cdot[\beta]=[\alpha*\beta]$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: metrik ekuivalen kuat lawan ekuivalen topologis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Verifikasi keempat aksioma grup: ketertutupan operasi, asosiatif, eksistensi unsur identitas $[c_{x_0}]$, dan eksistensi invers $[\overline{\alpha}]$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: untuk ruang satu titik $\{p\}$, himpunan gelung hanya memuat $c_p$ sehingga $\pi_1(\{p\},p)$ adalah grup trivial $\{e\}$. Latihan: tulis notasi grup pokok $\mathbb{R}^2$ di $(0,0)$; kunci singkat: $\pi_1(\mathbb{R}^2,(0,0))\cong\{0\}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam membentuk grup pokok. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Definisi utama buku; grup homotopi berdimensi tinggi $\pi_n$ ($n\ge 2$) di luar cakupan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian membentuk grup pokok. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian membentuk grup pokok. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam membentuk grup pokok</li>
-    <li>Kerangka: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; kerangka kerja terkait: Banach kontraksi titik tetap dan Baire kategori</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Topologi — grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membentuk grup pokok, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: separasi T0-T4, Urysohn, dan pemanjangan Tietze. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi membentuk grup pokok diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini membentuk grup pokok dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan membentuk grup pokok dengan pakem himpunan terbuka-tertutup, interior, closure, dan titik limit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian membentuk grup pokok. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam membentuk grup pokok.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam membentuk grup pokok</li>
-    <li>Kerangka: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding; dimensi hitung terkait: Banach kontraksi titik tetap dan Baire kategori</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Topologi: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membentuk grup pokok. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: separasi T0-T4, Urysohn, dan pemanjangan Tietze. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membentuk grup pokok. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian membentuk grup pokok. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam membentuk grup pokok</li>
-    <li>Kerangka: terhubung lawan terhubung jalur: kurva sinus topolog pemisah; kerangka kerja terkait: Banach kontraksi titik tetap dan Baire kategori</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Topologi: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam membentuk grup pokok. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: separasi T0-T4, Urysohn, dan pemanjangan Tietze. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membentuk grup pokok. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menyusun gelung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun gelung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menyusun gelung</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun gelung secara tepat dalam rangkaian membentuk grup pokok. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan menyusun gelung tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun gelung dalam membentuk grup pokok</li>
-    <li>Kerangka: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan; dimensi hitung terkait: Peano pengisi ruang dan Weierstrass tak-terdiferensial</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menyusun gelung, dibaca persis dalam pakem cabang Topologi: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Unsur istilah yang menyusunnya (latihan menyusun gelung) diurai lebih dulu, sebab kekeliruan pada membentuk grup pokok umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menyusun gelung.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menyusun gelung, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang membentuk grup pokok yang memuat latihan menyusun gelung: diketahui dan ditanyakan ditulis lebih dulu, pakem himpunan terbuka-tertutup, interior, closure, dan titik limit diterapkan pada latihan menyusun gelung baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menyusun gelung diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menyusun gelung, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini membentuk grup pokok dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa kelas homotopi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menyusun gelung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kelas homotopi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem Banach kontraksi titik tetap dan Baire kategori dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan kerangka dari <em>Diagram kotak parameter I x I</em>, subbab ini membangun landasan langsung menuju <em>Grupoid fundamental pada banyak pangkal</em>. <em>Sumber:</em> Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 1, §1.1: Basic Constructions). Cambridge University Press.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menyusun gelung ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menghilangkan titik pangkal $x_0$ dari notasi sebelum memastikan $X$ terhubung lintasan.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa kelas homotopi</h3></summary>
+  <summary><h3>B. Grupoid fundamental pada banyak pangkal</h3></summary>
 
+  <p><strong>Catatan:</strong> Memperluas gagasan grup pokok untuk mencakup lintasan antar dua titik pangkal berbeda.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kelas homotopi secara tepat dalam rangkaian membentuk grup pokok. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa kelas homotopi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memperluas gagasan grup pokok untuk mencakup lintasan antar dua titik pangkal berbeda.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kelas homotopi dalam membentuk grup pokok</li>
-    <li>Kerangka: separasi T0-T4, Urysohn, dan pemanjangan Tietze; kerangka kerja terkait: Peano pengisi ruang dan Weierstrass tak-terdiferensial</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Gagasan pokok grupoid fundamental pada banyak pangkal beserta perannya dalam membentuk grup pokok.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan grupoid fundamental pada banyak pangkal.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa kelas homotopi sebagaimana dirumuskan pakem cabang Topologi: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Pembaca dikenalkan pada kosakata pokoknya — memeriksa kelas homotopi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di membentuk grup pokok, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Grupoid fundamental $\Pi_1(X)$ memiliki titik-titik $X$ sebagai objek dan kelas homotopi lintasan dari $x$ ke $y$ sebagai morfisma.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa kelas homotopi diringkas oleh pakem cabang berikut: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa kelas homotopi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Operasi komposisi hanya berlaku bila ujung lintasan pertama berimpit dengan pangkal lintasan kedua, dan setiap morfisma memiliki invers $[\overline{\gamma}]$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa kelas homotopi dari awal sampai akhir: rumusan soal, penerapan pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding pada memeriksa kelas homotopi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa kelas homotopi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa kelas homotopi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: himpunan endomorfisma dari objek $x_0$ di $\Pi_1(X)$ persis sama dengan $\pi_1(X,x_0)$. Latihan: bila $x$ dan $y$ berbeda komponen lintasan, berapa morfisma dari $x$ ke $y$? Kunci singkat: nol (kosong).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam membentuk grup pokok. Ruang subbab sebelumnya ("Latihan menyusun gelung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perspektif kategorial singkat sebagai latar struktur grup pokok.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun gelung" sebagai bekal masuk; tanpa bekal itu, memeriksa kelas homotopi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal membentuk grup pokok untuk dipakai pada bab berikutnya, "Unsur identitas dan invers". Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem himpunan terbuka-tertutup, interior, closure, dan titik limit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa kelas homotopi sebagai bahan mentahnya.</p>
+  <p>Melanjutkan kerangka dari <em>Definisi formal grup pokok pi1(X, x0)</em>, subbab ini membangun landasan langsung menuju <em>Pengaruh komponen lintasan X</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §52 &amp; §54). Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa kelas homotopi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam membentuk grup pokok. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menganggap semua pasang morfisma di grupoid dapat selalu dikalikan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Pengaruh komponen lintasan X</h3></summary>
+
+  <p><strong>Catatan:</strong> Menunjukkan bahwa $\pi_1(X,x_0)$ hanya bergantung pada komponen lintasan yang memuat $x_0$.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menunjukkan bahwa $\pi_1(X,x_0)$ hanya bergantung pada komponen lintasan yang memuat $x_0$.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Gagasan pokok pengaruh komponen lintasan x beserta perannya dalam membentuk grup pokok.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan pengaruh komponen lintasan x.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika $C$ adalah komponen lintasan $x_0$ di $X$, maka inklusi $i:C\hookrightarrow X$ menginduksi isomorfisma $\pi_1(C,x_0)\cong\pi_1(X,x_0)$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Perhatikan bahwa bayangan kontinu $[0,1]$ dan $I\times I$ terhubung lintasan, sehingga semua gelung dan homotopi di $x_0$ seluruhnya berada di dalam $C$.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: untuk gabungan lepas $X=S^1\sqcup\mathbb{R}^2$, $\pi_1(X,x_0)\cong\mathbb{Z}$ bila $x_0\in S^1$ dan trivial bila $x_0\in\mathbb{R}^2$. Latihan: mengapa? Kunci singkat: gelung tak dapat melompat antar komponen.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Reduksi perhitungan grup pokok ke ruang terhubung lintasan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan kerangka dari <em>Grupoid fundamental pada banyak pangkal</em>, subbab ini membangun landasan langsung menuju <em>Ruang terhubung sederhana</em>. <em>Sumber:</em> Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 1, §1.1: Basic Constructions). Cambridge University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira dua komponen terpisah ruang berkontribusi bersama pada satu $\pi_1(X,x_0)$.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Ruang terhubung sederhana</h3></summary>
+
+  <p><strong>Catatan:</strong> Mendefinisikan sifat terhubung sederhana dan menguji contoh ruang dasar.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mendefinisikan sifat terhubung sederhana dan menguji contoh ruang dasar.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Gagasan pokok ruang terhubung sederhana beserta perannya dalam membentuk grup pokok.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan ruang terhubung sederhana.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ruang $X$ disebut terhubung sederhana (simply connected) bila $X$ terhubung lintasan dan $\pi_1(X,x_0)$ merupakan grup trivial untuk suatu (setiap) $x_0\in X$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cek dua syarat terpisah: keterhubungan lintasan $X$, lalu buktikan setiap pasangan lintasan berujung sama bersifat homotopik lintasan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: bola $S^n$ untuk $n\ge 2$ bersifat terhubung sederhana, sedangkan $S^1$ tidak. Latihan: apakah $\mathbb{R}\setminus\{0\}$ terhubung sederhana? Kunci singkat: tidak, karena tidak terhubung lintasan.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Klasifikasi ruang dengan grup pokok trivial; sifat ketunggalan kelas lintasan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan kerangka dari <em>Pengaruh komponen lintasan X</em>, subbab ini membangun landasan langsung menuju <em>Karakterisasi unik lintasan pada ruang terhubung sederhana</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §52 &amp; §54). Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Hanya mengecek $\pi_1(X,x_0)=\{e\}$ sambil melupakan syarat keterhubungan lintasan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Karakterisasi unik lintasan pada ruang terhubung sederhana</h3></summary>
+
+  <p><strong>Catatan:</strong> Membuktikan kesetaraan antara terhubung sederhana dengan ketunggalan kelas homotopi lintasan.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membuktikan kesetaraan antara terhubung sederhana dengan ketunggalan kelas homotopi lintasan.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Gagasan pokok karakterisasi unik lintasan pada ruang terhubung sederhana beserta perannya dalam membentuk grup pokok.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan karakterisasi unik lintasan pada ruang terhubung sederhana.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ruang terhubung lintasan $X$ terhubung sederhana jika dan hanya jika untuk setiap pasang titik $x,y\in X$ terdapat tepat satu kelas homotopi lintasan dari $x$ ke $y$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jika $\alpha,\beta$ lintasan dari $x$ ke $y$, bentuk gelung $\alpha*\overline{\beta}$ di $x$; sifat trivial memaksa $[\alpha*\overline{\beta}]=[c_x]$, jadi $[\alpha]=[\beta]$.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: di $\mathbb{R}^2$, dua kurva mana pun dari $(0,0)$ ke $(1,1)$ selalu satu kelas homotopi. Latihan: di $S^1$, mengapa ketunggalan gagal? Kunci singkat: dua busur saling melengkapi berbeda kelas putaran.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Teorema ekuivalensi operasional untuk mendeteksi terhubung sederhana.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan kerangka dari <em>Ruang terhubung sederhana</em>, subbab ini membangun landasan langsung menuju <em>Identitas kiri dan kanan [c_x0]</em>. <em>Sumber:</em> Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 1, §1.1: Basic Constructions). Cambridge University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencampur keunikan kelas homotopi dengan keunikan peta lintasan secara titik demi titik.</p>
 
   </details>
 
@@ -1002,220 +677,165 @@
 <details>
 <summary><h2>Bab 5: Unsur identitas dan invers</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Grup Pokok: Konstruksi dan Komputasi Dasar" (Bidang Matematika, cabang Topologi, kelompok 06. Homotopi, Grup Pokok, dan Ruang Berkover). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan unsur identitas dan invers sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Unsur identitas dan invers secara runtut melalui: Identitas kiri dan kanan [c_x0], Pembuktian invers [alpha] * [alpha_bar] = [c_x0], Rumus eksplisit homotopi pemendekan, Keunikan identitas dan invers grup, Hukum pencoretan pada kelas gelung. Seluruh definisi, pembuktian, dan latihan merujuk literatur baku topologi aljabar.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Identitas kiri dan kanan [c_x0]</h3></summary>
 
+  <p><strong>Catatan:</strong> Membuktikan gelung konstan berperan sebagai unsur netral kiri dan kanan di $\pi_1(X,x_0)$.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian unsur identitas dan invers. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membuktikan gelung konstan berperan sebagai unsur netral kiri dan kanan di $\pi_1(X,x_0)$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam unsur identitas dan invers</li>
-    <li>Kerangka: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; dimensi hitung terkait: Peano pengisi ruang dan Weierstrass tak-terdiferensial</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Gagasan pokok identitas kiri dan kanan [c_x0] beserta perannya dalam unsur identitas dan invers.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan identitas kiri dan kanan [c_x0].</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Topologi: metrik ekuivalen kuat lawan ekuivalen topologis. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di unsur identitas dan invers, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Untuk setiap lintasan $\alpha$ dari $x_0$ ke $x_1$, berlaku $c_{x_0}*\alpha\simeq_p\alpha$ dan $\alpha*c_{x_1}\simeq_p\alpha$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Gunakan reparameterisasi $H(s,t)=\alpha(\min(1,2s/(1+t)))$ untuk identitas kanan dan bentuk simetrisnya untuk identitas kiri.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem himpunan terbuka-tertutup, interior, closure, dan titik limit pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: pada $\alpha*c_{x_1}$, di $t=0$ paruh akhir diam di $x_1$; saat $t$ menuju $1$, waktu diam menyusut ke nol. Latihan: evaluasi $H(1,t)$ pada identitas kanan; kunci singkat: $\min(1,2/(1+t))=1$ jadi $\alpha(1)=x_1$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam unsur identitas dan invers. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Konstruksi eksplisit homotopi identitas kiri dan kanan pada persegi satuan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian unsur identitas dan invers. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
+  <p>Melanjutkan kerangka dari <em>Karakterisasi unik lintasan pada ruang terhubung sederhana</em>, subbab ini membangun landasan langsung menuju <em>Pembuktian invers [alpha] * [alpha_bar] = [c_x0]</em>. <em>Sumber:</em> Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 1, §1.1: Basic Constructions). Cambridge University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira $c_{x_0}*\alpha$ sama persis sebagai fungsi dengan $\alpha$ tanpa reparameterisasi.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Pembuktian invers [alpha] * [alpha_bar] = [c_x0]</h3></summary>
 
+  <p><strong>Catatan:</strong> Menunjukkan bahwa menyambung lintasan dengan kebalikannya dapat ditarik kembali ke pangkal.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian unsur identitas dan invers. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menunjukkan bahwa menyambung lintasan dengan kebalikannya dapat ditarik kembali ke pangkal.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam unsur identitas dan invers</li>
-    <li>Kerangka: Banach kontraksi titik tetap dan Baire kategori; kerangka kerja terkait: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Gagasan pokok pembuktian invers [alpha] * [alpha_bar] = [c_x0] beserta perannya dalam unsur identitas dan invers.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan pembuktian invers [alpha] * [alpha_bar] = [c_x0].</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Topologi: homologi singular rantai-batas-siklus dan karakteristik Euler. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam unsur identitas dan invers. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Untuk setiap lintasan $\alpha$ dari $x_0$ ke $x_1$, hasil sambung $\alpha*\overline{\alpha}$ homotopik lintasan dengan $c_{x_0}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: metrik ekuivalen kuat lawan ekuivalen topologis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Definisikan homotopi pemendekan $H(s,t)$ yang melaju sepanjang $\alpha$ hingga parameter $1-t$ lalu mundur kembali ke $x_0$ pada $s\in[1/2,1]$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang unsur identitas dan invers yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: secara intuitif, berjalan di sepanjang tali sampai jarak $1-t$ lalu mundur menelusuri jejak sendiri menarik tali kembali ke $x_0$. Latihan: apa nilai $H(s,1)$? Kunci singkat: selalu $\alpha(0)=x_0=c_{x_0}(s)$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini unsur identitas dan invers dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Konstruksi rumus eksplisit invers kanan dan kiri dalam $\pi_1(X,x_0)$.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan kerangka dari <em>Identitas kiri dan kanan [c_x0]</em>, subbab ini membangun landasan langsung menuju <em>Rumus eksplisit homotopi pemendekan</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §52 &amp; §54). Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menarik tali memotong ruang kosong di luar gambar $\alpha$ (sebenarnya seluruh homotopi tetap di gambar $\alpha$).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Rumus eksplisit homotopi pemendekan</h3></summary>
 
+  <p><strong>Catatan:</strong> Menuliskan formula potong-potong kontinu untuk homotopi pembatalan dan memverifikasi tepinya.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian unsur identitas dan invers. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menuliskan formula potong-potong kontinu untuk homotopi pembatalan dan memverifikasi tepinya.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam unsur identitas dan invers</li>
-    <li>Kerangka: Peano pengisi ruang dan Weierstrass tak-terdiferensial; dimensi hitung terkait: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Gagasan pokok rumus eksplisit homotopi pemendekan beserta perannya dalam unsur identitas dan invers.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan rumus eksplisit homotopi pemendekan.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Topologi: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam unsur identitas dan invers. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Ambil $H(s,t)=\alpha(2s(1-t))$ untuk $s\le 1/2$ dan $H(s,t)=\alpha((2-2s)(1-t))$ untuk $s\ge 1/2$ pada persegi $[0,1]^2$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: separasi T0-T4, Urysohn, dan pemanjangan Tietze. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Periksa kesamaan di $s=1/2$ ($\alpha(1-t)$), tepi bawah $t=0$ ($\alpha*\overline{\alpha}$), tepi atas $t=1$ ($c_{x_0}$), dan sisi kiri/kanan ($x_0$).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: substitusi $s=1/2,t=1/2$ menghasilkan $\alpha(1/2)$ dari kedua cabang rumus. Latihan: modifikasi rumus untuk membuktikan $\overline{\alpha}*\alpha\simeq_p c_{x_1}$; kunci singkat: ganti $(1-t)$ dengan parameter mundur dari $1$ menuju $1-t$ lewat $\alpha(1-2s(1-t))$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam unsur identitas dan invers. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Verifikasi aljabar presisi atas formula pemendekan standar Munkres.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
+  <p>Melanjutkan kerangka dari <em>Pembuktian invers [alpha] * [alpha_bar] = [c_x0]</em>, subbab ini membangun landasan langsung menuju <em>Keunikan identitas dan invers grup</em>. <em>Sumber:</em> Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 1, §1.1: Basic Constructions). Cambridge University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Salah tanda koefisien pada cabang kedua $s\ge 1/2$ sehingga fungsi tak kontinu di $s=1/2$.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Keunikan identitas dan invers grup</h3></summary>
 
+  <p><strong>Catatan:</strong> Menerapkan hukum dasar teori grup untuk menjamin ketunggalan elemen identitas dan invers.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian unsur identitas dan invers. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menerapkan hukum dasar teori grup untuk menjamin ketunggalan elemen identitas dan invers.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam unsur identitas dan invers</li>
-    <li>Kerangka: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen; kerangka kerja terkait: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Gagasan pokok keunikan identitas dan invers grup beserta perannya dalam unsur identitas dan invers.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan keunikan identitas dan invers grup.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Topologi: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam unsur identitas dan invers. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Karena $\pi_1(X,x_0)$ adalah grup, unsur identitas $[c_{x_0}]$ tunggal dan setiap $[\alpha]$ mempunyai tepat satu invers $[\overline{\alpha}]$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Gunakan argumen standar: bila $e,e'$ identitas maka $e=e\cdot e'=e'$; bila $b,c$ invers $a$ maka $b=b(ac)=(ba)c=c$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang unsur identitas dan invers yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem homologi singular rantai-batas-siklus dan karakteristik Euler diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: bila $[\beta]\cdot[\alpha]=[c_{x_0}]$ pada $S^1$, maka $[\beta]$ pasti sama dengan $[\overline{\alpha}]$. Latihan: tulis invers dari $[\alpha*\beta]$; kunci singkat: $[\overline{\beta}*\overline{\alpha}]$ (urutan berbalik).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam unsur identitas dan invers. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa kelas homotopi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Konsekuensi aksiomatik langsung setelah seluruh aksioma grup terverifikasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kelas homotopi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan kerangka dari <em>Rumus eksplisit homotopi pemendekan</em>, subbab ini membangun landasan langsung menuju <em>Hukum pencoretan pada kelas gelung</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §52 &amp; §54). Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membalik invers hasil kali sebagai $[\overline{\alpha}*\overline{\beta}]$ tanpa menukar urutan.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa kelas homotopi</h3></summary>
+  <summary><h3>E. Hukum pencoretan pada kelas gelung</h3></summary>
 
+  <p><strong>Catatan:</strong> Menyelesaikan persamaan kelas gelung menggunakan aturan pencoretan kiri dan kanan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kelas homotopi secara tepat dalam rangkaian unsur identitas dan invers. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa kelas homotopi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menyelesaikan persamaan kelas gelung menggunakan aturan pencoretan kiri dan kanan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kelas homotopi dalam unsur identitas dan invers</li>
-    <li>Kerangka: homologi singular rantai-batas-siklus dan karakteristik Euler; dimensi hitung terkait: homologi singular rantai-batas-siklus dan karakteristik Euler</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Gagasan pokok hukum pencoretan pada kelas gelung beserta perannya dalam unsur identitas dan invers.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan hukum pencoretan pada kelas gelung.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa kelas homotopi sebagaimana dirumuskan pakem cabang Topologi: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Istilah penyusunnya — memeriksa kelas homotopi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam unsur identitas dan invers. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Di $\pi_1(X,x_0)$, $[\alpha*\beta]=[\alpha*\gamma]$ mengimplikasikan $[\beta]=[\gamma]$ (dan simetris di kanan).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa kelas homotopi diringkas oleh pakem cabang berikut: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa kelas homotopi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Kalikan kedua ruas dengan $[\overline{\alpha}]$ dari sisi yang sama, terapkan asosiatif, identitas, dan invers.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa kelas homotopi dari awal sampai akhir: rumusan soal, penerapan pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze pada memeriksa kelas homotopi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa kelas homotopi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa kelas homotopi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: dari $[\alpha*\beta]=[\alpha]$, pencoretan kiri memberi $[\beta]=[c_{x_0}]$. Latihan: selesaikan $[\alpha]*x=[\beta]$; kunci singkat: $x=[\overline{\alpha}*\beta]$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam unsur identitas dan invers. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Manipulasi aljabar elementer kelas gelung; belum memakai penyajian grup.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa kelas homotopi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal unsur identitas dan invers untuk dipakai pada bab berikutnya, "Grup pokok lingkaran". Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa kelas homotopi sebagai bahan mentahnya.</p>
+  <p>Melanjutkan kerangka dari <em>Keunikan identitas dan invers grup</em>, subbab ini membangun landasan langsung menuju <em>Peta pengangkat eksponensial p: R -> S1</em>. <em>Sumber:</em> Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 1, §1.1: Basic Constructions). Cambridge University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencoret $[\alpha]$ dari sisi kiri pada satu ruas dan sisi kanan pada ruas lain.</p>
 
   </details>
 
@@ -1224,223 +844,165 @@
 <details>
 <summary><h2>Bab 6: Grup pokok lingkaran</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Grup Pokok: Konstruksi dan Komputasi Dasar" (Bidang Matematika, cabang Topologi, kelompok 06. Homotopi, Grup Pokok, dan Ruang Berkover). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan grup pokok lingkaran sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Grup pokok lingkaran secara runtut melalui: Peta pengangkat eksponensial p: R -> S1, Lema pengangkatan lintasan dan homotopi, Definisi bilangan lilitan (derajat), Bukti isomorfisma pi1(S1, b0) = Z, Aplikasi: ketiadaan retraksi D2 -> S1. Seluruh definisi, pembuktian, dan latihan merujuk literatur baku topologi aljabar.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Peta pengangkat eksponensial p: R -> S1</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengenalkan proyeksi penutup universal $p(s)=(\cos 2\pi s,\sin 2\pi s)$ untuk menganalisis lingkaran.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian grup pokok lingkaran. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengenalkan proyeksi penutup universal $p(s)=(\cos 2\pi s,\sin 2\pi s)$ untuk menganalisis lingkaran.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam grup pokok lingkaran</li>
-    <li>Kerangka: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga; dimensi hitung terkait: homologi singular rantai-batas-siklus dan karakteristik Euler</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Gagasan pokok peta pengangkat eksponensial p: r -> s1 beserta perannya dalam grup pokok lingkaran.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan peta pengangkat eksponensial p: r -> s1.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Topologi: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam grup pokok lingkaran. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Peta kontinu surjektif $p:\mathbb{R}\to S^1$, $p(s)=(\cos 2\pi s,\sin 2\pi s)$, memetakan tiap bilangan bulat ke $(1,0)$ dan membuka lilitan $S^1$ ke garis real.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: Banach kontraksi titik tetap dan Baire kategori. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Identifikasi lingkungan buka terbagi rata (evenly covered) seperti $S^1\setminus\{(-1,0)\}$ yang prabayangannya adalah gabungan lepas interval $(n-1/2,n+1/2)$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: prabayangan titik $(1,0)$ adalah himpunan diskrit $\mathbb{Z}$. Latihan: sebutkan $p^{-1}((0,1))$; kunci singkat: $\{n+1/4:n\in\mathbb{Z}\}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam grup pokok lingkaran. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penggunaan khusus peta eksponensial; teori umum ruang berkover di buku berikutnya.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian grup pokok lingkaran. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian grup pokok lingkaran. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam grup pokok lingkaran.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam grup pokok lingkaran</li>
-    <li>Kerangka: himpunan terbuka-tertutup, interior, closure, dan titik limit; kerangka kerja terkait: homologi singular rantai-batas-siklus dan karakteristik Euler</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Topologi: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di grup pokok lingkaran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Banach kontraksi titik tetap dan Baire kategori. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang grup pokok lingkaran yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem metrik ekuivalen kuat lawan ekuivalen topologis diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam grup pokok lingkaran. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian grup pokok lingkaran. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam grup pokok lingkaran</li>
-    <li>Kerangka: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen; dimensi hitung terkait: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Topologi — grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada grup pokok lingkaran umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: metrik ekuivalen kuat lawan ekuivalen topologis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi grup pokok lingkaran diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam grup pokok lingkaran. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan grup pokok lingkaran dengan pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian grup pokok lingkaran. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam grup pokok lingkaran</li>
-    <li>Kerangka: metrik ekuivalen kuat lawan ekuivalen topologis; kerangka kerja terkait: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Topologi — grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di grup pokok lingkaran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: terhubung lawan terhubung jalur: kurva sinus topolog pemisah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi grup pokok lingkaran diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini grup pokok lingkaran dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menyusun gelung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun gelung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan grup pokok lingkaran dengan pakem himpunan terbuka-tertutup, interior, closure, dan titik limit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menyusun gelung</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun gelung secara tepat dalam rangkaian grup pokok lingkaran. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan menyusun gelung dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun gelung dalam grup pokok lingkaran</li>
-    <li>Kerangka: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; dimensi hitung terkait: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menyusun gelung, dibaca persis dalam pakem cabang Topologi: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Pembaca dikenalkan pada kosakata pokoknya — latihan menyusun gelung — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di grup pokok lingkaran, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menyusun gelung.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menyusun gelung, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang grup pokok lingkaran yang memuat latihan menyusun gelung: diketahui dan ditanyakan ditulis lebih dulu, pakem himpunan terbuka-tertutup, interior, closure, dan titik limit diterapkan pada latihan menyusun gelung baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menyusun gelung diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menyusun gelung, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam grup pokok lingkaran. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menyusun gelung kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal grup pokok lingkaran untuk dipakai pada bab berikutnya, "Grup pokok ruang kontraktibel". Pada peta cabang Topologi, pokok ini bertumpu pada pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan kerangka dari <em>Hukum pencoretan pada kelas gelung</em>, subbab ini membangun landasan langsung menuju <em>Lema pengangkatan lintasan dan homotopi</em>. <em>Sumber:</em> Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 1, §1.1: The Fundamental Group of the Circle &amp; Induced Homomorphisms).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menyusun gelung ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira $p:\mathbb{R}\to S^1$ adalah homeomorfisma karena bersifat homeomorfisma lokal.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Lema pengangkatan lintasan dan homotopi</h3></summary>
+
+  <p><strong>Catatan:</strong> Menggunakan sifat pengangkatan unik lintasan dan homotopi dari $S^1$ ke $\mathbb{R}$.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menggunakan sifat pengangkatan unik lintasan dan homotopi dari $S^1$ ke $\mathbb{R}$.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Gagasan pokok lema pengangkatan lintasan dan homotopi beserta perannya dalam grup pokok lingkaran.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan lema pengangkatan lintasan dan homotopi.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap lintasan $f:I\to S^1$ dengan $f(0)=p(\tilde{x}_0)$ memiliki tepat satu pengangkat kontinu $\tilde{f}:I\to\mathbb{R}$ memenuhi $\tilde{f}(0)=\tilde{x}_0$ dan $p\circ\tilde{f}=f$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan bilangan Lebesgue pada penutup buka terbagi rata untuk memecah $I$ (atau $I\times I$) menjadi subinterval/kotak kecil dan mengangkat satu per satu.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: gelung $\omega_n(s)=e^{2\pi i n s}$ diangkat dari $\tilde{x}_0=0$ menjadi garis lurus $\tilde{\omega}_n(s)=ns$ berujung di $n$. Latihan: apa ujung pengangkat jika $\tilde{x}_0=3$? Kunci singkat: $3+n$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Lema teknis kunci pembuktian $\pi_1(S^1)\cong\mathbb{Z}$ versi Munkres §54.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan kerangka dari <em>Peta pengangkat eksponensial p: R -> S1</em>, subbab ini membangun landasan langsung menuju <em>Definisi bilangan lilitan (derajat)</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §52 &amp; §54). Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan keunikan pengangkat setelah titik awal $\tilde{x}_0$ ditetapkan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Definisi bilangan lilitan (derajat)</h3></summary>
+
+  <p><strong>Catatan:</strong> Mendefinisikan peta homomorfisma $\Phi:\mathbb{Z}\to\pi_1(S^1,b_0)$ dan derajat gelung.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mendefinisikan peta homomorfisma $\Phi:\mathbb{Z}\to\pi_1(S^1,b_0)$ dan derajat gelung.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Gagasan pokok definisi bilangan lilitan (derajat) beserta perannya dalam grup pokok lingkaran.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan definisi bilangan lilitan (derajat).</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika $\tilde{f}$ adalah pengangkat unik gelung $f$ di $S^1$ dengan $\tilde{f}(0)=0$, maka derajat (bilangan lilitan) $f$ adalah bilangan bulat $\deg(f)=\tilde{f}(1)\in\mathbb{Z}$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pastikan ketidaktergantungan terhadap wakil kelas lewat pengangkatan homotopi: ujung $\tilde{H}(1,t)\in\mathbb{Z}$ kontinu dalam $t$ sehingga harus konstan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: gelung yang berputar dua kali searah jarum jam memiliki pengangkat berakhir di $-2$, jadi derajatnya $-2$. Latihan: berapa derajat $c_{b_0}$? Kunci singkat: $0$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pendekatan analitik-topologis lewat pengangkatan; pendekatan derajat homologi tidak dibahas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan kerangka dari <em>Lema pengangkatan lintasan dan homotopi</em>, subbab ini membangun landasan langsung menuju <em>Bukti isomorfisma pi1(S1, b0) = Z</em>. <em>Sumber:</em> Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 1, §1.1: The Fundamental Group of the Circle &amp; Induced Homomorphisms).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan panjang busur total dengan bilangan lilitan tanpa memperhatikan arah.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Bukti isomorfisma pi1(S1, b0) = Z</h3></summary>
+
+  <p><strong>Catatan:</strong> Menyusun bukti lengkap bahwa peta $\Phi(n)=[\omega_n]$ adalah isomorfisma grup.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyusun bukti lengkap bahwa peta $\Phi(n)=[\omega_n]$ adalah isomorfisma grup.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Gagasan pokok bukti isomorfisma pi1(s1, b0) = z beserta perannya dalam grup pokok lingkaran.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan bukti isomorfisma pi1(s1, b0) = z.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Peta $\Phi:\mathbb{Z}\to\pi_1(S^1,b_0)$ dengan $\omega_n(s)=e^{2\pi i ns}$ memenuhi tiga sifat: homomorfisma, surjektif, dan injektif.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Buktikan surjektif dengan menarik $\tilde{f}$ ke garis lurus $\tilde{\omega}_n$ di $\mathbb{R}$, injektif lewat pengangkatan homotopi, dan homomorfisma lewat penyambungan pengangkat.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: karena $\tilde{\omega}_m(s)=ms$ dan $\tilde{\omega}_n$ digeser ke $m+ns$, proyeksi $p$ menghasilkan $\omega_m*\omega_n\simeq_p\omega_{m+n}$. Latihan: mengapa $\mathbb{R}$ memungkinkan homotopi lurus antar dua pengangkat? Kunci singkat: $\mathbb{R}$ konveks.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Teorema sentral Bab 6 dengan langkah pembuktian mandiri dan utuh.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan kerangka dari <em>Definisi bilangan lilitan (derajat)</em>, subbab ini membangun landasan langsung menuju <em>Aplikasi: ketiadaan retraksi D2 -> S1</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §52 &amp; §54). Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Hanya menggambar lilitan secara intuitif tanpa membuktikan sifat injektif dan surjektif.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Aplikasi: ketiadaan retraksi D2 -> S1</h3></summary>
+
+  <p><strong>Catatan:</strong> Menurunkan teorema ketiadaan retraksi cakram ke batasnya sebagai akibat langsung $\pi_1(S^1)\cong\mathbb{Z}$.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menurunkan teorema ketiadaan retraksi cakram ke batasnya sebagai akibat langsung $\pi_1(S^1)\cong\mathbb{Z}$.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Gagasan pokok aplikasi: ketiadaan retraksi d2 -> s1 beserta perannya dalam grup pokok lingkaran.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan aplikasi: ketiadaan retraksi d2 -> s1.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tidak ada peta kontinu $r:D^2\to S^1$ yang memenuhi $r(x)=x$ untuk setiap $x\in S^1$, sehingga Teorema Titik Tetap Brouwer di $D^2$ berlaku.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Jika retraksi $r$ ada, komposisi $r\circ i=\mathrm{id}_{S^1}$ memaksa $\mathbb{Z}\to\{0\}\to\mathbb{Z}$ menjadi identitas, suatu kontradiksi.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: misal $f:D^2\to D^2$ tanpa titik tetap; tarik sinar dari $f(x)$ lewat $x$ hingga memotong $S^1$ untuk membangun retraksi mustahil. Latihan: mengapa bukti ini gagal di $D^1$? Kunci singkat: $S^0$ tak terhubung lintasan dan $\pi_1(S^0)=\{0\}$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Aplikasi klasik pertama komputasi $\pi_1(S^1)$; kasus dimensi tinggi membutuhkan homologi.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan kerangka dari <em>Bukti isomorfisma pi1(S1, b0) = Z</em>, subbab ini membangun landasan langsung menuju <em>Definisi ruang kontraktibel</em>. <em>Sumber:</em> Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 1, §1.1: The Fundamental Group of the Circle &amp; Induced Homomorphisms).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa bahwa homomorfisma yang melalui grup trivial hanya dapat memetakan semua unsur ke $0$.</p>
 
   </details>
 
@@ -1449,266 +1011,165 @@
 <details>
 <summary><h2>Bab 7: Grup pokok ruang kontraktibel</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Grup Pokok: Konstruksi dan Komputasi Dasar" (Bidang Matematika, cabang Topologi, kelompok 06. Homotopi, Grup Pokok, dan Ruang Berkover). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan grup pokok ruang kontraktibel sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Grup pokok ruang kontraktibel secara runtut melalui: Definisi ruang kontraktibel, Bukti pi1(X, x0) = {e} untuk ruang kontraktibel, Konvers yang tidak selalu berlaku (S2), Ruang konveks dan bola D^n, Kerucut topologis CX. Seluruh definisi, pembuktian, dan latihan merujuk literatur baku topologi aljabar.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Definisi ruang kontraktibel</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengkarakterisasi ruang yang dapat disusutkan secara kontinu ke satu titik tunggal.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian grup pokok ruang kontraktibel. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Mengkarakterisasi ruang yang dapat disusutkan secara kontinu ke satu titik tunggal.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam grup pokok ruang kontraktibel</li>
-    <li>Kerangka: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding; dimensi hitung terkait: himpunan terbuka-tertutup, interior, closure, dan titik limit</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Gagasan pokok definisi ruang kontraktibel beserta perannya dalam grup pokok ruang kontraktibel.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan definisi ruang kontraktibel.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Topologi — Peano pengisi ruang dan Weierstrass tak-terdiferensial. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di grup pokok ruang kontraktibel, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Ruang $X$ disebut kontraktibel bila peta identitas $\mathrm{id}_X$ homotopik dengan peta konstan $c_{x_0}:X\to X$ untuk suatu $x_0\in X$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Tulis homotopi $H:X\times I\to X$ dengan $H(x,0)=x$ dan $H(x,1)=x_0$ (catatan: $x_0$ tidak wajib tetap diam sepanjang $t$ kecuali kontraktibel kuat).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi grup pokok ruang kontraktibel diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: $\mathbb{R}^n$, bola $D^n$, dan setiap himpunan bintang bersifat kontraktibel lewat homotopi garis lurus. Latihan: apakah $S^1$ kontraktibel? Kunci singkat: tidak, karena $\pi_1(S^1)\cong\mathbb{Z}\neq\{0\}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam grup pokok ruang kontraktibel. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Konsep kontraktibel bebas dan kuat; contoh patologis ruang sisir dibahas singkat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian grup pokok ruang kontraktibel. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan grup pokok ruang kontraktibel dengan pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian grup pokok ruang kontraktibel. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam grup pokok ruang kontraktibel.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam grup pokok ruang kontraktibel</li>
-    <li>Kerangka: terhubung lawan terhubung jalur: kurva sinus topolog pemisah; kerangka kerja terkait: himpunan terbuka-tertutup, interior, closure, dan titik limit</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Topologi: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam grup pokok ruang kontraktibel. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam grup pokok ruang kontraktibel. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian grup pokok ruang kontraktibel. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam grup pokok ruang kontraktibel.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam grup pokok ruang kontraktibel</li>
-    <li>Kerangka: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan; dimensi hitung terkait: himpunan terbuka-tertutup, interior, closure, dan titik limit</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Topologi — barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada grup pokok ruang kontraktibel umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi grup pokok ruang kontraktibel diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini grup pokok ruang kontraktibel dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan grup pokok ruang kontraktibel dengan pakem grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian grup pokok ruang kontraktibel. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam grup pokok ruang kontraktibel.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam grup pokok ruang kontraktibel</li>
-    <li>Kerangka: separasi T0-T4, Urysohn, dan pemanjangan Tietze; kerangka kerja terkait: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Topologi: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada grup pokok ruang kontraktibel umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang grup pokok ruang kontraktibel yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini grup pokok ruang kontraktibel dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menyusun gelung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun gelung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menyusun gelung</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun gelung secara tepat dalam rangkaian grup pokok ruang kontraktibel. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan menyusun gelung — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun gelung dalam grup pokok ruang kontraktibel</li>
-    <li>Kerangka: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; dimensi hitung terkait: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menyusun gelung, dibaca persis dalam pakem cabang Topologi: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Pembaca dikenalkan pada kosakata pokoknya — latihan menyusun gelung — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di grup pokok ruang kontraktibel, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menyusun gelung.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menyusun gelung, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang grup pokok ruang kontraktibel yang memuat latihan menyusun gelung: diketahui dan ditanyakan ditulis lebih dulu, pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen diterapkan pada latihan menyusun gelung baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menyusun gelung diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menyusun gelung, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini grup pokok ruang kontraktibel dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa kelas homotopi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menyusun gelung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kelas homotopi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan kerangka dari <em>Aplikasi: ketiadaan retraksi D2 -> S1</em>, subbab ini membangun landasan langsung menuju <em>Bukti pi1(X, x0) = {e} untuk ruang kontraktibel</em>. <em>Sumber:</em> Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 1, §1.1: Basic Constructions). Cambridge University Press.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menyusun gelung ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira setiap ruang kontraktibel harus mempunyai deformasi-retraksi kuat ke titik.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa kelas homotopi</h3></summary>
+  <summary><h3>B. Bukti pi1(X, x0) = {e} untuk ruang kontraktibel</h3></summary>
 
+  <p><strong>Catatan:</strong> Membuktikan setiap ruang kontraktibel memiliki grup pokok trivial.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kelas homotopi secara tepat dalam rangkaian grup pokok ruang kontraktibel. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa kelas homotopi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membuktikan setiap ruang kontraktibel memiliki grup pokok trivial.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kelas homotopi dalam grup pokok ruang kontraktibel</li>
-    <li>Kerangka: Banach kontraksi titik tetap dan Baire kategori; kerangka kerja terkait: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Gagasan pokok bukti pi1(x, x0) = {e} untuk ruang kontraktibel beserta perannya dalam grup pokok ruang kontraktibel.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan bukti pi1(x, x0) = {e} untuk ruang kontraktibel.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa kelas homotopi dipahami mengikuti pakem cabang Topologi — barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Pembaca dikenalkan pada kosakata pokoknya — memeriksa kelas homotopi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di grup pokok ruang kontraktibel, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Jika $X$ memiliki tipe homotopi satu titik $\{p\}$, invariansi homotopi grup pokok langsung memberi $\pi_1(X,x_0)\cong\pi_1(\{p\},p)=\{e\}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa kelas homotopi bertumpu pada pakem cabang ini: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa kelas homotopi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Gunakan argumen homotopi bebas: gelung $\gamma$ berubah menjadi $c_{x_0}$ sementara pangkal menelusuri $\beta(t)=H(x_0,t)$, sehingga $[\gamma]=[\beta*c_{x_0}*\overline{\beta}]=[c_{x_0}]$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi grup pokok ruang kontraktibel diambil kasus yang memuat memeriksa kelas homotopi, lalu memeriksa kelas homotopi dikerjakan mengikuti pakem grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa kelas homotopi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa kelas homotopi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: ruang $\mathbb{R}^n\setminus\{\text{sinar}\}$ kontraktibel sehingga setiap gelung di dalamnya homotopik ke titik. Latihan: mengapa jalur pangkal $\beta$ tetap saling meniadakan? Kunci singkat: $\beta*c_{x_0}*\overline{\beta}\simeq_p c_{x_0}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini grup pokok ruang kontraktibel dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan menyusun gelung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembuktian lengkap yang juga bekerja untuk kontraktibel non-kuat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun gelung" sebagai bekal masuk; tanpa bekal itu, memeriksa kelas homotopi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal grup pokok ruang kontraktibel untuk dipakai pada bab berikutnya, "Grup pokok hasil kali". Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan grup pokok ruang kontraktibel dengan pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan kerangka dari <em>Definisi ruang kontraktibel</em>, subbab ini membangun landasan langsung menuju <em>Konvers yang tidak selalu berlaku (S2)</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §52 &amp; §54). Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan pergeseran titik pangkal $H(x_0,t)$ saat memakai homotopi kontraksi bebas.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Konvers yang tidak selalu berlaku (S2)</h3></summary>
+
+  <p><strong>Catatan:</strong> Menegaskan bahwa terhubung sederhana tidak cukup untuk menjamin kontraktibilitas.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menegaskan bahwa terhubung sederhana tidak cukup untuk menjamin kontraktibilitas.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Gagasan pokok konvers yang tidak selalu berlaku (s2) beserta perannya dalam grup pokok ruang kontraktibel.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan konvers yang tidak selalu berlaku (s2).</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Terdapat ruang dengan $\pi_1(X,x_0)=\{e\}$ yang tidak kontraktibel; contoh paling terkenal adalah bola $S^2$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bandingkan informasi yang dilihat $\pi_1$ (hanya lubang 1-dimensi) dengan lubang 2-dimensi yang membungkus bagian dalam $S^2$.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: semua gelung pada $S^2$ dapat disusutkan ke kutub utara, tetapi permukaan bola sendiri tak dapat disusutkan ke satu titik. Latihan: sebut satu contoh ruang lain yang terhubung sederhana tapi tak kontraktibel; kunci singkat: $S^n$ untuk $n\ge 2$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Batas kekuatan invarian $\pi_1$; bukti non-kontraktibilitas $S^2$ dirujuk ke teori homologi.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan kerangka dari <em>Bukti pi1(X, x0) = {e} untuk ruang kontraktibel</em>, subbab ini membangun landasan langsung menuju <em>Ruang konveks dan bola D^n</em>. <em>Sumber:</em> Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 1, §1.1: Basic Constructions). Cambridge University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap $\pi_1(X)=\{e\}$ setara dengan $X$ kontraktibel.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Ruang konveks dan bola D^n</h3></summary>
+
+  <p><strong>Catatan:</strong> Memverifikasi ke-trivialan grup pokok bagi seluruh keluarga ruang konveks di $\mathbb{R}^n$.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memverifikasi ke-trivialan grup pokok bagi seluruh keluarga ruang konveks di $\mathbb{R}^n$.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Gagasan pokok ruang konveks dan bola d^n beserta perannya dalam grup pokok ruang kontraktibel.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan ruang konveks dan bola d^n.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap subhimpunan konveks tak kosong $C\subset\mathbb{R}^n$ kontraktibel lewat homotopi garis lurus $H(x,t)=(1-t)x+tx_0$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Verifikasi $H(x,t)\in C$ untuk semua $x\in C$ dan $t\in[0,1]$ langsung dari definisi himpunan konveks.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: kubus $[0,1]^n$, cakram tertutup $D^n$, dan simplex standar $\Delta^n$ seluruhnya memiliki $\pi_1\cong\{0\}$. Latihan: apakah gabungan dua cakram yang saling bersentuhan di satu titik konveks? Kunci singkat: tidak, tetapi tetap kontraktibel.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Keluarga ruang baku berdimensi $n$ yang paling sering muncul dalam pemodelan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan kerangka dari <em>Konvers yang tidak selalu berlaku (S2)</em>, subbab ini membangun landasan langsung menuju <em>Kerucut topologis CX</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §52 &amp; §54). Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengasumsikan sifat tertutup atau kompak diperlukan agar ruang konveks kontraktibel.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kerucut topologis CX</h3></summary>
+
+  <p><strong>Catatan:</strong> Menunjukkan bahwa konstruksi kerucut mengubah sembarang ruang menjadi ruang kontraktibel.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menunjukkan bahwa konstruksi kerucut mengubah sembarang ruang menjadi ruang kontraktibel.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Gagasan pokok kerucut topologis cx beserta perannya dalam grup pokok ruang kontraktibel.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan kerucut topologis cx.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kerucut atas $X$ adalah ruang kuosien $CX=(X\times[0,1])/(X\times\{1\})$ dengan puncak tunggal $v=[X\times\{1\}]$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Terapkan homotopi kontraksi $H([x,u],t)=[x,(1-t)u+t]$ yang menarik setiap titik naik menuju puncak $v$.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: kerucut atas lingkaran $CS^1$ homeomorfik dengan cakram $D^2$ yang kontraktibel. Latihan: apa $\pi_1(CS^1)$? Kunci singkat: trivial $\{0\}$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Konstruksi topologis murni untuk mematikan grup pokok tanpa syarat metrik.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan kerangka dari <em>Ruang konveks dan bola D^n</em>, subbab ini membangun landasan langsung menuju <em>Teorema pi1(X x Y) = pi1(X) x pi1(Y)</em>. <em>Sumber:</em> Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 1, §1.1: Basic Constructions). Cambridge University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa memverifikasi kekontinuan peta terinduksi dari sifat universal ruang kuosien.</p>
 
   </details>
 
@@ -1717,220 +1178,165 @@
 <details>
 <summary><h2>Bab 8: Grup pokok hasil kali</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Grup Pokok: Konstruksi dan Komputasi Dasar" (Bidang Matematika, cabang Topologi, kelompok 06. Homotopi, Grup Pokok, dan Ruang Berkover). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan grup pokok hasil kali sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Grup pokok hasil kali secara runtut melalui: Teorema pi1(X x Y) = pi1(X) x pi1(Y), Sifat proyeksi koordinat p1 dan p2, Aplikasi pada torus T2 = S1 x S1, Perluasan ke produk n faktor berhingga, Membedakan ruang lewat faktor hasil kali. Seluruh definisi, pembuktian, dan latihan merujuk literatur baku topologi aljabar.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Teorema pi1(X x Y) = pi1(X) x pi1(Y)</h3></summary>
 
+  <p><strong>Catatan:</strong> Membuktikan grup pokok ruang produk berhingga isomorfik dengan hasil kali langsung grup pokoknya.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian grup pokok hasil kali. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam grup pokok hasil kali.</p>
+  <p>Membuktikan grup pokok ruang produk berhingga isomorfik dengan hasil kali langsung grup pokoknya.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam grup pokok hasil kali</li>
-    <li>Kerangka: Peano pengisi ruang dan Weierstrass tak-terdiferensial; dimensi hitung terkait: metrik ekuivalen kuat lawan ekuivalen topologis</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Gagasan pokok teorema pi1(x x y) = pi1(x) x pi1(y) beserta perannya dalam grup pokok hasil kali.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan teorema pi1(x x y) = pi1(x) x pi1(y).</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Topologi: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di grup pokok hasil kali, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Untuk ruang $(X,x_0)$ dan $(Y,y_0)$, peta $\Psi:\pi_1(X\times Y,(x_0,y_0))\to\pi_1(X,x_0)\times\pi_1(Y,y_0)$ oleh $\Psi([f])=([p_1\circ f],[p_2\circ f])$ adalah isomorfisma.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Manfaatkan sifat universal topologi produk: peta kontinu ke $X\times Y$ setara dengan pasangan peta kontinu ke $X$ dan $Y$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang grup pokok hasil kali yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: pada silinder $S^1\times\mathbb{R}$, $\pi_1\cong\mathbb{Z}\times\{0\}\cong\mathbb{Z}$. Latihan: hitung $\pi_1(S^1\times S^2)$; kunci singkat: $\mathbb{Z}\times\{0\}\cong\mathbb{Z}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam grup pokok hasil kali. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Produk Kartesius berhingga; produk tak hingga memerlukan perhatian khusus topologi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian grup pokok hasil kali. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan kerangka dari <em>Kerucut topologis CX</em>, subbab ini membangun landasan langsung menuju <em>Sifat proyeksi koordinat p1 dan p2</em>. <em>Sumber:</em> Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 1, §1.1: Basic Constructions). Cambridge University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira hasil kali dua ruang memakai hasil kali bebas $G*H$ alih-alih hasil kali langsung $G\times H$.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Sifat proyeksi koordinat p1 dan p2</h3></summary>
 
+  <p><strong>Catatan:</strong> Menjabarkan verifikasi homomorfisma, injektif, dan surjektif bagi peta proyeksi terinduksi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian grup pokok hasil kali. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menjabarkan verifikasi homomorfisma, injektif, dan surjektif bagi peta proyeksi terinduksi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam grup pokok hasil kali</li>
-    <li>Kerangka: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen; kerangka kerja terkait: metrik ekuivalen kuat lawan ekuivalen topologis</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Gagasan pokok sifat proyeksi koordinat p1 dan p2 beserta perannya dalam grup pokok hasil kali.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan sifat proyeksi koordinat p1 dan p2.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa hasil dipahami mengikuti pakem cabang Topologi — grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada grup pokok hasil kali umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Karena $p_1(f*g)=(p_1\circ f)*(p_1\circ g)$ dan $p_2(f*g)=(p_2\circ f)*(p_2\circ g)$, peta $\Psi$ mempertahankan operasi grup.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa hasil bertumpu pada pakem cabang ini: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Buktikan surjektif lewat pasangan $f(s)=(g(s),h(s))$, lalu injektif dengan menggabung dua homotopi komponen $H(s,t)=(F(s,t),G(s,t))$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi grup pokok hasil kali diambil kasus yang memuat memeriksa hasil, lalu memeriksa hasil dikerjakan mengikuti pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: dua gelung di $S^1\times S^1$ homotopik tepat bila komponen lintang dan bujurnya sama-sama homotopik. Latihan: cek $H(0,t)$ saat $F,G$ homotopi lintasan; kunci singkat: $(x_0,y_0)$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini grup pokok hasil kali dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Bukti lengkap tiga langkah isomorfisma grup pokok produk.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan grup pokok hasil kali dengan pakem homologi singular rantai-batas-siklus dan karakteristik Euler; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan kerangka dari <em>Teorema pi1(X x Y) = pi1(X) x pi1(Y)</em>, subbab ini membangun landasan langsung menuju <em>Aplikasi pada torus T2 = S1 x S1</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §52 &amp; §54). Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan verifikasi batas $H(0,t)$ dan $H(1,t)$ pada penggabungan homotopi komponen.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Aplikasi pada torus T2 = S1 x S1</h3></summary>
 
+  <p><strong>Catatan:</strong> Menghitung grup pokok torus langsung dari teorema hasil kali dan $\pi_1(S^1)\cong\mathbb{Z}$.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian grup pokok hasil kali. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menghitung grup pokok torus langsung dari teorema hasil kali dan $\pi_1(S^1)\cong\mathbb{Z}$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam grup pokok hasil kali</li>
-    <li>Kerangka: homologi singular rantai-batas-siklus dan karakteristik Euler; dimensi hitung terkait: metrik ekuivalen kuat lawan ekuivalen topologis</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Gagasan pokok aplikasi pada torus t2 = s1 x s1 beserta perannya dalam grup pokok hasil kali.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan aplikasi pada torus t2 = s1 x s1.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Topologi — grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di grup pokok hasil kali, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Torus dua dimensi $T^2=S^1\times S^1$ memiliki grup pokok abelian bebas berpangkat dua: $\pi_1(T^2,(b_0,b_0))\cong\mathbb{Z}\times\mathbb{Z}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: separasi T0-T4, Urysohn, dan pemanjangan Tietze. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Identifikasi dua generator baku: $a=[\omega_1\times c_{b_0}]$ (meridian) dan $b=[c_{b_0}\times\omega_1]$ (longitudinal), yang saling komutatif.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi grup pokok hasil kali diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: kelas gelung yang melilit meridian $3$ kali dan longitudinal $-2$ kali direpresentasikan sebagai $(3,-2)\in\mathbb{Z}^2$. Latihan: apa invers $(3,-2)$? Kunci singkat: $(-3,2)$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam grup pokok hasil kali. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Komputasi cepat torus $T^2$; kajian kasus mendalam geometris di Bab 18.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan grup pokok hasil kali dengan pakem himpunan terbuka-tertutup, interior, closure, dan titik limit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan kerangka dari <em>Sifat proyeksi koordinat p1 dan p2</em>, subbab ini membangun landasan langsung menuju <em>Perluasan ke produk n faktor berhingga</em>. <em>Sumber:</em> Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 1, §1.1: Basic Constructions). Cambridge University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan grup pokok torus $\mathbb{Z}^2$ dengan grup pokok angka delapan $F_2$.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Perluasan ke produk n faktor berhingga</h3></summary>
 
+  <p><strong>Catatan:</strong> Memperumum teorema produk untuk $n$ ruang sekaligus termasuk torus $n$-dimensi $T^n$.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian grup pokok hasil kali. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Memperumum teorema produk untuk $n$ ruang sekaligus termasuk torus $n$-dimensi $T^n$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam grup pokok hasil kali</li>
-    <li>Kerangka: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga; kerangka kerja terkait: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Gagasan pokok perluasan ke produk n faktor berhingga beserta perannya dalam grup pokok hasil kali.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan perluasan ke produk n faktor berhingga.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Topologi: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam grup pokok hasil kali. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Dengan induksi matematika, $\pi_1(\prod_{i=1}^n X_i,(x_i))\cong\prod_{i=1}^n\pi_1(X_i,x_i)$ untuk setiap bilangan asli $n$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Gunakan sifat asosiatif produk Kartesius $\prod_{i=1}^n X_i\cong(\prod_{i=1}^{n-1}X_i)\times X_n$ sebagai langkah induktif.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: torus $n$-dimensi $T^n=(S^1)^n$ memiliki $\pi_1(T^n)\cong\mathbb{Z}^n$. Latihan: hitung $\pi_1(S^1\times S^1\times\mathbb{R}^3)$; kunci singkat: $\mathbb{Z}^2$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam grup pokok hasil kali. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa kelas homotopi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perluasan induktif berhingga; produk tak berhitung di luar lingkup buku ini.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kelas homotopi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem homologi singular rantai-batas-siklus dan karakteristik Euler; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
+  <p>Melanjutkan kerangka dari <em>Aplikasi pada torus T2 = S1 x S1</em>, subbab ini membangun landasan langsung menuju <em>Membedakan ruang lewat faktor hasil kali</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §52 &amp; §54). Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Salah menulis faktor $S^2$ atau $\mathbb{R}^k$ sebagai penyumbang faktor $\mathbb{Z}$.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa kelas homotopi</h3></summary>
+  <summary><h3>E. Membedakan ruang lewat faktor hasil kali</h3></summary>
 
+  <p><strong>Catatan:</strong> Menggunakan perbedaan grup pokok hasil kali untuk membuktikan non-homeomorfisma antar ruang.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kelas homotopi secara tepat dalam rangkaian grup pokok hasil kali. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa kelas homotopi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menggunakan perbedaan grup pokok hasil kali untuk membuktikan non-homeomorfisma antar ruang.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kelas homotopi dalam grup pokok hasil kali</li>
-    <li>Kerangka: himpunan terbuka-tertutup, interior, closure, dan titik limit; dimensi hitung terkait: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Gagasan pokok membedakan ruang lewat faktor hasil kali beserta perannya dalam grup pokok hasil kali.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan membedakan ruang lewat faktor hasil kali.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa kelas homotopi, dibaca persis dalam pakem cabang Topologi: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Unsur istilah yang menyusunnya (memeriksa kelas homotopi) diurai lebih dulu, sebab kekeliruan pada grup pokok hasil kali umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Dua ruang berdimensi sama tidak homeomorfik bila grup pokoknya tidak isomorfik sebagai grup.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa kelas homotopi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa kelas homotopi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Hitung $\pi_1$ masing-masing ruang lalu bandingkan sifat aljabar seperti trivialitas, sifat abelian, atau peringkat bebas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang grup pokok hasil kali yang memuat memeriksa kelas homotopi: diketahui dan ditanyakan ditulis lebih dulu, pakem metrik ekuivalen kuat lawan ekuivalen topologis diterapkan pada memeriksa kelas homotopi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa kelas homotopi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa kelas homotopi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: $S^1\times S^2$ ($\pi_1\cong\mathbb{Z}$) tidak homeomorfik dengan $S^3$ ($\pi_1\cong\{0\}$) maupun $T^2\times S^1$ ($\pi_1\cong\mathbb{Z}^3$). Latihan: apakah $S^1\times\mathbb{R}$ homeomorfik dengan $\mathbb{R}^2$? Kunci singkat: tidak, $\mathbb{Z}\not\cong\{0\}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam grup pokok hasil kali. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Teknik dasar pemisahan ruang menggunakan invarian aljabar produk.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa kelas homotopi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal grup pokok hasil kali untuk dipakai pada bab berikutnya, "Sifat funktorial". Pada peta cabang Topologi, pokok ini bertumpu pada pakem Banach kontraksi titik tetap dan Baire kategori dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan kerangka dari <em>Perluasan ke produk n faktor berhingga</em>, subbab ini membangun landasan langsung menuju <em>Homomorfisma terinduksi f*: pi1(X,x0) -> pi1(Y,y0)</em>. <em>Sumber:</em> Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 1, §1.1: Basic Constructions). Cambridge University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan dua ruang pasti homeomorfik hanya karena grup pokoknya sama (contoh: $\mathbb{R}^2$ vs $S^2$).</p>
 
   </details>
 
@@ -1939,220 +1345,165 @@
 <details>
 <summary><h2>Bab 9: Sifat funktorial</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Grup Pokok: Konstruksi dan Komputasi Dasar" (Bidang Matematika, cabang Topologi, kelompok 06. Homotopi, Grup Pokok, dan Ruang Berkover). Isi bab bergerak melalui peta kontinu memberi homomorfisma; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sifat funktorial sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Sifat funktorial secara runtut melalui: Homomorfisma terinduksi f*: pi1(X,x0) -> pi1(Y,y0), Aturan identitas dan komposisi funktor, Invariansi terhadap homeomorfisma, Peran retraksi dan retraksi deformasi, Diagram komutatif peta beruntun. Seluruh definisi, pembuktian, dan latihan merujuk literatur baku topologi aljabar.</p>
 
   <details>
-  <summary><h3>A. Peta kontinu memberi homomorfisma</h3></summary>
+  <summary><h3>A. Homomorfisma terinduksi f*: pi1(X,x0) -> pi1(Y,y0)</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengonstruksi pemetaan grup yang diinduksi oleh peta kontinu berpangkal $f:(X,x_0)\to(Y,y_0)$.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta kontinu memberi homomorfisma secara tepat dalam rangkaian sifat funktorial. Pada akhir subbab, pembaca sanggup membedakan peta kontinu memberi homomorfisma dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sifat funktorial.</p>
+  <p>Mengonstruksi pemetaan grup yang diinduksi oleh peta kontinu berpangkal $f:(X,x_0)\to(Y,y_0)$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok peta kontinu memberi homomorfisma dalam sifat funktorial</li>
-    <li>Kerangka: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen; dimensi hitung terkait: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Gagasan pokok homomorfisma terinduksi f*: pi1(x,x0) -> pi1(y,y0) beserta perannya dalam sifat funktorial.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan homomorfisma terinduksi f*: pi1(x,x0) -> pi1(y,y0).</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: peta kontinu memberi homomorfisma dipahami mengikuti pakem cabang Topologi — kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding. Unsur istilah yang menyusunnya (peta kontinu memberi homomorfisma) diurai lebih dulu, sebab kekeliruan pada sifat funktorial umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Untuk peta kontinu $f$ dengan $f(x_0)=y_0$, didefinisikan $f_*([\alpha])=[f\circ\alpha]$ sebagai homomorfisma dari $\pi_1(X,x_0)$ ke $\pi_1(Y,y_0)$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada peta kontinu memberi homomorfisma bertumpu pada pakem cabang ini: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal peta kontinu memberi homomorfisma dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Verifikasi keterdefinisi-baikan lewat $f\circ H$ bila $H$ homotopi lintasan, lalu buktikan $f_*([\alpha*\beta])=[(f\circ\alpha)*(f\circ\beta)]=f_*([\alpha])\cdot f_*([\beta])$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sifat funktorial diambil kasus yang memuat peta kontinu memberi homomorfisma, lalu peta kontinu memberi homomorfisma dikerjakan mengikuti pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta kontinu memberi homomorfisma dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga peta kontinu memberi homomorfisma harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: peta pangkat $f_k:S^1\to S^1$, $z\mapsto z^k$, menginduksi $(f_k)_*:\mathbb{Z}\to\mathbb{Z}$ berupa perkalian dengan $k$. Latihan: apa peta terinduksi dari peta konstan $c_{y_0}$? Kunci singkat: homomorfisma trivial.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sifat funktorial. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Definisi dan verifikasi sifat dasar homomorfisma terinduksi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, peta kontinu memberi homomorfisma meletakkan bekal bagi seluruh rangkaian sifat funktorial. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan sifat funktorial dengan pakem Banach kontraksi titik tetap dan Baire kategori; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan kerangka dari <em>Membedakan ruang lewat faktor hasil kali</em>, subbab ini membangun landasan langsung menuju <em>Aturan identitas dan komposisi funktor</em>. <em>Sumber:</em> Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 1, §1.1: Basic Constructions). Cambridge University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis $f_*(\alpha)=f\circ\alpha$ tanpa kurung kelas homotopi atau lupa syarat $f(x_0)=y_0$.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
+  <summary><h3>B. Aturan identitas dan komposisi funktor</h3></summary>
 
+  <p><strong>Catatan:</strong> Membuktikan dua aksioma utama funktor kovarian dari ruang berpangkal ke grup.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian sifat funktorial. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Membuktikan dua aksioma utama funktor kovarian dari ruang berpangkal ke grup.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam sifat funktorial</li>
-    <li>Kerangka: metrik ekuivalen kuat lawan ekuivalen topologis; kerangka kerja terkait: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Gagasan pokok aturan identitas dan komposisi funktor beserta perannya dalam sifat funktorial.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan aturan identitas dan komposisi funktor.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Topologi — metrik ekuivalen kuat lawan ekuivalen topologis. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sifat funktorial. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Untuk peta identitas berlaku $(\mathrm{id}_X)_*=\mathrm{id}_{\pi_1(X,x_0)}$ dan untuk komposisi berlaku $(g\circ f)_*=g_*\circ f_*$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Evaluasi langsung pada wakil kelas $[\alpha]$: $((g\circ f)_*)([\alpha])=[(g\circ f)\circ\alpha]=[g\circ(f\circ\alpha)]=g_*(f_*([\alpha]))$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi sifat funktorial diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: jika $g\circ f=\mathrm{id}_X$, maka $g_*\circ f_*=\mathrm{id}_{\pi_1(X,x_0)}$ sehingga $f_*$ injektif dan $g_*$ surjektif. Latihan: apakah urutan pada $(g\circ f)_*$ berbalik? Kunci singkat: tidak, karena $\pi_1$ funktor kovarian.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sifat funktorial. Ruang subbab sebelumnya ("Peta kontinu memberi homomorfisma") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Bahasa funktor dasar sesuai Hatcher §1.1 tanpa teori kategori abstrak berat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Peta kontinu memberi homomorfisma" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan sifat funktorial dengan pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan kerangka dari <em>Homomorfisma terinduksi f*: pi1(X,x0) -> pi1(Y,y0)</em>, subbab ini membangun landasan langsung menuju <em>Invariansi terhadap homeomorfisma</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §52 &amp; §54). Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menukar urutan menjadi $f_*\circ g_*$ seperti pada funktor kontravarian.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Invariansi terhadap homeomorfisma</h3></summary>
 
+  <p><strong>Catatan:</strong> Menurunkan bahwa setiap homeomorfisma menginduksi isomorfisma antar grup pokok.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian sifat funktorial. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menurunkan bahwa setiap homeomorfisma menginduksi isomorfisma antar grup pokok.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam sifat funktorial</li>
-    <li>Kerangka: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; dimensi hitung terkait: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>Gagasan pokok invariansi terhadap homeomorfisma beserta perannya dalam sifat funktorial.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan invariansi terhadap homeomorfisma.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Topologi: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada sifat funktorial umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Bila $h:(X,x_0)\to(Y,y_0)$ homeomorfisma dengan invers $h^{-1}$, maka $h_*\circ(h^{-1})_*=\mathrm{id}$ dan $(h^{-1})_*\circ h_*=\mathrm{id}$, jadi $h_*$ isomorfisma.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: metrik ekuivalen kuat lawan ekuivalen topologis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Gunakan aturan komposisi dan identitas tanpa perlu menyentuh ulang definisi gelung atau homotopi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sifat funktorial yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: karena $\mathbb{R}^2\setminus\{0\}$ homeomorfik dengan $S^1\times(0,\infty)$, grup pokoknya isomorfik. Latihan: apakah syarat bijektif kontinu saja cukup tanpa kekontinuan $h^{-1}$? Kunci singkat: tidak.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini sifat funktorial dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Bukti ringkas sifat invariansi topologis grup pokok.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem Banach kontraksi titik tetap dan Baire kategori dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan kerangka dari <em>Aturan identitas dan komposisi funktor</em>, subbab ini membangun landasan langsung menuju <em>Peran retraksi dan retraksi deformasi</em>. <em>Sumber:</em> Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 1, §1.1: Basic Constructions). Cambridge University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan peran kekontinuan $h^{-1}$ dalam membuktikan keberadaan homomorfisma invers.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Peran retraksi dan retraksi deformasi</h3></summary>
 
+  <p><strong>Catatan:</strong> Menganalisis dampak inklusi subruang dan retraksi terhadap sifat injektif serta surjektif $i_*$ dan $r_*$.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian sifat funktorial. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menganalisis dampak inklusi subruang dan retraksi terhadap sifat injektif serta surjektif $i_*$ dan $r_*$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam sifat funktorial</li>
-    <li>Kerangka: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding; kerangka kerja terkait: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Gagasan pokok peran retraksi dan retraksi deformasi beserta perannya dalam sifat funktorial.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan peran retraksi dan retraksi deformasi.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Topologi: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sifat funktorial, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Jika $r:X\to A$ retraksi ($r\circ i=\mathrm{id}_A$), maka $i_*:\pi_1(A,a_0)\to\pi_1(X,a_0)$ injektif dan $r_*$ surjektif; bila retraksi deformasi, keduanya isomorfisma.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Susun diagram komposisi $A\xrightarrow{i}X\xrightarrow{r}A$ lalu aplikasikan funktor $\pi_1$ untuk mendapat $r_*\circ i_*=\mathrm{id}_{\pi_1(A,a_0)}$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sifat funktorial yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem Banach kontraksi titik tetap dan Baire kategori diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: inklusi $S^1\hookrightarrow\mathbb{R}^2\setminus\{0\}$ adalah retraksi deformasi sehingga menginduksi isomorfisma $\mathbb{Z}\cong\mathbb{Z}$. Latihan: mengapa $S^1$ bukan retrak dari $D^2$? Kunci singkat: $\mathbb{Z}$ tak dapat disuntikkan ke $\{0\}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sifat funktorial. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penghubung praktis antara deformasi-retraksi Buku 24 dan komputasi $\pi_1$ Buku 25.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan kerangka dari <em>Invariansi terhadap homeomorfisma</em>, subbab ini membangun landasan langsung menuju <em>Diagram komutatif peta beruntun</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §52 &amp; §54). Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap setiap retraksi selalu menginduksi isomorfisma (contoh penyangkal: $\{a\}\hookrightarrow S^1$).</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
+  <summary><h3>E. Diagram komutatif peta beruntun</h3></summary>
 
+  <p><strong>Catatan:</strong> Memakai diagram komutatif sederhana untuk membuktikan ketiadaan atau keberadaan peta kontinu tertentu.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian sifat funktorial. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam sifat funktorial.</p>
+  <p>Memakai diagram komutatif sederhana untuk membuktikan ketiadaan atau keberadaan peta kontinu tertentu.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam sifat funktorial</li>
-    <li>Kerangka: terhubung lawan terhubung jalur: kurva sinus topolog pemisah; dimensi hitung terkait: terhubung lawan terhubung jalur: kurva sinus topolog pemisah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Gagasan pokok diagram komutatif peta beruntun beserta perannya dalam sifat funktorial.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan diagram komutatif peta beruntun.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Topologi: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sifat funktorial, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Setiap diagram segitiga atau persegi peta berpangkal kontinu yang komutatif tetap komutatif sesudah dikenai funktor $\pi_1$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: terhubung lawan terhubung jalur: kurva sinus topolog pemisah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Terjemahkan kesamaan komposisi peta ruang menjadi kesamaan komposisi homomorfisma grup, lalu cek kontradiksi aljabar (seperti injektivitas atau citra).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem Banach kontraksi titik tetap dan Baire kategori pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: tidak ada peta $f:D^2\to S^1$ yang membatasi peta berderajat $k\neq 0$ pada $S^1$ karena $k$ tidak bisa difaktorkan melalui $\{0\}$. Latihan: kapan peta $g:S^1\to S^1$ meluas ke $D^2$? Kunci singkat: tepat ketika $\deg(g)=0$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam sifat funktorial. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Teknik pembuktian aljabar-topologi berbasis diagram komutatif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sifat funktorial untuk dipakai pada bab berikutnya, "Kebebasan dari pilihan pangkal". Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
+  <p>Melanjutkan kerangka dari <em>Peran retraksi dan retraksi deformasi</em>, subbab ini membangun landasan langsung menuju <em>Isomorfisma ubah-pangkal beta_hat</em>. <em>Sumber:</em> Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 1, §1.1: Basic Constructions). Cambridge University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggambar panah homomorfisma dengan titik pangkal yang tidak konsisten.</p>
 
   </details>
 
@@ -2161,266 +1512,165 @@
 <details>
 <summary><h2>Bab 10: Kebebasan dari pilihan pangkal</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Grup Pokok: Konstruksi dan Komputasi Dasar" (Bidang Matematika, cabang Topologi, kelompok 06. Homotopi, Grup Pokok, dan Ruang Berkover). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kebebasan dari pilihan pangkal sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Kebebasan dari pilihan pangkal secara runtut melalui: Isomorfisma ubah-pangkal beta_hat, Ketergantungan isomorfisma pada kelas lintasan, Kemandirian kanonik pada grup abelian, Konvensi penulisan pi1(X) tanpa pangkal, Pengaruh homotopi bebas terhadap peta terinduksi. Seluruh definisi, pembuktian, dan latihan merujuk literatur baku topologi aljabar.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Isomorfisma ubah-pangkal beta_hat</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengonstruksi isomorfisma konjugasi antara $\pi_1(X,x_0)$ dan $\pi_1(X,x_1)$ lewat sebuah lintasan penghubung.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian kebebasan dari pilihan pangkal. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kebebasan dari pilihan pangkal.</p>
+  <p>Mengonstruksi isomorfisma konjugasi antara $\pi_1(X,x_0)$ dan $\pi_1(X,x_1)$ lewat sebuah lintasan penghubung.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam kebebasan dari pilihan pangkal</li>
-    <li>Kerangka: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan; dimensi hitung terkait: terhubung lawan terhubung jalur: kurva sinus topolog pemisah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Gagasan pokok isomorfisma ubah-pangkal beta_hat beserta perannya dalam kebebasan dari pilihan pangkal.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan isomorfisma ubah-pangkal beta_hat.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Topologi — himpunan terbuka-tertutup, interior, closure, dan titik limit. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kebebasan dari pilihan pangkal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Jika $h$ lintasan dari $x_0$ ke $x_1$, maka peta ubah-pangkal $\beta_h:\pi_1(X,x_1)\to\pi_1(X,x_0)$ didefinisikan oleh $\beta_h([\gamma])=[h*\gamma*\overline{h}]$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: Banach kontraksi titik tetap dan Baire kategori. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Periksa bahwa $h*\gamma*\overline{h}$ berawal dan berakhir di $x_0$, buktikan sifat homomorfisma lewat penyisipan $\overline{h}*h\simeq_p c_{x_1}$, dan inversnya adalah $\beta_{\overline{h}}$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kebebasan dari pilihan pangkal diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem metrik ekuivalen kuat lawan ekuivalen topologis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: bila $x_0,x_1$ berada pada komponen lintasan sama di $X$, kedua grup pokok selalu isomorfik. Latihan: hitung $\beta_h([\alpha])\cdot\beta_h([\gamma])$; kunci singkat: $[h*\alpha*\overline{h}*h*\gamma*\overline{h}]=[h*(\alpha*\gamma)*\overline{h}]=\beta_h([\alpha*\gamma])$. </p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kebebasan dari pilihan pangkal. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Bukti lengkap isomorfisma ubah-pangkal sesuai Hatcher §1.1 & Munkres §52.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian kebebasan dari pilihan pangkal. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan kebebasan dari pilihan pangkal dengan pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian kebebasan dari pilihan pangkal. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kebebasan dari pilihan pangkal.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam kebebasan dari pilihan pangkal</li>
-    <li>Kerangka: separasi T0-T4, Urysohn, dan pemanjangan Tietze; kerangka kerja terkait: terhubung lawan terhubung jalur: kurva sinus topolog pemisah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Topologi: himpunan terbuka-tertutup, interior, closure, dan titik limit. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada kebebasan dari pilihan pangkal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: metrik ekuivalen kuat lawan ekuivalen topologis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kebebasan dari pilihan pangkal yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kebebasan dari pilihan pangkal. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kebebasan dari pilihan pangkal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam kebebasan dari pilihan pangkal</li>
-    <li>Kerangka: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; dimensi hitung terkait: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Topologi: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada kebebasan dari pilihan pangkal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kebebasan dari pilihan pangkal yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem Banach kontraksi titik tetap dan Baire kategori diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kebebasan dari pilihan pangkal. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kebebasan dari pilihan pangkal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam kebebasan dari pilihan pangkal</li>
-    <li>Kerangka: Banach kontraksi titik tetap dan Baire kategori; kerangka kerja terkait: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Topologi — terhubung lawan terhubung jalur: kurva sinus topolog pemisah. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kebebasan dari pilihan pangkal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kebebasan dari pilihan pangkal diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kebebasan dari pilihan pangkal. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menyusun gelung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun gelung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan kebebasan dari pilihan pangkal dengan pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menyusun gelung</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun gelung secara tepat dalam rangkaian kebebasan dari pilihan pangkal. Pada akhir subbab, pembaca sanggup membedakan latihan menyusun gelung dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kebebasan dari pilihan pangkal.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun gelung dalam kebebasan dari pilihan pangkal</li>
-    <li>Kerangka: Peano pengisi ruang dan Weierstrass tak-terdiferensial; dimensi hitung terkait: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan menyusun gelung dipahami mengikuti pakem cabang Topologi — kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan. Pembaca dikenalkan pada kosakata pokoknya — latihan menyusun gelung — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kebebasan dari pilihan pangkal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan menyusun gelung bertumpu pada pakem cabang ini: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan menyusun gelung dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kebebasan dari pilihan pangkal diambil kasus yang memuat latihan menyusun gelung, lalu latihan menyusun gelung dikerjakan mengikuti pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan menyusun gelung dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan menyusun gelung harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kebebasan dari pilihan pangkal. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa kelas homotopi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menyusun gelung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kelas homotopi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan kebebasan dari pilihan pangkal dengan pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan kerangka dari <em>Diagram komutatif peta beruntun</em>, subbab ini membangun landasan langsung menuju <em>Ketergantungan isomorfisma pada kelas lintasan</em>. <em>Sumber:</em> Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 1, §1.1: Basic Constructions). Cambridge University Press.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada latihan menyusun gelung, kekeliruan khas pembaca adalah tertukar antara latihan menyusun gelung dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menyisipkan $h*\gamma*h$ tanpa membalik arah lintasan kedua menjadi $\overline{h}$.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa kelas homotopi</h3></summary>
+  <summary><h3>B. Ketergantungan isomorfisma pada kelas lintasan</h3></summary>
 
+  <p><strong>Catatan:</strong> Menunjukkan bahwa isomorfisma $\beta_h$ bergantung pada pilihan kelas homotopi lintasan $[h]$, bukan sembarang.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kelas homotopi secara tepat dalam rangkaian kebebasan dari pilihan pangkal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa kelas homotopi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Menunjukkan bahwa isomorfisma $\beta_h$ bergantung pada pilihan kelas homotopi lintasan $[h]$, bukan sembarang.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kelas homotopi dalam kebebasan dari pilihan pangkal</li>
-    <li>Kerangka: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen; kerangka kerja terkait: separasi T0-T4, Urysohn, dan pemanjangan Tietze</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Gagasan pokok ketergantungan isomorfisma pada kelas lintasan beserta perannya dalam kebebasan dari pilihan pangkal.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan ketergantungan isomorfisma pada kelas lintasan.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa kelas homotopi, dibaca persis dalam pakem cabang Topologi: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Istilah penyusunnya — memeriksa kelas homotopi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kebebasan dari pilihan pangkal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Bila $h_1,h_2$ dua lintasan dari $x_0$ ke $x_1$, maka $\beta_{h_1}$ dan $\beta_{h_2}$ berbeda oleh automorfisma dalam (konjugasi) oleh gelung $[h_1*\overline{h_2}]\in\pi_1(X,x_0)$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: metrik ekuivalen kuat lawan ekuivalen topologis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa kelas homotopi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa kelas homotopi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Tulis $h_1*\gamma*\overline{h_1}\simeq_p (h_1*\overline{h_2})*(h_2*\gamma*\overline{h_2})*(h_2*\overline{h_1})$ untuk melihat faktor konjugasi secara langsung.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kebebasan dari pilihan pangkal yang memuat memeriksa kelas homotopi: diketahui dan ditanyakan ditulis lebih dulu, pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah diterapkan pada memeriksa kelas homotopi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa kelas homotopi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa kelas homotopi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: pada $S^1\vee S^1$, memindahkan pangkal lewat dua lintasan berbeda yang mengitari lubang $a$ mengubah generator $b$ menjadi $aba^{-1}$. Latihan: kapan $\beta_{h_1}=\beta_{h_2}$ untuk semua $\gamma$? Kunci singkat: bila $[h_1*\overline{h_2}]$ ada di pusat grup $\pi_1(X,x_0)$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kebebasan dari pilihan pangkal. Ruang subbab sebelumnya ("Latihan menyusun gelung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Analisis kebergantungan non-kanonik terhadap pilihan lintasan $h$.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun gelung" sebagai bekal masuk; tanpa bekal itu, memeriksa kelas homotopi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kebebasan dari pilihan pangkal untuk dipakai pada bab berikutnya, "Tabel grup pokok ruang baku". Pada peta cabang Topologi, pokok ini bertumpu pada pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan kerangka dari <em>Isomorfisma ubah-pangkal beta_hat</em>, subbab ini membangun landasan langsung menuju <em>Kemandirian kanonik pada grup abelian</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §52 &amp; §54). Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap isomorfisma ubah-pangkal selalu tunggal/kanonik untuk grup non-abelian.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Kemandirian kanonik pada grup abelian</h3></summary>
+
+  <p><strong>Catatan:</strong> Membuktikan bahwa jika $\pi_1(X,x_0)$ abelian, maka isomorfisma ubah-pangkal tidak bergantung pada lintasan.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Membuktikan bahwa jika $\pi_1(X,x_0)$ abelian, maka isomorfisma ubah-pangkal tidak bergantung pada lintasan.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Gagasan pokok kemandirian kanonik pada grup abelian beserta perannya dalam kebebasan dari pilihan pangkal.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan kemandirian kanonik pada grup abelian.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Bila $\pi_1(X,x_0)$ abelian, maka setiap konjugasi $g\cdot x\cdot g^{-1}$ sama dengan $x$, sehingga $\beta_{h_1}=\beta_{h_2}$ untuk semua lintasan $h_1,h_2$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Terapkan sifat komutatif pada $[h_1*\overline{h_2}]\cdot\beta_{h_2}([\gamma])\cdot[h_1*\overline{h_2}]^{-1}$ untuk menyederhanakan langsung menjadi $\beta_{h_2}([\gamma])$.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada lingkaran $S^1$ atau torus $T^2$, pengidentifikasian $\pi_1(S^1,x)$ dengan $\mathbb{Z}$ bersifat kanonik di semua titik $x$. Latihan: apakah ini berlaku pada $S^1\vee S^1$? Kunci singkat: tidak, karena $F_2$ non-abelian.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Kriteria kapan titik pangkal boleh dihilangkan secara aman dari notasi.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan kerangka dari <em>Ketergantungan isomorfisma pada kelas lintasan</em>, subbab ini membangun landasan langsung menuju <em>Konvensi penulisan pi1(X) tanpa pangkal</em>. <em>Sumber:</em> Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 1, §1.1: Basic Constructions). Cambridge University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan sifat kanonik pada ruang berlubang ganda seperti $\mathbb{R}^2\setminus\{p,q\}$.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Konvensi penulisan pi1(X) tanpa pangkal</h3></summary>
+
+  <p><strong>Catatan:</strong> Menetapkan kapan penulisan singkat $\pi_1(X)$ sah dipakai dalam literatur topologi aljabar.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menetapkan kapan penulisan singkat $\pi_1(X)$ sah dipakai dalam literatur topologi aljabar.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Gagasan pokok konvensi penulisan pi1(x) tanpa pangkal beserta perannya dalam kebebasan dari pilihan pangkal.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan konvensi penulisan pi1(x) tanpa pangkal.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk ruang terhubung lintasan $X$, notasi $\pi_1(X)$ dipakai untuk menyatakan tipe isomorfisma grup pokok yang sama di seluruh titik $X$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Selalu verifikasi keterhubungan lintasan $X$ terlebih dahulu sebelum menghapus titik pangkal; untuk pemetaan terinduksi $f_*$, titik pangkal tetap wajib eksplisit.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sah menulis $\pi_1(T^2)\cong\mathbb{Z}^2$ karena $T^2$ terhubung lintasan. Latihan: mengapa $\pi_1(S^1\sqcup\mathbb{R}^2)$ tidak boleh ditulis tanpa titik pangkal? Kunci singkat: tipe grupnya berbeda di tiap komponen.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Standar notasi akademik Hatcher & Munkres untuk ruang terhubung lintasan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan kerangka dari <em>Kemandirian kanonik pada grup abelian</em>, subbab ini membangun landasan langsung menuju <em>Pengaruh homotopi bebas terhadap peta terinduksi</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §52 &amp; §54). Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis $\pi_1(X)$ pada ruang tak terhubung lintasan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Pengaruh homotopi bebas terhadap peta terinduksi</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengaitkan dua peta bebas-homotopik $f\simeq g$ lewat isomorfisma ubah-pangkal sepanjang lintasan jejak.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengaitkan dua peta bebas-homotopik $f\simeq g$ lewat isomorfisma ubah-pangkal sepanjang lintasan jejak.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Gagasan pokok pengaruh homotopi bebas terhadap peta terinduksi beserta perannya dalam kebebasan dari pilihan pangkal.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan pengaruh homotopi bebas terhadap peta terinduksi.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika $H:X\times I\to Y$ adalah homotopi bebas dari $f$ ke $g$ dan $h(t)=H(x_0,t)$, maka $f_*=\beta_h\circ g_*:\pi_1(X,x_0)\to\pi_1(Y,f(x_0))$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Aplikasikan persegi homotopi $H(\gamma(s),t)$ dengan tepi bawah $f\circ\gamma$, tepi atas $g\circ\gamma$, dan kedua tepi samping $h$.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: konsekuensi langsungnya adalah setiap kesetaraan homotopi $f:X\to Y$ menginduksi isomorfisma $f_*:\pi_1(X,x_0)\xrightarrow{\sim}\pi_1(Y,f(x_0))$. Latihan: apa implikasinya bila $g$ peta konstan? Kunci singkat: $g_*$ trivial sehingga $f_*$ juga trivial.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Jembatan dari homotopi bebas ke invariansi tipe homotopi grup pokok.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan kerangka dari <em>Konvensi penulisan pi1(X) tanpa pangkal</em>, subbab ini membangun landasan langsung menuju <em>Ruang terhubung sederhana baku</em>. <em>Sumber:</em> Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 1, §1.1: Basic Constructions). Cambridge University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis $f_*=g_*$ secara langsung ketika $f(x_0)\neq g(x_0)$.</p>
 
   </details>
 
@@ -2429,226 +1679,165 @@
 <details>
 <summary><h2>Bab 11: Tabel grup pokok ruang baku</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Grup Pokok: Konstruksi dan Komputasi Dasar" (Bidang Matematika, cabang Topologi, kelompok 06. Homotopi, Grup Pokok, dan Ruang Berkover). Isi bab bergerak melalui kolom ruang; Kolom grup pokok; Contoh pengisian; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tabel grup pokok ruang baku sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Tabel grup pokok ruang baku secara runtut melalui: Ruang terhubung sederhana baku, Ruang ber-pi1 isomorfik Z, Ruang produk klasik (torus dan silinder), Ruang berlubang dan bidang projektif, Cara membaca dan memakai tabel invarian. Seluruh definisi, pembuktian, dan latihan merujuk literatur baku topologi aljabar.</p>
 
   <details>
-  <summary><h3>A. Kolom ruang</h3></summary>
+  <summary><h3>A. Ruang terhubung sederhana baku</h3></summary>
 
+  <p><strong>Catatan:</strong> Merangkum seluruh ruang dasar yang memiliki grup pokok trivial $\{0\}$.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom ruang secara tepat dalam rangkaian tabel grup pokok ruang baku. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kolom ruang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Merangkum seluruh ruang dasar yang memiliki grup pokok trivial $\{0\}$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom ruang dalam tabel grup pokok ruang baku</li>
-    <li>Kerangka: homologi singular rantai-batas-siklus dan karakteristik Euler; dimensi hitung terkait: separasi T0-T4, Urysohn, dan pemanjangan Tietze</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>Gagasan pokok ruang terhubung sederhana baku beserta perannya dalam tabel grup pokok ruang baku.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan ruang terhubung sederhana baku.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kolom ruang dipahami mengikuti pakem cabang Topologi — grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Pembaca dikenalkan pada kosakata pokoknya — kolom ruang — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel grup pokok ruang baku, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Ruang baku dengan $\pi_1\cong\{0\}$ meliputi $\mathbb{R}^n$, bola tertutup $D^n$, bola buka, ruang konveks, bintang, kerucut $CX$, serta bola $S^n$ untuk $n\ge 2$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kolom ruang bertumpu pada pakem cabang ini: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kolom ruang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Kelompokkan berdasarkan mekanisme pembuktian: kontraksi garis lurus (untuk ruang konveks/bintang), kerucut, atau argumen penutup terbuka (untuk $S^n$, $n\ge 2$).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel grup pokok ruang baku diambil kasus yang memuat kolom ruang, lalu kolom ruang dikerjakan mengikuti pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kolom ruang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kolom ruang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: $\mathbb{R}^3\setminus\{0\}$ berretraksi deformasi ke $S^2$ sehingga memiliki $\pi_1\cong\{0\}$. Latihan: sebutkan $\pi_1(\mathbb{R}^3\setminus\{\text{titik asal}\})$ dan bandingkan dengan $\mathbb{R}^2\setminus\{0\}$; kunci singkat: $\{0\}$ versus $\mathbb{Z}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel grup pokok ruang baku. Ruang subbab berikutnya ("Kolom grup pokok") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Katalog referensi cepat ruang ber-$\pi_1$ trivial.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kolom ruang meletakkan bekal bagi seluruh rangkaian tabel grup pokok ruang baku. Ke depan, hasilnya diteruskan ke "Kolom grup pokok", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan tabel grup pokok ruang baku dengan pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Kolom grup pokok</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom grup pokok secara tepat dalam rangkaian tabel grup pokok ruang baku. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kolom grup pokok — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom grup pokok dalam tabel grup pokok ruang baku</li>
-    <li>Kerangka: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga; kerangka kerja terkait: separasi T0-T4, Urysohn, dan pemanjangan Tietze</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kolom grup pokok, dibaca persis dalam pakem cabang Topologi: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Pembaca dikenalkan pada kosakata pokoknya — kolom grup pokok — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel grup pokok ruang baku, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kolom grup pokok.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kolom grup pokok, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel grup pokok ruang baku yang memuat kolom grup pokok: diketahui dan ditanyakan ditulis lebih dulu, pakem grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen diterapkan pada kolom grup pokok baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kolom grup pokok diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kolom grup pokok, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel grup pokok ruang baku. Ruang subbab sebelumnya ("Kolom ruang") dan subbab berikutnya ("Contoh pengisian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom ruang" sebagai bekal masuk; tanpa bekal itu, kolom grup pokok kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pengisian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Contoh pengisian</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pengisian secara tepat dalam rangkaian tabel grup pokok ruang baku. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh pengisian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pengisian dalam tabel grup pokok ruang baku</li>
-    <li>Kerangka: himpunan terbuka-tertutup, interior, closure, dan titik limit; dimensi hitung terkait: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh pengisian, dibaca persis dalam pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Istilah penyusunnya — contoh pengisian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel grup pokok ruang baku. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh pengisian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh pengisian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel grup pokok ruang baku yang memuat contoh pengisian: diketahui dan ditanyakan ditulis lebih dulu, pakem grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen diterapkan pada contoh pengisian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh pengisian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh pengisian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel grup pokok ruang baku. Ruang subbab sebelumnya ("Kolom grup pokok") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom grup pokok" sebagai bekal masuk; tanpa bekal itu, contoh pengisian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian tabel grup pokok ruang baku. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel grup pokok ruang baku.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam tabel grup pokok ruang baku</li>
-    <li>Kerangka: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen; kerangka kerja terkait: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel grup pokok ruang baku. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel grup pokok ruang baku. Ruang subbab sebelumnya ("Contoh pengisian") dan subbab berikutnya ("Memeriksa kelas homotopi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pengisian" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kelas homotopi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
+  <p>Melanjutkan kerangka dari <em>Pengaruh homotopi bebas terhadap peta terinduksi</em>, subbab ini membangun landasan langsung menuju <em>Ruang ber-pi1 isomorfik Z</em>. <em>Sumber:</em> Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 1, §1.1: Basic Constructions). Cambridge University Press.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa hasil rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam tabel grup pokok ruang baku. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Memasukkan $S^1$ atau $\mathbb{R}^2\setminus\{0\}$ ke daftar ruang terhubung sederhana.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa kelas homotopi</h3></summary>
+  <summary><h3>B. Ruang ber-pi1 isomorfik Z</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengumpulkan ruang-ruang klasik yang bergrup pokok siklik tak hingga $\mathbb{Z}$.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kelas homotopi secara tepat dalam rangkaian tabel grup pokok ruang baku. Pada akhir subbab, pembaca sanggup membedakan memeriksa kelas homotopi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel grup pokok ruang baku.</p>
+  <p>Mengumpulkan ruang-ruang klasik yang bergrup pokok siklik tak hingga $\mathbb{Z}$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kelas homotopi dalam tabel grup pokok ruang baku</li>
-    <li>Kerangka: metrik ekuivalen kuat lawan ekuivalen topologis; dimensi hitung terkait: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Gagasan pokok ruang ber-pi1 isomorfik z beserta perannya dalam tabel grup pokok ruang baku.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan ruang ber-pi1 isomorfik z.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa kelas homotopi, dibaca persis dalam pakem cabang Topologi: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Unsur istilah yang menyusunnya (memeriksa kelas homotopi) diurai lebih dulu, sebab kekeliruan pada tabel grup pokok ruang baku umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Ruang dengan $\pi_1\cong\mathbb{Z}$ mencakup lingkaran $S^1$, bidang berlubang satu $\mathbb{R}^2\setminus\{p\}$, anulus, silinder $S^1\times\mathbb{R}$, pita Möbius, dan $\mathbb{R}^3\setminus\{\text{garis}\}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa kelas homotopi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa kelas homotopi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Identifikasi deformasi-retraksi masing-masing ruang ke $S^1$ sebagai lingkaran inti (core circle) untuk menyimpulkan $\pi_1\cong\mathbb{Z}$ seketika.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel grup pokok ruang baku yang memuat memeriksa kelas homotopi: diketahui dan ditanyakan ditulis lebih dulu, pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial diterapkan pada memeriksa kelas homotopi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa kelas homotopi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa kelas homotopi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: pita Möbius berretraksi deformasi ke lingkaran tengahnya $S^1$ sehingga $\pi_1\cong\mathbb{Z}$ meski tak orientabel. Latihan: apakah pita Möbius punya tipe homotopi sama dengan silinder? Kunci singkat: ya, keduanya setara homotopi dengan $S^1$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel grup pokok ruang baku. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Daftar ruang ekuivalen homotopi dengan $S^1$ dan produknya dengan ruang kontraktibel.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa kelas homotopi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tabel grup pokok ruang baku untuk dipakai pada bab berikutnya, "Kesalahan umum grup pokok". Pada peta cabang Topologi, pokok ini bertumpu pada pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan kerangka dari <em>Ruang terhubung sederhana baku</em>, subbab ini membangun landasan langsung menuju <em>Ruang produk klasik (torus dan silinder)</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §52 &amp; §54). Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa kelas homotopi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira pita Möbius memiliki grup pokok $\mathbb{Z}/2\mathbb{Z}$ karena putaran setengahnya.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Ruang produk klasik (torus dan silinder)</h3></summary>
+
+  <p><strong>Catatan:</strong> Memetakan grup pokok ruang-ruang hasil kali Kartesius yang paling sering dijumpai.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memetakan grup pokok ruang-ruang hasil kali Kartesius yang paling sering dijumpai.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Gagasan pokok ruang produk klasik (torus dan silinder) beserta perannya dalam tabel grup pokok ruang baku.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan ruang produk klasik (torus dan silinder).</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Silinder $S^1\times I$ memiliki $\mathbb{Z}$, torus $T^2=S^1\times S^1$ memiliki $\mathbb{Z}^2$, torus $T^n$ memiliki $\mathbb{Z}^n$, dan $S^1\times S^2$ memiliki $\mathbb{Z}$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Faktorkan ruang menjadi komponen paling sederhana lalu terapkan teorema produk $\pi_1(X\times Y)\cong\pi_1(X)\times\pi_1(Y)$.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: torus padat $D^2\times S^1$ memiliki $\pi_1\cong\{0\}\times\mathbb{Z}\cong\mathbb{Z}$, berbeda dari kulit torus $T^2$ ($\mathbb{Z}^2$). Latihan: hitung $\pi_1(T^2\times S^2)$; kunci singkat: $\mathbb{Z}^2$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Perbandingan sistematis ruang kulit vs ruang padat berdimensi 2–3.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan kerangka dari <em>Ruang ber-pi1 isomorfik Z</em>, subbab ini membangun landasan langsung menuju <em>Ruang berlubang dan bidang projektif</em>. <em>Sumber:</em> Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 1, §1.1: Basic Constructions). Cambridge University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan grup pokok torus padat $D^2\times S^1$ dengan permukaan torus $T^2$.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Ruang berlubang dan bidang projektif</h3></summary>
+
+  <p><strong>Catatan:</strong> Menyajikan ringkasan grup pokok ruang berlubang ganda dan permukaan klasik non-orientabel.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyajikan ringkasan grup pokok ruang berlubang ganda dan permukaan klasik non-orientabel.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Gagasan pokok ruang berlubang dan bidang projektif beserta perannya dalam tabel grup pokok ruang baku.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan ruang berlubang dan bidang projektif.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ruang $\mathbb{R}^2\setminus\{p_1,\dots,p_n\}$ berretraksi ke buket $n$ lingkaran ($\pi_1\cong F_n$), sementara bidang projektif real $\mathbb{R}P^2$ memiliki $\pi_1(\mathbb{R}P^2)\cong\mathbb{Z}/2\mathbb{Z}$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Catat generator dan sifat aljabarnya (bebas non-abelian untuk $n\ge 2$, torsi berorde $2$ untuk $\mathbb{R}P^2$); bukti penuh $F_n$ dan $\mathbb{R}P^2$ menyusul pada buku lanjutan (Seifert–van Kampen & ruang berkover).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: $\mathbb{R}P^2$ adalah contoh pertama ruang kompak berdimensi $2$ yang grup pokoknya berhingga tak trivial. Latihan: sebutkan sifat pembeda $\mathbb{Z}/2\mathbb{Z}$ dari $\mathbb{Z}$ dan $\mathbb{Z}^2$; kunci singkat: memiliki elemen non-trivial berorde $2$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pengantar tabel lanjutan tanpa mendahului pembuktian penuh Seifert–van Kampen.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan kerangka dari <em>Ruang produk klasik (torus dan silinder)</em>, subbab ini membangun landasan langsung menuju <em>Cara membaca dan memakai tabel invarian</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §52 &amp; §54). Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis $\pi_1(\mathbb{R}^2\setminus\{p,q\})\cong\mathbb{Z}^2$ (sebenarnya grup bebas $F_2$).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Cara membaca dan memakai tabel invarian</h3></summary>
+
+  <p><strong>Catatan:</strong> Menggunakan tabel $\pi_1$ secara sistematis untuk membedakan ruang topologis.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menggunakan tabel $\pi_1$ secara sistematis untuk membedakan ruang topologis.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Gagasan pokok cara membaca dan memakai tabel invarian beserta perannya dalam tabel grup pokok ruang baku.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan cara membaca dan memakai tabel invarian.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tabel invarian dipakai satu arah sebagai alat penolakan: bila $\pi_1(X)\not\cong\pi_1(Y)$, maka $X$ dan $Y$ pasti tidak homeomorfik dan tidak setara homotopi.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Langkah: (1) cek keterhubungan lintasan, (2) cari deformasi-retraksi ke ruang baku di tabel, (3) bandingkan kardinalitas, sifat abelian, torsi, atau peringkat.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: $\mathbb{R}^2\setminus\{p,q\}$ ($\pi_1\cong F_2$, non-abelian) berbeda dari $T^2$ ($\pi_1\cong\mathbb{Z}^2$, abelian). Latihan: mengapa $\mathbb{Z}$ tak isomorfik dengan $\mathbb{Z}^2$? Kunci singkat: $\mathbb{Z}$ siklik (1 generator), $\mathbb{Z}^2$ bukan.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Prosedur inferensi aljabar yang sah dari tabel invarian.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan kerangka dari <em>Ruang berlubang dan bidang projektif</em>, subbab ini membangun landasan langsung menuju <em>Mengabaikan syarat titik pangkal x0</em>. <em>Sumber:</em> Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 1, §1.1: Basic Constructions). Cambridge University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengambil kesimpulan positif $X\cong Y$ hanya karena baris tabel menunjukkan $\pi_1$ yang sama.</p>
 
   </details>
 
@@ -2657,221 +1846,165 @@
 <details>
 <summary><h2>Bab 12: Kesalahan umum grup pokok</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Grup Pokok: Konstruksi dan Komputasi Dasar" (Bidang Matematika, cabang Topologi, kelompok 06. Homotopi, Grup Pokok, dan Ruang Berkover). Isi bab bergerak melalui mencampur gelung dan jalur biasa; Lupa arah gabung; Menganggap semua gelung homotopik; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum grup pokok sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Kesalahan umum grup pokok secara runtut melalui: Mengabaikan syarat titik pangkal x0, Menganggap grup pokok selalu komutatif, Mencampur peta gamma dengan kelas [gamma], Salah mengira pi1 sebagai invarian lengkap, Keliru memeriksa kekontinuan homotopi. Seluruh definisi, pembuktian, dan latihan merujuk literatur baku topologi aljabar.</p>
 
   <details>
-  <summary><h3>A. Mencampur gelung dan jalur biasa</h3></summary>
+  <summary><h3>A. Mengabaikan syarat titik pangkal x0</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengenali kesalahan penulisan atau penyambungan gelung akibat melupakan titik pangkal.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencampur gelung dan jalur biasa secara tepat dalam rangkaian kesalahan umum grup pokok. Pada akhir subbab, pembaca sanggup membedakan mencampur gelung dari jalur biasa dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum grup pokok.</p>
+  <p>Mengenali kesalahan penulisan atau penyambungan gelung akibat melupakan titik pangkal.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencampur gelung dalam kesalahan umum grup pokok</li>
-    <li>Pokok jalur biasa pada subbab ini</li>
-    <li>Kerangka: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; dimensi hitung terkait: Banach kontraksi titik tetap dan Baire kategori</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Gagasan pokok mengabaikan syarat titik pangkal x0 beserta perannya dalam kesalahan umum grup pokok.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan mengabaikan syarat titik pangkal x0.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencampur gelung dan jalur biasa dipahami mengikuti pakem cabang Topologi — grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Pembaca dikenalkan pada kosakata pokoknya — mencampur gelung; jalur biasa — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum grup pokok, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Menggabungkan dua gelung $\alpha$ dan $\beta$ hanya sah bila $\alpha(1)=\beta(0)$; jika berbeda komponen atau berbeda titik pangkal, perkalian tak terdefinisi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencampur gelung dan jalur biasa bertumpu pada pakem cabang ini: terhubung lawan terhubung jalur: kurva sinus topolog pemisah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencampur gelung dan jalur biasa dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Selalu tuliskan titik pangkal saat menerapkan $f_*$, $\beta_h$, atau mendefinisikan ruang tak terhubung lintasan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum grup pokok diambil kasus yang memuat mencampur gelung, lalu mencampur gelung dan jalur biasa dikerjakan mengikuti pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencampur gelung dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencampur gelung dan jalur biasa harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: pada $X=S^1\sqcup\{p\}$, menyebut $\pi_1(X)$ tanpa menentukan titik pangkal menimbulkan ambiguitas antara $\mathbb{Z}$ dan $\{0\}$. Latihan: perbaiki pernyataan $f_*:\pi_1(X)\to\pi_1(Y)$ agar presisi; kunci singkat: tulis $f_*:\pi_1(X,x_0)\to\pi_1(Y,f(x_0))$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum grup pokok. Ruang subbab berikutnya ("Lupa arah gabung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Diagnosis kesalahan notasi paling sering di buku latihan topologi aljabar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, mencampur gelung dan jalur biasa meletakkan bekal bagi seluruh rangkaian kesalahan umum grup pokok. Ke depan, hasilnya diteruskan ke "Lupa arah gabung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan kesalahan umum grup pokok dengan pakem Banach kontraksi titik tetap dan Baire kategori; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan kerangka dari <em>Cara membaca dan memakai tabel invarian</em>, subbab ini membangun landasan langsung menuju <em>Menganggap grup pokok selalu komutatif</em>. <em>Sumber:</em> Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 1, §1.1: Basic Constructions). Cambridge University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyambung dua gelung bebas yang hanya kebetulan berpotongan di suatu titik bukan pangkal.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Lupa arah gabung</h3></summary>
+  <summary><h3>B. Menganggap grup pokok selalu komutatif</h3></summary>
 
+  <p><strong>Catatan:</strong> Menghindari asumsi keliru bahwa $[\alpha*\beta]=[\beta*\alpha]$ berlaku di setiap ruang.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lupa arah gabung secara tepat dalam rangkaian kesalahan umum grup pokok. Pada akhir subbab, pembaca sanggup membedakan lupa arah gabung dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum grup pokok.</p>
+  <p>Menghindari asumsi keliru bahwa $[\alpha*\beta]=[\beta*\alpha]$ berlaku di setiap ruang.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok lupa arah gabung dalam kesalahan umum grup pokok</li>
-    <li>Kerangka: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding; kerangka kerja terkait: Banach kontraksi titik tetap dan Baire kategori</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>Gagasan pokok menganggap grup pokok selalu komutatif beserta perannya dalam kesalahan umum grup pokok.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan menganggap grup pokok selalu komutatif.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: lupa arah gabung dipahami mengikuti pakem cabang Topologi — grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Istilah penyusunnya — lupa arah gabung — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum grup pokok. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Sebagian besar ruang topologis menarik (seperti buket lingkaran $S^1\vee S^1$ atau permukaan genus $g\ge 2$) memiliki grup pokok non-abelian.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada lupa arah gabung bertumpu pada pakem cabang ini: homologi singular rantai-batas-siklus dan karakteristik Euler. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal lupa arah gabung dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Uji urutan penyambungan dengan melihat apakah ada relasi komutator $[\alpha,\beta]=\alpha\beta\alpha^{-1}\beta^{-1}$ yang tak trivial di ruang tersebut.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum grup pokok diambil kasus yang memuat lupa arah gabung, lalu lupa arah gabung dikerjakan mengikuti pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data lupa arah gabung dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga lupa arah gabung harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: pada graf angka delapan, $aba^{-1}b^{-1}$ adalah gelung Pochhammer yang tak homotopik ke titik meski tiap huruf berpasangan dengan inversnya. Latihan: mengapa ia tak batal? Kunci singkat: tidak ada pasangan bersebelahan yang saling menghilangkan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum grup pokok. Ruang subbab sebelumnya ("Mencampur gelung dan jalur biasa") dan subbab berikutnya ("Menganggap semua gelung homotopik") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengingat kehati-hatian manipulasi kata aljabar pada grup non-abelian.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencampur gelung dan jalur biasa" sebagai bekal masuk; tanpa bekal itu, lupa arah gabung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menganggap semua gelung homotopik", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan kesalahan umum grup pokok dengan pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan kerangka dari <em>Mengabaikan syarat titik pangkal x0</em>, subbab ini membangun landasan langsung menuju <em>Mencampur peta gamma dengan kelas [gamma]</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §52 &amp; §54). Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencoret $a$ dan $a^{-1}$ yang terpisah oleh huruf $b$ dalam perkalian gelung.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menganggap semua gelung homotopik</h3></summary>
+  <summary><h3>C. Mencampur peta gamma dengan kelas [gamma]</h3></summary>
 
+  <p><strong>Catatan:</strong> Membedakan secara tegas objek analitik berupa fungsi dengan elemen grup berupa kelas ekivalensi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menganggap semua gelung homotopik secara tepat dalam rangkaian kesalahan umum grup pokok. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menganggap semua gelung homotopik tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membedakan secara tegas objek analitik berupa fungsi dengan elemen grup berupa kelas ekivalensi.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menganggap semua gelung homotopik dalam kesalahan umum grup pokok</li>
-    <li>Kerangka: terhubung lawan terhubung jalur: kurva sinus topolog pemisah; dimensi hitung terkait: Banach kontraksi titik tetap dan Baire kategori</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Gagasan pokok mencampur peta gamma dengan kelas [gamma] beserta perannya dalam kesalahan umum grup pokok.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan mencampur peta gamma dengan kelas [gamma].</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menganggap semua gelung homotopik sebagaimana dirumuskan pakem cabang Topologi: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Istilah penyusunnya — menganggap semua gelung homotopik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum grup pokok. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Peta $\gamma:I\to X$ memenuhi sifat geometris (panjang, kecepatan), sedangkan $[\gamma]\in\pi_1(X,x_0)$ hanya menyimpan sifat deformasi topologisnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menganggap semua gelung homotopik diringkas oleh pakem cabang berikut: homologi singular rantai-batas-siklus dan karakteristik Euler. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menganggap semua gelung homotopik pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Gunakan kurung siku $[\cdot]$ setiap kali menerapkan hukum grup (asosiatif, identitas, invers), dan hilangkan kurung siku saat memeriksa kekontinuan titik demi titik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menganggap semua gelung homotopik dari awal sampai akhir: rumusan soal, penerapan pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding pada menganggap semua gelung homotopik, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menganggap semua gelung homotopik yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menganggap semua gelung homotopik dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: menulis $(\alpha*\beta)*\gamma=\alpha*(\beta*\gamma)$ adalah salah, yang benar adalah $[(\alpha*\beta)*\gamma]=[\alpha*(\beta*\gamma)]$. Latihan: mana yang tepat untuk menyatakan identitas: $c_{x_0}*\alpha=\alpha$ atau $[c_{x_0}*\alpha]=[\alpha]$? Kunci singkat: $[c_{x_0}*\alpha]=[\alpha]$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum grup pokok. Ruang subbab sebelumnya ("Lupa arah gabung") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ketepatan semantik antara ruang lintasan dan grup kuosien homotopinya.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lupa arah gabung" sebagai bekal masuk; tanpa bekal itu, menganggap semua gelung homotopik kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menganggap semua gelung homotopik sebagai bahan mentahnya.</p>
+  <p>Melanjutkan kerangka dari <em>Menganggap grup pokok selalu komutatif</em>, subbab ini membangun landasan langsung menuju <em>Salah mengira pi1 sebagai invarian lengkap</em>. <em>Sumber:</em> Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 1, §1.1: Basic Constructions). Cambridge University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyebut himpunan semua fungsi gelung itu sendiri sebagai sebuah grup.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Cara memperbaiki</h3></summary>
+  <summary><h3>D. Salah mengira pi1 sebagai invarian lengkap</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengkritisi anggapan bahwa $\pi_1(X)\cong\pi_1(Y)$ menjamin $X$ dan $Y$ sama secara topologis.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan umum grup pokok. Pada akhir subbab, pembaca sanggup membedakan cara memperbaiki dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum grup pokok.</p>
+  <p>Mengkritisi anggapan bahwa $\pi_1(X)\cong\pi_1(Y)$ menjamin $X$ dan $Y$ sama secara topologis.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan umum grup pokok</li>
-    <li>Kerangka: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan; kerangka kerja terkait: Peano pengisi ruang dan Weierstrass tak-terdiferensial</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>Gagasan pokok salah mengira pi1 sebagai invarian lengkap beserta perannya dalam kesalahan umum grup pokok.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan salah mengira pi1 sebagai invarian lengkap.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah cara memperbaiki, dibaca persis dalam pakem cabang Topologi: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Unsur istilah yang menyusunnya (cara memperbaiki) diurai lebih dulu, sebab kekeliruan pada kesalahan umum grup pokok umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Grup pokok hanya mendeteksi lubang satu-dimensi (gelung) sehingga buta terhadap dimensi ruang dan rongga berdimensi dua ke atas.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks cara memperbaiki.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada cara memperbaiki, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Siapkan koleksi kontra-contoh pasangan ruang berbeda dengan $\pi_1$ sama: $(\mathbb{R}^2,\mathbb{R}^3)$, $(S^2,D^2)$, serta $(S^1,\text{silinder})$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum grup pokok yang memuat cara memperbaiki: diketahui dan ditanyakan ditulis lebih dulu, pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan diterapkan pada cara memperbaiki baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada cara memperbaiki diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada cara memperbaiki, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: ruang $\mathbb{R}^2$ dan $S^2$ sama-sama punya $\pi_1=\{0\}$, tetapi $S^2$ kompak sedangkan $\mathbb{R}^2$ tidak. Latihan: beri satu alasan topologi dasar mengapa $S^1$ tak homeomorfik dengan silinder $S^1\times\mathbb{R}$; kunci singkat: $S^1$ kompak, silinder tidak.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum grup pokok. Ruang subbab sebelumnya ("Menganggap semua gelung homotopik") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Batas kekuatan metode grup pokok dalam klasifikasi ruang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menganggap semua gelung homotopik" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan kerangka dari <em>Mencampur peta gamma dengan kelas [gamma]</em>, subbab ini membangun landasan langsung menuju <em>Keliru memeriksa kekontinuan homotopi</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §52 &amp; §54). Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan homeomorfisma dari kesamaan $\pi_1$ semata.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
+  <summary><h3>E. Keliru memeriksa kekontinuan homotopi</h3></summary>
 
+  <p><strong>Catatan:</strong> Menghindari kesalahan fatal hanya membuktikan kekontinuan $H$ untuk setiap $t$ tetap secara terpisah.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kesalahan umum grup pokok. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum grup pokok.</p>
+  <p>Menghindari kesalahan fatal hanya membuktikan kekontinuan $H$ untuk setiap $t$ tetap secara terpisah.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam kesalahan umum grup pokok</li>
-    <li>Kerangka: separasi T0-T4, Urysohn, dan pemanjangan Tietze; dimensi hitung terkait: Peano pengisi ruang dan Weierstrass tak-terdiferensial</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>Gagasan pokok keliru memeriksa kekontinuan homotopi beserta perannya dalam kesalahan umum grup pokok.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan keliru memeriksa kekontinuan homotopi.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Topologi: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum grup pokok. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Kekontinuan bersama $H:I\times I\to X$ jauh lebih kuat daripada kekontinuan terpisah terhadap $s$ dan terhadap $t$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: homologi singular rantai-batas-siklus dan karakteristik Euler. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Gunakan lema penempelan pada himpunan tutup, komposisi peta kontinu baku, atau ketaksamaan $\varepsilon$-$\delta$ serentak untuk menjamin kekontinuan di $I\times I$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum grup pokok yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem himpunan terbuka-tertutup, interior, closure, dan titik limit diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: peta loncatan parameter yang menelusuri $S^1$ secara tak kontinu pada titik sudut persegi tetap punya tiap irisan kontinu jika tak diperiksa serentak. Latihan: syarat tambahan apa yang diperlukan pada dua subhimpunan tutup $A\cup B=I\times I$ agar lema penempelan berlaku? Kunci singkat: kedua rumus harus sepakat nilainya di irisan $A\cap B$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum grup pokok. Ruang subbab sebelumnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Audit ketelitian analitik dalam setiap bukti konstruksi homotopi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan umum grup pokok untuk dipakai pada bab berikutnya, "Latihan kelas gelung". Pada peta cabang Topologi, pokok ini bertumpu pada pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan kerangka dari <em>Salah mengira pi1 sebagai invarian lengkap</em>, subbab ini membangun landasan langsung menuju <em>Menggambar dan melabeli gelung sederhana</em>. <em>Sumber:</em> Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 1, §1.1: Basic Constructions). Cambridge University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai domain terbuka yang gagal mencakup garis batas saat menempelkan homotopi.</p>
 
   </details>
 
@@ -2880,269 +2013,165 @@
 <details>
 <summary><h2>Bab 13: Latihan kelas gelung</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Grup Pokok: Konstruksi dan Komputasi Dasar" (Bidang Matematika, cabang Topologi, kelompok 06. Homotopi, Grup Pokok, dan Ruang Berkover). Isi bab bergerak melalui soal cakram; Soal lingkaran; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan kelas gelung sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Latihan kelas gelung secara runtut melalui: Menggambar dan melabeli gelung sederhana, Mengidentifikasi gelung homotopik secara visual, Menyederhanakan kata hasil kali gelung, Menentukan invers dan urutan pembalikan, Membedakan kelas gelung bebas vs berpangkal. Seluruh definisi, pembuktian, dan latihan merujuk literatur baku topologi aljabar.</p>
 
   <details>
-  <summary><h3>A. Soal cakram</h3></summary>
+  <summary><h3>A. Menggambar dan melabeli gelung sederhana</h3></summary>
 
+  <p><strong>Catatan:</strong> Melatih visualisasi gelung berarah beserta identifikasi titik pangkal pada ruang baku.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal cakram secara tepat dalam rangkaian latihan kelas gelung. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal cakram dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Melatih visualisasi gelung berarah beserta identifikasi titik pangkal pada ruang baku.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal cakram dalam latihan kelas gelung</li>
-    <li>Kerangka: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; dimensi hitung terkait: Peano pengisi ruang dan Weierstrass tak-terdiferensial</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Gagasan pokok menggambar dan melabeli gelung sederhana beserta perannya dalam latihan kelas gelung.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan menggambar dan melabeli gelung sederhana.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal cakram sebagaimana dirumuskan pakem cabang Topologi: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Unsur istilah yang menyusunnya (soal cakram) diurai lebih dulu, sebab kekeliruan pada latihan kelas gelung umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Setiap gelung diwakili kurva berarah (panah orientasi) yang bermula dan berakhir pada titik bertanda $x_0$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal cakram diringkas oleh pakem cabang berikut: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal cakram pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Berikan panah arah, nomor urutan lintasan, dan catat berapa kali gelung memotong garis acuan (cut line) beserta tandanya ($+1$ atau $-1$).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal cakram dari awal sampai akhir: rumusan soal, penerapan pakem Banach kontraksi titik tetap dan Baire kategori pada soal cakram, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal cakram yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal cakram dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: pada anulus $1\le r\le 2$ dengan sinar acuan $\theta=0$, gelung melintasi sinar berlawanan jarum jam bernilai $+1$. Latihan: bila gelung memotong sinar dua kali ke arah $+1$ lalu sekali ke arah $-1$, berapa total bersihnya? Kunci singkat: $+1$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan kelas gelung. Ruang subbab berikutnya ("Soal lingkaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Latihan visualisasi orientasi sebelum komputasi formal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal cakram meletakkan bekal bagi seluruh rangkaian latihan kelas gelung. Ke depan, hasilnya diteruskan ke "Soal lingkaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal cakram sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Soal lingkaran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal lingkaran secara tepat dalam rangkaian latihan kelas gelung. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal lingkaran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal lingkaran dalam latihan kelas gelung</li>
-    <li>Kerangka: Banach kontraksi titik tetap dan Baire kategori; kerangka kerja terkait: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal lingkaran dipahami mengikuti pakem cabang Topologi — barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Pembaca dikenalkan pada kosakata pokoknya — soal lingkaran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan kelas gelung, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal lingkaran bertumpu pada pakem cabang ini: Banach kontraksi titik tetap dan Baire kategori. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal lingkaran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan kelas gelung diambil kasus yang memuat soal lingkaran, lalu soal lingkaran dikerjakan mengikuti pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal lingkaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal lingkaran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan kelas gelung. Ruang subbab sebelumnya ("Soal cakram") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal cakram" sebagai bekal masuk; tanpa bekal itu, soal lingkaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan latihan kelas gelung dengan pakem himpunan terbuka-tertutup, interior, closure, dan titik limit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan kelas gelung. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal campuran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan kelas gelung</li>
-    <li>Kerangka: Peano pengisi ruang dan Weierstrass tak-terdiferensial; dimensi hitung terkait: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal campuran sebagaimana dirumuskan pakem cabang Topologi: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Istilah penyusunnya — soal campuran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan kelas gelung. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal campuran diringkas oleh pakem cabang berikut: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal campuran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal campuran dari awal sampai akhir: rumusan soal, penerapan pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien pada soal campuran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal campuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal campuran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan kelas gelung dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal lingkaran") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal lingkaran" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal campuran sebagai bahan mentahnya.</p>
+  <p>Melanjutkan kerangka dari <em>Keliru memeriksa kekontinuan homotopi</em>, subbab ini membangun landasan langsung menuju <em>Mengidentifikasi gelung homotopik secara visual</em>. <em>Sumber:</em> Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 1, §1.1: Basic Constructions). Cambridge University Press.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada soal campuran rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan kelas gelung. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menggambar kurva tertutup tanpa panah arah sehingga tanda kelas tak jelas.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
+  <summary><h3>B. Mengidentifikasi gelung homotopik secara visual</h3></summary>
 
+  <p><strong>Catatan:</strong> Menentukan apakah dua gambar gelung dapat saling dideformasi tanpa memotong lubang ruang.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan kelas gelung. Pada akhir subbab, pembaca sanggup membedakan pembahasan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan kelas gelung.</p>
+  <p>Menentukan apakah dua gambar gelung dapat saling dideformasi tanpa memotong lubang ruang.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan kelas gelung</li>
-    <li>Kerangka: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen; kerangka kerja terkait: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Gagasan pokok mengidentifikasi gelung homotopik secara visual beserta perannya dalam latihan kelas gelung.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan mengidentifikasi gelung homotopik secara visual.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pembahasan dipahami mengikuti pakem cabang Topologi — barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Unsur istilah yang menyusunnya (pembahasan) diurai lebih dulu, sebab kekeliruan pada latihan kelas gelung umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Dua gelung sekelas bila terdapat sapuan kontinu yang menggeser satu kurva ke kurva lain sambil tetap menjaga kedua ujung di $x_0$ dan menghindari titik yang dibuang.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pembahasan bertumpu pada pakem cabang ini: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pembahasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Tarik kurva seperti karet gelang yang terpaku di $x_0$; setiap bagian yang hanya berputar di luar lubang dapat dipendekkan hingga hilang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan kelas gelung diambil kasus yang memuat pembahasan, lalu pembahasan dikerjakan mengikuti pakem metrik ekuivalen kuat lawan ekuivalen topologis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pembahasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pembahasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: pada bidang berlubang satu, gelung melingkar kecil di sekitar lubang homotopik dengan gelung persegi besar yang juga melingkari lubang searah. Latihan: dapatkah gelung memutari lubang disusutkan ke $x_0$? Kunci singkat: tidak.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan kelas gelung dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Latihan menyusun gelung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Keterampilan intuitif deformasi elastis yang terverifikasi aturan lubang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun gelung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan latihan kelas gelung dengan pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menyusun gelung</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun gelung secara tepat dalam rangkaian latihan kelas gelung. Pada akhir subbab, pembaca sanggup membedakan latihan menyusun gelung dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan kelas gelung.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun gelung dalam latihan kelas gelung</li>
-    <li>Kerangka: homologi singular rantai-batas-siklus dan karakteristik Euler; dimensi hitung terkait: homologi singular rantai-batas-siklus dan karakteristik Euler</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menyusun gelung, dibaca persis dalam pakem cabang Topologi: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Pembaca dikenalkan pada kosakata pokoknya — latihan menyusun gelung — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan kelas gelung, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menyusun gelung.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menyusun gelung, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan kelas gelung yang memuat latihan menyusun gelung: diketahui dan ditanyakan ditulis lebih dulu, pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu diterapkan pada latihan menyusun gelung baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menyusun gelung diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menyusun gelung, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan kelas gelung. Ruang subbab sebelumnya ("Pembahasan") dan subbab berikutnya ("Memeriksa kelas homotopi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, latihan menyusun gelung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kelas homotopi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan kerangka dari <em>Menggambar dan melabeli gelung sederhana</em>, subbab ini membangun landasan langsung menuju <em>Menyederhanakan kata hasil kali gelung</em>. <em>Sumber:</em> Math3ma (2015). <em>The Fundamental Group of the Circle, Part 1</em>.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menyusun gelung ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Membiarkan karet gelang melompati titik lubang saat membayangkan deformasi.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa kelas homotopi</h3></summary>
+  <summary><h3>C. Menyederhanakan kata hasil kali gelung</h3></summary>
 
+  <p><strong>Catatan:</strong> Melatih reduksi aljabar kata lintasan melalui hukum invers, identitas, dan asosiatif.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kelas homotopi secara tepat dalam rangkaian latihan kelas gelung. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa kelas homotopi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Melatih reduksi aljabar kata lintasan melalui hukum invers, identitas, dan asosiatif.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kelas homotopi dalam latihan kelas gelung</li>
-    <li>Kerangka: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga; kerangka kerja terkait: homologi singular rantai-batas-siklus dan karakteristik Euler</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Gagasan pokok menyederhanakan kata hasil kali gelung beserta perannya dalam latihan kelas gelung.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan menyederhanakan kata hasil kali gelung.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa kelas homotopi sebagaimana dirumuskan pakem cabang Topologi: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Unsur istilah yang menyusunnya (memeriksa kelas homotopi) diurai lebih dulu, sebab kekeliruan pada latihan kelas gelung umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Reduksi kata dilakukan dengan mencoret pasangan huruf bersebelahan $a\cdot a^{-1}$ atau $a^{-1}\cdot a$ serta menghapus huruf identitas $e$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa kelas homotopi diringkas oleh pakem cabang berikut: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa kelas homotopi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Ulangi penyapuan dari kiri ke kanan sampai tidak tersisa lagi pasangan berlawanan yang berdampingan (bentuk tereduksi).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa kelas homotopi dari awal sampai akhir: rumusan soal, penerapan pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga pada memeriksa kelas homotopi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa kelas homotopi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa kelas homotopi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: kata $a\cdot b\cdot b^{-1}\cdot a^{-1}\cdot c$ menyusut menjadi $a\cdot a^{-1}\cdot c=c$. Latihan: sederhanakan $x\cdot y\cdot z\cdot z^{-1}\cdot y^{-1}\cdot x$; kunci singkat: $x^2$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan kelas gelung. Ruang subbab sebelumnya ("Latihan menyusun gelung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Latihan komputasi kata pada grup bebas tanpa asumsi komutatif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun gelung" sebagai bekal masuk; tanpa bekal itu, memeriksa kelas homotopi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan kelas gelung untuk dipakai pada bab berikutnya, "Latihan komputasi dasar". Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa kelas homotopi sebagai bahan mentahnya.</p>
+  <p>Melanjutkan kerangka dari <em>Mengidentifikasi gelung homotopik secara visual</em>, subbab ini membangun landasan langsung menuju <em>Menentukan invers dan urutan pembalikan</em>. <em>Sumber:</em> Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 1, §1.1: Basic Constructions). Cambridge University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menukar posisi dua huruf berbeda untuk mencoba mencoret pasangan invers.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Menentukan invers dan urutan pembalikan</h3></summary>
+
+  <p><strong>Catatan:</strong> Memastikan ketepatan penulisan invers hasil kali banyak gelung sekaligus.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memastikan ketepatan penulisan invers hasil kali banyak gelung sekaligus.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Gagasan pokok menentukan invers dan urutan pembalikan beserta perannya dalam latihan kelas gelung.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan menentukan invers dan urutan pembalikan.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Invers dari rangkaian $[\alpha_1*\alpha_2*\dots*\alpha_k]$ adalah $[\overline{\alpha_k}*\dots*\overline{\alpha_2}*\overline{\alpha_1}]$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Balikkan urutan seluruh faktor dari belakang ke depan sekaligus balikkan orientasi setiap faktor tunggalnya.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: invers dari $a\cdot b^2\cdot c^{-1}$ ialah $c\cdot b^{-2}\cdot a^{-1}$. Latihan: cek hasil kali $(a\cdot b^2\cdot c^{-1})(c\cdot b^{-2}\cdot a^{-1})$; kunci singkat: semua faktor saling membatalkan dari tengah menjadi $e$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Penguasaan hukum sepatu-kaus-kaki (socks-and-shoes) pada kelas gelung.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan kerangka dari <em>Menyederhanakan kata hasil kali gelung</em>, subbab ini membangun landasan langsung menuju <em>Membedakan kelas gelung bebas vs berpangkal</em>. <em>Sumber:</em> Math3ma (2015). <em>The Fundamental Group of the Circle, Part 1</em>.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis invers $ab^{-1}$ sebagai $a^{-1}b$ tanpa membalik urutan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Membedakan kelas gelung bebas vs berpangkal</h3></summary>
+
+  <p><strong>Catatan:</strong> Melatih pembaca membedakan kesamaan kelas konjugasi dari kesamaan elemen di $\pi_1(X,x_0)$.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Melatih pembaca membedakan kesamaan kelas konjugasi dari kesamaan elemen di $\pi_1(X,x_0)$.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Gagasan pokok membedakan kelas gelung bebas vs berpangkal beserta perannya dalam latihan kelas gelung.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan membedakan kelas gelung bebas vs berpangkal.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Dua elemen $g,h\in\pi_1(X,x_0)$ mewakili gelung bebas-homotopik yang sama tepat ketika $g$ dan $h$ saling konjugat ($h=kgk^{-1}$).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Periksa apakah kata $h$ dapat diperoleh dari $g$ melalui pergeseran siklik huruf setelah bentuk tereduksi.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: di grup bebas $F_2$, kata $ab$ dan $ba$ saling konjugat ($ba=b(ab)b^{-1}$) sehingga homotopik bebas, meski berbeda di $\pi_1$. Latihan: apakah $a^2$ dan $a$ bebas-homotopik di $S^1$? Kunci singkat: tidak, karena grup abelian dan $2\neq 1$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Latihan analisis kelas konjugasi sebagai interpretasi geometris homotopi bebas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan kerangka dari <em>Menentukan invers dan urutan pembalikan</em>, subbab ini membangun landasan langsung menuju <em>Menghitung pi1 lewat deformasi-retraksi</em>. <em>Sumber:</em> Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 1, §1.1: Basic Constructions). Cambridge University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap pergeseran siklik selalu mempertahankan elemen $\pi_1$ pada grup non-abelian.</p>
 
   </details>
 
@@ -3151,223 +2180,165 @@
 <details>
 <summary><h2>Bab 14: Latihan komputasi dasar</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Grup Pokok: Konstruksi dan Komputasi Dasar" (Bidang Matematika, cabang Topologi, kelompok 06. Homotopi, Grup Pokok, dan Ruang Berkover). Isi bab bergerak melalui soal hasil kali ruang; Soal ruang kontraktibel; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan komputasi dasar sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Latihan komputasi dasar secara runtut melalui: Menghitung pi1 lewat deformasi-retraksi, Menghitung pi1 ruang hasil kali berhingga, Menghitung peta terinduksi f* eksplisit, Menentukan sifat injektif dan surjektif f*, Membuktikan dua ruang tidak homeomorfik. Seluruh definisi, pembuktian, dan latihan merujuk literatur baku topologi aljabar.</p>
 
   <details>
-  <summary><h3>A. Soal hasil kali ruang</h3></summary>
+  <summary><h3>A. Menghitung pi1 lewat deformasi-retraksi</h3></summary>
 
+  <p><strong>Catatan:</strong> Menerapkan penyederhanaan ruang ke kerangka 1-dimensi sebelum membaca grup pokoknya.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal hasil kali ruang secara tepat dalam rangkaian latihan komputasi dasar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal hasil kali ruang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menerapkan penyederhanaan ruang ke kerangka 1-dimensi sebelum membaca grup pokoknya.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal hasil kali ruang dalam latihan komputasi dasar</li>
-    <li>Kerangka: himpunan terbuka-tertutup, interior, closure, dan titik limit; dimensi hitung terkait: homologi singular rantai-batas-siklus dan karakteristik Euler</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Gagasan pokok menghitung pi1 lewat deformasi-retraksi beserta perannya dalam latihan komputasi dasar.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan menghitung pi1 lewat deformasi-retraksi.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal hasil kali ruang sebagaimana dirumuskan pakem cabang Topologi: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Unsur istilah yang menyusunnya (soal hasil kali ruang) diurai lebih dulu, sebab kekeliruan pada latihan komputasi dasar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Bila $X$ berretraksi deformasi ke $A$, maka langsung diperoleh isomorfisma $\pi_1(X)\cong\pi_1(A)$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal hasil kali ruang diringkas oleh pakem cabang berikut: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal hasil kali ruang pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Bangun rumus eksplisit retraksi $r$ dan homotopi $H:X\times I\to X$ dari $\mathrm{id}_X$ ke $i\circ r$ yang membiarkan $A$ diam.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal hasil kali ruang dari awal sampai akhir: rumusan soal, penerapan pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial pada soal hasil kali ruang, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal hasil kali ruang yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal hasil kali ruang dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: ruang $\mathbb{R}^3\setminus\{\text{sumbu-}z\}$ berretraksi deformasi ke lingkaran satuan di bidang $xy$ lewat $H((x,y,z),t)=((1-t+t/\sqrt{x^2+y^2})(x,y),(1-t)z)$, jadi $\pi_1\cong\mathbb{Z}$. Latihan: apa $\pi_1$ dari $D^2\setminus\{(0,0)\}$? Kunci singkat: $\mathbb{Z}$ (retraksi ke $S^1$).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan komputasi dasar dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Soal ruang kontraktibel") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Metode komputasi utama sebelum teorema Seifert–van Kampen.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal hasil kali ruang meletakkan bekal bagi seluruh rangkaian latihan komputasi dasar. Ke depan, hasilnya diteruskan ke "Soal ruang kontraktibel", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem metrik ekuivalen kuat lawan ekuivalen topologis; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal hasil kali ruang sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Soal ruang kontraktibel</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal ruang kontraktibel secara tepat dalam rangkaian latihan komputasi dasar. Pada akhir subbab, pembaca sanggup membedakan soal ruang kontraktibel dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan komputasi dasar.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal ruang kontraktibel dalam latihan komputasi dasar</li>
-    <li>Kerangka: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen; kerangka kerja terkait: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal ruang kontraktibel dipahami mengikuti pakem cabang Topologi — Peano pengisi ruang dan Weierstrass tak-terdiferensial. Unsur istilah yang menyusunnya (soal ruang kontraktibel) diurai lebih dulu, sebab kekeliruan pada latihan komputasi dasar umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal ruang kontraktibel bertumpu pada pakem cabang ini: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal ruang kontraktibel dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan komputasi dasar diambil kasus yang memuat soal ruang kontraktibel, lalu soal ruang kontraktibel dikerjakan mengikuti pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal ruang kontraktibel dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal ruang kontraktibel harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan komputasi dasar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal hasil kali ruang") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal hasil kali ruang" sebagai bekal masuk; tanpa bekal itu, soal ruang kontraktibel kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan latihan komputasi dasar dengan pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan komputasi dasar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal campuran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan komputasi dasar</li>
-    <li>Kerangka: metrik ekuivalen kuat lawan ekuivalen topologis; dimensi hitung terkait: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal campuran, dibaca persis dalam pakem cabang Topologi: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien. Istilah penyusunnya — soal campuran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan komputasi dasar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal campuran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal campuran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan komputasi dasar yang memuat soal campuran: diketahui dan ditanyakan ditulis lebih dulu, pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah diterapkan pada soal campuran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal campuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal campuran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan komputasi dasar dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal ruang kontraktibel") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal ruang kontraktibel" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem himpunan terbuka-tertutup, interior, closure, dan titik limit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan kerangka dari <em>Membedakan kelas gelung bebas vs berpangkal</em>, subbab ini membangun landasan langsung menuju <em>Menghitung pi1 ruang hasil kali berhingga</em>. <em>Sumber:</em> Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 1, §1.1: Basic Constructions). Cambridge University Press.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada soal campuran ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menggunakan proyeksi yang gagal menjaga titik di subruang $A$ tetap diam.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
+  <summary><h3>B. Menghitung pi1 ruang hasil kali berhingga</h3></summary>
 
+  <p><strong>Catatan:</strong> Menggunakan dekomposisi produk Kartesius untuk menghitung $\pi_1$ secara aljabar.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan komputasi dasar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pembahasan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menggunakan dekomposisi produk Kartesius untuk menghitung $\pi_1$ secara aljabar.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan komputasi dasar</li>
-    <li>Kerangka: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; kerangka kerja terkait: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Gagasan pokok menghitung pi1 ruang hasil kali berhingga beserta perannya dalam latihan komputasi dasar.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan menghitung pi1 ruang hasil kali berhingga.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah pembahasan, dibaca persis dalam pakem cabang Topologi: terhubung lawan terhubung jalur: kurva sinus topolog pemisah. Pembaca dikenalkan pada kosakata pokoknya — pembahasan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan komputasi dasar, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pecah ruang kompleks menjadi faktor-faktor $X_1\times X_2\times\dots\times X_n$ lalu kalikan langsung grup pokok tiap faktor.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks pembahasan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada pembahasan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Verifikasi apakah ruang memang homeomorfik (atau setara homotopi) dengan produk Kartesius, bukan sekadar gabungan atau hasil kali baji.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan komputasi dasar yang memuat pembahasan: diketahui dan ditanyakan ditulis lebih dulu, pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen diterapkan pada pembahasan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada pembahasan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada pembahasan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: $\pi_1((S^1\times S^1)\times(S^2\times\mathbb{R}))\cong\mathbb{Z}\times\mathbb{Z}\times\{0\}\times\{0\}\cong\mathbb{Z}^2$. Latihan: hitung $\pi_1(\mathbb{C}^*\times\mathbb{C}^*)$; kunci singkat: $\mathbb{Z}^2$ karena $\mathbb{C}^*\simeq S^1$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan komputasi dasar. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Memeriksa kelas homotopi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Latihan hitung cepat kombinasi ruang produk dan homotopi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kelas homotopi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem homologi singular rantai-batas-siklus dan karakteristik Euler dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan kerangka dari <em>Menghitung pi1 lewat deformasi-retraksi</em>, subbab ini membangun landasan langsung menuju <em>Menghitung peta terinduksi f* eksplisit</em>. <em>Sumber:</em> Math3ma (2015). <em>The Fundamental Group of the Circle, Part 1</em>.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Keliru menuliskan $\pi_1(S^1\vee S^1)$ sebagai $\mathbb{Z}\times\mathbb{Z}$.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa kelas homotopi</h3></summary>
+  <summary><h3>C. Menghitung peta terinduksi f* eksplisit</h3></summary>
 
+  <p><strong>Catatan:</strong> Menentukan rumus homomorfisma $f_*$ pada tingkat bilangan bulat atau pasangan bulat.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kelas homotopi secara tepat dalam rangkaian latihan komputasi dasar. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa kelas homotopi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menentukan rumus homomorfisma $f_*$ pada tingkat bilangan bulat atau pasangan bulat.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kelas homotopi dalam latihan komputasi dasar</li>
-    <li>Kerangka: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding; dimensi hitung terkait: himpunan terbuka-tertutup, interior, closure, dan titik limit</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Gagasan pokok menghitung peta terinduksi f* eksplisit beserta perannya dalam latihan komputasi dasar.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan menghitung peta terinduksi f* eksplisit.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa kelas homotopi, dibaca persis dalam pakem cabang Topologi: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Istilah penyusunnya — memeriksa kelas homotopi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan komputasi dasar. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Untuk menghitung $f_*:\pi_1(S^1)\to\pi_1(S^1)$ cukup evaluasi citra generator $f_*([\omega_1])$, lalu tentukan derajat pengangkat $f\circ\omega_1$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Banach kontraksi titik tetap dan Baire kategori. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa kelas homotopi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa kelas homotopi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Substitusikan $\omega_1(s)=e^{2\pi i s}$ ke $f$, angkat hasilnya ke $\mathbb{R}$, dan baca selisih ujung $\tilde{g}(1)-\tilde{g}(0)$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan komputasi dasar yang memuat memeriksa kelas homotopi: diketahui dan ditanyakan ditulis lebih dulu, pakem himpunan terbuka-tertutup, interior, closure, dan titik limit diterapkan pada memeriksa kelas homotopi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa kelas homotopi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa kelas homotopi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: peta $f(z)=z^{-3}$ mengirim $\omega_1(s)=e^{2\pi i s}$ ke $e^{-6\pi i s}$, sehingga $f_*(n)=-3n$. Latihan: hitung $f_*$ untuk $f(z)=\overline{z}$; kunci singkat: $f_*(n)=-n$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan komputasi dasar. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Komputasi eksplisit homomorfisma antara grup siklik dan abelian bebas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, memeriksa kelas homotopi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan komputasi dasar untuk dipakai pada bab berikutnya, "Soal cerita menghitung lilitan". Pada peta cabang Topologi, pokok ini bertumpu pada pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan kerangka dari <em>Menghitung pi1 ruang hasil kali berhingga</em>, subbab ini membangun landasan langsung menuju <em>Menentukan sifat injektif dan surjektif f*</em>. <em>Sumber:</em> Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 1, §1.1: Basic Constructions). Cambridge University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengevaluasi nilai titik $f(1)$ alih-alih derajat lintasan $f\circ\omega_1$.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Menentukan sifat injektif dan surjektif f*</h3></summary>
+
+  <p><strong>Catatan:</strong> Menganalisis sifat aljabar $f_*$ untuk menguji keberadaan retraksi atau perluasan peta.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menganalisis sifat aljabar $f_*$ untuk menguji keberadaan retraksi atau perluasan peta.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Gagasan pokok menentukan sifat injektif dan surjektif f* beserta perannya dalam latihan komputasi dasar.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan menentukan sifat injektif dan surjektif f*.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Peta perkalian $n\mapsto kn$ pada $\mathbb{Z}$ bersifat injektif bila $k\neq 0$, surjektif bila $k=\pm 1$, dan isomorfisma hanya bila $k=\pm 1$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan sifat peta terinduksi bersama diagram komutatif untuk menentukan apakah $f_*$ memiliki invers kiri atau kanan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: peta $f(z)=z^2$ pada $S^1$ menginduksi $n\mapsto 2n$ yang injektif namun tidak surjektif sehingga $f$ bukan kesetaraan homotopi. Latihan: apakah $f(z)=z^2$ dapat diperluas kontinu ke $D^2$? Kunci singkat: tidak, karena $2\neq 0$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Uji sifat aljabar peta kontinu antar lingkaran dan torus.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan kerangka dari <em>Menghitung peta terinduksi f* eksplisit</em>, subbab ini membangun landasan langsung menuju <em>Membuktikan dua ruang tidak homeomorfik</em>. <em>Sumber:</em> Math3ma (2015). <em>The Fundamental Group of the Circle, Part 1</em>.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira setiap peta surjektif $f:S^1\to S^1$ harus menginduksi $f_*$ surjektif (kontra-contoh: $z\mapsto z^2$).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Membuktikan dua ruang tidak homeomorfik</h3></summary>
+
+  <p><strong>Catatan:</strong> Menyusun bukti lengkap ketidak-homeomorfisman berbasis perbandingan grup pokok.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyusun bukti lengkap ketidak-homeomorfisman berbasis perbandingan grup pokok.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Gagasan pokok membuktikan dua ruang tidak homeomorfik beserta perannya dalam latihan komputasi dasar.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan membuktikan dua ruang tidak homeomorfik.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Untuk membuktikan $X\not\cong Y$, cukup tampilkan satu sifat aljabar yang dimiliki $\pi_1(X)$ tetapi gagal pada $\pi_1(Y)$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Sifat pembeda baku: trivial vs tak trivial, berhingga vs tak hingga, abelian vs non-abelian, siklik vs tak siklik, atau ada/tiadanya unsur berorde $k$.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: $\mathbb{R}P^2$ ($\mathbb{Z}/2\mathbb{Z}$) tidak homeomorfik dengan $S^2$ ($\{0\}$) maupun $S^1$ ($\mathbb{Z}$). Latihan: mengapa $\mathbb{R}^2$ tidak homeomorfik dengan $\mathbb{R}^2\setminus\{0\}$? Kunci singkat: $\pi_1(\mathbb{R}^2)=\{0\}\not\cong\mathbb{Z}=\pi_1(\mathbb{R}^2\setminus\{0\})$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Sintesis pembuktian ketidak-homeomorfisman dengan gaya penulisan baku.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan kerangka dari <em>Menentukan sifat injektif dan surjektif f*</em>, subbab ini membangun landasan langsung menuju <em>Robot bergerak mengelilingi satu rintangan</em>. <em>Sumber:</em> Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 1, §1.1: Basic Constructions). Cambridge University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira dua grup tak hingga selalu isomorfik tanpa memeriksa sifat siklik atau torsi.</p>
 
   </details>
 
@@ -3376,229 +2347,165 @@
 <details>
 <summary><h2>Bab 15: Soal cerita menghitung lilitan</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Grup Pokok: Konstruksi dan Komputasi Dasar" (Bidang Matematika, cabang Topologi, kelompok 06. Homotopi, Grup Pokok, dan Ruang Berkover). Isi bab bergerak melalui membaca data; Menyusun gelung; Menghitung; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita menghitung lilitan sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Soal cerita menghitung lilitan secara runtut melalui: Robot bergerak mengelilingi satu rintangan, Melacak lilitan kabel di sekitar dua tiang, Menghitung perubahan sudut total pada kurva polos, Navigasi lintasan tertutup pada gelang dan torus, Menguji apakah dua rute penjelajahan setara. Seluruh definisi, pembuktian, dan latihan merujuk literatur baku topologi aljabar.</p>
 
   <details>
-  <summary><h3>A. Membaca data</h3></summary>
+  <summary><h3>A. Robot bergerak mengelilingi satu rintangan</h3></summary>
 
+  <p><strong>Catatan:</strong> Menerjemahkan lintasan tertutup robot di bidang berlubang satu menjadi bilangan lilitan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data secara tepat dalam rangkaian soal cerita menghitung lilitan. Pada akhir subbab, pembaca sanggup membedakan membaca data dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita menghitung lilitan.</p>
+  <p>Menerjemahkan lintasan tertutup robot di bidang berlubang satu menjadi bilangan lilitan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca data dalam soal cerita menghitung lilitan</li>
-    <li>Kerangka: terhubung lawan terhubung jalur: kurva sinus topolog pemisah; dimensi hitung terkait: himpunan terbuka-tertutup, interior, closure, dan titik limit</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Gagasan pokok robot bergerak mengelilingi satu rintangan beserta perannya dalam soal cerita menghitung lilitan.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan robot bergerak mengelilingi satu rintangan.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca data sebagaimana dirumuskan pakem cabang Topologi: metrik ekuivalen kuat lawan ekuivalen topologis. Pembaca dikenalkan pada kosakata pokoknya — membaca data — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita menghitung lilitan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Lintasan tertutup robot di $\mathbb{R}^2\setminus\{p\}$ memiliki kelas $\pi_1\cong\mathbb{Z}$ yang sama dengan total sudut bersih $\Delta\theta/(2\pi)$ mengelilingi tiang $p$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca data diringkas oleh pakem cabang berikut: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca data pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Gunakan koordinat polar berpusat di $p$ untuk mengakumulasi perubahan sudut kontinu sepanjang lintasan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca data dari awal sampai akhir: rumusan soal, penerapan pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial pada membaca data, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca data yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca data dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: robot memutari tiang $2$ kali berlawanan jarum jam lalu kembali $1$ kali searah jarum jam memberi bilangan lilitan $2-1=+1$. Latihan: apa makna bilangan lilitan $0$ bagi kabel robot? Kunci singkat: kabel dapat dilepas tanpa melilit tiang.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita menghitung lilitan. Ruang subbab berikutnya ("Menyusun gelung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pemodelan intuitif kabel dan tiang untuk memahami $\pi_1(\mathbb{R}^2\setminus\{p\})$.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data meletakkan bekal bagi seluruh rangkaian soal cerita menghitung lilitan. Ke depan, hasilnya diteruskan ke "Menyusun gelung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca data sebagai bahan mentahnya.</p>
+  <p>Melanjutkan kerangka dari <em>Membuktikan dua ruang tidak homeomorfik</em>, subbab ini membangun landasan langsung menuju <em>Melacak lilitan kabel di sekitar dua tiang</em>. <em>Sumber:</em> Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 1, §1.1: The Fundamental Group of the Circle &amp; Induced Homomorphisms).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada membaca data rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita menghitung lilitan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menjumlahkan nilai mutlak sudut sehingga arah putaran berlawanan tidak saling meniadakan.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Menyusun gelung</h3></summary>
+  <summary><h3>B. Melacak lilitan kabel di sekitar dua tiang</h3></summary>
 
+  <p><strong>Catatan:</strong> Memodelkan masalah pelilitan kabel di sekitar dua penghalang dengan urutan kata non-komutatif.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun gelung secara tepat dalam rangkaian soal cerita menghitung lilitan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyusun gelung dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Memodelkan masalah pelilitan kabel di sekitar dua penghalang dengan urutan kata non-komutatif.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun gelung dalam soal cerita menghitung lilitan</li>
-    <li>Kerangka: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan; kerangka kerja terkait: himpunan terbuka-tertutup, interior, closure, dan titik limit</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Gagasan pokok melacak lilitan kabel di sekitar dua tiang beserta perannya dalam soal cerita menghitung lilitan.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan melacak lilitan kabel di sekitar dua tiang.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusun gelung sebagaimana dirumuskan pakem cabang Topologi: himpunan terbuka-tertutup, interior, closure, dan titik limit. Unsur istilah yang menyusunnya (menyusun gelung) diurai lebih dulu, sebab kekeliruan pada soal cerita menghitung lilitan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Dengan dua tiang $p$ dan $q$, setiap lintasan kembali ke pangkal menghasilkan kata bebas dalam huruf $a$ (mengitari $p$) dan $b$ (mengitari $q$).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusun gelung diringkas oleh pakem cabang berikut: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyusun gelung pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Catat setiap penyeberangan dua sinar acuan tak berpotongan dari $p$ dan $q$ ke tak hingga secara berurutan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusun gelung dari awal sampai akhir: rumusan soal, penerapan pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah pada menyusun gelung, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusun gelung yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusun gelung dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: kabel melingkari $a$, lalu $b$, lalu kembali $a^{-1}$, lalu $b^{-1}$ membentuk kata $aba^{-1}b^{-1}$ yang tetap tersangkut di kedua tiang! Latihan: apa yang terjadi jika tiang $p$ dicabut? Kunci singkat: $a$ menjadi $1$, kata runtuh menjadi $bb^{-1}=1$ (kabel lepas).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita menghitung lilitan. Ruang subbab sebelumnya ("Membaca data") dan subbab berikutnya ("Menghitung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Aplikasi klasik teka-teki penggantungan lukisan dua paku (picture hanging puzzle).</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data" sebagai bekal masuk; tanpa bekal itu, menyusun gelung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menghitung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusun gelung sebagai bahan mentahnya.</p>
+  <p>Melanjutkan kerangka dari <em>Robot bergerak mengelilingi satu rintangan</em>, subbab ini membangun landasan langsung menuju <em>Menghitung perubahan sudut total pada kurva polos</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §52 &amp; §54). Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyusun gelung rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita menghitung lilitan. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Menyangka kabel terbebas hanya karena jumlah putaran bersih pada masing-masing tiang nol.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menghitung</h3></summary>
+  <summary><h3>C. Menghitung perubahan sudut total pada kurva polos</h3></summary>
 
+  <p><strong>Catatan:</strong> Menghubungkan pengangkatan sudut $\tilde{\theta}(s)$ dengan integral garis diferensial sederhana.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung secara tepat dalam rangkaian soal cerita menghitung lilitan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menghitung tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menghubungkan pengangkatan sudut $\tilde{\theta}(s)$ dengan integral garis diferensial sederhana.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menghitung dalam soal cerita menghitung lilitan</li>
-    <li>Kerangka: separasi T0-T4, Urysohn, dan pemanjangan Tietze; dimensi hitung terkait: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Gagasan pokok menghitung perubahan sudut total pada kurva polos beserta perannya dalam soal cerita menghitung lilitan.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan menghitung perubahan sudut total pada kurva polos.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menghitung, dibaca persis dalam pakem cabang Topologi: terhubung lawan terhubung jalur: kurva sinus topolog pemisah. Unsur istilah yang menyusunnya (menghitung) diurai lebih dulu, sebab kekeliruan pada soal cerita menghitung lilitan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Untuk kurva kontinu-sebagian-mulus $\gamma(s)=(x(s),y(s))$ di $\mathbb{R}^2\setminus\{0\}$, bilangan lilitannya sama dengan $\frac{1}{2\pi}\int_0^1 \frac{x(s)y'(s)-y(s)x'(s)}{x(s)^2+y(s)^2}\,ds$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menghitung.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menghitung, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Gunakan turunan fungsi argumen $\theta'(s)=(xy'-yx')/(x^2+y^2)$ dan terapkan teorema dasar kalkulus pada pengangkat kontinu $\tilde{\theta}(s)$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita menghitung lilitan yang memuat menghitung: diketahui dan ditanyakan ditulis lebih dulu, pakem homologi singular rantai-batas-siklus dan karakteristik Euler diterapkan pada menghitung baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menghitung diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menghitung, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: untuk $\gamma(s)=(2\cos 2\pi s,2\sin 2\pi s)$, integran konstan bernilai $2\pi$, menghasilkan lilitan $1$. Latihan: mengapa rumus tak berubah bila jari-jari menjadi $5$? Kunci singkat: faktor skala $5^2$ di pembilang dan penyebut saling meniadakan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita menghitung lilitan. Ruang subbab sebelumnya ("Menyusun gelung") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Jembatan antara derajat topologis dan integral kontur analisis kompleks.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun gelung" sebagai bekal masuk; tanpa bekal itu, menghitung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem Banach kontraksi titik tetap dan Baire kategori dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan kerangka dari <em>Melacak lilitan kabel di sekitar dua tiang</em>, subbab ini membangun landasan langsung menuju <em>Navigasi lintasan tertutup pada gelang dan torus</em>. <em>Sumber:</em> Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 1, §1.1: The Fundamental Group of the Circle &amp; Induced Homomorphisms).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menghitung ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Menggunakan rumus sudut pada kurva yang melintasi titik asal $(0,0)$.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Navigasi lintasan tertutup pada gelang dan torus</h3></summary>
 
+  <p><strong>Catatan:</strong> Menerjemahkan navigasi di permukaan gelang atau torus ke pasangan bilangan bulat $(m,n)$.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian soal cerita menghitung lilitan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menerjemahkan navigasi di permukaan gelang atau torus ke pasangan bilangan bulat $(m,n)$.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam soal cerita menghitung lilitan</li>
-    <li>Kerangka: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; kerangka kerja terkait: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Gagasan pokok navigasi lintasan tertutup pada gelang dan torus beserta perannya dalam soal cerita menghitung lilitan.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan navigasi lintasan tertutup pada gelang dan torus.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Topologi — Banach kontraksi titik tetap dan Baire kategori. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita menghitung lilitan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Lintasan tertutup di permukaan torus dicirikan secara utuh oleh pasangan bilangan lilitan $(m,n)\in\mathbb{Z}^2$ terhadap arah meridian dan longitudinal.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: homologi singular rantai-batas-siklus dan karakteristik Euler. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Buka torus menjadi persegi $[0,1]^2$ dengan sisi berlawanan teridentifikasi; hitung selisih bersih penyeberangan tepi kanan-kiri ($m$) dan atas-bawah ($n$).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita menghitung lilitan diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: lintasan lurus bergradien $2/3$ di bidang penutup $\mathbb{R}^2$ dari $(0,0)$ ke $(3,2)$ menutup menjadi gelung kelas $(3,2)$ pada torus. Latihan: kapan garis bergradien $\alpha$ tak pernah menutup? Kunci singkat: bila $\alpha$ irasional.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita menghitung lilitan. Ruang subbab sebelumnya ("Menghitung") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Interpretasi geometris langsung $\pi_1(T^2)\cong\mathbb{Z}^2$ pada peta permainan atau navigasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menghitung" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan soal cerita menghitung lilitan dengan pakem metrik ekuivalen kuat lawan ekuivalen topologis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan kerangka dari <em>Menghitung perubahan sudut total pada kurva polos</em>, subbab ini membangun landasan langsung menuju <em>Menguji apakah dua rute penjelajahan setara</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §52 &amp; §54). Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung total perpotongan tanpa membedakan arah masuk dan arah keluar tepi.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
+  <summary><h3>E. Menguji apakah dua rute penjelajahan setara</h3></summary>
 
+  <p><strong>Catatan:</strong> Menentukan kesetaraan topologis dua rute tertutup dari pangkal sama di lingkungan berhalangan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian soal cerita menghitung lilitan. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menentukan kesetaraan topologis dua rute tertutup dari pangkal sama di lingkungan berhalangan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam soal cerita menghitung lilitan</li>
-    <li>Kerangka: Banach kontraksi titik tetap dan Baire kategori; dimensi hitung terkait: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Gagasan pokok menguji apakah dua rute penjelajahan setara beserta perannya dalam soal cerita menghitung lilitan.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan menguji apakah dua rute penjelajahan setara.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Topologi: separasi T0-T4, Urysohn, dan pemanjangan Tietze. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita menghitung lilitan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Dua rute $\gamma_1,\gamma_2$ dari basis $x_0$ dapat dialihkan secara kontinu tanpa menabrak halangan tepat bila $[\gamma_1]=[\gamma_2]$ di $\pi_1(X,x_0)$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Konstruksikan gelung selisih $\gamma_1*\overline{\gamma_2}$ lalu periksa apakah kata lilitannya mereduksi ke identitas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem metrik ekuivalen kuat lawan ekuivalen topologis pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: dua jalur robot berbeda melewati sisi kiri tiang tunggal sama-sama bernilai kelas $+1$ sehingga dapat dialihkan mulus satu sama lain. Latihan: apakah jalur lewat kiri tiang setara dengan lewat kanan? Kunci singkat: tidak, selisihnya mengitari tiang sekali ($+1$ atau $-1$).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita menghitung lilitan. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Aplikasi keputusan ekivalensi rute untuk perencana lintasan dasar.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita menghitung lilitan untuk dipakai pada bab berikutnya, "Menaksir grup pokok". Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem Banach kontraksi titik tetap dan Baire kategori; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
+  <p>Melanjutkan kerangka dari <em>Navigasi lintasan tertutup pada gelang dan torus</em>, subbab ini membangun landasan langsung menuju <em>Strategi mendeteksi lubang satu-dimensi</em>. <em>Sumber:</em> Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 1, §1.1: The Fundamental Group of the Circle &amp; Induced Homomorphisms).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengabaikan orientasi segmen balik saat menghitung gelung selisih $\gamma_1*\overline{\gamma_2}$.</p>
 
   </details>
 
@@ -3607,269 +2514,165 @@
 <details>
 <summary><h2>Bab 16: Menaksir grup pokok</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Grup Pokok: Konstruksi dan Komputasi Dasar" (Bidang Matematika, cabang Topologi, kelompok 06. Homotopi, Grup Pokok, dan Ruang Berkover). Isi bab bergerak melalui contoh pembanding; Memeriksa kewajaran; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menaksir grup pokok sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Menaksir grup pokok secara runtut melalui: Strategi mendeteksi lubang satu-dimensi, Prinsip deformasi-retraksi bertahap, Memperkirakan komutativitas dari ruang, Menguji batas bawah dan atas dengan peta, Memeriksa konsistensi hasil taksiran. Seluruh definisi, pembuktian, dan latihan merujuk literatur baku topologi aljabar.</p>
 
   <details>
-  <summary><h3>A. Contoh pembanding</h3></summary>
+  <summary><h3>A. Strategi mendeteksi lubang satu-dimensi</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengenali secara cepat apakah sebuah ruang memuat gelung tak tersusutkan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pembanding secara tepat dalam rangkaian menaksir grup pokok. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh pembanding — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Mengenali secara cepat apakah sebuah ruang memuat gelung tak tersusutkan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pembanding dalam menaksir grup pokok</li>
-    <li>Kerangka: Peano pengisi ruang dan Weierstrass tak-terdiferensial; dimensi hitung terkait: metrik ekuivalen kuat lawan ekuivalen topologis</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Gagasan pokok strategi mendeteksi lubang satu-dimensi beserta perannya dalam menaksir grup pokok.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan strategi mendeteksi lubang satu-dimensi.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh pembanding sebagaimana dirumuskan pakem cabang Topologi: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Istilah penyusunnya — contoh pembanding — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir grup pokok. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Langkah awal menaksir $\pi_1(X)$ adalah mencari struktur 1-dimensi (lingkaran, saluran berlubang, atau pegangan) yang menghalangi penyusutan gelung.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh pembanding diringkas oleh pakem cabang berikut: separasi T0-T4, Urysohn, dan pemanjangan Tietze. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pembanding pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Tanyakan dua hal: (1) apakah ada celah tak tertutup yang dapat melingkari gelung, dan (2) apakah ada membran 2-dimensi yang menambal celah itu?</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh pembanding dari awal sampai akhir: rumusan soal, penerapan pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial pada contoh pembanding, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh pembanding yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh pembanding dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: permukaan bola $S^2$ tidak memiliki lubang 1-dimensi (seluruh gelung tertambal), tetapi memiliki rongga 2-dimensi. Latihan: apakah $\mathbb{R}^3$ dikurangi satu titik memiliki lubang 1-dimensi? Kunci singkat: tidak, gelung dapat digeser melewati titik tersebut.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir grup pokok. Ruang subbab berikutnya ("Memeriksa kewajaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Heuristik geometris untuk menaksir struktur $\pi_1$ sebelum pembuktian formal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh pembanding meletakkan bekal bagi seluruh rangkaian menaksir grup pokok. Ke depan, hasilnya diteruskan ke "Memeriksa kewajaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem Banach kontraksi titik tetap dan Baire kategori; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh pembanding sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa kewajaran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kewajaran secara tepat dalam rangkaian menaksir grup pokok. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa kewajaran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kewajaran dalam menaksir grup pokok</li>
-    <li>Kerangka: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen; kerangka kerja terkait: metrik ekuivalen kuat lawan ekuivalen topologis</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa kewajaran dipahami mengikuti pakem cabang Topologi — grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Pembaca dikenalkan pada kosakata pokoknya — memeriksa kewajaran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir grup pokok, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa kewajaran bertumpu pada pakem cabang ini: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa kewajaran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menaksir grup pokok diambil kasus yang memuat memeriksa kewajaran, lalu memeriksa kewajaran dikerjakan mengikuti pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa kewajaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa kewajaran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir grup pokok. Ruang subbab sebelumnya ("Contoh pembanding") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pembanding" sebagai bekal masuk; tanpa bekal itu, memeriksa kewajaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan menaksir grup pokok dengan pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan kerangka dari <em>Menguji apakah dua rute penjelajahan setara</em>, subbab ini membangun landasan langsung menuju <em>Prinsip deformasi-retraksi bertahap</em>. <em>Sumber:</em> Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 1, §1.1: Basic Constructions). Cambridge University Press.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa kewajaran, kekeliruan khas pembaca adalah tertukar antara memeriksa kewajaran dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menyamakan keberadaan rongga 3-dimensi dalam bola berongga dengan lubang 1-dimensi.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>B. Prinsip deformasi-retraksi bertahap</h3></summary>
 
+  <p><strong>Catatan:</strong> Mereduksi ruang berdimensi tinggi secara bertahap menjadi kerangka graf sederhana.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menaksir grup pokok. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mereduksi ruang berdimensi tinggi secara bertahap menjadi kerangka graf sederhana.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam menaksir grup pokok</li>
-    <li>Kerangka: homologi singular rantai-batas-siklus dan karakteristik Euler; dimensi hitung terkait: metrik ekuivalen kuat lawan ekuivalen topologis</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Gagasan pokok prinsip deformasi-retraksi bertahap beserta perannya dalam menaksir grup pokok.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan prinsip deformasi-retraksi bertahap.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Topologi: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir grup pokok. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Deformasi-retraksi bertahap menjaga tipe homotopi sehingga membolehkan kita menipiskan dinding, lantai, atau bola solid tanpa mengubah $\pi_1$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: separasi T0-T4, Urysohn, dan pemanjangan Tietze. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Lakukan penyusutan satu demi satu bagian kontraktibel (ekor, rambut, tabung buntung) sampai tersisa inti minimal berupa titik, lingkaran, atau buket lingkaran.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir grup pokok yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem metrik ekuivalen kuat lawan ekuivalen topologis diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: cangkir kopi dengan satu pegangan dapat ditipiskan menjadi torus padat lalu menjadi satu lingkaran $S^1$, jadi $\pi_1\cong\mathbb{Z}$. Latihan: menjadi apakah $\pi_1$ dari cangkir dengan dua pegangan? Kunci singkat: grup bebas $F_2$ (buket dua lingkaran).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir grup pokok. Ruang subbab sebelumnya ("Memeriksa kewajaran") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Teknik reduksi topologis intuitif untuk menaksir rank generator.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa kewajaran" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian menaksir grup pokok. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam menaksir grup pokok</li>
-    <li>Kerangka: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga; kerangka kerja terkait: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Topologi: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir grup pokok. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: terhubung lawan terhubung jalur: kurva sinus topolog pemisah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir grup pokok yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Banach kontraksi titik tetap dan Baire kategori diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir grup pokok dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan menyusun gelung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan menyusun gelung", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan menyusun gelung</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan menyusun gelung secara tepat dalam rangkaian menaksir grup pokok. Pada akhir subbab, pembaca sanggup membedakan latihan menyusun gelung dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir grup pokok.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan menyusun gelung dalam menaksir grup pokok</li>
-    <li>Kerangka: himpunan terbuka-tertutup, interior, closure, dan titik limit; dimensi hitung terkait: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan menyusun gelung, dibaca persis dalam pakem cabang Topologi: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Istilah penyusunnya — latihan menyusun gelung — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir grup pokok. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan menyusun gelung.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan menyusun gelung, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir grup pokok yang memuat latihan menyusun gelung: diketahui dan ditanyakan ditulis lebih dulu, pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding diterapkan pada latihan menyusun gelung baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan menyusun gelung diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan menyusun gelung, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir grup pokok dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa kelas homotopi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan menyusun gelung kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kelas homotopi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem homologi singular rantai-batas-siklus dan karakteristik Euler dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan kerangka dari <em>Strategi mendeteksi lubang satu-dimensi</em>, subbab ini membangun landasan langsung menuju <em>Memperkirakan komutativitas dari ruang</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §52 &amp; §54). Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada latihan menyusun gelung ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (metrisasi Urysohn serta Arzela-Ascoli ekuikontinu); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Memotong bagian penghubung penting atau menyambungkan dua titik terpisah saat menipiskan ruang.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa kelas homotopi</h3></summary>
+  <summary><h3>C. Memperkirakan komutativitas dari ruang</h3></summary>
 
+  <p><strong>Catatan:</strong> Menaksir apakah grup pokok suatu ruang bersifat abelian atau non-abelian.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kelas homotopi secara tepat dalam rangkaian menaksir grup pokok. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa kelas homotopi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menaksir apakah grup pokok suatu ruang bersifat abelian atau non-abelian.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kelas homotopi dalam menaksir grup pokok</li>
-    <li>Kerangka: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen; kerangka kerja terkait: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Gagasan pokok memperkirakan komutativitas dari ruang beserta perannya dalam menaksir grup pokok.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan memperkirakan komutativitas dari ruang.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa kelas homotopi, dibaca persis dalam pakem cabang Topologi: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Pembaca dikenalkan pada kosakata pokoknya — memeriksa kelas homotopi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir grup pokok, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Ruang berbentuk produk lingkaran seperti $T^n$ cenderung abelian ($\mathbb{Z}^n$), sedangkan graf bercabang dan permukaan berlubang ganda cenderung non-abelian.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa kelas homotopi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa kelas homotopi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Periksa apakah dua gelung independen dapat digeser saling melewati melintasi sel 2-dimensi yang menghubungkan keduanya (seperti bidang torus).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir grup pokok yang memuat memeriksa kelas homotopi: diketahui dan ditanyakan ditulis lebih dulu, pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien diterapkan pada memeriksa kelas homotopi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa kelas homotopi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa kelas homotopi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: pada $T^2$, komutator $aba^{-1}b^{-1}$ terisi oleh persegi 2-dimensi sehingga $ab=ba$; pada $S^1\vee S^1$ tak ada sel pengisi sehingga non-abelian. Latihan: apakah $\mathbb{R}^2\setminus\{p,q\}$ abelian? Kunci singkat: tidak.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir grup pokok. Ruang subbab sebelumnya ("Latihan menyusun gelung") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Intuisi geometris hubungan sel 2-dimensi dan relasi komutatif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan menyusun gelung" sebagai bekal masuk; tanpa bekal itu, memeriksa kelas homotopi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menaksir grup pokok untuk dipakai pada bab berikutnya, "Grup pokok dan invarian". Pada peta cabang Topologi, pokok ini bertumpu pada pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan kerangka dari <em>Prinsip deformasi-retraksi bertahap</em>, subbab ini membangun landasan langsung menuju <em>Menguji batas bawah dan atas dengan peta</em>. <em>Sumber:</em> Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 1, §1.1: Basic Constructions). Cambridge University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira adanya dua lubang otomatis membuat grup pokok menjadi $\mathbb{Z}^2$.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Menguji batas bawah dan atas dengan peta</h3></summary>
+
+  <p><strong>Catatan:</strong> Menggunakan retraksi atau peta inklusi untuk menaksir ukuran minimum atau maksimum $\pi_1(X)$.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menggunakan retraksi atau peta inklusi untuk menaksir ukuran minimum atau maksimum $\pi_1(X)$.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Gagasan pokok menguji batas bawah dan atas dengan peta beserta perannya dalam menaksir grup pokok.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan menguji batas bawah dan atas dengan peta.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika $A$ retrak dari $X$, maka $\pi_1(A)$ tertanam sebagai subgrup di $\pi_1(X)$ sehingga bila $\pi_1(A)$ tak trivial maka $\pi_1(X)$ pasti tak trivial.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cari subruang sederhana $A\subset X$ yang menerima retraksi $r:X\to A$; ini langsung memberi batas bawah aljabar bagi $\pi_1(X)$.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: karena lingkaran meridian $S^1$ adalah retrak dari torus $T^2$, kita langsung tahu $\pi_1(T^2)$ memuat salinan $\mathbb{Z}$ dan tak trivial. Latihan: bisakah kita merevisi metode ini bila tidak ada retraksi? Kunci singkat: inklusi saja tak menjamin $i_*$ injektif.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Teknik penaksiran cepat memakai teorema retraksi Bab 9.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan kerangka dari <em>Memperkirakan komutativitas dari ruang</em>, subbab ini membangun landasan langsung menuju <em>Memeriksa konsistensi hasil taksiran</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §52 &amp; §54). Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira setiap subruang inklusi $A\hookrightarrow X$ selalu menyuntikkan $\pi_1(A)$ ke dalam $\pi_1(X)$.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Memeriksa konsistensi hasil taksiran</h3></summary>
+
+  <p><strong>Catatan:</strong> Memvalidasi taksiran $\pi_1$ terhadap sifat ruang seperti keterhubungan, kompak, dan kasus ekstrem.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memvalidasi taksiran $\pi_1$ terhadap sifat ruang seperti keterhubungan, kompak, dan kasus ekstrem.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Gagasan pokok memeriksa konsistensi hasil taksiran beserta perannya dalam menaksir grup pokok.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan memeriksa konsistensi hasil taksiran.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setiap taksiran grup pokok wajib diuji dengan kasus batas: mencabut lubang, mengisi rongga, dan mengecek apakah grupnya sesuai dengan tipe produk atau baji.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan daftar cek: apakah ruang terhubung lintasan? apakah invarian tak berubah saat diganti ruang ekuivalen homotopi? apakah dimensi sel sesuai?</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: bila taksiran untuk $\mathbb{R}^2\setminus\{p_1,\dots,p_n\}$ memberi hasil abelian saat $n=2$, taksiran itu langsung gugur karena kasus dua paku non-abelian. Latihan: uji konsistensi $n=0$ pada rumus $F_n$; kunci singkat: $F_0=\{0\}=\pi_1(\mathbb{R}^2)$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Kendali mutu konseptual sebelum melangkah ke pembuktian ketat.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan kerangka dari <em>Menguji batas bawah dan atas dengan peta</em>, subbab ini membangun landasan langsung menuju <em>Invariansi tipe homotopi grup pokok</em>. <em>Sumber:</em> Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 1, §1.1: Basic Constructions). Cambridge University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mempercayai tebakan visual tanpa menguji kasus batas $n=0$ atau $n=1$.</p>
 
   </details>
 
@@ -3878,223 +2681,165 @@
 <details>
 <summary><h2>Bab 17: Grup pokok dan invarian</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Grup Pokok: Konstruksi dan Komputasi Dasar" (Bidang Matematika, cabang Topologi, kelompok 06. Homotopi, Grup Pokok, dan Ruang Berkover). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan grup pokok dan invarian sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Grup pokok dan invarian secara runtut melalui: Invariansi tipe homotopi grup pokok, Pembedaan sifat invarian topologis vs homotopi, Aplikasi pada Teorema Dasar Aljabar, Aplikasi pada Teorema Titik Tetap Brouwer 2D, Pengantar invarian aljabar berikutnya. Seluruh definisi, pembuktian, dan latihan merujuk literatur baku topologi aljabar.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Invariansi tipe homotopi grup pokok</h3></summary>
 
+  <p><strong>Catatan:</strong> Membuktikan bahwa kesetaraan homotopi antar ruang selalu menginduksi isomorfisma grup pokok.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian grup pokok dan invarian. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Membuktikan bahwa kesetaraan homotopi antar ruang selalu menginduksi isomorfisma grup pokok.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam grup pokok dan invarian</li>
-    <li>Kerangka: metrik ekuivalen kuat lawan ekuivalen topologis; dimensi hitung terkait: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Gagasan pokok invariansi tipe homotopi grup pokok beserta perannya dalam grup pokok dan invarian.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan invariansi tipe homotopi grup pokok.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Topologi: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam grup pokok dan invarian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Jika $f:X\to Y$ kesetaraan homotopi (ada $g:Y\to X$ dengan $g\circ f\simeq\mathrm{id}_X$ dan $f\circ g\simeq\mathrm{id}_Y$), maka $f_*:\pi_1(X,x_0)\to\pi_1(Y,f(x_0))$ adalah isomorfisma.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: metrik ekuivalen kuat lawan ekuivalen topologis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Terapkan hubungan homotopi bebas Bab 10 pada $g\circ f\simeq\mathrm{id}_X$ sehingga $g_*\circ f_*$ adalah isomorfisma ubah-pangkal; lakukan serupa untuk $f_*\circ g_*$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang grup pokok dan invarian yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem himpunan terbuka-tertutup, interior, closure, dan titik limit diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: karena $\mathbb{R}^n$ dan $\{0\}$ setara homotopi, keduanya wajib memiliki $\pi_1$ yang sama. Latihan: mengapa bukti harus memakai $\beta_h$ dan tidak langsung $g_*\circ f_*=\mathrm{id}$? Kunci singkat: karena homotopi $g\circ f\simeq\mathrm{id}_X$ mungkin memindahkan titik pangkal $x_0$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini grup pokok dan invarian dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Teorema besar penghubung Buku 24 dan Buku 25 sesuai Hatcher Prop. 1.18.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian grup pokok dan invarian. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian grup pokok dan invarian. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam grup pokok dan invarian.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam grup pokok dan invarian</li>
-    <li>Kerangka: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; kerangka kerja terkait: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Topologi: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada grup pokok dan invarian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang grup pokok dan invarian yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini grup pokok dan invarian dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian grup pokok dan invarian. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam grup pokok dan invarian</li>
-    <li>Kerangka: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding; dimensi hitung terkait: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Topologi — grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada grup pokok dan invarian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi grup pokok dan invarian diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini grup pokok dan invarian dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan grup pokok dan invarian dengan pakem himpunan terbuka-tertutup, interior, closure, dan titik limit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian grup pokok dan invarian. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam grup pokok dan invarian</li>
-    <li>Kerangka: terhubung lawan terhubung jalur: kurva sinus topolog pemisah; kerangka kerja terkait: terhubung lawan terhubung jalur: kurva sinus topolog pemisah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Topologi — grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada grup pokok dan invarian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi grup pokok dan invarian diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem metrik ekuivalen kuat lawan ekuivalen topologis sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam grup pokok dan invarian. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa kelas homotopi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kelas homotopi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan grup pokok dan invarian dengan pakem homologi singular rantai-batas-siklus dan karakteristik Euler; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Memeriksa kelas homotopi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kelas homotopi secara tepat dalam rangkaian grup pokok dan invarian. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa kelas homotopi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kelas homotopi dalam grup pokok dan invarian</li>
-    <li>Kerangka: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan; dimensi hitung terkait: terhubung lawan terhubung jalur: kurva sinus topolog pemisah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa kelas homotopi sebagaimana dirumuskan pakem cabang Topologi: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Pembaca dikenalkan pada kosakata pokoknya — memeriksa kelas homotopi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di grup pokok dan invarian, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa kelas homotopi diringkas oleh pakem cabang berikut: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa kelas homotopi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa kelas homotopi dari awal sampai akhir: rumusan soal, penerapan pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial pada memeriksa kelas homotopi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa kelas homotopi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa kelas homotopi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam grup pokok dan invarian. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa kelas homotopi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal grup pokok dan invarian untuk dipakai pada bab berikutnya, "Kajian kasus grup pokok torus". Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa kelas homotopi sebagai bahan mentahnya.</p>
+  <p>Melanjutkan kerangka dari <em>Memeriksa konsistensi hasil taksiran</em>, subbab ini membangun landasan langsung menuju <em>Pembedaan sifat invarian topologis vs homotopi</em>. <em>Sumber:</em> Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 1, §1.1: Basic Constructions). Cambridge University Press.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa kelas homotopi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam grup pokok dan invarian. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengasumsikan $g(f(x_0))=x_0$ selalu terpenuhi pada kesetaraan homotopi umum.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Pembedaan sifat invarian topologis vs homotopi</h3></summary>
+
+  <p><strong>Catatan:</strong> Memisahkan invarian yang hanya terjaga oleh homeomorfisma dari yang terjaga oleh kesetaraan homotopi.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memisahkan invarian yang hanya terjaga oleh homeomorfisma dari yang terjaga oleh kesetaraan homotopi.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Gagasan pokok pembedaan sifat invarian topologis vs homotopi beserta perannya dalam grup pokok dan invarian.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan pembedaan sifat invarian topologis vs homotopi.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Grup pokok adalah invarian homotopi (lebih kuat dari sekadar invarian topologis), sedangkan kekompakan dan dimensi lokal adalah invarian topologis saja.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bandingkan pasangan $S^1$ dan $S^1\times\mathbb{R}$: $\pi_1$ gagal membedakannya karena keduanya setara homotopi, tetapi kekompakan langsung memisahkan keduanya.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: titik tunggal $\{p\}$ dan $\mathbb{R}^2$ punya $\pi_1$ sama, namun tak homeomorfik karena satu kompak dan satu tak kompak. Latihan: sebutkan satu invarian topologis selain kekompakan yang membedakan $\mathbb{R}$ dan $\mathbb{R}^2$; kunci singkat: menghapus satu titik memutus $\mathbb{R}$ tapi tidak $\mathbb{R}^2$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Hierarki invarian ruang: homeomorfisma $\Rightarrow$ kesetaraan homotopi $\Rightarrow$ isomorfisma $\pi_1$.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan kerangka dari <em>Invariansi tipe homotopi grup pokok</em>, subbab ini membangun landasan langsung menuju <em>Aplikasi pada Teorema Dasar Aljabar</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §52 &amp; §54). Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengharapkan $\pi_1$ mampu membedakan dua ruang yang saling setara homotopi.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Aplikasi pada Teorema Dasar Aljabar</h3></summary>
+
+  <p><strong>Catatan:</strong> Menggunakan $\pi_1(S^1)\cong\mathbb{Z}$ untuk membuktikan setiap polinomial tak konstan di $\mathbb{C}$ punya akar.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menggunakan $\pi_1(S^1)\cong\mathbb{Z}$ untuk membuktikan setiap polinomial tak konstan di $\mathbb{C}$ punya akar.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Gagasan pokok aplikasi pada teorema dasar aljabar beserta perannya dalam grup pokok dan invarian.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan aplikasi pada teorema dasar aljabar.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Andai polinomial monik $p(z)=z^n+a_{n-1}z^{n-1}+\dots+a_0$ ($n\ge 1$) tak punya akar di $\mathbb{C}$, maka gelung $f_r(s)=p(re^{2\pi is})/|p(re^{2\pi is})|$ di $S^1$ memberi kontradiksi derajat.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Saat $r=0$, $f_0$ konstan sehingga $\deg(f_0)=0$; saat $r$ besar, suku $z^n$ mendominasi sehingga $f_r\simeq\omega_n$ berderajat $n\ge 1$. Homotopi kontinu $r\mapsto f_r$ memaksa $n=0$, kontradiksi.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: untuk $p(z)=z^2+1$, pada $r=2$ suku $z^2$ dominan sehingga $|z^2|=4>1=|1|$, membuktikan putaran $2$ kali tidak dapat disusutkan tanpa melewati $0$. Latihan: apa batas $r$ aman untuk $p(z)=z^n+\sum_{k=0}^{n-1}a_kz^k$? Kunci singkat: $r>\max(1,\sum_{k=0}^{n-1}|a_k|)$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Bukti topologis klasik Hatcher/Munkres atas Teorema Dasar Aljabar.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan kerangka dari <em>Pembedaan sifat invarian topologis vs homotopi</em>, subbab ini membangun landasan langsung menuju <em>Aplikasi pada Teorema Titik Tetap Brouwer 2D</em>. <em>Sumber:</em> Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 1, §1.1: Basic Constructions). Cambridge University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan verifikasi bahwa $|z^n|>|\sum_{k=0}^{n-1}a_kz^k|$ berlaku di seluruh lingkaran berjari-jari $r$ besar.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Aplikasi pada Teorema Titik Tetap Brouwer 2D</h3></summary>
+
+  <p><strong>Catatan:</strong> Menyajikan sintesis penuh pembuktian bahwa setiap peta kontinu $f:D^2\to D^2$ memiliki minimal satu titik tetap.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Menyajikan sintesis penuh pembuktian bahwa setiap peta kontinu $f:D^2\to D^2$ memiliki minimal satu titik tetap.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Gagasan pokok aplikasi pada teorema titik tetap brouwer 2d beserta perannya dalam grup pokok dan invarian.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan aplikasi pada teorema titik tetap brouwer 2d.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Andaikan ada peta kontinu $f:D^2\to D^2$ tanpa titik tetap; konstruksikan retraksi kontinu $r:D^2\to S^1$, yang mustahil berdasarkan $\pi_1(S^1)\cong\mathbb{Z}$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk tiap $x\in D^2$, tarik sinar dari $f(x)$ melalui $x$ dan tentukan titik potong uniknya $r(x)$ dengan lingkaran batas $S^1$.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: untuk $x\in S^1$, sinar dari $f(x)$ menuju $x$ langsung memotong $S^1$ di $x$ sendiri sehingga $r(x)=x$. Latihan: mengapa rumus titik potong $r(x)$ kontinu? Kunci singkat: akar positif persamaan kuadrat $\|f(x)+u(x-f(x))\|^2=1$ memiliki diskriminan selalu positif.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Bukti lengkap 2D; generalisasi $n$-dimensi dirujuk ke teori homologi.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan kerangka dari <em>Aplikasi pada Teorema Dasar Aljabar</em>, subbab ini membangun landasan langsung menuju <em>Pengantar invarian aljabar berikutnya</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §52 &amp; §54). Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengasumsikan teorema berlaku juga pada ruang tak tertutup seperti bola buka $B^2$ (kontra-contoh: translasi kecil).</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Pengantar invarian aljabar berikutnya</h3></summary>
+
+  <p><strong>Catatan:</strong> Memetakan posisi grup pokok dalam lanskap topologi aljabar menuju ruang berkover dan homologi.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Memetakan posisi grup pokok dalam lanskap topologi aljabar menuju ruang berkover dan homologi.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Gagasan pokok pengantar invarian aljabar berikutnya beserta perannya dalam grup pokok dan invarian.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan pengantar invarian aljabar berikutnya.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Setelah $\pi_1$ dan komputasi dasarnya dikuasai, dua alat alami berikutnya ialah Teorema Seifert–van Kampen (untuk gabungan ruang) dan ruang berkover (untuk mengklasifikasikan subgrup $\pi_1$).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hubungkan kebutuhan komputasi nyata: ruang kompleks dipecah menjadi potongan sederhana (van Kampen) atau dibuka lilitannya ke penutup universal (ruang berkover).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: pada $\mathbb{R}P^2$, penutup universal $S^2\to\mathbb{R}P^2$ berlembar $2$ langsung membuktikan $\pi_1(\mathbb{R}P^2)\cong\mathbb{Z}/2\mathbb{Z}$. Latihan: mana alat yang paling langsung menghitung $\pi_1(S^1\vee S^1)$? Kunci singkat: Teorema Seifert–van Kampen.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Peta jalan singkat ke buku-buku lanjutan Rumpun 06.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan kerangka dari <em>Aplikasi pada Teorema Titik Tetap Brouwer 2D</em>, subbab ini membangun landasan langsung menuju <em>Model kuosien persegi I x I -> T2</em>. <em>Sumber:</em> Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 1, §1.1: Basic Constructions). Cambridge University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba menghitung seluruh grup pokok ruang kompleks hanya dengan definisi langsung tanpa alat dekomposisi.</p>
 
   </details>
 
@@ -4103,223 +2848,197 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus grup pokok torus</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Grup Pokok: Konstruksi dan Komputasi Dasar" (Bidang Matematika, cabang Topologi, kelompok 06. Homotopi, Grup Pokok, dan Ruang Berkover). Isi bab bergerak melalui membaca data; Menganalisis; Menyimpulkan; Menyusun laporan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus grup pokok torus sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Kajian kasus grup pokok torus secara runtut melalui: Model kuosien persegi I x I -> T2, Generator meridian a dan longitudinal b, Bukti geometris komutativitas ab = ba, Menentukan kelas (m, n) lewat bidang penutup R2, Kurva tertutup sederhana dan syarat koprima, Sintesis komparatif torus, bola, dan angka delapan. Seluruh definisi, pembuktian, dan latihan merujuk literatur baku topologi aljabar.</p>
 
   <details>
-  <summary><h3>A. Membaca data</h3></summary>
+  <summary><h3>A. Model kuosien persegi I x I -> T2</h3></summary>
 
+  <p><strong>Catatan:</strong> Menyajikan torus $T^2$ baik sebagai hasil kali $S^1\times S^1$ maupun hasil tempel tepi persegi satuan.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data secara tepat dalam rangkaian kajian kasus grup pokok torus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membaca data dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Menyajikan torus $T^2$ baik sebagai hasil kali $S^1\times S^1$ maupun hasil tempel tepi persegi satuan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca data dalam kajian kasus grup pokok torus</li>
-    <li>Kerangka: separasi T0-T4, Urysohn, dan pemanjangan Tietze; dimensi hitung terkait: terhubung lawan terhubung jalur: kurva sinus topolog pemisah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Gagasan pokok model kuosien persegi i x i -> t2 beserta perannya dalam kajian kasus grup pokok torus.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan model kuosien persegi i x i -> t2.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca data sebagaimana dirumuskan pakem cabang Topologi: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Istilah penyusunnya — membaca data — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus grup pokok torus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Torus $T^2$ diperoleh dari $[0,1]^2$ dengan mengidentifikasi $(s,0)\sim(s,1)$ dan $(0,t)\sim(1,t)$, serta homeomorfik dengan $S^1\times S^1$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca data diringkas oleh pakem cabang berikut: metrik ekuivalen kuat lawan ekuivalen topologis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca data pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Definisikan peta kuosien $q(s,t)=(e^{2\pi i s},e^{2\pi i t})$ lalu terapkan sifat kompak-Hausdorff untuk memastikan homeomorfisma ruang kuosien ke $S^1\times S^1$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca data dari awal sampai akhir: rumusan soal, penerapan pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien pada membaca data, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca data yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca data dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: keempat sudut $(0,0),(1,0),(0,1),(1,1)$ seluruhnya runtuh menjadi satu titik pangkal $x_0=(1,1)$ pada torus. Latihan: menjadi apa keempat sisi persegi setelah penempelan? Kunci singkat: dua lingkaran $a$ dan $b$ yang berpotongan di $x_0$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus grup pokok torus dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Menganalisis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kesetaraan antara model produk dan model poligon fundamental torus.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data meletakkan bekal bagi seluruh rangkaian kajian kasus grup pokok torus. Ke depan, hasilnya diteruskan ke "Menganalisis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem Banach kontraksi titik tetap dan Baire kategori; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca data sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menganalisis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menganalisis secara tepat dalam rangkaian kajian kasus grup pokok torus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menganalisis tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menganalisis dalam kajian kasus grup pokok torus</li>
-    <li>Kerangka: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; kerangka kerja terkait: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menganalisis dipahami mengikuti pakem cabang Topologi — grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Pembaca dikenalkan pada kosakata pokoknya — menganalisis — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus grup pokok torus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menganalisis bertumpu pada pakem cabang ini: terhubung lawan terhubung jalur: kurva sinus topolog pemisah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menganalisis dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus grup pokok torus diambil kasus yang memuat menganalisis, lalu menganalisis dikerjakan mengikuti pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menganalisis dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menganalisis harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus grup pokok torus dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membaca data") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data" sebagai bekal masuk; tanpa bekal itu, menganalisis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan kajian kasus grup pokok torus dengan pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kajian kasus grup pokok torus. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus grup pokok torus.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam kajian kasus grup pokok torus</li>
-    <li>Kerangka: Banach kontraksi titik tetap dan Baire kategori; dimensi hitung terkait: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Topologi: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada kajian kasus grup pokok torus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus grup pokok torus yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem himpunan terbuka-tertutup, interior, closure, dan titik limit diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus grup pokok torus. Ruang subbab sebelumnya ("Menganalisis") dan subbab berikutnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menganalisis" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun laporan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyusun laporan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun laporan secara tepat dalam rangkaian kajian kasus grup pokok torus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyusun laporan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun laporan dalam kajian kasus grup pokok torus</li>
-    <li>Kerangka: Peano pengisi ruang dan Weierstrass tak-terdiferensial; kerangka kerja terkait: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun laporan, dibaca persis dalam pakem cabang Topologi: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Pembaca dikenalkan pada kosakata pokoknya — menyusun laporan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus grup pokok torus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: metrik ekuivalen kuat lawan ekuivalen topologis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun laporan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun laporan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus grup pokok torus yang memuat menyusun laporan: diketahui dan ditanyakan ditulis lebih dulu, pakem homologi singular rantai-batas-siklus dan karakteristik Euler diterapkan pada menyusun laporan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun laporan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun laporan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus grup pokok torus. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menyusun laporan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Melanjutkan kerangka dari <em>Pengantar invarian aljabar berikutnya</em>, subbab ini membangun landasan langsung menuju <em>Generator meridian a dan longitudinal b</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §58 &amp; §60: Fundamental Groups of Some Surfaces). Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun laporan ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (metrik ekuivalen kuat lawan ekuivalen topologis); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Salah menempelkan arah panah sehingga menghasilkan botol Klein atau bidang projektif.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
+  <summary><h3>B. Generator meridian a dan longitudinal b</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengidentifikasi dua gelung pembangun utama $a$ dan $b$ pada model kuosien dan model permukaan 3D.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kajian kasus grup pokok torus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengidentifikasi dua gelung pembangun utama $a$ dan $b$ pada model kuosien dan model permukaan 3D.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam kajian kasus grup pokok torus</li>
-    <li>Kerangka: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen; dimensi hitung terkait: separasi T0-T4, Urysohn, dan pemanjangan Tietze</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>Gagasan pokok generator meridian a dan longitudinal b beserta perannya dalam kajian kasus grup pokok torus.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan generator meridian a dan longitudinal b.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Topologi — grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus grup pokok torus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Dua generator $\pi_1(T^2,x_0)$ adalah $a(s)=q(s,0)$ (lingkaran mendatar) dan $b(s)=q(0,s)$ (lingkaran tegak) yang bertemu tepat di titik pangkal $x_0$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: separasi T0-T4, Urysohn, dan pemanjangan Tietze. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Verifikasi melalui peta proyeksi $p_1,p_2:T^2\to S^1$ bahwa $\Psi(a)=(1,0)$ dan $\Psi(b)=(0,1)$, yakni basis baku $\mathbb{Z}^2$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus grup pokok torus diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: memutar sekeliling tabung torus sepanjang lubang tengah sesuai dengan generator $b$, sedangkan melingkari penampang pipa sesuai generator $a$. Latihan: apa citra $a*b$ di bawah $\Psi$? Kunci singkat: $(1,1)$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus grup pokok torus. Ruang subbab sebelumnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Keterkaitan eksplisit antara geometri permukaan dan basis aljabar $\mathbb{Z}^2$.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun laporan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 06. Homotopi, Grup Pokok, dan Ruang Berkover. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan kajian kasus grup pokok torus dengan pakem himpunan terbuka-tertutup, interior, closure, dan titik limit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Melanjutkan kerangka dari <em>Model kuosien persegi I x I -> T2</em>, subbab ini membangun landasan langsung menuju <em>Bukti geometris komutativitas ab = ba</em>. <em>Sumber:</em> Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 1, §1.1: Basic Constructions). Cambridge University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menukar peran $(1,0)$ dan $(0,1)$ secara tidak konsisten di tengah perhitungan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Bukti geometris komutativitas ab = ba</h3></summary>
+
+  <p><strong>Catatan:</strong> Melihat langsung relasi $a*b\simeq_p b*a$ dari isi dua-dimensi persegi satuan.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Melihat langsung relasi $a*b\simeq_p b*a$ dari isi dua-dimensi persegi satuan.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Gagasan pokok bukti geometris komutativitas ab = ba beserta perannya dalam kajian kasus grup pokok torus.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan bukti geometris komutativitas ab = ba.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada persegi satuan $[0,1]^2$, jalur tepi bawah lalu kanan ($a*b$) dapat dideformasi lurus melintasi bagian dalam persegi menuju jalur tepi kiri lalu atas ($b*a$).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Tulis homotopi lurus di dalam $[0,1]^2$ antara dua lintasan patah tersebut, lalu proyeksikan melalui peta kuosien $q:[0,1]^2\to T^2$.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: secara aljabar, kata batas persegi adalah $aba^{-1}b^{-1}$, yang membungkus cakram dalam sehingga homotopik dengan gelung konstan $c_{x_0}$. Latihan: mengapa argumen ini gagal pada $S^1\vee S^1$? Kunci singkat: tidak ada isi 2-dimensi yang menambal persegi.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Visualisasi paling jernih asal-usul relasi komutatif $ab=ba$ dalam topologi aljabar.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan kerangka dari <em>Generator meridian a dan longitudinal b</em>, subbab ini membangun landasan langsung menuju <em>Menentukan kelas (m, n) lewat bidang penutup R2</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §58 &amp; §60: Fundamental Groups of Some Surfaces). Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira gelung $a*b$ dan $b*a$ sama persis sebagai kurva titik demi titik di permukaan torus.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Menentukan kelas (m, n) lewat bidang penutup R2</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengangkat gelung pada torus ke kisi bilangan bulat $\mathbb{Z}^2\subset\mathbb{R}^2$ untuk membaca kelasnya.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengangkat gelung pada torus ke kisi bilangan bulat $\mathbb{Z}^2\subset\mathbb{R}^2$ untuk membaca kelasnya.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Gagasan pokok menentukan kelas (m, n) lewat bidang penutup r2 beserta perannya dalam kajian kasus grup pokok torus.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan menentukan kelas (m, n) lewat bidang penutup r2.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Peta $p:\mathbb{R}^2\to T^2$, $p(x,y)=(e^{2\pi i x},e^{2\pi i y})$, adalah penutup universal torus dengan serat $p^{-1}(x_0)=\mathbb{Z}^2$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Angkat sembarang gelung $\gamma$ di $T^2$ mulai dari $(0,0)\in\mathbb{R}^2$; koordinat ujung akhir $\tilde{\gamma}(1)=(m,n)\in\mathbb{Z}^2$ langsung memberi kelas $[\gamma]=(m,n)$.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: gelung garis lurus $q(\{3s\}, \{2s\})$ diangkat menjadi segmen lurus dari $(0,0)$ ke $(3,2)$, jadi kelasnya $(3,2)$. Latihan: berapa kali gelung kelas $(2,5)$ dan kelas $(4,10)$ berbeda? Kunci singkat: $(4,10)=2\cdot(2,5)$ (dua kali lipat lilitan).</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pengantar geometris penutup universal torus sebagai pendamping teorema produk.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan kerangka dari <em>Bukti geometris komutativitas ab = ba</em>, subbab ini membangun landasan langsung menuju <em>Kurva tertutup sederhana dan syarat koprima</em>. <em>Sumber:</em> Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 1, §1.1: Basic Constructions). Cambridge University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menuliskan ujung pengangkat berada di titik non-bulat untuk gelung yang tertutup.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kurva tertutup sederhana dan syarat koprima</h3></summary>
+
+  <p><strong>Catatan:</strong> Mengaitkan bilangan lilitan $(m,n)$ dengan keberadaan wakil kurva tertutup sederhana (tanpa potong-diri) pada torus.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Mengaitkan bilangan lilitan $(m,n)$ dengan keberadaan wakil kurva tertutup sederhana (tanpa potong-diri) pada torus.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Gagasan pokok kurva tertutup sederhana dan syarat koprima beserta perannya dalam kajian kasus grup pokok torus.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan kurva tertutup sederhana dan syarat koprima.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kelas non-trivial $(m,n)\in\pi_1(T^2)\setminus\{(0,0)\}$ memiliki wakil kurva tertutup sederhana jika dan hanya jika $\gcd(m,n)=1$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Untuk $(m,n)$ koprima, proyeksi segmen garis lurus $s\mapsto (ms,ns)$ di $\mathbb{R}^2$ tidak memuat titik kisi di bagian dalamnya sehingga bebas perpotongan diri di $T^2$.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: kelas $(2,3)$ terwakili kurva tertutup sederhana (trefoil pada torus di $\mathbb{R}^3$), sedangkan $(2,2)$ tidak sederhana. Latihan: sebutkan kelas kurva torus $(p,q)$-knot yang sederhana; kunci singkat: setiap pasang $(p,q)$ dengan $\gcd(p,q)=1$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Penutup kajian kasus torus yang mengaitkan teori bilangan dasar dengan topologi permukaan.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Melanjutkan kerangka dari <em>Menentukan kelas (m, n) lewat bidang penutup R2</em>, subbab ini membangun landasan langsung menuju <em>Sintesis komparatif torus, bola, dan angka delapan</em>. <em>Sumber:</em> Munkres, J. R. (2000). <em>Topology</em> (2nd ed., §58 &amp; §60: Fundamental Groups of Some Surfaces). Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira setiap kelipatan $(km,kn)$ untuk $k\ge 2$ dapat diwakili kurva sederhana pada torus.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Sintesis komparatif torus, bola, dan angka delapan</h3></summary>
+
+  <p><strong>Catatan:</strong> Merangkum kontras lengkap tiga permukaan/ruang dasar berdasarkan grup pokoknya.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Merangkum kontras lengkap tiga permukaan/ruang dasar berdasarkan grup pokoknya.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Gagasan pokok sintesis komparatif torus, bola, dan angka delapan beserta perannya dalam kajian kasus grup pokok torus.</li><li>Formulasi matematis dan langkah verifikasi untuk menguji atau menerapkan sintesis komparatif torus, bola, dan angka delapan.</li><li>Fokus bahasan dibatasi pada kerangka grup pokok dasar tanpa melebar ke homologi atau grup homotopi tinggi.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Tiga model utama berbeda secara mendasar: bola $S^2$ ($\{0\}$, tanpa lubang 1D), torus $T^2$ ($\mathbb{Z}^2$, abelian berpangkat 2), dan angka delapan $S^1\vee S^1$ ($F_2$, non-abelian bebas berpangkat 2).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bandingkan empat kriteria sekaligus: (1) generator, (2) ada/tiada relasi 2-sel, (3) sifat komutatif, dan (4) keberadaan subruang penutup sederhana.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: meskipun $T^2$ dan $S^1\vee S^1$ sama-sama dibangun dari dua lingkaran $a,b$, tambahan satu sel persegi pada $T^2$ cukup untuk mengubah $F_2$ menjadi abelianisasi $\mathbb{Z}^2$. Latihan: apa hubungan grup antara $F_2$ dan $\mathbb{Z}^2$? Kunci singkat: $\mathbb{Z}^2\cong F_2/[F_2,F_2]$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Penutup buku yang menjembatani $\pi_1$ dasar ke abelianisasi dan teori ruang berkover.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Subbab penutup ini merangkum seluruh alur pembahasan setelah <em>Kurva tertutup sederhana dan syarat koprima</em> sebagai jembatan ke Teorema Seifert–van Kampen dan ruang berkover. <em>Sumber:</em> Hatcher, A. (2002). <em>Algebraic Topology</em> (Ch. 1, §1.1: Basic Constructions). Cambridge University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan jumlah generator dengan kesamaan struktur grup pokok.</p>
 
   </details>
 
