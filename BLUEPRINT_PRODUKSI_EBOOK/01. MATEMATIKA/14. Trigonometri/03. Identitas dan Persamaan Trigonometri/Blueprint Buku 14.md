@@ -1343,7 +1343,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>sin 2x = sin x ⇔ 2 sin x cos x − sin x = 0 ⇔ sin x(2 cos x − 1) = 0. Prosedur: kumpulkan suku pada satu ruas; faktorkan tanpa membagi dengan faktor yang belum diuji; selesaikan setiap faktor; saring menurut domain dan interval; substitusikan kembali.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Selesaikan sin 2x = sin x untuk 0 ≤ x &lt; 2π. Bentuk faktornya adalah sin x(2 cos x − 1) = 0. Kasus sin x = 0 memberi x = 0 dan π; kasus cos x = 1/2 memberi x = π/3 dan 5π/3. Jadi solusi lengkapnya 0, π/3, π, dan 5π/3; membagi langsung dengan sin x akan kehilangan solusi 0 dan π. Latihan: Selesaikan sin 2x = 0 untuk 0 ≤ x &lt; 2π tanpa membagi dengan sin x.</p>
+  <p>Contoh: Selesaikan sin 2x = √3 cos x pada 0 ≤ x &lt; 2π tanpa kehilangan akar. Ubah ke satu ruas: 2 sin x cos x − √3 cos x = 0 ⇒ cos x (2 sin x − √3) = 0. Cabang 1: cos x = 0 ⇒ x = π/2 dan 3π/2. Cabang 2: sin x = √3/2 ⇒ x = π/3 dan 2π/3. Membagi kedua ruas dengan cos x secara langsung akan menghilangkan dua solusi valid (π/2 dan 3π/2). Himpunan penyelesaian lengkapnya adalah {π/3, π/2, 2π/3, 3π/2}. Latihan: Selesaikan sin 2x = −cos x pada [0, 2π) menggunakan pemfaktoran tanpa membagi oleh cos x.</p>
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pencegahan kehilangan solusi dalam manipulasi persamaan trigonometri sudut ganda dan setengah sudut. Teori identitas pendukung tetap menjadi cakupan Buku 10–13, sedangkan pertidaksamaan menjadi cakupan Buku 15.</p>
   <h4>Keterkaitan</h4>
@@ -1453,7 +1453,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Untuk setiap cabang x = p + qk, dengan p, q ∈ ℝ dan k ∈ ℤ, tentukan nilai k yang memenuhi batas domain. Bentuk himpunan tiap cabang, ambil gabungannya, hapus penulisan berulang untuk nilai yang sama, kemudian uji setiap anggota pada persamaan awal.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Dari sin 2x = cos x pada x ∈ [0, 2π), cabang kesamaan sinus menghasilkan x = π/6 + 2kπ/3, yaitu π/6 dan 5π/6; cabang lainnya menghasilkan x = π/2 + 2kπ, yaitu π/2. Gabungannya ialah {π/6, π/2, 5π/6, 3π/2}; tidak ada anggota yang berulang. Latihan: Gabungkan solusi x = kπ/2 dan x = π/2 + kπ untuk x ∈ [0, 2π), lalu tuliskan himpunan tanpa duplikasi.</p>
+  <p>Contoh: Dari sin 2x = cos x pada x ∈ [0, 2π), ubah menjadi sin 2x = sin(π/2 − x). Cabang pertama: 2x = (π/2 − x) + 2kπ ⇒ x = π/6 + 2kπ/3, menghasilkan π/6, 5π/6, dan 3π/2 (untuk k = 0, 1, 2). Cabang kedua: 2x = π − (π/2 − x) + 2kπ ⇒ x = π/2 + 2kπ, menghasilkan π/2 (untuk k = 0). Gabungan kedua cabang yang sudah diurutkan ialah {π/6, π/2, 5π/6, 3π/2}. Latihan: Selesaikan cos 3x = sin x pada [0, 2π) dengan metode kofungsi dan gabungkan himpunan akar dari kedua cabang.</p>
   <h4>Batas Cakupan</h4>
   <p>Penggabungan dilakukan hanya untuk solusi yang memenuhi domain soal dan persamaan asal. Bab ini tidak membahas pertidaksamaan trigonometri; materi tersebut menjadi cakupan Buku 15.</p>
   <h4>Keterkaitan</h4>
