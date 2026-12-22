@@ -1766,7 +1766,7 @@
   <ul>
     <li>Jika a ∈ QR_p, maka (a^{(p-1)/4})^2 ≡ 1 ⇒ a^{(p-1)/4} ≡ ±1 (mod p)</li>
     <li>Jika ≡ +1, maka a merupakan residu pangkat-4</li>
-    <li>Contoh mod 13 (e/2 = 3): {1, 5, 8, 12}? Cek: 1^3=1, 3^3≡1, 9^3≡1, 4^3≡−1, 10^3≡−1, 12^3≡−1</li>
+    <li>Contoh mod 13 ((p−1)/4 = 3): 1^3=1, 3^3≡1, 9^3≡1 (kuartik); 4^3≡−1, 10^3≡−1, 12^3≡−1 (non-kuartik)</li>
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
@@ -2419,7 +2419,7 @@
   </ol>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Coba x^2 ≡ 3 (mod 7): rumus memberi 3^2 = 9 ≡ 2, tetapi 2^2 = 4 ≡ −3 ≠ 3 (mod 7)! Jadi x^2 ≡ 3 (mod 7) tetap 0 solusi. Latihan: tunjukkan rumus memberi akar dari −5 saat diterapkan pada x^2 ≡ 2 (mod 19) yang tidak memiliki solusi.</p>
+  <p>Coba x^2 ≡ 3 (mod 7): rumus memberi 3^2 = 9 ≡ 2, tetapi 2^2 = 4 ≡ −3 ≠ 3 (mod 7)! Jadi x^2 ≡ 3 (mod 7) tetap 0 solusi. Latihan: tunjukkan rumus memberi akar dari −2 saat diterapkan pada x^2 ≡ 2 (mod 19) yang tidak memiliki solusi (2^5 ≡ 13 dan 13^2 ≡ −2 mod 19).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Peringatan operasional sangat penting untuk Bab 4C.</p>
@@ -3318,7 +3318,7 @@
   <p>Pengantar praktis Lemma Hensel; teori p-adik formal di luar cakupan buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan solusi mod p (Bab 4) dengan pangkat prima. Sumber: Niven, Zuckerman, &amp; Montgomery (1991), Bab 3 (Subbab 3.1).</p>
+  <p>Menghubungkan solusi mod p (Bab 4) dengan pangkat prima. Sumber: Niven, Zuckerman, &amp; Montgomery (1991), Bab 2 (Subbab 2.6: kongruensi modulo pangkat prima dan Lemma Hensel).</p>
 
   <h4>Kesalahan umum</h4>
   <p>Mencoba mengangkat akar x^2 ≡ 1 (mod 2) ke mod 4 atau mod 8 dengan rumus sama (gagal karena 2r ≡ 0 mod 2!).</p>
