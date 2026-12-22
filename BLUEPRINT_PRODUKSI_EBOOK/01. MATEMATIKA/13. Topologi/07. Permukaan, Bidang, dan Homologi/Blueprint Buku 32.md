@@ -52,7 +52,7 @@
   <h4>Poin bahasan</h4><p>Aturan pemotongan barisan panjang; isolasi satu grup di antara dua nol.</p>
   <h4>Definisi &amp; notasi</h4><p>Jika sebuah barisan tepat memuat segmen 0 → B → 0, maka B = 0; bila memuat 0 → A →^f B → 0, maka f: A → B adalah isomorfisma (Hatcher, 2002, Bab 2, §2.1).</p>
   <h4>Rumus &amp; prosedur</h4><p>Setiap kali menemukan grup nol di dalam barisan tepat panjang, potong barisan tepat di kiri dan kanan grup nol tersebut untuk membaca isomorfisma.</p>
-  <h4>Contoh &amp; latihan</h4><p>Dalam barisan ... → 0 → H₁(S¹) → H₀(pt) → 0 → ..., tanpa menghitung rantai apa pun kita langsung memperoleh H₁(S¹) ≅ H₀(pt) = ℤ! Latihan: Apa kesimpulan dari segmen tepat ... → 0 → G → ℤ → 0 → ...?</p>
+  <h4>Contoh &amp; latihan</h4><p>Dalam barisan ... → 0 → H₂(D², S¹) → H₁(S¹) → 0 → ..., tanpa menghitung rantai apa pun kita langsung memperoleh H₁(S¹) ≅ H₂(D², S¹) = ℤ! Latihan: Apa kesimpulan dari segmen tepat ... → 0 → G → ℤ → 0 → ...?</p>
   <h4>Batas Cakupan</h4><p>Trik perhitungan tercepat dalam seluruh topologi aljabar.</p>
   <h4>Keterkaitan</h4><p>Dipakai terus-menerus pada Bab 4, Bab 8, dan Bab 9.</p>
   <h4>Kesalahan umum</h4><p>Mencoba menyimpulkan A ≅ B dari potongan ℤ → A → B → ℤ tanpa memeriksa kedua peta ujungnya.</p>
@@ -278,7 +278,7 @@
   <h4>Contoh &amp; latihan</h4><p>Pada pasangan (ℝ² \ {0}, S¹), lingkaran S¹ adalah retrak deformasi dari bidang berlubang ℝ² \ {0}; maka H_k(ℝ² \ {0}, S¹) = 0 di seluruh dimensi k! Latihan: Tentukan semua grup H_k(S¹ × [0, 1], S¹ × {0}).</p>
   <h4>Batas Cakupan</h4><p>Alat pemotong kerja sangat praktis.</p>
   <h4>Keterkaitan</h4><p>Menyiapkan latihan Bab 13.</p>
-  <h4>Kesalahan umum</h4><p>Mengira cukup A menjadi retrak biasa (tanpa deformasi) agar H_k(X, A) = 0 (salah: H₁(D², S¹) = 0? No, S¹ retrak dari torus? No, S¹ × {0} retrak dari T² tapi H₁(T², S¹) = ℤ!).</p>
+  <h4>Kesalahan umum</h4><p>Mengira cukup A menjadi retrak biasa (tanpa deformasi) agar H_k(X, A) = 0 (salah: S¹ × {0} adalah retrak dari T², tetapi H₁(T², S¹ × {0}) = ℤ ≠ 0).</p>
   </details>
   <details>
   <summary><h3>D. Akibat saat A adalah retrak biasa (r ∘ i = id_A)</h3></summary>
@@ -721,7 +721,7 @@
   <h4>Poin bahasan</h4><p>Tiga pasangan baik; substitusi langsung ke barisan tepat pasangan; verifikasi geometris.</p>
   <h4>Definisi &amp; notasi</h4><p>Setiap kali sebuah ruang ditulis sebagai hasil bagi X/A dari pasangan baik, barisan tepat (X, A) mengubah masalah yang sulit menjadi perhitungan sederhana pada X dan A (Hatcher, 2002, Bab 2, §2.2).</p>
   <h4>Rumus &amp; prosedur</h4><p>Tulis pasangan (X, A), masukkan grup homologi tereduksi X dan A ke barisan tepat, lalu tafsirkan kembali hasilnya secara geometris.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada (S¹ × [0, 1]) / (S¹ × {0, 1}): hasil baginya adalah dua tutup silinder yang ditempel menjadi satu titik (seperti bola tercapit!). Dari pasangan (S¹, S¹ ⊔ S¹): H₀ = ℤ, H₁ = ℤ, H₂ = ℤ! Latihan: Hitung homologi D² / S¹ dan S¹ / {a, b} (dua titik berbeda di lingkaran).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada (S¹ × [0, 1]) / (S¹ × {0, 1}): hasil baginya adalah dua tutup silinder yang ditempel menjadi satu titik (seperti bola tercapit!). Dari pasangan (S¹ × [0, 1], S¹ × {0, 1}) — di mana S¹ × [0, 1] ≃ S¹ dan S¹ × {0, 1} ≅ S¹ ⊔ S¹ — diperoleh H₀ = ℤ, H₁ = ℤ, H₂ = ℤ! Latihan: Hitung homologi D² / S¹ dan S¹ / {a, b} (dua titik berbeda di lingkaran).</p>
   <h4>Batas Cakupan</h4><p>Latihan sintesis penutup blok teori Bab 1–10.</p>
   <h4>Keterkaitan</h4><p>Menyiapkan tabel perbandingan Bab 11.</p>
   <h4>Kesalahan umum</h4><p>Lupa memisahkan apakah {a, b} diciutkan menjadi satu titik (menghasilkan S¹ ∨ S¹) atau dibiarkan terpisah.</p>
@@ -914,7 +914,7 @@
   <summary><h3>D. Soal menerapkan eksisi untuk menyederhanakan pasangan</h3></summary>
   <p><strong>Catatan:</strong> Unit 13.4 — D. Soal menerapkan eksisi untuk menyederhanakan pasangan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Menghitung H_k(ℝ³, ℝ³ \ S¹) dan H_k(S³ \ S¹, ...) memakai eksisi serta homotopi.</p>
+  <h4>Tujuan</h4><p>Menghitung H_k(ℝ³, ℝ³ \ S¹) dan H_k(S³, S³ \ S¹) memakai eksisi serta homotopi.</p>
   <h4>Poin bahasan</h4><p>Eksisi membuang komplemen lingkungan tabung; reduksi ke H_k(S², S² \ {pt}) atau H̃_{k−1}.</p>
   <h4>Definisi &amp; notasi</h4><p>Dengan membuang bagian luar ruang melalui eksisi, homologi pasangan di ℝⁿ sering dapat direduksi menjadi pasangan bola (Dⁿ, S^{n−1}) yang sudah dikenal (Munkres, 1984, Bab 3, §31).</p>
   <h4>Rumus &amp; prosedur</h4><p>Pilih lingkungan terbuka A = ℝ³ \ S¹, konfirmasikan sifat kontraktibel ℝ³, lalu baca H_k(ℝ³, ℝ³ \ S¹) ≅ H̃_{k−1}(ℝ³ \ S¹).</p>
@@ -959,7 +959,7 @@
   <p><strong>Catatan:</strong> Unit 14.2 — B. Soal memotong torus yang ditambal satu cakram.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung homologi torus T² dengan sebuah cakram D² dipasang menyumbat lingkaran meridian dalamnya.</p>
-  <h4>Poin bahasan</h4><p>A = T² \ D² (pakai A = torus penuh, B = D² terbuka beririsan di lingkaran meridian S¹).</p>
+  <h4>Poin bahasan</h4><p>A = T² (diperlebar ke dalam cakram), B = D² terbuka, A ∩ B ≃ S¹.</p>
   <h4>Definisi &amp; notasi</h4><p>Menutup satu lingkaran meridian pada torus T² dengan cakram D² menghilangkan satu generator H₁ dan menghasilkan ruang homotopi ke bola S² (Hatcher, 2002, Bab 2, §2.2).</p>
   <h4>Rumus &amp; prosedur</h4><p>Pilih A = torus T² (diperlebar sedikit ke cakram) dan B = cakram terbuka D², dengan irisan A ∩ B ≃ S¹; evaluasi Φ: H₁(S¹) → H₁(T²) ⊕ 0 sebagai 1 ↦ (1, 0).</p>
   <h4>Contoh &amp; latihan</h4><p>Segmen: 0 → H₂(T²) → H₂(X) → H₁(S¹) →^{Φ} H₁(T²) → H₁(X) → 0 yaitu 0 → ℤ → H₂(X) → ℤ →^{1↦(1,0)} ℤ² → H₁(X) → 0! Karena Φ injektif, H₂(X) = ℤ dan H₁(X) = ℤ²/⟨(1,0)⟩ = ℤ! Latihan: Cek mengapa hasilnya sama dengan T²/S¹ dari Bab 10.B.</p>
