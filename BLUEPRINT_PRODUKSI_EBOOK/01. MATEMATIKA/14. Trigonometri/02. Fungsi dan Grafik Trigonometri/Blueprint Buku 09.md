@@ -959,25 +959,25 @@
   <p>Kesalahan umum ialah menggambar grafik untuk nilai x di antara −1 dan 1. Periksa domain arcsec sebelum menempatkan titik; nilai tersebut tidak mempunyai pasangan sudut real.</p>
   </details>
   <details>
-  <summary><h3>D. Asimptot horizontal y = π/2 dan arah kemonotonan pada setiap cabang</h3></summary>
-  <p><strong>Catatan:</strong> Subbab ini menguraikan perilaku kedua cabang grafik ketika |x| membesar dan membedakan arah kemonotonannya. Pada rentang nilai pokok yang ditetapkan, cabang positif naik, sedangkan cabang negatif turun; keduanya mendekati garis y = π/2.</p>
+  <summary><h3>D. Asimptot horizontal y = π/2 dan kemonotonan naik pada setiap cabang</h3></summary>
+  <p><strong>Catatan:</strong> Subbab ini menganalisis perilaku asimptot horizontal y = π/2 saat |x| → ∞ serta membuktikan bahwa kedua cabang y = arcsec x pada (−∞, −1] dan [1, ∞) sama-sama naik murni.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4>
-  <p>Pembaca dapat mengidentifikasi asimptot horizontal kedua cabang dan menentukan arah monoton masing-masing. Pembaca dapat menjelaskan mengapa pernyataan bahwa kedua cabang sama-sama naik tidak sesuai dengan definisi nilai pokok.</p>
+  <p>Pembaca mampu menjelaskan keberadaan asimptot horizontal y = π/2 serta membuktikan sifat naik murni fungsi y = arcsec x pada masing-masing cabang domainnya tanpa menggunakan kalkulus.</p>
   <h4>Poin bahasan</h4>
-  <p>Ketika x menuju ∞ pada cabang kanan atau menuju −∞ pada cabang kiri, arcsec x mendekati π/2; garis y = π/2 merupakan asimptot horizontal. Pada [1, ∞), arcsec meningkat dari 0 menuju π/2. Pada (−∞, −1], arcsec menurun dari nilai yang mendekati π/2 menuju π, sehingga kedua cabang tidak sama-sama naik (Young, 2020).</p>
+  <p>Pada konvensi rentang nilai pokok [0, π/2) ∪ (π/2, π], nilai sec y membesar tanpa batas ketika y mendekati π/2 dari kiri maupun dari kanan, sehingga fungsi invers y = arcsec x mendekati garis asimptot horizontal y = π/2 saat x → +∞ maupun x → −∞ (Abramson, 2021). Dari hubungan arcsec x = arccos(1/x), ketika x₁ kurang dari x₂ pada [1, ∞) maka 1/x₁ lebih dari 1/x₂ di (0, 1], dan karena arccos turun murni, diperoleh arcsec x₁ kurang dari arcsec x₂ (Lial dkk., 2021). Pola serupa berlaku pada cabang kiri (−∞, −1]: saat x₁ kurang dari x₂ ≤ −1, maka 1/x₁ lebih dari 1/x₂ di [−1, 0), sehingga arccos(1/x₁) kurang dari arccos(1/x₂) yang berarti cabang kiri juga naik murni dari π/2 (saat x → −∞) menuju π (di x = −1) (Stewart dkk., 2016).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Garis y = π/2 adalah asimptot horizontal jika nilai arcsec x mendekati π/2 saat x menuju ∞ maupun saat x menuju −∞ pada domainnya. Fungsi naik pada suatu cabang jika x₁ &lt; x₂ mengakibatkan arcsec x₁ &lt; arcsec x₂; fungsi turun jika ketaksamaan hasilnya berlawanan.</p>
+  <p>Garis y = π/2 adalah asimptot horizontal grafik y = arcsec x karena y → (π/2)⁻ saat x → +∞ dan y → (π/2)⁺ saat x → −∞. Sifat naik murni pada setiap cabang menyatakan: untuk setiap x₁, x₂ ∈ (−∞, −1] dengan x₁ &lt; x₂ berlaku arcsec x₁ &lt; arcsec x₂, dan untuk setiap x₁, x₂ ∈ [1, ∞) dengan x₁ &lt; x₂ berlaku arcsec x₁ &lt; arcsec x₂.</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Pada cabang kanan, 1 ≤ x₁ &lt; x₂ mengakibatkan arcsec x₁ &lt; arcsec x₂. Pada cabang kiri, x₁ &lt; x₂ ≤ −1 mengakibatkan arcsec x₁ &gt; arcsec x₂. Untuk |x| yang semakin besar, arcsec x semakin mendekati π/2 pada kedua sisi.</p>
+  <p>Gunakan relasi komposisi y = arcsec x = arccos(1/x) untuk |x| ≥ 1. Cabang kanan [1, ∞): x₁ &lt; x₂ ⇒ 1/x₁ &gt; 1/x₂ ⇒ arccos(1/x₁) &lt; arccos(1/x₂) ⇒ arcsec x₁ &lt; arcsec x₂ (naik dari 0 ke π/2). Cabang kiri (−∞, −1]: x₁ &lt; x₂ ≤ −1 ⇒ 1/x₁ &gt; 1/x₂ ⇒ arccos(1/x₁) &lt; arccos(1/x₂) ⇒ arcsec x₁ &lt; arcsec x₂ (naik dari π/2 ke π).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: arcsec 2 = π/3 ≈ 1,0472 dan arcsec 4 = arccos(1/4) ≈ 1,3181, sehingga nilai pada cabang kanan naik saat x bertambah. Sebaliknya, arcsec(−4) ≈ 1,8235 dan arcsec(−2) = 2π/3 ≈ 2,0944, sehingga cabang kiri turun saat x bertambah. Latihan: Bandingkan arcsec(−5) dan arcsec(−2), lalu tentukan arah perubahan.</p>
+  <p>Contoh: Bandingkan arcsec(−4) dengan arcsec(−2) serta arcsec(2) dengan arcsec(4). Pada cabang kiri: arcsec(−4) = arccos(−0,25) ≈ 1,8235 dan arcsec(−2) = arccos(−0,5) = 2π/3 ≈ 2,0944. Karena −4 &lt; −2 dan 1,8235 &lt; 2,0944, cabang kiri naik murni saat x bertambah menuju −1. Pada cabang kanan: arcsec(2) = π/3 ≈ 1,0472 &lt; arcsec(4) = arccos(0,25) ≈ 1,3181, sehingga cabang kanan juga naik murni. Latihan: Hitung nilai pendekatan empat desimal arcsec(−5) dan arcsec(−3/2) lalu buktikan urutannya konsisten dengan sifat naik cabang kiri.</p>
   <h4>Batas Cakupan</h4>
-  <p>Kemonotonan dinyatakan hanya pada masing-masing komponen domain, bukan pada gabungan domain yang terputus. Tidak digunakan turunan untuk membuktikan arah monoton.</p>
+  <p>Analisis kemonotonan dibatasi pada masing-masing cabang domain terpisah menggunakan sifat aljabar arccos(1/x); pembuktian melalui turunan d/dx (arcsec x) menjadi bagian Calculus Buku 07.</p>
   <h4>Keterkaitan</h4>
-  <p>Prasyaratnya ialah sketsa dua cabang pada subbab C dan pemahaman hubungan sec y = x. Sifat asimptot dan monoton ini dapat diperiksa kembali menggunakan identitas pada subbab E.</p>
+  <p>Menindaklanjuti definisi dua cabang pada Bab 9B–C serta menjadi dasar perbandingan kemonotonan dengan arccsc pada Bab 10.</p>
   <h4>Kesalahan umum</h4>
-  <p>Menyatakan kedua cabang naik merupakan kesalahan: cabang negatif justru turun ketika x bertambah dari −∞ menuju −1. Bandingkan pasangan nilai x yang berurutan pada cabang yang sama.</p>
+  <p>Kesalahan umum ialah mengira cabang kiri (−∞, −1] turun karena nilai y berada di kuadran II, atau menyimpulkan arcsec(−2) &lt; arcsec(2) padahal arcsec(−2) = 2π/3 &gt; π/3 = arcsec(2) karena keduanya berada di cabang berbeda.</p>
   </details>
   <details>
   <summary><h3>E. Hubungan nilai pokok arcsec x = arccos(1/x) untuk |x| ≥ 1</h3></summary>
@@ -1238,7 +1238,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Jika −π/2 ≤ θ ≤ π/2, maka arcsin(sin θ) = θ. Di luar rentang tersebut, cari α ∈ [−π/2, π/2] yang memenuhi sin α = sin θ; nilai komposisi adalah α.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: θ = 5π/6 berada di luar rentang nilai pokok. Karena sin(5π/6) = 1/2, maka arcsin(sin(5π/6)) = arcsin(1/2) = π/6 ≈ 0,5236 radian; hasilnya bukan 5π/6. Latihan: Hitung arcsin(sin(7π/6)) dan tuliskan hasil dalam radian serta pembulatan empat desimal.</p>
+  <p>Contoh: θ = 2π/3 berada di luar rentang nilai pokok. Karena sin(2π/3) = 1/2, maka arcsin(sin(2π/3)) = arcsin(1/2) = π/3 ≈ 0,5236 radian; hasilnya bukan 2π/3. Latihan: Hitung arcsin(sin(7π/3)) dan tuliskan hasil dalam radian serta pembulatan empat desimal.</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan dibatasi pada nilai sinus dan keluaran arcsin pada rentang nilai pokok, tanpa membahas turunan atau antiturunan. Identitas ini tidak boleh digunakan untuk menyimpulkan hasil sama dengan θ ketika θ berada di luar [−π/2, π/2].</p>
   <h4>Keterkaitan</h4>
