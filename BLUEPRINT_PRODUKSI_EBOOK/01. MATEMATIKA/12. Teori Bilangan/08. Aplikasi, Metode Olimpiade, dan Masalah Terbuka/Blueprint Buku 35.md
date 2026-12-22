@@ -16,10 +16,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Merumuskan syarat kelengkapan dan tanpa ulangan pada turnamen sistem setengah kompetisi (SRR) serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Merumuskan syarat kelengkapan dan tanpa ulangan pada turnamen sistem setengah kompetisi (SRR) sehingga bebas dari bentrok pasangan pada turnamen nyata.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Merumuskan syarat kelengkapan dan tanpa ulangan pada turnamen sistem setengah kompetisi (SRR).</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Pengantar konsep SRR; perluasan ke dua putaran (DRR) dibahas pada Bab 8.</li></ul>
+  <ul><li>Merumuskan syarat kelengkapan dan tanpa ulangan pada turnamen sistem setengah kompetisi (SRR).</li><li>Rumusan kunci: Pada turnamen Single Round-Robin (SRR) dengan $n$ peserta, setiap pasangan tak terurut $\{i, j\}$ ($i \neq j$) dijadwalkan....</li><li>Batas penerapan: Pengantar konsep SRR; perluasan ke dua putaran (DRR) dibahas pada Bab 8.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada turnamen <em>Single Round-Robin</em> (SRR) dengan $n$ peserta, setiap pasangan tak terurut $\{i, j\}$ ($i \neq j$) dijadwalkan bertanding tepat satu kali, dan tidak ada peserta bertanding dua kali dalam satu putaran.</p>
@@ -48,10 +48,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menghindari kerancuan istilah antara laga tunggal, satu hari pertandingan, dan keseluruhan turnamen serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Menghindari kerancuan istilah antara laga tunggal, satu hari pertandingan, dan keseluruhan turnamen dengan perhitungan waktu, putaran, dan laga yang teruji.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Menghindari kerancuan istilah antara laga tunggal, satu hari pertandingan, dan keseluruhan turnamen.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Terminologi standar penjadwalan; optimasi penempatan lapangan dibahas di Bab 9.</li></ul>
+  <ul><li>Menghindari kerancuan istilah antara laga tunggal, satu hari pertandingan, dan keseluruhan turnamen.</li><li>Rumusan kunci: Satu pertandingan adalah pasangan $\{i, j\}$; satu putaran adalah kumpulan pertandingan simultan tanpa irisan peserta;....</li><li>Batas penerapan: Terminologi standar penjadwalan; optimasi penempatan lapangan dibahas di Bab 9.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Satu <em>pertandingan</em> adalah pasangan $\{i, j\}$; satu <em>putaran</em> adalah kumpulan pertandingan simultan tanpa irisan peserta; sedangkan <em>jadwal</em> adalah barisan terurut seluruh putaran $(R_1, R_2, \dots, R_T)$.</p>
@@ -80,10 +80,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menjelaskan mengapa tepat satu peserta beristirahat tiap putaran saat $n$ ganjil serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Menjelaskan mengapa tepat satu peserta beristirahat tiap putaran saat $n$ ganjil serta menerapkannya pada tabel jadwal siap cetak.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Menjelaskan mengapa tepat satu peserta beristirahat tiap putaran saat $n$ ganjil.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Konsep <em>bye</em> satu putaran; keseimbangan jeda istirahat dibahas di Bab 7.</li></ul>
+  <ul><li>Menjelaskan mengapa tepat satu peserta beristirahat tiap putaran saat $n$ ganjil.</li><li>Rumusan kunci: Ketika $n$ ganjil, pasangan maksimal dalam satu putaran hanya $(n-1)/2$ laga sehingga tepat satu peserta tidak memperoleh....</li><li>Batas penerapan: Konsep <em>bye</em> satu putaran; keseimbangan jeda istirahat dibahas di Bab 7.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Ketika $n$ ganjil, pasangan maksimal dalam satu putaran hanya $(n-1)/2$ laga sehingga tepat satu peserta tidak memperoleh lawan; giliran istirahat ini disebut <em>bye</em>.</p>
@@ -112,10 +112,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Merancang audit dua syarat: tidak ada duplikasi lawan dan tidak ada bentrok dalam satu putaran serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Merancang audit dua syarat: tidak ada duplikasi lawan dan tidak ada bentrok dalam satu putaran untuk memastikan keadilan dan efisiensi bagi seluruh peserta.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Merancang audit dua syarat: tidak ada duplikasi lawan dan tidak ada bentrok dalam satu putaran.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Audit kelengkapan dasar; metrik keadilan kandang-tandang ditambahkan di Bab 7.</li></ul>
+  <ul><li>Merancang audit dua syarat: tidak ada duplikasi lawan dan tidak ada bentrok dalam satu putaran.</li><li>Rumusan kunci: Jadwal dinyatakan sah (feasible) jika (1) tidak ada peserta muncul lebih dari sekali pada satu $R_t$, (2) tidak ada pasangan....</li><li>Batas penerapan: Audit kelengkapan dasar; metrik keadilan kandang-tandang ditambahkan di Bab 7.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Jadwal dinyatakan sah (<em>feasible</em>) jika (1) tidak ada peserta muncul lebih dari sekali pada satu $R_t$, (2) tidak ada pasangan $\{i,j\}$ muncul di lebih dari satu putaran, dan (3) total pasangan unik tepat $\binom{n}{2}$.</p>
@@ -144,10 +144,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menghubungkan rotasi simetris metode lingkaran dengan kongruensi penjumlahan tetap serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Menghubungkan rotasi simetris metode lingkaran dengan kongruensi penjumlahan tetap lengkap dengan langkah audit silang sebelum jadwal diterbitkan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Menghubungkan rotasi simetris metode lingkaran dengan kongruensi penjumlahan tetap.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Jembatan intuisi geometri ke aljabar kongruensi; bukti formalnya disajikan di Bab 5.</li></ul>
+  <ul><li>Menghubungkan rotasi simetris metode lingkaran dengan kongruensi penjumlahan tetap.</li><li>Rumusan kunci: Dalam metode lingkaran (Circle Method, Lucas 1883 / Walecki), rotasi geometri pada poligon beraturan $m$ titik tepat ekuivalen....</li><li>Batas penerapan: Jembatan intuisi geometri ke aljabar kongruensi; bukti formalnya disajikan di Bab 5.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Dalam metode lingkaran (<em>Circle Method</em>, Lucas 1883 / Walecki), rotasi geometri pada poligon beraturan $m$ titik tepat ekuivalen dengan penambahan konstanta $1 \pmod{m}$ pada setiap indeks peserta non-pusat.</p>
@@ -183,10 +183,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menurunkan total pertandingan SRR dari prinsip berhitung jabat tangan serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Menurunkan total pertandingan SRR dari prinsip berhitung jabat tangan sebagai dasar ekstensi menuju skala turnamen yang lebih besar.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Menurunkan total pertandingan SRR dari prinsip berhitung jabat tangan.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Perhitungan SRR; sistem kandang-tandang ganda (DRR) dibahas pada Subbab B.</li></ul>
+  <ul><li>Menurunkan total pertandingan SRR dari prinsip berhitung jabat tangan.</li><li>Rumusan kunci: Setiap dari $n$ peserta harus bertemu $n-1$ lawan berbeda.</li><li>Batas penerapan: Perhitungan SRR; sistem kandang-tandang ganda (DRR) dibahas pada Subbab B.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Setiap dari $n$ peserta harus bertemu $n-1$ lawan berbeda. Karena pertandingan $A$ melawan $B$ sama dengan $B$ melawan $A$, hasil kali $n(n-1)$ wajib dibagi $2$, menghasilkan $T_{\text{laga}} = \frac{n(n-1)}{2}$.</p>
@@ -215,10 +215,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menghitung laga saat setiap pasangan bertemu dua kali (kandang dan tandang) serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Menghitung laga saat setiap pasangan bertemu dua kali (kandang dan tandang) sehingga bebas dari bentrok pasangan pada turnamen nyata.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Menghitung laga saat setiap pasangan bertemu dua kali (kandang dan tandang).</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Rumus DRR dasar; penjadwalan bercermin antar-paruh musim dirinci di Bab 8.</li></ul>
+  <ul><li>Menghitung laga saat setiap pasangan bertemu dua kali (kandang dan tandang).</li><li>Rumusan kunci: Pada turnamen Double Round-Robin (DRR), setiap pasangan terurut $(i, j)$ ($i \neq j$) muncul tepat sekali: $i$ sebagai tuan....</li><li>Batas penerapan: Rumus DRR dasar; penjadwalan bercermin antar-paruh musim dirinci di Bab 8.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada turnamen <em>Double Round-Robin</em> (DRR), setiap pasangan terurut $(i, j)$ ($i \neq j$) muncul tepat sekali: $i$ sebagai tuan rumah dan $j$ sebagai tamu, sehingga $T_{\text{DRR}} = n(n-1)$.</p>
@@ -247,10 +247,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Membuktikan mengapa SRR selalu membutuhkan minimal $n-1$ (genap) atau $n$ (ganjil) putaran serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Membuktikan mengapa SRR selalu membutuhkan minimal $n-1$ (genap) atau $n$ (ganjil) putaran dengan perhitungan waktu, putaran, dan laga yang teruji.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Membuktikan mengapa SRR selalu membutuhkan minimal $n-1$ (genap) atau $n$ (ganjil) putaran.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Batas bawah teoretis untuk kapasitas lapangan tak terbatas; batasan lapangan dibahas di Bab 9.</li></ul>
+  <ul><li>Membuktikan mengapa SRR selalu membutuhkan minimal $n-1$ (genap) atau $n$ (ganjil) putaran.</li><li>Rumusan kunci: Setiap putaran paling banyak menampung $\lfloor n/2 \rfloor$ pertandingan simultan.</li><li>Batas penerapan: Batas bawah teoretis untuk kapasitas lapangan tak terbatas; batasan lapangan dibahas di Bab 9.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Setiap putaran paling banyak menampung $\lfloor n/2 \rfloor$ pertandingan simultan. Maka batas bawah jumlah putaran adalah $\lceil \binom{n}{2} / \lfloor n/2 \rfloor \rceil$, yang tepat sama dengan $n-1$ ($n$ genap) dan $n$ ($n$ ganjil).</p>
@@ -279,13 +279,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Mengonversi total pertandingan SRR menjadi durasi turnamen dalam hari atau pekan serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Mengonversi total pertandingan SRR menjadi durasi turnamen dalam hari atau pekan serta menerapkannya pada tabel jadwal siap cetak.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Mengonversi total pertandingan SRR menjadi durasi turnamen dalam hari atau pekan.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Estimasi durasi makro; pengisian slot harian terperinci dikerjakan di Bab 9.</li></ul>
+  <ul><li>Mengonversi total pertandingan SRR menjadi durasi turnamen dalam hari atau pekan.</li><li>Rumusan kunci: Jika panitia hanya menyediakan $L$ pertandingan per hari ($L \le \lfloor n/2 \rfloor$), maka hari minimum yang diperlukan....</li><li>Batas penerapan: Estimasi durasi makro; pengisian slot harian terperinci dikerjakan di Bab 9.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Jika panitia hanya menyediakan $L$ pertandingan per hari ($L \le \lfloor n/2 \rfloor$), maka hari minimum yang diperlukan adalah $\lceil n(n-1)/(2L) \rceil$ bila peserta boleh bermain bebas atau $\lceil (n-1)/\text{laga} \rceil$ bila tiap tim maksimal $1$ laga per hari.</p>
+  <p>Jika panitia hanya menyediakan $L$ pertandingan per hari ($L \le \lfloor n/2 \rfloor$), maka hari minimum yang diperlukan adalah $\lceil n(n-1)/(2L) \rceil$ bila peserta boleh bermain bebas atau minimal $\max(T, \lceil \binom{n}{2}/L \rceil)$ hari dengan $T = 2\lceil n/2 \rceil - 1$ bila tiap tim dibatasi maksimal $1$ laga per hari.</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Hitung $T = n(n-1)/2$, hitung slot harian efektif $S = \min(L, \lfloor n/2 \rfloor)$, lalu bagi $\lceil T / S \rceil$ untuk memperoleh batas bawah hari turnamen.</p>
@@ -311,10 +311,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Mengevaluasi tambahan laga saat $n$ bertambah $1$ atau digandakan serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Mengevaluasi tambahan laga saat $n$ bertambah $1$ atau digandakan untuk memastikan keadilan dan efisiensi bagi seluruh peserta.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Mengevaluasi tambahan laga saat $n$ bertambah $1$ atau digandakan.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Analisis skalabilitas format SRR dibanding sistem gugur.</li></ul>
+  <ul><li>Mengevaluasi tambahan laga saat $n$ bertambah $1$ atau digandakan.</li><li>Rumusan kunci: Menambah $1$ peserta baru pada turnamen $n$ peserta menambahkan tepat $n$ pertandingan baru (karena $\binom{n+1}{2} -....</li><li>Batas penerapan: Analisis skalabilitas format SRR dibanding sistem gugur.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Menambah $1$ peserta baru pada turnamen $n$ peserta menambahkan tepat $n$ pertandingan baru (karena $\binom{n+1}{2} - \binom{n}{2} = n$), sehingga pertumbuhan total pertandingan bersifat kuadratik terhadap $n$.</p>
@@ -343,10 +343,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Membandingkan 1 grup besar SRR dengan $g$ grup kecil masing-masing berukuran $n/g$ serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Membandingkan 1 grup besar SRR dengan $g$ grup kecil masing-masing berukuran $n/g$ lengkap dengan langkah audit silang sebelum jadwal diterbitkan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Membandingkan 1 grup besar SRR dengan $g$ grup kecil masing-masing berukuran $n/g$.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Aplikasi hitung praktis sebelum merancang jadwal per grup.</li></ul>
+  <ul><li>Membandingkan 1 grup besar SRR dengan $g$ grup kecil masing-masing berukuran $n/g$.</li><li>Rumusan kunci: Jika $n$ peserta dibagi rata ke dalam $g$ grup berukuran $s = n/g$, total laga penyisihan grup turun menjadi $g \cdot....</li><li>Batas penerapan: Aplikasi hitung praktis sebelum merancang jadwal per grup.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Jika $n$ peserta dibagi rata ke dalam $g$ grup berukuran $s = n/g$, total laga penyisihan grup turun menjadi $g \cdot \binom{s}{2} = \frac{n(n/g - 1)}{2}$, menghemat hampir faktor $g$.</p>
@@ -382,10 +382,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Membangun struktur $n-1$ putaran dengan mengunci satu posisi $\infty$ serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Membangun struktur $n-1$ putaran dengan mengunci satu posisi $\infty$ sebagai dasar ekstensi menuju skala turnamen yang lebih besar.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Membangun struktur $n-1$ putaran dengan mengunci satu posisi $\infty$.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Setup jangkar tetap untuk seluruh $n$ genap; tidak mencakup modifikasi non-siklis.</li></ul>
+  <ul><li>Membangun struktur $n-1$ putaran dengan mengunci satu posisi $\infty$.</li><li>Rumusan kunci: Untuk $n = 2k$ genap, pilih satu peserta (misalnya tim $n$, sering diberi simbol $\infty$) sebagai jangkar tetap, sedangkan $m....</li><li>Batas penerapan: Setup jangkar tetap untuk seluruh $n$ genap; tidak mencakup modifikasi non-siklis.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk $n = 2k$ genap, pilih satu peserta (misalnya tim $n$, sering diberi simbol $\infty$) sebagai jangkar tetap, sedangkan $m = n-1$ peserta lainnya $\{0, 1, \dots, m-1\}$ bergerak mengelilingi lingkaran modulo $m$.</p>
@@ -414,10 +414,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Mengisi $(n-2)/2$ pertandingan lainnya pada setiap putaran serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Mengisi $(n-2)/2$ pertandingan lainnya pada setiap putaran sehingga bebas dari bentrok pasangan pada turnamen nyata.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Mengisi $(n-2)/2$ pertandingan lainnya pada setiap putaran.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Konstruksi inti putaran genap dengan aturan penjumlahan modulo $m$.</li></ul>
+  <ul><li>Mengisi $(n-2)/2$ pertandingan lainnya pada setiap putaran.</li><li>Rumusan kunci: Setelah satu peserta bertemu jangkar, sisa $m-1 = n-2$ peserta terbagi menjadi $(n-2)/2$ pasangan unik $\{i, j\}$ yang....</li><li>Batas penerapan: Konstruksi inti putaran genap dengan aturan penjumlahan modulo $m$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Setelah satu peserta bertemu jangkar, sisa $m-1 = n-2$ peserta terbagi menjadi $(n-2)/2$ pasangan unik $\{i, j\}$ yang memenuhi $i + j \equiv r \pmod{m}$ dengan $i \neq j$.</p>
@@ -446,10 +446,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memvisualisasikan pemetaan aljabar sebagai rotasi meja persegi panjang dua baris serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Memvisualisasikan pemetaan aljabar sebagai rotasi meja persegi panjang dua baris dengan perhitungan waktu, putaran, dan laga yang teruji.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Memvisualisasikan pemetaan aljabar sebagai rotasi meja persegi panjang dua baris.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Representasi visual yang setara dengan aturan kongruensi Subbab B.</li></ul>
+  <ul><li>Memvisualisasikan pemetaan aljabar sebagai rotasi meja persegi panjang dua baris.</li><li>Rumusan kunci: Susun $n$ tim dalam dua baris sejajar berisi $n/2$ kolom.</li><li>Batas penerapan: Representasi visual yang setara dengan aturan kongruensi Subbab B.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Susun $n$ tim dalam dua baris sejajar berisi $n/2$ kolom. Kunci posisi kiri atas (tim $n$ atau $1$), lalu geser seluruh $n-1$ tim sisanya satu langkah searah jarum jam pada setiap putaran berikutnya.</p>
@@ -478,10 +478,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Mendokumentasikan dua jadwal kecil terverifikasi untuk latihan cepat serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Mendokumentasikan dua jadwal kecil terverifikasi untuk latihan cepat serta menerapkannya pada tabel jadwal siap cetak.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Mendokumentasikan dua jadwal kecil terverifikasi untuk latihan cepat.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Templat kecil terverifikasi; kajian $n=8$ lengkap dibahas di Bab 18.</li></ul>
+  <ul><li>Mendokumentasikan dua jadwal kecil terverifikasi untuk latihan cepat.</li><li>Rumusan kunci: Jadwal kanonik $n=4$ memuat $3$ putaran ($6$ laga) dan jadwal $n=6$ memuat $5$ putaran ($15$ laga).</li><li>Batas penerapan: Templat kecil terverifikasi; kajian $n=8$ lengkap dibahas di Bab 18.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Jadwal kanonik $n=4$ memuat $3$ putaran ($6$ laga) dan jadwal $n=6$ memuat $5$ putaran ($15$ laga). Keduanya merupakan 1-faktorisasi kanonik dari graf lengkap $K_4$ dan $K_6$.</p>
@@ -510,10 +510,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Mengubah pasangan tak terurut $\{i,j\}$ menjadi laga terarah $(i \to j)$ serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Mengubah pasangan tak terurut $\{i,j\}$ menjadi laga terarah $(i \to j)$ untuk memastikan keadilan dan efisiensi bagi seluruh peserta.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Mengubah pasangan tak terurut $\{i,j\}$ menjadi laga terarah $(i \to j)$.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Aturan orientasi kandang-tandang kanonik; analisis <em>break</em> dibahas di Bab 7.</li></ul>
+  <ul><li>Mengubah pasangan tak terurut $\{i,j\}$ menjadi laga terarah $(i \to j)$.</li><li>Rumusan kunci: Pada setiap putaran $r$, pasangan yang melibatkan jangkar $n$ bergantian menjadi kandang dan tandang sesuai paritas $r$.</li><li>Batas penerapan: Aturan orientasi kandang-tandang kanonik; analisis <em>break</em> dibahas di Bab 7.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada setiap putaran $r$, pasangan yang melibatkan jangkar $n$ bergantian menjadi kandang dan tandang sesuai paritas $r$. Untuk pasangan non-jangkar $\{i, j\}$, atur agar selisih posisi $(j-i) \bmod m$ menentukan siapa tuan rumah.</p>
@@ -549,10 +549,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Mengonversi masalah ganjil $n$ ke masalah genap $n+1$ yang sudah dikuasai serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Mengonversi masalah ganjil $n$ ke masalah genap $n+1$ yang sudah dikuasai lengkap dengan langkah audit silang sebelum jadwal diterbitkan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Mengonversi masalah ganjil $n$ ke masalah genap $n+1$ yang sudah dikuasai.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Reduksi standar ganjil ke genap; konstruksi langsung modulo $n$ di Subbab B.</li></ul>
+  <ul><li>Mengonversi masalah ganjil $n$ ke masalah genap $n+1$ yang sudah dikuasai.</li><li>Rumusan kunci: Jika $n$ ganjil, definisikan $n' = n + 1$ yang genap.</li><li>Batas penerapan: Reduksi standar ganjil ke genap; konstruksi langsung modulo $n$ di Subbab B.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Jika $n$ ganjil, definisikan $n' = n + 1$ yang genap. Jadwal SRR untuk $n'$ peserta otomatis menghasilkan $n' - 1 = n$ putaran, dengan setiap peserta asli bertemu peserta bayangan tepat satu kali.</p>
@@ -581,10 +581,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memanfaatkan fakta bahwa $n$ ganjil sehingga invers $2^{-1} \bmod n$ selalu ada serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Memanfaatkan fakta bahwa $n$ ganjil sehingga invers $2^{-1} \bmod n$ selalu ada sebagai dasar ekstensi menuju skala turnamen yang lebih besar.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Memanfaatkan fakta bahwa $n$ ganjil sehingga invers $2^{-1} \bmod n$ selalu ada.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Metode langsung tanpa tim bayangan berbasis sifat invers $2$ modulo bilangan ganjil.</li></ul>
+  <ul><li>Memanfaatkan fakta bahwa $n$ ganjil sehingga invers $2^{-1} \bmod n$ selalu ada.</li><li>Rumusan kunci: Karena $n$ ganjil, $\gcd(2, n) = 1$.</li><li>Batas penerapan: Metode langsung tanpa tim bayangan berbasis sifat invers $2$ modulo bilangan ganjil.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Karena $n$ ganjil, $\gcd(2, n) = 1$. Untuk setiap putaran $r \in \{0, 1, \dots, n-1\}$, kongruensi $2i \equiv r \pmod{n}$ memiliki tepat satu solusi $i$, yang langsung menjadi peserta penerima <em>bye</em>!</p>
@@ -613,10 +613,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menunjukkan fungsi $r \mapsto 2^{-1} r \bmod n$ merupakan bijeksi pada $Z_n$ serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Menunjukkan fungsi $r \mapsto 2^{-1} r \bmod n$ merupakan bijeksi pada $Z_n$ sehingga bebas dari bentrok pasangan pada turnamen nyata.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Menunjukkan fungsi $r \mapsto 2^{-1} r \bmod n$ merupakan bijeksi pada $Z_n$.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Bukti formal keadilan distribusi <em>bye</em> pada metode kongruensi.</li></ul>
+  <ul><li>Menunjukkan fungsi $r \mapsto 2^{-1} r \bmod n$ merupakan bijeksi pada $Z_n$.</li><li>Rumusan kunci: Jika dua putaran berbeda $r_1, r_2$ memberi bye kepada peserta $b$ yang sama, maka $2b \equiv r_1 \equiv r_2 \pmod{n}$,....</li><li>Batas penerapan: Bukti formal keadilan distribusi <em>bye</em> pada metode kongruensi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Jika dua putaran berbeda $r_1, r_2$ memberi <em>bye</em> kepada peserta $b$ yang sama, maka $2b \equiv r_1 \equiv r_2 \pmod{n}$, kontradiksi. Oleh karena itu setiap peserta pasti beristirahat tepat satu kali selama turnamen.</p>
@@ -645,10 +645,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menyediakan contoh utuh turnamen kecil ganjil yang telah diverifikasi Python serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Menyediakan contoh utuh turnamen kecil ganjil yang telah diverifikasi Python dengan perhitungan waktu, putaran, dan laga yang teruji.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Menyediakan contoh utuh turnamen kecil ganjil yang telah diverifikasi Python.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Rujukan terverifikasi turnamen ganjil skala kecil.</li></ul>
+  <ul><li>Menyediakan contoh utuh turnamen kecil ganjil yang telah diverifikasi Python.</li><li>Rumusan kunci: Jadwal $n=5$ memuat $5$ putaran ($10$ laga, $5$ bye), dan jadwal $n=7$ memuat $7$ putaran ($21$ laga, $7$ bye).</li><li>Batas penerapan: Rujukan terverifikasi turnamen ganjil skala kecil.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Jadwal $n=5$ memuat $5$ putaran ($10$ laga, $5$ <em>bye</em>), dan jadwal $n=7$ memuat $7$ putaran ($21$ laga, $7$ <em>bye</em>).</p>
@@ -677,10 +677,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menunjukkan bahwa untuk $n$ ganjil, setiap tim tepat bermain $(n-1)/2$ kandang dan $(n-1)/2$ tandang serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Menunjukkan bahwa untuk $n$ ganjil, setiap tim tepat bermain $(n-1)/2$ kandang dan $(n-1)/2$ tandang serta menerapkannya pada tabel jadwal siap cetak.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Menunjukkan bahwa untuk $n$ ganjil, setiap tim tepat bermain $(n-1)/2$ kandang dan $(n-1)/2$ tandang.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Keseimbangan kandang-tandang sempurna untuk $n$ ganjil (de Werra, 1981).</li></ul>
+  <ul><li>Menunjukkan bahwa untuk $n$ ganjil, setiap tim tepat bermain $(n-1)/2$ kandang dan $(n-1)/2$ tandang.</li><li>Rumusan kunci: Karena setiap tim memainkan $n-1$ laga (bilangan genap!), jumlah laga kandang dan tandang bisa dibuat tepat sama untuk seluruh....</li><li>Batas penerapan: Keseimbangan kandang-tandang sempurna untuk $n$ ganjil (de Werra, 1981).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Karena setiap tim memainkan $n-1$ laga (bilangan genap!), jumlah laga kandang dan tandang bisa dibuat <em>tepat sama</em> untuk seluruh peserta tanpa satu pun selisih!</p>
@@ -716,10 +716,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Membuktikan sifat simetris $g(r, g(r, i)) = i$ untuk setiap putaran $r$ serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Membuktikan sifat simetris $g(r, g(r, i)) = i$ untuk setiap putaran $r$ untuk memastikan keadilan dan efisiensi bagi seluruh peserta.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Membuktikan sifat simetris $g(r, g(r, i)) = i$ untuk setiap putaran $r$.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Fondasi aljabar fungsi lawan satu putaran.</li></ul>
+  <ul><li>Membuktikan sifat simetris $g(r, g(r, i)) = i$ untuk setiap putaran $r$.</li><li>Rumusan kunci: Untuk setiap putaran tetap $r \in Z_m$, fungsi lawan $g_r(i) = (r - i) \bmod m$ bersifat involusi: bila $i$ melawan $j$, maka....</li><li>Batas penerapan: Fondasi aljabar fungsi lawan satu putaran.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk setiap putaran tetap $r \in Z_m$, fungsi lawan $g_r(i) = (r - i) \bmod m$ bersifat involusi: bila $i$ melawan $j$, maka $j = r - i \implies g_r(j) = r - (r - i) = i$.</p>
@@ -748,10 +748,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Membuktikan $g_{r_1}(i) = g_{r_2}(i) \implies r_1 = r_2$ serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Membuktikan $g_{r_1}(i) = g_{r_2}(i) \implies r_1 = r_2$ lengkap dengan langkah audit silang sebelum jadwal diterbitkan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Membuktikan $g_{r_1}(i) = g_{r_2}(i) \implies r_1 = r_2$.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Bukti tidak adanya duplikasi lawan antarputaran.</li></ul>
+  <ul><li>Membuktikan $g_{r_1}(i) = g_{r_2}(i) \implies r_1 = r_2$.</li><li>Rumusan kunci: Untuk tim tetap $i$, bila $i$ bertemu lawan yang sama pada putaran $r_1$ dan $r_2$, maka $r_1 - i \equiv r_2 - i \pmod{m}$,....</li><li>Batas penerapan: Bukti tidak adanya duplikasi lawan antarputaran.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk tim tetap $i$, bila $i$ bertemu lawan yang sama pada putaran $r_1$ dan $r_2$, maka $r_1 - i \equiv r_2 - i \pmod{m}$, yang langsung menghasilkan $r_1 \equiv r_2 \pmod{m}$.</p>
@@ -780,10 +780,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Mengubah urutan hari pertandingan tanpa merusak keabsahan SRR serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Mengubah urutan hari pertandingan tanpa merusak keabsahan SRR sebagai dasar ekstensi menuju skala turnamen yang lebih besar.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Mengubah urutan hari pertandingan tanpa merusak keabsahan SRR.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Manipulasi urutan putaran untuk optimasi istirahat dan siaran.</li></ul>
+  <ul><li>Mengubah urutan hari pertandingan tanpa merusak keabsahan SRR.</li><li>Rumusan kunci: Karena setiap putaran $R_r$ independen terhadap urutan waktu dalam hal kelengkapan pasangan, sembarang permutasi $\sigma$ atas....</li><li>Batas penerapan: Manipulasi urutan putaran untuk optimasi istirahat dan siaran.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Karena setiap putaran $R_r$ independen terhadap urutan waktu dalam hal kelengkapan pasangan, sembarang permutasi $\sigma$ atas $\{0, 1, \dots, m-1\}$ menghasilkan jadwal SRR sah baru.</p>
@@ -812,10 +812,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menganalisis mengapa aturan $i+j \equiv r \pmod{m}$ rusak saat $m$ genap serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Menganalisis mengapa aturan $i+j \equiv r \pmod{m}$ rusak saat $m$ genap sehingga bebas dari bentrok pasangan pada turnamen nyata.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Menganalisis mengapa aturan $i+j \equiv r \pmod{m}$ rusak saat $m$ genap.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Batas struktural aturan kongruensi penjumlahan.</li></ul>
+  <ul><li>Menganalisis mengapa aturan $i+j \equiv r \pmod{m}$ rusak saat $m$ genap.</li><li>Rumusan kunci: Jika $m$ genap, persamaan $2i \equiv r \pmod{m}$ tidak memiliki solusi saat $r$ ganjil, dan memiliki dua solusi ($i$ dan $i +....</li><li>Batas penerapan: Batas struktural aturan kongruensi penjumlahan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Jika $m$ genap, persamaan $2i \equiv r \pmod{m}$ tidak memiliki solusi saat $r$ ganjil, dan memiliki <em>dua</em> solusi ($i$ dan $i + m/2$) saat $r$ genap. Akibatnya jadwal kehilangan sifat tunggal <em>bye</em>/jangkar.</p>
@@ -844,10 +844,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memahami metode putaran berbasis jarak melingkar tetap (<em>difference method</em>) serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Memahami metode putaran berbasis jarak melingkar tetap (<em>difference method</em>) dengan perhitungan waktu, putaran, dan laga yang teruji.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Memahami metode putaran berbasis jarak melingkar tetap (<em>difference method</em>).</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Kaitan geometri poligon dengan kelas selisih kongruensi (1-faktorisasi graf).</li></ul>
+  <ul><li>Memahami metode putaran berbasis jarak melingkar tetap (<em>difference method</em>).</li><li>Rumusan kunci: Untuk putaran berbasis jarak tetap $d$, setiap selisih $d$ dipasangkan jika $2d \not\equiv 0 \pmod{m}$.</li><li>Batas penerapan: Kaitan geometri poligon dengan kelas selisih kongruensi (1-faktorisasi graf).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk putaran berbasis jarak tetap $d$, setiap selisih $d$ dipasangkan jika $2d \not\equiv 0 \pmod{m}$. Pada $n$ genap, konstruksi ini memetakan langsung ke dekomposisi tepi poligon beraturan $K_n$.</p>
@@ -876,10 +876,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menghindari kesalahan <em>off-by-one</em> saat menerapkan rumus modulo ke daftar tim nyata serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Menghindari kesalahan <em>off-by-one</em> saat menerapkan rumus modulo ke daftar tim nyata serta menerapkannya pada tabel jadwal siap cetak.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Menghindari kesalahan <em>off-by-one</em> saat menerapkan rumus modulo ke daftar tim nyata.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Disiplin pengindeksan untuk mencegah bug implementasi.</li></ul>
+  <ul><li>Menghindari kesalahan <em>off-by-one</em> saat menerapkan rumus modulo ke daftar tim nyata.</li><li>Rumusan kunci: Aritmetik modulo bekerja paling bersih pada $Z_m = \{0, 1, \dots, m-1\}$, sementara daftar tim nyata bernomor $\{1, 2, \dots, m\}$.</li><li>Batas penerapan: Disiplin pengindeksan untuk mencegah bug implementasi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Aritmetik modulo bekerja paling bersih pada $Z_m = \{0, 1, \dots, m-1\}$, sementara daftar tim nyata bernomor $\{1, 2, \dots, m\}$. Konversi bolak-balik menggunakan $i_0 = i_1 - 1$ dan $i_1 = i_0 + 1$ (dengan jangkar $n$ tetap $n$).</p>
@@ -915,10 +915,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menghitung langsung lawan tanpa harus menyusun seluruh tabel jadwal serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Menghitung langsung lawan tanpa harus menyusun seluruh tabel jadwal untuk memastikan keadilan dan efisiensi bagi seluruh peserta.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Menghitung langsung lawan tanpa harus menyusun seluruh tabel jadwal.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Kueri langsung $O(1)$ pada jadwal kanonik genap.</li></ul>
+  <ul><li>Menghitung langsung lawan tanpa harus menyusun seluruh tabel jadwal.</li><li>Rumusan kunci: Untuk $n$ genap ($m=n-1$), jangkar $n$ selalu melawan $((r_0 \cdot (n/2)) \bmod m) + 1$ (karena $2^{-1} \equiv n/2 \pmod{n-1}$).</li><li>Batas penerapan: Kueri langsung $O(1)$ pada jadwal kanonik genap.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk $n$ genap ($m=n-1$), jangkar $n$ selalu melawan $((r_0 \cdot (n/2)) \bmod m) + 1$ (karena $2^{-1} \equiv n/2 \pmod{n-1}$). Tim non-jangkar $a_0$ melawan $b_0 = (r_0 - a_0) \bmod m$, atau melawan jangkar $n$ bila $b_0 = a_0$.</p>
@@ -947,10 +947,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menemukan lawan langsung atau status <em>bye</em> tanpa membangun matriks serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Menemukan lawan langsung atau status <em>bye</em> tanpa membangun matriks lengkap dengan langkah audit silang sebelum jadwal diterbitkan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Menemukan lawan langsung atau status <em>bye</em> tanpa membangun matriks.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Kueri langsung $O(1)$ untuk turnamen ganjil.</li></ul>
+  <ul><li>Menemukan lawan langsung atau status <em>bye</em> tanpa membangun matriks.</li><li>Rumusan kunci: Untuk $n$ ganjil, hitung $b_0 = (r_0 - a_0) \bmod n$.</li><li>Batas penerapan: Kueri langsung $O(1)$ untuk turnamen ganjil.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk $n$ ganjil, hitung $b_0 = (r_0 - a_0) \bmod n$. Jika $b_0 = a_0$, tim $a$ sedang <em>bye</em> pada putaran $r$; selain itu tim $a$ bertanding melawan $b_0 + 1$.</p>
@@ -979,10 +979,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menyelesaikan kongruensi balik $r_0 \equiv a_0 + b_0 \pmod{m}$ serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Menyelesaikan kongruensi balik $r_0 \equiv a_0 + b_0 \pmod{m}$ sebagai dasar ekstensi menuju skala turnamen yang lebih besar.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Menyelesaikan kongruensi balik $r_0 \equiv a_0 + b_0 \pmod{m}$.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Kueri invers pasangan-ke-putaran dalam $O(1)$.</li></ul>
+  <ul><li>Menyelesaikan kongruensi balik $r_0 \equiv a_0 + b_0 \pmod{m}$.</li><li>Rumusan kunci: Mengingat aturan pasangan adalah $a_0 + b_0 \equiv r_0 \pmod{m}$, mengetahui dua tim $a$ dan $b$ langsung menentukan secara....</li><li>Batas penerapan: Kueri invers pasangan-ke-putaran dalam $O(1)$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Mengingat aturan pasangan adalah $a_0 + b_0 \equiv r_0 \pmod{m}$, mengetahui dua tim $a$ dan $b$ langsung menentukan secara unik nomor putaran tempat mereka bertemu!</p>
@@ -1011,10 +1011,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menyusun urutan seluruh lawan tim $a$ dari Putaran $1$ sampai selesai serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Menyusun urutan seluruh lawan tim $a$ dari Putaran $1$ sampai selesai sehingga bebas dari bentrok pasangan pada turnamen nyata.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Menyusun urutan seluruh lawan tim $a$ dari Putaran $1$ sampai selesai.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Ekstraksi kalender pribadi satu peserta secara efisien.</li></ul>
+  <ul><li>Menyusun urutan seluruh lawan tim $a$ dari Putaran $1$ sampai selesai.</li><li>Rumusan kunci: Untuk satu tim tetap $a$, barisan lawannya mengikuti deret aritmetik mundur dengan beda $-1 \pmod{m}$ (diselingi jangkar $n$....</li><li>Batas penerapan: Ekstraksi kalender pribadi satu peserta secara efisien.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk satu tim tetap $a$, barisan lawannya mengikuti deret aritmetik mundur dengan beda $-1 \pmod{m}$ (diselingi jangkar $n$ atau <em>bye</em> tepat di saat $r_0 = 2a_0$).</p>
@@ -1043,10 +1043,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menjaga konsistensi dua arah dengan menguji $g_r(g_r(a)) = a$ serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Menjaga konsistensi dua arah dengan menguji $g_r(g_r(a)) = a$ dengan perhitungan waktu, putaran, dan laga yang teruji.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Menjaga konsistensi dua arah dengan menguji $g_r(g_r(a)) = a$.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Prosedur pengecekan mandiri dalam hitungan detik.</li></ul>
+  <ul><li>Menjaga konsistensi dua arah dengan menguji $g_r(g_r(a)) = a$.</li><li>Rumusan kunci: Tiga relasi wajib selalu sinkron: (1) $a$ lawan $b$ di $r$; (2) $b$ lawan $a$ di $r$; dan (3) waktu temu $(a, b)$ tepat sama....</li><li>Batas penerapan: Prosedur pengecekan mandiri dalam hitungan detik.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Tiga relasi wajib selalu sinkron: (1) $a$ lawan $b$ di $r$; (2) $b$ lawan $a$ di $r$; dan (3) waktu temu $(a, b)$ tepat sama dengan $r$.</p>
@@ -1082,10 +1082,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Mengaudit keseimbangan total bermain di kandang (<em>home</em>) vs tandang (<em>away</em>) serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Mengaudit keseimbangan total bermain di kandang (<em>home</em>) vs tandang (<em>away</em>) serta menerapkannya pada tabel jadwal siap cetak.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Mengaudit keseimbangan total bermain di kandang (<em>home</em>) vs tandang (<em>away</em>).</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Keadilan global kandang-tandang (de Werra, 1981).</li></ul>
+  <ul><li>Mengaudit keseimbangan total bermain di kandang (<em>home</em>) vs tandang (<em>away</em>).</li><li>Rumusan kunci: Untuk $n$ ganjil, jadwal adil sempurna menuntut setiap tim tepat memiliki $(n-1)/2$ laga kandang dan $(n-1)/2$ laga tandang.</li><li>Batas penerapan: Keadilan global kandang-tandang (de Werra, 1981).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk $n$ ganjil, jadwal adil sempurna menuntut setiap tim tepat memiliki $(n-1)/2$ laga kandang dan $(n-1)/2$ laga tandang. Untuk $n$ genap (ganjil laga per tim), batas terbaiknya separuh tim punya $n/2$ kandang dan separuhnya punya $n/2 - 1$ kandang.</p>
@@ -1114,10 +1114,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memahami definisi <em>break</em> sebagai gangguan pola selang-seling H-A-H-A serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Memahami definisi <em>break</em> sebagai gangguan pola selang-seling H-A-H-A untuk memastikan keadilan dan efisiensi bagi seluruh peserta.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Memahami definisi <em>break</em> sebagai gangguan pola selang-seling H-A-H-A.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Metrik kualitas jadwal olahraga klasik.</li></ul>
+  <ul><li>Memahami definisi <em>break</em> sebagai gangguan pola selang-seling H-A-H-A.</li><li>Rumusan kunci: Suatu tim mengalami break pada putaran $r \ge 2$ bila status kandang/tandangnya sama persis dengan putaran $r-1$ (yaitu $HH$....</li><li>Batas penerapan: Metrik kualitas jadwal olahraga klasik.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Suatu tim mengalami <em>break</em> pada putaran $r \ge 2$ bila status kandang/tandangnya sama persis dengan putaran $r-1$ (yaitu $HH$ atau $AA$). Total <em>break</em> jadwal adalah jumlah seluruh kejadian tersebut pada semua tim.</p>
@@ -1146,13 +1146,13 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Membuktikan mengapa jadwal $n$ genap tidak pernah bisa bebas <em>break</em> ($0$ <em>break</em>) serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Membuktikan mengapa jadwal $n$ genap tidak pernah bisa bebas <em>break</em> ($0$ <em>break</em>) lengkap dengan langkah audit silang sebelum jadwal diterbitkan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Membuktikan mengapa jadwal $n$ genap tidak pernah bisa bebas <em>break</em> ($0$ <em>break</em>).</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Teorema batas bawah fundamental penjadwalan liga (de Werra, 1981).</li></ul>
+  <ul><li>Membuktikan mengapa jadwal $n$ genap tidak pernah bisa bebas <em>break</em> ($0$ <em>break</em>).</li><li>Rumusan kunci: Menurut de Werra (1981), untuk setiap jadwal SRR dengan $n$ genap ($n \ge 4$), paling banyak dua tim yang dapat bebas break....</li><li>Batas penerapan: Teorema batas bawah fundamental penjadwalan liga (de Werra, 1981).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Menurut de Werra (1981), untuk setiap jadwal SRR dengan $n$ genap ($n \ge 4$), paling banyak dua tim yang dapat bebas <em>break</em> (satu berpola <code>HAHA...</code> dan satu <code>FAFA/AHAH...</code>). Karena $n-2$ tim sisanya minimal mengalami $1$ <em>break</em>, total <em>break</em> minimum selalu $\ge n - 2$!</p>
+  <p>Menurut de Werra (1981), untuk setiap jadwal SRR dengan $n$ genap ($n \ge 4$), paling banyak dua tim yang dapat bebas <em>break</em> (satu berpola <code>HAHA...</code> dan satu <code>AHAH...</code>). Karena $n-2$ tim sisanya minimal mengalami $1$ <em>break</em>, total <em>break</em> minimum selalu $\ge n - 2$!</p>
 
   <h4>Rumus &amp; prosedur</h4>
   <p>Gunakan prinsip sarang merpati: dalam satu putaran hanya boleh ada dua pola tanpa <em>break</em> yang saling bertentangan di setiap pasangan. Dengan $n$ tim, minimal $n-2$ tim harus melanggar pola bergantian setidaknya satu kali.</p>
@@ -1178,10 +1178,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Mengaudit apakah ada tim yang dirugikan oleh rangkaian laga berat beruntun serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Mengaudit apakah ada tim yang dirugikan oleh rangkaian laga berat beruntun sebagai dasar ekstensi menuju skala turnamen yang lebih besar.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Mengaudit apakah ada tim yang dirugikan oleh rangkaian laga berat beruntun.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Keadilan sekunder berbasis efek <em>carry-over</em> (Lambers, 2022).</li></ul>
+  <ul><li>Mengaudit apakah ada tim yang dirugikan oleh rangkaian laga berat beruntun.</li><li>Rumusan kunci: Pada turnamen dengan bye ($n$ ganjil), tim yang mendapat bye tepat sebelum menghadapi lawan yang tidak istirahat memiliki....</li><li>Batas penerapan: Keadilan sekunder berbasis efek <em>carry-over</em> (Lambers, 2022).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada turnamen dengan <em>bye</em> ($n$ ganjil), tim yang mendapat <em>bye</em> tepat sebelum menghadapi lawan yang tidak istirahat memiliki keunggulan kebugaran. Penjadwalan adil berusaha meratakan jumlah keunggulan istirahat (<em>carry-over</em>).</p>
@@ -1210,10 +1210,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memastikan setiap tim mendapat jatah jam utama dan lapangan terbaik secara seimbang serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Memastikan setiap tim mendapat jatah jam utama dan lapangan terbaik secara seimbang sehingga bebas dari bentrok pasangan pada turnamen nyata.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Memastikan setiap tim mendapat jatah jam utama dan lapangan terbaik secara seimbang.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Pemanfaatan kongruensi untuk rotasi alokasi fasilitas.</li></ul>
+  <ul><li>Memastikan setiap tim mendapat jatah jam utama dan lapangan terbaik secara seimbang.</li><li>Rumusan kunci: Bila ada $L$ lapangan berbeda kualitasnya (misalnya Lapangan Utama vs Lapangan Luar), jadwal adil mendistribusikan setiap tim....</li><li>Batas penerapan: Pemanfaatan kongruensi untuk rotasi alokasi fasilitas.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Bila ada $L$ lapangan berbeda kualitasnya (misalnya Lapangan Utama vs Lapangan Luar), jadwal adil mendistribusikan setiap tim ke Lapangan Utama kira-kira $\lfloor T_{\text{laga}} / (n \cdot L) \rfloor$ kali.</p>
@@ -1249,10 +1249,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memetakan putaran $R_t$ ke hari nyata dalam siklus pekanan serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Memetakan putaran $R_t$ ke hari nyata dalam siklus pekanan dengan perhitungan waktu, putaran, dan laga yang teruji.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Memetakan putaran $R_t$ ke hari nyata dalam siklus pekanan.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Sinkronisasi jadwal turnamen dengan kalender mingguan.</li></ul>
+  <ul><li>Memetakan putaran $R_t$ ke hari nyata dalam siklus pekanan.</li><li>Rumusan kunci: Jika putaran berlangsung setiap $d$ hari mulai dari hari indeks $h_0 \in Z_7$, maka putaran $R_t$ jatuh pada hari $h_t = (h_0....</li><li>Batas penerapan: Sinkronisasi jadwal turnamen dengan kalender mingguan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Jika putaran berlangsung setiap $d$ hari mulai dari hari indeks $h_0 \in Z_7$, maka putaran $R_t$ jatuh pada hari $h_t = (h_0 + d \cdot t) \bmod 7$.</p>
@@ -1281,10 +1281,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menyusun paruh kedua musim dengan membalik tuan rumah dari paruh pertama serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Menyusun paruh kedua musim dengan membalik tuan rumah dari paruh pertama serta menerapkannya pada tabel jadwal siap cetak.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Menyusun paruh kedua musim dengan membalik tuan rumah dari paruh pertama.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Konstruksi standar liga sepak bola/olahraga profesional (Rasmussen &amp; Trick, 2008).</li></ul>
+  <ul><li>Menyusun paruh kedua musim dengan membalik tuan rumah dari paruh pertama.</li><li>Rumusan kunci: Pada DRR bercermin, jika paruh pertama berisi $(R_1, \dots, R_T)$, maka paruh kedua adalah $(R_1^{\text{rev}}, \dots,....</li><li>Batas penerapan: Konstruksi standar liga sepak bola/olahraga profesional (Rasmussen &amp; Trick, 2008).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada DRR bercermin, jika paruh pertama berisi $(R_1, \dots, R_T)$, maka paruh kedua adalah $(R_1^{\text{rev}}, \dots, R_T^{\text{rev}})$ di mana setiap laga kandang-tandang dibalik.</p>
@@ -1313,10 +1313,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Mengatasi lonjakan <em>break</em> di sambungan putaran $T$ ke $T+1$ serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Mengatasi lonjakan <em>break</em> di sambungan putaran $T$ ke $T+1$ untuk memastikan keadilan dan efisiensi bagi seluruh peserta.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Mengatasi lonjakan <em>break</em> di sambungan putaran $T$ ke $T+1$.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Optimasi sambungan paruh musim tanpa mengubah struktur SRR dasar.</li></ul>
+  <ul><li>Mengatasi lonjakan <em>break</em> di sambungan putaran $T$ ke $T+1$.</li><li>Rumusan kunci: Skema Prancis menaruh $R_T^{\text{rev}}$ tepat di posisi $R_{T+1}$ (lalu melanjutkan $R_1^{\text{rev}}, \dots,....</li><li>Batas penerapan: Optimasi sambungan paruh musim tanpa mengubah struktur SRR dasar.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Skema Prancis menaruh $R_T^{\text{rev}}$ tepat di posisi $R_{T+1}$ (lalu melanjutkan $R_1^{\text{rev}}, \dots, R_{T-1}^{\text{rev}}$), sehingga tidak ada tim yang langsung memiliki jadwal berulang sama pada transisi paruh musim.</p>
@@ -1345,10 +1345,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menghitung kapan dua jadwal rutin dengan periode berbeda bertemu kembali serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Menghitung kapan dua jadwal rutin dengan periode berbeda bertemu kembali lengkap dengan langkah audit silang sebelum jadwal diterbitkan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Menghitung kapan dua jadwal rutin dengan periode berbeda bertemu kembali.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Transisi dari penjadwalan turnamen ke sinkronisasi periode umum.</li></ul>
+  <ul><li>Menghitung kapan dua jadwal rutin dengan periode berbeda bertemu kembali.</li><li>Rumusan kunci: Jika turnamen berperiode $P_1$ hari dan ketersediaan gedung berperiode $P_2$ hari, konfigurasi awal yang sama persis hanya....</li><li>Batas penerapan: Transisi dari penjadwalan turnamen ke sinkronisasi periode umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Jika turnamen berperiode $P_1$ hari dan ketersediaan gedung berperiode $P_2$ hari, konfigurasi awal yang sama persis hanya berulang kembali setiap $\operatorname{kpk}(P_1, P_2)$ hari.</p>
@@ -1377,10 +1377,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menyisipkan pekan jeda tanpa menggeser keseimbangan putaran serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Menyisipkan pekan jeda tanpa menggeser keseimbangan putaran sebagai dasar ekstensi menuju skala turnamen yang lebih besar.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Menyisipkan pekan jeda tanpa menggeser keseimbangan putaran.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Penyesuaian kalender kerja nyata atas jadwal ideal SRR.</li></ul>
+  <ul><li>Menyisipkan pekan jeda tanpa menggeser keseimbangan putaran.</li><li>Rumusan kunci: Bila setiap $k$ putaran wajib diikuti $1$ pekan libur, putaran ke-$t$ ($t \ge 0$) berada pada pekan nyata $w(t) = t + \lfloor....</li><li>Batas penerapan: Penyesuaian kalender kerja nyata atas jadwal ideal SRR.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Bila setiap $k$ putaran wajib diikuti $1$ pekan libur, putaran ke-$t$ ($t \ge 0$) berada pada pekan nyata $w(t) = t + \lfloor t / k \rfloor$.</p>
@@ -1416,10 +1416,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menghitung pembengkakan slot waktu akibat keterbatasan lapangan fisik serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Menghitung pembengkakan slot waktu akibat keterbatasan lapangan fisik sehingga bebas dari bentrok pasangan pada turnamen nyata.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Menghitung pembengkakan slot waktu akibat keterbatasan lapangan fisik.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Model penjadwalan kapasitas terbatas (tanpa melanggar aturan maksimal 1 laga/sesi per tim).</li></ul>
+  <ul><li>Menghitung pembengkakan slot waktu akibat keterbatasan lapangan fisik.</li><li>Rumusan kunci: Setiap putaran logis berisi $P = \lfloor n/2 \rfloor$ pertandingan, tetapi jika hanya tersedia $L$ lapangan, satu putaran....</li><li>Batas penerapan: Model penjadwalan kapasitas terbatas (tanpa melanggar aturan maksimal 1 laga/sesi per tim).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Setiap putaran logis berisi $P = \lfloor n/2 \rfloor$ pertandingan, tetapi jika hanya tersedia $L$ lapangan, satu putaran logis tidak bisa dimainkan serentak dan membutuhkan $\lceil P / L \rceil$ sesi (atau total $\lceil \binom{n}{2} / L \rceil$ sesi keseluruhan).</p>
@@ -1448,10 +1448,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Membuat jadwal pagi dan sore ketika $L = P/2$ atau setengah lapangan serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Membuat jadwal pagi dan sore ketika $L = P/2$ atau setengah lapangan dengan perhitungan waktu, putaran, dan laga yang teruji.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Membuat jadwal pagi dan sore ketika $L = P/2$ atau setengah lapangan.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Dekomposisi sesi sederhana saat kapasitas lapangan membagi rata $P$.</li></ul>
+  <ul><li>Membuat jadwal pagi dan sore ketika $L = P/2$ atau setengah lapangan.</li><li>Rumusan kunci: Saat $L$ tepat membagi $P$ (misalnya $n=8, P=4, L=2$), setiap putaran logis cukup dipecah menjadi dua gelombang (Gelombang A:....</li><li>Batas penerapan: Dekomposisi sesi sederhana saat kapasitas lapangan membagi rata $P$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Saat $L$ tepat membagi $P$ (misalnya $n=8, P=4, L=2$), setiap putaran logis cukup dipecah menjadi dua gelombang (Gelombang A: $2$ laga pertama, Gelombang B: $2$ laga sisa) tanpa pernah bentrok.</p>
@@ -1480,10 +1480,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menggunakan pergeseran siklis indeks pasangan agar tim tidak selalu main malam serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Menggunakan pergeseran siklis indeks pasangan agar tim tidak selalu main malam serta menerapkannya pada tabel jadwal siap cetak.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Menggunakan pergeseran siklis indeks pasangan agar tim tidak selalu main malam.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Keadilan jam tanding pada penjadwalan bergelombang.</li></ul>
+  <ul><li>Menggunakan pergeseran siklis indeks pasangan agar tim tidak selalu main malam.</li><li>Rumusan kunci: Ketika satu putaran terpecah ke dalam $G$ gelombang waktu (mis.</li><li>Batas penerapan: Keadilan jam tanding pada penjadwalan bergelombang.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Ketika satu putaran terpecah ke dalam $G$ gelombang waktu (mis. Pagi dan Sore), rotasi siklis urutan laga antarputaran mencegah tim $1$ selalu terjebak di sesi Pagi atau tim terakhir selalu di sesi Malam.</p>
@@ -1512,10 +1512,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menggunakan pewarnaan tepi/antrean bebas bentrok pada mode padat serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Menggunakan pewarnaan tepi/antrean bebas bentrok pada mode padat untuk memastikan keadilan dan efisiensi bagi seluruh peserta.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Menggunakan pewarnaan tepi/antrean bebas bentrok pada mode padat.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Penghematan sesi sewa lapangan tanpa melanggar aturan bebas bentrok.</li></ul>
+  <ul><li>Menggunakan pewarnaan tepi/antrean bebas bentrok pada mode padat.</li><li>Rumusan kunci: Dalam mode padat ($L=3, P=4$), tiap putaran meninggalkan $1$ laga sisa.</li><li>Batas penerapan: Penghematan sesi sewa lapangan tanpa melanggar aturan bebas bentrok.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Dalam mode padat ($L=3, P=4$), tiap putaran meninggalkan $1$ laga sisa. Tujuh laga sisa dari $7$ putaran dikumpulkan ke dalam slot tambahan dengan tetap menjaga tidak ada tim muncul dua kali di satu sesi.</p>
@@ -1544,10 +1544,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memodelkan kondisi satu lapangan sedang dalam perbaikan pada putaran tertentu serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Memodelkan kondisi satu lapangan sedang dalam perbaikan pada putaran tertentu lengkap dengan langkah audit silang sebelum jadwal diterbitkan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Memodelkan kondisi satu lapangan sedang dalam perbaikan pada putaran tertentu.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Penanganan gangguan operasional minimal tanpa merombak konstruksi kongruensi.</li></ul>
+  <ul><li>Memodelkan kondisi satu lapangan sedang dalam perbaikan pada putaran tertentu.</li><li>Rumusan kunci: Jika lapangan $c$ tutup pada putaran $r$, kapasitas putaran tersebut turun sementara menjadi $L - 1$, yang diselesaikan dengan....</li><li>Batas penerapan: Penanganan gangguan operasional minimal tanpa merombak konstruksi kongruensi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Jika lapangan $c$ tutup pada putaran $r$, kapasitas putaran tersebut turun sementara menjadi $L - 1$, yang diselesaikan dengan memindahkan $1$ laga ke sesi cadangan.</p>
@@ -1583,10 +1583,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Mengonversi tabel matematis SRR ke papan pengumuman pertandingan serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Mengonversi tabel matematis SRR ke papan pengumuman pertandingan sebagai dasar ekstensi menuju skala turnamen yang lebih besar.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Mengonversi tabel matematis SRR ke papan pengumuman pertandingan.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Format komunikasi jadwal bagi peserta dan panitia.</li></ul>
+  <ul><li>Mengonversi tabel matematis SRR ke papan pengumuman pertandingan.</li><li>Rumusan kunci: Jadwal dapat disajikan dalam dua bentuk ekuivalen: matriks putaran (baris = putaran, isi = daftar pasangan) dan matriks tim....</li><li>Batas penerapan: Format komunikasi jadwal bagi peserta dan panitia.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Jadwal dapat disajikan dalam dua bentuk ekuivalen: <em>matriks putaran</em> (baris = putaran, isi = daftar pasangan) dan <em>matriks tim</em> (baris = tim, kolom = putaran, isi = lawan dan status H/A).</p>
@@ -1615,10 +1615,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menyusun klasemen akhir dengan matriks $n \times n$ yang simetris serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Menyusun klasemen akhir dengan matriks $n \times n$ yang simetris sehingga bebas dari bentrok pasangan pada turnamen nyata.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Menyusun klasemen akhir dengan matriks $n \times n$ yang simetris.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Tafsiran pencatatan hasil kompetisi SRR.</li></ul>
+  <ul><li>Menyusun klasemen akhir dengan matriks $n \times n$ yang simetris.</li><li>Rumusan kunci: Tabel silang (cross-table) menempatkan skor pertemuan tim $i$ melawan tim $j$ pada sel $(i, j)$ dan kebalikannya pada sel $(j,....</li><li>Batas penerapan: Tafsiran pencatatan hasil kompetisi SRR.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Tabel silang (<em>cross-table</em>) menempatkan skor pertemuan tim $i$ melawan tim $j$ pada sel $(i, j)$ dan kebalikannya pada sel $(j, i)$, dengan diagonal utama dikosongkan.</p>
@@ -1647,10 +1647,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menggunakan jejak frekuensi untuk membongkar jadwal dengan laga duplikat serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Menggunakan jejak frekuensi untuk membongkar jadwal dengan laga duplikat dengan perhitungan waktu, putaran, dan laga yang teruji.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Menggunakan jejak frekuensi untuk membongkar jadwal dengan laga duplikat.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Deteksi cacat tersembunyi pada jadwal akhir.</li></ul>
+  <ul><li>Menggunakan jejak frekuensi untuk membongkar jadwal dengan laga duplikat.</li><li>Rumusan kunci: Jadwal yang tampak rapi dengan jumlah baris dan kolom tepat masih bisa cacat apabila satu pasangan terulang dua kali sementara....</li><li>Batas penerapan: Deteksi cacat tersembunyi pada jadwal akhir.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Jadwal yang tampak rapi dengan jumlah baris dan kolom tepat masih bisa cacat apabila satu pasangan terulang dua kali sementara pasangan lain terlewat.</p>
@@ -1679,10 +1679,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memahami dampak urutan lawan kuat dan jatah kandang pada akhir turnamen serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Memahami dampak urutan lawan kuat dan jatah kandang pada akhir turnamen serta menerapkannya pada tabel jadwal siap cetak.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Memahami dampak urutan lawan kuat dan jatah kandang pada akhir turnamen.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Penerapan pelabelan ulang untuk nilai kompetitif tanpa merusak konstruksi modulo.</li></ul>
+  <ul><li>Memahami dampak urutan lawan kuat dan jatah kandang pada akhir turnamen.</li><li>Rumusan kunci: Pada olahraga kompetitif, bermain kandang di putaran penutup ($R_T$) atau mendapat jadwal berturut-turut melawan tim kuat....</li><li>Batas penerapan: Penerapan pelabelan ulang untuk nilai kompetitif tanpa merusak konstruksi modulo.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada olahraga kompetitif, bermain kandang di putaran penutup ($R_T$) atau mendapat jadwal berturut-turut melawan tim kuat memengaruhi strategi rotasi pemain meski secara matematis jadwal sudah sah.</p>
@@ -1711,10 +1711,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Merangkum 5 angka kunci: $n$, total laga, putaran, lapangan, dan <em>break</em> serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Merangkum 5 angka kunci: $n$, total laga, putaran, lapangan, dan <em>break</em> untuk memastikan keadilan dan efisiensi bagi seluruh peserta.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Merangkum 5 angka kunci: $n$, total laga, putaran, lapangan, dan <em>break</em>.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Standar penyerahan hasil jadwal ke pengguna akhir.</li></ul>
+  <ul><li>Merangkum 5 angka kunci: $n$, total laga, putaran, lapangan, dan <em>break</em>.</li><li>Rumusan kunci: Ringkasan akhir jadwal wajib menyajikan parameter kunci secara padat agar panitia dapat segera memverifikasi kebutuhan wasit,....</li><li>Batas penerapan: Standar penyerahan hasil jadwal ke pengguna akhir.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Ringkasan akhir jadwal wajib menyajikan parameter kunci secara padat agar panitia dapat segera memverifikasi kebutuhan wasit, sewa tempat, dan durasi hari.</p>
@@ -1750,10 +1750,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menyusun tata letak tabel yang kompak dan siap cetak serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Menyusun tata letak tabel yang kompak dan siap cetak lengkap dengan langkah audit silang sebelum jadwal diterbitkan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Menyusun tata letak tabel yang kompak dan siap cetak.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Standardisasi tabel jadwal berbasis putaran.</li></ul>
+  <ul><li>Menyusun tata letak tabel yang kompak dan siap cetak.</li><li>Rumusan kunci: Setiap baris mewakili satu putaran $R_r$, kolom berikutnya berisi pasangan a - b, dan kolom paling kanan memuat Bye bila $n$....</li><li>Batas penerapan: Standardisasi tabel jadwal berbasis putaran.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Setiap baris mewakili satu putaran $R_r$, kolom berikutnya berisi pasangan <code>a - b</code>, dan kolom paling kanan memuat <code>Bye</code> bila $n$ ganjil.</p>
@@ -1782,10 +1782,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menyediakan tampilan yang paling mudah dibaca masing-masing peserta serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Menyediakan tampilan yang paling mudah dibaca masing-masing peserta sebagai dasar ekstensi menuju skala turnamen yang lebih besar.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Menyediakan tampilan yang paling mudah dibaca masing-masing peserta.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Format matriks peserta untuk distribusi ke kapten tim.</li></ul>
+  <ul><li>Menyediakan tampilan yang paling mudah dibaca masing-masing peserta.</li><li>Rumusan kunci: Matriks $n \times T$ menampilkan nomor lawan dan indikator (H)/(A) atau BYE bagi setiap tim pada setiap putaran.</li><li>Batas penerapan: Format matriks peserta untuk distribusi ke kapten tim.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Matriks $n \times T$ menampilkan nomor lawan dan indikator <code>(H)</code>/<code>(A)</code> atau <code>BYE</code> bagi setiap tim pada setiap putaran.</p>
@@ -1814,10 +1814,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menggunakan matriks $n \times n$ untuk verifikasi visual instan seluruh pasangan serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Menggunakan matriks $n \times n$ untuk verifikasi visual instan seluruh pasangan sehingga bebas dari bentrok pasangan pada turnamen nyata.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Menggunakan matriks $n \times n$ untuk verifikasi visual instan seluruh pasangan.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Alat audit visual paling kuat untuk mendeteksi duplikasi maupun pasangan hilang.</li></ul>
+  <ul><li>Menggunakan matriks $n \times n$ untuk verifikasi visual instan seluruh pasangan.</li><li>Rumusan kunci: Untuk tiap pasangan $a < b$, tuliskan nomor putaran $r$ tepat saat mereka bertemu di sel $(a, b)$.</li><li>Batas penerapan: Alat audit visual paling kuat untuk mendeteksi duplikasi maupun pasangan hilang.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk tiap pasangan $a < b$, tuliskan nomor putaran $r$ tepat saat mereka bertemu di sel $(a, b)$. Satu matriks terisi lengkap tanpa sel kosong membuktikan kelengkapan SRR.</p>
@@ -1846,10 +1846,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menambahkan kolom audit <code>Kandang</code>, <code>Tandang</code>, dan <code>Break</code> di ujung kanan matriks tim serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Menambahkan kolom audit <code>Kandang</code>, <code>Tandang</code>, dan <code>Break</code> di ujung kanan matriks tim dengan perhitungan waktu, putaran, dan laga yang teruji.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Menambahkan kolom audit <code>Kandang</code>, <code>Tandang</code>, dan <code>Break</code> di ujung kanan matriks tim.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Kontrol mutu keadilan kandang-tandang dalam satu lembar.</li></ul>
+  <ul><li>Menambahkan kolom audit <code>Kandang</code>, <code>Tandang</code>, dan <code>Break</code> di ujung kanan matriks tim.</li><li>Rumusan kunci: Menambahkan tiga kolom ringkasan langsung di sisi kanan matriks lawan mengubah jadwal biasa menjadi jadwal yang dapat diaudit....</li><li>Batas penerapan: Kontrol mutu keadilan kandang-tandang dalam satu lembar.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Menambahkan tiga kolom ringkasan langsung di sisi kanan matriks lawan mengubah jadwal biasa menjadi jadwal yang dapat diaudit secara instan.</p>
@@ -1878,10 +1878,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menghasilkan tabel operasional final <code>Hari | Jam | Lapangan | Tim Home | Tim Away</code> serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Menghasilkan tabel operasional final <code>Hari | Jam | Lapangan | Tim Home | Tim Away</code> serta menerapkannya pada tabel jadwal siap cetak.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Menghasilkan tabel operasional final <code>Hari | Jam | Lapangan | Tim Home | Tim Away</code>.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Output produksi akhir untuk kebutuhan operasional.</li></ul>
+  <ul><li>Menghasilkan tabel operasional final <code>Hari | Jam | Lapangan | Tim Home | Tim Away</code>.</li><li>Rumusan kunci: Format CSV/spreadsheet linear memudahkan impor langsung ke aplikasi papan skor maupun publikasi situs web.</li><li>Batas penerapan: Output produksi akhir untuk kebutuhan operasional.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Format CSV/spreadsheet linear memudahkan impor langsung ke aplikasi papan skor maupun publikasi situs web.</p>
@@ -1917,10 +1917,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Mendiagnosis kegagalan fatal ketika modulus tidak bernilai ganjil serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Mendiagnosis kegagalan fatal ketika modulus tidak bernilai ganjil untuk memastikan keadilan dan efisiensi bagi seluruh peserta.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Mendiagnosis kegagalan fatal ketika modulus tidak bernilai ganjil.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Kesalahan matematis paling umum dalam penjadwalan berbasis kongruensi.</li></ul>
+  <ul><li>Mendiagnosis kegagalan fatal ketika modulus tidak bernilai ganjil.</li><li>Rumusan kunci: Ketika $n$ genap, $2i \equiv r \pmod{n}$ tidak punya tepat satu akar: untuk $r$ genap ada $2$ akar, untuk $r$ ganjil tidak ada....</li><li>Batas penerapan: Kesalahan matematis paling umum dalam penjadwalan berbasis kongruensi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Ketika $n$ genap, $2i \equiv r \pmod{n}$ tidak punya tepat satu akar: untuk $r$ genap ada $2$ akar, untuk $r$ ganjil tidak ada akar sama sekali, merusak keseimbangan putaran.</p>
@@ -1949,10 +1949,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Mencegah duplikasi laga dan kekosongan pasangan akibat jangkar bergerak serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Mencegah duplikasi laga dan kekosongan pasangan akibat jangkar bergerak lengkap dengan langkah audit silang sebelum jadwal diterbitkan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Mencegah duplikasi laga dan kekosongan pasangan akibat jangkar bergerak.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Kesalahan mekanisme rotasi metode lingkaran.</li></ul>
+  <ul><li>Mencegah duplikasi laga dan kekosongan pasangan akibat jangkar bergerak.</li><li>Rumusan kunci: Pada metode lingkaran maupun rumus modulo $m=n-1$, peserta jangkar $n$ wajib diam di luar himpunan $Z_m$.</li><li>Batas penerapan: Kesalahan mekanisme rotasi metode lingkaran.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada metode lingkaran maupun rumus modulo $m=n-1$, peserta jangkar $n$ wajib diam di luar himpunan $Z_m$. Jika ikut digeser, dua peserta lain akan bertemu ulang sementara pasangan lain hilang.</p>
@@ -1981,10 +1981,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menghindari bug <code>Tim 0</code> yang tidak ada atau <code>Tim n</code> yang tertukar dengan <code>bye</code> serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Menghindari bug <code>Tim 0</code> yang tidak ada atau <code>Tim n</code> yang tertukar dengan <code>bye</code> sebagai dasar ekstensi menuju skala turnamen yang lebih besar.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Menghindari bug <code>Tim 0</code> yang tidak ada atau <code>Tim n</code> yang tertukar dengan <code>bye</code>.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Kesalahan pengindeksan paling sering saat berpindah dari teori ke tabel nyata.</li></ul>
+  <ul><li>Menghindari bug <code>Tim 0</code> yang tidak ada atau <code>Tim n</code> yang tertukar dengan <code>bye</code>.</li><li>Rumusan kunci: Banyak kesalahan penulisan jadwal manual terjadi karena mencampurkan rumus $(r-i) \bmod m$ pada $i=1..m$ sehingga $0$ berubah....</li><li>Batas penerapan: Kesalahan pengindeksan paling sering saat berpindah dari teori ke tabel nyata.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Banyak kesalahan penulisan jadwal manual terjadi karena mencampurkan rumus $(r-i) \bmod m$ pada $i=1..m$ sehingga $0$ berubah menjadi angka salah.</p>
@@ -2013,10 +2013,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menjamin tidak ada tim yang bermain kandang dua kali melawan lawan sama serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Menjamin tidak ada tim yang bermain kandang dua kali melawan lawan sama sehingga bebas dari bentrok pasangan pada turnamen nyata.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Menjamin tidak ada tim yang bermain kandang dua kali melawan lawan sama.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Kesalahan implementasi paling mahal pada liga DRR.</li></ul>
+  <ul><li>Menjamin tidak ada tim yang bermain kandang dua kali melawan lawan sama.</li><li>Rumusan kunci: Menyalin jadwal SRR mentah-mentah ke paruh kedua tanpa menukar posisi (home, away) menghasilkan ketidakadilan mutlak (ada tim....</li><li>Batas penerapan: Kesalahan implementasi paling mahal pada liga DRR.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Menyalin jadwal SRR mentah-mentah ke paruh kedua tanpa menukar posisi <code>(home, away)</code> menghasilkan ketidakadilan mutlak (ada tim yang seluruh laganya melawan $B$ selalu di kandang $B$).</p>
@@ -2045,10 +2045,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menjadikan audit keunikan pasangan sebagai gerbang wajib sebelum jadwal dikirim serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Menjadikan audit keunikan pasangan sebagai gerbang wajib sebelum jadwal dikirim dengan perhitungan waktu, putaran, dan laga yang teruji.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Menjadikan audit keunikan pasangan sebagai gerbang wajib sebelum jadwal dikirim.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Disiplin QA sebelum jadwal diserahkan ke panitia.</li></ul>
+  <ul><li>Menjadikan audit keunikan pasangan sebagai gerbang wajib sebelum jadwal dikirim.</li><li>Rumusan kunci: Sebuah kesalahan satu digit pada satu putaran dapat merusak integritas satu musim turnamen.</li><li>Batas penerapan: Disiplin QA sebelum jadwal diserahkan ke panitia.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Sebuah kesalahan satu digit pada satu putaran dapat merusak integritas satu musim turnamen. Audit matriks segitiga memakan kurang dari $1$ menit dan menjamin $100\%$ bebas cacat.</p>
@@ -2084,10 +2084,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Membandingkan metode lingkaran visual dan rumus $i+j \equiv r \pmod{3}$ serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Membandingkan metode lingkaran visual dan rumus $i+j \equiv r \pmod{3}$ serta menerapkannya pada tabel jadwal siap cetak.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Membandingkan metode lingkaran visual dan rumus $i+j \equiv r \pmod{3}$.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Latihan dasar ganda untuk $n=4$.</li></ul>
+  <ul><li>Membandingkan metode lingkaran visual dan rumus $i+j \equiv r \pmod{3}$.</li><li>Rumusan kunci: Mengerjakan $n=4$ melalui dua sudut pandang berbeda memastikan pembaca melihat ekuivalensi penuh antara rotasi geometri dan....</li><li>Batas penerapan: Latihan dasar ganda untuk $n=4$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Mengerjakan $n=4$ melalui dua sudut pandang berbeda memastikan pembaca melihat ekuivalensi penuh antara rotasi geometri dan aritmetik modulo.</p>
@@ -2116,10 +2116,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Melatih konstruksi $m=5$ dengan jangkar tim $6$ secara lengkap serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Melatih konstruksi $m=5$ dengan jangkar tim $6$ secara lengkap untuk memastikan keadilan dan efisiensi bagi seluruh peserta.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Melatih konstruksi $m=5$ dengan jangkar tim $6$ secara lengkap.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Latihan inti skala kecil genap.</li></ul>
+  <ul><li>Melatih konstruksi $m=5$ dengan jangkar tim $6$ secara lengkap.</li><li>Rumusan kunci: Dengan $n=6$, terdapat $5$ putaran dan $3$ laga per putaran ($15$ laga total).</li><li>Batas penerapan: Latihan inti skala kecil genap.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Dengan $n=6$, terdapat $5$ putaran dan $3$ laga per putaran ($15$ laga total).</p>
@@ -2128,7 +2128,7 @@
   <p>Isi putaran $r=0..4$ menggunakan $i+j \equiv r \pmod{5}$ lalu lengkapi matriks segitiga $6 \times 6$ sebagai bukti verifikasi.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: $R_1$: 1&ndash;6, 2&ndash;5, 3&ndash;4; $R_2$: 1&ndash;2, 3&ndash;5, 4&ndash;6; $R_5$: 1&ndash;5, 2&ndash;4, 3&ndash;6. Latihan: hitung $R_3$ dan $R_4$, lalu pastikan semua $15$ sel segitiga atas terisi tepat sekali.</p>
+  <p>Contoh (menggunakan jangkar berbeda, yaitu tim $1$ tetap dan himpunan dinamis $\{2,3,4,5,6\}$): $R_1$: 1&ndash;2, 3&ndash;6, 4&ndash;5; $R_2$: 2&ndash;3, 4&ndash;6, 1&ndash;5; $R_3$: 2&ndash;4, 1&ndash;3, 5&ndash;6; $R_4$: 2&ndash;5, 3&ndash;4, 1&ndash;6; $R_5$: 2&ndash;6, 3&ndash;5, 1&ndash;4. Latihan: isikan seluruh $15$ nomor putaran tersebut ke dalam matriks segitiga atas $6 \times 6$ dan verifikasi tidak ada satu pun sel kosong maupun duplikat.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Latihan inti skala kecil genap.</p>
@@ -2148,10 +2148,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Mencapai batas minimum $n-2 = 4$ <em>break</em> de Werra serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Mencapai batas minimum $n-2 = 4$ <em>break</em> de Werra lengkap dengan langkah audit silang sebelum jadwal diterbitkan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Mencapai batas minimum $n-2 = 4$ <em>break</em> de Werra.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Latihan optimasi keadilan kandang-tandang.</li></ul>
+  <ul><li>Mencapai batas minimum $n-2 = 4$ <em>break</em> de Werra.</li><li>Rumusan kunci: Pada $n=6$, batas minimum teoritis break adalah $4$.</li><li>Batas penerapan: Latihan optimasi keadilan kandang-tandang.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada $n=6$, batas minimum teoritis <em>break</em> adalah $4$. Dengan orientasi selisih siklis dan pergantian jangkar, batas ini langsung tercapai.</p>
@@ -2180,10 +2180,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menghindari penulisan tabel raksasa saat soal hanya menanyakan satu laga serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Menghindari penulisan tabel raksasa saat soal hanya menanyakan satu laga sebagai dasar ekstensi menuju skala turnamen yang lebih besar.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Menghindari penulisan tabel raksasa saat soal hanya menanyakan satu laga.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Latihan kueri skala menengah tanpa membangun tabel penuh.</li></ul>
+  <ul><li>Menghindari penulisan tabel raksasa saat soal hanya menanyakan satu laga.</li><li>Rumusan kunci: Pada $n=10$ ($45$ laga) dan $n=12$ ($66$ laga), kueri $O(1)$ dari Bab 6 jauh lebih efisien dan minim kesalahan salin.</li><li>Batas penerapan: Latihan kueri skala menengah tanpa membangun tabel penuh.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada $n=10$ ($45$ laga) dan $n=12$ ($66$ laga), kueri $O(1)$ dari Bab 6 jauh lebih efisien dan minim kesalahan salin.</p>
@@ -2212,10 +2212,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Membangun musim penuh kandang-tandang dengan membalik paruh pertama serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Membangun musim penuh kandang-tandang dengan membalik paruh pertama sehingga bebas dari bentrok pasangan pada turnamen nyata.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Membangun musim penuh kandang-tandang dengan membalik paruh pertama.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Latihan konstruksi liga DRR penuh.</li></ul>
+  <ul><li>Membangun musim penuh kandang-tandang dengan membalik paruh pertama.</li><li>Rumusan kunci: DRR untuk $n=6$ terdiri atas $10$ putaran, $3$ laga per putaran, dan setiap tim tepat memainkan $5$ laga kandang serta $5$....</li><li>Batas penerapan: Latihan konstruksi liga DRR penuh.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>DRR untuk $n=6$ terdiri atas $10$ putaran, $3$ laga per putaran, dan setiap tim tepat memainkan $5$ laga kandang serta $5$ laga tandang.</p>
@@ -2244,10 +2244,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menggabungkan konstruksi SRR genap dengan pemecahan gelombang Bab 9 serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Menggabungkan konstruksi SRR genap dengan pemecahan gelombang Bab 9 dengan perhitungan waktu, putaran, dan laga yang teruji.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Menggabungkan konstruksi SRR genap dengan pemecahan gelombang Bab 9.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Integrasi jadwal genap dengan batasan lapangan.</li></ul>
+  <ul><li>Menggabungkan konstruksi SRR genap dengan pemecahan gelombang Bab 9.</li><li>Rumusan kunci: Liga $n=8$ ($28$ laga, $7$ putaran) dengan $2$ lapangan membutuhkan $14$ sesi waktu terbagi rapi menjadi $2$ gelombang per putaran.</li><li>Batas penerapan: Integrasi jadwal genap dengan batasan lapangan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Liga $n=8$ ($28$ laga, $7$ putaran) dengan $2$ lapangan membutuhkan $14$ sesi waktu terbagi rapi menjadi $2$ gelombang per putaran.</p>
@@ -2283,10 +2283,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Melatih konstruksi tanpa tim bayangan menggunakan invers $2^{-1} \equiv 3 \pmod{5}$ serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Melatih konstruksi tanpa tim bayangan menggunakan invers $2^{-1} \equiv 3 \pmod{5}$ serta menerapkannya pada tabel jadwal siap cetak.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Melatih konstruksi tanpa tim bayangan menggunakan invers $2^{-1} \equiv 3 \pmod{5}$.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Latihan dasar ganjil.</li></ul>
+  <ul><li>Melatih konstruksi tanpa tim bayangan menggunakan invers $2^{-1} \equiv 3 \pmod{5}$.</li><li>Rumusan kunci: Untuk $n=5$, setiap putaran memiliki $2$ pertandingan dan tepat $1$ bye dengan total $10$ laga.</li><li>Batas penerapan: Latihan dasar ganjil.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk $n=5$, setiap putaran memiliki $2$ pertandingan dan tepat $1$ <em>bye</em> dengan total $10$ laga.</p>
@@ -2315,10 +2315,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Melatih konstruksi $7$ putaran dengan $3$ laga dan $1$ <em>bye</em> per putaran serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Melatih konstruksi $7$ putaran dengan $3$ laga dan $1$ <em>bye</em> per putaran untuk memastikan keadilan dan efisiensi bagi seluruh peserta.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Melatih konstruksi $7$ putaran dengan $3$ laga dan $1$ <em>bye</em> per putaran.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Latihan skala kecil-menengah ganjil.</li></ul>
+  <ul><li>Melatih konstruksi $7$ putaran dengan $3$ laga dan $1$ <em>bye</em> per putaran.</li><li>Rumusan kunci: Untuk $n=7$, gunakan $2^{-1} \equiv 4 \pmod{7}$.</li><li>Batas penerapan: Latihan skala kecil-menengah ganjil.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk $n=7$, gunakan $2^{-1} \equiv 4 \pmod{7}$. Total pertandingan adalah $21$ dan setiap tim tepat istirahat $1$ kali.</p>
@@ -2347,10 +2347,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menerapkan aturan selisih siklis $1 \le (j-i) \bmod 7 \le 3$ serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Menerapkan aturan selisih siklis $1 \le (j-i) \bmod 7 \le 3$ lengkap dengan langkah audit silang sebelum jadwal diterbitkan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Menerapkan aturan selisih siklis $1 \le (j-i) \bmod 7 \le 3$.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Latihan orientasi kandang-tandang sempurna untuk $n$ ganjil.</li></ul>
+  <ul><li>Menerapkan aturan selisih siklis $1 \le (j-i) \bmod 7 \le 3$.</li><li>Rumusan kunci: Pada $n=7$, setiap tim bertanding $6$ kali.</li><li>Batas penerapan: Latihan orientasi kandang-tandang sempurna untuk $n$ ganjil.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada $n=7$, setiap tim bertanding $6$ kali. Aturan selisih siklis menjamin setiap tim tepat memperoleh $3$ laga kandang dan $3$ laga tandang tanpa pengecualian.</p>
@@ -2379,10 +2379,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menentukan penerima <em>bye</em> dan pasangan laga tertentu dalam $O(1)$ serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Menentukan penerima <em>bye</em> dan pasangan laga tertentu dalam $O(1)$ sebagai dasar ekstensi menuju skala turnamen yang lebih besar.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Menentukan penerima <em>bye</em> dan pasangan laga tertentu dalam $O(1)$.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Kueri cepat turnamen ganjil menengah.</li></ul>
+  <ul><li>Menentukan penerima <em>bye</em> dan pasangan laga tertentu dalam $O(1)$.</li><li>Rumusan kunci: Untuk $n=9$, $2^{-1} \equiv 5 \pmod{9}$ dan total $36$ laga.</li><li>Batas penerapan: Kueri cepat turnamen ganjil menengah.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk $n=9$, $2^{-1} \equiv 5 \pmod{9}$ dan total $36$ laga. Untuk $n=11$, $2^{-1} \equiv 6 \pmod{11}$ dan total $55$ laga.</p>
@@ -2411,10 +2411,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menangani kasus darurat ketika satu peserta mengundurkan diri sebelum liga dimulai serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Menangani kasus darurat ketika satu peserta mengundurkan diri sebelum liga dimulai sehingga bebas dari bentrok pasangan pada turnamen nyata.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Menangani kasus darurat ketika satu peserta mengundurkan diri sebelum liga dimulai.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Fleksibilitas operasional menghadapi pembatalan mendadak.</li></ul>
+  <ul><li>Menangani kasus darurat ketika satu peserta mengundurkan diri sebelum liga dimulai.</li><li>Rumusan kunci: Karena jadwal $n=7$ isomorfis dengan jadwal $n=8$ dikurangi satu tim, panitia tidak perlu membangun ulang jadwal dari nol bila....</li><li>Batas penerapan: Fleksibilitas operasional menghadapi pembatalan mendadak.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Karena jadwal $n=7$ isomorfis dengan jadwal $n=8$ dikurangi satu tim, panitia tidak perlu membangun ulang jadwal dari nol bila satu peserta mundur: cukup ganti tim yang mundur menjadi <em>bye</em>!</p>
@@ -2450,10 +2450,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menghitung total waktu dan menyusun daftar laga sesuai jumlah papan catur serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Menghitung total waktu dan menyusun daftar laga sesuai jumlah papan catur dengan perhitungan waktu, putaran, dan laga yang teruji.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Menghitung total waktu dan menyusun daftar laga sesuai jumlah papan catur.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Penerapan praktis pada turnamen papan/meja.</li></ul>
+  <ul><li>Menghitung total waktu dan menyusun daftar laga sesuai jumlah papan catur.</li><li>Rumusan kunci: Enam tim kelas memainkan $15$ laga SRR; jumlah sesi sangat bergantung pada banyaknya papan catur $L$ yang tersedia serentak.</li><li>Batas penerapan: Penerapan praktis pada turnamen papan/meja.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Enam tim kelas memainkan $15$ laga SRR; jumlah sesi sangat bergantung pada banyaknya papan catur $L$ yang tersedia serentak.</p>
@@ -2482,10 +2482,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Mengalokasikan $28$ pertandingan dalam $4$ slot pagi-sore per hari serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Mengalokasikan $28$ pertandingan dalam $4$ slot pagi-sore per hari serta menerapkannya pada tabel jadwal siap cetak.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Mengalokasikan $28$ pertandingan dalam $4$ slot pagi-sore per hari.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Perencanaan kapasitas waktu turnamen olahraga amatir.</li></ul>
+  <ul><li>Mengalokasikan $28$ pertandingan dalam $4$ slot pagi-sore per hari.</li><li>Rumusan kunci: Dua lapangan selama dua hari memberi kapasitas maksimal $L \times \text{sesi/hari} \times 2$ laga.</li><li>Batas penerapan: Perencanaan kapasitas waktu turnamen olahraga amatir.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Dua lapangan selama dua hari memberi kapasitas maksimal $L \times \text{sesi/hari} \times 2$ laga. Pastikan kapasitas $\ge 28$ dan tiap tim punya jeda antar-laga.</p>
@@ -2514,10 +2514,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Mengadaptasi model <em>bye</em> menjadi slot tugas pencatat atau moderator serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Mengadaptasi model <em>bye</em> menjadi slot tugas pencatat atau moderator untuk memastikan keadilan dan efisiensi bagi seluruh peserta.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Mengadaptasi model <em>bye</em> menjadi slot tugas pencatat atau moderator.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Penerapan non-olahraga SRR pada manajemen organisasi.</li></ul>
+  <ul><li>Mengadaptasi model <em>bye</em> menjadi slot tugas pencatat atau moderator.</li><li>Rumusan kunci: Dalam pertemuan bilateral $5$ divisi, bye pada tiap putaran dapat diberi peran produktif sebagai divisi moderator/evaluator....</li><li>Batas penerapan: Penerapan non-olahraga SRR pada manajemen organisasi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Dalam pertemuan bilateral $5$ divisi, <code>bye</code> pada tiap putaran dapat diberi peran produktif sebagai divisi moderator/evaluator atau istirahat bergilir.</p>
@@ -2546,10 +2546,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menggunakan batasan minimal $9$ hari tanding dengan rotasi akhir pekan serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Menggunakan batasan minimal $9$ hari tanding dengan rotasi akhir pekan lengkap dengan langkah audit silang sebelum jadwal diterbitkan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Menggunakan batasan minimal $9$ hari tanding dengan rotasi akhir pekan.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Pemetaan jadwal SRR ke hari kerja sekolah.</li></ul>
+  <ul><li>Menggunakan batasan minimal $9$ hari tanding dengan rotasi akhir pekan.</li><li>Rumusan kunci: Jika tiap tim hanya diizinkan bermain maksimal $1$ kali sehari, jumlah hari minimum otomatis sama dengan jumlah putaran logis....</li><li>Batas penerapan: Pemetaan jadwal SRR ke hari kerja sekolah.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Jika tiap tim hanya diizinkan bermain maksimal $1$ kali sehari, jumlah hari minimum otomatis sama dengan jumlah putaran logis ($n-1 = 9$ hari untuk $n=10$).</p>
@@ -2578,10 +2578,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Membandingkan dampak biaya dan waktu menambah $1$ tim dari $n=7$ ke $n=8$ serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Membandingkan dampak biaya dan waktu menambah $1$ tim dari $n=7$ ke $n=8$ sebagai dasar ekstensi menuju skala turnamen yang lebih besar.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Membandingkan dampak biaya dan waktu menambah $1$ tim dari $n=7$ ke $n=8$.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Wawasan strategis unik dari perbandingan $n$ ganjil vs $n+1$ genap.</li></ul>
+  <ul><li>Membandingkan dampak biaya dan waktu menambah $1$ tim dari $n=7$ ke $n=8$.</li><li>Rumusan kunci: Menambah $1$ tim undangan pada turnamen ganjil $n=7$ mengubahnya menjadi genap $n=8$: jumlah putaran sama sekali tidak....</li><li>Batas penerapan: Wawasan strategis unik dari perbandingan $n$ ganjil vs $n+1$ genap.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Menambah $1$ tim undangan pada turnamen ganjil $n=7$ mengubahnya menjadi genap $n=8$: <strong>jumlah putaran sama sekali tidak bertambah</strong> (tetap $7$ putaran!), dan seluruh <em>bye</em> hilang!</p>
@@ -2617,10 +2617,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menjawab pertanyaan jumlah putaran minimum dalam 1 detik untuk sembarang $n$ serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Menjawab pertanyaan jumlah putaran minimum dalam 1 detik untuk sembarang $n$ sehingga bebas dari bentrok pasangan pada turnamen nyata.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Menjawab pertanyaan jumlah putaran minimum dalam 1 detik untuk sembarang $n$.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Taksiran cepat tanpa menghitung kombinasi.</li></ul>
+  <ul><li>Menjawab pertanyaan jumlah putaran minimum dalam 1 detik untuk sembarang $n$.</li><li>Rumusan kunci: Untuk kapasitas lapangan tak terbatas ($\ge \lfloor n/2 \rfloor$), jumlah putaran minimum adalah $T = n - 1$ jika $n$ genap,....</li><li>Batas penerapan: Taksiran cepat tanpa menghitung kombinasi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Untuk kapasitas lapangan tak terbatas ($\ge \lfloor n/2 \rfloor$), jumlah putaran minimum adalah $T = n - 1$ jika $n$ genap, dan $T = n$ jika $n$ ganjil — dapat ditulis tunggal sebagai $T = 2\lceil n/2 \rceil - 1$.</p>
@@ -2649,10 +2649,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menggabungkan beberapa putaran logis dalam satu hari jika fisik mengizinkan serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Menggabungkan beberapa putaran logis dalam satu hari jika fisik mengizinkan dengan perhitungan waktu, putaran, dan laga yang teruji.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Menggabungkan beberapa putaran logis dalam satu hari jika fisik mengizinkan.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Optimasi kompresi hari pada turnamen singkat akhir pekan.</li></ul>
+  <ul><li>Menggabungkan beberapa putaran logis dalam satu hari jika fisik mengizinkan.</li><li>Rumusan kunci: Jika setiap tim boleh bertanding maksimal $k$ kali per hari dan lapangan mencukupi, jumlah hari minimum turun menjadi $\lceil....</li><li>Batas penerapan: Optimasi kompresi hari pada turnamen singkat akhir pekan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Jika setiap tim boleh bertanding maksimal $k$ kali per hari dan lapangan mencukupi, jumlah hari minimum turun menjadi $\lceil T / k \rceil$.</p>
@@ -2681,10 +2681,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Mengonversi parameter $n$, durasi laga $d$, dan jumlah lapangan $L$ ke jam sewa serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Mengonversi parameter $n$, durasi laga $d$, dan jumlah lapangan $L$ ke jam sewa serta menerapkannya pada tabel jadwal siap cetak.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Mengonversi parameter $n$, durasi laga $d$, dan jumlah lapangan $L$ ke jam sewa.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Perkiraan anggaran dan logistik sebelum jadwal rinci disusun.</li></ul>
+  <ul><li>Mengonversi parameter $n$, durasi laga $d$, dan jumlah lapangan $L$ ke jam sewa.</li><li>Rumusan kunci: Estimasi kasar total jam sewa per lapangan adalah $\frac{n(n-1) \cdot d}{2L}$ (dibulatkan ke kelipatan $d$ terdekat di atasnya).</li><li>Batas penerapan: Perkiraan anggaran dan logistik sebelum jadwal rinci disusun.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Estimasi kasar total jam sewa per lapangan adalah $\frac{n(n-1) \cdot d}{2L}$ (dibulatkan ke kelipatan $d$ terdekat di atasnya).</p>
@@ -2713,10 +2713,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memilih format kompetisi yang paling realistis untuk tenggat waktu terbatas serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Memilih format kompetisi yang paling realistis untuk tenggat waktu terbatas untuk memastikan keadilan dan efisiensi bagi seluruh peserta.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Memilih format kompetisi yang paling realistis untuk tenggat waktu terbatas.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Analisis pemilihan format berdasarkan batas waktu.</li></ul>
+  <ul><li>Memilih format kompetisi yang paling realistis untuk tenggat waktu terbatas.</li><li>Rumusan kunci: SRR membutuhkan $n(n-1)/2$ laga (kuadratik), sementara sistem gugur tunggal hanya membutuhkan $n - 1$ laga (linier).</li><li>Batas penerapan: Analisis pemilihan format berdasarkan batas waktu.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>SRR membutuhkan $n(n-1)/2$ laga (kuadratik), sementara sistem gugur tunggal hanya membutuhkan $n - 1$ laga (linier). Rasio bebannya tepat $n/2$!</p>
@@ -2745,10 +2745,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menghubungkan batas $\lfloor n/2 \rfloor$ dengan anggaran tenaga pelaksana serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Menghubungkan batas $\lfloor n/2 \rfloor$ dengan anggaran tenaga pelaksana lengkap dengan langkah audit silang sebelum jadwal diterbitkan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Menghubungkan batas $\lfloor n/2 \rfloor$ dengan anggaran tenaga pelaksana.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Aplikasi penaksiran sumber daya operasional.</li></ul>
+  <ul><li>Menghubungkan batas $\lfloor n/2 \rfloor$ dengan anggaran tenaga pelaksana.</li><li>Rumusan kunci: Jumlah wasit aktif maksimum yang dibutuhkan secara bersamaan adalah $W = \min(L, \lfloor n/2 \rfloor) \times w_0$, di mana....</li><li>Batas penerapan: Aplikasi penaksiran sumber daya operasional.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Jumlah wasit aktif maksimum yang dibutuhkan secara bersamaan adalah $W = \min(L, \lfloor n/2 \rfloor) \times w_0$, di mana $w_0$ adalah jumlah wasit per laga.</p>
@@ -2784,10 +2784,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Memahami jadwal SRR sebagai partisi sisi $K_{2k}$ menjadi $2k-1$ pencocokan sempurna serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Memahami jadwal SRR sebagai partisi sisi $K_{2k}$ menjadi $2k-1$ pencocokan sempurna sebagai dasar ekstensi menuju skala turnamen yang lebih besar.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Memahami jadwal SRR sebagai partisi sisi $K_{2k}$ menjadi $2k-1$ pencocokan sempurna.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Kaitan konseptual singkat ke teori graf; bukti lanjutannya berada di cabang Matematika Diskrit.</li></ul>
+  <ul><li>Memahami jadwal SRR sebagai partisi sisi $K_{2k}$ menjadi $2k-1$ pencocokan sempurna.</li><li>Rumusan kunci: Dalam teori graf, tiap putaran SRR genap adalah satu 1-faktor (pencocokan sempurna), dan keseluruhan jadwal $n-1$ putaran....</li><li>Batas penerapan: Kaitan konseptual singkat ke teori graf; bukti lanjutannya berada di cabang Matematika Diskrit.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Dalam teori graf, tiap putaran SRR genap adalah satu <em>1-faktor</em> (pencocokan sempurna), dan keseluruhan jadwal $n-1$ putaran adalah sebuah <em>1-faktorisasi</em> dari graf lengkap $K_{2k}$.</p>
@@ -2816,10 +2816,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menafsirkan jadwal ganjil sebagai pewarnaan sisi optimal indeks kromatik $2k+1$ serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Menafsirkan jadwal ganjil sebagai pewarnaan sisi optimal indeks kromatik $2k+1$ sehingga bebas dari bentrok pasangan pada turnamen nyata.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Menafsirkan jadwal ganjil sebagai pewarnaan sisi optimal indeks kromatik $2k+1$.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Perspektif pewarnaan tepi pada jumlah peserta ganjil.</li></ul>
+  <ul><li>Menafsirkan jadwal ganjil sebagai pewarnaan sisi optimal indeks kromatik $2k+1$.</li><li>Rumusan kunci: Karena setiap warna pada $K_{2k+1}$ paling banyak menutupi $k$ sisi saling lepas, seluruh $\binom{2k+1}{2} = k(2k+1)$ sisi....</li><li>Batas penerapan: Perspektif pewarnaan tepi pada jumlah peserta ganjil.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Karena setiap warna pada $K_{2k+1}$ paling banyak menutupi $k$ sisi saling lepas, seluruh $\binom{2k+1}{2} = k(2k+1)$ sisi wajib membutuhkan tepat $2k+1$ warna (satu simpul tak terliput per warna = <em>bye</em>).</p>
@@ -2848,10 +2848,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menganalisis kelas residu $\pm d \pmod{m}$ sebagai pasangan tepi kongruen serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Menganalisis kelas residu $\pm d \pmod{m}$ sebagai pasangan tepi kongruen dengan perhitungan waktu, putaran, dan laga yang teruji.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Menganalisis kelas residu $\pm d \pmod{m}$ sebagai pasangan tepi kongruen.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Struktur simetri siklis yang mendasari konstruksi kongruensi.</li></ul>
+  <ul><li>Menganalisis kelas residu $\pm d \pmod{m}$ sebagai pasangan tepi kongruen.</li><li>Rumusan kunci: Dua tim $i, j \in Z_m$ terhubung dengan jarak siklis $\min((j-i)\bmod m, (i-j)\bmod m) \in \{1, 2, \dots, (m-1)/2\}$.</li><li>Batas penerapan: Struktur simetri siklis yang mendasari konstruksi kongruensi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Dua tim $i, j \in Z_m$ terhubung dengan jarak siklis $\min((j-i)\bmod m, (i-j)\bmod m) \in \{1, 2, \dots, (m-1)/2\}$. Rotasi putaran mempertahankan jarak ini tanpa berubah.</p>
@@ -2880,10 +2880,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Mengenal sifat istimewa ketika gabungan dua putaran membentuk satu siklus Hamiltonian serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Mengenal sifat istimewa ketika gabungan dua putaran membentuk satu siklus Hamiltonian serta menerapkannya pada tabel jadwal siap cetak.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Mengenal sifat istimewa ketika gabungan dua putaran membentuk satu siklus Hamiltonian.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Wawasan lanjutan struktur graf lengkap pada prima ganjil; kajian penuh di Matematika Diskrit.</li></ul>
+  <ul><li>Mengenal sifat istimewa ketika gabungan dua putaran membentuk satu siklus Hamiltonian.</li><li>Rumusan kunci: Suatu 1-faktorisasi disebut sempurna (Kotzig) bila gabungan sembarang dua putaran $R_a \cup R_b$ membentuk tepat satu siklus....</li><li>Batas penerapan: Wawasan lanjutan struktur graf lengkap pada prima ganjil; kajian penuh di Matematika Diskrit.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Suatu 1-faktorisasi disebut <em>sempurna</em> (Kotzig) bila gabungan sembarang dua putaran $R_a \cup R_b$ membentuk tepat satu siklus panjang $n$. Ini diketahui selalu ada saat $n = p+1$ untuk $p$ prima ganjil!</p>
@@ -2912,10 +2912,10 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menghubungkan sistem putaran dengan Latin Square simetris idempoten serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Menghubungkan sistem putaran dengan Latin Square simetris idempoten untuk memastikan keadilan dan efisiensi bagi seluruh peserta.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Menghubungkan sistem putaran dengan Latin Square simetris idempoten.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Koneksi ke struktur aljabar tabel kuasigrup / Latin Square.</li></ul>
+  <ul><li>Menghubungkan sistem putaran dengan Latin Square simetris idempoten.</li><li>Rumusan kunci: Jadwal SRR ganjil ekuivalen dengan Latin Square simetris berorde $n$ di mana entri $(i, j)$ menyatakan nomor putaran pertemuan....</li><li>Batas penerapan: Koneksi ke struktur aljabar tabel kuasigrup / Latin Square.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Jadwal SRR ganjil ekuivalen dengan <em>Latin Square</em> simetris berorde $n$ di mana entri $(i, j)$ menyatakan nomor putaran pertemuan dan diagonal $(i, i)$ menyatakan putaran <em>bye</em> tim $i$.</p>
@@ -2933,8 +2933,7 @@
   <p>Subbab ini melanjutkan subbab sebelumnya dan menghubungkan pembahasan ke Bab 18. <em>Sumber:</em> Wikipedia, <em>Graph factorization</em> (1-factorization of complete graphs, <a href="https://en.wikipedia.org/wiki/Graph_factorization">en.wikipedia.org</a>).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menulis $L(i, j) = (i - j) \bmod n$ yang tidak simetris ($L(i,j) 
-eq L(j,i)$).</p>
+  <p>Menulis $L(i, j) = (i - j) \bmod n$ yang tidak simetris ($L(i, j) \neq L(j, i)$).</p>
 
   </details>
 
@@ -2952,10 +2951,10 @@ eq L(j,i)$).</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menetapkan seluruh angka target untuk kajian kasus liga $8$ tim serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Menetapkan seluruh angka target untuk kajian kasus liga $8$ tim lengkap dengan langkah audit silang sebelum jadwal diterbitkan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Menetapkan seluruh angka target untuk kajian kasus liga $8$ tim.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Spesifikasi lengkap kajian kasus penutup.</li></ul>
+  <ul><li>Menetapkan seluruh angka target untuk kajian kasus liga $8$ tim.</li><li>Rumusan kunci: Liga $n=8$ adalah ukuran standar perempat final/grup besar: $m = 7$ (prima ganjil!), $7$ putaran, $4$ laga per putaran, $28$....</li><li>Batas penerapan: Spesifikasi lengkap kajian kasus penutup.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Liga $n=8$ adalah ukuran standar perempat final/grup besar: $m = 7$ (prima ganjil!), $7$ putaran, $4$ laga per putaran, $28$ total pertandingan SRR, dan $0$ <em>bye</em>.</p>
@@ -2984,10 +2983,10 @@ eq L(j,i)$).</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menampilkan tabel $R_1$ hingga $R_7$ yang seluruhnya diverifikasi Python serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Menampilkan tabel $R_1$ hingga $R_7$ yang seluruhnya diverifikasi Python sebagai dasar ekstensi menuju skala turnamen yang lebih besar.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Menampilkan tabel $R_1$ hingga $R_7$ yang seluruhnya diverifikasi Python.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Tabel inti kajian kasus $n=8$ terverifikasi penuh.</li></ul>
+  <ul><li>Menampilkan tabel $R_1$ hingga $R_7$ yang seluruhnya diverifikasi Python.</li><li>Rumusan kunci: Dengan jangkar 8 dan $Z_7 = \{0, 1, 2, 3, 4, 5, 6\}$, setiap putaran $r_0$ memasangkan jangkar 8 dengan tim $((4 r_0) \bmod 7)....</li><li>Batas penerapan: Tabel inti kajian kasus $n=8$ terverifikasi penuh.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Dengan jangkar <code>8</code> dan $Z_7 = \{0, 1, 2, 3, 4, 5, 6\}$, setiap putaran $r_0$ memasangkan jangkar <code>8</code> dengan tim $((4 r_0) \bmod 7) + 1$ dan tiga pasang lain dengan $i_0 + j_0 \equiv r_0 \pmod{7}$.</p>
@@ -3016,10 +3015,10 @@ eq L(j,i)$).</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Membuktikan secara menyeluruh bahwa setiap pasangan $\{a, b\}$ muncul tepat sekali serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Membuktikan secara menyeluruh bahwa setiap pasangan $\{a, b\}$ muncul tepat sekali sehingga bebas dari bentrok pasangan pada turnamen nyata.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Membuktikan secara menyeluruh bahwa setiap pasangan $\{a, b\}$ muncul tepat sekali.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Bukti kelengkapan tanpa cacat atas kajian kasus.</li></ul>
+  <ul><li>Membuktikan secara menyeluruh bahwa setiap pasangan $\{a, b\}$ muncul tepat sekali.</li><li>Rumusan kunci: Matriks segitiga atas $8 \times 8$ memiliki $\binom{8}{2} = 28$ sel yang wajib terisi tepat satu nomor putaran dari $\{1,....</li><li>Batas penerapan: Bukti kelengkapan tanpa cacat atas kajian kasus.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Matriks segitiga atas $8 \times 8$ memiliki $\binom{8}{2} = 28$ sel yang wajib terisi tepat satu nomor putaran dari $\{1, \dots, 7\}$.</p>
@@ -3048,10 +3047,10 @@ eq L(j,i)$).</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menerapkan aturan orientasi de Werra pada seluruh $7$ putaran $n=8$ serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Menerapkan aturan orientasi de Werra pada seluruh $7$ putaran $n=8$ dengan perhitungan waktu, putaran, dan laga yang teruji.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Menerapkan aturan orientasi de Werra pada seluruh $7$ putaran $n=8$.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Optimasi kandang-tandang penuh untuk $n=8$.</li></ul>
+  <ul><li>Menerapkan aturan orientasi de Werra pada seluruh $7$ putaran $n=8$.</li><li>Rumusan kunci: Pada $n=8$, jadwal optimal mencapai batas bawah 6 break total (2 tim tanpa break dan 6 tim masing-masing tepat 1 break).</li><li>Batas penerapan: Optimasi kandang-tandang penuh untuk $n=8$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Pada $n=8$, jadwal optimal mencapai batas bawah <code>6 break</code> total (2 tim tanpa <em>break</em> dan 6 tim masing-masing tepat <code>1 break</code>).</p>
@@ -3080,10 +3079,10 @@ eq L(j,i)$).</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menerjemahkan jadwal ideal ke skenario nyata akhir pekan terbatas serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Menerjemahkan jadwal ideal ke skenario nyata akhir pekan terbatas serta menerapkannya pada tabel jadwal siap cetak.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Menerjemahkan jadwal ideal ke skenario nyata akhir pekan terbatas.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Jembatan antara teori kongruensi dan logistik lapangan nyata.</li></ul>
+  <ul><li>Menerjemahkan jadwal ideal ke skenario nyata akhir pekan terbatas.</li><li>Rumusan kunci: Jika hanya tersedia $2$ lapangan, setiap putaran $4$ laga dipecah menjadi $2$ gelombang ($14$ sesi total).</li><li>Batas penerapan: Jembatan antara teori kongruensi dan logistik lapangan nyata.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Jika hanya tersedia $2$ lapangan, setiap putaran $4$ laga dipecah menjadi $2$ gelombang ($14$ sesi total). Bila akhir pekan menyediakan $4$ sesi per hari ($2$ pagi, $2$ sore), $2$ akhir pekan ($4$ hari = $16$ sesi) cukup memuat seluruh turnamen dengan $2$ sesi cadangan.</p>
@@ -3112,10 +3111,10 @@ eq L(j,i)$).</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Menyimpulkan templat kajian kasus $n=8$ agar langsung dapat direplikasi untuk $n=10, 12, 16$ serta memverifikasi kebenarannya pada contoh penjadwalan konkret.</p>
+  <p>Menyimpulkan templat kajian kasus $n=8$ agar langsung dapat direplikasi untuk $n=10, 12, 16$ untuk memastikan keadilan dan efisiensi bagi seluruh peserta.</p>
 
   <h4>Poin bahasan</h4>
-  <ul><li>Menyimpulkan templat kajian kasus $n=8$ agar langsung dapat direplikasi untuk $n=10, 12, 16$.</li><li>Definisi operasional dan struktur kongruensi pada subbab ini.</li><li>Batas penerapan: Penutup buku sekaligus penghubung ke Buku 36–37 (aplikasi kongruensi dan soal olimpiade).</li></ul>
+  <ul><li>Menyimpulkan templat kajian kasus $n=8$ agar langsung dapat direplikasi untuk $n=10, 12, 16$.</li><li>Rumusan kunci: Seluruh rangkaian langkah di Buku 35 — dari penentuan $m$, konstruksi modulo, kueri $O(1)$, audit matriks segitiga, optimasi....</li><li>Batas penerapan: Penutup buku sekaligus penghubung ke Buku 36–37 (aplikasi kongruensi dan soal olimpiade).</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
   <p>Seluruh rangkaian langkah di Buku 35 — dari penentuan $m$, konstruksi modulo, kueri $O(1)$, audit matriks segitiga, optimasi <em>break</em> de Werra, hingga adaptasi lapangan — bersifat umum dan berlaku untuk setiap $n \ge 3$.</p>
