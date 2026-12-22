@@ -2205,7 +2205,7 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Di bawah 100 (24 prima ganjil): kelas 1 (4), kelas 3 (7), kelas 5 (6), kelas 7 (7)</li>
+    <li>Di bawah 100 (24 prima ganjil): kelas 1 (5), kelas 3 (7), kelas 5 (6), kelas 7 (6)</li>
     <li>Perkiraan mendekati 50% QR dan 50% QNR untuk basis 2</li>
     <li>Catatan pengantar bias Chebyshev secara sangat ringan</li>
   </ul>
