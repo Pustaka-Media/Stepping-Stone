@@ -30,7 +30,7 @@
 <li>Bab 15: Soal cerita memisahkan dua daerah (5 subbab)</li>
 <li>Bab 16: Menaksir tingkat separasi (5 subbab)</li>
 <li>Bab 17: Separasi dan sifat ruang (5 subbab)</li>
-<li>Bab 18: Kajian kasus aksioma pada topologi kolom (5 subbab)</li>
+<li>Bab 18: Kajian kasus aksioma pada topologi khusus (5 subbab)</li>
 </ol>
 
 <details>
@@ -399,7 +399,7 @@
   <p><strong>Catatan:</strong> Fokus subbab 5F adalah Ruang KC (setiap kompak tertutup) yang bukan Hausdorff dalam kerangka sifat ruang hausdorff. Rujukan utama: Munkres (2000), §17 &amp; §26, ISBN 0-13-181629-2; Willard (2004), §13 &amp; §17, ISBN 0-486-43479-6.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mampu mengenali bahwa konvers subbab 5B tidak berlaku secara umum melalui contoh ruang satu-titik kompaktifikasi ruang non-lokal kompak.</p>
-  <h4>Poin bahasan</h4><p>Definisi sifat KC; perbedaan posisi KC antara T₁ dan T₂; contoh kompaktifikasi satu titik (ℕ, τ_cc) atau (ℝ, τ_cc).</p>
+  <h4>Poin bahasan</h4><p>Definisi sifat KC; perbedaan posisi KC antara T₁ dan T₂; contoh ruang KC non-Hausdorff: topologi koterhitung pada himpunan tak terhitung (ℝ, τ_cc) serta kompaktifikasi satu titik dari ruang Hausdorff non-lokal kompak (misalnya ℚ*).</p>
   <h4>Definisi &amp; notasi</h4><p>T₂ ⇒ KC ⇒ T₁; implikasi balik gagal.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Ambil (X, τ_cc) dengan X tak terhitung; himpunan kompak di sini hanyalah himpunan berhingga. 2. Karena setiap himpunan berhingga tertutup di τ_cc, ruang ini bersifat KC. 3. Namun dua terbuka tak kosong selalu beririsan, jadi gagal T₂.</p>
   <h4>Contoh &amp; latihan</h4><p>Contoh: pada (ℝ, τ_cc), jika K tak hingga, pilih barisan titik berbeda {x_n} ⊆ K; himpunan X \ {x_n} terbuka dan membentuk selimut terbuka tanpa subselimut berhingga. Jadi kompak ⇔ berhingga ⇔ tertutup, tetapi gagal T₂. Latihan: buktikan bahwa kompaktifikasi satu titik dari ℚ bersifat T₁ tetapi tidak T₂.</p>
@@ -752,7 +752,7 @@
   <h4>Poin bahasan</h4><p>Contoh garis dengan dua titik asal (kuosien dari ruang T₄ ℝ × {0, 1} yang gagal T₂); identifikasi himpunan tak tertutup yang merusak T₁; teorema pengawetan normalitas oleh peta kuosien tertutup.</p>
   <h4>Definisi &amp; notasi</h4><p>q: X → Y kuosien tertutup ∧ X normal ⇒ Y normal.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Misalkan A, B ⊆ Y tertutup saling asing. 2. Karena q kontinu, q⁻¹(A) dan q⁻¹(B) tertutup saling asing di X. 3. Pisahkan di X oleh U, V terbuka saling asing. 4. Karena q tertutup, U' = Y \ q(X \ U) dan V' = Y \ q(X \ V) terbuka di Y, memuat A dan B, serta saling asing.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: kuosien ℝ / ℚ (menciutkan ℚ menjadi satu titik) gagal bahkan T₁ karena {q(ℚ)} tertutup tetapi persekitaran titik irasional selalu bersentuhan dengan ℚ. Latihan: buktikan bahwa jika q: X → Y kuosien dengan X kompak Hausdorff, maka Y Hausdorff ⇔ relasi ekuivalensi tertutup di X × X.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: kuosien ℝ / ℚ (menciutkan ℚ menjadi satu titik) gagal bahkan T₁ karena titik tunggal {q(ℚ)} tidak tertutup di ℝ/ℚ (sebab q⁻¹({q(ℚ)}) = ℚ tidak tertutup di ℝ). Latihan: buktikan bahwa jika q: X → Y kuosien dengan X kompak Hausdorff, maka Y Hausdorff ⇔ relasi ekuivalensi tertutup di X × X.</p>
   <h4>Batas Cakupan</h4><p>Aplikasi peta kuosien pada kompleks CW berada di luar lingkup buku ini.</p>
   <h4>Keterkaitan</h4><p>Menjelaskan secara struktural asal-usul ruang non-Hausdorff Bab 8A. Sumber utama: Munkres (2000), §31–§32 &amp; §37, ISBN 0-13-181629-2; Willard (2004), §13–§15, ISBN 0-486-43479-6.</p>
   <h4>Kesalahan umum</h4><p>Mengira mengambil kuosien dari ruang bagus seperti ℝⁿ selalu menghasilkan ruang Hausdorff.</p>
@@ -1276,11 +1276,11 @@
 </details>
 
 <details>
-<summary><h2>Bab 18: Kajian kasus aksioma pada topologi kolom</h2></summary>
+<summary><h2>Bab 18: Kajian kasus aksioma pada topologi khusus</h2></summary>
 <p><strong>Catatan:</strong> Bab penutup ini menguji penerapan menyeluruh seluruh teori separasi pada empat kajian kasus lanjutan: topologi Zariski, ruang proyektif real, topologi produk vs kotak, dan papan Moore, sekaligus merangkum peta jalan menuju Buku 16. Rujukan utama bab: Munkres (2000), §19 &amp; §31, ISBN 0-13-181629-2; Steen &amp; Seebach (1995), ISBN 0-486-68735-X; Engelking (1989), ISBN 3-88538-006-4.</p>
   <details>
   <summary><h3>A. Topologi Zariski pada ruang afin 𝔸ⁿ_k</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 18A adalah Topologi Zariski pada ruang afin 𝔸ⁿ_k dalam kerangka kajian kasus aksioma pada topologi kolom. Rujukan utama: Munkres (2000), §19 &amp; §31, ISBN 0-13-181629-2; Steen &amp; Seebach (1995), ISBN 0-486-68735-X; Engelking (1989), ISBN 3-88538-006-4.</p>
+  <p><strong>Catatan:</strong> Fokus subbab 18A adalah Topologi Zariski pada ruang afin 𝔸ⁿ_k dalam kerangka kajian kasus aksioma pada topologi khusus. Rujukan utama: Munkres (2000), §19 &amp; §31, ISBN 0-13-181629-2; Steen &amp; Seebach (1995), ISBN 0-486-68735-X; Engelking (1989), ISBN 3-88538-006-4.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mampu menganalisis aksioma separasi pada topologi Zariski di atas medan tak hingga k dan menunjukkan ruang ini bersifat T₁ tetapi tidak T₂.</p>
   <h4>Poin bahasan</h4><p>Himpunan tertutup sebagai himpunan nol polinomial V(S); pada n = 1 bertepatan dengan topologi kofinit; ketakpisahan dua terbuka tak kosong (domain integral k[x₁, …, x_n]).</p>
@@ -1293,7 +1293,7 @@
   </details>
   <details>
   <summary><h3>B. Ruang proyektif real ℝPⁿ sebagai kuosien kompak Hausdorff</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 18B adalah Ruang proyektif real ℝPⁿ sebagai kuosien kompak Hausdorff dalam kerangka kajian kasus aksioma pada topologi kolom. Rujukan utama: Munkres (2000), §19 &amp; §31, ISBN 0-13-181629-2; Steen &amp; Seebach (1995), ISBN 0-486-68735-X; Engelking (1989), ISBN 3-88538-006-4.</p>
+  <p><strong>Catatan:</strong> Fokus subbab 18B adalah Ruang proyektif real ℝPⁿ sebagai kuosien kompak Hausdorff dalam kerangka kajian kasus aksioma pada topologi khusus. Rujukan utama: Munkres (2000), §19 &amp; §31, ISBN 0-13-181629-2; Steen &amp; Seebach (1995), ISBN 0-486-68735-X; Engelking (1989), ISBN 3-88538-006-4.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mampu membuktikan bahwa ruang proyektif real ℝPⁿ bersifat kompak dan Hausdorff (dan karenanya T₄) meski dibangun sebagai ruang kuosien.</p>
   <h4>Poin bahasan</h4><p>Konstruksi ℝPⁿ = Sⁿ / {x ∼ -x}; sifat peta kuosien tertutup (q⁻¹(q(F)) = F ∪ (-F)); pewarisan normalitas dari Sⁿ.</p>
@@ -1306,7 +1306,7 @@
   </details>
   <details>
   <summary><h3>C. Topologi kotak vs topologi produk pada ℝ^ω</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 18C adalah Topologi kotak vs topologi produk pada ℝ^ω dalam kerangka kajian kasus aksioma pada topologi kolom. Rujukan utama: Munkres (2000), §19 &amp; §31, ISBN 0-13-181629-2; Steen &amp; Seebach (1995), ISBN 0-486-68735-X; Engelking (1989), ISBN 3-88538-006-4.</p>
+  <p><strong>Catatan:</strong> Fokus subbab 18C adalah Topologi kotak vs topologi produk pada ℝ^ω dalam kerangka kajian kasus aksioma pada topologi khusus. Rujukan utama: Munkres (2000), §19 &amp; §31, ISBN 0-13-181629-2; Steen &amp; Seebach (1995), ISBN 0-486-68735-X; Engelking (1989), ISBN 3-88538-006-4.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mampu membandingkan aksioma separasi pada topologi produk dan topologi kotak pada ruang barisan real tak hingga ℝ^ω.</p>
   <h4>Poin bahasan</h4><p>Definisi basis kotak ∏ (a_n, b_n) tanpa syarat hampir semua faktor ℝ; penguatan τ_produk ⊆ τ_kotak; pewarisan T₂ dan T₃ pada keduanya.</p>
@@ -1319,7 +1319,7 @@
   </details>
   <details>
   <summary><h3>D. Bidang Moore (Niemytzki) sebagai ruang T₃½ non-normal</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 18D adalah Bidang Moore (Niemytzki) sebagai ruang T₃½ non-normal dalam kerangka kajian kasus aksioma pada topologi kolom. Rujukan utama: Munkres (2000), §19 &amp; §31, ISBN 0-13-181629-2; Steen &amp; Seebach (1995), ISBN 0-486-68735-X; Engelking (1989), ISBN 3-88538-006-4.</p>
+  <p><strong>Catatan:</strong> Fokus subbab 18D adalah Bidang Moore (Niemytzki) sebagai ruang T₃½ non-normal dalam kerangka kajian kasus aksioma pada topologi khusus. Rujukan utama: Munkres (2000), §19 &amp; §31, ISBN 0-13-181629-2; Steen &amp; Seebach (1995), ISBN 0-486-68735-X; Engelking (1989), ISBN 3-88538-006-4.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mampu mengkonstruksi bidang Moore M pada setengah bidang atas ℝ × [0, ∞) dan menjelaskan status separasinya sebagai T₃½ yang gagal normal.</p>
   <h4>Poin bahasan</h4><p>Basis pada y lebih dari 0: bola terbuka biasa; basis pada (x, 0): {(x, 0)} ∪ B((x, r), r); pembuktian T₃ langsung dari sifat fungsi kontinu lokal; kegagalan T₄ lewat lema Jones (Bab 14D).</p>
@@ -1332,7 +1332,7 @@
   </details>
   <details>
   <summary><h3>E. Peta jalan dari aksioma separasi menuju Lema Urysohn dan metrisasi</h3></summary>
-  <p><strong>Catatan:</strong> Fokus subbab 18E adalah Peta jalan dari aksioma separasi menuju Lema Urysohn dan metrisasi dalam kerangka kajian kasus aksioma pada topologi kolom. Rujukan utama: Munkres (2000), §19 &amp; §31, ISBN 0-13-181629-2; Steen &amp; Seebach (1995), ISBN 0-486-68735-X; Engelking (1989), ISBN 3-88538-006-4.</p>
+  <p><strong>Catatan:</strong> Fokus subbab 18E adalah Peta jalan dari aksioma separasi menuju Lema Urysohn dan metrisasi dalam kerangka kajian kasus aksioma pada topologi khusus. Rujukan utama: Munkres (2000), §19 &amp; §31, ISBN 0-13-181629-2; Steen &amp; Seebach (1995), ISBN 0-486-68735-X; Engelking (1989), ISBN 3-88538-006-4.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Mampu merangkum pencapaian seluruh 18 bab Buku 15 dan memetakan secara tegas apa yang diserahkan kepada Buku 16, 17, dan 18.</p>
   <h4>Poin bahasan</h4><p>Buku 15: T₀–T₄, sifat dasar, contoh tandingan, pewarisan, protokol uji. Buku 16: Lema Urysohn, Tietze, T₃½. Buku 17: keterbilangan. Buku 18: metrisasi.</p>
