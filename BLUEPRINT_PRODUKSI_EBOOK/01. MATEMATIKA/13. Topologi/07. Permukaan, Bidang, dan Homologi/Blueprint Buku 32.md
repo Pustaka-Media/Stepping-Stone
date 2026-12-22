@@ -960,7 +960,7 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menghitung homologi torus T² dengan sebuah cakram D² dipasang menyumbat lingkaran meridian dalamnya.</p>
   <h4>Poin bahasan</h4><p>A = T² (diperlebar ke dalam cakram), B = D² terbuka, A ∩ B ≃ S¹.</p>
-  <h4>Definisi &amp; notasi</h4><p>Menutup satu lingkaran meridian pada torus T² dengan cakram D² menghilangkan satu generator H₁ dan menghasilkan ruang homotopi ke bola S² (Hatcher, 2002, Bab 2, §2.2).</p>
+  <h4>Definisi &amp; notasi</h4><p>Menutup satu lingkaran meridian pada torus T² dengan cakram D² menghilangkan satu generator H₁ dan menghasilkan ruang homotopi ekuivalen terhadap S² ∨ S¹ (sehingga H₁ = ℤ dan H₂ = ℤ) (Hatcher, 2002, Bab 2, §2.2).</p>
   <h4>Rumus &amp; prosedur</h4><p>Pilih A = torus T² (diperlebar sedikit ke cakram) dan B = cakram terbuka D², dengan irisan A ∩ B ≃ S¹; evaluasi Φ: H₁(S¹) → H₁(T²) ⊕ 0 sebagai 1 ↦ (1, 0).</p>
   <h4>Contoh &amp; latihan</h4><p>Segmen: 0 → H₂(T²) → H₂(X) → H₁(S¹) →^{Φ} H₁(T²) → H₁(X) → 0 yaitu 0 → ℤ → H₂(X) → ℤ →^{1↦(1,0)} ℤ² → H₁(X) → 0! Karena Φ injektif, H₂(X) = ℤ dan H₁(X) = ℤ²/⟨(1,0)⟩ = ℤ! Latihan: Cek mengapa hasilnya sama dengan T²/S¹ dari Bab 10.B.</p>
   <h4>Batas Cakupan</h4><p>Menunjukkan kekuatan Mayer-Vietoris saat satu faktor B dapat diciutkan.</p>
