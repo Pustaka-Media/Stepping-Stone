@@ -63,7 +63,7 @@
   <summary><h3>E. Membaca pola awal dan menentukan pertanyaan inferensi</h3></summary>
   <p><strong>Catatan:</strong> Mengarahkan pembaca memilih antara uji ketepatan sebaran, uji kebebasan, atau uji keseragaman berdasarkan pertanyaan penelitian.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Setelah menyelesaikan subbab ini, pembaca mampu mengarahkan pembaca memilih antara uji ketepatan sebaran, uji kebebasan, atau uji keseragaman berdasarkan pertanyaan penelitian.</p>
+  <h4>Tujuan</h4><p>Setelah menyelesaikan subbab ini, pembaca mampu memilih antara uji ketepatan sebaran, uji kebebasan, atau uji keseragaman berdasarkan pertanyaan penelitian.</p>
   <h4>Poin bahasan</h4><p>Memetakan pertanyaan analitis ke jenis uji khi-kuadrat yang tepat sebelum menghitung statistik uji.</p>
   <h4>Definisi &amp; notasi</h4><p>Uji ketepatan sebaran (goodness-of-fit, tabel 1 × k); uji kebebasan (independence, multinomial r × c); uji keseragaman (homogeneity, product-multinomial r × c) [S1] [S3].</p>
   <h4>Rumus &amp; prosedur</h4><p>Alur seleksi: (1) satu peubah kategorik dibandingkan proporsi teoretis → uji ketepatan (Bab 6); (2) dua peubah kategorik dengan sampel acak tunggal → uji kebebasan (Bab 3); (3) beberapa populasi dibandingkan distribusi satu peubah → uji keseragaman (Bab 7).</p>
@@ -330,7 +330,7 @@
   <summary><h3>C. Statistik rasio kemungkinan (likelihood ratio) G^2</h3></summary>
   <p><strong>Catatan:</strong> Memperkenalkan alternatif modern berbasis kemungkinan maksimum (G^2 atau deviance) beserta keunggulannya untuk pemodelan lanjutan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Setelah menyelesaikan subbab ini, pembaca mampu memperkenalkan alternatif modern berbasis kemungkinan maksimum (G^2 atau deviance) beserta keunggulannya untuk pemodelan lanjutan.</p>
+  <h4>Tujuan</h4><p>Setelah menyelesaikan subbab ini, pembaca mampu menghitung statistik rasio kemungkinan G^2 berbasis kemungkinan maksimum serta menjelaskan keunggulannya untuk pemodelan lanjutan.</p>
   <h4>Poin bahasan</h4><p>Menghitung G^2 menggunakan logaritma natural dan membandingkannya dengan Pearson X^2.</p>
   <h4>Definisi &amp; notasi</h4><p>G^2 = 2 Σ_{i,j} O_{ij} ln(O_{ij} / E_{ij}); konvensi 0·ln(0) = 0; distribusi asimptotik χ^2_{df} di bawah H_0 [S1] [S2].</p>
   <h4>Rumus &amp; prosedur</h4><p>Untuk setiap sel dengan O_{ij} &gt; 0, hitung O_{ij} · ln(O_{ij}/E_{ij}), jumlahkan seluruh sel, lalu kalikan 2. Sel bernilai nol memberikan kontribusi tepat 0 pada G^2.</p>
@@ -638,9 +638,9 @@
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Setelah menyelesaikan subbab ini, pembaca mampu menurunkan kontribusi bertanda tiap sel terhadap statistik G^2 sehingga diagnosis konsisten dengan pemodelan deviance.</p>
   <h4>Poin bahasan</h4><p>Menghitung sisaan deviance d_{ij} dan membandingkannya dengan sisaan Pearson e_{ij}.</p>
-  <h4>Definisi &amp; notasi</h4><p>d_{ij} = sign(O_{ij} − E_{ij}) · √[2 O_{ij} ln(O_{ij}/E_{ij})]; Σ d_{ij}^2 = G^2 [S1].</p>
-  <h4>Rumus &amp; prosedur</h4><p>Sisaan deviance memiliki interpretasi paralel terhadap sisaan Pearson; sel dengan O_{ij} = 0 memakai batas √(2 E_{ij}) bertanda negatif bila dievaluasi dari fungsi deviance penuh.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada sel (1,1) contoh 2 × 2 (O=32, E=20,8): d_{11} = +√(2×32×ln(32/20,8)) = +3,6807 (dibanding e_{11} = +2,4557). Latihan: periksa apakah kuadrat seluruh d_{ij} berjumlah tepat sama dengan G^2 = 22,0555.</p>
+  <h4>Definisi &amp; notasi</h4><p>d_{ij} = sign(O_{ij} − E_{ij}) · √[2 { O_{ij} ln(O_{ij}/E_{ij}) − (O_{ij} − E_{ij}) }]; dengan konvensi 0 ln(0) = 0 sehingga saat O_{ij} = 0 berlaku d_{ij} = −√(2 E_{ij}); identitas Σ d_{ij}^2 = G^2 [S1].</p>
+  <h4>Rumus &amp; prosedur</h4><p>Penambahan suku −(O_{ij} − E_{ij}) menjamin ekspresi di dalam tanda akar selalu non-negatif baik ketika O_{ij} &gt; E_{ij} maupun O_{ij} &lt; E_{ij}, serta tetap memenuhi Σ d_{ij}^2 = G^2 karena Σ (O_{ij} − E_{ij}) = 0. Untuk sel nol (O_{ij} = 0), nilai 0 ln(0) = 0 menghasilkan d_{ij} = −√(2 E_{ij}).</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada sel (1,1) contoh 2 × 2 (O=32, E=20,8): d_{11} = +√[2 (32 ln(32/20,8) − (32 − 20,8))] = +√[2 (13,7851 − 11,2)] = +√5,1701 = +2,2738 (dibanding e_{11} = +2,4557; keempat sisaan d_{ij} berturut-turut +2,2738, −2,8970, −2,1477, +1,9699 dengan jumlah kuadrat 22,0555). Latihan: periksa apakah kuadrat seluruh d_{ij} berjumlah tepat sama dengan G^2 = 22,0555.</p>
   <h4>Batas Cakupan</h4><p>Seperti e_{ij}, d_{ij} belum terstandar oleh faktor (1−p_{i+})(1−p_{+j}).</p>
   <h4>Keterkaitan</h4><p>Melengkapi Subbab 5C dan 9A dalam satu paket diagnostik sel.</p>
   <h4>Kesalahan umum</h4><p>Membandingkan langsung |d_{ij}| terhadap batas 1,96 pada tabel 2 × 2 kecil tanpa penyesuaian ragam.</p>
@@ -667,7 +667,7 @@
   <summary><h3>A. Kriteria klasik Cochran (1954) untuk frekuensi harapan kecil</h3></summary>
   <p><strong>Catatan:</strong> Menyajikan aturan ambang E_{ij} yang sah agar nilai p asimptotik χ^2 tetap akurat.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Setelah menyelesaikan subbab ini, pembaca mampu menyajikan aturan ambang E_{ij} yang sah agar nilai p asimptotik χ^2 tetap akurat.</p>
+  <h4>Tujuan</h4><p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa aturan ambang kecukupan frekuensi harapan E_{ij} agar nilai p asimptotik χ^2 tetap akurat.</p>
   <h4>Poin bahasan</h4><p>Memeriksa apakah sebuah tabel memenuhi aturan Cochran sebelum menggunakan uji Pearson standar.</p>
   <h4>Definisi &amp; notasi</h4><p>Aturan Cochran (1954): (1) tidak boleh ada sel dengan E_{ij} &lt; 1; (2) maksimal 20% sel boleh memiliki E_{ij} &lt; 5; (3) pada tabel 2 × 2, umumnya disarankan seluruh E_{ij} ≥ 5 [S5].</p>
   <h4>Rumus &amp; prosedur</h4><p>Selalu periksa frekuensi HARAPAN (E_{ij}), bukan frekuensi teramati (O_{ij})! Pada tabel 2 × 2 (4 sel), satu sel saja dengan E &lt; 5 berarti 25% &gt; 20%, sehingga aturan klasik terlampaui.</p>
@@ -763,7 +763,7 @@
   <summary><h3>C. Grafik mosaik (mosaic plot) dan pewarnaan sisaan</h3></summary>
   <p><strong>Catatan:</strong> Memperkenalkan grafik mosaik yang sekaligus menampilkan proporsi marginal baris, proporsi bersyarat kolom, dan kekuatan sisaan Pearson.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Setelah menyelesaikan subbab ini, pembaca mampu memperkenalkan grafik mosaik yang sekaligus menampilkan proporsi marginal baris, proporsi bersyarat kolom, dan kekuatan sisaan Pearson.</p>
+  <h4>Tujuan</h4><p>Setelah menyelesaikan subbab ini, pembaca mampu menafsirkan grafik mosaik yang menampilkan proporsi marginal baris, proporsi bersyarat kolom, dan kekuatan sisaan Pearson.</p>
   <h4>Poin bahasan</h4><p>Menafsirkan lebar kolom, tinggi ubin, serta warna biru/merah pada grafik mosaik hasil uji kebebasan.</p>
   <h4>Definisi &amp; notasi</h4><p>Grafik mosaik (Hartigan &amp; Kleiner / Friendly): luas ubin ∝ frekuensi sel O_{ij}; warna ∝ sisaan Pearson/disesuaikan [S1].</p>
   <h4>Rumus &amp; prosedur</h4><p>Di bawah kebebasan sempurna, garis horizontal antar-kolom akan membentuk satu garis lurus sejajar. Ubin biru menandakan O_{ij} &gt; E_{ij} secara mencolok (|r_{ij}| &gt; 2); ubin merah menandakan O_{ij} &lt; E_{ij}.</p>
@@ -877,7 +877,7 @@
   <summary><h3>A. Latihan terbimbing tabel 2 × 2: program skrining dan deteksi dini</h3></summary>
   <p><strong>Catatan:</strong> Memandu pengerjaan penuh satu tabel 2 × 2 lengkap dengan frekuensi harapan, X^2, G^2, RR, OR, dan sisaan disesuaikan.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Setelah menyelesaikan subbab ini, pembaca mampu memandu pengerjaan penuh satu tabel 2 × 2 lengkap dengan frekuensi harapan, X^2, G^2, RR, OR, dan sisaan disesuaikan.</p>
+  <h4>Tujuan</h4><p>Setelah menyelesaikan subbab ini, pembaca mampu mengerjakan penuh satu tabel 2 × 2 lengkap dengan frekuensi harapan, X^2, G^2, RR, OR, dan sisaan disesuaikan.</p>
   <h4>Poin bahasan</h4><p>Menyelesaikan seluruh alur uji 2 × 2 langkah demi langkah dengan pemeriksaan silang mandiri.</p>
   <h4>Definisi &amp; notasi</h4><p>Verifikasi berurutan: marginal → E_{ij} → syarat Cochran → X^2 &amp; G^2 → nilai p → RD, RR, OR, φ [S1].</p>
   <h4>Rumus &amp; prosedur</h4><p>Hitung seluruh angka dengan minimal 4 desimal selama proses, lalu bulatkan di tahap pelaporan akhir.</p>
@@ -890,7 +890,7 @@
   <summary><h3>B. Latihan mandiri tabel 2 × 3: shift kerja dan tingkat cacat produk</h3></summary>
   <p><strong>Catatan:</strong> Menguji kemampuan pembaca mengeksekusi uji kebebasan pada tabel persegi panjang 2 × 3 dan melakukan diagnosis pasca-uji.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Setelah menyelesaikan subbab ini, pembaca mampu menguji kemampuan pembaca mengeksekusi uji kebebasan pada tabel persegi panjang 2 × 3 dan melakukan diagnosis pasca-uji.</p>
+  <h4>Tujuan</h4><p>Setelah menyelesaikan subbab ini, pembaca mampu mengeksekusi uji kebebasan pada tabel persegi panjang 2 × 3 dan melakukan diagnosis pasca-uji.</p>
   <h4>Poin bahasan</h4><p>Menentukan df = 2, menghitung X^2, Cramér's V, dan sisaan disesuaikan r_{ij}.</p>
   <h4>Definisi &amp; notasi</h4><p>Tabel 3 × 2 (3 shift: Pagi, Siang, Malam × 2 status: Baik, Cacat); df = 2 [S1].</p>
   <h4>Rumus &amp; prosedur</h4><p>Bila H_0 ditolak, lanjutkan dengan memeriksa sisaan disesuaikan |r_{ij}| terhadap ambang Bonferroni z* untuk 6 sel.</p>
@@ -1017,7 +1017,7 @@
   <summary><h3>A. Konteks studi, penyusunan tabel 2 × 3, dan eksplorasi awal</h3></summary>
   <p><strong>Catatan:</strong> Memperkenalkan dataset fiktif terstruktur 200 mahasiswa baru pada tiga rumpun jurusan (Teknik, Sosial, Bahasa).</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Setelah menyelesaikan subbab ini, pembaca mampu memperkenalkan dataset fiktif terstruktur 200 mahasiswa baru pada tiga rumpun jurusan (Teknik, Sosial, Bahasa).</p>
+  <h4>Tujuan</h4><p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun dan mengeksplorasi tabel kontingensi 2 × 3 dari dataset 200 mahasiswa baru pada tiga rumpun jurusan (Teknik, Sosial, Bahasa).</p>
   <h4>Poin bahasan</h4><p>Menyusun tabel frekuensi teramati, jumlah marginal, serta persentase bersyarat baris untuk membaca pola awal.</p>
   <h4>Definisi &amp; notasi</h4><p>Tabel 2 × 3: Laki-laki [56, 24, 20] (n=100) dan Perempuan [28, 42, 30] (n=100); total kolom [84, 66, 50] [S1].</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa ketuntasan kategori, tidak ada observasi ganda (tiap mahasiswa 1 jurusan utama), serta perhatikan keseimbangan ukuran sampel baris (50:50).</p>
@@ -1047,7 +1047,7 @@
   <h4>Poin bahasan</h4><p>Menghitung r_{ij} keenam sel dan menjalankan partisi orthogonal Teknik vs Non-Teknik, lalu Sosial vs Bahasa.</p>
   <h4>Definisi &amp; notasi</h4><p>Ambang Bonferroni 6 sel (α = 0,05): z* ≈ 2,638; partisi orthogonal df = 1 + 1 = 2 [S1].</p>
   <h4>Rumus &amp; prosedur</h4><p>Periksa |r_{ij}| terhadap 2,638 dan hitung uji 2 × 2 pada sub-tabel Teknik vs (Sosial+Bahasa) serta Sosial vs Bahasa.</p>
-  <h4>Contoh &amp; latihan</h4><p>Untuk sel Teknik: r_{11} = (56−42)/√(42×0,5×0,58) = +4,0119 (jauh melewati 2,638). Sedangkan perbandingan internal antara Sosial dan Bahasa cenderung tidak signifikan. Latihan: hitung r_{ij} untuk sel Sosial dan Bahasa lalu susun kesimpulan pemartisian.</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk sel Teknik: r_{11} = (56−42)/√(42×0,5×0,58) = +4,0115 (jauh melewati 2,638). Sedangkan perbandingan internal antara Sosial dan Bahasa cenderung tidak signifikan. Latihan: hitung r_{ij} untuk sel Sosial dan Bahasa lalu susun kesimpulan pemartisian.</p>
   <h4>Batas Cakupan</h4><p>Penggabungan Sosial dan Bahasa dalam partisi dilakukan untuk kontras STEM vs Non-STEM yang jelas secara konseptual.</p>
   <h4>Keterkaitan</h4><p>Mengintegrasikan Bab 4E dan Bab 9 ke dalam studi kasus.</p>
   <h4>Kesalahan umum</h4><p>Melaporkan ketiga jurusan sama-sama 'menyimpang signifikan' tanpa melakukan kontrol Bonferroni.</p>
@@ -1113,7 +1113,7 @@
   <summary><h3>C. Koreksi Haldane–Anscombe untuk tabel dengan sel nol</h3></summary>
   <p><strong>Catatan:</strong> Menyediakan prosedur standar saat terdapat sel nol (sampling zero) yang membuat estimasi OR atau SE[ln(OR)] menjadi tak terdefinisi.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Setelah menyelesaikan subbab ini, pembaca mampu menyediakan prosedur standar saat terdapat sel nol (sampling zero) yang membuat estimasi OR atau SE[ln(OR)] menjadi tak terdefinisi.</p>
+  <h4>Tujuan</h4><p>Setelah menyelesaikan subbab ini, pembaca mampu menerapkan prosedur koreksi Haldane-Anscombe saat terdapat sel nol (sampling zero) yang membuat estimasi OR atau SE[ln(OR)] tak terdefinisi.</p>
   <h4>Poin bahasan</h4><p>Menerapkan penambahan 0,5 pada keempat sel tabel 2 × 2 secara konsisten dan menandai sifat estimasinya.</p>
   <h4>Definisi &amp; notasi</h4><p>a' = a+0,5; b' = b+0,5; c' = c+0,5; d' = d+0,5; OR* = (a'd')/(b'c') [S1] [S2].</p>
   <h4>Rumus &amp; prosedur</h4><p>Bedakan sampling zero (tak teramati karena sampel kecil) dari structural zero (mustahil secara logis). Koreksi +0,5 hanya untuk sampling zero guna stabilisasi titik; untuk uji signifikansi tetap gunakan uji eksak Fisher.</p>
@@ -1297,7 +1297,7 @@
   <summary><h3>A. Peta alur keputusan cepat pemilihan uji tabel kontingensi</h3></summary>
   <p><strong>Catatan:</strong> Menyediakan diagram teks terstruktur untuk memilih metode yang tepat dalam kurang dari satu menit.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Setelah menyelesaikan subbab ini, pembaca mampu menyediakan diagram teks terstruktur untuk memilih metode yang tepat dalam kurang dari satu menit.</p>
+  <h4>Tujuan</h4><p>Setelah menyelesaikan subbab ini, pembaca mampu menggunakan peta alur keputusan terstruktur untuk memilih metode uji tabel kontingensi yang tepat secara cepat.</p>
   <h4>Poin bahasan</h4><p>Menentukan uji resmi berdasarkan jumlah peubah, independensi observasi, skala ukur, ukuran sampel, dan syarat Cochran.</p>
   <h4>Definisi &amp; notasi</h4><p>Keputusan cabang: 1 peubah (uji ketepatan) vs 2 peubah (kebebasan/keseragaman) vs berpasangan (McNemar) vs 3 arah (CMH) [S1] [S5].</p>
   <h4>Rumus &amp; prosedur</h4><p>Mulai dari (1) periksa independensi data; (2) periksa jumlah peubah; (3) periksa skala ordinal vs nominal; (4) periksa aturan Cochran (E_{ij}); (5) pilih statistik uji, ukuran efek, dan alat diagnosis sel.</p>
@@ -1349,11 +1349,11 @@
   <summary><h3>E. Daftar pustaka primer dan keterlacakan sumber</h3></summary>
   <p><strong>Catatan:</strong> Menghimpun seluruh rujukan primer yang mendukung teori, definisi, koreksi derajat kebebasan, dan pedoman praktik dalam buku ini.</p>
   <p><strong>Brief:</strong></p>
-  <h4>Tujuan</h4><p>Setelah menyelesaikan subbab ini, pembaca mampu menghimpun seluruh rujukan primer yang mendukung teori, definisi, koreksi derajat kebebasan, dan pedoman praktik dalam buku ini.</p>
+  <h4>Tujuan</h4><p>Setelah menyelesaikan subbab ini, pembaca mampu menelusuri seluruh rujukan primer yang mendukung teori, definisi, koreksi derajat kebebasan, dan pedoman praktik dalam buku ini.</p>
   <h4>Poin bahasan</h4><p>Memverifikasi identitas bibliografis (penulis, tahun, judul, penerbit/jurnal, ISBN/DOI, tautan) setiap sitasi [S1]–[S5].</p>
   <h4>Definisi &amp; notasi</h4><p>Kode rujukan [S1] Agresti (2019), [S2] Agresti (2013), [S3] Pearson (1900), [S4] Fisher (1922), [S5] Cochran (1954).</p>
   <h4>Rumus &amp; prosedur</h4><p>Setiap klaim rumus dan ambang batas pada Bab 1–18 mengacu pada kode [S1]–[S5] yang dicantumkan lengkap di bawah ini tanpa tautan fiktif.</p>
-  <h4>Contoh &amp; latihan</h4><p>[S1] Agresti, A. (2019). An Introduction to Categorical Data Analysis (3rd ed.). Wiley. ISBN 978-1-119-40526-9 / 978-1-119-40528-3. https://www.wiley.com/en-us/shop/general-introductory-statistics/an-introduction-to-categorical-data-analysis-3rd-edition-p-9781119405283 — [S2] Agresti, A. (2013). Categorical Data Analysis (3rd ed.). Wiley. ISBN 978-0-470-46363-5. — [S3] Pearson, K. (1900). On the criterion that a given system of deviations from the probable in the case of a correlated system of variables is such that it can be reasonably supposed to have arisen from random sampling. Philosophical Magazine, 50(302), 157–175. DOI: 10.1080/14786440009463897. — [S4] Fisher, R. A. (1922). On the interpretation of χ² from contingency tables, and the calculation of P. Journal of the Royal Statistical Society, 85(1), 87–94. DOI: 10.1111/j.2397-2335.1922.tb00768.x. — [S5] Cochran, W. G. (1954). Some methods for strengthening the common χ² tests. Biometrics, 10(4), 417–451. DOI: 10.2307/3001616.</p>
+  <h4>Contoh &amp; latihan</h4><p>[S1] Agresti, A. (2019). An Introduction to Categorical Data Analysis (3rd ed.). Wiley. ISBN 978-1-119-40526-9 (cetak/hardcover) / 978-1-119-40528-3 (e-book). https://www.wiley.com/en-us/shop/general-introductory-statistics/an-introduction-to-categorical-data-analysis-3rd-edition-p-9781119405283 — [S2] Agresti, A. (2013). Categorical Data Analysis (3rd ed.). Wiley. ISBN 978-0-470-46363-5. — [S3] Pearson, K. (1900). On the criterion that a given system of deviations from the probable in the case of a correlated system of variables is such that it can be reasonably supposed to have arisen from random sampling. Philosophical Magazine, 50(302), 157–175. DOI: 10.1080/14786440009463897. — [S4] Fisher, R. A. (1922). On the interpretation of χ² from contingency tables, and the calculation of P. Journal of the Royal Statistical Society, 85(1), 87–94. DOI: 10.1111/j.2397-2335.1922.tb00768.x. — [S5] Cochran, W. G. (1954). Some methods for strengthening the common χ² tests. Biometrics, 10(4), 417–451. DOI: 10.2307/3001616.</p>
   <h4>Batas Cakupan</h4><p>Sumber sekunder blog tidak dipakai sebagai sandaran utama teori maupun rumus.</p>
   <h4>Keterkaitan</h4><p>Menyediakan fondasi keterlacakan bagi auditor AI dan penyunting naskah.</p>
   <h4>Kesalahan umum</h4><p>Mencantumkan daftar pustaka umum yang tidak pernah dirujuk di dalam subbab mana pun.</p>
