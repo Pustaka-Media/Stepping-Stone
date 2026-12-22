@@ -369,9 +369,9 @@
   <p><strong>Catatan:</strong> Unit 5.5 — E. Latihan menghitung kedua batas galat pada n = 4.</p>
   <p><strong>Brief:</strong></p>
   <h4>Tujuan</h4><p>Menerapkan rumus a priori dan a posteriori pada barisan iterasi T(x) = 0,5·(cos x + 1) pada [0, 1] dengan x₀ = 0.</p>
-  <h4>Poin bahasan</h4><p>Keterangan k = 0,5; hitung x₁..x₄; evaluasi kedua batas galat; bandingkan dengan galat eksak.</p>
+  <h4>Poin bahasan</h4><p>Keterangan k = 0,5·sin(1) ≈ 0,4207; hitung x₁..x₄; evaluasi kedua batas galat; bandingkan dengan galat eksak.</p>
   <h4>Definisi &amp; notasi</h4><p>Pembandingan antara batas a priori, batas a posteriori, dan galat sesungguhnya mengonfirmasi keamanan taksiran Banach dalam praktik (Burden dan Faires, 2011, Bab 2).</p>
-  <h4>Rumus &amp; prosedur</h4><p>Tulis k = 0,5, hitung |x₁ − x₀| dan |x₄ − x₃|, substitusi ke kedua rumus, lalu bandingkan dengan nilai acuan.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tulis k = 0,5·sin(1) ≈ 0,4207, hitung |x₁ − x₀| dan |x₄ − x₃|, substitusi ke kedua rumus, lalu bandingkan dengan nilai acuan.</p>
   <h4>Contoh &amp; latihan</h4><p>Pada T(x) = 0,5(cos x + 1), k = 0,5·sin(1) ≈ 0,4207; x₀ = 0, x₁ = 1, x₂ = 0,7702, x₃ = 0,8589, x₄ = 0,8266. A priori (n=4): (0,4207⁴ / 0,5793)·1 ≈ 0,0541. A posteriori (n=4): (0,4207 / 0,5793)·0,0323 ≈ 0,0235! Latihan: Lakukan perhitungan kedua batas untuk n = 5 dan cek seberapa cepat batas menyusut.</p>
   <h4>Batas Cakupan</h4><p>Latihan hitung komprehensif.</p>
   <h4>Keterkaitan</h4><p>Menyiapkan Bab 14 dan Bab 16.</p>
@@ -530,7 +530,7 @@
   <h4>Poin bahasan</h4><p>Pemisahan A = D + R; B = −D⁻¹R; syarat dominansi diagonal ketat |a_{ii}| lebih besar dari Σ_{j≠i} |a_{ij}|.</p>
   <h4>Definisi &amp; notasi</h4><p>Iterasi Jacobi x^{(k+1)} = −D⁻¹(A − D)x^{(k)} + D⁻¹b bersifat kontraktif dalam norma supremum ‖·‖_∞ apabila matriks A dominan diagonal ketat secara baris (Kreyszig, 1978, Bab 5, §5.2).</p>
   <h4>Rumus &amp; prosedur</h4><p>Bagi setiap persamaan ke-i oleh koefisien diagonal a_{ii}, pindahkan suku lain ke kanan, lalu hitung jumlah mutlak koefisien baris k = max_i Σ_{j≠i} |a_{ij}/a_{ii}|.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada sistem 5x − y = 4 dan x + 4y = 9: diperoleh T(x, y) = (0,2y + 0,8; −0,25x + 2,25), sehingga k = max(0,2; 0,25) = 0,25 kurang dari 1 → langsung konvergen ke (1, 2)! Latihan: Hitung faktor kontraksi norma-∞ Jacobi untuk sistem 3x − y + z = 5, x + 5y − z = 2, x + y + 4z = 6.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada sistem 5x − y = 4 dan x + 4y = 9: diperoleh T(x, y) = (0,2y + 0,8; −0,25x + 2,25), sehingga k = max(0,2; 0,25) = 0,25 kurang dari 1 → langsung konvergen ke (25/21, 41/21) ≈ (1,1905; 1,9524)! Latihan: Hitung faktor kontraksi norma-∞ Jacobi untuk sistem 3x − y + z = 5, x + 5y − z = 2, x + y + 4z = 6.</p>
   <h4>Batas Cakupan</h4><p>Fokus pada interpretasi Banach dari metode Jacobi.</p>
   <h4>Keterkaitan</h4><p>Memperlihatkan daya guna pilihan norma ℝⁿ.</p>
   <h4>Kesalahan umum</h4><p>Menjalankan iterasi Jacobi sebelum menyusun ulang baris agar elemen terbesar berada di diagonal.</p>
@@ -1256,7 +1256,7 @@
   <h4>Poin bahasan</h4><p>A priori (n=5); a posteriori (n=5); rumus logaritma n untuk ε = 10⁻⁴.</p>
   <h4>Definisi &amp; notasi</h4><p>Dengan menggunakan k = 0,4207 dan Δ₁ = 0,23879, rumus logaritma memberi batas atas pesimis jumlah iterasi sebelum program dijalankan (Kreyszig, 1978, Bab 5, §5.1).</p>
   <h4>Rumus &amp; prosedur</h4><p>Substitusikan k = 0,4207, 1 − k = 0,5793, Δ₁ = 0,23879, dan Δ₅ = 0,00224 ke kedua rumus galat, lalu evaluasi n = ⌈ln(ε(1−k)/Δ₁)/ln(k)⌉.</p>
-  <h4>Contoh &amp; latihan</h4><p>Pada n = 5: a priori = (0,4207⁵ / 0,5793)·0,23879 ≈ 0,00543; a posteriori = (0,4207 / 0,5793)·0,00223 ≈ 0,00163! Untuk target ε = 10⁻⁴: n = ⌈ln(0,0001·0,5793 / 0,23879) / ln(0,4207)⌉ = ⌈9,61⌉ = 10 iterasi! Latihan: Cek ulang apakah (0,4207¹⁰/0,5793)·0,23879 memang ≤ 10⁻⁴.</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada n = 5: a priori = (0,4207⁵ / 0,5793)·0,23879 ≈ 0,00543; a posteriori = (0,4207 / 0,5793)·0,00224 ≈ 0,00163! Untuk target ε = 10⁻⁴: n = ⌈ln(0,0001·0,5793 / 0,23879) / ln(0,4207)⌉ = ⌈9,61⌉ = 10 iterasi! Latihan: Cek ulang apakah (0,4207¹⁰/0,5793)·0,23879 memang ≤ 10⁻⁴.</p>
   <h4>Batas Cakupan</h4><p>Tahap 3 kajian kasus penuh.</p>
   <h4>Keterkaitan</h4><p>Mengaplikasikan Bab 5 dan Bab 16.</p>
   <h4>Kesalahan umum</h4><p>Lupa membulatkan 9,61 ke atas menjadi 10.</p>
