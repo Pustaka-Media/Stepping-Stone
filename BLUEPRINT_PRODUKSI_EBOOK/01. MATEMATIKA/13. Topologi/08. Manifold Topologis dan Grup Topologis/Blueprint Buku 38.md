@@ -633,7 +633,7 @@
   <h4>Definisi &amp; notasi</h4>
   <p>Bebas + Diskret ⇏ Covering space action (bahkan X/G tidak Hausdorff!).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Uji kepadatan orbit: bila orbit padat dan tak terbatas, ruang orbit otomatis gagal T_1!</p>
+  <p>Uji lingkungan pengasingan: bila untuk setiap busur terbuka U terdapat k ≠ 0 dengan e^{2πikα} U ∩ U ≠ ∅, maka syarat covering space action langsung gugur.</p>
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: pada S^1 / ⟨e^{2πi√2}⟩, setiap himpunan terbuka tak kosong di S^1 terjenuhkan menjadi seluruh S^1 sehingga ruang orbitnya bertopologi indiskret! Latihan: sebutkan syarat tambahan agar aksi bebas diskret otomatis covering space (aksi proper / grup hingga).</p>
   <h4>Batas Cakupan</h4>
@@ -1276,7 +1276,7 @@
   <h4>Contoh &amp; latihan</h4>
   <p>Contoh: aksi SO(2) pada R^2 efektif (hanya rotasi 0° yang memperbaiki semua titik) namun TIDAK bebas (semua rotasi memperbaiki titik asal (0, 0)!). Latihan: uji status efektif dan bebas bagi aksi Z/2Z pada R^2 oleh (x, y) ↦ (x, −y).</p>
   <h4>Batas Cakupan</h4>
-  <p>Tidak membahas aksi quase-efektif.</p>
+  <p>Tidak membahas aksi kuasi-efektif.</p>
   <h4>Keterkaitan</h4>
   <p>Menegaskan kembali Bab 1.D dan 6.A. Sumber: Lee, J. M. (2011), Introduction to Topological Manifolds (Ed. 2), Bab 3.</p>
   <h4>Kesalahan umum</h4>
@@ -1577,7 +1577,7 @@
   <h4>Tujuan</h4>
   <p>Menentukan bentuk ruang konfigurasi tak terurut {(x_1, x_2) : x_1 ≠ x_2} / (Z/2Z).</p>
   <h4>Poin bahasan</h4>
-  <p>Pada garis R: ruang terurut (R^2 \ Δ) punya 2 komponen (x_1 &lt; x_2 dan x_1 &gt; x_2); aksi tukar (x_1, x_2) ↦ (x_2, x_1) menukar kedua komponen sehingga ruang orbitnya satu bidang miring terbuka x_1 &lt; x_2 (≅ R^2!). Pada bidang R^2: (R^4 \ Δ) / Z_2 memiliki π_1 = Z/2Z (terkait statistik boson/fermion!).</p>
+  <p>Pada garis R: ruang terurut (R^2 \ Δ) punya 2 komponen (x_1 &lt; x_2 dan x_1 &gt; x_2); aksi tukar (x_1, x_2) ↦ (x_2, x_1) menukar kedua komponen sehingga ruang orbitnya satu bidang miring terbuka x_1 &lt; x_2 (≅ R^2!). Pada bidang R^2: (R^4 \ Δ) / Z_2 ≃ S^1 sehingga memiliki π_1 = Z (grup kepang B_2); sedangkan pada R^3 hasilnya π_1 = Z/2Z (terkait statistik boson/fermion).</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Conf_2(M) = (M × M \ Δ) / Z_2 (aksi bebas!).</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1773,7 +1773,7 @@
   <h4>Poin bahasan</h4>
   <p>Untuk aksi bebas grup hingga, wajib berlaku χ(X / G) = χ(X) / |G| dan π_1(X / G) berindeks |G| di atas π_1(X).</p>
   <h4>Definisi &amp; notasi</h4>
-  <p>Uji kewajaran: orientabilitas, kompakness, batas, χ, dan π_1.</p>
+  <p>Uji kewajaran: orientabilitas, kekompakan, batas, χ, dan π_1.</p>
   <h4>Rumus &amp; prosedur</h4>
   <p>Jika hasil tebakanmu untuk T^2 / (Z/2Z bebas) memiliki χ = 2, langsung tahu tebakan itu salah (seharusnya χ = 0 → K atau T^2).</p>
   <h4>Contoh &amp; latihan</h4>
@@ -1818,7 +1818,7 @@
   <h4>Tujuan</h4>
   <p>Mengenal tiga fitur lokal ruang orbit pola bidang: titik putar (gyration), garis cermin, dan sudut cermin.</p>
   <h4>Poin bahasan</h4>
-  <p>Titik putar orde-n menyumbang kelengkungan (1 − 1/n)/2; sudut cermin orde-n menyumbang (1 − 1/n)/4. Untuk pola datar Euclid, jumlah totalnya wajib tepat sama dengan χ(permukaan dasar)!</p>
+  <p>Titik putar orde-n menyumbang (1 − 1/n); sudut cermin orde-n menyumbang ½(1 − 1/n). Untuk pola datar Euclid, jumlah totalnya wajib tepat sama dengan χ(permukaan dasar)!</p>
   <h4>Definisi &amp; notasi</h4>
   <p>Rumus orbifold datar: χ_orb = χ(X/G) − ∑ (1 − 1/n_i) − ½ ∑ (1 − 1/m_j) = 0.</p>
   <h4>Rumus &amp; prosedur</h4>
@@ -1828,7 +1828,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membuktikan kelengkapan klasifikasi 17 grup wallpaper.</p>
   <h4>Keterkaitan</h4>
-  <p>Menghubungkan rumus Euler Buku 36 dengan ruang orbit Buku 38. Sumber: Bredon, G. E. (1972), Bab 1.</p>
+  <p>Menghubungkan rumus Euler Buku 36 dengan ruang orbit Buku 38. Sumber: Conway, J. H., Burgiel, H., &amp; Goodman-Strauss, C. (2008), The Symmetries of Things, Bab 2–3.</p>
   <h4>Kesalahan umum</h4>
   <p>Lupa faktor 1/2 pada titik sudut yang berada di tepi garis cermin.</p>
   </details>
@@ -1849,7 +1849,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas kuasikristal (Penrose tiling).</p>
   <h4>Keterkaitan</h4>
-  <p>Menyambung kembali Buku 36 Bab 15.A ke aksi grup. Sumber: Bredon, G. E. (1972), Bab 1.</p>
+  <p>Menyambung kembali Buku 36 Bab 15.A ke aksi grup. Sumber: Conway, J. H., Burgiel, H., &amp; Goodman-Strauss, C. (2008), The Symmetries of Things, Bab 3.</p>
   <h4>Kesalahan umum</h4>
   <p>Mengira ketiadaan ubin periodik segilima disebabkan oleh masalah bentuk geometri alih-alih hukum aljabar kisi.</p>
   </details>
@@ -1870,7 +1870,7 @@
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas grup refleksi penuh polihedral.</p>
   <h4>Keterkaitan</h4>
-  <p>Memperluas rumus orbifold Bab 17.B ke kelengkungan positif. Sumber: Bredon, G. E. (1972), Bab 1.</p>
+  <p>Memperluas rumus orbifold Bab 17.B ke kelengkungan positif. Sumber: Thurston, W. P. (1979/2002), The Geometry and Topology of Three-Manifolds, Bab 13.</p>
   <h4>Kesalahan umum</h4>
   <p>Salah menghitung orde grup rotasi kubus sebagai 48 (itu termasuk refleksi; rotasi murni berorde 24).</p>
   </details>
