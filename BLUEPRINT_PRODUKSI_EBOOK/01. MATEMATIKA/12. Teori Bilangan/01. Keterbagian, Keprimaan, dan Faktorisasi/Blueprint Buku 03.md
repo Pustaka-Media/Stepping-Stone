@@ -53,7 +53,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>1) Definisikan himpunan $S$ berisi kandidat tak negatif. 2) Tunjukkan $S$ tidak kosong dengan satu saksi eksplisit. 3) Pilih elemen terkecil $m \in S$. 4) Gunakan kontradiksi untuk membuktikan sifat optimal $m$.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk $a=25, b=7$, himpunan $S = \{25-7q \ge 0 : q \in \mathbb{Z}\} = \{25, 18, 11, 4\}$ memiliki unsur terkecil $r=4$. Latihan: Tentukan unsur terkecil himpunan $S = \{31-6q \ge 0\}$.</p>
+  <p>Untuk $a=25, b=7$, himpunan $S = \{25-7q \ge 0 : q \in \mathbb{Z}\} = \{4, 11, 18, 25, 32, \dots\}$ memiliki unsur terkecil $r=4$. Latihan: Tentukan unsur terkecil himpunan $S = \{31-6q \ge 0\}$.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak berlaku pada $\mathbb{Z}$ penuh tanpa batas bawah atau pada bilangan riil positif.</p>
   <h4>Keterkaitan</h4>
