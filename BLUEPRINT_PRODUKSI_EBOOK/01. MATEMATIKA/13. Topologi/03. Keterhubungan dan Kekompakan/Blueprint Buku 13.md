@@ -326,7 +326,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Arah (⇒): gunakan Lemma Tabung pada (X × Y) \ F untuk Y \ π_Y(F). Arah (⇐): konstruksi ruang Y khusus dari keluarga FIP pada X.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Tunjukkan mengapa ℕ (dengan topologi diskret) tidak kompak dengan memilih F = {(n, 1/n) : n ∈ ℕ} tertutup di ℕ × ℝ sehingga proyeksi π_2(F) = {1/n : n ∈ ℕ} gagal tertutup di ℝ karena memuat 0 sebagai titik limit. Latihan: periksa apakah cukup menguji Y = ℝ saja.</p>
+  <p>Tunjukkan mengapa ℕ (dengan topologi diskret) tidak kompak dengan memilih F = {(n, 1/n) : n ∈ ℕ} tertutup di ℕ × ℝ sehingga proyeksi π_2(F) = {1/n : n ∈ ℕ} gagal tertutup di ℝ karena memiliki 0 sebagai titik limit yang tidak termuat di π_2(F). Latihan: periksa apakah cukup menguji Y = ℝ saja.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak menggeneralisasi ke pemetaan proper secara penuh (milik Buku 14).</p>
   <h4>Keterkaitan</h4>
@@ -1269,7 +1269,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Buktikan ketunggalan titik irisan menggunakan normalitas X dan pemisahan dua titik berbeda y_1 ≠ y_2 di ruang kompak Hausdorff K.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terhitung: untuk X = ℕ normal dan f: ℕ → [0, 1] dengan f(n) = 1/n, setiap ultrafilter bebas ω memuat seluruh himpunan kofinit {n : n ≥ N}, sehingga cl(f({n ≥ N})) = [0, 1/N] dan ⋂_{F∈ω} cl(f(F)) = {0}, memberi f̃(ω) = 0. Latihan: verifikasi di langkah mana normalitas X menjamin ketunggalan f̃(ω) untuk ruang normal umum.</p>
+  <p>Contoh terhitung: untuk X = ℕ normal dan f: ℕ → [0, 1] dengan f(n) = 1/n, setiap ultrafilter bebas ω memuat seluruh himpunan kofinit {n : n ≥ N}, sehingga cl(f({n ≥ N})) = {0} ∪ {1/n : n ≥ N} dan ⋂_{F∈ω} cl(f(F)) = {0}, memberi f̃(ω) = 0. Latihan: verifikasi di langkah mana normalitas X menjamin ketunggalan f̃(ω) untuk ruang normal umum.</p>
   <h4>Batas Cakupan</h4>
   <p>Tidak mengulang bukti perluasan pada βX via benam evaluasi (Bab 14).</p>
   <h4>Keterkaitan</h4>
@@ -1749,9 +1749,9 @@
   <h4>Definisi &amp; notasi</h4>
   <p>β(X × Y) ~ βX × βY (untuk X, Y tak berhingga) ⇔ X × Y pseudokompak (Teorema Glicksberg, 1959; Engelking, 1989, §3.6).</p>
   <h4>Rumus &amp; prosedur</h4>
-  <p>Buktikan kegagalan pada ℕ × ℕ dengan memisahkan diagonal D = {(n, n)} dan himpunan E = {(n, n+1)} oleh fungsi biner f ∈ C_b(ℕ × ℕ).</p>
+  <p>Buktikan kegagalan pada ℕ × ℕ dengan memisahkan himpunan clopen saling lepas A = {(m, n) ∈ ℕ × ℕ : m &lt; n} dan B = {(m, n) ∈ ℕ × ℕ : m &gt; n} oleh fungsi indikator biner f ∈ C_b(ℕ × ℕ).</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Tunjukkan bahwa di βℕ × βℕ, penutup D dan penutup E pasti berpotongan di titik (p, p) (untuk p ∈ βℕ \ ℕ), padahal di β(ℕ × ℕ) keduanya lepas! Latihan: cek bahwa untuk X = {1, 2} berhingga, β(X × Y) ~ X × βY.</p>
+  <p>Tunjukkan bahwa di βℕ × βℕ, setiap lingkungan dasar Û × Û dari (p, p) (dengan p ∈ βℕ \ ℕ dan U ∈ p tak berhingga) memuat pasangan (m, n) ∈ A dan (n, m) ∈ B, sehingga (p, p) ∈ cl_{βℕ×βℕ}(A) ∩ cl_{βℕ×βℕ}(B), padahal di β(ℕ × ℕ) keduanya lepas! Latihan: cek bahwa untuk X = {1, 2} berhingga, β(X × Y) ~ X × βY.</p>
   <h4>Batas Cakupan</h4>
   <p>Bukti lengkap arah balik Teorema Glicksberg berada di luar cakupan pengantar ini.</p>
   <h4>Keterkaitan</h4>
