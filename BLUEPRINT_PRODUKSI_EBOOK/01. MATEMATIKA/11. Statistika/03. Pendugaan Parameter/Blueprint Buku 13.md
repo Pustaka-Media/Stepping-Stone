@@ -452,7 +452,7 @@
   <p>Substitusikan z_{α/2} dan E dalam desimal (bukan persen bulat!), lalu bulatkan ke atas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada taraf 95% (z = 1,9600): untuk E = 0,04 (4 poin persen), n = ⌈1,96²×0,25/0,04²⌉ = **601**. Untuk E = 0,03 (3 poin persen), n = ⌈1,96²×0,25/0,03²⌉ = **1.068**. Latihan: hitung n untuk E = 0,05 pada taraf 95% (385).</p>
+  <p>Pada taraf 95% (z = 1,9600): untuk E = 0,04 (4 poin persen), n = ⌈1,96²×0,25/0,04²⌉ = <strong>601</strong>. Untuk E = 0,03 (3 poin persen), n = ⌈1,96²×0,25/0,03²⌉ = <strong>1.068</strong>. Latihan: hitung n untuk E = 0,05 pada taraf 95% (385).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Berlaku untuk survei acak sederhana populasi besar.</p>
@@ -487,7 +487,7 @@
   <p>Pilih nilai p* yang paling dekat ke 0,50 dari rentang dugaan agar tetap aman (konservatif).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk E = 0,04 dan taraf 95%: dengan p* = 0,50 butuh n = **601**; dengan p* = 0,20 (p*(1−p*) = 0,16) hanya butuh n = **385** (hemat 36%!). Latihan: hitung penghematan bila p* = 0,10.</p>
+  <p>Untuk E = 0,04 dan taraf 95%: dengan p* = 0,50 butuh n = <strong>601</strong>; dengan p* = 0,20 (p*(1−p*) = 0,16) hanya butuh n = <strong>385</strong> (hemat 36%!). Latihan: hitung penghematan bila p* = 0,10.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Hanya dipakai bila ada bukti awal kredibel tentang kisaran p.</p>
@@ -592,7 +592,7 @@
   <p>Hitung kedua nilai n lalu uji apa yang terjadi pada ME Proposal B jika ternyata p aktual = 0,50.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Proposal A butuh n = **601**. Proposal B butuh n = ⌈1,96²×0,85×0,15/0,04²⌉ = 307. Namun jika p asli ternyata 0,50, sampel 307 hanya memberi ME = 1,96×0,5/√307 = ±5,6% (melanggar target 4%!). Latihan: cari n untuk p*=0,70, E=4%, 95%.</p>
+  <p>Proposal A butuh n = <strong>601</strong>. Proposal B butuh n = ⌈1,96²×0,85×0,15/0,04²⌉ = 307. Namun jika p asli ternyata 0,50, sampel 307 hanya memberi ME = 1,96×0,5/√307 = ±5,6% (melanggar target 4%!). Latihan: cari n untuk p*=0,70, E=4%, 95%.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Evaluasi sensitivitas perencanaan survei.</p>
@@ -886,7 +886,7 @@
   <p>Hitung SE Welch; untuk kerja manual cepat pakai df konservatif = min(n_1−1, n_2−1), atau gunakan rumus Satterthwaite untuk presisi penuh.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada kajian dua mesin (n_1=n_2=16, x̄_1=100,8, s_1=1,8; x̄_2=99,4, s_2=1,6): SE = 0,6021, df_W = 29,6 (≈ 29), t = 2,0435, ME = 1,23 → CI 95% = [0,17; 2,63]. Latihan: bandingkan dengan df konservatif = 15.</p>
+  <p>Pada cuplikan awal studi kasus dua mesin Bab 18 (n_1=n_2=16, x̄_1=100,8, s_1=1,8; x̄_2=99,4, s_2=1,6): SE = 0,6021, df_W = 29,6 (≈ 29), t = 2,0435, ME = 1,23 → CI 95% = [0,17; 2,63]. Latihan: bandingkan dengan df konservatif = 15.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Detail pembulatan ke bawah pada df_W bila membaca tabel cetak.</p>
@@ -1215,7 +1215,7 @@
   <p>Cek keempat jumlah (x_1, n_1−x_1, x_2, n_2−x_2) ≥ 10 → hitung p̂_1, p̂_2 → hitung SE tanpa pooling → kalikan z_{α/2}.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Kampanye A: 90/150 klik (p̂_1 = 0,60); Kampanye B: 72/150 klik (p̂_2 = 0,48). Selisih = +0,12 (+12 poin persen). SE = √(0,24/150 + 0,2496/150) = 0,0571. CI 95% = [0,0080; 0,2320] (2,1 hingga 22,2 poin persen → A unggul!). Latihan: cek ulang untuk taraf 90%.</p>
+  <p>Kampanye A: 90/150 klik (p̂_1 = 0,60); Kampanye B: 72/150 klik (p̂_2 = 0,48). Selisih = +0,12 (+12 poin persen). SE = √(0,24/150 + 0,2496/150) = 0,0571. CI 95% = [0,0080; 0,2320] (0,8 hingga 23,2 poin persen → A unggul!). Latihan: cek ulang untuk taraf 90%.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Berbeda dari uji hipotesis H_0: p_1 = p_2 yang memakai proporsi gabungan p̂_gab.</p>
@@ -2118,7 +2118,7 @@
   <p>Salin templat kalimat dan ganti angka sesuai data Anda.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: 'CI 95% selisih proporsi p_1 − p_2 = [0,021; 0,219] (n_1=n_2=150, Wald); seluruhnya &gt; 0 sehingga Kampanye A unggul.' Latihan: tulis format satu baris untuk rasio varians Bab 9A.</p>
+  <p>Contoh: 'CI 95% selisih proporsi p_1 − p_2 = [0,008; 0,232] (n_1=n_2=150, Wald); seluruhnya &gt; 0 sehingga Kampanye A unggul.' Latihan: tulis format satu baris untuk rasio varians Bab 9A.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Templat komunikasi ringkas.</p>
@@ -2265,7 +2265,7 @@
   <p>Pastikan ada dua pasang p̂_1(1−p̂_1)/n_1 + p̂_2(1−p̂_2)/n_2 terpisah di bawah tanda akar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Bila p̂_1 = 0,80 dan p̂_2 = 0,20 dengan n_1 = n_2 = 100, p̂_gab = 0,50 memberi SE = 0,0707, padahal SE CI benar = √(0,16/100 + 0,16/100) = 0,0566 (25% lebih kecil!). Latihan: jelaskan kapan perbedaan kedua SE paling kecil.</p>
+  <p>Bila p̂_1 = 0,80 dan p̂_2 = 0,20 dengan n_1 = n_2 = 100, p̂_gab = 0,50 memberi SE = 0,0707, padahal SE CI benar = √(0,16/100 + 0,16/100) = 0,0566 (20% lebih kecil!). Latihan: jelaskan kapan perbedaan kedua SE paling kecil.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pembedaan teknis khusus dua proporsi.</p>
@@ -2413,7 +2413,7 @@
   <p>Sajikan nilai pecahan sebelum dibulatkan ke atas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>p*=0,50 → 1,96²×0,25/0,03² = 1.067,11 → **1.068** responden (dengan respons 80%: kirim 1.335). p*=0,25 → 1,96²×0,1875/0,03² = 800,33 → **801** responden. Latihan: hitung ulang dengan FPC untuk populasi N = 2.000.</p>
+  <p>p*=0,50 → 1,96²×0,25/0,03² = 1.067,11 → <strong>1.068</strong> responden (dengan respons 80%: kirim 1.335). p*=0,25 → 1,96²×0,1875/0,03² = 800,33 → <strong>801</strong> responden. Latihan: hitung ulang dengan FPC untuk populasi N = 2.000.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Perencanaan survei satu proporsi.</p>
@@ -2882,7 +2882,7 @@
   <p>Verifikasi titik tengah CI selisih = 6,50 dan posisi 1 di dalam CI rasio.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Ringkasan: 'μ_1−μ_2: CI 95% [+1,08; +11,92] poin (Welch t, nol di luar); σ_1²/σ_2²: CI 95% [0,25; 1,64] (F, satu di dalam).' Latihan: tambahkan baris perbandingan taraf 99%.</p>
+  <p>Ringkasan: 'μ_1−μ_2: CI 95% [+1,08; +11,92] poin (Welch t, nol di luar); σ_1²/σ_2²: CI 95% [0,24; 1,64] (F, satu di dalam).' Latihan: tambahkan baris perbandingan taraf 99%.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Format catatan ringkas satu blok.</p>
@@ -3323,7 +3323,7 @@
   <p>Hitung SE, df_W, lalu susun (x̄_A − x̄_B) ± t_{0,025, df_W}·SE.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>SE = 0,6021, t_{0,025; 30} = 2,0435, ME = 1,23 → CI 95% = [0,17; 2,63] g. Karena 0 di luar selang, terbukti μ_A &gt; μ_B! Latihan: periksa apakah selang 99% masih bebas dari angka 0.</p>
+  <p>SE = 0,6021, t_{0,025; 29,6} = 2,0435, ME = 1,23 → CI 95% = [0,17; 2,63] g. Karena 0 di luar selang, terbukti μ_A &gt; μ_B! Latihan: periksa apakah selang 99% masih bebas dari angka 0.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Dua sampel independen Normal.</p>
@@ -3470,7 +3470,7 @@
   <p>Periksa empat baris keluaran secara berurutan: nama metode, df, taraf kepercayaan &amp; [L, U], dan urutan grup.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Keluaran Welch t untuk Bab 18 menampilkan `df = 29.6`, `95 percent confidence interval: 0.1714  2.6286`, `mean of x = 100.8, mean of y = 99.4`. Verifikasi manual Bab 18B cocok persis! Latihan: periksa angka df jika opsi diubah menjadi `var.equal = TRUE` (df = 30).</p>
+  <p>Keluaran Welch t untuk Bab 18 menampilkan <code>df = 29.6</code>, <code>95 percent confidence interval: 0.1714  2.6286</code>, <code>mean of x = 100.8, mean of y = 99.4</code>. Verifikasi manual Bab 18B cocok persis! Latihan: periksa angka df jika opsi diubah menjadi <code>var.equal = TRUE</code> (df = 30).</p>
 
   <h4>Batas Cakupan</h4>
   <p>Pembacaan keluaran tekstual agnostik; sintaks pemrograman penuh berada di Ilmu Komputer.</p>
@@ -3528,7 +3528,7 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>Memastikan baris `ratio of variances` sesuai urutan grup A/B</li>
+    <li>Memastikan baris <code>ratio of variances</code> sesuai urutan grup A/B</li>
     <li>Mengecek kedua nilai df (n_1−1, n_2−1)</li>
     <li>Menarik akar bila laporan meminta nisbah simpangan baku σ_1/σ_2</li>
   </ul>
@@ -3540,7 +3540,7 @@
   <p>Konfirmasi label 'variance ratio' vs. 'standard deviation ratio' sebelum menafsirkan angka.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Pada Bab 18C, `ratio of variances = 1.2656`, `num df = 15, denom df = 15`, `95% CI: [0,4422, 3,6223]`. Tarik akar untuk memperoleh rasio simpangan baku. Latihan: cek apakah titik 1,2656 jatuh di dalam selang.</p>
+  <p>Pada Bab 18C, <code>ratio of variances = 1.2656</code>, <code>num df = 15, denom df = 15</code>, <code>95% CI: [0,4422, 3,6223]</code>. Tarik akar untuk memperoleh rasio simpangan baku. Latihan: cek apakah titik 1,2656 jatuh di dalam selang.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Literasi pembacaan keluaran statistik.</p>
@@ -3575,7 +3575,7 @@
   <p>Susun satu tabel ringkas berisi Estimasi Titik, CI 95%, Metode/df, dan Kesimpulan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Alih-alih menempel teks mentah terminal, tulis: 'Berdasarkan uji Welch t (df = 29,6), rata-rata isi Mesin A diperkirakan 0,17 hingga 2,63 g lebih tinggi dibanding Mesin B (kepercayaan 95%, n_A = n_B = 16).' Latihan: ubah satu keluaran `prop.test` menjadi kalimat baku serupa.</p>
+  <p>Alih-alih menempel teks mentah terminal, tulis: 'Berdasarkan uji Welch t (df = 29,6), rata-rata isi Mesin A diperkirakan 0,17 hingga 2,63 g lebih tinggi dibanding Mesin B (kepercayaan 95%, n_A = n_B = 16).' Latihan: ubah satu keluaran <code>prop.test</code> menjadi kalimat baku serupa.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Standar presentasi hasil inferensi.</p>
@@ -3584,7 +3584,7 @@
   <p>Sejalan dengan Bab 11E dan Buku 12 Bab 18D. Sumber: Moore, McCabe, &amp; Craig (2021, Bab 7 &amp; 8); Montgomery &amp; Runger (2018, Bab 8 &amp; 10).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Menempel teks mentah 12 angka desimal (seperti `0.1714285714`) ke dalam laporan eksekutif.</p>
+  <p>Menempel teks mentah 12 angka desimal (seperti <code>0.1714285714</code>) ke dalam laporan eksekutif.</p>
 
   </details>
 
@@ -3612,7 +3612,7 @@
   <p>Periksa kelima poin satu per satu pada setiap laporan analisis selang kepercayaan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Bila output menunjukkan `df = 14` padahal tabel berisi 20 baris data, audit poin 1 langsung mengungkap adanya 5 baris kosong yang diam-diam terlewati perangkat lunak! Latihan: selesaikan satu simulasi audit 5 poin pada laporan perbandingan dua mesin Bab 18.</p>
+  <p>Bila output menunjukkan <code>df = 14</code> padahal tabel berisi 20 baris data, audit poin 1 langsung mengungkap adanya 5 baris kosong yang diam-diam terlewati perangkat lunak! Latihan: selesaikan satu simulasi audit 5 poin pada laporan perbandingan dua mesin Bab 18.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Penutup Rumpun 03 Pendugaan Parameter (Buku 12–13).</p>
