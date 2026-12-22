@@ -7,263 +7,165 @@
 <details>
 <summary><h2>Bab 1: Gagasan dimensi topologis</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Teori Dimensi dan Ruang Lokal-Euklides" (Bidang Matematika, cabang Topologi, kelompok 05. Ruang Fungsi, Baire, dan Dimensi). Isi bab bergerak melalui ukuran kebebasan memisahkan; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan dimensi topologis sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Gagasan dimensi topologis secara runtut melalui: Ukuran kebebasan memisahkan suatu ruang, Dimensi induktif kecil (ind X), Dimensi peliputan Lebesgue (dim X), Kesetaraan ind = Ind = dim pada metrik separabel, Invariansi topologis dimensi. Seluruh definisi dan contoh merujuk literatur baku teori dimensi.</p>
 
   <details>
-  <summary><h3>A. Ukuran kebebasan memisahkan</h3></summary>
+  <summary><h3>A. Ukuran kebebasan memisahkan suatu ruang</h3></summary>
 
+  <p><strong>Catatan:</strong> Intuisi Poincaré: dimensi ditentukan batas pemisah minimal dalam kerangka Gagasan dimensi topologis.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan ukuran kebebasan memisahkan secara tepat dalam rangkaian gagasan dimensi topologis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai ukuran kebebasan memisahkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Intuisi Poincaré: dimensi ditentukan batas pemisah minimal serta membedakannya secara tegas dari sifat geometri atau aljabar linear.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok ukuran kebebasan memisahkan dalam gagasan dimensi topologis</li>
-    <li>Kerangka: himpunan terbuka-tertutup, interior, closure, dan titik limit; dimensi hitung terkait: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Intuisi Poincaré: dimensi ditentukan batas pemisah minimal.</li><li>Rumusan inti: Menurut Poincaré (1912), ruang berdimensi $n$ bila pemisah dua bagiannya membutuhkan objek berdimensi $n-1$.</li><li>Batas penerapan: Intuisi pemisahan; tanpa dimensi Hausdorff.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti ukuran kebebasan memisahkan sebagaimana dirumuskan pakem cabang Topologi: metrik ekuivalen kuat lawan ekuivalen topologis. Unsur istilah yang menyusunnya (ukuran kebebasan memisahkan) diurai lebih dulu, sebab kekeliruan pada gagasan dimensi topologis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Menurut Poincaré (1912), ruang berdimensi $n$ bila pemisah dua bagiannya membutuhkan objek berdimensi $n-1$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur ukuran kebebasan memisahkan diringkas oleh pakem cabang berikut: homologi singular rantai-batas-siklus dan karakteristik Euler. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi ukuran kebebasan memisahkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Mulai dari ruang kosong ($\dim=-1$): batas kosong ($\dim=0$), titik diskrit ($\dim=1$), kurva ($\dim=2$).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus ukuran kebebasan memisahkan dari awal sampai akhir: rumusan soal, penerapan pakem Banach kontraksi titik tetap dan Baire kategori pada ukuran kebebasan memisahkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data ukuran kebebasan memisahkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang ukuran kebebasan memisahkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: $\mathbb{R}$ terpisah oleh $1$ titik ($\dim=1$); $\mathbb{R}^2$ terpisah oleh $S^1$ ($\dim=2$). Latihan: pemisah minimal di silinder $\mathbb{R}\times S^1$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan dimensi topologis. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Intuisi pemisahan; tanpa dimensi Hausdorff.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, ukuran kebebasan memisahkan meletakkan bekal bagi seluruh rangkaian gagasan dimensi topologis. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil ukuran kebebasan memisahkan sebagai bahan mentahnya.</p>
+  <p>Subbab ini membuka fondasi seluruh buku dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan dimensi topologis dengan jumlah koordinat mentah.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
+  <summary><h3>B. Dimensi induktif kecil (ind X)</h3></summary>
 
+  <p><strong>Catatan:</strong> Definisi rekursif $\operatorname{ind}(X)$ lewat batas lingkungan buka dalam kerangka Gagasan dimensi topologis.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian gagasan dimensi topologis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Definisi rekursif $\operatorname{ind}(X)$ lewat batas lingkungan buka lengkap dengan pemeriksaan seluruh hipotesis teorema sebelum diterapkan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam gagasan dimensi topologis</li>
-    <li>Kerangka: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen; kerangka kerja terkait: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Definisi rekursif $\operatorname{ind}(X)$ lewat batas lingkungan buka.</li><li>Rumusan inti: Pada ruang reguler $X$: $\operatorname{ind}(\emptyset)=-1$; $\operatorname{ind}(X)\le n$ bila tiap $x\in V$ buka memuat $U$ buka dengan $\operatorname{ind}(\partial U)\le n-1$.</li><li>Batas penerapan: Definisi Menger-Urysohn pada ruang reguler.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Topologi — metrik ekuivalen kuat lawan ekuivalen topologis. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan dimensi topologis. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pada ruang reguler $X$: $\operatorname{ind}(\emptyset)=-1$; $\operatorname{ind}(X)\le n$ bila tiap $x\in V$ buka memuat $U$ buka dengan $\operatorname{ind}(\partial U)\le n-1$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: Banach kontraksi titik tetap dan Baire kategori. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Bentuk basis lingkungan buka $U$ di sekitar $x$ lalu evaluasi batas tertutup $\partial U = \overline{U}\setminus U$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan dimensi topologis diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem himpunan terbuka-tertutup, interior, closure, dan titik limit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: di $\mathbb{R}$, batas $(x-\varepsilon,x+\varepsilon)$ berupa $2$ titik diskrit ($\operatorname{ind}=0$), jadi $\operatorname{ind}(\mathbb{R})\le 1$. Latihan: batas bola buka di $\mathbb{R}^2$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan dimensi topologis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Ukuran kebebasan memisahkan") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Definisi Menger-Urysohn pada ruang reguler.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Ukuran kebebasan memisahkan" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan gagasan dimensi topologis dengan pakem grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira $\partial U$ berupa himpunan buka.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Dimensi peliputan Lebesgue (dim X)</h3></summary>
 
+  <p><strong>Catatan:</strong> Definisi $\dim(X)$ via penghalusan liputan buka berhingga dalam kerangka Gagasan dimensi topologis.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian gagasan dimensi topologis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Definisi $\dim(X)$ via penghalusan liputan buka berhingga dan memverifikasinya pada contoh ruang maupun contoh penyangkal klasik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam gagasan dimensi topologis</li>
-    <li>Kerangka: metrik ekuivalen kuat lawan ekuivalen topologis; dimensi hitung terkait: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Definisi $\dim(X)$ via penghalusan liputan buka berhingga.</li><li>Rumusan inti: $\dim(X)\le n$ bila tiap liputan buka berhingga punya penghalusan buka berhingga berorde $\le n$ (irisan $n+2$ anggota selalu kosong).</li><li>Batas penerapan: Definisi peliputan Lebesgue.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Topologi: metrik ekuivalen kuat lawan ekuivalen topologis. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada gagasan dimensi topologis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>$\dim(X)\le n$ bila tiap liputan buka berhingga punya penghalusan buka berhingga berorde $\le n$ (irisan $n+2$ anggota selalu kosong).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: homologi singular rantai-batas-siklus dan karakteristik Euler. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Ambil liputan $\mathcal{U}$, bentuk penghalusan $\mathcal{V}$ di mana tiap titik tercakup paling banyak $n+1$ anggota.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: $[0,1]$ diliput rantai interval beririsan hanya dengan tetangga (orde $1$). Latihan: liputan bata orde $2$ pada $[0,1]^2$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan dimensi topologis. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Definisi peliputan Lebesgue.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis orde $n+1$ alih-alih $n$.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Kesetaraan ind = Ind = dim pada metrik separabel</h3></summary>
 
+  <p><strong>Catatan:</strong> Teorema Hurewicz-Wallman tentang kesamaan tiga definisi dalam kerangka Gagasan dimensi topologis.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian gagasan dimensi topologis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Teorema Hurewicz-Wallman tentang kesamaan tiga definisi sehingga siap dipakai sebagai fondasi analisis ruang hasil kuotien dan manifold.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam gagasan dimensi topologis</li>
-    <li>Kerangka: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; kerangka kerja terkait: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>Teorema Hurewicz-Wallman tentang kesamaan tiga definisi.</li><li>Rumusan inti: Untuk setiap ruang metrik separabel $X$, berlaku tepat $\operatorname{ind}(X)=\operatorname{Ind}(X)=\dim(X)$.</li><li>Batas penerapan: Kelas metrik separabel; tak separabel di luar inti.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Topologi: metrik ekuivalen kuat lawan ekuivalen topologis. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada gagasan dimensi topologis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Untuk setiap ruang metrik separabel $X$, berlaku tepat $\operatorname{ind}(X)=\operatorname{Ind}(X)=\dim(X)$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Verifikasi sifat metrisabel dan separabel sebelum memilih definisi termudah untuk perhitungan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: $\mathbb{R}^n, S^n, C, \mathbb{Q}$ semuanya metrik separabel sehingga ketiga definisi identik. Latihan: alasan buku memakai simbol tunggal $\dim$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan dimensi topologis dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan memeriksa penutup") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kelas metrik separabel; tak separabel di luar inti.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memeriksa penutup", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap ketiganya sama untuk semua ruang topologi.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan memeriksa penutup</h3></summary>
+  <summary><h3>E. Invariansi topologis dimensi</h3></summary>
 
+  <p><strong>Catatan:</strong> Bukti dua ruang homeomorfis wajib berdimensi sama dalam kerangka Gagasan dimensi topologis.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memeriksa penutup secara tepat dalam rangkaian gagasan dimensi topologis. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan memeriksa penutup tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Bukti dua ruang homeomorfis wajib berdimensi sama dengan argumentasi topologi titik-himpunan yang runtut dan bebas celah.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memeriksa penutup dalam gagasan dimensi topologis</li>
-    <li>Kerangka: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding; dimensi hitung terkait: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Bukti dua ruang homeomorfis wajib berdimensi sama.</li><li>Rumusan inti: Jika $h:X\to Y$ homeomorfisma, maka $h$ mempertahankan batas $\partial U$ dan orde liputan sehingga $\dim(X)=\dim(Y)$.</li><li>Batas penerapan: Invariansi homeomorfisma.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan memeriksa penutup, dibaca persis dalam pakem cabang Topologi: metrik ekuivalen kuat lawan ekuivalen topologis. Unsur istilah yang menyusunnya (latihan memeriksa penutup) diurai lebih dulu, sebab kekeliruan pada gagasan dimensi topologis umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Jika $h:X\to Y$ homeomorfisma, maka $h$ mempertahankan batas $\partial U$ dan orde liputan sehingga $\dim(X)=\dim(Y)$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan memeriksa penutup.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan memeriksa penutup, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Induksi pada $n$: tarik $V\ni h(x)$ lewat $h^{-1}$, pilih $U$ berbatas $\le n-1$, dorong ke $h(U)$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan dimensi topologis yang memuat latihan memeriksa penutup: diketahui dan ditanyakan ditulis lebih dulu, pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen diterapkan pada latihan memeriksa penutup baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan memeriksa penutup diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan memeriksa penutup, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: $(0,1)\cong\mathbb{R}$ lewat $x\mapsto\tan(\pi(x-1/2))$, sehingga $\dim=1$. Latihan: buktikan $\dim((0,1)^2)=\dim(\mathbb{R}^2)$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan dimensi topologis. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa dimensi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Invariansi homeomorfisma.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan memeriksa penutup kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa dimensi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem homologi singular rantai-batas-siklus dan karakteristik Euler dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menghubungkan ke Bab 2. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
 
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa dimensi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa dimensi secara tepat dalam rangkaian gagasan dimensi topologis. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa dimensi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa dimensi dalam gagasan dimensi topologis</li>
-    <li>Kerangka: terhubung lawan terhubung jalur: kurva sinus topolog pemisah; kerangka kerja terkait: terhubung lawan terhubung jalur: kurva sinus topolog pemisah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa dimensi sebagaimana dirumuskan pakem cabang Topologi: metrik ekuivalen kuat lawan ekuivalen topologis. Pembaca dikenalkan pada kosakata pokoknya — memeriksa dimensi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan dimensi topologis, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa dimensi diringkas oleh pakem cabang berikut: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa dimensi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa dimensi dari awal sampai akhir: rumusan soal, penerapan pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding pada memeriksa dimensi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa dimensi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa dimensi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan dimensi topologis. Ruang subbab sebelumnya ("Latihan memeriksa penutup") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memeriksa penutup" sebagai bekal masuk; tanpa bekal itu, memeriksa dimensi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gagasan dimensi topologis untuk dipakai pada bab berikutnya, "Dimensi nol". Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem homologi singular rantai-batas-siklus dan karakteristik Euler; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa dimensi sebagai bahan mentahnya.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mengira peta kontinu surjektif menjaga dimensi.</p>
 
   </details>
 
@@ -272,226 +174,197 @@
 <details>
 <summary><h2>Bab 2: Dimensi nol</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Teori Dimensi dan Ruang Lokal-Euklides" (Bidang Matematika, cabang Topologi, kelompok 05. Ruang Fungsi, Baire, dan Dimensi). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan dimensi nol sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Dimensi nol secara runtut melalui: Basis himpunan buka-tutup (clopen), Rasional Q dan irasional R\Q, Himpunan Cantor C, Dimensi nol vs terputus total, Teorema jumlah terhitung dimensi nol, Pembenaman ke ruang Cantor. Seluruh definisi dan contoh merujuk literatur baku teori dimensi.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Basis himpunan buka-tutup (clopen)</h3></summary>
 
+  <p><strong>Catatan:</strong> Karakterisasi $\operatorname{ind}(X)=0$ lewat basis clopen dalam kerangka Dimensi nol.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian dimensi nol. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Karakterisasi $\operatorname{ind}(X)=0$ lewat basis clopen serta menghindari kesalahpahaman antara dimensi intrinsik dan ruang ambient.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam dimensi nol</li>
-    <li>Kerangka: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan; dimensi hitung terkait: terhubung lawan terhubung jalur: kurva sinus topolog pemisah</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Karakterisasi $\operatorname{ind}(X)=0$ lewat basis clopen.</li><li>Rumusan inti: Ruang reguler tak kosong $X$ berdimensi $0$ tepat bila tiap $x\in V$ buka memuat $U$ yang sekaligus buka dan tutup.</li><li>Batas penerapan: Karakterisasi ruang berdimensi nol.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Topologi: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam dimensi nol. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Ruang reguler tak kosong $X$ berdimensi $0$ tepat bila tiap $x\in V$ buka memuat $U$ yang sekaligus buka dan tutup.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Pastikan $\partial U = \emptyset$ sehingga $\operatorname{ind}(\partial U) = -1$ untuk semua lingkungan basis.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang dimensi nol yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem himpunan terbuka-tertutup, interior, closure, dan titik limit diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: setiap ruang diskrit dan setiap ruang hingga $T_1$ berdimensi $0$. Latihan: buktikan basis singleton pada ruang diskrit.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini dimensi nol dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Karakterisasi ruang berdimensi nol.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian dimensi nol. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian dimensi nol. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam dimensi nol.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam dimensi nol</li>
-    <li>Kerangka: separasi T0-T4, Urysohn, dan pemanjangan Tietze; kerangka kerja terkait: terhubung lawan terhubung jalur: kurva sinus topolog pemisah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Topologi: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di dimensi nol, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang dimensi nol yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini dimensi nol dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini melanjutkan Bab 1 dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Mengira dimensi nol wajib diskrit.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>B. Rasional Q dan irasional R\Q</h3></summary>
 
+  <p><strong>Catatan:</strong> Bukti $\dim(\mathbb{Q})=\dim(\mathbb{R}\setminus\mathbb{Q})=0$ dalam kerangka Dimensi nol.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian dimensi nol. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Bukti $\dim(\mathbb{Q})=\dim(\mathbb{R}\setminus\mathbb{Q})=0$ serta membedakannya secara tegas dari sifat geometri atau aljabar linear.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam dimensi nol</li>
-    <li>Kerangka: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; dimensi hitung terkait: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Bukti $\dim(\mathbb{Q})=\dim(\mathbb{R}\setminus\mathbb{Q})=0$.</li><li>Rumusan inti: Interval $(\alpha,\beta)\cap\mathbb{Q}$ dengan ujung irasional bersifat clopen di $\mathbb{Q}$.</li><li>Batas penerapan: Ruang padat tak diskrit berdimensi $0$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Topologi — barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada dimensi nol umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Interval $(\alpha,\beta)\cap\mathbb{Q}$ dengan ujung irasional bersifat clopen di $\mathbb{Q}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Pilih dua titik di komplemen ruang sebagai ujung kiri dan kanan lingkungan kecil.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi dimensi nol diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem himpunan terbuka-tertutup, interior, closure, dan titik limit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: $(\sqrt{2}-1,\sqrt{2}+1)\cap\mathbb{Q}$ clopen di $\mathbb{Q}$. Latihan: lingkungan clopen dari $\pi$ di $\mathbb{R}\setminus\mathbb{Q}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini dimensi nol dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Ruang padat tak diskrit berdimensi $0$.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan dimensi nol dengan pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Mengira tanpa titik terisolasi tidak ada himpunan clopen.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>C. Himpunan Cantor C</h3></summary>
 
+  <p><strong>Catatan:</strong> Bukti ruang kompak sempurna tak terhitung tetap berdimensi nol dalam kerangka Dimensi nol.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian dimensi nol. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Bukti ruang kompak sempurna tak terhitung tetap berdimensi nol lengkap dengan pemeriksaan seluruh hipotesis teorema sebelum diterapkan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam dimensi nol</li>
-    <li>Kerangka: Banach kontraksi titik tetap dan Baire kategori; kerangka kerja terkait: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>Bukti ruang kompak sempurna tak terhitung tetap berdimensi nol.</li><li>Rumusan inti: $C\cong\{0,2\}^{\mathbb{N}}$ memiliki basis silinder prefix hingga yang clopen.</li><li>Batas penerapan: Kontras dimensi dan kardinalitas.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Topologi — basis-subbasis, diskrit-kofinit, subruang-produk-kuosien. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada dimensi nol umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>$C\cong\{0,2\}^{\mathbb{N}}$ memiliki basis silinder prefix hingga yang clopen.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Pilih langkah $k$ dengan $3^{-k}<\varepsilon$; irisan $C\cap I_k$ bersifat clopen dan berdiameter $<\varepsilon$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi dimensi nol diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem homologi singular rantai-batas-siklus dan karakteristik Euler sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: $C\cap[0,1/3]$ dan $C\cap[2/3,1]$ mempartisi $C$. Latihan: mengapa $|C|=|\mathbb{R}|$ namun $\dim(C)=0$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam dimensi nol. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa dimensi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kontras dimensi dan kardinalitas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa dimensi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan dimensi nol dengan pakem himpunan terbuka-tertutup, interior, closure, dan titik limit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira ruang berdimensi nol wajib terhitung.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa dimensi</h3></summary>
+  <summary><h3>D. Dimensi nol vs terputus total</h3></summary>
 
+  <p><strong>Catatan:</strong> Membedakan ind(X)=0 dari totally disconnected dalam kerangka Dimensi nol.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa dimensi secara tepat dalam rangkaian dimensi nol. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa dimensi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Membedakan ind(X)=0 dari totally disconnected dan memverifikasinya pada contoh ruang maupun contoh penyangkal klasik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa dimensi dalam dimensi nol</li>
-    <li>Kerangka: Peano pengisi ruang dan Weierstrass tak-terdiferensial; dimensi hitung terkait: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Membedakan ind(X)=0 dari totally disconnected.</li><li>Rumusan inti: $\dim(X)=0$ selalu mengimplikasikan terputus total; kebalikannya berlaku pada ruang kompak Hausdorff.</li><li>Batas penerapan: Distingsi halus keterputusan total.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa dimensi sebagaimana dirumuskan pakem cabang Topologi: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Unsur istilah yang menyusunnya (memeriksa dimensi) diurai lebih dulu, sebab kekeliruan pada dimensi nol umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>$\dim(X)=0$ selalu mengimplikasikan terputus total; kebalikannya berlaku pada ruang kompak Hausdorff.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa dimensi diringkas oleh pakem cabang berikut: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa dimensi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Untuk $x\neq y$, pilih $U$ clopen berisi $x$ tanpa $y$ agar $\{x,y\}$ terpisah oleh $U$ dan $X\setminus U$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa dimensi dari awal sampai akhir: rumusan soal, penerapan pakem metrik ekuivalen kuat lawan ekuivalen topologis pada memeriksa dimensi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa dimensi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa dimensi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: $\mathbb{Q}$ dan $C$ keduanya terputus total; ruang Erdős adalah contoh terputus total berdimensi $1$. Latihan: buktikan versi kompak Hausdorff.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam dimensi nol. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Distingsi halus keterputusan total.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa dimensi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal dimensi nol untuk dipakai pada bab berikutnya, "Dimensi satu". Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa dimensi sebagai bahan mentahnya.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan keduanya pada ruang metrik tak kompak.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Teorema jumlah terhitung dimensi nol</h3></summary>
+
+  <p><strong>Catatan:</strong> Gabungan terhitung subruang tertutup berdimensi nol dalam kerangka Dimensi nol.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Gabungan terhitung subruang tertutup berdimensi nol sehingga siap dipakai sebagai fondasi analisis ruang hasil kuotien dan manifold.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Gabungan terhitung subruang tertutup berdimensi nol.</li><li>Rumusan inti: Jika $X=\bigcup_{k=1}^\infty F_k$ metrik separabel dengan $F_k$ tertutup dan $\dim(F_k)=0$, maka $\dim(X)=0$.</li><li>Batas penerapan: Teorema penjumlahan $n=0$.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jika $X=\bigcup_{k=1}^\infty F_k$ metrik separabel dengan $F_k$ tertutup dan $\dim(F_k)=0$, maka $\dim(X)=0$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Pisahkan titik dan tutup secara bertahap sepanjang barisan $F_k$ memakai normalitas ruang.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: $\mathbb{Q}=\bigcup_{q\in\mathbb{Q}}\{q\}$ berdimensi $0$. Latihan: uji mengapa $\mathbb{R}=\mathbb{Q}\cup(\mathbb{R}\setminus\mathbb{Q})$ melanggar syarat tertutup.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Teorema penjumlahan $n=0$.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan syarat tertutup pada $F_k$.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Pembenaman ke ruang Cantor</h3></summary>
+
+  <p><strong>Catatan:</strong> Universalitas himpunan Cantor untuk ruang metrik separabel 0-dimensi dalam kerangka Dimensi nol.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Universalitas himpunan Cantor untuk ruang metrik separabel 0-dimensi dengan argumentasi topologi titik-himpunan yang runtut dan bebas celah.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Universalitas himpunan Cantor untuk ruang metrik separabel 0-dimensi.</li><li>Rumusan inti: Basis clopen terhitung $\{U_k\}$ mendefinisikan pembenaman $x\mapsto(\mathbf{1}_{U_k}(x))\in\{0,1\}^{\mathbb{N}}\cong C$.</li><li>Batas penerapan: Pembenaman kasus $n=0$.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Basis clopen terhitung $\{U_k\}$ mendefinisikan pembenaman $x\mapsto(\mathbf{1}_{U_k}(x))\in\{0,1\}^{\mathbb{N}}\cong C$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Uji kontinuitas tiap koordinat indikator (dari clopen) dan injektivitas (dari basis pemisah).</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: $\mathbb{Q}$ dan $\mathbb{R}\setminus\mathbb{Q}$ keduanya terbenam di $C\subset[0,1]$. Latihan: alasan gagal jika $U_k$ tidak tertutup.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Pembenaman kasus $n=0$.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menghubungkan ke Bab 3. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira ruang 0-dimensi harus terisolasi.</p>
 
   </details>
 
@@ -500,220 +373,165 @@
 <details>
 <summary><h2>Bab 3: Dimensi satu</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Teori Dimensi dan Ruang Lokal-Euklides" (Bidang Matematika, cabang Topologi, kelompok 05. Ruang Fungsi, Baire, dan Dimensi). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan dimensi satu sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Dimensi satu secara runtut melalui: Ruang R, [0,1], dan S^1, Graf topologis hingga dan simpul cabang, Ruang 1-dimensi tak lokal Euklides, Liputan batu bata berorde 1, Pembenaman ke R^3 (Menger-Nobeling n=1). Seluruh definisi dan contoh merujuk literatur baku teori dimensi.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Ruang R, [0,1], dan S^1</h3></summary>
 
+  <p><strong>Catatan:</strong> Bukti batas atas dan bawah untuk ruang 1-dimensi dasar dalam kerangka Dimensi satu.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian dimensi satu. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Bukti batas atas dan bawah untuk ruang 1-dimensi dasar serta menghindari kesalahpahaman antara dimensi intrinsik dan ruang ambient.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam dimensi satu</li>
-    <li>Kerangka: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen; dimensi hitung terkait: separasi T0-T4, Urysohn, dan pemanjangan Tietze</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Bukti batas atas dan bawah untuk ruang 1-dimensi dasar.</li><li>Rumusan inti: Terhubung tak trivial memberi $\dim\ge 1$; batas interval/busur berisi $2$ titik diskrit memberi $\dim\le 1$.</li><li>Batas penerapan: Bukti lengkap prototipe kurva.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Topologi: homologi singular rantai-batas-siklus dan karakteristik Euler. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada dimensi satu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Terhubung tak trivial memberi $\dim\ge 1$; batas interval/busur berisi $2$ titik diskrit memberi $\dim\le 1$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Berikan dua bukti terpisah: batas atas via lingkungan berbatas diskrit dan batas bawah via keterhubungan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang dimensi satu yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: busur buka di $S^1$ berbatas $2$ titik ($\dim=0$), sehingga $\dim(S^1)=1$. Latihan: buktikan $\dim((0,1])=1$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam dimensi satu. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Bukti lengkap prototipe kurva.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian dimensi satu. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini melanjutkan Bab 2 dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Hanya membuktikan batas atas tanpa batas bawah.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Graf topologis hingga dan simpul cabang</h3></summary>
 
+  <p><strong>Catatan:</strong> Dimensi huruf T, Y, angka 8, dan graf terhubung dalam kerangka Dimensi satu.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian dimensi satu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Dimensi huruf T, Y, angka 8, dan graf terhubung serta membedakannya secara tegas dari sifat geometri atau aljabar linear.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam dimensi satu</li>
-    <li>Kerangka: homologi singular rantai-batas-siklus dan karakteristik Euler; kerangka kerja terkait: separasi T0-T4, Urysohn, dan pemanjangan Tietze</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Dimensi huruf T, Y, angka 8, dan graf terhubung.</li><li>Rumusan inti: Di simpul berderajat $d$, batas bola kecil terdiri tepat dari $d$ titik diskrit ($\dim=0$).</li><li>Batas penerapan: Dimensi graf 1-dimensi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Topologi: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam dimensi satu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Di simpul berderajat $d$, batas bola kecil terdiri tepat dari $d$ titik diskrit ($\dim=0$).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: separasi T0-T4, Urysohn, dan pemanjangan Tietze. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Ambil jari-jari $\varepsilon$ lebih kecil dari setengah panjang rusuk terpendek.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang dimensi satu yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem himpunan terbuka-tertutup, interior, closure, dan titik limit diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: huruf Y memiliki batas $3$ titik di pusat sehingga $\dim(Y)=1$. Latihan: batas lingkungan kecil di pusat angka 8.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam dimensi satu. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Dimensi graf 1-dimensi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira derajat simpul tinggi menaikkan dimensi ke $2$.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Ruang 1-dimensi tak lokal Euklides</h3></summary>
 
+  <p><strong>Catatan:</strong> Pembeda dim(X)=1 dari 1-manifold dalam kerangka Dimensi satu.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian dimensi satu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Pembeda dim(X)=1 dari 1-manifold lengkap dengan pemeriksaan seluruh hipotesis teorema sebelum diterapkan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam dimensi satu</li>
-    <li>Kerangka: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga; dimensi hitung terkait: separasi T0-T4, Urysohn, dan pemanjangan Tietze</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Pembeda dim(X)=1 dari 1-manifold.</li><li>Rumusan inti: Graf bercabang dan kurva sinus topolog berdimensi $1$ namun gagal lokal Euklides.</li><li>Batas penerapan: Pembeda awal 1-manifold.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Topologi: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada dimensi satu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Graf bercabang dan kurva sinus topolog berdimensi $1$ namun gagal lokal Euklides.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Gunakan uji penghapusan satu titik atau uji keterhubungan lokal di titik singular.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang dimensi satu yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: kurva sinus topolog $\dim=1$ tetapi gagal terhubung lokal di $\{0\}\times[-1,1]$. Latihan: mengapa huruf T tak homeomorfis dengan $[0,1]$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam dimensi satu. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembeda awal 1-manifold.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem Banach kontraksi titik tetap dan Baire kategori dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan seluruh ruang 1-dimensi dengan kurva halus.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Liputan batu bata berorde 1</h3></summary>
 
+  <p><strong>Catatan:</strong> Bukti $\dim([0,1])\le 1$ lewat Lebesgue dalam kerangka Dimensi satu.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian dimensi satu. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam dimensi satu.</p>
+  <p>Bukti $\dim([0,1])\le 1$ lewat Lebesgue dan memverifikasinya pada contoh ruang maupun contoh penyangkal klasik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam dimensi satu</li>
-    <li>Kerangka: himpunan terbuka-tertutup, interior, closure, dan titik limit; kerangka kerja terkait: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>Bukti $\dim([0,1])\le 1$ lewat Lebesgue.</li><li>Rumusan inti: Bagi $[0,1]$ memakai bilangan Lebesgue $\delta>0$ lalu perlebar $\eta<\frac{1}{4N}$ agar tak ada $3$ interval beririsan.</li><li>Batas penerapan: Bukti eksplisit definisi Lebesgue.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Topologi: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam dimensi satu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Bagi $[0,1]$ memakai bilangan Lebesgue $\delta>0$ lalu perlebar $\eta<\frac{1}{4N}$ agar tak ada $3$ interval beririsan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: homologi singular rantai-batas-siklus dan karakteristik Euler. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Pilih $N>2/\delta$, bentuk $V_k=(\frac{k-1}{N}-\eta,\frac{k}{N}+\eta)$ dan cek $V_i\cap V_j\cap V_k=\emptyset$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang dimensi satu yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: untuk $\delta=0{,}3$, $N=10,\eta=0{,}01$ memberi interval panjang $0{,}12$ berorde $1$. Latihan: liputan orde $1$ pada $S^1$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam dimensi satu. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan memeriksa penutup") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Bukti eksplisit definisi Lebesgue.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memeriksa penutup", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memilih $\eta$ terlalu besar sehingga orde menjadi $2$.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan memeriksa penutup</h3></summary>
+  <summary><h3>E. Pembenaman ke R^3 (Menger-Nobeling n=1)</h3></summary>
 
+  <p><strong>Catatan:</strong> Batas universal $2(1)+1=3$ untuk ruang 1-dimensi dalam kerangka Dimensi satu.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memeriksa penutup secara tepat dalam rangkaian dimensi satu. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan memeriksa penutup tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Batas universal $2(1)+1=3$ untuk ruang 1-dimensi sehingga siap dipakai sebagai fondasi analisis ruang hasil kuotien dan manifold.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memeriksa penutup dalam dimensi satu</li>
-    <li>Kerangka: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen; dimensi hitung terkait: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Batas universal $2(1)+1=3$ untuk ruang 1-dimensi.</li><li>Rumusan inti: Setiap ruang metrik separabel berdimensi $1$ terbenam di $\mathbb{R}^3$; graf non-planar gagal di $\mathbb{R}^2$.</li><li>Batas penerapan: Pembenaman kasus $n=1$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan memeriksa penutup, dibaca persis dalam pakem cabang Topologi: separasi T0-T4, Urysohn, dan pemanjangan Tietze. Istilah penyusunnya — latihan memeriksa penutup — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam dimensi satu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Setiap ruang metrik separabel berdimensi $1$ terbenam di $\mathbb{R}^3$; graf non-planar gagal di $\mathbb{R}^2$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Banach kontraksi titik tetap dan Baire kategori. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan memeriksa penutup.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan memeriksa penutup, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Gunakan teorema Kuratowski ($K_5, K_{3,3}$) untuk menolak pembenaman planar.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang dimensi satu yang memuat latihan memeriksa penutup: diketahui dan ditanyakan ditulis lebih dulu, pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga diterapkan pada latihan memeriksa penutup baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan memeriksa penutup diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan memeriksa penutup, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: $K_5$ berdimensi $1$ namun wajib ditanam minimal di $\mathbb{R}^3$. Latihan: cek dimensi dan pembenaman $K_{3,3}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam dimensi satu. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembenaman kasus $n=1$.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan memeriksa penutup kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal dimensi satu untuk dipakai pada bab berikutnya, "Dimensi dua". Pada peta cabang Topologi, pokok ini bertumpu pada pakem grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menghubungkan ke Bab 4. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira semua ruang 1-dimensi planar.</p>
 
   </details>
 
@@ -722,263 +540,165 @@
 <details>
 <summary><h2>Bab 4: Dimensi dua</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Teori Dimensi dan Ruang Lokal-Euklides" (Bidang Matematika, cabang Topologi, kelompok 05. Ruang Fungsi, Baire, dan Dimensi). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan dimensi dua sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Dimensi dua secara runtut melalui: Bidang R^2, [0,1]^2, dan S^2, Batas bawah dim([0,1]^2)>=2 (Sperner/Brouwer), Permukaan dasar: T^2, silinder, dan Mobius, Subruang padat 2-dimensi tanpa interior, Karakterisasi interior di R^2. Seluruh definisi dan contoh merujuk literatur baku teori dimensi.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Bidang R^2, [0,1]^2, dan S^2</h3></summary>
 
+  <p><strong>Catatan:</strong> Bukti batas atas $\dim\le 2$ lewat liputan bata bergeser dalam kerangka Dimensi dua.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian dimensi dua. Pada akhir subbab, pembaca sanggup membedakan contoh kasus dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam dimensi dua.</p>
+  <p>Bukti batas atas $\dim\le 2$ lewat liputan bata bergeser dengan argumentasi topologi titik-himpunan yang runtut dan bebas celah.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam dimensi dua</li>
-    <li>Kerangka: metrik ekuivalen kuat lawan ekuivalen topologis; dimensi hitung terkait: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Bukti batas atas $\dim\le 2$ lewat liputan bata bergeser.</li><li>Rumusan inti: Tiap cakram buka di $\mathbb{R}^2$ berbatas $S^1$ ($\dim=1$); kisi bata bergeser menjamin maksimal $3$ bata bertemu.</li><li>Batas penerapan: Batas atas ruang 2-dimensi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Topologi: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam dimensi dua. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Tiap cakram buka di $\mathbb{R}^2$ berbatas $S^1$ ($\dim=1$); kisi bata bergeser menjamin maksimal $3$ bata bertemu.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Susun persegi baris genap bergeser setengah lebar agar tidak ada pertemuan $4$ sudut.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: papan catur punya pertemuan $4$ persegi (orde $3$), tembok bata hanya $3$ (orde $2\implies\dim\le 2$). Latihan: liputan bata pada $D^2$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam dimensi dua. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Batas atas ruang 2-dimensi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian dimensi dua. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
+  <p>Subbab ini melanjutkan Bab 3 dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira kisi persegi lurus berorde $2$.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Batas bawah dim([0,1]^2)>=2 (Sperner/Brouwer)</h3></summary>
 
+  <p><strong>Catatan:</strong> Mengapa argumen batas bawah 2-dimensi tidak sepele dalam kerangka Dimensi dua.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian dimensi dua. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Mengapa argumen batas bawah 2-dimensi tidak sepele serta menghindari kesalahpahaman antara dimensi intrinsik dan ruang ambient.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam dimensi dua</li>
-    <li>Kerangka: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; kerangka kerja terkait: Banach kontraksi titik tetap dan Baire kategori</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>Mengapa argumen batas bawah 2-dimensi tidak sepele.</li><li>Rumusan inti: Mustahil menghaluskan liputan kecil $[0,1]^2$ ke orde $1$ karena setara dengan tidak adanya retraksi $D^2	o S^1$.</li><li>Batas penerapan: Batas bawah non-elementer.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Topologi: Banach kontraksi titik tetap dan Baire kategori. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam dimensi dua. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Mustahil menghaluskan liputan kecil $[0,1]^2$ ke orde $1$ karena setara dengan tidak adanya retraksi $D^2	o S^1$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: metrik ekuivalen kuat lawan ekuivalen topologis. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Gunakan kontradiksi Lema Sperner atau Teorema Titik Tetap Brouwer.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang dimensi dua yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: kurva Peano $[0,1]\twoheadrightarrow[0,1]^2$ kontinu surjektif namun tak injektif sehingga tak menurunkan dimensi. Latihan: alasan Peano bukan homeomorfisma.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam dimensi dua. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Batas bawah non-elementer.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem himpunan terbuka-tertutup, interior, closure, dan titik limit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira kurva Peano membuktikan $\dim(I^2)=1$.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Permukaan dasar: T^2, silinder, dan Mobius</h3></summary>
 
+  <p><strong>Catatan:</strong> Dimensi permukaan kompak, tak kompak, dan tak berorientasi dalam kerangka Dimensi dua.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian dimensi dua. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam dimensi dua.</p>
+  <p>Dimensi permukaan kompak, tak kompak, dan tak berorientasi serta membedakannya secara tegas dari sifat geometri atau aljabar linear.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam dimensi dua</li>
-    <li>Kerangka: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding; dimensi hitung terkait: Banach kontraksi titik tetap dan Baire kategori</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Dimensi permukaan kompak, tak kompak, dan tak berorientasi.</li><li>Rumusan inti: Semua permukaan memiliki titik interior $\sim\mathbb{R}^2$ dan tepi $\sim\mathbb{H}^2$, sehingga $\dim=2$.</li><li>Batas penerapan: Klasifikasi dimensi permukaan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Topologi — grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam dimensi dua. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Semua permukaan memiliki titik interior $\sim\mathbb{R}^2$ dan tepi $\sim\mathbb{H}^2$, sehingga $\dim=2$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Periksa lingkungan lokal titik interior dan titik tepi secara terpisah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi dimensi dua diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: pita Möbius dan botol Klein tetap berdimensi $2$ meski tak berorientasi. Latihan: dimensi $\mathbb{R}^2\setminus\{(0,0)\}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam dimensi dua. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Klasifikasi dimensi permukaan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan dimensi dua dengan pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira tak berorientasi menaikkan dimensi ke $3$ atau $4$.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Subruang padat 2-dimensi tanpa interior</h3></summary>
 
+  <p><strong>Catatan:</strong> Perbandingan $\mathbb{Q}^2$, $(\mathbb{R}\setminus\mathbb{Q})^2$, dan $\mathbb{R}^2\setminus\mathbb{Q}^2$ dalam kerangka Dimensi dua.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian dimensi dua. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Perbandingan $\mathbb{Q}^2$, $(\mathbb{R}\setminus\mathbb{Q})^2$, dan $\mathbb{R}^2\setminus\mathbb{Q}^2$ lengkap dengan pemeriksaan seluruh hipotesis teorema sebelum diterapkan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam dimensi dua</li>
-    <li>Kerangka: terhubung lawan terhubung jalur: kurva sinus topolog pemisah; kerangka kerja terkait: Banach kontraksi titik tetap dan Baire kategori</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Perbandingan $\mathbb{Q}^2$, $(\mathbb{R}\setminus\mathbb{Q})^2$, dan $\mathbb{R}^2\setminus\mathbb{Q}^2$.</li><li>Rumusan inti: $\dim(\mathbb{Q}^2)=0$, $\dim((\mathbb{R}\setminus\mathbb{Q})^2)=0$, namun $\dim(\mathbb{R}^2\setminus\mathbb{Q}^2)=1$.</li><li>Batas penerapan: Subruang rapat berdimensi lebih rendah.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Topologi: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam dimensi dua. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>$\dim(\mathbb{Q}^2)=0$, $\dim((\mathbb{R}\setminus\mathbb{Q})^2)=0$, namun $\dim(\mathbb{R}^2\setminus\mathbb{Q}^2)=1$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Uji keberadaan garis vertikal/horizontal utuh serta basis persegi berbatas di komplemen.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem homologi singular rantai-batas-siklus dan karakteristik Euler pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: $\mathbb{R}^2\setminus\mathbb{Q}^2$ masih memuat garis irasional sehingga $\dim=1$. Latihan: dimensi titik dengan tepat $1$ koordinat rasional.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam dimensi dua. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan memeriksa penutup") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subruang rapat berdimensi lebih rendah.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memeriksa penutup", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem Banach kontraksi titik tetap dan Baire kategori; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira subruang rapat di $\mathbb{R}^2$ pasti berdimensi $2$.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan memeriksa penutup</h3></summary>
+  <summary><h3>E. Karakterisasi interior di R^2</h3></summary>
 
+  <p><strong>Catatan:</strong> Teorema: subruang $A\subset\mathbb{R}^2$ berdimensi $2$ tepat bila berinterior tak kosong dalam kerangka Dimensi dua.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memeriksa penutup secara tepat dalam rangkaian dimensi dua. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan memeriksa penutup tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Teorema: subruang $A\subset\mathbb{R}^2$ berdimensi $2$ tepat bila berinterior tak kosong dan memverifikasinya pada contoh ruang maupun contoh penyangkal klasik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memeriksa penutup dalam dimensi dua</li>
-    <li>Kerangka: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan; dimensi hitung terkait: Peano pengisi ruang dan Weierstrass tak-terdiferensial</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Teorema: subruang $A\subset\mathbb{R}^2$ berdimensi $2$ tepat bila berinterior tak kosong.</li><li>Rumusan inti: Untuk $A\subset\mathbb{R}^n$, $\dim(A)=n\iff\operatorname{int}_{\mathbb{R}^n}(A)\neq\emptyset$.</li><li>Batas penerapan: Karakterisasi dimensi penuh.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan memeriksa penutup, dibaca persis dalam pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Unsur istilah yang menyusunnya (latihan memeriksa penutup) diurai lebih dulu, sebab kekeliruan pada dimensi dua umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Untuk $A\subset\mathbb{R}^n$, $\dim(A)=n\iff\operatorname{int}_{\mathbb{R}^n}(A)\neq\emptyset$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan memeriksa penutup.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan memeriksa penutup, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Cari satu bola buka di $A$ untuk $\dim=2$, atau buktikan interior kosong untuk $\dim\le 1$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang dimensi dua yang memuat latihan memeriksa penutup: diketahui dan ditanyakan ditulis lebih dulu, pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan diterapkan pada latihan memeriksa penutup baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan memeriksa penutup diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan memeriksa penutup, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: $\mathbb{R}^2\setminus(\text{garis})$ berinterior tak kosong ($\dim=2$). Latihan: dimensi $\mathbb{R}^2\setminus S^1$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam dimensi dua. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa dimensi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Karakterisasi dimensi penuh.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan memeriksa penutup kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa dimensi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menghubungkan ke Bab 5. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
 
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa dimensi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa dimensi secara tepat dalam rangkaian dimensi dua. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa dimensi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa dimensi dalam dimensi dua</li>
-    <li>Kerangka: separasi T0-T4, Urysohn, dan pemanjangan Tietze; kerangka kerja terkait: Peano pengisi ruang dan Weierstrass tak-terdiferensial</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa dimensi sebagaimana dirumuskan pakem cabang Topologi: Banach kontraksi titik tetap dan Baire kategori. Istilah penyusunnya — memeriksa dimensi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam dimensi dua. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa dimensi diringkas oleh pakem cabang berikut: himpunan terbuka-tertutup, interior, closure, dan titik limit. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa dimensi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa dimensi dari awal sampai akhir: rumusan soal, penerapan pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen pada memeriksa dimensi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa dimensi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa dimensi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam dimensi dua. Ruang subbab sebelumnya ("Latihan memeriksa penutup") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memeriksa penutup" sebagai bekal masuk; tanpa bekal itu, memeriksa dimensi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal dimensi dua untuk dipakai pada bab berikutnya, "Invarian dimensi ruang Euklides". Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa dimensi sebagai bahan mentahnya.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Memakai kriteria interior untuk dimensi antara $1$.</p>
 
   </details>
 
@@ -987,220 +707,197 @@
 <details>
 <summary><h2>Bab 5: Invarian dimensi ruang Euklides</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Teori Dimensi dan Ruang Lokal-Euklides" (Bidang Matematika, cabang Topologi, kelompok 05. Ruang Fungsi, Baire, dan Dimensi). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan invarian dimensi ruang Euklides sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Invarian dimensi ruang Euklides secara runtut melalui: Teorema fundamental dim(R^n)=dim(I^n)=n, Teorema invariansi domain Brouwer (1912), Akibat R^n homeomorfis R^m tepat bila n=m, Mengapa aljabar linear tidak cukup, Teorema titik tetap Brouwer sebagai ekuivalen, Pemisahan R^n oleh tertutup berdimensi <= n-2. Seluruh definisi dan contoh merujuk literatur baku teori dimensi.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Teorema fundamental dim(R^n)=dim(I^n)=n</h3></summary>
 
+  <p><strong>Catatan:</strong> Dua bagian bukti untuk setiap bilangan asli $n$ dalam kerangka Invarian dimensi ruang Euklides.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian invarian dimensi ruang Euklides. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Dua bagian bukti untuk setiap bilangan asli $n$ sehingga siap dipakai sebagai fondasi analisis ruang hasil kuotien dan manifold.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam invarian dimensi ruang Euklides</li>
-    <li>Kerangka: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; dimensi hitung terkait: Peano pengisi ruang dan Weierstrass tak-terdiferensial</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Dua bagian bukti untuk setiap bilangan asli $n$.</li><li>Rumusan inti: Untuk semua $n\ge 1$, $\operatorname{ind}(\mathbb{R}^n)=\operatorname{Ind}(\mathbb{R}^n)=\dim(\mathbb{R}^n)=n$.</li><li>Batas penerapan: Teorema fundamental teori dimensi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada invarian dimensi ruang Euklides umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Untuk semua $n\ge 1$, $\operatorname{ind}(\mathbb{R}^n)=\operatorname{Ind}(\mathbb{R}^n)=\dim(\mathbb{R}^n)=n$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Batas atas lewat liputan bata $n$-dimensi (orde $n$); batas bawah lewat pemisahan muka berlawanan kubus $I^n$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang invarian dimensi ruang Euklides yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: pada $n=3$, liputan bata 3D maksimal $4$ balok bertemu (orde $3$). Latihan: bandingkan $2^n$ vs $n+1$ sudut pertemuan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam invarian dimensi ruang Euklides. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Teorema fundamental teori dimensi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian invarian dimensi ruang Euklides. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem metrik ekuivalen kuat lawan ekuivalen topologis dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini melanjutkan Bab 4 dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap batas bawah otomatis dari aljabar linear.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Teorema invariansi domain Brouwer (1912)</h3></summary>
 
+  <p><strong>Catatan:</strong> Injeksi kontinu dari buka $U\subset\mathbb{R}^n$ ke $\mathbb{R}^n$ adalah peta buka dalam kerangka Invarian dimensi ruang Euklides.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian invarian dimensi ruang Euklides. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Injeksi kontinu dari buka $U\subset\mathbb{R}^n$ ke $\mathbb{R}^n$ adalah peta buka dengan argumentasi topologi titik-himpunan yang runtut dan bebas celah.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam invarian dimensi ruang Euklides</li>
-    <li>Kerangka: Banach kontraksi titik tetap dan Baire kategori; kerangka kerja terkait: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Injeksi kontinu dari buka $U\subset\mathbb{R}^n$ ke $\mathbb{R}^n$ adalah peta buka.</li><li>Rumusan inti: Jika $U\subset\mathbb{R}^n$ terbuka dan $f:U\to\mathbb{R}^n$ kontinu injektif, maka $f(U)$ terbuka dan $f:U\to f(U)$ homeomorfisma.</li><li>Batas penerapan: Teorema inti Brouwer.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam invarian dimensi ruang Euklides. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Jika $U\subset\mathbb{R}^n$ terbuka dan $f:U\to\mathbb{R}^n$ kontinu injektif, maka $f(U)$ terbuka dan $f:U\to f(U)$ homeomorfisma.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Cek empat syarat: $U$ terbuka, $f$ kontinu, $f$ injektif, dan dimensi domain = kodomain.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: $f:(0,1)\to\mathbb{R}^2$, $t\mapsto(t,0)$ tak terbuka karena dimensi berbeda. Latihan: cek $f:[0,1)\to\mathbb{R}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini invarian dimensi ruang Euklides dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Teorema inti Brouwer.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Wikipedia, <em>Invariance of domain</em> (Brouwer, 1912; <a href="https://en.wikipedia.org/wiki/Invariance_of_domain">en.wikipedia.org</a>).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan Brouwer pada ruang Banach tak hingga seperti $\ell^\infty$.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Akibat R^n homeomorfis R^m tepat bila n=m</h3></summary>
 
+  <p><strong>Catatan:</strong> Ketidakmungkinan homeomorfisma beda dimensi dalam kerangka Invarian dimensi ruang Euklides.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian invarian dimensi ruang Euklides. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Ketidakmungkinan homeomorfisma beda dimensi serta menghindari kesalahpahaman antara dimensi intrinsik dan ruang ambient.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam invarian dimensi ruang Euklides</li>
-    <li>Kerangka: Peano pengisi ruang dan Weierstrass tak-terdiferensial; dimensi hitung terkait: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Ketidakmungkinan homeomorfisma beda dimensi.</li><li>Rumusan inti: Bila $n>m$ dan $f:U\subset\mathbb{R}^n\to\mathbb{R}^m$ injeksi kontinu, inklusi $\iota\circ f:U\to\mathbb{R}^n$ berinterior kosong (melanggar Brouwer).</li><li>Batas penerapan: Invariansi dimensi ruang Euklides.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Topologi: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam invarian dimensi ruang Euklides. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Bila $n>m$ dan $f:U\subset\mathbb{R}^n\to\mathbb{R}^m$ injeksi kontinu, inklusi $\iota\circ f:U\to\mathbb{R}^n$ berinterior kosong (melanggar Brouwer).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Gunakan kontradiksi komposisi dengan inklusi standar $\mathbb{R}^m\hookrightarrow\mathbb{R}^n$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: $\mathbb{R}^2\not\cong\mathbb{R}^3$ dan $B^4\not\cong B^5$. Latihan: buktikan tak ada injeksi kontinu $B^2\to\mathbb{R}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam invarian dimensi ruang Euklides. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Invariansi dimensi ruang Euklides.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Tao, T. (2011), <em>Brouwer&rsquo;s fixed point and invariance of domain theorems</em> (<a href="https://terrytao.wordpress.com/2011/06/13/brouwers-fixed-point-and-invariance-of-domain-theorems-and-hilberts-fifth-problem/">terrytao.wordpress.com</a>).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira $|\mathbb{R}^2|=|\mathbb{R}^3|$ menjamin homeomorfisma.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Mengapa aljabar linear tidak cukup</h3></summary>
 
+  <p><strong>Catatan:</strong> Pembeda dimensi Hamel/vektor vs dimensi topologis dalam kerangka Invarian dimensi ruang Euklides.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian invarian dimensi ruang Euklides. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Pembeda dimensi Hamel/vektor vs dimensi topologis serta membedakannya secara tegas dari sifat geometri atau aljabar linear.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam invarian dimensi ruang Euklides</li>
-    <li>Kerangka: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen; kerangka kerja terkait: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Pembeda dimensi Hamel/vektor vs dimensi topologis.</li><li>Rumusan inti: Homeomorfisma tidak wajib linear sehingga dimensi ruang vektor tidak membuktikan invariansi topologis.</li><li>Batas penerapan: Klarifikasi aljabar vs topologi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Topologi: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada invarian dimensi ruang Euklides umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Homeomorfisma tidak wajib linear sehingga dimensi ruang vektor tidak membuktikan invariansi topologis.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Bandingkan homeomorfisma tak linear $(x,y)\mapsto(x^3,y+x^2)$ dengan dimensi Hamel $\mathbb{R}$ atas $\mathbb{Q}$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang invarian dimensi ruang Euklides yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: $\mathbb{Q}$ berdimensi vektor $1$ atas $\mathbb{Q}$ tetapi berdimensi topologis $0$. Latihan: jelaskan perbedaan keduanya.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam invarian dimensi ruang Euklides. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa dimensi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Klarifikasi aljabar vs topologi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa dimensi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Tao, T. (2011), <em>Brouwer&rsquo;s fixed point and invariance of domain theorems</em> (<a href="https://terrytao.wordpress.com/2011/06/13/brouwers-fixed-point-and-invariance-of-domain-theorems-and-hilberts-fifth-problem/">terrytao.wordpress.com</a>).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Membuktikan $\dim_{	ext{top}}(\mathbb{R}^n)=n$ hanya dari basis standar.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa dimensi</h3></summary>
+  <summary><h3>E. Teorema titik tetap Brouwer sebagai ekuivalen</h3></summary>
 
+  <p><strong>Catatan:</strong> Rantai implikasi Brouwer -> stabilitas nol -> invariansi domain dalam kerangka Invarian dimensi ruang Euklides.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa dimensi secara tepat dalam rangkaian invarian dimensi ruang Euklides. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa dimensi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Rantai implikasi Brouwer -> stabilitas nol -> invariansi domain lengkap dengan pemeriksaan seluruh hipotesis teorema sebelum diterapkan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa dimensi dalam invarian dimensi ruang Euklides</li>
-    <li>Kerangka: homologi singular rantai-batas-siklus dan karakteristik Euler; dimensi hitung terkait: homologi singular rantai-batas-siklus dan karakteristik Euler</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Rantai implikasi Brouwer -> stabilitas nol -> invariansi domain.</li><li>Rumusan inti: Tao (2011) merangkai bukti Brouwer dari tidak adanya retraksi $D^n	o S^{n-1}$.</li><li>Batas penerapan: Rantai konseptual Brouwer.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa dimensi, dibaca persis dalam pakem cabang Topologi: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Pembaca dikenalkan pada kosakata pokoknya — memeriksa dimensi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di invarian dimensi ruang Euklides, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Tao (2011) merangkai bukti Brouwer dari tidak adanya retraksi $D^n	o S^{n-1}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa dimensi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa dimensi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Komposisikan retraksi hipotetis $r:D^n	o S^{n-1}$ dengan $x\mapsto -x$ untuk mendapat peta tanpa titik tetap.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang invarian dimensi ruang Euklides yang memuat memeriksa dimensi: diketahui dan ditanyakan ditulis lebih dulu, pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen diterapkan pada memeriksa dimensi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa dimensi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa dimensi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: pada $n=1$, $[-1,1]\to\{-1,1\}$ mustahil karena Teorema Nilai Antara. Latihan: uji mengapa $x\mapsto -x$ menghancurkan titik tetap.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini invarian dimensi ruang Euklides dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Rantai konseptual Brouwer.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa dimensi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal invarian dimensi ruang Euklides untuk dipakai pada bab berikutnya, "Pewarisan dimensi pada subruang". Pada peta cabang Topologi, pokok ini bertumpu pada pakem metrik ekuivalen kuat lawan ekuivalen topologis dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Tao, T. (2011), <em>Brouwer&rsquo;s fixed point and invariance of domain theorems</em> (<a href="https://terrytao.wordpress.com/2011/06/13/brouwers-fixed-point-and-invariance-of-domain-theorems-and-hilberts-fifth-problem/">terrytao.wordpress.com</a>).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira titik tetap Brouwer berlaku pada bola buka $B^n$.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Pemisahan R^n oleh tertutup berdimensi <= n-2</h3></summary>
+
+  <p><strong>Catatan:</strong> Generalisasi Poincaré untuk komplemen himpunan tertutup dalam kerangka Invarian dimensi ruang Euklides.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Generalisasi Poincaré untuk komplemen himpunan tertutup dan memverifikasinya pada contoh ruang maupun contoh penyangkal klasik.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Generalisasi Poincaré untuk komplemen himpunan tertutup.</li><li>Rumusan inti: Himpunan tertutup $F\subset\mathbb{R}^n$ dengan $\dim(F)\le n-2$ tidak pernah memisahkan $\mathbb{R}^n$.</li><li>Batas penerapan: Teorema pemisahan Engelking.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Himpunan tertutup $F\subset\mathbb{R}^n$ dengan $\dim(F)\le n-2$ tidak pernah memisahkan $\mathbb{R}^n$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bandingkan dimensi penghalang dengan ambang $n-2$ sebelum menyimpulkan keterhubungan komplemen.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: $\mathbb{R}^3\setminus(\text{sumbu } z)$ tetap terhubung karena $1\le 3-2$. Latihan: apakah $S^1$ memisahkan $\mathbb{R}^3$?</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Teorema pemisahan Engelking.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menghubungkan ke Bab 6. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira himpunan Cantor tertutup dapat memutus $\mathbb{R}^2$.</p>
 
   </details>
 
@@ -1209,220 +906,165 @@
 <details>
 <summary><h2>Bab 6: Pewarisan dimensi pada subruang</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Teori Dimensi dan Ruang Lokal-Euklides" (Bidang Matematika, cabang Topologi, kelompok 05. Ruang Fungsi, Baire, dan Dimensi). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pewarisan dimensi pada subruang sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Pewarisan dimensi pada subruang secara runtut melalui: Monotonisitas subruang, Teorema penjumlahan tertutup terhitung, Pertidaksamaan Urysohn, Subruang terbuka tak kosong di R^n, Pewarisan pada irisan. Seluruh definisi dan contoh merujuk literatur baku teori dimensi.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Monotonisitas subruang</h3></summary>
 
+  <p><strong>Catatan:</strong> $Y\subset X\implies\dim(Y)\le\dim(X)$ tanpa syarat tertutup dalam kerangka Pewarisan dimensi pada subruang.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian pewarisan dimensi pada subruang. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>$Y\subset X\implies\dim(Y)\le\dim(X)$ tanpa syarat tertutup sehingga siap dipakai sebagai fondasi analisis ruang hasil kuotien dan manifold.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam pewarisan dimensi pada subruang</li>
-    <li>Kerangka: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga; dimensi hitung terkait: homologi singular rantai-batas-siklus dan karakteristik Euler</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>$Y\subset X\implies\dim(Y)\le\dim(X)$ tanpa syarat tertutup.</li><li>Rumusan inti: Pada ruang metrik separabel, setiap subruang $Y\subset X$ memenuhi $\dim(Y)\le\dim(X)$.</li><li>Batas penerapan: Pewarisan ke bawah mutlak.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Topologi: himpunan terbuka-tertutup, interior, closure, dan titik limit. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pewarisan dimensi pada subruang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Pada ruang metrik separabel, setiap subruang $Y\subset X$ memenuhi $\dim(Y)\le\dim(X)$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Induksi via inklusi batas relatif $\partial_Y(Y\cap U)\subset Y\cap\partial_X U$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pewarisan dimensi pada subruang yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: seluruh subruang $\mathbb{R}^2$ berdimensi $\le 2$. Latihan: buktikan inklusi batas relatif.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pewarisan dimensi pada subruang. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pewarisan ke bawah mutlak.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian pewarisan dimensi pada subruang. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini melanjutkan Bab 5 dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis $\partial_Y(Y\cap U)=Y\cap\partial_X U$.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Teorema penjumlahan tertutup terhitung</h3></summary>
 
+  <p><strong>Catatan:</strong> Gabungan terhitung $F_k$ tertutup berdimensi $\le n$ dalam kerangka Pewarisan dimensi pada subruang.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian pewarisan dimensi pada subruang. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Gabungan terhitung $F_k$ tertutup berdimensi $\le n$ dengan argumentasi topologi titik-himpunan yang runtut dan bebas celah.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam pewarisan dimensi pada subruang</li>
-    <li>Kerangka: himpunan terbuka-tertutup, interior, closure, dan titik limit; kerangka kerja terkait: homologi singular rantai-batas-siklus dan karakteristik Euler</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Gabungan terhitung $F_k$ tertutup berdimensi $\le n$.</li><li>Rumusan inti: Jika $X=\bigcup_{k=1}^\infty F_k$ metrik separabel dengan $F_k$ tertutup dan $\dim(F_k)\le n$, maka $\dim(X)\le n$.</li><li>Batas penerapan: Teorema penjumlahan klasik.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Topologi: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pewarisan dimensi pada subruang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Jika $X=\bigcup_{k=1}^\infty F_k$ metrik separabel dengan $F_k$ tertutup dan $\dim(F_k)\le n$, maka $\dim(X)\le n$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Pecah ruang menjadi potongan tertutup sederhana lalu ambil maksimum dimensinya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pewarisan dimensi pada subruang yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: $\bigcup_{k\in\mathbb{Z}}(\{k\}\times\mathbb{R})$ berdimensi $1$. Latihan: dimensi $\bigcup_n S^1(0,1/n)\cup\{(0,0)\}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pewarisan dimensi pada subruang. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Teorema penjumlahan klasik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai teorema tanpa mengecek ketertutupan relatif $F_k$.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Pertidaksamaan Urysohn</h3></summary>
 
+  <p><strong>Catatan:</strong> $\dim(A\cup B)\le\dim A+\dim B+1$ untuk subruang sembarang dalam kerangka Pewarisan dimensi pada subruang.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian pewarisan dimensi pada subruang. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pewarisan dimensi pada subruang.</p>
+  <p>$\dim(A\cup B)\le\dim A+\dim B+1$ untuk subruang sembarang serta menghindari kesalahpahaman antara dimensi intrinsik dan ruang ambient.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam pewarisan dimensi pada subruang</li>
-    <li>Kerangka: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen; dimensi hitung terkait: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>$\dim(A\cup B)\le\dim A+\dim B+1$ untuk subruang sembarang.</li><li>Rumusan inti: Untuk sembarang dua subruang metrik separabel, $\dim(A\cup B)\le\dim(A)+\dim(B)+1$.</li><li>Batas penerapan: Teorema dekomposisi Urysohn.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Topologi: terhubung lawan terhubung jalur: kurva sinus topolog pemisah. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pewarisan dimensi pada subruang. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Untuk sembarang dua subruang metrik separabel, $\dim(A\cup B)\le\dim(A)+\dim(B)+1$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Gunakan batas $+1$ saat salah satu himpunan gagal tertutup di gabungannya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pewarisan dimensi pada subruang yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: $\mathbb{R}=\mathbb{Q}\cup(\mathbb{R}\setminus\mathbb{Q})$ mencapai tepat $0+0+1=1$. Latihan: batas atas bila $\dim A=1, \dim B=0$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pewarisan dimensi pada subruang. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Teorema dekomposisi Urysohn.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghilangkan suku $+1$ pada rumus gabungan tak tertutup.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Subruang terbuka tak kosong di R^n</h3></summary>
 
+  <p><strong>Catatan:</strong> Setiap open set tak kosong di $\mathbb{R}^n$ tepat berdimensi $n$ dalam kerangka Pewarisan dimensi pada subruang.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian pewarisan dimensi pada subruang. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pewarisan dimensi pada subruang.</p>
+  <p>Setiap open set tak kosong di $\mathbb{R}^n$ tepat berdimensi $n$ serta membedakannya secara tegas dari sifat geometri atau aljabar linear.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam pewarisan dimensi pada subruang</li>
-    <li>Kerangka: metrik ekuivalen kuat lawan ekuivalen topologis; kerangka kerja terkait: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Setiap open set tak kosong di $\mathbb{R}^n$ tepat berdimensi $n$.</li><li>Rumusan inti: Bola buka $B(x,\varepsilon)\subset U\subset\mathbb{R}^n$ memberi jepitan $n\le\dim(U)\le n$.</li><li>Batas penerapan: Jepitan himpunan buka.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Topologi: separasi T0-T4, Urysohn, dan pemanjangan Tietze. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada pewarisan dimensi pada subruang umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Bola buka $B(x,\varepsilon)\subset U\subset\mathbb{R}^n$ memberi jepitan $n\le\dim(U)\le n$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Tampilkan satu bola buka di dalam $U$ untuk batas bawah langsung.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pewarisan dimensi pada subruang yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: $\mathrm{GL}_n(\mathbb{R})$ terbuka di $\mathbb{R}^{n^2}$ sehingga $\dim=n^2$. Latihan: dimensi $\mathbb{R}^3\setminus\mathbb{Q}^3$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pewarisan dimensi pada subruang. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan memeriksa penutup") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Jepitan himpunan buka.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memeriksa penutup", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira membuang titik terhitung menurunkan dimensi $\mathbb{R}^n$.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan memeriksa penutup</h3></summary>
+  <summary><h3>E. Pewarisan pada irisan</h3></summary>
 
+  <p><strong>Catatan:</strong> $\dim(A\cap B)\le\min(\dim A,\dim B)$ dalam kerangka Pewarisan dimensi pada subruang.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memeriksa penutup secara tepat dalam rangkaian pewarisan dimensi pada subruang. Pada akhir subbab, pembaca sanggup membedakan latihan memeriksa penutup dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pewarisan dimensi pada subruang.</p>
+  <p>$\dim(A\cap B)\le\min(\dim A,\dim B)$ lengkap dengan pemeriksaan seluruh hipotesis teorema sebelum diterapkan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memeriksa penutup dalam pewarisan dimensi pada subruang</li>
-    <li>Kerangka: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; dimensi hitung terkait: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>$\dim(A\cap B)\le\min(\dim A,\dim B)$.</li><li>Rumusan inti: Dari monotonisitas pada $A\cap B\subset A$ dan $A\cap B\subset B$, diperoleh $\dim(A\cap B)\le\min(\dim A,\dim B)$.</li><li>Batas penerapan: Batas atas irisan umum.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah latihan memeriksa penutup, dibaca persis dalam pakem cabang Topologi: separasi T0-T4, Urysohn, dan pemanjangan Tietze. Pembaca dikenalkan pada kosakata pokoknya — latihan memeriksa penutup — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pewarisan dimensi pada subruang, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Dari monotonisitas pada $A\cap B\subset A$ dan $A\cap B\subset B$, diperoleh $\dim(A\cap B)\le\min(\dim A,\dim B)$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks latihan memeriksa penutup.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada latihan memeriksa penutup, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Gunakan nilai minimum sebagai batas atas mutlak sebelum analisis transversal khusus.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pewarisan dimensi pada subruang yang memuat latihan memeriksa penutup: diketahui dan ditanyakan ditulis lebih dulu, pakem metrik ekuivalen kuat lawan ekuivalen topologis diterapkan pada latihan memeriksa penutup baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada latihan memeriksa penutup diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada latihan memeriksa penutup, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: irisan dua bidang di $\mathbb{R}^3$ berdimensi $-1, 1,$ atau $2$. Latihan: kemungkinan dimensi irisan $S^2$ dengan bidang datar.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pewarisan dimensi pada subruang. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Batas atas irisan umum.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan memeriksa penutup kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pewarisan dimensi pada subruang untuk dipakai pada bab berikutnya, "Dimensi hasil kali". Pada peta cabang Topologi, pokok ini bertumpu pada pakem Banach kontraksi titik tetap dan Baire kategori dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menghubungkan ke Bab 7. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira irisan dua permukaan di $\mathbb{R}^3$ wajib selalu garis.</p>
 
   </details>
 
@@ -1431,266 +1073,165 @@
 <details>
 <summary><h2>Bab 7: Dimensi hasil kali</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Teori Dimensi dan Ruang Lokal-Euklides" (Bidang Matematika, cabang Topologi, kelompok 05. Ruang Fungsi, Baire, dan Dimensi). Isi bab bergerak melalui contoh kasus; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan dimensi hasil kali sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Dimensi hasil kali secara runtut melalui: Teorema produk subaditif, Kasus kesamaan tepat produk, Kejutan Pontryagin (1930), Produk dengan ruang 0-dimensi, Produk terhitung dan kubus Hilbert. Seluruh definisi dan contoh merujuk literatur baku teori dimensi.</p>
 
   <details>
-  <summary><h3>A. Contoh kasus</h3></summary>
+  <summary><h3>A. Teorema produk subaditif</h3></summary>
 
+  <p><strong>Catatan:</strong> $\dim(X\times Y)\le\dim X+\dim Y$ untuk ruang tak kosong dalam kerangka Dimensi hasil kali.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian dimensi hasil kali. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh kasus — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>$\dim(X\times Y)\le\dim X+\dim Y$ untuk ruang tak kosong dan memverifikasinya pada contoh ruang maupun contoh penyangkal klasik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam dimensi hasil kali</li>
-    <li>Kerangka: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding; dimensi hitung terkait: himpunan terbuka-tertutup, interior, closure, dan titik limit</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>$\dim(X\times Y)\le\dim X+\dim Y$ untuk ruang tak kosong.</li><li>Rumusan inti: Untuk ruang metrik separabel tak kosong $X,Y$, berlaku $\dim(X\times Y)\le\dim(X)+\dim(Y)$.</li><li>Batas penerapan: Subaditivitas produk berhingga.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh kasus, dibaca persis dalam pakem cabang Topologi: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien. Unsur istilah yang menyusunnya (contoh kasus) diurai lebih dulu, sebab kekeliruan pada dimensi hasil kali umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Untuk ruang metrik separabel tak kosong $X,Y$, berlaku $\dim(X\times Y)\le\dim(X)+\dim(Y)$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: himpunan terbuka-tertutup, interior, closure, dan titik limit. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh kasus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh kasus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Induksi memakai $\partial(U\times V)=(\partial U\times\overline{V})\cup(\overline{U}\times\partial V)$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang dimensi hasil kali yang memuat contoh kasus: diketahui dan ditanyakan ditulis lebih dulu, pakem grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen diterapkan pada contoh kasus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh kasus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh kasus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: $\dim(S^1\times\mathbb{R})\le 2$ dan $\dim(T^2)\le 2$. Latihan: cek rumus batas pada $[0,1]^2$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam dimensi hasil kali. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Subaditivitas produk berhingga.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh kasus meletakkan bekal bagi seluruh rangkaian dimensi hasil kali. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian dimensi hasil kali. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam dimensi hasil kali</li>
-    <li>Kerangka: terhubung lawan terhubung jalur: kurva sinus topolog pemisah; kerangka kerja terkait: himpunan terbuka-tertutup, interior, closure, dan titik limit</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Topologi: Banach kontraksi titik tetap dan Baire kategori. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam dimensi hasil kali. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang dimensi hasil kali yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam dimensi hasil kali. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini melanjutkan Bab 6 dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa hasil ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Lupa mengecualikan kasus $Y=\emptyset$ ($\dim=-1$).</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>B. Kasus kesamaan tepat produk</h3></summary>
 
+  <p><strong>Catatan:</strong> Kapan $\dim(X\times Y)=\dim X+\dim Y$ berlaku dalam kerangka Dimensi hasil kali.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian dimensi hasil kali. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Kapan $\dim(X\times Y)=\dim X+\dim Y$ berlaku sehingga siap dipakai sebagai fondasi analisis ruang hasil kuotien dan manifold.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam dimensi hasil kali</li>
-    <li>Kerangka: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan; dimensi hitung terkait: himpunan terbuka-tertutup, interior, closure, dan titik limit</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Kapan $\dim(X\times Y)=\dim X+\dim Y$ berlaku.</li><li>Rumusan inti: Kesamaan selalu berlaku bila salah satu faktor adalah $[0,1], \mathbb{R}, S^k$, atau manifold.</li><li>Batas penerapan: Kondisi cukup kesamaan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Topologi — ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam dimensi hasil kali. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Kesamaan selalu berlaku bila salah satu faktor adalah $[0,1], \mathbb{R}, S^k$, atau manifold.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: himpunan terbuka-tertutup, interior, closure, dan titik limit. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Pastikan satu faktor adalah ruang interval/bola/manifold sebelum mengganti $\le$ dengan $=$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi dimensi hasil kali diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: $\dim(C\times[0,1])=1$ dan $\dim(S^2\times S^1)=3$. Latihan: hitung $\dim(T^n)$ dan $\dim(\mathbb{R}^m\times S^n)$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam dimensi hasil kali. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kondisi cukup kesamaan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan dimensi hasil kali dengan pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira kesamaan berlaku untuk seluruh pasangan kompak.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>C. Kejutan Pontryagin (1930)</h3></summary>
 
+  <p><strong>Catatan:</strong> Dua ruang kompak $2$-dimensi berproduk $3$-dimensi dalam kerangka Dimensi hasil kali.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian dimensi hasil kali. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam dimensi hasil kali.</p>
+  <p>Dua ruang kompak $2$-dimensi berproduk $3$-dimensi dengan argumentasi topologi titik-himpunan yang runtut dan bebas celah.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam dimensi hasil kali</li>
-    <li>Kerangka: separasi T0-T4, Urysohn, dan pemanjangan Tietze; kerangka kerja terkait: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>Dua ruang kompak $2$-dimensi berproduk $3$-dimensi.</li><li>Rumusan inti: Pontryagin membangun $P_2, P_3$ kompak dengan $\dim P_2=\dim P_3=2$ namun $\dim(P_2\times P_3)=3$.</li><li>Batas penerapan: Batas tajam teorema produk.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Topologi: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada dimensi hasil kali umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Pontryagin membangun $P_2, P_3$ kompak dengan $\dim P_2=\dim P_3=2$ namun $\dim(P_2\times P_3)=3$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Gunakan selalu tanda $\le$ pada pembuktian umum tanpa hipotesis faktor.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang dimensi hasil kali yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: interaksi torsi mod $2$ dan mod $3$ menurunkan dimensi produk dari $4$ ke $3$. Latihan: mengapa $\mathbb{R}^2	imes\mathbb{R}^2$ tetap $4$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini dimensi hasil kali dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan memeriksa penutup") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Batas tajam teorema produk.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memeriksa penutup", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis $\dim(X	imes Y)=\dim X+\dim Y$ tanpa syarat.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan memeriksa penutup</h3></summary>
+  <summary><h3>D. Produk dengan ruang 0-dimensi</h3></summary>
 
+  <p><strong>Catatan:</strong> $\dim(X\times Z)=\dim X$ bila $Z\neq\emptyset, \dim Z=0$ dalam kerangka Dimensi hasil kali.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memeriksa penutup secara tepat dalam rangkaian dimensi hasil kali. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil latihan memeriksa penutup dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>$\dim(X\times Z)=\dim X$ bila $Z\neq\emptyset, \dim Z=0$ serta menghindari kesalahpahaman antara dimensi intrinsik dan ruang ambient.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memeriksa penutup dalam dimensi hasil kali</li>
-    <li>Kerangka: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; dimensi hitung terkait: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>$\dim(X\times Z)=\dim X$ bila $Z\neq\emptyset, \dim Z=0$.</li><li>Rumusan inti: Jepitan $\dim(X)=\dim(X\times\{z\})\le\dim(X\times Z)\le\dim X+0$ memberi kesamaan tepat.</li><li>Batas penerapan: Produk dengan faktor nol.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan memeriksa penutup dipahami mengikuti pakem cabang Topologi — separasi T0-T4, Urysohn, dan pemanjangan Tietze. Pembaca dikenalkan pada kosakata pokoknya — latihan memeriksa penutup — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di dimensi hasil kali, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Jepitan $\dim(X)=\dim(X\times\{z\})\le\dim(X\times Z)\le\dim X+0$ memberi kesamaan tepat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan memeriksa penutup bertumpu pada pakem cabang ini: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan memeriksa penutup dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Pakai monotonisitas dari bawah dan subaditivitas dari atas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi dimensi hasil kali diambil kasus yang memuat latihan memeriksa penutup, lalu latihan memeriksa penutup dikerjakan mengikuti pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan memeriksa penutup dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan memeriksa penutup harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: $\dim(\mathbb{R}\times C)=1$ dan $\dim(S^2\times\mathbb{Q})=2$. Latihan: hitung $\dim(\mathbb{R}^2\times(\mathbb{R}\setminus\mathbb{Q}))$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam dimensi hasil kali. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa dimensi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Produk dengan faktor nol.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan memeriksa penutup kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa dimensi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan dimensi hasil kali dengan pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira $\mathbb{R}	imes C$ berdimensi $2$.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa dimensi</h3></summary>
+  <summary><h3>E. Produk terhitung dan kubus Hilbert</h3></summary>
 
+  <p><strong>Catatan:</strong> $\dim([0,1]^\mathbb{N})=\dim(\ell^2)=\infty$ dalam kerangka Dimensi hasil kali.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa dimensi secara tepat dalam rangkaian dimensi hasil kali. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa dimensi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>$\dim([0,1]^\mathbb{N})=\dim(\ell^2)=\infty$ serta membedakannya secara tegas dari sifat geometri atau aljabar linear.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa dimensi dalam dimensi hasil kali</li>
-    <li>Kerangka: Banach kontraksi titik tetap dan Baire kategori; kerangka kerja terkait: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>$\dim([0,1]^\mathbb{N})=\dim(\ell^2)=\infty$.</li><li>Rumusan inti: Kubus Hilbert $Q=[0,1]^{\mathbb{N}}$ memuat salinan $[0,1]^n$ untuk semua $n$, sehingga $\dim(Q)=\infty$.</li><li>Batas penerapan: Dimensi tak hingga.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa dimensi sebagaimana dirumuskan pakem cabang Topologi: homologi singular rantai-batas-siklus dan karakteristik Euler. Istilah penyusunnya — memeriksa dimensi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam dimensi hasil kali. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Kubus Hilbert $Q=[0,1]^{\mathbb{N}}$ memuat salinan $[0,1]^n$ untuk semua $n$, sehingga $\dim(Q)=\infty$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa dimensi diringkas oleh pakem cabang berikut: terhubung lawan terhubung jalur: kurva sinus topolog pemisah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa dimensi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Benamkan $[0,1]^n$ untuk sembarang $n$ lalu terapkan monotonisitas.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa dimensi dari awal sampai akhir: rumusan soal, penerapan pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze pada memeriksa dimensi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa dimensi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa dimensi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: $C([0,1])$ memuat ruang polinom derajat $<n$ ($\cong\mathbb{R}^n$), jadi $\dim=\infty$. Latihan: cek pembenaman $[0,1]^n\hookrightarrow C([0,1])$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam dimensi hasil kali. Ruang subbab sebelumnya ("Latihan memeriksa penutup") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Dimensi tak hingga.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memeriksa penutup" sebagai bekal masuk; tanpa bekal itu, memeriksa dimensi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal dimensi hasil kali untuk dipakai pada bab berikutnya, "Ruang lokal Euklides". Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa dimensi sebagai bahan mentahnya.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menghubungkan ke Bab 8. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira ruang metrik kompak wajib berdimensi hingga.</p>
 
   </details>
 
@@ -1699,220 +1240,165 @@
 <details>
 <summary><h2>Bab 8: Ruang lokal Euklides</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Teori Dimensi dan Ruang Lokal-Euklides" (Bidang Matematika, cabang Topologi, kelompok 05. Ruang Fungsi, Baire, dan Dimensi). Isi bab bergerak melalui setiap titik mirip ruang Euklides; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan ruang lokal Euklides sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Ruang lokal Euklides secara runtut melalui: Definisi lokal-Euklides n-dimensi, Peta lokal (chart) dan atlas topologis, Keunikan dimensi lokal, Syarat Hausdorff dan basis terhitung, Ruang lokal-Euklides berbatas (H^n). Seluruh definisi dan contoh merujuk literatur baku teori dimensi.</p>
 
   <details>
-  <summary><h3>A. Setiap titik mirip ruang Euklides</h3></summary>
+  <summary><h3>A. Definisi lokal-Euklides n-dimensi</h3></summary>
 
+  <p><strong>Catatan:</strong> Setiap titik punya lingkungan buka homeomorfis $\mathbb{R}^n$ dalam kerangka Ruang lokal Euklides.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan setiap titik mirip ruang Euklides secara tepat dalam rangkaian ruang lokal Euklides. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai setiap titik mirip ruang Euklides — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Setiap titik punya lingkungan buka homeomorfis $\mathbb{R}^n$ lengkap dengan pemeriksaan seluruh hipotesis teorema sebelum diterapkan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok setiap titik mirip ruang Euklides dalam ruang lokal Euklides</li>
-    <li>Kerangka: Peano pengisi ruang dan Weierstrass tak-terdiferensial; dimensi hitung terkait: metrik ekuivalen kuat lawan ekuivalen topologis</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Setiap titik punya lingkungan buka homeomorfis $\mathbb{R}^n$.</li><li>Rumusan inti: $X$ lokal-Euklides $n$-dimensi bila tiap $x\in X$ punya $U$ buka dengan $\varphi:U\to V\subset\mathbb{R}^n$ homeomorfisma.</li><li>Batas penerapan: Definisi murni lokal-Euklides.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti setiap titik mirip ruang Euklides sebagaimana dirumuskan pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Unsur istilah yang menyusunnya (setiap titik mirip ruang Euklides) diurai lebih dulu, sebab kekeliruan pada ruang lokal Euklides umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>$X$ lokal-Euklides $n$-dimensi bila tiap $x\in X$ punya $U$ buka dengan $\varphi:U\to V\subset\mathbb{R}^n$ homeomorfisma.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur setiap titik mirip ruang Euklides diringkas oleh pakem cabang berikut: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi setiap titik mirip ruang Euklides pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Persempit $V$ menjadi bola buka $B(x,\varepsilon)\cong\mathbb{R}^n$ bila diperlukan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus setiap titik mirip ruang Euklides dari awal sampai akhir: rumusan soal, penerapan pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen pada setiap titik mirip ruang Euklides, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data setiap titik mirip ruang Euklides yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang setiap titik mirip ruang Euklides dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: $S^1$ lokal-Euklides $1$-dimensi via busur buka. Latihan: buktikan $B(0,1)\cong\mathbb{R}^n$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam ruang lokal Euklides. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Definisi murni lokal-Euklides.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, setiap titik mirip ruang Euklides meletakkan bekal bagi seluruh rangkaian ruang lokal Euklides. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem himpunan terbuka-tertutup, interior, closure, dan titik limit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil setiap titik mirip ruang Euklides sebagai bahan mentahnya.</p>
+  <p>Subbab ini melanjutkan Bab 7 dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira $X$ harus homeomorfis global dengan $\mathbb{R}^n$.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
+  <summary><h3>B. Peta lokal (chart) dan atlas topologis</h3></summary>
 
+  <p><strong>Catatan:</strong> Keluarga peta peliput beserta peta transisi dalam kerangka Ruang lokal Euklides.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian ruang lokal Euklides. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Keluarga peta peliput beserta peta transisi dan memverifikasinya pada contoh ruang maupun contoh penyangkal klasik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam ruang lokal Euklides</li>
-    <li>Kerangka: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen; kerangka kerja terkait: metrik ekuivalen kuat lawan ekuivalen topologis</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Keluarga peta peliput beserta peta transisi.</li><li>Rumusan inti: Atlas topologis $\{(U_\alpha,\varphi_\alpha)\}$ memenuhi $\bigcup U_\alpha=X$ dengan transisi $\varphi_\beta\circ\varphi_\alpha^{-1}$ homeomorfisma.</li><li>Batas penerapan: Bahasa atlas topologis.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Topologi: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Pembaca dikenalkan pada kosakata pokoknya — contoh kasus — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ruang lokal Euklides, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Atlas topologis $\{(U_\alpha,\varphi_\alpha)\}$ memenuhi $\bigcup U_\alpha=X$ dengan transisi $\varphi_\beta\circ\varphi_\alpha^{-1}$ homeomorfisma.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Cek liputan penuh, homeomorfisma tiap peta, dan kontinuitas peta transisi serta inversnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: dua proyeksi stereografis meliput penuh $S^n$. Latihan: tulis transisi $\varphi_S\circ\varphi_N^{-1}$ di $\mathbb{R}^n\setminus\{0\}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam ruang lokal Euklides. Ruang subbab sebelumnya ("Setiap titik mirip ruang Euklides") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Bahasa atlas topologis.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Setiap titik mirip ruang Euklides" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira $S^n$ bisa diliput satu peta tunggal.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Keunikan dimensi lokal</h3></summary>
 
+  <p><strong>Catatan:</strong> Bukti via invariansi domain Brouwer dalam kerangka Ruang lokal Euklides.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian ruang lokal Euklides. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam ruang lokal Euklides.</p>
+  <p>Bukti via invariansi domain Brouwer sehingga siap dipakai sebagai fondasi analisis ruang hasil kuotien dan manifold.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam ruang lokal Euklides</li>
-    <li>Kerangka: homologi singular rantai-batas-siklus dan karakteristik Euler; dimensi hitung terkait: metrik ekuivalen kuat lawan ekuivalen topologis</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Bukti via invariansi domain Brouwer.</li><li>Rumusan inti: Jika satu titik berada di peta ke $\mathbb{R}^n$ dan $\mathbb{R}^m$, transisi memaksa $n=m$ lewat Brouwer (Bab 5C).</li><li>Batas penerapan: Keunikan dimensi ruang lokal-Euklides.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Topologi: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ruang lokal Euklides. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Jika satu titik berada di peta ke $\mathbb{R}^n$ dan $\mathbb{R}^m$, transisi memaksa $n=m$ lewat Brouwer (Bab 5C).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Pada $X$ terhubung, himpunan titik berdimensi lokal $n$ bersifat buka dan saling lepas sehingga hanya satu $n$ tak kosong.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ruang lokal Euklides yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: $\mathbb{R}\sqcup\mathbb{R}^2$ punya dua komponen berbeda dimensi; manifold menuntut $n$ seragam. Latihan: buktikan tak ada irisan peta $\mathbb{R}^2$ dan $\mathbb{R}^3$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam ruang lokal Euklides. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Keunikan dimensi ruang lokal-Euklides.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Wikipedia, <em>Invariance of domain</em> (Brouwer, 1912; <a href="https://en.wikipedia.org/wiki/Invariance_of_domain">en.wikipedia.org</a>).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap keunikan otomatis tanpa Brouwer.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Syarat Hausdorff dan basis terhitung</h3></summary>
 
+  <p><strong>Catatan:</strong> Menutup celah patologi menuju manifold topologis dalam kerangka Ruang lokal Euklides.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian ruang lokal Euklides. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Menutup celah patologi menuju manifold topologis dengan argumentasi topologi titik-himpunan yang runtut dan bebas celah.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam ruang lokal Euklides</li>
-    <li>Kerangka: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga; kerangka kerja terkait: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Menutup celah patologi menuju manifold topologis.</li><li>Rumusan inti: Menambahkan Hausdorff dan basis terhitung mencegah garis dua asal dan garis panjang.</li><li>Batas penerapan: Transisi ke definisi manifold Buku 34.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Topologi: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada ruang lokal Euklides umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Menambahkan Hausdorff dan basis terhitung mencegah garis dua asal dan garis panjang.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Uji ketiga aksioma terpisah: lokal-Euklides, Hausdorff, dan basis terhitung.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: garis dengan dua asal lokal-Euklides namun gagal Hausdorff. Latihan: alasan subruang $\mathbb{R}^k$ otomatis Hausdorff dan berbasis terhitung.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini ruang lokal Euklides dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa dimensi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Transisi ke definisi manifold Buku 34.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa dimensi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan lokal-Euklides dengan manifold.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa dimensi</h3></summary>
+  <summary><h3>E. Ruang lokal-Euklides berbatas (H^n)</h3></summary>
 
+  <p><strong>Catatan:</strong> Peta ke setengah-ruang $\mathbb{H}^n=\{x_n\ge 0\}$ dalam kerangka Ruang lokal Euklides.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa dimensi secara tepat dalam rangkaian ruang lokal Euklides. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa dimensi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Peta ke setengah-ruang $\mathbb{H}^n=\{x_n\ge 0\}$ serta menghindari kesalahpahaman antara dimensi intrinsik dan ruang ambient.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa dimensi dalam ruang lokal Euklides</li>
-    <li>Kerangka: himpunan terbuka-tertutup, interior, closure, dan titik limit; dimensi hitung terkait: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Peta ke setengah-ruang $\mathbb{H}^n=\{x_n\ge 0\}$.</li><li>Rumusan inti: Akibat Brouwer, titik interior ($\{x_n>0\}$) tak pernah dipetakan homeomorfis ke titik batas ($\{x_n=0\}$).</li><li>Batas penerapan: Pengantar ruang berbatas.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa dimensi, dibaca persis dalam pakem cabang Topologi: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Istilah penyusunnya — memeriksa dimensi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ruang lokal Euklides. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Akibat Brouwer, titik interior ($\{x_n>0\}$) tak pernah dipetakan homeomorfis ke titik batas ($\{x_n=0\}$).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa dimensi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa dimensi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Klasifikasikan tiap titik melalui citra petanya di $\mathbb{H}^n$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ruang lokal Euklides yang memuat memeriksa dimensi: diketahui dan ditanyakan ditulis lebih dulu, pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga diterapkan pada memeriksa dimensi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa dimensi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa dimensi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: $D^2$ memiliki interior $B^2$ dan batas $S^1$. Latihan: batas dari $S^1\times[0,1]$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam ruang lokal Euklides. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengantar ruang berbatas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa dimensi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal ruang lokal Euklides untuk dipakai pada bab berikutnya, "Contoh ruang lokal Euklides". Pada peta cabang Topologi, pokok ini bertumpu pada pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menghubungkan ke Bab 9. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira sudut persegi bukan titik batas.</p>
 
   </details>
 
@@ -1921,220 +1407,165 @@
 <details>
 <summary><h2>Bab 9: Contoh ruang lokal Euklides</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Teori Dimensi dan Ruang Lokal-Euklides" (Bidang Matematika, cabang Topologi, kelompok 05. Ruang Fungsi, Baire, dan Dimensi). Isi bab bergerak melalui lingkaran; Bola; Contoh kasus; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh ruang lokal Euklides sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Contoh ruang lokal Euklides secara runtut melalui: Ruang Euklides, open set, dan bola S^n, Produk: silinder dan torus T^n, Ruang proyektif real RP^n, Grup matriks GL_n(R) dan SO(2), Grafik fungsi kontinu di R^{n+1}. Seluruh definisi dan contoh merujuk literatur baku teori dimensi.</p>
 
   <details>
-  <summary><h3>A. Lingkaran</h3></summary>
+  <summary><h3>A. Ruang Euklides, open set, dan bola S^n</h3></summary>
 
+  <p><strong>Catatan:</strong> Atlas eksplisit proyeksi stereografis dalam kerangka Contoh ruang lokal Euklides.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lingkaran secara tepat dalam rangkaian contoh ruang lokal Euklides. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok lingkaran tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Atlas eksplisit proyeksi stereografis serta membedakannya secara tegas dari sifat geometri atau aljabar linear.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok lingkaran dalam contoh ruang lokal Euklides</li>
-    <li>Kerangka: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen; dimensi hitung terkait: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Atlas eksplisit proyeksi stereografis.</li><li>Rumusan inti: $\varphi_N(x_1,\dots,x_{n+1})=\frac{1}{1-x_{n+1}}(x_1,\dots,x_n)$ memetakan $S^n\setminus\{N\}\xrightarrow{\sim}\mathbb{R}^n$.</li><li>Batas penerapan: Atlas bola $S^n$.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: lingkaran dipahami mengikuti pakem cabang Topologi — ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Istilah penyusunnya — lingkaran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh ruang lokal Euklides. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>$\varphi_N(x_1,\dots,x_{n+1})=\frac{1}{1-x_{n+1}}(x_1,\dots,x_n)$ memetakan $S^n\setminus\{N\}\xrightarrow{\sim}\mathbb{R}^n$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada lingkaran bertumpu pada pakem cabang ini: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal lingkaran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Gunakan dua peta dari kutub utara $N$ dan kutub selatan $S$ untuk meliputi seluruh $S^n$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh ruang lokal Euklides diambil kasus yang memuat lingkaran, lalu lingkaran dikerjakan mengikuti pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data lingkaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga lingkaran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: pada $S^1$, $(-1,0)\mapsto -1$ dan $(0,-1)\mapsto 0$. Latihan: hitung invers $\varphi_N^{-1}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh ruang lokal Euklides. Ruang subbab berikutnya ("Bola") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Atlas bola $S^n$.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, lingkaran meletakkan bekal bagi seluruh rangkaian contoh ruang lokal Euklides. Ke depan, hasilnya diteruskan ke "Bola", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan contoh ruang lokal Euklides dengan pakem homologi singular rantai-batas-siklus dan karakteristik Euler; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini melanjutkan Bab 8 dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa mengecualikan kutub proyeksi $N$.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Bola</h3></summary>
+  <summary><h3>B. Produk: silinder dan torus T^n</h3></summary>
 
+  <p><strong>Catatan:</strong> Hasil kali peta lokal tetap peta lokal dalam kerangka Contoh ruang lokal Euklides.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bola secara tepat dalam rangkaian contoh ruang lokal Euklides. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai bola — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Hasil kali peta lokal tetap peta lokal lengkap dengan pemeriksaan seluruh hipotesis teorema sebelum diterapkan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok bola dalam contoh ruang lokal Euklides</li>
-    <li>Kerangka: metrik ekuivalen kuat lawan ekuivalen topologis; kerangka kerja terkait: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Hasil kali peta lokal tetap peta lokal.</li><li>Rumusan inti: Produk peta $(U\times V,\varphi\times\psi)$ mendarat di $\mathbb{R}^{m+n}$.</li><li>Batas penerapan: Produk ruang lokal-Euklides.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti bola sebagaimana dirumuskan pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Istilah penyusunnya — bola — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh ruang lokal Euklides. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Produk peta $(U\times V,\varphi\times\psi)$ mendarat di $\mathbb{R}^{m+n}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur bola diringkas oleh pakem cabang berikut: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi bola pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Kalikan seluruh peta dari atlas faktor pertama dan kedua.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bola dari awal sampai akhir: rumusan soal, penerapan pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial pada bola, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data bola yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang bola dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: $T^2=S^1\times S^1$ diliput $4$ peta produk ($\dim=2$). Latihan: $\mathbb{R}^2\times S^3$ berdimensi $5$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh ruang lokal Euklides. Ruang subbab sebelumnya ("Lingkaran") dan subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Produk ruang lokal-Euklides.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lingkaran" sebagai bekal masuk; tanpa bekal itu, bola kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem metrik ekuivalen kuat lawan ekuivalen topologis; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil bola sebagai bahan mentahnya.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira $\dim(T^2)=3$ karena gambar di $\mathbb{R}^3$.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Contoh kasus</h3></summary>
+  <summary><h3>C. Ruang proyektif real RP^n</h3></summary>
 
+  <p><strong>Catatan:</strong> Atlas koordinat homogen standar dalam kerangka Contoh ruang lokal Euklides.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian contoh ruang lokal Euklides. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh kasus tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Atlas koordinat homogen standar dan memverifikasinya pada contoh ruang maupun contoh penyangkal klasik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam contoh ruang lokal Euklides</li>
-    <li>Kerangka: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; dimensi hitung terkait: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Atlas koordinat homogen standar.</li><li>Rumusan inti: $U_i=\{[x_0:\dots:x_n]:x_i\neq 0\}$ dengan peta membagi oleh $x_i$ mendarat di $\mathbb{R}^n$.</li><li>Batas penerapan: Contoh kuotien klasik.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh kasus dipahami mengikuti pakem cabang Topologi — ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh ruang lokal Euklides. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>$U_i=\{[x_0:\dots:x_n]:x_i\neq 0\}$ dengan peta membagi oleh $x_i$ mendarat di $\mathbb{R}^n$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh kasus bertumpu pada pakem cabang ini: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh kasus dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Tunjukkan $\bigcup U_i=\mathbb{R}P^n$ dan invers $\varphi_i^{-1}$ kontinu.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh ruang lokal Euklides diambil kasus yang memuat contoh kasus, lalu contoh kasus dikerjakan mengikuti pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh kasus dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh kasus harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: $\mathbb{R}P^1\cong S^1$ dan $\mathbb{R}P^2$ diliput $3$ peta ($\dim=2$). Latihan: transisi $\varphi_1\circ\varphi_0^{-1}$ pada $\mathbb{R}P^2$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini contoh ruang lokal Euklides dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bola") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Contoh kuotien klasik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Bola" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan contoh ruang lokal Euklides dengan pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira $\mathbb{R}P^2$ berdimensi $3$ karena tak muat di $\mathbb{R}^3$.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
+  <summary><h3>D. Grup matriks GL_n(R) dan SO(2)</h3></summary>
 
+  <p><strong>Catatan:</strong> Himpunan matriks sebagai lokal-Euklides dalam kerangka Contoh ruang lokal Euklides.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian contoh ruang lokal Euklides. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh ruang lokal Euklides.</p>
+  <p>Himpunan matriks sebagai lokal-Euklides sehingga siap dipakai sebagai fondasi analisis ruang hasil kuotien dan manifold.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam contoh ruang lokal Euklides</li>
-    <li>Kerangka: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding; kerangka kerja terkait: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Himpunan matriks sebagai lokal-Euklides.</li><li>Rumusan inti: $\mathrm{GL}_n(\mathbb{R})=\det^{-1}(\mathbb{R}\setminus\{0\})$ buka di $\mathbb{R}^{n^2}$, sehingga lokal-Euklides berdimensi $n^2$.</li><li>Batas penerapan: Pengantar grup matriks Lie.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada contoh ruang lokal Euklides umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>$\mathrm{GL}_n(\mathbb{R})=\det^{-1}(\mathbb{R}\setminus\{0\})$ buka di $\mathbb{R}^{n^2}$, sehingga lokal-Euklides berdimensi $n^2$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Gunakan kontinuitas determinan untuk $\mathrm{GL}_n$ dan sudut $(\cos	heta,\sin	heta)$ untuk $\mathrm{SO}(2)$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: $\mathrm{GL}_2(\mathbb{R})$ berdimensi $4$ dan $\mathrm{SO}(2)\cong S^1$ berdimensi $1$. Latihan: dimensi $\mathrm{SL}_2(\mathbb{R})$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh ruang lokal Euklides. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pengantar grup matriks Lie.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem Banach kontraksi titik tetap dan Baire kategori; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira $\dim(\mathrm{GL}_2(\mathbb{R}))=2$.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
+  <summary><h3>E. Grafik fungsi kontinu di R^{n+1}</h3></summary>
 
+  <p><strong>Catatan:</strong> Homeomorfisma proyeksi vertikal untuk grafik kontinu dalam kerangka Contoh ruang lokal Euklides.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian contoh ruang lokal Euklides. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Homeomorfisma proyeksi vertikal untuk grafik kontinu dengan argumentasi topologi titik-himpunan yang runtut dan bebas celah.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam contoh ruang lokal Euklides</li>
-    <li>Kerangka: terhubung lawan terhubung jalur: kurva sinus topolog pemisah; dimensi hitung terkait: terhubung lawan terhubung jalur: kurva sinus topolog pemisah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>Homeomorfisma proyeksi vertikal untuk grafik kontinu.</li><li>Rumusan inti: $\Gamma_f=\{(x,f(x)):x\in U\}\cong U$ via $\pi(x,f(x))=x$ dengan invers kontinu $x\mapsto(x,f(x))$.</li><li>Batas penerapan: Grafik kontinu vs diferensial.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Topologi — ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh ruang lokal Euklides. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>$\Gamma_f=\{(x,f(x)):x\in U\}\cong U$ via $\pi(x,f(x))=x$ dengan invers kontinu $x\mapsto(x,f(x))$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Tidak mensyaratkan turunan; cukup kontinuitas $f$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh ruang lokal Euklides diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: $y=|x|$ di $\mathbb{R}^2$ tetap lokal-Euklides $1$-dimensi meski tajam di $0$. Latihan: $z=x^2+y^2$ berdimensi $2$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh ruang lokal Euklides. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Grafik kontinu vs diferensial.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh ruang lokal Euklides untuk dipakai pada bab berikutnya, "Ruang bukan lokal Euklides". Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan contoh ruang lokal Euklides dengan pakem homologi singular rantai-batas-siklus dan karakteristik Euler; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menghubungkan ke Bab 10. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menolak $y=|x|$ sebagai lokal-Euklides karena tak terdiferensialkan.</p>
 
   </details>
 
@@ -2143,263 +1574,165 @@
 <details>
 <summary><h2>Bab 10: Ruang bukan lokal Euklides</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Teori Dimensi dan Ruang Lokal-Euklides" (Bidang Matematika, cabang Topologi, kelompok 05. Ruang Fungsi, Baire, dan Dimensi). Isi bab bergerak melalui dua cakram bersinggungan; Contoh kasus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan ruang bukan lokal Euklides sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Ruang bukan lokal Euklides secara runtut melalui: Titik percabangan: huruf T, salib, dan kerucut ganda, Ruang 0-dimensi tak diskrit (Q dan Cantor), Ruang tak terhubung lokal, Dimensi heterogen (lollipop), Ruang Banach tak hingga (l^2, C([0,1])). Seluruh definisi dan contoh merujuk literatur baku teori dimensi.</p>
 
   <details>
-  <summary><h3>A. Dua cakram bersinggungan</h3></summary>
+  <summary><h3>A. Titik percabangan: huruf T, salib, dan kerucut ganda</h3></summary>
 
+  <p><strong>Catatan:</strong> Uji penghapusan titik (cut-point) dalam kerangka Ruang bukan lokal Euklides.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dua cakram bersinggungan secara tepat dalam rangkaian ruang bukan lokal Euklides. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai dua cakram bersinggungan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Uji penghapusan titik (cut-point) serta menghindari kesalahpahaman antara dimensi intrinsik dan ruang ambient.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok dua cakram bersinggungan dalam ruang bukan lokal Euklides</li>
-    <li>Kerangka: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan; dimensi hitung terkait: terhubung lawan terhubung jalur: kurva sinus topolog pemisah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Uji penghapusan titik (cut-point).</li><li>Rumusan inti: Pada $\mathbb{R}^n\setminus\{0\}$, ada $2$ komponen ($n=1$) atau $1$ komponen ($n\ge 2$).</li><li>Batas penerapan: Uji penyangkal cut-point.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: dua cakram bersinggungan dipahami mengikuti pakem cabang Topologi — Peano pengisi ruang dan Weierstrass tak-terdiferensial. Pembaca dikenalkan pada kosakata pokoknya — dua cakram bersinggungan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ruang bukan lokal Euklides, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pada $\mathbb{R}^n\setminus\{0\}$, ada $2$ komponen ($n=1$) atau $1$ komponen ($n\ge 2$).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada dua cakram bersinggungan bertumpu pada pakem cabang ini: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal dua cakram bersinggungan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Hapus titik $x$ dari lingkungan kecil $U$: jika komponen $>2$ (atau $2$ pada $n=2$), gagal lokal-Euklides.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi ruang bukan lokal Euklides diambil kasus yang memuat dua cakram bersinggungan, lalu dua cakram bersinggungan dikerjakan mengikuti pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data dua cakram bersinggungan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga dua cakram bersinggungan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: pusat huruf T memberi $3$ komponen; puncak kerucut ganda memberi $2$ komponen. Latihan: uji pusat angka 8.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam ruang bukan lokal Euklides. Ruang subbab berikutnya ("Contoh kasus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Uji penyangkal cut-point.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, dua cakram bersinggungan meletakkan bekal bagi seluruh rangkaian ruang bukan lokal Euklides. Ke depan, hasilnya diteruskan ke "Contoh kasus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan ruang bukan lokal Euklides dengan pakem metrik ekuivalen kuat lawan ekuivalen topologis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini melanjutkan Bab 9 dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyangkal tanpa argumen komponen.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Contoh kasus</h3></summary>
+  <summary><h3>B. Ruang 0-dimensi tak diskrit (Q dan Cantor)</h3></summary>
 
+  <p><strong>Catatan:</strong> Keterhubungan lokal wajib untuk n>=1 dalam kerangka Ruang bukan lokal Euklides.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh kasus secara tepat dalam rangkaian ruang bukan lokal Euklides. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh kasus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Keterhubungan lokal wajib untuk n>=1 serta membedakannya secara tegas dari sifat geometri atau aljabar linear.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh kasus dalam ruang bukan lokal Euklides</li>
-    <li>Kerangka: separasi T0-T4, Urysohn, dan pemanjangan Tietze; kerangka kerja terkait: terhubung lawan terhubung jalur: kurva sinus topolog pemisah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>Keterhubungan lokal wajib untuk n>=1.</li><li>Rumusan inti: Setiap ruang lokal-Euklides ($n\ge 1$) terhubung lokal; $\mathbb{Q}$ dan $C$ terputus total.</li><li>Batas penerapan: Kegagalan ruang 0-dimensi rapat.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh kasus sebagaimana dirumuskan pakem cabang Topologi: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Istilah penyusunnya — contoh kasus — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ruang bukan lokal Euklides. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Setiap ruang lokal-Euklides ($n\ge 1$) terhubung lokal; $\mathbb{Q}$ dan $C$ terputus total.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh kasus diringkas oleh pakem cabang berikut: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh kasus pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Buktikan tiada lingkungan buka terhubung berisi $>1$ titik.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh kasus dari awal sampai akhir: rumusan soal, penerapan pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial pada contoh kasus, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh kasus yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh kasus dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: $(a,b)\cap\mathbb{Q}$ terputus oleh bilangan irasional. Latihan: uji $\mathbb{R}^2\setminus(\mathbb{Q}\times\mathbb{R})$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam ruang bukan lokal Euklides. Ruang subbab sebelumnya ("Dua cakram bersinggungan") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kegagalan ruang 0-dimensi rapat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dua cakram bersinggungan" sebagai bekal masuk; tanpa bekal itu, contoh kasus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem metrik ekuivalen kuat lawan ekuivalen topologis; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh kasus sebagai bahan mentahnya.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira $\mathbb{Q}$ adalah 0-manifold.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
+  <summary><h3>C. Ruang tak terhubung lokal</h3></summary>
 
+  <p><strong>Catatan:</strong> Kurva sinus topolog dan ruang sisir dalam kerangka Ruang bukan lokal Euklides.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian ruang bukan lokal Euklides. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Kurva sinus topolog dan ruang sisir lengkap dengan pemeriksaan seluruh hipotesis teorema sebelum diterapkan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam ruang bukan lokal Euklides</li>
-    <li>Kerangka: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; dimensi hitung terkait: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>Kurva sinus topolog dan ruang sisir.</li><li>Rumusan inti: Pada kurva sinus topolog, setiap bola di sekitar $(0,0)$ memuat tak hingga cabang terpisah.</li><li>Batas penerapan: Terhubung global vs lokal.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Topologi: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ruang bukan lokal Euklides, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Pada kurva sinus topolog, setiap bola di sekitar $(0,0)$ memuat tak hingga cabang terpisah.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Tunjukkan tidak adanya basis lingkungan buka terhubung lintasan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ruang bukan lokal Euklides yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: kurva sinus topolog terhubung dan $\dim=1$, namun bukan 1-manifold. Latihan: titik gagal ruang sisir.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam ruang bukan lokal Euklides. Ruang subbab sebelumnya ("Contoh kasus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Terhubung global vs lokal.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh kasus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem metrik ekuivalen kuat lawan ekuivalen topologis dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira keterhubungan global cukup.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
+  <summary><h3>D. Dimensi heterogen (lollipop)</h3></summary>
 
+  <p><strong>Catatan:</strong> Cakram ditempeli antena ruas garis dalam kerangka Ruang bukan lokal Euklides.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian ruang bukan lokal Euklides. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam ruang bukan lokal Euklides.</p>
+  <p>Cakram ditempeli antena ruas garis dan memverifikasinya pada contoh ruang maupun contoh penyangkal klasik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam ruang bukan lokal Euklides</li>
-    <li>Kerangka: Banach kontraksi titik tetap dan Baire kategori; kerangka kerja terkait: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Cakram ditempeli antena ruas garis.</li><li>Rumusan inti: Titik sambung memiliki potongan 2D sekaligus 1D sehingga tidak homeomorfis $\mathbb{R}^1$ maupun $\mathbb{R}^2$.</li><li>Batas penerapan: Kegagalan akibat dimensi tak seragam.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ruang bukan lokal Euklides, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Titik sambung memiliki potongan 2D sekaligus 1D sehingga tidak homeomorfis $\mathbb{R}^1$ maupun $\mathbb{R}^2$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Uji penghapusan titik di dekat titik sambung pada kedua cabang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang ruang bukan lokal Euklides yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: $D^2\cup(\{0\}\times[0,1])$ berdimensi $2$ namun gagal lokal-Euklides di $(0,0)$. Latihan: uji bidang plus sumbu $z\ge 0$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam ruang bukan lokal Euklides. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Latihan memeriksa penutup") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kegagalan akibat dimensi tak seragam.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memeriksa penutup", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem himpunan terbuka-tertutup, interior, closure, dan titik limit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira seluruh titik ruang berdimensi $2$ berlingkungan 2D.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan memeriksa penutup</h3></summary>
+  <summary><h3>E. Ruang Banach tak hingga (l^2, C([0,1]))</h3></summary>
 
+  <p><strong>Catatan:</strong> Ketidakkompakan lokal bola satuan (teorema Riesz) dalam kerangka Ruang bukan lokal Euklides.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memeriksa penutup secara tepat dalam rangkaian ruang bukan lokal Euklides. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok latihan memeriksa penutup tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Ketidakkompakan lokal bola satuan (teorema Riesz) sehingga siap dipakai sebagai fondasi analisis ruang hasil kuotien dan manifold.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memeriksa penutup dalam ruang bukan lokal Euklides</li>
-    <li>Kerangka: Peano pengisi ruang dan Weierstrass tak-terdiferensial; dimensi hitung terkait: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Ketidakkompakan lokal bola satuan (teorema Riesz).</li><li>Rumusan inti: Ruang lokal-Euklides wajib lokal kompak; bola tertutup satuan di $\ell^2$ tidak kompak.</li><li>Batas penerapan: Batas ruang berdimensi tak hingga.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: latihan memeriksa penutup dipahami mengikuti pakem cabang Topologi — Peano pengisi ruang dan Weierstrass tak-terdiferensial. Istilah penyusunnya — latihan memeriksa penutup — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam ruang bukan lokal Euklides. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Ruang lokal-Euklides wajib lokal kompak; bola tertutup satuan di $\ell^2$ tidak kompak.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada latihan memeriksa penutup bertumpu pada pakem cabang ini: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal latihan memeriksa penutup dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Gunakan barisan ortonormal $\{e_k\}$ berjarak $\sqrt{2}$ tanpa subbarisan konvergen.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi ruang bukan lokal Euklides diambil kasus yang memuat latihan memeriksa penutup, lalu latihan memeriksa penutup dikerjakan mengikuti pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data latihan memeriksa penutup dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga latihan memeriksa penutup harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: $\ell^2$ dan $C([0,1])$ gagal lokal-Euklides untuk semua $n$ hingga. Latihan: $f_k(x)=x^k$ di $C([0,1])$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini ruang bukan lokal Euklides dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa dimensi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Batas ruang berdimensi tak hingga.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, latihan memeriksa penutup kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa dimensi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan ruang bukan lokal Euklides dengan pakem metrik ekuivalen kuat lawan ekuivalen topologis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menghubungkan ke Bab 11. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
 
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa dimensi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa dimensi secara tepat dalam rangkaian ruang bukan lokal Euklides. Pada akhir subbab, pembaca sanggup membedakan memeriksa dimensi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam ruang bukan lokal Euklides.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa dimensi dalam ruang bukan lokal Euklides</li>
-    <li>Kerangka: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen; kerangka kerja terkait: separasi T0-T4, Urysohn, dan pemanjangan Tietze</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa dimensi dipahami mengikuti pakem cabang Topologi — Peano pengisi ruang dan Weierstrass tak-terdiferensial. Pembaca dikenalkan pada kosakata pokoknya — memeriksa dimensi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di ruang bukan lokal Euklides, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa dimensi bertumpu pada pakem cabang ini: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa dimensi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi ruang bukan lokal Euklides diambil kasus yang memuat memeriksa dimensi, lalu memeriksa dimensi dikerjakan mengikuti pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa dimensi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa dimensi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini ruang bukan lokal Euklides dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Latihan memeriksa penutup") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memeriksa penutup" sebagai bekal masuk; tanpa bekal itu, memeriksa dimensi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal ruang bukan lokal Euklides untuk dipakai pada bab berikutnya, "Tabel ruang dan dimensinya". Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan ruang bukan lokal Euklides dengan pakem Banach kontraksi titik tetap dan Baire kategori; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba proyeksi berhingga ke $\mathbb{R}^n$.</p>
 
   </details>
 
@@ -2408,220 +1741,165 @@
 <details>
 <summary><h2>Bab 11: Tabel ruang dan dimensinya</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Teori Dimensi dan Ruang Lokal-Euklides" (Bidang Matematika, cabang Topologi, kelompok 05. Ruang Fungsi, Baire, dan Dimensi). Isi bab bergerak melalui kolom ruang; Kolom dimensi; Contoh pengisian; Memeriksa hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tabel ruang dan dimensinya sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Tabel ruang dan dimensinya secara runtut melalui: Katalog ruang 0D dan 1D, Katalog ruang 2D dan 3D, Perbandingan ind, Ind, dim, Tabel subruang R^2 dan R^3, Pohon keputusan lokal-Euklides. Seluruh definisi dan contoh merujuk literatur baku teori dimensi.</p>
 
   <details>
-  <summary><h3>A. Kolom ruang</h3></summary>
+  <summary><h3>A. Katalog ruang 0D dan 1D</h3></summary>
 
+  <p><strong>Catatan:</strong> Tabel ringkas sifat kunci ruang dimensi rendah dalam kerangka Tabel ruang dan dimensinya.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom ruang secara tepat dalam rangkaian tabel ruang dan dimensinya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil kolom ruang dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Tabel ringkas sifat kunci ruang dimensi rendah dengan argumentasi topologi titik-himpunan yang runtut dan bebas celah.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom ruang dalam tabel ruang dan dimensinya</li>
-    <li>Kerangka: homologi singular rantai-batas-siklus dan karakteristik Euler; dimensi hitung terkait: separasi T0-T4, Urysohn, dan pemanjangan Tietze</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Tabel ringkas sifat kunci ruang dimensi rendah.</li><li>Rumusan inti: Kolom baku: Ruang, $\dim$, Kompak?, Lokal-Euklides?, dan ciri utama.</li><li>Batas penerapan: Rujukan cepat 0D/1D.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kolom ruang, dibaca persis dalam pakem cabang Topologi: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Unsur istilah yang menyusunnya (kolom ruang) diurai lebih dulu, sebab kekeliruan pada tabel ruang dan dimensinya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Kolom baku: Ruang, $\dim$, Kompak?, Lokal-Euklides?, dan ciri utama.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kolom ruang.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kolom ruang, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Sajikan sejajar dari $\emptyset$, diskrit, $\mathbb{Q}$, Cantor, hingga $[0,1], \mathbb{R}, S^1$, graf Y.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel ruang dan dimensinya yang memuat kolom ruang: diketahui dan ditanyakan ditulis lebih dulu, pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga diterapkan pada kolom ruang baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kolom ruang diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kolom ruang, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: Cantor ($0$, kompak, bukan lokal-Euklides); $S^1$ ($1$, kompak, 1-mfd). Latihan: tambah $[0,1)$ dan angka 8.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini tabel ruang dan dimensinya dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Kolom dimensi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Rujukan cepat 0D/1D.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kolom ruang meletakkan bekal bagi seluruh rangkaian tabel ruang dan dimensinya. Ke depan, hasilnya diteruskan ke "Kolom dimensi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem metrik ekuivalen kuat lawan ekuivalen topologis dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini melanjutkan Bab 10 dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis $\mathbb{Q}$ lokal-Euklides.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Kolom dimensi</h3></summary>
+  <summary><h3>B. Katalog ruang 2D dan 3D</h3></summary>
 
+  <p><strong>Catatan:</strong> Tabel permukaan dan 3-manifold dasar dalam kerangka Tabel ruang dan dimensinya.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom dimensi secara tepat dalam rangkaian tabel ruang dan dimensinya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai kolom dimensi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Tabel permukaan dan 3-manifold dasar serta menghindari kesalahpahaman antara dimensi intrinsik dan ruang ambient.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom dimensi dalam tabel ruang dan dimensinya</li>
-    <li>Kerangka: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga; kerangka kerja terkait: separasi T0-T4, Urysohn, dan pemanjangan Tietze</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Tabel permukaan dan 3-manifold dasar.</li><li>Rumusan inti: Kolom mencakup orientabilitas dan ruang pembenaman minimal $\mathbb{R}^k$.</li><li>Batas penerapan: Rujukan cepat 2D/3D.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti kolom dimensi sebagaimana dirumuskan pakem cabang Topologi: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Unsur istilah yang menyusunnya (kolom dimensi) diurai lebih dulu, sebab kekeliruan pada tabel ruang dan dimensinya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Kolom mencakup orientabilitas dan ruang pembenaman minimal $\mathbb{R}^k$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur kolom dimensi diringkas oleh pakem cabang berikut: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi kolom dimensi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Bandingkan $S^2, T^2, \mathbb{R}P^2$, botol Klein, $S^3, T^3$, dan $\mathrm{SO}(3)$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus kolom dimensi dari awal sampai akhir: rumusan soal, penerapan pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga pada kolom dimensi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data kolom dimensi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang kolom dimensi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: botol Klein ($2$, tak orientabel, $\mathbb{R}^4$); $\mathrm{SO}(3)$ ($3$, orientabel, $\mathbb{R}^5$). Latihan: tambah pita Möbius.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel ruang dan dimensinya. Ruang subbab sebelumnya ("Kolom ruang") dan subbab berikutnya ("Contoh pengisian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Rujukan cepat 2D/3D.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom ruang" sebagai bekal masuk; tanpa bekal itu, kolom dimensi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pengisian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil kolom dimensi sebagai bahan mentahnya.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis dimensi botol Klein $4$.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Contoh pengisian</h3></summary>
+  <summary><h3>C. Perbandingan ind, Ind, dim</h3></summary>
 
+  <p><strong>Catatan:</strong> Kelas kesetaraan vs perbedaan ketiga fungsi dimensi dalam kerangka Tabel ruang dan dimensinya.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pengisian secara tepat dalam rangkaian tabel ruang dan dimensinya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh pengisian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Kelas kesetaraan vs perbedaan ketiga fungsi dimensi serta membedakannya secara tegas dari sifat geometri atau aljabar linear.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pengisian dalam tabel ruang dan dimensinya</li>
-    <li>Kerangka: himpunan terbuka-tertutup, interior, closure, dan titik limit; dimensi hitung terkait: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Kelas kesetaraan vs perbedaan ketiga fungsi dimensi.</li><li>Rumusan inti: Metrik separabel: $\operatorname{ind}=\operatorname{Ind}=\dim$; metrik non-separabel bisa berbeda.</li><li>Batas penerapan: Batas ketiga definisi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh pengisian sebagaimana dirumuskan pakem cabang Topologi: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Pembaca dikenalkan pada kosakata pokoknya — contoh pengisian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel ruang dan dimensinya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Metrik separabel: $\operatorname{ind}=\operatorname{Ind}=\dim$; metrik non-separabel bisa berbeda.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh pengisian diringkas oleh pakem cabang berikut: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pengisian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Catat hipotesis masing-masing definisi (reguler, normal, metrik separabel).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh pengisian dari awal sampai akhir: rumusan soal, penerapan pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga pada contoh pengisian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh pengisian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh pengisian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: ruang Roy memiliki $\operatorname{ind}=0<\operatorname{Ind}=\dim=1$. Latihan: kelas terbesar untuk kesetaraan.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel ruang dan dimensinya. Ruang subbab sebelumnya ("Kolom dimensi") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Batas ketiga definisi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom dimensi" sebagai bekal masuk; tanpa bekal itu, contoh pengisian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh pengisian sebagai bahan mentahnya.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menganggap ketiganya identik tanpa syarat.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa hasil</h3></summary>
+  <summary><h3>D. Tabel subruang R^2 dan R^3</h3></summary>
 
+  <p><strong>Catatan:</strong> Ringkasan diagnostik subruang rapat, buka, tutup dalam kerangka Tabel ruang dan dimensinya.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian tabel ruang dan dimensinya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Ringkasan diagnostik subruang rapat, buka, tutup lengkap dengan pemeriksaan seluruh hipotesis teorema sebelum diterapkan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam tabel ruang dan dimensinya</li>
-    <li>Kerangka: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen; kerangka kerja terkait: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Ringkasan diagnostik subruang rapat, buka, tutup.</li><li>Rumusan inti: Kardinalitas dan kerapatan bukan penentu dimensi topologis.</li><li>Batas penerapan: Rujukan diagnostik subruang.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel ruang dan dimensinya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Kardinalitas dan kerapatan bukan penentu dimensi topologis.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Kelompokkan menurut ruang induk beserta alasan satu baris.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: $\mathbb{Q}^2$ ($0$); $(\mathbb{R}\setminus\mathbb{Q})^2$ ($0$); $\mathbb{R}^2\setminus\mathbb{Q}^2$ ($1$); $\mathbb{R}^2\setminus S^1$ ($2$). Latihan: versi 3D.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel ruang dan dimensinya. Ruang subbab sebelumnya ("Contoh pengisian") dan subbab berikutnya ("Memeriksa dimensi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Rujukan diagnostik subruang.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pengisian" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa dimensi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis $\dim((\mathbb{R}\setminus\mathbb{Q})^2)=2$.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa dimensi</h3></summary>
+  <summary><h3>E. Pohon keputusan lokal-Euklides</h3></summary>
 
+  <p><strong>Catatan:</strong> Alur 4 uji dari termurah hingga konstruksi peta dalam kerangka Tabel ruang dan dimensinya.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa dimensi secara tepat dalam rangkaian tabel ruang dan dimensinya. Pada akhir subbab, pembaca sanggup membedakan memeriksa dimensi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel ruang dan dimensinya.</p>
+  <p>Alur 4 uji dari termurah hingga konstruksi peta dan memverifikasinya pada contoh ruang maupun contoh penyangkal klasik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa dimensi dalam tabel ruang dan dimensinya</li>
-    <li>Kerangka: metrik ekuivalen kuat lawan ekuivalen topologis; dimensi hitung terkait: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Alur 4 uji dari termurah hingga konstruksi peta.</li><li>Rumusan inti: Urutan: keterhubungan lokal -> kekompakan lokal -> cut-point -> peta eksplisit.</li><li>Batas penerapan: Panduan identifikasi cepat.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa dimensi dipahami mengikuti pakem cabang Topologi — barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Pembaca dikenalkan pada kosakata pokoknya — memeriksa dimensi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel ruang dan dimensinya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Urutan: keterhubungan lokal -> kekompakan lokal -> cut-point -> peta eksplisit.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa dimensi bertumpu pada pakem cabang ini: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa dimensi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Hentikan di uji pertama yang gagal untuk membuktikan bukan lokal-Euklides.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel ruang dan dimensinya diambil kasus yang memuat memeriksa dimensi, lalu memeriksa dimensi dikerjakan mengikuti pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa dimensi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa dimensi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: $\ell^2$ gugur di uji 2; huruf T gugur di uji 3. Latihan: uji $y^2=x^3$ di $\mathbb{R}^2$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel ruang dan dimensinya. Ruang subbab sebelumnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Panduan identifikasi cepat.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa dimensi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tabel ruang dan dimensinya untuk dipakai pada bab berikutnya, "Kesalahan umum dimensi". Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan tabel ruang dan dimensinya dengan pakem himpunan terbuka-tertutup, interior, closure, dan titik limit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menghubungkan ke Bab 12. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencoba membangun peta sebelum uji cut-point.</p>
 
   </details>
 
@@ -2630,224 +1908,165 @@
 <details>
 <summary><h2>Bab 12: Kesalahan umum dimensi</h2></summary>
 
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Teori Dimensi dan Ruang Lokal-Euklides" (Bidang Matematika, cabang Topologi, kelompok 05. Ruang Fungsi, Baire, dan Dimensi). Isi bab bergerak melalui menyimpulkan dimensi dari gambar; Lupa memeriksa sifat lokal; Mencampur dimensi dan ukuran; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum dimensi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Kesalahan umum dimensi secara runtut melalui: Dimensi topologis vs Hausdorff, Peta kontinu surjektif menaikkan dimensi, Mengabaikan ketertutupan pada penjumlahan, Dimensi intrinsik vs ambient, Lokal-Euklides vs global Euklides. Seluruh definisi dan contoh merujuk literatur baku teori dimensi.</p>
 
   <details>
-  <summary><h3>A. Menyimpulkan dimensi dari gambar</h3></summary>
+  <summary><h3>A. Dimensi topologis vs Hausdorff</h3></summary>
 
+  <p><strong>Catatan:</strong> Perbandingan bilangan bulat vs fraktal desimal dalam kerangka Kesalahan umum dimensi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan dimensi dari gambar secara tepat dalam rangkaian kesalahan umum dimensi. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dimensi dari gambar dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum dimensi.</p>
+  <p>Perbandingan bilangan bulat vs fraktal desimal sehingga siap dipakai sebagai fondasi analisis ruang hasil kuotien dan manifold.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dimensi dari gambar dalam kesalahan umum dimensi</li>
-    <li>Kerangka: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; dimensi hitung terkait: Banach kontraksi titik tetap dan Baire kategori</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Perbandingan bilangan bulat vs fraktal desimal.</li><li>Rumusan inti: Aturan Szpilrajn: $\dim_{\text{top}}(X)\le\dim_H(X)$ untuk ruang metrik separabel.</li><li>Batas penerapan: Pembeda fraktal vs topologi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dimensi dari gambar dipahami mengikuti pakem cabang Topologi — kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan. Istilah penyusunnya — menyimpulkan dimensi dari gambar — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum dimensi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Aturan Szpilrajn: $\dim_{\text{top}}(X)\le\dim_H(X)$ untuk ruang metrik separabel.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan dimensi dari gambar bertumpu pada pakem cabang ini: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dimensi dari gambar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Selalu nyatakan apakah yang diminta dimensi topologis (bulat) atau Hausdorff (bisa pecahan).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum dimensi diambil kasus yang memuat menyimpulkan dimensi dari gambar, lalu menyimpulkan dimensi dari gambar dikerjakan mengikuti pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dimensi dari gambar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan dimensi dari gambar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: kurva Koch $\dim_{\text{top}}=1$ namun $\dim_H=\ln 4/\ln 3\approx 1{,}26$. Latihan: segitiga Sierpiński.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum dimensi. Ruang subbab berikutnya ("Lupa memeriksa sifat lokal") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pembeda fraktal vs topologi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, menyimpulkan dimensi dari gambar meletakkan bekal bagi seluruh rangkaian kesalahan umum dimensi. Ke depan, hasilnya diteruskan ke "Lupa memeriksa sifat lokal", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan kesalahan umum dimensi dengan pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini melanjutkan Bab 11 dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Pada menyimpulkan dimensi dari gambar, kekeliruan khas pembaca adalah tertukar antara menyimpulkan dimensi dari gambar dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
+  <p>Menulis dimensi topologis Cantor $0{,}63$.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Lupa memeriksa sifat lokal</h3></summary>
+  <summary><h3>B. Peta kontinu surjektif menaikkan dimensi</h3></summary>
 
+  <p><strong>Catatan:</strong> Contoh penyangkal kurva Peano dalam kerangka Kesalahan umum dimensi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lupa memeriksa sifat lokal secara tepat dalam rangkaian kesalahan umum dimensi. Pada akhir subbab, pembaca sanggup membedakan lupa memeriksa sifat lokal dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum dimensi.</p>
+  <p>Contoh penyangkal kurva Peano dengan argumentasi topologi titik-himpunan yang runtut dan bebas celah.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok lupa memeriksa sifat lokal dalam kesalahan umum dimensi</li>
-    <li>Kerangka: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding; kerangka kerja terkait: Banach kontraksi titik tetap dan Baire kategori</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Contoh penyangkal kurva Peano.</li><li>Rumusan inti: Kurva Peano $f:[0,1]\twoheadrightarrow[0,1]^2$ kontinu surjektif tetapi gagal injektif.</li><li>Batas penerapan: Batas peta kontinu biasa.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti lupa memeriksa sifat lokal sebagaimana dirumuskan pakem cabang Topologi: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Istilah penyusunnya — lupa memeriksa sifat lokal — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum dimensi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Kurva Peano $f:[0,1]\twoheadrightarrow[0,1]^2$ kontinu surjektif tetapi gagal injektif.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur lupa memeriksa sifat lokal diringkas oleh pakem cabang berikut: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi lupa memeriksa sifat lokal pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Wajib periksa injektivitas dan kontinuitas invers.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus lupa memeriksa sifat lokal dari awal sampai akhir: rumusan soal, penerapan pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu pada lupa memeriksa sifat lokal, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data lupa memeriksa sifat lokal yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang lupa memeriksa sifat lokal dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: $\dim([0,1])=1<2=\dim([0,1]^2)$. Latihan: syarat bijeksi kontinu kompak-Hausdorff menjadi homeomorfisma.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum dimensi. Ruang subbab sebelumnya ("Menyimpulkan dimensi dari gambar") dan subbab berikutnya ("Mencampur dimensi dan ukuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Batas peta kontinu biasa.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan dimensi dari gambar" sebagai bekal masuk; tanpa bekal itu, lupa memeriksa sifat lokal kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencampur dimensi dan ukuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil lupa memeriksa sifat lokal sebagai bahan mentahnya.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyimpulkan $\dim(f(X))\le\dim(X)$.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Mencampur dimensi dan ukuran</h3></summary>
+  <summary><h3>C. Mengabaikan ketertutupan pada penjumlahan</h3></summary>
 
+  <p><strong>Catatan:</strong> Kegagalan max dim untuk gabungan tak tertutup dalam kerangka Kesalahan umum dimensi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencampur dimensi dan ukuran secara tepat dalam rangkaian kesalahan umum dimensi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencampur dimensi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Kegagalan max dim untuk gabungan tak tertutup serta menghindari kesalahpahaman antara dimensi intrinsik dan ruang ambient.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencampur dimensi dalam kesalahan umum dimensi</li>
-    <li>Pokok ukuran pada subbab ini</li>
-    <li>Kerangka: terhubung lawan terhubung jalur: kurva sinus topolog pemisah; dimensi hitung terkait: Banach kontraksi titik tetap dan Baire kategori</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Kegagalan max dim untuk gabungan tak tertutup.</li><li>Rumusan inti: Teorema penjumlahan menuntut $F_k$ tertutup relatif; selain itu pakai batas Urysohn.</li><li>Batas penerapan: Syarat ketertutupan penjumlahan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencampur dimensi dan ukuran dipahami mengikuti pakem cabang Topologi — metrik ekuivalen kuat lawan ekuivalen topologis. Pembaca dikenalkan pada kosakata pokoknya — mencampur dimensi; ukuran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kesalahan umum dimensi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Teorema penjumlahan menuntut $F_k$ tertutup relatif; selain itu pakai batas Urysohn.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencampur dimensi dan ukuran bertumpu pada pakem cabang ini: separasi T0-T4, Urysohn, dan pemanjangan Tietze. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencampur dimensi dan ukuran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Uji ketertutupan setiap potongan sebelum mengambil $\max$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum dimensi diambil kasus yang memuat mencampur dimensi, lalu mencampur dimensi dan ukuran dikerjakan mengikuti pakem Banach kontraksi titik tetap dan Baire kategori sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencampur dimensi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencampur dimensi dan ukuran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: $\mathbb{R}=\mathbb{Q}\cup(\mathbb{R}\setminus\mathbb{Q})$ melonjak $0\to 1$. Latihan: uji $[0,1)\cup[1,2]$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum dimensi. Ruang subbab sebelumnya ("Lupa memeriksa sifat lokal") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Syarat ketertutupan penjumlahan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lupa memeriksa sifat lokal" sebagai bekal masuk; tanpa bekal itu, mencampur dimensi dan ukuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan kesalahan umum dimensi dengan pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menggabungkan dua ruang 0D sembarang jadi 0D.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Cara memperbaiki</h3></summary>
+  <summary><h3>D. Dimensi intrinsik vs ambient</h3></summary>
 
+  <p><strong>Catatan:</strong> Tidak tergantung ruang tempat menggambar dalam kerangka Kesalahan umum dimensi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan umum dimensi. Pada akhir subbab, pembaca sanggup membedakan cara memperbaiki dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kesalahan umum dimensi.</p>
+  <p>Tidak tergantung ruang tempat menggambar serta membedakannya secara tegas dari sifat geometri atau aljabar linear.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan umum dimensi</li>
-    <li>Kerangka: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan; kerangka kerja terkait: Peano pengisi ruang dan Weierstrass tak-terdiferensial</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Tidak tergantung ruang tempat menggambar.</li><li>Rumusan inti: Dimensi topologis bersifat intrinsik, tidak berubah oleh ruang pembenaman $\mathbb{R}^k$.</li><li>Batas penerapan: Koreksi dimensi ambient.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: cara memperbaiki dipahami mengikuti pakem cabang Topologi — grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Unsur istilah yang menyusunnya (cara memperbaiki) diurai lebih dulu, sebab kekeliruan pada kesalahan umum dimensi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Dimensi topologis bersifat intrinsik, tidak berubah oleh ruang pembenaman $\mathbb{R}^k$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada cara memperbaiki bertumpu pada pakem cabang ini: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal cara memperbaiki dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Cari batas atau peta relatif di dalam ruang $X$ itu sendiri.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum dimensi diambil kasus yang memuat cara memperbaiki, lalu cara memperbaiki dikerjakan mengikuti pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data cara memperbaiki dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga cara memperbaiki harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: $S^2\subset\mathbb{R}^3$ tetap berdimensi $2$; helix di $\mathbb{R}^3$ tetap $1$. Latihan: $S^1\subset\mathbb{R}^{10}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum dimensi. Ruang subbab sebelumnya ("Mencampur dimensi dan ukuran") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Koreksi dimensi ambient.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencampur dimensi dan ukuran" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan kesalahan umum dimensi dengan pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menghitung jumlah koordinat ruang luar.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
+  <summary><h3>E. Lokal-Euklides vs global Euklides</h3></summary>
 
+  <p><strong>Catatan:</strong> Sifat lokal tidak menuntut homeomorfisma global dalam kerangka Kesalahan umum dimensi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kesalahan umum dimensi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat hasil — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Sifat lokal tidak menuntut homeomorfisma global lengkap dengan pemeriksaan seluruh hipotesis teorema sebelum diterapkan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam kesalahan umum dimensi</li>
-    <li>Kerangka: separasi T0-T4, Urysohn, dan pemanjangan Tietze; dimensi hitung terkait: Peano pengisi ruang dan Weierstrass tak-terdiferensial</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Sifat lokal tidak menuntut homeomorfisma global.</li><li>Rumusan inti: $S^n$ kompak tidak mungkin homeomorfis dengan $\mathbb{R}^n$ tak kompak, namun tetap lokal-Euklides.</li><li>Batas penerapan: Pemisahan lokal vs global.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat hasil dipahami mengikuti pakem cabang Topologi — kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum dimensi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>$S^n$ kompak tidak mungkin homeomorfis dengan $\mathbb{R}^n$ tak kompak, namun tetap lokal-Euklides.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat hasil bertumpu pada pakem cabang ini: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat hasil dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Pisahkan uji atlas lokal dari uji sifat global (kekompakan, $\pi_1$).</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum dimensi diambil kasus yang memuat mencatat hasil, lalu mencatat hasil dikerjakan mengikuti pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat hasil dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat hasil harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: $S^1\not\cong\mathbb{R}$ namun keduanya lokal-Euklides $1$-dimensi. Latihan: dua pembeda $S^2$ vs $\mathbb{R}^2$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum dimensi. Ruang subbab sebelumnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pemisahan lokal vs global.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan umum dimensi untuk dipakai pada bab berikutnya, "Latihan dimensi nol dan satu". Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan kesalahan umum dimensi dengan pakem himpunan terbuka-tertutup, interior, closure, dan titik limit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menghubungkan ke Bab 13. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menolak $T^2$ karena berlubang.</p>
 
   </details>
 
@@ -2856,263 +2075,197 @@
 <details>
 <summary><h2>Bab 13: Latihan dimensi nol dan satu</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Teori Dimensi dan Ruang Lokal-Euklides" (Bidang Matematika, cabang Topologi, kelompok 05. Ruang Fungsi, Baire, dan Dimensi). Isi bab bergerak melalui soal himpunan titik; Soal lingkaran; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan dimensi nol dan satu sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Latihan dimensi nol dan satu secara runtut melalui: Ruang kompak {0} U {1/n}, Garis Sorgenfrey R_l, Jaring padat (Q x I) U (I x Q), Kerangka graf roda W_n dan kubus Q_3, Dekomposisi I^1 dan S^1 menjadi dua ruang 0D, Garis paralel plus titik limit. Seluruh definisi dan contoh merujuk literatur baku teori dimensi.</p>
 
   <details>
-  <summary><h3>A. Soal himpunan titik</h3></summary>
+  <summary><h3>A. Ruang kompak {0} U {1/n}</h3></summary>
 
+  <p><strong>Catatan:</strong> Basis clopen pada ruang dengan titik limit dalam kerangka Latihan dimensi nol dan satu.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal himpunan titik secara tepat dalam rangkaian latihan dimensi nol dan satu. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal himpunan titik — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Basis clopen pada ruang dengan titik limit dan memverifikasinya pada contoh ruang maupun contoh penyangkal klasik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal himpunan titik dalam latihan dimensi nol dan satu</li>
-    <li>Kerangka: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; dimensi hitung terkait: Peano pengisi ruang dan Weierstrass tak-terdiferensial</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>Basis clopen pada ruang dengan titik limit.</li><li>Rumusan inti: $K=\{0\}\cup\{1/n:n\ge 1\}$ memiliki basis clopen $(-\alpha,\alpha)\cap K$ ($\alpha$ irasional).</li><li>Batas penerapan: Latihan 0D tak diskrit.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal himpunan titik dipahami mengikuti pakem cabang Topologi — himpunan terbuka-tertutup, interior, closure, dan titik limit. Istilah penyusunnya — soal himpunan titik — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan dimensi nol dan satu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>$K=\{0\}\cup\{1/n:n\ge 1\}$ memiliki basis clopen $(-\alpha,\alpha)\cap K$ ($\alpha$ irasional).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal himpunan titik bertumpu pada pakem cabang ini: Banach kontraksi titik tetap dan Baire kategori. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal himpunan titik dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Gunakan singleton untuk titik terisolasi dan ujung irasional di sekitar $0$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan dimensi nol dan satu diambil kasus yang memuat soal himpunan titik, lalu soal himpunan titik dikerjakan mengikuti pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal himpunan titik dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal himpunan titik harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: $(-0{,}15,0{,}15)\cap K=\{0\}\cup\{1/n:n\ge 7\}$. Latihan: kaitan dengan ordinal $\omega+1$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan dimensi nol dan satu. Ruang subbab berikutnya ("Soal lingkaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Latihan 0D tak diskrit.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal himpunan titik meletakkan bekal bagi seluruh rangkaian latihan dimensi nol dan satu. Ke depan, hasilnya diteruskan ke "Soal lingkaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan latihan dimensi nol dan satu dengan pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini melanjutkan Bab 12 dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira titik limit menaikkan dimensi.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Soal lingkaran</h3></summary>
+  <summary><h3>B. Garis Sorgenfrey R_l</h3></summary>
 
+  <p><strong>Catatan:</strong> Bukti $\operatorname{ind}(\mathbb{R}_l)=0$ tanpa basis terhitung dalam kerangka Latihan dimensi nol dan satu.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal lingkaran secara tepat dalam rangkaian latihan dimensi nol dan satu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal lingkaran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Bukti $\operatorname{ind}(\mathbb{R}_l)=0$ tanpa basis terhitung sehingga siap dipakai sebagai fondasi analisis ruang hasil kuotien dan manifold.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal lingkaran dalam latihan dimensi nol dan satu</li>
-    <li>Kerangka: Banach kontraksi titik tetap dan Baire kategori; kerangka kerja terkait: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Bukti $\operatorname{ind}(\mathbb{R}_l)=0$ tanpa basis terhitung.</li><li>Rumusan inti: Interval $[a,b)$ terbuka sekaligus tertutup di $\mathbb{R}_l$.</li><li>Batas penerapan: Perubahan topologi mengubah dimensi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal lingkaran dipahami mengikuti pakem cabang Topologi — homologi singular rantai-batas-siklus dan karakteristik Euler. Istilah penyusunnya — soal lingkaran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan dimensi nol dan satu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Interval $[a,b)$ terbuka sekaligus tertutup di $\mathbb{R}_l$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal lingkaran bertumpu pada pakem cabang ini: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal lingkaran dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Tunjukkan $\partial[a,b)=\emptyset$ dan catat ketiadaan basis terhitung.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan dimensi nol dan satu diambil kasus yang memuat soal lingkaran, lalu soal lingkaran dikerjakan mengikuti pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal lingkaran dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal lingkaran harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: $[0,1)$ clopen di $\mathbb{R}_l$, berbeda dari $\mathbb{R}$ baku. Latihan: uji keterputusan total $\mathbb{R}_l$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan dimensi nol dan satu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal himpunan titik") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perubahan topologi mengubah dimensi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal himpunan titik" sebagai bekal masuk; tanpa bekal itu, soal lingkaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan latihan dimensi nol dan satu dengan pakem himpunan terbuka-tertutup, interior, closure, dan titik limit; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira dimensi hanya bergantung himpunan titik.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
+  <summary><h3>C. Jaring padat (Q x I) U (I x Q)</h3></summary>
 
+  <p><strong>Catatan:</strong> Teorema penjumlahan pada gabungan terhitung garis dalam kerangka Latihan dimensi nol dan satu.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan dimensi nol dan satu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil soal campuran dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Teorema penjumlahan pada gabungan terhitung garis dengan argumentasi topologi titik-himpunan yang runtut dan bebas celah.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan dimensi nol dan satu</li>
-    <li>Kerangka: Peano pengisi ruang dan Weierstrass tak-terdiferensial; dimensi hitung terkait: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Teorema penjumlahan pada gabungan terhitung garis.</li><li>Rumusan inti: $X=\bigcup_{q\in\mathbb{Q}\cap[0,1]}((\{q\}\times I)\cup(I\times\{q\}))$.</li><li>Batas penerapan: Latihan penjumlahan terhitung.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal campuran sebagaimana dirumuskan pakem cabang Topologi: separasi T0-T4, Urysohn, dan pemanjangan Tietze. Pembaca dikenalkan pada kosakata pokoknya — soal campuran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan dimensi nol dan satu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>$X=\bigcup_{q\in\mathbb{Q}\cap[0,1]}((\{q\}\times I)\cup(I\times\{q\}))$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal campuran diringkas oleh pakem cabang berikut: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal campuran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Tunjukkan tiap potongan tertutup berdimensi $1$ lalu pakai teorema penjumlahan.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal campuran dari awal sampai akhir: rumusan soal, penerapan pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial pada soal campuran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal campuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal campuran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: rapat di $I^2$ tetapi tepat berdimensi $1$. Latihan: dimensi $I^2\setminus X$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan dimensi nol dan satu. Ruang subbab sebelumnya ("Soal lingkaran") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Latihan penjumlahan terhitung.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal lingkaran" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem metrik ekuivalen kuat lawan ekuivalen topologis; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal campuran sebagai bahan mentahnya.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menebak $\dim(X)=2$ karena rapat.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
+  <summary><h3>D. Kerangka graf roda W_n dan kubus Q_3</h3></summary>
 
+  <p><strong>Catatan:</strong> Dimensi 1-skeleton polihedron dalam kerangka Latihan dimensi nol dan satu.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan dimensi nol dan satu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pembahasan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Dimensi 1-skeleton polihedron serta menghindari kesalahpahaman antara dimensi intrinsik dan ruang ambient.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan dimensi nol dan satu</li>
-    <li>Kerangka: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen; kerangka kerja terkait: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Dimensi 1-skeleton polihedron.</li><li>Rumusan inti: Batas $B(v,\varepsilon)$ di simpul derajat $d$ berupa $d$ titik diskrit.</li><li>Batas penerapan: Latihan 1-skeleton.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pembahasan sebagaimana dirumuskan pakem cabang Topologi: separasi T0-T4, Urysohn, dan pemanjangan Tietze. Unsur istilah yang menyusunnya (pembahasan) diurai lebih dulu, sebab kekeliruan pada latihan dimensi nol dan satu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Batas $B(v,\varepsilon)$ di simpul derajat $d$ berupa $d$ titik diskrit.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pembahasan diringkas oleh pakem cabang berikut: Banach kontraksi titik tetap dan Baire kategori. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pembahasan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Pilih $\varepsilon$ lebih kecil dari setengah panjang rusuk terpendek.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pembahasan dari awal sampai akhir: rumusan soal, penerapan pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga pada pembahasan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pembahasan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pembahasan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: tiap simpul $Q_3$ berderajat $3$ ($\dim=1$). Latihan: kerangka oktahedron derajat $4$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan dimensi nol dan satu. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Latihan memeriksa penutup") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Latihan 1-skeleton.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memeriksa penutup", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem homologi singular rantai-batas-siklus dan karakteristik Euler; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pembahasan sebagai bahan mentahnya.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mencampur rusuk, permukaan, dan isi.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Latihan memeriksa penutup</h3></summary>
+  <summary><h3>E. Dekomposisi I^1 dan S^1 menjadi dua ruang 0D</h3></summary>
 
+  <p><strong>Catatan:</strong> Praktik kebalikan pertidaksamaan Urysohn dalam kerangka Latihan dimensi nol dan satu.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memeriksa penutup secara tepat dalam rangkaian latihan dimensi nol dan satu. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan memeriksa penutup — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Praktik kebalikan pertidaksamaan Urysohn serta membedakannya secara tegas dari sifat geometri atau aljabar linear.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memeriksa penutup dalam latihan dimensi nol dan satu</li>
-    <li>Kerangka: homologi singular rantai-batas-siklus dan karakteristik Euler; dimensi hitung terkait: homologi singular rantai-batas-siklus dan karakteristik Euler</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>Praktik kebalikan pertidaksamaan Urysohn.</li><li>Rumusan inti: Partisi $S^1$ menjadi sudut rasional dan irasional terhadap $2\pi$.</li><li>Batas penerapan: Latihan dekomposisi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan memeriksa penutup sebagaimana dirumuskan pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Istilah penyusunnya — latihan memeriksa penutup — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan dimensi nol dan satu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Partisi $S^1$ menjadi sudut rasional dan irasional terhadap $2\pi$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan memeriksa penutup diringkas oleh pakem cabang berikut: Banach kontraksi titik tetap dan Baire kategori. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan memeriksa penutup pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Uji tiga syarat: lepas, gabungan penuh, dan masing-masing $\dim=0$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan memeriksa penutup dari awal sampai akhir: rumusan soal, penerapan pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze pada latihan memeriksa penutup, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan memeriksa penutup yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan memeriksa penutup dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: $A=\{e^{2\pi iq}:q\in\mathbb{Q}\}$ terhitung ($\dim=0$). Latihan: pecah $I^2$ jadi $3$ ruang 0D.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan dimensi nol dan satu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pembahasan") dan subbab berikutnya ("Memeriksa dimensi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Latihan dekomposisi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, latihan memeriksa penutup kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa dimensi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem homologi singular rantai-batas-siklus dan karakteristik Euler; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan memeriksa penutup sebagai bahan mentahnya.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira ruang terhubung tak terpecah jadi 0D.</p>
 
   </details>
 
   <details>
-  <summary><h3>F. Memeriksa dimensi</h3></summary>
+  <summary><h3>F. Garis paralel plus titik limit</h3></summary>
 
+  <p><strong>Catatan:</strong> Status tertutup relatif di dalam ruang Y dalam kerangka Latihan dimensi nol dan satu.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa dimensi secara tepat dalam rangkaian latihan dimensi nol dan satu. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa dimensi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Status tertutup relatif di dalam ruang Y lengkap dengan pemeriksaan seluruh hipotesis teorema sebelum diterapkan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa dimensi dalam latihan dimensi nol dan satu</li>
-    <li>Kerangka: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga; kerangka kerja terkait: homologi singular rantai-batas-siklus dan karakteristik Euler</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>Status tertutup relatif di dalam ruang Y.</li><li>Rumusan inti: $Y=(\bigcup_{k=1}^\infty I\times\{1/k\})\cup\{(0,0)\}$: tiap potongan tertutup relatif di $Y$.</li><li>Batas penerapan: Latihan ketertutupan relatif.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa dimensi, dibaca persis dalam pakem cabang Topologi: metrik ekuivalen kuat lawan ekuivalen topologis. Pembaca dikenalkan pada kosakata pokoknya — memeriksa dimensi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan dimensi nol dan satu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>$Y=(\bigcup_{k=1}^\infty I\times\{1/k\})\cup\{(0,0)\}$: tiap potongan tertutup relatif di $Y$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa dimensi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa dimensi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Terapkan teorema penjumlahan terhitung tertutup untuk $\dim(Y)=1$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan dimensi nol dan satu yang memuat memeriksa dimensi: diketahui dan ditanyakan ditulis lebih dulu, pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan diterapkan pada memeriksa dimensi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa dimensi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa dimensi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: tak tertutup di $\mathbb{R}^2$ namun tiap bagian tertutup di $Y$. Latihan: ganti ruas dengan lingkaran.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan dimensi nol dan satu. Ruang subbab sebelumnya ("Latihan memeriksa penutup") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Latihan ketertutupan relatif.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memeriksa penutup" sebagai bekal masuk; tanpa bekal itu, memeriksa dimensi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan dimensi nol dan satu untuk dipakai pada bab berikutnya, "Latihan lokal Euklides". Pada peta cabang Topologi, pokok ini bertumpu pada pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menghubungkan ke Bab 14. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira tiap $F_k$ wajib kompak.</p>
 
   </details>
 
@@ -3121,223 +2274,166 @@
 <details>
 <summary><h2>Bab 14: Latihan lokal Euklides</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Teori Dimensi dan Ruang Lokal-Euklides" (Bidang Matematika, cabang Topologi, kelompok 05. Ruang Fungsi, Baire, dan Dimensi). Isi bab bergerak melalui soal titik sudut; Soal titik pada kurva; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan lokal Euklides sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Latihan lokal Euklides secara runtut melalui: Atlas stereografis S^1 dan transisi, Homeomorfisma R^2\{0} dan S^1 x R, Garis dengan dua titik asal, Kerucut satu sisi vs kerucut ganda, Peta lokal kuotien torus T^2. Seluruh definisi dan contoh merujuk literatur baku teori dimensi.</p>
 
   <details>
-  <summary><h3>A. Soal titik sudut</h3></summary>
+  <summary><h3>A. Atlas stereografis S^1 dan transisi</h3></summary>
 
+  <p><strong>Catatan:</strong> Perhitungan lengkap dua peta lingkaran dalam kerangka Latihan lokal Euklides.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal titik sudut secara tepat dalam rangkaian latihan lokal Euklides. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal titik sudut — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Perhitungan lengkap dua peta lingkaran dan memverifikasinya pada contoh ruang maupun contoh penyangkal klasik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal titik sudut dalam latihan lokal Euklides</li>
-    <li>Kerangka: himpunan terbuka-tertutup, interior, closure, dan titik limit; dimensi hitung terkait: homologi singular rantai-batas-siklus dan karakteristik Euler</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Perhitungan lengkap dua peta lingkaran.</li><li>Rumusan inti: $\varphi_N(x,y)=x/(1-y)$ dan $\varphi_S(x,y)=x/(1+y)$.</li><li>Batas penerapan: Latihan atlas eksplisit.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal titik sudut dipahami mengikuti pakem cabang Topologi — himpunan terbuka-tertutup, interior, closure, dan titik limit. Istilah penyusunnya — soal titik sudut — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan lokal Euklides. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>$\varphi_N(x,y)=x/(1-y)$ dan $\varphi_S(x,y)=x/(1+y)$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal titik sudut bertumpu pada pakem cabang ini: Banach kontraksi titik tetap dan Baire kategori. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal titik sudut dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Hitung invers $\varphi_N^{-1}(t)$ lalu evaluasi $\varphi_S\circ\varphi_N^{-1}(t)$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan lokal Euklides diambil kasus yang memuat soal titik sudut, lalu soal titik sudut dikerjakan mengikuti pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal titik sudut dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal titik sudut harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: transisinya $t\mapsto 1/t$ pada $\mathbb{R}\setminus\{0\}$. Latihan: versi $S^2$ dengan inversi $v/\|v\|^2$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan lokal Euklides dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Soal titik pada kurva") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Latihan atlas eksplisit.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal titik sudut meletakkan bekal bagi seluruh rangkaian latihan lokal Euklides. Ke depan, hasilnya diteruskan ke "Soal titik pada kurva", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan latihan lokal Euklides dengan pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Soal titik pada kurva</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal titik pada kurva secara tepat dalam rangkaian latihan lokal Euklides. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal titik pada kurva — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal titik pada kurva dalam latihan lokal Euklides</li>
-    <li>Kerangka: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen; kerangka kerja terkait: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal titik pada kurva dipahami mengikuti pakem cabang Topologi — terhubung lawan terhubung jalur: kurva sinus topolog pemisah. Istilah penyusunnya — soal titik pada kurva — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan lokal Euklides. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal titik pada kurva bertumpu pada pakem cabang ini: Banach kontraksi titik tetap dan Baire kategori. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal titik pada kurva dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan lokal Euklides diambil kasus yang memuat soal titik pada kurva, lalu soal titik pada kurva dikerjakan mengikuti pakem himpunan terbuka-tertutup, interior, closure, dan titik limit sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal titik pada kurva dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal titik pada kurva harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan lokal Euklides. Ruang subbab sebelumnya ("Soal titik sudut") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal titik sudut" sebagai bekal masuk; tanpa bekal itu, soal titik pada kurva kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan latihan lokal Euklides dengan pakem grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan lokal Euklides. Pada akhir subbab, pembaca sanggup membedakan soal campuran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan lokal Euklides.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan lokal Euklides</li>
-    <li>Kerangka: metrik ekuivalen kuat lawan ekuivalen topologis; dimensi hitung terkait: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal campuran, dibaca persis dalam pakem cabang Topologi: himpunan terbuka-tertutup, interior, closure, dan titik limit. Istilah penyusunnya — soal campuran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan lokal Euklides. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal campuran.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal campuran, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan lokal Euklides yang memuat soal campuran: diketahui dan ditanyakan ditulis lebih dulu, pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan diterapkan pada soal campuran baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal campuran diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal campuran, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan lokal Euklides. Ruang subbab sebelumnya ("Soal titik pada kurva") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal titik pada kurva" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini melanjutkan Bab 13 dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada soal campuran ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Lupa mengecualikan $t=0$ dari domain transisi.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
+  <summary><h3>B. Homeomorfisma R^2\{0} dan S^1 x R</h3></summary>
 
+  <p><strong>Catatan:</strong> Koordinat Kartesius bebas lompatan sudut dalam kerangka Latihan lokal Euklides.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan lokal Euklides. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pembahasan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Koordinat Kartesius bebas lompatan sudut sehingga siap dipakai sebagai fondasi analisis ruang hasil kuotien dan manifold.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan lokal Euklides</li>
-    <li>Kerangka: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; kerangka kerja terkait: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Koordinat Kartesius bebas lompatan sudut.</li><li>Rumusan inti: $h(x,y)=(x/r, y/r, \ln r)$ dengan $r=\sqrt{x^2+y^2}$.</li><li>Batas penerapan: Latihan homeomorfisma silinder.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pembahasan sebagaimana dirumuskan pakem cabang Topologi: separasi T0-T4, Urysohn, dan pemanjangan Tietze. Pembaca dikenalkan pada kosakata pokoknya — pembahasan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan lokal Euklides, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>$h(x,y)=(x/r, y/r, \ln r)$ dengan $r=\sqrt{x^2+y^2}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pembahasan diringkas oleh pakem cabang berikut: Banach kontraksi titik tetap dan Baire kategori. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pembahasan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Tunjukkan $h$ dan $h^{-1}((u,v),z)=e^z(u,v)$ keduanya kontinu.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pembahasan dari awal sampai akhir: rumusan soal, penerapan pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu pada pembahasan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pembahasan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pembahasan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: lingkaran jari-jari $e^z$ dipetakan ke ketinggian $z$. Latihan: generalisasi ke $\mathbb{R}^n\setminus\{0\}\cong S^{n-1}\times\mathbb{R}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan lokal Euklides dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Memeriksa dimensi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Latihan homeomorfisma silinder.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa dimensi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pembahasan sebagai bahan mentahnya.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai $	heta\in[0,2\pi)$ yang tak kontinu.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa dimensi</h3></summary>
+  <summary><h3>C. Garis dengan dua titik asal</h3></summary>
 
+  <p><strong>Catatan:</strong> Bukti formal gagal Hausdorff dalam kerangka Latihan lokal Euklides.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa dimensi secara tepat dalam rangkaian latihan lokal Euklides. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa dimensi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Bukti formal gagal Hausdorff dengan argumentasi topologi titik-himpunan yang runtut dan bebas celah.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa dimensi dalam latihan lokal Euklides</li>
-    <li>Kerangka: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding; dimensi hitung terkait: himpunan terbuka-tertutup, interior, closure, dan titik limit</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
+  <ul><li>Bukti formal gagal Hausdorff.</li><li>Rumusan inti: Tiap lingkungan $U\ni 0_A$ dan $V\ni 0_B$ memuat $(-\varepsilon,\varepsilon)\setminus\{0\}$.</li><li>Batas penerapan: Penyangkal Hausdorff.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa dimensi, dibaca persis dalam pakem cabang Topologi: himpunan terbuka-tertutup, interior, closure, dan titik limit. Pembaca dikenalkan pada kosakata pokoknya — memeriksa dimensi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan lokal Euklides, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Tiap lingkungan $U\ni 0_A$ dan $V\ni 0_B$ memuat $(-\varepsilon,\varepsilon)\setminus\{0\}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: terhubung lawan terhubung jalur: kurva sinus topolog pemisah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa dimensi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa dimensi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Pilih titik $x=\varepsilon/2$ untuk menunjukkan $U\cap V
+eq\emptyset$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan lokal Euklides yang memuat memeriksa dimensi: diketahui dan ditanyakan ditulis lebih dulu, pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu diterapkan pada memeriksa dimensi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa dimensi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa dimensi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: memiliki dua peta $\mathbb{R}$ namun bukan Hausdorff. Latihan: cek peta lokal $0_A$ dan $0_B$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini latihan lokal Euklides dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penyangkal Hausdorff.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, memeriksa dimensi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan lokal Euklides untuk dipakai pada bab berikutnya, "Soal cerita mengenali ruang berdimensi". Pada peta cabang Topologi, pokok ini bertumpu pada pakem metrik ekuivalen kuat lawan ekuivalen topologis dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira lokal-Euklides otomatis metrisabel.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Kerucut satu sisi vs kerucut ganda</h3></summary>
+
+  <p><strong>Catatan:</strong> Grafik kontinu vs singularitas sejati dalam kerangka Latihan lokal Euklides.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Grafik kontinu vs singularitas sejati serta menghindari kesalahpahaman antara dimensi intrinsik dan ruang ambient.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Grafik kontinu vs singularitas sejati.</li><li>Rumusan inti: $z=\sqrt{x^2+y^2}$ adalah grafik kontinu atas $\mathbb{R}^2$; $z^2=x^2+y^2$ gagal cut-point.</li><li>Batas penerapan: Latihan sudut tajam topologis.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>$z=\sqrt{x^2+y^2}$ adalah grafik kontinu atas $\mathbb{R}^2$; $z^2=x^2+y^2$ gagal cut-point.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan proyeksi vertikal untuk satu sisi dan penghapusan puncak untuk dua sisi.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: puncak $z=\sqrt{x^2+y^2}$ tetap lokal-Euklides $2$-dimensi. Latihan: uji $z=|x|+|y|$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Latihan sudut tajam topologis.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menolak kerucut satu sisi karena runcing.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Peta lokal kuotien torus T^2</h3></summary>
+
+  <p><strong>Catatan:</strong> Pemeriksaan interior, tepi, dan empat sudut dalam kerangka Latihan lokal Euklides.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Pemeriksaan interior, tepi, dan empat sudut serta membedakannya secara tegas dari sifat geometri atau aljabar linear.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Pemeriksaan interior, tepi, dan empat sudut.</li><li>Rumusan inti: Pada $[0,1]^2/\sim$, empat seperempat-cakram sudut menyatu menjadi satu cakram penuh.</li><li>Batas penerapan: Latihan peta kuotien.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Pada $[0,1]^2/\sim$, empat seperempat-cakram sudut menyatu menjadi satu cakram penuh.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Uji ketiga kelas titik melalui translasi lokal di $\mathbb{R}^2/\mathbb{Z}^2$.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sudut $[(0,0)]$ berlingkungan $(-\varepsilon,\varepsilon)^2$. Latihan: tiga kelas titik botol Klein.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Latihan peta kuotien.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menghubungkan ke Bab 15. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa memeriksa kelas titik sudut.</p>
 
   </details>
 
@@ -3346,220 +2442,165 @@
 <details>
 <summary><h2>Bab 15: Soal cerita mengenali ruang berdimensi</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Teori Dimensi dan Ruang Lokal-Euklides" (Bidang Matematika, cabang Topologi, kelompok 05. Ruang Fungsi, Baire, dan Dimensi). Isi bab bergerak melalui membaca data; Memeriksa; Menyimpulkan; Memeriksa kembali. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita mengenali ruang berdimensi sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Soal cerita mengenali ruang berdimensi secara runtut melalui: Dua titik tak terurut di S^1, Lengan robot dua sendi planar, Jaringan pipa dan persimpangan, Orientasi satelit SO(3), Layar permainan melingkar. Seluruh definisi dan contoh merujuk literatur baku teori dimensi.</p>
 
   <details>
-  <summary><h3>A. Membaca data</h3></summary>
+  <summary><h3>A. Dua titik tak terurut di S^1</h3></summary>
 
+  <p><strong>Catatan:</strong> Ruang konfigurasi pita Mobius buka dalam kerangka Soal cerita mengenali ruang berdimensi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data secara tepat dalam rangkaian soal cerita mengenali ruang berdimensi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membaca data — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Ruang konfigurasi pita Mobius buka lengkap dengan pemeriksaan seluruh hipotesis teorema sebelum diterapkan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca data dalam soal cerita mengenali ruang berdimensi</li>
-    <li>Kerangka: terhubung lawan terhubung jalur: kurva sinus topolog pemisah; dimensi hitung terkait: himpunan terbuka-tertutup, interior, closure, dan titik limit</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>Ruang konfigurasi pita Mobius buka.</li><li>Rumusan inti: $(S^1\times S^1\setminus\Delta)/\mathbb{Z}_2$ lokal-Euklides $2$-dimensi dan tak berorientasi.</li><li>Batas penerapan: Aplikasi ruang konfigurasi.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membaca data dipahami mengikuti pakem cabang Topologi — barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Istilah penyusunnya — membaca data — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita mengenali ruang berdimensi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>$(S^1\times S^1\setminus\Delta)/\mathbb{Z}_2$ lokal-Euklides $2$-dimensi dan tak berorientasi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membaca data bertumpu pada pakem cabang ini: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membaca data dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Parametrisasi lewat titik tengah busur dan jarak $0<d<\pi$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi soal cerita mengenali ruang berdimensi diambil kasus yang memuat membaca data, lalu membaca data dikerjakan mengikuti pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membaca data dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membaca data harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: dua satelit pada satu orbit lingkaran tanpa tabrakan. Latihan: $2$ titik berbeda di $\mathbb{R}$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita mengenali ruang berdimensi. Ruang subbab berikutnya ("Memeriksa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Aplikasi ruang konfigurasi.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data meletakkan bekal bagi seluruh rangkaian soal cerita mengenali ruang berdimensi. Ke depan, hasilnya diteruskan ke "Memeriksa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan soal cerita mengenali ruang berdimensi dengan pakem metrik ekuivalen kuat lawan ekuivalen topologis; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini melanjutkan Bab 14 dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira kuotien $\mathbb{Z}_2$ mengubah dimensi.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa</h3></summary>
+  <summary><h3>B. Lengan robot dua sendi planar</h3></summary>
 
+  <p><strong>Catatan:</strong> Ruang konfigurasi sudut adalah torus T^2 dalam kerangka Soal cerita mengenali ruang berdimensi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa secara tepat dalam rangkaian soal cerita mengenali ruang berdimensi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Ruang konfigurasi sudut adalah torus T^2 dan memverifikasinya pada contoh ruang maupun contoh penyangkal klasik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa dalam soal cerita mengenali ruang berdimensi</li>
-    <li>Kerangka: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan; kerangka kerja terkait: himpunan terbuka-tertutup, interior, closure, dan titik limit</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Ruang konfigurasi sudut adalah torus T^2.</li><li>Rumusan inti: $(\theta_1,\theta_2)\in S^1\times S^1=T^2$ ($\dim=2$, kompak).</li><li>Batas penerapan: Pemodelan robotika.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa sebagaimana dirumuskan pakem cabang Topologi: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Pembaca dikenalkan pada kosakata pokoknya — memeriksa — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita mengenali ruang berdimensi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>$(\theta_1,\theta_2)\in S^1\times S^1=T^2$ ($\dim=2$, kompak).</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa diringkas oleh pakem cabang berikut: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Pisahkan ruang konfigurasi sendi dari daerah jangkauan ujung lengan di $\mathbb{R}^2$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa dari awal sampai akhir: rumusan soal, penerapan pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial pada memeriksa, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: $L_1=L_2=1$ punya ruang ujung cakram $D^2$ berjari-jari $2$. Latihan: lengan $3$ sendi.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita mengenali ruang berdimensi. Ruang subbab sebelumnya ("Membaca data") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Pemodelan robotika.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data" sebagai bekal masuk; tanpa bekal itu, memeriksa kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem homologi singular rantai-batas-siklus dan karakteristik Euler; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa sebagai bahan mentahnya.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menyamakan ruang sendi dan posisi ujung.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Jaringan pipa dan persimpangan</h3></summary>
 
+  <p><strong>Catatan:</strong> Model 1-dimensi vs gagal lokal-Euklides dalam kerangka Soal cerita mengenali ruang berdimensi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian soal cerita mengenali ruang berdimensi. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Model 1-dimensi vs gagal lokal-Euklides sehingga siap dipakai sebagai fondasi analisis ruang hasil kuotien dan manifold.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam soal cerita mengenali ruang berdimensi</li>
-    <li>Kerangka: separasi T0-T4, Urysohn, dan pemanjangan Tietze; dimensi hitung terkait: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>Model 1-dimensi vs gagal lokal-Euklides.</li><li>Rumusan inti: Simpul berderajat $\ge 3$ menghancurkan sifat lokal-Euklides jaringan.</li><li>Batas penerapan: Aplikasi jaringan fisik.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Topologi: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita mengenali ruang berdimensi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Simpul berderajat $\ge 3$ menghancurkan sifat lokal-Euklides jaringan.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Hitung derajat simpul untuk membedakan $S^1$ dari graf bercabang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: jalan lingkar adalah $S^1$; pertigaan adalah huruf T. Latihan: analisis jaringan huruf P.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita mengenali ruang berdimensi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa") dan subbab berikutnya ("Memeriksa kembali") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Aplikasi jaringan fisik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa kembali", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira jalan lingkar bukan 1-manifold.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Memeriksa kembali</h3></summary>
+  <summary><h3>D. Orientasi satelit SO(3)</h3></summary>
 
+  <p><strong>Catatan:</strong> Identifikasi SO(3) dengan RP^3 (3-manifold) dalam kerangka Soal cerita mengenali ruang berdimensi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kembali secara tepat dalam rangkaian soal cerita mengenali ruang berdimensi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa kembali tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Identifikasi SO(3) dengan RP^3 (3-manifold) dengan argumentasi topologi titik-himpunan yang runtut dan bebas celah.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kembali dalam soal cerita mengenali ruang berdimensi</li>
-    <li>Kerangka: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; kerangka kerja terkait: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Identifikasi SO(3) dengan RP^3 (3-manifold).</li><li>Rumusan inti: Sumbu $S^2$ dan sudut $[0,\pi]$ dengan identifikasi antipodal di $\pi$ memberi $\mathbb{R}P^3$.</li><li>Batas penerapan: Aplikasi kedirgantaraan.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa kembali sebagaimana dirumuskan pakem cabang Topologi: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Pembaca dikenalkan pada kosakata pokoknya — memeriksa kembali — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di soal cerita mengenali ruang berdimensi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Sumbu $S^2$ dan sudut $[0,\pi]$ dengan identifikasi antipodal di $\pi$ memberi $\mathbb{R}P^3$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa kembali diringkas oleh pakem cabang berikut: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa kembali pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Kaitkan <em>gimbal lock</em> sudut Euler dengan kebutuhan atlas lebih dari satu peta.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa kembali dari awal sampai akhir: rumusan soal, penerapan pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial pada memeriksa kembali, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa kembali yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa kembali dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: $\mathrm{SO}(3)$ berdimensi $3$, bukan $9$. Latihan: dimensi posisi plus orientasi benda kaku ($\mathbb{R}^3\times\mathrm{SO}(3)$).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita mengenali ruang berdimensi. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Aplikasi kedirgantaraan.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, memeriksa kembali kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa kembali sebagai bahan mentahnya.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira dimensi $\mathrm{SO}(3)$ adalah $9$.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
+  <summary><h3>E. Layar permainan melingkar</h3></summary>
 
+  <p><strong>Catatan:</strong> Visualisasi torus datar T^2 dalam kerangka Soal cerita mengenali ruang berdimensi.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian soal cerita mengenali ruang berdimensi. Pada akhir subbab, pembaca sanggup membedakan mencatat hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita mengenali ruang berdimensi.</p>
+  <p>Visualisasi torus datar T^2 serta menghindari kesalahpahaman antara dimensi intrinsik dan ruang ambient.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam soal cerita mengenali ruang berdimensi</li>
-    <li>Kerangka: Banach kontraksi titik tetap dan Baire kategori; dimensi hitung terkait: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Visualisasi torus datar T^2.</li><li>Rumusan inti: Menyambung tepi kanan-kiri dan atas-bawah membentuk kuotien $[0,1]^2/\sim=T^2$.</li><li>Batas penerapan: Visualisasi kuotien sehari-hari.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat hasil, dibaca persis dalam pakem cabang Topologi: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Istilah penyusunnya — mencatat hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita mengenali ruang berdimensi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Menyambung tepi kanan-kiri dan atas-bawah membentuk kuotien $[0,1]^2/\sim=T^2$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
+  <p>Uji jarak lokal lintas tepi: $(0{,}99,0{,}5)$ dekat dengan $(0{,}01,0{,}5)$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita mengenali ruang berdimensi yang memuat mencatat hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga diterapkan pada mencatat hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
+  <p>Contoh: seluruh sudut layar bersifat halus seperti interior. Latihan: sambungan terbalik (botol Klein).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita mengenali ruang berdimensi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa kembali") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Visualisasi kuotien sehari-hari.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa kembali" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita mengenali ruang berdimensi untuk dipakai pada bab berikutnya, "Menaksir dimensi lokal". Pada peta cabang Topologi, pokok ini bertumpu pada pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menghubungkan ke Bab 16. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira sudut layar titik singular.</p>
 
   </details>
 
@@ -3568,266 +2609,165 @@
 <details>
 <summary><h2>Bab 16: Menaksir dimensi lokal</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Teori Dimensi dan Ruang Lokal-Euklides" (Bidang Matematika, cabang Topologi, kelompok 05. Ruang Fungsi, Baire, dan Dimensi). Isi bab bergerak melalui contoh pembanding; Memeriksa kewajaran; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menaksir dimensi lokal sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Menaksir dimensi lokal secara runtut melalui: Derajat kebebasan parameter lokal, Uji pemisah minimal Poincare, Orde liputan bercak kecil, Dimensi lokal titik-demi-titik, Taksiran cepat grup matriks. Seluruh definisi dan contoh merujuk literatur baku teori dimensi.</p>
 
   <details>
-  <summary><h3>A. Contoh pembanding</h3></summary>
+  <summary><h3>A. Derajat kebebasan parameter lokal</h3></summary>
 
+  <p><strong>Catatan:</strong> Heuristik n ≈ k - r dalam kerangka Menaksir dimensi lokal.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pembanding secara tepat dalam rangkaian menaksir dimensi lokal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh pembanding — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Heuristik n ≈ k - r serta membedakannya secara tegas dari sifat geometri atau aljabar linear.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pembanding dalam menaksir dimensi lokal</li>
-    <li>Kerangka: Peano pengisi ruang dan Weierstrass tak-terdiferensial; dimensi hitung terkait: metrik ekuivalen kuat lawan ekuivalen topologis</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>Heuristik n ≈ k - r.</li><li>Rumusan inti: Kurangkan jumlah kendala independen $r$ dari jumlah koordinat ambient $k$.</li><li>Batas penerapan: Heuristik parameter bebas.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh pembanding sebagaimana dirumuskan pakem cabang Topologi: Banach kontraksi titik tetap dan Baire kategori. Pembaca dikenalkan pada kosakata pokoknya — contoh pembanding — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir dimensi lokal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Kurangkan jumlah kendala independen $r$ dari jumlah koordinat ambient $k$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh pembanding diringkas oleh pakem cabang berikut: terhubung lawan terhubung jalur: kurva sinus topolog pemisah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pembanding pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Pastikan persamaan kendala bebas secara fungsional.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh pembanding dari awal sampai akhir: rumusan soal, penerapan pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu pada contoh pembanding, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh pembanding yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh pembanding dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: $S^2\subset\mathbb{R}^3$ punya $3-1=2$. Latihan: taksir dimensi $\mathrm{O}(3)$ ($9-6=3$).</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir dimensi lokal. Ruang subbab berikutnya ("Memeriksa kewajaran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Heuristik parameter bebas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh pembanding meletakkan bekal bagi seluruh rangkaian menaksir dimensi lokal. Ke depan, hasilnya diteruskan ke "Memeriksa kewajaran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh pembanding sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Memeriksa kewajaran</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa kewajaran secara tepat dalam rangkaian menaksir dimensi lokal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa kewajaran — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa kewajaran dalam menaksir dimensi lokal</li>
-    <li>Kerangka: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen; kerangka kerja terkait: metrik ekuivalen kuat lawan ekuivalen topologis</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa kewajaran sebagaimana dirumuskan pakem cabang Topologi: terhubung lawan terhubung jalur: kurva sinus topolog pemisah. Pembaca dikenalkan pada kosakata pokoknya — memeriksa kewajaran — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir dimensi lokal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa kewajaran diringkas oleh pakem cabang berikut: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa kewajaran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa kewajaran dari awal sampai akhir: rumusan soal, penerapan pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan pada memeriksa kewajaran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa kewajaran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa kewajaran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir dimensi lokal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh pembanding") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pembanding" sebagai bekal masuk; tanpa bekal itu, memeriksa kewajaran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem himpunan terbuka-tertutup, interior, closure, dan titik limit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa kewajaran sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian menaksir dimensi lokal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam menaksir dimensi lokal</li>
-    <li>Kerangka: homologi singular rantai-batas-siklus dan karakteristik Euler; dimensi hitung terkait: metrik ekuivalen kuat lawan ekuivalen topologis</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Topologi: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir dimensi lokal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir dimensi lokal yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir dimensi lokal. Ruang subbab sebelumnya ("Memeriksa kewajaran") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa kewajaran" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Topologi, pokok ini bertumpu pada pakem himpunan terbuka-tertutup, interior, closure, dan titik limit dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian menaksir dimensi lokal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam menaksir dimensi lokal</li>
-    <li>Kerangka: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga; kerangka kerja terkait: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Topologi: himpunan terbuka-tertutup, interior, closure, dan titik limit. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir dimensi lokal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem Banach kontraksi titik tetap dan Baire kategori pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menaksir dimensi lokal. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Latihan memeriksa penutup") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Latihan memeriksa penutup", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem metrik ekuivalen kuat lawan ekuivalen topologis; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>E. Latihan memeriksa penutup</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan latihan memeriksa penutup secara tepat dalam rangkaian menaksir dimensi lokal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai latihan memeriksa penutup — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok latihan memeriksa penutup dalam menaksir dimensi lokal</li>
-    <li>Kerangka: himpunan terbuka-tertutup, interior, closure, dan titik limit; dimensi hitung terkait: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti latihan memeriksa penutup sebagaimana dirumuskan pakem cabang Topologi: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu. Istilah penyusunnya — latihan memeriksa penutup — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir dimensi lokal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur latihan memeriksa penutup diringkas oleh pakem cabang berikut: homologi singular rantai-batas-siklus dan karakteristik Euler. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi latihan memeriksa penutup pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus latihan memeriksa penutup dari awal sampai akhir: rumusan soal, penerapan pakem kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan pada latihan memeriksa penutup, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data latihan memeriksa penutup yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang latihan memeriksa penutup dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir dimensi lokal. Ruang subbab sebelumnya ("Mencatat hasil") dan subbab berikutnya ("Memeriksa dimensi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, latihan memeriksa penutup kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa dimensi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem metrik ekuivalen kuat lawan ekuivalen topologis; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil latihan memeriksa penutup sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>F. Memeriksa dimensi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa dimensi secara tepat dalam rangkaian menaksir dimensi lokal. Pada akhir subbab, pembaca sanggup membedakan memeriksa dimensi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir dimensi lokal.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa dimensi dalam menaksir dimensi lokal</li>
-    <li>Kerangka: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen; kerangka kerja terkait: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa dimensi, dibaca persis dalam pakem cabang Topologi: Banach kontraksi titik tetap dan Baire kategori. Pembaca dikenalkan pada kosakata pokoknya — memeriksa dimensi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir dimensi lokal, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa dimensi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa dimensi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir dimensi lokal yang memuat memeriksa dimensi: diketahui dan ditanyakan ditulis lebih dulu, pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien diterapkan pada memeriksa dimensi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa dimensi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa dimensi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir dimensi lokal. Ruang subbab sebelumnya ("Latihan memeriksa penutup") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Latihan memeriksa penutup" sebagai bekal masuk; tanpa bekal itu, memeriksa dimensi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menaksir dimensi lokal untuk dipakai pada bab berikutnya, "Dimensi dan manifold". Pada peta cabang Topologi, pokok ini bertumpu pada pakem metrik ekuivalen kuat lawan ekuivalen topologis dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+  <p>Subbab ini melanjutkan Bab 15 dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa dimensi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
+  <p>Tidak memeriksa redundansi persamaan.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Uji pemisah minimal Poincare</h3></summary>
+
+  <p><strong>Catatan:</strong> Estimasi cepat dari objek pemisah dalam kerangka Menaksir dimensi lokal.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Estimasi cepat dari objek pemisah lengkap dengan pemeriksaan seluruh hipotesis teorema sebelum diterapkan.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Estimasi cepat dari objek pemisah.</li><li>Rumusan inti: Kosong ($0$), titik ($1$), kurva ($2$), permukaan ($3$).</li><li>Batas penerapan: Intuisi batas pemisah.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Kosong ($0$), titik ($1$), kurva ($2$), permukaan ($3$).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bayangkan pemisah terkecil bagi bola kecil di sekitar $x$.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: tiang 1D gagal memisahkan kamar 3D; dinding 2D berhasil. Latihan: pemisah pada kerucut satu sisi.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Intuisi batas pemisah.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira kurva tertutup memisahkan $\mathbb{R}^3$.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Orde liputan bercak kecil</h3></summary>
+
+  <p><strong>Catatan:</strong> Taksiran batas bawah via tumpang tindih dalam kerangka Menaksir dimensi lokal.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Taksiran batas bawah via tumpang tindih dan memverifikasinya pada contoh ruang maupun contoh penyangkal klasik.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Taksiran batas bawah via tumpang tindih.</li><li>Rumusan inti: Jumlah maksimal bercak beririsan dikurangi $1$ memberi taksiran dimensi.</li><li>Batas penerapan: Intuisi Lebesgue.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Jumlah maksimal bercak beririsan dikurangi $1$ memberi taksiran dimensi.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Gunakan susunan bata untuk meminimalkan pertemuan sudut.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: $3$ koin menutup celah segitiga di meja 2D ($\dim\ge 2$). Latihan: orde minimal huruf T.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Intuisi Lebesgue.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Hurewicz, W., &amp; Wallman, H. (1948), <em>Dimension Theory</em>, Princeton University Press.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Lupa mengurangi $1$ dari jumlah bercak.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Dimensi lokal titik-demi-titik</h3></summary>
+
+  <p><strong>Catatan:</strong> $\dim_x(X)$ dan $\dim(X)=\sup_x\dim_x(X)$ dalam kerangka Menaksir dimensi lokal.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>$\dim_x(X)$ dan $\dim(X)=\sup_x\dim_x(X)$ sehingga siap dipakai sebagai fondasi analisis ruang hasil kuotien dan manifold.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>$\dim_x(X)$ dan $\dim(X)=\sup_x\dim_x(X)$.</li><li>Rumusan inti: Ruang heterogen seperti lollipop punya $\dim_x=1$ di antena dan $\dim_x=2$ di cakram.</li><li>Batas penerapan: Dimensi lokal vs global.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Ruang heterogen seperti lollipop punya $\dim_x=1$ di antena dan $\dim_x=2$ di cakram.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Evaluasi $\dim_x$ pada tiap kelas titik lalu ambil supremum.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: dimensi global lollipop adalah $2$. Latihan: $\dim_x$ pada $\mathbb{Q}\sqcup S^1$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Dimensi lokal vs global.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira ruang heterogen tak berdimensi.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Taksiran cepat grup matriks</h3></summary>
+
+  <p><strong>Catatan:</strong> Rumus $\mathrm{GL}_n, \mathrm{SL}_n, \mathrm{SO}(n)$ dalam kerangka Menaksir dimensi lokal.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Rumus $\mathrm{GL}_n, \mathrm{SL}_n, \mathrm{SO}(n)$ dengan argumentasi topologi titik-himpunan yang runtut dan bebas celah.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Rumus $\mathrm{GL}_n, \mathrm{SL}_n, \mathrm{SO}(n)$.</li><li>Rumusan inti: $\mathrm{GL}_n: n^2$; $\mathrm{SL}_n: n^2-1$; $\mathrm{O}(n), \mathrm{SO}(n): n(n-1)/2$.</li><li>Batas penerapan: Taksiran grup klasik.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>$\mathrm{GL}_n: n^2$; $\mathrm{SL}_n: n^2-1$; $\mathrm{O}(n), \mathrm{SO}(n): n(n-1)/2$.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Hitung dimensi matriks simetris/miring-simetris pada ruang singgung identitas.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: $\mathrm{SO}(3)\to 3$, $\mathrm{SL}_3\to 8$, $\mathrm{GL}_3\to 9$. Latihan: $\mathrm{SO}(4)$ dan $\mathrm{SL}_4$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Taksiran grup klasik.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menghubungkan ke Bab 17. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Salah hitung syarat $A^TA=I$ sebagai $n^2$.</p>
 
   </details>
 
@@ -3836,220 +2776,165 @@
 <details>
 <summary><h2>Bab 17: Dimensi dan manifold</h2></summary>
 
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Teori Dimensi dan Ruang Lokal-Euklides" (Bidang Matematika, cabang Topologi, kelompok 05. Ruang Fungsi, Baire, dan Dimensi). Isi bab bergerak melalui contoh pembanding; Memeriksa hasil; Menyimpulkan; Mencatat hasil. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan dimensi dan manifold sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Dimensi dan manifold secara runtut melalui: Dimensi n-manifold tepat n, Pembenaman Menger/Whitney ke R^{2n+1}, Produk dua manifold M^m x N^n, Dimensi batas manifold, Batas cakupan ke Buku 34 dan Geometri. Seluruh definisi dan contoh merujuk literatur baku teori dimensi.</p>
 
   <details>
-  <summary><h3>A. Contoh pembanding</h3></summary>
+  <summary><h3>A. Dimensi n-manifold tepat n</h3></summary>
 
+  <p><strong>Catatan:</strong> Bukti lewat basis terhitung bola tutup dalam kerangka Dimensi dan manifold.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pembanding secara tepat dalam rangkaian dimensi dan manifold. Pada akhir subbab, pembaca sanggup membedakan contoh pembanding dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam dimensi dan manifold.</p>
+  <p>Bukti lewat basis terhitung bola tutup serta menghindari kesalahpahaman antara dimensi intrinsik dan ruang ambient.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pembanding dalam dimensi dan manifold</li>
-    <li>Kerangka: metrik ekuivalen kuat lawan ekuivalen topologis; dimensi hitung terkait: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Bukti lewat basis terhitung bola tutup.</li><li>Rumusan inti: Setiap $n$-manifold metrisabel separabel; liputan terhitung $\overline{B_k}\cong D^n$ memberi $\dim(M)=n$.</li><li>Batas penerapan: Jembatan ke Buku 34.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh pembanding sebagaimana dirumuskan pakem cabang Topologi: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding. Pembaca dikenalkan pada kosakata pokoknya — contoh pembanding — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di dimensi dan manifold, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Setiap $n$-manifold metrisabel separabel; liputan terhitung $\overline{B_k}\cong D^n$ memberi $\dim(M)=n$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh pembanding diringkas oleh pakem cabang berikut: separasi T0-T4, Urysohn, dan pemanjangan Tietze. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pembanding pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Gabungkan teorema penjumlahan terhitung tertutup dan monotonisitas satu peta.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh pembanding dari awal sampai akhir: rumusan soal, penerapan pakem terhubung lawan terhubung jalur: kurva sinus topolog pemisah pada contoh pembanding, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh pembanding yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh pembanding dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: seluruh permukaan kompak bergenus $g$ berdimensi $2$. Latihan: bukti batas bawah $\dim(M)\ge n$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini dimensi dan manifold dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Jembatan ke Buku 34.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh pembanding meletakkan bekal bagi seluruh rangkaian dimensi dan manifold. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem homologi singular rantai-batas-siklus dan karakteristik Euler; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh pembanding sebagai bahan mentahnya.</p>
+  <p>Subbab ini melanjutkan Bab 16 dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Melupakan syarat basis terhitung.</p>
 
   </details>
 
   <details>
-  <summary><h3>B. Memeriksa hasil</h3></summary>
+  <summary><h3>B. Pembenaman Menger/Whitney ke R^{2n+1}</h3></summary>
 
+  <p><strong>Catatan:</strong> Hasil Munkres §50 untuk manifold tertutup dalam kerangka Dimensi dan manifold.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian dimensi dan manifold. Pada akhir subbab, pembaca sanggup membedakan memeriksa hasil dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam dimensi dan manifold.</p>
+  <p>Hasil Munkres §50 untuk manifold tertutup serta membedakannya secara tegas dari sifat geometri atau aljabar linear.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam dimensi dan manifold</li>
-    <li>Kerangka: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; kerangka kerja terkait: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
+  <ul><li>Hasil Munkres §50 untuk manifold tertutup.</li><li>Rumusan inti: Setiap $n$-manifold terbenam sebagai subruang tertutup dari $\mathbb{R}^{2n+1}$.</li><li>Batas penerapan: Akibat pembenaman manifold.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Topologi: terhubung lawan terhubung jalur: kurva sinus topolog pemisah. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam dimensi dan manifold. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Setiap $n$-manifold terbenam sebagai subruang tertutup dari $\mathbb{R}^{2n+1}$.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: metrik ekuivalen kuat lawan ekuivalen topologis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Verifikasi lokal kompak, Hausdorff, basis terhitung, dan dimensi $\le n$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: semua 2-manifold terbenam tertutup di $\mathbb{R}^5$. Latihan: batas Menger untuk 3-manifold.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam dimensi dan manifold. Ruang subbab sebelumnya ("Contoh pembanding") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Akibat pembenaman manifold.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pembanding" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira $2n+1$ selalu minimal.</p>
 
   </details>
 
   <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
+  <summary><h3>C. Produk dua manifold M^m x N^n</h3></summary>
 
+  <p><strong>Catatan:</strong> Bebas anomali Pontryagin dalam kerangka Dimensi dan manifold.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian dimensi dan manifold. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam dimensi dan manifold.</p>
+  <p>Bebas anomali Pontryagin lengkap dengan pemeriksaan seluruh hipotesis teorema sebelum diterapkan.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam dimensi dan manifold</li>
-    <li>Kerangka: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding; dimensi hitung terkait: kontinu = prapeta terbuka terbuka; homeomorfisme lawan embedding</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
+  <ul><li>Bebas anomali Pontryagin.</li><li>Rumusan inti: Produk peta $\varphi\times\psi$ memberi $(m+n)$-manifold langsung tanpa penurunan dimensi.</li><li>Batas penerapan: Kestabilan produk manifold.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan sebagaimana dirumuskan pakem cabang Topologi: homologi singular rantai-batas-siklus dan karakteristik Euler. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam dimensi dan manifold. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Produk peta $\varphi\times\psi$ memberi $(m+n)$-manifold langsung tanpa penurunan dimensi.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan diringkas oleh pakem cabang berikut: separasi T0-T4, Urysohn, dan pemanjangan Tietze. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Kalikan seluruh peta dari atlas $M$ dan atlas $N$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan dari awal sampai akhir: rumusan soal, penerapan pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen pada menyimpulkan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: $S^2\times S^1$ adalah 3-manifold. Latihan: batas dari $[0,1]\times S^1$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam dimensi dan manifold. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kestabilan produk manifold.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan sebagai bahan mentahnya.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menerapkan anomali Pontryagin ke manifold.</p>
 
   </details>
 
   <details>
-  <summary><h3>D. Mencatat hasil</h3></summary>
+  <summary><h3>D. Dimensi batas manifold</h3></summary>
 
+  <p><strong>Catatan:</strong> $\dim(\partial M)=n-1$ untuk $\partial M\neq\emptyset$ dalam kerangka Dimensi dan manifold.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian dimensi dan manifold. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>$\dim(\partial M)=n-1$ untuk $\partial M\neq\emptyset$ dan memverifikasinya pada contoh ruang maupun contoh penyangkal klasik.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam dimensi dan manifold</li>
-    <li>Kerangka: terhubung lawan terhubung jalur: kurva sinus topolog pemisah; kerangka kerja terkait: terhubung lawan terhubung jalur: kurva sinus topolog pemisah</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
+  <ul><li>$\dim(\partial M)=n-1$ untuk $\partial M\neq\emptyset$.</li><li>Rumusan inti: Batas $n$-manifold berbatas selalu $(n-1)$-manifold tanpa batas.</li><li>Batas penerapan: Struktur dimensi batas.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Topologi: basis-subbasis, diskrit-kofinit, subruang-produk-kuosien. Pembaca dikenalkan pada kosakata pokoknya — mencatat hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di dimensi dan manifold, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
+  <p>Batas $n$-manifold berbatas selalu $(n-1)$-manifold tanpa batas.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: metrik ekuivalen kuat lawan ekuivalen topologis. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Cek citra peta di $\{x_n=0\}\subset\mathbb{H}^n$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem separasi T0-T4, Urysohn, dan pemanjangan Tietze pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: $\partial D^3=S^2$ ($\dim=2$). Latihan: batas dari $D^2\times S^1$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam dimensi dan manifold. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa dimensi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Struktur dimensi batas.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa dimensi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Menulis $\dim(\partial D^2)=2$.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Memeriksa dimensi</h3></summary>
+  <summary><h3>E. Batas cakupan ke Buku 34 dan Geometri</h3></summary>
 
+  <p><strong>Catatan:</strong> Peran Buku 23 dalam peta cabang Topologi dalam kerangka Dimensi dan manifold.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa dimensi secara tepat dalam rangkaian dimensi dan manifold. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa dimensi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
+  <p>Peran Buku 23 dalam peta cabang Topologi sehingga siap dipakai sebagai fondasi analisis ruang hasil kuotien dan manifold.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa dimensi dalam dimensi dan manifold</li>
-    <li>Kerangka: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan; dimensi hitung terkait: terhubung lawan terhubung jalur: kurva sinus topolog pemisah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Peran Buku 23 dalam peta cabang Topologi.</li><li>Rumusan inti: Klasifikasi manifold dan atlas halus ada di Buku 34–38; kelengkungan Riemann di Geometri.</li><li>Batas penerapan: Penegasan batas antar-buku.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa dimensi dipahami mengikuti pakem cabang Topologi — Banach kontraksi titik tetap dan Baire kategori. Istilah penyusunnya — memeriksa dimensi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam dimensi dan manifold. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>Klasifikasi manifold dan atlas halus ada di Buku 34–38; kelengkungan Riemann di Geometri.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa dimensi bertumpu pada pakem cabang ini: metrik ekuivalen kuat lawan ekuivalen topologis. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa dimensi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Selesaikan soal Buku 23 dengan topologi titik-himpunan dan Brouwer saja.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi dimensi dan manifold diambil kasus yang memuat memeriksa dimensi, lalu memeriksa dimensi dikerjakan mengikuti pakem metrisasi Urysohn serta Arzela-Ascoli ekuikontinu sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa dimensi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa dimensi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: $S^2\not\cong S^3$ cukup via $\dim=2\neq 3$. Latihan: bedakan $T^2$ vs $S^1\times S^2$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam dimensi dan manifold. Ruang subbab sebelumnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Penegasan batas antar-buku.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat hasil" sebagai bekal masuk; tanpa bekal itu, memeriksa dimensi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal dimensi dan manifold untuk dipakai pada bab berikutnya, "Kajian kasus dimensi pada ruang hasil kuotien". Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan dimensi dan manifold dengan pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menghubungkan ke Bab 18. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Memakai Gauss-Bonnet untuk dimensi topologis.</p>
 
   </details>
 
@@ -4058,224 +2943,207 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus dimensi pada ruang hasil kuotien</h2></summary>
 
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Teori Dimensi dan Ruang Lokal-Euklides" (Bidang Matematika, cabang Topologi, kelompok 05. Ruang Fungsi, Baire, dan Dimensi). Isi bab bergerak melalui membaca data; Menganalisis; Menyimpulkan; Menyusun laporan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus dimensi pada ruang hasil kuotien sebagai benang merah bahasannya.</p>
+<p><strong>Catatan:</strong> Bab ini membahas Kajian kasus dimensi pada ruang hasil kuotien secara runtut melalui: Baji S^1 v S^1 dan S^2 v S^1, Menguncupkan batas D^n / S^{n-1} = S^n, Menguncupkan garis tak kompak di R^2, Identifikasi tepi poligon persegi, Kuotien aksi grup hingga C/Z_k, Protokol audit 5 langkah ruang kuotien. Seluruh definisi dan contoh merujuk literatur baku teori dimensi.</p>
 
   <details>
-  <summary><h3>A. Membaca data</h3></summary>
+  <summary><h3>A. Baji S^1 v S^1 dan S^2 v S^1</h3></summary>
 
+  <p><strong>Catatan:</strong> Dimensi bertahan, lokal-Euklides rusak dalam kerangka Kajian kasus dimensi pada ruang hasil kuotien.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca data secara tepat dalam rangkaian kajian kasus dimensi pada ruang hasil kuotien. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok membaca data tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
+  <p>Dimensi bertahan, lokal-Euklides rusak dengan argumentasi topologi titik-himpunan yang runtut dan bebas celah.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca data dalam kajian kasus dimensi pada ruang hasil kuotien</li>
-    <li>Kerangka: separasi T0-T4, Urysohn, dan pemanjangan Tietze; dimensi hitung terkait: terhubung lawan terhubung jalur: kurva sinus topolog pemisah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
+  <ul><li>Dimensi bertahan, lokal-Euklides rusak.</li><li>Rumusan inti: $\dim(X\vee Y)=\max(\dim X,\dim Y)$ namun gagal lokal-Euklides di titik rekat.</li><li>Batas penerapan: Perekatan satu titik.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membaca data dipahami mengikuti pakem cabang Topologi — barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Istilah penyusunnya — membaca data — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus dimensi pada ruang hasil kuotien. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
+  <p>$\dim(X\vee Y)=\max(\dim X,\dim Y)$ namun gagal lokal-Euklides di titik rekat.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membaca data bertumpu pada pakem cabang ini: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membaca data dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
+  <p>Lakukan uji penjumlahan tertutup lalu uji cut-point di titik rekat.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus dimensi pada ruang hasil kuotien diambil kasus yang memuat membaca data, lalu membaca data dikerjakan mengikuti pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membaca data dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membaca data harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
+  <p>Contoh: angka 8 berdimensi $1$, gagal lokal-Euklides ($4$ ujung). Latihan: uji $S^2\vee S^2$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus dimensi pada ruang hasil kuotien. Ruang subbab berikutnya ("Menganalisis") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Perekatan satu titik.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca data meletakkan bekal bagi seluruh rangkaian kajian kasus dimensi pada ruang hasil kuotien. Ke depan, hasilnya diteruskan ke "Menganalisis", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan kajian kasus dimensi pada ruang hasil kuotien dengan pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>B. Menganalisis</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menganalisis secara tepat dalam rangkaian kajian kasus dimensi pada ruang hasil kuotien. Pada akhir subbab, pembaca sanggup membedakan menganalisis dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus dimensi pada ruang hasil kuotien.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menganalisis dalam kajian kasus dimensi pada ruang hasil kuotien</li>
-    <li>Kerangka: metrisasi Urysohn serta Arzela-Ascoli ekuikontinu; kerangka kerja terkait: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menganalisis sebagaimana dirumuskan pakem cabang Topologi: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Istilah penyusunnya — menganalisis — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus dimensi pada ruang hasil kuotien. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menganalisis diringkas oleh pakem cabang berikut: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menganalisis pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menganalisis dari awal sampai akhir: rumusan soal, penerapan pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial pada menganalisis, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menganalisis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menganalisis dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus dimensi pada ruang hasil kuotien. Ruang subbab sebelumnya ("Membaca data") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca data" sebagai bekal masuk; tanpa bekal itu, menganalisis kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menganalisis sebagai bahan mentahnya.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>C. Menyimpulkan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kajian kasus dimensi pada ruang hasil kuotien. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus dimensi pada ruang hasil kuotien.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam kajian kasus dimensi pada ruang hasil kuotien</li>
-    <li>Kerangka: Banach kontraksi titik tetap dan Baire kategori; dimensi hitung terkait: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Topologi — ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus dimensi pada ruang hasil kuotien. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus dimensi pada ruang hasil kuotien diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem Peano pengisi ruang dan Weierstrass tak-terdiferensial sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus dimensi pada ruang hasil kuotien. Ruang subbab sebelumnya ("Menganalisis") dan subbab berikutnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menganalisis" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun laporan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Topologi, subbab ini menempati simpul yang menghubungkan kajian kasus dimensi pada ruang hasil kuotien dengan pakem Banach kontraksi titik tetap dan Baire kategori; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  </details>
-
-  <details>
-  <summary><h3>D. Menyusun laporan</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun laporan secara tepat dalam rangkaian kajian kasus dimensi pada ruang hasil kuotien. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyusun laporan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun laporan dalam kajian kasus dimensi pada ruang hasil kuotien</li>
-    <li>Kerangka: Peano pengisi ruang dan Weierstrass tak-terdiferensial; kerangka kerja terkait: kompak: Heine-Borel, FIP, Tychonoff, dan partisi satuan</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusun laporan sebagaimana dirumuskan pakem cabang Topologi: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Pembaca dikenalkan pada kosakata pokoknya — menyusun laporan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus dimensi pada ruang hasil kuotien, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusun laporan diringkas oleh pakem cabang berikut: ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyusun laporan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusun laporan dari awal sampai akhir: rumusan soal, penerapan pakem barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen pada menyusun laporan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusun laporan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusun laporan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus dimensi pada ruang hasil kuotien. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Mencatat hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menyusun laporan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem basis-subbasis, diskrit-kofinit, subruang-produk-kuosien; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusun laporan sebagai bahan mentahnya.</p>
+  <p>Subbab ini melanjutkan Bab 17 dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
 
   <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyusun laporan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kajian kasus dimensi pada ruang hasil kuotien. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
+  <p>Mengira baji manifold tetap manifold.</p>
 
   </details>
 
   <details>
-  <summary><h3>E. Mencatat hasil</h3></summary>
+  <summary><h3>B. Menguncupkan batas D^n / S^{n-1} = S^n</h3></summary>
 
+  <p><strong>Catatan:</strong> Kuotien yang mempertahankan manifold dalam kerangka Kajian kasus dimensi pada ruang hasil kuotien.</p>
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat hasil secara tepat dalam rangkaian kajian kasus dimensi pada ruang hasil kuotien. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
+  <p>Kuotien yang mempertahankan manifold serta menghindari kesalahpahaman antara dimensi intrinsik dan ruang ambient.</p>
 
   <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat hasil dalam kajian kasus dimensi pada ruang hasil kuotien</li>
-    <li>Kerangka: grup fundamental pi1(S1) = Z, sampul, dan Seifert-van Kampen; dimensi hitung terkait: separasi T0-T4, Urysohn, dan pemanjangan Tietze</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
+  <ul><li>Kuotien yang mempertahankan manifold.</li><li>Rumusan inti: Menguncupkan $S^{n-1}$ ke satu titik menghasilkan $S^n$ yang kompak dan lokal-Euklides.</li><li>Batas penerapan: Kuotien ideal manifold.</li></ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat hasil sebagaimana dirumuskan pakem cabang Topologi: barisan Cauchy, ruang lengkap, dan penyempurnaan kelas ekivalen. Unsur istilah yang menyusunnya (mencatat hasil) diurai lebih dulu, sebab kekeliruan pada kajian kasus dimensi pada ruang hasil kuotien umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
+  <p>Menguncupkan $S^{n-1}$ ke satu titik menghasilkan $S^n$ yang kompak dan lokal-Euklides.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat hasil diringkas oleh pakem cabang berikut: Peano pengisi ruang dan Weierstrass tak-terdiferensial. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
+  <p>Gunakan peta kontinu bijektif dari kompak $D^n/S^{n-1}$ ke Hausdorff $S^n$.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat hasil dari awal sampai akhir: rumusan soal, penerapan pakem ruang metrik: bola terbuka dan kesimetrisan pertidaksamaan segitiga pada mencatat hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
+  <p>Contoh: $D^2/S^1\cong S^2$ ($\dim=2$). Latihan: tentukan $D^3/S^2$.</p>
 
   <h4>Batas Cakupan</h4>
-  <p>Di sini kajian kasus dimensi pada ruang hasil kuotien dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+  <p>Kuotien ideal manifold.</p>
 
   <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun laporan" sebagai bekal masuk; tanpa bekal itu, mencatat hasil kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 05. Ruang Fungsi, Baire, dan Dimensi. Kedudukan subbab ini pada cabang Topologi ditopang oleh pakem himpunan terbuka-tertutup, interior, closure, dan titik limit; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat hasil sebagai bahan mentahnya.</p>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira semua kuotien merusak lokal-Euklides.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Menguncupkan garis tak kompak di R^2</h3></summary>
+
+  <p><strong>Catatan:</strong> Kegagalan lokal kompak dan metrisasi dalam kerangka Kajian kasus dimensi pada ruang hasil kuotien.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Kegagalan lokal kompak dan metrisasi serta membedakannya secara tegas dari sifat geometri atau aljabar linear.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Kegagalan lokal kompak dan metrisasi.</li><li>Rumusan inti: $\mathbb{R}^2/(\mathbb{R}\times\{0\})$ gagal lokal kompak di titik rekat.</li><li>Batas penerapan: Bahaya kuotien tak kompak.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>$\mathbb{R}^2/(\mathbb{R}\times\{0\})$ gagal lokal kompak di titik rekat.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Cek apakah subruang yang dikuncupkan kompak sebelum mengklaim sifat manifold.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: lingkungan titik rekat memuat pita tak terbatas. Latihan: bandingkan dengan $[0,1]\times\{0\}$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Bahaya kuotien tak kompak.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira menguncupkan garis sama seperti titik.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Identifikasi tepi poligon persegi</h3></summary>
+
+  <p><strong>Catatan:</strong> Torus, Mobius, botol Klein, dan RP^2 dalam kerangka Kajian kasus dimensi pada ruang hasil kuotien.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Torus, Mobius, botol Klein, dan RP^2 lengkap dengan pemeriksaan seluruh hipotesis teorema sebelum diterapkan.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Torus, Mobius, botol Klein, dan RP^2.</li><li>Rumusan inti: Semua kuotien persegi berdimensi $2$; pastikan jumlah sektor sudut penuh $2\pi$ (atau $\pi$).</li><li>Batas penerapan: Klasifikasi kuotien persegi.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Semua kuotien persegi berdimensi $2$; pastikan jumlah sektor sudut penuh $2\pi$ (atau $\pi$).</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Lacak siklus identitas titik sudut pada setiap pola perekatan tepi.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: sudut $\mathbb{R}P^2$ berjumlah $2\pi$ penuh (lokal-Euklides). Latihan: sektor sudut botol Klein.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Klasifikasi kuotien persegi.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira balik orientasi mengubah dimensi.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Kuotien aksi grup hingga C/Z_k</h3></summary>
+
+  <p><strong>Catatan:</strong> Titik tetap yang tetap lokal-Euklides dalam kerangka Kajian kasus dimensi pada ruang hasil kuotien.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Titik tetap yang tetap lokal-Euklides dan memverifikasinya pada contoh ruang maupun contoh penyangkal klasik.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Titik tetap yang tetap lokal-Euklides.</li><li>Rumusan inti: $\mathbb{C}/\mathbb{Z}_k\cong\mathbb{C}$ lewat peta $z\mapsto z^k$ meski $0$ titik tetap.</li><li>Batas penerapan: Titik tetap aksi grup.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>$\mathbb{C}/\mathbb{Z}_k\cong\mathbb{C}$ lewat peta $z\mapsto z^k$ meski $0$ titik tetap.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Bandingkan kerucut sudut $2\pi/k$ pada bidang datar vs cermin pada garis $\mathbb{R}$.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: $\mathbb{R}^2/\{\pm 1\}\cong\mathbb{R}^2$. Latihan: status $\mathbb{R}/\{\pm 1\}$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Titik tetap aksi grup.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menyiapkan transisi ke subbab berikutnya. <em>Sumber:</em> Munkres, J. R. (2000), <em>Topology</em>, ed. ke-2, &sect;50, Prentice Hall.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira setiap titik tetap merusak lokal-Euklides.</p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Protokol audit 5 langkah ruang kuotien</h3></summary>
+
+  <p><strong>Catatan:</strong> Checklist final Buku 23 dalam kerangka Kajian kasus dimensi pada ruang hasil kuotien.</p>
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p>Checklist final Buku 23 sehingga siap dipakai sebagai fondasi analisis ruang hasil kuotien dan manifold.</p>
+
+  <h4>Poin bahasan</h4>
+  <ul><li>Checklist final Buku 23.</li><li>Rumusan inti: Lima uji wajib: Hausdorff, lokal kompak, dimensi tiap bagian, cut-point, dan peta lokal.</li><li>Batas penerapan: Sintesis penutup Buku 23.</li></ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p>Lima uji wajib: Hausdorff, lokal kompak, dimensi tiap bagian, cut-point, dan peta lokal.</p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p>Susun tabel kesimpulan kelima uji sebelum menyatakan manifold atau bukan.</p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p>Contoh: protokol pada $D^2/S^1$ mengonfirmasi $S^2$ (2-manifold). Latihan: uji $S^2/(\text{ekuator})$.</p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Sintesis penutup Buku 23.</p>
+
+  <h4>Keterkaitan</h4>
+  <p>Subbab ini melanjutkan subbab sebelumnya dan menutup seluruh kajian teori dimensi buku ini. <em>Sumber:</em> Engelking, R. (1978), <em>Dimension Theory</em>, North-Holland (<a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>).</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Mengira $\dim(X/\sim)=\dim(X)$ selalu benar.</p>
 
   </details>
 
 </details>
+
+<h2>Daftar Pustaka</h2>
+<ul>
+  <li>Hurewicz, W., &amp; Wallman, H. (1948). <em>Dimension Theory</em>. Princeton University Press.</li>
+  <li>Engelking, R. (1978). <em>Dimension Theory</em>. North-Holland. <a href="https://webhomes.maths.ed.ac.uk/~v1ranick/papers/engelking.pdf">maths.ed.ac.uk</a>.</li>
+  <li>Munkres, J. R. (2000). <em>Topology</em> (2nd ed., &sect;50). Prentice Hall.</li>
+  <li>Wikipedia. <em>Invariance of domain</em> (Brouwer, 1912). <a href="https://en.wikipedia.org/wiki/Invariance_of_domain">en.wikipedia.org</a>.</li>
+  <li>Tao, T. (2011). <em>Brouwer&rsquo;s fixed point and invariance of domain theorems, and Hilbert&rsquo;s fifth problem</em>. <a href="https://terrytao.wordpress.com/2011/06/13/brouwers-fixed-point-and-invariance-of-domain-theorems-and-hilberts-fifth-problem/">terrytao.wordpress.com</a>.</li>
+</ul>
