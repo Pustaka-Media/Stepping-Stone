@@ -616,7 +616,7 @@
   <h4>Poin bahasan</h4><p>Lima saringan wajib: (1) Euler p^a m² dengan p ≡ a ≡ 1 mod 4; (2) Touchard 1 mod 12 atau 9 mod 36; (3) σ(n) = 2n; (4) ω(n) ≥ 3 (elementer) / ≥ 10 (Nielsen); (5) I(n) = 2 (Rosen, 2011).</p>
   <h4>Definisi &amp; notasi</h4><p>Kandidat n lolos saringan dasar ⇔ (1) ∧ (2) ∧ (3) ∧ (4).</p>
   <h4>Rumus &amp; prosedur</h4><p>Langkah audit: cek (1) faktorisasi eksponen ganjil tunggal; cek (2) residu mod 12/36; cek (4) banyak prima berbeda; baru hitung σ(n).</p>
-  <h4>Contoh &amp; latihan</h4><p>Uji n = 5 · 3² · 7² · 11² = 267.025: memenuhi (1) p=5, a=1; memenuhi (2) 267.025 mod 36 = 9; tetapi gagal (3) karena σ(5)·σ(9)·σ(49)·σ(121) = 6·13·57·133 = 591.318 ≠ 534.050 (berlimpah!). Latihan: buat satu kandidat yang memenuhi (1) dan (2) lalu cek indeks kelimpahannya.</p>
+  <h4>Contoh &amp; latihan</h4><p>Uji n = 5 · 3² · 7² · 11² = 266.805: memenuhi (1) p=5, a=1; memenuhi (2) 266.805 mod 36 = 9; tetapi gagal (3) karena σ(5)·σ(9)·σ(49)·σ(121) = 6·13·57·133 = 591.318 ≠ 533.610 (berlimpah!). Latihan: buat satu kandidat yang memenuhi (1) dan (2) lalu cek indeks kelimpahannya.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas metode lanjutan faktorisasi Descartes (spoof odd perfect number 198.585.576.189).</p>
   <h4>Keterkaitan</h4><p>Menutup kajian bilangan sempurna ganjil dengan ketelitian audit matematis.</p>
   <h4>Kesalahan umum</h4><p>Menyimpulkan bahwa memenuhi syarat Euler dan Touchard sudah cukup untuk menjadi bilangan sempurna ganjil.</p>
