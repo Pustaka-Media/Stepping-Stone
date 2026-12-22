@@ -793,7 +793,7 @@
   <p>Penduga tak berbias T disebut efisien (mencapai CRLB) jika e_θ(T) = 1 untuk seluruh θ ∈ Θ. Hal ini terjadi tepat saat ∂/∂θ ln L(θ; X) = a(θ)[T(X) − τ(θ)].</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p>Periksa pencapaian CRLB tanpa menghitung integral varians: (1) turunkan ln L(θ; X) terhadap θ; (2) coba faktorkan menjadi fungsi θ saja dikalikan [T(X) − τ(θ)]; (3) jika berhasil, maka T(X) tak berbias bagi τ(θ) dan pasti mencapai CRLB = 1/|a(θ)|·|τ'(θ)|.</p>
+  <p>Periksa pencapaian CRLB tanpa menghitung integral varians: (1) turunkan ln L(θ; X) terhadap θ; (2) coba faktorkan menjadi fungsi θ saja dikalikan [T(X) − τ(θ)]; (3) jika berhasil, maka T(X) tak berbias bagi τ(θ) dan pasti mencapai CRLB = |τ'(θ)| / |a(θ)|.</p>
 
   <h4>Contoh &amp; latihan</h4>
   <p>Pada Eksponensial f(x; θ) = (1/θ)e^(−x/θ), ln L = −n ln θ − (∑Xᵢ)/θ. Skornya adalah ∂ ln L/∂θ = (n/θ²)[X̄ − θ]. Di sini a(θ) = n/θ² dan τ(θ) = θ, sehingga X̄ mencapai CRLB = θ²/n. Latihan: cek apakah p̂ = X/n pada Binomial(n, p) memiliki bentuk skor tersebut.</p>
@@ -1685,7 +1685,7 @@
 
   <h4>Poin bahasan</h4>
   <ul>
-    <li>UMVUE bagi peluang P(X &gt; c) pada N(μ, σ²₀) memakai Φ((c−X̄)/(σ₀√(1−1/n)))</li>
+    <li>UMVUE bagi peluang P(X &gt; c) pada N(μ, σ²₀) memakai 1 − Φ((c−X̄)/(σ₀√(1−1/n))) = Φ((X̄−c)/(σ₀√(1−1/n)))</li>
     <li>UMVUE bagi reliabilitas Eksponensial R(t) = e^(−λt)</li>
     <li>UMVUE bagi p(1−p) pada Bernoulli(p): n/(n−1) · p̂(1−p̂)</li>
     <li>Perbandingan hasil UMVUE dengan penduga plug-in MLE</li>
@@ -1933,7 +1933,7 @@
   <p>Langkah hitung σ̂_MAD: (1) hitung median sampel X̃; (2) hitung semua deviasi mutlak dᵢ = |Xᵢ − X̃|; (3) cari median dari daftar dᵢ sebagai MAD; (4) kalikan 1,4826 untuk mendapatkan taksiran konsisten bagi σ bila data Normal.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p>Untuk data {12, 14, 15, 15, 16, 17, 18, 19, 20, 154}: simpangan baku biasa S = 43,66 ms (rusak oleh pencilan). Median X̃ = 16,5 ms. Deviasi mutlak terurut: {0,5; 0,5; 1,5; 1,5; 1,5; 2,5; 2,5; 3,5; 4,5; 137,5}, sehingga MAD = (1,5 + 2,5)/2 = 2,0 ms dan σ̂_MAD = 1,4826 × 2,0 = 2,97 ms. Latihan: hitung σ̂_IQR dari data yang sama jika Q₁ = 15 dan Q₃ = 19.</p>
+  <p>Untuk data {12, 14, 15, 15, 16, 17, 18, 19, 20, 154}: simpangan baku biasa S = 43,63 ms (rusak oleh pencilan). Median X̃ = 16,5 ms. Deviasi mutlak terurut: {0,5; 0,5; 1,5; 1,5; 1,5; 2,5; 2,5; 3,5; 4,5; 137,5}, sehingga MAD = (1,5 + 2,5)/2 = 2,0 ms dan σ̂_MAD = 1,4826 × 2,0 = 2,97 ms. Latihan: hitung σ̂_IQR dari data yang sama jika Q₁ = 15 dan Q₃ = 19.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Tidak membahas penduga skala Qₙ dan Sₙ dari Rousseeuw &amp; Croux.</p>
