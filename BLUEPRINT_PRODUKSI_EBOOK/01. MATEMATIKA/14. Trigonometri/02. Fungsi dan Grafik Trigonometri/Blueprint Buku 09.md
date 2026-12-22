@@ -1238,7 +1238,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Jika −π/2 ≤ θ ≤ π/2, maka arcsin(sin θ) = θ. Di luar rentang tersebut, cari α ∈ [−π/2, π/2] yang memenuhi sin α = sin θ; nilai komposisi adalah α.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: θ = 2π/3 berada di luar rentang nilai pokok. Karena sin(2π/3) = 1/2, maka arcsin(sin(2π/3)) = arcsin(1/2) = π/3 ≈ 0,5236 radian; hasilnya bukan 2π/3. Latihan: Hitung arcsin(sin(7π/3)) dan tuliskan hasil dalam radian serta pembulatan empat desimal.</p>
+  <p>Contoh: Evaluasi arcsin(sin(π/4)) dan arcsin(sin(2π/3)). Karena −π/2 ≤ π/4 ≤ π/2, maka arcsin(sin(π/4)) = π/4 secara langsung. Sebaliknya, 2π/3 berada di luar [−π/2, π/2], sehingga kita hitung sin(2π/3) = √3/2 ≈ 0,8660, lalu arcsin(√3/2) = π/3 ≈ 1,0472 (bukan 2π/3). Latihan: Evaluasi arcsin(sin(−π/3)) dan arcsin(sin(5π/4)) lalu verifikasi apakah keduanya masuk dalam rentang [−π/2, π/2].</p>
   <h4>Batas Cakupan</h4>
   <p>Pembahasan dibatasi pada nilai sinus dan keluaran arcsin pada rentang nilai pokok, tanpa membahas turunan atau antiturunan. Identitas ini tidak boleh digunakan untuk menyimpulkan hasil sama dengan θ ketika θ berada di luar [−π/2, π/2].</p>
   <h4>Keterkaitan</h4>
