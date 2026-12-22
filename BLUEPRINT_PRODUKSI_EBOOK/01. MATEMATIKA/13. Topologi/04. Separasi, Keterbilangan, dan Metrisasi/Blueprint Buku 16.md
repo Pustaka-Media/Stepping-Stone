@@ -490,7 +490,7 @@
   <h4>Poin bahasan</h4><p>Definisi A C-embedded (setiap f ∈ C(A, ℝ) dapat diperluas ke X) dan C*-embedded (setiap fungsi terbatas f ∈ C*(A, ℝ) dapat diperluas terbatas ke X).</p>
   <h4>Definisi &amp; notasi</h4><p>X normal ⇔ setiap himpunan tertutup A ⊆ X bersifat C*-embedded ⇔ setiap himpunan tertutup A ⊆ X bersifat C-embedded.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Verifikasi definisi C*-embedded vs C-embedded. 2. Gunakan Tietze untuk membuktikan bahwa pada ruang normal kedua sifat tersebut identik untuk himpunan tertutup. 3. Catat bahwa untuk himpunan tidak tertutup (misal ℕ di βℕ), sifat ini penting dalam teori kompaktifikasi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: himpunan bilangan asli ℕ bersifat C*-embedded di dalam kompaktifikasi Stone–Čech βℕ, tetapi tidak tertutup? (ℕ sebenarnya terbuka dan rapat di βℕ). Latihan: berikan contoh subruang tak tertutup A di ℝ yang C*-embedded vs tidak C*-embedded.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: himpunan bilangan asli ℕ bersifat C*-embedded di dalam kompaktifikasi Stone–Čech βℕ meskipun ℕ tidak tertutup di βℕ (ℕ bersifat terbuka dan rapat di βℕ). Latihan: berikan contoh subruang tak tertutup A di ℝ yang C*-embedded vs tidak C*-embedded.</p>
   <h4>Batas Cakupan</h4><p>Teori Stone–Čech penuh berada di luar lingkup inti; hanya sebagai konteks terminologi.</p>
   <h4>Keterkaitan</h4><p>Menghubungkan Tietze dengan bahasa standar Willard dan Engelking. Sumber utama: Munkres (2000), §35, ISBN 0-13-181629-2; Engelking (1989), §2.1, ISBN 3-88538-006-4.</p>
   <h4>Kesalahan umum</h4><p>Menyamakan C*-embedded dengan C-embedded pada subruang sembarang tanpa memeriksa ketertutupan.</p>
@@ -630,7 +630,7 @@
   <h4>Poin bahasan</h4><p>Pembilang d(x, A) bernilai 0 tepat di A; penyebut d(x, A) + d(x, B) selalu lebih dari 0 karena A, B tertutup saling asing; pemisahan tepat f⁻¹({0})=A dan f⁻¹({1})=B.</p>
   <h4>Definisi &amp; notasi</h4><p>f(x) = d(x, A) / (d(x, A) + d(x, B)) ∈ [0, 1]; f(x) = 0 ⇔ x ∈ A dan f(x) = 1 ⇔ x ∈ B.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Verifikasi A, B ≠ ∅, tertutup, dan A ∩ B = ∅. 2. Buktikan penyebut tak pernah nol: jika d(x, A) = 0 dan d(x, B) = 0, maka x ∈ cl(A) ∩ cl(B) = A ∩ B = ∅. 3. Periksa nilai di A dan B serta kekontinuan hasil bagi.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk A = {0} dan B = {1} di ℝ, f(x) = |x| / (|x| + |x − 1|), yang bernilai x untuk x ∈ [0, 1], 0? (bernilai −x/(1−2x) untuk x kurang dari 0). Latihan: buktikan bahwa f(x) di antara 0 dan 1 untuk semua x ∈ ℝ \ {0, 1}.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk A = {0} dan B = {1} di ℝ, f(x) = |x| / (|x| + |x − 1|), yang bernilai x untuk x ∈ [0, 1], −x/(1 − 2x) untuk x < 0, dan x/(2x − 1) untuk x > 1. Latihan: buktikan bahwa 0 < f(x) < 1 untuk semua x ∈ ℝ \ {0, 1}.</p>
   <h4>Batas Cakupan</h4><p>Rumus ini hanya berlaku bila metrik d tersedia; di ruang T₄ umum tidak ada d(x, A).</p>
   <h4>Keterkaitan</h4><p>Menunjukkan bukti satu baris bahwa setiap ruang metrik normal sempurna (T₆). Sumber utama: Munkres (2000), §33 &amp; §35, ISBN 0-13-181629-2; Willard (2004), §15 &amp; §23, ISBN 0-486-43479-6.</p>
   <h4>Kesalahan umum</h4><p>Menganggap f(x) = |x| / (|x| + |x − 1|) bernilai 0 untuk semua x ≤ 0 (sebenarnya hanya di x = 0).</p>
@@ -866,7 +866,7 @@
   <h4>Poin bahasan</h4><p>Dua jenis pelanggaran: domain X gagal normal (misal papan Tychonoff), atau kodomain Y bukan selang/ℝⁿ (misal S¹, ℚ, atau himpunan diskrit {0, 1}).</p>
   <h4>Definisi &amp; notasi</h4><p>Gagal domain: X = ℝ_l²; Gagal kodomain: f = id: S¹ → S¹ ke D².</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Periksa selalu kedua sisi f: A → Y. 2. Pastikan X normal dan A tertutup. 3. Pastikan Y homeomorfik ke [a, b], (a, b), ℝ, atau produknya.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: memperluas f: {0, 1} → ℚ ke ℝ → ℚ memang bisa (dengan konstan? tidak, f(0)=0, f(1)=1 ke ℝ → ℚ gagal karena citra terhubung di ℚ harus tunggal). Latihan: jelaskan mengapa f(0)=0, f(1)=1 dari {0, 1} ke ℚ tidak dapat diperluas kontinu ke [0, 1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: memperluas f: {0, 1} → ℚ dengan f(0) = 0 dan f(1) = 1 secara kontinu ke ℝ → ℚ gagal karena ℝ terhubung sehingga citra kontinu di ℚ harus berupa satu titik tunggal. Latihan: jelaskan mengapa f(0)=0, f(1)=1 dari {0, 1} ke ℚ tidak dapat diperluas kontinu ke [0, 1].</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas teorema perluasan Dugundji untuk ruang Banach.</p>
   <h4>Keterkaitan</h4><p>Merangkum jebakan domain dan kodomain dalam satu tempat. Sumber utama: Munkres (2000), §33 &amp; §35, ISBN 0-13-181629-2; Steen &amp; Seebach (1995), ISBN 0-486-68735-X.</p>
   <h4>Kesalahan umum</h4><p>Mencoba memperluas fungsi bernilai bilangan bulat atau rasional secara kontinu pada domain terhubung.</p>
@@ -897,7 +897,7 @@
   <h4>Poin bahasan</h4><p>Pemisahan interval tertutup, titik vs lingkaran, parabola vs sumbu-x; pengecekan batas 0, 1, dan kekontinuan di titik sambung.</p>
   <h4>Definisi &amp; notasi</h4><p>Gunakan rumus d(x, A)/(d(x, A) + d(x, B)) atau fungsi sepotong-sepotong linier/kuadrat.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Gambar atau deskripsikan kedua himpunan A dan B. 2. Pastikan tertutup dan saling asing. 3. Bangun rumus f(x) eksplisit. 4. Verifikasi nilai di A, B, dan kekontinuan pada batas sambung.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pisahkan sumbu-x (y=0) dan hiperbola xy=1 di ℝ² memakai d(p, A)=|y| dan fungsi f = y² / (1 + y²)? Cek: di xy=1, y belum tentu 1, sehingga harus memakai f = min(1, |xy|). Latihan: pisahkan {(x, y) : x² + y² ≤ 1} dan {(x, y) : x ≥ 2} di ℝ².</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pisahkan sumbu-x (y = 0) dan hiperbola xy = 1 di ℝ² menggunakan f(x, y) = min(1, |xy|), yang bernilai 0 di sumbu-x dan 1 di hiperbola. Latihan: pisahkan {(x, y) : x² + y² ≤ 1} dan {(x, y) : x ≥ 2} di ℝ².</p>
   <h4>Batas Cakupan</h4><p>Latihan difokuskan pada ruang Euklides untuk membangun intuisi geometris.</p>
   <h4>Keterkaitan</h4><p>Memperkuat Bab 1, 2, dan 9. Sumber utama: Munkres (2000), §33, ISBN 0-13-181629-2; Willard (2004), §15, ISBN 0-486-43479-6.</p>
   <h4>Kesalahan umum</h4><p>Menuliskan f(x, y) = min(1, |xy|) lalu lupa bahwa di sumbu-y (x=0) nilai f=0 walau tidak berada di A.</p>
@@ -993,7 +993,7 @@
   <h4>Poin bahasan</h4><p>Pemisahan bagian riil dan imajiner u = Re(f), v = Im(f); efek pemotongan kotak vs proyeksi radial cakram tertutup {|z| ≤ r}.</p>
   <h4>Definisi &amp; notasi</h4><p>Untuk f: A → ℂ dengan |f(x)| ≤ r, perluas u, v ke g₀ = ũ + i ṽ lalu g(x) = g₀(x) bila |g₀(x)| ≤ r dan g(x) = r · g₀(x)/|g₀(x)| bila |g₀(x)| lebih dari r.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Perluas Re(f) dan Im(f) secara terpisah memakai Tietze riil. 2. Amati bahwa |g₀(x)| bisa mencapai √2·r di sudut kotak. 3. Proyeksi balik ke cakram tertutup {z ∈ ℂ : |z| ≤ r} yang kontinu dan tetap menjaga titik A.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk f(0)=r, f(1)=ir, perluasan komponen u(x)=r(1−x), v(x)=rx memberi |g₀(1/2)| = r/√2 ≤ r; namun bila f(0)=r, f(1)=r·e^{iπ/2} dan titik lain, norma bisa melebihi r. Latihan: buktikan bahwa pemetaan proyeksi radial ke cakram tertutup adalah kontinu.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: untuk A = {0, 1} dengan f(0) = r dan f(1) = ir, perluasan komponen linear u(x) = r(1 − x), v(x) = rx memberi |g₀(1/2)| = r/√2 ≤ r; namun jika dipilih perluasan komponen kontinu lain yang memenuhi (u(1/2), v(1/2)) = (r, r), maka |g₀(1/2)| = √2·r > r sehingga keluar dari cakram |z| ≤ r dan memerlukan proyeksi radial. Latihan: buktikan bahwa pemetaan proyeksi radial ke cakram tertutup adalah kontinu.</p>
   <h4>Batas Cakupan</h4><p>Tidak membahas perluasan holomorfik (yang umumnya mustahil).</p>
   <h4>Keterkaitan</h4><p>Menunjukkan contoh nyata mengapa menjaga batas ||g||_∞ memerlukan sedikit trik tambahan di ℂ. Sumber utama: Munkres (2000), §35, ISBN 0-13-181629-2; Engelking (1989), §2.1, ISBN 3-88538-006-4.</p>
   <h4>Kesalahan umum</h4><p>Mengira memperluas Re(f) dan Im(f) dengan batas [−r, r] otomatis menjamin |g(x)| ≤ r.</p>
@@ -1190,7 +1190,7 @@
   <h4>Poin bahasan</h4><p>Penyusutan satu per satu dari U_k ke V_k dengan cl(V_k) ⊆ U_k sambil tetap meliput seluruh X; penerapan sifat penyusutan Bab 1C.</p>
   <h4>Definisi &amp; notasi</h4><p>X normal, X = ⋃_{k=1}^n U_k (U_k terbuka) ⇒ ∃ V₁, …, V_n terbuka dengan cl(V_k) ⊆ U_k dan X = ⋃_{k=1}^n V_k.</p>
   <h4>Rumus &amp; prosedur</h4><p>1. Pada langkah k, definisikan himpunan tertutup A_k = X \ (V₁ ∪ … ∪ V_{k−1} ∪ U_{k+1} ∪ … ∪ U_n). 2. Periksa A_k ⊆ U_k. 3. Terapkan karakterisasi normalitas Bab 1C untuk memilih V_k dengan A_k ⊆ V_k ⊆ cl(V_k) ⊆ U_k.</p>
-  <h4>Contoh &amp; latihan</h4><p>Contoh: pada [0, 2] dengan U₁ = [0, 1,2) dan U₂ = (0,8, 2], pilih V₁ = [0, 1,1) dan V₂ = (0,9, 2]. Latihan: tunjukkan mengapa induksi sederhana ini gagal secara langsung jika liputan tak berhingga tanpa parakompaksi.</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: pada [0, 2] dengan U₁ = [0, 6/5) dan U₂ = (4/5, 2], pilih V₁ = [0, 11/10) dan V₂ = (9/10, 2]. Latihan: tunjukkan mengapa induksi sederhana ini gagal secara langsung jika liputan tak berhingga tanpa parakompaksi.</p>
   <h4>Batas Cakupan</h4><p>Hanya untuk liputan berhingga (Munkres §36).</p>
   <h4>Keterkaitan</h4><p>Menjadi langkah awal wajib sebelum memanggil Lemma Urysohn pada partisi kesatuan. Sumber utama: Munkres (2000), §36, Teorema 36.1, ISBN 0-13-181629-2; Willard (2004), §20, ISBN 0-486-43479-6.</p>
   <h4>Kesalahan umum</h4><p>Menyusutkan tiap U_k secara terpisah tanpa memeriksa apakah gabungan V_k masih menutupi seluruh X.</p>
