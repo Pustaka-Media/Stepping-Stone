@@ -1,4640 +1,1380 @@
 <h1>Hukum Sinus: Kasus Ambigu dan Penyelesaian Segitiga</h1>
 
+<p><strong>Identitas Buku:</strong> Bidang 01 (Matematika) | Cabang: 14. Trigonometri | Rumpun: 04. Segitiga dan Aplikasi Bidang | Nomor: Buku 16 | Level: Menengah–Lanjut (SMA Akhir / Tahun Pertama Universitas) | Bahasa: Indonesia baku.</p>
+<p><strong>Batas Cakupan Buku:</strong> Mencakup pembuktian hukum sinus pada segitiga bidang Euclidean (lancip, siku-siku, tumpul), konfigurasi AAS dan ASA, analisis penuh kasus ambigu SSA (0, 1, dan 2 solusi), hukum sinus diperluas ($2R$), strategi pemecahan soal cerita navigasi serta pengukuran lahan miring, dan protokol verifikasi hasil. Hukum kosinus, rumus luas segitiga ($\frac{1}{2}ab\sin C$ dan Heron) dibahas di Buku 17; vektor bidang dan produk titik dibahas di Buku 18; perbandingan segitiga siku-siku dasar merujuk Buku 02; trigonometri bola dibahas di kelompok 05.</p>
+
 <h2>Daftar Bab Buku 16</h2>
-
-<p><strong>Batas Cakupan:</strong> hukum sinus, kasus ambigu SSA, dan penyelesaian segitiga siku-siku maupun segitiga sembarang; hukum kosinus serta rumus luas menjadi milik Buku 17, perbandingan trigonometri segitiga siku-siku menjadi milik Buku 02.</p>
+<ol>
+<li>Bab 1: Gagasan Hukum Sinus dan Kesebandingan Sisi–Sudut</li>
+<li>Bab 2: Pembuktian Formal Hukum Sinus</li>
+<li>Bab 3: Hubungan Urutan Sisi, Sudut, dan Ketaksamaan</li>
+<li>Bab 4: Penyelesaian Segitiga AAS (Sudut–Sudut–Sisi)</li>
+<li>Bab 5: Penyelesaian Segitiga ASA (Sudut–Sisi–Sudut)</li>
+<li>Bab 6: Pengenalan Kasus Ambigu SSA</li>
+<li>Bab 7: Menguji Banyak Solusi pada Kasus Ambigu</li>
+<li>Bab 8: Jari-Jari Lingkaran Luar dan Hukum Sinus Diperluas</li>
+<li>Bab 9: Tabel Keputusan dan Strategi Kasus Penyelesaian</li>
+<li>Bab 10: Kesalahan Umum dalam Penerapan Hukum Sinus</li>
+<li>Bab 11: Latihan Terstruktur Susunan Sudut–Sisi–Sudut</li>
+<li>Bab 12: Latihan Terstruktur Kasus Ambigu SSA</li>
+<li>Bab 13: Soal Cerita Navigasi dan Jarak Dua Kapal</li>
+<li>Bab 14: Menaksir Banyak Segitiga yang Mungkin</li>
+<li>Bab 15: Hukum Sinus dan Pengukuran Lapangan</li>
+<li>Bab 16: Gabungan Hukum Sinus dan Teorema Pythagoras</li>
+<li>Bab 17: Protokol Pemeriksaan dan Verifikasi Hasil</li>
+<li>Bab 18: Segitiga Sembarang, Skala, dan Perancangan Model</li>
+<li>Bab 19: Kajian Kasus Komprehensif Pengukuran Lahan Miring</li>
+</ol>
 
 <details>
-<summary><h2>Bab 1: Gagasan hukum sinus</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Hukum Sinus: Kasus Ambigu dan Penyelesaian Segitiga" (Bidang Matematika, cabang Trigonometri, kelompok 04. Segitiga dan Aplikasi Bidang). Isi bab bergerak melalui nisbah sisi dan sinus sudut lawan; Contoh segitiga 6-8-10; Memeriksa nisbah; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gagasan hukum sinus sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 1: Gagasan Hukum Sinus dan Kesebandingan Sisi–Sudut</h2></summary>
+<p><strong>Catatan:</strong> Bab pembuka membangun intuisi geometris bahwa panjang sisi segitiga berbanding lurus dengan sinus sudut di hadapannya melalui observasi numerik, uji kelayakan sudut, dan pembingkaian ruang lingkup segitiga bidang.</p>
   <details>
-  <summary><h3>A. Nisbah sisi dan sinus sudut lawan</h3></summary>
-
+  <summary><h3>A. Intuisi kesebandingan sisi terhadap sinus sudut lawan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah intuisi kesebandingan sisi terhadap sinus sudut lawan dalam rangkaian gagasan hukum sinus dan kesebandingan sisi–sudut.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan nisbah sisi dan sinus sudut lawan secara tepat dalam rangkaian gagasan hukum sinus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil nisbah sisi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok nisbah sisi dalam gagasan hukum sinus</li>
-    <li>Pokok sinus sudut lawan pada subbab ini</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti nisbah sisi dan sinus sudut lawan sebagaimana dirumuskan pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Pembaca dikenalkan pada kosakata pokoknya — nisbah sisi; sinus sudut lawan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan hukum sinus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur nisbah sisi dan sinus sudut lawan diringkas oleh pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi nisbah sisi dan sinus sudut lawan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus nisbah sisi dari awal sampai akhir: rumusan soal, penerapan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d pada nisbah sisi dan sinus sudut lawan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data nisbah sisi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang nisbah sisi dan sinus sudut lawan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gagasan hukum sinus. Ruang subbab berikutnya ("Contoh segitiga 6-8-10") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, nisbah sisi dan sinus sudut lawan meletakkan bekal bagi seluruh rangkaian gagasan hukum sinus. Ke depan, hasilnya diteruskan ke "Contoh segitiga 6-8-10", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil nisbah sisi dan sinus sudut lawan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mengaitkan pembesaran sudut dalam segitiga lancip dengan pertambahan panjang sisi di hadapannya secara kuantitatif.</p>
+  <h4>Poin bahasan</h4><p>Uji numerik $\sin A$, $\sin B$, $\sin C$ terhadap $a,b,c$ pada segitiga bukan siku-siku; kegagalan anggapan kesebandingan linear sisi terhadap besar sudut derajat; motivasi munculnya fungsi sinus sebagai pengukur buka sudut.</p>
+  <h4>Definisi &amp; notasi</h4><p>Segitiga $ABC$ dengan sudut $A,B,C \in (0^\circ, 180^\circ)$ dan sisi $a=BC$, $b=CA$, $c=AB$ dalam satuan panjang konsisten.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung nisbah $a/\sin A$, $b/\sin B$, $c/\sin C$; bandingkan terhadap nisbah palsu $a/A$ menggunakan tiga sudut $30^\circ, 60^\circ, 90^\circ$ [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada segitiga $30^\circ\text{--}60^\circ\text{--}90^\circ$ dengan $a=5$, $b=5\sqrt{3}\approx 8{,}660$, $c=10$: peroleh $a/\sin 30^\circ = b/\sin 60^\circ = c/\sin 90^\circ = 10$, sedangkan $a/30=0{,}167 \neq c/90=0{,}111$. Latihan: ulangi pada segitiga $45^\circ\text{--}45^\circ\text{--}90^\circ$ dengan kaki $7\text{ cm}$.</p>
+  <h4>Batas Cakupan</h4><p>Hanya intuisi awal segitiga bidang Euclidean; pembuktian formal ditangguhkan ke Bab 2 dan perbandingan siku-siku dasar merujuk Buku 02.</p>
+  <h4>Keterkaitan</h4><p>Prasyarat: fungsi sinus pada lingkaran satuan dan sudut segitiga (Buku 02, Buku 05); menopang derivasi formal pada Bab 2.</p>
+  <h4>Kesalahan umum</h4><p>Mengira menggandakan besar sudut dari $30^\circ$ ke $60^\circ$ otomatis menggandakan panjang sisi di hadapannya.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh segitiga 6-8-10</h3></summary>
-
+  <summary><h3>B. Konvensi pelabelan titik sudut dan sisi lawan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah konvensi pelabelan titik sudut dan sisi lawan dalam rangkaian gagasan hukum sinus dan kesebandingan sisi–sudut.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh segitiga 6-8-10 secara tepat dalam rangkaian gagasan hukum sinus. Pada akhir subbab, pembaca sanggup membedakan contoh segitiga 6-8-10 dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gagasan hukum sinus.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh segitiga 6-8-10 dalam gagasan hukum sinus</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh segitiga 6-8-10 dipahami mengikuti pakem cabang Trigonometri — hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — contoh segitiga 6-8-10 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan hukum sinus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh segitiga 6-8-10 bertumpu pada pakem cabang ini: hukum kosinus, luas setengah bc sin A, dan Heron. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh segitiga 6-8-10 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gagasan hukum sinus diambil kasus yang memuat contoh segitiga 6-8-10, lalu contoh segitiga 6-8-10 dikerjakan mengikuti pakem perbandingan demi-sami-desa pada segitiga siku-siku sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh segitiga 6-8-10 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh segitiga 6-8-10 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan hukum sinus dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Nisbah sisi dan sinus sudut lawan") dan subbab berikutnya ("Memeriksa nisbah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Nisbah sisi dan sinus sudut lawan" sebagai bekal masuk; tanpa bekal itu, contoh segitiga 6-8-10 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa nisbah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan gagasan hukum sinus dengan pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh segitiga 6-8-10, kekeliruan khas pembaca adalah tertukar antara contoh segitiga 6-8-10 dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menetapkan notasi baku segitiga $ABC$ sehingga pasangan $(a,A)$, $(b,B)$, dan $(c,C)$ selalu konsisten saat menyusun proporsi.</p>
+  <h4>Poin bahasan</h4><p>Aturan huruf kapital untuk sudut dan huruf kecil di hadapannya; orientasi berlawanan arah jarum jam pada diagram teknik; identifikasi sisi apit versus sisi lawan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Simpul $A,B,C$; sudut interior $\alpha=\angle BAC$, $\beta=\angle ABC$, $\gamma=\angle ACB$; ruas $a=\overline{BC}$, $b=\overline{CA}$, $c=\overline{AB}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah pemetaan tabel pasangan: tulis tiga pasangan berindeks $(a,A),(b,B),(c,C)$, cek jumlah $A+B+C=180^\circ$, tandai nilai diketahui vs dicari [S4].</p>
+  <h4>Contoh &amp; latihan</h4><p>Diberi $\triangle PQR$ dengan $PQ=14\text{ m}$, $\angle P=42^\circ$, $\angle R=67^\circ$; petakan $r=14$, $q$ berhadapan dengan $Q=71^\circ$, $p$ berhadapan dengan $P=42^\circ$. Latihan: labeli $\triangle KLM$ jika $KM=9{,}2$, $\angle L=112^\circ$, $\angle K=29^\circ$.</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada segitiga tak-merosot ($a,b,c \gt 0$ dan setiap sudut strictly positif); segitiga sferis dibahas di kelompok 05.</p>
+  <h4>Keterkaitan</h4><p>Menopang semua penurunan dan sketsa dari Bab 2 sampai Bab 19.</p>
+  <h4>Kesalahan umum</h4><p>Memasang $PQ$ sebagai sisi lawan $\angle P$ padahal $PQ$ berhadapan dengan $\angle R$.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa nisbah</h3></summary>
-
+  <summary><h3>C. Uji numerik pada segitiga Pythagoras 6–8–10</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah uji numerik pada segitiga pythagoras 6–8–10 dalam rangkaian gagasan hukum sinus dan kesebandingan sisi–sudut.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa nisbah secara tepat dalam rangkaian gagasan hukum sinus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa nisbah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa nisbah dalam gagasan hukum sinus</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa nisbah, dibaca persis dalam pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — memeriksa nisbah — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gagasan hukum sinus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum kosinus, luas setengah bc sin A, dan Heron. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa nisbah.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa nisbah, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan hukum sinus yang memuat memeriksa nisbah: diketahui dan ditanyakan ditulis lebih dulu, pakem radian = busur/jari-jari dan 360 derajat = 2 pi diterapkan pada memeriksa nisbah baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa nisbah diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa nisbah, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan hukum sinus dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh segitiga 6-8-10") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh segitiga 6-8-10" sebagai bekal masuk; tanpa bekal itu, memeriksa nisbah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memverifikasi kesetaraan tiga nisbah sinus secara eksplisit pada segitiga siku-siku berskala 6–8–10.</p>
+  <h4>Poin bahasan</h4><p>Menghitung $\sin A=6/10$, $\sin B=8/10$, $\sin C=1$; mengamati munculnya konstanta nisbah sebesar sisi miring $10$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Triple Pythagoras $(6,8,10)$ dengan $C=90^\circ$, $\sin A=0{,}6$, $\sin B=0{,}8$, $\sin 90^\circ=1$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi $a/\sin A = 6/0{,}6$, $b/\sin B = 8/0{,}8$, $c/\sin C = 10/1$; pastikan ketiga hasil identik sebesar $10$ [S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk segitiga $5\text{--}12\text{--}13$: hitung $\sin A=5/13$, $\sin B=12/13$, sehingga $a/\sin A=b/\sin B=c/\sin C=13$. Latihan: buktikan pola sama pada segitiga $9\text{--}12\text{--}15$.</p>
+  <h4>Batas Cakupan</h4><p>Hanya verifikasi khusus segitiga siku-siku; tidak membuktikan keberlakuan untuk segitiga tumpul.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan rasio siku-siku Buku 02 dengan konstanta $2R$ pada Bab 8.</p>
+  <h4>Kesalahan umum</h4><p>Membulatkan $\sin A$ terlalu awal menjadi $0{,}6$ setelah mengambil $\arcsin$ lalu membandingkan $6{,}02$ dengan $6{,}00$.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>D. Validasi sudut tumpul dan sifat suplemen sinus</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah validasi sudut tumpul dan sifat suplemen sinus dalam rangkaian gagasan hukum sinus dan kesebandingan sisi–sudut.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian gagasan hukum sinus. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai menyimpulkan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam gagasan hukum sinus</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; kerangka kerja terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Pembaca dikenalkan pada kosakata pokoknya — menyimpulkan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan hukum sinus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum kosinus, luas setengah bc sin A, dan Heron. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan hukum sinus yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gagasan hukum sinus dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa nisbah") dan subbab berikutnya ("Menyusun pasangan sisi sudut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa nisbah" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun pasangan sisi sudut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memastikan pembaca memakai identitas $\sin(180^\circ-\theta)=\sin\theta$ saat salah satu sudut segitiga melebihi $90^\circ$.</p>
+  <h4>Poin bahasan</h4><p>Tanda positif sinus di kuadran II; keterbatasan $\arcsin$ yang hanya mengembalikan kuadran I; potensi dua sudut bagi nilai sinus yang sama.</p>
+  <h4>Definisi &amp; notasi</h4><p>Fungsi balikan utama $\arcsin: [-1,1] \to [-90^\circ, 90^\circ]$; sudut lancip $\theta$ dan suplemennya $180^\circ-\theta$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Saat $\sin\theta=k \in (0,1)$, daftar kedua kandidat $\theta_1=\arcsin(k)$ dan $\theta_2=180^\circ-\theta_1$, lalu saring dengan batas jumlah sudut segitiga [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika $\sin B=0{,}7660$, maka $B_1\approx 50^\circ$ dan $B_2\approx 130^\circ$. Jika $A=35^\circ$, keduanya memenuhi $A+B \lt 180^\circ$. Latihan: uji kedua kandidat untuk $\sin B=0{,}8192$ bila $A=115^\circ$.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menyelesaikan seluruh algoritma SSA; fokus pada sifat sinus kuadran II sebagai fondasi Bab 6–7.</p>
+  <h4>Keterkaitan</h4><p>Menjadi jembatan langsung ke kasus ambigu pada Bab 6 dan pemeriksaan hasil Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Menyangka keluaran kalkulator $\arcsin(k)$ adalah satu-satunya sudut segitiga yang mungkin.</p>
   </details>
-
   <details>
-  <summary><h3>E. Menyusun pasangan sisi sudut</h3></summary>
-
+  <summary><h3>E. Merumuskan batas pemakaian dan peta buku</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah merumuskan batas pemakaian dan peta buku dalam rangkaian gagasan hukum sinus dan kesebandingan sisi–sudut.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun pasangan sisi sudut secara tepat dalam rangkaian gagasan hukum sinus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyusun pasangan sisi sudut dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun pasangan sisi sudut dalam gagasan hukum sinus</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusun pasangan sisi sudut sebagaimana dirumuskan pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Pembaca dikenalkan pada kosakata pokoknya — menyusun pasangan sisi sudut — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan hukum sinus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusun pasangan sisi sudut diringkas oleh pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyusun pasangan sisi sudut pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusun pasangan sisi sudut dari awal sampai akhir: rumusan soal, penerapan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC pada menyusun pasangan sisi sudut, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusun pasangan sisi sudut yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusun pasangan sisi sudut dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan hukum sinus. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa banyak solusi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menyusun pasangan sisi sudut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa banyak solusi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem hukum kosinus, luas setengah bc sin A, dan Heron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusun pasangan sisi sudut sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyusun pasangan sisi sudut rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gagasan hukum sinus. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menyusun kriteria kapan hukum sinus merupakan alat paling langsung dibanding hukum kosinus atau Pythagoras.</p>
+  <h4>Poin bahasan</h4><p>Identifikasi konfigurasi data diketahui: ASA, AAS, SSA (domain buku ini) vs SAS dan SSS (Buku 17); ringkasan struktur 19 bab.</p>
+  <h4>Definisi &amp; notasi</h4><p>Singkatan konfigurasi: A (sudut/angle), S (sisi/side); tiga nilai bebas dengan minimal satu sisi agar ukuran segitiga unik secara skala.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Diagram keputusan awal: apakah ada satu pasangan $(sisi, sudut lawan)$ diketahui? Jika ya, pilih hukum sinus; jika tidak, cek apakah data SAS/SSS [S5].</p>
+  <h4>Contoh &amp; latihan</h4><p>Diberi $A=40^\circ, B=65^\circ, c=12$: sudut $C=75^\circ$ memberi pasangan $(c,C)$, cocok untuk hukum sinus. Latihan: klasifikasikan 5 kombinasi data segitiga ke dalam kelompok hukum sinus vs Buku 17.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menurunkan hukum kosinus atau rumus luas Heron; keduanya dialihkan penuh ke Buku 17.</p>
+  <h4>Keterkaitan</h4><p>Menentukan pilihan strategi pada Bab 9 (tabel kasus) dan Bab 15–19.</p>
+  <h4>Kesalahan umum</h4><p>Berusaha menerapkan hukum sinus langsung pada data tiga sisi $(7,8,9)$ tanpa mencari satu sudut terlebih dahulu.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa banyak solusi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa banyak solusi secara tepat dalam rangkaian gagasan hukum sinus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa banyak solusi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa banyak solusi dalam gagasan hukum sinus</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa banyak solusi, dibaca persis dalam pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Pembaca dikenalkan pada kosakata pokoknya — memeriksa banyak solusi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gagasan hukum sinus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum kosinus, luas setengah bc sin A, dan Heron. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa banyak solusi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa banyak solusi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gagasan hukum sinus yang memuat memeriksa banyak solusi: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] diterapkan pada memeriksa banyak solusi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa banyak solusi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa banyak solusi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gagasan hukum sinus. Ruang subbab sebelumnya ("Menyusun pasangan sisi sudut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun pasangan sisi sudut" sebagai bekal masuk; tanpa bekal itu, memeriksa banyak solusi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gagasan hukum sinus untuk dipakai pada bab berikutnya, "Menurunkan hukum sinus". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem perbandingan demi-sami-desa pada segitiga siku-siku dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 2: Menurunkan hukum sinus</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Hukum Sinus: Kasus Ambigu dan Penyelesaian Segitiga" (Bidang Matematika, cabang Trigonometri, kelompok 04. Segitiga dan Aplikasi Bidang). Isi bab bergerak melalui garis tinggi sebagai perantara; Contoh segitiga lancip; Memeriksa dua persamaan; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menurunkan hukum sinus sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 2: Pembuktian Formal Hukum Sinus</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyajikan pembuktian deduktif hukum sinus pada segitiga lancip, siku-siku, maupun tumpul menggunakan garis tinggi, sekaligus menegaskan syarat penyebut tak nol.</p>
   <details>
-  <summary><h3>A. Garis tinggi sebagai perantara</h3></summary>
-
+  <summary><h3>A. Penurunan garis tinggi pada segitiga lancip</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah penurunan garis tinggi pada segitiga lancip dalam rangkaian pembuktian formal hukum sinus.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan garis tinggi sebagai perantara secara tepat dalam rangkaian menurunkan hukum sinus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok garis tinggi sebagai perantara tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok garis tinggi sebagai perantara dalam menurunkan hukum sinus</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dimensi hitung terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti garis tinggi sebagai perantara sebagaimana dirumuskan pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Pembaca dikenalkan pada kosakata pokoknya — garis tinggi sebagai perantara — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menurunkan hukum sinus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur garis tinggi sebagai perantara diringkas oleh pakem cabang berikut: hukum kosinus, luas setengah bc sin A, dan Heron. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi garis tinggi sebagai perantara pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus garis tinggi sebagai perantara dari awal sampai akhir: rumusan soal, penerapan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi pada garis tinggi sebagai perantara, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data garis tinggi sebagai perantara yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang garis tinggi sebagai perantara dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menurunkan hukum sinus dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh segitiga lancip") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, garis tinggi sebagai perantara meletakkan bekal bagi seluruh rangkaian menurunkan hukum sinus. Ke depan, hasilnya diteruskan ke "Contoh segitiga lancip", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem radian = busur/jari-jari dan 360 derajat = 2 pi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil garis tinggi sebagai perantara sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Membuktikan $\frac{\sin A}{a}=\frac{\sin B}{b}=\frac{\sin C}{c}$ pada segitiga dengan seluruh sudut kurang dari $90^\circ$.</p>
+  <h4>Poin bahasan</h4><p>Konstruksi garis tinggi $h_c$ dari $C$ tegak lurus ke sisi $AB$; dua segitiga siku-siku internal; penyamaan dua ekspresi $h_c$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kaki tinggi $D$ berada pada ruas terbuka $\overline{AB}$; panjang $h_c=CD$, $h_c=b\sin A=a\sin B$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Dari $b\sin A=a\sin B$, bagi kedua ruas dengan $ab$ (sah karena $a,b \gt 0$) hingga diperoleh $\frac{\sin A}{a}=\frac{\sin B}{b}$; ulangi untuk tinggi $h_a$ [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Uji pada segitiga lancip $A=50^\circ, B=62^\circ, C=68^\circ, c=15$: $a\approx 12{,}392$, $b\approx 14{,}282$, tinggi $h_c\approx 10{,}940$ dari kedua rumus. Latihan: tulis langkah serupa untuk tinggi $h_b$ dari titik $B$.</p>
+  <h4>Batas Cakupan</h4><p>Hanya mencakup segitiga lancip; kaki tinggi di luar sisi ditangani pada Subbab B.</p>
+  <h4>Keterkaitan</h4><p>Memperluas verifikasi numerik Bab 1 menjadi teorema umum segitiga lancip.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan $h_c$ selalu membagi sisi $c$ menjadi dua bagian sama panjang.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh segitiga lancip</h3></summary>
-
+  <summary><h3>B. Penurunan garis tinggi pada segitiga tumpul</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah penurunan garis tinggi pada segitiga tumpul dalam rangkaian pembuktian formal hukum sinus.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh segitiga lancip secara tepat dalam rangkaian menurunkan hukum sinus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh segitiga lancip tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh segitiga lancip dalam menurunkan hukum sinus</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; kerangka kerja terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh segitiga lancip, dibaca persis dalam pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Unsur istilah yang menyusunnya (contoh segitiga lancip) diurai lebih dulu, sebab kekeliruan pada menurunkan hukum sinus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum kosinus, luas setengah bc sin A, dan Heron. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh segitiga lancip.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh segitiga lancip, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menurunkan hukum sinus yang memuat contoh segitiga lancip: diketahui dan ditanyakan ditulis lebih dulu, pakem perbandingan demi-sami-desa pada segitiga siku-siku diterapkan pada contoh segitiga lancip baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh segitiga lancip diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh segitiga lancip, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menurunkan hukum sinus. Ruang subbab sebelumnya ("Garis tinggi sebagai perantara") dan subbab berikutnya ("Memeriksa dua persamaan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Garis tinggi sebagai perantara" sebagai bekal masuk; tanpa bekal itu, contoh segitiga lancip kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa dua persamaan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Membuktikan hukum sinus tetap sah ketika salah satu sudut melebihi $90^\circ$ dan kaki tinggi jatuh di perpanjangan sisi.</p>
+  <h4>Poin bahasan</h4><p>Perpanjangan ruas $AB$ melampaui $A$; sudut luar pelurus $\angle CAD=180^\circ-A$; identitas $\sin(180^\circ-A)=\sin A$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Titik proyeksi $D$ pada garis $\overleftrightarrow{AB}$ di luar segmen $\overline{AB}$; $h_c=b\sin(180^\circ-A)=b\sin A$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tunjukkan $h_c=b\sin(180^\circ-A)=b\sin A$ dan $h_c=a\sin B$; simpulkan $a/\sin A=b/\sin B$ tetap berlaku tanpa tanda negatif [S5].</p>
+  <h4>Contoh &amp; latihan</h4><p>Segitiga tumpul dengan $A=122^\circ, b=10, B=28^\circ$: $h_c=10\sin 58^\circ\approx 8{,}480=10\sin 122^\circ$, menghasilkan $a=h_c/\sin 28^\circ\approx 18{,}063$. Latihan: ulangi pembuktian dengan memanjangkan sisi $BC$.</p>
+  <h4>Batas Cakupan</h4><p>Khusus kasus sudut tumpul di bidang Euclidean; tidak membahas geometri hiperbolik atau bola.</p>
+  <h4>Keterkaitan</h4><p>Menyempurnakan pembuktian Subbab A sehingga mencakup seluruh segitiga tak-merosot.</p>
+  <h4>Kesalahan umum</h4><p>Menaruh tanda minus pada $\sin(180^\circ-A)$ seperti kekeliruan yang terjadi pada fungsi kosinus.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa dua persamaan</h3></summary>
-
+  <summary><h3>C. Konsolidasi tiga kasus segitiga dalam satu teorema</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah konsolidasi tiga kasus segitiga dalam satu teorema dalam rangkaian pembuktian formal hukum sinus.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa dua persamaan secara tepat dalam rangkaian menurunkan hukum sinus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa dua persamaan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa dua persamaan dalam menurunkan hukum sinus</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dimensi hitung terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa dua persamaan sebagaimana dirumuskan pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Unsur istilah yang menyusunnya (memeriksa dua persamaan) diurai lebih dulu, sebab kekeliruan pada menurunkan hukum sinus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa dua persamaan diringkas oleh pakem cabang berikut: hukum kosinus, luas setengah bc sin A, dan Heron. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa dua persamaan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa dua persamaan dari awal sampai akhir: rumusan soal, penerapan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi pada memeriksa dua persamaan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa dua persamaan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa dua persamaan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menurunkan hukum sinus. Ruang subbab sebelumnya ("Contoh segitiga lancip") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh segitiga lancip" sebagai bekal masuk; tanpa bekal itu, memeriksa dua persamaan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa dua persamaan sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menggabungkan pembuktian lancip, siku-siku, dan tumpul menjadi satu pernyataan teorema yang lengkap dan presisi.</p>
+  <h4>Poin bahasan</h4><p>Trikotomi sudut $A \lt 90^\circ$, $A=90^\circ$, $A \gt 90^\circ$; kesetaraan bentuk rasio langsung dan bentuk terbalik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Teorema Hukum Sinus: $\frac{a}{\sin A}=\frac{b}{\sin B}=\frac{c}{\sin C} \iff \frac{\sin A}{a}=\frac{\sin B}{b}=\frac{\sin C}{c}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun bukti terpadu tiga kasus, pastikan penyebut $\sin A,\sin B,\sin C \gt 0$ dan $a,b,c \gt 0$ tercantum sebagai hipotesis wajib [S4].</p>
+  <h4>Contoh &amp; latihan</h4><p>Verifikasi ketiga bentuk setara pada segitiga $(A,B,C)=(110^\circ,30^\circ,40^\circ)$ dengan $b=8$. Latihan: buktikan kesetaraan bentuk $\frac{a}{b}=\frac{\sin A}{\sin B}$.</p>
+  <h4>Batas Cakupan</h4><p>Tanpa membahas pembuktian melalui determinan atau produk silang vektor (ranah Buku 18).</p>
+  <h4>Keterkaitan</h4><p>Menjadi rujukan teorema tunggal untuk semua bab berikutnya.</p>
+  <h4>Kesalahan umum</h4><p>Menghilangkan syarat $0^\circ \lt A,B,C \lt 180^\circ$ sehingga pembagian oleh $\sin 0^\circ$ atau $\sin 180^\circ$ tidak terdeteksi.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
+  <summary><h3>D. Bukti alternatif melalui luas berbingkai sinus</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah bukti alternatif melalui luas berbingkai sinus dalam rangkaian pembuktian formal hukum sinus.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian menurunkan hukum sinus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam menurunkan hukum sinus</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; kerangka kerja terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat dipahami mengikuti pakem cabang Trigonometri — hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Pembaca dikenalkan pada kosakata pokoknya — mencatat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menurunkan hukum sinus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat bertumpu pada pakem cabang ini: hukum kosinus, luas setengah bc sin A, dan Heron. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menurunkan hukum sinus diambil kasus yang memuat mencatat, lalu mencatat dikerjakan mengikuti pakem radian = busur/jari-jari dan 360 derajat = 2 pi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menurunkan hukum sinus dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa dua persamaan") dan subbab berikutnya ("Memeriksa banyak solusi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa dua persamaan" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa banyak solusi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan menurunkan hukum sinus dengan pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menunjukkan cara ringkas memperoleh hukum sinus dengan menyamakan tiga bentuk luas segitiga tanpa memonopoli topik luas Buku 17.</p>
+  <h4>Poin bahasan</h4><p>Menggunakan luas yang sama $L$ dari tiga pasangan sisi-sudut apit; pembagian oleh $\frac{1}{2}abc$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Relasi bantu $\frac{1}{2}bc\sin A=\frac{1}{2}ca\sin B=\frac{1}{2}ab\sin C$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bagi ketiga ekspresi oleh $\frac{1}{2}abc$ ($a,b,c \gt 0$) hingga langsung diperoleh $\frac{\sin A}{a}=\frac{\sin B}{b}=\frac{\sin C}{c}$ [S6].</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk $a=7,b=9,c=11$, tunjukkan pembagi $\frac{1}{2}(7)(9)(11)=346{,}5$ mereduksi kesamaan tinggi menjadi hukum sinus dalam dua baris. Latihan: turunkan kembali bentuk terbalik $a/\sin A=b/\sin B$.</p>
+  <h4>Batas Cakupan</h4><p>Rumus luas segitiga hanya dipakai sebagai jembatan pembuktian; aplikasi perhitungan luas disimpan di Buku 17.</p>
+  <h4>Keterkaitan</h4><p>Mengaitkan aljabar rasional Buku 14 dengan sifat tinggi Subbab A–B.</p>
+  <h4>Kesalahan umum</h4><p>Membagi oleh $abc$ tanpa memastikan segitiga tidak merosot ($a,b,c \neq 0$).</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa banyak solusi</h3></summary>
-
+  <summary><h3>E. Memilih bentuk pecahan untuk meminimalkan galat</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah memilih bentuk pecahan untuk meminimalkan galat dalam rangkaian pembuktian formal hukum sinus.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa banyak solusi secara tepat dalam rangkaian menurunkan hukum sinus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa banyak solusi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa banyak solusi dalam menurunkan hukum sinus</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dimensi hitung terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa banyak solusi, dibaca persis dalam pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — memeriksa banyak solusi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menurunkan hukum sinus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum kosinus, luas setengah bc sin A, dan Heron. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa banyak solusi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa banyak solusi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menurunkan hukum sinus yang memuat memeriksa banyak solusi: diketahui dan ditanyakan ditulis lebih dulu, pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi diterapkan pada memeriksa banyak solusi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa banyak solusi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa banyak solusi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menurunkan hukum sinus dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, memeriksa banyak solusi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menurunkan hukum sinus untuk dipakai pada bab berikutnya, "Perbandingan sisi dan sudut". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Melatih pemilihan bentuk hukum sinus yang menempatkan besaran tak diketahui di pembilang.</p>
+  <h4>Poin bahasan</h4><p>Efisiensi aljabar: gunakan $a/\sin A$ saat mencari sisi, dan $\sin A/a$ saat mencari sudut; kontrol galat pembulatan kalkulator.</p>
+  <h4>Definisi &amp; notasi</h4><p>Bentuk sisi: $x=k\sin\theta$; bentuk sudut: $\sin\theta=x/k$ dengan $k=a/\sin A$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tetapkan aturan dua langkah: simpan konstanta $k$ penuh di memori kalkulator, kalikan atau bagi tanpa membulatkan antara [S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Diberi $b=12{,}4$, $B=48^\circ$, $C=63^\circ$: hitung $c=12{,}4\cdot\frac{\sin 63^\circ}{\sin 48^\circ}\approx 14{,}866$ (memakai memori penuh vs pembulatan $k\approx 16{,}69$ yang memberi $14{,}87$). Latihan: bandingkan galat absolut pada $a=85, A=32^\circ, B=118^\circ$.</p>
+  <h4>Batas Cakupan</h4><p>Hanya presisi komputasi skalar dasar; analisis galat propagasi diferensial tidak diuraikan mendalam di sini.</p>
+  <h4>Keterkaitan</h4><p>Menjadi standar penulisan perhitungan pada Bab 4, 5, 11, dan 12.</p>
+  <h4>Kesalahan umum</h4><p>Membulatkan $\sin 48^\circ$ ke dua desimal ($0{,}74$) sebelum melakukan pembagian sehingga hasil meleset lebih dari $0{,}5\%$.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 3: Perbandingan sisi dan sudut</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Hukum Sinus: Kasus Ambigu dan Penyelesaian Segitiga" (Bidang Matematika, cabang Trigonometri, kelompok 04. Segitiga dan Aplikasi Bidang). Isi bab bergerak melalui sisi besar berhadapan sudut besar; Contoh segitiga dengan sudut 80; Memeriksa urutan; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan sisi dan sudut sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 3: Hubungan Urutan Sisi, Sudut, dan Ketaksamaan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menghubungkan hukum sinus dengan sifat ketaksamaan segitiga serta monotonisitas fungsi sinus untuk memvalidasi kelayakan data sebelum perhitungan dimulai.</p>
   <details>
-  <summary><h3>A. Sisi besar berhadapan sudut besar</h3></summary>
-
+  <summary><h3>A. Monotonisitas urutan sisi lawan terhadap besar sudut</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah monotonisitas urutan sisi lawan terhadap besar sudut dalam rangkaian hubungan urutan sisi, sudut, dan ketaksamaan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sisi besar berhadapan sudut besar secara tepat dalam rangkaian perbandingan sisi dan sudut. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sisi besar berhadapan sudut besar — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sisi besar berhadapan sudut besar dalam perbandingan sisi dan sudut</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; dimensi hitung terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: sisi besar berhadapan sudut besar dipahami mengikuti pakem cabang Trigonometri — perbandingan demi-sami-desa pada segitiga siku-siku. Pembaca dikenalkan pada kosakata pokoknya — sisi besar berhadapan sudut besar — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan sisi dan sudut, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada sisi besar berhadapan sudut besar bertumpu pada pakem cabang ini: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal sisi besar berhadapan sudut besar dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan sisi dan sudut diambil kasus yang memuat sisi besar berhadapan sudut besar, lalu sisi besar berhadapan sudut besar dikerjakan mengikuti pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sisi besar berhadapan sudut besar dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga sisi besar berhadapan sudut besar harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan sisi dan sudut dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh segitiga dengan sudut 80") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sisi besar berhadapan sudut besar meletakkan bekal bagi seluruh rangkaian perbandingan sisi dan sudut. Ke depan, hasilnya diteruskan ke "Contoh segitiga dengan sudut 80", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan perbandingan sisi dan sudut dengan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Membuktikan bahwa sisi terpanjang selalu berhadapan dengan sudut terbesar dan sisi terpendek berhadapan dengan sudut terkecil.</p>
+  <h4>Poin bahasan</h4><p>Kesesuaian urutan $A \lt B \lt C \iff a \lt b \lt c$; hati-hati karena $\sin$ tidak monoton naik di seluruh $(0^\circ,180^\circ)$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Implikasi: jika $C \gt 90^\circ$ maka $A+B \lt 90^\circ$, sehingga $A \lt 90^\circ \lt C$ dan $A \lt 180^\circ-C$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji kasus tumpul dengan membandingkan $A$ terhadap $180^\circ-C$: karena $A+B+C=180^\circ$ dan $B \gt 0$, maka $A \lt 180^\circ-C$, sehingga $\sin A \lt \sin(180^\circ-C)=\sin C$ [S5].</p>
+  <h4>Contoh &amp; latihan</h4><p>Segitiga $(A,B,C)=(25^\circ,35^\circ,120^\circ)$ memiliki $\sin 25^\circ\approx 0{,}423 \lt \sin 35^\circ\approx 0{,}574 \lt \sin 120^\circ\approx 0{,}866$, konsisten dengan $a \lt b \lt c$. Latihan: buktikan urutan jika $A=15^\circ, B=40^\circ, C=125^\circ$.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengulang pembuktian aksiomatik ketaksamaan sudut luar dari geometri Euclid; memakai hukum sinus sebagai alat pembuktian ringkas.</p>
+  <h4>Keterkaitan</h4><p>Menjadi filter logika wajib pada Bab 10 dan Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Langsung menyimpulkan $A \lt C \implies \sin A \lt \sin C$ tanpa memeriksa kemungkinan $A+C \ge 180^\circ$.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh segitiga dengan sudut 80</h3></summary>
-
+  <summary><h3>B. Menaksir rasio panjang sisi dari rasio sinus sudut</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menaksir rasio panjang sisi dari rasio sinus sudut dalam rangkaian hubungan urutan sisi, sudut, dan ketaksamaan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh segitiga dengan sudut 80 secara tepat dalam rangkaian perbandingan sisi dan sudut. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh segitiga dengan sudut 80 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh segitiga dengan sudut 80 dalam perbandingan sisi dan sudut</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; kerangka kerja terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh segitiga dengan sudut 80 dipahami mengikuti pakem cabang Trigonometri — perbandingan demi-sami-desa pada segitiga siku-siku. Unsur istilah yang menyusunnya (contoh segitiga dengan sudut 80) diurai lebih dulu, sebab kekeliruan pada perbandingan sisi dan sudut umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh segitiga dengan sudut 80 bertumpu pada pakem cabang ini: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh segitiga dengan sudut 80 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan sisi dan sudut diambil kasus yang memuat contoh segitiga dengan sudut 80, lalu contoh segitiga dengan sudut 80 dikerjakan mengikuti pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh segitiga dengan sudut 80 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh segitiga dengan sudut 80 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan sisi dan sudut. Ruang subbab sebelumnya ("Sisi besar berhadapan sudut besar") dan subbab berikutnya ("Memeriksa urutan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sisi besar berhadapan sudut besar" sebagai bekal masuk; tanpa bekal itu, contoh segitiga dengan sudut 80 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa urutan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan perbandingan sisi dan sudut dengan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh segitiga dengan sudut 80, kekeliruan khas pembaca adalah tertukar antara contoh segitiga dengan sudut 80 dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menghitung perbandingan $a:b:c$ langsung dari $\sin A:\sin B:\sin C$ tanpa mengetahui panjang aktual satu pun sisi.</p>
+  <h4>Poin bahasan</h4><p>Kelas kesebangunan AAA; invariansi rasio sisi terhadap penskalaan; konversi bentuk eksak sudut istimewa.</p>
+  <h4>Definisi &amp; notasi</h4><p>Proporsi rangkap $a:b:c = \sin A:\sin B:\sin C$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Substitusikan nilai sinus eksak atau desimal 5 angka lalu sederhanakan dengan faktor persekutuan [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk segitiga $30^\circ\text{--}45^\circ\text{--}105^\circ$: $a:b:c = \frac{1}{2}:\frac{\sqrt{2}}{2}:\frac{\sqrt{6}+\sqrt{2}}{4} = 2:2\sqrt{2}:\sqrt{6}+\sqrt{2}$. Latihan: tentukan rasio sisi segitiga $45^\circ\text{--}60^\circ\text{--}75^\circ$.</p>
+  <h4>Batas Cakupan</h4><p>Hanya menghasilkan perbandingan ukuran, bukan nilai mutlak panjang tanpa satu sisi referensi.</p>
+  <h4>Keterkaitan</h4><p>Digunakan kembali pada Bab 18 untuk desain model skala dan pemetaan.</p>
+  <h4>Kesalahan umum</h4><p>Menyederhanakan $a:b:c$ menjadi rasio derajat $30:45:105 = 2:3:7$.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa urutan</h3></summary>
-
+  <summary><h3>C. Hukum sinus dan ketaksamaan segitiga</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah hukum sinus dan ketaksamaan segitiga dalam rangkaian hubungan urutan sisi, sudut, dan ketaksamaan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa urutan secara tepat dalam rangkaian perbandingan sisi dan sudut. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa urutan dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa urutan dalam perbandingan sisi dan sudut</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; dimensi hitung terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa urutan dipahami mengikuti pakem cabang Trigonometri — sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Unsur istilah yang menyusunnya (memeriksa urutan) diurai lebih dulu, sebab kekeliruan pada perbandingan sisi dan sudut umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa urutan bertumpu pada pakem cabang ini: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa urutan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan sisi dan sudut diambil kasus yang memuat memeriksa urutan, lalu memeriksa urutan dikerjakan mengikuti pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa urutan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa urutan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan sisi dan sudut. Ruang subbab sebelumnya ("Contoh segitiga dengan sudut 80") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh segitiga dengan sudut 80" sebagai bekal masuk; tanpa bekal itu, memeriksa urutan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan perbandingan sisi dan sudut dengan pakem perbandingan demi-sami-desa pada segitiga siku-siku; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menerjemahkan syarat $a+b \gt c$ ke dalam bentuk trigonometri $\sin A+\sin B \gt \sin C$.</p>
+  <h4>Poin bahasan</h4><p>Substitusi $a=2R\sin A$; identifikasi data mustahil dari sudut atau sisi yang melanggar ketaksamaan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Ketaksamaan sinus: $\sin A+\sin B \gt \sin C$ untuk $A+B+C=180^\circ$ dengan $A,B,C \gt 0$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Buktikan dari $a+b \gt c$ dengan membagi oleh konstanta positif $k=a/\sin A$; terapkan sebagai uji pra-perhitungan [S4].</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika $A=10^\circ, B=20^\circ, C=150^\circ$: $\sin 10^\circ+\sin 20^\circ\approx 0{,}5157 \gt \sin 150^\circ=0{,}5000$ (sah tipis). Latihan: uji ketaksamaan sinus untuk $A=5^\circ, B=15^\circ, C=160^\circ$.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas ketaksamaan segitiga umum pada ruang metrik.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan analisis kasus tanpa solusi pada Bab 6–7 dan Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Mengira semua tiga bilangan positif selalu bisa menjadi panjang sisi segitiga hanya karena $A+B+C=180^\circ$.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
+  <summary><h3>D. Batas nilai konstanta nisbah dan domain arcsin</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah batas nilai konstanta nisbah dan domain arcsin dalam rangkaian hubungan urutan sisi, sudut, dan ketaksamaan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian perbandingan sisi dan sudut. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam perbandingan sisi dan sudut</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; kerangka kerja terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat dipahami mengikuti pakem cabang Trigonometri — vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Istilah penyusunnya — mencatat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan sisi dan sudut. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat bertumpu pada pakem cabang ini: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan sisi dan sudut diambil kasus yang memuat mencatat, lalu mencatat dikerjakan mengikuti pakem perbandingan demi-sami-desa pada segitiga siku-siku sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini perbandingan sisi dan sudut dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa urutan") dan subbab berikutnya ("Mencatat sudut tersisa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa urutan" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat sudut tersisa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan perbandingan sisi dan sudut dengan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mencatat, kekeliruan khas pembaca adalah tertukar antara mencatat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menentukan batas atas dan bawah sisi terhadap konstanta $k=a/\sin A$ agar nilai $\sin B$ tetap di interval $(0,1]$.</p>
+  <h4>Poin bahasan</h4><p>Syarat $\frac{b\sin A}{a} \le 1$; makna geometris saat rasio tepat sama dengan $1$ (sudut siku-siku).</p>
+  <h4>Definisi &amp; notasi</h4><p>Konstanta $k=a/\sin A \ge \max(a,b,c)$ untuk setiap segitiga bidang.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung $s=\frac{b\sin A}{a}$: jika $s \gt 1$ tolak data; jika $s=1$ tetapkan $B=90^\circ$; jika $0 \lt s \lt 1$ lanjutkan ke uji suplemen [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Diberi $a=10, A=30^\circ$ maka $k=20$. Sisi $b$ tak mungkin melebihi $20$; jika $b=20$ maka $B=90^\circ$, jika $b=21$ maka $\sin B=1{,}05 \gt 1$ (mustahil). Latihan: tentukan batas maksimum $c$ jika $a=14, A=42^\circ$.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada batas aljabar sinus; klasifikasi jumlah segitiga lengkap diberikan pada Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Menjadi rumus saringan inti dalam algoritma kasus ambigu Bab 6 dan 7.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan pesan Math Error kalkulator saat $\sin B \gt 1$ lalu mengganti angka mendekati $1$.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat sudut tersisa</h3></summary>
-
+  <summary><h3>E. Identifikasi cepat data segitiga tak-valid</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah identifikasi cepat data segitiga tak-valid dalam rangkaian hubungan urutan sisi, sudut, dan ketaksamaan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat sudut tersisa secara tepat dalam rangkaian perbandingan sisi dan sudut. Pada akhir subbab, pembaca sanggup membedakan mencatat sudut tersisa dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan sisi dan sudut.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat sudut tersisa dalam perbandingan sisi dan sudut</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; dimensi hitung terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat sudut tersisa sebagaimana dirumuskan pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Pembaca dikenalkan pada kosakata pokoknya — mencatat sudut tersisa — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan sisi dan sudut, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat sudut tersisa diringkas oleh pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat sudut tersisa pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat sudut tersisa dari awal sampai akhir: rumusan soal, penerapan pakem perbandingan demi-sami-desa pada segitiga siku-siku pada mencatat sudut tersisa, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat sudut tersisa yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat sudut tersisa dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan sisi dan sudut. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, mencatat sudut tersisa kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan sisi dan sudut untuk dipakai pada bab berikutnya, "Menyelesaikan segitiga dengan dua sudut dan satu sisi". Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat sudut tersisa sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Merangkai daftar periksa 4 langkah guna menolak soal segitiga cacat sebelum menjalankan hukum sinus.</p>
+  <h4>Poin bahasan</h4><p>Uji jumlah sudut $\lt 180^\circ$; uji ketaksamaan sisi; uji pasangan tumpul; uji rasio sinus $\le 1$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Empat syarat validitas: (i) $A,B,C \gt 0$; (ii) $A+B+C=180^\circ$; (iii) $a+b \gt c$; (iv) $b\sin A \le a$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Terapkan uji berurutan dari langkah tercepat hingga numerik; catat syarat pertama yang dilanggar sebagai alasan penolakan [S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Data $A=95^\circ, a=8, b=11$: langsung ditolak di langkah (iii) karena sudut tumpul harus menghadap sisi terbesar ($a \gt b$). Latihan: audit 4 set data cacat untuk menentukan syarat yang gagal.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup kasus batas merosot (kolinear) dalam perhitungan praktis survei.</p>
+  <h4>Keterkaitan</h4><p>Digunakan sebagai gerbang pembuka pada Bab 9, 10, dan 17.</p>
+  <h4>Kesalahan umum</h4><p>Menjalankan hukum sinus pada $A=110^\circ, B=80^\circ, a=5$ tanpa menyadari $A+B=190^\circ \gt 180^\circ$.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 4: Menyelesaikan segitiga dengan dua sudut dan satu sisi</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Hukum Sinus: Kasus Ambigu dan Penyelesaian Segitiga" (Bidang Matematika, cabang Trigonometri, kelompok 04. Segitiga dan Aplikasi Bidang). Isi bab bergerak melalui sudut ketiga dicari; Contoh sudut 40 dan 60; Memeriksa sisi; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menyelesaikan segitiga dengan dua sudut dan satu sisi sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 4: Penyelesaian Segitiga AAS (Sudut–Sudut–Sisi)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menguraikan prosedur standar menyelesaikan segitiga ketika dua sudut dan satu sisi di luar apitan kedua sudut tersebut diketahui.</p>
   <details>
-  <summary><h3>A. Sudut ketiga dicari</h3></summary>
-
+  <summary><h3>A. Pengenalan struktur data AAS dan keunikan solusi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah pengenalan struktur data aas dan keunikan solusi dalam rangkaian penyelesaian segitiga aas (sudut–sudut–sisi).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sudut ketiga dicari secara tepat dalam rangkaian menyelesaikan segitiga dengan dua sudut dan satu sisi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok sudut ketiga dicari tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok sudut ketiga dicari dalam menyelesaikan segitiga dengan dua sudut dan satu sisi</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti sudut ketiga dicari sebagaimana dirumuskan pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Pembaca dikenalkan pada kosakata pokoknya — sudut ketiga dicari — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menyelesaikan segitiga dengan dua sudut dan satu sisi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur sudut ketiga dicari diringkas oleh pakem cabang berikut: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi sudut ketiga dicari pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sudut ketiga dicari dari awal sampai akhir: rumusan soal, penerapan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC pada sudut ketiga dicari, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data sudut ketiga dicari yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang sudut ketiga dicari dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menyelesaikan segitiga dengan dua sudut dan satu sisi. Ruang subbab berikutnya ("Contoh sudut 40 dan 60") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, sudut ketiga dicari meletakkan bekal bagi seluruh rangkaian menyelesaikan segitiga dengan dua sudut dan satu sisi. Ke depan, hasilnya diteruskan ke "Contoh sudut 40 dan 60", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem perbandingan demi-sami-desa pada segitiga siku-siku; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sudut ketiga dicari sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Membedakan konfigurasi AAS dari ASA dan membuktikan mengapa AAS selalu menghasilkan tepat satu segitiga (bila jumlah dua sudut $\lt 180^\circ$).</p>
+  <h4>Poin bahasan</h4><p>Urutan elemen berputar pada keliling segitiga; penentuan otomatis sudut ketiga $C=180^\circ-(A+B)$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Konfigurasi AAS: diketahui $(A,B,a)$ atau $(A,B,b)$; syarat eksistensi $A+B \lt 180^\circ$ dan $a \gt 0$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: cek $A+B \lt 180^\circ$. Langkah 2: hitung $C$. Langkah 3: pakai pasangan $(a,A)$ untuk $b$ dan $c$ [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Segitiga $A=38^\circ, B=74^\circ, a=18\text{ cm}$: $C=68^\circ$; $b=18\sin 74^\circ/\sin 38^\circ\approx 28{,}106\text{ cm}$; $c=18\sin 68^\circ/\sin 38^\circ\approx 27{,}109\text{ cm}$. Latihan: selesaikan $A=52^\circ, C=61^\circ, c=24\text{ m}$.</p>
+  <h4>Batas Cakupan</h4><p>Hanya segitiga dengan dua sudut dalam derajat/radian dan satu sisi non-apit; ASA diuraikan terpisah di Bab 5.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan kerangka keputusan Bab 1/E menuju penerapan langsung pertama.</p>
+  <h4>Kesalahan umum</h4><p>Salah mengira sisi diketahui diapit kedua sudut sehingga memakai sudut ketiga sebagai lawan sisi awal.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh sudut 40 dan 60</h3></summary>
-
+  <summary><h3>B. Algoritma perhitungan sisi kedua dan ketiga</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah algoritma perhitungan sisi kedua dan ketiga dalam rangkaian penyelesaian segitiga aas (sudut–sudut–sisi).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh sudut 40 dan 60 secara tepat dalam rangkaian menyelesaikan segitiga dengan dua sudut dan satu sisi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh sudut 40 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh sudut 40 dalam menyelesaikan segitiga dengan dua sudut dan satu sisi</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh sudut 40 dan 60 dipahami mengikuti pakem cabang Trigonometri — sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Pembaca dikenalkan pada kosakata pokoknya — contoh sudut 40 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menyelesaikan segitiga dengan dua sudut dan satu sisi, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh sudut 40 dan 60 bertumpu pada pakem cabang ini: perbandingan demi-sami-desa pada segitiga siku-siku. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh sudut 40 dan 60 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menyelesaikan segitiga dengan dua sudut dan satu sisi diambil kasus yang memuat contoh sudut 40, lalu contoh sudut 40 dan 60 dikerjakan mengikuti pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh sudut 40 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh sudut 40 dan 60 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menyelesaikan segitiga dengan dua sudut dan satu sisi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sudut ketiga dicari") dan subbab berikutnya ("Memeriksa sisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Sudut ketiga dicari" sebagai bekal masuk; tanpa bekal itu, contoh sudut 40 dan 60 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sisi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan menyelesaikan segitiga dengan dua sudut dan satu sisi dengan pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh sudut 40 dan 60, kekeliruan khas pembaca adalah tertukar antara contoh sudut 40 dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menerapkan bentuk sisi hukum sinus secara berurutan tanpa bergantung pada hasil pembulatan sisi antara.</p>
+  <h4>Poin bahasan</h4><p>Menghitung $b$ dan $c$ masing-masing dari pasangan asli $(a,A)$ agar tidak terjadi akumulasi galat.</p>
+  <h4>Definisi &amp; notasi</h4><p>$b = \frac{a\sin B}{\sin A}$ dan $c = \frac{a\sin(180^\circ-A-B)}{\sin A}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan konstanta asli $a/\sin A$ untuk kedua sisi; hindari mencari $c$ melalui $b/\sin B$ bila $b$ sudah dibulatkan [S4].</p>
+  <h4>Contoh &amp; latihan</h4><p>Diberi $B=26^\circ, C=112^\circ, b=14{,}5\text{ m}$: $A=42^\circ$, $a=14{,}5\sin 42^\circ/\sin 26^\circ\approx 22{,}134\text{ m}$, $c=14{,}5\sin 112^\circ/\sin 26^\circ\approx 30{,}669\text{ m}$. Latihan: hitung $a,b$ untuk $A=118^\circ, B=34^\circ, c=9{,}8$.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada komputasi bidang Euclidean; satuan derajat/radian wajib konsisten.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan verifikasi silang terhadap proyeksi Pythagoras pada Bab 16 dan 17.</p>
+  <h4>Kesalahan umum</h4><p>Memakai mode radian pada kalkulator saat memasukkan angka derajat seperti $38^\circ$.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa sisi</h3></summary>
-
+  <summary><h3>C. AAS dengan sudut tumpul diketahui</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah aas dengan sudut tumpul diketahui dalam rangkaian penyelesaian segitiga aas (sudut–sudut–sisi).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sisi secara tepat dalam rangkaian menyelesaikan segitiga dengan dua sudut dan satu sisi. Pada akhir subbab, pembaca sanggup membedakan memeriksa sisi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menyelesaikan segitiga dengan dua sudut dan satu sisi.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sisi dalam menyelesaikan segitiga dengan dua sudut dan satu sisi</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dimensi hitung terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa sisi dipahami mengikuti pakem cabang Trigonometri — hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Unsur istilah yang menyusunnya (memeriksa sisi) diurai lebih dulu, sebab kekeliruan pada menyelesaikan segitiga dengan dua sudut dan satu sisi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa sisi bertumpu pada pakem cabang ini: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa sisi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menyelesaikan segitiga dengan dua sudut dan satu sisi diambil kasus yang memuat memeriksa sisi, lalu memeriksa sisi dikerjakan mengikuti pakem perbandingan demi-sami-desa pada segitiga siku-siku sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa sisi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa sisi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menyelesaikan segitiga dengan dua sudut dan satu sisi. Ruang subbab sebelumnya ("Contoh sudut 40 dan 60") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh sudut 40 dan 60" sebagai bekal masuk; tanpa bekal itu, memeriksa sisi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan menyelesaikan segitiga dengan dua sudut dan satu sisi dengan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menyelesaikan segitiga AAS yang salah satu sudutnya melebihi $90^\circ$ serta memeriksa urutan sisi lawan.</p>
+  <h4>Poin bahasan</h4><p>Perhitungan $\sin$ sudut tumpul pada kalkulator; verifikasi sisi di hadapan sudut tumpul wajib terpanjang.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika $B \gt 90^\circ$, maka $A+C \lt 90^\circ$ dan $b \gt \max(a,c)$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung $C=180^\circ-A-B$; evaluasi kedua sisi dari pasangan asli; konfirmasi sisi terbesar menghadap sudut tumpul [S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Diberi $A=22^\circ, B=134^\circ, a=11\text{ km}$: $C=24^\circ$, $b=11\sin 134^\circ/\sin 22^\circ\approx 21{,}125\text{ km}$, $c=11\sin 24^\circ/\sin 22^\circ\approx 11{,}943\text{ km}$. Latihan: selesaikan $A=127^\circ, C=19^\circ, c=6{,}4\text{ m}$.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup kasus SSA bersudut tumpul (Bab 6).</p>
+  <h4>Keterkaitan</h4><p>Memperluas keterampilan Subbab B dengan sifat kuadran II dari Bab 2/B.</p>
+  <h4>Kesalahan umum</h4><p>Keliru mengubah tanda negatif pada $\sin 134^\circ$ akibat mencampurkannya dengan sifat $\cos 134^\circ$.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
+  <summary><h3>D. Bentuk eksak menggunakan sudut istimewa</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah bentuk eksak menggunakan sudut istimewa dalam rangkaian penyelesaian segitiga aas (sudut–sudut–sisi).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian menyelesaikan segitiga dengan dua sudut dan satu sisi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam menyelesaikan segitiga dengan dua sudut dan satu sisi</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; kerangka kerja terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat sebagaimana dirumuskan pakem cabang Trigonometri: perbandingan demi-sami-desa pada segitiga siku-siku. Unsur istilah yang menyusunnya (mencatat) diurai lebih dulu, sebab kekeliruan pada menyelesaikan segitiga dengan dua sudut dan satu sisi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat diringkas oleh pakem cabang berikut: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat dari awal sampai akhir: rumusan soal, penerapan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC pada mencatat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menyelesaikan segitiga dengan dua sudut dan satu sisi. Ruang subbab sebelumnya ("Memeriksa sisi") dan subbab berikutnya ("Menyusun pasangan sisi sudut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa sisi" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun pasangan sisi sudut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menyelesaikan segitiga AAS tanpa kalkulator dengan memanipulasi bentuk akar dan rasionalisasi penyebut.</p>
+  <h4>Poin bahasan</h4><p>Identitas penjumlahan sudut untuk $75^\circ$, $105^\circ$, dan $15^\circ$; rasionalisasi pecahan akar.</p>
+  <h4>Definisi &amp; notasi</h4><p>$\sin 15^\circ=\frac{\sqrt{6}-\sqrt{2}}{4}$, $\sin 75^\circ=\sin 105^\circ=\frac{\sqrt{6}+\sqrt{2}}{4}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Substitusikan nilai eksak ke proporsi; rasionalkan penyebut sebelum membandingkan dengan aproksimasi desimal [S5].</p>
+  <h4>Contoh &amp; latihan</h4><p>Diberi $A=45^\circ, B=60^\circ, a=6$: $C=75^\circ$, $b=6\frac{\sqrt{3}/2}{\sqrt{2}/2}=3\sqrt{6}\approx 7{,}348$, $c=6\frac{(\sqrt{6}+\sqrt{2})/4}{\sqrt{2}/2}=3(\sqrt{3}+1)\approx 8{,}196$. Latihan: selesaikan secara eksak $A=30^\circ, B=45^\circ, b=8$.</p>
+  <h4>Batas Cakupan</h4><p>Hanya sudut kelipatan $15^\circ$ yang mempunyai bentuk radikal elementer sederhana.</p>
+  <h4>Keterkaitan</h4><p>Menjadi bekal aljabar tepat bagi latihan analitik Bab 11.</p>
+  <h4>Kesalahan umum</h4><p>Salah merasionalkan $\frac{6}{\sqrt{2}}$ menjadi $6\sqrt{2}$ alih-alih $3\sqrt{2}$.</p>
   </details>
-
   <details>
-  <summary><h3>E. Menyusun pasangan sisi sudut</h3></summary>
-
+  <summary><h3>E. Verifikasi akhir melalui proyeksi dan urutan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah verifikasi akhir melalui proyeksi dan urutan dalam rangkaian penyelesaian segitiga aas (sudut–sudut–sisi).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun pasangan sisi sudut secara tepat dalam rangkaian menyelesaikan segitiga dengan dua sudut dan satu sisi. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyusun pasangan sisi sudut tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun pasangan sisi sudut dalam menyelesaikan segitiga dengan dua sudut dan satu sisi</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dimensi hitung terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyusun pasangan sisi sudut dipahami mengikuti pakem cabang Trigonometri — hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — menyusun pasangan sisi sudut — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menyelesaikan segitiga dengan dua sudut dan satu sisi. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyusun pasangan sisi sudut bertumpu pada pakem cabang ini: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyusun pasangan sisi sudut dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menyelesaikan segitiga dengan dua sudut dan satu sisi diambil kasus yang memuat menyusun pasangan sisi sudut, lalu menyusun pasangan sisi sudut dikerjakan mengikuti pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyusun pasangan sisi sudut dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyusun pasangan sisi sudut harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menyelesaikan segitiga dengan dua sudut dan satu sisi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat") dan subbab berikutnya ("Memeriksa banyak solusi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, menyusun pasangan sisi sudut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa banyak solusi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan menyelesaikan segitiga dengan dua sudut dan satu sisi dengan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyusun pasangan sisi sudut, kekeliruan khas pembaca adalah tertukar antara menyusun pasangan sisi sudut dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memeriksa kebenaran numerik hasil AAS menggunakan persamaan proyeksi sisi $a\cos B + b\cos A = c$.</p>
+  <h4>Poin bahasan</h4><p>Uji konsistensi independen di luar hukum sinus; cek batas ketaksamaan segitiga dan toleransi pembulatan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Identitas proyeksi: $c = a\cos B + b\cos A$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Masukkan $(a,b,A,B)$ hasil akhir ke $a\cos B + b\cos A$; terima jawaban bila selisih terhadap $c$ kurang dari $0{,}01$ [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari Subbab A ($A=38^\circ, B=74^\circ, a=18, b=28{,}106, c=27{,}109$): $18\cos 74^\circ + 28{,}106\cos 38^\circ \approx 4{,}961 + 22{,}148 = 27{,}109$ (cocok!). Latihan: verifikasi hasil Subbab C dengan identitas proyeksi.</p>
+  <h4>Batas Cakupan</h4><p>Identitas proyeksi dipakai sebagai pemeriksa numerik, bukan sebagai pengganti hukum kosinus di Buku 17.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan kerangka pemeriksaan hasil komprehensif di Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Hanya memeriksa ulang memakai hukum sinus yang sama sehingga kesalahan input awal tidak terdeteksi.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa banyak solusi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa banyak solusi secara tepat dalam rangkaian menyelesaikan segitiga dengan dua sudut dan satu sisi. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa banyak solusi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa banyak solusi dalam menyelesaikan segitiga dengan dua sudut dan satu sisi</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; kerangka kerja terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa banyak solusi, dibaca persis dalam pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Unsur istilah yang menyusunnya (memeriksa banyak solusi) diurai lebih dulu, sebab kekeliruan pada menyelesaikan segitiga dengan dua sudut dan satu sisi umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa banyak solusi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa banyak solusi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menyelesaikan segitiga dengan dua sudut dan satu sisi yang memuat memeriksa banyak solusi: diketahui dan ditanyakan ditulis lebih dulu, pakem perbandingan demi-sami-desa pada segitiga siku-siku diterapkan pada memeriksa banyak solusi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa banyak solusi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa banyak solusi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menyelesaikan segitiga dengan dua sudut dan satu sisi dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyusun pasangan sisi sudut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun pasangan sisi sudut" sebagai bekal masuk; tanpa bekal itu, memeriksa banyak solusi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menyelesaikan segitiga dengan dua sudut dan satu sisi untuk dipakai pada bab berikutnya, "Menyelesaikan segitiga dengan satu sisi dan dua sudut di ujungnya". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa banyak solusi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 5: Menyelesaikan segitiga dengan satu sisi dan dua sudut di ujungnya</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Hukum Sinus: Kasus Ambigu dan Penyelesaian Segitiga" (Bidang Matematika, cabang Trigonometri, kelompok 04. Segitiga dan Aplikasi Bidang). Isi bab bergerak melalui susunan sudut sisi sudut; Contoh sisi 12; Memeriksa hasil; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menyelesaikan segitiga dengan satu sisi dan dua sudut di ujungnya sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 5: Penyelesaian Segitiga ASA (Sudut–Sisi–Sudut)</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas konfigurasi dua sudut dengan satu sisi terjepit di antara keduanya, mulai dari pencarian sudut apit lawan hingga aplikasi pengukuran jarak dua titik pengamat.</p>
   <details>
-  <summary><h3>A. Susunan sudut sisi sudut</h3></summary>
-
+  <summary><h3>A. Karakteristik konfigurasi ASA dan strategi awal</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah karakteristik konfigurasi asa dan strategi awal dalam rangkaian penyelesaian segitiga asa (sudut–sisi–sudut).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan susunan sudut sisi sudut secara tepat dalam rangkaian menyelesaikan segitiga dengan satu sisi dan dua sudut di ujungnya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil susunan sudut sisi sudut dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok susunan sudut sisi sudut dalam menyelesaikan segitiga dengan satu sisi dan dua sudut di ujungnya</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dimensi hitung terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: susunan sudut sisi sudut dipahami mengikuti pakem cabang Trigonometri — vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Pembaca dikenalkan pada kosakata pokoknya — susunan sudut sisi sudut — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menyelesaikan segitiga dengan satu sisi dan dua sudut di ujungnya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada susunan sudut sisi sudut bertumpu pada pakem cabang ini: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal susunan sudut sisi sudut dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menyelesaikan segitiga dengan satu sisi dan dua sudut di ujungnya diambil kasus yang memuat susunan sudut sisi sudut, lalu susunan sudut sisi sudut dikerjakan mengikuti pakem perbandingan demi-sami-desa pada segitiga siku-siku sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data susunan sudut sisi sudut dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga susunan sudut sisi sudut harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menyelesaikan segitiga dengan satu sisi dan dua sudut di ujungnya. Ruang subbab berikutnya ("Contoh sisi 12") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, susunan sudut sisi sudut meletakkan bekal bagi seluruh rangkaian menyelesaikan segitiga dengan satu sisi dan dua sudut di ujungnya. Ke depan, hasilnya diteruskan ke "Contoh sisi 12", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan menyelesaikan segitiga dengan satu sisi dan dua sudut di ujungnya dengan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Mengenali pola sisi apit pada ASA dan membuktikan kebutuhan menghitung sudut ketiga sebelum memakai hukum sinus.</p>
+  <h4>Poin bahasan</h4><p>Tidak adanya pasangan $(sisi, sudut lawan)$ secara langsung pada data awal; keunikan solusi saat $A+B \lt 180^\circ$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Konfigurasi ASA: diketahui $(A, c, B)$; sudut lawan sisi diketahui adalah $C=180^\circ-(A+B)$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung $C$ terlebih dahulu; pastikan $C \gt 0^\circ$; bentuk pasangan utama $(c, C)$ lalu cari $a$ dan $b$ [S4].</p>
+  <h4>Contoh &amp; latihan</h4><p>Diberi $A=46^\circ, c=32\text{ m}, B=71^\circ$: $C=63^\circ$, $a=32\sin 46^\circ/\sin 63^\circ\approx 25{,}834\text{ m}$, $b=32\sin 71^\circ/\sin 63^\circ\approx 33{,}957\text{ m}$. Latihan: selesaikan $A=35^\circ, b=40\text{ cm}, C=82^\circ$.</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada data sudut bidang datar; koreksi kelengkungan bumi dikecualikan.</p>
+  <h4>Keterkaitan</h4><p>Berpasangan langsung dengan Bab 4 sebagai dua kasus unik non-ambigu.</p>
+  <h4>Kesalahan umum</h4><p>Langsung memasangkan sisi apit $c$ dengan sudut $A$ atau $B$ tanpa menghitung $C$.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh sisi 12</h3></summary>
-
+  <summary><h3>B. Substitusi bentuk $\sin(A+B)$ untuk sisi apit</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah substitusi bentuk $\sin(a+b)$ untuk sisi apit dalam rangkaian penyelesaian segitiga asa (sudut–sisi–sudut).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh sisi 12 secara tepat dalam rangkaian menyelesaikan segitiga dengan satu sisi dan dua sudut di ujungnya. Pada akhir subbab, pembaca sanggup membedakan contoh sisi 12 dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menyelesaikan segitiga dengan satu sisi dan dua sudut di ujungnya.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh sisi 12 dalam menyelesaikan segitiga dengan satu sisi dan dua sudut di ujungnya</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; kerangka kerja terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh sisi 12 sebagaimana dirumuskan pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Unsur istilah yang menyusunnya (contoh sisi 12) diurai lebih dulu, sebab kekeliruan pada menyelesaikan segitiga dengan satu sisi dan dua sudut di ujungnya umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh sisi 12 diringkas oleh pakem cabang berikut: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh sisi 12 pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh sisi 12 dari awal sampai akhir: rumusan soal, penerapan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah pada contoh sisi 12, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh sisi 12 yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh sisi 12 dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam menyelesaikan segitiga dengan satu sisi dan dua sudut di ujungnya. Ruang subbab sebelumnya ("Susunan sudut sisi sudut") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Susunan sudut sisi sudut" sebagai bekal masuk; tanpa bekal itu, contoh sisi 12 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh sisi 12 sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh sisi 12 rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menyelesaikan segitiga dengan satu sisi dan dua sudut di ujungnya. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Memakai identitas $\sin(180^\circ-(A+B))=\sin(A+B)$ untuk merumuskan sisi-sisi ASA secara ringkas.</p>
+  <h4>Poin bahasan</h4><p>Penulisan rumus tertutup $a=\frac{c\sin A}{\sin(A+B)}$ dan $b=\frac{c\sin B}{\sin(A+B)}$; manfaatnya pada pemrograman kalkulator.</p>
+  <h4>Definisi &amp; notasi</h4><p>$a=\frac{c\sin A}{\sin(A+B)}$, $b=\frac{c\sin B}{\sin(A+B)}$ dengan $0^\circ \lt A+B \lt 180^\circ$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi $A+B$ sekali, simpan $\sin(A+B)$, lalu hitung kedua sisi [S6].</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk $A=28^\circ, B=114^\circ, c=50\text{ m}$: $A+B=142^\circ$, $\sin 142^\circ\approx 0{,}61566$; $a\approx 38{,}127\text{ m}$, $b\approx 74{,}192\text{ m}$. Latihan: buktikan $a\cos B+b\cos A=c$ secara aljabar dari rumus tertutup tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Hanya bentuk aljabar alternatif; tidak menggantikan identitas penjumlahan trigonometri Buku 11.</p>
+  <h4>Keterkaitan</h4><p>Berguna pada Bab 13 (jarak kapal) dan Bab 15 (survei lapangan).</p>
+  <h4>Kesalahan umum</h4><p>Menulis $\sin(A+B)$ sebagai $\sin A + \sin B$.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
+  <summary><h3>C. Aplikasi penentuan jarak titik tak terjangkau</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah aplikasi penentuan jarak titik tak terjangkau dalam rangkaian penyelesaian segitiga asa (sudut–sisi–sudut).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian menyelesaikan segitiga dengan satu sisi dan dua sudut di ujungnya. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa hasil dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam menyelesaikan segitiga dengan satu sisi dan dua sudut di ujungnya</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa hasil sebagaimana dirumuskan pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Istilah penyusunnya — memeriksa hasil — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menyelesaikan segitiga dengan satu sisi dan dua sudut di ujungnya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa hasil diringkas oleh pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa hasil pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa hasil dari awal sampai akhir: rumusan soal, penerapan pakem perbandingan demi-sami-desa pada segitiga siku-siku pada memeriksa hasil, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa hasil yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa hasil dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menyelesaikan segitiga dengan satu sisi dan dua sudut di ujungnya dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh sisi 12") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh sisi 12" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa hasil sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Memodelkan garis basis survei di tepi sungai atau jurang sebagai sisi apit ASA untuk menghitung jarak ke titik seberang.</p>
+  <h4>Poin bahasan</h4><p>Mengubah deskripsi arah pandang menjadi sudut interior segitiga; mengidentifikasi galat akibat sudut sangat kecil.</p>
+  <h4>Definisi &amp; notasi</h4><p>Garis basis $c=\overline{AB}$; sudut pandang $\alpha, \beta$ di titik $A$ dan $B$ ke sasaran $C$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gambar sketsa segitiga, tentukan $\gamma=180^\circ-\alpha-\beta$, hitung $AC$ dan $BC$ dengan hukum sinus, lalu cek tinggi tegak lurus jika diminta [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Dua stasiun pantai $A,B$ berjarak $120\text{ m}$ mengamati pelampung $C$ dengan sudut $54^\circ$ dan $68^\circ$: $\gamma=58^\circ$, $AC=120\sin 68^\circ/\sin 58^\circ\approx 131{,}198\text{ m}$, $BC\approx 114{,}475\text{ m}$. Latihan: hitung jarak pelampung jika basis $200\text{ m}$ dengan sudut $41^\circ$ dan $77^\circ$.</p>
+  <h4>Batas Cakupan</h4><p>Menganggap kedua stasiun dan sasaran berada pada satu bidang datar horizontal.</p>
+  <h4>Keterkaitan</h4><p>Menjadi pembuka konkret bagi Bab 13 dan Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Mengambil sudut bearing langsung sebagai sudut interior tanpa mengurangkannya terhadap arah garis basis.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
+  <summary><h3>D. Sensitivitas sudut puncak kecil terhadap galat ukur</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah sensitivitas sudut puncak kecil terhadap galat ukur dalam rangkaian penyelesaian segitiga asa (sudut–sisi–sudut).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian menyelesaikan segitiga dengan satu sisi dan dua sudut di ujungnya. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam menyelesaikan segitiga dengan satu sisi dan dua sudut di ujungnya</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat sebagaimana dirumuskan pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Pembaca dikenalkan pada kosakata pokoknya — mencatat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menyelesaikan segitiga dengan satu sisi dan dua sudut di ujungnya, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat diringkas oleh pakem cabang berikut: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat dari awal sampai akhir: rumusan soal, penerapan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah pada mencatat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menyelesaikan segitiga dengan satu sisi dan dua sudut di ujungnya. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Memeriksa banyak solusi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa banyak solusi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem perbandingan demi-sami-desa pada segitiga siku-siku; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menganalisis mengapa garis basis terlalu pendek menghasilkan sudut puncak $C$ sangat kecil yang memperbesar galat jarak.</p>
+  <h4>Poin bahasan</h4><p>Konsep geometri baseline sempit; perubahan $\Delta C=\pm 1^\circ$ terhadap fluktuasi jarak hasil.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sensitivitas relatif kira-kira proporsional dengan $|\cot C|\,\Delta C_{\text{rad}}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung jarak pada $C$, $C+1^\circ$, dan $C-1^\circ$; bandingkan rentang galat persennya untuk dua pilihan panjang basis [S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan $A=84^\circ, B=86^\circ, c=10\text{ m}$ ($C=10^\circ$): $b\approx 57{,}446\text{ m}$. Jika $C$ meleset menjadi $9^\circ$, $b$ melonjak menjadi $63{,}772\text{ m}$ (galat $+11\%$). Latihan: bandingkan galat untuk $C=60^\circ$ dengan pergeseran $\pm 1^\circ$.</p>
+  <h4>Batas Cakupan</h4><p>Evaluasi numerik sederhana tanpa turunan kalkulus penuh.</p>
+  <h4>Keterkaitan</h4><p>Memberi peringatan praktis bagi kajian kasus survei Bab 15 dan 19.</p>
+  <h4>Kesalahan umum</h4><p>Memakai garis basis pendek untuk mengukur puncak gunung jauh tanpa memeriksa besarnya sudut puncak.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa banyak solusi</h3></summary>
-
+  <summary><h3>E. Latihan komparatif AAS vs ASA dalam satu lembar</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah latihan komparatif aas vs asa dalam satu lembar dalam rangkaian penyelesaian segitiga asa (sudut–sisi–sudut).</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa banyak solusi secara tepat dalam rangkaian menyelesaikan segitiga dengan satu sisi dan dua sudut di ujungnya. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa banyak solusi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa banyak solusi dalam menyelesaikan segitiga dengan satu sisi dan dua sudut di ujungnya</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa banyak solusi, dibaca persis dalam pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — memeriksa banyak solusi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menyelesaikan segitiga dengan satu sisi dan dua sudut di ujungnya. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa banyak solusi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa banyak solusi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menyelesaikan segitiga dengan satu sisi dan dua sudut di ujungnya yang memuat memeriksa banyak solusi: diketahui dan ditanyakan ditulis lebih dulu, pakem perbandingan demi-sami-desa pada segitiga siku-siku diterapkan pada memeriksa banyak solusi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa banyak solusi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa banyak solusi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menyelesaikan segitiga dengan satu sisi dan dua sudut di ujungnya. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, memeriksa banyak solusi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menyelesaikan segitiga dengan satu sisi dan dua sudut di ujungnya untuk dipakai pada bab berikutnya, "Kasus ambigu dua sisi dan satu sudut". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memastikan pembaca mampu berpindah mulus antara kedua konfigurasi unik tanpa salah memasangkan sisi awal.</p>
+  <h4>Poin bahasan</h4><p>Peta pasangan sudut–sisi pada 4 bentuk diagram berbeda; verifikasi silang memakai proyeksi sisi.</p>
+  <h4>Definisi &amp; notasi</h4><p>AAS: satu sudut diberikan sudah berhadapan dengan sisi. ASA: sudut ketiga wajib dicari lebih dulu.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Labeli diagram, lingkari pasangan lengkap $(sisi, sudut)$ bila ada, atau tandai sudut ketiga jika sisi diapit [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Bandingkan (1) $A=40^\circ, B=75^\circ, a=12$ (AAS) dan (2) $A=40^\circ, B=75^\circ, c=12$ (ASA): pada (1) $c\approx 16{,}916$, pada (2) $a\approx 8{,}513$. Latihan: susun dan selesaikan pasangan kontras untuk sudut $32^\circ$ dan $88^\circ$ dengan sisi $15\text{ m}$.</p>
+  <h4>Batas Cakupan</h4><p>Tidak memasukkan SSA yang bersifat ambigu (dimulai pada Bab 6).</p>
+  <h4>Keterkaitan</h4><p>Menutup bagian kasus unik sebelum memasuki Bab 6–7 (kasus ambigu).</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan nilai $b$ dari kasus AAS langsung ke rumus ASA karena kedua sudut kebetulan sama.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 6: Kasus ambigu dua sisi dan satu sudut</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Hukum Sinus: Kasus Ambigu dan Penyelesaian Segitiga" (Bidang Matematika, cabang Trigonometri, kelompok 04. Segitiga dan Aplikasi Bidang). Isi bab bergerak melalui dua kemungkinan segitiga; Contoh sisi 8 dan 12; Memeriksa sudut; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kasus ambigu dua sisi dan satu sudut sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 6: Pengenalan Kasus Ambigu SSA</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memperkenalkan konfigurasi dua sisi dan satu sudut non-apit (SSA), menjelaskan secara geometris mengapa lengkungan busur dapat memotong garis dasar di nol, satu, atau dua titik.</p>
   <details>
-  <summary><h3>A. Dua kemungkinan segitiga</h3></summary>
-
+  <summary><h3>A. Konstruksi busur lingkaran pada konfigurasi SSA</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah konstruksi busur lingkaran pada konfigurasi ssa dalam rangkaian pengenalan kasus ambigu ssa.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan dua kemungkinan segitiga secara tepat dalam rangkaian kasus ambigu dua sisi dan satu sudut. Pada akhir subbab, pembaca sanggup membedakan dua kemungkinan segitiga dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kasus ambigu dua sisi dan satu sudut.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok dua kemungkinan segitiga dalam kasus ambigu dua sisi dan satu sudut</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; dimensi hitung terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah dua kemungkinan segitiga, dibaca persis dalam pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Pembaca dikenalkan pada kosakata pokoknya — dua kemungkinan segitiga — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kasus ambigu dua sisi dan satu sudut, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks dua kemungkinan segitiga.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada dua kemungkinan segitiga, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kasus ambigu dua sisi dan satu sudut yang memuat dua kemungkinan segitiga: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah diterapkan pada dua kemungkinan segitiga baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada dua kemungkinan segitiga diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada dua kemungkinan segitiga, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kasus ambigu dua sisi dan satu sudut. Ruang subbab berikutnya ("Contoh sisi 8 dan 12") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, dua kemungkinan segitiga meletakkan bekal bagi seluruh rangkaian kasus ambigu dua sisi dan satu sudut. Ke depan, hasilnya diteruskan ke "Contoh sisi 8 dan 12", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem perbandingan demi-sami-desa pada segitiga siku-siku dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada dua kemungkinan segitiga ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Memahami asal-usul keambiguan SSA secara visual dengan mengayunkan sisi $a$ dari puncak $C$ ke arah sinar dasar $AB$.</p>
+  <h4>Poin bahasan</h4><p>Konstruksi kompas: sudut $A$ dan sisi $b$ tetap, tinggi $h=b\sin A$, lalu busur berjari-jari $a$ diayunkan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Parameter kendali: sudut $A$, sisi apit $b$, sisi lawan $a$, tinggi tegak lurus $h=b\sin A$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gambar sinar dasar dari $A$, letakkan $C$ sejauh $b$, tarik garis tinggi $h=b\sin A$, lalu bandingkan panjang $a$ terhadap $h$ dan $b$ [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan $A=30^\circ, b=10$, maka $h=10\sin 30^\circ=5$. Jika $a=4$ tak memotong; $a=5$ menyinggung di satu titik; $a=7$ memotong di dua titik; $a=12$ memotong di satu titik di sisi kanan $A$. Latihan: sketsakan keempat nilai $a$ untuk $A=40^\circ, b=8$.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada intuisi konstruksi bidang; tabel klasifikasi aljabar lengkap disusun di Bab 7.</p>
+  <h4>Keterkaitan</h4><p>Menjadi dasar visual seluruh Bab 7, 12, dan 14.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap setiap soal dua sisi dan satu sudut pasti memiliki tepat satu segitiga seperti SAS.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh sisi 8 dan 12</h3></summary>
-
+  <summary><h3>B. Peran sisi $a$ terhadap tinggi $h$ dan sisi $b$</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah peran sisi $a$ terhadap tinggi $h$ dan sisi $b$ dalam rangkaian pengenalan kasus ambigu ssa.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh sisi 8 dan 12 secara tepat dalam rangkaian kasus ambigu dua sisi dan satu sudut. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh sisi 8 tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh sisi 8 dalam kasus ambigu dua sisi dan satu sudut</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; kerangka kerja terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh sisi 8 dan 12 dipahami mengikuti pakem cabang Trigonometri — hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — contoh sisi 8 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kasus ambigu dua sisi dan satu sudut. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh sisi 8 dan 12 bertumpu pada pakem cabang ini: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh sisi 8 dan 12 dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kasus ambigu dua sisi dan satu sudut diambil kasus yang memuat contoh sisi 8, lalu contoh sisi 8 dan 12 dikerjakan mengikuti pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh sisi 8 dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh sisi 8 dan 12 harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kasus ambigu dua sisi dan satu sudut. Ruang subbab sebelumnya ("Dua kemungkinan segitiga") dan subbab berikutnya ("Memeriksa sudut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Dua kemungkinan segitiga" sebagai bekal masuk; tanpa bekal itu, contoh sisi 8 dan 12 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sudut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan kasus ambigu dua sisi dan satu sudut dengan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada contoh sisi 8 dan 12, kekeliruan khas pembaca adalah tertukar antara contoh sisi 8 dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mengidentifikasi makna geometris ketaksamaan $a \lt h$, $a=h$, $h \lt a \lt b$, dan $a \ge b$ saat $A$ lancip.</p>
+  <h4>Poin bahasan</h4><p>Analisis perpotongan lingkaran $(C, a)$ terhadap sinar $\overrightarrow{AB}$; mengapa titik potong di belakang $A$ tidak valid.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk $A \lt 90^\circ$: $h=b\sin A$; dua segitiga terbentuk tepat ketika $b\sin A \lt a \lt b$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Urutkan tiga bilangan $(h, a, b)$ dari terkecil hingga terbesar lalu cocokkan posisinya pada sumbu bilangan [S5].</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika $A=35^\circ, b=14$: $h\approx 8{,}030$. Maka $a=9$ memberi dua solusi ($8{,}030 \lt 9 \lt 14$), sedangkan $a=15$ hanya satu karena titik kedua jatuh di belakang $A$. Latihan: tentukan rentang $a$ untuk dua solusi jika $A=48^\circ, b=12$.</p>
+  <h4>Batas Cakupan</h4><p>Khusus sudut $A$ lancip; sudut siku-siku dan tumpul dibahas di Subbab C.</p>
+  <h4>Keterkaitan</h4><p>Mempersiapkan rumus uji diskriminan segitiga pada Bab 7.</p>
+  <h4>Kesalahan umum</h4><p>Menghitung $a=b$ sebagai dua solusi padahal satu segitiga merosot menjadi titik $B=A$.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa sudut</h3></summary>
-
+  <summary><h3>C. SSA ketika sudut diketahui siku-siku atau tumpul</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah ssa ketika sudut diketahui siku-siku atau tumpul dalam rangkaian pengenalan kasus ambigu ssa.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sudut secara tepat dalam rangkaian kasus ambigu dua sisi dan satu sudut. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa sudut — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sudut dalam kasus ambigu dua sisi dan satu sudut</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; dimensi hitung terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa sudut dipahami mengikuti pakem cabang Trigonometri — hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Pembaca dikenalkan pada kosakata pokoknya — memeriksa sudut — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kasus ambigu dua sisi dan satu sudut, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa sudut bertumpu pada pakem cabang ini: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa sudut dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kasus ambigu dua sisi dan satu sudut diambil kasus yang memuat memeriksa sudut, lalu memeriksa sudut dikerjakan mengikuti pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa sudut dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa sudut harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kasus ambigu dua sisi dan satu sudut. Ruang subbab sebelumnya ("Contoh sisi 8 dan 12") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh sisi 8 dan 12" sebagai bekal masuk; tanpa bekal itu, memeriksa sudut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan kasus ambigu dua sisi dan satu sudut dengan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Membuktikan bahwa kasus ambigu tidak mungkin muncul saat $A \ge 90^\circ$.</p>
+  <h4>Poin bahasan</h4><p>Jika $A$ tumpul atau siku-siku, sudut $B$ dan $C$ wajib lancip; akibatnya $a$ harus menjadi sisi terpanjang ($a \gt b$).</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk $A \ge 90^\circ$: jika $a \le b$ maka $0$ solusi; jika $a \gt b$ maka tepat $1$ solusi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa besar sudut $A$ paling awal sebelum menghitung tinggi $h=b\sin A$ [S4].</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk $A=112^\circ, b=9$: jika $a=9$ tidak ada segitiga; jika $a=13$ tepat satu segitiga karena $\sin B=9\sin 112^\circ/13\approx 0{,}642$ dan hanya $B_1\approx 39{,}93^\circ$ yang memenuhi $A+B \lt 180^\circ$. Latihan: klasifikasikan $(A=105^\circ, b=11, a=10)$ dan $(A=90^\circ, b=6, a=10)$.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup kasus $A$ lancip.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi seluruh partisi sudut $(0^\circ, 180^\circ)$ bersama Subbab B.</p>
+  <h4>Kesalahan umum</h4><p>Mencari sudut suplemen $B_2=180^\circ-B_1$ saat $A$ sudah tumpul.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>D. Dual sudut $B_1$ dan $B_2$ melalui $\arcsin$</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah dual sudut $b_1$ dan $b_2$ melalui $\arcsin$ dalam rangkaian pengenalan kasus ambigu ssa.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian kasus ambigu dua sisi dan satu sudut. Pada akhir subbab, pembaca sanggup membedakan menyimpulkan dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kasus ambigu dua sisi dan satu sudut.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam kasus ambigu dua sisi dan satu sudut</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; kerangka kerja terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyimpulkan dipahami mengikuti pakem cabang Trigonometri — hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Unsur istilah yang menyusunnya (menyimpulkan) diurai lebih dulu, sebab kekeliruan pada kasus ambigu dua sisi dan satu sudut umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyimpulkan bertumpu pada pakem cabang ini: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyimpulkan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kasus ambigu dua sisi dan satu sudut diambil kasus yang memuat menyimpulkan, lalu menyimpulkan dikerjakan mengikuti pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyimpulkan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyimpulkan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kasus ambigu dua sisi dan satu sudut dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa sudut") dan subbab berikutnya ("Mencatat sudut tersisa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa sudut" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat sudut tersisa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan kasus ambigu dua sisi dan satu sudut dengan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menjelaskan secara aljabar bagaimana satu nilai $\sin B = \frac{b\sin A}{a}$ melahirkan dua sudut kandidat.</p>
+  <h4>Poin bahasan</h4><p>Sifat simetri $\sin B_2 = \sin(180^\circ-B_1)$; hubungan segitiga sama kaki $CB_1B_2$ pada diagram.</p>
+  <h4>Definisi &amp; notasi</h4><p>$B_1 = \arcsin\!\left(\frac{b\sin A}{a}\right)$, $B_2 = 180^\circ - B_1$, dengan $C_i = 180^\circ - A - B_i$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Saring $B_2$ melalui uji sederhana $A+B_2 \lt 180^\circ$ (setara dengan $B_1 \gt A$, yaitu $b \gt a$) [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada $A=30^\circ, b=10, a=7$: $\sin B = 5/7 \approx 0{,}7143$, sehingga $B_1\approx 45{,}58^\circ$ ($C_1\approx 104{,}42^\circ$) dan $B_2\approx 134{,}42^\circ$ ($C_2\approx 15{,}58^\circ$). Latihan: temukan dua pasang $(B_i, C_i)$ untuk $A=40^\circ, b=12, a=9$.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada perolehan sudut; perhitungan lengkap sisi ketiga dilakukan di Bab 7 dan 12.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan konsep suplemen sinus Bab 1/D ke prosedur aljabar penuh.</p>
+  <h4>Kesalahan umum</h4><p>Mengira segitiga kedua memakai sudut $C_2=180^\circ-C_1$ alih-alih $C_2=180^\circ-A-B_2$.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat sudut tersisa</h3></summary>
-
+  <summary><h3>E. Mengapa SSA berbeda dari kekongruenan SAS</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah mengapa ssa berbeda dari kekongruenan sas dalam rangkaian pengenalan kasus ambigu ssa.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat sudut tersisa secara tepat dalam rangkaian kasus ambigu dua sisi dan satu sudut. Pada akhir subbab, pembaca sanggup membedakan mencatat sudut tersisa dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kasus ambigu dua sisi dan satu sudut.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat sudut tersisa dalam kasus ambigu dua sisi dan satu sudut</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; dimensi hitung terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat sudut tersisa dipahami mengikuti pakem cabang Trigonometri — hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Pembaca dikenalkan pada kosakata pokoknya — mencatat sudut tersisa — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kasus ambigu dua sisi dan satu sudut, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat sudut tersisa bertumpu pada pakem cabang ini: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat sudut tersisa dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kasus ambigu dua sisi dan satu sudut diambil kasus yang memuat mencatat sudut tersisa, lalu mencatat sudut tersisa dikerjakan mengikuti pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat sudut tersisa dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat sudut tersisa harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kasus ambigu dua sisi dan satu sudut. Ruang subbab sebelumnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, mencatat sudut tersisa kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kasus ambigu dua sisi dan satu sudut untuk dipakai pada bab berikutnya, "Menguji banyak solusi pada kasus ambigu". Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan kasus ambigu dua sisi dan satu sudut dengan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mencatat sudut tersisa, kekeliruan khas pembaca adalah tertukar antara mencatat sudut tersisa dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menyandingkan diagram SSA dan SAS untuk mencegah kekeliruan klasifikasi saat membaca soal.</p>
+  <h4>Poin bahasan</h4><p>Posisi sudut apit (di antara dua sisi) vs sudut non-apit; alasan buku ini tidak membahas SAS langsung.</p>
+  <h4>Definisi &amp; notasi</h4><p>SAS: $(b, A, c)$ selalu unik. SSA: $(a, b, A)$ dapat 0, 1, atau 2 solusi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tandai apakah sudut yang diketahui diapit kedua sisi diketahui; jika ya alihkan ke hukum kosinus (Buku 17) [S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Bandingkan $(b=10, c=7, A=30^\circ)$ (SAS unik) dengan $(a=7, b=10, A=30^\circ)$ (SSA dua solusi). Latihan: pisahkan 6 daftar data menjadi SAS vs SSA.</p>
+  <h4>Batas Cakupan</h4><p>Hanya pembeda konsep; tidak memecahkan SAS di buku ini.</p>
+  <h4>Keterkaitan</h4><p>Menopang pengambilan keputusan di Bab 9 (tabel kasus).</p>
+  <h4>Kesalahan umum</h4><p>Membaca urutan huruf secara alfabetis alih-alih urutan keliling segitiga.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 7: Menguji banyak solusi pada kasus ambigu</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Hukum Sinus: Kasus Ambigu dan Penyelesaian Segitiga" (Bidang Matematika, cabang Trigonometri, kelompok 04. Segitiga dan Aplikasi Bidang). Isi bab bergerak melalui membandingkan tinggi dan sisi; Contoh tinggi 5; Memeriksa syarat; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menguji banyak solusi pada kasus ambigu sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 7: Menguji Banyak Solusi pada Kasus Ambigu</h2></summary>
+<p><strong>Catatan:</strong> Bab ini memformalkan pohon keputusan aljabar untuk menentukan secara pasti apakah konfigurasi SSA menghasilkan 0, 1, atau 2 segitiga valid.</p>
   <details>
-  <summary><h3>A. Membandingkan tinggi dan sisi</h3></summary>
-
+  <summary><h3>A. Matriks uji enam kondisi SSA</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah matriks uji enam kondisi ssa dalam rangkaian menguji banyak solusi pada kasus ambigu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membandingkan tinggi dan sisi secara tepat dalam rangkaian menguji banyak solusi pada kasus ambigu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil membandingkan tinggi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membandingkan tinggi dalam menguji banyak solusi pada kasus ambigu</li>
-    <li>Pokok sisi pada subbab ini</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dimensi hitung terkait: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membandingkan tinggi dan sisi sebagaimana dirumuskan pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — membandingkan tinggi; sisi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menguji banyak solusi pada kasus ambigu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membandingkan tinggi dan sisi diringkas oleh pakem cabang berikut: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membandingkan tinggi dan sisi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membandingkan tinggi dari awal sampai akhir: rumusan soal, penerapan pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] pada membandingkan tinggi dan sisi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membandingkan tinggi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membandingkan tinggi dan sisi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menguji banyak solusi pada kasus ambigu dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh tinggi 5") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membandingkan tinggi dan sisi meletakkan bekal bagi seluruh rangkaian menguji banyak solusi pada kasus ambigu. Ke depan, hasilnya diteruskan ke "Contoh tinggi 5", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membandingkan tinggi dan sisi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada membandingkan tinggi dan sisi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam menguji banyak solusi pada kasus ambigu. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menghafalkan dan menurunkan logika keenam cabang klasifikasi SSA untuk $A$ lancip, siku-siku, maupun tumpul.</p>
+  <h4>Poin bahasan</h4><p>Empat kasus untuk $A \lt 90^\circ$ ($a \lt h$, $a=h$, $h \lt a \lt b$, $a \ge b$) dan dua kasus untuk $A \ge 90^\circ$ ($a \le b$, $a \gt b$).</p>
+  <h4>Definisi &amp; notasi</h4><p>Nilai ambang $h = b\sin A$; jumlah solusi $N \in \{0, 1, 2\}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung $A$, lalu bila $A \lt 90^\circ$ hitung $h=b\sin A$; ikuti cabang kondisi hingga memperoleh $N$ [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Uji 6 contoh pada $A=30^\circ, b=16$ ($h=8$): $a=5\to 0$; $a=8\to 1$; $a=12\to 2$; $a=16\to 1$; $a=20\to 1$; lalu $A=110^\circ, b=16, a=15\to 0$. Latihan: lengkapi tabel $N$ untuk $A=45^\circ, b=10$.</p>
+  <h4>Batas Cakupan</h4><p>Mengasumsikan seluruh pengukuran eksak tanpa toleransi ketidakpastian alat.</p>
+  <h4>Keterkaitan</h4><p>Inti operasional dari intuisi visual Bab 6.</p>
+  <h4>Kesalahan umum</h4><p>Lupa memeriksa kondisi batas $a = b$ dan memasukkannya ke kasus dua solusi.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh tinggi 5</h3></summary>
-
+  <summary><h3>B. Menyelesaikan lengkap kasus dua solusi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menyelesaikan lengkap kasus dua solusi dalam rangkaian menguji banyak solusi pada kasus ambigu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh tinggi 5 secara tepat dalam rangkaian menguji banyak solusi pada kasus ambigu. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh tinggi 5 — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh tinggi 5 dalam menguji banyak solusi pada kasus ambigu</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; kerangka kerja terkait: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh tinggi 5, dibaca persis dalam pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Unsur istilah yang menyusunnya (contoh tinggi 5) diurai lebih dulu, sebab kekeliruan pada menguji banyak solusi pada kasus ambigu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh tinggi 5.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh tinggi 5, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menguji banyak solusi pada kasus ambigu yang memuat contoh tinggi 5: diketahui dan ditanyakan ditulis lebih dulu, pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC diterapkan pada contoh tinggi 5 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh tinggi 5 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh tinggi 5, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menguji banyak solusi pada kasus ambigu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Membandingkan tinggi dan sisi") dan subbab berikutnya ("Memeriksa syarat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membandingkan tinggi dan sisi" sebagai bekal masuk; tanpa bekal itu, contoh tinggi 5 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa syarat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh tinggi 5 ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menyajikan dua tabel penyelesaian terpisah yang utuh untuk segitiga lancip-tumpul pada cabang $h \lt a \lt b$.</p>
+  <h4>Poin bahasan</h4><p>Pasangan $(B_1, C_1, c_1)$ dan $(B_2, C_2, c_2)$; hubungan $c_1 - c_2 = 2a\cos B_1$ sebagai pemeriksa cepat.</p>
+  <h4>Definisi &amp; notasi</h4><p>$c_i = \frac{a\sin C_i}{\sin A}$ untuk $i=1,2$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Selesaikan tuntas cabang $B_1$ dulu, kemudian cabang $B_2=180^\circ-B_1$, dan cek selisih $c_1-c_2$ [S4].</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk $A=32^\circ, b=15, a=10$ ($h\approx 7{,}949$): $\sin B\approx 0{,}7949$. Solusi 1: $B_1\approx 52{,}64^\circ, C_1\approx 95{,}36^\circ, c_1\approx 18{,}788$. Solusi 2: $B_2\approx 127{,}36^\circ, C_2\approx 20{,}64^\circ, c_2\approx 6{,}651$. Cek: $18{,}788-6{,}651=12{,}137 \approx 2(10)\cos 52{,}64^\circ=12{,}137$. Latihan: selesaikan kedua segitiga untuk $A=42^\circ, b=20, a=16$.</p>
+  <h4>Batas Cakupan</h4><p>Solusi disajikan sebagai dua segitiga bidang independen; konteks cerita menyaring salah satunya di Bab 13–15.</p>
+  <h4>Keterkaitan</h4><p>Menjadi acuan langsung bagi latihan Bab 12.</p>
+  <h4>Kesalahan umum</h4><p>Memakai sudut $C_1$ untuk menghitung $c_2$ sehingga panjang kedua sisi tertukar.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa syarat</h3></summary>
-
+  <summary><h3>C. Menangani kasus batas tepat satu segitiga siku-siku</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menangani kasus batas tepat satu segitiga siku-siku dalam rangkaian menguji banyak solusi pada kasus ambigu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa syarat secara tepat dalam rangkaian menguji banyak solusi pada kasus ambigu. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa syarat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa syarat dalam menguji banyak solusi pada kasus ambigu</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dimensi hitung terkait: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa syarat, dibaca persis dalam pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Pembaca dikenalkan pada kosakata pokoknya — memeriksa syarat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menguji banyak solusi pada kasus ambigu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa syarat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa syarat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menguji banyak solusi pada kasus ambigu yang memuat memeriksa syarat: diketahui dan ditanyakan ditulis lebih dulu, pakem perbandingan demi-sami-desa pada segitiga siku-siku diterapkan pada memeriksa syarat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa syarat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa syarat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menguji banyak solusi pada kasus ambigu. Ruang subbab sebelumnya ("Contoh tinggi 5") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh tinggi 5" sebagai bekal masuk; tanpa bekal itu, memeriksa syarat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa syarat ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (persamaan sin x = a: x = (-1)^k arcsin a + k pi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Mengenali kondisi $a = b\sin A$ dan menyederhanakan perhitungan memakai perbandingan siku-siku.</p>
+  <h4>Poin bahasan</h4><p>Saat $\sin B=1$, $B=90^\circ$, $C=90^\circ-A$, dan $c=b\cos A$; kehati-hatian terhadap galat pembulatan $a$ mendekati $h$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kondisi singgung: $a=h=b\sin A \implies B=90^\circ, c=\sqrt{b^2-a^2}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bila hasil $\sin B$ antara $0{,}9999$ dan $1{,}0001$ akibat pembulatan soal, nyatakan secara eksplisit segitiga hampir siku-siku [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Diberi $A=30^\circ, b=12, a=6$: $h=6$, maka $B=90^\circ, C=60^\circ, c=6\sqrt{3}\approx 10{,}392$. Latihan: uji apakah $A=36{,}87^\circ, b=10, a=6$ termasuk kasus singgung siku-siku.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengkaji analisis ketidakpastian instrumen survei.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan kasus batas SSA ke Bab 16 (gabungan Pythagoras).</p>
+  <h4>Kesalahan umum</h4><p>Mendapati $\sin B = 1{,}0002$ karena $h$ dibulatkan lalu langsung menyatakan tidak ada solusi.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
+  <summary><h3>D. Bukti aljabar relasi $c_1 + c_2 = 2b\cos A$</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah bukti aljabar relasi $c_1 + c_2 = 2b\cos a$ dalam rangkaian menguji banyak solusi pada kasus ambigu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian menguji banyak solusi pada kasus ambigu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil mencatat dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam menguji banyak solusi pada kasus ambigu</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; kerangka kerja terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat, dibaca persis dalam pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — mencatat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menguji banyak solusi pada kasus ambigu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: perbandingan demi-sami-desa pada segitiga siku-siku. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menguji banyak solusi pada kasus ambigu yang memuat mencatat: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum kosinus, luas setengah bc sin A, dan Heron diterapkan pada mencatat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menguji banyak solusi pada kasus ambigu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa syarat") dan subbab berikutnya ("Menyusun pasangan sisi sudut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa syarat" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun pasangan sisi sudut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Membuktikan jumlah kedua sisi ketiga pada kasus dua solusi sama dengan dua kali proyeksi sisi $b$ ke alas.</p>
+  <h4>Poin bahasan</h4><p>Persamaan kuadrat dalam $c$ dari hukum kosinus dibahas secara terbatas hanya untuk menunjukkan jumlah dan hasil kali akar.</p>
+  <h4>Definisi &amp; notasi</h4><p>$c_1 + c_2 = 2b\cos A$ dan $c_1 c_2 = b^2 - a^2$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan proyeksi titik $C$ pada alas $AB$: kaki $D$ membagi segmen $B_2 B_1$ sama panjang sehingga $(c_1+c_2)/2 = b\cos A$ [S5].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada contoh Subbab B ($A=32^\circ, b=15, a=10$): $c_1+c_2=18{,}788+6{,}651=25{,}439 \approx 2(15)\cos 32^\circ=25{,}441$; $c_1 c_2\approx 124{,}96 \approx 15^2-10^2=125$. Latihan: verifikasi identitas jumlah dan hasil kali untuk $A=40^\circ, b=14, a=10$.</p>
+  <h4>Batas Cakupan</h4><p>Hanya memanfaatkan identitas Vieta untuk verifikasi hasil SSA; derivasi hukum kosinus ada di Buku 17.</p>
+  <h4>Keterkaitan</h4><p>Menambah metode verifikasi cepat pada Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan $c_1+c_2=2a\cos B$ yang salah karena jarak titik $D$ diukur dari $A$ sejauh $b\cos A$.</p>
   </details>
-
   <details>
-  <summary><h3>E. Menyusun pasangan sisi sudut</h3></summary>
-
+  <summary><h3>E. Pemilihan solusi fisik berdasarkan informasi tambahan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah pemilihan solusi fisik berdasarkan informasi tambahan dalam rangkaian menguji banyak solusi pada kasus ambigu.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun pasangan sisi sudut secara tepat dalam rangkaian menguji banyak solusi pada kasus ambigu. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyusun pasangan sisi sudut dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun pasangan sisi sudut dalam menguji banyak solusi pada kasus ambigu</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyusun pasangan sisi sudut dipahami mengikuti pakem cabang Trigonometri — hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Pembaca dikenalkan pada kosakata pokoknya — menyusun pasangan sisi sudut — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menguji banyak solusi pada kasus ambigu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyusun pasangan sisi sudut bertumpu pada pakem cabang ini: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyusun pasangan sisi sudut dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi menguji banyak solusi pada kasus ambigu diambil kasus yang memuat menyusun pasangan sisi sudut, lalu menyusun pasangan sisi sudut dikerjakan mengikuti pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyusun pasangan sisi sudut dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyusun pasangan sisi sudut harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menguji banyak solusi pada kasus ambigu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mencatat") dan subbab berikutnya ("Memeriksa banyak solusi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, menyusun pasangan sisi sudut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa banyak solusi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan menguji banyak solusi pada kasus ambigu dengan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyusun pasangan sisi sudut, kekeliruan khas pembaca adalah tertukar antara menyusun pasangan sisi sudut dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menunjukkan bagaimana kendala tambahan (seperti sudut tumpul, jarak minimum, atau tinggi tertentu) menyaring satu jawaban fisik dari dua solusi matematis.</p>
+  <h4>Poin bahasan</h4><p>Kriteria pemotongan: sudut $B$ diketahui lancip/tumpul, sisi $c$ melebihi ambang, atau arah navigasi tertentu.</p>
+  <h4>Definisi &amp; notasi</h4><p>Saring $S = \{(B_1,C_1,c_1), (B_2,C_2,c_2)\}$ dengan predikat konteks $P$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Selalu hitung kedua solusi matematis terlebih dahulu, baru terapkan syarat soal secara tertulis [S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada Subbab B, bila dinyatakan jarak $AB \gt 12\text{ km}$, hanya Solusi 1 ($c_1\approx 18{,}788$) yang dipilih. Latihan: tentukan solusi valid jika syaratnya adalah sudut $B$ tumpul.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengubah kasus dua solusi tanpa kendala menjadi satu solusi sembarangan.</p>
+  <h4>Keterkaitan</h4><p>Menjadi jembatan penting menuju soal cerita Bab 13 dan 15.</p>
+  <h4>Kesalahan umum</h4><p>Menyingkirkan solusi tumpul $B_2$ hanya karena dianggap tidak biasa pada gambar sketsa.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa banyak solusi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa banyak solusi secara tepat dalam rangkaian menguji banyak solusi pada kasus ambigu. Pada akhir subbab, pembaca sanggup membedakan memeriksa banyak solusi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menguji banyak solusi pada kasus ambigu.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa banyak solusi dalam menguji banyak solusi pada kasus ambigu</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa banyak solusi, dibaca persis dalam pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Pembaca dikenalkan pada kosakata pokoknya — memeriksa banyak solusi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menguji banyak solusi pada kasus ambigu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa banyak solusi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa banyak solusi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menguji banyak solusi pada kasus ambigu yang memuat memeriksa banyak solusi: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah diterapkan pada memeriksa banyak solusi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa banyak solusi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa banyak solusi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menguji banyak solusi pada kasus ambigu. Ruang subbab sebelumnya ("Menyusun pasangan sisi sudut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun pasangan sisi sudut" sebagai bekal masuk; tanpa bekal itu, memeriksa banyak solusi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menguji banyak solusi pada kasus ambigu untuk dipakai pada bab berikutnya, "Luas lewat hukum sinus". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada memeriksa banyak solusi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 8: Luas lewat hukum sinus</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Hukum Sinus: Kasus Ambigu dan Penyelesaian Segitiga" (Bidang Matematika, cabang Trigonometri, kelompok 04. Segitiga dan Aplikasi Bidang). Isi bab bergerak melalui setengah hasil kali dua sisi sinus apit; Contoh sisi 7 dan 9; Memeriksa luas; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan luas lewat hukum sinus sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 8: Jari-Jari Lingkaran Luar dan Hukum Sinus Diperluas</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengembangkan konstanta nisbah $k$ menjadi diameter lingkaran luar $2R$, sekaligus membedakan fokusnya dari rumus luas segitiga yang dikaji terpisah pada Buku 17.</p>
   <details>
-  <summary><h3>A. Setengah hasil kali dua sisi sinus apit</h3></summary>
-
+  <summary><h3>A. Pembuktian hukum sinus diperluas $a/\sin A = 2R$</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah pembuktian hukum sinus diperluas $a/\sin a = 2r$ dalam rangkaian jari-jari lingkaran luar dan hukum sinus diperluas.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan setengah hasil kali dua sisi sinus apit secara tepat dalam rangkaian luas lewat hukum sinus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil setengah hasil kali dua sisi sinus apit dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok setengah hasil kali dua sisi sinus apit dalam luas lewat hukum sinus</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah setengah hasil kali dua sisi sinus apit, dibaca persis dalam pakem cabang Trigonometri: hukum kosinus, luas setengah bc sin A, dan Heron. Istilah penyusunnya — setengah hasil kali dua sisi sinus apit — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam luas lewat hukum sinus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks setengah hasil kali dua sisi sinus apit.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada setengah hasil kali dua sisi sinus apit, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang luas lewat hukum sinus yang memuat setengah hasil kali dua sisi sinus apit: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga diterapkan pada setengah hasil kali dua sisi sinus apit baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada setengah hasil kali dua sisi sinus apit diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada setengah hasil kali dua sisi sinus apit, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini luas lewat hukum sinus dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh sisi 7 dan 9") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, setengah hasil kali dua sisi sinus apit meletakkan bekal bagi seluruh rangkaian luas lewat hukum sinus. Ke depan, hasilnya diteruskan ke "Contoh sisi 7 dan 9", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Membuktikan bahwa konstanta bersama pada hukum sinus persis sama dengan diameter lingkaran luar $\triangle ABC$.</p>
+  <h4>Poin bahasan</h4><p>Konstruksi diameter $BD$ melalui pusat lingkaran luar $O$; sudut keliling sama busur $\angle BDC=\angle BAC$; segitiga siku-siku $BCD$.</p>
+  <h4>Definisi &amp; notasi</h4><p>$R$ adalah jari-jari lingkaran luar (circumradius); $D=2R$ adalah diameter; $\frac{a}{\sin A}=\frac{b}{\sin B}=\frac{c}{\sin C}=2R$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tarik diameter $BD$, gunakan sudut hadap diameter $\angle BCD=90^\circ$, sehingga $\sin D=a/2R$; samakan $\sin D=\sin A$ (atau $\sin(180^\circ-A)$ jika $A$ tumpul) [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Segitiga $A=30^\circ, a=7\text{ cm}$ memiliki diameter lingkaran luar $2R=7/0{,}5=14\text{ cm}$, sehingga $R=7\text{ cm}$. Latihan: hitung $R$ jika $b=15\text{ m}$ dan $B=120^\circ$.</p>
+  <h4>Batas Cakupan</h4><p>Membahas jari-jari lingkaran luar ($R$), bukan jari-jari lingkaran dalam ($r$) atau rumus luas $\frac{1}{2}ab\sin C$ (Buku 17).</p>
+  <h4>Keterkaitan</h4><p>Memberikan makna geometris penuh bagi konstanta $k$ di Bab 1–3.</p>
+  <h4>Kesalahan umum</h4><p>Mengira $R$ selalu terletak di dalam segitiga; pada segitiga tumpul pusat $O$ berada di luar.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh sisi 7 dan 9</h3></summary>
-
+  <summary><h3>B. Menentukan jarak pusat lingkaran luar ke sisi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menentukan jarak pusat lingkaran luar ke sisi dalam rangkaian jari-jari lingkaran luar dan hukum sinus diperluas.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh sisi 7 dan 9 secara tepat dalam rangkaian luas lewat hukum sinus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil contoh sisi 7 dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh sisi 7 dalam luas lewat hukum sinus</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; kerangka kerja terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh sisi 7 dan 9, dibaca persis dalam pakem cabang Trigonometri: hukum kosinus, luas setengah bc sin A, dan Heron. Pembaca dikenalkan pada kosakata pokoknya — contoh sisi 7 — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di luas lewat hukum sinus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh sisi 7 dan 9.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh sisi 7 dan 9, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang luas lewat hukum sinus yang memuat contoh sisi 7: diketahui dan ditanyakan ditulis lebih dulu, pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier diterapkan pada contoh sisi 7 dan 9 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh sisi 7 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh sisi 7 dan 9, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam luas lewat hukum sinus. Ruang subbab sebelumnya ("Setengah hasil kali dua sisi sinus apit") dan subbab berikutnya ("Memeriksa luas") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Setengah hasil kali dua sisi sinus apit" sebagai bekal masuk; tanpa bekal itu, contoh sisi 7 dan 9 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa luas", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh sisi 7 dan 9 ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menghitung panjang apotema $d_a$ dari pusat $O$ ke sisi $a$ memakai sudut pusat $2A$ dan nilai $R$.</p>
+  <h4>Poin bahasan</h4><p>Sudut pusat menghadap busur $BC$ bernilai $2A$; segitiga sama kaki $OBC$ dibagi dua menjadi siku-siku.</p>
+  <h4>Definisi &amp; notasi</h4><p>$d_a = R|\cos A|$, dengan catatan $O$ di sisi yang sama/berlawanan bergantung $A$ lancip atau tumpul.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung $R=a/(2\sin A)$, lalu evaluasi $d_a = R|\cos A|$; periksa posisi relatif $O$ terhadap garis $BC$ [S5].</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk $a=12\text{ cm}, A=60^\circ$: $R=12/(2\cdot\frac{\sqrt{3}}{2})=4\sqrt{3}\approx 6{,}928\text{ cm}$, maka $d_a=4\sqrt{3}\cdot\frac{1}{2}=2\sqrt{3}\approx 3{,}464\text{ cm}$. Latihan: hitung $d_a$ untuk $a=10, A=135^\circ$.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengkaji lingkaran sembilan titik atau garis Euler.</p>
+  <h4>Keterkaitan</h4><p>Menguatkan penguasaan sudut keliling dan rasio siku-siku Buku 02.</p>
+  <h4>Kesalahan umum</h4><p>Lupa mengambil nilai mutlak saat $A \gt 90^\circ$ sehingga melaporkan jarak $d_a$ bernilai negatif.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa luas</h3></summary>
-
+  <summary><h3>C. Hubungan keliling segitiga dengan $R$ dan sinus</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah hubungan keliling segitiga dengan $r$ dan sinus dalam rangkaian jari-jari lingkaran luar dan hukum sinus diperluas.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa luas secara tepat dalam rangkaian luas lewat hukum sinus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa luas dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa luas dalam luas lewat hukum sinus</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa luas, dibaca persis dalam pakem cabang Trigonometri: hukum kosinus, luas setengah bc sin A, dan Heron. Pembaca dikenalkan pada kosakata pokoknya — memeriksa luas — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di luas lewat hukum sinus, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa luas.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa luas, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang luas lewat hukum sinus yang memuat memeriksa luas: diketahui dan ditanyakan ditulis lebih dulu, pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier diterapkan pada memeriksa luas baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa luas diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa luas, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam luas lewat hukum sinus. Ruang subbab sebelumnya ("Contoh sisi 7 dan 9") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh sisi 7 dan 9" sebagai bekal masuk; tanpa bekal itu, memeriksa luas kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menyatakan keliling $P=a+b+c$ sebagai fungsi simetris jari-jari lingkaran luar dan sinus ketiga sudut.</p>
+  <h4>Poin bahasan</h4><p>Substitusi $a=2R\sin A, b=2R\sin B, c=2R\sin C$; maksimisasi keliling untuk $R$ tetap pada segitiga sama sisi.</p>
+  <h4>Definisi &amp; notasi</h4><p>$P = 2R(\sin A + \sin B + \sin C)$; batas atas $P \le 3\sqrt{3}\,R$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung ketiga sudut, jumlahkan nilai sinus, kalikan dengan $2R$ [S4].</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika $R=10\text{ cm}$ dan segitiga sama sisi ($60^\circ$): $P=20(3\cdot\frac{\sqrt{3}}{2})=30\sqrt{3}\approx 51{,}962\text{ cm}$. Bandingkan dengan $30^\circ\text{--}60^\circ\text{--}90^\circ$: $P=20(0{,}5+0{,}866+1)=47{,}321\text{ cm}$. Latihan: hitung keliling untuk $R=8\text{ cm}$ dan sudut $45^\circ\text{--}45^\circ\text{--}90^\circ$.</p>
+  <h4>Batas Cakupan</h4><p>Batas atas dibuktikan lewat kesamaan numerik/simetri; tidak memakai kalkulus multivariabel.</p>
+  <h4>Keterkaitan</h4><p>Menjadi sarana optimasi geometri ringan di Bab 18.</p>
+  <h4>Kesalahan umum</h4><p>Menuliskan keliling sebagai $R(\sin A+\sin B+\sin C)$ tanpa faktor $2$.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
+  <summary><h3>D. Menghitung tinggi segitiga melalui $R$ dan dua sinus</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menghitung tinggi segitiga melalui $r$ dan dua sinus dalam rangkaian jari-jari lingkaran luar dan hukum sinus diperluas.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian luas lewat hukum sinus. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam luas lewat hukum sinus</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat, dibaca persis dalam pakem cabang Trigonometri: hukum kosinus, luas setengah bc sin A, dan Heron. Unsur istilah yang menyusunnya (mencatat) diurai lebih dulu, sebab kekeliruan pada luas lewat hukum sinus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang luas lewat hukum sinus yang memuat mencatat: diketahui dan ditanyakan ditulis lebih dulu, pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier diterapkan pada mencatat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini luas lewat hukum sinus dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa luas") dan subbab berikutnya ("Memeriksa banyak solusi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa luas" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa banyak solusi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menurunkan ekspresi panjang garis tinggi $h_c=2R\sin A\sin B$ tanpa perlu mencari sisi $a$ dan $b$ lebih dahulu.</p>
+  <h4>Poin bahasan</h4><p>Gabungan $h_c=b\sin A$ dan $b=2R\sin B$; kegunaan pada perancangan struktur lengkung atau kubah.</p>
+  <h4>Definisi &amp; notasi</h4><p>$h_c = 2R\sin A\sin B$, analog untuk $h_a$ dan $h_b$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Dari diameter $2R$ dan dua sudut alas, hitung langsung $h_c$ dalam satu perkalian [S6].</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika $R=12\text{ m}, A=40^\circ, B=65^\circ$: $h_c = 24\sin 40^\circ\sin 65^\circ\approx 13{,}981\text{ m}$. Latihan: hitung ketiga garis tinggi segitiga dengan $R=5\text{ m}$ dan sudut $30^\circ, 75^\circ, 75^\circ$.</p>
+  <h4>Batas Cakupan</h4><p>Berfokus pada panjang tinggi geometris; pengaitan tinggi ke luas $\frac{1}{2}ch_c$ dibahas penuh di Buku 17.</p>
+  <h4>Keterkaitan</h4><p>Berhubungan langsung dengan tinggi segitiga pada Bab 2 dan pemodelan menara Bab 16.</p>
+  <h4>Kesalahan umum</h4><p>Mengalikan $\sin A\sin B$ dengan $R$ saja sehingga tinggi tepat setengah dari nilai benar.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa banyak solusi</h3></summary>
-
+  <summary><h3>E. Rekap batas pemisahan terhadap Buku 17</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah rekap batas pemisahan terhadap buku 17 dalam rangkaian jari-jari lingkaran luar dan hukum sinus diperluas.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa banyak solusi secara tepat dalam rangkaian luas lewat hukum sinus. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa banyak solusi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa banyak solusi dalam luas lewat hukum sinus</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dimensi hitung terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa banyak solusi dipahami mengikuti pakem cabang Trigonometri — hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Unsur istilah yang menyusunnya (memeriksa banyak solusi) diurai lebih dulu, sebab kekeliruan pada luas lewat hukum sinus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa banyak solusi bertumpu pada pakem cabang ini: hukum kosinus, luas setengah bc sin A, dan Heron. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa banyak solusi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi luas lewat hukum sinus diambil kasus yang memuat memeriksa banyak solusi, lalu memeriksa banyak solusi dikerjakan mengikuti pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa banyak solusi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa banyak solusi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam luas lewat hukum sinus. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, memeriksa banyak solusi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal luas lewat hukum sinus untuk dipakai pada bab berikutnya, "Tabel kasus penyelesaian". Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan luas lewat hukum sinus dengan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menegaskan batas yang jelas antara hukum sinus diperluas ($2R$) di buku ini dengan rumus luas Heron dan $\frac{1}{2}ab\sin C$ di Buku 17.</p>
+  <h4>Poin bahasan</h4><p>Pemetaan parameter: $R$ vs $r$ vs $L$; kapan cukup menggunakan $2R$ dalam pemecahan desain melingkar.</p>
+  <h4>Definisi &amp; notasi</h4><p>Buku 16: $a/\sin A=2R$, $h_c=2R\sin A\sin B$, $P=2R\sum\sin A$. Buku 17: $L=\frac{1}{2}ab\sin C$, Heron, dan hukum kosinus.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa pertanyaan akhir soal: jika meminta jarak, sudut, atau diameter lingkaran luar gunakan Buku 16; jika meminta luas permukaan gunakan Buku 17 [S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh: menghitung radius panggung bundar yang memuat tiga kamera di titik sudut segitiga ($R$) termasuk Buku 16, sedangkan menghitung luas karpet panggung ($L$) termasuk Buku 17. Latihan: klasifikasikan 4 masalah aplikasi ke Buku 16 vs Buku 17.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengulang derivasi rumus luas trigonometri atau Heron.</p>
+  <h4>Keterkaitan</h4><p>Menjaga kepatuhan cakupan terhadap Buku 17 dan menghindari duplikasi rumpun.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap diameter $2R$ selalu sama dengan sisi terpanjang padahal hanya terjadi pada segitiga siku-siku.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 9: Tabel kasus penyelesaian</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Hukum Sinus: Kasus Ambigu dan Penyelesaian Segitiga" (Bidang Matematika, cabang Trigonometri, kelompok 04. Segitiga dan Aplikasi Bidang). Isi bab bergerak melalui kolom data diketahui; Kolom cara penyelesaian; Contoh pengisian; Memeriksa ketelitian. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan tabel kasus penyelesaian sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 9: Tabel Keputusan dan Strategi Kasus Penyelesaian</h2></summary>
+<p><strong>Catatan:</strong> Bab ini merangkum seluruh konfigurasi segitiga bidang ke dalam satu matriks keputusan yang praktis dan cepat digunakan saat menghadapi soal campuran.</p>
   <details>
-  <summary><h3>A. Kolom data diketahui</h3></summary>
-
+  <summary><h3>A. Matriks lengkap lima konfigurasi tiga elemen</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah matriks lengkap lima konfigurasi tiga elemen dalam rangkaian tabel keputusan dan strategi kasus penyelesaian.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom data diketahui secara tepat dalam rangkaian tabel kasus penyelesaian. Pada akhir subbab, pembaca sanggup membedakan kolom data diketahui dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel kasus penyelesaian.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom data diketahui dalam tabel kasus penyelesaian</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; dimensi hitung terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah kolom data diketahui, dibaca persis dalam pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Pembaca dikenalkan pada kosakata pokoknya — kolom data diketahui — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel kasus penyelesaian, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: radian = busur/jari-jari dan 360 derajat = 2 pi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks kolom data diketahui.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada kolom data diketahui, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel kasus penyelesaian yang memuat kolom data diketahui: diketahui dan ditanyakan ditulis lebih dulu, pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine diterapkan pada kolom data diketahui baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada kolom data diketahui diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada kolom data diketahui, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel kasus penyelesaian. Ruang subbab berikutnya ("Kolom cara penyelesaian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, kolom data diketahui meletakkan bekal bagi seluruh rangkaian tabel kasus penyelesaian. Ke depan, hasilnya diteruskan ke "Kolom cara penyelesaian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada kolom data diketahui ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (radian = busur/jari-jari dan 360 derajat = 2 pi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menyusun tabel perbandingan AAS, ASA, SSA, SAS, dan SSS lengkap dengan alat penyelesaian, jumlah solusi, dan buku rujukan.</p>
+  <h4>Poin bahasan</h4><p>Kolom matriks: konfigurasi, syarat awal, alat utama, kemungkinan $N$, serta risiko jebakan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Domain 3 elemen: minimal 1 sisi wajib ada (AAA hanya menentukan bentuk/kesebangunan).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Identifikasi huruf elemen secara berputar; baca baris matriks untuk memilih strategi bebas keraguan [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Uji pemetaan: $(A=30^\circ, B=60^\circ, C=90^\circ)$ (AAA $\to$ tak hingga solusi sebangun); $(a=7,b=9,C=50^\circ)$ (SAS $\to$ Buku 17); $(a=7,b=9,A=50^\circ)$ (SSA $\to$ Bab 7). Latihan: lengkapi klasifikasi 8 set data acak.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mencakup kasus poligon bersegi banyak sebelum diuraikan menjadi segitiga.</p>
+  <h4>Keterkaitan</h4><p>Sintesis dari Bab 1, 4, 5, 6, 7, dan pembatas Buku 17.</p>
+  <h4>Kesalahan umum</h4><p>Memakai hukum sinus langsung pada AAA tanpa mengetahui satu pun ukuran panjang.</p>
   </details>
-
   <details>
-  <summary><h3>B. Kolom cara penyelesaian</h3></summary>
-
+  <summary><h3>B. Diagram alir keputusan bertingkat</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah diagram alir keputusan bertingkat dalam rangkaian tabel keputusan dan strategi kasus penyelesaian.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan kolom cara penyelesaian secara tepat dalam rangkaian tabel kasus penyelesaian. Pada akhir subbab, pembaca sanggup membedakan kolom cara penyelesaian dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam tabel kasus penyelesaian.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok kolom cara penyelesaian dalam tabel kasus penyelesaian</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; kerangka kerja terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: kolom cara penyelesaian dipahami mengikuti pakem cabang Trigonometri — hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Pembaca dikenalkan pada kosakata pokoknya — kolom cara penyelesaian — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di tabel kasus penyelesaian, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada kolom cara penyelesaian bertumpu pada pakem cabang ini: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal kolom cara penyelesaian dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi tabel kasus penyelesaian diambil kasus yang memuat kolom cara penyelesaian, lalu kolom cara penyelesaian dikerjakan mengikuti pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data kolom cara penyelesaian dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga kolom cara penyelesaian harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel kasus penyelesaian. Ruang subbab sebelumnya ("Kolom data diketahui") dan subbab berikutnya ("Contoh pengisian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom data diketahui" sebagai bekal masuk; tanpa bekal itu, kolom cara penyelesaian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Contoh pengisian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan tabel kasus penyelesaian dengan pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada kolom cara penyelesaian, kekeliruan khas pembaca adalah tertukar antara kolom cara penyelesaian dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mengubah tabel kasus menjadi langkah uji biner berurutan agar dapat diterapkan cepat di bawah tekanan ujian.</p>
+  <h4>Poin bahasan</h4><p>Pertanyaan 1: ada sisi? Pertanyaan 2: siku-siku? Pertanyaan 3: ada pasangan $(sisi, sudut)$?</p>
+  <h4>Definisi &amp; notasi</h4><p>Urutan uji biner: AAA $\to$ siku-siku $\to$ (AAS/ASA) $\to$ SSA $\to$ (SAS/SSS).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Telusuri pohon dari akar hingga daun; hentikan pada metode paling ringan secara hitung [S4].</p>
+  <h4>Contoh &amp; latihan</h4><p>Diberi $B=90^\circ, a=6, b=10$: berhenti di cabang siku-siku (Pythagoras memberi $c=8$, lebih cepat dari hukum sinus). Latihan: telusuri pohon keputusan untuk 5 set data campuran.</p>
+  <h4>Batas Cakupan</h4><p>Algoritma disusun untuk segitiga bidang Euclidean saja.</p>
+  <h4>Keterkaitan</h4><p>Mendukung pengerjaan cepat latihan campuran Bab 11–12.</p>
+  <h4>Kesalahan umum</h4><p>Tetap menghitung dua kasus SSA padahal sudut yang diketahui sudah bernilai $90^\circ$.</p>
   </details>
-
   <details>
-  <summary><h3>C. Contoh pengisian</h3></summary>
-
+  <summary><h3>C. Mengenali soal tersembunyi melalui informasi paralel</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah mengenali soal tersembunyi melalui informasi paralel dalam rangkaian tabel keputusan dan strategi kasus penyelesaian.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pengisian secara tepat dalam rangkaian tabel kasus penyelesaian. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh pengisian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pengisian dalam tabel kasus penyelesaian</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; dimensi hitung terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh pengisian sebagaimana dirumuskan pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — contoh pengisian — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel kasus penyelesaian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh pengisian diringkas oleh pakem cabang berikut: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh pengisian pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh pengisian dari awal sampai akhir: rumusan soal, penerapan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi pada contoh pengisian, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh pengisian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh pengisian dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam tabel kasus penyelesaian. Ruang subbab sebelumnya ("Kolom cara penyelesaian") dan subbab berikutnya ("Memeriksa ketelitian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Kolom cara penyelesaian" sebagai bekal masuk; tanpa bekal itu, contoh pengisian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa ketelitian", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh pengisian sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Melatih identifikasi konfigurasi ASA/AAS pada diagram gabungan dua segitiga atau garis sejajar.</p>
+  <h4>Poin bahasan</h4><p>Sudut dalam berseberangan, sudut berpelurus, dan tinggi bersama antar dua segitiga berdampingan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Notasi indeks ganda: $h$ bersama menghubungkan $\triangle ABC$ dan $\triangle ABD$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pindahkan semua sudut yang dapat diturunkan secara geometri sebelum mengklasifikasikan konfigurasi [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Dua garis sejajar membentuk $\angle A=37^\circ$ dan sudut berseberangan $63^\circ$ di puncak; langsung terbaca sebagai AAS/ASA. Latihan: uraikan informasi tersirat dari diagram trapesium bersudut alas $50^\circ$ dan $70^\circ$.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengkaji geometri koordinat atau pembuktian kesebangunan lanjut.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan latihan Bab 15 dan Bab 16 (bangun gabungan).</p>
+  <h4>Kesalahan umum</h4><p>Menyerah menganggap data kurang padahal sudut ketiga tersirat dari sifat garis sejajar.</p>
   </details>
-
   <details>
-  <summary><h3>D. Memeriksa ketelitian</h3></summary>
-
+  <summary><h3>D. Prioritas akurasi vs kecepatan dalam urutan hitung</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah prioritas akurasi vs kecepatan dalam urutan hitung dalam rangkaian tabel keputusan dan strategi kasus penyelesaian.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa ketelitian secara tepat dalam rangkaian tabel kasus penyelesaian. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa ketelitian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa ketelitian dalam tabel kasus penyelesaian</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; kerangka kerja terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa ketelitian, dibaca persis dalam pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Unsur istilah yang menyusunnya (memeriksa ketelitian) diurai lebih dulu, sebab kekeliruan pada tabel kasus penyelesaian umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum kosinus, luas setengah bc sin A, dan Heron. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa ketelitian.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa ketelitian, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel kasus penyelesaian yang memuat memeriksa ketelitian: diketahui dan ditanyakan ditulis lebih dulu, pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine diterapkan pada memeriksa ketelitian baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa ketelitian diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa ketelitian, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel kasus penyelesaian. Ruang subbab sebelumnya ("Contoh pengisian") dan subbab berikutnya ("Mencatat sudut tersisa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pengisian" sebagai bekal masuk; tanpa bekal itu, memeriksa ketelitian kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat sudut tersisa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menentukan urutan perhitungan elemen supaya kesalahan satu langkah tidak menjalar ke langkah lain.</p>
+  <h4>Poin bahasan</h4><p>Menghitung sudut sisa secara eksak terlebih dahulu; memakai konstanta awal untuk tiap sisi; menghindari $\arcsin$ pada sudut terbesar bila ragu tumpul.</p>
+  <h4>Definisi &amp; notasi</h4><p>Prinsip akar data: setiap variabel dicari langsung dari masukan asli soal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gambar tabel dua kolom: [Data asli] dan [Hasil turunan + rumus dari data asli] [S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Bila $a,b,A$ diberikan dan kedua sudut $B,C$ dicari, gunakan $C=180^\circ-A-B$ hanya setelah $B$ dicek; verifikasi ulang memakai $c=a\cos B+b\cos A$. Latihan: susun jadwal hitung aman untuk konfigurasi $A=28^\circ, B=119^\circ, c=44$.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada kalkulator ilmiah standar, bukan analisis galat IEEE-754.</p>
+  <h4>Keterkaitan</h4><p>Menjadi pedoman kerja di Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Menghitung sisi $c$ memakai nilai $b$ hasil pembulatan satu desimal.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat sudut tersisa</h3></summary>
-
+  <summary><h3>E. Daftar periksa singkat untuk soal cerita</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah daftar periksa singkat untuk soal cerita dalam rangkaian tabel keputusan dan strategi kasus penyelesaian.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat sudut tersisa secara tepat dalam rangkaian tabel kasus penyelesaian. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat sudut tersisa — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat sudut tersisa dalam tabel kasus penyelesaian</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; dimensi hitung terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat sudut tersisa, dibaca persis dalam pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Istilah penyusunnya — mencatat sudut tersisa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam tabel kasus penyelesaian. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat sudut tersisa.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat sudut tersisa, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang tabel kasus penyelesaian yang memuat mencatat sudut tersisa: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah diterapkan pada mencatat sudut tersisa baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat sudut tersisa diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat sudut tersisa, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam tabel kasus penyelesaian. Ruang subbab sebelumnya ("Memeriksa ketelitian") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa ketelitian" sebagai bekal masuk; tanpa bekal itu, mencatat sudut tersisa kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal tabel kasus penyelesaian untuk dipakai pada bab berikutnya, "Kesalahan umum hukum sinus". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada mencatat sudut tersisa ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menyusun panduan cepat mengubah narasi panjang menjadi konfigurasi tabel kasus yang tepat.</p>
+  <h4>Poin bahasan</h4><p>Pemetaan kata kunci: sudut elevasi, sudut depresi, arah kompas (azimuth), jarak pandang, dan tinggi tegak.</p>
+  <h4>Definisi &amp; notasi</h4><p>Elevasi/depresi diukur terhadap garis horizontal; azimuth diukur searah jarum jam dari Utara.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah: ekstrak kata kunci posisi $\to$ gambar horizontal/Utara $\to$ tandai panjang/sudut $\to$ cocokkan dengan matriks Subbab A [S6].</p>
+  <h4>Contoh &amp; latihan</h4><p>Frasa 'kapal berlayar $12\text{ km}$ arah $040^\circ$ lalu ke $130^\circ$' membentuk sudut $90^\circ$ di titik belok. Latihan: gambar sketsa dari dua paragraf narasi pengamatan mercusuar.</p>
+  <h4>Batas Cakupan</h4><p>Hanya kerangka terjemahan; kasus jarak kapal penuh dibahas di Bab 13.</p>
+  <h4>Keterkaitan</h4><p>Jembatan langsung dari Bab 9 menuju Bab 13 dan 15.</p>
+  <h4>Kesalahan umum</h4><p>Mengukur sudut azimuth berlawanan arah jarum jam dari sumbu-$x$ positif seperti sudut baku.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 10: Kesalahan umum hukum sinus</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Hukum Sinus: Kasus Ambigu dan Penyelesaian Segitiga" (Bidang Matematika, cabang Trigonometri, kelompok 04. Segitiga dan Aplikasi Bidang). Isi bab bergerak melalui memakai kasus ambigu tanpa uji; Salah memasangkan sudut; Lupa sudut tumpul; Cara memperbaiki. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kesalahan umum hukum sinus sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 10: Kesalahan Umum dalam Penerapan Hukum Sinus</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengaudit kekeliruan paling sering muncul dalam pemecahan segitiga menggunakan hukum sinus, lengkap dengan contoh tandingan dan metode perbaikannya.</p>
   <details>
-  <summary><h3>A. Memakai kasus ambigu tanpa uji</h3></summary>
-
+  <summary><h3>A. Salah memasangkan sisi dengan sudut yang berseberangan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah salah memasangkan sisi dengan sudut yang berseberangan dalam rangkaian kesalahan umum dalam penerapan hukum sinus.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memakai kasus ambigu tanpa uji secara tepat dalam rangkaian kesalahan umum hukum sinus. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memakai kasus ambigu tanpa uji dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memakai kasus ambigu tanpa uji dalam kesalahan umum hukum sinus</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memakai kasus ambigu tanpa uji sebagaimana dirumuskan pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Unsur istilah yang menyusunnya (memakai kasus ambigu tanpa uji) diurai lebih dulu, sebab kekeliruan pada kesalahan umum hukum sinus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memakai kasus ambigu tanpa uji diringkas oleh pakem cabang berikut: hukum kosinus, luas setengah bc sin A, dan Heron. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memakai kasus ambigu tanpa uji pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memakai kasus ambigu tanpa uji dari awal sampai akhir: rumusan soal, penerapan pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine pada memakai kasus ambigu tanpa uji, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memakai kasus ambigu tanpa uji yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memakai kasus ambigu tanpa uji dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum hukum sinus. Ruang subbab berikutnya ("Salah memasangkan sudut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, memakai kasus ambigu tanpa uji meletakkan bekal bagi seluruh rangkaian kesalahan umum hukum sinus. Ke depan, hasilnya diteruskan ke "Salah memasangkan sudut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memakai kasus ambigu tanpa uji sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mengoreksi kekeliruan fatal menulis $a/\sin B = b/\sin A$ atau tertukar nama simpul pada diagram miring.</p>
+  <h4>Poin bahasan</h4><p>Contoh tandingan numerik; teknik penandaan warna/panah dari sudut menuju sisi tepat di hadapannya.</p>
+  <h4>Definisi &amp; notasi</h4><p>Pasangan sah hanya yang memiliki huruf sama: $(a,A)$, $(b,B)$, $(c,C)$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tarik garis bantu dari setiap simpul menuju sisi yang tidak memuat huruf simpul tersebut sebelum menulis pecahan [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika $A=30^\circ, B=90^\circ, a=5, b=10$: pasangan benar memberi $5/0{,}5=10/1=10$, sedangkan tertukar memberi $5/1 \neq 10/0{,}5$. Latihan: identifikasi dan perbaiki 3 persamaan hukum sinus yang tertukar hurufnya.</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada notasi segitiga bidang standar.</p>
+  <h4>Keterkaitan</h4><p>Menindaklanjuti konvensi Bab 1/B dalam konteks audit kesalahan.</p>
+  <h4>Kesalahan umum</h4><p>Mengira sisi terpanjang dalam gambar sketsa bebas pasti sesuai ukuran aktual.</p>
   </details>
-
   <details>
-  <summary><h3>B. Salah memasangkan sudut</h3></summary>
-
+  <summary><h3>B. Mengabaikan solusi sudut tumpul pada SSA</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah mengabaikan solusi sudut tumpul pada ssa dalam rangkaian kesalahan umum dalam penerapan hukum sinus.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah memasangkan sudut secara tepat dalam rangkaian kesalahan umum hukum sinus. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai salah memasangkan sudut — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok salah memasangkan sudut dalam kesalahan umum hukum sinus</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: salah memasangkan sudut dipahami mengikuti pakem cabang Trigonometri — hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — salah memasangkan sudut — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum hukum sinus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada salah memasangkan sudut bertumpu pada pakem cabang ini: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal salah memasangkan sudut dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum hukum sinus diambil kasus yang memuat salah memasangkan sudut, lalu salah memasangkan sudut dikerjakan mengikuti pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data salah memasangkan sudut dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga salah memasangkan sudut harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum hukum sinus. Ruang subbab sebelumnya ("Memakai kasus ambigu tanpa uji") dan subbab berikutnya ("Lupa sudut tumpul") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memakai kasus ambigu tanpa uji" sebagai bekal masuk; tanpa bekal itu, salah memasangkan sudut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Lupa sudut tumpul", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan kesalahan umum hukum sinus dengan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada salah memasangkan sudut, kekeliruan khas pembaca adalah tertukar antara salah memasangkan sudut dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Memperlihatkan dampak kehilangan separuh jawaban sah ketika pembaca hanya mengutip keluaran $\arcsin$.</p>
+  <h4>Poin bahasan</h4><p>Analisis contoh nyata di mana segitiga tumpul adalah jawaban yang benar; pengecekan otomatis $A+B_2 \lt 180^\circ$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Keluaran kalkulator selalu $B_1 \in (0^\circ, 90^\circ]$ untuk masukan positif.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Setiap kali mencari sudut dengan $\arcsin$ pada kasus SSA, wajib tulis cabang $B_2=180^\circ-B_1$ lalu uji jumlah sudutnya [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada $A=25^\circ, b=18, a=11$: mengabaikan $B_2=136{,}22^\circ$ menghilangkan solusi segitiga ramping berjarak $c_2\approx 7{,}70$ dari total dua solusi ($c_1\approx 24{,}93$). Latihan: perbaiki jawaban cacat dari soal $A=34^\circ, b=15, a=10$.</p>
+  <h4>Batas Cakupan</h4><p>Tidak berlaku bila sudut diketahui sudah siku-siku atau tumpul.</p>
+  <h4>Keterkaitan</h4><p>Mengkonsolidasikan kewaspadaan dari Bab 6–7.</p>
+  <h4>Kesalahan umum</h4><p>Menulis hanya 'tidak ada solusi lain' tanpa menguji ketaksamaan $A+B_2 \lt 180^\circ$.</p>
   </details>
-
   <details>
-  <summary><h3>C. Lupa sudut tumpul</h3></summary>
-
+  <summary><h3>C. Kekeliruan mode sudut radian vs derajat</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah kekeliruan mode sudut radian vs derajat dalam rangkaian kesalahan umum dalam penerapan hukum sinus.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan lupa sudut tumpul secara tepat dalam rangkaian kesalahan umum hukum sinus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok lupa sudut tumpul tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok lupa sudut tumpul dalam kesalahan umum hukum sinus</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah lupa sudut tumpul, dibaca persis dalam pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — lupa sudut tumpul — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum hukum sinus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum kosinus, luas setengah bc sin A, dan Heron. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks lupa sudut tumpul.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada lupa sudut tumpul, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kesalahan umum hukum sinus yang memuat lupa sudut tumpul: diketahui dan ditanyakan ditulis lebih dulu, pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC diterapkan pada lupa sudut tumpul baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada lupa sudut tumpul diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada lupa sudut tumpul, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum hukum sinus. Ruang subbab sebelumnya ("Salah memasangkan sudut") dan subbab berikutnya ("Cara memperbaiki") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Salah memasangkan sudut" sebagai bekal masuk; tanpa bekal itu, lupa sudut tumpul kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Cara memperbaiki", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mendeteksi keluaran tidak masuk akal akibat pengaturan satuan sudut kalkulator yang keliru.</p>
+  <h4>Poin bahasan</h4><p>Ciri khas nilai negatif tak terduga pada sinus sudut lancip (misalnya $\sin 30\text{ rad}\approx -0{,}988$); konversi $\pi\text{ rad}=180^\circ$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Konversi: $\theta_{\text{rad}}=\theta_{\text{deg}}\cdot\frac{\pi}{180}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Lakukan uji cepat $\sin 30^\circ=0{,}5$ sebelum memulai sesi hitungan; segera curiga bila panjang sisi bernilai negatif [S4].</p>
+  <h4>Contoh &amp; latihan</h4><p>Menghitung $c=10\sin 45/\sin 30$ dalam mode radian menghasilkan $10(0{,}8509)/(-0{,}9880)\approx -8{,}612$ (jelas salah!). Latihan: deteksi 2 hasil perhitungan panjang yang tercemar mode radian.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada satuan sudut datar; tidak mencakup satuan grad (gon) secara mendalam.</p>
+  <h4>Keterkaitan</h4><p>Mencegah kesalahan teknis di seluruh perhitungan Bab 11–19.</p>
+  <h4>Kesalahan umum</h4><p>Mengambil nilai mutlak dari hasil negatif tanpa menyadari kalkulator masih bermode radian.</p>
   </details>
-
   <details>
-  <summary><h3>D. Cara memperbaiki</h3></summary>
-
+  <summary><h3>D. Galat akumulasi akibat pembulatan dini</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah galat akumulasi akibat pembulatan dini dalam rangkaian kesalahan umum dalam penerapan hukum sinus.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan cara memperbaiki secara tepat dalam rangkaian kesalahan umum hukum sinus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok cara memperbaiki tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok cara memperbaiki dalam kesalahan umum hukum sinus</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; kerangka kerja terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti cara memperbaiki sebagaimana dirumuskan pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — cara memperbaiki — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kesalahan umum hukum sinus. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur cara memperbaiki diringkas oleh pakem cabang berikut: hukum kosinus, luas setengah bc sin A, dan Heron. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi cara memperbaiki pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus cara memperbaiki dari awal sampai akhir: rumusan soal, penerapan pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat pada cara memperbaiki, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data cara memperbaiki yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang cara memperbaiki dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kesalahan umum hukum sinus. Ruang subbab sebelumnya ("Lupa sudut tumpul") dan subbab berikutnya ("Menyusun pasangan sisi sudut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Lupa sudut tumpul" sebagai bekal masuk; tanpa bekal itu, cara memperbaiki kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun pasangan sisi sudut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil cara memperbaiki sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mengukur penyimpangan akhir saat nilai sinus atau panjang antara dibulatkan menjadi 1–2 desimal.</p>
+  <h4>Poin bahasan</h4><p>Perbandingan presisi 2 desimal vs memori penuh pada sudut kecil dan sudut mendekati $90^\circ$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Aturan kerja: simpan minimal 5–6 angka penting di tengah perhitungan, bulatkan hanya di baris jawaban akhir.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung dua jalur: pembulatan dini 2 desimal vs memori penuh, lalu hitung persen galat relatifnya [S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada $a=100, A=12^\circ, B=75^\circ$: nilai tepat $b\approx 464{,}58\text{ m}$. Jika $\sin 12^\circ$ dibulatkan ke $0{,}21$ dan $\sin 75^\circ$ ke $0{,}97$, diperoleh $461{,}90\text{ m}$ (meleset $2{,}68\text{ m}$). Latihan: ukur galat serupa pada $a=80, A=8^\circ, B=82^\circ$.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengkaji pembulatan angka penting laboratorium fisika secara umum.</p>
+  <h4>Keterkaitan</h4><p>Menegakkan standar presisi yang diperkenalkan di Bab 2/E.</p>
+  <h4>Kesalahan umum</h4><p>Membulatkan sudut $B_1=45{,}58^\circ$ ke $46^\circ$ lalu memakai $46^\circ$ untuk menghitung $c_1$ dan $C_1$.</p>
   </details>
-
   <details>
-  <summary><h3>E. Menyusun pasangan sisi sudut</h3></summary>
-
+  <summary><h3>E. Kesalahan aljabar dan tanda pada hukum sinus</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah kesalahan aljabar dan tanda pada hukum sinus dalam rangkaian kesalahan umum dalam penerapan hukum sinus.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun pasangan sisi sudut secara tepat dalam rangkaian kesalahan umum hukum sinus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyusun pasangan sisi sudut tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun pasangan sisi sudut dalam kesalahan umum hukum sinus</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyusun pasangan sisi sudut dipahami mengikuti pakem cabang Trigonometri — hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Unsur istilah yang menyusunnya (menyusun pasangan sisi sudut) diurai lebih dulu, sebab kekeliruan pada kesalahan umum hukum sinus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyusun pasangan sisi sudut bertumpu pada pakem cabang ini: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyusun pasangan sisi sudut dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kesalahan umum hukum sinus diambil kasus yang memuat menyusun pasangan sisi sudut, lalu menyusun pasangan sisi sudut dikerjakan mengikuti pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyusun pasangan sisi sudut dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyusun pasangan sisi sudut harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini kesalahan umum hukum sinus dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Cara memperbaiki") dan subbab berikutnya ("Memeriksa banyak solusi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Cara memperbaiki" sebagai bekal masuk; tanpa bekal itu, menyusun pasangan sisi sudut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa banyak solusi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan kesalahan umum hukum sinus dengan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyusun pasangan sisi sudut, kekeliruan khas pembaca adalah tertukar antara menyusun pasangan sisi sudut dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mengoreksi manipulasi pecahan keliru seperti memindahkan penyebut tanpa membalik atau memakai $\sin$ linear.</p>
+  <h4>Poin bahasan</h4><p>Pola salah: $\sin(A+B)=\sin A+\sin B$; $a/\sin A = b/\sin B \implies a=\sin A/(b\sin B)$; mencampurkan hukum sinus dengan rasio derajat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Isolasi benar: $a = \frac{b\sin A}{\sin B}$, $\sin B = \frac{b\sin A}{a}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Periksa konsistensi satuan ruas kiri dan kanan (panjang = panjang; tak berdimensi = tak berdimensi) [S5].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada $\frac{a}{\sin 40^\circ}=\frac{12}{\sin 65^\circ}$, kalikan silang menjadi $a=12\sin 40^\circ/\sin 65^\circ\approx 8{,}510$ (perhatikan $40^\circ \lt 65^\circ \implies a \lt 12$). Latihan: perbaiki 3 langkah isolasi aljabar yang melanggar dimensi satuan.</p>
+  <h4>Batas Cakupan</h4><p>Hanya audit aljabar proporsi dasar.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan ketelitian penuh memasuki rangkaian latihan Bab 11–14.</p>
+  <h4>Kesalahan umum</h4><p>Menerima hasil $a=16{,}92$ untuk sudut $40^\circ$ padahal sisi lawan $65^\circ$ hanya $12$.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa banyak solusi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa banyak solusi secara tepat dalam rangkaian kesalahan umum hukum sinus. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa banyak solusi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa banyak solusi dalam kesalahan umum hukum sinus</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa banyak solusi sebagaimana dirumuskan pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Unsur istilah yang menyusunnya (memeriksa banyak solusi) diurai lebih dulu, sebab kekeliruan pada kesalahan umum hukum sinus umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa banyak solusi diringkas oleh pakem cabang berikut: hukum kosinus, luas setengah bc sin A, dan Heron. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa banyak solusi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa banyak solusi dari awal sampai akhir: rumusan soal, penerapan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi pada memeriksa banyak solusi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa banyak solusi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa banyak solusi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kesalahan umum hukum sinus. Ruang subbab sebelumnya ("Menyusun pasangan sisi sudut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun pasangan sisi sudut" sebagai bekal masuk; tanpa bekal itu, memeriksa banyak solusi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal kesalahan umum hukum sinus untuk dipakai pada bab berikutnya, "Latihan susunan sudut sisi sudut". Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa banyak solusi sebagai bahan mentahnya.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 11: Latihan susunan sudut sisi sudut</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Hukum Sinus: Kasus Ambigu dan Penyelesaian Segitiga" (Bidang Matematika, cabang Trigonometri, kelompok 04. Segitiga dan Aplikasi Bidang). Isi bab bergerak melalui soal satu sisi; Soal dua sisi; Soal campuran; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan susunan sudut sisi sudut sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 11: Latihan Terstruktur Susunan Sudut–Sisi–Sudut</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menyediakan latihan berjenjang khusus konfigurasi ASA mulai dari data lancip eksak, sudut tumpul, data desimal survei, hingga soal parameter aljabar.</p>
   <details>
-  <summary><h3>A. Soal satu sisi</h3></summary>
-
+  <summary><h3>A. Latihan ASA sudut lancip dan rasio bulat</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah latihan asa sudut lancip dan rasio bulat dalam rangkaian latihan terstruktur susunan sudut–sisi–sudut.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal satu sisi secara tepat dalam rangkaian latihan susunan sudut sisi sudut. Pada akhir subbab, pembaca sanggup membedakan soal satu sisi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan susunan sudut sisi sudut.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal satu sisi dalam latihan susunan sudut sisi sudut</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dimensi hitung terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal satu sisi, dibaca persis dalam pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Pembaca dikenalkan pada kosakata pokoknya — soal satu sisi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan susunan sudut sisi sudut, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal satu sisi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal satu sisi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan susunan sudut sisi sudut yang memuat soal satu sisi: diketahui dan ditanyakan ditulis lebih dulu, pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d diterapkan pada soal satu sisi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal satu sisi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal satu sisi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan susunan sudut sisi sudut. Ruang subbab berikutnya ("Soal dua sisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal satu sisi meletakkan bekal bagi seluruh rangkaian latihan susunan sudut sisi sudut. Ke depan, hasilnya diteruskan ke "Soal dua sisi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem hukum kosinus, luas setengah bc sin A, dan Heron dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada soal satu sisi ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menguatkan kelancaran langkah hitung sudut sisa dan kedua sisi pada segitiga lancip berangka rapi.</p>
+  <h4>Poin bahasan</h4><p>Pola tiga langkah baku; pembulatan dua tempat desimal konsisten; verifikasi silang $a\cos B+b\cos A=c$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Diketahui $(A, c, B)$ dengan $A, B, C \lt 90^\circ$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cari $C=180^\circ-A-B$, lalu hitung $a$ dan $b$ dari $c/\sin C$ tanpa membulatkan tengah [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Paket latihan: (1) $A=50^\circ, c=20, B=65^\circ$ ($C=65^\circ, a\approx 16{,}90, b=20$); (2) $A=42^\circ, c=18, B=58^\circ$ ($C=80^\circ, a\approx 12{,}23, b\approx 15{,}50$). Latihan mandiri: selesaikan $A=55^\circ, b=24, C=70^\circ$.</p>
+  <h4>Batas Cakupan</h4><p>Hanya segitiga lancip tunggal tanpa kasus ambigu.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan langsung Bab 5/A ke soal latihan berpola.</p>
+  <h4>Kesalahan umum</h4><p>Menukar nilai $b$ dan $c$ karena keliru menandai sudut sisa di hadapan sisi apit.</p>
   </details>
-
   <details>
-  <summary><h3>B. Soal dua sisi</h3></summary>
-
+  <summary><h3>B. Latihan ASA dengan satu sudut tumpul</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah latihan asa dengan satu sudut tumpul dalam rangkaian latihan terstruktur susunan sudut–sisi–sudut.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal dua sisi secara tepat dalam rangkaian latihan susunan sudut sisi sudut. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal dua sisi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal dua sisi dalam latihan susunan sudut sisi sudut</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; kerangka kerja terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal dua sisi dipahami mengikuti pakem cabang Trigonometri — vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Istilah penyusunnya — soal dua sisi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan susunan sudut sisi sudut. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal dua sisi bertumpu pada pakem cabang ini: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal dua sisi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan susunan sudut sisi sudut diambil kasus yang memuat soal dua sisi, lalu soal dua sisi dikerjakan mengikuti pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal dua sisi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal dua sisi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan susunan sudut sisi sudut. Ruang subbab sebelumnya ("Soal satu sisi") dan subbab berikutnya ("Soal campuran") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal satu sisi" sebagai bekal masuk; tanpa bekal itu, soal dua sisi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal campuran", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan latihan susunan sudut sisi sudut dengan pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada soal dua sisi, kekeliruan khas pembaca adalah tertukar antara soal dua sisi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Melatih akurasi ketika sudut apit atau sudut lawan melebihi $90^\circ$ dan memastikan sisi lawan sudut tumpul paling panjang.</p>
+  <h4>Poin bahasan</h4><p>Perhitungan $\sin$ kuadran II tanpa tanda negatif; pengecekan otomatis urutan panjang sisi.</p>
+  <h4>Definisi &amp; notasi</h4><p>Salah satu dari $A, B,$ atau $C$ berada di interval $(90^\circ, 180^\circ)$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pastikan sudut sisa positif, hitung kedua sisi, lalu urutkan $(a,b,c)$ untuk dibandingkan dengan $(A,B,C)$ [S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Diberi $A=115^\circ, c=14, B=28^\circ$: $C=37^\circ$, $a=14\sin 115^\circ/\sin 37^\circ\approx 21{,}08$, $b=14\sin 28^\circ/\sin 37^\circ\approx 10{,}92$. Cek: $a \gt c \gt b$ cocok dengan $A \gt C \gt B$. Latihan: selesaikan $A=24^\circ, c=30, B=128^\circ$.</p>
+  <h4>Batas Cakupan</h4><p>Khusus konfigurasi ASA; tidak mencakup SSA sudut tumpul.</p>
+  <h4>Keterkaitan</h4><p>Memperluas Subbab A dengan kesadaran kuadran II dari Bab 2/B.</p>
+  <h4>Kesalahan umum</h4><p>Menulis panjang $a$ lebih pendek daripada $c$ akibat kesalahan tombol $\sin$.</p>
   </details>
-
   <details>
-  <summary><h3>C. Soal campuran</h3></summary>
-
+  <summary><h3>C. Latihan ASA menggunakan bentuk eksak akar</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah latihan asa menggunakan bentuk eksak akar dalam rangkaian latihan terstruktur susunan sudut–sisi–sudut.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal campuran secara tepat dalam rangkaian latihan susunan sudut sisi sudut. Pada akhir subbab, pembaca sanggup membedakan soal campuran dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan susunan sudut sisi sudut.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal campuran dalam latihan susunan sudut sisi sudut</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dimensi hitung terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti soal campuran sebagaimana dirumuskan pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Istilah penyusunnya — soal campuran — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan susunan sudut sisi sudut. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur soal campuran diringkas oleh pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi soal campuran pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus soal campuran dari awal sampai akhir: rumusan soal, penerapan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC pada soal campuran, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data soal campuran yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang soal campuran dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan susunan sudut sisi sudut. Ruang subbab sebelumnya ("Soal dua sisi") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal dua sisi" sebagai bekal masuk; tanpa bekal itu, soal campuran kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem radian = busur/jari-jari dan 360 derajat = 2 pi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil soal campuran sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Melatih manipulasi aljabar eksak untuk pasangan sudut $15^\circ, 30^\circ, 45^\circ, 60^\circ, 75^\circ, 105^\circ, 120^\circ$.</p>
+  <h4>Poin bahasan</h4><p>Identitas radikal sudut istimewa; penyederhanaan pecahan tanpa desimal hingga langkah uji akhir.</p>
+  <h4>Definisi &amp; notasi</h4><p>$\sin 105^\circ=\sin 75^\circ=\frac{\sqrt{6}+\sqrt{2}}{4}$, $\sin 120^\circ=\frac{\sqrt{3}}{2}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tulis nilai sinus dalam pecahan akar, selesaikan proporsi dengan merasionalkan penyebut, lalu cek secara desimal [S5].</p>
+  <h4>Contoh &amp; latihan</h4><p>Diberi $A=30^\circ, c=10, B=45^\circ$: $C=105^\circ$, $a=10\cdot\frac{1/2}{(\sqrt{6}+\sqrt{2})/4}=5(\sqrt{6}-\sqrt{2})\approx 5{,}176$, $b=10(\sqrt{3}-1)\approx 7{,}321$. Latihan: selesaikan secara eksak $A=45^\circ, c=12, B=60^\circ$.</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada sudut kelipatan $15^\circ$.</p>
+  <h4>Keterkaitan</h4><p>Menguatkan keterampilan eksak yang dirintis di Bab 4/D.</p>
+  <h4>Kesalahan umum</h4><p>Melupakan sekawan $(\sqrt{6}-\sqrt{2})$ saat merasionalkan $\sqrt{6}+\sqrt{2}$.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
+  <summary><h3>D. Latihan ASA berdata desimal dan satuan majemuk</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah latihan asa berdata desimal dan satuan majemuk dalam rangkaian latihan terstruktur susunan sudut–sisi–sudut.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan susunan sudut sisi sudut. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pembahasan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan susunan sudut sisi sudut</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; kerangka kerja terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: pembahasan dipahami mengikuti pakem cabang Trigonometri — jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Unsur istilah yang menyusunnya (pembahasan) diurai lebih dulu, sebab kekeliruan pada latihan susunan sudut sisi sudut umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada pembahasan bertumpu pada pakem cabang ini: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal pembahasan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan susunan sudut sisi sudut diambil kasus yang memuat pembahasan, lalu pembahasan dikerjakan mengikuti pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data pembahasan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga pembahasan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan susunan sudut sisi sudut. Ruang subbab sebelumnya ("Soal campuran") dan subbab berikutnya ("Memeriksa banyak solusi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal campuran" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa banyak solusi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan latihan susunan sudut sisi sudut dengan pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada pembahasan, kekeliruan khas pembaca adalah tertukar antara pembahasan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mengelola data sudut dalam format derajat–menit–detik (DMS) serta konversi satuan panjang meter–kilometer.</p>
+  <h4>Poin bahasan</h4><p>Konversi $d^\circ m' s'' = d + m/60 + s/3600$; keseragaman satuan panjang sebelum substitusi.</p>
+  <h4>Definisi &amp; notasi</h4><p>$1^\circ = 60'$, $1' = 60''$; misalnya $42^\circ 30' = 42{,}5^\circ$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ubah seluruh sudut ke derajat desimal minimal 4 desimal, samakan satuan panjang, lalu terapkan hukum sinus [S4].</p>
+  <h4>Contoh &amp; latihan</h4><p>Basis $c=1{,}45\text{ km}$, $A=48^\circ 18'=48{,}3^\circ$, $B=62^\circ 42'=62{,}7^\circ$: $C=69^\circ$, $a\approx 1{,}159\text{ km}$, $b\approx 1{,}380\text{ km}$. Latihan: selesaikan $c=850\text{ m}, A=37^\circ 15', B=54^\circ 45'$.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengkaji koreksi refraksi atmosfer maupun proyeksi peta UTM.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan pengolahan data lapangan nyata di Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Menulis $48^\circ 30'$ sebagai $48{,}3^\circ$ alih-alih $48{,}5^\circ$.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa banyak solusi</h3></summary>
-
+  <summary><h3>E. Latihan ASA dengan variabel simbolik dan perbandingan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah latihan asa dengan variabel simbolik dan perbandingan dalam rangkaian latihan terstruktur susunan sudut–sisi–sudut.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa banyak solusi secara tepat dalam rangkaian latihan susunan sudut sisi sudut. Pada akhir subbab, pembaca sanggup membedakan memeriksa banyak solusi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan susunan sudut sisi sudut.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa banyak solusi dalam latihan susunan sudut sisi sudut</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dimensi hitung terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa banyak solusi sebagaimana dirumuskan pakem cabang Trigonometri: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Pembaca dikenalkan pada kosakata pokoknya — memeriksa banyak solusi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan susunan sudut sisi sudut, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa banyak solusi diringkas oleh pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa banyak solusi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa banyak solusi dari awal sampai akhir: rumusan soal, penerapan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d pada memeriksa banyak solusi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa banyak solusi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa banyak solusi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan susunan sudut sisi sudut. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, memeriksa banyak solusi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan susunan sudut sisi sudut untuk dipakai pada bab berikutnya, "Latihan kasus ambigu". Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem hukum kosinus, luas setengah bc sin A, dan Heron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa banyak solusi sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menyatakan panjang sisi yang dicari sebagai ekspresi trigonometri dalam parameter $d, \alpha, \beta$ tanpa angka.</p>
+  <h4>Poin bahasan</h4><p>Pemodelan simbolik; penyederhanaan menggunakan $\sin(180^\circ-\alpha-\beta)=\sin(\alpha+\beta)$; uji dimensi satuan.</p>
+  <h4>Definisi &amp; notasi</h4><p>Misal $x = d\frac{\sin\alpha}{\sin(\alpha+\beta)}$ atau tinggi gabungan $h = d\frac{\sin\alpha\sin\beta}{\sin(\alpha+\beta)}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun persamaan dalam variabel simbolik terlebih dahulu, baru masukkan uji angka khusus untuk memverifikasi rumus [S6].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada segitiga dengan alas $d$ dan sudut alas $\alpha, \beta$, buktikan tinggi ke alas memenuhi $h=d\frac{\sin\alpha\sin\beta}{\sin(\alpha+\beta)}$. Uji dengan $d=10, \alpha=45^\circ, \beta=45^\circ$: $h=5$ (cocok!). Latihan: turunkan ekspresi keliling segitiga dalam $d,\alpha,\beta$.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menggunakan diferensiasi atau optimasi kalkulus.</p>
+  <h4>Keterkaitan</h4><p>Menjembatani aljabar trigonometri menuju desain model umum Bab 16 dan 19.</p>
+  <h4>Kesalahan umum</h4><p>Meninggalkan $\sin(180^\circ-\alpha-\beta)$ tanpa menyederhanakannya saat soal meminta bentuk paling ringkas.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 12: Latihan kasus ambigu</h2></summary>
-
-<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Hukum Sinus: Kasus Ambigu dan Penyelesaian Segitiga" (Bidang Matematika, cabang Trigonometri, kelompok 04. Segitiga dan Aplikasi Bidang). Isi bab bergerak melalui soal satu solusi; Soal dua solusi; Soal tanpa solusi; Pembahasan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan latihan kasus ambigu sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 12: Latihan Terstruktur Kasus Ambigu SSA</h2></summary>
+<p><strong>Catatan:</strong> Bab ini melatih ketajaman klasifikasi dan penyelesaian tuntas untuk soal tanpa solusi, solusi tunggal, maupun dua solusi sekaligus.</p>
   <details>
-  <summary><h3>A. Soal satu solusi</h3></summary>
-
+  <summary><h3>A. Paket klasifikasi cepat 0, 1, atau 2 solusi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah paket klasifikasi cepat 0, 1, atau 2 solusi dalam rangkaian latihan terstruktur kasus ambigu ssa.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal satu solusi secara tepat dalam rangkaian latihan kasus ambigu. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok soal satu solusi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal satu solusi dalam latihan kasus ambigu</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; dimensi hitung terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal satu solusi, dibaca persis dalam pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — soal satu solusi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan kasus ambigu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal satu solusi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal satu solusi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan kasus ambigu yang memuat soal satu solusi: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum kosinus, luas setengah bc sin A, dan Heron diterapkan pada soal satu solusi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal satu solusi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal satu solusi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan kasus ambigu dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Soal dua solusi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, soal satu solusi meletakkan bekal bagi seluruh rangkaian latihan kasus ambigu. Ke depan, hasilnya diteruskan ke "Soal dua solusi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Melatih penentuan jumlah solusi SSA tanpa langsung menyelesaikan seluruh segitiga.</p>
+  <h4>Poin bahasan</h4><p>Uji sudut tumpul dulu, lalu bandingkan $a$ dengan $h=b\sin A$ dan $b$ untuk sudut lancip.</p>
+  <h4>Definisi &amp; notasi</h4><p>Kriteria cepat $N=0$ ($a \lt h$), $N=1$ ($a=h$ atau $a \ge b$), $N=2$ ($h \lt a \lt b$).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun tabel 4 kolom: Data | Nilai $h$ | Ketaksamaan | $N$ [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Uji 4 soal: (1) $A=38^\circ, b=14, a=8$ ($h\approx 8{,}62 \to N=0$); (2) $A=30^\circ, b=18, a=9$ ($h=9 \to N=1$); (3) $A=40^\circ, b=15, a=12$ ($h\approx 9{,}64 \to N=2$); (4) $A=110^\circ, b=12, a=10$ ($N=0$). Latihan: klasifikasikan 6 set data tambahan.</p>
+  <h4>Batas Cakupan</h4><p>Hanya penentuan nilai $N$; perhitungan penuh unsur dikerjakan di Subbab B–D.</p>
+  <h4>Keterkaitan</h4><p>Latihan langsung bagi pohon keputusan Bab 7/A.</p>
+  <h4>Kesalahan umum</h4><p>Mengira $a=15, b=15, A=40^\circ$ mempunyai dua segitiga berbeda.</p>
   </details>
-
   <details>
-  <summary><h3>B. Soal dua solusi</h3></summary>
-
+  <summary><h3>B. Latihan penyelesaian tuntas kasus dua solusi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah latihan penyelesaian tuntas kasus dua solusi dalam rangkaian latihan terstruktur kasus ambigu ssa.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal dua solusi secara tepat dalam rangkaian latihan kasus ambigu. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai soal dua solusi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal dua solusi dalam latihan kasus ambigu</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; kerangka kerja terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: soal dua solusi dipahami mengikuti pakem cabang Trigonometri — hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Pembaca dikenalkan pada kosakata pokoknya — soal dua solusi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan kasus ambigu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada soal dua solusi bertumpu pada pakem cabang ini: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal soal dua solusi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi latihan kasus ambigu diambil kasus yang memuat soal dua solusi, lalu soal dua solusi dikerjakan mengikuti pakem perbandingan demi-sami-desa pada segitiga siku-siku sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data soal dua solusi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga soal dua solusi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan kasus ambigu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal satu solusi") dan subbab berikutnya ("Soal tanpa solusi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal satu solusi" sebagai bekal masuk; tanpa bekal itu, soal dua solusi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Soal tanpa solusi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan latihan kasus ambigu dengan pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada soal dua solusi, kekeliruan khas pembaca adalah tertukar antara soal dua solusi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menyajikan jawaban kembar lengkap beserta verifikasi jumlah dan hasil kali akar sisi ketiga.</p>
+  <h4>Poin bahasan</h4><p>Pemisahan blok Solusi 1 (lancip) dan Solusi 2 (tumpul); pengecekan $c_1+c_2=2b\cos A$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Keduanya memakai $A, a, b$ yang sama dengan $B_1+B_2=180^\circ$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung $(B_1, C_1, c_1)$, lalu $(B_2, C_2, c_2)$, kemudian konfirmasi identitas $c_1+c_2=2b\cos A$ [S4].</p>
+  <h4>Contoh &amp; latihan</h4><p>Diberi $A=28^\circ, b=20, a=13$ ($h\approx 9{,}39$): Solusi 1 memberi $B_1\approx 46{,}25^\circ, C_1\approx 105{,}75^\circ, c_1\approx 26{,}65$; Solusi 2 memberi $B_2\approx 133{,}75^\circ, C_2\approx 18{,}25^\circ, c_2\approx 8{,}68$. Cek: $26{,}65+8{,}68=35{,}33 \approx 2(20)\cos 28^\circ=35{,}32$. Latihan: selesaikan kedua cabang untuk $A=36^\circ, b=25, a=18$.</p>
+  <h4>Batas Cakupan</h4><p>Tanpa kendala fisik tambahan.</p>
+  <h4>Keterkaitan</h4><p>Mengoperasionalkan identitas Bab 7/D.</p>
+  <h4>Kesalahan umum</h4><p>Menggabungkan $B_1$ dengan $C_2$ saat menghitung panjang $c_1$.</p>
   </details>
-
   <details>
-  <summary><h3>C. Soal tanpa solusi</h3></summary>
-
+  <summary><h3>C. Latihan mendeteksi soal mustahil tanpa solusi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah latihan mendeteksi soal mustahil tanpa solusi dalam rangkaian latihan terstruktur kasus ambigu ssa.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan soal tanpa solusi secara tepat dalam rangkaian latihan kasus ambigu. Pada akhir subbab, pembaca sanggup membedakan soal tanpa solusi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam latihan kasus ambigu.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok soal tanpa solusi dalam latihan kasus ambigu</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; dimensi hitung terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah soal tanpa solusi, dibaca persis dalam pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — soal tanpa solusi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam latihan kasus ambigu. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks soal tanpa solusi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada soal tanpa solusi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang latihan kasus ambigu yang memuat soal tanpa solusi: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah diterapkan pada soal tanpa solusi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada soal tanpa solusi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada soal tanpa solusi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam latihan kasus ambigu. Ruang subbab sebelumnya ("Soal dua solusi") dan subbab berikutnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal dua solusi" sebagai bekal masuk; tanpa bekal itu, soal tanpa solusi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pembahasan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem radian = busur/jari-jari dan 360 derajat = 2 pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memastikan pembaca berani dan tepat menyatakan 'tidak ada segitiga memenuhi' disertai alasan aljabar dan geometris.</p>
+  <h4>Poin bahasan</h4><p>Bukti penolakan: $\sin B \gt 1$ untuk $A$ lancip, atau sisi lawan sudut tumpul tidak terpanjang.</p>
+  <h4>Definisi &amp; notasi</h4><p>Alasan formal: $\sin B = \frac{b\sin A}{a} \gt 1$ melanggar rentang $[-1,1]$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tampilkan baik ketaksamaan $a \lt h$ maupun nilai rasio $\sin B \gt 1$ sebagai dua bukti saling menguatkan [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Diberi $A=54^\circ, b=16, a=11$: $h=16\sin 54^\circ\approx 12{,}94 \gt 11$, dan $\sin B\approx 1{,}177 \gt 1$. Kesimpulan: tidak ada segitiga. Latihan: tuliskan alasan penolakan formal untuk $(A=125^\circ, b=14, a=14)$ dan $(A=62^\circ, b=20, a=15)$.</p>
+  <h4>Batas Cakupan</h4><p>Tidak mengubah angka soal agar menjadi valid kecuali diminta.</p>
+  <h4>Keterkaitan</h4><p>Menindaklanjuti saringan awal Bab 3/E.</p>
+  <h4>Kesalahan umum</h4><p>Mencoba mengambil $\arcsin(1/1{,}177)$ untuk memaksa keluarnya sebuah sudut.</p>
   </details>
-
   <details>
-  <summary><h3>D. Pembahasan</h3></summary>
-
+  <summary><h3>D. Latihan kasus tunggal ($a=h$ dan $a \ge b$)</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah latihan kasus tunggal ($a=h$ dan $a \ge b$) dalam rangkaian latihan terstruktur kasus ambigu ssa.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pembahasan secara tepat dalam rangkaian latihan kasus ambigu. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai pembahasan — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok pembahasan dalam latihan kasus ambigu</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; kerangka kerja terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti pembahasan sebagaimana dirumuskan pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Pembaca dikenalkan pada kosakata pokoknya — pembahasan — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di latihan kasus ambigu, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur pembahasan diringkas oleh pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi pembahasan pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pembahasan dari awal sampai akhir: rumusan soal, penerapan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d pada pembahasan, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data pembahasan yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang pembahasan dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini latihan kasus ambigu dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Soal tanpa solusi") dan subbab berikutnya ("Mencatat sudut tersisa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Soal tanpa solusi" sebagai bekal masuk; tanpa bekal itu, pembahasan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat sudut tersisa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil pembahasan sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada pembahasan rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam latihan kasus ambigu. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menyelesaikan segitiga SSA tunggal baik yang membentuk sudut siku-siku maupun segitiga miring biasa.</p>
+  <h4>Poin bahasan</h4><p>Pengenalan cepat bahwa $a \ge b$ menjamin sudut $B \le A$ sehingga suplemen $B_2$ mustahil memenuhi $A+B_2 \lt 180^\circ$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika $a \ge b$, maka $\sin B \le \sin A$ dan $B$ dipaksa lancip.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Cari $B_1=\arcsin(b\sin A/a)$, tunjukkan $A+B_2 \ge 180^\circ$ secara singkat, lalu selesaikan $C$ dan $c$ [S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Diberi $A=44^\circ, b=11, a=17$: karena $17 \gt 11$, hanya 1 solusi. $\sin B\approx 0{,}4495$, $B\approx 26{,}71^\circ$, $C\approx 109{,}29^\circ$, $c\approx 23{,}10$. Latihan: selesaikan $(A=30^\circ, b=24, a=12)$ dan $(A=52^\circ, b=9, a=14)$.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menyertakan metode vektor untuk segitiga tunggal.</p>
+  <h4>Keterkaitan</h4><p>Membedakan cabang $N=1$ dari cabang $N=2$ di Subbab B.</p>
+  <h4>Kesalahan umum</h4><p>Mencatat $B_2=153{,}29^\circ$ sebagai solusi kedua tanpa menjumlahkan $44^\circ+153{,}29^\circ=197{,}29^\circ$.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat sudut tersisa</h3></summary>
-
+  <summary><h3>E. Latihan menentukan selang parameter $a$ dan $b$</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah latihan menentukan selang parameter $a$ dan $b$ dalam rangkaian latihan terstruktur kasus ambigu ssa.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat sudut tersisa secara tepat dalam rangkaian latihan kasus ambigu. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat sudut tersisa — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat sudut tersisa dalam latihan kasus ambigu</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; dimensi hitung terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat sudut tersisa sebagaimana dirumuskan pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Unsur istilah yang menyusunnya (mencatat sudut tersisa) diurai lebih dulu, sebab kekeliruan pada latihan kasus ambigu umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat sudut tersisa diringkas oleh pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat sudut tersisa pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat sudut tersisa dari awal sampai akhir: rumusan soal, penerapan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC pada mencatat sudut tersisa, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat sudut tersisa yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat sudut tersisa dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam latihan kasus ambigu. Ruang subbab sebelumnya ("Pembahasan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Pembahasan" sebagai bekal masuk; tanpa bekal itu, mencatat sudut tersisa kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal latihan kasus ambigu untuk dipakai pada bab berikutnya, "Soal cerita jarak dua kapal". Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat sudut tersisa sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Memecahkan masalah balik: diberikan $A$ dan satu sisi, tentukan interval panjang sisi kedua agar muncul tepat 0, 1, atau 2 segitiga.</p>
+  <h4>Poin bahasan</h4><p>Penerjemahan ketaksamaan $b\sin A \lt a \lt b$ menjadi selang terbuka dan titik ujung.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika $b$ tetap: $a \in (b\sin A, b)$ memberi 2 solusi. Jika $a$ tetap: $b \in (a, a/\sin A)$ memberi 2 solusi.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun pertidaksamaan majemuk dan periksa kedua titik ujung ($a=b\sin A$ dan $a=b$) secara terpisah [S5].</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika $A=30^\circ, a=10$, tentukan semua $b$ agar terbentuk tepat dua segitiga: syarat $b\sin 30^\circ \lt 10 \lt b \iff 10 \lt b \lt 20$. Latihan: tentukan interval $a$ untuk 0, 1, dan 2 segitiga saat $A=60^\circ, b=18$.</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada satu variabel bebas dengan $A \in (0^\circ, 90^\circ)$.</p>
+  <h4>Keterkaitan</h4><p>Melatih pemahaman struktural mendalam menuju Bab 14.</p>
+  <h4>Kesalahan umum</h4><p>Memakai tanda pertidaksamaan tertutup $[10, 20]$ alih-alih selang terbuka $(10, 20)$.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 13: Soal cerita jarak dua kapal</h2></summary>
-
-<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Hukum Sinus: Kasus Ambigu dan Penyelesaian Segitiga" (Bidang Matematika, cabang Trigonometri, kelompok 04. Segitiga dan Aplikasi Bidang). Isi bab bergerak melalui membaca dua sudut; Memakai hukum sinus; Memeriksa hasil; Menyimpulkan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan soal cerita jarak dua kapal sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 13: Soal Cerita Navigasi dan Jarak Dua Kapal</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menerapkan hukum sinus pada skenario maritim, navigasi udara, dan penentuan posisi mercusuar dengan bahasa arah kompas (azimuth).</p>
   <details>
-  <summary><h3>A. Membaca dua sudut</h3></summary>
-
+  <summary><h3>A. Konversi arah kompas dan sudut haluan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah konversi arah kompas dan sudut haluan dalam rangkaian soal cerita navigasi dan jarak dua kapal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca dua sudut secara tepat dalam rangkaian soal cerita jarak dua kapal. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai membaca dua sudut — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca dua sudut dalam soal cerita jarak dua kapal</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti membaca dua sudut sebagaimana dirumuskan pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Unsur istilah yang menyusunnya (membaca dua sudut) diurai lebih dulu, sebab kekeliruan pada soal cerita jarak dua kapal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur membaca dua sudut diringkas oleh pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi membaca dua sudut pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus membaca dua sudut dari awal sampai akhir: rumusan soal, penerapan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC pada membaca dua sudut, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data membaca dua sudut yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang membaca dua sudut dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita jarak dua kapal dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memakai hukum sinus") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca dua sudut meletakkan bekal bagi seluruh rangkaian soal cerita jarak dua kapal. Ke depan, hasilnya diteruskan ke "Memakai hukum sinus", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem hukum kosinus, luas setengah bc sin A, dan Heron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil membaca dua sudut sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mengubah keterangan bearing tiga digit (misalnya $065^\circ$ atau $\text{U }25^\circ\text{ T}$) menjadi sudut interior segitiga.</p>
+  <h4>Poin bahasan</h4><p>Arah Utara sejajar pada dua titik berbeda (sudut dalam sepihak berjumlah $180^\circ$); perbedaan azimuth terhadap sudut dalam.</p>
+  <h4>Definisi &amp; notasi</h4><p>Azimuth $\theta \in [000^\circ, 360^\circ)$ diukur searah jarum jam dari arah Utara.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gambar garis vertikal Utara di setiap titik pengamat/kapal, tuliskan semua sudut terhadap Utara, lalu hitung sudut interior segitiga [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pelabuhan $B$ berada pada bearing $070^\circ$ dari $A$; maka bearing $A$ dari $B$ adalah $070^\circ+180^\circ=250^\circ$. Jika kapal $C$ berbearing $120^\circ$ dari $A$ dan $210^\circ$ dari $B$, maka $\angle A=50^\circ, \angle B=40^\circ, \angle C=90^\circ$. Latihan: cari sudut interior dari bearing $035^\circ$, $110^\circ$, dan $235^\circ$.</p>
+  <h4>Batas Cakupan</h4><p>Asumsi bidang datar lokal (jarak $\lt 50\text{ km}$); navigasi bola/ortodromik ada di kelompok 05.</p>
+  <h4>Keterkaitan</h4><p>Memperluas panduan kata kunci Bab 9/E.</p>
+  <h4>Kesalahan umum</h4><p>Mengurangkan $180^\circ$ secara keliru sehingga sudut interior melebihi $180^\circ$.</p>
   </details>
-
   <details>
-  <summary><h3>B. Memakai hukum sinus</h3></summary>
-
+  <summary><h3>B. Menghitung jarak dua kapal dari satu titik pantau</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menghitung jarak dua kapal dari satu titik pantau dalam rangkaian soal cerita navigasi dan jarak dua kapal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memakai hukum sinus secara tepat dalam rangkaian soal cerita jarak dua kapal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memakai hukum sinus dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memakai hukum sinus dalam soal cerita jarak dua kapal</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memakai hukum sinus, dibaca persis dalam pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Unsur istilah yang menyusunnya (memakai hukum sinus) diurai lebih dulu, sebab kekeliruan pada soal cerita jarak dua kapal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum kosinus, luas setengah bc sin A, dan Heron. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memakai hukum sinus.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memakai hukum sinus, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita jarak dua kapal yang memuat memakai hukum sinus: diketahui dan ditanyakan ditulis lebih dulu, pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat diterapkan pada memakai hukum sinus baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memakai hukum sinus diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memakai hukum sinus, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita jarak dua kapal. Ruang subbab sebelumnya ("Membaca dua sudut") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca dua sudut" sebagai bekal masuk; tanpa bekal itu, memakai hukum sinus kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem radian = busur/jari-jari dan 360 derajat = 2 pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menyelesaikan segitiga posisi kapal yang dipantau oleh dua stasiun pantai (konfigurasi ASA).</p>
+  <h4>Poin bahasan</h4><p>Garis pantai sebagai sisi apit $c$; sudut pandang kedua stasiun; jarak langsung tiap kapal ke stasiun.</p>
+  <h4>Definisi &amp; notasi</h4><p>Basis $AB=d$, sudut interior $\alpha, \beta$, jarak $AC=d\sin\beta/\sin(\alpha+\beta)$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Petakan koordinat arah terlebih dahulu pada sketsa kasar agar posisi relatif kiri/kanan kapal tidak tertukar [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Dua mercusuar $A,B$ terpisah $18\text{ km}$ ke arah timur-barat mengamati kapal $C$ di utara garis $AB$ pada bearing $042^\circ$ dari $A$ dan $310^\circ$ dari $B$: sudut interior $\angle A=48^\circ, \angle B=40^\circ, \angle C=92^\circ$, sehingga $AC\approx 11{,}58\text{ km}$ dan $BC\approx 13{,}38\text{ km}$. Latihan: hitung ulang jika bearing dari $B$ berubah menjadi $295^\circ$.</p>
+  <h4>Batas Cakupan</h4><p>Tanpa memperhitungkan arus laut atau kecepatan kapal.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan rumus tertutup ASA Bab 5/B dalam konteks maritim.</p>
+  <h4>Kesalahan umum</h4><p>Menukar sudut $42^\circ$ langsung sebagai sudut dalam segitiga tanpa mengurangkannya dari $90^\circ$ (arah Timur).</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
+  <summary><h3>C. Kasus navigasi ambigu pada jangkauan radar</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah kasus navigasi ambigu pada jangkauan radar dalam rangkaian soal cerita navigasi dan jarak dua kapal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian soal cerita jarak dua kapal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam soal cerita jarak dua kapal</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dimensi hitung terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Unsur istilah yang menyusunnya (memeriksa hasil) diurai lebih dulu, sebab kekeliruan pada soal cerita jarak dua kapal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita jarak dua kapal yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita jarak dua kapal. Ruang subbab sebelumnya ("Memakai hukum sinus") dan subbab berikutnya ("Menyimpulkan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memakai hukum sinus" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menemukan dua posisi kapal yang mungkin saat jarak dari kapal ke stasiun diketahui tetapi sudut hadapnya menghasilkan SSA.</p>
+  <h4>Poin bahasan</h4><p>Visualisasi lingkaran jangkauan radar memotong garis haluan kapal; interpretasi kedua titik temu.</p>
+  <h4>Definisi &amp; notasi</h4><p>Haluan lurus membentuk sinar $AB$; jarak tetap $r$ dari titik $C$ memotong sinar di dua titik $B_1, B_2$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Uji kondisi $h=b\sin A \lt r \lt b$; sajikan kedua jarak tempuh beserta waktu tiba masing-masing [S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Kapal meninggalkan pelabuhan $A$ pada sudut $30^\circ$ dari arah mercusuar $C$ ($AC=12\text{ km}$). Kapal mencapai jarak $8\text{ km}$ dari $C$: karena $h=6 \lt 8 \lt 12$, terdapat dua posisi yaitu $B_1\approx 15{,}69\text{ km}$ dan $B_2\approx 5{,}10\text{ km}$ dari $A$. Latihan: cari dua waktu tempuh jika laju kapal $10\text{ knot}$ ($18{,}52\text{ km/jam}$).</p>
+  <h4>Batas Cakupan</h4><p>Menganggap kapal melaju dengan haluan dan kecepatan konstan.</p>
+  <h4>Keterkaitan</h4><p>Aplikasi nyata paling langsung dari Bab 7/B.</p>
+  <h4>Kesalahan umum</h4><p>Menyebut hanya posisi pertama $5{,}10\text{ km}$ dan melewatkan posisi kedua saat kapal terus berlayar menjauh.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyimpulkan</h3></summary>
-
+  <summary><h3>D. Jarak terdekat kapal terhadap garis pantai atau terumbu batu</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah jarak terdekat kapal terhadap garis pantai atau terumbu batu dalam rangkaian soal cerita navigasi dan jarak dua kapal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan secara tepat dalam rangkaian soal cerita jarak dua kapal. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyimpulkan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan dalam soal cerita jarak dua kapal</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; kerangka kerja terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyimpulkan, dibaca persis dalam pakem cabang Trigonometri: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Istilah penyusunnya — menyimpulkan — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita jarak dua kapal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyimpulkan.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyimpulkan, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita jarak dua kapal yang memuat menyimpulkan: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga diterapkan pada menyimpulkan baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyimpulkan diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyimpulkan, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam soal cerita jarak dua kapal. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Menyusun pasangan sisi sudut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, menyimpulkan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun pasangan sisi sudut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem perbandingan demi-sami-desa pada segitiga siku-siku dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memakai tinggi tegak lurus $h=b\sin A$ untuk menentukan jarak aman minimum suatu rute pelayaran.</p>
+  <h4>Poin bahasan</h4><p>Perhitungan titik pendekatan terdekat (CPA); perbandingan jarak aman terhadap radius bahaya terumbu batu.</p>
+  <h4>Definisi &amp; notasi</h4><p>$d_{\min} = b\sin A$, tercapai saat $\angle B=90^\circ$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan sudut antara haluan kapal dan garis ke rintangan; bila $d_{\min} \lt r_{\text{bahaya}}$, rute wajib dikoreksi [S4].</p>
+  <h4>Contoh &amp; latihan</h4><p>Kapal berlayar lurus melewati terumbu batu sejauh $15\text{ km}$ pada sudut awal $28^\circ$ dari haluan: jarak terdekat $d_{\min}=15\sin 28^\circ\approx 7{,}04\text{ km}$. Jika zona terlarang berjari-jari $5\text{ km}$, kapal aman. Latihan: tentukan sudut belok minimum agar jarak terdekat minimal $9\text{ km}$.</p>
+  <h4>Batas Cakupan</h4><p>Hanya objek diam (terumbu batu/mercusuar); pertemuan dua kapal bergerak memakai vektor (Buku 18).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan nilai ambang tinggi $h$ pada Bab 6 dengan keselamatan navigasi.</p>
+  <h4>Kesalahan umum</h4><p>Membandingkan jarak awal $15\text{ km}$ terhadap radius bahaya $5\text{ km}$ dan langsung menyatakan aman.</p>
   </details>
-
   <details>
-  <summary><h3>E. Menyusun pasangan sisi sudut</h3></summary>
-
+  <summary><h3>E. Rekonstruksi rute patah dua segmen</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah rekonstruksi rute patah dua segmen dalam rangkaian soal cerita navigasi dan jarak dua kapal.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun pasangan sisi sudut secara tepat dalam rangkaian soal cerita jarak dua kapal. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyusun pasangan sisi sudut dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun pasangan sisi sudut dalam soal cerita jarak dua kapal</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dimensi hitung terkait: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyusun pasangan sisi sudut sebagaimana dirumuskan pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Unsur istilah yang menyusunnya (menyusun pasangan sisi sudut) diurai lebih dulu, sebab kekeliruan pada soal cerita jarak dua kapal umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyusun pasangan sisi sudut diringkas oleh pakem cabang berikut: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyusun pasangan sisi sudut pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyusun pasangan sisi sudut dari awal sampai akhir: rumusan soal, penerapan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d pada menyusun pasangan sisi sudut, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyusun pasangan sisi sudut yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyusun pasangan sisi sudut dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini soal cerita jarak dua kapal dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyimpulkan") dan subbab berikutnya ("Memeriksa banyak solusi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan" sebagai bekal masuk; tanpa bekal itu, menyusun pasangan sisi sudut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa banyak solusi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyusun pasangan sisi sudut sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada menyusun pasangan sisi sudut rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam soal cerita jarak dua kapal. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Menghitung panjang lintasan saat kapal berbelok dan kembali menuju titik pantau menggunakan kombinasi sudut berpelurus.</p>
+  <h4>Poin bahasan</h4><p>Penguraian informasi 'berlayar ke arah $X$ lalu berbelok ke $Y$' menjadi sudut dalam segitiga tempuh.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sudut interior di titik belok dihitung dari selisih arah balik segmen 1 dan arah maju segmen 2.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan sifat sudut dalam berseberangan untuk memperoleh sudut belok, lalu periksa apakah terbentuk AAS/ASA atau SSA [S6].</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari $A$, kapal menuju $B$ pada bearing $060^\circ$, lalu ke $C$ pada bearing $160^\circ$. Bearing balik $B\to A$ adalah $240^\circ$, sehingga sudut dalam $\angle ABC=240^\circ-160^\circ=80^\circ$. Jika $AC$ terlihat pada bearing $110^\circ$ dari $A$ dan $AB=10\text{ km}$, maka $\angle A=50^\circ, \angle C=50^\circ$, sehingga $BC=10\text{ km}$. Latihan: selesaikan bila bearing $A\to C$ adalah $125^\circ$.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas optimasi bahan bakar atau efek arus.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan analisis jalur gabungan pada Bab 15 dan 19.</p>
+  <h4>Kesalahan umum</h4><p>Mengira sudut belok luar $100^\circ$ adalah sudut interior segitiga tanpa mengurangkannya dari $180^\circ$.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa banyak solusi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa banyak solusi secara tepat dalam rangkaian soal cerita jarak dua kapal. Pada akhir subbab, pembaca sanggup membedakan memeriksa banyak solusi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam soal cerita jarak dua kapal.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa banyak solusi dalam soal cerita jarak dua kapal</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; kerangka kerja terkait: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa banyak solusi, dibaca persis dalam pakem cabang Trigonometri: persamaan sin x = a: x = (-1)^k arcsin a + k pi. Istilah penyusunnya — memeriksa banyak solusi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam soal cerita jarak dua kapal. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa banyak solusi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa banyak solusi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang soal cerita jarak dua kapal yang memuat memeriksa banyak solusi: diketahui dan ditanyakan ditulis lebih dulu, pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi] diterapkan pada memeriksa banyak solusi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa banyak solusi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa banyak solusi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam soal cerita jarak dua kapal. Ruang subbab sebelumnya ("Menyusun pasangan sisi sudut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun pasangan sisi sudut" sebagai bekal masuk; tanpa bekal itu, memeriksa banyak solusi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal soal cerita jarak dua kapal untuk dipakai pada bab berikutnya, "Menaksir banyak segitiga yang mungkin". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 14: Menaksir banyak segitiga yang mungkin</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Hukum Sinus: Kasus Ambigu dan Penyelesaian Segitiga" (Bidang Matematika, cabang Trigonometri, kelompok 04. Segitiga dan Aplikasi Bidang). Isi bab bergerak melalui contoh data SSA; Memeriksa tinggi; Menyimpulkan banyaknya; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan menaksir banyak segitiga yang mungkin sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 14: Menaksir Banyak Segitiga yang Mungkin</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengkaji pertanyaan eksistensi dan pencacahan segitiga secara analitik, termasuk variasi geometri saat satu parameter sudut atau sisi digeser terus-menerus.</p>
   <details>
-  <summary><h3>A. Contoh data SSA</h3></summary>
-
+  <summary><h3>A. Diagram fase jumlah solusi pada bidang $(a/b, A)$</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah diagram fase jumlah solusi pada bidang $(a/b, a)$ dalam rangkaian menaksir banyak segitiga yang mungkin.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh data SSA secara tepat dalam rangkaian menaksir banyak segitiga yang mungkin. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh data SSA — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh data SSA dalam menaksir banyak segitiga yang mungkin</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dimensi hitung terkait: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh data SSA, dibaca persis dalam pakem cabang Trigonometri: perbandingan demi-sami-desa pada segitiga siku-siku. Unsur istilah yang menyusunnya (contoh data SSA) diurai lebih dulu, sebab kekeliruan pada menaksir banyak segitiga yang mungkin umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh data SSA.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh data SSA, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir banyak segitiga yang mungkin yang memuat contoh data SSA: diketahui dan ditanyakan ditulis lebih dulu, pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine diterapkan pada contoh data SSA baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh data SSA diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh data SSA, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini menaksir banyak segitiga yang mungkin dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Memeriksa tinggi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, contoh data SSA meletakkan bekal bagi seluruh rangkaian menaksir banyak segitiga yang mungkin. Ke depan, hasilnya diteruskan ke "Memeriksa tinggi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memetakan daerah $N=0, 1, 2$ dalam satu grafik kurva batas $a/b = \sin A$ dan garis horizontal $a/b = 1$.</p>
+  <h4>Poin bahasan</h4><p>Normalisasi tanpa dimensi $r = a/b$; wilayah di bawah kurva $\sin A$ ($N=0$), di antara $\sin A$ dan $1$ untuk $A \lt 90^\circ$ ($N=2$), serta di atas $1$ ($N=1$).</p>
+  <h4>Definisi &amp; notasi</h4><p>Rasio tak berdimensi $r=a/b$; kurva batas $r=\sin A$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung $r=a/b$ dan plot pasangan titik $(A, r)$ terhadap kurva $\sin A$ serta garis $r=1$ [S5].</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk $A=45^\circ$, $\sin 45^\circ\approx 0{,}707$: titik $(45^\circ, 0{,}6)$ ada di wilayah $N=0$; $(45^\circ, 0{,}85)$ di $N=2$; $(45^\circ, 1{,}2)$ di $N=1$. Latihan: plot 5 pasangan $(A,r)$ pada sketsa sumbu $0^\circ \lt A \lt 180^\circ$.</p>
+  <h4>Batas Cakupan</h4><p>Hanya peta konseptual 2D tanpa membuktikan kekontinuan diferensial.</p>
+  <h4>Keterkaitan</h4><p>Merangkum seluruh matriks Bab 7 ke dalam satu gambar utuh.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan titik di atas garis $r=1$ saat $A \gt 90^\circ$ ke wilayah $N=2$.</p>
   </details>
-
   <details>
-  <summary><h3>B. Memeriksa tinggi</h3></summary>
-
+  <summary><h3>B. Menghitung segitiga bulat dengan syarat sudut tetap</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menghitung segitiga bulat dengan syarat sudut tetap dalam rangkaian menaksir banyak segitiga yang mungkin.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa tinggi secara tepat dalam rangkaian menaksir banyak segitiga yang mungkin. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa tinggi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa tinggi dalam menaksir banyak segitiga yang mungkin</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; kerangka kerja terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa tinggi, dibaca persis dalam pakem cabang Trigonometri: perbandingan demi-sami-desa pada segitiga siku-siku. Unsur istilah yang menyusunnya (memeriksa tinggi) diurai lebih dulu, sebab kekeliruan pada menaksir banyak segitiga yang mungkin umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa tinggi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa tinggi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir banyak segitiga yang mungkin yang memuat memeriksa tinggi: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum kosinus, luas setengah bc sin A, dan Heron diterapkan pada memeriksa tinggi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa tinggi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa tinggi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir banyak segitiga yang mungkin. Ruang subbab sebelumnya ("Contoh data SSA") dan subbab berikutnya ("Menyimpulkan banyaknya") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh data SSA" sebagai bekal masuk; tanpa bekal itu, memeriksa tinggi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyimpulkan banyaknya", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Mencacah banyaknya nilai bilangan bulat $a$ yang memenuhi kasus dua solusi saat $A$ dan $b$ diketahui.</p>
+  <h4>Poin bahasan</h4><p>Ubah $b\sin A \lt a \lt b$ menjadi batas bawah $\lfloor b\sin A \rfloor + 1$ dan batas atas $b-1$.</p>
+  <h4>Definisi &amp; notasi</h4><p>$N_{\text{bulat}} = (b-1) - \lfloor b\sin A \rfloor$ untuk $b$ bulat positif dan $A \lt 90^\circ$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung $h=b\sin A$ hingga 3 desimal, tentukan bilangan bulat terkecil $\gt h$ dan terbesar $\lt b$, lalu cacah [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Dengan $A=30^\circ, b=17$: $h=8{,}5$, sehingga $a \in \{9,10,\dots,16\}$ memberikan 8 segitiga ganda (masing-masing menghasilkan 2 segitiga, total 16). Latihan: hitung banyak $a$ bulat yang menghasilkan dua segitiga untuk $A=45^\circ, b=14$.</p>
+  <h4>Batas Cakupan</h4><p>Hanya menghitung kelayakan $a$ bulat; tidak mensyaratkan $c$ bulat (triplet Heronian).</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan pertidaksamaan kontinu Bab 12/E dengan pencacahan diskrit.</p>
+  <h4>Kesalahan umum</h4><p>Memasukkan titik ujung $a=17$ ke dalam pencacahan kasus dua solusi.</p>
   </details>
-
   <details>
-  <summary><h3>C. Menyimpulkan banyaknya</h3></summary>
-
+  <summary><h3>C. Uji eksistensi bila sudut $A$ yang menjadi parameter</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah uji eksistensi bila sudut $a$ yang menjadi parameter dalam rangkaian menaksir banyak segitiga yang mungkin.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyimpulkan banyaknya secara tepat dalam rangkaian menaksir banyak segitiga yang mungkin. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyimpulkan banyaknya dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyimpulkan banyaknya dalam menaksir banyak segitiga yang mungkin</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti menyimpulkan banyaknya sebagaimana dirumuskan pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — menyimpulkan banyaknya — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir banyak segitiga yang mungkin. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur menyimpulkan banyaknya diringkas oleh pakem cabang berikut: perbandingan demi-sami-desa pada segitiga siku-siku. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi menyimpulkan banyaknya pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus menyimpulkan banyaknya dari awal sampai akhir: rumusan soal, penerapan pakem radian = busur/jari-jari dan 360 derajat = 2 pi pada menyimpulkan banyaknya, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data menyimpulkan banyaknya yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang menyimpulkan banyaknya dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir banyak segitiga yang mungkin. Ruang subbab sebelumnya ("Memeriksa tinggi") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa tinggi" sebagai bekal masuk; tanpa bekal itu, menyimpulkan banyaknya kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil menyimpulkan banyaknya sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menentukan batas sudut maksimum $A_{\max}$ agar pasangan sisi $(a,b)$ dengan $a \lt b$ masih dapat membentuk segitiga.</p>
+  <h4>Poin bahasan</h4><p>Dari $\sin A \le a/b$, diperoleh sudut kritis $A_{\max}=\arcsin(a/b)$ di mana segitiga tepat siku-siku.</p>
+  <h4>Definisi &amp; notasi</h4><p>Untuk $a \lt b$: $0^\circ \lt A \lt \arcsin(a/b)$ memberi $N=2$; $A=\arcsin(a/b)$ memberi $N=1$; $A \gt \arcsin(a/b)$ memberi $N=0$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung rasio $a/b$, periksa bila $a \ge b$ maka $A$ bebas di $(0^\circ,180^\circ)$ dengan $N=1$, sebaliknya hitung $\arcsin(a/b)$ [S4].</p>
+  <h4>Contoh &amp; latihan</h4><p>Jika $a=9, b=15$: $a/b=0{,}6$, sehingga $A_{\max}=\arcsin(0{,}6)\approx 36{,}87^\circ$. Sudut $A=40^\circ$ tidak dapat membentuk segitiga. Latihan: tentukan $A_{\max}$ untuk pasangan $(a=7, b=14)$ dan $(a=12, b=10)$.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada variasi satu sudut bebas dengan dua sisi tetap.</p>
+  <h4>Keterkaitan</h4><p>Membalik sudut pandang dari Bab 7 yang biasanya memvariasikan $a$.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan $b/a$ di dalam $\arcsin$ lalu mendapat Math Error.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
+  <summary><h3>D. Analisis transisi ketika sudut $B$ digerakkan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah analisis transisi ketika sudut $b$ digerakkan dalam rangkaian menaksir banyak segitiga yang mungkin.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian menaksir banyak segitiga yang mungkin. Pada akhir subbab, pembaca sanggup membedakan mencatat dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam menaksir banyak segitiga yang mungkin.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam menaksir banyak segitiga yang mungkin</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat, dibaca persis dalam pakem cabang Trigonometri: perbandingan demi-sami-desa pada segitiga siku-siku. Istilah penyusunnya — mencatat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam menaksir banyak segitiga yang mungkin. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang menaksir banyak segitiga yang mungkin yang memuat mencatat: diketahui dan ditanyakan ditulis lebih dulu, pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier diterapkan pada mencatat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir banyak segitiga yang mungkin. Ruang subbab sebelumnya ("Menyimpulkan banyaknya") dan subbab berikutnya ("Memeriksa banyak solusi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyimpulkan banyaknya" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa banyak solusi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Melacak perubahan panjang $c$ dan sudut $C$ ketika sisi $a$ membesar perlahan dari $h$ ke $b$ lalu melewati $b$.</p>
+  <h4>Poin bahasan</h4><p>Perilaku cabang $c_2 \to 0$ saat $a \to b^-$, dan peleburan $B_1=B_2=90^\circ$ saat $a \to h^+$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Limit kasus batas: $\lim_{a\to h^+} (c_1-c_2)=0$; $\lim_{a\to b^-} c_2=0$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Buat tabel 4 baris nilai $a$ meningkat dan amati konvergensi $c_1, c_2, B_1, B_2$ [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada $A=30^\circ, b=10$ ($h=5$): saat $a=5{,}1$, $c_1\approx 10{,}07, c_2\approx 7{,}25$ (selisih mengecil); saat $a=9{,}9$, $c_2\approx 0{,}20$ hampir lenyap! Latihan: susun tabel serupa untuk $A=40^\circ, b=10$ dengan $a=6{,}5; 7{,}5; 9{,}8$.</p>
+  <h4>Batas Cakupan</h4><p>Eksplorasi numerik tanpa teknik limit formal kalkulus.</p>
+  <h4>Keterkaitan</h4><p>Menguatkan intuisi geometris untuk stabilitas solusi Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Mengira kedua solusi menghilang secara mendadak tanpa melalui peleburan atau penyusutan ke nol.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa banyak solusi</h3></summary>
-
+  <summary><h3>E. Masalah terbuka seleksi segitiga berpersyaratan ganda</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah masalah terbuka seleksi segitiga berpersyaratan ganda dalam rangkaian menaksir banyak segitiga yang mungkin.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa banyak solusi secara tepat dalam rangkaian menaksir banyak segitiga yang mungkin. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa banyak solusi — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa banyak solusi dalam menaksir banyak segitiga yang mungkin</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa banyak solusi sebagaimana dirumuskan pakem cabang Trigonometri: perbandingan demi-sami-desa pada segitiga siku-siku. Pembaca dikenalkan pada kosakata pokoknya — memeriksa banyak solusi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di menaksir banyak segitiga yang mungkin, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa banyak solusi diringkas oleh pakem cabang berikut: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa banyak solusi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa banyak solusi dari awal sampai akhir: rumusan soal, penerapan pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat pada memeriksa banyak solusi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa banyak solusi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa banyak solusi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam menaksir banyak segitiga yang mungkin. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, memeriksa banyak solusi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal menaksir banyak segitiga yang mungkin untuk dipakai pada bab berikutnya, "Hukum sinus dan pengukuran lapangan". Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem hukum kosinus, luas setengah bc sin A, dan Heron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa banyak solusi sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menyaring keluarga segitiga valid berdasarkan kendala tambahan seperti keliling minimum atau sudut lancip seluruhnya.</p>
+  <h4>Poin bahasan</h4><p>Syarat segitiga lancip: ketiga sudut $\lt 90^\circ$; uji otomatis cabang $B_1$ pada SSA.</p>
+  <h4>Definisi &amp; notasi</h4><p>Cabang 2 pada SSA ($B_2 \gt 90^\circ$) selalu tumpul; hanya Cabang 1 yang berpeluang lancip ($C_1 \lt 90^\circ$).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung kedua cabang, periksa apakah $\max(A, B_i, C_i) \lt 90^\circ$ untuk menyaring segitiga lancip [S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada $A=50^\circ, b=10, a=8$: Solusi 1 memberi $B_1\approx 73{,}25^\circ, C_1\approx 56{,}75^\circ$ (lancip!); Solusi 2 memberi $B_2\approx 106{,}75^\circ$ (tumpul, ditolak). Latihan: uji apakah $A=30^\circ, b=10, a=7$ memiliki solusi segitiga lancip.</p>
+  <h4>Batas Cakupan</h4><p>Hanya kendala sudut sederhana, bukan optimasi linear.</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan filter keputusan praktis pada Bab 15 dan 19.</p>
+  <h4>Kesalahan umum</h4><p>Menyangka Solusi 1 pada kasus dua solusi pasti selalu segitiga lancip (padahal $C_1$ bisa tumpul jika $A+B_1 \lt 90^\circ$).</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 15: Hukum sinus dan pengukuran lapangan</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Hukum Sinus: Kasus Ambigu dan Penyelesaian Segitiga" (Bidang Matematika, cabang Trigonometri, kelompok 04. Segitiga dan Aplikasi Bidang). Isi bab bergerak melalui jarak tak terjangkau; Contoh dua titik ukur; Memeriksa hasil; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan hukum sinus dan pengukuran lapangan sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 15: Hukum Sinus dan Pengukuran Lapangan</h2></summary>
+<p><strong>Catatan:</strong> Bab ini membahas metode triangulasi sederhana, penentuan tinggi menara tak terjangkau alasnya, dan evaluasi toleransi pengukuran sudut teodolit.</p>
   <details>
-  <summary><h3>A. Jarak tak terjangkau</h3></summary>
-
+  <summary><h3>A. Pengukuran tinggi objek dengan alas tak terjangkau</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah pengukuran tinggi objek dengan alas tak terjangkau dalam rangkaian hukum sinus dan pengukuran lapangan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan jarak tak terjangkau secara tepat dalam rangkaian hukum sinus dan pengukuran lapangan. Pada akhir subbab, pembaca sanggup membedakan jarak tak terjangkau dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam hukum sinus dan pengukuran lapangan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok jarak tak terjangkau dalam hukum sinus dan pengukuran lapangan</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; dimensi hitung terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: jarak tak terjangkau dipahami mengikuti pakem cabang Trigonometri — hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Unsur istilah yang menyusunnya (jarak tak terjangkau) diurai lebih dulu, sebab kekeliruan pada hukum sinus dan pengukuran lapangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada jarak tak terjangkau bertumpu pada pakem cabang ini: hukum kosinus, luas setengah bc sin A, dan Heron. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal jarak tak terjangkau dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hukum sinus dan pengukuran lapangan diambil kasus yang memuat jarak tak terjangkau, lalu jarak tak terjangkau dikerjakan mengikuti pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data jarak tak terjangkau dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga jarak tak terjangkau harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam hukum sinus dan pengukuran lapangan. Ruang subbab berikutnya ("Contoh dua titik ukur") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, jarak tak terjangkau meletakkan bekal bagi seluruh rangkaian hukum sinus dan pengukuran lapangan. Ke depan, hasilnya diteruskan ke "Contoh dua titik ukur", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan hukum sinus dan pengukuran lapangan dengan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menghitung tinggi gedung atau pohon ketika pengamat tidak dapat mengukur jarak horizontal langsung ke kaki objek.</p>
+  <h4>Poin bahasan</h4><p>Dua pengukuran elevasi $\alpha, \beta$ pada garis lurus berjarak $d$; triangulasi awal memakai hukum sinus lalu sinus siku-siku.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tinggi $H = d\frac{\sin\alpha\sin\beta}{\sin(\beta-\alpha)}$ dengan $\beta \gt \alpha$ dan pengamat searah.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Langkah 1: tentukan sudut puncak $\gamma=\beta-\alpha$. Langkah 2: cari jarak miring $s=d\sin\alpha/\sin(\beta-\alpha)$. Langkah 3: hitung $H=s\sin\beta$ [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pengamat bergerak maju $d=30\text{ m}$ menuju menara sehingga sudut elevasi naik dari $32^\circ$ menjadi $49^\circ$: $\gamma=17^\circ$, $s=30\sin 32^\circ/\sin 17^\circ\approx 54{,}38\text{ m}$, $H=s\sin 49^\circ\approx 41{,}04\text{ m}$. Latihan: hitung tinggi menara bila $d=50\text{ m}$, $\alpha=25^\circ$, $\beta=40^\circ$.</p>
+  <h4>Batas Cakupan</h4><p>Asumsi tinggi mata pengamat sama pada kedua titik berdiri dan tanah datar horizontal.</p>
+  <h4>Keterkaitan</h4><p>Menggabungkan metode ASA Bab 5 dan rasio siku-siku Buku 02.</p>
+  <h4>Kesalahan umum</h4><p>Memakai sudut $\beta$ sebagai sudut interior segitiga alih-alih pelurusnya $180^\circ-\beta$.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh dua titik ukur</h3></summary>
-
+  <summary><h3>B. Penentuan jarak antar dua puncak di seberang lembah</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah penentuan jarak antar dua puncak di seberang lembah dalam rangkaian hukum sinus dan pengukuran lapangan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh dua titik ukur secara tepat dalam rangkaian hukum sinus dan pengukuran lapangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok contoh dua titik ukur tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh dua titik ukur dalam hukum sinus dan pengukuran lapangan</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; kerangka kerja terkait: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh dua titik ukur sebagaimana dirumuskan pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Pembaca dikenalkan pada kosakata pokoknya — contoh dua titik ukur — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hukum sinus dan pengukuran lapangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh dua titik ukur diringkas oleh pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh dua titik ukur pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh dua titik ukur dari awal sampai akhir: rumusan soal, penerapan pakem hukum kosinus, luas setengah bc sin A, dan Heron pada contoh dua titik ukur, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh dua titik ukur yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh dua titik ukur dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini hukum sinus dan pengukuran lapangan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Jarak tak terjangkau") dan subbab berikutnya ("Memeriksa hasil") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Jarak tak terjangkau" sebagai bekal masuk; tanpa bekal itu, contoh dua titik ukur kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa hasil", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh dua titik ukur sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mengukur jarak antara dua titik tak terjangkau $P, Q$ dari dua stasiun dasar $A, B$ di satu sisi lembah.</p>
+  <h4>Poin bahasan</h4><p>Dua segitiga terhubung berbagi sisi basis $AB$: hitung $AP$ dan $AQ$ dengan hukum sinus.</p>
+  <h4>Definisi &amp; notasi</h4><p>Geometri segiempat planar $ABQP$; penguraian sudut bertingkat di $A$ dan $B$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Selesaikan $\triangle ABP$ untuk $AP$, selesaikan $\triangle ABQ$ untuk $AQ$; jika sudut apit $\angle PAQ$ diketahui, serahkan ke Buku 17 untuk $PQ$ [S4].</p>
+  <h4>Contoh &amp; latihan</h4><p>Basis $AB=100\text{ m}$: di $A$, sudut ke $P$ adalah $78^\circ$ dan ke $Q$ adalah $42^\circ$; di $B$, sudut ke $P$ adalah $60^\circ$ dan ke $Q$ adalah $85^\circ$. Diperoleh $AP\approx 129{,}69\text{ m}$ dan $AQ\approx 124{,}87\text{ m}$. Latihan: hitung pula panjang $BP$ dan $BQ$ memakai hukum sinus.</p>
+  <h4>Batas Cakupan</h4><p>Langkah terakhir mencari $PQ$ melalui SAS dialihkan ke Buku 17 sesuai batas cakupan.</p>
+  <h4>Keterkaitan</h4><p>Menunjukkan cara kerja triangulasi survei profesional.</p>
+  <h4>Kesalahan umum</h4><p>Menjumlahkan sudut ke $P$ dan $Q$ di satu titik tanpa memperhatikan apakah keduanya sepihak atau berlawanan pihak.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa hasil</h3></summary>
-
+  <summary><h3>C. Koreksi tinggi instrumen dan pengamat</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah koreksi tinggi instrumen dan pengamat dalam rangkaian hukum sinus dan pengukuran lapangan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa hasil secara tepat dalam rangkaian hukum sinus dan pengukuran lapangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa hasil tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa hasil dalam hukum sinus dan pengukuran lapangan</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; dimensi hitung terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa hasil, dibaca persis dalam pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Pembaca dikenalkan pada kosakata pokoknya — memeriksa hasil — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di hukum sinus dan pengukuran lapangan, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum kosinus, luas setengah bc sin A, dan Heron. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa hasil.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa hasil, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang hukum sinus dan pengukuran lapangan yang memuat memeriksa hasil: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah diterapkan pada memeriksa hasil baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa hasil diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa hasil, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini hukum sinus dan pengukuran lapangan dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh dua titik ukur") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh dua titik ukur" sebagai bekal masuk; tanpa bekal itu, memeriksa hasil kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menyesuaikan rumus triangulasi dasar dengan tinggi tripod teodolit atau tinggi mata pengamat.</p>
+  <h4>Poin bahasan</h4><p>Pemisahan segitiga optik di atas garis bidik horizontal dari jarak vertikal tanah ke lensa alat.</p>
+  <h4>Definisi &amp; notasi</h4><p>$H_{\text{total}} = H_{\text{optik}} + h_{\text{alat}}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Lakukan seluruh perhitungan hukum sinus pada bidang sejajar mata, baru tambahkan $h_{\text{alat}}$ satu kali di akhir [S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada hasil Subbab A ($H_{\text{optik}}\approx 41{,}04\text{ m}$), bila tinggi tripod teodolit $1{,}65\text{ m}$, tinggi aktual menara adalah $42{,}69\text{ m}$. Latihan: hitung tinggi puncak jika kedua titik berdiri memiliki selisih tinggi tanah $0{,}8\text{ m}$.</p>
+  <h4>Batas Cakupan</h4><p>Hanya koreksi tinggi konstan; beda elevasi miring dibahas di Bab 19.</p>
+  <h4>Keterkaitan</h4><p>Menambahkan realisme lapangan terhadap model ideal Subbab A.</p>
+  <h4>Kesalahan umum</h4><p>Menambahkan tinggi alat $1{,}65\text{ m}$ di dalam rumus sinus sebelum mengalikan jarak.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
+  <summary><h3>D. Mengukur tinggi objek di atas bukit berlereng</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah mengukur tinggi objek di atas bukit berlereng dalam rangkaian hukum sinus dan pengukuran lapangan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian hukum sinus dan pengukuran lapangan. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam hukum sinus dan pengukuran lapangan</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; kerangka kerja terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat dipahami mengikuti pakem cabang Trigonometri — hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — mencatat — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam hukum sinus dan pengukuran lapangan. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat bertumpu pada pakem cabang ini: hukum kosinus, luas setengah bc sin A, dan Heron. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi hukum sinus dan pengukuran lapangan diambil kasus yang memuat mencatat, lalu mencatat dikerjakan mengikuti pakem radian = busur/jari-jari dan 360 derajat = 2 pi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam hukum sinus dan pengukuran lapangan. Ruang subbab sebelumnya ("Memeriksa hasil") dan subbab berikutnya ("Mencatat sudut tersisa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa hasil" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat sudut tersisa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan hukum sinus dan pengukuran lapangan dengan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menerapkan hukum sinus saat pengamat berdiri pada tanah miring bersudut $\theta$ terhadap horizontal.</p>
+  <h4>Poin bahasan</h4><p>Segitiga miring tidak lagi siku-siku di kaki menara; semua sudut dikoreksi terhadap sudut lereng $\theta$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sudut antara lereng dan tiang vertikal adalah $90^\circ-\theta$ (saat pengamat di bawah lereng).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tentukan sudut puncak $\gamma=90^\circ-\beta$ dan sudut dasar $\alpha-\theta$, lalu langsung terapkan hukum sinus [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Lereng miring $\theta=15^\circ$, jarak miring dari kaki menara sepanjang lereng $d=40\text{ m}$, elevasi puncak $\beta=52^\circ$: sudut dalam bawah $52^\circ-15^\circ=37^\circ$, sudut puncak $90^\circ-52^\circ=38^\circ$, tinggi menara $h=40\sin 37^\circ/\sin 38^\circ\approx 39{,}10\text{ m}$. Latihan: hitung tinggi bila pengamat berdiri di atas lereng.</p>
+  <h4>Batas Cakupan</h4><p>Hanya lereng bidang lurus dengan sudut $\theta$ seragam.</p>
+  <h4>Keterkaitan</h4><p>Transisi langsung menuju kajian kasus lahan miring pada Bab 19.</p>
+  <h4>Kesalahan umum</h4><p>Memakai rumus tangen $h=d\tan\beta$ pada tanah miring tanpa memperhitungkan sudut lereng $\theta$.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat sudut tersisa</h3></summary>
-
+  <summary><h3>E. Evaluasi ketidakpastian sudut teodolit</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah evaluasi ketidakpastian sudut teodolit dalam rangkaian hukum sinus dan pengukuran lapangan.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat sudut tersisa secara tepat dalam rangkaian hukum sinus dan pengukuran lapangan. Pada akhir subbab, pembaca sanggup membedakan mencatat sudut tersisa dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam hukum sinus dan pengukuran lapangan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat sudut tersisa dalam hukum sinus dan pengukuran lapangan</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; dimensi hitung terkait: persamaan sin x = a: x = (-1)^k arcsin a + k pi</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat sudut tersisa sebagaimana dirumuskan pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Unsur istilah yang menyusunnya (mencatat sudut tersisa) diurai lebih dulu, sebab kekeliruan pada hukum sinus dan pengukuran lapangan umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat sudut tersisa diringkas oleh pakem cabang berikut: hukum kosinus, luas setengah bc sin A, dan Heron. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat sudut tersisa pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat sudut tersisa dari awal sampai akhir: rumusan soal, penerapan pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC pada mencatat sudut tersisa, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat sudut tersisa yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat sudut tersisa dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam hukum sinus dan pengukuran lapangan. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, mencatat sudut tersisa kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal hukum sinus dan pengukuran lapangan untuk dipakai pada bab berikutnya, "Gabungan hukum sinus dan Pythagoras". Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat sudut tersisa sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menaksir rentang batas bawah dan atas tinggi objek bila sudut elevasi memiliki toleransi baca $\pm 0{,}5^\circ$.</p>
+  <h4>Poin bahasan</h4><p>Analisis batas ekstrem: hitung $H_{\min}$ dan $H_{\max}$ pada sudut baca terjauh yang masih konsisten.</p>
+  <h4>Definisi &amp; notasi</h4><p>Lebar selang ketidakpastian $\Delta H = (H_{\max}-H_{\min})/2$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Evaluasi ulang pada $(\alpha+\delta, \beta-\delta)$ dan $(\alpha-\delta, \beta+\delta)$ untuk melihat skenario terburuk [S6].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada Subbab A ($d=30\text{ m}, \alpha=32^\circ, \beta=49^\circ$), selisih baca $\beta-\alpha$ terburuk mengecil ke $16^\circ$ sehingga $H$ bergeser tajam ke $43{,}58\text{ m}$ ($+6{,}2\%$). Latihan: ukur sensitivitas bila jarak geser $d$ diperbesar menjadi $60\text{ m}$.</p>
+  <h4>Batas Cakupan</h4><p>Pendekatan batas skenario, bukan propagasi varians statistik.</p>
+  <h4>Keterkaitan</h4><p>Menguatkan analisis sensitivitas Bab 5/D.</p>
+  <h4>Kesalahan umum</h4><p>Mengasumsikan galat sudut $\pm 0{,}5^\circ$ hanya berdampak $\pm 0{,}5\%$ pada jarak.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 16: Gabungan hukum sinus dan Pythagoras</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Hukum Sinus: Kasus Ambigu dan Penyelesaian Segitiga" (Bidang Matematika, cabang Trigonometri, kelompok 04. Segitiga dan Aplikasi Bidang). Isi bab bergerak melalui segitiga dengan garis tinggi; Contoh pembagian dua segitiga; Memeriksa sisi; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan gabungan hukum sinus dan Pythagoras sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 16: Gabungan Hukum Sinus dan Teorema Pythagoras</h2></summary>
+<p><strong>Catatan:</strong> Bab ini mengajarkan pemecahan bangun kompleks dengan memadukan segitiga sembarang (hukum sinus) dan segitiga siku-siku (Pythagoras) dalam satu alur berurutan.</p>
   <details>
-  <summary><h3>A. Segitiga dengan garis tinggi</h3></summary>
-
+  <summary><h3>A. Penguraian segitiga sembarang menjadi dua siku-siku</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah penguraian segitiga sembarang menjadi dua siku-siku dalam rangkaian gabungan hukum sinus dan teorema pythagoras.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan segitiga dengan garis tinggi secara tepat dalam rangkaian gabungan hukum sinus dan Pythagoras. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok segitiga dengan garis tinggi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok segitiga dengan garis tinggi dalam gabungan hukum sinus dan Pythagoras</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; dimensi hitung terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah segitiga dengan garis tinggi, dibaca persis dalam pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — segitiga dengan garis tinggi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gabungan hukum sinus dan Pythagoras. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: perbandingan demi-sami-desa pada segitiga siku-siku. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks segitiga dengan garis tinggi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada segitiga dengan garis tinggi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gabungan hukum sinus dan Pythagoras yang memuat segitiga dengan garis tinggi: diketahui dan ditanyakan ditulis lebih dulu, pakem hukum kosinus, luas setengah bc sin A, dan Heron diterapkan pada segitiga dengan garis tinggi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada segitiga dengan garis tinggi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada segitiga dengan garis tinggi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gabungan hukum sinus dan Pythagoras. Ruang subbab berikutnya ("Contoh pembagian dua segitiga") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, segitiga dengan garis tinggi meletakkan bekal bagi seluruh rangkaian gabungan hukum sinus dan Pythagoras. Ke depan, hasilnya diteruskan ke "Contoh pembagian dua segitiga", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memecahkan segitiga menggunakan garis tinggi internal sehingga dapat diverifikasi bersamaan lewat hukum sinus dan Pythagoras.</p>
+  <h4>Poin bahasan</h4><p>Pembagian alas $c = c_1 + c_2$; tinggi bersama $h$ sebagai penghubung kedua segitiga siku-siku.</p>
+  <h4>Definisi &amp; notasi</h4><p>$h = b\sin A$, $c_1 = b\cos A$, $a^2 = h^2 + (c-c_1)^2$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gunakan hukum sinus untuk mencari elemen pertama, lalu gunakan Pythagoras pada segitiga tinggi untuk verifikasi independen [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Segitiga $A=40^\circ, c=20, B=65^\circ$ ($C=75^\circ$): hukum sinus memberi $a\approx 13{,}31, b\approx 18{,}77$. Proyeksi memberi $h\approx 12{,}07, c_1\approx 14{,}38, c_2\approx 5{,}62$, dan $\sqrt{12{,}07^2+5{,}62^2}\approx 13{,}31$ (cocok!). Latihan: terapkan dekomposisi sama pada segitiga tumpul.</p>
+  <h4>Batas Cakupan</h4><p>Garis tinggi dipakai untuk dekomposisi bangun datar; bukan pengganti hukum kosinus Buku 17.</p>
+  <h4>Keterkaitan</h4><p>Memadukan rasio Buku 02 dengan Bab 2 dan 4.</p>
+  <h4>Kesalahan umum</h4><p>Mengurangkan $c_1$ dari $c$ tanpa menyadari kaki tinggi berada di luar ruas saat sudut $A$ tumpul.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh pembagian dua segitiga</h3></summary>
-
+  <summary><h3>B. Menghitung diagonal dan tinggi rangka jembatan truss</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menghitung diagonal dan tinggi rangka jembatan truss dalam rangkaian gabungan hukum sinus dan teorema pythagoras.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh pembagian dua segitiga secara tepat dalam rangkaian gabungan hukum sinus dan Pythagoras. Pada akhir subbab, pembaca sanggup membedakan contoh pembagian dua segitiga dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam gabungan hukum sinus dan Pythagoras.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh pembagian dua segitiga dalam gabungan hukum sinus dan Pythagoras</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; kerangka kerja terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: contoh pembagian dua segitiga dipahami mengikuti pakem cabang Trigonometri — hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — contoh pembagian dua segitiga — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gabungan hukum sinus dan Pythagoras. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada contoh pembagian dua segitiga bertumpu pada pakem cabang ini: perbandingan demi-sami-desa pada segitiga siku-siku. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal contoh pembagian dua segitiga dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gabungan hukum sinus dan Pythagoras diambil kasus yang memuat contoh pembagian dua segitiga, lalu contoh pembagian dua segitiga dikerjakan mengikuti pakem hukum kosinus, luas setengah bc sin A, dan Heron sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data contoh pembagian dua segitiga dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga contoh pembagian dua segitiga harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gabungan hukum sinus dan Pythagoras dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Segitiga dengan garis tinggi") dan subbab berikutnya ("Memeriksa sisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Segitiga dengan garis tinggi" sebagai bekal masuk; tanpa bekal itu, contoh pembagian dua segitiga kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sisi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan gabungan hukum sinus dan Pythagoras dengan pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menganalisis panjang batang penyangga pada segmen rangka segitiga asimetris yang berbagi simpul vertikal.</p>
+  <h4>Poin bahasan</h4><p>Transmisi panjang dari segmen siku-siku pertama menuju segmen sembarang kedua memakai hukum sinus.</p>
+  <h4>Definisi &amp; notasi</h4><p>Panjang batang miring $L_i$ dan sudut sambungan $\phi_i$ antar batang.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung sisi tegak/miring memakai Pythagoras terlebih dahulu, lalu pakai sebagai sisi diketahui pada segitiga sebelahnya [S4].</p>
+  <h4>Contoh &amp; latihan</h4><p>Bentang bawah $6\text{ m}$ dengan tiang tegak $4\text{ m}$ memberi rusuk miring $s=\sqrt{6^2+4^2}=2\sqrt{13}\approx 7{,}211\text{ m}$. Segitiga bersebelahan bertumpu pada $s$ dengan sudut $38^\circ$ dan $64^\circ$ menghasilkan batang lanjut $7{,}211\sin 38^\circ/\sin 78^\circ\approx 4{,}539\text{ m}$. Latihan: hitung batang kedua dalam segitiga lanjutan tersebut.</p>
+  <h4>Batas Cakupan</h4><p>Analisis geometri panjang saja; gaya tarik/tekan struktural dibahas di bidang Teknik Mesin/Sipil.</p>
+  <h4>Keterkaitan</h4><p>Menunjukkan kegunaan praktis koordinasi dua teorema di bidang konstruksi.</p>
+  <h4>Kesalahan umum</h4><p>Menganggap sudut di simpul antara dua batang selalu membentuk $90^\circ$.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa sisi</h3></summary>
-
+  <summary><h3>C. Menghitung jarak tiga dimensi sederhana lewat dua bidang</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menghitung jarak tiga dimensi sederhana lewat dua bidang dalam rangkaian gabungan hukum sinus dan teorema pythagoras.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sisi secara tepat dalam rangkaian gabungan hukum sinus dan Pythagoras. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa sisi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sisi dalam gabungan hukum sinus dan Pythagoras</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dimensi hitung terkait: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa sisi dipahami mengikuti pakem cabang Trigonometri — hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Unsur istilah yang menyusunnya (memeriksa sisi) diurai lebih dulu, sebab kekeliruan pada gabungan hukum sinus dan Pythagoras umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa sisi bertumpu pada pakem cabang ini: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa sisi dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gabungan hukum sinus dan Pythagoras diambil kasus yang memuat memeriksa sisi, lalu memeriksa sisi dikerjakan mengikuti pakem hukum kosinus, luas setengah bc sin A, dan Heron sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa sisi dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa sisi harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gabungan hukum sinus dan Pythagoras. Ruang subbab sebelumnya ("Contoh pembagian dua segitiga") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh pembagian dua segitiga" sebagai bekal masuk; tanpa bekal itu, memeriksa sisi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan gabungan hukum sinus dan Pythagoras dengan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada memeriksa sisi, kekeliruan khas pembaca adalah tertukar antara memeriksa sisi dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Menghitung panjang kabel atau tali penahan tiang vertikal menggunakan kombinasi bidang datar horizontal dan bidang vertikal siku-siku.</p>
+  <h4>Poin bahasan</h4><p>Tahap 1: hukum sinus pada alas datar untuk jarak kaki jangkar. Tahap 2: Pythagoras di bidang vertikal untuk panjang kabel.</p>
+  <h4>Definisi &amp; notasi</h4><p>$L_{\text{kabel}} = \sqrt{H_{\text{tiang}}^2 + d_{\text{alas}}^2}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Pisahkan sketsa menjadi tampak atas (planar hukum sinus) dan tampak samping (siku-siku Pythagoras) [S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Dua jangkar $A,B$ berjarak $18\text{ m}$ melihat kaki tiang $C$ dengan $\angle A=50^\circ, \angle B=62^\circ$: $AC\approx 17{,}14\text{ m}, BC\approx 14{,}87\text{ m}$. Jika tinggi tiang $20\text{ m}$, kabel dari $A$ sepanjang $\sqrt{20^2+17{,}14^2}\approx 26{,}34\text{ m}$. Latihan: hitung panjang kabel dari $B$.</p>
+  <h4>Batas Cakupan</h4><p>Hanya objek vertikal tegak lurus bidang datar; tiang miring memerlukan trigonometri ruang.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan geometri bidang Bab 15 dengan konsep awal 3D.</p>
+  <h4>Kesalahan umum</h4><p>Menjumlahkan jarak datar dan tinggi secara langsung atau memasukkan $20\text{ m}$ ke hukum sinus alas.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
+  <summary><h3>D. Menentukan jarak garis singgung dan jari-jari lingkaran</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah menentukan jarak garis singgung dan jari-jari lingkaran dalam rangkaian gabungan hukum sinus dan teorema pythagoras.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian gabungan hukum sinus dan Pythagoras. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam gabungan hukum sinus dan Pythagoras</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; kerangka kerja terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: mencatat dipahami mengikuti pakem cabang Trigonometri — hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Pembaca dikenalkan pada kosakata pokoknya — mencatat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gabungan hukum sinus dan Pythagoras, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada mencatat bertumpu pada pakem cabang ini: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal mencatat dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi gabungan hukum sinus dan Pythagoras diambil kasus yang memuat mencatat, lalu mencatat dikerjakan mengikuti pakem hukum kosinus, luas setengah bc sin A, dan Heron sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data mencatat dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga mencatat harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam gabungan hukum sinus dan Pythagoras. Ruang subbab sebelumnya ("Memeriksa sisi") dan subbab berikutnya ("Menyusun pasangan sisi sudut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa sisi" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun pasangan sisi sudut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan gabungan hukum sinus dan Pythagoras dengan pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada mencatat, kekeliruan khas pembaca adalah tertukar antara mencatat dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mengombinasikan sifat sudut siku-siku garis singgung lingkaran dengan hukum sinus untuk mencari jarak titik luar.</p>
+  <h4>Poin bahasan</h4><p>Segitiga $OAP$ siku-siku di $A$ (titik singgung) bersama segitiga luar $PAB$ yang sembarang.</p>
+  <h4>Definisi &amp; notasi</h4><p>$PO = \sqrt{R^2 + PA^2}$, dikaitkan dengan sisi bersama pada $\triangle PAB$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tandai seluruh sudut $90^\circ$ antara jari-jari dan garis singgung sebelum menyusun proporsi sinus [S5].</p>
+  <h4>Contoh &amp; latihan</h4><p>Lingkaran berjari-jari $9\text{ cm}$, panjang garis singgung $PA=12\text{ cm}$: Pythagoras memberi $PO=15\text{ cm}$. Dari sudut $\angle APB=40^\circ$, hukum sinus pada segitiga luar menentukan jarak ke titik pengamat $B$. Latihan: susun langkah menghitung jarak $PB$ jika $\angle PAB=75^\circ$ dan $\angle PBA=50^\circ$.</p>
+  <h4>Batas Cakupan</h4><p>Terbatas pada garis singgung tunggal terhadap satu lingkaran.</p>
+  <h4>Keterkaitan</h4><p>Melengkapi aplikasi lingkaran luar Bab 8 dengan geometri garis singgung.</p>
+  <h4>Kesalahan umum</h4><p>Mengira garis dari pusat ke titik tengah tali busur sama panjang dengan jarak ke titik luar.</p>
   </details>
-
   <details>
-  <summary><h3>E. Menyusun pasangan sisi sudut</h3></summary>
-
+  <summary><h3>E. Latihan integrasi bangun segiempat tak beraturan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah latihan integrasi bangun segiempat tak beraturan dalam rangkaian gabungan hukum sinus dan teorema pythagoras.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun pasangan sisi sudut secara tepat dalam rangkaian gabungan hukum sinus dan Pythagoras. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyusun pasangan sisi sudut dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun pasangan sisi sudut dalam gabungan hukum sinus dan Pythagoras</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun pasangan sisi sudut, dibaca persis dalam pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — menyusun pasangan sisi sudut — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam gabungan hukum sinus dan Pythagoras. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun pasangan sisi sudut.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun pasangan sisi sudut, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang gabungan hukum sinus dan Pythagoras yang memuat menyusun pasangan sisi sudut: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah diterapkan pada menyusun pasangan sisi sudut baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun pasangan sisi sudut diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun pasangan sisi sudut, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam gabungan hukum sinus dan Pythagoras. Ruang subbab sebelumnya ("Mencatat") dan subbab berikutnya ("Memeriksa banyak solusi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, menyusun pasangan sisi sudut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa banyak solusi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun pasangan sisi sudut ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Memecahkan seluruh sisi dan diagonal segiempat yang terbelah menjadi satu segitiga siku-siku dan satu segitiga sembarang.</p>
+  <h4>Poin bahasan</h4><p>Alur kerja dua tahap: kunci sisi persekutuan (diagonal) sebagai penghubung kedua bangun.</p>
+  <h4>Definisi &amp; notasi</h4><p>Diagonal $d=\overline{BD}$ membagi $ABCD$ menjadi $\triangle ABD$ (siku-siku) dan $\triangle BCD$ (sembarang).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Selesaikan $\triangle ABD$ tuntas dengan Pythagoras/tangen, catat $d$ presisi penuh, lalu masuk ke $\triangle BCD$ dengan hukum sinus [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada segiempat $ABCD$ dengan $\angle A=90^\circ, AB=8\text{ m}, AD=15\text{ m}$, diperoleh $d=17\text{ m}$. Jika pada $\triangle BCD$, $\angle C=55^\circ$ dan $\angle CBD=48^\circ$, maka $CD=17\sin 48^\circ/\sin 55^\circ\approx 15{,}42\text{ m}$ dan $BC\approx 20{,}23\text{ m}$. Latihan: hitung keliling total segiempat $ABCD$.</p>
+  <h4>Batas Cakupan</h4><p>Tanpa membahas luas segiempat siklik (Brahmagupta).</p>
+  <h4>Keterkaitan</h4><p>Menyiapkan dekomposisi poligon bidang miring Bab 18 dan 19.</p>
+  <h4>Kesalahan umum</h4><p>Membulatkan diagonal penghubung terlalu kasar sebelum memasukkannya ke perhitungan segitiga kedua.</p>
   </details>
-
-  <details>
-  <summary><h3>F. Memeriksa banyak solusi</h3></summary>
-
-  <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa banyak solusi secara tepat dalam rangkaian gabungan hukum sinus dan Pythagoras. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok memeriksa banyak solusi tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa banyak solusi dalam gabungan hukum sinus dan Pythagoras</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: hukum kosinus, luas setengah bc sin A, dan Heron</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa banyak solusi sebagaimana dirumuskan pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Pembaca dikenalkan pada kosakata pokoknya — memeriksa banyak solusi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di gabungan hukum sinus dan Pythagoras, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa banyak solusi diringkas oleh pakem cabang berikut: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa banyak solusi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa banyak solusi dari awal sampai akhir: rumusan soal, penerapan pakem hukum kosinus, luas setengah bc sin A, dan Heron pada memeriksa banyak solusi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa banyak solusi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa banyak solusi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini gabungan hukum sinus dan Pythagoras dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Menyusun pasangan sisi sudut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun pasangan sisi sudut" sebagai bekal masuk; tanpa bekal itu, memeriksa banyak solusi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal gabungan hukum sinus dan Pythagoras untuk dipakai pada bab berikutnya, "Pemeriksaan hasil". Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa banyak solusi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa banyak solusi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam gabungan hukum sinus dan Pythagoras. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
-  </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 17: Pemeriksaan hasil</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Hukum Sinus: Kasus Ambigu dan Penyelesaian Segitiga" (Bidang Matematika, cabang Trigonometri, kelompok 04. Segitiga dan Aplikasi Bidang). Isi bab bergerak melalui memeriksa jumlah sudut; Contoh hasil 179 derajat; Memeriksa selisih; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pemeriksaan hasil sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 17: Protokol Pemeriksaan dan Verifikasi Hasil</h2></summary>
+<p><strong>Catatan:</strong> Bab ini merumuskan prosedur pemeriksaan independen 5 langkah untuk memastikan tidak ada kesalahan logika, tanda, pembulatan, maupun kasus terlewat dalam penyelesaian akhir.</p>
   <details>
-  <summary><h3>A. Memeriksa jumlah sudut</h3></summary>
-
+  <summary><h3>A. Pemeriksaan jumlah sudut dan konsistensi domain</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah pemeriksaan jumlah sudut dan konsistensi domain dalam rangkaian protokol pemeriksaan dan verifikasi hasil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa jumlah sudut secara tepat dalam rangkaian pemeriksaan hasil. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai memeriksa jumlah sudut — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa jumlah sudut dalam pemeriksaan hasil</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa jumlah sudut dipahami mengikuti pakem cabang Trigonometri — jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Unsur istilah yang menyusunnya (memeriksa jumlah sudut) diurai lebih dulu, sebab kekeliruan pada pemeriksaan hasil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa jumlah sudut bertumpu pada pakem cabang ini: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa jumlah sudut dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pemeriksaan hasil diambil kasus yang memuat memeriksa jumlah sudut, lalu memeriksa jumlah sudut dikerjakan mengikuti pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa jumlah sudut dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa jumlah sudut harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pemeriksaan hasil. Ruang subbab berikutnya ("Contoh hasil 179 derajat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, memeriksa jumlah sudut meletakkan bekal bagi seluruh rangkaian pemeriksaan hasil. Ke depan, hasilnya diteruskan ke "Contoh hasil 179 derajat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan pemeriksaan hasil dengan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memastikan seluruh sudut hasil berada di $(0^\circ, 180^\circ)$ dan berjumlah tepat $180^\circ$ dalam batas toleransi pembulatan.</p>
+  <h4>Poin bahasan</h4><p>Uji $A+B+C=180^\circ \pm 0{,}02^\circ$; uji tidak ada sisi nol atau negatif.</p>
+  <h4>Definisi &amp; notasi</h4><p>Syarat wajib: $a,b,c \gt 0$ dan $|(A+B+C)-180^\circ| \le 0{,}02^\circ$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Selalu tulis baris 'Cek sudut:' tepat di bawah jawaban akhir sebelum melanjutkan ke uji sisi [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Hasil sudut $38{,}42^\circ + 74{,}18^\circ + 67{,}41^\circ = 180{,}01^\circ$ (lolos toleransi pembulatan 2 desimal). Latihan: temukan galat pada tiga set sudut hasil siswa.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menggantikan uji ketaksamaan sisi.</p>
+  <h4>Keterkaitan</h4><p>Langkah 1 dari protokol verifikasi menyeluruh.</p>
+  <h4>Kesalahan umum</h4><p>Meloloskan hasil $A+B+C=181{,}2^\circ$ dengan dalih sekadar pembulatan.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh hasil 179 derajat</h3></summary>
-
+  <summary><h3>B. Uji kesesuaian urutan sisi terhadap sudut</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah uji kesesuaian urutan sisi terhadap sudut dalam rangkaian protokol pemeriksaan dan verifikasi hasil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh hasil 179 derajat secara tepat dalam rangkaian pemeriksaan hasil. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai contoh hasil 179 derajat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh hasil 179 derajat dalam pemeriksaan hasil</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; kerangka kerja terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti contoh hasil 179 derajat sebagaimana dirumuskan pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Unsur istilah yang menyusunnya (contoh hasil 179 derajat) diurai lebih dulu, sebab kekeliruan pada pemeriksaan hasil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur contoh hasil 179 derajat diringkas oleh pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi contoh hasil 179 derajat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus contoh hasil 179 derajat dari awal sampai akhir: rumusan soal, penerapan pakem radian = busur/jari-jari dan 360 derajat = 2 pi pada contoh hasil 179 derajat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data contoh hasil 179 derajat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang contoh hasil 179 derajat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pemeriksaan hasil dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Memeriksa jumlah sudut") dan subbab berikutnya ("Memeriksa selisih") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa jumlah sudut" sebagai bekal masuk; tanpa bekal itu, contoh hasil 179 derajat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa selisih", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil contoh hasil 179 derajat sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada contoh hasil 179 derajat rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pemeriksaan hasil. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Memvalidasi bahwa urutan naik ketiga sisi identik dengan urutan naik ketiga sudut di hadapannya.</p>
+  <h4>Poin bahasan</h4><p>Pembandingan peringkat $(a,b,c)$ dan $(A,B,C)$; deteksi cepat kesalahan tertukar pasangan huruf.</p>
+  <h4>Definisi &amp; notasi</h4><p>$A \lt B \lt C \iff a \lt b \lt c$; jika dua sudut sama maka dua sisi juga sama.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun kedua urutan secara sejajar menggunakan tanda $\lt$ atau $=$; gagal bila ada satu saja inversi [S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada segitiga $A=32^\circ, B=58^\circ, C=90^\circ$: urutan sudut $A \lt B \lt C$ wajib cocok dengan $a=5{,}30 \lt b=8{,}48 \lt c=10{,}00$. Latihan: identifikasi inversi pada 4 hasil segitiga lengkap.</p>
+  <h4>Batas Cakupan</h4><p>Uji kualitatif cepat; tidak mendeteksi kesalahan penskalaan merata.</p>
+  <h4>Keterkaitan</h4><p>Memanfaatkan teorema monotonisitas Bab 3/A.</p>
+  <h4>Kesalahan umum</h4><p>Mengabaikan tanda sama dengan saat dua sudut identik tetapi hasil sisi berbeda jauh akibat pembulatan salah.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa selisih</h3></summary>
-
+  <summary><h3>C. Uji ulang memakai persamaan proyeksi independen</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah uji ulang memakai persamaan proyeksi independen dalam rangkaian protokol pemeriksaan dan verifikasi hasil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa selisih secara tepat dalam rangkaian pemeriksaan hasil. Pada akhir subbab, pembaca sanggup membedakan memeriksa selisih dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pemeriksaan hasil.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa selisih dalam pemeriksaan hasil</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa selisih dipahami mengikuti pakem cabang Trigonometri — jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Pembaca dikenalkan pada kosakata pokoknya — memeriksa selisih — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pemeriksaan hasil, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa selisih bertumpu pada pakem cabang ini: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa selisih dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi pemeriksaan hasil diambil kasus yang memuat memeriksa selisih, lalu memeriksa selisih dikerjakan mengikuti pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa selisih dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa selisih harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini pemeriksaan hasil dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh hasil 179 derajat") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh hasil 179 derajat" sebagai bekal masuk; tanpa bekal itu, memeriksa selisih kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan pemeriksaan hasil dengan pakem hukum kosinus, luas setengah bc sin A, dan Heron; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Memverifikasi kebenaran panjang dan sudut menggunakan identitas $a=b\cos C+c\cos B$ yang tidak berasal langsung dari hukum sinus.</p>
+  <h4>Poin bahasan</h4><p>Perbedaan fungsi trigonometri (kosinus vs sinus) mampu menangkap kekeliruan input atau sudut tumpul.</p>
+  <h4>Definisi &amp; notasi</h4><p>Tiga persamaan proyeksi: $a=b\cos C+c\cos B$, $b=c\cos A+a\cos C$, $c=a\cos B+b\cos A$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Substitusikan lima besaran ke salah satu persamaan proyeksi dan hitung residu $|a - (b\cos C+c\cos B)|$ [S4].</p>
+  <h4>Contoh &amp; latihan</h4><p>Hasil $A=115^\circ, B=28^\circ, C=37^\circ, a=21{,}08, b=10{,}92, c=14{,}00$: uji $b\cos A+a\cos B = 10{,}92(-0{,}4226)+21{,}08(0{,}8829) \approx -4{,}615+18{,}612=13{,}997 \approx 14{,}00$ (lulus!). Latihan: verifikasi ulang dua soal dari Bab 11.</p>
+  <h4>Batas Cakupan</h4><p>Tidak menguraikan pembuktian hukum kosinus Buku 17.</p>
+  <h4>Keterkaitan</h4><p>Melanjutkan teknik verifikasi Bab 4/E ke standar wajib seluruh buku.</p>
+  <h4>Kesalahan umum</h4><p>Menggunakan $\cos 115^\circ$ bernilai positif sehingga persamaan proyeksi gagal dicocokkan.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
+  <summary><h3>D. Uji konsistensi diameter lingkaran luar $2R$</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah uji konsistensi diameter lingkaran luar $2r$ dalam rangkaian protokol pemeriksaan dan verifikasi hasil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian pemeriksaan hasil. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam pemeriksaan hasil</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat, dibaca persis dalam pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Unsur istilah yang menyusunnya (mencatat) diurai lebih dulu, sebab kekeliruan pada pemeriksaan hasil umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pemeriksaan hasil yang memuat mencatat: diketahui dan ditanyakan ditulis lebih dulu, pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat diterapkan pada mencatat baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam pemeriksaan hasil. Ruang subbab sebelumnya ("Memeriksa selisih") dan subbab berikutnya ("Memeriksa banyak solusi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa selisih" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa banyak solusi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Memastikan ketiga nisbah $a/\sin A$, $b/\sin B$, dan $c/\sin C$ menghasilkan angka yang sama dalam batas $0{,}05\%$.</p>
+  <h4>Poin bahasan</h4><p>Komparasi ketiga nilai $2R$ dari hasil akhir; sensitif terhadap kesalahan penyalinan angka digit.</p>
+  <h4>Definisi &amp; notasi</h4><p>$\Delta_{\text{rel}} = \frac{\max(k_i)-\min(k_i)}{\text{rata-rata}(k_i)}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung $k_1=a/\sin A, k_2=b/\sin B, k_3=c/\sin C$; periksa galat relatif $\lt 0{,}001$ [S5].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada segitiga $a=14{,}87, A=63^\circ, b=12{,}40, B=48^\circ, c=15{,}60, C=69^\circ$: peroleh $k_1=16{,}689, k_2=16{,}686, k_3=16{,}710$; residu maksimum $0{,}14\%$ (akibat pembulatan 2 desimal pada $c$). Latihan: uji $k_i$ pada satu hasil SSA Bab 12.</p>
+  <h4>Batas Cakupan</h4><p>Hanya konsistensi internal terhadap hukum sinus; tetap harus dipasangkan dengan Subbab C.</p>
+  <h4>Keterkaitan</h4><p>Menggunakan makna diameter Bab 8/A sebagai alat audit cepat.</p>
+  <h4>Kesalahan umum</h4><p>Menyimpulkan jawaban sudah benar hanya karena ketiga $k_i$ sama, padahal sudut awal salah disalin.</p>
   </details>
-
   <details>
-  <summary><h3>E. Memeriksa banyak solusi</h3></summary>
-
+  <summary><h3>E. Audit khusus cabang ganda dan satuan akhir</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah audit khusus cabang ganda dan satuan akhir dalam rangkaian protokol pemeriksaan dan verifikasi hasil.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa banyak solusi secara tepat dalam rangkaian pemeriksaan hasil. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa banyak solusi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa banyak solusi dalam pemeriksaan hasil</li>
-    <li>Kerangka: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga; dimensi hitung terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah memeriksa banyak solusi, dibaca persis dalam pakem cabang Trigonometri: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Istilah penyusunnya — memeriksa banyak solusi — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pemeriksaan hasil. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks memeriksa banyak solusi.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada memeriksa banyak solusi, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pemeriksaan hasil yang memuat memeriksa banyak solusi: diketahui dan ditanyakan ditulis lebih dulu, pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier diterapkan pada memeriksa banyak solusi baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada memeriksa banyak solusi diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada memeriksa banyak solusi, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pemeriksaan hasil. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, memeriksa banyak solusi kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pemeriksaan hasil untuk dipakai pada bab berikutnya, "Segitiga sembarang dan skala". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menyusun daftar periksa penutup sebelum menyerahkan solusi soal SSA atau soal cerita.</p>
+  <h4>Poin bahasan</h4><p>Pastikan: cabang kedua sudah diuji; satuan meter/km/derajat tertulis; hasil masuk akal secara fisik.</p>
+  <h4>Definisi &amp; notasi</h4><p>Daftar 5 centang: (1) Domain, (2) Urutan, (3) Proyeksi, (4) Cabang SSA, (5) Satuan fisik.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Beri tanda centang tertulis untuk tiap tahap; tolak jawaban jika satu poin belum diperiksa [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Contoh audit pada soal Bab 13/C: dua posisi kapal $5{,}10\text{ km}$ dan $15{,}69\text{ km}$ sama-sama lolos proyeksi, cek satuan km, dan cek kedua cabang positif. Latihan: audit lengkap satu pekerjaan soal cerita Bab 15.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas penulisan laporan statistik formal.</p>
+  <h4>Keterkaitan</h4><p>Pintu mutu akhir sebelum penerapan sintesis Bab 18 dan 19.</p>
+  <h4>Kesalahan umum</h4><p>Melupakan satuan panjang pada soal cerita berskala campuran meter dan kilometer.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 18: Segitiga sembarang dan skala</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini berada dalam buku "Hukum Sinus: Kasus Ambigu dan Penyelesaian Segitiga" (Bidang Matematika, cabang Trigonometri, kelompok 04. Segitiga dan Aplikasi Bidang). Isi bab bergerak melalui gambar berskala; Contoh skala 1 banding 200; Memeriksa panjang; Mencatat. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan segitiga sembarang dan skala sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 18: Segitiga Sembarang, Skala, dan Perancangan Model</h2></summary>
+<p><strong>Catatan:</strong> Bab ini menerapkan hukum sinus pada transformasi kesebangunan, pembacaan skala peta arsitektur, dan perancangan rangka model fisik proporsional.</p>
   <details>
-  <summary><h3>A. Gambar berskala</h3></summary>
-
+  <summary><h3>A. Invariansi sudut dan penskalaan linier</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah invariansi sudut dan penskalaan linier dalam rangkaian segitiga sembarang, skala, dan perancangan model.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan gambar berskala secara tepat dalam rangkaian segitiga sembarang dan skala. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil gambar berskala dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok gambar berskala dalam segitiga sembarang dan skala</li>
-    <li>Kerangka: hukum kosinus, luas setengah bc sin A, dan Heron; dimensi hitung terkait: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah gambar berskala, dibaca persis dalam pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Pembaca dikenalkan pada kosakata pokoknya — gambar berskala — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di segitiga sembarang dan skala, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: perbandingan demi-sami-desa pada segitiga siku-siku. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks gambar berskala.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada gambar berskala, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang segitiga sembarang dan skala yang memuat gambar berskala: diketahui dan ditanyakan ditulis lebih dulu, pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine diterapkan pada gambar berskala baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada gambar berskala diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada gambar berskala, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini segitiga sembarang dan skala dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Contoh skala 1 banding 200") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, gambar berskala meletakkan bekal bagi seluruh rangkaian segitiga sembarang dan skala. Ke depan, hasilnya diteruskan ke "Contoh skala 1 banding 200", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Membuktikan bahwa memperbesar seluruh sisi segitiga dengan faktor $s$ mempertahankan sudut sekaligus menggandakan $2R$ sebesar $s$.</p>
+  <h4>Poin bahasan</h4><p>Hukum kesebangunan AAA; dampak faktor skala $s$ pada sisi, keliling, dan diameter lingkaran luar.</p>
+  <h4>Definisi &amp; notasi</h4><p>$a'=sa, b'=sb, c'=sc \implies R'=sR$ dan $A'=A, B'=B, C'=C$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung sudut dari model kecil sekali saja, lalu kalikan seluruh panjang sisi dengan faktor skala $s$ [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Model jembatan berskala $1:250$ memiliki sisi segitiga $8\text{ cm}, 11\text{ cm}$ dengan sudut $A=42^\circ, B=63^\circ$. Panjang sebenarnya adalah $20\text{ m}, 27{,}5\text{ m}$, sedangkan sudut tetap $42^\circ, 63^\circ, 75^\circ$. Latihan: hitung sisi ketiga nyata dan diameter lingkaran luar nyata.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas skala luas ($s^2$) atau volume ($s^3$) secara ekstensif.</p>
+  <h4>Keterkaitan</h4><p>Menggunakan kembali konsep rasio sinus Bab 3/B.</p>
+  <h4>Kesalahan umum</h4><p>Mengalikan besar sudut dalam derajat dengan faktor skala $s$.</p>
   </details>
-
   <details>
-  <summary><h3>B. Contoh skala 1 banding 200</h3></summary>
-
+  <summary><h3>B. Konversi skala peta topografi dan jarak lapangan</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah konversi skala peta topografi dan jarak lapangan dalam rangkaian segitiga sembarang, skala, dan perancangan model.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan contoh skala 1 banding 200 secara tepat dalam rangkaian segitiga sembarang dan skala. Pada akhir subbab, pembaca sanggup membedakan contoh skala 1 banding 200 dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam segitiga sembarang dan skala.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok contoh skala 1 banding 200 dalam segitiga sembarang dan skala</li>
-    <li>Kerangka: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; kerangka kerja terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah contoh skala 1 banding 200, dibaca persis dalam pakem cabang Trigonometri: perbandingan demi-sami-desa pada segitiga siku-siku. Istilah penyusunnya — contoh skala 1 banding 200 — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam segitiga sembarang dan skala. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks contoh skala 1 banding 200.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada contoh skala 1 banding 200, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang segitiga sembarang dan skala yang memuat contoh skala 1 banding 200: diketahui dan ditanyakan ditulis lebih dulu, pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah diterapkan pada contoh skala 1 banding 200 baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada contoh skala 1 banding 200 diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada contoh skala 1 banding 200, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam segitiga sembarang dan skala. Ruang subbab sebelumnya ("Gambar berskala") dan subbab berikutnya ("Memeriksa panjang") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Gambar berskala" sebagai bekal masuk; tanpa bekal itu, contoh skala 1 banding 200 kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa panjang", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada contoh skala 1 banding 200 ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Mengubah ukuran segitiga yang diukur memakai penggaris dan busur pada peta berskala menjadi jarak lapangan aktual.</p>
+  <h4>Poin bahasan</h4><p>Arti notasi $1:N$ dalam satuan sentimeter; toleransi pembacaan busur derajat pada peta cetak.</p>
+  <h4>Definisi &amp; notasi</h4><p>$d_{\text{nyata}} = d_{\text{peta}} \times N / 100$ (dalam meter bila $d_{\text{peta}}$ dalam cm).</p>
+  <h4>Rumus &amp; prosedur</h4><p>Ukur garis basis dan dua sudut di peta, selesaikan segitiga di satuan peta dulu, baru konversi ke meter/km di baris akhir [S4].</p>
+  <h4>Contoh &amp; latihan</h4><p>Pada peta $1:50{,}000$, dua titik dasar berjarak $4{,}2\text{ cm}$ ($2{,}1\text{ km}$). Sudut pandang ke puncak bukit terbaca $54^\circ$ dan $67^\circ$: jarak di peta $4{,}2\sin 67^\circ/\sin 59^\circ\approx 4{,}51\text{ cm}$, setara $2{,}26\text{ km}$ di lapangan. Latihan: hitung jarak sisi kedua dalam kilometer.</p>
+  <h4>Batas Cakupan</h4><p>Abaikan distorsi proyeksi peta lengkung untuk wilayah kecil.</p>
+  <h4>Keterkaitan</h4><p>Menyokong latihan lapangan Bab 15 dan kasus lahan Bab 19.</p>
+  <h4>Kesalahan umum</h4><p>Mengonversi skala $1:50{,}000$ menjadi $5\text{ km/cm}$ alih-alih $0{,}5\text{ km/cm}$.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa panjang</h3></summary>
-
+  <summary><h3>C. Desain kuda-kuda atap asimetris proporsional</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah desain kuda-kuda atap asimetris proporsional dalam rangkaian segitiga sembarang, skala, dan perancangan model.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa panjang secara tepat dalam rangkaian segitiga sembarang dan skala. Pada akhir subbab, pembaca sanggup membedakan memeriksa panjang dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam segitiga sembarang dan skala.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa panjang dalam segitiga sembarang dan skala</li>
-    <li>Kerangka: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier; dimensi hitung terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: memeriksa panjang dipahami mengikuti pakem cabang Trigonometri — perbandingan demi-sami-desa pada segitiga siku-siku. Unsur istilah yang menyusunnya (memeriksa panjang) diurai lebih dulu, sebab kekeliruan pada segitiga sembarang dan skala umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada memeriksa panjang bertumpu pada pakem cabang ini: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal memeriksa panjang dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi segitiga sembarang dan skala diambil kasus yang memuat memeriksa panjang, lalu memeriksa panjang dikerjakan mengikuti pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data memeriksa panjang dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga memeriksa panjang harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Di sini segitiga sembarang dan skala dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Contoh skala 1 banding 200") dan subbab berikutnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Contoh skala 1 banding 200" sebagai bekal masuk; tanpa bekal itu, memeriksa panjang kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan segitiga sembarang dan skala dengan pakem nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Menentukan panjang kaso dan balok tarik pada struktur atap miring tidak simetris memakai sudut kemiringan berbeda.</p>
+  <h4>Poin bahasan</h4><p>Sudut kemiringan kiri $\alpha$ dan kanan $\beta$ terhadap bentang horizontal $L$; panjang kedua sisi miring atap.</p>
+  <h4>Definisi &amp; notasi</h4><p>$s_{\text{kiri}}=L\frac{\sin\beta}{\sin(\alpha+\beta)}$, $s_{\text{kanan}}=L\frac{\sin\alpha}{\sin(\alpha+\beta)}$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tetapkan sudut puncak $\gamma=180^\circ-\alpha-\beta$, hitung kedua sisi miring, lalu hitung tinggi bubungan $h=s_{\text{kiri}}\sin\alpha$ [S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Atap berbentang $12\text{ m}$ dengan kemiringan kiri $25^\circ$ dan kanan $35^\circ$: $\gamma=120^\circ$, $s_{\text{kiri}}=12\sin 35^\circ/\sin 120^\circ\approx 7{,}95\text{ m}$, $s_{\text{kanan}}\approx 5{,}86\text{ m}$, tinggi $h\approx 3{,}36\text{ m}$. Latihan: hitung kebutuhan panjang kayu jika diberi tritisan (overhang) $0{,}8\text{ m}$ di kedua sisi.</p>
+  <h4>Batas Cakupan</h4><p>Hanya panjang geometris penampang; perhitungan beban angin dan ketebalan profil baja di luar cakupan.</p>
+  <h4>Keterkaitan</h4><p>Penerapan langsung formula ASA Bab 5/B.</p>
+  <h4>Kesalahan umum</h4><p>Memakai kemiringan rata-rata $30^\circ$ sehingga posisi bubungan dan panjang kaso tidak akurat.</p>
   </details>
-
   <details>
-  <summary><h3>D. Mencatat</h3></summary>
-
+  <summary><h3>D. Optimasi pemilihan posisi patok penentu $2R$ minimum</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah optimasi pemilihan posisi patok penentu $2r$ minimum dalam rangkaian segitiga sembarang, skala, dan perancangan model.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat secara tepat dalam rangkaian segitiga sembarang dan skala. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok mencatat tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat dalam segitiga sembarang dan skala</li>
-    <li>Kerangka: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine; kerangka kerja terkait: lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti mencatat sebagaimana dirumuskan pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Pembaca dikenalkan pada kosakata pokoknya — mencatat — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di segitiga sembarang dan skala, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur mencatat diringkas oleh pakem cabang berikut: perbandingan demi-sami-desa pada segitiga siku-siku. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi mencatat pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mencatat dari awal sampai akhir: rumusan soal, penerapan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi pada mencatat, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data mencatat yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang mencatat dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam segitiga sembarang dan skala. Ruang subbab sebelumnya ("Memeriksa panjang") dan subbab berikutnya ("Mencatat sudut tersisa") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa panjang" sebagai bekal masuk; tanpa bekal itu, mencatat kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mencatat sudut tersisa", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem hukum kosinus, luas setengah bc sin A, dan Heron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil mencatat sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Mengidentifikasi desain segitiga rangka paling ringkas yang memuat dua titik tetap dengan sudut puncak sebesar mungkin.</p>
+  <h4>Poin bahasan</h4><p>Karena $2R = c/\sin C$, diameter luar terkecil untuk basis tetap $c$ tercapai saat $\sin C=1$ ($C=90^\circ$).</p>
+  <h4>Definisi &amp; notasi</h4><p>$R_{\min} = c/2$ tepat ketika sudut hadap $C$ siku-siku.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Bandingkan nilai $R$ pada $C=60^\circ, 75^\circ, 90^\circ, 105^\circ$ untuk menunjukkan puncak efisiensi di $90^\circ$ [S5].</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk jarak dua sensor tetap $c=20\text{ m}$, diameter lingkaran luar $2R$ sebesar $23{,}09\text{ m}$ pada $C=60^\circ$, turun ke minimum $20\text{ m}$ pada $C=90^\circ$, lalu naik lagi ke $20{,}71\text{ m}$ pada $C=105^\circ$. Latihan: tentukan $R_{\min}$ dan posisi titik $C$ jika $c=14\text{ m}$.</p>
+  <h4>Batas Cakupan</h4><p>Analisis nilai maksimum fungsi sinus sederhana tanpa turunan.</p>
+  <h4>Keterkaitan</h4><p>Mengaitkan kembali hukum sinus diperluas Bab 8 dengan keputusan desain.</p>
+  <h4>Kesalahan umum</h4><p>Mengira memperbesar sudut $C$ menjadi tumpul terus memperkecil jari-jari lingkaran luar.</p>
   </details>
-
   <details>
-  <summary><h3>E. Mencatat sudut tersisa</h3></summary>
-
+  <summary><h3>E. Latihan duplikasi skala dengan kesalahan cetak sudut</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah latihan duplikasi skala dengan kesalahan cetak sudut dalam rangkaian segitiga sembarang, skala, dan perancangan model.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu mencatat sudut tersisa secara tepat dalam rangkaian segitiga sembarang dan skala. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai mencatat sudut tersisa — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok mencatat sudut tersisa dalam segitiga sembarang dan skala</li>
-    <li>Kerangka: radian = busur/jari-jari dan 360 derajat = 2 pi; dimensi hitung terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah mencatat sudut tersisa, dibaca persis dalam pakem cabang Trigonometri: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Istilah penyusunnya — mencatat sudut tersisa — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam segitiga sembarang dan skala. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks mencatat sudut tersisa.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada mencatat sudut tersisa, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang segitiga sembarang dan skala yang memuat mencatat sudut tersisa: diketahui dan ditanyakan ditulis lebih dulu, pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC diterapkan pada mencatat sudut tersisa baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada mencatat sudut tersisa diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada mencatat sudut tersisa, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam segitiga sembarang dan skala. Ruang subbab sebelumnya ("Mencatat") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Mencatat" sebagai bekal masuk; tanpa bekal itu, mencatat sudut tersisa kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal segitiga sembarang dan skala untuk dipakai pada bab berikutnya, "Kajian kasus pengukuran lahan miring". Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
+  <h4>Tujuan</h4><p>Menentukan apakah gambar blueprint teknik yang hanya memuat tiga sisi dan satu sudut masih konsisten secara skala.</p>
+  <h4>Poin bahasan</h4><p>Uji kesebangunan melalui kesamaan rasio $a/\sin A, b/\sin B, c/\sin C$ terhadap ukuran tercatat pada gambar.</p>
+  <h4>Definisi &amp; notasi</h4><p>Jika dua nilai $a/\sin A$ berbeda $\gt 2\%$, gambar mengandung salah cetak label atau sudut.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung konstanta $k$ tiap pasangan tertulis pada gambar, deteksi pasangan ganjil yang melanggar rasio [S6].</p>
+  <h4>Contoh &amp; latihan</h4><p>Sebuah gambar teknik memuat $a=12\text{ cm}, A=35^\circ$ ($k\approx 20{,}92$), $b=15\text{ cm}, B=46^\circ$ ($k\approx 20{,}85$), dan $c=18\text{ cm}, C=99^\circ$ ($k\approx 18{,}22$ — salah cetak!). Latihan: cari nilai panjang $c$ yang benar agar konsisten dengan $(a,A)$.</p>
+  <h4>Batas Cakupan</h4><p>Hanya audit konsistensi gambar 2D segitiga tunggal.</p>
+  <h4>Keterkaitan</h4><p>Penerapan praktis uji $2R$ Bab 17/D.</p>
+  <h4>Kesalahan umum</h4><p>Langsung mengganti sudut $C$ tanpa memeriksa terlebih dahulu apakah jumlah $A+B+C$ sudah $180^\circ$.</p>
   </details>
-
 </details>
 
 <details>
-<summary><h2>Bab 19: Kajian kasus pengukuran lahan miring</h2></summary>
-
-<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Hukum Sinus: Kasus Ambigu dan Penyelesaian Segitiga" (Bidang Matematika, cabang Trigonometri, kelompok 04. Segitiga dan Aplikasi Bidang). Isi bab bergerak melalui membaca dua sudut ukur; Menyusun segitiga; Memeriksa sisi; Menyusun laporan. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan kajian kasus pengukuran lahan miring sebagai benang merah bahasannya.</p>
-
+<summary><h2>Bab 19: Kajian Kasus Komprehensif Pengukuran Lahan Miring</h2></summary>
+<p><strong>Catatan:</strong> Bab penutup memadukan seluruh keterampilan hukum sinus—mulai dari konversi sudut lereng, triangulasi dua tahap, penyaringan kasus ambigu, validasi proyeksi, hingga audit ketelitian—dalam satu studi kasus lahan miring yang utuh.</p>
   <details>
-  <summary><h3>A. Membaca dua sudut ukur</h3></summary>
-
+  <summary><h3>A. Deskripsi tapak miring dan pengumpulan data survei</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah deskripsi tapak miring dan pengumpulan data survei dalam rangkaian kajian kasus komprehensif pengukuran lahan miring.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu membaca dua sudut ukur secara tepat dalam rangkaian kajian kasus pengukuran lahan miring. Pada akhir subbab, pembaca sanggup membedakan membaca dua sudut ukur dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus pengukuran lahan miring.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok membaca dua sudut ukur dalam kajian kasus pengukuran lahan miring</li>
-    <li>Kerangka: perbandingan demi-sami-desa pada segitiga siku-siku; dimensi hitung terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: membaca dua sudut ukur dipahami mengikuti pakem cabang Trigonometri — sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC. Istilah penyusunnya — membaca dua sudut ukur — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus pengukuran lahan miring. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada membaca dua sudut ukur bertumpu pada pakem cabang ini: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal membaca dua sudut ukur dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus pengukuran lahan miring diambil kasus yang memuat membaca dua sudut ukur, lalu membaca dua sudut ukur dikerjakan mengikuti pakem jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data membaca dua sudut ukur dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga membaca dua sudut ukur harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus pengukuran lahan miring. Ruang subbab berikutnya ("Menyusun segitiga") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Sebagai subbab pembuka, membaca dua sudut ukur meletakkan bekal bagi seluruh rangkaian kajian kasus pengukuran lahan miring. Ke depan, hasilnya diteruskan ke "Menyusun segitiga", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan kajian kasus pengukuran lahan miring dengan pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
+  <h4>Tujuan</h4><p>Merumuskan model skematik sebidang lahan berbentuk segitiga pada lereng bukit dengan data terbatas dari dua titik patok bawah.</p>
+  <h4>Poin bahasan</h4><p>Data awal: garis batas bawah $AB=85{,}0\text{ m}$, kemiringan lereng, serta bacaan sudut horizontal dan elevasi teodolit.</p>
+  <h4>Definisi &amp; notasi</h4><p>Patok $A, B$ pada kontur bawah; patok puncak $C$ lebih tinggi; sudut bidang miring vs sudut proyeksi horizontal.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Gambar tampak atas dan potongan samping secara berdampingan, pisahkan besaran bidang miring dari proyeksi datar [S1].</p>
+  <h4>Contoh &amp; latihan</h4><p>Diberi data survei: $AB=85{,}0\text{ m}$, sudut bidang $\angle CAB=58^\circ 30'$, $\angle CBA=64^\circ 15'$, sudut elevasi sepanjang $AC$ sebesar $14^\circ$. Catat seluruh satuan secara konsisten. Latihan: susun daftar parameter mana yang diketahui dan mana yang wajib dihitung.</p>
+  <h4>Batas Cakupan</h4><p>Lahan dimodelkan sebagai satu bidang miring planar; kontur bergelombang majemuk berada di luar cakupan buku.</p>
+  <h4>Keterkaitan</h4><p>Memulai kajian sintesis akhir menggunakan standar pemetaan Bab 15.</p>
+  <h4>Kesalahan umum</h4><p>Mencampurkan bacaan jarak miring $AC$ dengan jarak horizontal peta tanpa memisahkan kedua bidang.</p>
   </details>
-
   <details>
-  <summary><h3>B. Menyusun segitiga</h3></summary>
-
+  <summary><h3>B. Penentuan panjang batas lahan melalui triangulasi ASA</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah penentuan panjang batas lahan melalui triangulasi asa dalam rangkaian kajian kasus komprehensif pengukuran lahan miring.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun segitiga secara tepat dalam rangkaian kajian kasus pengukuran lahan miring. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyusun segitiga tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun segitiga dalam kajian kasus pengukuran lahan miring</li>
-    <li>Kerangka: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC; kerangka kerja terkait: radian = busur/jari-jari dan 360 derajat = 2 pi</li>
-    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun segitiga, dibaca persis dalam pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Pembaca dikenalkan pada kosakata pokoknya — menyusun segitiga — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus pengukuran lahan miring, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: perbandingan demi-sami-desa pada segitiga siku-siku. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun segitiga.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun segitiga, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus pengukuran lahan miring yang memuat menyusun segitiga: diketahui dan ditanyakan ditulis lebih dulu, pakem radian = busur/jari-jari dan 360 derajat = 2 pi diterapkan pada menyusun segitiga baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun segitiga diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun segitiga, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam kajian kasus pengukuran lahan miring. Ruang subbab sebelumnya ("Membaca dua sudut ukur") dan subbab berikutnya ("Memeriksa sisi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Membaca dua sudut ukur" sebagai bekal masuk; tanpa bekal itu, menyusun segitiga kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa sisi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem hukum kosinus, luas setengah bc sin A, dan Heron dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun segitiga ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (perbandingan demi-sami-desa pada segitiga siku-siku); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menghitung panjang kedua batas miring $AC$ dan $BC$ pada bidang lahan menggunakan hukum sinus.</p>
+  <h4>Poin bahasan</h4><p>Perhitungan sudut puncak $\angle ACB$; evaluasi sisi menggunakan konstanta memori penuh.</p>
+  <h4>Definisi &amp; notasi</h4><p>$\angle C = 180^\circ - 58{,}5^\circ - 64{,}25^\circ = 57{,}25^\circ$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung $AC = 85\sin 64{,}25^\circ/\sin 57{,}25^\circ$ dan $BC = 85\sin 58{,}5^\circ/\sin 57{,}25^\circ$ [S2].</p>
+  <h4>Contoh &amp; latihan</h4><p>Hasil: $AC\approx 91{,}03\text{ m}$ dan $BC\approx 86{,}16\text{ m}$. Nilai keliling pagar miring total $P = 85{,}0+91{,}03+86{,}16=262{,}19\text{ m}$. Latihan: hitung ulang jika patok $B$ bergeser sehingga $\angle CBA$ menjadi $66^\circ 15'$.</p>
+  <h4>Batas Cakupan</h4><p>Hanya menentukan keliling dan panjang batas; perhitungan luas lahan dialihkan ke Buku 17.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan Bab 5 dan 11 pada kasus batas tanah nyata.</p>
+  <h4>Kesalahan umum</h4><p>Membulatkan $\angle C$ ke $57^\circ$ sehingga keliling batas bergeser lebih dari $1\text{ m}$.</p>
   </details>
-
   <details>
-  <summary><h3>C. Memeriksa sisi</h3></summary>
-
+  <summary><h3>C. Proyeksi horizontal batas lahan dan beda elevasi</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah proyeksi horizontal batas lahan dan beda elevasi dalam rangkaian kajian kasus komprehensif pengukuran lahan miring.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa sisi secara tepat dalam rangkaian kajian kasus pengukuran lahan miring. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil memeriksa sisi dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa sisi dalam kajian kasus pengukuran lahan miring</li>
-    <li>Kerangka: nilai utama: arcsin [-pi/2, pi/2], arccos [0, pi]; dimensi hitung terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa sisi sebagaimana dirumuskan pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Pembaca dikenalkan pada kosakata pokoknya — memeriksa sisi — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di kajian kasus pengukuran lahan miring, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa sisi diringkas oleh pakem cabang berikut: sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa sisi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa sisi dari awal sampai akhir: rumusan soal, penerapan pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat pada memeriksa sisi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa sisi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa sisi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus pengukuran lahan miring. Ruang subbab sebelumnya ("Menyusun segitiga") dan subbab berikutnya ("Menyusun laporan") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun segitiga" sebagai bekal masuk; tanpa bekal itu, memeriksa sisi kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun laporan", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem hukum kosinus, luas setengah bc sin A, dan Heron; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa sisi sebagai bahan mentahnya.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Notasi pada memeriksa sisi rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kajian kasus pengukuran lahan miring. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem sferis Girard luas = R^2 (A+B+C - pi) dan lingkaran Napier, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
-
+  <h4>Tujuan</h4><p>Mengubah panjang batas miring $AC$ menjadi proyeksi datar pada peta kadaster serta menentukan beda tinggi patok $C$.</p>
+  <h4>Poin bahasan</h4><p>Pemisahan komponen horizontal $d_h = AC\cos\theta$ dan komponen vertikal $\Delta z = AC\sin\theta$.</p>
+  <h4>Definisi &amp; notasi</h4><p>Sudut kemiringan garis $AC$ adalah $\theta=14^\circ$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Terapkan rasio siku-siku pada potongan samping untuk memperoleh proyeksi peta dan tinggi $C$ di atas $A$ [S4].</p>
+  <h4>Contoh &amp; latihan</h4><p>Dari $AC\approx 91{,}03\text{ m}$ dan $\theta=14^\circ$: proyeksi datar $d_h\approx 88{,}33\text{ m}$, beda tinggi $\Delta z\approx 22{,}02\text{ m}$. Cek Pythagoras: $\sqrt{88{,}33^2+22{,}02^2}\approx 91{,}03\text{ m}$. Latihan: cari sudut kemiringan garis $BC$ bila $B$ lebih tinggi $4\text{ m}$ dari $A$.</p>
+  <h4>Batas Cakupan</h4><p>Menggunakan kemiringan linier seragam sepanjang garis batas.</p>
+  <h4>Keterkaitan</h4><p>Mengintegrasikan Bab 16/C (bidang horizontal vs vertikal).</p>
+  <h4>Kesalahan umum</h4><p>Memakai jarak miring $91{,}03\text{ m}$ langsung sebagai jarak pada peta datar.</p>
   </details>
-
   <details>
-  <summary><h3>D. Menyusun laporan</h3></summary>
-
+  <summary><h3>D. Analisis potensi ambiguitas saat data batas hilang</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah analisis potensi ambiguitas saat data batas hilang dalam rangkaian kajian kasus komprehensif pengukuran lahan miring.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun laporan secara tepat dalam rangkaian kajian kasus pengukuran lahan miring. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok menyusun laporan tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun laporan dalam kajian kasus pengukuran lahan miring</li>
-    <li>Kerangka: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat; kerangka kerja terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Definisi kerja yang dipakai sejak subbab ini: menyusun laporan dipahami mengikuti pakem cabang Trigonometri — hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Unsur istilah yang menyusunnya (menyusun laporan) diurai lebih dulu, sebab kekeliruan pada kajian kasus pengukuran lahan miring umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Prosedur pada menyusun laporan bertumpu pada pakem cabang ini: identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
-  <ul>
-    <li>Tulis ulang soal menyusun laporan dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
-    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
-    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
-    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Satu contoh penuh membuka subbab ini: dari situasi kajian kasus pengukuran lahan miring diambil kasus yang memuat menyusun laporan, lalu menyusun laporan dikerjakan mengikuti pakem lingkaran besar haluan berubah lawan loksodrom haluan tetap haversine sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
-  <ul>
-    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data menyusun laporan dari contoh, tanpa mengubah urutan langkahnya.</li>
-    <li>Latihan mengubah: susun ulang kasusnya sehingga menyusun laporan harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
-    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus pengukuran lahan miring. Ruang subbab sebelumnya ("Memeriksa sisi") dan subbab berikutnya ("Menyusun pasangan sisi sudut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Memeriksa sisi" sebagai bekal masuk; tanpa bekal itu, menyusun laporan kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Menyusun pasangan sisi sudut", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Trigonometri, subbab ini menempati simpul yang menghubungkan kajian kasus pengukuran lahan miring dengan pakem persamaan sin x = a: x = (-1)^k arcsin a + k pi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Pada menyusun laporan, kekeliruan khas pembaca adalah tertukar antara menyusun laporan dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
-
+  <h4>Tujuan</h4><p>Mensimulasikan kondisi ketika patok $C$ terhalang sehingga hanya diketahui $AB=85\text{ m}$, sudut $A=38^\circ$, dan jarak pita ukur $BC=60\text{ m}$.</p>
+  <h4>Poin bahasan</h4><p>Munculnya konfigurasi SSA pada sengketa batas tanah; penentuan dua lokasi kandidat patok $C_1$ dan $C_2$.</p>
+  <h4>Definisi &amp; notasi</h4><p>$h = 85\sin 38^\circ\approx 52{,}33\text{ m} \lt 60 \lt 85 \implies N=2$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Hitung kedua lokasi patok $(C_1, AC_1)$ dan $(C_2, AC_2)$ lengkap dengan sudutnya, lalu tandai perlu patok tambahan [S3].</p>
+  <h4>Contoh &amp; latihan</h4><p>Diperoleh $\sin C\approx 0{,}8722$: Solusi 1 ($C_1\approx 60{,}71^\circ, B_1\approx 81{,}29^\circ, AC_1\approx 96{,}33\text{ m}$) dan Solusi 2 ($C_2\approx 119{,}29^\circ, B_2\approx 22{,}71^\circ, AC_2\approx 37{,}63\text{ m}$). Latihan: tentukan nilai minimum panjang pita $BC$ agar solusi terhindar dari kasus tanpa segitiga.</p>
+  <h4>Batas Cakupan</h4><p>Tidak membahas aspek hukum sertifikasi agraria; hanya pemodelan geometris posisi patok.</p>
+  <h4>Keterkaitan</h4><p>Menunjukkan risiko nyata kasus ambigu Bab 6–7 di bidang pertanahan.</p>
+  <h4>Kesalahan umum</h4><p>Memasang patok di $AC_1=96{,}33\text{ m}$ tanpa menyadari adanya posisi sah kedua di $AC_2=37{,}63\text{ m}$.</p>
   </details>
-
   <details>
-  <summary><h3>E. Menyusun pasangan sisi sudut</h3></summary>
-
+  <summary><h3>E. Validasi silang menyeluruh data kajian kasus</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah validasi silang menyeluruh data kajian kasus dalam rangkaian kajian kasus komprehensif pengukuran lahan miring.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu menyusun pasangan sisi sudut secara tepat dalam rangkaian kajian kasus pengukuran lahan miring. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil menyusun pasangan sisi sudut dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok menyusun pasangan sisi sudut dalam kajian kasus pengukuran lahan miring</li>
-    <li>Kerangka: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah; dimensi hitung terkait: perbandingan demi-sami-desa pada segitiga siku-siku</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Pengertian pokok yang dikunci di subbab ini ialah menyusun pasangan sisi sudut, dibaca persis dalam pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Istilah penyusunnya — menyusun pasangan sisi sudut — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kajian kasus pengukuran lahan miring. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Rumus tumpuan subbab ini adalah pakem cabang berikut: jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks menyusun pasangan sisi sudut.</p>
-  <ul>
-    <li>Catat besaran yang diketahui dan yang ditanyakan pada menyusun pasangan sisi sudut, lengkap dengan satuan dan tandanya.</li>
-    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
-    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
-    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang kajian kasus pengukuran lahan miring yang memuat menyusun pasangan sisi sudut: diketahui dan ditanyakan ditulis lebih dulu, pakem sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC diterapkan pada menyusun pasangan sisi sudut baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
-  <ul>
-    <li>Soal tiruan: kerjakan kembali contoh dengan data pada menyusun pasangan sisi sudut diganti; selesaikan sebelum membuka pembahasan.</li>
-    <li>Soal ubahan: tukar besaran yang ditanyakan pada menyusun pasangan sisi sudut, lalu tunjukkan langkah mana yang berubah karenanya.</li>
-    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus pengukuran lahan miring. Ruang subbab sebelumnya ("Menyusun laporan") dan subbab berikutnya ("Memeriksa banyak solusi") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun laporan" sebagai bekal masuk; tanpa bekal itu, menyusun pasangan sisi sudut kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Memeriksa banyak solusi", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Trigonometri, pokok ini bertumpu pada pakem vektor hasil kali titik: proyeksi dan sudut; usaha F titik d dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
-
-  <h4>Kesalahan umum</h4>
-  <p>Kekeliruan yang paling sering muncul pada menyusun pasangan sisi sudut ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (jumlah-selisih sudut, sudut ganda, dan hasil kali ke jumlah); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
-
+  <h4>Tujuan</h4><p>Menjalankan kelima gerbang pemeriksaan Bab 17 pada seluruh angka hasil triangulasi lahan miring.</p>
+  <h4>Poin bahasan</h4><p>Cek jumlah sudut, urutan sisi-sudut, persamaan proyeksi $b\cos C+c\cos B=a$, kesamaan $2R$, dan toleransi alat.</p>
+  <h4>Definisi &amp; notasi</h4><p>Standar verifikasi residu proyeksi $\lt 0{,}05\text{ m}$ dan kesamaan $2R$ dalam $0{,}1\%$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Susun tabel verifikasi satu halaman berisi nilai uji, hasil perhitungan, dan status Lulus/Ulang [S5].</p>
+  <h4>Contoh &amp; latihan</h4><p>Untuk Subbab B ($a=BC=86{,}16, b=AC=91{,}03, c=AB=85{,}00$): cek $b\cos A+a\cos B = 91{,}03\cos 58{,}5^\circ+86{,}16\cos 64{,}25^\circ \approx 47{,}56+37{,}44=85{,}00\text{ m}$ (residu $0{,}00\text{ m}$!). Latihan: lakukan uji kesamaan $2R$ untuk ketiga sisi pada Solusi 1 dan 2 Subbab D.</p>
+  <h4>Batas Cakupan</h4><p>Fokus pada validasi matematis internal, bukan kalibrasi pabrikan teodolit.</p>
+  <h4>Keterkaitan</h4><p>Menerapkan penuh protokol mutu Bab 17.</p>
+  <h4>Kesalahan umum</h4><p>Hanya mengecek ulang salah satu persamaan hukum sinus yang dipakai saat mencari hasil.</p>
   </details>
-
   <details>
-  <summary><h3>F. Memeriksa banyak solusi</h3></summary>
-
+  <summary><h3>F. Ringkasan laporan teknis dan transisi ke Buku 17</h3></summary>
+  <p><strong>Catatan:</strong> Fokus subbab ini adalah ringkasan laporan teknis dan transisi ke buku 17 dalam rangkaian kajian kasus komprehensif pengukuran lahan miring.</p>
   <p><strong>Brief:</strong></p>
-
-  <h4>Tujuan</h4>
-  <p>Setelah menyelesaikan subbab ini, pembaca mampu memeriksa banyak solusi secara tepat dalam rangkaian kajian kasus pengukuran lahan miring. Pada akhir subbab, pembaca sanggup membedakan memeriksa banyak solusi dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam kajian kasus pengukuran lahan miring.</p>
-
-  <h4>Poin bahasan</h4>
-  <ul>
-    <li>Pokok memeriksa banyak solusi dalam kajian kasus pengukuran lahan miring</li>
-    <li>Kerangka: persamaan sin x = a: x = (-1)^k arcsin a + k pi; kerangka kerja terkait: sudut istimewa pola akar 0 sampai 4 per 2 dan kuadran ASTC</li>
-    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
-  </ul>
-
-  <h4>Definisi &amp; notasi</h4>
-  <p>Subbab ini membuka dengan menegaskan arti memeriksa banyak solusi sebagaimana dirumuskan pakem cabang Trigonometri: hukum sinus kasus ambigu SSA: nol, satu, atau dua segitiga. Unsur istilah yang menyusunnya (memeriksa banyak solusi) diurai lebih dulu, sebab kekeliruan pada kajian kasus pengukuran lahan miring umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
-
-  <h4>Rumus &amp; prosedur</h4>
-  <p>Kaidah hitung yang mengatur memeriksa banyak solusi diringkas oleh pakem cabang berikut: vektor hasil kali titik: proyeksi dan sudut; usaha F titik d. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
-  <ul>
-    <li>Berangkat dari definisi memeriksa banyak solusi pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
-    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
-    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
-    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
-  </ul>
-
-  <h4>Contoh &amp; latihan</h4>
-  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus memeriksa banyak solusi dari awal sampai akhir: rumusan soal, penerapan pakem identitas Pythagoras sin^2 + cos^2 = 1 dan turun pangkat pada memeriksa banyak solusi, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
-  <ul>
-    <li>Kerjakan soal dengan pola contoh tetapi data memeriksa banyak solusi yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
-    <li>Buat satu soal setara tentang memeriksa banyak solusi dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
-    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
-  </ul>
-
-  <h4>Batas Cakupan</h4>
-  <p>Subbab ini hanya membahas pokok pada judulnya dalam kajian kasus pengukuran lahan miring. Ruang subbab sebelumnya ("Menyusun pasangan sisi sudut") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
-
-  <h4>Keterkaitan</h4>
-  <p>Ke belakang, subbab ini memakai hasil "Menyusun pasangan sisi sudut" sebagai bekal masuk; tanpa bekal itu, memeriksa banyak solusi kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok 04. Segitiga dan Aplikasi Bidang. Kedudukan subbab ini pada cabang Trigonometri ditopang oleh pakem radian = busur/jari-jari dan 360 derajat = 2 pi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil memeriksa banyak solusi sebagai bahan mentahnya.</p>
-
+  <h4>Tujuan</h4><p>Menyusun ringkasan angka final lahan miring siap serah terima beserta catatan kebutuhan alat lanjutan dari Buku 17.</p>
+  <h4>Poin bahasan</h4><p>Format ringkasan eksekutif teknis: batas pagar, elevasi, peta datar, dan batas ketidakpastian $\pm 0{,}5^\circ$; kebutuhan perhitungan luas.</p>
+  <h4>Definisi &amp; notasi</h4><p>Daftar serah terima: panjang sisi $(AB,AC,BC)$, sudut dalam, proyeksi datar, $\Delta z$, dan catatan batas $2R$.</p>
+  <h4>Rumus &amp; prosedur</h4><p>Tampilkan semua angka final dengan satuan baku, tandai masalah yang memerlukan rumus luas atau hukum kosinus (SAS/SSS) untuk dirujuk ke Buku 17 [S6].</p>
+  <h4>Contoh &amp; latihan</h4><p>Kesimpulan lahan: keliling pagar $262{,}19\text{ m}$, beda tinggi puncak $22{,}02\text{ m}$, diameter lingkaran luar bidang $2R\approx 101{,}07\text{ m}$; untuk menentukan luas permukaan miring guna perhitungan kebutuhan bibit/rumput, rujuk rumus luas segitiga di Buku 17. Latihan akhir: susun laporan ringkas serupa untuk data tapak segitiga tumpul pilihan sendiri.</p>
+  <h4>Batas Cakupan</h4><p>Menutup seluruh ruang lingkup Buku 16; hukum kosinus, rumus luas $\frac{1}{2}ab\sin C$, dan Heron dibahas penuh di Buku 17.</p>
+  <h4>Keterkaitan</h4><p>Menghubungkan secara rapi akhir Buku 16 dengan pembuka Buku 17 dan aplikasi vektor Buku 18.</p>
+  <h4>Kesalahan umum</h4><p>Menambahkan estimasi luas menggunakan rumus $\frac{1}{2}\times\text{alas}\times\text{sisi miring}$ sebagai pengganti tinggi tegak lurus.</p>
   </details>
-
 </details>
+
+<h2>Daftar Pustaka</h2>
+<ol>
+<li><strong>[S1]</strong> Stewart, J., Redlin, L., &amp; Watson, S. (2016). <em>Precalculus: Mathematics for Calculus</em> (ed. 7). Cengage Learning. ISBN 978-1-305-07175-9.</li>
+<li><strong>[S2]</strong> Lial, M. L., Hornsby, J., Schneider, D. I., &amp; Daniels, C. J. (2021). <em>Trigonometry</em> (ed. 12). Pearson. ISBN 978-0-13-592418-1.</li>
+<li><strong>[S3]</strong> Sullivan, M. (2019). <em>Algebra and Trigonometry</em> (ed. 11). Pearson. ISBN 978-0-13-516307-8.</li>
+<li><strong>[S4]</strong> Abramson, J., Falduto, V., Gross, R., Lippman, D., Rasmussen, M., dkk. (2021). <em>Precalculus</em> (ed. 2). OpenStax, Rice University. ISBN 978-1-71149-400-5.</li>
+<li><strong>[S5]</strong> Gelfand, I. M., &amp; Saul, M. (2001). <em>Trigonometry</em> (Gelfand Mathematical Seminar). Birkh&auml;user Boston. ISBN 978-0-8176-3914-3.</li>
+<li><strong>[S6]</strong> Axler, S. (2016). <em>Precalculus: A Prelude to Calculus</em> (ed. 3). John Wiley &amp; Sons. ISBN 978-1-119-32151-4.</li>
+</ol>
