@@ -1390,7 +1390,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>cos u = sin(π/2 − u); sin u = cos(π/2 − u). Untuk sin U = sin V: U = V + 2kπ atau U = π − V + 2kπ. Untuk cos U = cos V: U = V + 2kπ atau U = −V + 2kπ, dengan k ∈ ℤ. Prosedur: samakan jenis fungsi, tulis kedua cabang sudut, selesaikan untuk x, lalu batasi pada D.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Selesaikan sin 2x = cos x untuk x ∈ [0, 2π). Ubah cos x menjadi sin(π/2 − x). Cabang pertama memberi 2x = π/2 − x + 2kπ, sehingga x = π/6 + 2kπ/3; pada interval tersebut diperoleh π/6 dan 5π/6. Cabang kedua memberi 2x = π − (π/2 − x) + 2kπ, sehingga x = π/2 + 2kπ; diperoleh π/2. Jadi solusinya {π/6, π/2, 5π/6, 3π/2}. Latihan: Selesaikan sin 3x = cos x untuk x ∈ [0, 2π).</p>
+  <p>Contoh: Selesaikan sin 2x = cos x untuk x ∈ [0, 2π). Ubah cos x menjadi sin(π/2 − x). Cabang pertama memberi 2x = π/2 − x + 2kπ, sehingga x = π/6 + 2kπ/3; pada interval tersebut diperoleh π/6, 5π/6, dan 3π/2 (untuk k = 0, 1, 2). Cabang kedua memberi 2x = π − (π/2 − x) + 2kπ, sehingga x = π/2 + 2kπ; diperoleh π/2. Jadi solusinya {π/6, π/2, 5π/6, 3π/2}. Latihan: Selesaikan sin 3x = cos x untuk x ∈ [0, 2π).</p>
   <h4>Batas Cakupan</h4>
   <p>Sifat kofungsi digunakan untuk mengubah bentuk fungsi, bukan untuk mengubah domain tanpa alasan. Pembahasan tidak mencakup sistem persamaan linier atau metode umum penyelesaiannya, yang menjadi cakupan cabang Aljabar.</p>
   <h4>Keterkaitan</h4>
@@ -2181,7 +2181,7 @@
   <h4>Rumus &amp; prosedur</h4>
   <p>Prosedur audit: (1) tulis solusi eksak; (2) bulatkan x ke n angka desimal; (3) hitung F(x̃) dan G(x̃) dengan mode sudut yang benar; (4) hitung r = F(x̃) − G(x̃); (5) laporkan n dan nilai residu beserta kesimpulan bahwa audit numerik tidak menggantikan pembuktian.</p>
   <h4>Contoh &amp; latihan</h4>
-  <p>Contoh: Selesaikan cos x = 1/2 untuk 0 ≤ x kurang dari 2π, lalu audit solusinya. Solusi eksaknya x = π/3 dan x = 5π/3. Dalam radian, pendekatannya 1,0472 dan 5,2360. Substitusi memberi cos(1,0472) ≈ 0,499998 dan cos(5,2360) ≈ 0,500001; residunya terhadap 0,5 masing-masing sekitar −0,000002 dan 0,000001, sesuai pembulatan. Latihan: Audit numerik solusi sin x = 1/2 pada 0 ≤ x kurang dari 2π dengan pembulatan sudut ke empat angka desimal radian.</p>
+  <p>Contoh: Selesaikan cos x = 1/2 untuk 0 ≤ x kurang dari 2π, lalu audit solusinya. Solusi eksaknya x = π/3 dan x = 5π/3. Dalam radian, pendekatannya 1,0472 dan 5,2360. Substitusi memberi cos(1,0472) ≈ 0,499998 dan cos(5,2360) ≈ 0,500011; residunya terhadap 0,5 masing-masing sekitar −0,000002 dan 0,000011, sesuai pembulatan. Latihan: Audit numerik solusi sin x = 1/2 pada 0 ≤ x kurang dari 2π dengan pembulatan sudut ke empat angka desimal radian.</p>
   <h4>Batas Cakupan</h4>
   <p>Nilai numerik bergantung pada satuan sudut dan ketelitian pembulatan yang digunakan. Audit ini tidak dimaksudkan untuk membuktikan kelengkapan solusi atau menggantikan verifikasi simbolik.</p>
   <h4>Keterkaitan</h4>
